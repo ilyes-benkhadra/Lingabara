@@ -18,7 +18,7 @@ else
   echo "simulateur : $nom $id"
   xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b
   xcrun simctl install "$id" build/ios/Build/Products/Release-iphonesimulator/Lingabara.app || exit 1
-  xcrun simctl spawn "$id" log stream --style compact --predicate 'process == "Lingabara"' > "captures/$quoi/journal-brut.txt" 2>/dev/null &
+  xcrun simctl spawn "$id" log stream --level info --style compact --predicate 'subsystem == "com.facebook.react.log"' > "captures/$quoi/journal-brut.txt" 2>/dev/null &
 fi
 etat=0
 for langue in es ar; do
@@ -33,7 +33,7 @@ done
 if [ "$quoi" = android ]; then
   adb logcat -d | grep -E 'ReactNativeJS|AndroidRuntime|FATAL' > "captures/$quoi/journal.txt"
 else
-  grep -E 'react.log|Fatal|SIGABRT' "captures/$quoi/journal-brut.txt" | head -300 > "captures/$quoi/journal.txt"; rm -f "captures/$quoi/journal-brut.txt"
+  grep -F 'react.log' "captures/$quoi/journal-brut.txt" | head -3000 > "captures/$quoi/journal.txt"; rm -f "captures/$quoi/journal-brut.txt"
 fi
 grep -c 'voix entendue' "captures/$quoi/journal.txt"
 exit $etat

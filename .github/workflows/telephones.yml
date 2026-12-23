@@ -101,7 +101,7 @@ jobs:
         run: |
           xcodebuild -version
           xcodebuild -workspace ios/Lingabara.xcworkspace -scheme Lingabara -configuration Release -sdk iphonesimulator \
-            -destination 'generic/platform=iOS Simulator' -derivedDataPath build/ios ARCHS=$(uname -m) ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO > build-ios.log 2>&1 \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build/ios ARCHS=$(uname -m) ONLY_ACTIVE_ARCH=NO CODE_SIGN_IDENTITY=- > build-ios.log 2>&1 \
             || { grep -E "error:|ERROR" build-ios.log | head -40; tail -40 build-ios.log; exit 1; }
       - name: Maestro
         run: |
