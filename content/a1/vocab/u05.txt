@@ -1,42 +1,42 @@
 # Dire ce que je mange, ce que je bois et ce que j'aime | Say what I eat, drink and like
 ## À table | At the table
 manger | comer | mangiare | essen | eat | أَكَلَ[يَأْكُلُ]
-Je *mange* à midi. | *Como* a las doce. | *Mangio* a mezzogiorno. | Ich *esse* um zwölf. | I *eat* at noon. | *آكُلُ* عِنْدَ الظُّهْر.
+Je *mange* à midi. | *Como* a las doce. | *Mangio* a mezzogiorno. | Ich *esse* um zwölf. | I *eat~am eating* at noon. | *آكُلُ* عِنْدَ الظُّهْر.
 boire | beber~tomar | bere | trinken | drink | شَرِبَ[يَشْرَبُ]
 Que voulez-vous *boire* ? | ¿Qué quiere *beber*? | Che cosa vuole *bere*? | Was möchten Sie *trinken*?{Que voudriez-vous *boire* ?} | What do you want to *drink*? | مَاذَا تُرِيدُ أَنْ *تَشْرَبَ*؟{Que veux-tu *boire* ?}
 le pain | el pan | il pane | das Brot[die Brote] | the bread | الْخُبْزُ
-J'achète du *pain*. | Compro *pan*. | Compro il *pane*. | Ich kaufe *Brot*. | I buy *bread*. | أَشْتَرِي *الْخُبْز*.
+J'achète du *pain*. | Compro *pan*. | Compro il *pane*. | Ich kaufe *Brot*. | I buy *bread*. | أَشْتَرِي *الْخُبْز~خُبْزًا*.
 l'eau | el agua | l'acqua | das Wasser | the water | الْمَاءُ
 Un verre d'*eau*, s'il vous plaît. | Un vaso de *agua*, por favor. | Un bicchiere d'*acqua*, per favore. | Ein Glas *Wasser*, bitte. | A glass of *water*, please. | كَأْسُ *مَاءٍ* مِنْ فَضْلِكَ.{Un verre d'*eau*, s'il te plaît.}
 le lait | la leche | il latte | die Milch | the milk | الْحَلِيبُ
-Le bébé boit du *lait*. | El bebé bebe *leche*. | Il neonato beve il *latte*. | Das Baby trinkt *Milch*. | The baby drinks *milk*. | يَشْرَبُ الطِّفْلُ *الْحَلِيب*.{L'enfant boit du *lait*.}
+Le bébé boit du *lait*. | El bebé bebe *leche*. | Il neonato beve il *latte*. | Das Baby trinkt *Milch*. | The baby drinks *milk*. | يَشْرَبُ الطِّفْلُ *الْحَلِيب~حَلِيبًا~اللَّبَنَ*.{L'enfant boit du *lait*.}
 le fromage | el queso | il formaggio | der Käse | the cheese | الْجُبْنُ
-J'aime le *fromage*. | Me gusta el *queso*. | Mi piace il *formaggio*. | Ich mag *Käse*. | I like *cheese*. | أُحِبُّ *الْجُبْن*.
+J'aime le *fromage*. | Me gusta el *queso*. | Mi piace il *formaggio*. | Ich mag *Käse*. | I like *cheese*. | أُحِبُّ *الْجُبْن~الْجُبْنَةَ*.
 l'œuf | el huevo | l'uovo | das Ei[die Eier] | the egg | الْبَيْضَةُ[الْبَيْض]
 Je mange un *œuf* le matin. | Como un *huevo* por la mañana. | Mangio un *uovo* la mattina. | Am Morgen esse ich ein *Ei*. | I eat an *egg* in the morning. | آكُلُ *بَيْضَةً* فِي الصَّبَاح.
 la viande | la carne | la carne | das Fleisch | the meat | اللَّحْمُ
-Elle ne mange pas de *viande*. | Ella no come *carne*. | Lei non mangia *carne*. | Sie isst kein *Fleisch*. | She doesn't eat *meat*. | هِيَ لَا تَأْكُلُ *اللَّحْم*.
+Elle ne mange pas de *viande*. | Ella no come *carne*. | Lei non mangia *carne*. | Sie isst kein *Fleisch*. | She doesn't eat *meat*. | هِيَ لَا تَأْكُلُ *اللَّحْم~لَحْمًا~اللُّحُومَ*.
 le poisson | el pescado | il pesce | der Fisch[die Fische] | the fish | السَّمَكُ
 Le *poisson* est frais. | El *pescado* es fresco. | Il *pesce* è fresco. | Der *Fisch* ist frisch. | The *fish* is fresh. | *السَّمَكُ* طَازَج.
 le riz | el arroz | il riso | der Reis | the rice | الْأُرْزُ
-Je prends le poulet avec du *riz*. | Tomo el pollo con *arroz*. | Prendo il pollo con il *riso*. | Ich nehme das Hähnchen mit *Reis*. | I'll have the chicken with *rice*.{Je vais prendre le poulet avec du *riz*.} | آكُلُ الدَّجَاجَ مَعَ *الْأُرْز*.{Je mange le poulet avec du *riz*.}
+Je prends le poulet avec du *riz*. | Tomo el pollo con *arroz*. | Prendo il pollo con il *riso*. | Ich nehme das Hähnchen mit *Reis*. | I'll have the chicken with *rice*.{Je vais prendre le poulet avec du *riz*.} | آكُلُ الدَّجَاجَ مَعَ *الْأُرْز~الرُّزِّ*.{Je mange le poulet avec du *riz*.}
 ## Fruits et légumes | Fruit and vegetables
 le fruit | la fruta | la frutta | das Obst | the fruit | الْفَاكِهَةُ[الْفَوَاكِه]
-Mange un *fruit* !{Eat a piece of *fruit*!} | ¡Come *fruta*!{Mange des *fruits* !} | Mangia la *frutta*!{Mange des *fruits* !} | Iss mehr *Obst~Früchte*!{Mange plus de *fruits* !} | Eat some *fruit*!{Mange des *fruits* !} | آكُلُ *الْفَاكِهَةَ* كُلَّ يَوْم.{Je mange des *fruits* chaque jour.}
+Mange un *fruit* !{Eat a piece of *fruit*!} | ¡Come *fruta~frutas*!{Mange des *fruits* !} | Mangia la *frutta*!{Mange des *fruits* !} | Iss mehr *Obst~Früchte*!{Mange plus de *fruits* !} | Eat some *fruit*!{Mange des *fruits* !} | آكُلُ *الْفَاكِهَةَ~الْفَوَاكِهَ* كُلَّ يَوْم.{Je mange des *fruits* chaque jour.}
 la pomme | la manzana | la mela | der Apfel[die Äpfel] | the apple | التُّفَّاحَةُ[التُّفَّاح]
 La *pomme* est rouge. | La *manzana* es roja. | La *mela* è rossa. | Der *Apfel* ist rot. | The *apple* is red. | *التُّفَّاحَةُ* حَمْرَاء.
 la banane | el plátano~la banana | la banana | die Banane[die Bananen] | the banana | الْمَوْزَةُ[الْمَوْز]
 Je voudrais une *banane*. | Quiero un *plátano*.{Je veux une *banane*.} | Vorrei una *banana*. | Ich möchte eine *Banane*. | I would like a *banana*. | أُرِيدُ *مَوْزَة*.{Je veux une *banane*.}
 l'orange | la naranja | l'arancia | die Orange[die Orangen] | the orange | الْبُرْتُقَالَةُ[الْبُرْتُقَال]
-Cette *orange* est sucrée. | Esta *naranja* es dulce. | Questa *arancia* è dolce. | Diese *Orange* ist süß. | This *orange* is sweet. | هَذِهِ *الْبُرْتُقَالَةُ* حُلْوَة.
+Cette *orange* est sucrée. | Esta *naranja* es dulce. | Questa *arancia* è dolce. | Diese *Orange~Apfelsine* ist süß. | This *orange* is sweet. | هَذِهِ *الْبُرْتُقَالَةُ* حُلْوَة.
 le citron | el limón | il limone | die Zitrone[die Zitronen] | the lemon | اللَّيْمُونُ
 Un thé au *citron*, merci. | Un té con *limón*, gracias. | Un tè al *limone*, grazie. | Einen Tee mit *Zitrone*, bitte.{Un thé au *citron*, s'il te plaît.} | A tea with *lemon*, thank you. | شَايٌ مَعَ *اللَّيْمُون*، شُكْرًا.
 les légumes | la verdura~las verduras | la verdura~le verdure | das Gemüse | the vegetables | الْخُضَارُ~الْخَضْرَاوَاتُ
-Les enfants mangent des *légumes*. | Los niños comen *verdura~verduras~hortalizas*. | I bambini mangiano la *verdura*. | Die Kinder essen *Gemüse*. | The children eat *vegetables*. | يَأْكُلُ الْأَطْفَالُ *الْخُضَار*.
+Les enfants mangent des *légumes*. | Los niños comen *verdura~verduras~hortalizas~vegetales*. | I bambini mangiano la *verdura*. | Die Kinder essen *Gemüse*. | The children eat *vegetables*. | يَأْكُلُ الْأَطْفَالُ *الْخُضَار~خُضَارًا~الْخُضَرَ~خُضَرًا*.
 la tomate | el tomate | il pomodoro | die Tomate[die Tomaten] | the tomato | الطَّمَاطِمُ
-La *tomate* est mûre. | El *tomate* está maduro. | Il *pomodoro* è maturo. | Die *Tomate* ist reif. | The *tomato* is ripe. | *الطَّمَاطِمُ* حَمْرَاء.{Les *tomates* sont rouges.}
+La *tomate* est mûre. | El *tomate* está maduro. | Il *pomodoro* è maturo. | Die *Tomate* ist reif. | The *tomato* is ripe. | *الطَّمَاطِمُ~الْبَنَدُورَةُ* حَمْرَاء.{Les *tomates* sont rouges.}
 la pomme de terre | la patata~la papa | la patata | die Kartoffel[die Kartoffeln] | the potato | الْبَطَاطَا~الْبَطَاطِسُ
-J'aime la soupe de *pommes de terre*. | Me gusta la sopa de *patata*. | Mi piace la zuppa di *patate*. | Ich mag *Kartoffeln*.{J'aime les *pommes de terre*.} | I like *potato* soup. | أُحِبُّ *الْبَطَاطَا*.{J'aime les *pommes de terre*.}
+J'aime la soupe de *pommes de terre~patates*. | Me gusta la sopa de *patata~patatas~papas*. | Mi piace la zuppa di *patate*. | Ich mag *Kartoffeln*.{J'aime les *pommes de terre*.} | I like *potato* soup. | أُحِبُّ *الْبَطَاطَا*.{J'aime les *pommes de terre*.}
 la carotte | la zanahoria | la carota | die Karotte~die Möhre[die Karotten] | the carrot | الْجَزَرُ
 Le lapin mange une *carotte*. | El conejo come una *zanahoria*. | Il coniglio mangia una *carota*. | Das Kind isst eine *Karotte*.{L'enfant mange une *carotte*.} | The rabbit is eating a *carrot*. | *الْجَزَرُ* لَذِيذ.{Les *carottes* sont délicieuses.}
 la salade | la ensalada | l'insalata | der Salat[die Salate] | the salad | السَّلَطَةُ[السَّلَطَات]
@@ -45,7 +45,7 @@ Je prends une *salade* verte. | Tomo una *ensalada* verde. | Prendo un'*insalata
 le café | el café | il caffè | der Kaffee | the coffee | الْقَهْوَةُ
 Le *café* est chaud. | El *café* está caliente. | Il *caffè* è caldo. | Der *Kaffee* ist heiß. | The *coffee* is hot. | *الْقَهْوَةُ* سَاخِنَة.
 le thé | el té | il tè | der Tee | the tea | الشَّايُ
-Ma mère boit du *thé*. | Mi madre bebe *té*. | Mia madre beve il *tè*. | Meine Mutter trinkt *Tee*. | My mother drinks *tea*. | تَشْرَبُ أُمِّي *الشَّاي*.
+Ma mère boit du *thé*. | Mi madre bebe *té*. | Mia madre beve il *tè*. | Meine Mutter trinkt *Tee*. | My mother drinks *tea*. | تَشْرَبُ أُمِّي *الشَّاي~شَايًا*.
 le jus | el zumo~el jugo | il succo | der Saft[die Säfte] | the juice | الْعَصِيرُ
 Un *jus* d'orange, s'il te plaît. | Un *zumo* de naranja, por favor. | Un *succo* d'arancia, per favore. | Einen *Saft*, bitte.{Un *jus*, s'il te plaît.} | An orange *juice*, please. | *عَصِيرُ* بُرْتُقَالٍ مِنْ فَضْلِكَ.
 le sucre | el azúcar | lo zucchero | der Zucker | the sugar | السُّكَّرُ
@@ -59,16 +59,16 @@ Du pain et du *beurre*. | Pan y *mantequilla*. | Pane e *burro*. | Brot und *But
 le gâteau | el pastel~la tarta | la torta | der Kuchen[die Kuchen] | the cake | الْكَعْكَةُ[الْكَعْك]
 Le *gâteau* est délicieux. | El *pastel~bizcocho* está delicioso. | La *torta* è deliziosa. | Der *Kuchen* ist lecker. | The *cake* is delicious. | *الْكَعْكَةُ* لَذِيذَة.
 le chocolat | el chocolate | il cioccolato | die Schokolade | the chocolate | الشُّوكُولَاتَةُ
-Les enfants aiment le *chocolat*. | A los niños les gusta el *chocolate*. | I bambini amano il *cioccolato*. | Kinder mögen *Schokolade*. | Children like *chocolate*. | يُحِبُّ الْأَطْفَالُ *الشُّوكُولَاتَة*.
+Les enfants aiment le *chocolat*. | A los niños les gusta el *chocolate*. | I bambini amano il *cioccolato*. | Kinder mögen *Schokolade*. | Children like *chocolate*. | يُحِبُّ الْأَطْفَالُ *الشُّوكُولَاتَة~الشُّوكُولَا~الشِّيكُولَاتَةَ~الشُّوكُولَاطَةَ*.
 la glace | el helado | il gelato | das Eis | the ice cream | الْمُثَلَّجَاتُ
 Tu veux une *glace* ? | ¿Quieres un *helado*? | Vuoi un *gelato*? | Möchtest du ein *Eis*?{Tu voudrais une *glace* ?} | Do you want an *ice cream*? | هَلْ تُرِيدُ *الْمُثَلَّجَات~الْآيْسَ كْرِيمَ~الْبُوظَةَ*؟{Tu veux de la *glace* ?}
 ## Les repas | Meals
 le petit déjeuner | el desayuno | la colazione | das Frühstück | the breakfast | الْفَطُورُ
-Le *petit déjeuner* est à huit heures. | El *desayuno* es a las ocho. | La *colazione* è alle otto. | Das *Frühstück* ist um acht. | *Breakfast* is at eight. | *الْفَطُورُ* جَاهِز.{Le *petit déjeuner* est prêt.}
+Le *petit déjeuner* est à huit heures. | El *desayuno* es a las ocho. | La *colazione* è alle otto. | Das *Frühstück* ist um acht. | *Breakfast* is at eight. | *الْفَطُورُ~الْإِفْطَارُ* جَاهِز.{Le *petit déjeuner* est prêt.}
 le déjeuner | el almuerzo~la comida | il pranzo | das Mittagessen | the lunch | الْغَدَاءُ
 Le *déjeuner* est prêt. | El *almuerzo* está listo. | Il *pranzo* è pronto. | Das *Mittagessen* ist fertig. | *Lunch* is ready. | *الْغَدَاءُ* فِي الْمَطْبَخ.{Le *déjeuner* est dans la cuisine.}
 le dîner | la cena | la cena | das Abendessen | the dinner | الْعَشَاءُ
-Je prépare le *dîner*. | Preparo la *cena*. | Preparo la *cena*. | Ich mache das *Abendessen*. | I am making *dinner~supper*. | *الْعَشَاءُ* فِي السَّاعَةِ الثَّامِنَة.{Le *dîner* est à huit heures.}
+Je prépare le *dîner~souper*. | Preparo la *cena*. | Preparo la *cena*. | Ich mache das *Abendessen~Abendbrot*. | I am making *dinner~supper*. | *الْعَشَاءُ* فِي السَّاعَةِ الثَّامِنَة.{Le *dîner* est à huit heures.}
 cuisiner | cocinar | cucinare | kochen | cook | طَبَخَ[يَطْبُخُ]
 J'aime *cuisiner~faire la cuisine*. | Me gusta *cocinar*. | Mi piace *cucinare*. | Ich *koche* gern. | I like to *cook*. | *أَطْبُخُ* كُلَّ يَوْم.{Je *cuisine* chaque jour.}
 l'assiette | el plato{l'assiette, le plat} | il piatto{l'assiette, le plat} | der Teller[die Teller] | the plate | الصَّحْنُ[الصُّحُون]
@@ -80,22 +80,22 @@ Ce *couteau* coupe bien. | Este *cuchillo* corta bien. | Questo *coltello* tagli
 la fourchette | el tenedor | la forchetta | die Gabel[die Gabeln] | the fork | الشَّوْكَةُ[الشُّوَك]
 Il me faut une *fourchette*. | Necesito un *tenedor*. | Mi serve una *forchetta*. | Ich brauche eine *Gabel*. | I need a *fork*. | أَحْتَاجُ إِلَى *شَوْكَة*.
 la cuillère | la cuchara | il cucchiaio | der Löffel[die Löffel] | the spoon | الْمِلْعَقَةُ[الْمَلَاعِق]
-La soupe se mange avec une *cuillère*.{Soup is eaten with a *spoon*.} | La sopa se come con *cuchara*. | La zuppa si mangia con il *cucchiaio*. | Suppe isst man mit dem *Löffel*.{On mange la soupe avec une *cuillère*.} | You eat soup with a *spoon*.{On mange la soupe avec une *cuillère*.} | آكُلُ الْحَسَاءَ *بِالْمِلْعَقَة*.{Je mange la soupe avec une *cuillère*.}
+La soupe se mange avec une *cuillère~cuiller*.{Soup is eaten with a *spoon*.} | La sopa se come con *cuchara~una cuchara*. | La zuppa si mangia con il *cucchiaio*. | Suppe isst man mit dem *Löffel*.{On mange la soupe avec une *cuillère*.} | You eat soup with a *spoon*.{On mange la soupe avec une *cuillère*.} | آكُلُ الْحَسَاءَ *بِالْمِلْعَقَة~بِمِلْعَقَةٍ*.{Je mange la soupe avec une *cuillère*.}
 la bouteille | la botella | la bottiglia | die Flasche[die Flaschen] | the bottle | الزُّجَاجَةُ[الزُّجَاجَات]
-Une *bouteille* d'eau, s'il vous plaît. | Una *botella* de agua, por favor. | Una *bottiglia* d'acqua, per favore. | Eine *Flasche* Wasser, bitte. | A *bottle* of water, please. | *زُجَاجَةُ* مَاءٍ مِنْ فَضْلِكَ.{Une *bouteille* d'eau, s'il te plaît.}
+Une *bouteille* d'eau, s'il vous plaît. | Una *botella* de agua, por favor. | Una *bottiglia* d'acqua, per favore. | Eine *Flasche* Wasser, bitte. | A *bottle* of water, please. | *زُجَاجَةُ~قِنِّينَةُ~قَارُورَةُ* مَاءٍ مِنْ فَضْلِكَ.{Une *bouteille* d'eau, s'il te plaît.}
 ## Mes goûts | My tastes
 beaucoup | mucho | !molto | viel | a lot~much | كَثِيرًا
-Il mange *beaucoup*. | Come *mucho*. | Mangia *molto*. | Er isst *viel*. | He eats *a lot~lots~!*. | يَأْكُلُ *كَثِيرًا*.
+Il mange *beaucoup*. | Come *mucho*. | Mangia *molto~tanto*. | Er isst *viel*. | He eats *a lot~lots~!*. | يَأْكُلُ *كَثِيرًا~الْكَثِيرَ*.
 un peu | un poco | un po' | ein bisschen~ein wenig | a little~a bit | قَلِيلًا
-Je suis *un peu* fatigué. | Estoy *un poco~algo* cansado. | Sono *un po'* stanco. | Ich bin *ein bisschen~etwas* müde. | I am *a little* tired. | أَنَا تَعْبَانُ *قَلِيلًا*.
+Je suis *un peu* fatigué. | Estoy *un poco~algo~un poquito* cansado. | Sono *un po'~un poco* stanco. | Ich bin *ein bisschen~etwas* müde. | I am *a little~a little bit* tired. | أَنَا تَعْبَانُ *قَلِيلًا*.
 chaud | caliente | caldo | heiß{très chaud}~warm | hot | سَاخِنٌ
 La soupe est trop *chaude*. | La sopa está muy *caliente*.{La soupe est très *chaude*.} | La zuppa è troppo *calda*. | Die Suppe ist zu *heiß*. | The soup is too *hot*. | الشَّايُ *سَاخِن~حَارٌّ*.{Le thé est *chaud*.}
 froid | frío | freddo | kalt | cold | بَارِدٌ
 L'eau est *froide*. | El agua está *fría*. | L'acqua è *fredda*. | Das Wasser ist *kalt*. | The water is *cold*. | الْمَاءُ *بَارِد*.
 délicieux | delicioso~rico | delizioso~buonissimo | lecker | delicious | لَذِيذٌ
-Ton gâteau est *délicieux* ! | ¡Tu pastel está *delicioso*! | La tua torta è *deliziosa~buonissima~squisita*! | Dein Kuchen ist *lecker~köstlich*! | Your cake is *delicious~tasty~yummy*! | هَذَا الطَّعَامُ *لَذِيذ~شَهِيٌّ*!{Ce repas est *délicieux* !}
+Ton gâteau est *délicieux~exquis~savoureux* ! | ¡Tu pastel está *delicioso~buenísimo~riquísimo~exquisito*! | La tua torta è *deliziosa~buonissima~squisita*! | Dein Kuchen ist *lecker~köstlich*! | Your cake is *delicious~tasty~yummy*! | هَذَا الطَّعَامُ *لَذِيذ~شَهِيٌّ~طَيِّبٌ*!{Ce repas est *délicieux* !}
 sucré | dulce | dolce | süß | sweet | حُلْوٌ
-Ce fruit est très *sucré*. | Esta fruta es muy *dulce*. | Questa frutta è molto *dolce*. | Der Saft ist sehr *süß*.{Le jus est très *sucré*.} | This fruit is very *sweet*. | الْعَصِيرُ *حُلْوٌ* جِدًّا.{Le jus est très *sucré*.}
+Ce fruit est très *sucré~doux*. | Esta fruta es muy *dulce*. | Questa frutta è molto *dolce*. | Der Saft ist sehr *süß*.{Le jus est très *sucré*.} | This fruit is very *sweet*. | الْعَصِيرُ *حُلْوٌ* جِدًّا.{Le jus est très *sucré*.}
 salé | salado | salato | salzig | salty | مَالِحٌ
 La soupe est trop *salée*. | La sopa está muy *salada*.{La soupe est très *salée*.} | La zuppa è troppo *salata*. | Die Suppe ist zu *salzig*. | The soup is too *salty*. | الْجُبْنُ *مَالِح*.{Le fromage est *salé*.}
 le poulet | el pollo | il pollo | das Hähnchen[die Hähnchen] | the chicken | الدَّجَاجُ
@@ -103,4 +103,4 @@ Le *poulet* est dans le four. | El *pollo* está en el horno. | Il *pollo* è ne
 la soupe | la sopa | la zuppa | die Suppe[die Suppen] | the soup | الْحَسَاءُ
 Cette *soupe* est bonne. | Esta *sopa* está buena. | Questa *zuppa~minestra* è buona. | Diese *Suppe* ist gut. | This *soup* is good. | هَذَا *الْحَسَاءُ* لَذِيذ.{Cette *soupe* est délicieuse.}
 préférer | preferir | preferire | bevorzugen~lieber mögen | prefer | فَضَّلَ[يُفَضِّلُ]
-Je *préfère* le thé. | *Prefiero* el té. | *Preferisco* il tè. | Ich *bevorzuge~mag lieber* Tee. | I *prefer* tea. | *أُفَضِّلُ* الشَّاي.
+Je *préfère* le thé. | *Prefiero~Me gusta más* el té. | *Preferisco* il tè. | Ich *bevorzuge~mag lieber* Tee. | I *prefer* tea. | *أُفَضِّلُ* الشَّاي.

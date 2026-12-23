@@ -23,6 +23,8 @@ export interface Word {
   sg: string;
   /** autres mots justes à la place du mot étudié, dans cette phrase */
   m?: string[];
+  /** mots qui s'entendent pareil et vont aussi dans la phrase, avec un autre sens : justes à la dictée seulement */
+  h?: string[];
   /** autres ordres corrects de la phrase */
   o?: string[];
   letter?: 1;

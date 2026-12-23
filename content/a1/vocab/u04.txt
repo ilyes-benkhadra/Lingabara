@@ -3,15 +3,15 @@
 la maison | la casa | la casa | das Haus[die Häuser] | the house | الْبَيْتُ[الْبُيُوت]
 La *maison* a un jardin. | La *casa* tiene un jardín. | La *casa* ha un giardino. | Das *Haus* hat einen Garten. | The *house* has a garden. | *الْبَيْتُ~الْمَنْزِلُ* كَبِير.{La *maison* est grande.}
 l'appartement | el piso~el apartamento | l'appartamento | die Wohnung[die Wohnungen] | the flat~the apartment | الشَّقَّةُ[الشُّقَق]
-Mon *appartement* est petit. | Mi *piso~departamento* es pequeño. | Il mio *appartamento* è piccolo. | Meine *Wohnung* ist klein. | My *flat* is small. | *شَقَّتِي* صَغِيرَة.
+Mon *appartement~appart* est petit. | Mi *piso~departamento* es pequeño. | Il mio *appartamento* è piccolo. | Meine *Wohnung* ist klein. | My *flat* is small. | *شَقَّتِي* صَغِيرَة.
 la chambre | el dormitorio~la habitación | la camera | das Schlafzimmer[die Schlafzimmer] | the bedroom | غُرْفَةُ النَّوْمِ[غُرَفُ النَّوْمِ]
-La *chambre~chambre à coucher* est en haut. | El *dormitorio~cuarto* está arriba. | La *camera~stanza~camera da letto~stanza da letto* è di sopra. | Das *Schlafzimmer* ist oben. | The *bedroom* is upstairs. | *غُرْفَةُ النَّوْمِ* هُنَا.{La *chambre* est ici.}
+La *chambre~chambre à coucher* est en haut. | El *dormitorio~cuarto* está arriba. | La *camera~stanza~camera da letto~stanza da letto* è di sopra. | Das *Schlafzimmer~Zimmer* ist oben. | The *bedroom~room* is upstairs. | *غُرْفَةُ النَّوْمِ~الْغُرْفَةُ* هُنَا.{La *chambre* est ici.}
 la cuisine | la cocina | la cucina | die Küche[die Küchen] | the kitchen | الْمَطْبَخُ[الْمَطَابِخ]
 Maman est dans la *cuisine*. | Mamá está en la *cocina*. | La mamma è in *cucina*. | Mama ist in der *Küche*. | Mum is in the *kitchen*. | أُمِّي فِي *الْمَطْبَخ*.
 la salle de bains | el baño | il bagno | das Badezimmer~das Bad[die Badezimmer] | the bathroom | الْحَمَّامُ[الْحَمَّامَات]
-Où est la *salle de bains* ? | ¿Dónde está el *baño~cuarto de baño~aseo~servicio*? | Dov'è il *bagno*? | Wo ist das *Badezimmer*? | Where is the *bathroom*? | أَيْنَ *الْحَمَّام*؟
+Où est la *salle de bains~salle de bain* ? | ¿Dónde está el *baño~cuarto de baño~aseo~servicio~lavabo*? | Dov'è il *bagno*? | Wo ist das *Badezimmer*? | Where is the *bathroom*? | أَيْنَ *الْحَمَّام*؟
 le salon | el salón | il soggiorno~il salotto | das Wohnzimmer[die Wohnzimmer] | the living room | غُرْفَةُ الْجُلُوسِ[غُرَفُ الْجُلُوسِ]
-Nous regardons un film au *salon~séjour*. | Vemos una película en el *salón*. | Guardiamo un film in *soggiorno*. | Wir sehen im *Wohnzimmer* einen Film. | We watch a film in the *living room~lounge~sitting room*. | نَحْنُ فِي *غُرْفَةِ الْجُلُوس~غُرْفَةِ الْمَعِيشَةِ~الصَّالُونِ~الصَّالَةِ*.{Nous sommes au *salon*.}
+Nous regardons un film au *salon~séjour*. | Vemos una película en el *salón~cuarto de estar*. | Guardiamo un film in *soggiorno*. | Wir sehen im *Wohnzimmer* einen Film. | We watch a film in the *living room~lounge~sitting room*. | نَحْنُ فِي *غُرْفَةِ الْجُلُوس~غُرْفَةِ الْمَعِيشَةِ~الصَّالُونِ~الصَّالَةِ*.{Nous sommes au *salon*.}
 le jardin | el jardín | il giardino | der Garten[die Gärten] | the garden | الْحَدِيقَةُ[الْحَدَائِق]
 Les enfants sont dans le *jardin*. | Los niños están en el *jardín*. | I bambini sono in *giardino*. | Die Kinder sind im *Garten*. | The children are in the *garden~yard*. | الْأَطْفَالُ فِي *الْحَدِيقَة*.
 la porte | la puerta | la porta | die Tür[die Türen] | the door | الْبَابُ[الْأَبْوَاب]
@@ -28,38 +28,38 @@ Cette *chaise* est libre ? | ¿Esta *silla* está libre? | Questa *sedia* è lib
 le lit | la cama | il letto | das Bett[die Betten] | the bed | السَّرِيرُ[الْأَسِرَّة]
 Le chat dort sur le *lit*. | El gato duerme en la *cama*. | Il gatto dorme sul *letto*. | Die Katze schläft auf dem *Bett*. | The cat sleeps on the *bed*. | يَنَامُ الْقِطُّ عَلَى *السَّرِير*.
 le canapé | el sofá | il divano | das Sofa[die Sofas] | the sofa~the couch | الْأَرِيكَةُ[الْأَرَائِك]
-Le *canapé~sofa* est confortable. | El *sofá* es cómodo. | Il *divano~sofà* è comodo. | Das *Sofa* ist bequem. | The *sofa* is comfortable. | *الْأَرِيكَةُ* مُرِيحَة.
+Le *canapé~sofa* est confortable. | El *sofá* es cómodo. | Il *divano~sofà* è comodo. | Das *Sofa* ist bequem. | The *sofa* is comfortable. | *الْأَرِيكَةُ~الْكَنَبَةُ* مُرِيحَة.
 l'armoire | el armario | l'armadio | der Schrank[die Schränke] | the wardrobe | الْخِزَانَةُ[الْخَزَائِن]
-Mes vêtements sont dans l'*armoire*. | Mi ropa está en el *armario~ropero*. | I miei vestiti sono nell'*armadio*. | Meine Kleidung ist im *Schrank~Kleiderschrank*. | My clothes are in the *wardrobe~closet~cupboard*. | مَلَابِسِي فِي *الْخِزَانَة*.
+Mes vêtements sont dans l'*armoire*. | Mi ropa está en el *armario~ropero*. | I miei vestiti sono nell'*armadio*. | Meine Kleidung ist im *Schrank~Kleiderschrank*. | My clothes are in the *wardrobe~closet~cupboard*. | مَلَابِسِي فِي *الْخِزَانَة~الدُّولَابِ*.
 la lampe | la lámpara | la lampada | die Lampe[die Lampen] | the lamp | الْمِصْبَاحُ[الْمَصَابِيح]
 La *lampe* est sur le bureau. | La *lámpara* está en el escritorio. | La *lampada* è sulla scrivania. | Die *Lampe* steht auf dem Schreibtisch. | The *lamp* is on the desk. | *الْمِصْبَاحُ* عَلَى الْمَكْتَب.
 le réfrigérateur{le réfrigérateur (frigo)} | la nevera~el frigorífico | il frigorifero~il frigo | der Kühlschrank[die Kühlschränke] | the fridge~the refrigerator | الثَّلَّاجَةُ[الثَّلَّاجَات]
-Le lait est dans le *réfrigérateur~frigo*. | La leche está en la *nevera*. | Il latte è nel *frigorifero*. | Die Milch ist im *Kühlschrank*. | The milk is in the *fridge*. | الْحَلِيبُ فِي *الثَّلَّاجَة*.
+Le lait est dans le *réfrigérateur~frigo*. | La leche está en la *nevera~heladera*. | Il latte è nel *frigorifero*. | Die Milch ist im *Kühlschrank*. | The milk is in the *fridge*. | الْحَلِيبُ فِي *الثَّلَّاجَة~الْبَرَّادِ*.
 l'ordinateur | el ordenador~la computadora | il computer | der Computer[die Computer] | the computer | الْحَاسُوبُ[الْحَوَاسِيب]
-Mon *ordinateur* est vieux. | Mi *ordenador~computador* es viejo. | Il mio *computer* è vecchio. | Mein *Computer~Rechner* ist alt. | My *computer* is old. | *حَاسُوبِي* قَدِيم.
+Mon *ordinateur* est vieux. | Mi *ordenador~computador* es viejo. | Il mio *computer* è vecchio. | Mein *Computer~Rechner* ist alt. | My *computer* is old. | *حَاسُوبِي~كُمْبِيُوتَرِي* قَدِيم.
 le livre | el libro | il libro | das Buch[die Bücher] | the book | الْكِتَابُ[الْكُتُب]
 Je lis un *livre*. | Leo un *libro*. | Leggo un *libro*. | Ich lese ein *Buch*. | I am reading a *book*. | أَقْرَأُ *كِتَابًا*.
 la photo | la foto | la foto | das Foto[die Fotos] | the photo~the picture | الصُّورَةُ[الصُّوَر]
-C'est une *photo~photographie* de mon fils. | Es una *foto~fotografía* de mi hijo. | È una *foto~fotografia* di mio figlio. | Das ist ein *Foto* von meinem Sohn. | It is a *photo* of my son. | هَذِهِ *صُورَةُ* ابْنِي.
+C'est une *photo~photographie* de mon fils. | Es una *foto~fotografía* de mi hijo. | È una *foto~fotografia* di mio figlio. | Das ist ein *Foto~Bild* von meinem Sohn. | It is a *photo~photograph* of my son. | هَذِهِ *صُورَةُ* ابْنِي.
 ## Où est-ce ? | Where is it?
 sur | sobre~en | su | auf | on | عَلَى
-Le chat est *sur* la chaise. | El gato está *sobre~encima de* la silla. | Il gatto è *sulla* sedia. | Die Katze ist *auf* dem Stuhl. | The cat is *on* the chair. | الْقِطُّ *عَلَى* الْكُرْسِيّ.
+Le chat est *sur* la chaise. | El gato está *sobre~encima de* la silla. | Il gatto è *sulla~sopra la* sedia. | Die Katze ist *auf* dem Stuhl. | The cat is *on~on top of* the chair. | الْقِطُّ *عَلَى* الْكُرْسِيّ.
 sous | debajo de~bajo | sotto | unter | under | تَحْتَ
-Le chien est *sous* la table. | El perro está *debajo de* la mesa. | Il cane è *sotto* il tavolo. | Der Hund ist *unter* dem Tisch. | The dog is *under~underneath~beneath* the table. | الْكَلْبُ *تَحْتَ* الطَّاوِلَة.
+Le chien est *sous* la table. | El perro está *debajo de* la mesa. | Il cane è *sotto* il tavolo. | Der Hund ist *unter* dem Tisch. | The dog is *under~underneath~beneath* the table. | الْكَلْبُ *تَحْتَ~أَسْفَلَ* الطَّاوِلَة.
 dans | en{dans, à} | in{dans, à} | in | in | فِي
-La clé est *dans* le sac. | La llave está *en* el bolso. | La chiave è *nella* borsa. | Der Schlüssel ist *in* der Tasche. | The key is *in~inside* the bag. | الْمِفْتَاحُ *فِي* الْحَقِيبَة.
+La clé est *dans* le sac. | La llave está *en* el bolso. | La chiave è *nella~dentro la* borsa. | Der Schlüssel ist *in* der Tasche. | The key is *in~inside* the bag. | الْمِفْتَاحُ *فِي~دَاخِلَ* الْحَقِيبَة.
 devant | delante de | davanti a | vor{devant, avant} | in front of | أَمَامَ
-La voiture est *devant* la maison. | El coche está *delante de~enfrente de~frente a* la casa. | La macchina è *davanti* alla casa. | Das Auto steht *vor* dem Haus. | The car is *in front of* the house. | السَّيَّارَةُ *أَمَامَ* الْبَيْت.
+La voiture est *devant* la maison. | El coche está *delante de~enfrente de~frente a* la casa. | La macchina è *davanti~di fronte* alla casa. | Das Auto steht *vor* dem Haus. | The car is *in front of* the house. | السَّيَّارَةُ *أَمَامَ~قُدَّامَ* الْبَيْت.
 derrière | detrás de | dietro | hinter | behind | وَرَاءَ~خَلْفَ
-Le jardin est *derrière* la maison. | El jardín está *detrás de* la casa. | Il giardino è *dietro* la casa. | Der Garten ist *hinter* dem Haus. | The garden is *behind* the house. | الْحَدِيقَةُ *وَرَاءَ* الْبَيْت.
+Le jardin est *derrière* la maison. | El jardín está *detrás de~tras* la casa. | Il giardino è *dietro* la casa. | Der Garten ist *hinter* dem Haus. | The garden is *behind* the house. | الْحَدِيقَةُ *وَرَاءَ* الْبَيْت.
 à côté de | al lado de | accanto a~vicino a | neben | next to | بِجَانِبِ
 L'école est *à côté de* la poste. | La escuela está *al lado de~junto a* correos. | La scuola è *accanto~vicino~di fianco* alla posta. | Die Schule ist *neben* der Post. | The school is *next to~beside~by* the post office. | الْمَدْرَسَةُ *بِجَانِبِ~بِجِوَارِ~جَنْبَ~قُرْبَ* الْبَرِيد.
 entre | entre | tra~fra | zwischen | between | بَيْنَ
 La banque est *entre* l'hôtel et le parc. | El banco está *entre* el hotel y el parque. | La banca è *tra* l'hotel e il parco. | Die Bank ist *zwischen* dem Hotel und dem Park. | The bank is *between* the hotel and the park. | الْبَنْكُ *بَيْنَ* الْفُنْدُقِ وَالْحَدِيقَة.{La banque est *entre* l'hôtel et le jardin.}
 là-bas | allí~allá | là~lì | dort | over there~there | هُنَاكَ
-Ta sœur est *là-bas~là*. | Tu hermana está *allí~ahí*. | Tua sorella è *là*. | Deine Schwester ist *dort~da~dort drüben~da drüben*. | Your sister is *over there*. | أُخْتُكَ *هُنَاكَ*.
+Ta sœur est *là-bas~là*. | Tu hermana está *allí~ahí*. | Tua sorella è *là~laggiù*. | Deine Schwester ist *dort~da~dort drüben~da drüben*. | Your sister is *over there*. | أُخْتُكَ *هُنَاكَ*.
 chercher | buscar | cercare | suchen | look for | بَحَثَ عَنْ[يَبْحَثُ عَنْ]
-Je *cherche* mon téléphone. | *Busco* mi teléfono. | *Cerco* il mio telefono. | Ich *suche* mein Handy. | I am *looking for~searching for* my phone. | *أَبْحَثُ عَنْ* هَاتِفِي.
+Je *cherche* mon téléphone. | *Busco~Estoy buscando* mi teléfono. | *Cerco~Sto cercando* il mio telefono. | Ich *suche* mein Handy. | I am *looking for~searching for* my phone. | *أَبْحَثُ عَنْ~أُفَتِّشُ عَنْ* هَاتِفِي.
 trouver | encontrar | trovare | finden | find | وَجَدَ[يَجِدُ]
 Je ne *trouve* pas ma clé. | No *encuentro* mi llave. | Non *trovo* la mia chiave. | Ich *finde* meinen Schlüssel nicht. | I can't *find* my key. | لَا *أَجِدُ* مِفْتَاحِي.
 ## Les couleurs | Colours
@@ -72,7 +72,7 @@ Son manteau est *noir*. | Su abrigo es *negro*. | Il suo cappotto è *nero*. | S
 rouge | rojo | rosso | rot | red | أَحْمَرُ[حَمْرَاءُ]
 J'ai une voiture *rouge*. | Tengo un coche *rojo*. | Ho una macchina *rossa*. | Mein Auto ist *rot*.{Ma voiture est *rouge*.} | I have a *red* car. | سَيَّارَتِي *حَمْرَاء*.{Ma voiture est *rouge*.}
 bleu | azul | blu~azzurro | blau | blue | أَزْرَقُ[زَرْقَاءُ]
-Le ciel est *bleu*. | El cielo es *azul*. | Il cielo è *blu*. | Der Himmel ist *blau*. | The sky is *blue*. | السَّمَاءُ *زَرْقَاء*.
+Le ciel est *bleu*. | El cielo es *azul*. | Il cielo è *blu~celeste*. | Der Himmel ist *blau*. | The sky is *blue*. | السَّمَاءُ *زَرْقَاء*.
 vert | verde | verde | grün | green | أَخْضَرُ[خَضْرَاءُ]
 L'arbre est *vert*. | El árbol es *verde*. | L'albero è *verde*. | Der Baum ist *grün*. | The tree is *green*. | الْبَابُ *أَخْضَر*.{La porte est *verte*.}
 jaune | amarillo | giallo | gelb | yellow | أَصْفَرُ[صَفْرَاءُ]
@@ -80,14 +80,14 @@ Le citron est *jaune*. | El limón es *amarillo*. | Il limone è *giallo*. | Die
 gris | gris | grigio | grau | grey~gray | رَمَادِيٌّ
 Mon chat est *gris*. | Mi gato es *gris*. | Il mio gatto è *grigio*. | Meine Katze ist *grau*. | My cat is *grey*. | قِطِّي *رَمَادِيّ*.
 marron | marrón | marrone | braun | brown | بُنِّيٌّ
-Ses yeux sont *marron~bruns*. | Sus ojos son *marrones~castaños*. | I suoi occhi sono *marroni~castani*. | Ihre Augen sind *braun*. | Her eyes are *brown*. | حِذَائِي *بُنِّيّ*.{Mes chaussures sont *marron*.}
+Ses yeux sont *marron~bruns*. | Sus ojos son *marrones~castaños~cafés*. | I suoi occhi sono *marroni~marrone~castani*. | Ihre Augen sind *braun*. | Her eyes are *brown*. | حِذَائِي *بُنِّيّ*.{Mes chaussures sont *marron*.}
 rose | rosa | rosa | rosa | pink | وَرْدِيٌّ
-Elle porte une robe *rose*. | Lleva un vestido *rosa~rosado*. | Porta un vestito *rosa*. | Ihr Kleid ist *rosa*.{Sa robe est *rose*.} | She is wearing a *pink* dress. | فُسْتَانُهَا *وَرْدِيّ*.{Sa robe est *rose*.}
+Elle porte une robe *rose*. | Lleva un vestido *rosa~rosado*. | Porta un vestito *rosa*. | Ihr Kleid ist *rosa*.{Sa robe est *rose*.} | She is wearing a *pink* dress. | فُسْتَانُهَا *وَرْدِيّ~زَهْرِيٌّ*.{Sa robe est *rose*.}
 ## Mon chez-moi | My place
 l'adresse | la dirección | l'indirizzo | die Adresse[die Adressen] | the address | الْعُنْوَانُ[الْعَنَاوِين]
 Quelle est votre *adresse* ? | ¿Cuál es su *dirección*? | Qual è il Suo *indirizzo*? | Wie ist Ihre *Adresse*? | What is your *address*? | مَا *عُنْوَانُكَ*؟{Quelle est ton *adresse* ?}
 l'étage | la planta{l'étage}~el piso | il piano | der Stock~die Etage | the floor | الطَّابِقُ[الطَّوَابِق]
-J'habite au troisième *étage*. | Vivo en la tercera *planta*. | Abito al terzo *piano*. | Ich wohne im dritten *Stock~Stockwerk*. | I live on the third *floor*. | أَسْكُنُ فِي *الطَّابِقِ* الثَّالِث.
+J'habite au troisième *étage*. | Vivo en la tercera *planta*. | Abito al terzo *piano*. | Ich wohne im dritten *Stock~Stockwerk*. | I live on the third *floor*. | أَسْكُنُ فِي *الطَّابِقِ~الدَّوْرِ* الثَّالِث.
 nouveau | nuevo | nuovo | neu | new | جَدِيدٌ
 Notre appartement est *nouveau~neuf*. | Nuestro piso es *nuevo*. | Il nostro appartamento è *nuovo*. | Unsere Wohnung ist *neu*. | Our flat is *new*. | بَيْتُنَا *جَدِيد*.{Notre maison est *nouvelle*.}
 propre | limpio | pulito | sauber | clean | نَظِيفٌ
@@ -99,8 +99,8 @@ La rue est *tranquille~calme*. | La calle es *tranquila~silenciosa*. | La strada
 ouvrir | abrir | aprire | öffnen~aufmachen | open | فَتَحَ[يَفْتَحُ]
 Tu peux *ouvrir* la fenêtre ? | ¿Puedes *abrir* la ventana? | Puoi *aprire* la finestra? | Kannst du das Fenster *öffnen*? | Can you *open* the window? | هَلْ يُمْكِنُ أَنْ *تَفْتَحَ* النَّافِذَة؟
 fermer | cerrar | chiudere | schließen~zumachen | close | أَغْلَقَ[يُغْلِقُ]
-*Ferme* la porte, s'il te plaît. | *Cierra* la puerta, por favor. | *Chiudi* la porta, per favore. | Kannst du die Tür *schließen*?{Tu peux *fermer* la porte ?} | *Close~Shut* the door, please. | *أَغْلِقِ~أَقْفِلْ* الْبَابَ مِنْ فَضْلِكَ.
+*Ferme* la porte, s'il te plaît. | *Cierra* la puerta, por favor. | *Chiudi* la porta, per favore. | Kannst du die Tür *schließen*?{Tu peux *fermer* la porte ?} | *Close~Shut* the door, please. | *أَغْلِقِ~أَغْلِقِي~أَقْفِلْ* الْبَابَ مِنْ فَضْلِكَ.
 nettoyer | limpiar | pulire | putzen | !clean{clean (verb)} | نَظَّفَ[يُنَظِّفُ]
-Je *nettoie* la salle de bains. | *Limpio* el baño. | *Pulisco* il bagno. | Ich *putze~reinige* das Bad. | I *clean* the bathroom. | *أُنَظِّفُ* الْحَمَّام.
+Je *nettoie* la salle de bains. | *Limpio~Estoy limpiando* el baño. | *Pulisco~Sto pulendo* il bagno. | Ich *putze~reinige* das Bad. | I *clean~am cleaning* the bathroom. | *أُنَظِّفُ* الْحَمَّام.
 la chose | la cosa | la cosa | das Ding~die Sache[die Dinge] | the thing | الشَّيْءُ[الْأَشْيَاء]
-C'est une bonne *chose*. | Es una *cosa* buena. | È una *cosa* buona. | Was ist das für ein *Ding~!*?{Quelle est cette *chose* ?} | It is a good *thing*. | هَذَا *شَيْءٌ* جَمِيل.{C'est une belle *chose*.}
+C'est une bonne *chose*. | Es una *cosa* buena. | È una *cosa* buona. | Was ist das für ein *Ding~!*?{Quelle est cette *chose* ?} | It is a good *thing*. | هَذَا *شَيْءٌ~أَمْرٌ* جَمِيل.{C'est une belle *chose*.}

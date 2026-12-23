@@ -48,7 +48,7 @@ export default function Profile() {
       <View style={{ flexDirection: 'row', flexWrap: 'wrap', columnGap: 26, rowGap: 14 }}>
         <Stat n={levelName(shownLevel(cs), base)} label={LANG_NAMES[lang][base]} />
         <Stat n={`${done}/${ix.lessons.length}`} label={L('leçons', 'lessons')} />
-        <Stat n={String(words.length)} label={L('mots vus', 'words seen')} />
+        <Stat n={String(words.length)} label={words.length > 1 ? L('mots vus', 'words seen') : L('mot vu', words.length ? 'word seen' : 'words seen')} />
         <Stat n={String(words.filter(([, m]) => isSolid(m)).length)} label={L('bien ancrés', 'well learned')} />
         <Stat n={String(run)} label={run > 1 ? L("jours d'affilée", 'days in a row') : L("jour d'affilée", run ? 'day in a row' : 'days in a row')} />
       </View>

@@ -35,15 +35,19 @@ function cell(raw: string): Cell {
 /**
  * Phrase d'exemple sans sa traduction. « *mot~autre* » : « autre » est juste aussi à cette place.
  * « *mot~autre~!* » : seulement ceux-là, les synonymes du mot ne vont pas dans cette phrase.
+ * « *mer~=mère* » : « mère » s'entend pareil et donne une autre phrase possible, juste à la dictée seulement.
  */
-function marked(raw: string): { s: string; others: string[]; only: boolean } {
+function marked(raw: string): { s: string; others: string[]; same: string[]; only: boolean } {
   let others: string[] = [];
   const s = raw.replace(/\{[^}]*\}/, '').replace(/\*([^*]*)\*/, (_, m: string) => {
     const [main, ...alts] = m.split('~').map((x) => x.trim());
     others = alts;
     return `*${main}*`;
   });
-  return { s: s.trim(), others: others.filter((x) => x !== '!'), only: others.includes('!') };
+  return {
+    s: s.trim(), only: others.includes('!'),
+    others: others.filter((x) => x !== '!' && !x.startsWith('=')), same: others.filter((x) => x.startsWith('=')).map((x) => x.slice(1).trim()),
+  };
 }
 
 /** Les synonymes d'un mot sont justes dans sa phrase s'il y est écrit à la même forme. */
@@ -171,7 +175,7 @@ export function buildCourse(root: string, level: string, lang: Lang): Course {
           const bc = row.sents[isOwn ? 1 : baseCol] ?? '';
           if (c.skip) continue;
           const over = sc.match(/\{([^}]*)\}/)?.[1];
-          const { s, others, only } = marked(sc);
+          const { s, others, same, only } = marked(sc);
           const sg = over?.trim() ?? marked(bc).s;
           const g = lang !== 'fr' && lang !== 'en' && c.gloss ? c.gloss : b.gloss ?? b.main;
           const en = isOwn ? b.main : cell(row.words[4]).gloss ?? cell(row.words[4]).main;
@@ -186,6 +190,7 @@ export function buildCourse(root: string, level: string, lang: Lang): Course {
             id, t: lang === 'ar' ? pause(c.main) : c.main, g, s, sg,
             ...(c.alts.length ? { a: c.alts.map((x) => (lang === 'ar' ? pause(x) : x)) } : {}),
             ...(fits.length ? { m: fits } : {}),
+            ...(same.length ? { h: same } : {}),
             ...(c.note ? { n: c.note } : {}),
             ...(row.letter ? { letter: 1 as const } : {}),
             ...(c.say ? { say: c.say } : {}),

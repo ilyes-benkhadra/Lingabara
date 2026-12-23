@@ -2,7 +2,7 @@
 import { baseOf, type Word } from '../content/types';
 import { sameSound, type CourseIndex, type LessonRef, type UnitRef } from './course';
 import { pick, shuffle, type Rng } from './random';
-import { meanings, norm, plain, splitArticle, splitMarked, tokens } from './text';
+import { meanings, norm, plain, soundsLike, splitArticle, splitMarked, tokens } from './text';
 
 export type WordKind =
   | 'choose_meaning' | 'choose_target' | 'listen_choose' | 'listen_sentence' | 'listen_write' | 'cloze_write' | 'order';
@@ -128,7 +128,8 @@ export function wordQuestion(ix: CourseIndex, w: Word, kind: WordKind, rng: Rng)
     case 'listen_write': {
       if (w.letter) return { ...base, audio: w.say ?? w.t, answer: w.t, accepted: [w.t], solution: word };
       const [a, m, b] = splitMarked(w.s);
-      return { ...base, audio: plain(w.s), gap: [a, b], answer: m, accepted: [m], solution: sentence };
+      const alike = [...(w.m ?? []).filter((x) => soundsLike(ix.lang, x, m)), ...(w.h ?? [])];
+      return { ...base, audio: plain(w.s), gap: [a, b], answer: m, accepted: [m, ...alike], solution: sentence };
     }
     case 'cloze_write': {
       const [a, m, b] = splitMarked(w.s);

@@ -24,40 +24,40 @@ dix | diez | dieci | zehn | ten | عَشَرَةٌ
 onze | once | undici | elf | eleven | أَحَدَ عَشَرَ
 Il est *onze* heures. | Son las *once*. | Sono le *undici*. | Es ist *elf* Uhr. | It is *eleven* o'clock. | فِي الصَّفِّ *أَحَدَ عَشَرَ* طَالِبًا.{Dans la classe, il y a *onze* étudiants.}
 douze | doce | dodici | zwölf | twelve | اِثْنَا عَشَرَ
-L'année a *douze* mois. | El año tiene *doce* meses. | L'anno ha *dodici* mesi. | Das Jahr hat *zwölf* Monate. | A year has *twelve* months. | فِي السَّنَةِ *اِثْنَا عَشَرَ* شَهْرًا.
+L'année a *douze* mois. | El año tiene *doce* meses. | L'anno ha *dodici* mesi. | Das Jahr hat *zwölf* Monate. | A year has *twelve* months. | فِي السَّنَةِ *اثْنَا عَشَرَ* شَهْرًا.
 vingt | veinte | venti | zwanzig | twenty | عِشْرُونَ
-J'ai *vingt* ans. | Tengo *veinte* años. | Ho *vent*'anni. | Ich bin *zwanzig* Jahre alt. | I am *twenty* years old. | عُمْرِي *عِشْرُونَ* سَنَة.
+J'ai *vingt* ans. | Tengo *veinte* años. | Ho *vent~venti*'anni. | Ich bin *zwanzig* Jahre alt. | I am *twenty* years old. | عُمْرِي *عِشْرُونَ* سَنَة.
 trente | treinta | trenta | dreißig | thirty | ثَلَاثُونَ
 Le bus part dans *trente* minutes. | El bus sale en *treinta* minutos. | L'autobus parte tra *trenta* minuti. | Der Bus fährt in *dreißig* Minuten. | The bus leaves in *thirty* minutes. | فِي الشَّهْرِ *ثَلَاثُونَ* يَوْمًا.{Le mois a *trente* jours.}
 quarante | cuarenta | quaranta | vierzig | forty | أَرْبَعُونَ
-Mon père a *quarante* ans. | Mi padre tiene *cuarenta* años. | Mio padre ha *quarant*'anni. | Mein Vater ist *vierzig*. | My father is *forty*. | عُمْرُ أَبِي *أَرْبَعُونَ* سَنَة.
+Mon père a *quarante* ans. | Mi padre tiene *cuarenta* años. | Mio padre ha *quarant~quaranta*'anni. | Mein Vater ist *vierzig*. | My father is *forty*. | عُمْرُ أَبِي *أَرْبَعُونَ* سَنَة.
 cinquante | cincuenta | cinquanta | fünfzig | fifty | خَمْسُونَ
 Le billet coûte *cinquante* euros. | El billete cuesta *cincuenta* euros. | Il biglietto costa *cinquanta* euro. | Die Karte kostet *fünfzig* Euro. | The ticket costs *fifty* euros. | ثَمَنُ التَّذْكِرَةِ *خَمْسُونَ* يُورُو.
 soixante | sesenta | sessanta | sechzig | sixty | سِتُّونَ
 Une heure a *soixante* minutes. | Una hora tiene *sesenta* minutos. | Un'ora ha *sessanta* minuti. | Eine Stunde hat *sechzig* Minuten. | An hour has *sixty* minutes. | فِي السَّاعَةِ *سِتُّونَ* دَقِيقَة.
 cent | cien | cento | hundert | one hundred~a hundred | مِئَةٌ
-Mon grand-père a *cent* ans. | Mi abuelo tiene *cien* años. | Mio nonno ha *cent*'anni. | Mein Großvater ist *hundert*. | My grandfather is *one hundred*. | فِي الْكِتَابِ *مِئَةُ* صَفْحَة.{Le livre a *cent* pages.}
+Mon grand-père a *cent* ans. | Mi abuelo tiene *cien* años. | Mio nonno ha *cent~cento*'anni. | Mein Großvater ist *hundert*. | My grandfather is *one hundred*. | فِي الْكِتَابِ *مِئَةُ* صَفْحَة.{Le livre a *cent* pages.}
 mille | mil | mille | tausend | one thousand~a thousand | أَلْفٌ
 La ville a *mille* habitants. | La ciudad tiene *mil* habitantes. | La città ha *mille* abitanti. | Die Stadt hat *tausend* Einwohner. | The town has *one thousand* inhabitants. | عِنْدِي *أَلْفُ* كِتَاب.{J'ai *mille* livres.}
 le numéro | el número | il numero | die Nummer[die Nummern] | the number | الرَّقْمُ[الْأَرْقَام]
 Quel est ton *numéro* ? | ¿Cuál es tu *número*? | Qual è il tuo *numero*? | Wie ist deine *Nummer*? | What is your *number*? | مَا *رَقْمُ* هَاتِفِكَ؟{Quel est ton *numéro* de téléphone ?}
 ## Les jours | The days
 lundi | el lunes | lunedì | der Montag | Monday | يَوْمُ الِاثْنَيْنِ
-Je travaille *lundi*. | Trabajo el *lunes*. | Lavoro *lunedì*. | Ich arbeite am *Montag*. | I work on *Monday*. | أَعْمَلُ *يَوْمَ الِاثْنَيْن*.
+Je travaille *lundi*. | Trabajo el *lunes*. | Lavoro *lunedì*. | Ich arbeite am *Montag*. | I work on *Monday*. | أَعْمَلُ *يَوْمَ الِاثْنَيْن~الِاثْنَيْنَ*.
 mardi | el martes | martedì | der Dienstag | Tuesday | يَوْمُ الثُّلَاثَاءِ
-Le cours est *mardi*. | La clase es el *martes*. | La lezione è *martedì*. | Der Kurs ist am *Dienstag*. | The lesson is on *Tuesday*. | الدَّرْسُ *يَوْمَ الثُّلَاثَاء*.
+Le cours est *mardi*. | La clase es el *martes*. | La lezione è *martedì*. | Der Kurs ist am *Dienstag*. | The lesson is on *Tuesday*. | الدَّرْسُ *يَوْمَ الثُّلَاثَاء~الثُّلَاثَاءَ*.
 mercredi | el miércoles | mercoledì | der Mittwoch | Wednesday | يَوْمُ الْأَرْبِعَاءِ
-*Mercredi*, je suis libre. | El *miércoles* estoy libre. | *Mercoledì* sono libero. | Am *Mittwoch* habe ich Zeit.{*Mercredi*, j'ai du temps.} | On *Wednesday* I am free. | *يَوْمَ الْأَرْبِعَاءِ* لَا أَعْمَل.{*Mercredi*, je ne travaille pas.}
+*Mercredi*, je suis libre. | El *miércoles* estoy libre. | *Mercoledì* sono libero. | Am *Mittwoch* habe ich Zeit.{*Mercredi*, j'ai du temps.} | On *Wednesday* I am free. | *يَوْمَ الْأَرْبِعَاءِ~الْأَرْبِعَاءَ* لَا أَعْمَل.{*Mercredi*, je ne travaille pas.}
 jeudi | el jueves | giovedì | der Donnerstag | Thursday | يَوْمُ الْخَمِيسِ
-Le marché est *jeudi*. | El mercado es el *jueves*. | Il mercato è *giovedì*. | Der Markt ist am *Donnerstag*. | The market is on *Thursday*. | السُّوقُ *يَوْمَ الْخَمِيس*.
+Le marché est *jeudi*. | El mercado es el *jueves*. | Il mercato è *giovedì*. | Der Markt ist am *Donnerstag*. | The market is on *Thursday*. | السُّوقُ *يَوْمَ الْخَمِيس~الْخَمِيسَ*.
 vendredi | el viernes | venerdì | der Freitag | Friday | يَوْمُ الْجُمُعَةِ
-*Vendredi*, nous sortons. | El *viernes* salimos. | *Venerdì* usciamo. | Am *Freitag* gehen wir aus. | On *Friday* we go out. | نَخْرُجُ *يَوْمَ الْجُمُعَة*.
+*Vendredi*, nous sortons. | El *viernes* salimos. | *Venerdì* usciamo. | Am *Freitag* gehen wir aus. | On *Friday* we go out. | نَخْرُجُ *يَوْمَ الْجُمُعَة~الْجُمُعَةَ*.
 samedi | el sábado | sabato | der Samstag | Saturday | يَوْمُ السَّبْتِ
-La fête est *samedi*. | La fiesta es el *sábado*. | La festa è *sabato*. | Die Party ist am *Samstag~Sonnabend*. | The party is on *Saturday*. | الْحَفْلَةُ *يَوْمَ السَّبْت*.
+La fête est *samedi*. | La fiesta es el *sábado*. | La festa è *sabato*. | Die Party ist am *Samstag~Sonnabend*. | The party is on *Saturday*. | الْحَفْلَةُ *يَوْمَ السَّبْت~السَّبْتَ*.
 dimanche | el domingo | domenica | der Sonntag | Sunday | يَوْمُ الْأَحَدِ
-*Dimanche*, je dors. | El *domingo* duermo. | *Domenica* dormo. | Am *Sonntag* schlafe ich. | On *Sunday* I sleep. | *يَوْمَ الْأَحَدِ* أَنَام.
+*Dimanche*, je dors. | El *domingo* duermo. | *Domenica* dormo. | Am *Sonntag* schlafe ich. | On *Sunday* I sleep. | *يَوْمَ الْأَحَدِ~الْأَحَدَ* أَنَام.
 le jour | el día | il giorno | der Tag[die Tage] | the day | الْيَوْمُ{le jour, aujourd'hui}[الْأَيَّام]
-C'est un beau *jour*. | Es un *día* bonito. | È un bel *giorno*. | Das ist ein schöner *Tag*. | It is a beautiful *day*. | هَذَا *يَوْمٌ* جَمِيل.
+C'est un beau *jour*. | Es un *día* bonito. | È un bel *giorno*. | Das ist ein schöner *Tag*. | It is a beautiful *day*. | هَذَا *يَوْمٌ~نَهَارٌ* جَمِيل.
 la semaine | la semana | la settimana | die Woche[die Wochen] | the week | الْأُسْبُوعُ[الْأَسَابِيع]
 Je travaille cette *semaine*. | Trabajo esta *semana*. | Lavoro questa *settimana*. | Ich arbeite diese *Woche*. | I am working this *week*. | أَعْمَلُ هَذَا *الْأُسْبُوعَ*.
 aujourd'hui | hoy | oggi | heute | today | !الْيَوْمَ
@@ -78,7 +78,7 @@ La *nuit* est calme. | La *noche* es tranquila. | La *notte* è tranquilla. | Di
 midi | el mediodía | mezzogiorno | der Mittag | noon~midday | الظُّهْرُ
 Nous mangeons à *midi*. | Comemos al *mediodía*. | Mangiamo a *mezzogiorno*. | Wir essen am *Mittag*. | We eat at *noon*. | نَأْكُلُ عِنْدَ *الظُّهْر*.
 maintenant | ahora | adesso~ora | jetzt | now | الْآنَ
-Je dois partir *maintenant*. | Tengo que irme *ahora~ya*. | Devo andare *adesso*. | Ich muss *jetzt~nun* gehen. | I have to go *now*. | أَنَا فِي الْبَيْتِ *الْآنَ*.{Je suis à la maison *maintenant*.}
+Je dois partir *maintenant*. | Tengo que irme *ahora~ahora mismo~ya*. | Devo andare *adesso*. | Ich muss *jetzt~nun* gehen. | I have to go *now~right now*. | أَنَا فِي الْبَيْتِ *الْآنَ~حَالِيًّا*.{Je suis à la maison *maintenant*.}
 tôt | temprano | presto{tôt, bientôt} | früh | early | مُبَكِّرًا
 Je me lève *tôt*. | Me levanto *temprano~pronto*. | Mi alzo *presto*. | Ich stehe *früh* auf. | I get up *early*. | أَسْتَيْقِظُ *مُبَكِّرًا~بَاكِرًا*.{Je me réveille *tôt*.}
 tard | tarde | tardi | spät | late | مُتَأَخِّرًا
@@ -87,13 +87,13 @@ Il est *tard*. | Es *tarde*. | È *tardi*. | Es ist *spät*. | It is *late*. | �
 demain | mañana | domani | morgen | tomorrow | غَدًا
 *Demain*, je suis à Paris.{*Tomorrow* I am in Paris.} | *Mañana* estoy en París. | *Domani* sono a Parigi. | *Morgen* bin ich in Paris. | *Tomorrow* I will be in Paris.{*Demain*, je serai à Paris.} | *غَدًا* أَنَا فِي بَارِيس.
 hier | ayer | ieri | gestern | yesterday | أَمْسِ
-*Hier*, c'était dimanche. | *Ayer* fue domingo. | *Ieri* era domenica. | *Gestern* war Sonntag. | *Yesterday* was Sunday. | *أَمْسِ* كَانَ الْأَحَد.
+*Hier*, c'était dimanche. | *Ayer* fue domingo. | *Ieri* era domenica. | *Gestern* war Sonntag. | *Yesterday* was Sunday. | *أَمْسِ~الْبَارِحَةَ* كَانَ الْأَحَد.
 le mois | el mes | il mese | der Monat[die Monate] | the month | الشَّهْرُ[الْأَشْهُر~الشُّهُور]
 Ce *mois* est long. | Este *mes* es largo. | Questo *mese* è lungo. | Dieser *Monat* ist lang. | This *month* is long. | هَذَا *الشَّهْرُ* طَوِيل.
 l'année | el año | l'anno | das Jahr[die Jahre] | the year | السَّنَةُ~الْعَامُ[السَّنَوَات]
 Bonne *année* ! | ¡Feliz *año* nuevo! | Buon *anno*! | Ein gutes neues *Jahr*! | Happy New *Year*! | *سَنَةٌ~!* سَعِيدَة!
 l'anniversaire | el cumpleaños | il compleanno | der Geburtstag[die Geburtstage] | the birthday | عِيدُ الْمِيلَادِ
-C'est mon *anniversaire*. | Es mi *cumpleaños*. | È il mio *compleanno*. | Heute ist mein *Geburtstag*.{Aujourd'hui, c'est mon *anniversaire*.} | It is my *birthday*. | الْيَوْمَ *عِيدُ مِيلَادِي*.{Aujourd'hui, c'est mon *anniversaire*.}
+C'est mon *anniversaire*. | Es mi *cumpleaños*. | È il mio *compleanno*. | Heute ist mein *Geburtstag*.{Aujourd'hui, c'est mon *anniversaire*.} | It is my *birthday*. | الْيَوْمَ *عِيدُ مِيلَادِي~يَوْمُ مِيلَادِي~ذِكْرَى مِيلَادِي*.{Aujourd'hui, c'est mon *anniversaire*.}
 la date | la fecha | la data | das Datum[die Daten] | the date | التَّارِيخُ[التَّوَارِيخ]
 Quelle est la *date* ? | ¿Cuál es la *fecha*? | Qual è la *data*? | Wie ist das *Datum*? | What is the *date*? | مَا *تَارِيخُ* الْيَوْم؟{Quelle est la *date* d'aujourd'hui ?}
 quand | cuándo | quando | wann | when | مَتَى
@@ -103,4 +103,4 @@ C'est le *début~commencement* du film. | Es el *principio~inicio* de la pelícu
 la fin | el final~el fin | la fine | das Ende[die Enden] | the end | النِّهَايَةُ[النِّهَايَات]
 C'est la *fin* de la semaine. | Es el *final* de la semana. | È la *fine* della settimana. | Das ist das *Ende* der Woche. | It is the *end* of the week. | هَذِهِ *نِهَايَةُ* الْأُسْبُوع.
 déjà | ya | già | schon | already | قَدْ{déjà (devant un verbe au passé)}
-Il est *déjà* midi. | *Ya* es mediodía. | È *già* mezzogiorno. | Es ist *schon~bereits* Mittag. | It is *already* noon. | *قَدْ* بَدَأَ الدَّرْس.{Le cours a *déjà* commencé.}
+Il est *déjà* midi. | *Ya* es mediodía. | È *già* mezzogiorno. | Es ist *schon~bereits* Mittag. | It is *already* noon. | *قَدْ~لَقَدْ* بَدَأَ الدَّرْس.{Le cours a *déjà* commencé.}

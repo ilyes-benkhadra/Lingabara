@@ -129,12 +129,12 @@ function Person({ name, summary, me, children, testID }: { name: string; summary
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
           <T look="h2" style={{ flex: 1 }}>{name}</T>
           <Icon name="flame" size={24} fill={summary?.streak ? C.yuzu : C.white} />
-          <T look="label" color={C.ink} accessibilityLabel={L(`${summary?.streak ?? 0} jours d'affilée`, `${summary?.streak ?? 0} days in a row`)}>{String(summary?.streak ?? 0)}</T>
+          <T look="label" color={C.ink} accessibilityLabel={L(`${summary?.streak ?? 0} jour${(summary?.streak ?? 0) > 1 ? 's' : ''} d'affilée`, `${summary?.streak ?? 0} day${summary?.streak === 1 ? '' : 's'} in a row`)}>{String(summary?.streak ?? 0)}</T>
         </View>
         {summary?.courses.length ? summary.courses.map((c) => (
           <View key={c.lang} style={{ flexDirection: 'row', justifyContent: 'space-between', gap: 10, flexWrap: 'wrap' }}>
             <T>{`${LANG_NAMES[c.lang][base]}, ${levelName(c.level, base)}`}</T>
-            <T color={C.soft}>{L(`${c.lessons} leçon${c.lessons > 1 ? 's' : ''}, ${c.words} mots`, `${c.lessons} lesson${c.lessons === 1 ? '' : 's'}, ${c.words} words`)}</T>
+            <T color={C.soft}>{L(`${c.lessons} leçon${c.lessons > 1 ? 's' : ''}, ${c.words} mot${c.words > 1 ? 's' : ''}`, `${c.lessons} lesson${c.lessons === 1 ? '' : 's'}, ${c.words} word${c.words === 1 ? '' : 's'}`)}</T>
           </View>
         )) : <T color={C.soft}>{L("N'a pas encore commencé", 'Has not started yet')}</T>}
         {!!summary?.week && <T look="small">{L(`${minutes(summary.week, base)} ces sept derniers jours`, `${minutes(summary.week, base)} in the last seven days`)}</T>}

@@ -16,37 +16,75 @@ export function T({ look = 'body', color, center, style, ...p }: TextProps & { l
   );
 }
 
-const AR = /([\u0600-\u06FF][\u0600-\u06FF\u200F ]*[\u0600-\u06FF]|[\u0600-\u06FF])/;
+/** Un passage arabe, avec le « ! » ou les points de suspension collés à sa fin. */
+const AR = /[\u0600-\u06FF](?:[\u0600-\u06FF\u200F ]*[\u0600-\u06FF])?(?:[!…])?/g;
+const LRM = '\u200E';
+const RLM = '\u200F';
 const ISO = ['\u2067', '\u2069'];
 
-/** Place chaque passage arabe dans sa propre police et l'isole, pour que la ponctuation française reste à sa place. */
-function withArabic(s: string, size: number, bold: boolean, k: string): ReactNode[] {
-  return s.split(AR).map((part, i) =>
-    /[\u0600-\u06FF]/.test(part)
-      ? <Text key={`${k}${i}`} style={{ fontFamily: bold ? F.arBold : F.ar, fontSize: size * 1.38 }}>{ISO[0] + part + ISO[1]}</Text>
-      : part);
+type Piece = { text: string; look: 'plain' | 'bold' | 'mark' };
+
+/** « **gras** et *mot mis en avant* » : le texte sans ses étoiles, coupé là où l'aspect change. */
+function pieces(s: string): Piece[] {
+  return s.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/).filter(Boolean).map((p) => (
+    p.startsWith('**') ? { text: p.slice(2, -2), look: 'bold' } : p.startsWith('*') ? { text: p.slice(1, -1), look: 'mark' } : { text: p, look: 'plain' }));
 }
 
-/** Texte de cours : **gras**, *mot mis en avant* et passages en arabe. */
+/** Les morceaux compris entre deux positions du texte. */
+function cut(ps: Piece[], from: number, to: number): Piece[] {
+  const out: Piece[] = [];
+  let at = 0;
+  for (const p of ps) {
+    const text = p.text.slice(Math.max(0, from - at), Math.max(0, to - at));
+    if (text) out.push({ ...p, text });
+    at += p.text.length;
+  }
+  return out;
+}
+
+const ZWJ = '\u200D';
+const SIGNS = /[\u064B-\u0652\u0670]/g;
+const JOINS_NEXT = /[\u0628\u062A-\u062E\u0633-\u063A\u0640-\u0647\u0649\u064A\u0626]$/;
+/** Un mot arabe coupé par un changement de couleur ou de gras garde ses lettres attachées. */
+function joined(ps: Piece[]): Piece[] {
+  const link = ps.map((p, i) => {
+    const next = ps[i + 1]?.text;
+    return !!next && JOINS_NEXT.test(p.text.replace(SIGNS, '')) && /^[\u0622-\u064A]/.test(next);
+  });
+  return ps.map((p, i) => ({ ...p, text: (link[i - 1] ? ZWJ : '') + p.text + (link[i] ? ZWJ : '') }));
+}
+
+/**
+ * Texte de cours : **gras**, *mot mis en avant* et passages en arabe. Chaque passage arabe est isolé d'un seul tenant,
+ * gras compris : il se lit de droite à gauche en entier, et la ponctuation française reste à sa place.
+ */
 export function Rich({ children, look = 'body', color, center, style, mark }: {
   children: string; look?: Look; color?: string; center?: boolean; style?: StyleProp<TextStyle>; mark?: StyleProp<TextStyle>;
 }) {
   const size = (StyleSheet.flatten([looks[look], style])?.fontSize as number) ?? 17;
-  const parts = children.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/).filter(Boolean);
-  // les signes au-dessus et en dessous des lettres arabes demandent de la place
-  const room = /[\u0600-\u06FF]/.test(children) ? { lineHeight: Math.round(size * 1.85) } : null;
+  const ps = pieces(children);
+  const text = ps.map((p) => p.text).join('');
+  const show = (from: number, to: number, ar: boolean) => {
+    const part = cut(ps, from, to);
+    return (ar ? joined(part) : part).map((p, i) => (p.look === 'plain' ? p.text
+      : <Text key={i} style={[{ fontFamily: ar ? F.arBold : F.bodyBold }, p.look === 'mark' && mark]}>{p.text}</Text>));
+  };
+  const out: ReactNode[] = [];
+  let at = 0;
+  for (const m of text.matchAll(AR)) {
+    out.push(<Text key={at}>{show(at, m.index, false)}</Text>);
+    at = m.index + m[0].length;
+    out.push(<Text key={`ar${at}`} style={{ fontFamily: F.ar, fontSize: size * 1.38 }}>{ISO[0]}{show(m.index, at, true)}{ISO[1]}</Text>);
+  }
+  out.push(<Text key={at}>{show(at, text.length, false)}</Text>);
+  // l'arabe demande de la place pour ses signes ; la marque du début garde la ligne de gauche à droite s'il vient en premier
+  const ar = out.length > 1;
   return (
-    <T look={look} color={color} center={center} style={[style, room]}>
-      {parts.map((p, i) => {
-        if (p.startsWith('**')) return <Text key={i} style={{ fontFamily: F.bodyBold }}>{withArabic(p.slice(2, -2), size, true, `${i}-`)}</Text>;
-        if (p.startsWith('*')) return <Text key={i} style={[{ fontFamily: F.bodyBold }, mark]}>{withArabic(p.slice(1, -1), size, true, `${i}-`)}</Text>;
-        return <Text key={i}>{withArabic(p, size, false, `${i}-`)}</Text>;
-      })}
+    <T look={look} color={color} center={center} style={[style, ar && { lineHeight: Math.round(size * 1.85) }]}>
+      {ar ? LRM : ''}{out}
     </T>
   );
 }
-
-const RLM = '\u200F';
 
 /** Texte dans la langue étudiée. L'arabe s'écrit de droite à gauche, plus grand, avec sa police. */
 export function Target({ lang, children, size = 24, bold, center, color = C.ink, style, mark }: {
@@ -54,7 +92,7 @@ export function Target({ lang, children, size = 24, bold, center, color = C.ink,
 }) {
   const ar = lang === 'ar';
   const fs = ar ? size * 1.25 : size;
-  const parts = children.split(/(\*[^*]+\*)/).filter(Boolean);
+  const parts = ar ? joined(pieces(children)) : pieces(children);
   return (
     <Text
       maxFontSizeMultiplier={1.5}
@@ -66,9 +104,8 @@ export function Target({ lang, children, size = 24, bold, center, color = C.ink,
       accessibilityLanguage={lang}
     >
       {ar ? RLM : ''}
-      {parts.map((p, i) => (p.startsWith('*')
-        ? <Text key={i} style={[{ fontFamily: ar ? F.arBold : F.title, color: C.deep }, mark]}>{p.slice(1, -1)}</Text>
-        : p))}
+      {parts.map((p, i) => (p.look === 'plain' ? p.text
+        : <Text key={i} style={[{ fontFamily: ar ? F.arBold : F.title, color: C.deep }, mark]}>{p.text}</Text>))}
     </Text>
   );
 }
