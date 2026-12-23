@@ -1,10 +1,10 @@
 ## Le sens de lecture et les voyelles courtes
 L'arabe se lit de **droite à gauche**. Les lettres sont surtout des consonnes. Les voyelles courtes sont de petits signes au-dessus ou en dessous.
 T| Signe | Nom | Son | Avec ب
-T| َ | fatha | a | بَ (ba)
-T| ِ | kasra | i | بِ (bi)
-T| ُ | damma | ou | بُ (bou)
-T| ْ | soukoun | rien | بْ (b)
+T| ـَ | fatha | a | بَ (ba)
+T| ـِ | kasra | i | بِ (bi)
+T| ـُ | damma | ou | بُ (bou)
+T| ـْ | soukoun | rien | بْ (b)
 Une lettre change un peu de forme selon sa place : ب seul, بـ au début, ـبـ au milieu, ـب à la fin. Les points ne bougent pas : ils te disent quelle lettre c'est.
 ! Dans les livres et les journaux, ces signes sont presque toujours absents. Ici, on les écrit pour t'aider.
 E *بِنْتٌ* = une fille
@@ -56,11 +56,11 @@ Q ___بَابٌ = du brouillard > ضَ / صَ / طَ
 Q حِ___انٌ = un cheval > صَ / ضَ / سَ
 Q بَ___ = des canards > طٌّ / تٌّ / ظٌّ
 ## Doubler une lettre, et le son -un
-**Chadda** ّ : la lettre est doublée. On appuie dessus : بَطّ (batt).
+**Chadda** ـّ : la lettre est doublée. On appuie dessus : بَطّ (batt).
 **Tanwin** : la voyelle finale est écrite deux fois et on entend un **n**. C'est la marque de « un, une ».
-T| ٌ | -oun | قَمَرٌ | une lune
-T| ًا | -an | شُكْرًا | merci
-T| ٍ | -in | بِخَيْرٍ | (je vais) bien
+T| ـٌ | -oun | قَمَرٌ | une lune
+T| ـًا | -an | شُكْرًا | merci
+T| ـٍ | -in | بِخَيْرٍ | (je vais) bien
 ! À la fin d'une phrase, la voix s'arrête et on n'entend souvent plus la terminaison : on lit « qamar ».
 E *شُكْرًا*! = Merci !
 E هَذَا *قَمَرٌ*. = C'est une lune.
@@ -701,7 +701,7 @@ Q هَذَا الْمِعْطَفُ ___ جِدًّا. = Ce manteau est très che
 Q كَمْ ___ عِنْدَكَ؟ [كِتَاب] = Combien de livres as-tu ? > كِتَابًا / كُتُبٌ / الْكِتَابُ
 Q ___ هَذِهِ التَّنُّورَةُ؟ = Combien coûte cette jupe ? > بِكَمْ / كَمْ / مَاذَا
 ## Plus grand que : أَكْبَرُ مِنْ
-Pour comparer, l'adjectif prend toujours le même modèle : **أَ + ـْ + َ** … **مِنْ**.
+Pour comparer, l'adjectif prend toujours le même modèle : **أَ + ـْ + ـَ** … **مِنْ**.
 T| كَبِيرٌ | أَكْبَرُ مِنْ | plus grand que
 T| صَغِيرٌ | أَصْغَرُ مِنْ | plus petit que
 T| جَمِيلٌ | أَجْمَلُ مِنْ | plus beau que

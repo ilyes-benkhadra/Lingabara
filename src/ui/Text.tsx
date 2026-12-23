@@ -23,7 +23,7 @@ const ISO = ['\u2067', '\u2069'];
 function withArabic(s: string, size: number, bold: boolean, k: string): ReactNode[] {
   return s.split(AR).map((part, i) =>
     /[\u0600-\u06FF]/.test(part)
-      ? <Text key={`${k}${i}`} style={{ fontFamily: bold ? F.arBold : F.ar, fontSize: size * 1.22 }}>{ISO[0] + part + ISO[1]}</Text>
+      ? <Text key={`${k}${i}`} style={{ fontFamily: bold ? F.arBold : F.ar, fontSize: size * 1.38 }}>{ISO[0] + part + ISO[1]}</Text>
       : part);
 }
 
@@ -33,8 +33,10 @@ export function Rich({ children, look = 'body', color, center, style, mark }: {
 }) {
   const size = (StyleSheet.flatten([looks[look], style])?.fontSize as number) ?? 17;
   const parts = children.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/).filter(Boolean);
+  // les signes au-dessus et en dessous des lettres arabes demandent de la place
+  const room = /[\u0600-\u06FF]/.test(children) ? { lineHeight: Math.round(size * 1.85) } : null;
   return (
-    <T look={look} color={color} center={center} style={style}>
+    <T look={look} color={color} center={center} style={[style, room]}>
       {parts.map((p, i) => {
         if (p.startsWith('**')) return <Text key={i} style={{ fontFamily: F.bodyBold }}>{withArabic(p.slice(2, -2), size, true, `${i}-`)}</Text>;
         if (p.startsWith('*')) return <Text key={i} style={[{ fontFamily: F.bodyBold }, mark]}>{withArabic(p.slice(1, -1), size, true, `${i}-`)}</Text>;

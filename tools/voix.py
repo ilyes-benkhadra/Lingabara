@@ -167,8 +167,12 @@ def main(lang, check):
             comma = '،' if lang == 'ar' else ','
             tries += [(f'{again}{comma} {again}{comma} {again}.', .85, True), (f'{again}. {again}. {again}.', .9, True)]
         best = (-1, None, 0, '')
-        for i, (t, sp, middle) in enumerate(tries):
-            a = tts.generate(t, sid=sid, speed=sp)
+        if short and check:  # en dernier recours, la deuxième voix de la langue
+            tries = [(*t, sid) for t in tries] + [(*t, x) for x in v if x != sid for t in tries[:3]]
+        else:
+            tries = [(*t, sid) for t in tries]
+        for t, sp, middle, who in tries:
+            a = tts.generate(t, sid=who, speed=sp)
             x = np.asarray(a.samples, np.float32)
             if lang == 'ar':
                 x = without_breath(x, a.sample_rate)

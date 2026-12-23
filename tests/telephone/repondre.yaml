@@ -9,6 +9,7 @@ appId: app.lingabara.mobile
     commands:
       - takeScreenshot: ${LANGUE}-ecrire
       - tapOn: { id: "saisie" }
+      - takeScreenshot: ${LANGUE}-ecrire-touche
       - inputText: "a"
       - takeScreenshot: ${LANGUE}-ecrire-clavier
 - runFlow:
