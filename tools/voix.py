@@ -1,7 +1,7 @@
 """Génère la voix de chaque mot et de chaque phrase (build/clips.json -> build/audio/<langue>/<clé>.mp3).
 
 Voix libres, sans coût à l'usage : Kokoro 82M (fr, es, it, en) et Piper (de, ar), via sherpa-onnx.
-Chaque mot isolé est relu par une reconnaissance vocale (Whisper) ; si elle ne le reconnaît pas,
+Avec --verifier, chaque mot isolé est relu par une reconnaissance vocale (Whisper) ; si elle ne le reconnaît pas,
 le script essaie d'autres débits et garde la meilleure prise. Les scores vont dans build/voix-<langue>.json.
 """
 import json, os, re, subprocess, sys, unicodedata, zlib
@@ -64,7 +64,8 @@ def save(x, sr, path):
                     '-codec:a', 'libmp3lame', '-b:a', '32k', '-write_xing', '0', '-id3v2_version', '0', path], input=pcm, check=True)
 
 
-def main(lang):
+def main(lang, check):
+    """check=False : une prise par texte, vite. check=True : relit les mots pas encore vérifiés et refait les moins clairs."""
     clips = [c for c in json.load(open('build/clips.json')) if c['lang'] == lang]
     done = {}
     todo = []
@@ -74,15 +75,17 @@ def main(lang):
         done = json.load(open(rep))
     for c in clips:
         p = f"build/audio/{lang}/{c['key']}.mp3"
-        if c['key'] in done and os.path.exists(p):
+        d = done.get(c['key'])
+        if d and os.path.exists(p) and not (check and d['s'] is None and c['kind'] != 'sentence'):
             continue
-        done.pop(c['key'], None)
         if c['key'] not in {t['key'] for t in todo}:
             todo.append(c)
-    print(lang, len(todo), 'à faire', flush=True)
+    print(lang, len(todo), 'à vérifier' if check else 'à faire', flush=True)
     if not todo:
         return
-    tts, quick, careful = engine(lang), asr_engine(lang, 'small'), asr_engine(lang, 'turbo')
+    tts = engine(lang)
+    if check:
+        quick, careful = asr_engine(lang, 'small'), asr_engine(lang, 'turbo')
 
     def hear(x, sr, asr):
         st = asr.create_stream()
@@ -112,7 +115,7 @@ def main(lang):
             x = clean(a.samples, a.sample_rate)
             if not len(x):
                 continue
-            if not short and n % 5:  # une phrase sur cinq est relue
+            if not check:
                 best = (None, x, a.sample_rate, ''); break
             ok = .99 if short else .8
             got = hear(x, a.sample_rate, quick)
@@ -135,5 +138,6 @@ def main(lang):
 
 
 if __name__ == '__main__':
-    for l in sys.argv[1:] or ['ar', 'de', 'fr', 'es', 'it', 'en']:
-        main(l)
+    langs = [a for a in sys.argv[1:] if not a.startswith('--')] or ['ar', 'de', 'fr', 'es', 'it', 'en']
+    for l in langs:
+        main(l, '--verifier' in sys.argv)

@@ -75,8 +75,8 @@ avant | antes~antes de | prima~prima di | vorher{avant (cela)} | before | قَب
 Lave-toi les mains *avant* le repas. | Lávate las manos *antes* de comer. | Lavati le mani *prima* di mangiare. | Ich dusche *vorher*.{Je me douche *avant*.} | Wash your hands *before* the meal. | أَقْرَأُ *قَبْلَ* النَّوْم.{Je lis *avant* de dormir.}
 après | después~después de | dopo | nach{après (devant un nom)} | after | بَعْدَ
 *Après* le cours, je rentre. | *Después* de la clase vuelvo a casa. | *Dopo* la lezione torno a casa. | *Nach* der Arbeit gehe ich nach Hause.{*Après* le travail, je rentre.} | *After* the lesson I go home. | *بَعْدَ* الدَّرْسِ أَرْجِعُ إِلَى الْبَيْت.
-d'abord | primero{d'abord, premier}~al principio | prima di tutto~innanzitutto | zuerst | first{first (to begin)}~first of all | أَوَّلًا
-*D'abord*, un café ! | ¡*Primero*, un café! | *Prima di tutto*, un caffè! | *Zuerst* ein Kaffee! | *First*, a coffee! | *أَوَّلًا*، أَشْرَبُ الْقَهْوَة.{*D'abord*, je bois le café.}
+d'abord | primero de todo~primero~al principio | prima di tutto~innanzitutto | zuerst | first of all~first | أَوَّلًا
+*D'abord*, un café ! | ¡*Primero de todo*, un café! | *Prima di tutto*, un caffè! | *Zuerst* ein Kaffee! | *First of all*, a coffee! | *أَوَّلًا*، أَشْرَبُ الْقَهْوَة.{*D'abord*, je bois le café.}
 puis | luego~después | poi | dann | then | ثُمَّ
 Je mange, *puis* je dors. | Como y *luego* duermo. | Mangio e *poi* dormo. | Ich esse und *dann* schlafe ich. | I eat, *then* I sleep. | آكُلُ *ثُمَّ* أَنَام.
 la pause | la pausa~el descanso | la pausa | die Pause[die Pausen] | the break | الِاسْتِرَاحَةُ

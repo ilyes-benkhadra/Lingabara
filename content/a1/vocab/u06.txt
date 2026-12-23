@@ -50,7 +50,7 @@ plein | lleno | pieno | voll | full | مُمْتَلِئٌ
 Le restaurant est *plein*. | El restaurante está *lleno*. | Il ristorante è *pieno*. | Das Restaurant ist *voll*. | The restaurant is *full*. | الْمَطْعَمُ *مُمْتَلِئ*.
 vide | vacío | vuoto | leer | empty | فَارِغٌ
 La bouteille est *vide*. | La botella está *vacía*. | La bottiglia è *vuota*. | Die Flasche ist *leer*. | The bottle is *empty*. | الزُّجَاجَةُ *فَارِغَة*.
-ouvert | abierto | aperto | offen~geöffnet | open{open (adjective)} | مَفْتُوحٌ
+ouvert | abierto | aperto | offen~geöffnet | !open{open (adjective)} | مَفْتُوحٌ
 Le magasin est *ouvert*. | La tienda está *abierta*. | Il negozio è *aperto*. | Das Geschäft ist *offen*. | The shop is *open*. | الْمَحَلُّ *مَفْتُوح*.
 fermé | cerrado | chiuso | geschlossen~zu | closed | مُغْلَقٌ
 Lundi, c'est *fermé*. | El lunes está *cerrado*. | Lunedì è *chiuso*. | Am Montag ist *geschlossen*. | On Monday it is *closed*. | الْمَطْعَمُ *مُغْلَقٌ* الْيَوْم.{Le restaurant est *fermé* aujourd'hui.}
@@ -75,7 +75,7 @@ tout | todo | tutto | alles | everything | كُلُّ شَيْءٍ
 *Tout* est bon ici. | *Todo* está bueno aquí. | *Tutto* è buono qui. | Hier ist *alles* gut. | *Everything* is good here. | *كُلُّ شَيْءٍ* جَاهِز.{*Tout* est prêt.}
 rien | nada | niente~nulla | nichts | nothing | لَا شَيْءَ
 Je ne veux *rien*, merci. | No quiero *nada*, gracias. | Non voglio *niente*, grazie. | Ich möchte *nichts*, danke. | *Nothing* for me, thank you.{*Rien* pour moi, merci.} | *لَا شَيْءَ*، شُكْرًا.{*Rien*, merci.}
-encore | más{plus, encore} | ancora | noch | more | الْمَزِيدُ
+encore | más{plus, encore} | ancora | noch | !more | الْمَزِيدُ
 Tu veux *encore* du thé ? | ¿Quieres *más* té? | Vuoi *ancora* del tè? | Möchtest du *noch* Tee? | Do you want *more* tea? | هَلْ تُرِيدُ *الْمَزِيد*؟{Tu en veux *encore* ?}
 parfait | perfecto | perfetto | perfekt | perfect | مُمْتَازٌ
 C'est *parfait*, merci ! | Es *perfecto*, ¡gracias! | È *perfetto*, grazie! | Das ist *perfekt*, danke! | That is *perfect*, thank you! | هَذَا *مُمْتَاز*، شُكْرًا!
@@ -94,7 +94,7 @@ partager | compartir | condividere~dividere | teilen | share | تَقَاسَم�
 On *partage* un dessert ? | ¿*Compartimos* un postre? | *Condividiamo* un dolce? | *Teilen* wir eine Nachspeise? | Shall we *share* a dessert? | *نَتَقَاسَمُ* الْكَعْكَة.{Nous *partageons* le gâteau.}
 goûter | probar{goûter, essayer} | assaggiare | probieren{goûter, essayer} | taste | ذَاقَ[يَذُوقُ]
 Tu veux *goûter* ? | ¿Quieres *probar*? | Vuoi *assaggiare*? | Möchtest du *probieren*? | Do you want to *taste* it? | هَلْ تُرِيدُ أَنْ *تَذُوقَ*؟
-adorer | encantar{adorer (plaire beaucoup)} | adorare | lieben{adorer, aimer} | love{love (adore)} | عَشِقَ[يَعْشَقُ]
+adorer | encantar{adorer (plaire beaucoup)} | adorare | !lieben{adorer, aimer} | !love{love (adore)} | عَشِقَ[يَعْشَقُ]
 J'*adore* le chocolat ! | ¡Me *encanta* el chocolate! | *Adoro* il cioccolato! | Ich *liebe* Schokolade! | I *love* chocolate! | *أَعْشَقُ* الشُّوكُولَاتَة!
 recommander | recomendar | consigliare~raccomandare | empfehlen | recommend | نَصَحَ بِـ[يَنْصَحُ بِـ]
 Que *recommandez*-vous ? | ¿Qué *recomienda*? | Che cosa *consiglia*? | Was können Sie *empfehlen*?{Que pouvez-vous *recommander* ?} | What do you *recommend*? | بِمَاذَا *تَنْصَحُ*؟{Que *recommandes*-tu ?}

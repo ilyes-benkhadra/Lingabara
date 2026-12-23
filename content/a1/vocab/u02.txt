@@ -31,8 +31,8 @@ la tante | la tía | la zia | die Tante[die Tanten] | the aunt | الْعَمَ�
 Ma *tante* a un chat. | Mi *tía* tiene un gato. | Mia *zia* ha un gatto. | Meine *Tante* hat eine Katze. | My *aunt* has a cat. | عِنْدَ *عَمَّتِي* قِطَّة.
 le cousin | el primo | il cugino | der Cousin[die Cousins] | the cousin | ابْنُ الْعَمِّ[أَبْنَاءُ الْعَمِّ]
 Mon *cousin* est étudiant. | Mi *primo* es estudiante. | Mio *cugino* è studente. | Mein *Cousin* ist Student. | My *cousin* is a student. | *ابْنُ عَمِّي* طَالِب.
-le mari | el marido~el esposo | il marito | der Mann{le mari, l'homme}[die Männer] | the husband | الزَّوْجُ[الْأَزْوَاج]
-Son *mari* est italien. | Su *marido* es italiano. | Suo *marito* è italiano. | Ihr *Mann* ist Italiener. | Her *husband* is Italian. | *زَوْجُهَا* إِيطَالِيّ.
+le mari | el marido~el esposo | il marito | der Ehemann~der Mann[die Ehemänner] | the husband | الزَّوْجُ[الْأَزْوَاج]
+Son *mari* est italien. | Su *marido* es italiano. | Suo *marito* è italiano. | Ihr *Ehemann* ist Italiener. | Her *husband* is Italian. | *زَوْجُهَا* إِيطَالِيّ.
 le bébé | el bebé | il neonato | das Baby[die Babys] | the baby | الرَّضِيعُ[الرُّضَّع]
 Le *bébé* dort. | El *bebé* duerme. | Il *neonato* dorme. | Das *Baby* schläft. | The *baby* is sleeping. | يَنَامُ *الرَّضِيعُ* الْآن.{Le *bébé* dort maintenant.}
 marié | casado | sposato | verheiratet | married | مُتَزَوِّجٌ
@@ -102,5 +102,5 @@ seul | solo | solo~da solo | allein | alone | وَحِيدٌ
 Il est *seul* à la maison. | Está *solo* en casa. | È *solo* a casa. | Er ist *allein* zu Hause. | He is *alone* at home. | هُوَ *وَحِيدٌ* فِي الْبَيْت.
 ensemble | juntos | insieme | zusammen | together | مَعًا
 Nous mangeons *ensemble*. | Comemos *juntos*. | Mangiamo *insieme*. | Wir essen *zusammen*. | We eat *together*. | نَأْكُلُ *مَعًا*.
-l'amour | el amor | l'amore | die Liebe | love{love (noun)} | الْحُبُّ
+l'amour | el amor | l'amore | die Liebe | !love{love (noun)} | الْحُبُّ
 C'est une chanson d'*amour*. | Es una canción de *amor*. | È una canzone d'*amore*. | Das ist ein Lied über die *Liebe*. | It is a song about *love*. | هَذِهِ أُغْنِيَةُ *حُبّ*.

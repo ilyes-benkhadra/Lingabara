@@ -64,7 +64,7 @@ la forêt | el bosque | il bosco~la foresta | der Wald[die Wälder] | the forest
 Nous marchons dans la *forêt*. | Caminamos por el *bosque*. | Camminiamo nel *bosco*. | Wir gehen durch den *Wald*. | We walk in the *forest*. | نَمْشِي فِي *الْغَابَة*.
 l'île | la isla | l'isola | die Insel[die Inseln] | the island | الْجَزِيرَةُ[الْجُزُر]
 Le bateau va vers l'*île*. | El barco va a la *isla*. | La barca va verso l'*isola*. | Das Schiff fährt zur *Insel*. | The boat is going to the *island*. | *الْجَزِيرَةُ* صَغِيرَة.{L'*île* est petite.}
-la campagne | el campo | la campagna | das Land{la campagne, le pays} | the countryside | الرِّيفُ
+la campagne | el campo | la campagna | !das Land{la campagne, le pays} | the countryside | الرِّيفُ
 Ils habitent à la *campagne*. | Viven en el *campo*. | Abitano in *campagna*. | Sie wohnen auf dem *Land*. | They live in the *countryside*. | يَسْكُنُ جَدِّي فِي *الرِّيف*.{Mon grand-père habite à la *campagne*.}
 ## Partir en vacances | Going on holiday
 les vacances | las vacaciones | la vacanza~le vacanze | der Urlaub | the holiday~the vacation | الْعُطْلَةُ[الْعُطَل]

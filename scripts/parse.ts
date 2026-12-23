@@ -3,20 +3,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 
-export const LANGS = ['fr', 'es', 'it', 'de', 'en', 'ar'] as const;
-export type Lang = (typeof LANGS)[number];
-export const baseOf = (l: Lang): 'fr' | 'en' => (l === 'fr' ? 'en' : 'fr');
-
-export interface Word {
-  id: string; t: string; a?: string[]; g: string; n?: string; s: string; sg: string; letter?: 1; say?: string;
-}
-export interface GQuestion { q: string; o: string[]; a?: string[]; c?: string; g: string }
-export interface Grammar {
-  title: string; text: string[]; table?: string[][]; warn?: string; ex: { s: string; g: string }[]; q: GQuestion[];
-}
-export interface Lesson { id: string; title: string; words: Word[]; grammar: Grammar }
-export interface Unit { id: string; goal: string; lessons: Lesson[] }
-export interface Course { level: string; lang: Lang; units: Unit[] }
+import { LANGS, baseOf, type Lang, type Word, type Grammar, type Lesson, type Unit, type Course, type LevelId } from '../src/content/types';
+export { LANGS, baseOf };
+export type { Lang, Word, Grammar, Lesson, Unit, Course };
 
 const HARAKAT = /[\u064B-\u0652\u0670\u0640]/g;
 export const stripHarakat = (s: string) => s.replace(HARAKAT, '');
@@ -162,7 +151,7 @@ export function buildCourse(root: string, level: string, lang: Lang): Course {
   const lessons = units.flatMap((u) => u.lessons);
   if (gs.length !== lessons.length) fail(`${lang}: ${gs.length} points de grammaire pour ${lessons.length} leçons`);
   lessons.forEach((l, i) => { l.grammar = gs[i]; });
-  return { level: level.toUpperCase(), lang, units };
+  return { level: level.toUpperCase() as LevelId, lang, units };
 }
 
 /** Tous les textes à lire à voix haute dans une leçon : mots, formes utiles, phrases d'exemple. */

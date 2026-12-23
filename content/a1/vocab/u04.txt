@@ -86,8 +86,8 @@ Elle porte une robe *rose*. | Lleva un vestido *rosa*. | Porta un vestito *rosa*
 ## Mon chez-moi | My place
 l'adresse | la dirección | l'indirizzo | die Adresse[die Adressen] | the address | الْعُنْوَانُ[الْعَنَاوِين]
 Quelle est votre *adresse* ? | ¿Cuál es su *dirección*? | Qual è il Suo *indirizzo*? | Wie ist Ihre *Adresse*? | What is your *address*? | مَا *عُنْوَانُكَ*؟{Quelle est ton *adresse* ?}
-l'étage | el piso{l'étage, l'appartement}~la planta | il piano | der Stock~die Etage | the floor | الطَّابِقُ[الطَّوَابِق]
-J'habite au troisième *étage*. | Vivo en el tercer *piso*. | Abito al terzo *piano*. | Ich wohne im dritten *Stock*. | I live on the third *floor*. | أَسْكُنُ فِي *الطَّابِقِ* الثَّالِث.
+l'étage | la planta{l'étage}~el piso | il piano | der Stock~die Etage | the floor | الطَّابِقُ[الطَّوَابِق]
+J'habite au troisième *étage*. | Vivo en la tercera *planta*. | Abito al terzo *piano*. | Ich wohne im dritten *Stock*. | I live on the third *floor*. | أَسْكُنُ فِي *الطَّابِقِ* الثَّالِث.
 nouveau | nuevo | nuovo | neu | new | جَدِيدٌ
 Notre appartement est *nouveau*. | Nuestro piso es *nuevo*. | Il nostro appartamento è *nuovo*. | Unsere Wohnung ist *neu*. | Our flat is *new*. | بَيْتُنَا *جَدِيد*.{Notre maison est *nouvelle*.}
 propre | limpio | pulito | sauber | clean | نَظِيفٌ
@@ -100,7 +100,7 @@ ouvrir | abrir | aprire | öffnen~aufmachen | open | فَتَحَ[يَفْتَح
 Tu peux *ouvrir* la fenêtre ? | ¿Puedes *abrir* la ventana? | Puoi *aprire* la finestra? | Kannst du das Fenster *öffnen*? | Can you *open* the window? | هَلْ يُمْكِنُ أَنْ *تَفْتَحَ* النَّافِذَة؟
 fermer | cerrar | chiudere | schließen~zumachen | close | أَغْلَقَ[يُغْلِقُ]
 *Ferme* la porte, s'il te plaît. | *Cierra* la puerta, por favor. | *Chiudi* la porta, per favore. | Kannst du die Tür *schließen*?{Tu peux *fermer* la porte ?} | *Close* the door, please. | *أَغْلِقِ* الْبَابَ مِنْ فَضْلِكَ.
-nettoyer | limpiar | pulire | putzen | clean{clean (verb)} | نَظَّفَ[يُنَظِّفُ]
+nettoyer | limpiar | pulire | putzen | !clean{clean (verb)} | نَظَّفَ[يُنَظِّفُ]
 Je *nettoie* la salle de bains. | *Limpio* el baño. | *Pulisco* il bagno. | Ich *putze* das Bad. | I *clean* the bathroom. | *أُنَظِّفُ* الْحَمَّام.
 la chose | la cosa | la cosa | das Ding~die Sache[die Dinge] | the thing | الشَّيْءُ[الْأَشْيَاء]
 C'est une bonne *chose*. | Es una *cosa* buena. | È una *cosa* buona. | Das ist ein gutes *Ding*. | It is a good *thing*. | هَذَا *شَيْءٌ* جَمِيل.{C'est une belle *chose*.}

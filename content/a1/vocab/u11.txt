@@ -46,8 +46,8 @@ la santé | !la salud | !la salute | die Gesundheit | the health | الصِّح�
 La *santé* est importante. | La *salud* es importante. | La *salute* è importante. | *Gesundheit* ist wichtig. | *Health* is important. | *الصِّحَّةُ* مُهِمَّة.
 se sentir | sentirse | sentirsi | sich fühlen | feel | شَعَرَ[يَشْعُرُ]
 Je veux me *sentir* bien. | Quiero *sentirme* bien. | Voglio *sentirmi* bene. | Er will sich gut *fühlen*. | I *feel* good.{Je me *sens* bien.} | *أَشْعُرُ* بِالْبَرْد.{Je *ressens* le froid (j'ai froid).}
-marcher | caminar~andar | camminare | laufen{marcher, courir}~zu Fuß gehen | walk | مَشَى[يَمْشِي]
-Il faut *marcher* chaque jour. | Hay que *caminar* cada día. | Bisogna *camminare* ogni giorno. | Das Baby kann schon *laufen*.{Le bébé sait déjà *marcher*.} | You should *walk* every day. | *أَمْشِي* كُلَّ يَوْم.{Je *marche* chaque jour.}
+marcher | caminar~andar | camminare | zu Fuß gehen~laufen | walk | مَشَى[يَمْشِي]
+Il faut *marcher* chaque jour. | Hay que *caminar* cada día. | Bisogna *camminare* ogni giorno. | Man soll jeden Tag *zu Fuß gehen*. | You should *walk* every day. | *أَمْشِي* كُلَّ يَوْم.{Je *marche* chaque jour.}
 respirer | respirar | respirare | atmen | breathe | تَنَفَّسَ[يَتَنَفَّسُ]
 Vous devez *respirer* lentement. | Tiene que *respirar* despacio. | Deve *respirare* lentamente. | Sie müssen langsam *atmen*. | You must *breathe* slowly. | *أَتَنَفَّسُ* بِبُطْء.{Je *respire* lentement.}
 arrêter | dejar de{arrêter de} | smettere{arrêter (de faire)} | !aufhören{arrêter, finir} | stop | تَوَقَّفَ عَنْ[يَتَوَقَّفُ عَنْ]
@@ -56,7 +56,7 @@ fumer | fumar | fumare | rauchen | smoke | دَخَّنَ[يُدَخِّنُ]
 Il est interdit de *fumer* ici. | Está prohibido *fumar* aquí. | È vietato *fumare* qui. | Man darf hier nicht *rauchen*. | You can't *smoke* here. | هُوَ لَا *يُدَخِّن*.{Il ne *fume* pas.}
 le conseil | el consejo | il consiglio | der Rat~der Tipp[die Ratschläge] | the advice | النَّصِيحَةُ[النَّصَائِح]
 C'est un bon *conseil*. | Es un buen *consejo*. | È un buon *consiglio*. | Das ist ein guter *Rat*. | It is good *advice*. | هَذِهِ *نَصِيحَةٌ* جَيِّدَة.
-mieux | !mejor | meglio | !besser | better{better (feeling)} | أَحْسَنُ
+mieux | !mejor | meglio | !besser | !better{better (feeling)} | أَحْسَنُ
 Je vais *mieux* aujourd'hui. | Hoy estoy *mejor*. | Oggi sto *meglio*. | Heute geht es mir *besser*. | I feel *better* today. | أَنَا *أَحْسَنُ* الْيَوْم.
 sain | sano | sano | gesund | healthy | صِحِّيٌّ
 Les légumes sont *sains*. | La verdura es *sana*. | La verdura è *sana*. | Gemüse ist *gesund*. | Vegetables are *healthy*. | هَذَا الطَّعَامُ *صِحِّيّ*.{Cette nourriture est *saine*.}
@@ -77,7 +77,7 @@ cassé | roto | rotto | kaputt~gebrochen | broken | مَكْسُورٌ
 La lampe est *cassée*. | La lámpara está *rota*. | La lampada è *rotta*. | Die Lampe ist *kaputt*. | The lamp is *broken*. | الْمِصْبَاحُ *مَكْسُور*.
 le sang | la sangre | il sangue | das Blut | the blood | الدَّمُ
 Il y a du *sang* sur ta main. | Hay *sangre* en tu mano. | C'è del *sangue* sulla tua mano. | Da ist *Blut* an deiner Hand. | There is *blood* on your hand. | هُنَاكَ *دَمٌ* عَلَى يَدِكَ.
-grave | grave | grave | schlimm~ernst | serious | خَطِيرٌ{grave, dangereux}
+grave | grave | grave | schlimm~ernst | serious | !خَطِيرٌ{grave, dangereux}
 Ce n'est pas *grave*. | No es *grave*. | Non è *grave*. | Das ist nicht *schlimm*. | It is not *serious*. | هَذَا لَيْسَ *خَطِيرًا*.
 l'ambulance | la ambulancia | l'ambulanza | der Krankenwagen[die Krankenwagen] | the ambulance | سَيَّارَةُ الْإِسْعَافِ
 Appelez une *ambulance* ! | ¡Llame a una *ambulancia*! | Chiami un'*ambulanza*! | Rufen Sie einen *Krankenwagen*! | Call an *ambulance*! | *سَيَّارَةُ الْإِسْعَافِ* هُنَا.{L'*ambulance* est là.}

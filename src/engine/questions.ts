@@ -1,0 +1,298 @@
+// Fabrique les questions à partir du contenu : exercices d'une leçon, révisions, tests d'unité, examens.
+import type { Word } from '../content/types';
+import { sameSound, type CourseIndex, type LessonRef, type UnitRef } from './course';
+import { pick, shuffle, type Rng } from './random';
+import { norm, plain, splitArticle, splitMarked, tokens } from './text';
+
+export type WordKind =
+  | 'choose_meaning' | 'choose_target' | 'listen_choose' | 'listen_sentence' | 'listen_write' | 'cloze_write' | 'order';
+export type GrammarKind = 'grammar_choice' | 'grammar_write' | 'grammar_listen' | 'grammar_order';
+export type Kind = WordKind | GrammarKind;
+
+export interface Question {
+  /** identifiant stable : deux questions différentes n'ont jamais le même */
+  id: string;
+  kind: Kind;
+  /** carte de révision concernée : w:<mot> ou g:<leçon> */
+  key: string;
+  /** texte montré en grand */
+  prompt?: string;
+  promptIs?: 'target' | 'base';
+  /** phrase à trou : avant, après */
+  gap?: [string, string];
+  /** traduction affichée avec la question (le mot cherché reste marqué par des étoiles) */
+  help?: string;
+  cue?: string;
+  /** texte lu par la voix pendant la question */
+  audio?: string;
+  options?: string[];
+  optionsAre?: 'target' | 'base';
+  /** étiquettes à remettre dans l'ordre, et le premier mot déjà posé */
+  tiles?: string[];
+  start?: string;
+  answer: string;
+  accepted?: string[];
+  /** correction affichée après la réponse */
+  solution: { t: string; g: string };
+}
+
+export const isWritten = (k: Kind) => k === 'listen_write' || k === 'cloze_write' || k === 'grammar_write';
+export const isListening = (k: Kind) =>
+  k === 'listen_choose' || k === 'listen_sentence' || k === 'listen_write' || k === 'grammar_listen';
+
+export const wordKey = (w: Word) => `w:${w.id}`;
+export const grammarKey = (l: LessonRef) => `g:${l.id}`;
+
+const LETTER_KINDS: WordKind[] = ['choose_meaning', 'choose_target', 'listen_choose', 'listen_write'];
+const orderable = (s: string) => { const n = tokens(s).length; return n >= 4 && n <= 7; };
+
+export function wordKinds(w: Word): WordKind[] {
+  if (w.letter) return LETTER_KINDS;
+  const k: WordKind[] = ['choose_meaning', 'choose_target', 'listen_choose', 'listen_write', 'cloze_write', 'listen_sentence'];
+  if (orderable(w.s)) k.push('order');
+  return k;
+}
+
+const sameText = (a: string, b: string) => a.trim().toLowerCase() === b.trim().toLowerCase();
+
+function clashes(ix: CourseIndex, a: Word, b: Word): boolean {
+  if (a.id === b.id || sameText(a.g, b.g)) return true;
+  if (sameSound(ix.lang, a.t, b.t)) return true;
+  const all = [b.t, ...(b.a ?? [])].map((x) => splitArticle(ix.lang, x)[1]);
+  return [a.t, ...(a.a ?? [])].some((x) => all.includes(splitArticle(ix.lang, x)[1]));
+}
+
+/** Mots proches dans le parcours, pour que les mauvaises réponses soient plausibles. */
+function distractors(ix: CourseIndex, w: Word, count: number, rng: Rng): Word[] {
+  const here = ix.words.get(w.id)!.lesson;
+  const out: Word[] = [];
+  const add = (ws: Word[]) => {
+    for (const x of shuffle(ws, rng)) {
+      if (out.length >= count) return;
+      if (!!x.letter !== !!w.letter) continue;
+      if (clashes(ix, w, x) || out.some((o) => clashes(ix, o, x))) continue;
+      out.push(x);
+    }
+  };
+  add(here.lesson.words);
+  for (let i = here.index - 1; i >= 0 && out.length < count; i--) add(ix.lessons[i].lesson.words);
+  for (let i = here.index + 1; i < ix.lessons.length && out.length < count; i++) add(ix.lessons[i].lesson.words);
+  return out;
+}
+
+function orderParts(ix: CourseIndex, s: string) {
+  const ts = tokens(s);
+  if (!ix.lower.has(ts[0]) && ix.lower.has(ts[0].toLowerCase())) ts[0] = ts[0].toLowerCase();
+  return { start: ts[0], rest: ts.slice(1) };
+}
+
+function orderQuestion(ix: CourseIndex, s: string, rng: Rng) {
+  const { start, rest } = orderParts(ix, s);
+  let tiles = shuffle(rest, rng);
+  for (let i = 0; i < 5 && tiles.join(' ') === rest.join(' '); i++) tiles = shuffle(rest, rng);
+  return { start, tiles, answer: [start, ...rest].join(' ') };
+}
+
+export function wordQuestion(ix: CourseIndex, w: Word, kind: WordKind, rng: Rng): Question {
+  const base = { id: `${kind}:${w.id}`, kind, key: wordKey(w) };
+  const word = { t: w.t, g: w.g };
+  const sentence = { t: w.s, g: w.sg };
+  const wrong = () => distractors(ix, w, 3, rng);
+  switch (kind) {
+    case 'choose_meaning':
+      return { ...base, prompt: w.t, promptIs: 'target', options: shuffle([w.g, ...wrong().map((x) => x.g)], rng), optionsAre: 'base', answer: w.g, solution: word };
+    case 'choose_target':
+      return { ...base, prompt: w.g, promptIs: 'base', options: shuffle([w.t, ...wrong().map((x) => x.t)], rng), optionsAre: 'target', answer: w.t, solution: word };
+    case 'listen_choose':
+      return w.letter
+        ? { ...base, audio: w.say ?? w.t, options: shuffle([w.t, ...wrong().map((x) => x.t)], rng), optionsAre: 'target', answer: w.t, solution: word }
+        : { ...base, audio: w.t, options: shuffle([w.g, ...wrong().map((x) => x.g)], rng), optionsAre: 'base', answer: w.g, solution: word };
+    case 'listen_sentence': {
+      const ws = distractors(ix, w, 8, rng).filter((x) => !sameText(plain(x.sg), plain(w.sg))).slice(0, 2);
+      return { ...base, audio: plain(w.s), options: shuffle([plain(w.sg), ...ws.map((x) => plain(x.sg))], rng), optionsAre: 'base', answer: plain(w.sg), solution: sentence };
+    }
+    case 'listen_write': {
+      if (w.letter) return { ...base, audio: w.say ?? w.t, answer: w.t, accepted: [w.t], solution: word };
+      const [a, m, b] = splitMarked(w.s);
+      return { ...base, audio: plain(w.s), gap: [a, b], answer: m, accepted: [m], solution: sentence };
+    }
+    case 'cloze_write': {
+      const [a, m, b] = splitMarked(w.s);
+      return { ...base, gap: [a, b], help: w.sg, answer: m, accepted: acceptedForGap(ix, w, m), solution: sentence };
+    }
+    case 'order':
+      return { ...base, prompt: plain(w.sg), promptIs: 'base', ...orderQuestion(ix, w.s, rng), solution: sentence };
+  }
+}
+
+/** Dans une phrase à trou, un synonyme accepté pour le mot l'est aussi s'il est à la même forme. */
+function acceptedForGap(ix: CourseIndex, w: Word, marked: string): string[] {
+  const out = [marked];
+  const [art, bare] = splitArticle(ix.lang, w.t);
+  const m = norm(ix.lang, marked);
+  if (m === norm(ix.lang, w.t)) out.push(...(w.a ?? []));
+  else if (art && m === bare) for (const x of w.a ?? []) if (splitArticle(ix.lang, x)[0] === art) out.push(splitArticle(ix.lang, x)[1]);
+  return out;
+}
+
+export function grammarQuestions(l: LessonRef): { id: string; kind: GrammarKind; i: number }[] {
+  const out: { id: string; kind: GrammarKind; i: number }[] = [];
+  l.lesson.grammar.q.forEach((q, i) => {
+    out.push({ id: `gc:${l.id}:${i}`, kind: 'grammar_choice', i });
+    if (q.c) out.push({ id: `gw:${l.id}:${i}`, kind: 'grammar_write', i });
+  });
+  l.lesson.grammar.ex.forEach((e, i) => {
+    out.push({ id: `gl:${l.id}:${i}`, kind: 'grammar_listen', i });
+    if (orderable(e.s)) out.push({ id: `go:${l.id}:${i}`, kind: 'grammar_order', i });
+  });
+  return out;
+}
+
+export function grammarQuestion(ix: CourseIndex, l: LessonRef, ref: { id: string; kind: GrammarKind; i: number }, rng: Rng): Question {
+  const base = { id: ref.id, kind: ref.kind, key: grammarKey(l) };
+  if (ref.kind === 'grammar_choice' || ref.kind === 'grammar_write') {
+    const q = l.lesson.grammar.q[ref.i];
+    const [a, b] = q.q.split('___');
+    const full = `${a}*${q.o[0]}*${b ?? ''}`;
+    const common = { ...base, gap: [a, b ?? ''] as [string, string], help: q.g, cue: q.c, answer: q.o[0], solution: { t: full, g: q.g } };
+    return ref.kind === 'grammar_choice'
+      ? { ...common, options: shuffle(q.o, rng), optionsAre: 'target' }
+      : { ...common, accepted: [q.o[0], ...(q.a ?? [])] };
+  }
+  const e = l.lesson.grammar.ex[ref.i];
+  const solution = { t: e.s, g: e.g };
+  if (ref.kind === 'grammar_order') return { ...base, prompt: plain(e.g), promptIs: 'base', ...orderQuestion(ix, e.s, rng), solution };
+  const others: string[] = [];
+  const near = [l, ...ix.lessons.slice(Math.max(0, l.index - 4), l.index + 5)];
+  for (const x of shuffle(near.flatMap((r) => r.lesson.grammar.ex), rng)) {
+    if (others.length < 2 && !sameText(x.g, e.g) && !others.includes(plain(x.g)) && !sameText(plain(x.s), plain(e.s))) others.push(plain(x.g));
+  }
+  return { ...base, audio: plain(e.s), options: shuffle([plain(e.g), ...others], rng), optionsAre: 'base', answer: plain(e.g), solution };
+}
+
+/** Choisit d'abord ce qui n'a jamais été posé, puis ce qui l'a été il y a le plus longtemps. */
+function freshest<T extends { id: string }>(xs: T[], used: string[], rng: Rng, tie: (x: T) => number = () => 0): T | undefined {
+  let best: T | undefined;
+  let score = Infinity;
+  for (const x of shuffle(xs, rng)) {
+    const s = (used.lastIndexOf(x.id) + 1) * 100 + tie(x);
+    if (s < score) { score = s; best = x; }
+  }
+  return best;
+}
+
+type Slot = WordKind[];
+const LESSON_SLOTS: Slot[] = [
+  ['listen_choose', 'listen_sentence'],
+  ['choose_meaning', 'choose_target'],
+  ['choose_target', 'order'],
+  ['order', 'listen_sentence', 'choose_target'],
+  ['listen_write'],
+  ['cloze_write'],
+];
+
+function pickWords(ix: CourseIndex, words: Word[], slots: Slot[], used: string[], missed: Set<string>, rng: Rng): Question[] {
+  const taken = new Set<string>();
+  const out: Question[] = [];
+  for (const slot of slots) {
+    const all = words.flatMap((w) => wordKinds(w).map((kind) => ({ id: `${kind}:${w.id}`, w, kind })));
+    const free = all.filter((c) => !taken.has(c.w.id));
+    const pool = free.length ? free : all;
+    const inSlot = pool.filter((c) => slot.includes(c.kind));
+    const seen = [...used, ...out.map((q) => q.id)];
+    const first = (xs: typeof all) => freshest(xs, seen, rng, (x) => (missed.has(wordKey(x.w)) ? 0 : 1));
+    let c = first(inSlot);
+    // Rien de neuf pour cette place : plutôt un autre exercice qu'une question vue à l'essai d'avant.
+    if (!c || seen.slice(-LESSON_QUESTIONS - 2).includes(c.id)) c = first(pool);
+    if (!c) break;
+    taken.add(c.w.id);
+    out.push(wordQuestion(ix, c.w, c.kind, rng));
+  }
+  return out;
+}
+
+function pickGrammar(ix: CourseIndex, l: LessonRef, count: number, used: string[], rng: Rng): Question[] {
+  const all = grammarQuestions(l);
+  const asked = used.map((id) => id.slice(3)); // même phrase sous une autre forme : on préfère une phrase neuve
+  const chosen: typeof all = [];
+  const take = (kinds: GrammarKind[], onlyNew = false) => {
+    const pool = all.filter((q) => kinds.includes(q.kind) && !(onlyNew && used.includes(q.id)) && !chosen.some((c) => c.id.slice(3) === q.id.slice(3) && isExample(c.kind) === isExample(q.kind)));
+    const q = freshest(pool, used, rng, (x) => (asked.includes(x.id.slice(3)) ? 1 : 0));
+    if (q) chosen.push(q);
+    return !!q;
+  };
+  if (count >= 4) take(['grammar_listen', 'grammar_order']);
+  if (count >= 2) take(['grammar_write'], true) || take(['grammar_choice']);
+  while (chosen.length < count) if (!take(['grammar_choice', 'grammar_write'])) break;
+  return chosen.map((r) => grammarQuestion(ix, l, r, rng));
+}
+const isExample = (k: GrammarKind) => k === 'grammar_listen' || k === 'grammar_order';
+
+/** On reconnaît d'abord, on produit ensuite, en alternant mots et grammaire. */
+const EFFORT: Record<Kind, number> = {
+  choose_meaning: 0, listen_choose: 1, grammar_choice: 2, listen_sentence: 3, grammar_listen: 3, choose_target: 4,
+  order: 5, grammar_order: 5, grammar_write: 6, listen_write: 7, cloze_write: 8,
+};
+const byEffort = (qs: Question[], rng: Rng) =>
+  qs.map((q) => ({ q, e: EFFORT[q.kind] + rng() * 3 })).sort((a, b) => a.e - b.e).map((x) => x.q);
+
+export const LESSON_QUESTIONS = 10;
+export const UNIT_QUESTIONS = 20;
+export const EXAM_QUESTIONS = 30;
+export const PASS = 0.9;
+export const passed = (good: number, total: number) => total > 0 && good / total >= PASS - 1e-9;
+
+export function lessonExercises(ix: CourseIndex, l: LessonRef, used: string[], missed: Set<string>, rng: Rng): Question[] {
+  const words = pickWords(ix, l.lesson.words, LESSON_SLOTS, used, missed, rng);
+  return byEffort([...words, ...pickGrammar(ix, l, LESSON_QUESTIONS - words.length, used, rng)], rng);
+}
+
+export function unitTest(ix: CourseIndex, u: UnitRef, used: string[], rng: Rng): Question[] {
+  const writes: Slot[] = [['cloze_write'], ['listen_write']];
+  const reads: Slot[] = [['listen_choose', 'listen_sentence'], ['choose_target', 'order']];
+  const per = Math.floor(UNIT_QUESTIONS / u.lessons.length);
+  const qs = u.lessons.flatMap((l, i) => {
+    const g = pickGrammar(ix, l, Math.floor(per / 2), used, rng);
+    const slots = [writes[i % 2], reads[(i + 1) % 2], ...reads, ...writes].slice(0, per - g.length);
+    return [...pickWords(ix, l.lesson.words, slots, used, new Set(), rng), ...g];
+  });
+  return byEffort(qs, rng);
+}
+
+export function levelExam(ix: CourseIndex, units: UnitRef[], used: string[], rng: Rng): Question[] {
+  const slots: Slot[] = [['cloze_write'], ['listen_choose'], ['listen_write'], ['choose_target'], ['listen_sentence'], ['order']];
+  const qs: Question[] = [];
+  let k = 0;
+  const seen = () => [...used, ...qs.map((q) => q.id)];
+  const word = (u: UnitRef) => qs.push(...pickWords(ix, u.lessons.flatMap((l) => l.lesson.words), [slots[k++ % slots.length]], seen(), new Set(), rng));
+  const grammar = (u: UnitRef) => {
+    const asked = new Set(qs.map((q) => q.key));
+    const ls = u.lessons.filter((l) => !asked.has(grammarKey(l)));
+    qs.push(...pickGrammar(ix, pick(ls.length ? ls : u.lessons, rng), 1, seen(), rng));
+  };
+  for (const u of units) { word(u); grammar(u); }
+  for (const u of shuffle(units, rng)) { if (qs.length >= EXAM_QUESTIONS) break; if (qs.length % 2) word(u); else grammar(u); }
+  return byEffort(qs.slice(0, EXAM_QUESTIONS), rng);
+}
+
+/** Une question de révision pour une carte. Plus la carte est solide, plus on demande de produire. */
+export function reviewQuestion(ix: CourseIndex, key: string, strength: number, last: string | undefined, rng: Rng): Question | null {
+  if (key.startsWith('g:')) {
+    const l = ix.lessonById.get(key.slice(2));
+    if (!l) return null;
+    const all = grammarQuestions(l).filter((q) => q.id !== last);
+    return grammarQuestion(ix, l, pick(all, rng), rng);
+  }
+  const w = ix.words.get(key.slice(2))?.word;
+  if (!w) return null;
+  const easy: WordKind[] = ['choose_meaning', 'listen_choose', 'choose_target'];
+  const hard: WordKind[] = ['listen_write', 'cloze_write', 'order', 'listen_sentence', 'choose_target'];
+  const can = wordKinds(w).filter((k) => `${k}:${w.id}` !== last);
+  const want = can.filter((k) => (strength < 3 ? easy : hard).includes(k));
+  return wordQuestion(ix, w, pick(want.length ? want : can, rng), rng);
+}
+
+export function isRight(ix: CourseIndex, q: Question, given: string): boolean {
+  if (q.tiles) return norm(ix.lang, given) === norm(ix.lang, q.answer);
+  return given === q.answer;
+}

@@ -1,0 +1,152 @@
+// Programme de A1 à C2, commun aux six langues.
+// # niveau | nombre de leçons | ce que je sais faire à la fin (français | anglais)
+// puis un objectif par unité de 5 leçons (français | anglais).
+// Un niveau dont le dossier content/<niveau>/ n'existe pas encore s'affiche « à venir » dans l'app.
+# A1 | 60 | Me débrouiller dans les situations simples de tous les jours | Get by in simple everyday situations
+# A2 | 80 | Parler de mon quotidien, de mon passé et de mes projets | Talk about my daily life, my past and my plans
+Raconter mon enfance | Talk about my childhood
+Décrire un logement et en louer un | Describe a home and rent one
+Suivre et expliquer une recette | Follow and explain a recipe
+Raconter un voyage du début à la fin | Tell the story of a trip from start to finish
+Prendre un rendez-vous par téléphone | Make an appointment over the phone
+Régler un problème dans un magasin | Sort out a problem in a shop
+Parler de mes études et de mon parcours | Talk about my studies and background
+Donner des nouvelles et en demander | Share news and ask for some
+Décrire le caractère d'une personne | Describe someone's personality
+Organiser une fête avec des amis | Organise a party with friends
+Parler de ma santé et suivre un conseil | Talk about my health and follow advice
+Comprendre une annonce et y répondre | Understand an advert and reply to it
+Parler de la nature et des animaux | Talk about nature and animals
+Raconter un film ou un livre | Tell the story of a film or a book
+Faire des projets et des promesses | Make plans and promises
+Écrire un courriel simple | Write a simple email
+# B1 | 120 | Voyager seul, raconter et défendre mon avis | Travel on my own, tell stories and defend my opinion
+Me présenter en détail dans un groupe | Introduce myself in detail to a group
+Raconter un souvenir marquant | Tell a memorable story
+Expliquer une habitude de mon pays | Explain a custom from my country
+Demander un remboursement | Ask for a refund
+Passer un entretien d'embauche simple | Handle a simple job interview
+Comprendre les informations du jour | Understand today's news
+Donner mon avis et l'expliquer | Give and explain my opinion
+Parler d'argent et de budget | Talk about money and budgeting
+Expliquer comment fonctionne un objet | Explain how something works
+Réagir à une mauvaise nouvelle | React to bad news
+Parler de l'environnement | Talk about the environment
+Négocier et trouver un compromis | Negotiate and find a compromise
+Raconter ce que quelqu'un a dit | Report what someone said
+Imaginer une autre vie | Imagine a different life
+Décrire une ville et son histoire | Describe a city and its history
+Écrire une lettre officielle | Write a formal letter
+Parler de sport et de défis | Talk about sport and challenges
+Donner des instructions précises | Give precise instructions
+Exprimer un regret ou un reproche | Express regret or criticism
+Parler des écrans et des réseaux | Talk about screens and social media
+Présenter un projet devant d'autres | Present a project to others
+Comprendre l'humour simple | Understand simple humour
+Parler de la famille d'aujourd'hui | Talk about today's families
+Résumer un article | Summarise an article
+# B2 | 150 | Suivre une discussion entre natifs et argumenter | Follow a discussion between native speakers and argue a case
+Participer à un débat | Take part in a debate
+Nuancer une opinion | Qualify an opinion
+Comprendre un reportage | Understand a documentary
+Parler du monde du travail | Talk about the world of work
+Expliquer un problème technique | Explain a technical problem
+Analyser une publicité | Analyse an advert
+Raconter avec du suspense | Tell a story with suspense
+Écrire un article d'opinion | Write an opinion piece
+Parler de science et de découvertes | Talk about science and discoveries
+Défendre un consommateur | Defend a consumer
+Comprendre les accents courants | Understand common accents
+Parler de justice et de lois | Talk about justice and laws
+Décrire une œuvre d'art | Describe a work of art
+Mener une réunion | Run a meeting
+Parler d'éducation | Talk about education
+Exprimer la cause et la conséquence | Express cause and effect
+Parler de villes et de transports de demain | Talk about tomorrow's cities and transport
+Comprendre une chanson et ses images | Understand a song and its imagery
+Faire une réclamation argumentée | Make a well-argued complaint
+Parler de migrations et d'identité | Talk about migration and identity
+Employer les expressions courantes | Use everyday idioms
+Rapporter une enquête | Report on an investigation
+Parler de santé publique | Talk about public health
+Faire une présentation chiffrée | Give a presentation with figures
+Discuter d'une série ou d'un roman | Discuss a series or a novel
+Parler d'économie au quotidien | Talk about everyday economics
+Convaincre et répondre aux objections | Persuade and answer objections
+Adapter mon registre à la situation | Adapt my register to the situation
+Parler de l'avenir et des hypothèses | Talk about the future and hypotheses
+Rédiger une synthèse | Write a summary of several sources
+# C1 | 180 | M'exprimer avec aisance au travail comme à l'oral | Express myself with ease at work and in conversation
+Suivre une conférence | Follow a lecture
+Reformuler avec précision | Rephrase precisely
+Saisir l'implicite et l'ironie | Catch implied meaning and irony
+Structurer un long exposé | Structure a long talk
+Écrire un rapport | Write a report
+Débattre d'éthique | Debate ethics
+Lire un roman contemporain | Read a contemporary novel
+Négocier un contrat | Negotiate a contract
+Commenter l'actualité politique | Comment on politics
+Employer les collocations justes | Use the right collocations
+Parler de langue et de linguistique | Talk about language and linguistics
+Critiquer une œuvre | Review a work of art
+Gérer un désaccord avec tact | Handle disagreement tactfully
+Comprendre un texte juridique courant | Understand an everyday legal text
+Vulgariser un sujet complexe | Explain a complex subject simply
+Écrire un discours | Write a speech
+Parler d'histoire et de mémoire | Talk about history and memory
+Maîtriser les connecteurs rares | Master less common linking words
+Comprendre les parlers régionaux | Understand regional speech
+Animer un débat | Chair a debate
+Parler de psychologie | Talk about psychology
+Rédiger une lettre de motivation fine | Write a refined cover letter
+Raconter une anecdote avec style | Tell an anecdote with style
+Analyser des données et en discuter | Analyse and discuss data
+Lire la presse d'opinion | Read opinion journalism
+Jouer avec les registres | Play with registers
+Parler de philosophie simplement | Talk about philosophy in simple terms
+Comprendre un film sans sous-titres | Understand a film without subtitles
+Écrire une critique | Write a review
+Parler d'urbanisme et d'architecture | Talk about town planning and architecture
+Employer la mise en relief | Use emphasis structures
+Conseiller et accompagner quelqu'un | Advise and support someone
+Parler de technologies et de société | Talk about technology and society
+Interpréter un poème accessible | Interpret an accessible poem
+Synthétiser plusieurs points de vue | Bring several viewpoints together
+Improviser sur un sujet inconnu | Improvise on an unfamiliar topic
+# C2 | 180 | Comprendre et dire presque tout, avec nuance | Understand and say almost anything, with nuance
+Lire un classique dans le texte | Read a classic in the original
+Saisir un double sens | Catch a double meaning
+Écrire un essai | Write an essay
+Employer les proverbes à propos | Use proverbs aptly
+Suivre un procès ou un débat parlementaire | Follow a trial or a parliamentary debate
+Traduire une idée intraduisible | Convey an untranslatable idea
+Varier le rythme de mes phrases | Vary the rhythm of my sentences
+Comprendre l'humour noir et l'absurde | Understand dark and absurd humour
+Défendre une thèse | Defend a thesis
+Écrire une nouvelle | Write a short story
+Relever une contradiction | Point out a contradiction
+Maîtriser le vocabulaire savant | Master scholarly vocabulary
+Comprendre la langue ancienne courante | Understand common archaic language
+Parler de sciences entre spécialistes | Talk science with specialists
+Pasticher un style | Imitate a writing style
+Négocier en situation de crise | Negotiate in a crisis
+Commenter un texte de loi | Comment on a legal text
+Raconter en changeant de point de vue | Tell a story from shifting viewpoints
+Comprendre l'argot et ses évolutions | Understand slang and how it changes
+Faire l'éloge ou la satire | Write praise or satire
+Écrire pour la scène | Write for the stage
+Interpréter un silence, un sous-entendu | Interpret a silence or a hint
+Discuter de traduction littéraire | Discuss literary translation
+Parler de musique avec précision | Talk about music with precision
+Rédiger un éditorial | Write an editorial
+Résumer un ouvrage exigeant | Summarise a demanding book
+Répondre à une question piège | Answer a loaded question
+Employer les figures de style | Use figures of speech
+Animer une émission | Host a show
+Parler d'économie en profondeur | Discuss economics in depth
+Corriger et améliorer un texte | Edit and improve a text
+Comprendre la poésie | Understand poetry
+Débattre de l'histoire des idées | Debate the history of ideas
+Improviser un hommage | Improvise a tribute
+Passer d'un registre à l'autre sans effort | Switch registers effortlessly
+Enseigner ce que je sais | Teach what I know
