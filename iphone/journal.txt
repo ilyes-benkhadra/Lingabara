@@ -1,2 +1,193 @@
 Filtering the log data using "subsystem == "com.facebook.react.log""
-2026-12-23 10:35:48.529 I  Lingabara[92493:3d201] [com.facebook.react.log:javascript] Running "main"
+2026-12-23 10:41:23.628 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] Running "main"
+2026-12-23 10:42:18.735 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : hola
+2026-12-23 10:42:19.608 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.65 s
+2026-12-23 10:42:27.376 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : buenas tardes
+2026-12-23 10:42:28.919 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.30 s
+2026-12-23 10:42:39.576 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : buenas noches
+2026-12-23 10:42:41.086 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.30 s
+2026-12-23 10:42:51.126 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : adiós
+2026-12-23 10:42:52.301 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.91 s
+2026-12-23 10:43:02.692 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : sí
+2026-12-23 10:43:03.458 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.55 s
+2026-12-23 10:43:14.388 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : buenas tardes
+2026-12-23 10:43:15.928 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.30 s
+2026-12-23 10:43:29.255 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : buenas tardes
+2026-12-23 10:43:30.765 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.30 s
+2026-12-23 10:43:31.688 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : hola
+2026-12-23 10:43:32.562 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.65 s
+2026-12-23 10:44:21.638 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : sí
+2026-12-23 10:44:22.402 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.55 s
+2026-12-23 10:44:24.354 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : adiós
+2026-12-23 10:44:25.478 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.91 s
+2026-12-23 10:44:45.855 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : adiós
+2026-12-23 10:44:46.981 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.91 s
+2026-12-23 10:44:48.405 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : buenas noches
+2026-12-23 10:44:49.918 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.30 s
+2026-12-23 10:45:16.460 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : no
+2026-12-23 10:45:17.329 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.67 s
+2026-12-23 10:45:20.476 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : gracias
+2026-12-23 10:45:21.613 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.94 s
+2026-12-23 10:45:31.659 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : por favor
+2026-12-23 10:45:32.909 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.01 s
+2026-12-23 10:45:42.958 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : perdón
+2026-12-23 10:45:44.009 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.84 s
+2026-12-23 10:45:54.692 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : hasta mañana
+2026-12-23 10:45:56.141 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.20 s
+2026-12-23 10:46:06.221 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : por favor
+2026-12-23 10:46:07.438 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.01 s
+2026-12-23 10:46:20.621 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : por favor
+2026-12-23 10:46:21.858 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.01 s
+2026-12-23 10:46:23.021 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : hasta mañana
+2026-12-23 10:46:24.443 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.20 s
+2026-12-23 10:47:09.988 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : gracias
+2026-12-23 10:47:11.142 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.94 s
+2026-12-23 10:47:12.238 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : no
+2026-12-23 10:47:13.116 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.67 s
+2026-12-23 10:47:34.521 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : no
+2026-12-23 10:47:35.398 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.67 s
+2026-12-23 10:47:37.171 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : perdón
+2026-12-23 10:47:38.230 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.84 s
+2026-12-23 10:48:21.305 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : perdón
+2026-12-23 10:48:22.360 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.84 s
+2026-12-23 10:48:38.571 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : perdón
+2026-12-23 10:48:39.636 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.84 s
+2026-12-23 10:48:41.322 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : adiós
+2026-12-23 10:48:42.445 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.91 s
+2026-12-23 10:48:56.871 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : adiós
+2026-12-23 10:48:58.003 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.91 s
+2026-12-23 10:49:15.127 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : Hola, soy Karim.
+2026-12-23 10:49:16.671 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.34 s
+2026-12-23 10:49:33.310 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : Muchas gracias.
+2026-12-23 10:49:34.925 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.42 s
+2026-12-23 10:49:36.055 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : adiós
+2026-12-23 10:49:37.175 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.91 s
+2026-12-23 10:49:54.738 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : hasta mañana
+2026-12-23 10:49:56.157 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.20 s
+2026-12-23 10:50:13.693 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : Un café, por favor.
+2026-12-23 10:50:15.453 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.56 s
+2026-12-23 10:50:35.853 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : ¿Qué tal?
+2026-12-23 10:50:37.026 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.91 s
+2026-12-23 10:50:59.646 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : Sí, soy yo.
+2026-12-23 10:51:00.992 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.10 s
+2026-12-23 10:51:37.455 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : hasta mañana
+2026-12-23 10:51:38.897 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.20 s
+2026-12-23 10:51:58.122 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : por favor
+2026-12-23 10:51:59.342 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.01 s
+2026-12-23 10:52:20.097 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : ¿Cómo estás?
+2026-12-23 10:52:21.512 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.15 s
+2026-12-23 10:52:25.086 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : ¡Hola, Sara!
+2026-12-23 10:52:26.424 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.10 s
+2026-12-23 10:53:20.890 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : no
+2026-12-23 10:53:21.820 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.67 s
+2026-12-23 10:53:24.671 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : Buenas tardes, Adam.
+2026-12-23 10:53:26.632 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.73 s
+2026-12-23 10:54:14.171 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : buenas noches
+2026-12-23 10:54:15.675 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.30 s
+2026-12-23 10:54:32.071 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : sí
+2026-12-23 10:54:32.820 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.55 s
+2026-12-23 10:54:50.888 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : gracias
+2026-12-23 10:54:52.036 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 0.94 s
+2026-12-23 10:54:53.744 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : Perdón, no entiendo.
+2026-12-23 10:56:19.404 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : No, gracias.
+2026-12-23 10:56:20.822 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix entendue 1.18 s
+2026-12-23 10:56:23.838 I  Lingabara[49010:22665] [com.facebook.react.log:javascript] voix es fournie : ¡Hola, Sara!
+2026-12-23 11:03:22.059 I  Lingabara[82625:368fc] [com.facebook.react.log:javascript] Running "main"
+2026-12-23 11:03:38.709 I  Lingabara[82625:368fc] [com.facebook.react.log:javascript] voix es fournie : por favor
+2026-12-23 11:03:49.042 I  Lingabara[82625:368fc] [com.facebook.react.log:javascript] voix es fournie : buenas tardes
+2026-12-23 11:03:50.845 I  Lingabara[82625:368fc] [com.facebook.react.log:javascript] voix entendue 1.30 s
+2026-12-23 11:03:55.410 I  Lingabara[82625:368fc] [com.facebook.react.log:javascript] voix es fournie : buenas noches
+2026-12-23 11:03:56.948 I  Lingabara[82625:368fc] [com.facebook.react.log:javascript] voix entendue 1.30 s
+2026-12-23 11:04:07.312 I  Lingabara[84544:37bf7] [com.facebook.react.log:javascript] Running "main"
+2026-12-23 11:07:23.079 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] Running "main"
+2026-12-23 11:08:27.162 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : أَلِف
+2026-12-23 11:08:27.936 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.55 s
+2026-12-23 11:08:34.929 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : بَاءْ
+2026-12-23 11:08:35.703 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.48 s
+2026-12-23 11:08:47.694 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : تَاءْ
+2026-12-23 11:08:48.323 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.41 s
+2026-12-23 11:09:00.797 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : ثَاءْ
+2026-12-23 11:09:01.485 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.41 s
+2026-12-23 11:09:14.294 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : نُون
+2026-12-23 11:09:14.969 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.43 s
+2026-12-23 11:09:43.721 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : ثَاءْ
+2026-12-23 11:09:44.355 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.41 s
+2026-12-23 11:09:47.255 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : بَاءْ
+2026-12-23 11:09:47.965 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.48 s
+2026-12-23 11:10:42.105 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : نُون
+2026-12-23 11:10:42.759 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.43 s
+2026-12-23 11:11:10.955 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : تَاءْ
+2026-12-23 11:11:11.611 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.41 s
+2026-12-23 11:11:14.171 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : أَلِف
+2026-12-23 11:11:14.966 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.55 s
+2026-12-23 11:11:41.496 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : يَاءْ
+2026-12-23 11:11:42.191 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.48 s
+2026-12-23 11:11:45.492 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : بَابٌ
+2026-12-23 11:11:46.318 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.62 s
+2026-12-23 11:11:56.975 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : تِينٌ
+2026-12-23 11:11:57.742 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.53 s
+2026-12-23 11:12:09.560 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : نَبَاتٌ
+2026-12-23 11:12:10.509 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.72 s
+2026-12-23 11:12:22.343 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : بِنْتٌ
+2026-12-23 11:12:23.210 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.62 s
+2026-12-23 11:12:36.588 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : نَبَاتٌ
+2026-12-23 11:12:37.520 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.72 s
+2026-12-23 11:12:52.973 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : نَبَاتٌ
+2026-12-23 11:12:53.939 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.72 s
+2026-12-23 11:12:57.556 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : تِينٌ
+2026-12-23 11:12:58.344 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.53 s
+2026-12-23 11:13:46.438 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : بِنْتٌ
+2026-12-23 11:13:47.281 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.62 s
+2026-12-23 11:13:49.071 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : بَابٌ
+2026-12-23 11:13:49.904 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.62 s
+2026-12-23 11:14:12.188 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : بَابٌ
+2026-12-23 11:14:13.025 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.62 s
+2026-12-23 11:14:15.305 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : يَاءْ
+2026-12-23 11:14:16.010 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.48 s
+2026-12-23 11:15:08.471 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : أَلِف
+2026-12-23 11:15:09.232 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.55 s
+2026-12-23 11:15:26.072 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : ثَاءْ
+2026-12-23 11:15:26.683 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.41 s
+2026-12-23 11:15:29.138 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : تَاءْ
+2026-12-23 11:15:29.770 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.41 s
+2026-12-23 11:16:03.205 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : نُون
+2026-12-23 11:16:03.846 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.43 s
+2026-12-23 11:16:21.021 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : نَبَاتٌ
+2026-12-23 11:16:21.958 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.72 s
+2026-12-23 11:16:23.893 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : هَذَا نَبَاتٌ.
+2026-12-23 11:16:25.069 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.96 s
+2026-12-23 11:16:41.755 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : بِنْتٌ
+2026-12-23 11:16:42.588 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.62 s
+2026-12-23 11:17:16.888 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : ثَاءْ
+2026-12-23 11:17:17.500 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.41 s
+2026-12-23 11:17:35.055 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : بَابٌ
+2026-12-23 11:17:35.912 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.62 s
+2026-12-23 11:17:55.625 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : تِينٌ
+2026-12-23 11:17:56.366 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.53 s
+2026-12-23 11:18:16.421 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : بِنْتٌ
+2026-12-23 11:18:17.283 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.62 s
+2026-12-23 11:18:36.205 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : أَلِف
+2026-12-23 11:18:36.982 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.55 s
+2026-12-23 11:18:56.072 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : يَاءْ
+2026-12-23 11:18:56.790 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.48 s
+2026-12-23 11:18:59.414 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : هَذَا بَابٌ.
+2026-12-23 11:19:00.622 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.96 s
+2026-12-23 11:19:18.038 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : نَبَاتٌ
+2026-12-23 11:19:18.963 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.72 s
+2026-12-23 11:19:51.955 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : بَاءْ
+2026-12-23 11:19:52.646 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.48 s
+2026-12-23 11:20:10.638 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : تِينٌ
+2026-12-23 11:20:11.383 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.53 s
+2026-12-23 11:20:28.605 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : تَاءْ
+2026-12-23 11:20:29.216 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.41 s
+2026-12-23 11:20:31.288 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : يَاءْ
+2026-12-23 11:21:07.538 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : نُون
+2026-12-23 11:21:08.458 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.43 s
+2026-12-23 11:21:40.922 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : هَذَا نَبَاتٌ.
+2026-12-23 11:22:14.289 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : بَاءْ
+2026-12-23 11:22:15.053 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.48 s
+2026-12-23 11:23:22.918 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : هَذِهِ بِنْتٌ.
+2026-12-23 11:23:24.283 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 1.15 s
+2026-12-23 11:24:04.676 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix ar fournie : هَذَا تِينٌ.
+2026-12-23 11:24:05.730 I  Lingabara[92093:3c9d9] [com.facebook.react.log:javascript] voix entendue 0.84 s
+2026-12-23 11:24:27.073 I  Lingabara[30950:521ba] [com.facebook.react.log:javascript] Running "main"
