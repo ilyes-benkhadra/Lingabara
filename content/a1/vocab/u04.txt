@@ -99,7 +99,7 @@ La rue est *tranquille~calme*. | La calle es *tranquila~silenciosa*. | La strada
 ouvrir | abrir | aprire | öffnen~aufmachen | open | فَتَحَ[يَفْتَحُ]
 Tu peux *ouvrir* la fenêtre ? | ¿Puedes *abrir* la ventana? | Puoi *aprire* la finestra? | Kannst du das Fenster *öffnen*? | Can you *open* the window? | هَلْ يُمْكِنُ أَنْ *تَفْتَحَ* النَّافِذَة؟
 fermer | cerrar | chiudere | schließen~zumachen | close | أَغْلَقَ[يُغْلِقُ]
-*Ferme* la porte, s'il te plaît. | *Cierra* la puerta, por favor. | *Chiudi* la porta, per favore. | Kannst du die Tür *schließen*?{Tu peux *fermer* la porte ?} | *Close~Shut* the door, please. | *أَغْلِقِ~أَغْلِقِي~أَقْفِلْ* الْبَابَ مِنْ فَضْلِكَ.
+*Ferme* la porte, s'il te plaît. | *Cierra* la puerta, por favor. | *Chiudi* la porta, per favore. | Kannst du die Tür *schließen*?{Tu peux *fermer* la porte ?} | *Close~Shut* the door, please. | *أَغْلِقِ~أَغْلِقِي~أَقْفِلِ* الْبَابَ مِنْ فَضْلِكَ.
 nettoyer | limpiar | pulire | putzen | !clean{clean (verb)} | نَظَّفَ[يُنَظِّفُ]
 Je *nettoie* la salle de bains. | *Limpio~Estoy limpiando* el baño. | *Pulisco~Sto pulendo* il bagno. | Ich *putze~reinige* das Bad. | I *clean~am cleaning* the bathroom. | *أُنَظِّفُ* الْحَمَّام.
 la chose | la cosa | la cosa | das Ding~die Sache[die Dinge] | the thing | الشَّيْءُ[الْأَشْيَاء]

@@ -15,7 +15,7 @@ Ma *sœur* s'appelle Lina. | Mi *hermana* se llama Lina. | Mia *sorella* si chia
 le fils | el hijo | il figlio | der Sohn[die Söhne] | the son | الِابْنُ[الْأَبْنَاء]
 Leur *fils* a dix ans. | Su *hijo* tiene diez años. | Il loro *figlio* ha dieci anni. | Ihr *Sohn* ist zehn. | Their *son* is ten. | عُمْرُ *ابْنِهِمْ~وَلَدِهِمْ* عَشْرُ سَنَوَات.
 la fille | la hija | la figlia | die Tochter[die Töchter] | the daughter | الِابْنَةُ~الْبِنْتُ[الْبَنَات]
-Leur *fille* est petite. | Su *hija* es pequeña. | La loro *figlia* è piccola. | Ihre *Tochter* ist klein. | Their *daughter* is small. | *ابْنَتُهُمْ~بِنْتُهُمْ* صَغِيرَة.
+Leur *fille* est petite. | Su *hija* es pequeña. | La loro *figlia* è piccola. | Ihre *Tochter* ist klein. | Their *daughter* is small. | *اِبْنَتُهُمْ~بِنْتُهُمْ* صَغِيرَة.
 l'enfant | el niño | il bambino | das Kind[die Kinder] | the child | الطِّفْلُ[الْأَطْفَال]
 L'*enfant* joue dans le jardin. | El *niño* juega en el jardín. | Il *bambino~bimbo* gioca in giardino. | Das *Kind* spielt im Garten. | The *child~kid* is playing in the garden. | يَلْعَبُ *الطِّفْلُ~الْوَلَدُ~الصَّبِيُّ* فِي الْحَدِيقَة.
 avoir | tener | avere | haben | have | عِنْدَ
@@ -29,8 +29,8 @@ l'oncle | el tío | lo zio | der Onkel[die Onkel] | the uncle | الْعَمُّ
 Mon *oncle* habite à Rome. | Mi *tío* vive en Roma. | Mio *zio* abita a Roma. | Mein *Onkel* wohnt in Rom. | My *uncle* lives in Rome. | يَسْكُنُ *عَمِّي~خَالِي* فِي رُومَا.
 la tante | la tía | la zia | die Tante[die Tanten] | the aunt | الْعَمَّةُ[الْعَمَّات]
 Ma *tante* a un chat. | Mi *tía* tiene un gato. | Mia *zia* ha un gatto. | Meine *Tante* hat eine Katze. | My *aunt* has a cat. | عِنْدَ *عَمَّتِي~خَالَتِي* قِطَّة.
-le cousin | el primo | il cugino | der Cousin[die Cousins] | the cousin | ابْنُ الْعَمِّ[أَبْنَاءُ الْعَمِّ]
-Mon *cousin* est étudiant. | Mi *primo* es estudiante. | Mio *cugino* è studente. | Mein *Cousin~Vetter* ist Student. | My *cousin* is a student. | *ابْنُ عَمِّي~ابْنُ خَالِي~ابْنُ عَمَّتِي~ابْنُ خَالَتِي* طَالِب.
+le cousin | el primo | il cugino | der Cousin[die Cousins] | the cousin | اِبْنُ الْعَمِّ[أَبْنَاءُ الْعَمِّ]
+Mon *cousin* est étudiant. | Mi *primo* es estudiante. | Mio *cugino* è studente. | Mein *Cousin~Vetter* ist Student. | My *cousin* is a student. | *اِبْنُ عَمِّي~اِبْنُ خَالِي~اِبْنُ عَمَّتِي~اِبْنُ خَالَتِي* طَالِب.
 le mari | el marido~el esposo | il marito | der Ehemann~der Mann[die Ehemänner] | the husband | الزَّوْجُ[الْأَزْوَاج]
 Son *mari~époux* est italien. | Su *marido* es italiano. | Suo *marito~sposo* è italiano. | Ihr *Ehemann~Gatte* ist Italiener. | Her *husband* is Italian. | *زَوْجُهَا* إِيطَالِيّ.
 le bébé | el bebé | il neonato | das Baby[die Babys] | the baby | الرَّضِيعُ[الرُّضَّع]

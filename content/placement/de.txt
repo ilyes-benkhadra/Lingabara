@@ -22,7 +22,7 @@ Er tut so, als ___ er alles. > wüsste / weiß / wisse es / wissen
 Je länger ich warte, ___ nervöser werde ich. > desto / als / wie / so
 Die Prüfung ist ___ des schlechten Wetters ausgefallen. > wegen / trotzdem / obwohl / weil
 Das Projekt ist ins ___ gefallen. > Wasser / Feuer / Loch / Eis
-Er hat die Entscheidung in ___ genommen. > Kauf / Frage / Rede / Sicht
+Er kannte das Risiko und hat es in ___ genommen. > Kauf / Frage / Rede / Sicht
 Die ___ Maßnahmen sind umstritten. > getroffenen / treffenden / getroffen / treffen
 Das Problem lässt sich leicht ___. > lösen / gelöst / zu lösen / löst
 ## C1
@@ -33,7 +33,7 @@ Er handelte ___ seiner Kollegen. > hinter dem Rücken / unter der Hand / auf dem
 Das kommt nicht in ___. > Frage / Antwort / Sprache / Rede
 Kaum war er zu Hause, ___ das Telefon. > klingelte / dass klingelte / es klingelte / klingeln
 Das Gesetz blieb ein ___ Buchstabe. > toter / leerer / stummer / alter
-Man sollte ihn nicht ___, er ist klüger als er wirkt. > unterschätzen / unterscheiden / überschätzen lassen / untersagen
+Man sollte ihn nicht ___, er ist klüger, als er wirkt. > unterschätzen / unterscheiden / überschätzen lassen / untersagen
 ## C2
 Er hat sich klammheimlich aus dem ___ gemacht. > Staub / Schmutz / Sand / Rauch
 Sei es, wie es ___: Wir müssen handeln. > wolle / will es / wollen / gewollt
@@ -41,5 +41,5 @@ Damit hat er den Vogel ___. > abgeschossen / abgeschnitten / abgeschlossen / abg
 Seine Argumentation ist an den ___ herbeigezogen. > Haaren / Ohren / Händen / Füßen
 Der Minister redete lange um den heißen ___ herum. > Brei / Tee / Topf / Ofen
 Ihm ist nicht ___ zu machen, dass er irrt. > begreiflich / begrifflich / begreifend / Begriff
-Er tat es ___ besseren Wissens. > wider / trotz dem / ohne / gegen das
+Er tat es wider ___ Wissen. > besseres / besseren / besserem / besser
 Das schlägt dem Fass den ___ aus. > Boden / Deckel / Rand / Stopfen
