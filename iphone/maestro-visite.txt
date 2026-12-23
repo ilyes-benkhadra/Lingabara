@@ -9,7 +9,8 @@ Tap on id: paquet-due... COMPLETED
 Assert that id: retourner is visible... COMPLETED
 Take screenshot visite-2-carte... COMPLETED
 Tap on id: retourner... COMPLETED
-Wait for animation to end within 2000 ms... COMPLETED
+Wait for animation to end within 2000 ms...WARNING: GL pipe is running in software mode (Renderer ID=0x1020400)
+ COMPLETED
 Take screenshot visite-3-carte-dos... COMPLETED
 Tap on id: rate... COMPLETED
 Tap on id: retourner... COMPLETED
@@ -20,8 +21,7 @@ Tap on ".*Conseils.*"... COMPLETED
 Wait for animation to end within 2000 ms... COMPLETED
 Take screenshot visite-4-conseils... COMPLETED
 Tap on ".*Amis.*"... COMPLETED
-Wait for animation to end within 2000 ms...WARNING: GL pipe is running in software mode (Renderer ID=0x1020400)
- COMPLETED
+Wait for animation to end within 2000 ms... COMPLETED
 Take screenshot visite-5-amis... COMPLETED
 Tap on ".*Profil.*"... COMPLETED
 Wait for animation to end within 2000 ms... COMPLETED
