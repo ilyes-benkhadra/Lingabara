@@ -1,34 +1,52 @@
 {
   "expo": {
-    "name": "app0",
-    "slug": "app0",
+    "name": "Lingabara",
+    "slug": "lingabara",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "app.lingabara.mobile"
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#C3E1F5",
         "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "app.lingabara.mobile"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "output": "single",
+      "name": "Lingabara",
+      "themeColor": "#C3E1F5"
     },
     "plugins": [
       "expo-router",
       "expo-audio",
       "expo-font",
       "expo-asset",
-      "expo-splash-screen",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 220,
+          "resizeMode": "contain",
+          "backgroundColor": "#C3E1F5"
+        }
+      ],
       "expo-secure-store",
       "expo-localization"
-    ]
+    ],
+    "scheme": "lingabara",
+    "backgroundColor": "#F5FAFD",
+    "experiments": {
+      "typedRoutes": false
+    }
   }
 }

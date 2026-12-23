@@ -1,0 +1,45 @@
+import { AtkinsonHyperlegibleNext_400Regular } from '@expo-google-fonts/atkinson-hyperlegible-next/400Regular';
+import { AtkinsonHyperlegibleNext_700Bold } from '@expo-google-fonts/atkinson-hyperlegible-next/700Bold';
+import { Gabarito_600SemiBold } from '@expo-google-fonts/gabarito/600SemiBold';
+import { Gabarito_700Bold } from '@expo-google-fonts/gabarito/700Bold';
+import { NotoNaskhArabic_500Medium } from '@expo-google-fonts/noto-naskh-arabic/500Medium';
+import { NotoNaskhArabic_700Bold } from '@expo-google-fonts/noto-naskh-arabic/700Bold';
+import { useFonts } from 'expo-font';
+import { Stack } from 'expo-router';
+import * as SplashScreen from 'expo-splash-screen';
+import { StatusBar } from 'expo-status-bar';
+import { useEffect } from 'react';
+import { AppState } from 'react-native';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { flush, load, useReady } from '../state/store';
+import { startSync } from '../sync/sync';
+import { C } from '../ui/theme';
+
+SplashScreen.preventAutoHideAsync().catch(() => {});
+
+export default function Layout() {
+  const [fonts, fontError] = useFonts({
+    AtkinsonHyperlegibleNext_400Regular, AtkinsonHyperlegibleNext_700Bold, Gabarito_600SemiBold, Gabarito_700Bold,
+    NotoNaskhArabic_500Medium, NotoNaskhArabic_700Bold,
+  });
+  const ready = useReady() && (fonts || !!fontError);
+
+  useEffect(() => { load().then(startSync); }, []);
+  useEffect(() => { if (ready) SplashScreen.hideAsync().catch(() => {}); }, [ready]);
+  useEffect(() => {
+    const sub = AppState.addEventListener('change', (st) => { if (st !== 'active') flush().catch(() => {}); });
+    return () => sub.remove();
+  }, []);
+
+  if (!ready) return null;
+  return (
+    <SafeAreaProvider>
+      <StatusBar style="dark" />
+      <Stack screenOptions={{ headerShown: false, contentStyle: { backgroundColor: C.paper } }}>
+        <Stack.Screen name="lecon/[id]" options={{ gestureEnabled: false }} />
+        <Stack.Screen name="epreuve/[id]" options={{ gestureEnabled: false }} />
+        <Stack.Screen name="placement" options={{ gestureEnabled: false }} />
+      </Stack>
+    </SafeAreaProvider>
+  );
+}

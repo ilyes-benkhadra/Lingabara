@@ -1,0 +1,4 @@
+project_id = "lingabara"
+
+[functions.compte]
+verify_jwt = false

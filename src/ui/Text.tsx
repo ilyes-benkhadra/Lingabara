@@ -31,7 +31,7 @@ function withArabic(s: string, size: number, bold: boolean, k: string): ReactNod
 export function Rich({ children, look = 'body', color, center, style, mark }: {
   children: string; look?: Look; color?: string; center?: boolean; style?: StyleProp<TextStyle>; mark?: StyleProp<TextStyle>;
 }) {
-  const size = (StyleSheet.flatten([looks[look], style]).fontSize as number) ?? 17;
+  const size = (StyleSheet.flatten([looks[look], style])?.fontSize as number) ?? 17;
   const parts = children.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/).filter(Boolean);
   return (
     <T look={look} color={color} center={center} style={style}>
