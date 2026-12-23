@@ -24,6 +24,9 @@ etat=0
 for langue in es ar; do
   (cd "captures/$quoi" && maestro test -e LANGUE=$langue "$racine/tests/telephone/lecon.yaml") 2>&1 | tee "captures/$quoi/maestro-$langue.txt"
   [ "${PIPESTATUS[0]}" = 0 ] || etat=1
+  if [ $langue = es ]; then # seulement des captures : un raté ici est noté, sans bloquer la suite
+    (cd "captures/$quoi" && maestro test "$racine/tests/telephone/visite.yaml") 2>&1 | tee "captures/$quoi/maestro-visite.txt"
+  fi
   # Maestro range ses captures dans son propre dossier.
   find "$HOME/.maestro/tests" -name '*.png' -exec cp {} "captures/$quoi/" \;
 done

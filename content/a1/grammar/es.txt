@@ -333,7 +333,7 @@ Q El coche está delante ___ hotel. = La voiture est devant l'hôtel. > del / de
 Q El libro está ___ la mesa. = Le livre est sur la table. > sobre / entre / dentro
 Q La leche está ___ la nevera. = Le lait est dans le réfrigérateur. > en / a / de
 Q El banco está ___ el hotel y el parque. = La banque est entre l'hôtel et le parc. > entre / sobre / debajo
-Q La casa está cerca ___ mar. = La maison est près de la mer. > del / de la / al
+Q La casa está cerca ___ mar. = La maison est près de la mer. > del / de el / al
 ## Les couleurs s'accordent
 Les couleurs en **-o** changent en genre et en nombre. Les autres changent seulement au pluriel.
 T| Un | Une | Plusieurs
@@ -811,7 +811,7 @@ E Leo *todos los días*. = Je lis tous les jours.
 Q ___ bebo café. = Je ne bois jamais de café. > Nunca / Siempre / No nunca
 Q No trabajo ___ el domingo. = Je ne travaille jamais le dimanche. > nunca / siempre / a menudo
 Q Estudio ___ los días. = J'étudie tous les jours. > todos / todas / todo
-Q Nado dos veces ___ semana. = Je nage deux fois par semaine. > a la / en la / por
+Q Nado dos veces ___ semana. = Je nage deux fois par semaine. > a la / en la / de la
 Q ___ veces como en un restaurante. = Parfois, je mange au restaurant. > A / En / De
 Q ___ me levanto a las siete. [100 %] = Je me lève toujours à sept heures. > Siempre / Nunca / A veces
 Q Voy al cine una ___ al mes. = Je vais au cinéma une fois par mois. > vez / veces / hora
@@ -900,7 +900,7 @@ T| Porque… | Parce que…
 E *Creo que* es interesante. = Je crois que c'est intéressant.
 E ¿*Por qué* no vienes? = Pourquoi ne viens-tu pas ?
 E No voy *porque* estoy cansado. = Je n'y vais pas parce que je suis fatigué.
-Q ¿___ lloras? = Pourquoi pleures-tu ? > Por qué / Porque / Para qué que
+Q ¿___ lloras? = Pourquoi pleures-tu ? > Por qué / Porque / Por
 Q Duermo ___ estoy cansado. = Je dors parce que je suis fatigué. > porque / por qué / que
 Q Creo ___ es verdad. = Je crois que c'est vrai. > que / de / porque
 Q ___ mí, es aburrido. = Pour moi, c'est ennuyeux. > Para / Por / A
@@ -976,7 +976,7 @@ E Camino *por* la mañana. = Je marche le matin.
 E Gracias *por* tu consejo. = Merci pour ton conseil.
 Q Esta medicina es ___ la fiebre. [but] = Ce médicament est pour la fièvre. > para / por / a
 Q Gracias ___ todo. = Merci pour tout. > por / para / de
-Q Trabajo ___ la noche. = Je travaille le soir. > por / para / en
+Q Trabajo ___ la noche. = Je travaille le soir. > por / para / a
 Q Este regalo es ___ mi madre. = Ce cadeau est pour ma mère. > para / por / de
 Q Como fruta ___ estar sano. = Je mange des fruits pour être en bonne santé. > para / por / a
 Q Paseamos ___ el parque. = Nous nous promenons dans le parc. > por / para / a
@@ -1069,7 +1069,7 @@ Q Vamos ___ la playa. = Nous allons à la plage. > a / en / por
 Q Estoy ___ la playa. = Je suis à la plage. > en / a / de
 Q ___ otoño llueve mucho. = En automne, il pleut beaucoup. > En / El / A
 Q Paseo ___ la playa. = Je me promène le long de la plage. > por / a / para
-Q Voy ___ mar. = Je vais à la mer. > al / en el / a la
+Q Voy ___ mar. = Je vais à la mer. > al / en el / del
 Q Nieva mucho ___ la montaña. = Il neige beaucoup à la montagne. > en / a / por
 Q Las vacaciones son ___ agosto. = Les vacances sont en août. > en / a / de
 ## Le passé composé : he visitado
@@ -1105,7 +1105,7 @@ Participes irréguliers à connaître aussi : **visto** (vu), **hecho** (fait), 
 E Ayer *fui* a la playa. = Hier, je suis allé à la plage.
 E Sara *comió* con nosotros. = Sara a mangé avec nous.
 E Hoy he *visto* el mar. = Aujourd'hui, j'ai vu la mer.
-Q Ayer yo ___ al cine. [ir] = Hier, je suis allé au cinéma. > fui / he ido a / voy
+Q Ayer yo ___ al cine. [ir] = Hier, je suis allé au cinéma. > fui / fue / voy
 Q Ayer Karim ___ mucho. [comer] = Hier, Karim a beaucoup mangé. > comió / come / comí
 Q Hoy he ___ una buena película. [ver] = Aujourd'hui, j'ai vu un bon film. > visto / vido / verado
 Q La semana pasada nosotros ___ a Roma. [ir] = La semaine dernière, nous sommes allés à Rome. > fuimos / vamos / fueron

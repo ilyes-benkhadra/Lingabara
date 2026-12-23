@@ -1,0 +1,34 @@
+# Après la première leçon d'espagnol : cartes, conseils, amis, profil, puis début du test de niveau en italien.
+appId: app.lingabara.mobile
+---
+- launchApp: { clearState: false }
+- extendedWaitUntil: { visible: { id: "suite" }, timeout: 30000 }
+- tapOn: { text: ".*Cartes.*" }
+- waitForAnimationToEnd: { timeout: 2000 }
+- takeScreenshot: visite-1-cartes
+- tapOn: { id: "paquet-due" }
+- extendedWaitUntil: { visible: { id: "retourner" }, timeout: 10000 }
+- takeScreenshot: visite-2-carte
+- tapOn: { id: "retourner" }
+- waitForAnimationToEnd: { timeout: 2000 }
+- takeScreenshot: visite-3-carte-dos
+- tapOn: { id: "rate" }
+- tapOn: { id: "retourner" }
+- tapOn: { id: "su" }
+- launchApp: { clearState: false }
+- extendedWaitUntil: { visible: { id: "suite" }, timeout: 30000 }
+- tapOn: { text: ".*Conseils.*" }
+- waitForAnimationToEnd: { timeout: 2000 }
+- takeScreenshot: visite-4-conseils
+- tapOn: { text: ".*Amis.*" }
+- waitForAnimationToEnd: { timeout: 2000 }
+- takeScreenshot: visite-5-amis
+- tapOn: { text: ".*Profil.*" }
+- waitForAnimationToEnd: { timeout: 2000 }
+- takeScreenshot: visite-6-profil
+- tapOn: { text: ".*Parcours.*" }
+- tapOn: { id: "changer-langue" }
+- tapOn: { id: "langue-it" }
+- tapOn: { id: "trouver-niveau" }
+- extendedWaitUntil: { visible: { id: "option" }, timeout: 15000 }
+- takeScreenshot: visite-7-test-de-niveau

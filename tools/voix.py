@@ -77,6 +77,14 @@ def without_breath(x, sr):
         k += 1
     if i < 20 and j - i <= 26 and e[i:j].max(initial=0) < .6 * e.max() and k - j >= 3 and len(loud) - k > 18:
         return x[max(0, k - 3) * w:]
+    # Même chose pour un murmure très faible, suivi d'un vrai silence.
+    e = np.array([np.sqrt(np.mean(x[i:i + w] ** 2)) for i in range(0, len(x) - w, w)])
+    on = e > .05 * e.max()
+    i = int(np.argmax(on))
+    j = i + int(np.argmin(on[i:]))
+    k = j + int(np.argmax(on[j:]))
+    if 3 <= j - i <= 20 and k - j >= 3 and e[i:j].max() < .35 * e.max() and k < .6 * len(e) and len(e) - k > 18:
+        return x[max(0, k - 3) * w:]
     return x
 
 
