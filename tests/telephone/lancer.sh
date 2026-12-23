@@ -1,0 +1,30 @@
+#!/usr/bin/env bash
+# Installe l'app d'essai sur l'émulateur ou le simulateur, puis joue les parcours Maestro.
+set -uo pipefail
+quoi=$1
+mkdir -p "captures/$quoi"
+racine=$PWD
+export MAESTRO_CLI_NO_ANALYTICS=1 MAESTRO_DRIVER_STARTUP_TIMEOUT=180000
+if [ "$quoi" = android ]; then
+  adb install -r sortie/essai.apk || exit 1
+  adb logcat -c
+else
+  nom=$(xcrun simctl list devices available | grep -oE 'iPhone 1[67]( Pro)? \(' | head -1 | sed 's/ ($//')
+  id=$(xcrun simctl list devices available | grep -F "$nom (" | head -1 | grep -oE '[0-9A-F-]{36}')
+  echo "simulateur : $nom $id"
+  xcrun simctl boot "$id"; xcrun simctl bootstatus "$id" -b
+  xcrun simctl install "$id" build/ios/Build/Products/Release-iphonesimulator/Lingabara.app || exit 1
+  xcrun simctl spawn "$id" log stream --style compact --predicate 'process == "Lingabara"' > "captures/$quoi/journal-brut.txt" 2>/dev/null &
+fi
+etat=0
+for langue in es ar; do
+  (cd "captures/$quoi" && maestro test -e LANGUE=$langue "$racine/tests/telephone/lecon.yaml") 2>&1 | tee "captures/$quoi/maestro-$langue.txt"
+  [ "${PIPESTATUS[0]}" = 0 ] || etat=1
+done
+if [ "$quoi" = android ]; then
+  adb logcat -d | grep -E 'ReactNativeJS|AndroidRuntime|FATAL' > "captures/$quoi/journal.txt"
+else
+  grep -iE 'voix|error|fatal|exception' "captures/$quoi/journal-brut.txt" | head -300 > "captures/$quoi/journal.txt"; rm -f "captures/$quoi/journal-brut.txt"
+fi
+grep -c 'voix entendue' "captures/$quoi/journal.txt"
+exit $etat

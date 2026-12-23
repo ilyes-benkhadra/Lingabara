@@ -7,7 +7,10 @@ const clips: Partial<Record<Lang, Record<string, [number, number, number]>>> = {
 export function findClip(lang: Lang, text: string) {
   const key = clipHash(text);
   const c = (clips[lang] ??= AUDIO[lang].clips())[key];
-  if (!c) return null;
+  if (!c) {
+    if (process.env.EXPO_PUBLIC_ESSAIS) console.error(`voix absente ${lang} : ${text}`);
+    return null;
+  }
   return { key: `${lang}-${key}`, pack: AUDIO[lang].packs[c[0]], start: c[1], length: c[2] };
 }
 

@@ -41,7 +41,12 @@
         }
       ],
       "expo-secure-store",
-      "expo-localization"
+      [
+        "expo-localization",
+        {
+          "supportsRTL": false
+        }
+      ]
     ],
     "scheme": "lingabara",
     "backgroundColor": "#F5FAFD",

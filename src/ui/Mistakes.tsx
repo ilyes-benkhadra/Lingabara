@@ -13,7 +13,7 @@ export function Mistakes({ lang, results }: { lang: Lang; results: Result[] }) {
   return (
     <View style={{ gap: 14 }}>
       <T look="h2">{L('À retenir', 'To remember')}</T>
-      {bad.map((r, i) => <Example key={i} lang={lang} s={r.question.solution.t} g={r.question.solution.g} />)}
+      {bad.map((r, i) => <Example key={i} lang={lang} s={r.question.solution.t} say={r.question.solution.say} g={r.question.solution.g} />)}
     </View>
   );
 }

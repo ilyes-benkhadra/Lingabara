@@ -79,7 +79,8 @@ export function Speak({ lang, text, size = 52, slow, tone = 'blue' }: { lang: La
       hitSlop={6}
       style={({ pressed }) => [
         { width: size, height: size, borderRadius: size * 0.36, alignItems: 'center', justifyContent: 'center', backgroundColor: tone === 'blue' ? C.blue : C.white },
-        { borderBottomWidth: size > 60 ? 5 : 3, borderBottomColor: tone === 'blue' ? C.blueEdge : C.line },
+        tone === 'white' && { borderWidth: 2, borderColor: C.line },
+        { borderBottomWidth: size > 60 ? 5 : 4, borderBottomColor: tone === 'blue' ? C.blueEdge : C.line },
         pressed && { transform: [{ translateY: 2 }], borderBottomWidth: 1 },
       ]}
     >

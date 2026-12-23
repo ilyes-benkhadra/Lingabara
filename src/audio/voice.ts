@@ -54,12 +54,18 @@ export async function speak(lang: Lang, text: string, slow = false): Promise<voi
     uri = null;
   }
   if (mine !== turn) return;
+  if (process.env.EXPO_PUBLIC_ESSAIS) console.log(`voix ${lang} ${uri ? 'fournie' : 'du téléphone'} : ${text}`);
   if (!uri) {
     Speech.speak(text, { language: VOICE_LOCALE[lang], rate: slow ? 0.6 : 0.9 });
     return;
   }
   if (player) player.replace({ uri });
-  else player = createAudioPlayer({ uri });
+  else {
+    player = createAudioPlayer({ uri });
+    if (process.env.EXPO_PUBLIC_ESSAIS) {
+      player.addListener('playbackStatusUpdate', (st) => { if (st.didJustFinish) console.log(`voix entendue ${st.duration.toFixed(2)} s`); });
+    }
+  }
   player.shouldCorrectPitch = true;
   player.setPlaybackRate(slow ? SLOW : 1, 'high');
   player.play();

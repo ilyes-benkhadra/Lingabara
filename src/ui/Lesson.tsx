@@ -161,10 +161,10 @@ export function GrammarStage({ ix, l, onDone, onQuit, doneLabel }: { ix: CourseI
   );
 }
 
-export function Example({ lang, s: text, g, roman }: { lang: Lang; s: string; g: string; roman?: boolean }) {
+export function Example({ lang, s: text, g, roman, say }: { lang: Lang; s: string; g: string; roman?: boolean; say?: string }) {
   return (
     <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
-      <Speak lang={lang} text={text} size={48} />
+      <Speak lang={lang} text={say ?? text} size={48} />
       <View style={{ flex: 1 }}>
         <Target lang={lang} size={20} style={lang === 'ar' ? { textAlign: 'left' } : undefined}>{text}</Target>
         {roman && <T look="small">{romanize(text)}</T>}

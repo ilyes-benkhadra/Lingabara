@@ -41,6 +41,8 @@ function Lesson({ l }: { l: LessonRef }) {
   const [ok, setOk] = useState(false);
   const [wasDone] = useState(st === 'done');
   const need = Math.ceil(LESSON_QUESTIONS * PASS);
+  const mine = new Set([grammarKey(l), ...l.lesson.words.map(wordKey)]);
+  const hasEarlier = Object.keys(cs.cards).some((k) => !mine.has(k));
 
   useEffect(() => { touchTime(true); }, []);
 
@@ -52,7 +54,6 @@ function Lesson({ l }: { l: LessonRef }) {
   };
   /** Révision des leçons d'avant : ce qui est dû, puis le plus fragile. */
   const startReview = () => {
-    const mine = new Set([grammarKey(l), ...l.lesson.words.map(wordKey)]);
     const c = course();
     const qs = reviewKeys(c, now(), REVIEW, (k) => !mine.has(k))
       .map((k) => reviewQuestion(ix, k, c.cards[k].s, c.cards[k].q, Math.random)).filter((q): q is Question => !!q);
@@ -111,7 +112,7 @@ function Lesson({ l }: { l: LessonRef }) {
     const { good, total } = score(results);
     return (
       <Screen footer={ok
-        ? <Btn testID="vers-revision" kind="next" label={st === 'done' ? L('Terminer', 'Finish') : L('Réviser les leçons passées', 'Review earlier lessons')} onPress={() => (st === 'done' ? home() : startReview())} />
+        ? <Btn testID="vers-revision" kind="next" label={st === 'done' || !hasEarlier ? L('Terminer', 'Finish') : L('Réviser les leçons passées', 'Review earlier lessons')} onPress={() => (st === 'done' ? home() : startReview())} />
         : (
           <>
             <Btn testID="refaire" kind="next" label={L('Refaire avec de nouvelles questions', 'Try again with new questions')} onPress={startExos} />

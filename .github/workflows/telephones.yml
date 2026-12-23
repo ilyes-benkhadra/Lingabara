@@ -1,0 +1,114 @@
+# Construit l'app pour Android et iPhone, l'essaie sur un vrai système (émulateur et simulateur),
+# et range les captures dans la branche « captures ». Lancer à la main, ou avec un message de commit contenant [app].
+name: Téléphones
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telephones
+  cancel-in-progress: true
+
+env:
+  EXPO_NO_TELEMETRY: 1
+
+jobs:
+  verifier:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Contenu sans voix si elles manquent
+        run: test -d assets/audio/a1 || npx tsx scripts/build-content.ts --sans-voix
+      - run: npx tsc --noEmit
+      - run: npx vitest run
+
+  android:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[app]')
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+      - run: npm ci
+      - name: Contenu sans voix si elles manquent
+        run: test -d assets/audio/a1 || npx tsx scripts/build-content.ts --sans-voix
+      - run: npx expo prebuild -p android --no-install
+      - name: App d'essai
+        working-directory: android
+        env: { EXPO_PUBLIC_ESSAIS: "1" }
+        run: |
+          ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a,x86_64 --no-daemon -q
+          mkdir -p ../sortie && cp app/build/outputs/apk/release/app-release.apk ../sortie/essai.apk
+      - name: Accélération de l'émulateur
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Maestro
+        run: |
+          curl -fsSL "https://get.maestro.mobile.dev" | bash
+          echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
+      - name: Essai sur Android
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          profile: pixel_6
+          disable-animations: false
+          script: bash tests/telephone/lancer.sh android
+      - name: Ranger les captures
+        if: always()
+        env: { GITHUB_TOKEN: "${{ github.token }}" }
+        run: bash tests/telephone/ranger.sh android
+      - name: App à installer
+        working-directory: android
+        run: |
+          ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a,armeabi-v7a --no-daemon -q
+          cp app/build/outputs/apk/release/app-release.apk ../sortie/Lingabara.apk
+          ls -la ../sortie
+      - uses: actions/upload-artifact@v4
+        with: { name: Lingabara-android, path: sortie/Lingabara.apk }
+
+  iphone:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[app]')
+    runs-on: macos-26
+    timeout-minutes: 80
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Contenu sans voix si elles manquent
+        run: test -d assets/audio/a1 || npx tsx scripts/build-content.ts --sans-voix
+      - run: npx expo prebuild -p ios --no-install && cd ios && pod install
+      - name: App pour simulateur
+        env: { EXPO_PUBLIC_ESSAIS: "1" }
+        run: |
+          xcodebuild -version
+          xcodebuild -workspace ios/Lingabara.xcworkspace -scheme Lingabara -configuration Release -sdk iphonesimulator \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build/ios ARCHS=arm64 ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO > build-ios.log 2>&1 \
+            || { grep -E "error:|ERROR" build-ios.log | head -40; tail -40 build-ios.log; exit 1; }
+      - name: Maestro
+        run: |
+          curl -fsSL "https://get.maestro.mobile.dev" | bash
+          echo "$HOME/.maestro/bin" >> "$GITHUB_PATH"
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - name: Essai sur iPhone
+        run: bash tests/telephone/lancer.sh iphone
+      - name: Ranger les captures
+        if: always()
+        env: { GITHUB_TOKEN: "${{ github.token }}" }
+        run: bash tests/telephone/ranger.sh iphone

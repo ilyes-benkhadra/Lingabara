@@ -1,0 +1,53 @@
+import { existsSync } from 'node:fs';
+import { chromium } from 'playwright-core';
+
+export const BASE = process.env.APP_URL ?? 'http://localhost:8081';
+const CHROME = ['/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser'].find(existsSync);
+
+export const launch = () => chromium.launch({ executablePath: CHROME, args: ['--no-sandbox', '--autoplay-policy=no-user-gesture-required'] });
+
+/** Un « téléphone » : sa propre mémoire, un écran de 390 x 844. Les erreurs de la page sont gardées dans `errors`. */
+export async function phone(browser, { locale = 'fr-FR', width = 390, height = 844 } = {}) {
+  const ctx = await browser.newContext({ locale, viewport: { width, height }, deviceScaleFactor: 2, hasTouch: true });
+  const page = await ctx.newPage();
+  page.setDefaultTimeout(12_000);
+  const errors = [];
+  page.on('pageerror', (e) => errors.push(String(e)));
+  page.on('console', (m) => { if (m.type() === 'error' && !/Failed to load resource|favicon/.test(m.text())) errors.push(m.text()); });
+  const id = (t) => page.locator(`[data-testid="${t}"]:visible`).last();
+  const text = (t, exact = true) => page.getByText(t, { exact }).locator('visible=true').last();
+  const shot = async (name) => { await page.waitForTimeout(350); await page.screenshot({ path: `${process.env.CAPTURES ?? 'build/captures'}/${name}.png` }); };
+
+  /** Répond à la question affichée, juste ou faux, puis passe à la suite. */
+  const answer = async (right = true, { silent = false, shotName } = {}) => {
+    const q = await page.evaluate(() => globalThis.question);
+    if (q.options) {
+      const want = right ? q.answer : q.options.find((o) => o !== q.answer);
+      await page.locator('[data-testid="option"]:visible').nth(q.options.indexOf(want)).click();
+    } else if (q.tiles) {
+      const rest = q.answer.split(' ').slice(q.start.split(' ').length);
+      const order = right ? rest : [...rest].reverse();
+      for (const w of order) await page.locator('[data-testid="etiquettes"]:visible [data-testid="etiquette"]').filter({ hasText: w }).evaluateAll((els, w) => {
+        const strip = (s) => s.replace(/[\u200E\u200F\u2066-\u2069]/g, '');
+        (els.find((e) => strip(e.getAttribute('aria-label') ?? '') === w) ?? els[0]).click();
+      }, w);
+    } else await page.locator('[data-testid="saisie"]:visible').fill(right ? q.answer : 'xyz');
+    await id('valider').click();
+    if (silent) return q;
+    const seen = await page.locator('[data-testid="juste"]:visible, [data-testid="faux"]:visible').last().getAttribute('data-testid');
+    if ((seen === 'juste') !== right) throw new Error(`réponse ${right ? 'juste' : 'fausse'} notée « ${seen} » : ${JSON.stringify(q)}`);
+    if (shotName) await shot(shotName);
+    await id('continuer').click();
+    return q;
+  };
+  /** Joue une série entière. `wrong` : nombre de fautes à faire, au début. */
+  const quiz = async (count, wrong = 0) => { const qs = []; for (let i = 0; i < count; i++) qs.push(await answer(i >= wrong)); return qs; };
+  /** L'app enregistre un quart de seconde après le dernier geste. */
+  const state = async () => { await page.waitForTimeout(400); return page.evaluate(() => JSON.parse(localStorage.getItem('lingabara.etat'))); };
+  return { ctx, page, errors, id, text, shot, answer, quiz, state };
+}
+
+export function check(ok, what) {
+  if (!ok) throw new Error(`ÉCHEC : ${what}`);
+  console.log(`  ok  ${what}`);
+}

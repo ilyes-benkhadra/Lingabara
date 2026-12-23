@@ -29,7 +29,7 @@ export default function Welcome() {
     return (
       <Screen bg={C.sky} scroll={false} edges={['top', 'bottom']} footer={(
         <>
-          <Btn kind="next" label={L('Commencer', 'Get started')} onPress={() => setStep('lang')} />
+          <Btn testID="commencer" kind="next" label={L('Commencer', 'Get started')} onPress={() => setStep('lang')} />
           <Btn kind="plain" label={L("J'ai déjà un compte", 'I already have an account')} onPress={() => router.push('/compte')} />
         </>
       )}>
@@ -72,8 +72,8 @@ export default function Welcome() {
     return (
       <Screen header={back('lang')} footer={(
         <>
-          <Btn label={L('Je débute vraiment', "I'm a true beginner")} onPress={() => { setTest(false); setStep('time'); }} />
-          <Btn label={L('Trouver mon niveau', 'Find my level')} onPress={() => { setTest(true); setStep('time'); }} />
+          <Btn testID="debutant" label={L('Je débute vraiment', "I'm a true beginner")} onPress={() => { setTest(false); setStep('time'); }} />
+          <Btn testID="trouver-niveau" label={L('Trouver mon niveau', 'Find my level')} onPress={() => { setTest(true); setStep('time'); }} />
         </>
       )} center>
         <View style={{ alignItems: 'center' }}><Moka pose="assis" width={190} /></View>
@@ -93,7 +93,7 @@ export default function Welcome() {
         'A little every day beats one big session now and then. You can change this any time.')}</T>
       <View style={{ gap: 12 }}>
         {DAILY.map((m) => (
-          <Btn key={m} kind="plain" label={dailyLabel(m, L)} onPress={() => {
+          <Btn key={m} testID={`temps-${m}`} kind="plain" label={dailyLabel(m, L)} onPress={() => {
             setLang(lang!);
             setSettings({ minutes: m });
             updateCourse((cs) => (Object.keys(cs.lessons).length ? cs : emptyCourse(now())));

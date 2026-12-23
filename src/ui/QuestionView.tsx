@@ -34,6 +34,9 @@ function ask(q: Question, L: LFn): string {
 /** Les questions sur une lettre seule : pas de transcription, elle donnerait la réponse. */
 const isLetter = (q: Question) => !q.gap && !q.tiles && plain(q.solution.t).replace(/[\u064B-\u0652]/g, '').length <= 1;
 
+/** Ce que la voix dit à la correction. */
+export const spoken = (q: Question) => q.solution.say ?? plain(q.solution.t);
+
 /**
  * Une question, de l'énoncé à la correction. Une seule réponse possible, sans deuxième essai.
  * `silent` : pas de correction (test de niveau).
@@ -55,9 +58,14 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
   const caret = useRef<number | null>(null);
   const [ownKeys, setOwnKeys] = useState(false);
 
+  // Laisse les essais automatiques lire la question. Absent de l'app livrée (la variable n'y est pas définie).
+  if (process.env.EXPO_PUBLIC_ESSAIS) (globalThis as { question?: Question }).question = q;
+
   const written = isWritten(q.kind);
   const listening = isListening(q.kind);
-  const autoplay = q.audio ?? (q.promptIs === 'target' ? q.prompt : undefined);
+    // Pour une lettre montrée à l'écran, l'entendre donnerait la réponse : la voix vient après.
+  const sayPrompt = q.promptIs === 'target' && !isLetter(q);
+  const autoplay = q.audio ?? (sayPrompt ? q.prompt : undefined);
 
   useEffect(() => {
     if (!autoplay || silent) return stopVoice;
@@ -78,7 +86,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
     setVerdict(r);
     play(r.ok ? 'right' : 'wrong');
     onAnswer(r.ok);
-    if (!listening) setTimeout(() => { speak(lang, plain(q.solution.t)); }, r.ok ? 450 : 750);
+    if (!listening) setTimeout(() => { speak(lang, spoken(q)); }, r.ok ? 450 : 750);
   };
 
   // Clavier d'ordinateur : 1 à 4 pour choisir, Entrée pour valider puis continuer.
@@ -112,7 +120,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
     caret.current = at - 1;
   };
 
-  const gapText = q.gap ? `${q.gap[0]}*${lang === 'ar' ? 'ـــــــ' : '\u2009____\u2009'}*${q.gap[1]}` : null;
+  const gapText = q.gap ? `${q.gap[0]}*${lang === 'ar' ? 'ـــــــ' : '____'}*${q.gap[1]}` : null;
 
   return (
     <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
@@ -129,9 +137,9 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
         {q.prompt && (q.promptIs === 'target'
           ? (
             <View style={s.prompt}>
-              <Speak lang={lang} text={q.prompt} />
+              {sayPrompt && <Speak lang={lang} text={q.prompt} />}
               <View style={{ flex: 1 }}>
-                <Target lang={lang} size={32} bold>{q.prompt}</Target>
+                <Target lang={lang} size={isLetter(q) ? 64 : 32} bold center={isLetter(q)}>{q.prompt}</Target>
                 {roman && <T look="small">{romanize(q.prompt)}</T>}
               </View>
             </View>
@@ -212,7 +220,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
             <View style={[s.line, lang === 'ar' && { flexDirection: 'row-reverse' }]} testID="phrase">
               <View style={[s.tile, { backgroundColor: 'transparent', borderColor: 'transparent' }]}><Target lang={lang} size={20}>{q.start!}</Target></View>
               {placed.map((i, k) => (
-                <Tile key={i} lang={lang} text={q.tiles![i]} roman={roman} disabled={!!verdict} onPress={() => { play('tap'); setPlaced(placed.filter((_, j) => j !== k)); }} />
+                <Tile key={i} testID="placee" lang={lang} text={q.tiles![i]} roman={roman} disabled={!!verdict} onPress={() => { play('tap'); setPlaced(placed.filter((_, j) => j !== k)); }} />
               ))}
             </View>
             <View style={[s.pool, lang === 'ar' && { flexDirection: 'row-reverse' }]} testID="etiquettes">
@@ -236,7 +244,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
                 {roman && <T look="small" color={C.ink}>{romanize(q.solution.t)}</T>}
                 {q.solution.g ? <Rich color={C.ink}>{plain(q.solution.g)}</Rich> : null}
               </View>
-              <Speak lang={lang} text={isLetter(q) && q.audio ? q.audio : q.solution.t} tone="white" />
+              <Speak lang={lang} text={spoken(q)} tone="white" />
             </View>
             {verdict.hint && (
               <T look="small" color={C.ink}>
@@ -259,9 +267,9 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
   );
 }
 
-function Tile({ lang, text, roman, disabled, onPress }: { lang: CourseIndex['lang']; text: string; roman: boolean; disabled: boolean; onPress: () => void }): ReactNode {
+function Tile({ lang, text, roman, disabled, onPress, testID = 'etiquette' }: { testID?: string; lang: CourseIndex['lang']; text: string; roman: boolean; disabled: boolean; onPress: () => void }): ReactNode {
   return (
-    <Pressable testID="etiquette" accessibilityRole="button" accessibilityLabel={text} disabled={disabled} onPress={onPress} style={({ pressed }) => [s.tile, pressed && { backgroundColor: C.sky }]}>
+    <Pressable testID={testID} accessibilityRole="button" accessibilityLabel={text} disabled={disabled} onPress={onPress} style={({ pressed }) => [s.tile, pressed && { backgroundColor: C.sky }]}>
       <Target lang={lang} size={20} center>{text}</Target>
       {roman && <T look="small" center>{romanize(text)}</T>}
     </Pressable>

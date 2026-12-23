@@ -32,8 +32,8 @@ export interface Question {
   start?: string;
   answer: string;
   accepted?: string[];
-  /** correction affichée après la réponse */
-  solution: { t: string; g: string };
+  /** correction affichée après la réponse ; `say` : ce que la voix prononce quand ce n'est pas le texte (nom d'une lettre) */
+  solution: { t: string; g: string; say?: string };
 }
 
 export const isWritten = (k: Kind) => k === 'listen_write' || k === 'cloze_write' || k === 'grammar_write';
@@ -95,7 +95,7 @@ function orderQuestion(ix: CourseIndex, s: string, rng: Rng) {
 
 export function wordQuestion(ix: CourseIndex, w: Word, kind: WordKind, rng: Rng): Question {
   const base = { id: `${kind}:${w.id}`, kind, key: wordKey(w) };
-  const word = { t: w.t, g: w.g };
+  const word = { t: w.t, g: w.g, ...(w.say ? { say: w.say } : {}) };
   const sentence = { t: w.s, g: w.sg };
   const wrong = () => distractors(ix, w, 3, rng);
   switch (kind) {

@@ -1,0 +1,28 @@
+appId: app.lingabara.mobile
+---
+- runFlow:
+    when: { visible: { id: "option" } }
+    commands:
+      - tapOn: { id: "option", index: 0 }
+- runFlow:
+    when: { visible: { id: "saisie" } }
+    commands:
+      - takeScreenshot: ${LANGUE}-ecrire
+      - tapOn: { id: "saisie" }
+      - inputText: "a"
+      - takeScreenshot: ${LANGUE}-ecrire-clavier
+- runFlow:
+    when: { visible: { id: "phrase" } }
+    commands:
+      - repeat:
+          while: { visible: { id: "valider", enabled: false } }
+          times: 9
+          commands:
+            - tapOn: { id: "etiquette", index: 0, optional: true }
+      - takeScreenshot: ${LANGUE}-ordre
+- tapOn: { id: "valider" }
+- extendedWaitUntil:
+    visible: { id: "continuer" }
+    timeout: 8000
+- takeScreenshot: ${LANGUE}-correction
+- tapOn: { id: "continuer" }
