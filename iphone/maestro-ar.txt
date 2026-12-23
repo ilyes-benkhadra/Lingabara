@@ -1,0 +1,22 @@
+Running on iPhone 17 Pro - iOS 26.2 - CDF303BA-CCBD-4A0B-B61C-30FBBF502EE2
+ > Flow lecon
+Launch app "app.lingabara.mobile" with clear state... COMPLETED
+Assert that id: commencer is visible... COMPLETED
+Take screenshot ${LANGUE}-01-accueil... COMPLETED
+Tap on id: commencer... COMPLETED
+Tap on id: langue-${LANGUE}... COMPLETED
+Tap on id: debutant... COMPLETED
+Tap on id: temps-15... COMPLETED
+Assert that id: suite is visible... COMPLETED
+Take screenshot ${LANGUE}-02-parcours... COMPLETED
+Tap on id: suite... COMPLETED
+Take screenshot ${LANGUE}-03-lecon... COMPLETED
+Tap on id: demarrer... COMPLETED
+Assert that id: mot-suivant is visible... COMPLETED
+Wait for animation to end within 2500 ms... COMPLETED
+Take screenshot ${LANGUE}-04-mot... COMPLETED
+Repeat while id: grammaire-finie is not visible (up to 30 times)...
+  Run flow when id: mot-suivant is visible...
+    Tap on id: mot-suivant... COMPLETED
+  Run flow when id: mot-suivant is visible... COMPLETED
+  Run repondre.yaml when id: valider is visible...
