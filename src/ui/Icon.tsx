@@ -3,7 +3,7 @@ import { C } from './theme';
 
 export type IconName =
   | 'path' | 'cards' | 'tips' | 'friends' | 'me' | 'speaker' | 'slow' | 'check' | 'cross' | 'lock' | 'back' | 'close' | 'next' | 'down'
-  | 'flame' | 'clock' | 'gear' | 'plus' | 'trash' | 'swap' | 'flag' | 'star' | 'delete' | 'search' | 'soon' | 'eye';
+  | 'flame' | 'clock' | 'gear' | 'plus' | 'trash' | 'swap' | 'flag' | 'star' | 'search' | 'soon' | 'eye';
 
 /** Icônes dessinées pour l'app : trait rond et épais, lisible en petit. */
 export function Icon({ name, size = 26, color = C.ink, fill }: { name: IconName; size?: number; color?: string; fill?: string }) {
@@ -32,7 +32,6 @@ export function Icon({ name, size = 26, color = C.ink, fill }: { name: IconName;
       {name === 'swap' && <Path {...s} d="M7 4 3.5 7.5 7 11M3.5 7.5H17M17 13l3.5 3.5L17 20M20.5 16.5H7" />}
       {name === 'flag' && <><Path {...s} d="M6 21V4" /><Path {...s} fill={fill ?? 'none'} d="M6 4.5c4-2 7 2 12 0v8.5c-5 2-8-2-12 0z" /></>}
       {name === 'star' && <Path {...s} fill={fill ?? 'none'} d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9L3.5 9.7l5.9-.8z" />}
-      {name === 'delete' && <><Path {...s} d="M8.5 5.5H20v13H8.5L3 12z" /><Path {...s} d="M11.5 9.5l5 5M16.5 9.5l-5 5" /></>}
       {name === 'search' && <><Circle {...s} cx="10.5" cy="10.5" r="6.5" /><Path {...s} d="M15.5 15.5 20.5 20.5" /></>}
       {name === 'soon' && <><Path {...s} d="M7 3.5h10M7 20.5h10M8 3.5c0 5 8 5.5 8 8.5s-8 3.5-8 8.5M16 3.5c0 5-8 5.5-8 8.5s8 3.5 8 8.5" /></>}
       {name === 'eye' && <><Path {...s} d="M2.5 12c2.5-4.3 5.7-6.5 9.5-6.5s7 2.2 9.5 6.5c-2.5 4.3-5.7 6.5-9.5 6.5S5 16.3 2.5 12z" /><Circle cx="12" cy="12" r="2.8" fill={color} /></>}

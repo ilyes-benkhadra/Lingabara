@@ -8,6 +8,7 @@ import { answerPlacement, placementResult, startPlacement, type Placement } from
 import { applyPlacement } from '../engine/progress';
 import { LANG_NAMES, useL } from '../i18n';
 import { now, touchTime, updateCourse, useCourse } from '../state/store';
+import { ArabicKeyboard } from '../ui/ArabicKeyboard';
 import { Bar, Btn, Confirm, IconBtn, Panel, Screen } from '../ui/kit';
 import { Moka } from '../ui/Moka';
 import { QuestionView } from '../ui/QuestionView';
@@ -38,7 +39,8 @@ export default function PlacementScreen() {
         <T look="lead">{L(
           "Entre 12 et 40 questions courtes, de plus en plus difficiles tant que tu réponds juste. Si tu ne sais pas, dis-le : deviner te placerait trop loin.",
           "Between 12 and 40 short questions, harder and harder as long as you get them right. If you don't know, say so: guessing would place you too far ahead.")}</T>
-        {lang === 'ar' && <T>{L("Le test est écrit en lettres arabes. Si tu ne les lis pas encore, commence par les cinq leçons d'alphabet.", '')}</T>}
+        {lang === 'ar' && <T>{L("Le test est écrit en lettres arabes. Si tu ne les lis pas encore, commence par les cinq leçons d'alphabet. Il faut aussi le clavier arabe du téléphone.", '')}</T>}
+        {lang === 'ar' && <ArabicKeyboard />}
       </Screen>
     );
   }

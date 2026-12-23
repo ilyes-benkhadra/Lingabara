@@ -10,6 +10,7 @@ import {
   dayKey, dueKeys, examOpen, isDone, lessonOpen, levelOpen, nextStep, secondsOn, shownLevel, streak, testOk, testOpen, unitOpen, type Step,
 } from '../../engine/progress';
 import type { UnitRef } from '../../engine/course';
+import { EXAM_MINUTES, EXAM_PHRASES, EXAM_WORDS } from '../../engine/questions';
 import { LANG_NAMES, levelName, useL } from '../../i18n';
 import { now, useApp, useCourse } from '../../state/store';
 import { Icon } from '../../ui/Icon';
@@ -181,7 +182,7 @@ function Exam({ level }: { level: LevelId }) {
       <View style={{ flexDirection: 'row', gap: 12, alignItems: 'center' }}>
         <View style={{ flex: 1 }}>
           <T look="h2">{L(`Examen ${level}`, `${level} exam`)}</T>
-          <T look="small">{ok ? L('Réussi. Le niveau suivant est débloqué.', 'Passed. The next level is unlocked.') : L('30 questions sur tout le niveau. Le réussir ouvre le niveau suivant.', '30 questions on the whole level. Passing it opens the next one.')}</T>
+          <T look="small">{ok ? L('Réussi. Le niveau suivant est débloqué.', 'Passed. The next level is unlocked.') : L(`${EXAM_WORDS} mots et ${EXAM_PHRASES} phrases, ${EXAM_MINUTES.join(' à ')} minutes. Le réussir ouvre le niveau suivant.`, `${EXAM_WORDS} words and ${EXAM_PHRASES} sentences, ${EXAM_MINUTES.join(' to ')} minutes. Passing it opens the next level.`)}</T>
         </View>
         <Icon name={ok ? 'check' : open ? 'star' : 'lock'} size={28} color={ok ? C.leafInk : open ? C.ink : C.faint} />
       </View>

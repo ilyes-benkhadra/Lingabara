@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ComponentRef, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { KeyboardAvoidingView, Platform, Pressable, ScrollView, StyleSheet, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { play } from '../audio/sounds';
@@ -9,8 +9,8 @@ import { romanize } from '../engine/romanize';
 import { checkTyped, plain, type TypedResult } from '../engine/text';
 import { useL } from '../i18n';
 import { useApp } from '../state/store';
+import { ArabicKeyboard } from './ArabicKeyboard';
 import { Icon } from './Icon';
-import { Keys } from './Keys';
 import { Btn, Link, Speak } from './kit';
 import { Rich, T, Target } from './Text';
 import { C, F, MAX, R } from './theme';
@@ -54,9 +54,6 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
   const [placed, setPlaced] = useState<number[]>([]);
   const [verdict, setVerdict] = useState<TypedResult | null>(null);
   const answered = useRef(false);
-  const input = useRef<ComponentRef<typeof TextInput>>(null);
-  const caret = useRef<number | null>(null);
-  const [ownKeys, setOwnKeys] = useState(false);
 
   // Laisse les essais automatiques lire la question. Absent de l'app livrée (la variable n'y est pas définie).
   if (process.env.EXPO_PUBLIC_ESSAIS) (globalThis as { question?: Question }).question = q;
@@ -107,18 +104,6 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
     window.addEventListener('keydown', onKey, true);
     return () => window.removeEventListener('keydown', onKey, true);
   });
-
-  const insert = (k: string) => {
-    const at = Math.min(caret.current ?? given.length, given.length);
-    setGiven(given.slice(0, at) + k + given.slice(at));
-    caret.current = at + k.length;
-  };
-  const erase = () => {
-    const at = Math.min(caret.current ?? given.length, given.length);
-    if (!at) return;
-    setGiven(given.slice(0, at - 1) + given.slice(at));
-    caret.current = at - 1;
-  };
 
   const gapText = q.gap ? `${q.gap[0]}*${lang === 'ar' ? 'ـــــــ' : '____'}*${q.gap[1]}` : null;
 
@@ -187,18 +172,15 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
         {written && (
           <View style={{ gap: 12 }}>
             <TextInput
-              ref={input}
               testID="saisie"
               value={given}
-              onChangeText={(t) => { setGiven(t); caret.current = null; }}
-              onSelectionChange={(e) => { caret.current = e.nativeEvent.selection.start; }}
+              onChangeText={setGiven}
               editable={!verdict}
-              autoFocus={lang !== 'ar' || Platform.OS === 'web'}
+              autoFocus
               autoCapitalize="none"
               autoCorrect={false}
               autoComplete="off"
               spellCheck={false}
-              showSoftInputOnFocus={lang !== 'ar' || ownKeys}
               onSubmitEditing={() => submit()}
               submitBehavior="submit"
               returnKeyType="done"
@@ -208,10 +190,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
               style={[s.input, lang === 'ar' && { fontFamily: F.ar, fontSize: 28, textAlign: 'right', writingDirection: 'rtl', minHeight: 72 },
                 verdict && { backgroundColor: verdict.ok ? C.leaf : C.coral, borderColor: verdict.ok ? C.leafEdge : C.coralEdge }]}
             />
-            {!verdict && <Keys lang={lang} onKey={insert} onErase={erase} />}
-            {!verdict && lang === 'ar' && Platform.OS !== 'web' && !ownKeys && (
-              <Link label="Utiliser le clavier de mon téléphone" onPress={() => { setOwnKeys(true); setTimeout(() => { input.current?.blur(); input.current?.focus(); }, 60); }} />
-            )}
+            {!verdict && lang === 'ar' && !/[ء-ي]/.test(given) && <ArabicKeyboard />}
           </View>
         )}
 

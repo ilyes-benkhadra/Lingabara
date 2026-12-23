@@ -3,7 +3,7 @@ import { LANGS, bank, course, index } from './load';
 import { buildIndex, type CourseIndex } from '../../src/engine/course';
 import { answerPlacement, placementResult, startPlacement } from '../../src/engine/placement';
 import {
-  addTime, applyPlacement, dayKey, dueKeys, emptyCourse, emptyState, examOpen, finishExercises, finishGrammar, finishLesson, finishTest,
+  addTime, applyPlacement, dayKey, dueKeys, emptyCourse, emptyState, examOpen, exerciseKeys, finishExercises, finishGrammar, finishLesson, finishTest,
   finishVocab, lessonOpen, lessonReviewKeys, levelOpen, merge, nextStep, recordAnswer, reviewKeys, shownLevel, streak, summarize, testOpen, unitOpen,
   type AppState, type CourseState, type Result,
 } from '../../src/engine/progress';
@@ -18,7 +18,7 @@ const answers = (qs: Question[], wrong: number): Result[] => qs.map((question, i
 function playLesson(ix: CourseIndex, cs: CourseState, id: string, now: number, wrong = 0): CourseState {
   const l = ix.lessonById.get(id)!;
   cs = finishGrammar(finishVocab(cs, l, now), l, now);
-  const rs = answers(lessonExercises(ix, l, cs.lessons[id]?.used ?? [], new Set(), seeded(now % 1000)), wrong);
+  const rs = answers(lessonExercises(ix, l, cs.lessons[id]?.used ?? [], new Set(), seeded(now % 1000), exerciseKeys(cs, l, now)), wrong);
   for (const r of rs) cs = recordAnswer(cs, r, now);
   cs = finishExercises(cs, l, rs).cs;
   return finishLesson(cs, l, now);
@@ -33,13 +33,13 @@ describe('parcours', () => {
     expect(levelOpen(cs, 'A2')).toBe(false);
   });
 
-  it('8 sur 10 : la suite reste fermée et on reste aux exercices ; 9 sur 10 : la suite s’ouvre', () => {
-    let cs = playLesson(ix, emptyCourse(T0), 'A1.u01l1', T0, 2);
-    expect(cs.lessons['A1.u01l1']).toMatchObject({ st: 'exos', best: 80, n: 1 });
+  it('21 sur 24 : la suite reste fermée et on reste aux exercices ; 22 sur 24 : la suite s’ouvre', () => {
+    let cs = playLesson(ix, emptyCourse(T0), 'A1.u01l1', T0, 3);
+    expect(cs.lessons['A1.u01l1']).toMatchObject({ st: 'exos', best: 88, n: 1 });
     expect(lessonOpen(ix, cs, ix.lessonById.get('A1.u01l2')!)).toBe(false);
-    cs = playLesson(ix, cs, 'A1.u01l1', T0 + 1000, 1);
-    expect(cs.lessons['A1.u01l1']).toMatchObject({ st: 'done', best: 90, n: 2 });
-    expect(cs.lessons['A1.u01l1'].used!.length).toBe(20);
+    cs = playLesson(ix, cs, 'A1.u01l1', T0 + 1000, 2);
+    expect(cs.lessons['A1.u01l1']).toMatchObject({ st: 'done', best: 92, n: 2 });
+    expect(cs.lessons['A1.u01l1'].used!.length).toBe(48);
     expect(lessonOpen(ix, cs, ix.lessonById.get('A1.u01l2')!)).toBe(true);
   });
 
@@ -62,7 +62,8 @@ describe('parcours', () => {
       } else if (s.type === 'exam') {
         expect(examOpen(ix, cs, s.level)).toBe(true);
         expect(levelOpen(cs, 'A2')).toBe(false);
-        cs = finishTest(cs, 'A1', answers(levelExam(ix, ix.units, [], seeded(i)), 3), now).cs;
+        expect(levelOpen(finishTest(cs, 'A1', answers(levelExam(ix, ix.units, [], seeded(i)), 7), now).cs, 'A2')).toBe(false);
+        cs = finishTest(cs, 'A1', answers(levelExam(ix, ix.units, [], seeded(i)), 6), now).cs;
         seen.push('e');
       } else { expect(s).toEqual({ type: 'soon', level: 'A2' }); break; }
     }
@@ -115,14 +116,15 @@ describe('répétition espacée', () => {
     const ix = index('it');
     const l = ix.lessonById.get('A1.u01l1')!;
     let cs = finishGrammar(finishVocab(emptyCourse(T0), l, T0), l, T0);
-    const rs = answers(lessonExercises(ix, l, [], new Set(), seeded(4)), 1);
-    for (const r of rs) cs = recordAnswer(cs, r, T0 + 1000);
-    const missed = rs[0].question.key;
-    const ok = rs.find((r) => r.ok && r.question.key !== missed)!.question.key;
+    const qs = lessonExercises(ix, l, [], new Set(), seeded(4));
+    const missed = qs[0].key;
+    for (const q of qs) cs = recordAnswer(cs, { question: q, ok: q.key !== missed }, T0 + 1000);
+    const ok = qs.find((q) => q.key !== missed)!.key;
     expect(isDue(cs.cards[missed], T0 + 2 * 60_000)).toBe(true);
     expect(cs.cards[missed].d).toBeLessThan(cs.cards[ok].d);
     expect(dueKeys(cs, T0 + DAY * 30).length).toBe(Object.keys(cs.cards).length);
     expect(reviewKeys(cs, T0 + 2 * 60_000, 5).length).toBe(5);
+    expect(reviewKeys(cs, T0 + 2 * 60_000, 5)[0]).toBe(missed);
   });
 });
 
@@ -137,13 +139,14 @@ describe('les fautes reviennent dans la révision suivante', () => {
       cs = finishGrammar(finishVocab(cs, l, now), l, now);
       const missed = new Set<string>();
       const say = (q: Question, ok: boolean) => { if (!ok) missed.add(q.key); cs = recordAnswer(cs, { question: q, ok }, now); };
+      const older = exerciseKeys(cs, l, now);
       let left = missLesson;
-      for (const q of lessonExercises(ix, l, [], new Set(), rng)) say(q, !(q.key.startsWith('w:') && left-- > 0));
+      for (const q of lessonExercises(ix, l, [], new Set(), rng, older)) say(q, !(q.key.startsWith('w:') && left-- > 0));
       const keys = lessonReviewKeys(cs, l, now);
       const asked = keys.map((k) => reviewQuestion(ix, k, cs.cards[k].s, cs.cards[k].q, rng)!);
       expect(asked.every((q, j) => q.key === keys[j])).toBe(true);
       asked.forEach((q, j) => say(q, j >= missReview));
-      return { missed: [...missed], keys };
+      return { missed: [...missed], keys, back: new Set([...older, ...keys]) };
     });
   };
   for (const [name, lessonMiss, reviewMiss, hours] of [['une par leçon', 1, 0, 24], ['une par leçon et trois par révision', 1, 3, 24], ['trois leçons le même soir', 2, 1, 1]] as const) {
@@ -151,7 +154,7 @@ describe('les fautes reviennent dans la révision suivante', () => {
       for (const lang of LANGS) {
         const d = days(lang, 60, lessonMiss, reviewMiss, hours);
         for (let i = 1; i < d.length; i++) {
-          for (const k of d[i - 1].missed) expect(d[i].keys).toContain(k);
+          for (const k of d[i - 1].missed) expect(d[i].back).toContain(k);
           expect(d[i].keys.length).toBeGreaterThanOrEqual(8);
           expect(d[i].keys.length).toBeLessThanOrEqual(16);
           expect(d[i].keys.filter((k) => !d[i - 1].missed.includes(k)).length).toBeGreaterThanOrEqual(4);
@@ -168,7 +171,7 @@ describe('les fautes reviennent dans la révision suivante', () => {
       for (const q of lessonExercises(ix, l, [], new Set(), seeded(i))) cs = recordAnswer(cs, { question: q, ok: false }, T0 + i);
     });
     const wrong = new Set(Object.entries(cs.cards).filter(([, m]) => m.e).map(([k]) => k));
-    for (let i = 3; i < 8; i++) {
+    for (let i = 3; i < 12; i++) {
       const now = T0 + i * DAY;
       for (const k of lessonReviewKeys(cs, ix.lessons[i], now)) {
         wrong.delete(k);
@@ -178,11 +181,56 @@ describe('les fautes reviennent dans la révision suivante', () => {
     expect([...wrong]).toEqual([]);
     expect(Object.values(cs.cards).some((m) => m.e)).toBe(false);
   });
-  it('une bonne réponse donnée tout de suite après n’efface pas la faute', () => {
+  it('une faute est rattrapée après deux bonnes réponses espacées, pas avant', () => {
     let m = rate(newMemo(T0), false, T0);
     m = rate(m, true, T0 + 5 * 60_000);
-    expect(m.e).toBe(T0);
-    expect(rate(m, true, T0 + DAY).e).toBeUndefined();
+    expect([m.e, m.g]).toEqual([T0, undefined]);
+    m = rate(m, true, T0 + DAY);
+    expect([m.e, m.g]).toEqual([T0, 1]);
+    m = rate(m, true, T0 + DAY + 60_000);
+    expect([m.e, m.g]).toEqual([T0, 1]);
+    expect(rate(m, true, T0 + 2 * DAY).e).toBeUndefined();
+    const again = rate(m, false, T0 + 2 * DAY);
+    expect([again.e, again.g]).toEqual([T0 + 2 * DAY, undefined]);
+  });
+  it('avec des centaines de cartes en retard, le raté revient dans les deux leçons suivantes et plus souvent que le reste', () => {
+    for (const lang of LANGS) {
+      const ix = index(lang);
+      const rng = seeded(11);
+      let cs = emptyCourse(T0);
+      for (const l of ix.lessons.slice(0, 40)) {
+        cs = finishGrammar(finishVocab(cs, l, T0), l, T0);
+        for (const w of l.lesson.words) cs = { ...cs, cards: { ...cs.cards, [`w:${w.id}`]: rate(rate(newMemo(T0), true, T0), true, T0 + 600_000) } };
+      }
+      const start = T0 + 60 * DAY;
+      expect(dueKeys(cs, start).length).toBeGreaterThan(300);
+      const seen = new Map<string, number>();
+      const missed = new Set<string>();
+      let fresh: string[] = [];
+      ix.lessons.slice(40, 52).forEach((l, i) => {
+        const now = start + i * DAY;
+        cs = finishGrammar(finishVocab(cs, l, now), l, now);
+        const older = exerciseKeys(cs, l, now);
+        for (const k of fresh) expect(older).toContain(k);
+        const wrongNow: string[] = [];
+        lessonExercises(ix, l, [], new Set(), rng, older).forEach((q) => {
+          const bad = q.key.startsWith('w:') && i < 6 && !missed.has(q.key) && wrongNow.length < 2;
+          if (bad) { wrongNow.push(q.key); missed.add(q.key); }
+          seen.set(q.key, (seen.get(q.key) ?? 0) + 1);
+          cs = recordAnswer(cs, { question: q, ok: !bad }, now);
+        });
+        for (const k of lessonReviewKeys(cs, l, now)) {
+          seen.set(k, (seen.get(k) ?? 0) + 1);
+          cs = recordAnswer(cs, { question: reviewQuestion(ix, k, 1, undefined, rng)!, ok: true }, now);
+        }
+        fresh = wrongNow;
+      });
+      const mean = (ks: string[]) => ks.reduce((a, k) => a + (seen.get(k) ?? 0), 0) / ks.length;
+      const rest = Object.keys(cs.cards).filter((k) => k.startsWith('w:') && !missed.has(k));
+      expect(missed.size).toBe(12);
+      for (const k of missed) expect(seen.get(k), `${lang} ${k}`).toBeGreaterThanOrEqual(3);
+      expect(mean([...missed])).toBeGreaterThan(2 * mean(rest));
+    }
   });
 });
 

@@ -186,6 +186,21 @@ export function Confirm({ open, title, text, yes, no, danger, onYes, onNo }: {
   );
 }
 
+/** Une petite fenêtre d'explication, avec un seul bouton pour la fermer. */
+export function Notice({ open, title, close, onClose, children }: { open: boolean; title: string; close: string; onClose: () => void; children: ReactNode }) {
+  return (
+    <Modal visible={open} transparent animationType="fade" onRequestClose={onClose}>
+      <View style={s.veil}>
+        <View style={s.dialog} accessibilityViewIsModal>
+          <T look="h2">{title}</T>
+          {children}
+          <Btn label={close} onPress={onClose} />
+        </View>
+      </View>
+    </Modal>
+  );
+}
+
 const s = StyleSheet.create({
   btn: { minHeight: 60, borderRadius: R.m, paddingHorizontal: 20, paddingVertical: 14, borderBottomWidth: 5, flexDirection: 'row', gap: 10, alignItems: 'center', justifyContent: 'center' },
   link: { minHeight: 44, justifyContent: 'center', alignSelf: 'flex-start' },

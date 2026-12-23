@@ -2,7 +2,7 @@
 
 App iPhone et Android pour apprendre le français, l'espagnol, l'italien, l'allemand, l'anglais et l'arabe littéraire, du vrai débutant jusqu'au C2 (niveau A1 écrit, la suite est prévue). Les explications sont en français, et en anglais pour apprendre le français.
 
-Une leçon : dix mots, un point de grammaire, dix exercices à réussir à 90 %, puis la révision des leçons d'avant.
+Une leçon : dix mots, un point de grammaire, des exercices (20 mots, les nouveaux et ceux d'avant avec les ratés en premier, et 4 questions de grammaire) à réussir à 90 %, puis la révision des leçons d'avant. À la fin d'un niveau, un examen de 50 mots et 10 phrases ouvre le suivant.
 
 ## Essayer sur ton téléphone
 

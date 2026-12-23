@@ -186,30 +186,34 @@ function freshest<T extends { id: string }>(xs: T[], used: string[], rng: Rng, t
 }
 
 type Slot = WordKind[];
-const LESSON_SLOTS: Slot[] = [
-  ['listen_choose', 'listen_sentence'],
-  ['choose_meaning', 'choose_target'],
-  ['choose_target', 'order'],
-  ['order', 'listen_sentence', 'choose_target'],
-  ['listen_write'],
-  ['cloze_write'],
+/** Les mots de la leçon : chacun une fois, puis un deuxième tour sous une autre forme quand il n'y a pas assez de mots d'avant. */
+const NEW_SLOTS: Slot[] = [
+  ['listen_choose', 'listen_sentence'], ['choose_meaning', 'choose_target'], ['choose_target', 'order'], ['order', 'listen_sentence', 'choose_target'],
+  ['listen_write'], ['cloze_write'], ['choose_meaning', 'listen_choose'], ['choose_target'], ['listen_sentence', 'order'], ['cloze_write', 'listen_write'],
 ];
+/** Les mots d'avant : on demande plus souvent de les produire. */
+const OLD_SLOTS: Slot[] = [
+  ['choose_target'], ['cloze_write'], ['listen_choose', 'listen_sentence'], ['listen_write'], ['order', 'choose_target'],
+  ['choose_meaning'], ['cloze_write'], ['listen_sentence', 'listen_choose'], ['choose_target'], ['order', 'listen_write'],
+];
+const slotsFor = (slots: Slot[], count: number) => Array.from({ length: count }, (_, i) => slots[i % slots.length]);
 
 function pickWords(ix: CourseIndex, words: Word[], slots: Slot[], used: string[], missed: Set<string>, rng: Rng): Question[] {
-  const taken = new Set<string>();
+  const times = new Map<string, number>();
   const out: Question[] = [];
+  const all = words.flatMap((w) => wordKinds(w).map((kind) => ({ id: `${kind}:${w.id}`, w, kind })));
+  const last = used.slice(-LESSON_QUESTIONS);
   for (const slot of slots) {
-    const all = words.flatMap((w) => wordKinds(w).map((kind) => ({ id: `${kind}:${w.id}`, w, kind })));
-    const free = all.filter((c) => !taken.has(c.w.id));
-    const pool = free.length ? free : all;
+    const least = Math.min(...words.map((w) => times.get(w.id) ?? 0));
+    const pool = all.filter((c) => (times.get(c.w.id) ?? 0) === least);
     const inSlot = pool.filter((c) => slot.includes(c.kind));
-    const seen = [...used, ...out.map((q) => q.id)];
-    const first = (xs: typeof all) => freshest(xs, seen, rng, (x) => (missed.has(wordKey(x.w)) ? 0 : 1));
+    const now = out.map((q) => q.id);
+    const first = (xs: typeof all) => freshest(xs, [...used, ...now], rng, (x) => (missed.has(wordKey(x.w)) ? 0 : 1));
     let c = first(inSlot);
     // Rien de neuf pour cette place : plutôt un autre exercice qu'une question vue à l'essai d'avant.
-    if (!c || seen.slice(-LESSON_QUESTIONS - 2).includes(c.id)) c = first(pool);
+    if (!c || last.includes(c.id) || now.includes(c.id)) c = first(pool);
     if (!c) break;
-    taken.add(c.w.id);
+    times.set(c.w.id, least + 1);
     out.push(wordQuestion(ix, c.w, c.kind, rng));
   }
   return out;
@@ -240,15 +244,29 @@ const EFFORT: Record<Kind, number> = {
 const byEffort = (qs: Question[], rng: Rng) =>
   qs.map((q) => ({ q, e: EFFORT[q.kind] + rng() * 3 })).sort((a, b) => a.e - b.e).map((x) => x.q);
 
-export const LESSON_QUESTIONS = 10;
+/** Exercices d'une leçon : vingt mots (les nouveaux, puis des mots d'avant) et quatre questions de grammaire. */
+export const LESSON_WORDS = 20;
+export const LESSON_GRAMMAR = 4;
+export const LESSON_QUESTIONS = LESSON_WORDS + LESSON_GRAMMAR;
 export const UNIT_QUESTIONS = 20;
-export const EXAM_QUESTIONS = 30;
+/** Examen de fin de niveau : cinquante mots, puis dix phrases. */
+export const EXAM_WORDS = 50;
+export const EXAM_PHRASES = 10;
+export const EXAM_QUESTIONS = EXAM_WORDS + EXAM_PHRASES;
+/** Durée annoncée avant l'examen, en minutes : 15 à 20 secondes par question, correction lue comprise. */
+export const EXAM_MINUTES = [15, 20] as const;
 export const PASS = 0.9;
 export const passed = (good: number, total: number) => total > 0 && good / total >= PASS - 1e-9;
 
-export function lessonExercises(ix: CourseIndex, l: LessonRef, used: string[], missed: Set<string>, rng: Rng): Question[] {
-  const words = pickWords(ix, l.lesson.words, LESSON_SLOTS, used, missed, rng);
-  return byEffort([...words, ...pickGrammar(ix, l, LESSON_QUESTIONS - words.length, used, rng)], rng);
+/** `older` : cartes des mots d'avant à reprendre, les ratés en premier. `used` : questions déjà posées, la plus récente à la fin. */
+export function lessonExercises(ix: CourseIndex, l: LessonRef, used: string[], missed: Set<string>, rng: Rng, older: string[] = []): Question[] {
+  const mine = l.lesson.words;
+  const before = older.flatMap((k) => ix.words.get(k.slice(2))?.word ?? []).slice(0, Math.max(0, LESSON_WORDS - mine.length));
+  const words = [
+    ...pickWords(ix, mine, slotsFor(NEW_SLOTS, LESSON_WORDS - before.length), used, missed, rng),
+    ...pickWords(ix, before, slotsFor(OLD_SLOTS, before.length), used, missed, rng),
+  ];
+  return byEffort([...words, ...pickGrammar(ix, l, LESSON_GRAMMAR, used, rng)], rng);
 }
 
 export function unitTest(ix: CourseIndex, u: UnitRef, used: string[], rng: Rng): Question[] {
@@ -263,21 +281,33 @@ export function unitTest(ix: CourseIndex, u: UnitRef, used: string[], rng: Rng):
   return byEffort(qs, rng);
 }
 
+/** Examen de niveau : cinquante mots pris dans toutes les unités, puis dix phrases à comprendre, à compléter ou à construire. */
 export function levelExam(ix: CourseIndex, units: UnitRef[], used: string[], rng: Rng): Question[] {
-  const slots: Slot[] = [['cloze_write'], ['listen_choose'], ['listen_write'], ['choose_target'], ['listen_sentence'], ['order']];
-  const qs: Question[] = [];
+  const slots: Slot[] = [['choose_meaning'], ['listen_choose'], ['choose_target'], ['cloze_write'], ['listen_write']];
+  const share = Math.floor(EXAM_WORDS / units.length);
+  const extra = new Set(shuffle(units, rng).slice(0, EXAM_WORDS - share * units.length));
   let k = 0;
-  const seen = () => [...used, ...qs.map((q) => q.id)];
-  const word = (u: UnitRef) => qs.push(...pickWords(ix, u.lessons.flatMap((l) => l.lesson.words), [slots[k++ % slots.length]], seen(), new Set(), rng));
-  const grammar = (u: UnitRef) => {
-    const asked = new Set(qs.map((q) => q.key));
-    const ls = u.lessons.filter((l) => !asked.has(grammarKey(l)));
-    qs.push(...pickGrammar(ix, pick(ls.length ? ls : u.lessons, rng), 1, seen(), rng));
-  };
-  for (const u of units) { word(u); grammar(u); }
-  for (const u of shuffle(units, rng)) { if (qs.length >= EXAM_QUESTIONS) break; if (qs.length % 2) word(u); else grammar(u); }
-  return byEffort(qs.slice(0, EXAM_QUESTIONS), rng);
+  const words = units.flatMap((u) => {
+    const count = share + (extra.has(u) ? 1 : 0);
+    return pickWords(ix, u.lessons.flatMap((l) => l.lesson.words), Array.from({ length: count }, () => slots[k++ % slots.length]), used, new Set(), rng);
+  });
+  const kinds: GrammarKind[] = ['grammar_listen', 'grammar_write', 'grammar_order'];
+  const order = shuffle(units, rng);
+  const phrases: Question[] = [];
+  for (let i = 0; i < EXAM_PHRASES; i++) {
+    const seen = phrases.map((q) => q.id);
+    const all = order[i % order.length].lessons.flatMap((l) => grammarQuestions(l).filter((q) => isPhrase(l, q)).map((q) => ({ ...q, l })));
+    const kind = kinds[i % kinds.length];
+    const c = freshest(all.filter((q) => q.kind === kind && !seen.includes(q.id)), used, rng) ?? freshest(all.filter((q) => !seen.includes(q.id)), used, rng);
+    if (c) phrases.push(grammarQuestion(ix, c.l, c, rng));
+  }
+  return [...shuffle(words, rng), ...byEffort(phrases, rng)];
 }
+/** Une vraie phrase, pas une lettre ni un nombre à compléter. */
+const isPhrase = (l: LessonRef, q: { kind: GrammarKind; i: number }) => {
+  const { ex, q: qs } = l.lesson.grammar;
+  return tokens(isExample(q.kind) ? ex[q.i].s : qs[q.i].q).length >= 3;
+};
 
 /** Une question de révision pour une carte. Plus la carte est solide, plus on demande de produire. */
 export function reviewQuestion(ix: CourseIndex, key: string, strength: number, last: string | undefined, rng: Rng): Question | null {

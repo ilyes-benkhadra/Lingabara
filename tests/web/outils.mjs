@@ -18,6 +18,7 @@ export async function phone(browser, { locale = 'fr-FR', width = 390, height = 8
   const text = (t, exact = true) => page.getByText(t, { exact }).locator('visible=true').last();
   const shot = async (name) => { await page.waitForTimeout(350); await page.screenshot({ path: `${process.env.CAPTURES ?? 'build/captures'}/${name}.png` }); };
 
+  let written = 0;
   /** Répond à la question affichée, juste ou faux, puis passe à la suite. */
   const answer = async (right = true, { silent = false, shotName } = {}) => {
     const q = await page.evaluate(() => globalThis.question);
@@ -31,7 +32,13 @@ export async function phone(browser, { locale = 'fr-FR', width = 390, height = 8
         const strip = (s) => s.replace(/[\u200E\u200F\u2066-\u2069]/g, '');
         (els.find((e) => strip(e.getAttribute('aria-label') ?? '') === w) ?? els[0]).click();
       }, w);
-    } else await page.locator('[data-testid="saisie"]:visible').fill(right ? q.answer : 'xyz');
+    } else {
+      // On écrit avec le clavier du téléphone : l'app ne montre pas de touches à elle.
+      const keys = await page.locator('[role="button"]:visible').evaluateAll((els) => els.filter((e) => [...e.textContent.trim()].length === 1).length);
+      if (keys) throw new Error(`${keys} touches affichées par l'app`);
+      if (!written++) await shot(`${q.id.replace(/\W+/g, '-')}-ecrire`);
+      await page.locator('[data-testid="saisie"]:visible').fill(right ? q.answer : 'xyz');
+    }
     await id('valider').click();
     if (silent) return q;
     const seen = await page.locator('[data-testid="juste"]:visible, [data-testid="faux"]:visible').last().getAttribute('data-testid');
