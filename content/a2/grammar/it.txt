@@ -163,9 +163,9 @@ Q Abbiamo un ___ giardino. [bello] = Nous avons un beau jardin. > bel / bello / 
 Q Che ___ occhi! [bello] = Quels beaux yeux ! > begli / bei / belli
 Q Conosco un ___ ristorante qui vicino. [buono] = Je connais un bon restaurant près d'ici. > buon / buono / buona
 Q Hai dei ___ mobili! [bello] = Tu as de beaux meubles ! > bei / begli / belli
-Q Karim è un ___ amico. [buono] = Karim est un bon ami. > buon / buono / buon'
+Q Karim è un ___ amico. [buono] = Karim est un bon ami. > buon / buono / buona
 Q Questo specchio è molto ___. [bello] = Ce miroir est très beau. > bello / bel / bell'
-Q Ho avuto una ___ idea. [buono] = J'ai eu une bonne idée. > buona~buon' / buon / buono
+Q È stata una ___ sorpresa. [buono] = Ça a été une bonne surprise. > buona / buon / buono
 Q È un ___ albergo, ma è caro. [bello] = C'est un bel hôtel, mais il est cher. > bell' / bel / bello
 ## Qualche, alcuni, nessuno
 **Qualche** est toujours suivi du singulier, même s'il veut dire « quelques ». **Alcuni / alcune** est suivi du pluriel. **Nessuno** change comme « uno ».
@@ -938,7 +938,7 @@ Q ___ giornata, signora! [buono] = Bonne journée, madame ! > Buona / Buon / Buo
 Q ___ auguri per il tuo compleanno! = Tous mes vœux pour ton anniversaire ! > Tanti / Tante / Tanto
 Q ___ feste a tutta la famiglia! [buono] = Bonnes fêtes à toute la famille ! > Buone / Buoni / Buona
 Q Ragazzi, ___! [divertirsi] = Les enfants, amusez-vous bien ! > divertitevi / divertiti / divertitemi
-Q ___ anno nuovo! [buono] = Bonne et heureuse année ! > Buon / Buono / Buon'
+Q ___ anno nuovo! [buono] = Bonne et heureuse année ! > Buon / Buono / Buona
 Q Buona fortuna! Grazie, ___! = Bonne chance ! Merci, à toi aussi ! > altrettanto / auguri / anche
 Q ___ studio, Adam! [buono] = Bon travail, Adam ! > Buono / Buon / Buona
 ## Farsi male, rompersi : le corps et les réfléchis
@@ -1107,7 +1107,7 @@ T| in quale città? | dans quelle ville ?
 E *Con chi* parlo, per favore? = À qui ai-je l'honneur, s'il vous plaît ?
 E *Per quanto tempo* cercate qualcuno? = Pendant combien de temps cherchez-vous quelqu'un ?
 E *Da quando* è libera la stanza? = Depuis quand la chambre est-elle libre ?
-Q ___ è l'indirizzo? [quale] = Quelle est l'adresse ? > Qual / Qual' / Quale
+Q ___ è l'indirizzo? = Quelle est l'adresse ? > Qual / Qual' / Quale
 Q ___ chi devo scrivere? = À qui dois-je écrire ? > A / Di / Da
 Q ___ che cosa si occupa l'associazione? = De quoi s'occupe l'association ? > Di / A / Per
 Q ___ quale piano è l'appartamento? = À quel étage est l'appartement ? > A / In / Di

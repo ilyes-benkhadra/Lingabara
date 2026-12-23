@@ -274,7 +274,7 @@ E Gib *ein wenig* Zucker dazu. = Ajoute un peu de sucre.
 E Er hat *mehrere* Rezepte probiert. = Il a essayé plusieurs recettes.
 Q Wir haben nur ___ Milch. [wenig] = Nous avons seulement peu de lait. > wenig / wenige / wenigen
 Q Nur ___ Leute mögen das. [wenig] = Peu de gens aiment ça. > wenige / wenig / weniges
-Q Kaufst du ein ___ Äpfel? [quelques] = Tu achètes quelques pommes ? > paar / Paar / wenig
+Q Kaufst du ein ___ Äpfel? [quelques] = Tu achètes quelques pommes ? > paar / viele / einige
 Q Ich habe ___ Kochbücher. [viel] = J'ai beaucoup de livres de cuisine. > viele / viel / vielen
 Q Möchtest du ___ Sahne? [un peu de] = Tu veux un peu de crème ? > etwas~ein wenig~ein bisschen / einige / mehrere
 Q Das kostet zu ___ Zeit. [viel] = Cela prend trop de temps. > viel / viele / vielen
@@ -520,7 +520,7 @@ T| alles Gute! | tous mes vœux !
 E Haben Sie etwas *Billigeres*? = Avez-vous quelque chose de moins cher ?
 E Ich habe nichts *Schönes* gefunden. = Je n'ai rien trouvé de beau.
 E *Alles Gute* zum Geburtstag! = Joyeux anniversaire !
-Q Gibt es etwas ___? [neu] = Y a-t-il quelque chose de nouveau ? > Neues / neues / Neue
+Q Gibt es etwas ___? [neu] = Y a-t-il quelque chose de nouveau ? > Neues / Neue / Neuen
 Q Ich möchte etwas ___ trinken. [warm] = Je voudrais boire quelque chose de chaud. > Warmes / Warme / Warmen
 Q Das ist nichts ___. [besonder] = Ce n'est rien de spécial. > Besonderes / Besondere / Besonderer
 Q Ich wünsche dir alles ___! [gut] = Je te souhaite plein de bonnes choses ! > Gute / Gutes / Guten
@@ -1430,7 +1430,7 @@ Q Mit freundlichen ___ [Gruß] = Cordialement > Grüßen / Grüße / Gruß
 Q ___ Adam, ich habe gute Nachrichten! [lieb] = Cher Adam, j'ai de bonnes nouvelles ! > Lieber / Liebe / Lieben
 Q ___ Freunde, wir haben geheiratet! [lieb] = Chers amis, nous nous sommes mariés ! > Liebe / Lieber / Lieben
 Q Viele ___ aus Wien! [Gruß] = Bien des choses de Vienne ! > Grüße / Grüßen / Gruß
-Q Liebe Sara, ___ freue mich auf dich! [ich] = Chère Sara, je me réjouis de te voir ! > ich / Ich / mich
+Q Liebe Sara, ___ freue mich auf dich! [ich] = Chère Sara, je me réjouis de te voir ! > ich / mich / mir
 ## Temps, manière, lieu : l'ordre au milieu de la phrase
 Au milieu de la phrase, l'ordre habituel est : **quand** – **comment** – **où**.
 T| quand | comment | où
@@ -1460,14 +1460,14 @@ T| virgule | devant aber, sondern | klein, aber schön
 E Beim *Essen* sprechen wir nicht. = On ne parle pas en mangeant.
 E Ich danke *Ihnen* für Ihre Hilfe. = Je vous remercie pour votre aide.
 E Sie liest ein *französisches* Buch. = Elle lit un livre français.
-Q Ich habe nichts ___ gehört. [neu] = Je n'ai rien entendu de nouveau. > Neues / neues / neu
-Q Das ist ein ___ Auto. [deutsch] = C'est une voiture allemande. > deutsches / Deutsches / Deutsch
-Q Kann ich ___ helfen, Frau Klein? [Sie] = Puis-je vous aider, madame Klein ? > Ihnen / ihnen / sie
-Q Das ___ ist hier verboten. [rauchen] = Il est interdit de fumer ici. > Rauchen / rauchen / raucht
-Q Er lernt seit einem Jahr ___. [Italie, langue] = Il apprend l'italien depuis un an. > Italienisch / italienisch / Italiener
-Q Ich glaube, ___ du recht hast. [que] = Je crois que tu as raison. > dass / das / Dass
-Q Wie geht es ___ Mutter, Herr Braun? [Ihr] = Comment va votre mère, monsieur Braun ? > Ihrer / ihrer / Ihre
-Q Ich wünsche dir alles ___! [gut] = Je te souhaite bonne chance ! > Gute / gute / gut
+Q Ich habe nichts ___ gehört. [neu] = Je n'ai rien entendu de nouveau. > Neues / Neue / neu
+Q Das ist ein ___ Auto. = C'est une voiture allemande. > deutsches / Deutsches / Deutsch
+Q Kann ich ___ helfen, Frau Klein? = Puis-je vous aider, madame Klein ? > Ihnen / ihnen / sie
+Q Das ___ ist hier verboten. = Il est interdit de fumer ici. > Rauchen / rauchen / raucht
+Q Er lernt seit einem Jahr ___. = Il apprend l'italien depuis un an. > Italienisch / italienisch / Italiener
+Q Ich glaube, ___ du recht hast. = Je crois que tu as raison. > dass / das / Dass
+Q Wie geht es ___ Mutter, Herr Braun? = Comment va votre mère, monsieur Braun ? > Ihrer / ihrer / Ihre
+Q Ich wünsche dir alles ___! [gut] = Je te souhaite bonne chance ! > Gute / Guten / gut
 ## Le génitif : das Ende des Films
 Le **génitif** indique la possession. Au masculin et au neutre, l'article est **des** et le nom prend **-(e)s**.
 T| masculin | der Film | das Ende des Films

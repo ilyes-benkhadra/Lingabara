@@ -4,7 +4,7 @@ import { baseOf, type Lang, type Word } from '../../src/content/types';
 import { grammarQuestion, grammarQuestions, wordKinds, wordQuestion } from '../../src/engine/questions';
 import { seeded } from '../../src/engine/random';
 import { romanize } from '../../src/engine/romanize';
-import { isArabic, norm, plain, splitMarked, stripHarakat, tokens } from '../../src/engine/text';
+import { checkTyped, fill, isArabic, norm, plain, spelled, splitMarked, stripHarakat, tokens } from '../../src/engine/text';
 import { LANGS, LEVELS, courseOf, programme, wholeIndex } from './load';
 
 const same = (lang: Lang, a: string, b: string) => norm(lang, a) === norm(lang, b);
@@ -88,11 +88,32 @@ describe.each(LEVELS.slice(1))('contenu %s', (level) => {
       expect(wrong).toEqual([]);
     });
 
+    it('à l\'écrit, une option fausse reste fausse, et la phrase complétée s\'écrit bien', () => {
+      const ix = wholeIndex(lang);
+      const wrong: string[] = [];
+      for (const l of ix.lessons.filter((x) => x.level === level)) {
+        for (const g of grammarQuestions(l).filter((x) => x.kind === 'grammar_write')) {
+          const q = grammarQuestion(ix, l, g, seeded(1));
+          for (const o of l.lesson.grammar.q[g.i].o.slice(1)) {
+            if (lang === 'ar' && spelled('ar', o) === spelled('ar', q.answer)) continue;
+            if (checkTyped(lang, o, q.accepted!, q.wrong).ok) wrong.push(`${l.lesson.id} ${q.gap!.join('___')} : ${o}`);
+          }
+        }
+        if (lang !== 'fr' && lang !== 'it') continue;
+        const written = [...l.lesson.words.map((w) => w.s), ...l.lesson.grammar.q.map((q) => fill(q.q.split('___') as [string, string], q.o[0]))];
+        for (const s of written.map(plain)) if (/['’] /.test(s.replace(/\b(?:po|di|da|fa|va|sta)' /gi, ''))) wrong.push(`${l.lesson.id} élision : ${s}`);
+      }
+      expect(wrong).toEqual([]);
+    });
+
     if (lang === 'ar') it('tout est vocalisé et se transcrit', () => {
       for (const w of words) {
         expect(w.s, w.s).toMatch(/[\u064B-\u0652]/);
         if (isArabic(w.t)) expect(romanize(w.t), w.t).not.toMatch(/[\u0600-\u06FF]/);
       }
+      // hamza de liaison : ni voyelle écrite ni sukun devant elle au milieu d'une phrase
+      const all = lessons.flatMap((l) => [...l.words.map((w) => w.s), ...l.grammar.ex.map((e) => e.s), ...l.grammar.q.map((q) => q.q.replace('___', q.o[0]))]).map(plain);
+      expect(all.filter((s) => /[\u0621-\u0652] ا[\u0650\u064F]|\u0652 ا(?:ل|[\u0621-\u064A])/.test(s))).toEqual([]);
     });
   });
 });
