@@ -5,6 +5,7 @@ import type { CourseIndex, UnitRef } from './course';
 import type { Estimate } from './progress';
 import { grammarQuestion, grammarQuestions, wordQuestion, wordKinds, type Question, type WordKind } from './questions';
 import { shuffle, type Rng } from './random';
+import { fill } from './text';
 
 export const UNIT_PROBE = 4;
 export const UNIT_PASS = 3;
@@ -47,10 +48,10 @@ function unitProbe(ix: CourseIndex, u: UnitRef, rng: Rng): Question[] {
 
 function levelProbe(bank: PlacementBank, level: LevelId, rng: Rng): Question[] {
   return shuffle(bank[level] ?? [], rng).slice(0, LEVEL_PROBE).map((item, i) => {
-    const [a, b] = item.q.split('___');
+    const [a, b = ''] = item.q.split('___');
     return {
-      id: `p:${level}:${i}`, kind: 'grammar_choice', key: '', gap: [a, b ?? ''], options: shuffle(item.o, rng), optionsAre: 'target',
-      answer: item.o[0], solution: { t: `${a}*${item.o[0]}*${b ?? ''}`, g: '' },
+      id: `p:${level}:${i}`, kind: 'grammar_choice', key: '', gap: [a, b], options: shuffle(item.o, rng), optionsAre: 'target',
+      answer: item.o[0], solution: { t: fill([a, b], item.o[0]), g: '' },
     } satisfies Question;
   });
 }

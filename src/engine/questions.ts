@@ -2,7 +2,8 @@
 import { baseOf, type Word } from '../content/types';
 import { sameSound, type CourseIndex, type LessonRef, type UnitRef } from './course';
 import { pick, shuffle, type Rng } from './random';
-import { meanings, norm, plain, splitArticle, splitMarked, tokens } from './text';
+import { withSubject } from './sujet';
+import { fill, meanings, norm, plain, soundsLike, splitArticle, splitMarked, tokens } from './text';
 
 export type WordKind =
   | 'choose_meaning' | 'choose_target' | 'listen_choose' | 'listen_sentence' | 'listen_write' | 'cloze_write' | 'order';
@@ -33,6 +34,8 @@ export interface Question {
   answer: string;
   /** à l'écrit : toutes les réponses justes ; à remettre en ordre : les autres ordres corrects */
   accepted?: string[];
+  /** formes sur lesquelles porte la question de grammaire : fausses même quand il n'y manque que l'article */
+  wrong?: string[];
   /** correction affichée après la réponse ; `say` : ce que la voix prononce quand ce n'est pas le texte (nom d'une lettre) */
   solution: { t: string; g: string; say?: string };
 }
@@ -128,11 +131,12 @@ export function wordQuestion(ix: CourseIndex, w: Word, kind: WordKind, rng: Rng)
     case 'listen_write': {
       if (w.letter) return { ...base, audio: w.say ?? w.t, answer: w.t, accepted: [w.t], solution: word };
       const [a, m, b] = splitMarked(w.s);
-      return { ...base, audio: plain(w.s), gap: [a, b], answer: m, accepted: [m], solution: sentence };
+      const alike = [...(w.m ?? []).filter((x) => soundsLike(ix.lang, x, m)), ...(w.h ?? [])];
+      return { ...base, audio: plain(w.s), gap: [a, b], answer: m, accepted: [m, ...alike], solution: sentence };
     }
     case 'cloze_write': {
       const [a, m, b] = splitMarked(w.s);
-      return { ...base, gap: [a, b], help: w.sg, answer: m, accepted: [m, ...(w.m ?? [])], solution: sentence };
+      return { ...base, gap: [a, b], help: w.sg, answer: m, accepted: withSubject(ix.lang, a, w.sg, [m, ...(w.m ?? [])]), solution: sentence };
     }
     case 'order':
       return { ...base, prompt: plain(w.sg), promptIs: 'base', ...orderQuestion(ix, w.s, w.o, rng), solution: sentence };
@@ -156,12 +160,12 @@ export function grammarQuestion(ix: CourseIndex, l: LessonRef, ref: { id: string
   const base = { id: ref.id, kind: ref.kind, key: grammarKey(l) };
   if (ref.kind === 'grammar_choice' || ref.kind === 'grammar_write') {
     const q = l.lesson.grammar.q[ref.i];
-    const [a, b] = q.q.split('___');
-    const full = `${a}*${q.o[0]}*${b ?? ''}`;
-    const common = { ...base, gap: [a, b ?? ''] as [string, string], help: q.g, cue: q.c, answer: q.o[0], solution: { t: full, g: q.g } };
+    const [a, b = ''] = q.q.split('___');
+    const gap: [string, string] = [a, b];
+    const common = { ...base, gap, help: q.g, cue: q.c, answer: q.o[0], solution: { t: fill(gap, q.o[0]), g: q.g } };
     return ref.kind === 'grammar_choice'
       ? { ...common, options: shuffle(q.o, rng), optionsAre: 'target' }
-      : { ...common, accepted: [q.o[0], ...(q.a ?? [])] };
+      : { ...common, accepted: withSubject(ix.lang, a, q.g, [q.o[0], ...(q.a ?? [])]), wrong: q.o.slice(1) };
   }
   const e = l.lesson.grammar.ex[ref.i];
   const solution = { t: e.s, g: e.g };

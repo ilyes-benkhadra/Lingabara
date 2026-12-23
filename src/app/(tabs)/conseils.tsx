@@ -138,7 +138,7 @@ function duration(months: number, L: (fr: string, en: string) => string) {
   if (months < 18) { const n = Math.round(months); return L(`environ ${n} mois`, `about ${n} months`); }
   const y = months / 12;
   const n = y < 5 ? Math.round(y * 2) / 2 : Math.round(y);
-  return L(`environ ${String(n).replace('.', ',')} ans`, `about ${n} years`);
+  return L(`environ ${String(n).replace('.', ',')} an${n >= 2 ? 's' : ''}`, `about ${n} years`);
 }
 
 function Part({ title, children }: { title: string; children: React.ReactNode }) {

@@ -53,6 +53,7 @@ Dans une case de phrase :
 | --- | --- |
 | `Le *cours* commence.` | le mot étudié, qui devient le trou à l'écrit |
 | `Le *cours~leçon* commence.` | autre mot juste dans ce trou, accepté à l'écrit |
+| `J'aime la *mer~=mère*.` | s'entend pareil et donne une autre phrase possible : juste à la dictée, faux avec la traduction |
 | `Le *cours~!* commence.` | les synonymes du mot (`hola~buenos días`) ne vont pas dans cette phrase : seuls ceux écrits ici comptent |
 | `La casa es *grande*.{La maison est *grande*.}` | traduction de cette phrase, quand elle ne dit pas la même chose que les autres |
 

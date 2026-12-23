@@ -22,20 +22,22 @@ import { C } from '../../ui/theme';
 type View_ = 'plan' | 'vocab' | 'grammar' | 'exos' | 'score' | 'review' | 'end';
 
 export default function LessonScreen() {
-  const { id } = useLocalSearchParams<{ id: string }>();
+  const { id, grammaire } = useLocalSearchParams<{ id: string; grammaire?: string }>();
   const { ix, cs } = useCourse();
   const l = ix.lessonById.get(id);
-  if (!l || !lessonOpen(ix, cs, l)) return <Redirect href="/parcours" />;
-  return <Lesson key={l.id} l={l} />;
+  // Les essais automatiques ouvrent directement une page de grammaire. Absent de l'app livrée (la variable n'y est pas définie).
+  const direct = !!process.env.EXPO_PUBLIC_ESSAIS && !!grammaire;
+  if (!l || (!direct && !lessonOpen(ix, cs, l))) return <Redirect href="/parcours" />;
+  return <Lesson key={l.id} l={l} first={direct ? 'grammar' : 'plan'} />;
 }
 
-function Lesson({ l }: { l: LessonRef }) {
+function Lesson({ l, first }: { l: LessonRef; first: View_ }) {
   const L = useL();
   const router = useRouter();
   const { lang, ix, cs } = useCourse();
   const days = useApp((s) => streak(s, now()));
   const st = cs.lessons[l.id]?.st ?? 'vocab';
-  const [view, setView] = useState<View_>('plan');
+  const [view, setView] = useState<View_>(first);
   const [quiz, setQuiz] = useState<Question[]>([]);
   const [results, setResults] = useState<Result[]>([]);
   const [ok, setOk] = useState(false);
@@ -86,7 +88,7 @@ function Lesson({ l }: { l: LessonRef }) {
   if (view === 'grammar') {
     return (
       <GrammarStage ix={ix} l={l} onQuit={() => setView('plan')} doneLabel={st === 'vocab' || st === 'grammar' ? L('Passer aux exercices', 'Go to the exercises') : L("J'ai compris", 'Got it')}
-        onDone={() => { const first = st === 'grammar'; updateCourse((c) => finishGrammar(c, l, now())); play('step'); if (first) startExos(); else setView('plan'); }} />
+        onDone={() => { const next = st === 'grammar'; updateCourse((c) => finishGrammar(c, l, now())); play('step'); if (next) startExos(); else setView('plan'); }} />
     );
   }
   if (view === 'exos') {

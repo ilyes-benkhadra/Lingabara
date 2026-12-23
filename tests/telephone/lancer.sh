@@ -27,6 +27,9 @@ for langue in es ar; do
   if [ $langue = es ]; then # seulement des captures : un raté ici est noté, sans bloquer la suite
     (cd "captures/$quoi" && maestro test "$racine/tests/telephone/visite.yaml") 2>&1 | tee "captures/$quoi/maestro-visite.txt"
   fi
+  if [ $langue = ar ]; then # l'arabe mêlé au français et au gras, page par page
+    (cd "captures/$quoi" && maestro test "$racine/tests/telephone/grammaire.yaml") 2>&1 | tee "captures/$quoi/maestro-grammaire.txt"
+  fi
   # Maestro range ses captures dans son propre dossier.
   find "$HOME/.maestro/tests" -name '*.png' -exec cp {} "captures/$quoi/" \;
 done

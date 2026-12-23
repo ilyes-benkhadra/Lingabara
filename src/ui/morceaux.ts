@@ -1,0 +1,57 @@
+// Découpage d'un texte de cours : mots mis en avant et passages arabes. Aucun affichage ici, pour pouvoir l'essayer seul.
+
+/** Un passage arabe : « لَا … أَبَدًا » en est un seul. Le « ! » ou les points de suspension collés à sa fin en font partie. */
+export const ARABIC_RUN = /[\u0600-\u06FF](?:[\u0600-\u06FF\u200F\u00A0 …]*[\u0600-\u06FF])?(?:[!…])?/g;
+
+/** Typographie française : « : », « ; », « ! », « ? » et les guillemets ne passent jamais seuls à la ligne. */
+export const tied = (s: string) => s.replace(/ (?=[:;!?»…])/g, '\u00A0').replace(/« /g, '«\u00A0').replace(/(\d) (?=h\b|min\b|€|%)/g, '$1\u00A0');
+
+export type Piece = { text: string; look: 'plain' | 'bold' | 'mark' };
+
+/** « **gras** et *mot mis en avant* » : le texte sans ses étoiles, coupé là où l'aspect change. */
+export function pieces(s: string): Piece[] {
+  return s.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/).filter(Boolean).map((p) => (
+    p.startsWith('**') ? { text: p.slice(2, -2), look: 'bold' } : p.startsWith('*') ? { text: p.slice(1, -1), look: 'mark' } : { text: p, look: 'plain' }));
+}
+
+/** Les morceaux compris entre deux positions du texte. */
+function cut(ps: Piece[], from: number, to: number): Piece[] {
+  const out: Piece[] = [];
+  let at = 0;
+  for (const p of ps) {
+    const text = p.text.slice(Math.max(0, from - at), Math.max(0, to - at));
+    if (text) out.push({ ...p, text });
+    at += p.text.length;
+  }
+  return out;
+}
+
+const ZWJ = '\u200D';
+const SIGNS = /[\u064B-\u0652\u0670]/g;
+const JOINS_NEXT = /[\u0628\u062A-\u062E\u0633-\u063A\u0640-\u0647\u0649\u064A\u0626]$/;
+/** Un mot arabe coupé par un changement de couleur ou de gras garde ses lettres attachées. */
+export function joined(ps: Piece[]): Piece[] {
+  const link = ps.map((p, i) => {
+    const next = ps[i + 1]?.text;
+    return !!next && JOINS_NEXT.test(p.text.replace(SIGNS, '')) && /^[\u0622-\u064A]/.test(next);
+  });
+  return ps.map((p, i) => ({ ...p, text: (link[i - 1] ? ZWJ : '') + p.text + (link[i] ? ZWJ : '') }));
+}
+
+/** Coupe un texte en passages, français ou arabes. Un passage arabe garde d'un seul tenant ses mots en gras et les autres. */
+export function runs(s: string): { ar: boolean; pieces: Piece[] }[] {
+  const ps = pieces(s);
+  const text = ps.map((p) => p.text).join('');
+  const out: { ar: boolean; pieces: Piece[] }[] = [];
+  let at = 0;
+  const add = (to: number, ar: boolean) => {
+    if (to > at) out.push({ ar, pieces: ar ? joined(cut(ps, at, to)) : cut(ps, at, to) });
+    at = to;
+  };
+  for (const m of text.matchAll(ARABIC_RUN)) {
+    add(m.index, false);
+    add(m.index + m[0].length, true);
+  }
+  add(text.length, false);
+  return out;
+}

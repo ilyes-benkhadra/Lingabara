@@ -3,15 +3,15 @@
 le restaurant | el restaurante | il ristorante | das Restaurant[die Restaurants] | the restaurant | الْمَطْعَمُ[الْمَطَاعِم]
 Ce *restaurant* est très bon. | Este *restaurante* es muy bueno. | Questo *ristorante* è molto buono. | Dieses *Restaurant* ist sehr gut. | This *restaurant* is very good. | هَذَا *الْمَطْعَمُ* جَيِّدٌ جِدًّا.
 le menu | la carta~el menú | il menù | die Speisekarte[die Speisekarten] | the menu | قَائِمَةُ الطَّعَامِ
-Le *menu*, s'il vous plaît. | La *carta*, por favor. | Il *menù*, per favore. | Die *Speisekarte~Karte*, bitte. | The *menu*, please. | *قَائِمَةَ الطَّعَامِ* مِنْ فَضْلِكَ.{Le *menu*, s'il te plaît.}
+Le *menu*, s'il vous plaît. | La *carta*, por favor. | Il *menù*, per favore. | Die *Speisekarte~Karte*, bitte. | The *menu*, please. | *قَائِمَةَ الطَّعَامِ~الْقَائِمَةَ* مِنْ فَضْلِكَ.{Le *menu*, s'il te plaît.}
 le serveur | el camarero | il cameriere | der Kellner[die Kellner] | the waiter | النَّادِلُ[النُّدُل]
-Le *serveur* arrive. | El *camarero~mesero* viene. | Il *cameriere* arriva. | Der *Kellner~Ober* kommt. | The *waiter~server* is coming. | *النَّادِلُ* لَطِيف.{Le *serveur* est gentil.}
+Le *serveur* arrive. | El *camarero~mesero~mozo* viene. | Il *cameriere* arriva. | Der *Kellner~Ober* kommt. | The *waiter~server* is coming. | *النَّادِلُ* لَطِيف.{Le *serveur* est gentil.}
 l'addition | la cuenta | il conto | die Rechnung[die Rechnungen] | the bill~the check | الْحِسَابُ~الْفَاتُورَةُ
 L'*addition*, s'il vous plaît ! | ¡La *cuenta*, por favor! | Il *conto*, per favore! | Die *Rechnung*, bitte! | The *bill*, please! | *الْحِسَابَ* مِنْ فَضْلِكَ!{L'*addition*, s'il te plaît !}
 le plat | !el plato | !il piatto | das Gericht[die Gerichte] | the dish | الطَّبَقُ[الْأَطْبَاق]
 Quel est votre *plat* préféré ? | ¿Cuál es su *plato* preferido? | Qual è il Suo *piatto* preferito? | Dieses *Gericht~Essen* ist lecker.{Ce *plat* est délicieux.} | What is your favourite *dish*? | مَا *طَبَقُكَ* الْمُفَضَّل؟{Quel est ton *plat* préféré ?}
 le dessert | el postre | il dolce{le dessert}~il dessert | die Nachspeise~der Nachtisch[die Nachspeisen] | the dessert | الْحَلْوَى
-Comme *dessert*, je prends une glace. | De *postre*, tomo un helado. | Come *dolce* prendo un gelato. | Als *Nachspeise~Nachtisch~Dessert* nehme ich ein Eis. | For *dessert*, I'll have an ice cream.{Comme *dessert*, je vais prendre une glace.} | أُرِيدُ *الْحَلْوَى~التَّحْلِيَةَ* بَعْدَ الطَّعَام.{Je veux un *dessert* après le repas.}
+Comme *dessert*, je prends une glace. | De *postre*, tomo un helado. | Come *dolce* prendo un gelato. | Als *Nachspeise~Nachtisch~Dessert* nehme ich ein Eis. | For *dessert*, I'll have an ice cream.{Comme *dessert*, je vais prendre une glace.} | أُرِيدُ *الْحَلْوَى~الْحَلْوَيَاتِ~التَّحْلِيَةَ* بَعْدَ الطَّعَام.{Je veux un *dessert* après le repas.}
 la boisson | la bebida | la bevanda | das Getränk[die Getränke] | the drink | الْمَشْرُوبُ[الْمَشْرُوبَات]
 Les *boissons* sont ici. | Las *bebidas* están aquí. | Le *bevande* sono qui. | Die *Getränke* sind hier. | The *drinks~beverages* are here. | هَذَا *الْمَشْرُوبُ* بَارِد.{Cette *boisson* est froide.}
 commander | pedir | ordinare | bestellen | order | طَلَبَ[يَطْلُبُ]
@@ -24,36 +24,36 @@ Je veux *réserver* une table. | Quiero *reservar* una mesa. | Voglio *prenotare
 vouloir | querer | volere | wollen | want | أَرَادَ[يُرِيدُ]
 Que *veux*-tu manger ? | ¿Qué *quieres* comer? | Che cosa *vuoi* mangiare? | Was *willst~möchtest* du essen? | What do you *want* to eat? | مَاذَا *تُرِيدُ* أَنْ تَأْكُل؟
 je voudrais | quisiera~me gustaría | vorrei | ich möchte | I would like | أَوَدُّ
-*Je voudrais* un café. | *Quisiera~Querría* un café. | *Vorrei* un caffè. | *Ich möchte~Ich hätte gern~Ich hätte gerne~Ich würde gern* einen Kaffee. | *I would like* a coffee. | *أَوَدُّ* قَهْوَةً مِنْ فَضْلِكَ.{*Je voudrais* un café, s'il te plaît.}
+*Je voudrais~Je voudrais bien~J'aimerais~J'aimerais avoir* un café. | *Quisiera~Querría~Desearía* un café. | *Vorrei~Gradirei* un caffè. | *Ich möchte~Ich hätte gern~Ich hätte gerne* einen Kaffee. | *I would like* a coffee. | *أَوَدُّ~أُرِيدُ* قَهْوَةً مِنْ فَضْلِكَ.{*Je voudrais* un café, s'il te plaît.}
 pouvoir | poder | potere | können | can | اِسْتَطَاعَ[يَسْتَطِيعُ]
 Tu *peux* m'aider ? | ¿*Puedes* ayudarme? | *Puoi* aiutarmi? | *Kannst~Könntest* du mir helfen? | *Can* you help me? | هَلْ *تَسْتَطِيعُ~يُمْكِنُكَ~تَقْدِرُ* أَنْ تُسَاعِدَنِي؟
 prendre | tomar~coger | prendere | nehmen | take | أَخَذَ[يَأْخُذُ]
-Je *prends* le poisson.{I'll *take* the fish.} | *Tomo~Cojo* el pescado. | *Prendo* il pesce. | Ich *nehme* den Fisch. | I *take~catch~get* the bus.{Je *prends* le bus.} | *آخُذُ* السَّمَك.
+Je *prends* le poisson.{I'll *take* the fish.} | *Tomo~Cojo* el pescado. | *Prendo* il pesce. | Ich *nehme* den Fisch. | I *take~catch~get~am taking~am catching* the bus.{Je *prends* le bus.} | *آخُذُ* السَّمَك.
 choisir | elegir~escoger | scegliere | wählen~auswählen | choose | اِخْتَارَ[يَخْتَارُ]
 C'est difficile de *choisir~décider*. | Es difícil *elegir*. | È difficile *scegliere*. | Du kannst *wählen~aussuchen*.{Tu peux *choisir*.} | It is hard to *choose~decide~pick*. | *أَخْتَارُ* هَذَا الْكِتَاب.{Je *choisis* ce livre.}
 avec | con | con | mit | with | مَعَ
 Un café *avec* du lait. | Un café *con* leche. | Un caffè *con* latte. | Ein Kaffee *mit* Milch. | A coffee *with* milk. | قَهْوَةٌ *مَعَ* الْحَلِيب.
 sans | sin | senza | ohne | without | بِدُونِ
-Un thé *sans* sucre. | Un té *sin* azúcar. | Un tè *senza* zucchero. | Ein Tee *ohne* Zucker. | A tea *without* sugar. | شَايٌ *بِدُونِ~بِلَا~دُونَ~مِنْ دُونِ* سُكَّر.
+Un thé *sans* sucre. | Un té *sin* azúcar. | Un tè *senza* zucchero. | Ein Tee *ohne* Zucker. | A tea *without* sugar. | شَايٌ *بِدُونِ~بِلَا~دُونَ~مِنْ دُونِ~مِنْ غَيْرِ* سُكَّر.
 pour | para | per | für | for | لِـ
-C'est *pour* toi. | Es *para* ti. | È *per* te. | Das ist *für* dich. | It is *for* you. | هَذَا *لَكَ*.
+C'est *pour* toi. | Es *para* ti. | È *per* te. | Das ist *für* dich. | It is *for* you. | هَذَا *لَكَ~مِنْ أَجْلِكَ*.
 ou | o | o~oppure | oder | or | أَوْ
 Du thé *ou* du café ? | ¿Té *o* café? | Tè *o* caffè? | Tee *oder* Kaffee? | Tea *or* coffee? | أَشْرَبُ الشَّايَ *أَوِ* الْقَهْوَة.{Je bois du thé *ou* du café.}
 mais | pero | ma~però | aber | but | لَكِنْ
-C'est cher *mais* bon. | Es caro *pero* bueno. | È caro *ma* buono. | Es ist teuer, *aber~doch* gut. | It is expensive *but* good. | هُوَ صَغِيرٌ *لَكِنْ* جَمِيل.{Il est petit *mais* beau.}
+C'est cher *mais* bon. | Es caro *pero* bueno. | È caro *ma* buono. | Es ist teuer, *aber~doch~jedoch* gut. | It is expensive *but* good. | هُوَ صَغِيرٌ *لَكِنْ~وَلَكِنْ~لَكِنَّهُ~وَلَكِنَّهُ* جَمِيل.{Il est petit *mais* beau.}
 ## Libre ou complet ? | Free or full?
 la place | el sitio~el lugar | il posto | der Platz[die Plätze] | the seat~the place | الْمَكَانُ[الْأَمَاكِن]
-Il y a une *place* ici. | Hay un *sitio~asiento* aquí. | C'è un *posto* qui. | Hier ist ein *Platz* frei.{Ici, il y a une *place* libre.} | There is a *seat* here. | يُوجَدُ *مَكَانٌ* هُنَا.
+Il y a une *place* ici. | Hay un *sitio~asiento* aquí. | C'è un *posto* qui. | Hier ist ein *Platz* frei.{Ici, il y a une *place* libre.} | There is a *seat~spot~space* here. | يُوجَدُ *مَكَانٌ~مَقْعَدٌ* هُنَا.
 libre | libre | libero | frei | free | شَاغِرٌ{libre (place)}
-La table est *libre~disponible*. | La mesa está *libre*. | Il tavolo è *libero*. | Der Tisch ist *frei*. | The table is *free~available*. | هَذَا الْمَكَانُ *شَاغِر~فَارِغٌ~خَالٍ*.{Cette place est *libre*.}
+La table est *libre~disponible*. | La mesa está *libre~disponible*. | Il tavolo è *libero~disponibile*. | Der Tisch ist *frei*. | The table is *free~available*. | هَذَا الْمَكَانُ *شَاغِر~فَارِغٌ~خَالٍ*.{Cette place est *libre*.}
 plein | lleno | pieno | voll | full | مُمْتَلِئٌ
-Le restaurant est *plein*. | El restaurante está *lleno~completo*. | Il ristorante è *pieno*. | Das Restaurant ist *voll*. | The restaurant is *full*. | الْمَطْعَمُ *مُمْتَلِئ~مَلِيءٌ*.
+Le restaurant est *plein~complet*. | El restaurante está *lleno~completo*. | Il ristorante è *pieno~al completo*. | Das Restaurant ist *voll*. | The restaurant is *full*. | الْمَطْعَمُ *مُمْتَلِئ~مَلِيءٌ~مَلْآنُ*.
 vide | vacío | vuoto | leer | empty | فَارِغٌ
-La bouteille est *vide*. | La botella está *vacía*. | La bottiglia è *vuota*. | Die Flasche ist *leer*. | The bottle is *empty*. | الزُّجَاجَةُ *فَارِغَة*.
+La bouteille est *vide*. | La botella está *vacía*. | La bottiglia è *vuota*. | Die Flasche ist *leer*. | The bottle is *empty*. | الزُّجَاجَةُ *فَارِغَة~خَالِيَةٌ*.
 ouvert | abierto | aperto | offen~geöffnet | !open{open (adjective)} | مَفْتُوحٌ
 Le magasin est *ouvert*. | La tienda está *abierta*. | Il negozio è *aperto*. | Das Geschäft ist *offen~auf*. | The shop is *open*. | الْمَحَلُّ *مَفْتُوح*.
 fermé | cerrado | chiuso | geschlossen~zu | closed | مُغْلَقٌ
-Lundi, c'est *fermé*. | El lunes está *cerrado*. | Lunedì è *chiuso*. | Am Montag ist *geschlossen*. | On Monday it is *closed~shut*. | الْمَطْعَمُ *مُغْلَقٌ* الْيَوْم.{Le restaurant est *fermé* aujourd'hui.}
+Lundi, c'est *fermé*. | El lunes está *cerrado*. | Lunedì è *chiuso*. | Am Montag ist *geschlossen*. | On Monday it is *closed~shut*. | الْمَطْعَمُ *مُغْلَقٌ~مُقْفَلٌ* الْيَوْم.{Le restaurant est *fermé* aujourd'hui.}
 prêt | listo{prêt, malin} | pronto | fertig~bereit | ready | جَاهِزٌ
 Le repas est *prêt*. | La comida está *lista~preparada*. | Il pasto è *pronto*. | Das Essen ist *fertig*. | The meal is *ready*. | الطَّعَامُ *جَاهِز*.
 végétarien | vegetariano | vegetariano | vegetarisch | vegetarian | نَبَاتِيٌّ
@@ -66,41 +66,41 @@ Le pain est *frais*. | El pan está *fresco*. | Il pane è *fresco*. | Das Brot 
 le problème | el problema | il problema | das Problem[die Probleme] | the problem | الْمُشْكِلَةُ[الْمُشْكِلَات]
 Il y a un *problème*. | Hay un *problema*. | C'è un *problema*. | Es gibt ein *Problem*. | There is a *problem*. | عِنْدِي *مُشْكِلَة*.{J'ai un *problème*.}
 l'erreur | el error | l'errore | der Fehler[die Fehler] | the mistake | الْخَطَأُ[الْأَخْطَاء]
-Il y a une *erreur~faute* dans l'addition. | Hay un *error~fallo* en la cuenta. | C'è un *errore* nel conto. | In der Rechnung ist ein *Fehler*. | There is a *mistake* in the bill. | هُنَاكَ *خَطَأٌ* فِي الْحِسَاب.
+Il y a une *erreur~faute* dans l'addition. | Hay un *error~fallo* en la cuenta. | C'è un *errore* nel conto. | In der Rechnung ist ein *Fehler*. | There is a *mistake* in the bill. | هُنَاكَ *خَطَأٌ~غَلَطٌ* فِي الْحِسَاب.
 attendre | esperar{attendre, espérer} | aspettare | warten | wait | اِنْتَظَرَ[يَنْتَظِرُ]
-J'*attends* depuis une heure.{I have been *waiting* for an hour.} | *Espero* desde hace una hora. | *Aspetto* da un'ora. | Ich *warte* seit einer Stunde. | Please *wait* here.{*Attends* ici, s'il te plaît.} | *أَنْتَظِرُ* مُنْذُ سَاعَة.
+J'*attends* depuis une heure.{I have been *waiting* for an hour.} | *Espero~Estoy esperando* desde hace una hora. | *Aspetto~Sto aspettando* da un'ora. | Ich *warte* seit einer Stunde. | Please *wait* here.{*Attends* ici, s'il te plaît.} | *أَنْتَظِرُ* مُنْذُ سَاعَة.
 apporter | traer | portare{porter, apporter} | bringen | bring | أَحْضَرَ[يُحْضِرُ]
-Le serveur *apporte~amène* l'eau. | El camarero *trae~lleva* el agua. | Il cameriere *porta* l'acqua. | Der Kellner *bringt* das Wasser. | The waiter *brings* the water. | *يُحْضِرُ~يَجْلِبُ* النَّادِلُ الْمَاء.
+Le serveur *apporte~amène* l'eau. | El camarero *trae~lleva~está trayendo* el agua. | Il cameriere *porta~sta portando* l'acqua. | Der Kellner *bringt* das Wasser. | The waiter *brings~is bringing* the water. | *يُحْضِرُ~يَجْلِبُ* النَّادِلُ الْمَاء.
 tout | todo | tutto | alles | everything | كُلُّ شَيْءٍ
 *Tout* est bon ici. | *Todo* está bueno aquí. | *Tutto* è buono qui. | Hier ist *alles* gut. | *Everything* is good here. | *كُلُّ شَيْءٍ* جَاهِز.{*Tout* est prêt.}
 rien | nada | niente~nulla | nichts | nothing | لَا شَيْءَ
 Je ne veux *rien*, merci.{I want *nothing*, thank you.} | No quiero *nada*, gracias. | Non voglio *niente*, grazie. | Ich möchte *nichts*, danke.{Je ne voudrais *rien*, merci.} | *Nothing* for me, thank you.{*Rien* pour moi, merci.} | *لَا شَيْءَ*، شُكْرًا.{*Rien*, merci.}
 encore | más{plus, encore} | ancora | noch | !more | الْمَزِيدُ
-Tu veux *encore* du thé ? | ¿Quieres *más* té? | Vuoi *ancora* del tè? | Möchtest du *noch~mehr~noch mehr* Tee?{Tu voudrais *encore* du thé ?} | Do you want *more* tea? | هَلْ تُرِيدُ *الْمَزِيد*؟{Tu en veux *encore* ?}
+Tu veux *encore* du thé ? | ¿Quieres *más* té? | Vuoi *ancora* del tè? | Möchtest du *noch~noch etwas~mehr~noch mehr* Tee?{Tu voudrais *encore* du thé ?} | Do you want *more* tea? | هَلْ تُرِيدُ *الْمَزِيد*؟{Tu en veux *encore* ?}
 parfait | perfecto | perfetto | perfekt | perfect | مُمْتَازٌ
 C'est *parfait*, merci ! | Es *perfecto*, ¡gracias! | È *perfetto*, grazie! | Das ist *perfekt*, danke! | That is *perfect*, thank you! | هَذَا *مُمْتَاز~رَائِعٌ~مِثَالِيٌّ*، شُكْرًا!
 bien sûr | claro~por supuesto | certo~certamente | natürlich~klar | of course | طَبْعًا
-Oui, *bien sûr~évidemment~certainement~naturellement* ! | Sí, ¡*claro~claro que sí~desde luego*! | Sì, *certo~naturalmente~ovviamente*! | Ja, *natürlich~selbstverständlich~sicher*! | Yes, *of course~certainly~sure~naturally*! | نَعَم، *طَبْعًا~بِالطَّبْعِ~بِالتَّأْكِيدِ~أَكِيدٌ*!
+Oui, *bien sûr~évidemment~certainement~naturellement~bien entendu* ! | Sí, ¡*claro~claro que sí~desde luego~cómo no*! | Sì, *certo~naturalmente~ovviamente~sicuro~sicuramente*! | Ja, *natürlich~selbstverständlich~sicher~na klar~klar doch*! | Yes, *of course~certainly~sure~naturally~absolutely~definitely*! | نَعَم، *طَبْعًا~بِالطَّبْعِ~بِالتَّأْكِيدِ~أَكِيدٌ*!
 le client | el cliente | il cliente | der Kunde[die Kunden] | the customer | الزَّبُونُ[الزَّبَائِن]
-Le *client* attend. | El *cliente* espera. | Il *cliente* aspetta. | Der *Kunde~Gast* wartet. | The *customer~client* is waiting. | يَنْتَظِرُ *الزَّبُونُ* هُنَا.{Le *client* attend ici.}
+Le *client* attend. | El *cliente* espera. | Il *cliente* aspetta. | Der *Kunde~Gast* wartet. | The *customer~client* is waiting. | يَنْتَظِرُ *الزَّبُونُ~الْعَمِيلُ* هُنَا.{Le *client* attend ici.}
 ## Bon appétit ! | Enjoy your meal!
 bon appétit | buen provecho~que aproveche | buon appetito | guten Appetit | enjoy your meal | بِالْهَنَاءِ وَالشِّفَاء
-*Bon appétit* à tous ! | ¡*Buen provecho~Buen apetito* a todos! | *Buon appetito* a tutti! | *Guten Appetit*, alle zusammen! | *Enjoy your meal~Bon appetit*, everyone! | *بِالْهَنَاءِ وَالشِّفَاء* يَا أَصْدِقَاء!{*Bon appétit*, les amis !}
+*Bon appétit* à tous ! | ¡*Buen provecho~Buen apetito* a todos! | *Buon appetito* a tutti! | *Guten Appetit*, alle zusammen! | *Enjoy your meal~Bon appetit*, everyone! | *بِالْهَنَاءِ وَالشِّفَاءِ~شَهِيَّةً طَيِّبَةً* يَا أَصْدِقَاء!{*Bon appétit*, les amis !}
 à ta santé | salud{à ta santé, la santé} | salute{à ta santé, la santé} | zum Wohl~prost | cheers | فِي صِحَّتِكَ
-*À ta santé~Santé~À la tienne~À votre santé*, Karim ! | ¡*Salud~A tu salud*, Karim! | *Salute~Alla salute~Alla tua~Cin cin*, Karim! | *Zum Wohl~Auf dein Wohl~Prosit*, Karim! | *Cheers~To your health~Good health*, Karim! | *فِي صِحَّتِكَ* يَا كَرِيم!
+*À ta santé~Santé~À la tienne~À votre santé*, Karim ! | ¡*Salud~A tu salud~Chin chin*, Karim! | *Salute~Alla salute~Alla tua~Cin cin*, Karim! | *Zum Wohl~Auf dein Wohl~Prosit*, Karim! | *Cheers~To your health~Good health*, Karim! | *فِي صِحَّتِكَ~بِصِحَّتِكَ* يَا كَرِيم!
 le repas | la comida | il pasto | die Mahlzeit~das Essen[die Mahlzeiten] | the meal | الْوَجْبَةُ[الْوَجَبَات]
-C'est un bon *repas*. | Es una buena *comida*. | È un buon *pasto*. | Ich esse drei *Mahlzeiten* am Tag.{Je mange trois *repas* par jour.} | It is a good *meal*. | هَذِهِ *وَجْبَةٌ* لَذِيذَة.{C'est un *repas* délicieux.}
+C'est un bon *repas*. | Es una buena *comida*. | È un buon *pasto*. | Ich esse drei *Mahlzeiten* am Tag.{Je mange trois *repas* par jour.} | It is a good *meal*. | هَذِهِ *وَجْبَةٌ~أَكْلَةٌ* لَذِيذَة.{C'est un *repas* délicieux.}
 partager | compartir | condividere~dividere | teilen | share | تَقَاسَمَ[يَتَقَاسَمُ]
 On *partage* un dessert ? | ¿*Compartimos* un postre? | *Condividiamo~Dividiamo* un dolce? | *Teilen* wir eine Nachspeise? | Shall we *share~split* a dessert? | *نَتَقَاسَمُ~نَتَشَارَكُ* الْكَعْكَة.{Nous *partageons* le gâteau.}
 goûter | probar{goûter, essayer} | assaggiare | probieren{goûter, essayer} | taste | ذَاقَ[يَذُوقُ]
 Tu veux *goûter~essayer* ? | ¿Quieres *probar*? | Vuoi *assaggiare~provare*? | Möchtest du *probieren~kosten*?{Tu voudrais *goûter* ?} | Do you want to *taste~try* it? | هَلْ تُرِيدُ أَنْ *تَذُوقَ~تَتَذَوَّقَ~تُجَرِّبَ*؟
 adorer | encantar{adorer (plaire beaucoup)} | adorare | !lieben{adorer, aimer} | !love{love (adore)} | عَشِقَ[يَعْشَقُ]
-J'*adore~aime* le chocolat ! | ¡Me *encanta* el chocolate! | *Adoro~Amo* il cioccolato! | Ich *liebe* Schokolade! | I *love* chocolate! | *أَعْشَقُ~أُحِبُّ* الشُّوكُولَاتَة!
+J'*adore~aime* le chocolat ! | ¡Me *encanta* el chocolate! | *Adoro~Amo* il cioccolato! | Ich *liebe* Schokolade! | I *love~adore* chocolate! | *أَعْشَقُ~أُحِبُّ* الشُّوكُولَاتَة!
 recommander | recomendar | consigliare~raccomandare | empfehlen | recommend | نَصَحَ بِـ[يَنْصَحُ بِـ]
-Que *recommandez~conseillez*-vous ? | ¿Qué *recomienda~aconseja*? | Che cosa *consiglia~raccomanda~suggerisce*? | Was können Sie *empfehlen*?{Que pouvez-vous *recommander* ?} | What do you *recommend~suggest~advise*? | بِمَاذَا *تَنْصَحُ~تُوصِي*؟{Que *recommandes*-tu ?}
+Que *recommandez~conseillez*-vous ? | ¿Qué *recomienda~recomiendan~recomendáis~aconseja~aconsejan~aconsejáis~me recomienda~nos recomienda*? | Che cosa *consiglia~consigliate~raccomanda~raccomandate~suggerisce~suggerite~mi consiglia~ci consiglia*? | Was können Sie *empfehlen*?{Que pouvez-vous *recommander* ?} | What do you *recommend~suggest~advise*? | بِمَاذَا *تَنْصَحُ~تُوصِي*؟{Que *recommandes*-tu ?}
 la recette | la receta{la recette, l'ordonnance} | la ricetta{la recette, l'ordonnance} | das Rezept[die Rezepte] | the recipe | الْوَصْفَةُ[الْوَصَفَات]
 C'est la *recette* de ma grand-mère. | Es la *receta* de mi abuela. | È la *ricetta* di mia nonna. | Das ist das *Rezept* von meiner Oma. | It is my grandmother's *recipe*. | هَذِهِ *وَصْفَةُ* جَدَّتِي.
 meilleur | mejor{meilleur, mieux} | migliore | besser{meilleur, mieux} | better | أَفْضَلُ
-Ce café est *meilleur*. | Este café es *mejor*. | Questo caffè è *migliore*. | Dieser Kaffee ist *besser*. | This coffee is *better*. | هَذَا الْمَطْعَمُ *أَفْضَل~أَحْسَنُ*.{Ce restaurant est *meilleur*.}
+Ce café est *meilleur*. | Este café es *mejor*. | Questo caffè è *migliore~più buono~meglio*. | Dieser Kaffee ist *besser*. | This coffee is *better*. | هَذَا الْمَطْعَمُ *أَفْضَل~أَحْسَنُ*.{Ce restaurant est *meilleur*.}
 l'entrée | el entrante~el primer plato | l'antipasto | die Vorspeise[die Vorspeisen] | the starter | الْمُقَبِّلَاتُ
-Comme *entrée*, une salade. | De *entrante~primero~entrada*, una ensalada. | Come *antipasto*, un'insalata. | Als *Vorspeise* einen Salat, bitte.{Comme *entrée*, une salade, s'il vous plaît.} | As a *starter~first course*, a salad. | أُحِبُّ *الْمُقَبِّلَات*.{J'aime les *entrées*.}
+Comme *entrée~hors-d'œuvre*, une salade. | De *entrante~primero~entrada*, una ensalada. | Come *antipasto*, un'insalata. | Als *Vorspeise* einen Salat, bitte.{Comme *entrée*, une salade, s'il vous plaît.} | As a *starter~first course*, a salad. | أُحِبُّ *الْمُقَبِّلَات*.{J'aime les *entrées*.}

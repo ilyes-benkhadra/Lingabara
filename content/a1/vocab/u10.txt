@@ -7,7 +7,7 @@ Mon fils aime le *football~foot*. | A mi hijo le gusta el *fútbol*. | Mio figli
 nager | nadar | nuotare | schwimmen | swim | سَبَحَ[يَسْبَحُ]
 Tu sais *nager* ? | ¿Sabes *nadar*? | Sai *nuotare*? | Kannst du *schwimmen*? | Can you *swim*? | *أَسْبَحُ* فِي الْبَحْر.{Je *nage* dans la mer.}
 courir | correr | correre | laufen~rennen | run | رَكَضَ~جَرَى[يَرْكُضُ]
-J'aime *courir* dans le parc. | Me gusta *correr* en el parque. | Mi piace *correre* nel parco. | Ich möchte im Park *laufen~joggen*.{Je voudrais *courir* dans le parc.} | I like to *run* in the park. | *يَرْكُضُ~يَجْرِي* الْكَلْبُ بِسُرْعَة.{Le chien *court* vite.}
+J'aime *courir* dans le parc. | Me gusta *correr* en el parque. | Mi piace *correre* nel parco. | Ich möchte im Park *laufen~joggen*.{Je voudrais *courir* dans le parc.} | I like to *run~jog* in the park. | *يَرْكُضُ~يَجْرِي* الْكَلْبُ بِسُرْعَة.{Le chien *court* vite.}
 danser | bailar | ballare | tanzen | dance | رَقَصَ[يَرْقُصُ]
 Tu veux *danser* avec moi ? | ¿Quieres *bailar* conmigo? | Vuoi *ballare* con me? | Möchtest du mit mir *tanzen*?{Tu voudrais *danser* avec moi ?} | Do you want to *dance* with me? | هَلْ تُرِيدُ أَنْ *تَرْقُصَ*؟{Tu veux *danser* ?}
 chanter | cantar | cantare | singen | sing | غَنَّى[يُغَنِّي]
@@ -26,11 +26,11 @@ La *fête~soirée* commence ce soir. | La *fiesta* empieza esta noche. | La *fes
 inviter | invitar | invitare | einladen | invite | دَعَا[يَدْعُو]
 Je veux *inviter* mes amis. | Quiero *invitar* a mis amigos. | Voglio *invitare* i miei amici. | Ich will meine Freunde *einladen*. | I want to *invite* my friends. | *أَدْعُو* أَصْدِقَائِي إِلَى الْحَفْلَة.{J'*invite* mes amis à la fête.}
 sortir | !salir{sortir, partir} | uscire | ausgehen{sortir (s'amuser)} | go out | خَرَجَ[يَخْرُجُ]
-Tu veux *sortir* samedi ? | ¿Quieres *salir* el sábado? | Vuoi *uscire* sabato? | Willst du am Samstag *ausgehen*? | Do you want to *go out* on Saturday? | *أَخْرُجُ* مَعَ أَصْدِقَائِي.{Je *sors* avec mes amis.}
+Tu veux *sortir* samedi ? | ¿Quieres *salir* el sábado? | Vuoi *uscire* sabato? | Willst du am Samstag *ausgehen~weggehen*? | Do you want to *go out* on Saturday? | *أَخْرُجُ* مَعَ أَصْدِقَائِي.{Je *sors* avec mes amis.}
 rencontrer | conocer{rencontrer, connaître} | incontrare | treffen | meet | اِلْتَقَى بِـ[يَلْتَقِي بِـ]
-Je veux *rencontrer* des gens. | Quiero *conocer~encontrar* gente. | Voglio *incontrare~conoscere* gente. | Ich möchte Leute *treffen~kennenlernen*.{Je voudrais *rencontrer* des gens.} | I want to *meet* people. | *أَلْتَقِي بِأَصْدِقَائِي~أُقَابِلُ أَصْدِقَائِي* فِي الْمَقْهَى.{Je *rencontre mes amis* au café.}
+Je veux *rencontrer* des gens. | Quiero *conocer~encontrar* gente. | Voglio *incontrare~conoscere* gente. | Ich möchte Leute *treffen~kennenlernen*.{Je voudrais *rencontrer* des gens.} | I want to *meet* people. | *أَلْتَقِي بِأَصْدِقَائِي~أَلْتَقِي أَصْدِقَائِي~أُقَابِلُ أَصْدِقَائِي* فِي الْمَقْهَى.{Je *rencontre mes amis* au café.}
 le concert | el concierto | il concerto | das Konzert[die Konzerte] | the concert | الْحَفْلَةُ الْمُوسِيقِيَّةُ
-Le *concert* est gratuit. | El *concierto* es gratis. | Il *concerto* è gratis. | Das *Konzert* ist kostenlos. | The *concert* is free. | *الْحَفْلَةُ الْمُوسِيقِيَّةُ* مَجَّانِيَّة.
+Le *concert* est gratuit. | El *concierto* es gratis. | Il *concerto* è gratis. | Das *Konzert* ist kostenlos. | The *concert* is free. | *الْحَفْلَةُ الْمُوسِيقِيَّةُ~الْحَفْلَةُ* مَجَّانِيَّة.
 le théâtre | el teatro | il teatro | das Theater[die Theater] | the theatre~the theater | الْمَسْرَحُ[الْمَسَارِح]
 Nous allons au *théâtre* ce soir. | Vamos al *teatro* esta noche. | Andiamo a *teatro* stasera. | Wir gehen heute Abend ins *Theater*. | We are going to the *theatre* tonight. | نَذْهَبُ إِلَى *الْمَسْرَح*.{Nous allons au *théâtre*.}
 le cinéma | el cine | il cinema | das Kino[die Kinos] | the cinema | السِّينِمَا
@@ -38,12 +38,12 @@ On va au *cinéma* ? | ¿Vamos al *cine*? | Andiamo al *cinema*? | Gehen wir ins
 le film | la película | il film | der Film[die Filme] | the film~the movie | الْفِيلْمُ[الْأَفْلَام]
 J'ai vu un bon *film*. | He visto una buena *película*. | Ho visto un bel *film*. | Ich habe einen guten *Film* gesehen. | I saw a good *film*. | هَذَا *الْفِيلْمُ* طَوِيل.{Ce *film* est long.}
 d'accord | de acuerdo~vale | d'accordo~va bene | einverstanden~okay | all right~okay | حَسَنًا~مُوَافِق
-*D'accord~OK~Entendu~Ça marche*, à samedi ! | *De acuerdo~Está bien*, ¡hasta el sábado! | *D'accordo~Ok*, a sabato! | *Einverstanden~In Ordnung~Gut*, bis Samstag! | *All right~OK~Fine~Agreed*, see you on Saturday! | *حَسَنًا~اِتَّفَقْنَا~طَيِّبٌ*، إِلَى الْغَد!{*D'accord*, à demain !}
+*D'accord~OK~Okay~Entendu~Ça marche~Bien*, à samedi ! | *De acuerdo~Está bien~Muy bien~Ok*, ¡hasta el sábado! | *D'accordo~Ok~Bene*, a sabato! | *Einverstanden~In Ordnung~Gut~OK~Abgemacht*, bis Samstag! | *All right~OK~Fine~Agreed*, see you on Saturday! | *حَسَنًا~اِتَّفَقْنَا~طَيِّبٌ*، إِلَى الْغَد!{*D'accord*, à demain !}
 l'idée | la idea | l'idea | die Idee[die Ideen] | the idea | الْفِكْرَةُ[الْأَفْكَار]
 C'est une bonne *idée* ! | ¡Es una buena *idea*! | È una buona *idea*! | Das ist eine gute *Idee*! | That is a good *idea*! | هَذِهِ *فِكْرَةٌ* مُمْتَازَة!{C'est une excellente *idée* !}
 ## Rester en contact | Keeping in touch
 appeler | llamar | chiamare | anrufen | call | اِتَّصَلَ بِـ[يَتَّصِلُ بِـ]
-Tu peux m'*appeler* ce soir. | Puedes *llamarme* esta noche. | Puoi *chiamarmi* stasera. | Du kannst mich heute Abend *anrufen*. | You can *call~phone~ring* me tonight. | *أَتَّصِلُ بِأُمِّي* كُلَّ يَوْم.{J'*appelle ma mère* chaque jour.}
+Tu peux m'*appeler* ce soir. | Puedes *llamarme* esta noche. | Puoi *chiamarmi~telefonarmi* stasera. | Du kannst mich heute Abend *anrufen*. | You can *call~phone~ring* me tonight. | *أَتَّصِلُ بِأُمِّي* كُلَّ يَوْم.{J'*appelle ma mère* chaque jour.}
 envoyer | enviar~mandar | mandare~inviare | schicken~senden | send | أَرْسَلَ[يُرْسِلُ]
 Je veux *envoyer* une photo. | Quiero *enviar* una foto. | Voglio *mandare~spedire* una foto. | Ich will ein Foto *schicken*. | I want to *send* a photo. | *أُرْسِلُ~أَبْعَثُ* صُورَةً إِلَى صَدِيقِي.{J'*envoie* une photo à mon ami.}
 recevoir | recibir | ricevere | bekommen | receive~get | تَلَقَّى~اِسْتَقْبَلَ[يَتَلَقَّى]
@@ -55,41 +55,41 @@ J'aime *regarder* les photos.{I like to *look at* the photos.} | Me gusta *mirar
 le message | el mensaje | il messaggio | die Nachricht[die Nachrichten] | the message | الرِّسَالَةُ[الرَّسَائِل]
 J'ai reçu ton *message*. | He recibido tu *mensaje*. | Ho ricevuto il tuo *messaggio*. | Ich habe deine *Nachricht* bekommen. | I got your *message*. | *رِسَالَتُكَ* جَمِيلَة.{Ton *message* est beau.}
 le téléphone | el teléfono~el móvil | il telefono~il cellulare | das Handy~das Telefon[die Handys] | the phone~the telephone | الْهَاتِفُ[الْهَوَاتِف]
-Mon *téléphone~portable* ne marche pas. | Mi *teléfono~celular* no funciona. | Il mio *telefono* non funziona. | Mein *Handy* funktioniert nicht. | My *phone* doesn't work. | *هَاتِفِي~جَوَّالِي* جَدِيد.{Mon *téléphone* est nouveau.}
+Mon *téléphone~portable* ne marche pas. | Mi *teléfono~celular* no funciona. | Il mio *telefono* non funziona. | Mein *Handy* funktioniert nicht. | My *phone~mobile~mobile phone~cell phone* doesn't work. | *هَاتِفِي~جَوَّالِي~تِلِيفُونِي* جَدِيد.{Mon *téléphone* est nouveau.}
 internet | internet | internet | das Internet | the internet | الْإِنْتَرْنِت
-Je cherche un hôtel sur *internet*. | Busco un hotel en *internet*. | Cerco un albergo su *internet*. | Ich suche ein Hotel im *Internet*. | I am looking for a hotel on the *internet*. | أَبْحَثُ فِي *الْإِنْتَرْنِت*.{Je cherche sur *internet*.}
+Je cherche un hôtel sur *internet*. | Busco un hotel en *internet*. | Cerco un albergo su *internet*. | Ich suche ein Hotel im *Internet~Netz*. | I am looking for a hotel on the *internet*. | أَبْحَثُ فِي *الْإِنْتَرْنِت*.{Je cherche sur *internet*.}
 le journal | el periódico | il giornale | die Zeitung[die Zeitungen] | the newspaper | الْجَرِيدَةُ[الْجَرَائِد]
-Mon oncle lit le *journal*. | Mi tío lee el *periódico*. | Mio zio legge il *giornale~quotidiano*. | Mein Onkel liest die *Zeitung*. | My uncle reads the *newspaper~paper*. | يَقْرَأُ عَمِّي *الْجَرِيدَة~الصَّحِيفَةَ*.
+Mon oncle lit le *journal*. | Mi tío lee el *periódico~diario*. | Mio zio legge il *giornale~quotidiano*. | Mein Onkel liest die *Zeitung*. | My uncle reads the *newspaper~paper*. | يَقْرَأُ عَمِّي *الْجَرِيدَة~الصَّحِيفَةَ*.
 le mot de passe | la contraseña | la password | das Passwort[die Passwörter] | the password | كَلِمَةُ الْمُرُورِ
-J'ai oublié mon *mot de passe*. | He olvidado mi *contraseña*. | Ho dimenticato la *password*. | Ich habe mein *Passwort* vergessen. | I forgot my *password*. | مَا *كَلِمَةُ الْمُرُور~كَلِمَةُ السِّرِّ*؟{Quel est le *mot de passe* ?}
+J'ai oublié mon *mot de passe*. | He olvidado mi *contraseña~clave*. | Ho dimenticato la *password*. | Ich habe mein *Passwort* vergessen. | I forgot my *password*. | مَا *كَلِمَةُ الْمُرُور~كَلِمَةُ السِّرِّ*؟{Quel est le *mot de passe* ?}
 ## Donner mon avis | Giving my opinion
 penser | pensar~creer | pensare | denken~glauben | think | ظَنَّ[يَظُنُّ]
-Je *pense~crois* que oui. | *Pienso~Creo* que sí. | *Penso~Credo* di sì. | Ich *denke~glaube* ja. | I *think* so. | *أَظُنُّ~أَعْتَقِدُ* أَنَّهُ فِي الْبَيْت.{Je *pense* qu'il est à la maison.}
+Je *pense~crois* que oui. | *Pienso~Creo~Me parece* que sí. | *Penso~Credo~Mi sembra~Mi pare* di sì. | Ich *denke~glaube* ja. | I *think* so. | *أَظُنُّ~أَعْتَقِدُ* أَنَّهُ فِي الْبَيْت.{Je *pense* qu'il est à la maison.}
 détester | odiar | odiare~detestare | hassen | hate | كَرِهَ[يَكْرَهُ]
 Je *déteste~hais* attendre. | *Odio~Detesto* esperar. | *Odio~Detesto* aspettare. | Ich *hasse* Warten. | I *hate~detest* waiting. | *أَكْرَهُ* الِانْتِظَار.
 intéressant | interesante | interessante | interessant | interesting | مُثِيرٌ لِلِاهْتِمَامِ
-Ce livre est *intéressant*. | Este libro es *interesante*. | Questo libro è *interessante*. | Dieses Buch ist *interessant*. | This book is *interesting*. | الْكِتَابُ *مُثِيرٌ لِلِاهْتِمَام*.{Le livre est *intéressant*.}
+Ce livre est *intéressant*. | Este libro es *interesante*. | Questo libro è *interessante*. | Dieses Buch ist *interessant*. | This book is *interesting*. | الْكِتَابُ *مُثِيرٌ لِلِاهْتِمَام~شَيِّقٌ~مُشَوِّقٌ*.{Le livre est *intéressant*.}
 ennuyeux | aburrido | noioso | langweilig | boring | مُمِلٌّ
 Le film est *ennuyeux*. | La película es *aburrida*. | Il film è *noioso*. | Der Film ist *langweilig*. | The film is *boring~dull*. | الْفِيلْمُ *مُمِلّ*.
 vrai | verdadero | vero | wahr | true | صَحِيحٌ
 C'est une histoire *vraie*. | Es una historia *verdadera~real~cierta*. | È una storia *vera*. | Das ist nicht *wahr~richtig*.{Ce n'est pas *vrai*.} | It is a *true~real* story. | هَذَا *صَحِيح~حَقِيقِيٌّ*.{C'est *vrai*.}
 faux | falso | falso | falsch | false~wrong | خَاطِئٌ
-Cette réponse est *fausse*. | Esta respuesta es *falsa~incorrecta~equivocada*. | Questa risposta è *falsa~sbagliata*. | Diese Antwort ist *falsch*. | This answer is *false~incorrect*. | الْجَوَابُ *خَاطِئ~خَطَأٌ~غَلَطٌ*.{La réponse est *fausse*.}
+Cette réponse est *fausse~incorrecte~inexacte*. | Esta respuesta es *falsa~incorrecta~equivocada~errónea*. | Questa risposta è *falsa~sbagliata~errata~scorretta*. | Diese Antwort ist *falsch*. | This answer is *false~incorrect*. | الْجَوَابُ *خَاطِئ~خَطَأٌ~غَلَطٌ*.{La réponse est *fausse*.}
 pourquoi | por qué | !perché{pourquoi, parce que} | warum | why | لِمَاذَا
-*Pourquoi* est-il là ? | ¿*Por qué* está aquí?{*Pourquoi* est-il ici ?} | *Perché* è qui?{*Pourquoi* est-il ici ?} | *Warum~Wieso~Weshalb* ist er hier?{*Pourquoi* est-il ici ?} | *Why* is he here?{*Pourquoi* est-il ici ?} | *لِمَاذَا* هُوَ هُنَا؟{*Pourquoi* est-il ici ?}
+*Pourquoi* est-il là ? | ¿*Por qué* está aquí?{*Pourquoi* est-il ici ?} | *Perché~Come mai* è qui?{*Pourquoi* est-il ici ?} | *Warum~Wieso~Weshalb* ist er hier?{*Pourquoi* est-il ici ?} | *Why* is he here?{*Pourquoi* est-il ici ?} | *لِمَاذَا~لِمَ* هُوَ هُنَا؟{*Pourquoi* est-il ici ?}
 parce que | porque | perché{parce que, pourquoi} | weil | because | لِأَنَّ
-Je dors *parce que~car* je suis fatigué. | Duermo *porque* estoy cansado. | Dormo *perché* sono stanco. | Ich schlafe, *weil~da* ich müde bin. | I sleep *because~as~since* I am tired. | أَنَامُ *لِأَنَّنِي* تَعْبَان.
+Je dors *parce que~car~puisque* je suis fatigué. | Duermo *porque~ya que* estoy cansado. | Dormo *perché~poiché~dato che* sono stanco. | Ich schlafe, *weil~da* ich müde bin. | I sleep *because~as~since* I am tired. | أَنَامُ *لِأَنَّنِي~لِأَنِّي* تَعْبَان.
 peut-être | quizás~quizá~tal vez | forse | vielleicht | maybe~perhaps | رُبَّمَا
-*Peut-être* demain. | *Quizás* mañana. | *Forse~Può darsi~Magari* domani. | *Vielleicht~Möglicherweise* morgen. | *Maybe* tomorrow. | *رُبَّمَا* غَدًا.
+*Peut-être* demain. | *Quizás~A lo mejor~Puede ser* mañana. | *Forse~Può darsi~Magari* domani. | *Vielleicht~Möglicherweise* morgen. | *Maybe* tomorrow. | *رُبَّمَا~مِنَ الْمُمْكِنِ* غَدًا.
 dommage | qué pena~qué lástima | peccato~che peccato | schade | what a pity~what a shame | يَا لَلْأَسَفِ
-*Dommage~Quel dommage~C'est dommage*, je ne peux pas. | *Qué pena~Lástima*, no puedo. | *Peccato*, non posso. | *Schade*, ich kann nicht. | *What a pity*, I can't. | *يَا لَلْأَسَفِ~لِلْأَسَفِ~مَعَ الْأَسَفِ*، أَنَا مَشْغُول.{*Dommage*, je suis occupé.}
+*Dommage~Quel dommage~C'est dommage*, je ne peux pas. | *Qué pena~Lástima~Es una pena~Es una lástima*, no puedo. | *Peccato*, non posso. | *Schade~Wie schade*, ich kann nicht. | *What a pity~That's a pity~That's a shame~It's a pity~It's a shame~Too bad~Pity~Shame*, I can't. | *يَا لَلْأَسَفِ~لِلْأَسَفِ~مَعَ الْأَسَفِ*، أَنَا مَشْغُول.{*Dommage*, je suis occupé.}
 ## Le week-end | The weekend
 le week-end | el fin de semana | il fine settimana~il weekend | das Wochenende[die Wochenenden] | the weekend | عُطْلَةُ نِهَايَةِ الْأُسْبُوعِ
-Bon *week-end* ! | ¡Buen *fin de semana*! | Buon *fine settimana*! | Schönes *Wochenende*! | Have a good *weekend*! | *عُطْلَةُ نِهَايَةِ الْأُسْبُوعِ* قَصِيرَة.{Le *week-end* est court.}
+Bon *week-end* ! | ¡Buen *fin de semana*! | Buon *fine settimana*! | Schönes *Wochenende*! | Have a good *weekend*! | *عُطْلَةُ نِهَايَةِ الْأُسْبُوعِ~نِهَايَةُ الْأُسْبُوعِ~عُطْلَةُ الْأُسْبُوعِ~الْعُطْلَةُ* قَصِيرَة.{Le *week-end* est court.}
 le temps libre | el tiempo libre | il tempo libero | die Freizeit | the free time | وَقْتُ الْفَرَاغِ
-Que fais-tu pendant ton *temps libre* ? | ¿Qué haces en tu *tiempo libre*? | Che cosa fai nel *tempo libero*? | Was machst du in deiner *Freizeit*? | What do you do in your *free time~spare time~leisure time*? | مَاذَا تَفْعَلُ فِي *وَقْتِ الْفَرَاغ*؟
+Que fais-tu pendant ton *temps libre* ? | ¿Qué haces en tu *tiempo libre*? | Che cosa fai nel *tempo libero*? | Was machst du in deiner *Freizeit*? | What do you do in your *free time~spare time~leisure time*? | مَاذَا تَفْعَلُ فِي *وَقْتِ الْفَرَاغ~وَقْتِ فَرَاغِكَ~أَوْقَاتِ الْفَرَاغِ*؟
 se promener | pasear~dar un paseo | passeggiare~fare una passeggiata | spazieren gehen | go for a walk | تَنَزَّهَ[يَتَنَزَّهُ]
-Nous allons nous *promener~balader*.{We are going to *go for a walk*.} | Vamos a *pasear*. | Andiamo a *passeggiare*. | Wir möchten *spazieren gehen~einen Spaziergang machen*.{Nous voudrions nous *promener*.} | Let's *go for a walk~take a walk*.{Allons nous *promener*.} | *نَتَنَزَّهُ~نَتَمَشَّى* فِي الْحَدِيقَة.{Nous nous *promenons* dans le jardin.}
+Nous allons nous *promener~balader*.{We are going to *go for a walk*.} | Vamos a *pasear~dar una vuelta*. | Andiamo a *passeggiare~fare un giro*. | Wir möchten *spazieren gehen~einen Spaziergang machen*.{Nous voudrions nous *promener*.} | Let's *go for a walk~take a walk*.{Allons nous *promener*.} | *نَتَنَزَّهُ~نَتَمَشَّى* فِي الْحَدِيقَة.{Nous nous *promenons* dans le jardin.}
 se reposer | descansar | riposarsi | sich ausruhen | rest | اِسْتَرَاحَ[يَسْتَرِيحُ]
 Tu dois te *reposer*. | Tienes que *descansar*. | Devi *riposarti*. | Er muss *sich ausruhen~sich erholen*.{Il doit *se reposer*.} | You must *rest~relax~take a rest*. | *أَسْتَرِيحُ~أَرْتَاحُ* فِي الْبَيْت.{Je me *repose* à la maison.}
 rester | quedarse | restare~rimanere | bleiben | stay | بَقِيَ[يَبْقَى]

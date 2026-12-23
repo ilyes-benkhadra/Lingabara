@@ -8,9 +8,9 @@ T| au, eau | "oh" | aussi, eau
 T| on, an, en, in | through the nose, no "n" | non, enfant
 T| ch | "sh" | chat
 Final consonants are usually silent: *salut*, *Paris*, *beaucoup*.
-! The letter **h** is never pronounced: "hôtel" sounds like "otel".
+! On its own, the letter **h** is silent: "hôtel" sounds like "otel".
 E *Bonjour*, Sara. = Hello, Sara.
-E Au *revoir*! = Goodbye!
+E Au *revoir* ! = Goodbye!
 E *Merci* beaucoup. = Thank you very much.
 Q B___jour ! = Hello! > on / an / in
 Q Au rev___r ! = Goodbye! > oi / ua / wa
@@ -132,7 +132,7 @@ T| our | notre frère | notre sœur | nos parents
 T| your (vous) | votre frère | votre sœur | vos parents
 T| their | leur frère | leur sœur | leurs parents
 So **son frère** can mean "his brother" or "her brother".
-! Before a vowel, use **mon, ton, son** even for a feminine word: "**mon** amie".
+! Before a vowel or a silent h, use **mon, ton, son** even for a feminine word: "**mon** amie".
 E *Ma* mère s'appelle Nora. = My mother's name is Nora.
 E Où sont *tes* parents ? = Where are your parents?
 E Karim aime *sa* femme. = Karim loves his wife.
@@ -164,7 +164,7 @@ Q ___ famille est grande. = The family is big. > La / Le / L'
 Q J'ai ___ oncle à Paris. = I have an uncle in Paris. > un / une / l'
 Q ___ homme est vieux. = The man is old. > L' / Le / La
 ## Adjectives agree
-An adjective changes with the noun. Add **-e** for the feminine and **-s** for the plural.
+An adjective changes with the noun. Usually, add **-e** for the feminine and **-s** for the plural.
 T| | Singular | Plural
 T| Masculine | petit | petits
 T| Feminine | petite | petites
@@ -210,21 +210,21 @@ T| le chat, la fille | les chats, les filles
 T| un livre, une clé | des livres, des clés
 T| un gâteau | des gâteaux
 T| un journal | des journaux
-Words in **-eau** and **-eu** take **-x**. Most words in **-al** become **-aux**. Words in -s, -x, -z don't change.
-! French always needs an article: "I have friends" is "J'ai **des** amis".
+Words in **-eau** and most in **-eu** take **-x**. Most words in **-al** become **-aux**. Words in -s, -x, -z don't change.
+! Where English says just "friends", French usually needs a small word: "I have friends" is "J'ai **des** amis".
 E J'ai *des* amis. = I have friends.
 E *Les* enfants jouent. = The children are playing.
 E Il y a deux *journaux*. = There are two newspapers.
 Q J'ai deux ___. [chat] = I have two cats. > chats / chat / chates
 Q ___ enfants sont ici. = The children are here. > Les / Le / Des les
-Q J'ai ___ amis à Rome. = I have friends in Rome. > des / les un / un
+Q J'ai ___ amis à Rome. = I have friends in Rome. > des / de l' / un
 Q Il y a trois ___. [gâteau] = There are three cakes. > gâteaux / gâteaus / gâteau
 Q J'ai cinq ___. [clé] = I have five keys. > clés / clé / cléx
 Q Je lis deux ___. [journal] = I read two newspapers. > journaux / journals / journal
 Q ___ filles sont grandes. = The girls are tall. > Les / La / Le
 Q Elle a deux ___. [frère] = She has two brothers. > frères / frère / frèrs
 ## Numbers up to a hundred
-Up to 60 it's regular. After that, French does sums.
+The tens have their own names up to 60. After that, French does sums.
 T| 21 | vingt et un | 71 | soixante et onze
 T| 22 | vingt-deux | 80 | quatre-vingts
 T| 31 | trente et un | 81 | quatre-vingt-un
@@ -244,7 +244,7 @@ Q 16 : ___. = sixteen > seize / six / soixante
 Q 45 : ___-cinq. = forty-five > quarante / quatre / quatorze
 Q 100 : ___. = a hundred > cent / mille / cents
 ## Days: lundi, le lundi
-Use the day alone for one time, and **le** + day for every week.
+Use the day alone for one time, and **le** + day for every week or with a date: "le lundi 3 mai".
 T| lundi | on Monday (this Monday)
 T| le lundi | on Mondays
 T| ce week-end | this weekend
@@ -263,7 +263,7 @@ Q Mon cours est ___. = My lesson is on Wednesday. > mercredi / en mercredi / à 
 Q ___, c'est samedi. = Tomorrow is Saturday. > Demain / Hier / Aujourd'hui
 Q Je dors beaucoup le ___. = I sleep a lot at weekends. > week-end / semaine / weekends
 ## Telling the time
-Always start with **il est** and say **heure(s)**.
+Start with **il est** and say **heure(s)**, except with **midi** and **minuit**.
 T| 1:00 | Il est une heure.
 T| 3:15 | Il est trois heures et quart.
 T| 4:30 | Il est quatre heures et demie.
@@ -277,7 +277,7 @@ E Il est sept heures *et demie*. = It's half past seven.
 E Le cours commence *à* neuf heures. = The lesson starts at nine.
 Q Quelle ___ est-il ? = What time is it? > heure / temps / heures
 Q Il est cinq ___. = It's five o'clock. > heures / heure / horloge
-Q ___ est midi. = It's noon. > Il / C' / Elle
+Q ___ est midi. = It's noon. > Il / On / Elle
 Q Il est deux heures et ___. [2:30] = It's half past two. > demie / quart / moitié
 Q Il est trois heures et ___. [3:15] = It's quarter past three. > quart / demie / quinzaine
 Q Il est dix heures ___ le quart. [9:45] = It's quarter to ten. > moins / et / avant
@@ -302,7 +302,7 @@ Q C'est le ___ mars. [2] = It's 2 March. > deux / deuxième / second
 Q ___ est ton anniversaire ? = When is your birthday? > Quand / Où / Quel
 Q Quelle est la ___ ? = What's the date? > date / jour / mois
 Q Les vacances commencent ___ juillet. = The holidays start in July. > en / au / sur
-Q Nous sommes en ___ 2026. = We are in the year 2026. > l'an / année / le
+Q Nous sommes ___ 2026. = It's 2026. > en / à / sur
 ## There is, there are: il y a
 **Il y a** never changes, for one thing or for many.
 T| Il y a un jardin. | There is a garden.
@@ -321,7 +321,7 @@ Q ___ y a deux lits. = There are two beds. > Il / Ils / C'
 Q Est-ce qu'il ___ un miroir ? = Is there a mirror? > y a / a y / est
 Q Il n'y a pas ___ chaises. = There aren't any chairs. > de / des / les
 Q Il ___ pas de clé. = There isn't a key. > n'y a / y a ne / n'a y
-Q Il y a ___ gens dans le jardin. = There are people in the garden. > des / les un / de
+Q Il y a ___ gens dans le jardin. = There are people in the garden. > des / une / de
 ## Where things are: dans, sur, sous
 T| dans | in | dans la cuisine
 T| sur | on | sur la table
@@ -380,11 +380,11 @@ Q ___ mur est blanc. = This wall is white. > Ce / Cet / Cette
 Q ___ appartement est grand. = This flat is big. > Cet / Ce / Cette
 Q ___ clés sont à moi. = These keys are mine. > Ces / Ce / Cette
 Q ___ ma cuisine. = This is my kitchen. > C'est / Cette / Ce
-Q ___ mes livres. = These are my books. > Ce sont / C'est / Ces sont
+Q ___ mes livres. = These are my books. > Ce sont / Cette est / Ces sont
 Q J'aime ___ lampe. = I like this lamp. > cette / ce / ces
 Q ___ gens sont gentils. = These people are nice. > Ces / Cet / Ce
 ## Verbs in -ir and -re
-After -er verbs, two more regular families.
+After -er verbs, two more regular families. Some common verbs don't follow them: partir, venir, prendre.
 T| | finir | attendre
 T| je | finis | attends
 T| tu | finis | attends
@@ -401,7 +401,7 @@ Q Je ___ mon livre. [finir] = I'm finishing my book. > finis / finit / fini
 Q Elle ___ le bus. [attendre] = She is waiting for the bus. > attend / attends / attende
 Q Nous ___ une couleur. [choisir] = We are choosing a colour. > choisissons / choisons / choisissez
 Q Ils ___ leur maison. [vendre] = They are selling their house. > vendent / vendont / vend
-Q J'___ la porte. [ouvrir] = I open the door. > ouvre / ouvris / ouvrit
+Q J'___ la porte. [ouvrir] = I open the door. > ouvre / ouvres / ouvrit
 Q Vous ___ à la question. [répondre] = You answer the question. > répondez / répondissez / répondent
 Q Tu ___ à midi. [finir] = You finish at noon. > finis / finit / finisses
 Q Ils ___ la grande chambre. [choisir] = They choose the big bedroom. > choisissent / choisent / choisit
@@ -428,7 +428,7 @@ Q Ils ___ le bus. [prendre] = They take the bus. > prennent / prendent / prend
 Q Il ___ une pomme. [manger] = He is eating an apple. > mange / manges / mangent
 Q Nous ___ une salade. [prendre] = We are having a salad. > prenons / prendons / prenez
 ## Some: du, de la, de l', des
-French can't leave the noun alone. For an amount you don't count, use the **partitive**.
+French rarely leaves a noun alone. For an amount you don't count, use the **partitive**.
 T| Masculine | du pain | (some) bread
 T| Feminine | de la viande | (some) meat
 T| Before a vowel | de l'eau | (some) water
@@ -453,7 +453,7 @@ T| J'aime bien | I like
 T| Je n'aime pas | I don't like
 T| Je déteste | I hate
 T| Je préfère | I prefer
-Add **le, la, les** + noun, or a verb in the infinitive: "J'aime **le** chocolat", "J'aime **cuisiner**".
+For things in general, add **le, la, les** + noun. For an activity, add the infinitive: "J'aime **le** chocolat", "J'aime **cuisiner**".
 ! With people, "je t'aime" means "I love you". "Je t'aime **bien**" only means "I like you".
 E J'*aime* les fruits. = I like fruit.
 E Elle *adore* cuisiner. = She loves cooking.
@@ -472,14 +472,14 @@ T| Je mange. | Je ne mange pas.
 T| J'aime le thé. | Je n'aime pas le thé.
 T| Je bois du café. | Je ne bois pas de café.
 T| J'ai un chat. | Je n'ai pas de chat.
-After a negative, **du, de la, un, une, des** become **de**. But le, la, les don't change.
+After a negative, **du, de la, de l', un, une, des** become **de** (or **d'**), but not after être: "Ce n'est pas **un** problème". Le, la, les never change.
 ! In conversation, people often drop "ne": "Je mange pas". Write it, though.
 E Je *ne* mange *pas* de viande. = I don't eat meat.
 E Elle *n'*aime *pas* le fromage. = She doesn't like cheese.
 E Nous *n'avons pas* de lait. = We don't have any milk.
 Q Je ___ bois pas de café. = I don't drink coffee. > ne / n' / pas
 Q Je n'aime ___ le poisson. = I don't like fish. > pas / ne / non
-Q Il ne mange pas ___ viande. = He doesn't eat meat. > de / de la / la
+Q Il ne mange pas ___ viande. = He doesn't eat meat. > de / de la / du
 Q Je ___ aime pas les œufs. = I don't like eggs. > n' / ne / pas
 Q Nous n'avons pas ___ pain. = We don't have any bread. > de / du / le
 Q Ce ___ bon. = It isn't good. > n'est pas / est ne pas / ne pas est
@@ -658,18 +658,18 @@ Q Adam est plus grand ___ Karim. = Adam is taller than Karim. > que / de / comme
 Q Cette robe est ___ chère que l'autre. [+] = This dress is more expensive than the other one. > plus / aussi / moins
 Q Le bus est ___ cher que le train. [-] = The bus is cheaper than the train. > moins / plus / aussi
 Q Elle est ___ grande que moi. [=] = She is as tall as me. > aussi / autant / plus
-Q Ce pain est ___. [bon] = This bread is better. > meilleur / plus bon / mieux
+Q Ce pain est ___. [bon] = This bread is better. > meilleur / plus bon / plus bien
 Q Cette jupe est plus ___. [petit] = This skirt is smaller. > petite / petit / petites
 Q Sara cuisine ___ que moi. [bien] = Sara cooks better than me. > mieux / meilleur / plus bien
 Q Le marché est ___ cher que le supermarché. [=] = The market is as expensive as the supermarket. > aussi / même / comme
 ## It, him, her, them: le, la, les
-The pronoun goes **before** the verb.
+The pronoun goes **before** the verb, except in an order: "Prends-**le** !"
 T| Tu prends le sac ? | Oui, je le prends.
 T| Tu prends la robe ? | Oui, je la prends.
 T| Tu prends l'écharpe ? | Oui, je la prends.
 T| Tu prends les chaussures ? | Oui, je les prends.
 Before a vowel, le and la become **l'**: "Je **l'**aime". In the negative: "Je **ne le** prends **pas**".
-With two verbs, it goes before the second one: "Je veux **l'**essayer".
+If a verb in the infinitive follows, it goes before that one: "Je veux **l'**essayer".
 ! The order is the opposite of English: "I see **him**" is "Je **le** vois".
 E Cette robe est belle, je *la* prends. = This dress is beautiful, I'll take it.
 E Je peux *l'*essayer ? = Can I try it on?
@@ -683,7 +683,7 @@ Q Je veux ___. [try on, it] = I want to try it on. > l'essayer / essayer le / le
 Q La robe ? Je ne ___ veux pas. = The dress? I don't want it. > la / le / pas la
 Q Mes clés ? Je ___ cherche. = My keys? I'm looking for them. > les / la / le
 ## Quantities: un kilo de
-Measure + **de** + noun. No other article.
+Measure + **de** + noun, with no other article. But for a part of one thing: "la moitié **du** pain".
 T| un kilo de pommes | a kilo of apples
 T| une bouteille d'eau | a bottle of water
 T| un paquet de riz | a packet of rice
@@ -724,7 +724,7 @@ Q Ils ___ au cinéma. [aller] = They're going to the cinema. > vont / va / allen
 Q Je vais ___ gare. = I'm going to the station. > à la / au / à l'
 Q Elle va ___ le médecin. = She's going to the doctor's. > chez / au / à
 ## Giving directions: the imperative
-Take the present tense and drop the pronoun.
+Take the present tense and drop the pronoun. Two common exceptions: **être** (sois, soyez) and **avoir** (aie, ayez).
 T| tu | Tourne à gauche !
 T| vous | Tournez à gauche !
 T| nous (let's) | Tournons à gauche !
@@ -756,21 +756,21 @@ T| prendre le train | to take the train
 E Je vais au travail *en* bus. = I go to work by bus.
 E Nous y allons *à pied*. = We go there on foot.
 E Le train *part* à huit heures. = The train leaves at eight.
-Q Je vais à Paris ___ train. = I go to Paris by train. > en / par le / sur
+Q Je vais à Paris ___ train. = I go to Paris by train. > en / à / sur
 Q Elle va à l'école ___ pied. = She goes to school on foot. > à / en / sur
 Q Nous voyageons ___ avion. = We travel by plane. > en / à / dans
 Q Le bus ___ à midi. [partir] = The bus leaves at noon. > part / pars / parte
 Q J'___ vais en métro. = I go there by underground. > y / en / là
 Q Il ___ le taxi. [prendre] = He takes the taxi. > prend / prends / prenne
 Q Je ___ à neuf heures. [partir] = I leave at nine. > pars / part / partis
-Q Elle vient ___ vélo. = She comes by bike. > à / par / sur
+Q Elle vient ___ vélo. = She comes by bike. > à / dans / chez
 ## First, next, last: premier, prochain, dernier
 T| premier, première | first
 T| deuxième | second
 T| troisième | third
 T| prochain, prochaine | next
 T| dernier, dernière | last
-To make an ordinal, add **-ième** to the number: deux, deux**ième** ; quatre, quatr**ième** ; neuf, neuv**ième**.
+To make an ordinal, add **-ième** to the number: deux, deux**ième** ; quatre, quatr**ième** ; cinq, cinqu**ième** ; neuf, neuv**ième**.
 Ordinals go **before** the noun: la **deuxième** rue.
 ! "Next week" is "la semaine **prochaine**" (after the noun). "The next train" is "le **prochain** train" (before it).
 E Prenez la *première* rue à droite. = Take the first street on the right.
@@ -820,12 +820,12 @@ E Elle *s'habille*. = She gets dressed.
 E Nous *nous lavons*. = We wash.
 Q Je ___ réveille à six heures. = I wake up at six. > me / se / m'
 Q Tu ___ lèves tôt. = You get up early. > te / se / tu
-Q Il ___ lave. = He washes. > se / le / s'
-Q Elle ___ habille. = She gets dressed. > s' / se / l'
+Q Il ___ lave. = He washes. > se / soi / s'
+Q Elle ___ habille. = She gets dressed. > s' / se / soi
 Q Nous ___ levons à huit heures. = We get up at eight. > nous / se / vous
 Q Vous ___ couchez tard. = You go to bed late. > vous / se / te
 Q Je ne ___ lève pas tôt. = I don't get up early. > me / pas / se
-Q Ils ___ réveillent. = They wake up. > se / les / leur
+Q Ils ___ réveillent. = They wake up. > se / s' / leur
 ## Saying your job
 No article after **être** + job: "Je suis professeur".
 T| Man | Woman
@@ -870,7 +870,7 @@ Q Il ne ___ pas cette ville. = He doesn't know this city. > connaît / sait / co
 Q Ils ___ cuisiner. = They can cook. > savent / connaissent / sait
 Q Je ne ___ pas pourquoi. = I don't know why. > sais / connais / sait
 ## How often: toujours, jamais
-The adverb goes **after** the verb.
+**Toujours**, **souvent** and **jamais** go right **after** the verb. **Parfois** and longer phrases can also open the sentence: "**Parfois**, je lis".
 T| toujours | always | Je mange toujours ici.
 T| souvent | often | Elle lit souvent.
 T| parfois | sometimes | Il travaille parfois le soir.
@@ -887,7 +887,7 @@ Q Nous travaillons tous ___ jours. = We work every day. > les / des / le
 Q Je nage une ___ par semaine. = I swim once a week. > fois / temps / jour
 Q Elle ___ mange jamais de viande. = She never eats meat. > ne / pas / n'
 Q Je ___ de la musique. = I often listen to music. > écoute souvent / souvent écoute / écouter souvent
-Q J'y vais deux fois ___ mois. = I go there twice a month. > par / le / en
+Q J'y vais deux fois ___ mois. = I go there twice a month. > par / à / en
 Q ___, je travaille le soir. [sometimes] = Sometimes I work in the evening. > Parfois~Quelquefois~Des fois~De temps en temps / Jamais / Toujours
 ## In the middle of: être en train de
 French has no "-ing" tense. The present covers "I work" and "I'm working".
@@ -951,7 +951,7 @@ Q Elle va ___ Karim. [inviter] = She's going to invite Karim. > inviter / invite
 Q Ça te ___ de venir ? = Do you fancy coming? > dit / dis / fait
 Q Ils ___ chanter. [aller] = They're going to sing. > vont / va / allons
 ## To me, to him: me, te, lui, leur
-For "to someone", the pronoun goes before the verb.
+For "to someone", the pronoun goes before the verb, but after it in an order: "Réponds-**moi** !"
 T| me, m' | to me | Il me parle.
 T| te, t' | to you | Je t'écris.
 T| lui | to him, to her | Je lui réponds.
@@ -1018,7 +1018,7 @@ T| J'ai mal au dos. | My back hurts. (à + le)
 T| J'ai mal à l'oreille. | My ear hurts.
 T| J'ai mal aux dents. | My teeth hurt. (à + les)
 Also with avoir: avoir **de la fièvre**, avoir **un rhume**.
-! For your own body, French uses the article: "Je me lave **les** mains" (I wash my hands).
+! When you do something to your own body, French uses the article: "Je me lave **les** mains" (I wash my hands).
 E J'*ai mal à la* tête. = I have a headache.
 E Il *a mal au* ventre. = He has a stomach ache.
 E Elle se lave *les* mains. = She washes her hands.
@@ -1027,7 +1027,7 @@ Q Il a mal ___ dos. = His back hurts. > au / à la / son
 Q Nous avons mal ___ pieds. = Our feet hurt. > aux / au / à les
 Q Elle ___ mal à la gorge. = She has a sore throat. > a / est / fait
 Q J'ai mal ___ oreille. = My ear hurts. > à l' / au / à la
-Q J'ai ___ fièvre. = I have a fever. > de la / la / une de
+Q J'ai ___ fièvre. = I have a fever. > de la / du / une de
 Q Je me lave ___ mains. = I wash my hands. > les / mes les / des
 Q Tu as mal ___ dents ? = Do your teeth hurt? > aux / au / à la
 ## Giving advice: tu devrais
@@ -1067,7 +1067,7 @@ Q Marchez ___. [lent] = Walk slowly. > lentement / lent / lente
 Q Elle va ___. = She is unwell. > mal / mauvais / mauvaise
 Q C'est une ___ idée. = It's a good idea. > bonne / bon / bien
 Q Il respire ___. [facile] = He breathes easily. > facilement / facile / facilment
-Q Ce médicament est ___. [bon, more] = This medicine is better. > meilleur / mieux / plus bon
+Q Ce médicament est ___. [bon, more] = This medicine is better. > meilleur / plus bien / plus bon
 ## Asking for help: pouvez-vous, pourriez-vous
 T| Aidez-moi ! | Help me!
 T| Pouvez-vous m'aider ? | Can you help me?
@@ -1092,11 +1092,11 @@ Q Vous pouvez ___ ici. [attendre] = You can wait here. > attendre / attendez / a
 T| depuis | it is still true | Je suis malade depuis lundi.
 T| pendant | for, a finished length | J'ai dormi pendant dix heures.
 T| il y a | ago | Il est tombé il y a deux jours.
-With **depuis**, French uses the **present**: "J'habite ici depuis un an" (I **have lived** here for a year).
+With **depuis**, for something still going on, French uses the **present**: "J'habite ici depuis un an" (I **have lived** here for a year).
 To ask: "**Depuis quand** ?", "**Depuis combien de temps** ?"
 ! **Il y a** has two meanings: "there is" and "ago". The time after it tells you which.
 E Je suis malade *depuis* deux jours. = I've been ill for two days.
-E L'accident était *il y a* une semaine. = The accident was a week ago.
+E C'était *il y a* une semaine. = It was a week ago.
 E *Depuis quand* avez-vous mal ? = How long has it hurt?
 Q J'ai de la fièvre ___ hier. = I've had a fever since yesterday. > depuis / il y a / pendant
 Q Il est tombé ___ trois jours. = He fell three days ago. > il y a / depuis / pour
@@ -1115,7 +1115,7 @@ T| Il neige. | It's snowing.
 T| Il fait vingt degrés. | It's twenty degrees.
 To ask: "**Quel temps fait-il ?**"
 Seasons: **en** été, **en** automne, **en** hiver, but **au** printemps.
-! The weather takes **il fait**. A person takes **avoir**: "J'ai froid" (I'm cold).
+! Hot or cold weather takes **il fait**. A person who is hot or cold takes **avoir**: "J'ai froid" (I'm cold).
 E Aujourd'hui, *il fait* froid. = It's cold today.
 E *Il y a* du vent. = It's windy.
 E *Il pleut* en avril. = It rains in April.
@@ -1140,7 +1140,7 @@ E C'est *la plus belle* plage. = It's the most beautiful beach.
 E Juillet est le mois *le plus* chaud. = July is the hottest month.
 E C'est *le meilleur* hôtel. = It's the best hotel.
 Q C'est la ___ belle île. = It's the most beautiful island. > plus / meilleure / plus la
-Q Août est le mois ___ plus chaud. = August is the hottest month. > le / la / les
+Q Février est le mois ___ plus court. = February is the shortest month. > le / la / les
 Q C'est le ___ restaurant. [bon] = It's the best restaurant. > meilleur / plus bon / mieux
 Q C'est la plus grande forêt ___ pays. = It's the biggest forest in the country. > du / dans le / en
 Q C'est le voyage le ___ cher. [-] = It's the least expensive trip. > moins / plus / peu
@@ -1164,9 +1164,9 @@ Q Je vais ___ Italie. = I'm going to Italy. > en / à / au
 Q Elle habite ___ Maroc. = She lives in Morocco. > au / en / à la
 Q Nous allons ___ États-Unis. = We're going to the United States. > aux / en / au
 Q Ils sont ___ Rome. = They're in Rome. > à / en / au
-Q En été, je vais ___ mer. = In summer I go to the seaside. > à la / au / en
+Q En été, je vais ___ mer. = In summer I go to the seaside. > à la / au / à l'
 Q Il vient ___ Maroc. = He comes from Morocco. > du / de / de la
-Q Nous partons ___ montagne. = We're off to the mountains. > à la / en / au
+Q Nous partons ___ montagne. = We're off to the mountains. > à la / au / aux
 Q Je voudrais aller ___ Portugal. = I'd like to go to Portugal. > au / en / à
 ## The past with avoir: j'ai visité
 **Avoir** in the present + past participle.
@@ -1198,15 +1198,15 @@ T| rester | nous sommes restés
 T| tomber | elle est tombée
 Reflexive verbs use être too: "Je me **suis** levé".
 For descriptions in the past, use **c'était** and **il y avait**: "C'était beau", "Il y avait du soleil".
-! The extra -e and -s are silent, except in writing they matter: "elle est allé**e**".
+! You don't hear the extra -e and -s in these verbs, but you must write them: "elle est allé**e**".
 E Je *suis allé* à la mer. = I went to the seaside.
 E Elle *est partie* hier. = She left yesterday.
 E *C'était* incroyable ! = It was incredible!
 Q Je ___ allé à Rome. = I went to Rome. > suis / ai / vais
 Q Sara est ___ hier. [arriver] = Sara arrived yesterday. > arrivée / arrivé / arriver
 Q Ils sont ___ en avion. [partir] = They left by plane. > partis / parti / partir
-Q ___ super ! = It was great! > C'était / C'est été / Il était
-Q Nous ___ restés deux jours. = We stayed for two days. > sommes / avons / étions
+Q ___ super ! = It was great! > C'était / C'est été / Ça est
+Q Nous ___ restés deux jours. = We stayed for two days. > sommes / avons / sont
 Q Lina est ___ avec moi. [venir] = Lina came with me. > venue / venu / venir
 Q Il y ___ beaucoup de touristes. = There were a lot of tourists. > avait / a eu été / était
 Q Il ___ tombé. = He fell. > est / a / s'est

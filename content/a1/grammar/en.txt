@@ -1,11 +1,11 @@
 ## Lire et prononcer l'anglais
-L'anglais ne s'écrit pas comme il se prononce. Ces repères aident tout de suite.
+L'anglais ne s'écrit pas comme il se prononce. Ces repères aident tout de suite, mais chacun a des exceptions : « l**i**ve » (habiter) se dit avec un i court, « br**ea**d » avec un « è ».
 T| On écrit | On dit | Exemple
 T| th | la langue entre les dents | thank you
-T| h | on souffle, on l'entend | hello
-T| ee, ea | « i » long | see, please
+T| h | on souffle, on l'entend presque toujours | hello
+T| ee, ea | « i » long, le plus souvent | see, please
 T| oo | « ou » | food, good
-T| i + consonne + e | « aï » | nice, my name
+T| i + consonne + e | « aï », le plus souvent | nice, five
 T| igh | « aï » | good night
 ! Pour chaque mot nouveau, écoute avant de lire. Le bouton haut-parleur est là pour ça.
 E *Thank* you! = Merci !
@@ -100,13 +100,13 @@ Pour l'âge, on utilise **be** : « I **am** ten years old ».
 E I *have* a brother. = J'ai un frère.
 E She *has* two children. = Elle a deux enfants.
 E My father *is* forty. = Mon père a quarante ans.
-Q I ___ a sister. [have] = J'ai une sœur. > have / has / am
-Q He ___ three children. [have] = Il a trois enfants. > has / have / haves
-Q We ___ a cat. [have] = Nous avons un chat. > have / has / are
+Q I ___ a sister. [have] = J'ai une sœur. > have~have got / has / am
+Q He ___ three children. [have] = Il a trois enfants. > has~has got / have / haves
+Q We ___ a cat. [have] = Nous avons un chat. > have~have got / has / are
 Q I ___ twenty years old. = J'ai vingt ans. > am / have / has
-Q My parents ___ a dog. [have] = Mes parents ont un chien. > have / has / is
+Q My parents ___ a dog. [have] = Mes parents ont un chien. > have~have got / has / is
 Q How old ___ you? = Quel âge as-tu ? > are / have / is
-Q Lina ___ a big family. [have] = Lina a une grande famille. > has / have / is
+Q Lina ___ a big family. [have] = Lina a une grande famille. > has~has got / have / is
 Q My grandmother ___ eighty. = Ma grand-mère a quatre-vingts ans. > is / has / have
 ## Les possessifs : my, your, his, her
 T| my | mon, ma, mes
@@ -146,7 +146,7 @@ Q ___ woman is tall. = La femme est grande. > The / A the / An
 Q It's ___ animal. = C'est un animal. > an / a / the a
 Q This is ___ girl. = C'est une fille. > a / an / a the
 Q ___ children are here. = Les enfants sont ici. > The / A / An
-Q I wait ___ hour. = J'attends une heure. > an / a / the an
+Q It takes ___ hour. = Ça prend une heure. > an / a / the an
 Q She has ___ young daughter. = Elle a une fille encore petite. > a / an / the a
 ## Les adjectifs : jamais de -s
 L'adjectif anglais ne change jamais. Il se place **avant** le nom ou après **be**.
@@ -187,7 +187,7 @@ Q Why ___ you sad? = Pourquoi es-tu triste ? > are / have / is
 Q The children ___ hot. = Les enfants ont chaud. > are / have / is
 Q You ___ right. = Tu as raison. > are / have / has
 ## Le pluriel des noms
-On ajoute **-s**. Après s, x, ch, sh, on ajoute **-es**. Consonne + y devient **-ies**.
+On ajoute **-s**. Après s, x, ch, sh, on ajoute **-es**, comme dans tomato**es** et potato**es**. Consonne + y devient **-ies**.
 T| Un | Plusieurs
 T| a book | two books
 T| a watch | two watches
@@ -203,13 +203,13 @@ E *People* are happy. = Les gens sont contents.
 Q I have three ___. [cat] = J'ai trois chats. > cats / cat / cates
 Q She has two ___. [child] = Elle a deux enfants. > children / childs / childrens
 Q Five ___ are here. [man] = Cinq hommes sont ici. > men / mans / mens
-Q There are ten ___. [person] = Il y a dix personnes. > people / persones / peoples
+Q There are ten ___. [person] = Il y a dix personnes. > people~persons / persones / peoples
 Q My two ___ are small. [baby] = Mes deux bébés sont petits. > babies / babys / babyes
 Q I know six ___. [woman] = Je connais six femmes. > women / womans / womens
 Q She has four ___. [brother] = Elle a quatre frères. > brothers / brother / brotheres
 Q We have two ___. [family] = Nous avons deux familles. > families / familys / family
 ## Compter jusqu'à cent
-De 13 à 19, la fin est **-teen**. Les dizaines finissent par **-ty**. On met un trait d'union entre les deux.
+De 13 à 19, la fin est **-teen**. Les dizaines finissent par **-ty**. On met un trait d'union entre la dizaine et l'unité : twenty-one.
 T| 13 | thirteen | 30 | thirty
 T| 14 | fourteen | 40 | forty
 T| 15 | fifteen | 50 | fifty
@@ -218,16 +218,16 @@ T| 21 | twenty-one | 100 | a hundred
 E I'm *twenty-one*. = J'ai vingt et un ans.
 E It costs *fifty* euros. = Ça coûte cinquante euros.
 E She is *thirteen*. = Elle a treize ans.
-Q 40 : ___. = quarante > forty / fourty / fourteen
-Q 15 : ___. = quinze > fifteen / fifty / fiveteen
-Q 23 : ___-three. = vingt-trois > twenty / twelve / twenteen
-Q 30 : ___. = trente > thirty / thirteen / threety
-Q 80 : ___. = quatre-vingts > eighty / eighteen / eightty
-Q 100 : a ___. = cent > hundred / hundreds / thousand
-Q 12 : ___. = douze > twelve / twenty / twelfth
-Q 55 : fifty-___. = cinquante-cinq > five / fifth / fifteen
+Q 40: ___. = quarante > forty / fourty / fourteen
+Q 15: ___. = quinze > fifteen / fifty / fiveteen
+Q 23: ___-three. = vingt-trois > twenty / twelve / twenteen
+Q 30: ___. = trente > thirty / thirteen / threety
+Q 80: ___. = quatre-vingts > eighty / eighteen / eightty
+Q 100: a ___. = cent > hundred / hundreds / thousand
+Q 12: ___. = douze > twelve / twenty / twelfth
+Q 55: fifty-___. = cinquante-cinq > five / fifth / fifteen
 ## Les jours : on Monday
-Avec un jour, on utilise **on**. Pour une habitude, on ajoute **-s** au jour.
+Avec un jour, on utilise **on**. Pour une habitude, on ajoute souvent **-s** au jour.
 T| on Monday | lundi
 T| on Mondays | le lundi, tous les lundis
 T| at the weekend, on the weekend | le week-end
@@ -260,12 +260,12 @@ Q What ___ is it? = Quelle heure est-il ? > time / hour / o'clock
 Q ___ five o'clock. = Il est cinq heures. > It's / Its / He's
 Q The party starts ___ eight. = La fête commence à huit heures. > at / on / in
 Q It's half ___ two. [2:30] = Il est deux heures et demie. > past / to / and
-Q It's quarter ___ six. [5:45] = Il est six heures moins le quart. > to~till / past / less
+Q It's quarter ___ six. [5:45] = Il est six heures moins le quart. > to~till~of / past / less
 Q It's quarter ___ one. [1:15] = Il est une heure et quart. > past~after / to / and
 Q I eat at seven ___. = Je mange à sept heures. > o'clock / hours / clock
 Q It's ___ past ten. [10:20] = Il est dix heures vingt. > twenty / twelve / quarter
 ## Donner une date
-On utilise les nombres ordinaux : first, second, third, puis **-th**.
+On utilise les nombres ordinaux : first, second, third, puis **-th**. On retrouve les trois premiers après une dizaine : twenty-**first**.
 T| 1st | the first | 5th | the fifth
 T| 2nd | the second | 12th | the twelfth
 T| 3rd | the third | 20th | the twentieth
@@ -284,7 +284,7 @@ Q Today is the ___ of May. [5] = Aujourd'hui, c'est le 5 mai. > fifth~5th / five
 Q ___ is your birthday? = Quand est ton anniversaire ? > When / Where / What
 Q I was born ___ 2001. = Je suis né en 2001. > in / on / at
 ## Il y a : there is, there are
-**There is** avec un singulier, **there are** avec un pluriel.
+**There is** avec un singulier ou ce qui ne se compte pas (milk, water), **there are** avec un pluriel.
 T| There is a garden. | Il y a un jardin.
 T| There are three bedrooms. | Il y a trois chambres.
 T| There isn't a lift. | Il n'y a pas d'ascenseur.
@@ -341,10 +341,10 @@ Q We are ___ home. = Nous sommes à la maison. > at / in / to
 Q The garden is ___ the house. = Le jardin est derrière la maison. > behind / under / between
 Q The lamp is ___ the bed and the window. = La lampe est entre le lit et la fenêtre. > between / behind / next
 ## Dire non : don't, doesn't
-Pour nier un verbe, on met **don't** ou **doesn't** devant. Le verbe reste à la forme de base.
+Pour nier presque tous les verbes, on met **don't** ou **doesn't** devant. Le verbe reste à la forme de base.
 T| I, you, we, they | don't know
 T| he, she, it | doesn't know
-Avec **be**, on ajoute seulement **not** : I'm not, he isn't, they aren't.
+Avec **be** et **can**, on ajoute seulement **not** : I'm not, he isn't, they aren't, I can't.
 ! Le **-s** passe sur doe**s** : « She doesn't **live** », jamais « She doesn't lives ».
 E I *don't* understand. = Je ne comprends pas.
 E She *doesn't live* here. = Elle n'habite pas ici.
@@ -362,7 +362,7 @@ T| Do | I, you, we, they | Do you live here?
 T| Does | he, she, it | Does she have a key?
 T| Mot interrogatif | en tête | Where do you live?
 Réponses courtes : « Yes, I do. », « No, she doesn't. »
-Avec **be**, on inverse simplement : « **Are you** ready? »
+Avec **be** et **can**, on inverse simplement : « **Are you** ready? », « **Can you** come? ».
 ! Le verbe garde sa forme de base après does : « Does he **have**…? », jamais « Does he has ».
 E *Do* you *have* a key? = Tu as une clé ?
 E *Does* he *live* here? = Il habite ici ?
@@ -395,7 +395,7 @@ Q I don't eat ___ meat. = Je ne mange pas de viande. > any / some / a
 Q I'd like a ___ of cake. = Je voudrais un morceau de gâteau. > piece / some / any
 Q There are ___ eggs. = Il y a des œufs. > some / any / an
 ## Dire ce qu'on aime : like, love
-Après **like, love, hate**, le verbe suivant prend souvent **-ing**.
+Après **like, love, hate**, le verbe suivant prend souvent **-ing** ; on peut aussi dire « I like **to** cook ».
 T| I love chocolate. | J'adore le chocolat.
 T| I like cooking. | J'aime cuisiner.
 T| I don't like fish. | Je n'aime pas le poisson.
@@ -405,7 +405,7 @@ En général, on ne met **pas de « the »** : « I like cheese » (j'aime le fr
 E I *like* fruit. = J'aime les fruits.
 E She *doesn't like* cheese. = Elle n'aime pas le fromage.
 E We *love cooking*. = Nous adorons cuisiner.
-Q I like ___. = J'aime le fromage. > cheese / the cheese / a cheese
+Q I like ___. = J'aime le fromage (en général). > cheese / the cheese / a cheese
 Q He ___ fish. [like] = Il aime le poisson. > likes / like / liking
 Q I love ___. [cook] = J'adore cuisiner. > cooking~to cook / cook / cooks
 Q They ___ like eggs. = Ils n'aiment pas les œufs. > don't / doesn't / aren't
@@ -436,7 +436,8 @@ L'ordre est fixe : **sujet + verbe + complément**, puis le lieu, puis le moment
 T| Sujet | Verbe | Complément | Où, quand
 T| I | drink | coffee | in the morning.
 T| She | eats | an apple | at home every day.
-On ne sépare jamais le verbe et son complément.
+On ne sépare jamais le verbe et son complément. Le moment peut aussi passer en tête : « In the evening I read ».
+**Always**, **often** et **never** se placent avant le verbe : « I **always** drink coffee ».
 ! « J'aime beaucoup le thé » : « I like tea **a lot** », jamais « I like a lot tea ».
 E I eat *bread* in the morning. = Je mange du pain le matin.
 E She drinks *tea* every day. = Elle boit du thé tous les jours.
@@ -473,9 +474,9 @@ T| I'd like a coffee. | Je voudrais un café.
 T| Can I have the bill? | Je peux avoir l'addition ?
 T| Would you like a dessert? | Voulez-vous un dessert ?
 T| I'd like to pay. | Je voudrais payer.
-**I'd like** = I would like. Devant un verbe, on ajoute **to**.
+**I'd like** = I would like. Devant un verbe, on ajoute **to**. Au café, « a coffee » ou « a tea » veut dire une tasse.
 ! « I want » est correct mais sec. Ajoute « please » à la fin : « A tea, **please** ».
-E *I'd like* a soup, please. = Je voudrais une soupe, s'il vous plaît.
+E *I'd like* the soup, please. = Je voudrais la soupe, s'il vous plaît.
 E *Can I have* the menu? = Je peux avoir la carte ?
 E *Would you like* a drink? = Vous voulez une boisson ?
 Q I'd ___ a coffee, please. = Je voudrais un café, s'il vous plaît. > like / likes / want like
@@ -530,7 +531,7 @@ T| | Phrase positive | Négation, question
 T| Une chose | something | anything
 T| Une personne | someone | anyone
 T| Un lieu | somewhere | anywhere
-**Nothing** (rien) et **nobody** (personne) sont déjà négatifs : pas de « not » avec eux.
+**Nothing** (rien) et **nobody** (personne) sont déjà négatifs : pas de « not » avec eux. Pour proposer, on garde **something** : « Do you want something to drink? ».
 ! « Je ne veux rien » : « I don't want **anything** » ou « I want **nothing** », jamais les deux négations ensemble.
 E I want *something* to drink. = Je veux quelque chose à boire.
 E I don't want *anything*. = Je ne veux rien.
@@ -548,7 +549,7 @@ T| I like tea. Me too. | J'aime le thé. Moi aussi.
 T| I don't like tea. Me neither. | Je n'aime pas le thé. Moi non plus.
 T| I also like coffee. | J'aime aussi le café.
 T| I like coffee too. | J'aime aussi le café.
-**Also** se place avant le verbe, **too** à la fin de la phrase.
+**Also** se place avant le verbe, mais après **be** (« It is **also** good »). **Too** va à la fin de la phrase.
 **And**, **or**, **but** relient deux idées : tea **or** coffee?
 ! « Avec » **with**, « sans » **without** : « a coffee **without** sugar ».
 E Me *too*! = Moi aussi !
@@ -568,7 +569,7 @@ T| How much is this shirt? | Combien coûte cette chemise ?
 T| How much are these shoes? | Combien coûtent ces chaussures ?
 T| It's ten pounds. | Ça coûte dix livres.
 On accorde **is** ou **are** avec la chose.
-! « How **much** » demande un prix. « How **many** » demande un nombre : « How many shops? »
+! « How **much** » demande un prix, ou une quantité qui ne se compte pas (how much sugar). « How **many** » demande un nombre : « How many shops? »
 E *How much is* this dress? = Combien coûte cette robe ?
 E *How much are* these trousers? = Combien coûte ce pantalon ?
 E *It's* twenty euros. = C'est vingt euros.
@@ -621,7 +622,7 @@ Q She is as tall ___ me. = Elle est aussi grande que moi. > as / than / like
 Q English is ___ than German. [easy] = L'anglais est plus facile que l'allemand. > easier / easyer / more easy
 Q This one is ___. [cheap] = Celui-ci est moins cher. > cheaper / more cheap / cheapest
 ## Mine, yours, et le 's de possession
-Pour dire « de » avec une personne, on ajoute **'s** : « Sara**'s** bag » (le sac de Sara).
+Pour dire « de » avec une personne, on ajoute **'s** : « Sara**'s** bag » (le sac de Sara). Après un pluriel en -s, seulement l'apostrophe : « my parents**'** house ».
 T| my bag | mine | le mien
 T| your bag | yours | le tien
 T| his, her bag | his, hers | le sien
@@ -647,7 +648,7 @@ T| two bottles of water | deux bouteilles d'eau
 T| a packet of rice | un paquet de riz
 T| half a kilo of cheese | un demi-kilo de fromage
 T| a pair of shoes | une paire de chaussures
-**Enough** veut dire « assez » : enough money, big enough.
+**Enough** (assez) se place avant un nom, mais après un adjectif : enough money, big enough.
 ! La mesure prend un -s au pluriel : two kilo**s**, three bottle**s**.
 E Two *kilos of* potatoes, please. = Deux kilos de pommes de terre, s'il vous plaît.
 E *Half a* kilo of tomatoes. = Un demi-kilo de tomates.
@@ -703,7 +704,7 @@ T| on foot | à pied
 T| take the bus | prendre le bus
 T| get on, get off | monter, descendre
 Après **by**, pas d'article : « by train ».
-Pour la durée : « It **takes** ten minutes » (ça prend dix minutes).
+Pour la durée : « It **takes** ten minutes » (ça prend dix minutes). Pour une voiture ou un taxi, « monter, descendre » se dit **get in, get out**.
 ! « Aller à pied » se dit souvent d'un seul mot : « I **walk** to school ».
 E I go to work *by* bus. = Je vais au travail en bus.
 E We go *on foot*. = Nous y allons à pied.
@@ -761,7 +762,7 @@ T| s'habiller | get dressed | She gets dressed.
 T| se réveiller | wake up | We wake up early.
 T| se coucher | go to bed | He goes to bed.
 Les moments : **in the** morning, **in the** afternoon, **in the** evening, **at** night.
-! « Prendre » se dit **have** pour les repas et la douche : have breakfast, have a shower.
+! « Prendre » se dit **have** pour les repas : have breakfast. Pour la douche, on dit « have a shower » ou « take a shower ».
 E I *get up* at seven. = Je me lève à sept heures.
 E She *has* a shower. = Elle prend une douche.
 E We work *in the* morning. = Nous travaillons le matin.
@@ -774,13 +775,13 @@ Q They ___ a shower. [have] = Ils prennent une douche. > have / has / are
 Q We go to ___ at eleven. = Nous nous couchons à onze heures. > bed / the bed / sleep us
 Q When do you wake ___? = Quand te réveilles-tu ? > up / you / on
 ## Dire son métier : I'm a nurse
-Devant un métier, l'anglais met **a** ou **an**, contrairement au français.
+Devant un métier au singulier, l'anglais met **a** ou **an**, contrairement au français.
 T| I'm a teacher. | Je suis professeur.
 T| She's an engineer. | Elle est ingénieure.
 T| They are nurses. | Ils sont infirmiers.
 T| What do you do? | Que faites-vous dans la vie ?
 **Work as**, **work in**, **work for** : I work **as** a cook, **in** a hospital, **for** a company.
-! Le même mot sert pour un homme et une femme : a teacher, a doctor, a nurse.
+! Le même mot sert presque toujours pour un homme et une femme : a teacher, a doctor, a nurse.
 E I'm *a* student. = Je suis étudiant.
 E She is *an* engineer. = Elle est ingénieure.
 E What *do* you *do*? = Quel est votre métier ?
@@ -812,7 +813,7 @@ Q ___ you read this word? = Tu sais lire ce mot ? > Can / Know / Are
 Q We ___ this city well. = Nous connaissons bien cette ville. > know / can / knows
 Q They ___ know my name. = Ils ne connaissent pas mon nom. > don't / aren't / doesn't
 ## Dire à quelle fréquence : always, never
-L'adverbe se place **avant le verbe**, mais **après be**.
+L'adverbe se place **avant le verbe**, mais **après be**. **Sometimes** et **often** peuvent aussi aller en fin de phrase, et **sometimes** au début.
 T| always | toujours | I always eat here.
 T| often | souvent | She often walks.
 T| sometimes | parfois | We sometimes cook.
@@ -854,7 +855,7 @@ Q ___ you reading? = Tu es en train de lire ? > Are / Do / Is
 T| play | jeux et ballons, instruments | play football, play **the** guitar
 T| do | autres activités | do yoga, do sport
 T| go + -ing | activités dehors | go swimming, go running
-**Play the** + instrument, mais **play** + sport sans article.
+**Play the** + instrument (on entend aussi « play guitar »), mais **play** + sport sans article.
 ! « Je joue de la guitare » : « I play **the** guitar ». « Je joue au football » : « I play football ».
 E I *play the* guitar. = Je joue de la guitare.
 E We *go swimming*. = Nous allons nager.
@@ -873,6 +874,7 @@ T| I'm going to dance. | Je vais danser.
 T| He's going to call. | Il va appeler.
 T| We aren't going to come. | Nous n'allons pas venir.
 T| Are you going to go out? | Tu vas sortir ?
+**Will** sert aussi pour le futur : « Tomorrow I **will** be in Paris ».
 Pour proposer : **Let's** go! **Shall we** dance? **Would you like to** come?
 ! N'oublie pas **be** : « I**'m** going to eat », jamais « I going to eat ».
 E I'm *going to* see a film. = Je vais voir un film.
@@ -950,7 +952,7 @@ T| My feet hurt. | J'ai mal aux pieds.
 T| I have a headache. | J'ai mal à la tête.
 T| I have a stomach ache. | J'ai mal au ventre.
 T| I have a cold, a fever. | J'ai un rhume, de la fièvre.
-**Hurt** prend un -s au singulier : my arm hurt**s**, my legs hurt.
+**Hurt** prend un -s au singulier : my arm hurt**s**, my legs hurt. Deux pluriels à retenir : foot, **feet** ; tooth, **teeth**.
 ! Pour le corps, l'anglais utilise le possessif : « I wash **my** hands » (je me lave les mains).
 E My back *hurts*. = J'ai mal au dos.
 E My teeth *hurt*. = J'ai mal aux dents.
@@ -969,7 +971,7 @@ T| You should rest. | Tu devrais te reposer.
 T| He should see a doctor. | Il devrait voir un médecin.
 T| You shouldn't smoke. | Tu ne devrais pas fumer.
 T| What should I do? | Qu'est-ce que je devrais faire ?
-! **Must** est un ordre, **should** est un conseil.
+! **Must** est une obligation, **should** est un conseil.
 E You *should* sleep more. = Tu devrais dormir plus.
 E She *shouldn't* work today. = Elle ne devrait pas travailler aujourd'hui.
 E *Should I* call the doctor? = Je devrais appeler le médecin ?
@@ -982,7 +984,7 @@ Q ___ we call an ambulance? = On devrait appeler une ambulance ? > Should / Do s
 Q She ___ walk more. = Elle devrait marcher plus. > should / must to / shoulds
 Q You shouldn't ___ so late. [eat] = Tu ne devrais pas manger si tard. > eat / eating / eats
 ## Good ou well : les adverbes en -ly
-L'adjectif décrit une chose, l'adverbe décrit une action. On forme souvent l'adverbe avec **-ly**.
+L'adjectif décrit une chose, l'adverbe décrit une action. On forme souvent l'adverbe avec **-ly**. Après **be** et **feel**, on garde l'adjectif : « I feel **good** ».
 T| Adjectif | Adverbe
 T| slow | slowly
 T| quick | quickly
@@ -1001,7 +1003,7 @@ Q They work ___. [hard] = Ils travaillent dur. > hard / hardly / harder
 Q Come ___! [quick] = Venez vite ! > quickly~quick / quickness / quicky
 Q I feel ___ today. [plus bien] = Je me sens mieux aujourd'hui. > better / gooder / more well
 Q You drive too ___. [fast] = Tu conduis trop vite. > fast / fastly / faster
-Q He breathes ___. [easy] = Il respire facilement. > easily / easy / easyly
+Q He learns ___. [easy] = Il apprend facilement. > easily / easy / easyly
 ## Demander et permettre : can, could, may
 T| Could you help me? | Pourriez-vous m'aider ?
 T| Can I sit here? | Je peux m'asseoir ici ?
@@ -1025,7 +1027,7 @@ Q Yes, of ___! = Oui, bien sûr ! > course / sure / coarse
 T| for | une durée | for two days
 T| since | un point de départ | since Monday
 T| ago | il y a | two days ago
-Pour une situation qui dure encore, on utilise **have been** :
+Pour une situation qui dure encore, on utilise **have been** (**has been** avec he, she, it).
 T| I have been ill for two days. | Je suis malade depuis deux jours.
 T| I have been here since Monday. | Je suis ici depuis lundi.
 Forme courte : I**'ve** been, she**'s** been.
@@ -1042,7 +1044,7 @@ Q We slept ___ eight hours. = Nous avons dormi pendant huit heures. > for / sinc
 Q How long have you ___ ill? = Depuis combien de temps êtes-vous malade ? > been / be / are
 Q It was a year ___. = C'était il y a un an. > ago / for / since
 ## Le temps qu'il fait : it's sunny
-Le temps se dit avec **it** + be.
+Le temps se dit avec **it** : it + be, ou un verbe comme « it rains ».
 T| It's sunny, windy, cloudy. | Il y a du soleil, du vent, des nuages.
 T| It's hot, cold, warm. | Il fait chaud, froid, bon.
 T| It's raining. It's snowing. | Il pleut. Il neige.
@@ -1138,7 +1140,7 @@ Q It ___ beautiful. [be] = C'était beau. > was / were / is been
 Q We ___ happy. [be] = Nous étions heureux. > were / was / are
 Q I ___ to Spain. [go] = Je suis allé en Espagne. > went / goed / go
 Q She ___ the sea. [see] = Elle a vu la mer. > saw / seed / sees
-Q They ___ a dream. [have] = Ils ont eu un rêve. > had / haved / have
+Q They ___ a dream. [have] = Ils ont fait un rêve. > had / haved / have
 Q I ___ a present. [buy] = J'ai acheté un cadeau. > bought / buyed / buy
 Q Did you ___ the train? [take] = Tu as pris le train ? > take / took / taken
 Q Where ___ you yesterday? [be] = Où étais-tu hier ? > were / was / did

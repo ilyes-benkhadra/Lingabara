@@ -36,7 +36,7 @@ La *neige* est blanche. | La *nieve* es blanca. | La *neve* è bianca. | Der *Sc
 le vent | el viento | il vento | der Wind[die Winde] | the wind | الرِّيحُ[الرِّيَاح]
 Le *vent* est fort. | El *viento* es fuerte. | Il *vento* è forte. | Der *Wind* ist stark. | The *wind* is strong. | *الرِّيحُ~الرِّيَاحُ* قَوِيَّة.
 le nuage | la nube | la nuvola | die Wolke[die Wolken] | the cloud | الْغَيْمَةُ[الْغُيُوم]
-Il y a un *nuage* dans le ciel. | Hay una *nube* en el cielo. | C'è una *nuvola* in cielo. | Am Himmel ist eine *Wolke*. | There is a *cloud* in the sky. | فِي السَّمَاءِ *غَيْمَة~سَحَابَةٌ*.
+Il y a un *nuage* dans le ciel. | Hay una *nube* en el cielo. | C'è una *nuvola* in cielo. | Am Himmel ist eine *Wolke*. | There is a *cloud* in the sky. | فِي السَّمَاءِ *غَيْمَة~سَحَابَةٌ~غَيْمٌ*.
 le parapluie | el paraguas | l'ombrello | der Regenschirm[die Regenschirme] | the umbrella | الْمِظَلَّةُ[الْمِظَلَّات]
 Prends un *parapluie* ! | ¡Lleva un *paraguas*! | Prendi un *ombrello*! | Nimm einen *Regenschirm~Schirm* mit! | Take an *umbrella*! | خُذِ *الْمِظَلَّةَ~الشَّمْسِيَّةَ* مَعَكَ!{Prends le *parapluie* avec toi !}
 le ciel | el cielo | il cielo | der Himmel | the sky | السَّمَاءُ
@@ -47,13 +47,13 @@ la saison | !la estación | la stagione | die Jahreszeit[die Jahreszeiten] | the
 C'est ma *saison* préférée. | Es mi *estación* favorita. | È la mia *stagione* preferita. | Das ist meine liebste *Jahreszeit*. | It is my favourite *season*. | هَذَا *فَصْلٌ* جَمِيل.{C'est une belle *saison*.}
 ## Quelle saison, quel lieu ? | Seasons and places
 le printemps | la primavera | la primavera | der Frühling | the spring | الرَّبِيعُ
-Au *printemps*, tout est vert. | En *primavera* todo está verde. | In *primavera* tutto è verde. | Im *Frühling~Frühjahr* ist alles grün. | In *spring* everything is green. | أُحِبُّ *الرَّبِيع*.{J'aime le *printemps*.}
+Au *printemps*, tout est vert. | En *primavera* todo está verde. | In *primavera* tutto è verde. | Im *Frühling~Frühjahr* ist alles grün. | In *spring~the spring* everything is green. | أُحِبُّ *الرَّبِيع*.{J'aime le *printemps*.}
 l'été | el verano | l'estate | der Sommer | the summer | الصَّيْفُ
-En *été*, nous allons à la plage. | En *verano* vamos a la playa. | In *estate* andiamo in spiaggia. | Im *Sommer* gehen wir an den Strand. | In *summer* we go to the beach. | *الصَّيْفُ* حَارّ.{L'*été* est chaud.}
+En *été*, nous allons à la plage. | En *verano* vamos a la playa. | In *estate* andiamo in spiaggia. | Im *Sommer* gehen wir an den Strand. | In *summer~the summer* we go to the beach. | *الصَّيْفُ* حَارّ.{L'*été* est chaud.}
 l'automne | el otoño | l'autunno | der Herbst | the autumn~the fall | الْخَرِيفُ
-Il pleut beaucoup en *automne*. | En *otoño* llueve mucho. | In *autunno* piove molto. | Im *Herbst* regnet es viel. | It rains a lot in *autumn*. | تَبْدَأُ الْمَدْرَسَةُ فِي *الْخَرِيف*.{L'école commence en *automne*.}
+Il pleut beaucoup en *automne*. | En *otoño* llueve mucho. | In *autunno* piove molto. | Im *Herbst* regnet es viel. | It rains a lot in *autumn~the autumn~fall~the fall*. | تَبْدَأُ الْمَدْرَسَةُ فِي *الْخَرِيف*.{L'école commence en *automne*.}
 l'hiver | el invierno | l'inverno | der Winter | the winter | الشِّتَاءُ
-L'*hiver* est long ici. | El *invierno* es largo aquí. | L'*inverno* è lungo qui. | Der *Winter* ist hier lang. | *Winter* is long here. | *الشِّتَاءُ* طَوِيلٌ هُنَا.
+L'*hiver* est long ici. | El *invierno* es largo aquí. | L'*inverno* è lungo qui. | Der *Winter* ist hier lang. | *Winter~The winter* is long here. | *الشِّتَاءُ* طَوِيلٌ هُنَا.
 la mer | el mar | il mare | das Meer | the sea | الْبَحْرُ[الْبِحَار]
 La *mer* est calme. | El *mar* está tranquilo. | Il *mare* è calmo. | Das *Meer* ist ruhig. | The *sea* is calm. | *الْبَحْرُ* هَادِئ.
 la plage | la playa | la spiaggia | der Strand[die Strände] | the beach | الشَّاطِئُ[الشَّوَاطِئ]
@@ -68,9 +68,9 @@ la campagne | el campo | la campagna | !das Land{la campagne, le pays} | the cou
 Ils habitent à la *campagne*. | Viven en el *campo*. | Abitano in *campagna*. | Sie wohnen auf dem *Land*. | They live in the *countryside~country*. | يَسْكُنُ جَدِّي فِي *الرِّيف*.{Mon grand-père habite à la *campagne*.}
 ## Partir en vacances | Going on holiday
 les vacances | las vacaciones | la vacanza~le vacanze | der Urlaub | the holiday~the vacation | الْعُطْلَةُ[الْعُطَل]
-Bonnes *vacances* ! | ¡Buenas *vacaciones*! | Buona *vacanza*! | Schönen *Urlaub*! | Have a nice *holiday*! | *عُطْلَةٌ~إِجَازَةٌ* سَعِيدَة!
+Bonnes *vacances* ! | ¡Buenas *vacaciones*! | Buona *vacanza*! | Schönen *Urlaub*! | Have a nice *holiday~vacation*! | *عُطْلَةٌ~إِجَازَةٌ* سَعِيدَة!
 le voyage | el viaje | il viaggio | die Reise[die Reisen] | the trip~the journey | الرِّحْلَةُ[الرِّحْلَات]
-Le *voyage* est très long. | El *viaje* es muy largo. | Il *viaggio* è molto lungo. | Die *Reise* ist sehr lang. | The *trip* is very long. | *الرِّحْلَةُ* طَوِيلَةٌ جِدًّا.
+Le *voyage* est très long. | El *viaje* es muy largo. | Il *viaggio* è molto lungo. | Die *Reise* ist sehr lang. | The *trip~journey~voyage* is very long. | *الرِّحْلَةُ* طَوِيلَةٌ جِدًّا.
 visiter | visitar | visitare | besuchen{visiter, rendre visite} | visit | زَارَ[يَزُورُ]
 Je veux *visiter* Rome. | Quiero *visitar* Roma. | Voglio *visitare* Roma. | Ich möchte Rom *besuchen~besichtigen*.{Je voudrais *visiter* Rome.} | I want to *visit* Rome. | أُرِيدُ أَنْ *أَزُورَ* رُومَا.
 le passeport | el pasaporte | il passaporto | der Reisepass~der Pass[die Reisepässe] | the passport | جَوَازُ السَّفَرِ
@@ -107,4 +107,4 @@ Je pense à l'*avenir*. | Pienso en el *futuro*. | Penso al *futuro*. | Ich denk
 espérer | !esperar{espérer, attendre} | sperare | hoffen | hope | تَمَنَّى[يَتَمَنَّى]
 J'*espère* te revoir. | *Espero* verte pronto.{J'*espère* te voir bientôt.} | *Spero* di rivederti. | Ich *hoffe*, dich wiederzusehen. | I *hope* to see you again. | *أَتَمَنَّى~أَرْجُو* لَكَ رِحْلَةً سَعِيدَة.{Je te *souhaite* un bon voyage.}
 réussir | aprobar{réussir (un examen)} | riuscire{réussir, arriver à} | schaffen{réussir, y arriver} | succeed | نَجَحَ[يَنْجَحُ]
-Tu vas *réussir* ! | ¡Vas a *aprobar~pasar~superar* el examen!{Tu vas *réussir* l'examen !} | Puoi *riuscire~farcela*!{Tu peux *réussir* !} | Du kannst es *schaffen*!{Tu peux *réussir* !} | You will *succeed*! | *يَنْجَحُ* الطَّالِبُ فِي الِامْتِحَان.{L'étudiant *réussit* l'examen.}
+Tu vas *réussir* ! | ¡Vas a *aprobar~pasar~superar* el examen!{Tu vas *réussir* l'examen !} | Puoi *riuscire* in tutto!{Tu peux *réussir* en tout !} | Du kannst es *schaffen*!{Tu peux *réussir* !} | You will *succeed~make it~do it*! | *يَنْجَحُ* الطَّالِبُ فِي الِامْتِحَان.{L'étudiant *réussit* l'examen.}

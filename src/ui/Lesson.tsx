@@ -187,7 +187,7 @@ export function GrammarStage({ ix, l, onDone, onQuit, doneLabel }: { ix: CourseI
       header={(
         <>
           <IconBtn icon="close" label={L('Quitter', 'Quit')} color={C.soft} onPress={onQuit} />
-          <T look="label" style={{ flex: 1 }}>{L('Grammaire', 'Grammar')}</T>
+          <T look="label" testID={`grammaire-${l.id}`} style={{ flex: 1 }}>{L('Grammaire', 'Grammar')}</T>
         </>
       )}
       footer={<Btn testID="grammaire-finie" label={doneLabel} onPress={() => { touchTime(); onDone(); }} />}

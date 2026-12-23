@@ -15,7 +15,7 @@ import { LANG_NAMES, levelName, useL } from '../../i18n';
 import { now, useApp, useCourse } from '../../state/store';
 import { Icon } from '../../ui/Icon';
 import { Bar, Btn } from '../../ui/kit';
-import { T } from '../../ui/Text';
+import { Rich, T } from '../../ui/Text';
 import { C, MAX, R } from '../../ui/theme';
 import { Water } from '../../ui/Water';
 
@@ -55,7 +55,7 @@ export default function Path() {
                 <T look="label" color={C.deep}>{levelName(shownLevel(cs), base)}</T>
                 <Icon name="down" size={18} />
               </Pressable>
-              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 5 }} accessible accessibilityLabel={L(`${days} jours d'affilée`, `${days} days in a row`)}>
+              <View style={{ flexDirection: 'row', alignItems: 'center', gap: 5 }} accessible accessibilityLabel={L(`${days} jour${days > 1 ? 's' : ''} d'affilée`, `${days} day${days === 1 ? '' : 's'} in a row`)}>
                 <Icon name="flame" size={28} fill={days ? C.yuzu : C.white} />
                 <T look="h2">{String(days)}</T>
               </View>
@@ -126,7 +126,7 @@ function UnitPanel({ u, current, nextId }: { u: UnitRef; current: boolean; nextI
         <View style={{ flex: 1 }}>
           <T look="label" color={open ? C.deep : C.faint}>{u.n ? L(`Unité ${u.n}`, `Unit ${u.n}`) : L("Avant l'unité 1", 'Before unit 1')}</T>
           <T look="h2" color={open ? C.ink : C.soft}>{u.unit.goal}</T>
-          {open && !passed && done > 0 && <T look="small">{L(`${done} leçons sur ${u.lessons.length}`, `${done} of ${u.lessons.length} lessons`)}</T>}
+          {open && !passed && done > 0 && <T look="small">{L(`${done} leçon${done > 1 ? 's' : ''} sur ${u.lessons.length}`, `${done} of ${u.lessons.length} lessons`)}</T>}
         </View>
         {passed ? <View style={[s.dot, { backgroundColor: C.leaf }]}><Icon name="check" size={20} color={C.leafInk} /></View>
           : !open ? <Icon name="lock" size={24} color={C.faint} /> : <Icon name={shown ? 'down' : 'next'} size={24} color={C.soft} />}
@@ -165,7 +165,7 @@ function Stone({ state, label, flag, title, detail, onPress, testID }: {
       </View>
       <View style={{ flex: 1 }}>
         <T style={{ lineHeight: 22 }} color={locked ? C.soft : C.ink}>{title}</T>
-        <T look="small" color={locked ? C.faint : C.soft}>{detail}</T>
+        <Rich look="small" color={locked ? C.faint : C.soft}>{detail}</Rich>
       </View>
     </Pressable>
   );
