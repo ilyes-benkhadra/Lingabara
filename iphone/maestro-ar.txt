@@ -4,6 +4,7 @@ Launch app "app.lingabara.mobile" with clear state... COMPLETED
 Assert that id: commencer is visible... COMPLETED
 Take screenshot ${LANGUE}-01-accueil... COMPLETED
 Tap on id: commencer... COMPLETED
+Assert that id: langue-${LANGUE} is visible... COMPLETED
 Tap on id: langue-${LANGUE}... COMPLETED
 Tap on id: debutant... COMPLETED
 Tap on id: temps-15... COMPLETED
