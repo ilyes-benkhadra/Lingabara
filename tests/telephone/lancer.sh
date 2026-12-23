@@ -4,7 +4,7 @@ set -uo pipefail
 quoi=$1
 mkdir -p "captures/$quoi"
 racine=$PWD
-export MAESTRO_CLI_NO_ANALYTICS=1 MAESTRO_DRIVER_STARTUP_TIMEOUT=180000
+export MAESTRO_CLI_NO_ANALYTICS=1 MAESTRO_DRIVER_STARTUP_TIMEOUT=600000
 if [ "$quoi" = android ]; then
   # L'émulateur est lent au démarrage : on cache « Pixel Launcher ne répond pas », qui couvrirait l'app.
   adb shell settings put global hide_error_dialogs 1

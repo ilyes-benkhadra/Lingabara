@@ -10,7 +10,10 @@ env:
     visible: { id: "commencer" }
     timeout: 60000
 - takeScreenshot: ${LANGUE}-01-accueil
-- tapOn: { id: "commencer" }
+- tapOn: { id: "commencer", retryTapIfNoChange: true }
+- extendedWaitUntil: # une machine d'essai chargée met parfois plus d'une minute à changer d'écran
+    visible: { id: "langue-${LANGUE}" }
+    timeout: 120000
 - tapOn: { id: "langue-${LANGUE}" }
 - tapOn: { id: "debutant" }
 - tapOn: { id: "temps-15" }
