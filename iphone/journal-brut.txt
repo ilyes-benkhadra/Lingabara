@@ -1,0 +1,737 @@
+Filtering the log data using "process == "Lingabara""
+Timestamp               Ty Process[PID:TID]
+2026-12-23 05:42:02.411 Df Lingabara[81725:35147] [com.apple.securityd:SecWarning] SecTaskLoadEntitlements failed error=22 cs_flags=200, pid=81725 task=Lingabara[81725]/0#-1 LF=22
+2026-12-23 05:42:02.413 Df Lingabara[81725:35217] [com.apple.xpc:connection] [0x103a05500] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-23 05:42:02.414 Df Lingabara[81725:35147] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-23 05:42:02.422 Df Lingabara[81725:35218] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
+2026-12-23 05:42:02.422 A  Lingabara[81725:35217] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-23 05:42:02.424 Df Lingabara[81725:35218] [com.apple.xpc:connection] [0x103a05200] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-23 05:42:02.450 Df Lingabara[81725:35147] [com.apple.UIKit:Application] Deactivation reason added: 10; deactivation reasons: 0 -> 1024; animating application lifecycle event: 0
+2026-12-23 05:42:02.450 Df Lingabara[81725:35147] [com.apple.runningboard:connection] Initializing connection
+2026-12-23 05:42:02.451 Df Lingabara[81725:35147] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-23 05:42:02.451 Df Lingabara[81725:35217] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-23 05:42:02.451 Df Lingabara[81725:35217] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-23 05:42:02.451 Df Lingabara[81725:35147] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.open
+2026-12-23 05:42:02.451 Df Lingabara[81725:35217] [com.apple.xpc:connection] [0x1032070f0] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-23 05:42:02.452 Df Lingabara[81725:35147] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.workspace-service
+2026-12-23 05:42:02.453 Df Lingabara[81725:35147] [com.apple.FrontBoard:Common] FBSWorkspace registering source: com.apple.frontboard.systemappservices
+2026-12-23 05:42:02.453 A  Lingabara[81725:35219] (RunningBoardServices) didChangeInheritances
+2026-12-23 05:42:02.454 Df Lingabara[81725:35217] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-23 05:42:02.455 Df Lingabara[81725:35217] [com.apple.runningboard:connection] Identity resolved as app<app.lingabara.mobile((null))>
+2026-12-23 05:42:03.843 Df Lingabara[81725:35147] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <BSServiceConnectionEndpoint: 0x600000210fc0; target: com.apple.frontboard.systemappservices; service: com.apple.frontboard.workspace-service>
+2026-12-23 05:42:03.844 Df Lingabara[81725:35147] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x6000030043f0 com.apple.frontboard.systemappservices> attempting immediate handshake from activate
+2026-12-23 05:42:03.844 Df Lingabara[81725:35147] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x6000030043f0 com.apple.frontboard.systemappservices> sent handshake
+2026-12-23 05:42:03.844 Df Lingabara[81725:35147] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x600000207880>
+2026-12-23 05:42:03.849 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UIApplicationSceneKeyboardSettings on FBSSceneSettings
+2026-12-23 05:42:03.851 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneOcclusionSettings> on FBSSceneSettings
+2026-12-23 05:42:03.852 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneInterfaceProtectionSettings> on FBSSceneSettings
+2026-12-23 05:42:03.853 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferencesHostSettingsExtension on FBSSceneSettings
+2026-12-23 05:42:03.853 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneSafeAreaSettingsExtension on FBSSceneSettings
+2026-12-23 05:42:03.855 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferenceClientSettingsExtension on FBSSceneClientSettings
+2026-12-23 05:42:03.857 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIHomeAffordanceHostSceneSettings> on FBSSceneSettings
+2026-12-23 05:42:03.858 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISystemShellSceneHostingEnvironmentSettings on FBSSceneSettings
+2026-12-23 05:42:03.859 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneRenderingEnvironmentSettings on FBSSceneSettings
+2026-12-23 05:42:03.859 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneRenderingEnvironmentClientSettings> on FBSSceneClientSettings
+2026-12-23 05:42:03.860 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneTransitioningHostSettings> on FBSSceneSettings
+2026-12-23 05:42:03.860 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneFocusSystemSettings> on FBSSceneSettings
+2026-12-23 05:42:03.861 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationSettingsExtension on FBSSceneSettings
+2026-12-23 05:42:03.861 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationClientSettingsExtension on FBSSceneClientSettings
+2026-12-23 05:42:03.861 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneWindowingControlClientSettings on FBSSceneClientSettings
+2026-12-23 05:42:03.862 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-12-23 05:42:03.864 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-12-23 05:42:03.881 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneSettings setting counterpart class: UIApplicationSceneSettings
+2026-12-23 05:42:03.882 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneClientSettings setting counterpart class: UIApplicationSceneClientSettings
+2026-12-23 05:42:03.883 Df Lingabara[81725:3521d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-12-23 05:42:06.787 Df Lingabara[81725:35208] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-23 05:42:06.788 Df Lingabara[81725:35208] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-23 05:42:06.788 Df Lingabara[81725:35208] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000021060d0>
+2026-12-23 05:42:06.789 Df Lingabara[81725:35208] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000021060d0>
+2026-12-23 05:42:06.789 Df Lingabara[81725:35208] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x60000170f180>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 3429 (elapsed = 0).
+2026-12-23 05:42:06.789 Df Lingabara[81725:35208] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingContentSizePreferenceClientSettings> on FBSSceneClientSettings
+2026-12-23 05:42:06.790 Df Lingabara[81725:35208] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneHostingTraitCollectionPropagationSettings on FBSSceneSettings
+2026-12-23 05:42:06.791 Df Lingabara[81725:35208] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationSettings> on FBSSceneSettings
+2026-12-23 05:42:06.791 Df Lingabara[81725:35208] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationClientSettings> on FBSSceneClientSettings
+2026-12-23 05:42:06.792 Df Lingabara[81725:35208] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingEventDeferringSettings> on FBSSceneSettings
+2026-12-23 05:42:06.792 Df Lingabara[81725:35208] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneSettings
+2026-12-23 05:42:06.793 Df Lingabara[81725:35208] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneClientSettings
+2026-12-23 05:42:06.793 Df Lingabara[81725:35208] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingViewControllerPreferencePropagationClientSettings> on FBSSceneClientSettings
+2026-12-23 05:42:06.794 Df Lingabara[81725:35208] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneZoomTransitionSettings> on FBSSceneSettings
+2026-12-23 05:42:07.822 Df Lingabara[81725:35447] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+2026-12-23 05:42:07.822 Df Lingabara[81725:35447] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x60000170f180>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 3429 (elapsed = 1), _expireHandler: (null)
+2026-12-23 05:42:07.822 Df Lingabara[81725:35447] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000021060d0> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x60000170f180>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 3429 (elapsed = 1))
+2026-12-23 05:42:07.822 Df Lingabara[81725:35447] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000021060d0> for task identifier: 1
+2026-12-23 05:42:12.939 Df Lingabara[81725:35147] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x103905710> for initial
+2026-12-23 05:42:12.940 Df Lingabara[81725:35147] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x103905710> for CADisplay KVO
+2026-12-23 05:42:12.944 Df Lingabara[81725:35147] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+2026-12-23 05:42:12.945 Df Lingabara[81725:35147] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+2026-12-23 05:42:35.332 A  Lingabara[81725:353b4] (RunningBoardServices) didChangeInheritances
+2026-12-23 05:43:00.759 A  Lingabara[81725:35db5] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-23 05:43:00.808 Df Lingabara[81725:35147] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-23 05:43:00.809 Df Lingabara[81725:35147] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-23 05:43:00.809 Df Lingabara[81725:35147] [com.apple.dt.xctest:Default] Test daemon availability confirmed via notify_get_state.
+2026-12-23 05:43:00.810 Df Lingabara[81725:35147] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-23 05:43:00.810 Df Lingabara[81725:366e7] [com.apple.xpc:connection] [0x103a0bf80] activating connection: mach=true listener=false peer=false name=com.apple.dt.xctestd.target
+2026-12-23 05:43:00.812 Df Lingabara[81725:366e8] [com.apple.dt.xctest:Default] Received request for endpoint.
+2026-12-23 05:43:00.812 Df Lingabara[81725:366e8] [com.apple.dt.xctest:Default] Attempting to load /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/Developer/Library/PrivateFrameworks/XCTAutomationSupport.framework.
+2026-12-23 05:43:01.529 Df Lingabara[81725:35147] [com.apple.UIKit:Application] Deactivation reason added: 11; deactivation reasons: 1024 -> 3072; animating application lifecycle event: 0
+2026-12-23 05:43:01.531 Df Lingabara[81725:35147] (UIKitCore) You've implemented -[<UIApplicationDelegate> application:performFetchWithCompletionHandler:], but you still need to add "fetch" to the list of your supported UIBackgroundModes in your Info.plist.
+2026-12-23 05:43:01.531 Df Lingabara[81725:35147] (UIKitCore) You've implemented -[<UIApplicationDelegate> application:didReceiveRemoteNotification:fetchCompletionHandler:], but you still need to add "remote-notification" to the list of your supported UIBackgroundModes in your Info.plist.
+2026-12-23 05:43:01.536 Df Lingabara[81725:35147] (React) _setUpFeatureFlags called with release level 2
+2026-12-23 05:43:01.545 Df Lingabara[81725:35147] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 3072 -> 2048; animating application lifecycle event: 0
+2026-12-23 05:43:01.547 Df Lingabara[81725:35147] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
+2026-12-23 05:43:01.547 Df Lingabara[81725:35147] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
+2026-12-23 05:43:01.547 Df Lingabara[81725:35147] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
+2026-12-23 05:43:11.971 Df Lingabara[81725:35147] [com.apple.xpc:connection] [0x103904790] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-23 05:43:11.975 Df Lingabara[81725:366e8] [com.apple.dt.automationmode:Default] XAM shared observer connecting to com.apple.dt.automationmode.reader
+2026-12-23 05:43:11.976 Df Lingabara[81725:366e8] [com.apple.xpc:connection] [0x10392ade0] activating connection: mach=true listener=false peer=false name=com.apple.dt.automationmode.reader
+2026-12-23 05:43:11.978 Df Lingabara[81725:366e8] [com.apple.xpc:connection] [0x10392ade0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-23 05:43:11.978 Df Lingabara[81725:366e8] [com.apple.dt.xctest:Default] Sending anonymous endpoint.
+2026-12-23 05:43:11.978 Df Lingabara[81725:366e8] [com.apple.dt.xctest:Default] Setting up target listener.
+2026-12-23 05:43:11.979 Df Lingabara[81725:366e8] [com.apple.xpc:connection] [0x10392ade0] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-23 05:43:11.979 Df Lingabara[81725:366e8] [com.apple.xpc:connection] [0x10392ade0] Connection returned listener port: 0x7d13
+2026-12-23 05:43:11.980 Df Lingabara[81725:366e8] [com.apple.dt.xctest:Default] Received client to target connection.
+2026-12-23 05:43:11.980 Df Lingabara[81725:366e8] [com.apple.dt.automationmode:Default] Returning 1 for enabled state
+2026-12-23 05:43:11.981 Df Lingabara[81725:366e8] [com.apple.xpc:connection] [0x103216d60] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x10392ade0.peer[78600].0x103216d60
+2026-12-23 05:43:11.982 Df Lingabara[81725:366e8] [com.apple.dt.xctest:Default] Received request to exchange capabilities, remote interface capabilities are: <XCTCapabilities: 0x600000004960>: {
+    "query runtime issue reporting" = 1;
+    "query runtime issue reporting/automation type mismatch" = 1;
+}
+2026-12-23 05:43:13.949 Df Lingabara[81725:35147] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-12-23 05:43:13.949 Df Lingabara[81725:35147] [com.apple.xpc:connection] [0x10320f9c0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-23 05:43:13.951 Df Lingabara[81725:366e7] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-12-23 05:43:13.960 Df Lingabara[81725:35147] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Persistent SceneSession Map Update, expirationHandler: <__NSGlobalBlock__: 0x7ff840854ae0>
+2026-12-23 05:43:13.960 Df Lingabara[81725:35147] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-23 05:43:13.960 Df Lingabara[81725:35147] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-23 05:43:13.960 Df Lingabara[81725:35147] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x60000211e940>
+2026-12-23 05:43:13.962 Df Lingabara[81725:35147] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000211e940>
+2026-12-23 05:43:13.962 Df Lingabara[81725:35147] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000017047c0>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 3496 (elapsed = 0).
+2026-12-23 05:43:13.963 Df Lingabara[81725:35147] [com.apple.UIKit:Application] Deactivation reason added: 5; deactivation reasons: 2048 -> 2080; animating application lifecycle event: 1
+2026-12-23 05:43:13.964 Df Lingabara[81725:35147] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <UIWindowScene: 0x103a11c10> (D20E8536-0D97-4A65-93C1-DE67F43030EE)
+2026-12-23 05:43:13.965 Df Lingabara[81725:35147] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a11c10> (D20E8536-0D97-4A65-93C1-DE67F43030EE)
+2026-12-23 05:43:13.965 Df Lingabara[81725:35147] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x60000292b720>; with scene: <UIWindowScene: 0x103a11c10>
+2026-12-23 05:43:13.966 Df Lingabara[81725:35147] [com.apple.BacklightServices:scenes] 0x600000c406c0 setDelegate:<0x600000c405a0 _UIBacklightEnvironment> hasDelegate:YES for environment:sceneID:app.lingabara.mobile-default
+2026-12-23 05:43:13.966 Df Lingabara[81725:35147] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a11c10> (D20E8536-0D97-4A65-93C1-DE67F43030EE)
+2026-12-23 05:43:13.967 Df Lingabara[81725:35147] [com.apple.UIKit:EventDeferring] [0x60000292b640] Initialized with scene: <UIWindowScene: 0x103a11c10>; behavior: <_UIEventDeferringBehavior_iOS: 0x6000002330a0>; availableForProcess: 1, systemShellManagesKeyboardFocus: 1
+2026-12-23 05:43:13.969 Df Lingabara[81725:366e7] [com.apple.BackBoard:EventDelivery] BKSHIDEventObserver - connection activation
+2026-12-23 05:43:13.969 Df Lingabara[81725:35147] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x600002613720; process scope; status: target> was:none
+2026-12-23 05:43:13.969 Df Lingabara[81725:35147] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to LastOneWins
+2026-12-23 05:43:13.970 Df Lingabara[81725:35147] [com.apple.UIKit:KeyWindow] Scene target of keyboard event deferring environment did change: 1; scene: UIWindowScene: 0x103a11c10; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aapp.lingabara.mobile-default
+2026-12-23 05:43:13.970 Df Lingabara[81725:35147] [com.apple.UIKit:EventDeferring] [0x60000292b640] Scene target of event deferring environments did update: scene: 0x103a11c10; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-23 05:43:13.970 Df Lingabara[81725:35147] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x103a11c10; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aapp.lingabara.mobile-default
+2026-12-23 05:43:13.970 Df Lingabara[81725:35147] [com.apple.UIKit:KeyWindow] Stack[KeyWindow] 0x600000c41530: Taking no further action for migration from LastOneWins -> SystemShellManaged as there are no scenes
+2026-12-23 05:43:13.970 Df Lingabara[81725:35147] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to SystemShellManaged
+2026-12-23 05:43:13.970 Df Lingabara[81725:35147] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x103a11c10; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: UIWindowScene: 0x103a11c10: Window scene became target of keyboard environment
+2026-12-23 05:43:13.971 Df Lingabara[81725:35147] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a11c10> (D20E8536-0D97-4A65-93C1-DE67F43030EE)
+2026-12-23 05:43:13.972 Df Lingabara[81725:35147] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a11c10> (D20E8536-0D97-4A65-93C1-DE67F43030EE)
+2026-12-23 05:43:13.974 Df Lingabara[81725:35147] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a11c10> (D20E8536-0D97-4A65-93C1-DE67F43030EE)
+2026-12-23 05:43:14.476 Df Lingabara[81725:366e7] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-12-23 05:43:14.476 Df Lingabara[81725:366e7] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x6000017047c0>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 3496 (elapsed = 0), _expireHandler: <__NSGlobalBlock__: 0x7ff840854ae0>
+2026-12-23 05:43:14.477 Df Lingabara[81725:366e7] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000211e940> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x6000017047c0>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 3496 (elapsed = 0))
+2026-12-23 05:43:14.477 Df Lingabara[81725:366e7] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x60000211e940> for task identifier: 2
+2026-12-23 05:43:14.547 Df Lingabara[81725:35147] [com.apple.network:] networkd_settings_read_from_file initialized networkd settings by reading plist directly
+2026-12-23 05:43:14.548 Df Lingabara[81725:35147] [com.apple.network:] networkd_settings_read_from_file initialized networkd settings by reading plist directly
+2026-12-23 05:43:14.550 Df Lingabara[81725:35147] [com.apple.securityd:SecWarning] SecTaskLoadEntitlements failed error=22 cs_flags=200, pid=81725 task=Lingabara[81725]/0#-1 LF=22
+2026-12-23 05:43:26.520 Df Lingabara[81725:35147] [com.apple.UIKit:Orientation] <UIWindowScene: 0x103a11c10> (D20E8536-0D97-4A65-93C1-DE67F43030EE) Scene updated orientation preferences: none -> ( Pu )
+2026-12-23 05:43:26.530 Df Lingabara[81725:35147] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
+2026-12-23 05:43:26.530 Df Lingabara[81725:35147] [com.apple.UIKit:KeyWindow] UIWindowScene: 0x103a11c10: Window became key in scene: UIWindow: 0x103b2a220; contextId: 0xC7A2E0AA: reason: UIWindowScene: 0x103a11c10: Window requested to become key in scene: 0x103b2a220
+2026-12-23 05:43:26.530 Df Lingabara[81725:35147] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x103a11c10; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x103b2a220; reason: UIWindowScene: 0x103a11c10: Window requested to become key in scene: 0x103b2a220
+2026-12-23 05:43:26.531 Df Lingabara[81725:35147] [com.apple.UIKit:KeyWindow] Window did become application key: UIWindow: 0x103b2a220; contextId: 0xC7A2E0AA; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aapp.lingabara.mobile-default
+2026-12-23 05:43:26.531 Df Lingabara[81725:35147] [com.apple.UIKit:EventDeferring] [0x60000292b640] Begin local event deferring requested for token: 0x600002605da0; environments: 1; reason: UIWindowScene: 0x103a11c10: Begin event deferring in keyboardFocus for window: 0x103b2a220
+2026-12-23 05:43:26.535 Df Lingabara[81725:35147] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a11c10> (D20E8536-0D97-4A65-93C1-DE67F43030EE)
+2026-12-23 05:43:26.536 Df Lingabara[81725:35147] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:app.lingabara.mobile-default  persistentID: D20E8536-0D97-4A65-93C1-DE67F43030EE
+2026-12-23 05:43:26.536 Df Lingabara[81725:368c5] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x600002613720; token: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aapp.lingabara.mobile-default; status: ancestor> was:target
+2026-12-23 05:43:26.536 Df Lingabara[81725:35147] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 5; deactivation reasons: 2080
+2026-12-23 05:43:26.536 Df Lingabara[81725:35147] [com.apple.UIKit:Application] Deactivation reason added: 12; deactivation reasons: 2080 -> 6176; animating application lifecycle event: 1
+2026-12-23 05:43:26.552 Df Lingabara[81725:35147] [com.apple.UIKit:Application] Deactivation reason removed: 11; deactivation reasons: 6176 -> 4128; animating application lifecycle event: 1
+2026-12-23 05:43:26.552 Df Lingabara[81725:35147] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneIntelligenceSupportSettings> on FBSSceneSettings
+2026-12-23 05:43:26.554 Df Lingabara[81725:36faa] [com.apple.UIIntelligenceSupport:xpc] establishing connection to agent
+2026-12-23 05:43:26.555 Df Lingabara[81725:36faa] [com.apple.xpc:session] [0x600002114ff0] Session created.
+2026-12-23 05:43:26.555 Df Lingabara[81725:36faa] [com.apple.xpc:session] [0x600002114ff0] Session created from connection [0x103b20b40]
+2026-12-23 05:43:26.555 Df Lingabara[81725:36faa] [com.apple.xpc:connection] [0x103b20b40] activating connection: mach=true listener=false peer=false name=com.apple.uiintelligencesupport.agent
+2026-12-23 05:43:26.555 Df Lingabara[81725:36faa] [com.apple.xpc:session] [0x600002114ff0] Session activated
+2026-12-23 05:43:26.557 Df Lingabara[81725:35147] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a11c10> (D20E8536-0D97-4A65-93C1-DE67F43030EE)
+2026-12-23 05:43:26.563 Df Lingabara[81725:35147] [com.apple.xpc:connection] [0x10393e1e0] activating connection: mach=true listener=false peer=false name=com.apple.IOSurface.Remote
+2026-12-23 05:43:26.597 A  Lingabara[81725:368c5] (RunningBoardServices) didChangeInheritances
+2026-12-23 05:43:26.607 A  Lingabara[81725:36faa] (RunningBoardServices) didChangeInheritances
+2026-12-23 05:43:26.706 A  Lingabara[81725:368c5] (RunningBoardServices) didChangeInheritances
+2026-12-23 05:43:27.743 Df Lingabara[81725:35147] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [9762CBD2-F893-4360-8792-DC1AA9C9669D] (reporting strategy default)>
+2026-12-23 05:43:27.743 Df Lingabara[81725:35147] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [2D3D0E69-7204-443A-9B96-BA07E0758952] (reporting strategy default)>
+2026-12-23 05:43:27.743 Df Lingabara[81725:35147] [com.apple.network:activity] Set activity <nw_activity 50:1 [9762CBD2-F893-4360-8792-DC1AA9C9669D] (reporting strategy default)> as the global parent
+2026-12-23 05:43:27.743 Df Lingabara[81725:35147] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-12-23 05:43:27.744 Df Lingabara[81725:35147] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:app.lingabara.mobile-default  persistentID: D20E8536-0D97-4A65-93C1-DE67F43030EE
+2026-12-23 05:43:27.745 Df Lingabara[81725:35147] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a11c10> (D20E8536-0D97-4A65-93C1-DE67F43030EE)
+2026-12-23 05:43:27.746 Df Lingabara[81725:35147] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
+2026-12-23 05:43:28.101 Df Lingabara[81725:35147] [com.apple.UIKit:EventDeferring] [0x60000292b640] Scene target of event deferring environments did update: scene: 0x103a11c10; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-23 05:43:28.101 Df Lingabara[81725:35147] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x103a11c10; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Aapp.lingabara.mobile-default
+2026-12-23 05:43:28.107 Df Lingabara[81725:35147] [com.apple.BackBoard:Display] [FBSDisplaySource 1-1] silently connecting raw configuration: <FBSDisplayConfiguration: 0x600003d20690; Main; mode: "402x874@3x 60Hz p3 SDR">
+2026-12-23 05:43:28.130 Df Lingabara[81725:35147] [com.apple.FrontBoard:SceneExtension] Realizing settings extension SBUISecureRenderingSettingsExtension on FBSSceneSettings
+2026-12-23 05:43:28.135 Df Lingabara[81725:35147] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a11c10> (D20E8536-0D97-4A65-93C1-DE67F43030EE)
+2026-12-23 05:43:28.137 Df Lingabara[81725:35147] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103a11c10> (D20E8536-0D97-4A65-93C1-DE67F43030EE)
+2026-12-23 05:43:28.138 Df Lingabara[81725:35147] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:app.lingabara.mobile-default  persistentID: D20E8536-0D97-4A65-93C1-DE67F43030EE
+2026-12-23 05:43:28.138 Df Lingabara[81725:35147] [com.apple.UIKit:Application] Deactivation reason removed: 12; deactivation reasons: 4128 -> 32; animating application lifecycle event: 1
+2026-12-23 05:43:28.139 Df Lingabara[81725:35147] [com.apple.KeyboardArbiter:Client] Send setDeactivating: N (-DeactivationReason:SuspendedEventsOnly)
+2026-12-23 05:43:28.141 Df Lingabara[81725:35147] [com.apple.UIKit:Application] Deactivation reason removed: 5; deactivation reasons: 32 -> 0; animating application lifecycle event: 0
+2026-12-23 05:43:28.164 Df Lingabara[81725:35147] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-23 05:43:28.166 Df Lingabara[81725:35147] [com.apple.xpc:connection] [0x103a1a590] activating connection: mach=true listener=false peer=false name=com.apple.UIKit.KeyboardManagement.hosted
+2026-12-23 05:43:32.440 Df Lingabara[81725:35147] (Foundation) void * _Nullable NSMapGet(NSMapTable * _Nonnull, const void * _Nullable): map table argument is NULL
+2026-12-23 05:43:32.452 Df Lingabara[81725:36faa] [com.apple.xpc:connection] [0x103958500] activating connection: mach=true listener=false peer=false name=com.apple.fontservicesd
+2026-12-23 05:43:32.454 Df Lingabara[81725:36fd8] [com.apple.securityd:SecWarning] SecTaskLoadEntitlements failed error=22 cs_flags=200, pid=81725 task=Lingabara[81725]/0#-1 LF=22
+2026-12-23 05:43:32.506 Df Lingabara[81725:35147] [com.apple.KeyboardArbiter:Client] handleKeyboardChange: set currentKeyboard:N (wasKeyboard:N)
+2026-12-23 05:43:38.326 Df Lingabara[81725:35147] [com.apple.UIKit:KeyboardArbiterClientLog] isWritingToolsHandlingKeyboardTracking:Y (WT ready:Y, Arbiter ready:Y)
+2026-12-23 05:43:38.418 Df Lingabara[81725:35147] [com.apple.network:activity] <nw_activity 50:1 [9762CBD2-F893-4360-8792-DC1AA9C9669D] (global parent) (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 101650ms
+2026-12-23 05:43:38.418 Df Lingabara[81725:35147] [com.apple.network:activity] <nw_activity 50:2 [2D3D0E69-7204-443A-9B96-BA07E0758952] (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 101650ms
+2026-12-23 05:43:38.418 Df Lingabara[81725:35147] [com.apple.network:activity] Unsetting the global parent activity <nw_activity 50:1 [9762CBD2-F893-4360-8792-DC1AA9C9669D] (global parent) (reporting strategy default) complete (reason success)>
+2026-12-23 05:43:38.418 Df Lingabara[81725:35147] [com.apple.network:activity] Unset the global parent activity
+2026-12-23 05:43:38.443 A  Lingabara[81725:36fab] (Security) SecItemCopyMatching_ios
+2026-12-23 05:43:38.443 Df Lingabara[81725:36fab] [com.apple.securityd:secitemratelimit] Not internal release, disabling SIRL
+2026-12-23 05:43:38.518 Df Lingabara[81725:370fe] [com.apple.FileURL:default] kExcludedFromBackupXattrName set on path: /Users/runner/Library/Developer/CoreSimulator/Devices/CDF303BA-CCBD-4A0B-B61C-30FBBF502EE2/data/Containers/Data/Application/4AE2F4EF-20AD-4246-A2B8-8350A802EF92/Library/Application Support/app.lingabara.mobile/RCTAsyncLocalStorage_V1
+2026-12-23 05:43:40.407 Df Lingabara[81725:36fab] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 05:43:40.849 Df Lingabara[81725:36fab] [com.apple.securityd:keychain] System Keychain Always Supported set via feature flag to disabled
+2026-12-23 05:43:40.849 Df Lingabara[81725:36fab] [com.apple.xpc:connection] [0x103b123c0] activating connection: mach=true listener=false peer=false name=com.apple.securityd
+2026-12-23 05:43:41.838 Df Lingabara[81725:36fab] [com.apple.audio.caulk:alloc] Registered notify signal com.apple.caulk.alloc.rtdump (0)
+2026-12-23 05:43:41.981 Df Lingabara[81725:36fab] (CoreAudio)   HALPlugInManagement.cpp:443    HALPlugInManagement::RegisterPlugIns: loading in-process plug-ins
+2026-12-23 05:43:41.983 E  Lingabara[81725:36fab] [com.apple.CFBundle:plugin] AddInstanceForFactory: No factory registered for id <CFUUID 0x6000002ac1a0> F8BB1C28-BAE8-11D6-9C31-00039315CD46
+2026-12-23 05:43:42.070 Df Lingabara[81725:36fab] [com.apple.coreaudio:as_client] AVAudioSessionImpl_Simulator.mm:111   Set volume on device 48 to 0.60
+2026-12-23 05:43:42.072 Df Lingabara[81725:36fab] [com.apple.coreaudio:as_client] AVAudioSessionImpl_Simulator.mm:111   Set volume on device 48 to 0.60
+2026-12-23 05:43:44.128 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:43:44.131 A  Lingabara[81725:36fab] (Security) SecItemCopyMatching_ios
+2026-12-23 05:43:44.132 A  Lingabara[81725:36fab] (Security) SecItemCopyMatching_ios
+2026-12-23 05:43:44.154 A  Lingabara[81725:36fab] (Security) SecItemCopyMatching_ios
+2026-12-23 05:43:44.189 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:43:45.725 Df Lingabara[81725:35147] [PrototypeTools:domain] Not observing PTDefaults on customer install.
+2026-12-23 05:43:47.466 Df Lingabara[81725:35147] [com.apple.runningboard:connection] Creating side-channel connection to com.apple.runningboard
+2026-12-23 05:43:47.466 Df Lingabara[81725:35147] [com.apple.xpc:connection] [0x103a55330] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-23 05:43:47.467 Df Lingabara[81725:35147] [com.apple.runningboard:process] Hit the server for a process handle 1d7c47600013f3d that resolved to: [app<app.lingabara.mobile((null))>:81725]
+2026-12-23 05:43:50.463 E  Lingabara[81725:35147] [com.apple.dt.xctest:Default] Unexpectedly received animationDidStop without a matching animationDidStart. Monitoring for idle animations may no longer function correctly.
+2026-12-23 05:44:14.174 A  Lingabara[81725:370fe] (Security) SecItemCopyMatching_ios
+2026-12-23 05:44:14.174 Df Lingabara[81725:370fe] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 05:44:14.195 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:44:15.344 Df Lingabara[81725:35147] [com.apple.Accessibility:AXCommon] Loading PDFKit
+2026-12-23 05:44:44.132 A  Lingabara[81725:3825d] (Security) SecItemCopyMatching_ios
+2026-12-23 05:44:44.132 Df Lingabara[81725:3825d] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 05:44:44.135 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:45:14.132 A  Lingabara[81725:3825d] (Security) SecItemCopyMatching_ios
+2026-12-23 05:45:14.134 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:45:44.134 A  Lingabara[81725:38fe8] (Security) SecItemCopyMatching_ios
+2026-12-23 05:45:44.134 Df Lingabara[81725:38fe8] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 05:45:44.138 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:46:14.134 A  Lingabara[81725:39f1c] (Security) SecItemCopyMatching_ios
+2026-12-23 05:46:14.134 Df Lingabara[81725:39f1c] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 05:46:14.136 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:46:44.134 A  Lingabara[81725:39f1c] (Security) SecItemCopyMatching_ios
+2026-12-23 05:46:44.136 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:47:14.135 A  Lingabara[81725:3a69f] (Security) SecItemCopyMatching_ios
+2026-12-23 05:47:14.135 Df Lingabara[81725:3a69f] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 05:47:14.136 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:47:44.136 A  Lingabara[81725:39f1c] (Security) SecItemCopyMatching_ios
+2026-12-23 05:47:44.138 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:48:14.136 A  Lingabara[81725:3a69f] (Security) SecItemCopyMatching_ios
+2026-12-23 05:48:14.138 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:48:44.138 A  Lingabara[81725:3d47f] (Security) SecItemCopyMatching_ios
+2026-12-23 05:48:44.138 Df Lingabara[81725:3d47f] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 05:48:44.141 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:49:14.137 A  Lingabara[81725:3d47f] (Security) SecItemCopyMatching_ios
+2026-12-23 05:49:14.139 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:49:44.139 A  Lingabara[81725:3d1fc] (Security) SecItemCopyMatching_ios
+2026-12-23 05:49:44.139 Df Lingabara[81725:3d1fc] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 05:49:44.141 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:50:14.141 A  Lingabara[81725:3d1fc] (Security) SecItemCopyMatching_ios
+2026-12-23 05:50:14.144 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:50:44.143 A  Lingabara[81725:3d1fc] (Security) SecItemCopyMatching_ios
+2026-12-23 05:50:44.145 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:51:14.143 A  Lingabara[81725:3d47f] (Security) SecItemCopyMatching_ios
+2026-12-23 05:51:14.145 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:51:44.143 A  Lingabara[81725:3d47f] (Security) SecItemCopyMatching_ios
+2026-12-23 05:51:44.145 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:52:14.151 A  Lingabara[81725:3d1fc] (Security) SecItemCopyMatching_ios
+2026-12-23 05:52:14.160 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:52:44.150 A  Lingabara[81725:427a2] (Security) SecItemCopyMatching_ios
+2026-12-23 05:52:44.150 Df Lingabara[81725:427a2] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 05:52:44.154 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:53:14.145 A  Lingabara[81725:422a0] (Security) SecItemCopyMatching_ios
+2026-12-23 05:53:14.145 Df Lingabara[81725:422a0] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 05:53:14.147 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:53:44.147 A  Lingabara[81725:422a0] (Security) SecItemCopyMatching_ios
+2026-12-23 05:53:44.149 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:54:14.147 A  Lingabara[81725:422a0] (Security) SecItemCopyMatching_ios
+2026-12-23 05:54:14.149 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:54:44.149 A  Lingabara[81725:3d1fc] (Security) SecItemCopyMatching_ios
+2026-12-23 05:54:44.150 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:55:14.151 A  Lingabara[81725:3d1fc] (Security) SecItemCopyMatching_ios
+2026-12-23 05:55:14.153 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:55:44.151 A  Lingabara[81725:45756] (Security) SecItemCopyMatching_ios
+2026-12-23 05:55:44.151 Df Lingabara[81725:45756] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 05:55:44.153 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:56:14.153 A  Lingabara[81725:43f28] (Security) SecItemCopyMatching_ios
+2026-12-23 05:56:14.154 Df Lingabara[81725:43f28] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 05:56:14.156 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:56:44.154 A  Lingabara[81725:45756] (Security) SecItemCopyMatching_ios
+2026-12-23 05:56:44.158 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:57:14.155 A  Lingabara[81725:45756] (Security) SecItemCopyMatching_ios
+2026-12-23 05:57:14.157 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:57:44.156 A  Lingabara[81725:43f28] (Security) SecItemCopyMatching_ios
+2026-12-23 05:57:44.159 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:58:14.157 A  Lingabara[81725:4678e] (Security) SecItemCopyMatching_ios
+2026-12-23 05:58:14.158 Df Lingabara[81725:4678e] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 05:58:14.160 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:58:44.159 A  Lingabara[81725:4678e] (Security) SecItemCopyMatching_ios
+2026-12-23 05:58:44.161 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:59:14.159 A  Lingabara[81725:49a7b] (Security) SecItemCopyMatching_ios
+2026-12-23 05:59:14.159 Df Lingabara[81725:49a7b] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 05:59:14.162 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 05:59:44.160 A  Lingabara[81725:45756] (Security) SecItemCopyMatching_ios
+2026-12-23 05:59:44.162 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:00:14.161 A  Lingabara[81725:49a7b] (Security) SecItemCopyMatching_ios
+2026-12-23 06:00:14.164 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:00:44.162 A  Lingabara[81725:49a7b] (Security) SecItemCopyMatching_ios
+2026-12-23 06:00:44.164 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:01:14.162 A  Lingabara[81725:45756] (Security) SecItemCopyMatching_ios
+2026-12-23 06:01:14.164 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:01:44.164 A  Lingabara[81725:45756] (Security) SecItemCopyMatching_ios
+2026-12-23 06:01:44.166 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:02:14.164 A  Lingabara[81725:4f4d4] (Security) SecItemCopyMatching_ios
+2026-12-23 06:02:14.164 Df Lingabara[81725:4f4d4] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:02:14.167 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:02:44.164 A  Lingabara[81725:45756] (Security) SecItemCopyMatching_ios
+2026-12-23 06:02:44.166 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:03:14.166 A  Lingabara[81725:4f4d4] (Security) SecItemCopyMatching_ios
+2026-12-23 06:03:14.168 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:03:44.165 A  Lingabara[81725:4f86b] (Security) SecItemCopyMatching_ios
+2026-12-23 06:03:44.165 Df Lingabara[81725:4f86b] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:03:44.167 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:04:14.166 A  Lingabara[81725:519d6] (Security) SecItemCopyMatching_ios
+2026-12-23 06:04:14.166 Df Lingabara[81725:519d6] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:04:14.168 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:04:44.167 A  Lingabara[81725:4f4d4] (Security) SecItemCopyMatching_ios
+2026-12-23 06:04:44.169 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:05:14.168 A  Lingabara[81725:521e3] (Security) SecItemCopyMatching_ios
+2026-12-23 06:05:14.168 Df Lingabara[81725:521e3] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:05:14.169 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:05:44.169 A  Lingabara[81725:519d6] (Security) SecItemCopyMatching_ios
+2026-12-23 06:05:44.170 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:06:14.170 A  Lingabara[81725:521e3] (Security) SecItemCopyMatching_ios
+2026-12-23 06:06:14.172 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:06:44.171 A  Lingabara[81725:521e3] (Security) SecItemCopyMatching_ios
+2026-12-23 06:06:44.173 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:07:14.173 A  Lingabara[81725:521e3] (Security) SecItemCopyMatching_ios
+2026-12-23 06:07:14.174 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:07:44.174 A  Lingabara[81725:521e3] (Security) SecItemCopyMatching_ios
+2026-12-23 06:07:44.176 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:08:14.175 A  Lingabara[81725:521e3] (Security) SecItemCopyMatching_ios
+2026-12-23 06:08:14.176 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:08:44.176 A  Lingabara[81725:5494c] (Security) SecItemCopyMatching_ios
+2026-12-23 06:08:44.176 Df Lingabara[81725:5494c] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:08:44.178 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:09:14.178 A  Lingabara[81725:58502] (Security) SecItemCopyMatching_ios
+2026-12-23 06:09:14.178 Df Lingabara[81725:58502] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:09:14.196 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:09:44.180 A  Lingabara[81725:5494c] (Security) SecItemCopyMatching_ios
+2026-12-23 06:09:44.181 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:10:14.181 A  Lingabara[81725:59380] (Security) SecItemCopyMatching_ios
+2026-12-23 06:10:14.182 Df Lingabara[81725:59380] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:10:14.183 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:10:44.182 A  Lingabara[81725:5a598] (Security) SecItemCopyMatching_ios
+2026-12-23 06:10:44.182 Df Lingabara[81725:5a598] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:10:44.184 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:11:14.184 A  Lingabara[81725:5a598] (Security) SecItemCopyMatching_ios
+2026-12-23 06:11:14.185 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:11:44.184 A  Lingabara[81725:5a598] (Security) SecItemCopyMatching_ios
+2026-12-23 06:11:44.186 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:12:14.185 A  Lingabara[81725:5a598] (Security) SecItemCopyMatching_ios
+2026-12-23 06:12:14.186 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:12:44.186 A  Lingabara[81725:5a598] (Security) SecItemCopyMatching_ios
+2026-12-23 06:12:44.188 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:13:14.187 A  Lingabara[81725:5a598] (Security) SecItemCopyMatching_ios
+2026-12-23 06:13:14.190 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:13:44.187 A  Lingabara[81725:5a598] (Security) SecItemCopyMatching_ios
+2026-12-23 06:13:44.190 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:14:14.189 A  Lingabara[81725:5a598] (Security) SecItemCopyMatching_ios
+2026-12-23 06:14:14.192 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:14:44.190 A  Lingabara[81725:5ee48] (Security) SecItemCopyMatching_ios
+2026-12-23 06:14:44.190 Df Lingabara[81725:5ee48] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:14:44.191 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:15:14.191 A  Lingabara[81725:5a598] (Security) SecItemCopyMatching_ios
+2026-12-23 06:15:14.193 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:15:44.192 A  Lingabara[81725:616c6] (Security) SecItemCopyMatching_ios
+2026-12-23 06:15:44.193 Df Lingabara[81725:616c6] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:15:44.195 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:16:14.193 A  Lingabara[81725:61c69] (Security) SecItemCopyMatching_ios
+2026-12-23 06:16:14.193 Df Lingabara[81725:61c69] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:16:14.196 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:16:44.194 A  Lingabara[81725:626b7] (Security) SecItemCopyMatching_ios
+2026-12-23 06:16:44.194 Df Lingabara[81725:626b7] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:16:44.196 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:17:14.217 A  Lingabara[81725:626b7] (Security) SecItemCopyMatching_ios
+2026-12-23 06:17:14.224 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:17:44.195 A  Lingabara[81725:616c6] (Security) SecItemCopyMatching_ios
+2026-12-23 06:17:44.197 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:18:14.196 A  Lingabara[81725:616c6] (Security) SecItemCopyMatching_ios
+2026-12-23 06:18:14.198 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:18:44.197 A  Lingabara[81725:626b7] (Security) SecItemCopyMatching_ios
+2026-12-23 06:18:44.199 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:19:14.197 A  Lingabara[81725:616c6] (Security) SecItemCopyMatching_ios
+2026-12-23 06:19:14.199 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:19:44.199 A  Lingabara[81725:616c6] (Security) SecItemCopyMatching_ios
+2026-12-23 06:19:44.200 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:20:14.201 A  Lingabara[81725:626b7] (Security) SecItemCopyMatching_ios
+2026-12-23 06:20:14.205 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:20:44.202 A  Lingabara[81725:626b7] (Security) SecItemCopyMatching_ios
+2026-12-23 06:20:44.204 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:21:14.204 A  Lingabara[81725:616c6] (Security) SecItemCopyMatching_ios
+2026-12-23 06:21:14.205 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:21:44.206 A  Lingabara[81725:626b7] (Security) SecItemCopyMatching_ios
+2026-12-23 06:21:44.208 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:22:14.208 A  Lingabara[81725:616c6] (Security) SecItemCopyMatching_ios
+2026-12-23 06:22:14.210 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:22:44.209 A  Lingabara[81725:616c6] (Security) SecItemCopyMatching_ios
+2026-12-23 06:22:44.212 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:23:14.210 A  Lingabara[81725:616c6] (Security) SecItemCopyMatching_ios
+2026-12-23 06:23:14.213 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:23:44.210 A  Lingabara[81725:616c6] (Security) SecItemCopyMatching_ios
+2026-12-23 06:23:44.213 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:24:14.213 A  Lingabara[81725:6c53b] (Security) SecItemCopyMatching_ios
+2026-12-23 06:24:14.213 Df Lingabara[81725:6c53b] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:24:14.216 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:24:44.212 A  Lingabara[81725:6c53b] (Security) SecItemCopyMatching_ios
+2026-12-23 06:24:44.214 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:25:14.225 A  Lingabara[81725:6edc0] (Security) SecItemCopyMatching_ios
+2026-12-23 06:25:14.225 Df Lingabara[81725:6edc0] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:25:14.230 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:25:44.215 A  Lingabara[81725:6f17f] (Security) SecItemCopyMatching_ios
+2026-12-23 06:25:44.215 Df Lingabara[81725:6f17f] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:25:44.218 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:26:14.215 A  Lingabara[81725:6f17f] (Security) SecItemCopyMatching_ios
+2026-12-23 06:26:14.217 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:26:44.217 A  Lingabara[81725:6f17f] (Security) SecItemCopyMatching_ios
+2026-12-23 06:26:44.219 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:27:14.217 A  Lingabara[81725:6edc0] (Security) SecItemCopyMatching_ios
+2026-12-23 06:27:14.219 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:27:44.217 A  Lingabara[81725:6f17f] (Security) SecItemCopyMatching_ios
+2026-12-23 06:27:44.219 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:28:14.220 A  Lingabara[81725:6edc0] (Security) SecItemCopyMatching_ios
+2026-12-23 06:28:14.222 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:28:44.231 A  Lingabara[81725:72f01] (Security) SecItemCopyMatching_ios
+2026-12-23 06:28:44.233 Df Lingabara[81725:72f01] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:28:44.239 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:29:14.226 A  Lingabara[81725:72065] (Security) SecItemCopyMatching_ios
+2026-12-23 06:29:14.226 Df Lingabara[81725:72065] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:29:14.229 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:29:44.338 A  Lingabara[81725:73508] (Security) SecItemCopyMatching_ios
+2026-12-23 06:29:44.338 Df Lingabara[81725:73508] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:29:44.343 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:30:14.232 A  Lingabara[81725:73508] (Security) SecItemCopyMatching_ios
+2026-12-23 06:30:14.234 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:30:44.231 A  Lingabara[81725:73508] (Security) SecItemCopyMatching_ios
+2026-12-23 06:30:44.233 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:31:14.232 A  Lingabara[81725:73508] (Security) SecItemCopyMatching_ios
+2026-12-23 06:31:14.234 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:31:44.233 A  Lingabara[81725:73508] (Security) SecItemCopyMatching_ios
+2026-12-23 06:31:44.235 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:32:14.233 A  Lingabara[81725:73508] (Security) SecItemCopyMatching_ios
+2026-12-23 06:32:14.235 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:32:44.233 A  Lingabara[81725:73508] (Security) SecItemCopyMatching_ios
+2026-12-23 06:32:44.235 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:33:14.234 A  Lingabara[81725:7763c] (Security) SecItemCopyMatching_ios
+2026-12-23 06:33:14.234 Df Lingabara[81725:7763c] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:33:14.236 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:33:44.236 A  Lingabara[81725:7763c] (Security) SecItemCopyMatching_ios
+2026-12-23 06:33:44.238 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:34:14.236 A  Lingabara[81725:7929e] (Security) SecItemCopyMatching_ios
+2026-12-23 06:34:14.236 Df Lingabara[81725:7929e] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:34:14.238 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:34:44.237 A  Lingabara[81725:79ea0] (Security) SecItemCopyMatching_ios
+2026-12-23 06:34:44.237 Df Lingabara[81725:79ea0] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:34:44.239 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:35:14.239 A  Lingabara[81725:7929e] (Security) SecItemCopyMatching_ios
+2026-12-23 06:35:14.241 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:35:44.241 A  Lingabara[81725:7b89a] (Security) SecItemCopyMatching_ios
+2026-12-23 06:35:44.241 Df Lingabara[81725:7b89a] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:35:44.243 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:36:14.242 A  Lingabara[81725:7b89a] (Security) SecItemCopyMatching_ios
+2026-12-23 06:36:14.244 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:36:44.242 A  Lingabara[81725:7b89a] (Security) SecItemCopyMatching_ios
+2026-12-23 06:36:44.245 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:37:14.247 A  Lingabara[81725:7929e] (Security) SecItemCopyMatching_ios
+2026-12-23 06:37:14.257 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:37:44.243 A  Lingabara[81725:7db04] (Security) SecItemCopyMatching_ios
+2026-12-23 06:37:44.243 Df Lingabara[81725:7db04] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:37:44.246 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:38:14.243 A  Lingabara[81725:7db04] (Security) SecItemCopyMatching_ios
+2026-12-23 06:38:14.247 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:38:44.244 A  Lingabara[81725:7929e] (Security) SecItemCopyMatching_ios
+2026-12-23 06:38:44.247 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:39:14.245 A  Lingabara[81725:7ebea] (Security) SecItemCopyMatching_ios
+2026-12-23 06:39:14.245 Df Lingabara[81725:7ebea] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:39:14.248 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:39:44.245 A  Lingabara[81725:7ebea] (Security) SecItemCopyMatching_ios
+2026-12-23 06:39:44.246 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:40:14.245 A  Lingabara[81725:80f17] (Security) SecItemCopyMatching_ios
+2026-12-23 06:40:14.245 Df Lingabara[81725:80f17] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:40:14.247 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:40:44.246 A  Lingabara[81725:819b0] (Security) SecItemCopyMatching_ios
+2026-12-23 06:40:44.246 Df Lingabara[81725:819b0] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:40:44.247 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:41:14.246 A  Lingabara[81725:7ebea] (Security) SecItemCopyMatching_ios
+2026-12-23 06:41:14.247 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:41:44.247 A  Lingabara[81725:82fba] (Security) SecItemCopyMatching_ios
+2026-12-23 06:41:44.247 Df Lingabara[81725:82fba] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:41:44.249 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:42:14.247 A  Lingabara[81725:82fba] (Security) SecItemCopyMatching_ios
+2026-12-23 06:42:14.249 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:42:44.247 A  Lingabara[81725:7ebea] (Security) SecItemCopyMatching_ios
+2026-12-23 06:42:44.249 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:43:14.249 A  Lingabara[81725:82fba] (Security) SecItemCopyMatching_ios
+2026-12-23 06:43:14.250 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:43:44.249 A  Lingabara[81725:86a9d] (Security) SecItemCopyMatching_ios
+2026-12-23 06:43:44.249 Df Lingabara[81725:86a9d] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:43:44.250 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:44:14.250 A  Lingabara[81725:82fba] (Security) SecItemCopyMatching_ios
+2026-12-23 06:44:14.251 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:44:44.250 A  Lingabara[81725:82fba] (Security) SecItemCopyMatching_ios
+2026-12-23 06:44:44.251 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:45:14.250 A  Lingabara[81725:86a9d] (Security) SecItemCopyMatching_ios
+2026-12-23 06:45:14.251 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:45:44.251 A  Lingabara[81725:82fba] (Security) SecItemCopyMatching_ios
+2026-12-23 06:45:44.252 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:46:14.251 A  Lingabara[81725:86a9d] (Security) SecItemCopyMatching_ios
+2026-12-23 06:46:14.254 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:46:44.253 A  Lingabara[81725:86a9d] (Security) SecItemCopyMatching_ios
+2026-12-23 06:46:44.254 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:47:14.255 A  Lingabara[81725:86a9d] (Security) SecItemCopyMatching_ios
+2026-12-23 06:47:14.257 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:47:44.255 A  Lingabara[81725:86a9d] (Security) SecItemCopyMatching_ios
+2026-12-23 06:47:44.256 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:48:14.255 A  Lingabara[81725:86a9d] (Security) SecItemCopyMatching_ios
+2026-12-23 06:48:14.257 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:48:44.258 A  Lingabara[81725:8e5b9] (Security) SecItemCopyMatching_ios
+2026-12-23 06:48:44.258 Df Lingabara[81725:8e5b9] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:48:44.259 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:49:14.258 A  Lingabara[81725:86a9d] (Security) SecItemCopyMatching_ios
+2026-12-23 06:49:14.259 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:49:44.259 A  Lingabara[81725:86a9d] (Security) SecItemCopyMatching_ios
+2026-12-23 06:49:44.261 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:50:14.260 A  Lingabara[81725:86a9d] (Security) SecItemCopyMatching_ios
+2026-12-23 06:50:14.262 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:50:44.260 A  Lingabara[81725:8e5b9] (Security) SecItemCopyMatching_ios
+2026-12-23 06:50:44.263 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:51:14.260 A  Lingabara[81725:86a9d] (Security) SecItemCopyMatching_ios
+2026-12-23 06:51:14.262 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:51:44.261 A  Lingabara[81725:92c6c] (Security) SecItemCopyMatching_ios
+2026-12-23 06:51:44.261 Df Lingabara[81725:92c6c] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:51:44.263 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:52:14.262 A  Lingabara[81725:92c6c] (Security) SecItemCopyMatching_ios
+2026-12-23 06:52:14.263 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:52:44.262 A  Lingabara[81725:94d8c] (Security) SecItemCopyMatching_ios
+2026-12-23 06:52:44.262 Df Lingabara[81725:94d8c] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:52:44.264 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:53:14.263 A  Lingabara[81725:92c6c] (Security) SecItemCopyMatching_ios
+2026-12-23 06:53:14.264 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:53:44.263 A  Lingabara[81725:94d8c] (Security) SecItemCopyMatching_ios
+2026-12-23 06:53:44.264 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:54:14.264 A  Lingabara[81725:9793e] (Security) SecItemCopyMatching_ios
+2026-12-23 06:54:14.264 Df Lingabara[81725:9793e] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:54:14.266 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:54:44.264 A  Lingabara[81725:92c6c] (Security) SecItemCopyMatching_ios
+2026-12-23 06:54:44.266 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:55:14.266 A  Lingabara[81725:9793e] (Security) SecItemCopyMatching_ios
+2026-12-23 06:55:14.268 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:55:44.267 A  Lingabara[81725:92c6c] (Security) SecItemCopyMatching_ios
+2026-12-23 06:55:44.269 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:56:14.268 A  Lingabara[81725:9853a] (Security) SecItemCopyMatching_ios
+2026-12-23 06:56:14.268 Df Lingabara[81725:9853a] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:56:14.270 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:56:44.269 A  Lingabara[81725:9793e] (Security) SecItemCopyMatching_ios
+2026-12-23 06:56:44.270 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:57:14.269 A  Lingabara[81725:9b6ae] (Security) SecItemCopyMatching_ios
+2026-12-23 06:57:14.269 Df Lingabara[81725:9b6ae] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:57:14.271 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:57:44.270 A  Lingabara[81725:9c629] (Security) SecItemCopyMatching_ios
+2026-12-23 06:57:44.270 Df Lingabara[81725:9c629] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:57:44.272 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:58:14.271 A  Lingabara[81725:9b6ae] (Security) SecItemCopyMatching_ios
+2026-12-23 06:58:14.273 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:58:44.271 A  Lingabara[81725:9c629] (Security) SecItemCopyMatching_ios
+2026-12-23 06:58:44.273 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:59:14.273 A  Lingabara[81725:9e601] (Security) SecItemCopyMatching_ios
+2026-12-23 06:59:14.273 Df Lingabara[81725:9e601] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 06:59:14.275 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 06:59:44.275 A  Lingabara[81725:9b6ae] (Security) SecItemCopyMatching_ios
+2026-12-23 06:59:44.278 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 07:00:14.275 A  Lingabara[81725:9b6ae] (Security) SecItemCopyMatching_ios
+2026-12-23 07:00:14.277 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 07:00:44.277 A  Lingabara[81725:a10fa] (Security) SecItemCopyMatching_ios
+2026-12-23 07:00:44.277 Df Lingabara[81725:a10fa] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 07:00:44.280 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 07:01:14.278 A  Lingabara[81725:a18b7] (Security) SecItemCopyMatching_ios
+2026-12-23 07:01:14.279 Df Lingabara[81725:a18b7] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 07:01:14.282 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 07:01:44.278 A  Lingabara[81725:a18b7] (Security) SecItemCopyMatching_ios
+2026-12-23 07:01:44.280 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 07:02:14.279 A  Lingabara[81725:a18b7] (Security) SecItemCopyMatching_ios
+2026-12-23 07:02:14.281 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 07:02:44.280 A  Lingabara[81725:9fb10] (Security) SecItemCopyMatching_ios
+2026-12-23 07:02:44.280 Df Lingabara[81725:9fb10] [com.apple.securityd:thread-local-client-debug] SecSecurityClientGet new thread!
+2026-12-23 07:02:44.282 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
+2026-12-23 07:03:14.283 A  Lingabara[81725:9fb10] (Security) SecItemCopyMatching_ios
+2026-12-23 07:03:14.285 E  Lingabara[81725:36941] [com.facebook.react.log:javascript] 'Auto refresh tick failed with error. This is likely a transient error.', { [Error: Calling the 'getValueWithKeyAsync' function has failed
+→ Caused by: A required entitlement isn't present.] code: 'ERR_KEY_CHAIN' }
