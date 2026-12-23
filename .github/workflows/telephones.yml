@@ -1,5 +1,5 @@
 # Construit l'app pour Android et iPhone, l'essaie sur un vrai système (émulateur et simulateur),
-# et range les captures dans la branche « captures ». Lancer à la main, ou avec un message de commit contenant [app].
+# et range les captures dans la branche « captures ». Lancer à la main, ou avec un message de commit contenant [app], [android] ou [iphone].
 name: Téléphones
 
 on:
@@ -27,10 +27,9 @@ jobs:
       - run: npx vitest run
 
   android:
-    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[app]')
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[app]') || contains(github.event.head_commit.message, '[android]')
     runs-on: ubuntu-latest
     timeout-minutes: 70
-    concurrency: { group: android, cancel-in-progress: true }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -79,10 +78,9 @@ jobs:
         with: { name: Lingabara-android, path: sortie/Lingabara.apk }
 
   iphone:
-    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[app]')
-    runs-on: macos-26
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[app]') || contains(github.event.head_commit.message, '[iphone]')
+    runs-on: macos-26-intel # les machines Apple Silicon sont souvent toutes prises
     timeout-minutes: 80
-    concurrency: { group: iphone, cancel-in-progress: true }
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -96,7 +94,7 @@ jobs:
         run: |
           xcodebuild -version
           xcodebuild -workspace ios/Lingabara.xcworkspace -scheme Lingabara -configuration Release -sdk iphonesimulator \
-            -destination 'generic/platform=iOS Simulator' -derivedDataPath build/ios ARCHS=arm64 ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO > build-ios.log 2>&1 \
+            -destination 'generic/platform=iOS Simulator' -derivedDataPath build/ios ARCHS=$(uname -m) ONLY_ACTIVE_ARCH=NO CODE_SIGNING_ALLOWED=NO > build-ios.log 2>&1 \
             || { grep -E "error:|ERROR" build-ios.log | head -40; tail -40 build-ios.log; exit 1; }
       - name: Maestro
         run: |

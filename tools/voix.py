@@ -1,10 +1,10 @@
 """Génère la voix de chaque mot et de chaque phrase (build/clips.json -> build/audio/<langue>/<clé>.mp3).
 
-Voix libres, sans coût à l'usage : Kokoro 82M (fr, es, it, en) et Piper (de, ar), via sherpa-onnx.
+Voix libres, sans coût à l'usage : Kokoro 82M (fr, es, it, en), Nabra 82M (ar) et Piper (de), via sherpa-onnx.
 Avec --verifier, chaque mot isolé est relu par une reconnaissance vocale (Whisper) ; si elle ne le reconnaît pas,
 le script essaie d'autres débits et garde la meilleure prise. Les scores vont dans build/voix-<langue>.json.
 """
-import json, os, re, subprocess, sys, unicodedata, zlib
+import glob, json, os, re, subprocess, sys, unicodedata, zlib
 from difflib import SequenceMatcher
 import numpy as np
 import sherpa_onnx as so
@@ -16,13 +16,17 @@ K = {'fr': 'fr', 'es': 'es', 'it': 'it', 'en': 'en-us'}
 
 
 def engine(lang):
-    if lang in K:
+    if lang == 'ar':
+        d = MODELS + 'nabra-82m-arabic-int8/'
+        m = so.OfflineTtsModelConfig(num_threads=THREADS, kokoro=so.OfflineTtsKokoroModelConfig(
+            model=d + 'model.int8.onnx', voices=d + 'voices.bin', tokens=d + 'tokens.txt', data_dir=d + 'espeak-ng-data'))
+    elif lang in K:
         d = MODELS + 'kokoro-multi-lang-v1_0/'
         m = so.OfflineTtsModelConfig(num_threads=THREADS, kokoro=so.OfflineTtsKokoroModelConfig(
             model=d + 'model.onnx', voices=d + 'voices.bin', tokens=d + 'tokens.txt',
             data_dir=d + 'espeak-ng-data', lexicon=d + 'lexicon-us-en.txt', lang=K[lang]))
     else:
-        n = {'de': 'de_DE-thorsten-high', 'ar': 'ar_JO-kareem-medium'}[lang]
+        n = 'de_DE-thorsten-high'
         d = MODELS + f'vits-piper-{n}/'
         m = so.OfflineTtsModelConfig(num_threads=THREADS, vits=so.OfflineTtsVitsModelConfig(
             model=d + n + '.onnx', tokens=d + 'tokens.txt', data_dir=d + 'espeak-ng-data'))
@@ -55,6 +59,24 @@ def clean(x, sr):
     x *= min(0.11 / max(rms, 1e-6), 0.89 / max(np.abs(x).max(), 1e-6))
     f = int(.01 * sr)
     x[:f] *= np.linspace(0, 1, f); x[-3 * f:] *= np.linspace(1, 0, 3 * f)
+    return x
+
+
+def without_breath(x, sr):
+    """La voix arabe commence souvent par un souffle bref, puis un silence, puis le mot : on enlève ce souffle."""
+    w = int(sr * .01)
+    e = np.array([np.sqrt(np.mean(x[i:i + w] ** 2)) for i in range(0, len(x) - w, w)])
+    e = np.convolve(e, np.ones(3) / 3, 'same')
+    loud = e > .13 * e.max()
+    i = int(np.argmax(loud))
+    j = i
+    while j < len(loud) and loud[j]:
+        j += 1
+    k = j
+    while k < len(loud) and not loud[k]:
+        k += 1
+    if i < 20 and j - i <= 26 and e[i:j].max(initial=0) < .6 * e.max() and k - j >= 3 and len(loud) - k > 18:
+        return x[max(0, k - 3) * w:]
     return x
 
 
@@ -92,9 +114,10 @@ def main(lang, check):
     done = {}
     todo = []
     os.makedirs(f'build/audio/{lang}', exist_ok=True)
-    rep = f'build/voix-{lang}.json'
-    if os.path.exists(rep):
-        done = json.load(open(rep))
+    part, parts = map(int, os.environ.get('VOIX_PART', '0/1').split('/'))  # pour partager le travail entre plusieurs lancements
+    rep = f'build/voix-{lang}.json' if parts == 1 else f'build/voix-{lang}.{part}.json'
+    for f in sorted(glob.glob(f'build/voix-{lang}*.json')):
+        done.update(json.load(open(f)))
     for c in clips:
         p = f"build/audio/{lang}/{c['key']}.mp3"
         d = done.get(c['key'])
@@ -102,6 +125,7 @@ def main(lang, check):
             continue
         if c['key'] not in {t['key'] for t in todo}:
             todo.append(c)
+    todo = todo[part::parts]
     print(lang, len(todo), 'à vérifier' if check else 'à faire', flush=True)
     if not todo:
         return
@@ -112,7 +136,10 @@ def main(lang, check):
     def hear(x, sr, asr):
         st = asr.create_stream()
         z = np.zeros(int(.4 * sr), np.float32)
-        st.accept_waveform(sr, np.concatenate([z, x, z]))
+        parts = [z, x, z]
+        if lang == 'ar' and len(x) < 1.6 * sr:  # Whisper reconnaît mal un mot arabe seul : on le lui répète
+            parts = [z, x, z[:len(z) // 2], x, z[:len(z) // 2], x, z]
+        st.accept_waveform(sr, np.concatenate(parts))
         asr.decode_stream(st)
         return st.result.text.strip()
 
@@ -122,6 +149,8 @@ def main(lang, check):
             return 1.0
         if a and a in b:
             return 1.0
+        if lang == 'ar' and len(a) and len(b) > 1.5 * len(a):
+            return max(SequenceMatcher(None, a, b[i:i + len(a)]).ratio() for i in range(len(b) - len(a) + 1))
         return SequenceMatcher(None, a, b).ratio()
 
     for n, c in enumerate(todo):
@@ -131,19 +160,24 @@ def main(lang, check):
         sid = v[0] if short else v[zlib.crc32(c['key'].encode()) % len(v)]
         end = '' if re.search(r'[.!?؟…]$', text) else '.'
         tries = [(text + end, .88, False), (text, .8, False), (text + end, 1.0, False)] if short else [(text, .92, False), (text, .85, False)]
+        if lang == 'ar' and short:
+            tries = [(text + end, .75, False), (text + end, .9, False), (text, .75, False)]
         if short:  # un mot très court sort mieux au milieu d'une répétition : on garde celui du milieu
             again = text.rstrip('.!?')
-            tries += [(f'{again}, {again}, {again}.', .85, True), (f'{again}. {again}. {again}.', .9, True)]
+            comma = '،' if lang == 'ar' else ','
+            tries += [(f'{again}{comma} {again}{comma} {again}.', .85, True), (f'{again}. {again}. {again}.', .9, True)]
         best = (-1, None, 0, '')
         for i, (t, sp, middle) in enumerate(tries):
             a = tts.generate(t, sid=sid, speed=sp)
             x = np.asarray(a.samples, np.float32)
+            if lang == 'ar':
+                x = without_breath(x, a.sample_rate)
             if middle:
                 x = middle_of_three(x, a.sample_rate)
             x = clean(x, a.sample_rate) if len(x) else x
             if not len(x):
                 continue
-            if not check:
+            if not check or not short:
                 best = (None, x, a.sample_rate, ''); break
             ok = .99 if short else .8
             got = hear(x, a.sample_rate, quick)

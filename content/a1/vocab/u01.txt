@@ -38,7 +38,7 @@ ils | ellos | loro | sie{ils, elles} | they | هُمْ
 qui | quién | chi | wer | who | مَنْ
 *Qui* est-ce ? | ¿*Quién* es? | *Chi* è? | *Wer* ist das? | *Who* is it? | *مَنْ* هَذَا؟
 et | y | e | und | and | وَ
-Toi *et* moi. | Tú *y* yo. | Tu *e* io. | Du *und* ich. | You *and* me. | أَنْتَ *وَ* أَنَا.
+Toi *et* moi. | Tú *y* yo. | Tu *e* io. | Du *und* ich. | You *and* me. | أَنْتَ *وَ*أَنَا.
 aussi | también | anche | auch | also~too | أَيْضًا
 Moi *aussi* ! | ¡Yo *también*! | *Anche* io! | Ich *auch*! | I *also* speak French. | أَنَا *أَيْضًا*!
 ## Je me présente | Introducing myself

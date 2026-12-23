@@ -108,7 +108,7 @@ Q ___ فِي بَارِيس. [elle] = Elle est à Paris. > هِيَ / هُوَ /
 Q ___ آدَم. [il] = Il est Adam. > هُوَ / هِيَ / نَحْنُ
 Q نَعَمْ، ___ آدَم. = Oui, je suis Adam. > أَنَا / هُوَ / أَنْتَ
 Q ___ هِيَ؟ = Qui est-elle ? > مَنْ / هَلْ / نَعَمْ
-Q أَنَا كَرِيم ___ هِيَ سَارَة. = Je suis Karim et elle est Sara. > وَ / مِنْ / هَلْ
+Q أَنَا كَرِيم ___هِيَ سَارَة. = Je suis Karim et elle est Sara. > وَ / بِ / لِ
 ## Les pronoms personnels
 T| أَنَا | je | نَحْنُ | nous
 T| أَنْتَ | tu (à un homme) | أَنْتُمْ | vous (plusieurs)
@@ -164,7 +164,7 @@ Q مِنْ ___ أَنْتَ؟ = D'où viens-tu ? > أَيْنَ / مَنْ / م�
 Q ___ تَسْكُنُ؟ = Où habites-tu ? > أَيْنَ / مِنْ / كَيْفَ
 Q هُوَ ___ الْمَغْرِبِ. = Il vient du Maroc. > مِنَ / أَيْنَ / هَلْ
 Q أَسْكُنُ فِي ___. = J'habite au Maroc. > الْمَغْرِبِ / الْمَغْرِبُ / الْمَغْرِبَ
-Q بَارِيس ___ فَرَنْسَا. = Paris est en France. > فِي / مِنْ / إِلَى أَيْنَ
+Q بَارِيس ___ فَرَنْسَا. = Paris est en France. > فِي / مِنْ / إِلَى
 Q هَلْ أَنْتِ ___ إِيطَالِيَا؟ = Tu viens d'Italie ? > مِنْ / فِي / أَيْنَ
 ## Le présent : la lettre du début change
 Au présent, la personne se voit au **début** du verbe.
@@ -681,7 +681,7 @@ Q أُرِيدُ قَهْوَةً ___. = Je veux aussi un café. > أَيْضً�
 Q ___ شَيْءٍ لَذِيذٌ. = Tout est délicieux. > كُلُّ / أَيُّ / لَا
 Q لَا آكُلُ ___ الْآنَ. = Je ne mange rien maintenant. > شَيْئًا / أَحَدًا / أَيْضًا
 Q أَنَا جَائِعٌ. ___! = J'ai faim. Moi aussi ! > وَأَنَا أَيْضًا / وَأَنَا لَا / وَلَا أَحَدَ
-Q هَلْ هُنَاكَ ___ فِي الْمَطْبَخِ؟ [personne] = Il y a quelqu'un dans la cuisine ? > أَحَدٌ / شَيْءٌ / كُلٌّ
+Q هَلْ هُنَاكَ ___ فِي الْمَطْبَخِ؟ = Il y a quelqu'un dans la cuisine ? > أَحَدٌ / شَيْءٌ / كُلٌّ
 ## Demander un prix : بِكَمْ
 T| بِكَمْ هَذَا؟ | Combien coûte ceci ?
 T| كَمْ سِعْرُ الْقَمِيصِ؟ | Quel est le prix de la chemise ?
@@ -695,7 +695,7 @@ E هَذَا *بِخَمْسَةِ* يُورُوهَاتٍ. = C'est à cinq euro
 Q ___ هَذَا؟ = Combien ça coûte ? > بِكَمْ / مَاذَا / مَنْ
 Q كَمْ ___ الْفُسْتَانِ؟ = Quel est le prix de la robe ? > سِعْرُ / السِّعْرُ / سِعْرٌ
 Q كَمْ ___ تُرِيدُ؟ [قَمِيص] = Combien de chemises veux-tu ? > قَمِيصًا / قُمْصَانٌ / الْقَمِيصُ
-Q هَذَا ___ عَشَرَةِ يُورُوهَاتٍ. = C'est à dix euros. > بِـ / فِي / عَلَى
+Q هَذَا ___عَشَرَةِ يُورُوهَاتٍ. = C'est à dix euros. > بِ / لِ / كَ
 Q ___ مَحَلًّا هُنَا؟ = Combien de magasins y a-t-il ici ? > كَمْ / بِكَمْ / مَا
 Q هَذَا الْمِعْطَفُ ___ جِدًّا. = Ce manteau est très cher. > غَالٍ / غَالِيَةٌ / الْغَالِي
 Q كَمْ ___ عِنْدَكَ؟ [كِتَاب] = Combien de livres as-tu ? > كِتَابًا / كُتُبٌ / الْكِتَابُ
@@ -795,11 +795,11 @@ E *أَذْهَبُ* إِلَى الْمَحَطَّةِ. = Je vais à la gare.
 E هَلْ تَذْهَبِينَ *إِلَى* الْمَتْحَفِ؟ = Tu vas au musée ? (à une femme)
 E *يَذْهَبُ* الْأَوْلَادُ إِلَى الْمَدْرَسَةِ. = Les garçons vont à l'école.
 Q أَنَا ___ إِلَى الْبَنْكِ. [ذَهَبَ] = Je vais à la banque. > أَذْهَبُ / يَذْهَبُ / نَذْهَبُ
-Q نَذْهَبُ ___ الْمُتَنَزَّهِ. = Nous allons au parc. > إِلَى / مِنَ / فِي أَيْنَ
+Q نَذْهَبُ ___ الْمُتَنَزَّهِ. = Nous allons au parc. > إِلَى / مِنَ / فِي
 Q هُمْ ___ إِلَى الْفُنْدُقِ. [ذَهَبَ] = Ils vont à l'hôtel. > يَذْهَبُونَ / يَذْهَبُ / نَذْهَبُ
-Q نَحْنُ الْآنَ ___ الْمَتْحَفِ. = Nous sommes maintenant au musée. > فِي / إِلَى / مِنْ إِلَى
+Q نَحْنُ الْآنَ ___ الْمَتْحَفِ. = Nous sommes maintenant au musée. > فِي / إِلَى / مِنَ
 Q ___ الْأَوْلَادُ إِلَى الْمَدْرَسَةِ. [ذَهَبَ] = Les garçons vont à l'école. > يَذْهَبُ / يَذْهَبُونَ / تَذْهَبُونَ
-Q أَذْهَبُ إِلَى ___. = Je vais à l'hôpital. > الْمُسْتَشْفَى / مُسْتَشْفًى الْ / هُوَ مُسْتَشْفَى
+Q أَذْهَبُ إِلَى ___. = Je vais à l'hôpital. > الْمُسْتَشْفَى / الْمَدْرَسَةِ / الْمَتْحَفِ
 Q أَيْنَ ___، يَا سَارَة؟ [ذَهَبَ] = Où vas-tu, Sara ? > تَذْهَبِينَ / تَذْهَبُ / يَذْهَبُ
 Q هِيَ ___ إِلَى الْبَرِيدِ. [ذَهَبَ] = Elle va à la poste. > تَذْهَبُ / يَذْهَبُ / تَذْهَبِينَ
 ## Donner un ordre : اِذْهَبْ
