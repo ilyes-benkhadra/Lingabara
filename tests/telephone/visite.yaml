@@ -29,6 +29,6 @@ appId: app.lingabara.mobile
 - tapOn: { text: ".*Parcours.*" }
 - tapOn: { id: "changer-langue" }
 - tapOn: { id: "langue-it" }
-- tapOn: { id: "trouver-niveau" }
+- tapOn: { id: "demarrer" }
 - extendedWaitUntil: { visible: { id: "option" }, timeout: 15000 }
 - takeScreenshot: visite-7-test-de-niveau
