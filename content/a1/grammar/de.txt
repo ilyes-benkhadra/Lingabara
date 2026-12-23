@@ -639,7 +639,7 @@ Q Dieses Brot ist ___. [gut] = Ce pain est meilleur. > besser / guter / mehr gut
 Q Mein Bruder ist ___ als ich. [alt] = Mon frère est plus âgé que moi. > älter / alter / mehr alt
 Q Ich möchte ___ Brot. [viel] = Je voudrais plus de pain. > mehr / vieler / viel als
 Q Die Schuhe sind ___ als die Socken. [teuer] = Les chaussures sont plus chères que les chaussettes. > teurer / mehr teuer / teuer
-Q Paris ist ___ als Rom. [groß] = Paris est plus grand que Rome. > größer / großer / mehr groß
+Q Berlin ist ___ als Hamburg. [groß] = Berlin est plus grand que Hambourg. > größer / großer / mehr groß
 ## Mir, dir, ihm : à moi, à toi, à lui
 Pour dire **à qui** on donne, on montre ou on plaît, on utilise le datif.
 T| ich | mir | à moi

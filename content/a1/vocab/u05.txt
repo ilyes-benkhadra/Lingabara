@@ -30,7 +30,7 @@ Je voudrais une *banane*. | Quiero un *plátano*.{Je veux une *banane*.} | Vorre
 l'orange | la naranja | l'arancia | die Orange[die Orangen] | the orange | الْبُرْتُقَالَةُ[الْبُرْتُقَال]
 Cette *orange* est sucrée. | Esta *naranja* es dulce. | Questa *arancia* è dolce. | Diese *Orange* ist süß. | This *orange* is sweet. | هَذِهِ *الْبُرْتُقَالَةُ* حُلْوَة.
 le citron | el limón | il limone | die Zitrone[die Zitronen] | the lemon | اللَّيْمُونُ
-Un thé au *citron*, merci. | Un té con *limón*, gracias. | Un tè al *limone*, grazie. | Einen Tee mit *Zitrone*, danke. | A tea with *lemon*, thank you. | شَايٌ مَعَ *اللَّيْمُون*، شُكْرًا.
+Un thé au *citron*, merci. | Un té con *limón*, gracias. | Un tè al *limone*, grazie. | Einen Tee mit *Zitrone*, bitte.{Un thé au *citron*, s'il te plaît.} | A tea with *lemon*, thank you. | شَايٌ مَعَ *اللَّيْمُون*، شُكْرًا.
 les légumes | la verdura~las verduras | la verdura~le verdure | das Gemüse | the vegetables | الْخُضَارُ~الْخَضْرَاوَاتُ
 Les enfants mangent des *légumes*. | Los niños comen *verdura~verduras~hortalizas*. | I bambini mangiano la *verdura*. | Die Kinder essen *Gemüse*. | The children eat *vegetables*. | يَأْكُلُ الْأَطْفَالُ *الْخُضَار*.
 la tomate | el tomate | il pomodoro | die Tomate[die Tomaten] | the tomato | الطَّمَاطِمُ
@@ -38,7 +38,7 @@ La *tomate* est mûre. | El *tomate* está maduro. | Il *pomodoro* è maturo. | 
 la pomme de terre | la patata~la papa | la patata | die Kartoffel[die Kartoffeln] | the potato | الْبَطَاطَا~الْبَطَاطِسُ
 J'aime la soupe de *pommes de terre*. | Me gusta la sopa de *patata*. | Mi piace la zuppa di *patate*. | Ich mag *Kartoffeln*.{J'aime les *pommes de terre*.} | I like *potato* soup. | أُحِبُّ *الْبَطَاطَا*.{J'aime les *pommes de terre*.}
 la carotte | la zanahoria | la carota | die Karotte~die Möhre[die Karotten] | the carrot | الْجَزَرُ
-Le lapin mange une *carotte*. | El conejo come una *zanahoria*. | Il coniglio mangia una *carota*. | Der Hase isst eine *Karotte*. | The rabbit is eating a *carrot*. | *الْجَزَرُ* لَذِيذ.{Les *carottes* sont délicieuses.}
+Le lapin mange une *carotte*. | El conejo come una *zanahoria*. | Il coniglio mangia una *carota*. | Das Kind isst eine *Karotte*.{L'enfant mange une *carotte*.} | The rabbit is eating a *carrot*. | *الْجَزَرُ* لَذِيذ.{Les *carottes* sont délicieuses.}
 la salade | la ensalada | l'insalata | der Salat[die Salate] | the salad | السَّلَطَةُ[السَّلَطَات]
 Je prends une *salade* verte. | Tomo una *ensalada* verde. | Prendo un'*insalata* verde. | Ich nehme einen grünen *Salat*. | I'll have a green *salad*.{Je vais prendre une *salade* verte.} | آكُلُ *السَّلَطَةَ* مَعَ الْخُبْز.{Je mange de la *salade* avec du pain.}
 ## Boissons et douceurs | Drinks and sweet things
@@ -49,7 +49,7 @@ Ma mère boit du *thé*. | Mi madre bebe *té*. | Mia madre beve il *tè*. | Mei
 le jus | el zumo~el jugo | il succo | der Saft[die Säfte] | the juice | الْعَصِيرُ
 Un *jus* d'orange, s'il te plaît. | Un *zumo* de naranja, por favor. | Un *succo* d'arancia, per favore. | Einen *Saft*, bitte.{Un *jus*, s'il te plaît.} | An orange *juice*, please. | *عَصِيرُ* بُرْتُقَالٍ مِنْ فَضْلِكَ.
 le sucre | el azúcar | lo zucchero | der Zucker | the sugar | السُّكَّرُ
-Avec ou sans *sucre* ? | ¿Con o sin *azúcar*? | Con o senza *zucchero*? | Mit oder ohne *Zucker*? | With or without *sugar*? | مَعَ *السُّكَّرِ* أَوْ بِدُونِ سُكَّر؟
+Avec ou sans *sucre* ? | ¿Con o sin *azúcar*? | Con o senza *zucchero*? | Mit oder ohne *Zucker*? | With or without *sugar*? | شَايٌ مَعَ *السُّكَّرِ* مِنْ فَضْلِكَ.{Un thé avec du *sucre*, s'il te plaît.}
 le sel | la sal | il sale | das Salz | the salt | الْمِلْحُ
 Il manque du *sel*. | Falta *sal*. | Manca il *sale*. | Es fehlt *Salz*. | It needs *salt*. | أَيْنَ *الْمِلْح*؟{Où est le *sel* ?}
 l'huile | el aceite | l'olio | das Öl | the oil | الزَّيْتُ

@@ -147,7 +147,7 @@ Q It's ___ animal. = C'est un animal. > an / a / the a
 Q This is ___ girl. = C'est une fille. > a / an / a the
 Q ___ children are here. = Les enfants sont ici. > The / A / An
 Q I wait ___ hour. = J'attends une heure. > an / a / the an
-Q She has ___ young daughter. = Elle a une jeune fille. > a / an / the a
+Q She has ___ young daughter. = Elle a une fille encore petite. > a / an / the a
 ## Les adjectifs : jamais de -s
 L'adjectif anglais ne change jamais. Il se place **avant** le nom ou après **be**.
 T| a tall man | un homme grand
@@ -939,7 +939,7 @@ E We wait *for* the team. = Nous attendons l'équipe.
 Q I listen ___ music every day. = J'écoute de la musique tous les jours. > to / at / the
 Q She is waiting ___ her friend. = Elle attend son amie. > for / to / at
 Q Look ___ this picture! = Regarde cette image ! > at / to / on
-Q We meet ___ Saturday. = Nous nous retrouvons samedi. > on / in / at
+Q We're meeting ___ Saturday. = Nous nous retrouvons samedi. > on / in / at
 Q This present is ___ you. = Ce cadeau est pour toi. > for / to / of
 Q I go out ___ my friends. = Je sors avec mes amis. > with / without / by
 Q The film starts ___ nine. = Le film commence à neuf heures. > at / on / in

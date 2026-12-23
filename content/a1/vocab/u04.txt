@@ -66,7 +66,7 @@ Je ne *trouve* pas ma clé. | No *encuentro* mi llave. | Non *trovo* la mia chia
 la couleur | el color | il colore | die Farbe[die Farben] | the colour~the color | اللَّوْنُ[الْأَلْوَان]
 J'aime cette *couleur*. | Me gusta este *color*. | Mi piace questo *colore*. | Ich mag diese *Farbe*. | I like this *colour*. | أُحِبُّ هَذَا *اللَّوْنَ*.
 blanc | blanco | bianco | weiß | white | أَبْيَضُ[بَيْضَاءُ]
-Le mur est *blanc*. | El muro es *blanco*. | Il muro è *bianco*. | Die Wand ist *weiß*. | The wall is *white*. | الْبَابُ *أَبْيَض*.{La porte est *blanche*.}
+Le mur est *blanc*. | La pared es *blanca*. | Il muro è *bianco*. | Die Wand ist *weiß*. | The wall is *white*. | الْبَابُ *أَبْيَض*.{La porte est *blanche*.}
 noir | negro | nero | schwarz | black | أَسْوَدُ[سَوْدَاءُ]
 Son manteau est *noir*. | Su abrigo es *negro*. | Il suo cappotto è *nero*. | Sein Mantel ist *schwarz*. | His coat is *black*. | مِعْطَفُهُ *أَسْوَد*.
 rouge | rojo | rosso | rot | red | أَحْمَرُ[حَمْرَاءُ]
@@ -103,4 +103,4 @@ fermer | cerrar | chiudere | schließen~zumachen | close | أَغْلَقَ[يُ
 nettoyer | limpiar | pulire | putzen | !clean{clean (verb)} | نَظَّفَ[يُنَظِّفُ]
 Je *nettoie* la salle de bains. | *Limpio* el baño. | *Pulisco* il bagno. | Ich *putze~reinige* das Bad. | I *clean* the bathroom. | *أُنَظِّفُ* الْحَمَّام.
 la chose | la cosa | la cosa | das Ding~die Sache[die Dinge] | the thing | الشَّيْءُ[الْأَشْيَاء]
-C'est une bonne *chose*. | Es una *cosa* buena. | È una *cosa* buona. | Das ist ein gutes *Ding*. | It is a good *thing*. | هَذَا *شَيْءٌ* جَمِيل.{C'est une belle *chose*.}
+C'est une bonne *chose*. | Es una *cosa* buena. | È una *cosa* buona. | Was ist das für ein *Ding~!*?{Quelle est cette *chose* ?} | It is a good *thing*. | هَذَا *شَيْءٌ* جَمِيل.{C'est une belle *chose*.}

@@ -9,7 +9,7 @@ Le *serveur* arrive. | El *camarero~mesero* viene. | Il *cameriere* arriva. | De
 l'addition | la cuenta | il conto | die Rechnung[die Rechnungen] | the bill~the check | الْحِسَابُ~الْفَاتُورَةُ
 L'*addition*, s'il vous plaît ! | ¡La *cuenta*, por favor! | Il *conto*, per favore! | Die *Rechnung*, bitte! | The *bill*, please! | *الْحِسَابَ* مِنْ فَضْلِكَ!{L'*addition*, s'il te plaît !}
 le plat | !el plato | !il piatto | das Gericht[die Gerichte] | the dish | الطَّبَقُ[الْأَطْبَاق]
-Quel est votre *plat* préféré ? | ¿Cuál es su *plato* preferido? | Qual è il Suo *piatto* preferito? | Was ist Ihr *Gericht* des Tages?{Quel est votre *plat* du jour ?} | What is your favourite *dish*? | مَا *طَبَقُكَ* الْمُفَضَّل؟{Quel est ton *plat* préféré ?}
+Quel est votre *plat* préféré ? | ¿Cuál es su *plato* preferido? | Qual è il Suo *piatto* preferito? | Dieses *Gericht~Essen* ist lecker.{Ce *plat* est délicieux.} | What is your favourite *dish*? | مَا *طَبَقُكَ* الْمُفَضَّل؟{Quel est ton *plat* préféré ?}
 le dessert | el postre | il dolce{le dessert}~il dessert | die Nachspeise~der Nachtisch[die Nachspeisen] | the dessert | الْحَلْوَى
 Comme *dessert*, je prends une glace. | De *postre*, tomo un helado. | Come *dolce* prendo un gelato. | Als *Nachspeise~Nachtisch~Dessert* nehme ich ein Eis. | For *dessert*, I'll have an ice cream.{Comme *dessert*, je vais prendre une glace.} | أُرِيدُ *الْحَلْوَى~التَّحْلِيَةَ* بَعْدَ الطَّعَام.{Je veux un *dessert* après le repas.}
 la boisson | la bebida | la bevanda | das Getränk[die Getränke] | the drink | الْمَشْرُوبُ[الْمَشْرُوبَات]
@@ -38,14 +38,14 @@ Un thé *sans* sucre. | Un té *sin* azúcar. | Un tè *senza* zucchero. | Ein T
 pour | para | per | für | for | لِـ
 C'est *pour* toi. | Es *para* ti. | È *per* te. | Das ist *für* dich. | It is *for* you. | هَذَا *لَكَ*.
 ou | o | o~oppure | oder | or | أَوْ
-Du thé *ou* du café ? | ¿Té *o* café? | Tè *o* caffè? | Tee *oder* Kaffee? | Tea *or* coffee? | شَايٌ *أَوْ* قَهْوَة؟
+Du thé *ou* du café ? | ¿Té *o* café? | Tè *o* caffè? | Tee *oder* Kaffee? | Tea *or* coffee? | أَشْرَبُ الشَّايَ *أَوِ* الْقَهْوَة.{Je bois du thé *ou* du café.}
 mais | pero | ma~però | aber | but | لَكِنْ
 C'est cher *mais* bon. | Es caro *pero* bueno. | È caro *ma* buono. | Es ist teuer, *aber~doch* gut. | It is expensive *but* good. | هُوَ صَغِيرٌ *لَكِنْ* جَمِيل.{Il est petit *mais* beau.}
 ## Libre ou complet ? | Free or full?
 la place | el sitio~el lugar | il posto | der Platz[die Plätze] | the seat~the place | الْمَكَانُ[الْأَمَاكِن]
-Il y a une *place* ici. | Hay un *sitio~asiento* aquí. | C'è un *posto* qui. | Hier ist ein *Platz* frei.{Ici, il y a une *place* libre.} | There is a *seat* here. | هُنَاكَ *مَكَانٌ* هُنَا.
-libre | libre | libero | frei | free | حُرٌّ{libre (personne)}
-La table est *libre~disponible*. | La mesa está *libre*. | Il tavolo è *libero*. | Der Tisch ist *frei*. | The table is *free~available*. | أَنَا *حُرٌّ* الْيَوْم.{Je suis *libre* aujourd'hui.}
+Il y a une *place* ici. | Hay un *sitio~asiento* aquí. | C'è un *posto* qui. | Hier ist ein *Platz* frei.{Ici, il y a une *place* libre.} | There is a *seat* here. | يُوجَدُ *مَكَانٌ* هُنَا.
+libre | libre | libero | frei | free | شَاغِرٌ{libre (place)}
+La table est *libre~disponible*. | La mesa está *libre*. | Il tavolo è *libero*. | Der Tisch ist *frei*. | The table is *free~available*. | هَذَا الْمَكَانُ *شَاغِر~فَارِغٌ~خَالٍ*.{Cette place est *libre*.}
 plein | lleno | pieno | voll | full | مُمْتَلِئٌ
 Le restaurant est *plein*. | El restaurante está *lleno~completo*. | Il ristorante è *pieno*. | Das Restaurant ist *voll*. | The restaurant is *full*. | الْمَطْعَمُ *مُمْتَلِئ~مَلِيءٌ*.
 vide | vacío | vuoto | leer | empty | فَارِغٌ

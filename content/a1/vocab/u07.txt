@@ -82,7 +82,7 @@ Mon *sac* est lourd. | Mi *bolso~bolsa* pesa mucho. | La mia *borsa* è pesante.
 gratuit | gratis~gratuito | gratis~gratuito | kostenlos | free of charge~free | مَجَّانِيٌّ
 L'entrée est *gratuite*. | La entrada es *gratis~gratuita~!*. | L'ingresso è *gratis*. | Der Eintritt ist *kostenlos~gratis~frei~umsonst*. | Entry is *free of charge~for free*. | الدُّخُولُ *مَجَّانِيّ*.
 bon marché | barato | economico | billig~günstig | cheap | رَخِيصٌ
-Ce marché est *bon marché*.{This market is *cheap*.} | Este mercado es *barato~económico*. | Questo mercato è *economico~conveniente~a buon mercato*. | Die Schuhe sind *billig~preiswert*.{Les chaussures sont *bon marché*.} | These shoes are *cheap~inexpensive*.{Ces chaussures sont *bon marché*.} | هَذَا الْقَمِيصُ *رَخِيص*.{Cette chemise est *bon marché*.}
+Ces chaussures sont *bon marché*. | Estos zapatos son *baratos~económicos*. | Queste scarpe sono *economiche~convenienti~a buon mercato*. | Die Schuhe sind *billig~preiswert*.{Les chaussures sont *bon marché*.} | These shoes are *cheap~inexpensive*. | هَذَا الْقَمِيصُ *رَخِيص*.{Cette chemise est *bon marché*.}
 ## Les quantités | Quantities
 le kilo | el kilo | il chilo | das Kilo | the kilo | الْكِيلُو
 Un *kilo* de pommes, s'il vous plaît. | Un *kilo* de manzanas, por favor. | Un *chilo~kilo* di mele, per favore. | Ein *Kilo* Äpfel, bitte. | A *kilo* of apples, please. | *كِيلُو* تُفَّاحٍ مِنْ فَضْلِكَ.{Un *kilo* de pommes, s'il te plaît.}
