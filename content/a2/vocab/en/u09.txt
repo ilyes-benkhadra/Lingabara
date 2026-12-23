@@ -2,8 +2,8 @@
 ## De belles qualités | Good qualities
 shy | timide
 I was very *shy* as a child. | J'étais très *timide* quand j'étais enfant.
-nice~friendly | sympathique
-All my colleagues are *nice~friendly*. | Tous mes collègues sont *sympathiques*.
+friendly | sympathique
+All my colleagues are *friendly~nice*. | Tous mes collègues sont *sympathiques*.
 generous | généreux
 My grandfather is a *generous* man. | Mon grand-père est un homme *généreux*.
 honest | honnête
@@ -102,5 +102,5 @@ mature | mûr (une personne)
 She's very *mature* for her age. | Elle est très *mûre* pour son âge.
 the smile | le sourire
 He has a lovely *smile*. | Il a un joli *sourire*.
-the quality{une qualité}[the qualities] | la qualité (d'une personne)
-Patience is her best *quality*. | La patience est sa plus grande *qualité*.
+the weakness[the weaknesses] | le point faible
+Chocolate is my only *weakness*. | Le chocolat est mon seul *point faible*.

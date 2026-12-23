@@ -1,7 +1,7 @@
 # Décrire un logement et en louer un | Describe a home and rent one
 ## Chercher un logement | Looking for a place to live
 die Miete[die Mieten] | le loyer
-Die *Miete* kostet siebenhundert Euro im Monat. | Le *loyer* coûte sept cents euros par mois.
+Die *Miete* beträgt siebenhundert Euro im Monat. | Le *loyer* coûte sept cents euros par mois.
 mieten | louer
 Wir möchten eine größere Wohnung *mieten*. | Nous voudrions *louer* un appartement plus grand.
 der Vermieter[die Vermieter] | le propriétaire (qui loue)
@@ -89,7 +89,7 @@ Der *Vertrag~Mietvertrag* läuft drei Jahre. | Le *contrat* court sur trois ans.
 unterschreiben[hat unterschrieben] | signer
 Bitte *unterschreiben* Sie hier unten. | *Signez* ici en bas, s'il vous plaît.
 die Kaution[die Kautionen] | la caution
-Die *Kaution* ist zwei Monatsmieten hoch. | La *caution* est de deux mois de loyer.
+Die *Kaution* beträgt zwei Monatsmieten. | La *caution* est de deux mois de loyer.
 der Umzug[die Umzüge] | le déménagement
 Beim *Umzug* haben uns Freunde geholfen. | Des amis nous ont aidés pour le *déménagement*.
 der Karton~die Kiste[die Kartons] | le carton

@@ -65,8 +65,8 @@ Das Auto wird morgen *zur Verfügung stehen*. | La voiture *sera à disposition*
 ## Bien écrire | Writing well
 der Satz[die Sätze] | la phrase
 Dieser *Satz* ist zu lang. | Cette *phrase* est trop longue.
-der Fehler[die Fehler] | la faute
-In deinem Text sind nur drei *Fehler*. | Il n'y a que trois *fautes* dans ton texte.
+das Fragezeichen[die Fragezeichen] | le point d'interrogation
+Am Ende der Frage steht ein *Fragezeichen*. | À la fin de la question, on met un *point d'interrogation*.
 die Rechtschreibung | l'orthographe
 Die deutsche *Rechtschreibung* ist logisch. | L'*orthographe* allemande est logique.
 die Grammatik | la grammaire
@@ -96,8 +96,8 @@ das Gespräch[die Gespräche] | la conversation
 Das *Gespräch* mit ihr war interessant. | La *conversation* avec elle était intéressante.
 die Aussprache | la prononciation
 Deine *Aussprache* ist schon sehr gut. | Ta *prononciation* est déjà très bonne.
-üben | pratiquer
-Man muss jeden Tag ein bisschen *üben*. | Il faut *pratiquer* un peu tous les jours.
+auswendig | par cœur
+Ich habe alle neuen Wörter *auswendig* gelernt. | J'ai appris tous les nouveaux mots *par cœur*.
 die Etappe[die Etappen] | l'étape
 Die erste *Etappe* ist geschafft! | La première *étape* est réussie !
 die Herausforderung[die Herausforderungen] | le défi

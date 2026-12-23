@@ -84,7 +84,7 @@ E Ich war froh, *weil* Oma da war. = J'étais content parce que mamie était là
 E Er weint, weil er Angst *hat*. = Il pleure parce qu'il a peur.
 E Wir blieben zu Hause, weil es *regnete*. = Nous sommes restés à la maison parce qu'il pleuvait.
 Q Ich bin müde, weil ich schlecht geschlafen ___. [haben] = Je suis fatigué parce que j'ai mal dormi. > habe / bin / hat
-Q Sie ist stolz, ___ sie gewonnen hat. [parce que] = Elle est fière parce qu'elle a gagné. > weil / denn / warum
+Q Sie ist stolz, ___ sie gewonnen hat. [parce que] = Elle est fière parce qu'elle a gagné. > weil~da / denn / warum
 Q Er lernt Deutsch, weil er in Wien arbeiten ___. [wollen] = Il apprend l'allemand parce qu'il veut travailler à Vienne. > will / wollen / willt
 Q Ich komme nicht, ___ ich bin krank. [car] = Je ne viens pas, car je suis malade. > denn / weil / dass
 Q Lina freut sich, weil du ___. [kommen] = Lina se réjouit parce que tu viens. > kommst / kommen / kommt
@@ -216,13 +216,13 @@ T| Zuerst schneide ich die Zwiebeln. | verbe en deuxième place
 E *Zuerst* wasche ich das Gemüse. = D'abord, je lave les légumes.
 E *Danach* kommt das Fleisch in die Pfanne. = Ensuite, la viande va dans la poêle.
 E *Zum Schluss* gebe ich Salz dazu. = À la fin, j'ajoute du sel.
-Q ___ schneide ich das Brot, dann esse ich. [d'abord] = D'abord je coupe le pain, puis je mange. > Zuerst / Danach / Zum Schluss
+Q ___ schneide ich das Brot, dann esse ich. [d'abord] = D'abord je coupe le pain, puis je mange. > Zuerst~Erst / Danach / Zum Schluss
 Q Dann ___ wir die Eier in die Schüssel. [geben] = Ensuite, nous mettons les œufs dans le saladier. > geben / gibt / gebt
 Q Zum ___ gibt es Kuchen. = Pour finir, il y a du gâteau. > Schluss / Ende / Schließlich
 Q Zuerst ___ man die Kartoffeln waschen. [müssen] = D'abord, il faut laver les pommes de terre. > muss / müssen / musst
-Q Wir essen, und ___ machen wir einen Spaziergang. [ensuite] = Nous mangeons, et ensuite nous faisons une promenade. > danach~dann / zuerst / vorher
+Q Wir essen, und ___ machen wir einen Spaziergang. [ensuite] = Nous mangeons, et ensuite nous faisons une promenade. > danach~dann~anschließend / zuerst / vorher
 Q Danach ___ ich den Tisch gedeckt. [haben] = Après, j'ai mis la table. > habe / hatten / hat
-Q ___ waren alle satt und zufrieden. [finalement] = Finalement, tout le monde était rassasié et content. > Schließlich / Zuerst / Vorher
+Q ___ waren alle satt und zufrieden. [finalement] = Finalement, tout le monde était rassasié et content. > Schließlich~Am Ende~Zum Schluss / Zuerst / Vorher
 Q Dann ___ die Suppe zwanzig Minuten kochen. [müssen] = Ensuite, la soupe doit cuire vingt minutes. > muss / müssen / musst
 ## Um … zu : pour faire quelque chose
 **Um … zu** + infinitif exprime le but. L'infinitif va à la fin, et **zu** se place juste devant lui.
@@ -640,11 +640,11 @@ E Ich war müde, *deshalb bin ich* früh gegangen. = J'étais fatigué, donc je 
 Q Sie hat viel gelernt, ___ hat sie bestanden. [donc] = Elle a beaucoup travaillé, c'est pourquoi elle a réussi. > deshalb~deswegen~darum / trotzdem / weil
 Q Es ist kalt, ___ geht er ohne Jacke raus. [quand même] = Il fait froid, il sort quand même sans veste. > trotzdem / deshalb / weil
 Q Ich habe kein Geld, deshalb ___ ich nichts. [kaufen] = Je n'ai pas d'argent, donc je n'achète rien. > kaufe / kaufen / kauft
-Q Er kommt nicht, ___ er krank ist. [parce que] = Il ne vient pas parce qu'il est malade. > weil / deshalb / trotzdem
+Q Er kommt nicht, ___ er krank ist. [parce que] = Il ne vient pas parce qu'il est malade. > weil~da / deshalb / trotzdem
 Q Der Kurs ist schwer, trotzdem ___ er Spaß. [machen] = Le cours est difficile, mais il est quand même amusant. > macht / machen / mache
 Q Der Bus war weg, ___ bin ich gelaufen. [donc] = Le bus était parti, donc j'y suis allé à pied. > deshalb~deswegen~darum / weil / trotzdem
 Q Sie ist reich, ___ arbeitet sie jeden Tag. [quand même] = Elle est riche, elle travaille quand même tous les jours. > trotzdem / deshalb / denn
-Q Ich lerne Deutsch, ___ ich in Berlin leben möchte. [parce que] = J'apprends l'allemand parce que je voudrais vivre à Berlin. > weil / darum / denn
+Q Ich lerne Deutsch, ___ ich in Berlin leben möchte. [parce que] = J'apprends l'allemand parce que je voudrais vivre à Berlin. > weil~da / darum / denn
 ## Worauf, darauf : à quoi, à cela
 Pour une chose, on combine **wo-** ou **da-** avec la préposition. Pour une personne, on garde préposition + pronom.
 T| Worauf wartest du? | Auf den Bus. → Ich warte darauf.
@@ -1235,11 +1235,11 @@ T| le e final tombe | die Tasse, das Tässchen | la petite tasse
 E *Das Kätzchen* schläft in meinem Schuh. = Le chaton dort dans ma chaussure.
 E Sie wohnen in einem *Häuschen* am See. = Ils habitent une petite maison au bord du lac.
 E Nimm noch *ein Stückchen* Kuchen! = Prends encore un petit morceau de gâteau !
-Q Im Garten steht ein ___. [Haus, petit] = Il y a une maisonnette dans le jardin. > Häuschen / Hauschen / Häusen
+Q Im Garten steht ein ___. [Haus, petit] = Il y a une maisonnette dans le jardin. > Häuschen~Häuslein / Hauschen / Häusen
 Q ___ Hündchen ist süß. [der, die, das] = Le petit chien est mignon. > Das / Der / Die
-Q Unsere Katze hat fünf ___. [Katze, petit] = Notre chatte a cinq chatons. > Kätzchen / Kätzchens / Katzchen
+Q Unsere Katze hat fünf ___. [Katze, petit] = Notre chatte a cinq chatons. > Kätzchen~Kätzlein / Kätzchens / Katzchen
 Q Ein ___ singt am Fenster. [Vogel, petit] = Un petit oiseau chante à la fenêtre. > Vögelchen~Vöglein / Vogelchen / Vögeln
-Q Ich trinke noch ein ___ Kaffee. [Tasse, petit] = Je bois encore une petite tasse de café. > Tässchen / Tassechen / Tassen
+Q Ich trinke noch ein ___ Kaffee. [Tasse, petit] = Je bois encore une petite tasse de café. > Tässchen~Tässlein / Tassechen / Tassen
 Q Kennst du ___ Mädchen mit dem Hut? [der, die, das] = Tu connais la fille au chapeau ? > das / die / den
 Q Warte ein ___! [bisschen] = Attends un peu ! > bisschen / bisschens / bissen
 Q Kennst du diese drei ___? [Märchen] = Tu connais ces trois contes ? > Märchen / Märchens / Märchener
@@ -1405,11 +1405,11 @@ E Das ist kein Mensch, *sondern* ein Roboter. = Ce n'est pas un humain, mais un 
 E Wir fahren *entweder* heute *oder* morgen. = Nous partons soit aujourd'hui, soit demain.
 E Er hat *weder* Handy *noch* Computer. = Il n'a ni portable ni ordinateur.
 Q Ich komme nicht heute, ___ morgen. [mais] = Je ne viens pas aujourd'hui, mais demain. > sondern / aber / oder
-Q Das Auto ist teuer, ___ es ist sehr gut. [mais] = La voiture est chère, mais elle est très bonne. > aber / sondern / noch
+Q Das Auto ist teuer, ___ es ist sehr gut. [mais] = La voiture est chère, mais elle est très bonne. > aber~doch / sondern / noch
 Q Entweder du hilfst mir ___ ich höre auf. [ou] = Soit tu m'aides, soit j'arrête. > oder / und / noch
 Q Sie spricht nicht nur Deutsch, sondern ___ Arabisch. [aussi] = Elle ne parle pas seulement allemand, mais aussi arabe. > auch / noch / aber
 Q Er trinkt ___ Kaffee noch Tee. [ni] = Il ne boit ni café ni thé. > weder / entweder / nicht
-Q Sowohl Lina ___ auch Adam kommen mit. = Lina et Adam viennent tous les deux. > als / wie / und
+Q Sowohl Lina ___ auch Adam kommen mit. = Lina et Adam viennent tous les deux. > als~wie / und / oder
 Q Wir brauchen nicht mehr Autos, ___ mehr Züge. [mais] = Nous n'avons pas besoin de plus de voitures, mais de plus de trains. > sondern / aber / weder
 Q ___ er kommt heute, oder er kommt gar nicht. [soit] = Soit il vient aujourd'hui, soit il ne vient pas du tout. > Entweder / Weder / Sowohl
 ## Commencer et finir un message

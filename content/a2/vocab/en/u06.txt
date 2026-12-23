@@ -61,7 +61,7 @@ the delivery[the deliveries] | la livraison
 wrong{mauvais} | mauvais (pas le bon)
 They sent me the *wrong* size. | Ils m'ont envoyé la *mauvaise* taille.
 the exchange | l'échange
-This ticket is for the *exchange*. | Ce ticket est pour l'*échange*.
+You need the receipt for an *exchange*. | Il faut le ticket de caisse pour un *échange*.
 ## Matières et détails | Materials and details
 the cotton | le coton
 This shirt is made of *cotton*. | Cette chemise est en *coton*.

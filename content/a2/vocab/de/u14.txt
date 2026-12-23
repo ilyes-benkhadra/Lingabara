@@ -42,8 +42,8 @@ Die *Soldaten* kehren endlich nach Hause zurück. | Les *soldats* rentrent enfin
 das Monster[die Monster] | le monstre
 Unter meinem Bett wohnt ein *Monster*. | Un *monstre* habite sous mon lit.
 ## L'intrigue | The plot
-das Geheimnis[die Geheimnisse] | le mystère
-Niemand kennt das *Geheimnis* der alten Burg. | Personne ne connaît le *mystère* du vieux château fort.
+das Rätsel[die Rätsel] | l'énigme, le mystère
+Niemand kann das *Rätsel* der alten Burg lösen. | Personne n'arrive à résoudre l'*énigme* du vieux château fort.
 töten | tuer
 Wer hat den Grafen *getötet*? | Qui a *tué* le comte ?
 fliehen[ist geflohen] | s'échapper

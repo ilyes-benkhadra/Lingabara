@@ -86,7 +86,7 @@ E J'*avais* peur, alors j'*ai appelé* maman. = I was afraid, so I called Mum.
 E Quand elle *était* petite, elle *a vu* un fantôme. = When she was little, she saw a ghost.
 Q Je ___ quand le téléphone a sonné. [dormir] = I was asleep when the phone rang. > dormais / ai dormi / dormait
 Q Soudain, le chat ___ par la fenêtre. [sauter] = Suddenly the cat jumped out of the window. > a sauté / sautait / saute
-Q Il ___ froid, alors on est rentrés. [faire] = It was cold, so we went home. > faisait / a fait / fait
+Q Il ___ froid quand on est sortis. [faire] = It was cold when we went out. > faisait / a fait / fait
 Q Un jour, mon père ___ un chien à la maison. [apporter] = One day my father brought a dog home. > a apporté / apportait / apporte
 Q J'___ six ans quand ma sœur est née. [avoir] = I was six when my sister was born. > avais / ai eu / étais
 Q Hier, nous ___ un film très drôle. [voir] = Yesterday we saw a very funny film. > avons vu / voyions / voyons
@@ -272,7 +272,7 @@ E Il y a *tellement de* bonnes choses ! = There are so many good things!
 Q Il y a trop ___ gras dans ce plat. = There's too much fat in this dish. > de / du / des
 Q Je n'ai pas ___ d'œufs pour la recette. [enough] = I don't have enough eggs for the recipe. > assez / trop / moins
 Q Mets un ___ de crème. [a little] = Put in a little cream. > peu / petit / moins
-Q Il faut manger ___ de légumes. [more] = We should eat more vegetables. > plus / trop / tant
+Q Il faut manger ___ de légumes. [more] = We should eat more vegetables. > plus~davantage / trop / tant
 Q Aujourd'hui, il y a moins ___ clients. = Today there are fewer customers. > de / que / des
 Q Cette soupe est ___ salée. [too] = This soup is too salty. > trop / trop de / tant
 Q J'ai ___ de travail en ce moment ! [so much] = I have so much work at the moment! > tellement~tant / très / si
@@ -607,14 +607,14 @@ T| donc, alors, c'est pourquoi | so, that's why
 E *Comme* j'avais un examen, j'ai révisé. = Since I had an exam, I revised.
 E J'ai réussi *grâce à* mon professeur. = I passed thanks to my teacher.
 E Il y a du bruit, *donc* je ne peux pas étudier. = It's noisy, so I can't study.
-Q ___ il est malade, il ne vient pas en cours. [since] = Since he is ill, he isn't coming to class. > Comme / Grâce / Donc
+Q ___ il est malade, il ne vient pas en cours. [since] = Since he is ill, he isn't coming to class. > Comme~Puisqu' / Grâce / Donc
 Q J'ai eu une bonne note ___ à ton aide. [thanks to] = I got a good mark thanks to your help. > grâce / cause / merci
 Q Je suis en retard à ___ du bus. [because of] = I'm late because of the bus. > cause / grâce / raison
 Q Elle a bien révisé, ___ elle est tranquille. [so] = She revised well, so she's relaxed. > donc~alors / comme / car
 Q On reste ici ___ il neige. [because] = We're staying here because it's snowing. > parce qu'~car / comme / donc
 Q Nous avons gagné grâce ___ toi. = We won thanks to you. > à / de / au
 Q Il ne dort pas à cause ___ examens. [de + les] = He isn't sleeping because of the exams. > des / de / aux
-Q ___ tu parles arabe, aide-moi ! [since] = Since you speak Arabic, help me! > Comme / Grâce à / Alors
+Q ___ tu parles arabe, aide-moi ! [since] = Since you speak Arabic, help me! > Comme~Puisque / Grâce à / Alors
 ## Devenir, rester, sembler: verbs like être
 These verbs link the subject to an adjective or a job. The adjective agrees with the subject.
 T| devenir | to become | Il est devenu professeur.
@@ -849,7 +849,7 @@ Q Si on ___ des bougies ? [acheter] = How about buying some candles? > achetait 
 Q ___ les invités dans le jardin ! [mettre, nous] = Let's put the guests in the garden! > Mettons / Mettez / Mettrons
 Q On ___ une pause ? [faire] = Shall we take a break? > fait / faisons / font
 Q Si on ___ Karim ? [appeler] = How about calling Karim? > appelait / appelle / appellera
-Q Ça te ___ d'aller danser ? [dire] = Do you fancy going dancing? > dit / dis / dire
+Q Ça te ___ d'aller danser ? [dire] = Do you fancy going dancing? > dit~dirait / dis / dire
 ## Tout, toute, tous, toutes
 T| tout le + masculine | tout le gâteau | the whole cake
 T| toute la + feminine | toute la soirée | the whole evening
@@ -1145,7 +1145,7 @@ Q Les loups ont les ___ jaunes. [œil] = Wolves have yellow eyes. > yeux / œils
 Q Il y a cinq ___ dans la région. [château] = There are five castles in the area. > châteaux / châteaus / château
 Q Ses ___ sont tout blancs. [cheveu] = His hair is completely white. > cheveux / cheveus / chevaux
 Q Deux ___ dorment ici. [ours] = Two bears sleep here. > ours / ourses / ourss
-Q Les ___ de français sont faciles. [jeu] = The French games are easy. > jeux / jeus / jeu
+Q Ces ___ sont trop difficiles. [jeu] = These games are too difficult. > jeux / jeus / jeu
 ## De plus en plus, de moins en moins
 T| de plus en plus + adjective | de plus en plus grand | bigger and bigger
 T| de moins en moins + adjective | less and less
@@ -1179,7 +1179,7 @@ Q Regarde ces nuages, il va ___ ! [pleuvoir] = Look at those clouds, it's going 
 Q Il y ___ du brouillard ce matin-là. [avoir, imparfait] = It was foggy that morning. > avait / a / avaient
 Q En janvier dernier, il a ___ deux fois. [neiger] = Last January it snowed twice. > neigé / neigeait / neiger
 Q Aujourd'hui, il ___ moins dix ! [faire] = Today it's minus ten! > fait / est / a
-Q Il va ___ du vent demain. [y avoir] = It will be windy tomorrow. > y avoir / avoir / être
+Q Il va ___ du vent demain. [il y a] = It will be windy tomorrow. > y avoir / avoir / être
 Q ___-il souvent chez toi ? [pleuvoir] = Does it often rain where you live? > Pleut / Pleuvoir / Plut
 ## En arrosant: doing two things at once
 **En** + present participle (**-ant**) means "while doing" or "by doing". Take the *nous* form without **-ons** and add **-ant**.
@@ -1211,7 +1211,7 @@ E Tout à coup, une femme *a ouvert* la porte. = Suddenly, a woman opened the do
 E Elle *portait* un manteau noir et elle *pleurait*. = She was wearing a black coat and crying.
 Q Il était une fois un roi qui ___ dans un château. [vivre] = Once upon a time there was a king who lived in a castle. > vivait / a vécu / vit
 Q Un matin, le roi ___ une lettre. [recevoir] = One morning, the king received a letter. > a reçu / recevait / reçoit
-Q Les enfants ___ peur parce qu'il faisait noir. [avoir] = The children were afraid because it was dark. > avaient / ont eu / ont
+Q Les enfants ___ toujours peur du noir. [avoir] = The children were always afraid of the dark. > avaient / ont eu / ont
 Q Elle a pris son sac et elle ___. [partir] = She took her bag and left. > est partie / partait / a parti
 Q Pendant qu'il lisait, le chat ___. [dormir] = While he was reading, the cat was sleeping. > dormait / a dormi / dort
 Q Soudain, quelqu'un ___. [crier] = Suddenly someone shouted. > a crié / criait / crie
@@ -1227,14 +1227,14 @@ T| end | enfin, finalement, à la fin | at last, finally, in the end
 E *Un jour*, le roi est tombé malade. = One day, the king fell ill.
 E *Pendant ce temps*, le voleur dormait. = Meanwhile, the thief was asleep.
 E *Finalement*, elle a épousé le soldat. = In the end, she married the soldier.
-Q Au ___, tout allait bien. [start] = At the start, everything was fine. > début / fin / premier
+Q Au ___, tout allait bien. [start] = At the start, everything was fine. > début~départ~commencement / fin / premier
 Q Il a mangé, ___ il est parti. [then] = He ate, then he left. > puis~ensuite / depuis / pendant
 Q ___ à coup, la porte s'est ouverte. [suddenly] = Suddenly the door opened. > Tout / Tous / Un
 Q À la ___, le héros gagne. [end] = In the end, the hero wins. > fin / fini / dernier
-Q ___, présentez les personnages. [first] = First, introduce the characters. > D'abord / Premier / Enfin
+Q ___, présentez les personnages. [first] = First, introduce the characters. > D'abord~Tout d'abord~Premièrement / Premier / Enfin
 Q Te voilà ___ ! Je t'attends depuis une heure. [at last] = There you are at last! I've been waiting for an hour. > enfin / fini / puis
 Q ___ ce temps, la reine cherchait son fils. [meanwhile] = Meanwhile, the queen was looking for her son. > Pendant / Depuis / Dans
-Q Elle voulait partir, mais ___ elle est restée. [in the end] = She wanted to leave, but in the end she stayed. > finalement / d'abord / au début
+Q Elle voulait partir, mais ___ elle est restée. [in the end] = She wanted to leave, but in the end she stayed. > finalement~à la fin~au final / d'abord / au début
 ## Il avait oublié: the past before the past
 The **pluperfect** = imperfect of *avoir* or *être* + past participle. It tells what **had** happened earlier.
 T| j'avais mangé | I had eaten
@@ -1339,13 +1339,13 @@ T| probably | Il sera sans doute en retard. | He'll probably be late.
 E *Quand* je *serai* grand, je serai pilote. = When I grow up, I'll be a pilot.
 E Je t'écrirai *dès que* je *pourrai*. = I'll write to you as soon as I can.
 E Il viendra *sans doute* demain. = He'll probably come tomorrow.
-Q Quand tu ___ à Paris, visite le Louvre. [être] = When you're in Paris, visit the Louvre. > seras / es / serais
+Q Quand tu ___ à Paris, tu visiteras le Louvre. [être] = When you're in Paris, you'll visit the Louvre. > seras / es / serais
 Q Je te le dirai quand je le ___. [savoir] = I'll tell you when I know. > saurai / sais / savais
 Q Dès qu'elle ___, nous partirons. [arriver] = As soon as she arrives, we'll leave. > arrivera / arrive / arrivait
 Q Si tu ___ à Paris, visite le Louvre. [aller] = If you go to Paris, visit the Louvre. > vas / iras / irais
 Q Quand il ___ de l'argent, il achètera un vélo. [avoir] = When he has money, he'll buy a bike. > aura / a / avait
 Q Nous mangerons ___ les enfants rentreront. [as soon as] = We'll eat as soon as the children come home. > dès que / si / parce que
-Q Quand vous ___ fini, éteignez l'ordinateur. [avoir] = When you have finished, turn off the computer. > aurez / avez / aviez
+Q Quand vous ___ fini, vous éteindrez l'ordinateur. [avoir] = When you have finished, you'll turn off the computer. > aurez / auriez / aviez
 Q Il viendra ___ doute lundi. [probably] = He'll probably come on Monday. > sans / avec / en
 ## Mais, pourtant, malgré, même si: contrast
 T| mais | but | C'est cher, mais c'est beau.
