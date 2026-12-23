@@ -1,65 +1,69 @@
-12-23 05:21:22.567  8342  8367 I ReactNativeJS: Running "main"
-12-23 05:24:26.378  8342  8367 I ReactNativeJS: voix ar fournie : أَلِف
-12-23 05:24:27.110  8342  8367 I ReactNativeJS: voix entendue 0.55 s
-12-23 05:24:30.609  8342  8367 I ReactNativeJS: voix ar fournie : بَاءْ
-12-23 05:24:31.219  8342  8367 I ReactNativeJS: voix entendue 0.48 s
-12-23 05:24:40.474  8342  8367 I ReactNativeJS: voix ar fournie : تَاءْ
-12-23 05:24:41.001  8342  8367 I ReactNativeJS: voix entendue 0.41 s
-12-23 05:24:50.389  8342  8367 I ReactNativeJS: voix ar fournie : ثَاءْ
-12-23 05:24:50.947  8342  8367 I ReactNativeJS: voix entendue 0.41 s
-12-23 05:25:00.273  8342  8367 I ReactNativeJS: voix ar fournie : نُون
-12-23 05:25:00.829  8342  8367 I ReactNativeJS: voix entendue 0.43 s
-12-23 05:25:21.736  8342  8367 I ReactNativeJS: voix ar fournie : ثَاءْ
-12-23 05:25:22.289  8342  8367 I ReactNativeJS: voix entendue 0.41 s
-12-23 05:25:23.803  8342  8367 I ReactNativeJS: voix ar fournie : نُون
-12-23 05:25:24.391  8342  8367 I ReactNativeJS: voix entendue 0.43 s
-12-23 05:26:03.570  8342  8367 I ReactNativeJS: voix ar fournie : تَاءْ
-12-23 05:26:04.105  8342  8367 I ReactNativeJS: voix entendue 0.41 s
-12-23 05:26:24.219  8342  8367 I ReactNativeJS: voix ar fournie : أَلِف
-12-23 05:26:24.886  8342  8367 I ReactNativeJS: voix entendue 0.55 s
-12-23 05:26:25.986  8342  8367 I ReactNativeJS: voix ar fournie : بَاءْ
-12-23 05:26:26.614  8342  8367 I ReactNativeJS: voix entendue 0.48 s
-12-23 05:26:46.772  8342  8367 I ReactNativeJS: voix ar fournie : يَاءْ
-12-23 05:26:47.379  8342  8367 I ReactNativeJS: voix entendue 0.48 s
-12-23 05:26:49.505  8342  8367 I ReactNativeJS: voix ar fournie : بَابٌ
-12-23 05:26:50.242  8342  8367 I ReactNativeJS: voix entendue 0.62 s
-12-23 05:26:59.288  8342  8367 I ReactNativeJS: voix ar fournie : تِينٌ
-12-23 05:26:59.962  8342  8367 I ReactNativeJS: voix entendue 0.53 s
-12-23 05:27:09.105  8342  8367 I ReactNativeJS: voix ar fournie : نَبَاتٌ
-12-23 05:27:09.954  8342  8367 I ReactNativeJS: voix entendue 0.72 s
-12-23 05:27:18.855  8342  8367 I ReactNativeJS: voix ar fournie : بِنْتٌ
-12-23 05:27:19.594  8342  8367 I ReactNativeJS: voix entendue 0.62 s
-12-23 05:27:40.386  8342  8367 I ReactNativeJS: voix ar fournie : يَاءْ
-12-23 05:27:40.979  8342  8367 I ReactNativeJS: voix entendue 0.48 s
-12-23 05:27:42.152  8342  8367 I ReactNativeJS: voix ar fournie : بَابٌ
-12-23 05:27:42.895  8342  8367 I ReactNativeJS: voix entendue 0.62 s
-12-23 05:28:22.386  8342  8367 I ReactNativeJS: voix ar fournie : تِينٌ
-12-23 05:28:23.065  8342  8367 I ReactNativeJS: voix entendue 0.53 s
-12-23 05:28:24.102  8342  8367 I ReactNativeJS: voix ar fournie : نَبَاتٌ
-12-23 05:28:24.953  8342  8367 I ReactNativeJS: voix entendue 0.72 s
-12-23 05:28:42.870  8342  8367 I ReactNativeJS: voix ar fournie : نَبَاتٌ
-12-23 05:28:43.710  8342  8367 I ReactNativeJS: voix entendue 0.72 s
-12-23 05:28:44.569  8342  8367 I ReactNativeJS: voix ar fournie : بِنْتٌ
-12-23 05:28:45.296  8342  8367 I ReactNativeJS: voix entendue 0.62 s
-12-23 05:29:27.019  8342  8367 I ReactNativeJS: voix ar fournie : نَبَاتٌ
-12-23 05:29:27.849  8342  8367 I ReactNativeJS: voix entendue 0.72 s
-12-23 05:29:41.069  8342  8367 I ReactNativeJS: voix ar fournie : بَابٌ
-12-23 05:29:41.833  8342  8367 I ReactNativeJS: voix entendue 0.62 s
-12-23 05:29:42.819  8342  8367 I ReactNativeJS: voix ar fournie : يَاءْ
-12-23 05:29:43.428  8342  8367 I ReactNativeJS: voix entendue 0.48 s
-12-23 05:30:09.975  8342  8367 I ReactNativeJS: voix ar fournie : نَبَاتٌ
-12-23 05:30:10.820  8342  8367 I ReactNativeJS: voix entendue 0.72 s
-12-23 05:30:23.753  8342  8367 I ReactNativeJS: voix ar fournie : تِينٌ
-12-23 05:30:24.405  8342  8367 I ReactNativeJS: voix entendue 0.53 s
-12-23 05:30:37.937  8342  8367 I ReactNativeJS: voix ar fournie : بَاءْ
-12-23 05:30:38.534  8342  8367 I ReactNativeJS: voix entendue 0.48 s
-12-23 05:30:39.703  8342  8367 I ReactNativeJS: voix ar fournie : بِنْتٌ
-12-23 05:30:40.443  8342  8367 I ReactNativeJS: voix entendue 0.62 s
-12-23 05:31:05.803  8342  8367 I ReactNativeJS: voix ar fournie : تَاءْ
-12-23 05:31:06.334  8342  8367 I ReactNativeJS: voix entendue 0.41 s
-12-23 05:31:07.869  8342  8367 I ReactNativeJS: voix ar fournie : أَلِف
-12-23 05:31:08.544  8342  8367 I ReactNativeJS: voix entendue 0.55 s
-12-23 05:31:52.872  8342  8367 I ReactNativeJS: voix ar fournie : هَذِهِ بِنْتٌ.
-12-23 05:31:54.154  8342  8367 I ReactNativeJS: voix entendue 1.15 s
-12-23 05:32:33.818  8877  8900 I ReactNativeJS: Running "main"
-12-23 05:32:43.986  8167  8167 I AndroidRuntime: VM exiting with result code 0.
+12-23 06:21:49.351  8096  8120 I ReactNativeJS: Running "main"
+12-23 06:23:50.196  8096  8120 I ReactNativeJS: voix ar fournie : أَلِف
+12-23 06:23:50.926  8096  8120 I ReactNativeJS: voix entendue 0.55 s
+12-23 06:23:54.824  8096  8120 I ReactNativeJS: voix ar fournie : بَاءْ
+12-23 06:23:55.456  8096  8120 I ReactNativeJS: voix entendue 0.48 s
+12-23 06:24:04.923  8096  8120 I ReactNativeJS: voix ar fournie : تَاءْ
+12-23 06:24:05.476  8096  8120 I ReactNativeJS: voix entendue 0.41 s
+12-23 06:24:14.972  8096  8120 I ReactNativeJS: voix ar fournie : ثَاءْ
+12-23 06:24:15.535  8096  8120 I ReactNativeJS: voix entendue 0.41 s
+12-23 06:24:24.889  8096  8120 I ReactNativeJS: voix ar fournie : نُون
+12-23 06:24:25.460  8096  8120 I ReactNativeJS: voix entendue 0.43 s
+12-23 06:24:46.785  8096  8120 I ReactNativeJS: voix ar fournie : تَاءْ
+12-23 06:24:47.342  8096  8120 I ReactNativeJS: voix entendue 0.41 s
+12-23 06:24:48.735  8096  8120 I ReactNativeJS: voix ar fournie : ثَاءْ
+12-23 06:24:49.264  8096  8120 I ReactNativeJS: voix entendue 0.41 s
+12-23 06:25:28.919  8096  8120 I ReactNativeJS: voix ar fournie : نُون
+12-23 06:25:29.519  8096  8120 I ReactNativeJS: voix entendue 0.43 s
+12-23 06:25:49.435  8096  8120 I ReactNativeJS: voix ar fournie : بَاءْ
+12-23 06:25:50.046  8096  8120 I ReactNativeJS: voix entendue 0.48 s
+12-23 06:25:51.553  8096  8120 I ReactNativeJS: voix ar fournie : أَلِف
+12-23 06:25:52.248  8096  8120 I ReactNativeJS: voix entendue 0.55 s
+12-23 06:26:13.155  8096  8120 I ReactNativeJS: voix ar fournie : يَاءْ
+12-23 06:26:13.769  8096  8120 I ReactNativeJS: voix entendue 0.48 s
+12-23 06:26:15.938  8096  8120 I ReactNativeJS: voix ar fournie : بَابٌ
+12-23 06:26:16.681  8096  8120 I ReactNativeJS: voix entendue 0.62 s
+12-23 06:26:25.856  8096  8120 I ReactNativeJS: voix ar fournie : تِينٌ
+12-23 06:26:26.511  8096  8120 I ReactNativeJS: voix entendue 0.53 s
+12-23 06:26:35.739  8096  8120 I ReactNativeJS: voix ar fournie : نَبَاتٌ
+12-23 06:26:36.585  8096  8120 I ReactNativeJS: voix entendue 0.72 s
+12-23 06:26:45.590  8096  8120 I ReactNativeJS: voix ar fournie : بِنْتٌ
+12-23 06:26:46.336  8096  8120 I ReactNativeJS: voix entendue 0.62 s
+12-23 06:26:55.452  8096  8120 I ReactNativeJS: voix ar fournie : بِنْتٌ
+12-23 06:26:56.227  8096  8120 I ReactNativeJS: voix entendue 0.62 s
+12-23 06:27:07.386  8096  8120 I ReactNativeJS: voix ar fournie : بِنْتٌ
+12-23 06:27:08.163  8096  8120 I ReactNativeJS: voix entendue 0.62 s
+12-23 06:27:09.152  8096  8120 I ReactNativeJS: voix ar fournie : يَاءْ
+12-23 06:27:09.762  8096  8120 I ReactNativeJS: voix entendue 0.48 s
+12-23 06:27:49.135  8096  8120 I ReactNativeJS: voix ar fournie : نَبَاتٌ
+12-23 06:27:50.012  8096  8120 I ReactNativeJS: voix entendue 0.72 s
+12-23 06:27:51.019  8096  8120 I ReactNativeJS: voix ar fournie : بَابٌ
+12-23 06:27:51.779  8096  8120 I ReactNativeJS: voix entendue 0.62 s
+12-23 06:28:10.036  8096  8120 I ReactNativeJS: voix ar fournie : بَابٌ
+12-23 06:28:10.824  8096  8120 I ReactNativeJS: voix entendue 0.62 s
+12-23 06:28:11.935  8096  8120 I ReactNativeJS: voix ar fournie : تِينٌ
+12-23 06:28:12.587  8096  8120 I ReactNativeJS: voix entendue 0.53 s
+12-23 06:28:42.269  8096  8120 I ReactNativeJS: voix ar fournie : بِنْتٌ
+12-23 06:28:43.022  8096  8120 I ReactNativeJS: voix entendue 0.62 s
+12-23 06:28:54.854  8096  8120 I ReactNativeJS: voix ar fournie : بِنْتٌ
+12-23 06:28:55.606  8096  8120 I ReactNativeJS: voix entendue 0.62 s
+12-23 06:28:56.735  8096  8120 I ReactNativeJS: voix ar fournie : نُون
+12-23 06:28:57.331  8096  8120 I ReactNativeJS: voix entendue 0.43 s
+12-23 06:29:23.686  8096  8120 I ReactNativeJS: voix ar fournie : بِنْتٌ
+12-23 06:29:24.444  8096  8120 I ReactNativeJS: voix entendue 0.62 s
+12-23 06:29:26.019  8096  8120 I ReactNativeJS: voix ar fournie : بِنْتٌ
+12-23 06:29:26.784  8096  8120 I ReactNativeJS: voix entendue 0.62 s
+12-23 06:29:52.652  8096  8120 I ReactNativeJS: voix ar fournie : بِنْتٌ
+12-23 06:29:53.403  8096  8120 I ReactNativeJS: voix entendue 0.62 s
+12-23 06:30:07.436  8096  8120 I ReactNativeJS: voix ar fournie : بَابٌ
+12-23 06:30:08.239  8096  8120 I ReactNativeJS: voix entendue 0.62 s
+12-23 06:30:21.852  8096  8120 I ReactNativeJS: voix ar fournie : نَبَاتٌ
+12-23 06:30:22.714  8096  8120 I ReactNativeJS: voix entendue 0.72 s
+12-23 06:30:35.936  8096  8120 I ReactNativeJS: voix ar fournie : تِينٌ
+12-23 06:30:36.592  8096  8120 I ReactNativeJS: voix entendue 0.53 s
+12-23 06:31:00.240  8096  8120 I ReactNativeJS: voix ar fournie : هَذَا بَابٌ.
+12-23 06:31:01.341  8096  8120 I ReactNativeJS: voix entendue 0.96 s
+12-23 06:31:02.519  8096  8120 I ReactNativeJS: voix ar fournie : ثَاءْ
+12-23 06:31:03.042  8096  8120 I ReactNativeJS: voix entendue 0.41 s
+12-23 06:32:20.649  8643  8680 I ReactNativeJS: Running "main"
+12-23 06:32:35.085  7932  7932 I AndroidRuntime: VM exiting with result code 0.
