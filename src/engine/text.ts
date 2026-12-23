@@ -42,11 +42,11 @@ const noAccent = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '
 
 /**
  * Deux écritures d'un même mot, justes l'une et l'autre : orthographe britannique et américaine, rectifications françaises
- * de 1990, formes en un ou deux mots. Elles comptent pareil dans toutes les questions écrites.
+ * de 1990 (« sûr », « mûr » et « dû » gardent leur accent), formes en un ou deux mots. Elles comptent pareil dans toutes les questions écrites.
  */
 const SPELLINGS: Record<Lang, [RegExp, string][]> = {
   fr: [
-    [/œ/g, 'oe'], [/æ/g, 'ae'], [/î/g, 'i'], [/û/g, 'u'], [/(^|[ '])clef/g, '$1clé'], [/évén/g, 'évèn'], [/oignon/g, 'ognon'],
+    [/œ/g, 'oe'], [/æ/g, 'ae'], [/î/g, 'i'], [/û(?!r?(?: |$))/g, 'u'], [/(^|[ '])clef/g, '$1clé'], [/évén/g, 'évèn'], [/oignon/g, 'ognon'],
     [/week end/g, 'weekend'], [/pique nique/g, 'piquenique'], [/porte monnaie/g, 'portemonnaie'], [/tee shirt/g, 't shirt'],
     [/e mail/g, 'email'], [/basket ball/g, 'basketball'], [/foot ball/g, 'football'],
   ],
@@ -57,7 +57,7 @@ const SPELLINGS: Record<Lang, [RegExp, string][]> = {
   ],
   it: [
     [/buon giorno/g, 'buongiorno'], [/buona sera/g, 'buonasera'], [/buona notte/g, 'buonanotte'], [/dopo domani/g, 'dopodomani'],
-    [/week end/g, 'weekend'], [/ciliege/g, 'ciliegie'], [/iogurt/g, 'yogurt'], [/e mail/g, 'email'], [/(^| )t shirt/g, '$1tshirt'], [/(^| )th?[eè]( |$)/g, '$1tè$2'],
+    [/week end/g, 'weekend'], [/ciliege/g, 'ciliegie'], [/iogurt/g, 'yogurt'], [/e mail/g, 'email'], [/(^| )t shirt/g, '$1tshirt'], [/(^| )th[eè]( |$)/g, '$1tè$2'],
   ],
   de: [
     [/zuhause/g, 'zu hause'], [/nachhause/g, 'nach hause'], [/tschuess/g, 'tschues'], [/jogurt/g, 'joghurt'], [/frisoer/g, 'friseur'],
@@ -94,8 +94,8 @@ export const soundsLike = (lang: Lang, a: string, b: string): boolean => {
 
 export type TypedResult = { ok: boolean; hint?: 'accent' | 'article' };
 
-/** Corrige une réponse tapée. L'article peut manquer, mais un article faux est une faute. */
-export function checkTyped(lang: Lang, typed: string, accepted: string[]): TypedResult {
+/** Corrige une réponse tapée. L'article peut manquer, sauf si la question porte dessus (`wrong`) ; un article faux est une faute. */
+export function checkTyped(lang: Lang, typed: string, accepted: string[], wrong: string[] = []): TypedResult {
   const t = spelled(lang, typed);
   if (!t) return { ok: false };
   const [ta, tw] = splitArticle(lang, t);
@@ -104,7 +104,7 @@ export function checkTyped(lang: Lang, typed: string, accepted: string[]): Typed
     const n = spelled(lang, a);
     if (n === t) return { ok: true };
     const [aa, aw] = splitArticle(lang, n);
-    if (aa && !ta && aw === t) return { ok: true, hint: 'article' };
+    if (aa && !ta && aw === t && !wrong.some((w) => spelled(lang, w) === t)) return { ok: true, hint: 'article' };
     if (aw === tw && ta && aa && ta !== aa) hint = 'article';
     else if (lang !== 'ar' && noAccent(n) === noAccent(t)) hint ??= 'accent';
   }
@@ -117,6 +117,10 @@ export function splitMarked(s: string): [string, string, string] {
   const b = s.indexOf('*', a + 1);
   return a < 0 || b < 0 ? [s, '', ''] : [s.slice(0, a), s.slice(a + 1, b), s.slice(b + 1)];
 }
+
+/** Phrase à trou complétée, le mot trouvé entre étoiles. Après une élision, le mot suivant est collé : « l'*eau* », mais « un po' di sale ». */
+export const fill = ([before, after]: [string, string], word: string): string =>
+  `${before}*${word}*${/['’]$/.test(word) && !/^po['’]$/.test(word) ? after.replace(/^ (?=[aeiouyhàâéèêëîïôûœ])/i, '') : after}`;
 
 /** Mots d'une phrase, sans la ponctuation du bord. */
 export const tokens = (s: string) =>

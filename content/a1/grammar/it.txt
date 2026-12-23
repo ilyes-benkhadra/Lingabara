@@ -43,7 +43,7 @@ Q Adam ___ Lina sono amici. = Adam et Lina sont amis. > e / è / o
 **Chiamarsi** veut dire « s'appeler ». Un petit mot se place devant le verbe et change avec la personne.
 T| io | mi chiamo | je m'appelle
 T| tu | ti chiami | tu t'appelles
-T| lui, lei, Lei | si chiama | il s'appelle
+T| lui, lei, Lei | si chiama | il, elle s'appelle
 T| noi | ci chiamiamo | nous nous appelons
 T| voi | vi chiamate | vous vous appelez
 T| loro | si chiamano | ils s'appellent
@@ -101,7 +101,7 @@ Q Io ___ a Napoli. [abitare] = J'habite à Naples. > abito / abita / abiti
 ## Avoir : avere
 T| io | ho | j'ai
 T| tu | hai | tu as
-T| lui, lei, Lei | ha | il a
+T| lui, lei, Lei | ha | il, elle a
 T| noi | abbiamo | nous avons
 T| voi | avete | vous avez
 T| loro | hanno | ils ont
@@ -223,14 +223,14 @@ T| 28 | ventotto | 90 | novanta
 E Ho *trentadue* anni. = J'ai trente-deux ans.
 E Costa *settanta* euro. = Ça coûte soixante-dix euros.
 E Siamo in *ventuno*. = Nous sommes vingt et un.
-Q 21 : ___. = vingt et un > ventuno / ventiuno / venti uno
-Q 70 : ___. = soixante-dix > settanta / sessanta / sette
-Q 60 : ___. = soixante > sessanta / settanta / sei
-Q 35 : trenta___. = trente-cinq > cinque / quindici / cinquanta
-Q 90 : ___. = quatre-vingt-dix > novanta / nove / ottanta
-Q 48 : ___. = quarante-huit > quarantotto / quarantaotto / quattrotto
-Q 17 : ___. = dix-sept > diciassette / settedici / settanta
-Q 80 : ___. = quatre-vingts > ottanta / otto / novanta
+Q 21: ___. = vingt et un > ventuno / ventiuno / venti uno
+Q 70: ___. = soixante-dix > settanta / sessanta / sette
+Q 60: ___. = soixante > sessanta / settanta / sei
+Q 35: trenta___. = trente-cinq > cinque / quindici / cinquanta
+Q 90: ___. = quatre-vingt-dix > novanta / nove / ottanta
+Q 48: ___. = quarante-huit > quarantotto / quarantaotto / quattrotto
+Q 17: ___. = dix-sept > diciassette / settedici / settanta
+Q 80: ___. = quatre-vingts > ottanta / otto / novanta
 ## Les jours : lunedì ou il lunedì
 **Lunedì** seul veut dire « lundi, ce lundi ». **Il lunedì** veut dire « le lundi, tous les lundis ».
 T| Une fois | Chaque semaine
@@ -485,7 +485,7 @@ Q C'è ___ sale. [troppo] = Il y a trop de sel. > troppo / troppa / troppi
 T| Personne | volere
 T| io | voglio | je veux
 T| tu | vuoi | tu veux
-T| lui, lei, Lei | vuole | il veut
+T| lui, lei, Lei | vuole | il, elle veut
 T| noi | vogliamo | nous voulons
 T| voi | volete | vous voulez
 T| loro | vogliono | ils veulent
@@ -675,7 +675,7 @@ Q Aspetto da ___ ora. [1/2] = J'attends depuis une demi-heure. > mezz' / mezzo /
 ## Aller : andare a, andare in
 T| io | vado | je vais
 T| tu | vai | tu vas
-T| lui, lei, Lei | va | il va
+T| lui, lei, Lei | va | il, elle va
 T| noi | andiamo | nous allons
 T| voi | andate | vous allez
 T| loro | vanno | ils vont
@@ -773,7 +773,7 @@ Q Noi ___ salire adesso. [dovere] = Nous devons monter maintenant. > dobbiamo / 
 Le pronom se place devant le verbe et change avec la personne.
 T| io | mi alzo | je me lève
 T| tu | ti alzi | tu te lèves
-T| lui, lei | si alza | il se lève
+T| lui, lei | si alza | il, elle se lève
 T| noi | ci alziamo | nous nous levons
 T| voi | vi alzate | vous vous levez
 T| loro | si alzano | ils se lèvent

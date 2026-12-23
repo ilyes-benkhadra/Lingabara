@@ -218,14 +218,14 @@ T| 21 | twenty-one | 100 | a hundred
 E I'm *twenty-one*. = J'ai vingt et un ans.
 E It costs *fifty* euros. = Ça coûte cinquante euros.
 E She is *thirteen*. = Elle a treize ans.
-Q 40 : ___. = quarante > forty / fourty / fourteen
-Q 15 : ___. = quinze > fifteen / fifty / fiveteen
-Q 23 : ___-three. = vingt-trois > twenty / twelve / twenteen
-Q 30 : ___. = trente > thirty / thirteen / threety
-Q 80 : ___. = quatre-vingts > eighty / eighteen / eightty
-Q 100 : a ___. = cent > hundred / hundreds / thousand
-Q 12 : ___. = douze > twelve / twenty / twelfth
-Q 55 : fifty-___. = cinquante-cinq > five / fifth / fifteen
+Q 40: ___. = quarante > forty / fourty / fourteen
+Q 15: ___. = quinze > fifteen / fifty / fiveteen
+Q 23: ___-three. = vingt-trois > twenty / twelve / twenteen
+Q 30: ___. = trente > thirty / thirteen / threety
+Q 80: ___. = quatre-vingts > eighty / eighteen / eightty
+Q 100: a ___. = cent > hundred / hundreds / thousand
+Q 12: ___. = douze > twelve / twenty / twelfth
+Q 55: fifty-___. = cinquante-cinq > five / fifth / fifteen
 ## Les jours : on Monday
 Avec un jour, on utilise **on**. Pour une habitude, on ajoute souvent **-s** au jour.
 T| on Monday | lundi

@@ -44,7 +44,7 @@ Q Usted ___ el señor Martin. [ser] = Vous êtes monsieur Martin. > es / eres / 
 T| Personne | Forme |
 T| yo | me llamo | je m'appelle
 T| tú | te llamas | tu t'appelles
-T| él, ella, usted | se llama | il s'appelle
+T| él, ella, usted | se llama | il, elle s'appelle
 T| nosotros | nos llamamos | nous nous appelons
 T| vosotros | os llamáis | vous vous appelez
 T| ellos | se llaman | ils s'appellent
@@ -64,7 +64,7 @@ Pour l'origine, on utilise **ser de**. Pour dire où se trouve quelque chose ou 
 T| Personne | estar |
 T| yo | estoy | je suis (quelque part)
 T| tú | estás | tu es
-T| él, ella | está | il est
+T| él, ella | está | il, elle est
 T| nosotros | estamos | nous sommes
 T| vosotros | estáis | vous êtes
 T| ellos | están | ils sont
@@ -105,7 +105,7 @@ Q Yo ___ una palabra. [buscar] = Je cherche un mot. > busco / busca / buscas
 T| Personne | tener |
 T| yo | tengo | j'ai
 T| tú | tienes | tu as
-T| él, ella, usted | tiene | il a
+T| él, ella, usted | tiene | il, elle a
 T| nosotros | tenemos | nous avons
 T| vosotros | tenéis | vous avez
 T| ellos, ustedes | tienen | ils ont
@@ -224,14 +224,14 @@ T| 31 | treinta y uno | 90 | noventa
 E Tengo *treinta y dos* años. = J'ai trente-deux ans.
 E Cuesta *setenta* euros. = Ça coûte soixante-dix euros.
 E Somos *veinticinco*. = Nous sommes vingt-cinq.
-Q 31 : treinta ___ uno. = trente et un > y / e / con
-Q 70 : ___. = soixante-dix > setenta / sesenta / siete
-Q 60 : ___. = soixante > sesenta / setenta / seis
-Q 22 : ___. = vingt-deux > veintidós / veinte dos / doce
-Q 45 : cuarenta y ___. = quarante-cinq > cinco / quince / cincuenta
-Q 90 : ___. = quatre-vingt-dix > noventa / nueve / ochenta
-Q 16 : ___. = seize > dieciséis / diez seis / sesenta
-Q 88 : ochenta y ___. = quatre-vingt-huit > ocho / ochenta / dieciocho
+Q 31: treinta ___ uno. = trente et un > y / e / con
+Q 70: ___. = soixante-dix > setenta / sesenta / siete
+Q 60: ___. = soixante > sesenta / setenta / seis
+Q 22: ___. = vingt-deux > veintidós / veinte dos / doce
+Q 45: cuarenta y ___. = quarante-cinq > cinco / quince / cincuenta
+Q 90: ___. = quatre-vingt-dix > noventa / nueve / ochenta
+Q 16: ___. = seize > dieciséis / diez seis / sesenta
+Q 88: ochenta y ___. = quatre-vingt-huit > ocho / ochenta / dieciocho
 ## Les jours : el lunes ou los lunes
 **El lunes** veut dire « lundi, ce lundi ». **Los lunes** veut dire « le lundi, tous les lundis ».
 T| Une fois | Chaque semaine
@@ -664,7 +664,7 @@ Q Un vaso ___ agua, por favor. = Un verre d'eau, s'il vous plaît. > de / del / 
 **Ir** est très irrégulier. On l'utilise avec **a** pour dire où l'on va. **A + el** devient **al**.
 T| yo | voy | je vais
 T| tú | vas | tu vas
-T| él, ella | va | il va
+T| él, ella | va | il, elle va
 T| nosotros | vamos | nous allons
 T| vosotros | vais | vous allez
 T| ellos | van | ils vont
@@ -759,7 +759,7 @@ Le pronom se place devant le verbe conjugué et change avec la personne.
 T| Personne | levantarse |
 T| yo | me levanto | je me lève
 T| tú | te levantas | tu te lèves
-T| él, ella | se levanta | il se lève
+T| él, ella | se levanta | il, elle se lève
 T| nosotros | nos levantamos | nous nous levons
 T| vosotros | os levantáis | vous vous levez
 T| ellos | se levantan | ils se lèvent

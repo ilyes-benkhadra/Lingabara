@@ -4,7 +4,7 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 
 import { LANGS, baseOf, type Lang, type Word, type Grammar, type Lesson, type Unit, type Course, type LevelId } from '../src/content/types';
-import { norm, splitArticle, splitMarked, spokenForm, tokens } from '../src/engine/text';
+import { fill, norm, splitArticle, splitMarked, spokenForm, tokens } from '../src/engine/text';
 export { LANGS, baseOf };
 export type { Lang, Word, Grammar, Lesson, Unit, Course };
 
@@ -219,6 +219,6 @@ export function clipsOf(lang: Lang, l: Lesson): { key: string; text: string; kin
   };
   for (const w of l.words) { add(w.say ?? w.t, 'word'); if (w.n) add(spokenForm(w.n), 'note'); add(w.s, 'sentence'); }
   for (const e of l.grammar?.ex ?? []) add(e.s, 'sentence');
-  for (const q of l.grammar?.q ?? []) add(q.q.replace('___', q.o[0]), 'sentence'); // lue à la correction
+  for (const q of l.grammar?.q ?? []) { const [a, b = ''] = q.q.split('___'); add(fill([a, b], q.o[0]), 'sentence'); } // lue à la correction
   return [...seen.values()];
 }

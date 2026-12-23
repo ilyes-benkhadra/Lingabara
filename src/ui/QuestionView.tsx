@@ -77,7 +77,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
     if (answered.current || (!complete && !skip)) return;
     answered.current = true;
     const r: TypedResult = skip ? { ok: false }
-      : written ? checkTyped(lang, given, q.accepted ?? [q.answer])
+      : written ? checkTyped(lang, given, q.accepted ?? [q.answer], q.wrong)
         : { ok: isRight(ix, q, current) };
     if (silent) { play('tap'); onAnswer(r.ok); onNext(); return; }
     setVerdict(r);

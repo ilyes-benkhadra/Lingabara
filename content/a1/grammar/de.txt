@@ -46,7 +46,7 @@ Q Adam und Lina ___ Freunde. [sein] = Adam et Lina sont amis. > sind / ist / sei
 **Heißen** veut dire « s'appeler ». Pas de petit mot en plus, contrairement au français.
 T| ich | heiße | je m'appelle
 T| du | heißt | tu t'appelles
-T| er, sie | heißt | il s'appelle
+T| er, sie | heißt | il, elle s'appelle
 T| wir | heißen | nous nous appelons
 T| ihr | heißt | vous vous appelez (des amis)
 T| sie, Sie | heißen | ils s'appellent ; vous vous appelez
@@ -104,7 +104,7 @@ Q Ich ___ die Frage. [wiederholen] = Je répète la question. > wiederhole / wie
 ## Avoir : haben
 T| ich | habe | j'ai
 T| du | hast | tu as
-T| er, sie, es | hat | il a
+T| er, sie, es | hat | il, elle a
 T| wir | haben | nous avons
 T| ihr | habt | vous avez
 T| sie, Sie | haben | ils ont ; vous avez (poli)
@@ -227,14 +227,14 @@ T| 45 | fünfundvierzig | 90 | neunzig
 E Ich bin *einundzwanzig*. = J'ai vingt et un ans.
 E Das kostet *siebzig* Euro. = Ça coûte soixante-dix euros.
 E Er ist *fünfundvierzig*. = Il a quarante-cinq ans.
-Q 21 : ein___zwanzig. = vingt et un > und / zehn / en
-Q 70 : ___. = soixante-dix > siebzig / siebzehn / sechzig
-Q 16 : ___. = seize > sechzehn / sechzig / sechszehn
-Q 34 : ___unddreißig. = trente-quatre > vier / drei / vierzig
-Q 90 : ___. = quatre-vingt-dix > neunzig / neunzehn / neun
-Q 25 : fünfund___. = vingt-cinq > zwanzig / zwei / zwölf
-Q 17 : ___. = dix-sept > siebzehn / siebzig / siebenzehn
-Q 30 : ___. = trente > dreißig / dreizig / dreizehn
+Q 21: ein___zwanzig. = vingt et un > und / zehn / en
+Q 70: ___. = soixante-dix > siebzig / siebzehn / sechzig
+Q 16: ___. = seize > sechzehn / sechzig / sechszehn
+Q 34: ___unddreißig. = trente-quatre > vier / drei / vierzig
+Q 90: ___. = quatre-vingt-dix > neunzig / neunzehn / neun
+Q 25: fünfund___. = vingt-cinq > zwanzig / zwei / zwölf
+Q 17: ___. = dix-sept > siebzehn / siebzig / siebenzehn
+Q 30: ___. = trente > dreißig / dreizig / dreizehn
 ## Les jours : am Montag, montags
 **Am** + jour veut dire « lundi, ce lundi ». **montags** (minuscule, avec -s) veut dire « tous les lundis ».
 T| Une fois | Chaque semaine

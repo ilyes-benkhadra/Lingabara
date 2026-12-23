@@ -733,12 +733,13 @@ Q أَخِي أَكْبَرُ ___. [je] = Mon frère est plus âgé que moi. > �
 Q هَذَا الْمَحَلُّ ___ مِنْ ذَلِكَ. [mieux] = Ce magasin est meilleur que celui-là. > أَفْضَلُ~أَحْسَنُ / جَيِّدٌ / أَكْثَرُ
 Q أُرِيدُ ___ مِنْ هَذَا. [plus] = J'en veux plus que ça. > أَكْثَرَ / كَثِيرًا / أَقَلَّ
 ## Je le veux : les pronoms compléments
-« Me, te, le, la, les » se collent à la **fin** du verbe.
+« Me, te, le, la, nous, vous, les » se collent à la **fin** du verbe.
 T| ـنِي | me | يَفْهَمُنِي
 T| ـكَ, ـكِ | te | أَفْهَمُكَ
 T| ـهُ | le | أُرِيدُهُ
 T| ـهَا | la, les (choses) | أُرِيدُهَا
 T| ـنَا | nous | يَفْهَمُنَا
+T| ـكُمْ | vous | أَفْهَمُكُمْ
 T| ـهُمْ | les (personnes) | أَعْرِفُهُمْ
 Un groupe de choses compte comme un féminin : « les livres, je **les** veux » : أُرِيدُ**هَا**.
 ! « Moi » après un verbe, c'est **-nî** : يُحِبُّنِي (il m'aime). Après un nom, c'est -î : كِتَابِي.
@@ -815,7 +816,7 @@ Q أَذْهَبُ إِلَى ___. = Je vais à l'hôpital. > الْمُسْتَ
 Q أَيْنَ ___، يَا سَارَة؟ [ذَهَبَ] = Où vas-tu, Sara ? > تَذْهَبِينَ / تَذْهَبُ / يَذْهَبُ
 Q هِيَ ___ إِلَى الْبَرِيدِ. [ذَهَبَ] = Elle va à la poste. > تَذْهَبُ / يَذْهَبُ / تَذْهَبِينَ
 ## Donner un ordre : اِذْهَبْ
-On part du présent, on enlève le **ta-** et la voyelle finale. Si le mot commence par deux consonnes, on ajoute une petite voyelle devant.
+On part du présent, on enlève le **ta-** et la voyelle finale. Si le mot commence par deux consonnes, on ajoute une petite voyelle devant. « Prends » et « mange » sont plus courts : خُذْ, كُلْ.
 Devant **الـ**, une petite voyelle fait la liaison : خُذْ devient **خُذِ** الْحَافِلَةَ.
 T| Verbe | À un homme | À une femme | À plusieurs
 T| aller | اِذْهَبْ | اِذْهَبِي | اِذْهَبُوا
@@ -880,7 +881,7 @@ Q ___ شَارِعٍ عَلَى الْيَسَارِ [1] = la première rue à g
 Q الْمَرَّةُ ___ [2] = la deuxième fois > الثَّانِيَةُ / الثَّانِي / اِثْنَتَانِ
 ## Il faut, il est interdit : يَجِبُ, مَمْنُوعٌ, لَا
 T| يَجِبُ أَنْ تَنْعَطِفَ | Tu dois tourner.
-T| يَجِبُ أَلَّا تَعْبُرَ. | Tu ne dois pas traverser.
+T| يَجِبُ أَلَّا تَعْبُرَ | Tu ne dois pas traverser.
 T| يُمْكِنُكَ أَنْ تَعْبُرَ | Tu peux traverser.
 T| لَا تَعْبُرْ! | Ne traverse pas !
 T| التَّدْخِينُ مَمْنُوعٌ | Il est interdit de fumer.
@@ -1049,7 +1050,7 @@ T| أُرْسِلُ لَهَا رِسَالَةً | je lui envoie un message (à
 T| أَتَّصِلُ بِكَ | je t'appelle
 T| أَتَكَلَّمُ مَعَهُمْ | je parle avec eux
 T| قُلْ لِي | dis-moi
-Avec **بِـ** : بِي (moi), بِكَ (toi), بِهِ (lui), بِهَا (elle), بِنَا (nous), بِهِمْ (eux).
+Avec **بِـ** : بِي (moi), بِكَ (toi), بِهِ (lui), بِهَا (elle), بِنَا (nous), بِكُمْ (vous), بِهِمْ (eux).
 ! « Donner » prend deux compléments directs : أُعْطِيكَ الْكِتَابَ (je te donne le livre).
 E سَأَتَّصِلُ *بِكَ* غَدًا. = Je t'appellerai demain.
 E هِيَ تَكْتُبُ *لِي*. = Elle m'écrit.
