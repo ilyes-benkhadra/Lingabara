@@ -25,7 +25,7 @@
 وَجَدَتْ أُخْتِي *وَظِيفَةً* جَيِّدَةً. | Ma sœur a trouvé un bon *emploi*.
 عَرْضُ الْعَمَل[عُرُوضُ الْعَمَلِ] | l'offre d'emploi
 هُنَاكَ *عُرُوضُ عَمَلٍ* كَثِيرَةٌ هُنَا. | Il y a beaucoup d'*offres d'emploi* ici.
-تَقَدَّمَ إِلَى | postuler à
+تَقَدَّمَ لِـ~تَقَدَّمَ إِلَى | postuler à
 *تَقَدَّمَ* لِهَذِهِ الْوَظِيفَةِ خَمْسُونَ شَخْصًا. | Cinquante personnes ont *postulé* à cet emploi.
 الْمُقَابَلَة | l'entretien
 عِنْدِي *مُقَابَلَةُ* عَمَلٍ غَدًا. | J'ai un *entretien* d'embauche demain.
@@ -93,7 +93,7 @@
 الْأَدَاة[الْأَدَوَات] | l'outil
 يَبِيعُ جَدِّي *أَدَوَاتِهِ* الْقَدِيمَةَ. | Mon grand-père vend ses vieux *outils*.
 سَمَّاعَةُ الرَّأْس | le casque audio
-أَدْرُسُ دَائِمًا مَعَ *سَمَّاعَةِ الرَّأْسِ*. | J'étudie toujours avec un *casque*.
+أَضَعُ *سَمَّاعَةَ الرَّأْسِ* عِنْدَمَا أَدْرُسُ. | Je mets un *casque* quand j'étudie.
 التِّلْفَاز~التِّلِيفِزْيُون | la télévision
 أَطْفِئِ *التِّلْفَازَ~التِّلِيفِزْيُونَ* مِنْ فَضْلِكَ. | Éteins la *télévision*, s'il te plaît.
 الْمِذْيَاع~الرَّادْيُو | la radio
