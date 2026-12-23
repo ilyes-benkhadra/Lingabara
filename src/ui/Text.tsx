@@ -22,10 +22,13 @@ export function T({ look = 'body', color, center, style, children, ...p }: TextP
 const LRM = '\u200E';
 const RLM = '\u200F';
 /**
- * Un téléphone coupe ce qui dépasse du cadre d'un texte : la voyelle au-dessus de la hamza (أُ) et celle sous la dernière
- * ligne disparaissaient. Le cadre s'agrandit donc de `room` en haut et en bas, et d'un rien sur les côtés, sans rien déplacer autour.
+ * Un téléphone coupe ce qui dépasse du cadre d'un texte : la voyelle au-dessus de la hamza (أُ) et celles sous la dernière
+ * ligne (عٍ) disparaissaient. Android ne coupe plus avec « visible » ; pour iPhone, le cadre s'agrandit de `room` en haut et
+ * en bas, et d'un rien sur les côtés, sans rien déplacer autour.
  */
-const airy = (room: number) => ({ paddingVertical: Math.round(room), marginVertical: -Math.round(room), paddingHorizontal: 3, marginHorizontal: -3 });
+const airy = (room: number) => ({
+  overflow: 'visible' as const, paddingVertical: Math.round(room), marginVertical: -Math.round(room), paddingHorizontal: 3, marginHorizontal: -3,
+});
 /** Isole un passage de droite à gauche au milieu d'une phrase française. */
 const ISOLATE = ['\u2067', '\u2069'];
 
