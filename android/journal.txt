@@ -1,2 +1,67 @@
-12-23 02:27:36.014  5928  5952 I ReactNativeJS: Running "main"
-12-23 02:28:39.258  5682  5682 I AndroidRuntime: VM exiting with result code 0.
+12-23 02:59:05.761  7411  7434 I ReactNativeJS: Running "main"
+12-23 03:01:56.901  7411  7434 E ReactNativeJS: voix absente ar : أَلِف
+12-23 03:01:56.902  7411  7434 I ReactNativeJS: voix ar du téléphone : أَلِف
+12-23 03:02:01.347  7411  7434 E ReactNativeJS: voix absente ar : بَاءْ
+12-23 03:02:01.347  7411  7434 I ReactNativeJS: voix ar du téléphone : بَاءْ
+12-23 03:02:11.197  7411  7434 E ReactNativeJS: voix absente ar : تَاءْ
+12-23 03:02:11.197  7411  7434 I ReactNativeJS: voix ar du téléphone : تَاءْ
+12-23 03:02:21.063  7411  7434 E ReactNativeJS: voix absente ar : ثَاءْ
+12-23 03:02:21.064  7411  7434 I ReactNativeJS: voix ar du téléphone : ثَاءْ
+12-23 03:02:30.930  7411  7434 E ReactNativeJS: voix absente ar : نُون
+12-23 03:02:30.931  7411  7434 I ReactNativeJS: voix ar du téléphone : نُون
+12-23 03:02:52.714  7411  7434 E ReactNativeJS: voix absente ar : تَاءْ
+12-23 03:02:52.715  7411  7434 I ReactNativeJS: voix ar du téléphone : تَاءْ
+12-23 03:02:54.513  7411  7434 E ReactNativeJS: voix absente ar : نُون
+12-23 03:02:54.514  7411  7434 I ReactNativeJS: voix ar du téléphone : نُون
+12-23 03:03:34.163  7411  7434 E ReactNativeJS: voix absente ar : ثَاءْ
+12-23 03:03:34.164  7411  7434 I ReactNativeJS: voix ar du téléphone : ثَاءْ
+12-23 03:03:54.713  7411  7434 E ReactNativeJS: voix absente ar : بَاءْ
+12-23 03:03:54.715  7411  7434 I ReactNativeJS: voix ar du téléphone : بَاءْ
+12-23 03:03:56.496  7411  7434 E ReactNativeJS: voix absente ar : أَلِف
+12-23 03:03:56.497  7411  7434 I ReactNativeJS: voix ar du téléphone : أَلِف
+12-23 03:04:17.663  7411  7434 E ReactNativeJS: voix absente ar : يَاءْ
+12-23 03:04:17.664  7411  7434 I ReactNativeJS: voix ar du téléphone : يَاءْ
+12-23 03:04:20.380  7411  7434 E ReactNativeJS: voix absente ar : بَابٌ
+12-23 03:04:20.380  7411  7434 I ReactNativeJS: voix ar du téléphone : بَابٌ
+12-23 03:04:30.130  7411  7434 E ReactNativeJS: voix absente ar : تِينٌ
+12-23 03:04:30.130  7411  7434 I ReactNativeJS: voix ar du téléphone : تِينٌ
+12-23 03:04:39.897  7411  7434 E ReactNativeJS: voix absente ar : نَبَاتٌ
+12-23 03:04:39.897  7411  7434 I ReactNativeJS: voix ar du téléphone : نَبَاتٌ
+12-23 03:04:49.663  7411  7434 E ReactNativeJS: voix absente ar : بِنْتٌ
+12-23 03:04:49.664  7411  7434 I ReactNativeJS: voix ar du téléphone : بِنْتٌ
+12-23 03:04:59.413  7411  7434 E ReactNativeJS: voix absente ar : نَبَاتٌ
+12-23 03:04:59.414  7411  7434 I ReactNativeJS: voix ar du téléphone : نَبَاتٌ
+12-23 03:05:11.213  7411  7434 E ReactNativeJS: voix absente ar : نَبَاتٌ
+12-23 03:05:11.214  7411  7434 I ReactNativeJS: voix ar du téléphone : نَبَاتٌ
+12-23 03:05:13.313  7411  7434 E ReactNativeJS: voix absente ar : يَاءْ
+12-23 03:05:13.314  7411  7434 I ReactNativeJS: voix ar du téléphone : يَاءْ
+12-23 03:05:52.597  7411  7434 E ReactNativeJS: voix absente ar : بِنْتٌ
+12-23 03:05:52.598  7411  7434 I ReactNativeJS: voix ar du téléphone : بِنْتٌ
+12-23 03:05:54.647  7411  7434 E ReactNativeJS: voix absente ar : بَابٌ
+12-23 03:05:54.648  7411  7434 I ReactNativeJS: voix ar du téléphone : بَابٌ
+12-23 03:06:13.383  7411  7434 E ReactNativeJS: voix absente ar : بَابٌ
+12-23 03:06:13.383  7411  7434 I ReactNativeJS: voix ar du téléphone : بَابٌ
+12-23 03:06:15.163  7411  7434 E ReactNativeJS: voix absente ar : تِينٌ
+12-23 03:06:15.164  7411  7434 I ReactNativeJS: voix ar du téléphone : تِينٌ
+12-23 03:06:57.830  7411  7434 E ReactNativeJS: voix absente ar : نَبَاتٌ
+12-23 03:06:57.831  7411  7434 I ReactNativeJS: voix ar du téléphone : نَبَاتٌ
+12-23 03:07:12.947  7411  7434 E ReactNativeJS: voix absente ar : بِنْتٌ
+12-23 03:07:12.947  7411  7434 I ReactNativeJS: voix ar du téléphone : بِنْتٌ
+12-23 03:07:14.647  7411  7434 E ReactNativeJS: voix absente ar : هَذِهِ بِنْتٌ.
+12-23 03:07:14.647  7411  7434 I ReactNativeJS: voix ar du téléphone : هَذِهِ بِنْتٌ.
+12-23 03:07:41.196  7411  7434 E ReactNativeJS: voix absente ar : تِينٌ
+12-23 03:07:41.197  7411  7434 I ReactNativeJS: voix ar du téléphone : تِينٌ
+12-23 03:07:55.164  7411  7434 E ReactNativeJS: voix absente ar : تَاءْ
+12-23 03:07:55.164  7411  7434 I ReactNativeJS: voix ar du téléphone : تَاءْ
+12-23 03:07:56.913  7411  7434 E ReactNativeJS: voix absente ar : نَبَاتٌ
+12-23 03:07:56.914  7411  7434 I ReactNativeJS: voix ar du téléphone : نَبَاتٌ
+12-23 03:08:23.315  7411  7434 E ReactNativeJS: voix absente ar : يَاءْ
+12-23 03:08:23.316  7411  7434 I ReactNativeJS: voix ar du téléphone : يَاءْ
+12-23 03:08:37.613  7411  7434 E ReactNativeJS: voix absente ar : أَلِف
+12-23 03:08:37.614  7411  7434 I ReactNativeJS: voix ar du téléphone : أَلِف
+12-23 03:08:39.381  7411  7434 E ReactNativeJS: voix absente ar : بَاءْ
+12-23 03:08:39.381  7411  7434 I ReactNativeJS: voix ar du téléphone : بَاءْ
+12-23 03:09:23.947  7411  7434 E ReactNativeJS: voix absente ar : هَذَا تِينٌ.
+12-23 03:09:23.947  7411  7434 I ReactNativeJS: voix ar du téléphone : هَذَا تِينٌ.
+12-23 03:10:06.165  8016  8038 I ReactNativeJS: Running "main"
+12-23 03:10:16.774  7237  7237 I AndroidRuntime: VM exiting with result code 0.
