@@ -4,6 +4,7 @@ import { check, BASE, launch, phone } from './outils.mjs';
 const b = await launch();
 const tag = Math.random().toString(36).slice(2, 7);
 const [lea, sami] = [`lea_${tag}`, `sami-${tag}`];
+console.log('comptes d\'essai :', lea, sami);
 const begin = async (p, lang = 'es') => {
   await p.page.goto(BASE);
   await p.text('Commencer').click();
@@ -114,5 +115,10 @@ await A2.id('pseudo').fill(lea);
 await A2.id('mot-de-passe').fill('nouveau mot de passe');
 await A2.id('valider-compte').click();
 check((await A2.id('erreur-compte').innerText()).includes('incorrect'), 'compte supprimé : on ne peut plus se connecter');
+// Rien ne reste sur le serveur après l'essai.
+await tab(B, 'Profil');
+await B.text('Supprimer mon compte').click();
+await B.text('Supprimer pour toujours').click();
+await B.id('creer-compte').waitFor();
 for (const p of [A, B, A2]) check(!p.errors.filter((e) => !e.includes('voix absente')).length, `aucune erreur ${p.errors.slice(0, 2).join(' | ')}`);
 await b.close();

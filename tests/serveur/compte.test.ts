@@ -1,9 +1,11 @@
-// Comptes, synchronisation et amis, contre la pile locale (voir pile.mjs).
+// Comptes, synchronisation et amis, contre la pile locale (voir pile.mjs) ou le vrai serveur (SB_URL et SB_KEY).
+// Les comptes d'essai sont supprimés à la fin.
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
-import { beforeAll, describe, expect, test } from 'vitest';
+import { afterAll, beforeAll, describe, expect, test } from 'vitest';
 
 const URL = process.env.SB_URL ?? 'http://127.0.0.1:54321';
-const KEY = 'sb_publishable_test';
+const KEY = process.env.SB_KEY ?? 'sb_publishable_test';
+const local = URL.includes('127.0.0.1');
 const client = () => createClient(URL, KEY, { auth: { persistSession: false, autoRefreshToken: false } });
 const call = async (body: object, token?: string) => {
   const r = await fetch(`${URL}/functions/v1/compte`, { method: 'POST', headers: { apikey: KEY, 'content-type': 'application/json', ...(token ? { authorization: `Bearer ${token}` } : {}) }, body: JSON.stringify(body) });
@@ -27,6 +29,14 @@ beforeAll(async () => {
   await call({ action: 'creer', pseudo: names.b, motDePasse: PASS, moinsDe15: true, accordParent: true });
   await call({ action: 'creer', pseudo: names.c, motDePasse: PASS, moinsDe15: false });
   [A, B, C] = (await Promise.all([login(names.a), login(names.b), login(names.c)])).map((x) => x.c);
+});
+
+afterAll(async () => {
+  for (const pseudo of Object.values(names)) for (const password of [PASS, 'nouveau passe']) {
+    const token = (await (await login(pseudo, password)).c.auth.getSession()).data.session?.access_token;
+    if (token) await call({ action: 'supprimer' }, token);
+  }
+  for (const pseudo of Object.values(names)) if (!(await login(pseudo)).error || !(await login(pseudo, 'nouveau passe')).error) throw new Error(`${pseudo} n'est pas supprimé`);
 });
 
 describe('création', () => {
@@ -103,7 +113,7 @@ describe('protection des données', () => {
       const { data, error } = await c.from(t).select('*');
       expect(error).toBeTruthy();
       expect(data).toBeNull();
-      expect((await c.from(t).delete().neq('created_at', '1990-01-01')).error).toBeTruthy();
+      expect((await c.from(t).delete().eq('created_at', '1990-01-01')).error).toBeTruthy();
     }
   });
   test('sans connexion, aucune fonction ne répond', async () => {
@@ -117,7 +127,7 @@ describe('protection des données', () => {
       expect((await rpc(A, n, a)).error, n).toBeTruthy();
     }
   });
-  test('une inscription directe, sans passer par la fonction, ne donne accès à rien', async () => {
+  test.runIf(local)('une inscription directe, sans passer par la fonction, ne donne accès à rien', async () => {
     const { data } = await client().auth.signUp({ email: `pirate_${tag}@lingabara.invalid`, password: PASS });
     expect(data.session).toBeNull();
   });
