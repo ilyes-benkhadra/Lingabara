@@ -4,10 +4,10 @@ import { buildIndex, type CourseIndex } from '../../src/engine/course';
 import { answerPlacement, placementResult, startPlacement } from '../../src/engine/placement';
 import {
   addTime, applyPlacement, dayKey, dueKeys, emptyCourse, emptyState, examOpen, finishExercises, finishGrammar, finishLesson, finishTest,
-  finishVocab, lessonOpen, levelOpen, merge, nextStep, recordAnswer, reviewKeys, shownLevel, streak, summarize, testOpen, unitOpen,
+  finishVocab, lessonOpen, lessonReviewKeys, levelOpen, merge, nextStep, recordAnswer, reviewKeys, shownLevel, streak, summarize, testOpen, unitOpen,
   type AppState, type CourseState, type Result,
 } from '../../src/engine/progress';
-import { lessonExercises, levelExam, unitTest, type Question } from '../../src/engine/questions';
+import { lessonExercises, levelExam, reviewQuestion, unitTest, type Question } from '../../src/engine/questions';
 import { seeded } from '../../src/engine/random';
 import { DAY, isDue, newMemo, rate } from '../../src/engine/srs';
 import type { Course } from '../../src/content/types';
@@ -123,6 +123,66 @@ describe('répétition espacée', () => {
     expect(cs.cards[missed].d).toBeLessThan(cs.cards[ok].d);
     expect(dueKeys(cs, T0 + DAY * 30).length).toBe(Object.keys(cs.cards).length);
     expect(reviewKeys(cs, T0 + 2 * 60_000, 5).length).toBe(5);
+  });
+});
+
+describe('les fautes reviennent dans la révision suivante', () => {
+  /** Une leçon par jour avec « Continuer ». Rend, pour chaque jour, les cartes ratées et les cartes revues. */
+  const days = (lang: (typeof LANGS)[number], count: number, missLesson: number, missReview: number, everyHours = 24) => {
+    const ix = index(lang);
+    const rng = seeded(7);
+    let cs = emptyCourse(T0);
+    return ix.lessons.slice(0, count).map((l, i) => {
+      const now = T0 + i * everyHours * 3_600_000;
+      cs = finishGrammar(finishVocab(cs, l, now), l, now);
+      const missed = new Set<string>();
+      const say = (q: Question, ok: boolean) => { if (!ok) missed.add(q.key); cs = recordAnswer(cs, { question: q, ok }, now); };
+      let left = missLesson;
+      for (const q of lessonExercises(ix, l, [], new Set(), rng)) say(q, !(q.key.startsWith('w:') && left-- > 0));
+      const keys = lessonReviewKeys(cs, l, now);
+      const asked = keys.map((k) => reviewQuestion(ix, k, cs.cards[k].s, cs.cards[k].q, rng)!);
+      expect(asked.every((q, j) => q.key === keys[j])).toBe(true);
+      asked.forEach((q, j) => say(q, j >= missReview));
+      return { missed: [...missed], keys };
+    });
+  };
+  for (const [name, lessonMiss, reviewMiss, hours] of [['une par leçon', 1, 0, 24], ['une par leçon et trois par révision', 1, 3, 24], ['trois leçons le même soir', 2, 1, 1]] as const) {
+    it(`${name} : toujours présentes, et il reste de la place pour les anciennes cartes`, () => {
+      for (const lang of LANGS) {
+        const d = days(lang, 60, lessonMiss, reviewMiss, hours);
+        for (let i = 1; i < d.length; i++) {
+          for (const k of d[i - 1].missed) expect(d[i].keys).toContain(k);
+          expect(d[i].keys.length).toBeGreaterThanOrEqual(8);
+          expect(d[i].keys.length).toBeLessThanOrEqual(16);
+          expect(d[i].keys.filter((k) => !d[i - 1].missed.includes(k)).length).toBeGreaterThanOrEqual(4);
+        }
+      }
+    });
+  }
+  it('beaucoup de fautes : les plus anciennes passent d’abord, aucune ne se perd', () => {
+    const ix = index('de');
+    let cs = emptyCourse(T0);
+    const ls = ix.lessons.slice(0, 3);
+    ls.forEach((l, i) => {
+      cs = finishGrammar(finishVocab(cs, l, T0 + i), l, T0 + i);
+      for (const q of lessonExercises(ix, l, [], new Set(), seeded(i))) cs = recordAnswer(cs, { question: q, ok: false }, T0 + i);
+    });
+    const wrong = new Set(Object.entries(cs.cards).filter(([, m]) => m.e).map(([k]) => k));
+    for (let i = 3; i < 8; i++) {
+      const now = T0 + i * DAY;
+      for (const k of lessonReviewKeys(cs, ix.lessons[i], now)) {
+        wrong.delete(k);
+        cs = recordAnswer(cs, { question: reviewQuestion(ix, k, cs.cards[k].s, cs.cards[k].q, seeded(i))!, ok: true }, now);
+      }
+    }
+    expect([...wrong]).toEqual([]);
+    expect(Object.values(cs.cards).some((m) => m.e)).toBe(false);
+  });
+  it('une bonne réponse donnée tout de suite après n’efface pas la faute', () => {
+    let m = rate(newMemo(T0), false, T0);
+    m = rate(m, true, T0 + 5 * 60_000);
+    expect(m.e).toBe(T0);
+    expect(rate(m, true, T0 + DAY).e).toBeUndefined();
   });
 });
 

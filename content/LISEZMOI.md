@@ -10,6 +10,7 @@ content/
     vocab/u01.txt …        les mots, communs aux six langues, un fichier par unité
     vocab/ar/u00.txt       unité propre à une langue (l'alphabet arabe)
     grammar/<langue>.txt   les points de grammaire, un par leçon, dans l'ordre
+    ordres/<langue>.txt    les autres ordres corrects des phrases à remettre en ordre
 ```
 
 Pour le A2 : créer `content/a2/vocab/` et `content/a2/grammar/`, puis lancer `npm run contenu`. Rien à changer dans `src/`.
@@ -34,6 +35,17 @@ Dix mots par leçon, deux lignes par mot. Dans une case :
 | `!mot` | ne pas enseigner ce mot dans cette langue (doublon) |
 | `@` en début de ligne | la ligne présente une lettre |
 
+Dans une case de phrase :
+
+| Signe | Sens |
+| --- | --- |
+| `Le *cours* commence.` | le mot étudié, qui devient le trou à l'écrit |
+| `Le *cours~leçon* commence.` | autre mot juste dans ce trou, accepté à l'écrit |
+| `Le *cours~!* commence.` | les synonymes du mot (`hola~buenos días`) ne vont pas dans cette phrase : seuls ceux écrits ici comptent |
+| `La casa es *grande*.{La maison est *grande*.}` | traduction de cette phrase, quand elle ne dit pas la même chose que les autres |
+
+La phrase française sert de traduction aux cinq autres langues, et la phrase anglaise à la française. Dès qu'une case dit autre chose, même un détail (« très » ou « trop », « il » ou « tu »), sa propre traduction se met entre accolades : en français, ou en anglais dans la case française.
+
 L'arabe s'écrit avec toutes ses voyelles : la voix et la transcription en dépendent.
 
 ## Grammaire
@@ -47,7 +59,19 @@ E Exemple avec le *point* entre étoiles. = Traduction.
 Q Phrase avec ___ . = Traduction. > bonne réponse / fausse / fausse
 ```
 
-Trois exemples et au moins huit questions par point, pour que « refaire avec de nouvelles questions » soit possible. Un indice entre crochets rend la question posable à l'écrit : `Q Yo ___ pan. [comer] = … > como / come / comen`.
+Trois exemples et au moins huit questions par point, pour que « refaire avec de nouvelles questions » soit possible. Un indice entre crochets rend la question posable à l'écrit : `Q Yo ___ pan. [comer] = … > como / come / comen`. Plusieurs réponses justes à l'écrit se séparent par `~` : `> cooking~to cook / cook / cooks`.
+
+## Phrases à remettre en ordre
+
+Toute phrase de 4 à 7 mots (mots et exemples de grammaire) sert aussi à l'exercice « remets dans l'ordre ». Le premier mot est donné. Si d'autres ordres sont corrects, ils s'écrivent dans `ordres/<langue>.txt`, une phrase par ligne :
+
+```
+// commentaire
+Wir sehen im Wohnzimmer einen Film. = Wir sehen einen Film im Wohnzimmer.
+phrase du cours = autre ordre = autre ordre
+```
+
+Chaque ordre doit employer exactement les mêmes mots et commencer par le même : la fabrication s'arrête sinon.
 
 ## Test de niveau
 

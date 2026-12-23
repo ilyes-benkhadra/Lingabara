@@ -34,6 +34,10 @@ export function splitArticle(lang: Lang, s: string): [string, string] {
   return m && x.length > m[0].length + 1 ? [m[0], x.slice(m[0].length)] : ['', x];
 }
 
+/** Les sens d'une traduction, sans article ni précision : « la classe, le cours » donne classe et cours. */
+export const meanings = (base: Lang, g: string): string[] =>
+  g.replace(/\([^)]*\)/g, '').split(',').map((x) => splitArticle(base, x)[1].replace(/^(se |s')/, '')).filter(Boolean);
+
 const noAccent = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
 export type TypedResult = { ok: boolean; hint?: 'accent' | 'article' };

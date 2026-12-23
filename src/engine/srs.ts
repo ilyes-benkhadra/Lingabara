@@ -26,6 +26,8 @@ export interface Memo {
   v: number;
   /** dernière question posée */
   q?: string;
+  /** date de la dernière faute (ms), tant qu'elle n'est pas rattrapée */
+  e?: number;
 }
 
 const engine = fsrs(generatorParameters({
@@ -50,9 +52,16 @@ const toMemo = (c: Card, q?: string): Memo => ({
 
 export const newMemo = (now: number): Memo => toMemo(createEmptyCard(new Date(now)));
 
+/** Une bonne réponse juste après la faute ne prouve rien : il faut la donner au moins quatre heures plus tard. */
+const RECOVERED = 4 * 60 * MIN;
+
 /** Raté : la carte revient dans quelques minutes. Su : elle revient de plus en plus tard. */
 export function rate(m: Memo, ok: boolean, now: number, question?: string): Memo {
-  return toMemo(engine.next(toCard(m), new Date(now), ok ? Rating.Good : Rating.Again).card, question ?? m.q);
+  const missed = !ok ? now : m.e !== undefined && now - m.e < RECOVERED ? m.e : undefined;
+  return {
+    ...toMemo(engine.next(toCard(m), new Date(now), ok ? Rating.Good : Rating.Again).card, question ?? m.q),
+    ...(missed === undefined ? {} : { e: missed }),
+  };
 }
 
 /** Mot déjà connu d'après le test de niveau : première vérification entre 3 et 24 jours plus tard. */
@@ -62,4 +71,6 @@ export function knownMemo(now: number, spread: number): Memo {
 }
 
 export const isDue = (m: Memo, now: number) => m.d <= now;
+/** Une faute à rattraper maintenant : la carte est à revoir, ou sa dernière réponse était fausse. */
+export const isMissed = (m: Memo, now: number) => m.e !== undefined && (isDue(m, now) || m.v === m.e);
 export const isSolid = (m: Memo) => m.s >= 21;

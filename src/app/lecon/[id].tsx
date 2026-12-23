@@ -4,7 +4,7 @@ import { Pressable, StyleSheet, View } from 'react-native';
 import { play } from '../../audio/sounds';
 import type { LessonRef } from '../../engine/course';
 import {
-  finishExercises, finishGrammar, finishLesson, finishVocab, recordAnswer, reviewKeys, saveVocab, score, STAGES, streak, testOpen, lessonOpen, type Result, type Stage,
+  finishExercises, finishGrammar, finishLesson, finishVocab, lessonReviewKeys, recordAnswer, saveVocab, score, STAGES, streak, testOpen, lessonOpen, type Result, type Stage,
 } from '../../engine/progress';
 import { grammarKey, lessonExercises, LESSON_QUESTIONS, PASS, reviewQuestion, wordKey, type Question } from '../../engine/questions';
 import { useL } from '../../i18n';
@@ -18,7 +18,6 @@ import { Quiz } from '../../ui/Quiz';
 import { Rich, T } from '../../ui/Text';
 import { C } from '../../ui/theme';
 
-const REVIEW = 8;
 type View_ = 'plan' | 'vocab' | 'grammar' | 'exos' | 'score' | 'review' | 'end';
 
 export default function LessonScreen() {
@@ -52,10 +51,10 @@ function Lesson({ l }: { l: LessonRef }) {
     setQuiz(lessonExercises(ix, l, course().lessons[l.id]?.used ?? [], missed, Math.random));
     setView('exos');
   };
-  /** Révision des leçons d'avant : ce qui est dû, puis le plus fragile. */
+  /** Révision des leçons d'avant : d'abord les fautes, puis ce qui est dû, puis le plus fragile. */
   const startReview = () => {
     const c = course();
-    const qs = reviewKeys(c, now(), REVIEW, (k) => !mine.has(k))
+    const qs = lessonReviewKeys(c, l, now())
       .map((k) => reviewQuestion(ix, k, c.cards[k].s, c.cards[k].q, Math.random)).filter((q): q is Question => !!q);
     if (!qs.length) { finish(); return; }
     setQuiz(qs);

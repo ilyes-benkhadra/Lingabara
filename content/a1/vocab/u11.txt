@@ -13,93 +13,93 @@ Ouvrez la *bouche*, s'il vous plaît. | Abra la *boca*, por favor. | Apra la *bo
 la dent | el diente | il dente | der Zahn[die Zähne] | the tooth | السِّنُّ[الْأَسْنَان]
 Je me lave les *dents*. | Me lavo los *dientes*. | Mi lavo i *denti*. | Ich putze mir die *Zähne*. | I brush my *teeth*. | أُنَظِّفُ *أَسْنَانِي*.
 le bras | el brazo | il braccio | der Arm[die Arme] | the arm | الذِّرَاعُ[الْأَذْرُع]
-Il a le *bras* cassé. | Tiene el *brazo* roto. | Ha il *braccio* rotto. | Sein *Arm* ist gebrochen. | His *arm* is broken. | *ذِرَاعُهُ* مَكْسُورَة.
+Il a le *bras* cassé.{He has a broken *arm*.} | Tiene el *brazo* roto. | Ha il *braccio* rotto. | Sein *Arm* ist gebrochen.{Son *bras* est cassé.} | His *arm* is broken.{Son *bras* est cassé.} | *ذِرَاعُهُ* مَكْسُورَة.{Son *bras* est cassé.}
 la main | la mano | la mano | die Hand[die Hände] | the hand | الْيَدُ[الْأَيْدِي]
 Donne-moi la *main*. | Dame la *mano*. | Dammi la *mano*. | Gib mir die *Hand*. | Give me your *hand*. | أَعْطِنِي *يَدَكَ*.
 la jambe | la pierna | la gamba | das Bein[die Beine] | the leg | السَّاقُ[السِّيقَان]
-Elle a de longues *jambes*. | Tiene las *piernas* largas. | Ha le *gambe* lunghe. | Sie hat lange *Beine*. | She has long *legs*. | *سَاقُهُ* طَوِيلَة.{Sa *jambe* est longue.}
+Elle a de longues *jambes*. | Tiene las *piernas* largas. | Ha le *gambe* lunghe. | Sie hat lange *Beine*. | She has long *legs*. | *سَاقُهُ~رِجْلُهُ* طَوِيلَة.{Sa *jambe* est longue.}
 le pied | el pie | il piede | der Fuß[die Füße] | the foot | الْقَدَمُ[الْأَقْدَام]
-J'ai froid aux *pieds*. | Tengo los *pies* fríos. | Ho i *piedi* freddi. | Meine *Füße* sind kalt. | My *foot* is cold.{J'ai froid au *pied*.} | *قَدَمِي* بَارِدَة.{Mon *pied* est froid.}
+J'ai froid aux *pieds*.{My *feet* are cold.} | Tengo los *pies* fríos.{J'ai les *pieds* froids.} | Ho i *piedi* freddi.{J'ai les *pieds* froids.} | Meine *Füße* sind kalt.{Mes *pieds* sont froids.} | My *foot* is cold.{Mon *pied* est froid.} | *قَدَمِي~رِجْلِي* بَارِدَة.{Mon *pied* est froid.}
 ## Je suis malade | I am ill
 malade | enfermo | malato | krank | ill~sick | مَرِيضٌ
-Je suis *malade* depuis lundi. | Estoy *enfermo* desde el lunes. | Sono *malato* da lunedì. | Ich bin seit Montag *krank*. | I have been *ill* since Monday. | أَنَا *مَرِيضٌ* مُنْذُ أَمْس.{Je suis *malade* depuis hier.}
+Je suis *malade* depuis lundi. | Estoy *enfermo~enferma* desde el lunes. | Sono *malato~malata~ammalato~ammalata* da lunedì. | Ich bin seit Montag *krank*. | I have been *ill* since Monday. | أَنَا *مَرِيضٌ~مَرِيضَةٌ* مُنْذُ أَمْس.{Je suis *malade* depuis hier.}
 avoir mal | doler{avoir mal (faire mal)} | avere mal di{avoir mal à} | wehtun{avoir mal (faire mal)} | hurt | آلَمَ[يُؤْلِمُ]{avoir mal (faire mal)}
-J'*ai mal* à la tête. | Me *duele* la cabeza. | *Ho mal di* testa. | Mein Kopf kann *wehtun*.{Ma tête peut me *faire mal*.} | My legs *hurt*.{J'*ai mal* aux jambes.} | رَأْسِي *يُؤْلِمُنِي*.
+J'*ai mal* à la tête.{My head *hurts*.} | Me *duele* la cabeza. | *Ho mal di* testa. | Mein Kopf kann *wehtun~schmerzen*.{Ma tête peut me *faire mal*.} | My legs *hurt*.{Mes jambes me *font mal*.} | رَأْسِي *يُؤْلِمُنِي*.
 la fièvre | la fiebre | la febbre | das Fieber | the fever | الْحُمَّى
-L'enfant a de la *fièvre*. | El niño tiene *fiebre*. | Il bambino ha la *febbre*. | Das Kind hat *Fieber*. | The child has a *fever*. | عِنْدَ الطِّفْلِ *حُمَّى*.
+L'enfant a de la *fièvre*. | El niño tiene *fiebre*. | Il bambino ha la *febbre*. | Das Kind hat *Fieber*. | The child has a *fever~temperature*. | عِنْدَ الطِّفْلِ *حُمَّى*.
 le rhume | el resfriado | il raffreddore | die Erkältung~der Schnupfen[die Erkältungen] | the cold{the cold (illness)} | الزُّكَامُ
-J'ai un *rhume*. | Tengo un *resfriado*. | Ho il *raffreddore*. | Ich habe eine *Erkältung*. | I have a *cold*. | عِنْدِي *زُكَام*.
+J'ai un *rhume*. | Tengo un *resfriado~constipado~catarro*. | Ho il *raffreddore*. | Ich habe eine *Erkältung*. | I have a *cold*. | عِنْدِي *زُكَام~رَشْحٌ~بَرْدٌ*.
 le dos | la espalda | la schiena | der Rücken[die Rücken] | the back | الظَّهْرُ
-J'ai mal au *dos*. | Me duele la *espalda*. | Ho mal di *schiena*. | Mein *Rücken* tut weh. | My *back* hurts. | *ظَهْرِي* يُؤْلِمُنِي.
+J'ai mal au *dos*. | Me duele la *espalda*. | Ho mal di *schiena*. | Mein *Rücken* tut weh.{Mon *dos* me fait mal.} | My *back* hurts.{Mon *dos* me fait mal.} | *ظَهْرِي* يُؤْلِمُنِي.
 le ventre | la barriga~el estómago | la pancia~lo stomaco | der Bauch[die Bäuche] | the stomach~the belly | الْبَطْنُ[الْبُطُون]
-Il a mal au *ventre*. | Le duele la *barriga*. | Ha mal di *pancia*. | Sein *Bauch* tut weh. | His *stomach* hurts. | *بَطْنُهُ* يُؤْلِمُهُ.
+Il a mal au *ventre*. | Le duele la *barriga~tripa*. | Ha mal di *pancia~stomaco*. | Sein *Bauch* tut weh.{Son *ventre* lui fait mal.} | His *stomach~tummy* hurts.{Son *ventre* lui fait mal.} | *بَطْنُهُ* يُؤْلِمُهُ.
 la gorge | la garganta | la gola | der Hals{la gorge, le cou}[die Hälse] | the throat | الْحَلْقُ
-Ma *gorge* est rouge. | Tengo la *garganta* roja. | Ho la *gola* rossa. | Mein *Hals* ist rot. | My *throat* is red. | *حَلْقِي* يُؤْلِمُنِي.{J'ai mal à la *gorge*.}
+Ma *gorge* est rouge. | Tengo la *garganta* roja. | Ho la *gola* rossa. | Mein *Hals~Rachen* ist rot. | My *throat* is red. | *حَلْقِي* يُؤْلِمُنِي.{J'ai mal à la *gorge*.}
 le médicament | la medicina~el medicamento | la medicina~il farmaco | das Medikament[die Medikamente] | the medicine | الدَّوَاءُ[الْأَدْوِيَة]
-Prenez ce *médicament* le soir. | Tome esta *medicina* por la noche. | Prenda questa *medicina* la sera. | Nehmen Sie das *Medikament* am Abend. | Take this *medicine* in the evening. | خُذْ هَذَا *الدَّوَاءَ* فِي الْمَسَاء.{Prends ce *médicament* le soir.}
+Prenez ce *médicament* le soir. | Tome esta *medicina* por la noche. | Prenda questa *medicina* la sera. | Nehmen Sie das *Medikament* am Abend.{Prenez le *médicament* le soir.} | Take this *medicine~medication* in the evening. | خُذْ هَذَا *الدَّوَاءَ* فِي الْمَسَاء.{Prends ce *médicament* le soir.}
 la pharmacie | la farmacia | la farmacia | die Apotheke[die Apotheken] | the pharmacy~the chemist's | الصَّيْدَلِيَّةُ[الصَّيْدَلِيَّات]
-La *pharmacie* est ouverte. | La *farmacia* está abierta. | La *farmacia* è aperta. | Die *Apotheke* ist offen. | The *pharmacy* is open. | *الصَّيْدَلِيَّةُ* مَفْتُوحَة.
+La *pharmacie* est ouverte. | La *farmacia* está abierta. | La *farmacia* è aperta. | Die *Apotheke* ist offen. | The *pharmacy~drugstore~chemist* is open. | *الصَّيْدَلِيَّةُ* مَفْتُوحَة.
 l'ordonnance | !la receta{l'ordonnance, la recette} | !la ricetta{l'ordonnance, la recette} | !das Rezept{l'ordonnance, la recette} | the prescription | الْوَصْفَةُ الطِّبِّيَّةُ
 Voici votre *ordonnance*. | Aquí tiene su *receta*. | Ecco la Sua *ricetta*. | Hier ist Ihr *Rezept*. | Here is your *prescription*. | هَذِهِ *الْوَصْفَةُ الطِّبِّيَّةُ* لَكَ.{Cette *ordonnance* est pour toi.}
 ## Rester en forme | Staying healthy
 la santé | !la salud | !la salute | die Gesundheit | the health | الصِّحَّةُ
 La *santé* est importante. | La *salud* es importante. | La *salute* è importante. | *Gesundheit* ist wichtig. | *Health* is important. | *الصِّحَّةُ* مُهِمَّة.
 se sentir | sentirse | sentirsi | sich fühlen | feel | شَعَرَ[يَشْعُرُ]
-Je veux me *sentir* bien. | Quiero *sentirme* bien. | Voglio *sentirmi* bene. | Er will sich gut *fühlen*. | I *feel* good.{Je me *sens* bien.} | *أَشْعُرُ* بِالْبَرْد.{Je *ressens* le froid (j'ai froid).}
+Je veux me *sentir* bien.{I want to *feel* good.} | Quiero *sentirme* bien. | Voglio *sentirmi* bene. | Er will sich gut *fühlen*.{Il veut *se sentir* bien.} | I *feel* good.{Je me *sens* bien.} | *أَشْعُرُ~أُحِسُّ* بِالْبَرْد.{Je *ressens* le froid (j'ai froid).}
 marcher | caminar~andar | camminare | zu Fuß gehen~laufen | walk | مَشَى[يَمْشِي]
-Il faut *marcher* chaque jour. | Hay que *caminar* cada día. | Bisogna *camminare* ogni giorno. | Man soll jeden Tag *zu Fuß gehen*. | You should *walk* every day. | *أَمْشِي* كُلَّ يَوْم.{Je *marche* chaque jour.}
+Il faut *marcher* chaque jour.{You have to *walk* every day.} | Hay que *caminar* cada día. | Bisogna *camminare* ogni giorno. | Man soll jeden Tag *zu Fuß gehen~gehen~spazieren gehen*. | You should *walk* every day. | *أَمْشِي* كُلَّ يَوْم.{Je *marche* chaque jour.}
 respirer | respirar | respirare | atmen | breathe | تَنَفَّسَ[يَتَنَفَّسُ]
 Vous devez *respirer* lentement. | Tiene que *respirar* despacio. | Deve *respirare* lentamente. | Sie müssen langsam *atmen*. | You must *breathe* slowly. | *أَتَنَفَّسُ* بِبُطْء.{Je *respire* lentement.}
 arrêter | dejar de{arrêter de} | smettere{arrêter (de faire)} | !aufhören{arrêter, finir} | stop | تَوَقَّفَ عَنْ[يَتَوَقَّفُ عَنْ]
-Il doit *arrêter* le sucre. | Tiene que *dejar de* comer azúcar. | Deve *smettere* di mangiare zucchero. | Er muss *aufhören*. | He has to *stop* eating sugar. | *أَتَوَقَّفُ عَنِ* الْعَمَل.{J'*arrête* de travailler.}
+Il doit *arrêter* le sucre. | Tiene que *dejar de~parar de* comer azúcar.{Il doit *arrêter de* manger du sucre.} | Deve *smettere* di mangiare zucchero.{Il doit *arrêter* de manger du sucre.} | Er muss *aufhören*.{Il doit *arrêter*.} | He has to *stop~quit* eating sugar.{Il doit *arrêter* de manger du sucre.} | *أَتَوَقَّفُ عَنِ* الْعَمَل.{J'*arrête* de travailler.}
 fumer | fumar | fumare | rauchen | smoke | دَخَّنَ[يُدَخِّنُ]
-Il est interdit de *fumer* ici. | Está prohibido *fumar* aquí. | È vietato *fumare* qui. | Man darf hier nicht *rauchen*. | You can't *smoke* here. | هُوَ لَا *يُدَخِّن*.{Il ne *fume* pas.}
+Il est interdit de *fumer* ici.{It is forbidden to *smoke* here.} | Está prohibido *fumar* aquí. | È vietato *fumare* qui. | Man darf hier nicht *rauchen*.{On n'a pas le droit de *fumer* ici.} | You can't *smoke* here.{On ne peut pas *fumer* ici.} | هُوَ لَا *يُدَخِّن*.{Il ne *fume* pas.}
 le conseil | el consejo | il consiglio | der Rat~der Tipp[die Ratschläge] | the advice | النَّصِيحَةُ[النَّصَائِح]
-C'est un bon *conseil*. | Es un buen *consejo*. | È un buon *consiglio*. | Das ist ein guter *Rat*. | It is good *advice*. | هَذِهِ *نَصِيحَةٌ* جَيِّدَة.
+C'est un bon *conseil*. | Es un buen *consejo*. | È un buon *consiglio*. | Das ist ein guter *Rat~Ratschlag*. | It is good *advice*. | هَذِهِ *نَصِيحَةٌ* جَيِّدَة.
 mieux | !mejor | meglio | !besser | !better{better (feeling)} | أَحْسَنُ
-Je vais *mieux* aujourd'hui. | Hoy estoy *mejor*. | Oggi sto *meglio*. | Heute geht es mir *besser*. | I feel *better* today. | أَنَا *أَحْسَنُ* الْيَوْم.
+Je vais *mieux* aujourd'hui. | Hoy estoy *mejor*. | Oggi sto *meglio*. | Heute geht es mir *besser*. | I feel *better* today. | أَنَا *أَحْسَنُ~أَفْضَلُ* الْيَوْم.
 sain | sano | sano | gesund | healthy | صِحِّيٌّ
-Les légumes sont *sains*. | La verdura es *sana*. | La verdura è *sana*. | Gemüse ist *gesund*. | Vegetables are *healthy*. | هَذَا الطَّعَامُ *صِحِّيّ*.{Cette nourriture est *saine*.}
+Les légumes sont *sains~bons pour la santé*. | La verdura es *sana~saludable*. | La verdura è *sana~salutare*. | Gemüse ist *gesund*. | Vegetables are *healthy*. | هَذَا الطَّعَامُ *صِحِّيّ*.{Cette nourriture est *saine*.}
 le rendez-vous | la cita | l'appuntamento | der Termin[die Termine] | the appointment | الْمَوْعِدُ[الْمَوَاعِيد]
 J'ai *rendez-vous* chez le médecin. | Tengo *cita* con el médico. | Ho un *appuntamento* dal medico. | Ich habe einen *Termin* beim Arzt. | I have an *appointment* with the doctor. | عِنْدِي *مَوْعِدٌ* مَعَ الطَّبِيب.
 ## Une urgence | An emergency
 l'urgence | la emergencia | l'emergenza | der Notfall[die Notfälle] | the emergency | الطَّوَارِئُ
-C'est une *urgence* ! | ¡Es una *emergencia*! | È un'*emergenza*! | Das ist ein *Notfall*! | It is an *emergency*! | هَذِهِ حَالَةُ *طَوَارِئ*!
+C'est une *urgence* ! | ¡Es una *emergencia~urgencia*! | È un'*emergenza~urgenza*! | Das ist ein *Notfall*! | It is an *emergency*! | هَذِهِ حَالَةُ *طَوَارِئ*!
 l'accident | el accidente | l'incidente | der Unfall[die Unfälle] | the accident | الْحَادِثُ[الْحَوَادِث]
 Il y a un *accident* dans la rue. | Hay un *accidente* en la calle. | C'è un *incidente* in strada. | Es gibt einen *Unfall* auf der Straße. | There is an *accident* in the street. | هُنَاكَ *حَادِثٌ* فِي الشَّارِع.
 tomber | caerse | cadere | fallen~hinfallen | fall | وَقَعَ~سَقَطَ[يَقَعُ]
-Attention, tu vas *tomber* ! | Cuidado, ¡vas a *caerte*! | Attento, puoi *cadere*!{Attention, tu peux *tomber* !} | Vorsicht, du kannst *fallen*!{Attention, tu peux *tomber* !} | Be careful, don't *fall*!{Attention, ne *tombe* pas !} | *يَقَعُ* الْوَلَدُ عَلَى الْأَرْض.{Le garçon *tombe* par terre.}
+Attention, tu vas *tomber* !{Be careful, you are going to *fall*!} | Cuidado, ¡vas a *caerte*! | Attento, puoi *cadere*!{Attention, tu peux *tomber* !} | Vorsicht, du kannst *fallen~stürzen*!{Attention, tu peux *tomber* !} | Be careful, don't *fall*!{Attention, ne *tombe* pas !} | *يَقَعُ~يَسْقُطُ* الْوَلَدُ عَلَى الْأَرْض.{Le garçon *tombe* par terre.}
 perdre | perder | perdere | verlieren | lose | فَقَدَ[يَفْقِدُ]
-Je ne veux pas *perdre* mes clés. | No quiero *perder* las llaves. | Non voglio *perdere* le chiavi. | Ich will meine Schlüssel nicht *verlieren*. | I don't want to *lose* my keys. | *يَفْقِدُ* مَفَاتِيحَهُ دَائِمًا.{Il *perd* toujours ses clés.}
+Je ne veux pas *perdre* mes clés. | No quiero *perder* las llaves. | Non voglio *perdere* le chiavi. | Ich will meine Schlüssel nicht *verlieren*. | I don't want to *lose* my keys. | *يَفْقِدُ~يُضَيِّعُ* مَفَاتِيحَهُ دَائِمًا.{Il *perd* toujours ses clés.}
 oublier | olvidar | dimenticare | vergessen | forget | نَسِيَ[يَنْسَى]
 N'*oublie* pas ton sac ! | ¡No *olvides* tu bolso! | Non *dimenticare* la borsa! | Du darfst die Tasche nicht *vergessen*!{Tu ne dois pas *oublier* le sac !} | Don't *forget* your bag! | *أَنْسَى* الْأَسْمَاءَ كَثِيرًا.{J'*oublie* souvent les noms.}
 cassé | roto | rotto | kaputt~gebrochen | broken | مَكْسُورٌ
-La lampe est *cassée*. | La lámpara está *rota*. | La lampada è *rotta*. | Die Lampe ist *kaputt*. | The lamp is *broken*. | الْمِصْبَاحُ *مَكْسُور*.
+La lampe est *cassée*. | La lámpara está *rota*. | La lampada è *rotta*. | Die Lampe ist *kaputt~zerbrochen~defekt*. | The lamp is *broken*. | الْمِصْبَاحُ *مَكْسُور*.
 le sang | la sangre | il sangue | das Blut | the blood | الدَّمُ
 Il y a du *sang* sur ta main. | Hay *sangre* en tu mano. | C'è del *sangue* sulla tua mano. | Da ist *Blut* an deiner Hand. | There is *blood* on your hand. | هُنَاكَ *دَمٌ* عَلَى يَدِكَ.
 grave | grave | grave | schlimm~ernst | serious | !خَطِيرٌ{grave, dangereux}
-Ce n'est pas *grave*. | No es *grave*. | Non è *grave*. | Das ist nicht *schlimm*. | It is not *serious*. | هَذَا لَيْسَ *خَطِيرًا*.
+Ce n'est pas *grave*. | No es *grave~serio*. | Non è *grave~serio*. | Das ist nicht *schlimm*. | It is not *serious~bad*. | هَذَا لَيْسَ *خَطِيرًا*.
 l'ambulance | la ambulancia | l'ambulanza | der Krankenwagen[die Krankenwagen] | the ambulance | سَيَّارَةُ الْإِسْعَافِ
-Appelez une *ambulance* ! | ¡Llame a una *ambulancia*! | Chiami un'*ambulanza*! | Rufen Sie einen *Krankenwagen*! | Call an *ambulance*! | *سَيَّارَةُ الْإِسْعَافِ* هُنَا.{L'*ambulance* est là.}
+Appelez une *ambulance* ! | ¡Llame a una *ambulancia*! | Chiami un'*ambulanza*! | Rufen Sie einen *Krankenwagen~Rettungswagen*! | Call an *ambulance*! | *سَيَّارَةُ الْإِسْعَافِ* هُنَا.{L'*ambulance* est là.}
 bientôt | pronto | !presto | bald | soon | قَرِيبًا
-Le médecin arrive *bientôt*. | El médico llega *pronto*. | Il medico arriva *presto*. | Der Arzt kommt *bald*. | The doctor is coming *soon*. | يَصِلُ الطَّبِيبُ *قَرِيبًا*.
+Le médecin arrive *bientôt*. | El médico llega *pronto~enseguida*. | Il medico arriva *presto*. | Der Arzt kommt *bald~gleich*. | The doctor is coming *soon~shortly*. | يَصِلُ الطَّبِيبُ *قَرِيبًا*.
 ## Chez le médecin | At the doctor's
 le cœur | el corazón | il cuore | das Herz[die Herzen] | the heart | الْقَلْبُ[الْقُلُوب]
 Votre *cœur* est en bonne santé. | Su *corazón* está sano. | Il Suo *cuore* è sano. | Ihr *Herz* ist gesund. | Your *heart* is healthy. | *قَلْبُهُ* قَوِيّ.{Son *cœur* est fort.}
 allergique | alérgico | allergico | allergisch | allergic | عِنْدَهُ حَسَاسِيَّةٌ
-Je suis *allergique* au lait. | Soy *alérgico* a la leche. | Sono *allergico* al latte. | Ich bin *allergisch* gegen Milch. | I am *allergic* to milk. | *عِنْدَهُ حَسَاسِيَّةٌ* مِنَ الْحَلِيب.{Il est *allergique* au lait.}
+Je suis *allergique* au lait. | Soy *alérgico~alérgica* a la leche. | Sono *allergico~allergica* al latte. | Ich bin *allergisch* gegen Milch. | I am *allergic* to milk. | *عِنْدَهُ حَسَاسِيَّةٌ* مِنَ الْحَلِيب.{Il est *allergique* au lait.}
 la vie | la vida | la vita | das Leben | the life | الْحَيَاةُ
 La *vie* est belle. | La *vida* es bella. | La *vita* è bella. | Das *Leben* ist schön. | *Life* is beautiful. | *الْحَيَاةُ* جَمِيلَة.
 l'habitude | la costumbre | l'abitudine | die Gewohnheit[die Gewohnheiten] | the habit | الْعَادَةُ[الْعَادَات]
 C'est une bonne *habitude*. | Es una buena *costumbre*. | È una buona *abitudine*. | Das ist eine gute *Gewohnheit*. | It is a good *habit*. | هَذِهِ *عَادَةٌ* جَيِّدَة.
 demander | preguntar{demander (une question)} | chiedere | fragen{demander (une question)} | ask | سَأَلَ[يَسْأَلُ]
-Je vais *demander* au médecin. | Voy a *preguntar* al médico. | Posso *chiedere* al medico.{Je peux *demander* au médecin.} | Ich muss den Arzt *fragen*.{Je dois *demander* au médecin.} | I will *ask* the doctor. | *أَسْأَلُ* الطَّبِيب.{Je *demande* au médecin.}
+Je vais *demander* au médecin. | Voy a *preguntar* al médico. | Posso *chiedere~domandare* al medico.{Je peux *demander* au médecin.} | Ich muss den Arzt *fragen*.{Je dois *demander* au médecin.} | I will *ask* the doctor. | *أَسْأَلُ* الطَّبِيب.{Je *demande* au médecin.}
 utiliser | usar~utilizar | usare~utilizzare | benutzen~verwenden | use | اِسْتَخْدَمَ[يَسْتَخْدِمُ]
-Je peux *utiliser* ton téléphone ? | ¿Puedo *usar* tu teléfono? | Posso *usare* il tuo telefono? | Kann ich dein Handy *benutzen*? | Can I *use* your phone? | *أَسْتَخْدِمُ* الْحَاسُوبَ كُلَّ يَوْم.{J'*utilise* l'ordinateur chaque jour.}
+Je peux *utiliser* ton téléphone ? | ¿Puedo *usar* tu teléfono? | Posso *usare* il tuo telefono? | Kann ich dein Handy *benutzen*? | Can I *use* your phone? | *أَسْتَخْدِمُ~أَسْتَعْمِلُ* الْحَاسُوبَ كُلَّ يَوْم.{J'*utilise* l'ordinateur chaque jour.}
 se souvenir | recordar~acordarse | ricordare~ricordarsi | sich erinnern | remember | تَذَكَّرَ[يَتَذَكَّرُ]
-Je ne peux pas me *souvenir* du nom. | No puedo *recordar* el nombre. | Non riesco a *ricordare* il nome. | Er kann sich nicht *erinnern*. | I can't *remember* the name. | لَا *أَتَذَكَّرُ* الِاسْم.{Je ne me *souviens* pas du nom.}
+Je ne peux pas me *souvenir* du nom. | No puedo *recordar~!* el nombre. | Non riesco a *ricordare~ricordarmi~!* il nome. | Er kann sich nicht *erinnern*.{Il ne peut pas *se souvenir*.} | I can't *remember~recall* the name. | لَا *أَتَذَكَّرُ~أَذْكُرُ* الِاسْم.{Je ne me *souviens* pas du nom.}
 changer | cambiar | cambiare | ändern | change | غَيَّرَ[يُغَيِّرُ]
-Je veux *changer* mes habitudes. | Quiero *cambiar* mis costumbres. | Voglio *cambiare* le mie abitudini. | Ich will meine Gewohnheiten *ändern*. | I want to *change* my habits. | أُرِيدُ أَنْ *أُغَيِّرَ* حَيَاتِي.{Je veux *changer* ma vie.}
+Je veux *changer* mes habitudes. | Quiero *cambiar* mis costumbres. | Voglio *cambiare* le mie abitudini. | Ich will meine Gewohnheiten *ändern~verändern*. | I want to *change* my habits. | أُرِيدُ أَنْ *أُغَيِّرَ* حَيَاتِي.{Je veux *changer* ma vie.}
 possible | posible | possibile | möglich | possible | مُمْكِنٌ
 Est-ce *possible* demain ? | ¿Es *posible* mañana? | È *possibile* domani? | Ist das morgen *möglich*? | Is it *possible* tomorrow? | هَلْ هَذَا *مُمْكِنٌ* غَدًا؟
 la fois | la vez | la volta | das Mal[die Male] | the time{the time (one time)} | الْمَرَّةُ[الْمَرَّات]

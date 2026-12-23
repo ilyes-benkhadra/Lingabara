@@ -4,7 +4,7 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 
 import { LANGS, baseOf, type Lang, type Word, type Grammar, type Lesson, type Unit, type Course, type LevelId } from '../src/content/types';
-import { spokenForm } from '../src/engine/text';
+import { norm, splitArticle, splitMarked, spokenForm, tokens } from '../src/engine/text';
 export { LANGS, baseOf };
 export type { Lang, Word, Grammar, Lesson, Unit, Course };
 
@@ -30,6 +30,29 @@ function cell(raw: string): Cell {
   s = s.replace(/\[[^\]]*\]/, '').replace(/\{[^}]*\}/, '').replace(/<[^>]*>/, '').trim();
   const [main, ...alts] = s.split('~').map((x) => x.trim());
   return { main, alts, gloss, note: note?.replace(/~/g, ', '), say, skip };
+}
+
+/**
+ * Phrase d'exemple sans sa traduction. « *mot~autre* » : « autre » est juste aussi à cette place.
+ * « *mot~autre~!* » : seulement ceux-là, les synonymes du mot ne vont pas dans cette phrase.
+ */
+function marked(raw: string): { s: string; others: string[]; only: boolean } {
+  let others: string[] = [];
+  const s = raw.replace(/\{[^}]*\}/, '').replace(/\*([^*]*)\*/, (_, m: string) => {
+    const [main, ...alts] = m.split('~').map((x) => x.trim());
+    others = alts;
+    return `*${main}*`;
+  });
+  return { s: s.trim(), others: others.filter((x) => x !== '!'), only: others.includes('!') };
+}
+
+/** Les synonymes d'un mot sont justes dans sa phrase s'il y est écrit à la même forme. */
+function sameFormSynonyms(lang: Lang, word: string, synonyms: string[], inSentence: string): string[] {
+  const m = norm(lang, inSentence);
+  if (m === norm(lang, word)) return synonyms;
+  const [article, bare] = splitArticle(lang, word);
+  if (!article || m !== bare) return [];
+  return synonyms.map((x) => splitArticle(lang, x)).filter(([a]) => a === article).map(([, x]) => x);
 }
 
 /** Un nom arabe cité avec l'article se lit sans sa voyelle finale (forme de pause). */
@@ -96,6 +119,28 @@ function readGrammar(file: string): Grammar[] {
   return out;
 }
 
+/** Autres ordres corrects d'une phrase à remettre en ordre : « phrase = autre ordre = autre ordre ». */
+function addOrders(lang: Lang, lessons: Lesson[], file: string) {
+  if (!fs.existsSync(file)) return;
+  const all = lessons.flatMap((l) => [...l.words, ...(l.grammar?.ex ?? [])]);
+  const words = (s: string) => tokens(s).map((t) => norm(lang, t));
+  for (const raw of fs.readFileSync(file, 'utf8').split('\n')) {
+    const l = raw.trim();
+    if (!l || l.startsWith('//')) continue;
+    const [s, ...others] = l.split(' = ').map((x) => x.trim());
+    const targets = all.filter((x) => plain(x.s) === s);
+    if (!targets.length) fail(`${lang} ordres: phrase absente du cours « ${s} »`);
+    if (!others.length) fail(`${lang} ordres: aucun autre ordre pour « ${s} »`);
+    const want = words(s);
+    for (const o of others) {
+      const w = words(o);
+      if (w[0] !== want[0] || [...w].sort().join(' ') !== [...want].sort().join(' ')) fail(`${lang} ordres: pas les mêmes mots « ${o} »`);
+      if (w.join(' ') === want.join(' ')) fail(`${lang} ordres: ordre déjà connu « ${o} »`);
+    }
+    for (const t of targets) t.o = others;
+  }
+}
+
 export function buildCourse(root: string, level: string, lang: Lang): Course {
   const base = baseOf(lang);
   const col = LANGS.indexOf(lang);
@@ -126,8 +171,8 @@ export function buildCourse(root: string, level: string, lang: Lang): Course {
           const bc = row.sents[isOwn ? 1 : baseCol] ?? '';
           if (c.skip) continue;
           const over = sc.match(/\{([^}]*)\}/)?.[1];
-          const s = sc.replace(/\{[^}]*\}/, '').trim();
-          const sg = (over ?? bc.replace(/\{[^}]*\}/, '')).trim();
+          const { s, others, only } = marked(sc);
+          const sg = over?.trim() ?? marked(bc).s;
           const g = lang !== 'fr' && lang !== 'en' && c.gloss ? c.gloss : b.gloss ?? b.main;
           const en = isOwn ? b.main : cell(row.words[4]).gloss ?? cell(row.words[4]).main;
           let id = `${level.toLowerCase()}.${slug(en) || clipKey(lang, c.main)}`;
@@ -135,9 +180,12 @@ export function buildCourse(root: string, level: string, lang: Lang): Course {
           ids.add(id);
           if ((s.match(/\*/g) ?? []).length !== 2) fail(`${lang} ${uid}: phrase mal marquée « ${s} »`);
           if (!g || !sg) fail(`${lang} ${uid}: traduction manquante pour ${c.main}`);
+          const synonyms = only ? [] : sameFormSynonyms(lang, c.main, c.alts, splitMarked(s)[1]);
+          const fits = [...new Set([...others, ...synonyms])];
           words.push({
             id, t: lang === 'ar' ? pause(c.main) : c.main, g, s, sg,
             ...(c.alts.length ? { a: c.alts.map((x) => (lang === 'ar' ? pause(x) : x)) } : {}),
+            ...(fits.length ? { m: fits } : {}),
             ...(c.note ? { n: c.note } : {}),
             ...(row.letter ? { letter: 1 as const } : {}),
             ...(c.say ? { say: c.say } : {}),
@@ -152,6 +200,7 @@ export function buildCourse(root: string, level: string, lang: Lang): Course {
   const lessons = units.flatMap((u) => u.lessons);
   if (gs.length !== lessons.length) fail(`${lang}: ${gs.length} points de grammaire pour ${lessons.length} leçons`);
   lessons.forEach((l, i) => { l.grammar = gs[i]; });
+  addOrders(lang, lessons, path.join(dir, 'ordres', `${lang}.txt`));
   return { level: level.toUpperCase() as LevelId, lang, units };
 }
 

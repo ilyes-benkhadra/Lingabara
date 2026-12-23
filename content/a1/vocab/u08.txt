@@ -1,106 +1,106 @@
 # Demander mon chemin et prendre les transports | Ask for directions and get around
 ## Les lieux | Places
 la rue | la calle | la strada~la via | die Straße[die Straßen] | the street | الشَّارِعُ[الشَّوَارِع]
-Il habite dans cette *rue*. | Vive en esta *calle*. | Abita in questa *strada*. | Er wohnt in dieser *Straße*. | He lives in this *street*. | يَسْكُنُ فِي هَذَا *الشَّارِع*.
+Il habite dans cette *rue*. | Vive en esta *calle*. | Abita in questa *strada*. | Er wohnt in dieser *Straße*. | He lives in this *street~road*. | يَسْكُنُ فِي هَذَا *الشَّارِع~الطَّرِيقِ*.
 la gare | la estación{la gare, la saison} | la stazione | der Bahnhof[die Bahnhöfe] | the station | الْمَحَطَّةُ[الْمَحَطَّات]
-Où est la *gare* ? | ¿Dónde está la *estación*? | Dov'è la *stazione*? | Wo ist der *Bahnhof*? | Where is the *station*? | أَيْنَ *الْمَحَطَّة*؟
+Où est la *gare* ? | ¿Dónde está la *estación*? | Dov'è la *stazione*? | Wo ist der *Bahnhof*? | Where is the *station~train station~railway station*? | أَيْنَ *الْمَحَطَّة*؟
 la banque | el banco | la banca | die Bank[die Banken] | the bank | الْبَنْكُ[الْبُنُوك]
-La *banque* ferme à cinq heures. | El *banco* cierra a las cinco. | La *banca* chiude alle cinque. | Die *Bank* schließt um fünf. | The *bank* closes at five. | *الْبَنْكُ* فِي هَذَا الشَّارِع.{La *banque* est dans cette rue.}
+La *banque* ferme à cinq heures. | El *banco* cierra a las cinco. | La *banca* chiude alle cinque. | Die *Bank* schließt um fünf. | The *bank* closes at five. | *الْبَنْكُ~الْمَصْرِفُ* فِي هَذَا الشَّارِع.{La *banque* est dans cette rue.}
 la poste | la oficina de correos~correos | l'ufficio postale~la posta | die Post | the post office | مَكْتَبُ الْبَرِيدِ
-La *poste* est fermée. | La *oficina de correos* está cerrada. | L'*ufficio postale* è chiuso. | Die *Post* ist geschlossen. | The *post office* is closed. | *مَكْتَبُ الْبَرِيدِ* مُغْلَق.
+La *poste* est fermée. | La *oficina de correos~oficina postal* está cerrada. | L'*ufficio postale* è chiuso. | Die *Post* ist geschlossen. | The *post office* is closed. | *مَكْتَبُ الْبَرِيدِ~الْبَرِيدُ* مُغْلَق.
 l'hôpital | el hospital | l'ospedale | das Krankenhaus[die Krankenhäuser] | the hospital | الْمُسْتَشْفَى[الْمُسْتَشْفَيَات]
-Mon père travaille à l'*hôpital*. | Mi padre trabaja en el *hospital*. | Mio padre lavora in *ospedale*. | Mein Vater arbeitet im *Krankenhaus*. | My father works at the *hospital*. | يَعْمَلُ أَبِي فِي *الْمُسْتَشْفَى*.
+Mon père travaille à l'*hôpital*. | Mi padre trabaja en el *hospital*. | Mio padre lavora in *ospedale*. | Mein Vater arbeitet im *Krankenhaus~Spital*. | My father works at the *hospital*. | يَعْمَلُ أَبِي فِي *الْمُسْتَشْفَى*.
 l'école | la escuela~el colegio | la scuola | die Schule[die Schulen] | the school | الْمَدْرَسَةُ[الْمَدَارِس]
 Les enfants vont à l'*école*. | Los niños van a la *escuela*. | I bambini vanno a *scuola*. | Die Kinder gehen in die *Schule*. | The children go to *school*. | يَذْهَبُ الْأَطْفَالُ إِلَى *الْمَدْرَسَة*.
 le musée | el museo | il museo | das Museum[die Museen] | the museum | الْمَتْحَفُ[الْمَتَاحِف]
 Le *musée* est gratuit le dimanche. | El *museo* es gratis el domingo. | Il *museo* è gratis la domenica. | Am Sonntag ist das *Museum* kostenlos. | The *museum* is free on Sunday. | *الْمَتْحَفُ* مَفْتُوحٌ الْيَوْم.{Le *musée* est ouvert aujourd'hui.}
 le parc | el parque | il parco | der Park[die Parks] | the park | الْمُتَنَزَّهُ[الْمُتَنَزَّهَات]
-Je cours dans le *parc*. | Corro en el *parque*. | Corro nel *parco*. | Ich laufe im *Park*. | I run in the *park*. | أَرْكُضُ فِي *الْمُتَنَزَّه*.
+Je cours dans le *parc*. | Corro en el *parque*. | Corro nel *parco*. | Ich laufe im *Park*. | I run in the *park*. | أَرْكُضُ فِي *الْمُتَنَزَّه~الْحَدِيقَةِ*.
 l'hôtel | el hotel | l'albergo~l'hotel | das Hotel[die Hotels] | the hotel | الْفُنْدُقُ[الْفَنَادِق]
-Notre *hôtel* est près de la mer. | Nuestro *hotel* está cerca del mar. | Il nostro *albergo* è vicino al mare. | Unser *Hotel* ist am Meer. | Our *hotel* is near the sea. | *الْفُنْدُقُ* قَرِيبٌ مِنَ الْبَحْر.{L'*hôtel* est près de la mer.}
+Notre *hôtel* est près de la mer. | Nuestro *hotel* está cerca del mar. | Il nostro *albergo* è vicino al mare. | Unser *Hotel* ist am Meer.{Notre *hôtel* est au bord de la mer.} | Our *hotel* is near the sea. | *الْفُنْدُقُ* قَرِيبٌ مِنَ الْبَحْر.{L'*hôtel* est près de la mer.}
 le centre-ville | el centro | il centro | das Zentrum~die Innenstadt[die Zentren] | the city centre~the city center | وَسَطُ الْمَدِينَةِ
-Le bus va au *centre-ville*. | El autobús va al *centro*. | L'autobus va in *centro*. | Der Bus fährt ins *Zentrum*. | The bus goes to the *city centre*. | أَسْكُنُ فِي *وَسَطِ الْمَدِينَة*.{J'habite au *centre-ville*.}
+Le bus va au *centre-ville~centre*. | El autobús va al *centro*. | L'autobus va in *centro*. | Der Bus fährt ins *Zentrum~Stadtzentrum*. | The bus goes to the *city centre*. | أَسْكُنُ فِي *وَسَطِ الْمَدِينَة~مَرْكَزِ الْمَدِينَةِ*.{J'habite au *centre-ville*.}
 ## Le chemin | The way
 aller | ir | andare | gehen | go | ذَهَبَ[يَذْهَبُ]
 Je *vais* au marché. | *Voy* al mercado. | *Vado* al mercato. | Ich *gehe* zum Markt. | I *go* to the market. | *أَذْهَبُ* إِلَى السُّوق.
 tourner | girar~doblar | girare | abbiegen{tourner (dans une rue)} | turn | اِنْعَطَفَ[يَنْعَطِفُ]
-*Tournez* après le pont. | *Gire* después del puente. | *Giri* dopo il ponte. | Sie müssen nach der Brücke *abbiegen*.{Vous devez *tourner* après le pont.} | *Turn* after the bridge. | *اِنْعَطِفْ* بَعْدَ الْجِسْر.{*Tourne* après le pont.}
+*Tournez* après le pont. | *Gire~Doble~Tuerza* después del puente. | *Giri~Svolti* dopo il ponte. | Sie müssen nach der Brücke *abbiegen*.{Vous devez *tourner* après le pont.} | *Turn* after the bridge. | *اِنْعَطِفْ~اِسْتَدِرْ~لِفَّ* بَعْدَ الْجِسْر.{*Tourne* après le pont.}
 traverser | cruzar | attraversare | überqueren | cross | عَبَرَ[يَعْبُرُ]
-*Traversez* la rue ici. | *Cruce* la calle aquí. | *Attraversi* la strada qui. | Hier können Sie die Straße *überqueren*.{Ici, vous pouvez *traverser* la rue.} | *Cross* the street here. | *اُعْبُرِ* الشَّارِعَ هُنَا.{*Traverse* la rue ici.}
+*Traversez* la rue ici. | *Cruce~Atraviese* la calle aquí. | *Attraversi* la strada qui. | Hier können Sie die Straße *überqueren*.{Ici, vous pouvez *traverser* la rue.} | *Cross* the street here. | *اُعْبُرِ* الشَّارِعَ هُنَا.{*Traverse* la rue ici.}
 à gauche | a la izquierda | a sinistra | links | on the left | عَلَى الْيَسَارِ
-La banque est *à gauche*. | El banco está *a la izquierda*. | La banca è *a sinistra*. | Die Bank ist *links*. | The bank is *on the left*. | الْبَنْكُ *عَلَى الْيَسَار*.
+La banque est *à gauche*. | El banco está *a la izquierda*. | La banca è *a sinistra*. | Die Bank ist *links*. | The bank is *on the left~to the left*. | الْبَنْكُ *عَلَى الْيَسَار~إِلَى الْيَسَارِ*.
 à droite | a la derecha | a destra | rechts | on the right | عَلَى الْيَمِينِ
-L'hôtel est *à droite*. | El hotel está *a la derecha*. | L'albergo è *a destra*. | Das Hotel ist *rechts*. | The hotel is *on the right*. | الْفُنْدُقُ *عَلَى الْيَمِين*.
+L'hôtel est *à droite*. | El hotel está *a la derecha*. | L'albergo è *a destra*. | Das Hotel ist *rechts*. | The hotel is *on the right~to the right*. | الْفُنْدُقُ *عَلَى الْيَمِين~إِلَى الْيَمِينِ*.
 tout droit | todo recto | dritto~sempre dritto | geradeaus | straight ahead | إِلَى الْأَمَامِ
-Allez *tout droit*. | Siga *todo recto*. | Vada *dritto*. | Gehen Sie *geradeaus*. | Go *straight ahead*. | اِذْهَبْ *إِلَى الْأَمَام*.{Va *tout droit*.}
+Allez *tout droit*. | Siga *todo recto~recto~derecho~todo derecho*.{Continuez *tout droit*.} | Vada *dritto~diritto*. | Gehen Sie *geradeaus*. | Go *straight ahead~straight on~straight*. | اِذْهَبْ *إِلَى الْأَمَام~مُبَاشَرَةً~عَلَى طُولٍ*.{Va *tout droit*.}
 près | cerca | vicino{près, voisin} | nah | near~close | قَرِيبٌ
-C'est tout *près* d'ici. | Está *cerca* de aquí. | È *vicino* a qui. | Die Schule ist ganz *nah*.{L'école est tout *près*.} | It is *near* here. | الْبَيْتُ *قَرِيبٌ* مِنْ هُنَا.{La maison est *près* d'ici.}
+C'est tout *près* d'ici.{It is very *near* here.} | Está *cerca* de aquí.{C'est *près* d'ici.} | È *vicino* a qui.{C'est *près* d'ici.} | Die Schule ist ganz *nah~nahe~in der Nähe*.{L'école est tout *près*.} | It is *near~close to~!* here.{C'est *près* d'ici.} | الْبَيْتُ *قَرِيبٌ* مِنْ هُنَا.{La maison est *près* d'ici.}
 loin | lejos | lontano | weit | far | بَعِيدٌ
-La gare est *loin* ? | ¿La estación está *lejos*? | La stazione è *lontana*? | Ist der Bahnhof *weit*? | Is the station *far*? | هَلِ الْمَحَطَّةُ *بَعِيدَة*؟
+La gare est *loin* ? | ¿La estación está *lejos*? | La stazione è *lontana*? | Ist der Bahnhof *weit~weit weg~weit entfernt*? | Is the station *far~far away*? | هَلِ الْمَحَطَّةُ *بَعِيدَة*؟
 le coin | la esquina | l'angolo | die Ecke[die Ecken] | the corner | الزَّاوِيَةُ[الزَّوَايَا]
-Le café est au *coin*. | El café está en la *esquina*. | Il bar è all'*angolo*. | Das Café ist an der *Ecke*. | The café is on the *corner*. | الْمَقْهَى فِي *الزَّاوِيَة*.
+Le café est au *coin*. | El café está en la *esquina*. | Il bar è all'*angolo*. | Das Café ist an der *Ecke*. | The café is on the *corner*. | الْمَقْهَى فِي *الزَّاوِيَة~الرُّكْنِ*.
 le plan | el plano~el mapa | la mappa~la piantina | der Stadtplan[die Stadtpläne] | the map | الْخَرِيطَةُ[الْخَرَائِط]
-Vous avez un *plan* de la ville ? | ¿Tiene un *plano* de la ciudad? | Ha una *mappa* della città? | Haben Sie einen *Stadtplan*? | Do you have a *map* of the city? | هَلْ عِنْدَكَ *خَرِيطَةُ* الْمَدِينَة؟
+Vous avez un *plan* de la ville ? | ¿Tiene un *plano* de la ciudad? | Ha una *mappa~cartina~pianta* della città? | Haben Sie einen *Stadtplan~Plan*?{Vous avez un *plan de la ville* ?} | Do you have a *map* of the city? | هَلْ عِنْدَكَ *خَرِيطَةُ* الْمَدِينَة؟{Tu as le *plan* de la ville ?}
 ## Les transports | Transport
 le bus | el autobús~el bus | l'autobus | der Bus[die Busse] | the bus | الْحَافِلَةُ[الْحَافِلَات]
-Le *bus* arrive à midi. | El *autobús* llega al mediodía. | L'*autobus* arriva a mezzogiorno. | Der *Bus* kommt um zwölf. | The *bus* arrives at noon. | *الْحَافِلَةُ* أَمَامَ الْمَدْرَسَة.{Le *bus* est devant l'école.}
+Le *bus* arrive à midi. | El *autobús* llega al mediodía. | L'*autobus* arriva a mezzogiorno. | Der *Bus* kommt um zwölf. | The *bus* arrives at noon. | *الْحَافِلَةُ~الْبَاصُ* أَمَامَ الْمَدْرَسَة.{Le *bus* est devant l'école.}
 le train | el tren | il treno | der Zug[die Züge] | the train | الْقِطَارُ[الْقِطَارَات]
-Le *train* pour Madrid est là. | El *tren* a Madrid está allí. | Il *treno* per Madrid è là. | Der *Zug* nach Madrid ist dort. | The *train* to Madrid is over there. | *الْقِطَارُ* سَرِيع.{Le *train* est rapide.}
+Le *train* pour Madrid est là.{The *train* to Madrid is there.} | El *tren* a Madrid está allí.{Le *train* pour Madrid est là-bas.} | Il *treno* per Madrid è là.{Le *train* pour Madrid est là-bas.} | Der *Zug* nach Madrid ist dort.{Le *train* pour Madrid est là-bas.} | The *train* to Madrid is over there.{Le *train* pour Madrid est là-bas.} | *الْقِطَارُ* سَرِيع.{Le *train* est rapide.}
 le métro | el metro | la metro~la metropolitana | die U-Bahn | the underground~the subway~the metro | الْمِتْرُو
-Je prends le *métro* tous les jours. | Tomo el *metro* todos los días. | Prendo la *metro* ogni giorno. | Ich nehme jeden Tag die *U-Bahn*. | I take the *underground* every day. | آخُذُ *الْمِتْرُو* كُلَّ يَوْم.
+Je prends le *métro* tous les jours. | Tomo el *metro* todos los días. | Prendo la *metro* ogni giorno. | Ich nehme jeden Tag die *U-Bahn~Metro*. | I take the *underground~tube* every day. | آخُذُ *الْمِتْرُو* كُلَّ يَوْم.
 la voiture | el coche~el carro~el auto | la macchina~l'auto | das Auto[die Autos] | the car | السَّيَّارَةُ[السَّيَّارَات]
-Sa *voiture* est neuve. | Su *coche* es nuevo. | La sua *macchina* è nuova. | Sein *Auto* ist neu. | His *car* is new. | *سَيَّارَتُهُ* جَدِيدَة.
+Sa *voiture* est neuve. | Su *coche* es nuevo. | La sua *macchina~auto~automobile* è nuova. | Sein *Auto~Wagen* ist neu. | His *car* is new. | *سَيَّارَتُهُ* جَدِيدَة.
 le vélo | la bicicleta~la bici | la bicicletta~la bici | das Fahrrad~das Rad[die Fahrräder] | the bike~the bicycle | الدَّرَّاجَةُ[الدَّرَّاجَات]
-Je vais au travail à *vélo*. | Voy al trabajo en *bicicleta*. | Vado al lavoro in *bicicletta*. | Ich fahre mit dem *Fahrrad* zur Arbeit. | I go to work by *bike*. | أُحِبُّ *دَرَّاجَتِي*.{J'aime mon *vélo*.}
+Je vais au travail à *vélo~bicyclette*. | Voy al trabajo en *bicicleta*. | Vado al lavoro in *bicicletta*. | Ich fahre mit dem *Fahrrad* zur Arbeit. | I go to work by *bike*. | أُحِبُّ *دَرَّاجَتِي*.{J'aime mon *vélo*.}
 l'avion | el avión | l'aereo | das Flugzeug[die Flugzeuge] | the plane | الطَّائِرَةُ[الطَّائِرَات]
-L'*avion* part à dix heures. | El *avión* sale a las diez. | L'*aereo* parte alle dieci. | Das *Flugzeug* ist sehr groß.{L'*avion* est très grand.} | The *plane* leaves at ten. | *الطَّائِرَةُ* كَبِيرَةٌ جِدًّا.{L'*avion* est très grand.}
+L'*avion* part à dix heures. | El *avión* sale a las diez. | L'*aereo~aeroplano* parte alle dieci. | Das *Flugzeug* ist sehr groß.{L'*avion* est très grand.} | The *plane* leaves at ten. | *الطَّائِرَةُ* كَبِيرَةٌ جِدًّا.{L'*avion* est très grand.}
 le taxi | el taxi | il taxi | das Taxi[die Taxis] | the taxi | سَيَّارَةُ الْأُجْرَةِ
-Nous prenons un *taxi*. | Tomamos un *taxi*. | Prendiamo un *taxi*. | Wir nehmen ein *Taxi*. | We are taking a *taxi*. | نَأْخُذُ *سَيَّارَةَ أُجْرَة*.
+Nous prenons un *taxi*. | Tomamos un *taxi*. | Prendiamo un *taxi*. | Wir nehmen ein *Taxi*. | We are taking a *taxi~cab*. | نَأْخُذُ *سَيَّارَةَ أُجْرَة~تَاكْسِي*.
 à pied | a pie | a piedi | zu Fuß | on foot | سَيْرًا عَلَى الْأَقْدَام
-On peut y aller *à pied*. | Se puede ir *a pie*. | Ci andiamo *a piedi*. | Wir gehen *zu Fuß*. | We go there *on foot*. | نَذْهَبُ *سَيْرًا عَلَى الْأَقْدَام*.
+On peut y aller *à pied*.{You can go there *on foot*.} | Se puede ir *a pie~andando~caminando*. | Ci andiamo *a piedi*.{Nous y allons *à pied*.} | Wir gehen *zu Fuß*.{Nous allons *à pied*.} | We go there *on foot~by foot*.{Nous y allons *à pied*.} | نَذْهَبُ *سَيْرًا عَلَى الْأَقْدَام~مَشْيًا~مَشْيًا عَلَى الْأَقْدَامِ*.{Nous allons *à pied*.}
 l'arrêt | la parada | la fermata | die Haltestelle[die Haltestellen] | the stop | الْمَوْقِفُ[الْمَوَاقِف]
-Où est l'*arrêt* de bus ? | ¿Dónde está la *parada* de autobús? | Dov'è la *fermata* dell'autobus? | Wo ist die *Haltestelle*? | Where is the bus *stop*? | أَيْنَ *مَوْقِفُ* الْحَافِلَة؟
+Où est l'*arrêt* de bus ? | ¿Dónde está la *parada* de autobús? | Dov'è la *fermata* dell'autobus? | Wo ist die *Haltestelle*?{Où est l'*arrêt* ?} | Where is the bus *stop*? | أَيْنَ *مَوْقِفُ~مَحَطَّةُ* الْحَافِلَة؟
 le billet | el billete~el boleto | il biglietto | die Fahrkarte~das Ticket[die Fahrkarten] | the ticket | التَّذْكِرَةُ[التَّذَاكِر]
-Un *billet* pour Paris, s'il vous plaît. | Un *billete* para París, por favor. | Un *biglietto* per Parigi, per favore. | Eine *Fahrkarte* nach Paris, bitte. | A *ticket* to Paris, please. | *تَذْكِرَةٌ* إِلَى بَارِيسَ مِنْ فَضْلِكَ.
+Un *billet~ticket* pour Paris, s'il vous plaît. | Un *billete* para París, por favor. | Un *biglietto* per Parigi, per favore. | Eine *Fahrkarte~Karte* nach Paris, bitte. | A *ticket* to Paris, please. | *تَذْكِرَةٌ* إِلَى بَارِيسَ مِنْ فَضْلِكَ.{Un *billet* pour Paris, s'il te plaît.}
 ## En route | On the way
 monter | subir | salire | einsteigen{monter (dans un véhicule)} | get on | صَعِدَ[يَصْعَدُ]
-Tu dois *monter* dans ce bus. | Tienes que *subir* a este autobús. | Devi *salire* su questo autobus. | Du musst hier *einsteigen*. | You have to *get on* this bus. | *أَصْعَدُ* إِلَى الْقِطَار.{Je *monte* dans le train.}
+Tu dois *monter* dans ce bus. | Tienes que *subir* a este autobús. | Devi *salire* su questo autobus. | Du musst hier *einsteigen*.{Tu dois *monter* ici.} | You have to *get on~board~take* this bus. | *أَصْعَدُ* إِلَى الْقِطَار.{Je *monte* dans le train.}
 descendre | bajar | scendere | aussteigen{descendre (d'un véhicule)} | get off | نَزَلَ[يَنْزِلُ]
-Je veux *descendre* ici. | Quiero *bajar* aquí. | Voglio *scendere* qui. | Ich möchte hier *aussteigen*. | I want to *get off* here. | *أَنْزِلُ* فِي هَذِهِ الْمَحَطَّة.{Je *descends* à cette station.}
+Je veux *descendre* ici. | Quiero *bajar~bajarme* aquí. | Voglio *scendere* qui. | Ich möchte hier *aussteigen*.{Je voudrais *descendre* ici.} | I want to *get off* here. | *أَنْزِلُ* فِي هَذِهِ الْمَحَطَّة.{Je *descends* à cette station.}
 partir | salir~irse | partire | abfahren{partir (en train, en bus)} | leave | غَادَرَ[يُغَادِرُ]
-Le train va *partir*. | El tren va a *salir*. | Il treno deve *partire*. | Der Zug muss *abfahren*. | The train is going to *leave*. | *يُغَادِرُ* الْقِطَارُ الْآن.{Le train *part* maintenant.}
+Le train va *partir*. | El tren va a *salir*. | Il treno deve *partire*.{Le train doit *partir*.} | Der Zug muss *abfahren~losfahren*.{Le train doit *partir*.} | The train is going to *leave~depart~go*. | *يُغَادِرُ~يَنْطَلِقُ* الْقِطَارُ الْآن.{Le train *part* maintenant.}
 arriver | llegar | arrivare | ankommen | arrive | وَصَلَ[يَصِلُ]
-Je veux *arriver* tôt. | Quiero *llegar* temprano. | Voglio *arrivare* presto. | Ich möchte früh *ankommen*. | I want to *arrive* early. | *يَصِلُ* الْقِطَارُ مُبَكِّرًا.{Le train *arrive* tôt.}
+Je veux *arriver* tôt. | Quiero *llegar* temprano. | Voglio *arrivare* presto. | Ich möchte früh *ankommen*.{Je voudrais *arriver* tôt.} | I want to *arrive* early. | *يَصِلُ* الْقِطَارُ مُبَكِّرًا.{Le train *arrive* tôt.}
 en retard | con retraso | in ritardo | verspätet | delayed | !مُتَأَخِّرٌ
-Le train est *en retard*. | El tren viene *con retraso*. | Il treno è *in ritardo*. | Der Zug ist *verspätet*. | The train is *delayed*. | الْقِطَارُ *مُتَأَخِّر*.
+Le train est *en retard*. | El tren viene *con retraso~retrasado~tarde*. | Il treno è *in ritardo*. | Der Zug ist *verspätet~zu spät*. | The train is *delayed~late*. | الْقِطَارُ *مُتَأَخِّر*.
 prochain | próximo | prossimo | nächste | next | قَادِمٌ
-Le *prochain* bus est à midi. | El *próximo* autobús es a mediodía. | Il *prossimo* autobus è a mezzogiorno. | Der *nächste* Bus kommt um zwölf. | The *next* bus is at noon. | أُسَافِرُ الْأُسْبُوعَ *الْقَادِم*.{Je pars la semaine *prochaine*.}
+Le *prochain* bus est à midi. | El *próximo~siguiente* autobús es a mediodía. | Il *prossimo* autobus è a mezzogiorno. | Der *nächste* Bus kommt um zwölf.{Le *prochain* bus arrive à midi.} | The *next* bus is at noon. | أُسَافِرُ الْأُسْبُوعَ *الْقَادِم~الْمُقْبِلَ~التَّالِيَ*.{Je pars la semaine *prochaine*.}
 premier | primero | primo | erste | first | أَوَّلُ
 C'est mon *premier* voyage. | Soy el *primero* de la lista.{Je suis le *premier* de la liste.} | È il mio *primo* viaggio. | Das ist meine *erste* Reise. | It is my *first* trip. | هَذَا *أَوَّلُ* يَوْم.{C'est le *premier* jour.}
 dernier | último | ultimo | letzte | last | آخِرُ
-C'est le *dernier* train. | Es el *último* tren. | È l'*ultimo* treno. | Das ist der *letzte* Zug. | It is the *last* train. | هَذَا *آخِرُ* قِطَار.
+C'est le *dernier* train. | Es el *último* tren. | È l'*ultimo* treno. | Das ist der *letzte* Zug. | It is the *last~final* train. | هَذَا *آخِرُ* قِطَار.
 le quai | el andén | il binario | das Gleis~der Bahnsteig[die Gleise] | the platform | الرَّصِيفُ[الْأَرْصِفَة]
-Le train est au *quai* deux. | El tren está en el *andén* dos. | Il treno è al *binario* due. | Der Zug steht auf *Gleis* zwei. | The train is at *platform* two. | أَنْتَظِرُ عَلَى *الرَّصِيف*.{J'attends sur le *quai*.}
+Le train est au *quai* deux. | El tren está en el *andén* dos. | Il treno è al *binario* due. | Der Zug steht auf *Gleis~Bahnsteig* zwei. | The train is at *platform* two. | أَنْتَظِرُ عَلَى *الرَّصِيف*.{J'attends sur le *quai*.}
 la valise | la maleta | la valigia | der Koffer[die Koffer] | the suitcase | حَقِيبَةُ السَّفَرِ[حَقَائِبُ السَّفَر]
 Où est ma *valise* ? | ¿Dónde está mi *maleta*? | Dov'è la mia *valigia*? | Wo ist mein *Koffer*? | Where is my *suitcase*? | أَيْنَ *حَقِيبَةُ السَّفَر*؟{Où est la *valise* ?}
 ## Dans la grande ville | In the big city
 le pont | el puente | il ponte | die Brücke[die Brücken] | the bridge | الْجِسْرُ[الْجُسُور]
 Le *pont* est très vieux. | El *puente* es muy viejo. | Il *ponte* è molto vecchio. | Die *Brücke* ist sehr alt. | The *bridge* is very old. | *الْجِسْرُ* قَدِيمٌ جِدًّا.
 la bibliothèque | la biblioteca | la biblioteca | die Bibliothek[die Bibliotheken] | the library | الْمَكْتَبَةُ[الْمَكْتَبَات]
-J'étudie à la *bibliothèque*. | Estudio en la *biblioteca*. | Studio in *biblioteca*. | Ich lerne in der *Bibliothek*. | I study in the *library*. | أَدْرُسُ فِي *الْمَكْتَبَة*.
+J'étudie à la *bibliothèque*. | Estudio en la *biblioteca*. | Studio in *biblioteca*. | Ich lerne in der *Bibliothek~Bücherei*. | I study in the *library*. | أَدْرُسُ فِي *الْمَكْتَبَة*.
 l'aéroport | el aeropuerto | l'aeroporto | der Flughafen[die Flughäfen] | the airport | الْمَطَارُ[الْمَطَارَات]
 Le taxi va à l'*aéroport*. | El taxi va al *aeropuerto*. | Il taxi va all'*aeroporto*. | Das Taxi fährt zum *Flughafen*. | The taxi is going to the *airport*. | نَذْهَبُ إِلَى *الْمَطَار*.{Nous allons à l'*aéroport*.}
 le bateau | el barco | la barca~la nave | das Schiff~das Boot[die Schiffe] | the boat | السَّفِينَةُ[السُّفُن]
-Le *bateau* est sur l'eau. | El *barco* está en el agua. | La *barca* è sull'acqua. | Das *Schiff* ist auf dem Meer.{Le *bateau* est sur la mer.} | The *boat* is on the water. | *السَّفِينَةُ* فِي الْبَحْر.{Le *bateau* est en mer.}
+Le *bateau* est sur l'eau. | El *barco~bote~buque* está en el agua. | La *barca* è sull'acqua. | Das *Schiff* ist auf dem Meer.{Le *bateau* est sur la mer.} | The *boat~ship* is on the water. | *السَّفِينَةُ~الْقَارِبُ~الْمَرْكَبُ* فِي الْبَحْر.{Le *bateau* est en mer.}
 le feu{le feu (de circulation)} | el semáforo | il semaforo | die Ampel[die Ampeln] | the traffic light~the traffic lights | إِشَارَةُ الْمُرُورِ
 Le *feu* est rouge. | El *semáforo* está en rojo. | Il *semaforo* è rosso. | Die *Ampel* ist rot. | The *traffic light* is red. | *إِشَارَةُ الْمُرُورِ* حَمْرَاء.
 perdu | perdido | perso | verloren{perdu (objet)} | lost | ضَائِعٌ
-Pardon, je suis *perdu*. | Perdón, estoy *perdido*. | Scusi, mi sono *perso*. | Mein Schlüssel ist *verloren*.{Ma clé est *perdue*.} | Sorry, I am *lost*. | عَفْوًا، أَنَا *ضَائِع*.
+Pardon, je suis *perdu~perdue*. | Perdón, estoy *perdido~perdida*. | Scusi, mi sono *perso~persa~perduto~perduta*. | Mein Schlüssel ist *verloren*.{Ma clé est *perdue*.} | Sorry, I am *lost*. | عَفْوًا، أَنَا *ضَائِع~ضَائِعَةٌ~تَائِهٌ~تَائِهَةٌ*.
 conduire | conducir~manejar | guidare | fahren{conduire, aller (en véhicule)} | drive | قَادَ[يَقُودُ]
 Ma sœur sait *conduire*. | Mi hermana sabe *conducir*. | Mia sorella sa *guidare*. | Meine Schwester kann Auto *fahren*. | My sister can *drive*. | *تَقُودُ* أُخْتِي السَّيَّارَة.{Ma sœur *conduit* la voiture.}
 vite | rápido~rápidamente | veloce~in fretta~velocemente | schnell | fast~quickly | بِسُرْعَةٍ
-Il conduit trop *vite*. | Conduce muy *rápido*. | Guida troppo *veloce*. | Er fährt zu *schnell*. | He drives too *fast*. | يَقُودُ *بِسُرْعَة*.{Il conduit *vite*.}
+Il conduit trop *vite~rapidement*. | Conduce muy *rápido~deprisa*.{Il conduit très *vite*.} | Guida troppo *veloce*. | Er fährt zu *schnell*. | He drives too *fast*. | يَقُودُ *بِسُرْعَة*.{Il conduit *vite*.}
 dangereux | peligroso | pericoloso | gefährlich | dangerous | خَطِيرٌ
 Cette rue est *dangereuse*. | Esta calle es *peligrosa*. | Questa strada è *pericolosa*. | Diese Straße ist *gefährlich*. | This street is *dangerous*. | هَذَا الشَّارِعُ *خَطِير*.
 attention | cuidado | attenzione | Achtung~Vorsicht | watch out~be careful | اِنْتَبِهْ
-*Attention*, une voiture ! | ¡*Cuidado*, un coche! | *Attenzione*, una macchina! | *Achtung*, ein Auto! | *Watch out*, a car! | *اِنْتَبِهْ*، سَيَّارَة!
+*Attention*, une voiture ! | ¡*Cuidado~Atención~Ojo*, un coche! | *Attenzione~Attento~Attenta~Occhio*, una macchina! | *Achtung~Pass auf*, ein Auto! | *Watch out~Careful~Look out~Attention*, a car! | *اِنْتَبِهْ~اِحْذَرْ*، سَيَّارَة!

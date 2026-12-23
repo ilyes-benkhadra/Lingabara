@@ -778,7 +778,7 @@ E Le *prochain* train est en retard. = The next train is late.
 E C'est le *dernier* bus. = It's the last bus.
 Q C'est la ___ rue. [1] = It's the first street. > première / premier / une
 Q Le ___ train part à dix heures. = The next train leaves at ten. > prochain / prochaine / dernier
-Q Prenez la ___ rue à gauche. [2] = Take the second street on the left. > deuxième / deux / deuxèmes
+Q Prenez la ___ rue à gauche. [2] = Take the second street on the left. > deuxième~seconde / deux / deuxèmes
 Q C'est le ___ arrêt. [last] = It's the last stop. > dernier / dernière / final
 Q La semaine ___, je pars. = Next week, I'm leaving. > prochaine / prochain / dernière
 Q C'est la ___ maison. [3] = It's the third house. > troisième / trois / troième
@@ -861,7 +861,7 @@ T| ils savent | ils connaissent
 E Je ne *sais* pas. = I don't know.
 E Tu *connais* mon professeur ? = Do you know my teacher?
 E Elle *sait* lire. = She can read.
-Q Je ___ la réponse. [fact] = I know the answer. > sais / sait / savoir
+Q Je ___ la réponse. [fact] = I know the answer. > sais~connais / sait / savoir
 Q Tu ___ Karim ? = Do you know Karim? > connais / sais / connaît
 Q Elle ___ écrire. = She can write. > sait / connaît / sais
 Q Nous ___ bien Paris. = We know Paris well. > connaissons / savons / connaissez
@@ -888,7 +888,7 @@ Q Je nage une ___ par semaine. = I swim once a week. > fois / temps / jour
 Q Elle ___ mange jamais de viande. = She never eats meat. > ne / pas / n'
 Q Je ___ de la musique. = I often listen to music. > écoute souvent / souvent écoute / écouter souvent
 Q J'y vais deux fois ___ mois. = I go there twice a month. > par / le / en
-Q ___, je travaille le soir. [sometimes] = Sometimes I work in the evening. > Parfois / Jamais / Toujours
+Q ___, je travaille le soir. [sometimes] = Sometimes I work in the evening. > Parfois~Quelquefois~Des fois~De temps en temps / Jamais / Toujours
 ## In the middle of: être en train de
 French has no "-ing" tense. The present covers "I work" and "I'm working".
 T| Je travaille. | I work. I'm working.

@@ -245,7 +245,7 @@ E *Sonntags* schlafe ich lange. = Le dimanche, je dors longtemps.
 E Heute *ist* Dienstag. = Aujourd'hui, c'est mardi.
 Q ___ Montag habe ich einen Kurs. = Lundi, j'ai un cours. > Am / Im / Um
 Q Heute ___ Donnerstag. = Aujourd'hui, c'est jeudi. > ist / hat / sind
-Q ___ arbeite ich nicht. [chaque dimanche] = Le dimanche, je ne travaille pas. > Sonntags / Am sonntags / Sonntag's
+Q ___ arbeite ich nicht. [chaque dimanche] = Le dimanche, je ne travaille pas. > Sonntags~Jeden Sonntag~Am Sonntag / Am sonntags / Sonntag's
 Q Am Samstag ___ ich. [arbeiten] = Samedi, je travaille. > arbeite / arbeiten / ich arbeite
 Q Welcher ___ ist heute? = Quel jour sommes-nous ? > Tag / Woche / Uhr
 Q Die Party ist ___ Freitag. = La fête est vendredi. > am / im / in
@@ -734,7 +734,7 @@ E Lina geht *zu Fuß*. = Lina va à pied.
 Q Ich fahre mit ___ Bus. = J'y vais en bus. > dem / den / der
 Q Sara fährt mit ___ U-Bahn. = Sara y va en métro. > der / die / dem
 Q Wir gehen ___ Fuß. = Nous allons à pied. > zu / mit / am
-Q Er fährt ___ dem Fahrrad. = Il y va à vélo. > mit / in / auf
+Q Er fährt ___ dem Fahrrad. = Il y va à vélo. > mit / in / an
 Q Fliegst du mit ___ Flugzeug? = Tu y vas en avion ? > dem / das / der
 Q Ich komme mit ___ Freund. [mein] = Je viens avec mon ami. > meinem / meinen / mein
 Q Ich fahre ___ dem Taxi nach Hause. = Je rentre en taxi. > mit / zu / im
@@ -835,7 +835,7 @@ Q ___ Sie, wo der Bahnhof ist? = Savez-vous où est la gare ? > Wissen / Kennen 
 Q Wir ___ Paris gut. = Nous connaissons bien Paris. > kennen / wissen / können
 Q Du ___ die Antwort. [wissen] = Tu connais la réponse. > weißt / weiß / wisst
 Q ___ du Englisch? = Tu parles anglais ? > Kannst / Kennst / Weißt
-Q Er ___ meinen Namen. = Il connaît mon nom. > kennt / weiß / kann
+Q Er ___ meinen Namen. = Il connaît mon nom. > kennt / kennst / kann
 ## Dire à quelle fréquence
 T| immer | toujours
 T| oft | souvent
@@ -849,12 +849,12 @@ Ces mots se placent après le verbe conjugué : « Ich trinke **immer** Tee ». 
 E Ich trinke *immer* Kaffee. = Je bois toujours du café.
 E Er kommt *nie* zu spät. = Il n'arrive jamais en retard.
 E Ich lerne *jeden Tag*. = J'apprends tous les jours.
-Q Ich esse ___ Fleisch. [jamais] = Je ne mange jamais de viande. > nie / immer / nicht nie
+Q Ich esse ___ Fleisch. [jamais] = Je ne mange jamais de viande. > nie~niemals / immer / nicht nie
 Q Ich lerne ___ Tag Deutsch. = J'apprends l'allemand tous les jours. > jeden / jeder / alle
 Q Manchmal ___ zu Fuß. = Parfois, je vais à pied. > gehe ich / ich gehe / gehe
 Q Wir haben ___ Woche einen Test. = Nous avons un test chaque semaine. > jede / jeden / jeder
-Q Sie kommt ___ pro Woche. [1 x] = Elle vient une fois par semaine. > einmal / eine Mal / ein
-Q Karim arbeitet ___ am Sonntag. [souvent] = Karim travaille souvent le dimanche. > oft / nie / selten
+Q Sie kommt ___ pro Woche. [1 x] = Elle vient une fois par semaine. > einmal~ein Mal / eine Mal / ein
+Q Karim arbeitet ___ am Sonntag. [souvent] = Karim travaille souvent le dimanche. > oft~häufig / nie / selten
 Q Ich gehe zweimal ___ Monat ins Kino. = Je vais au cinéma deux fois par mois. > pro / für / der
 Q Er ___ immer Musik. [hören] = Il écoute toujours de la musique. > hört / hören / immer hört
 ## Être en train de : gerade
@@ -886,7 +886,7 @@ Pour dire qu'on aime une activité, ajoute **gern** : « Ich spiele gern Fußbal
 E Ich *spiele* Gitarre. = Je joue de la guitare.
 E Sie *spielen gern* Fußball. = Ils aiment jouer au football.
 E Ich tanze *nicht gern*. = Je n'aime pas danser.
-Q Er spielt ___. = Il joue de la guitare. > Gitarre / die Gitarre / von Gitarre
+Q Er spielt ___. = Il joue de la guitare. > Gitarre / der Gitarre / von Gitarre
 Q Ich schwimme ___. = J'aime nager. > gern / mag / gut gern
 Q Wir ___ Fußball. [spielen] = Nous jouons au football. > spielen / spielt / machen
 Q Ich singe ___ gern. = Je n'aime pas chanter. > nicht / kein / nie nicht
@@ -931,7 +931,7 @@ Q Er schickt ___ eine Nachricht. [wir] = Il nous envoie un message. > uns / wir 
 Q Ich frage ___. [er] = Je lui demande. > ihn / ihm / er
 Q Kannst du ___ das Passwort geben? [ich] = Tu peux me donner le mot de passe ? > mir / mich / ich
 Q Ruf ___ an! [sie, elle] = Appelle-la ! > sie / ihr / ihnen
-Q Ich schicke ___ das Foto. [Lina] = Je lui envoie la photo. > ihr / sie / ihm
+Q Ich schicke ___ das Foto. [sie, elle] = Je lui envoie la photo. > ihr / sie / ihm
 ## Donner son avis et dire pourquoi
 T| Ich finde, … | Je trouve que…
 T| Ich denke, … | Je pense que…
@@ -1001,10 +1001,10 @@ Q Du ___ mehr schlafen. [sollte] = Tu devrais dormir plus. > solltest / sollte /
 Q Sie ___ nicht rauchen. [sollte, poli] = Vous ne devriez pas fumer. > sollten / solltest / sollte
 Q Du solltest zum Arzt ___. [gehen] = Tu devrais aller chez le médecin. > gehen / geh / gehst
 Q ___ Sie dreimal am Tag eine Tablette. [nehmen] = Prenez un comprimé trois fois par jour. > Nehmen / Nimm / Nehmt
-Q Der Arzt sagt, ich ___ viel trinken. [sollen] = Le médecin dit que je dois boire beaucoup. > soll / solle / sollst
+Q Der Arzt sagt, ich ___ viel trinken. [sollen] = Le médecin dit que je dois boire beaucoup. > soll~solle / sollt / sollst
 Q ___ im Bett! [bleiben, du] = Reste au lit ! > Bleib / Bleibst / Bleiben
 Q Wir ___ mehr laufen. [sollte] = Nous devrions marcher plus. > sollten / solltet / sollte
-Q Was ___ ich tun? [sollen] = Qu'est-ce que je dois faire ? > soll / solle / sollen
+Q Was ___ ich tun? [sollen] = Qu'est-ce que je dois faire ? > soll / sollt / sollen
 ## Gut et besser : bien, mieux
 En allemand, **gut** sert d'adjectif (bon) et d'adverbe (bien). Tous les adjectifs marchent ainsi.
 T| Der Kaffee ist gut. | Le café est bon.
@@ -1019,7 +1019,7 @@ E Atmen Sie *langsam*. = Respirez lentement.
 Q Wie geht es ___? [du] = Comment vas-tu ? > dir / dich / du
 Q Heute geht es mir ___. [gut, plus] = Je vais mieux aujourd'hui. > besser / guter / mehr gut
 Q Ich schlafe sehr ___. = Je dors très bien. > gut / gute / guten
-Q Es ___ mir schlecht. = Je vais mal. > geht / ist / habe
+Q Es ___ mir schlecht. = Je vais mal. > geht / macht / habe
 Q Wie geht es ___? [Sie] = Comment allez-vous ? > Ihnen / Sie / Ihr
 Q Ich fühle ___ krank. = Je me sens malade. > mich / mir / sich
 Q Sprechen Sie bitte ___. = Parlez lentement, s'il vous plaît. > langsam / langsame / langsamer Weise
@@ -1079,7 +1079,7 @@ Q Es ___ heiß. = Il fait chaud. > ist / macht / hat
 Q ___ schneit. = Il neige. > Es / Er / Das Wetter
 Q ___ Juli ist es warm. = En juillet, il fait bon. > Im / Am / In
 Q Wie ___ das Wetter? = Quel temps fait-il ? > ist / macht / hat
-Q Es ___ zehn Grad. = Il fait dix degrés. > sind / ist / macht
+Q Es ___ zehn Grad. = Il fait dix degrés. > sind / hat / macht
 Q Im Winter ___ oft. [schneien] = En hiver, il neige souvent. > schneit es / es schneit / schneien
 Q Heute ist es ___. [Wind] = Aujourd'hui, il y a du vent. > windig / Wind / windige
 Q Morgen ___ es. [regnen] = Demain, il pleuvra. > regnet / regnen / regnt
@@ -1161,9 +1161,9 @@ T| wir, sie, Sie | waren | hatten
 E Ich *bin* nach Berlin *gefahren*. = Je suis allé à Berlin.
 E Es *war* unglaublich. = C'était incroyable.
 E Wir *hatten* viel Spaß. = Nous nous sommes bien amusés.
-Q Ich ___ nach Rom gefahren. = Je suis allé à Rome. > bin / habe / war
+Q Ich ___ nach Rom gefahren. = Je suis allé à Rome. > bin / habe / hatte
 Q Sara ist gestern ___. [kommen] = Sara est venue hier. > gekommen / gekommt / kommen
-Q Wir ___ zu Hause geblieben. = Nous sommes restés à la maison. > sind / haben / waren
+Q Wir ___ zu Hause geblieben. = Nous sommes restés à la maison. > sind / haben / hatten
 Q Es ___ sehr schön. [sein, passé] = C'était très beau. > war / wart / ist gewesen war
 Q Ich ___ keine Zeit. [haben, passé] = Je n'avais pas le temps. > hatte / habe / hattest
 Q Wo ___ du gestern? [sein, passé] = Où étais-tu hier ? > warst / war / bist

@@ -262,7 +262,7 @@ E Mangio *alle* due. = Je mange à deux heures.
 Q Che ore ___? = Quelle heure est-il ? > sono / è / hanno
 Q ___ le cinque. = Il est cinq heures. > Sono / È / Ha
 Q ___ l'una. = Il est une heure. > È / Sono / Ha
-Q Sono le tre e ___. [30] = Il est trois heures et demie. > mezza / quarto / mezzo giorno
+Q Sono le tre e ___. [30] = Il est trois heures et demie. > mezza~mezzo~trenta / quarto / mezzo giorno
 Q Sono le due e un ___. [15] = Il est deux heures et quart. > quarto / mezza / quattro
 Q La lezione è ___ nove. = Le cours est à neuf heures. > alle / le / a
 Q Sono le otto ___ un quarto. [7 h 45] = Il est huit heures moins le quart. > meno / e / più
@@ -625,10 +625,10 @@ E Il tè è buono *come* il caffè. = Le thé est aussi bon que le café.
 Q Il treno è più veloce ___ autobus. = Le train est plus rapide que le bus. > dell' / che / come l'
 Q Adam è alto ___ suo padre. = Adam est aussi grand que son père. > come / di / più
 Q Questa camicia è ___ cara di quella. [−] = Cette chemise est moins chère que celle-là. > meno / più / come
-Q Questo pane è ___. [plus bon] = Ce pain est meilleur. > migliore / peggiore / più meglio
+Q Questo pane è ___. [plus bon] = Ce pain est meilleur. > migliore~più buono / peggiore / più meglio
 Q Karim è più giovane ___ me. = Karim est plus jeune que moi. > di / che / come
 Q Roma è ___ grande di Pisa. [+] = Rome est plus grande que Pise. > più / meno / molto
-Q Mio fratello ___ ha vent'anni. [plus âgé] = Mon frère aîné a vingt ans. > maggiore / minore / migliore
+Q Mio fratello ___ ha vent'anni. [plus âgé] = Mon frère aîné a vingt ans. > maggiore~più grande~più vecchio / minore / migliore
 Q La gonna è più corta ___ vestito. = La jupe est plus courte que la robe. > del / di il / che
 ## Le, la, les devant le verbe : lo, la, li, le
 Pour ne pas répéter un nom, on le remplace par un pronom, placé devant le verbe.
@@ -756,13 +756,13 @@ T| Mi serve un biglietto. | Il me faut un billet.
 E *Bisogna* cambiare treno. = Il faut changer de train.
 E *Devo* comprare un biglietto. = Je dois acheter un billet.
 E *Ho bisogno di* una mappa. = J'ai besoin d'un plan.
-Q ___ aspettare qui. [en général] = Il faut attendre ici. > Bisogna / Devo / Bisogno
+Q ___ aspettare qui. [en général] = Il faut attendre ici. > Bisogna~Si deve~Occorre~È necessario / Devo / Bisogno
 Q Bisogna ___ alla prossima. [scendere] = Il faut descendre à la prochaine. > scendere / scendi / di scendere
 Q Ho bisogno ___ un taxi. = J'ai besoin d'un taxi. > di / da / a
 Q Io ___ partire presto. [dovere] = Je dois partir tôt. > devo / bisogna / deve
 Q Mi ___ un biglietto. [servire] = Il me faut un billet. > serve / servo / servono
 Q Mi ___ due biglietti. [servire] = Il me faut deux billets. > servono / serve / servi
-Q Per il museo ___ prendere la metro. [en général] = Pour le musée, il faut prendre le métro. > bisogna / bisogni / ha bisogno
+Q Per il museo ___ prendere la metro. [en général] = Pour le musée, il faut prendre le métro. > bisogna~si deve~occorre~è necessario / bisogni / ha bisogno
 Q Noi ___ salire adesso. [dovere] = Nous devons monter maintenant. > dobbiamo / devono / bisogna
 ## Les verbes pronominaux : mi alzo
 Le pronom se place devant le verbe et change avec la personne.
@@ -797,12 +797,12 @@ E *Faccio l'*ingegnere. = Je suis ingénieur.
 E Mia madre è *cuoca*. = Ma mère est cuisinière.
 E Che lavoro *fa*? = Que faites-vous dans la vie ?
 Q Mia sorella è ___. [cuoco] = Ma sœur est cuisinière. > cuoca / cuoco / cuoche
-Q Karim ___ il cameriere. [fare] = Karim est serveur. > fa / è / fai
+Q Karim ___ il cameriere. [fare] = Karim est serveur. > fa / fanno / fai
 Q Che lavoro ___ tu? [fare] = Que fais-tu dans la vie ? > fai / fa / sei
 Q Lina è ___. [direttore] = Lina est directrice. > direttrice / direttora / direttore
-Q Io ___ il poliziotto. [fare] = Je suis policier. > faccio / fa / sono
+Q Io ___ il poliziotto. [fare] = Je suis policier. > faccio / fa / fai
 Q Nora è una ___. [studente] = Nora est une étudiante. > studentessa / studente / studenta
-Q Loro ___ i medici. [fare] = Ils sont médecins. > fanno / sono / facciono
+Q Loro ___ i medici. [fare] = Ils sont médecins. > fanno / fate / facciono
 Q Lavoro ___ ospedale. = Je travaille dans un hôpital. > in / al / a
 ## Savoir et connaître : sapere, conoscere
 **Sapere** : savoir une information, savoir faire. **Conoscere** : connaître une personne, un lieu.
@@ -837,7 +837,7 @@ E Leggo *ogni* giorno. = Je lis chaque jour.
 Q Non bevo ___ il caffè. = Je ne bois jamais de café. > mai / sempre / spesso
 Q Studio ___ giorno. = J'étudie chaque jour. > ogni / tutti / sempre
 Q Nuoto due volte ___ settimana. = Je nage deux fois par semaine. > alla / della / in
-Q ___ lavoro il sabato. [parfois] = Parfois, je travaille le samedi. > A volte / Mai / Sempre
+Q ___ lavoro il sabato. [parfois] = Parfois, je travaille le samedi. > A volte~Qualche volta~Ogni tanto~Talvolta / Mai / Sempre
 Q Mi alzo ___ alle sette. [100 %] = Je me lève toujours à sept heures. > sempre / mai / raramente
 Q Vado al cinema una ___ al mese. = Je vais au cinéma une fois par mois. > volta / volte / ora
 Q ___ solito pranzo a casa. = D'habitude, je déjeune chez moi. > Di / A / In
@@ -1015,7 +1015,7 @@ Q È un ___ consiglio. = C'est un bon conseil. > buon / bene / buona
 Q Io ___ male. [stare] = Je vais mal. > sto / sono / ho
 Q Sto ___ di ieri. = Je vais mieux qu'hier. > meglio / migliore / più bene
 Q Come ___ Lei? [stare] = Comment allez-vous ? > sta / è / stai
-Q Questa medicina è ___. [plus bon] = Ce médicament est meilleur. > migliore / meglio / più bene
+Q Questa medicina è ___. [plus bon] = Ce médicament est meilleur. > migliore~più buona / meglio / più bene
 ## On peut, c'est interdit : si può, è vietato
 T| Si può entrare. | On peut entrer.
 T| Non si può fumare. | On ne peut pas fumer.

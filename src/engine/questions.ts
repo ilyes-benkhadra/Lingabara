@@ -1,8 +1,8 @@
 // Fabrique les questions à partir du contenu : exercices d'une leçon, révisions, tests d'unité, examens.
-import type { Word } from '../content/types';
+import { baseOf, type Word } from '../content/types';
 import { sameSound, type CourseIndex, type LessonRef, type UnitRef } from './course';
 import { pick, shuffle, type Rng } from './random';
-import { norm, plain, splitArticle, splitMarked, tokens } from './text';
+import { meanings, norm, plain, splitArticle, splitMarked, tokens } from './text';
 
 export type WordKind =
   | 'choose_meaning' | 'choose_target' | 'listen_choose' | 'listen_sentence' | 'listen_write' | 'cloze_write' | 'order';
@@ -31,6 +31,7 @@ export interface Question {
   tiles?: string[];
   start?: string;
   answer: string;
+  /** à l'écrit : toutes les réponses justes ; à remettre en ordre : les autres ordres corrects */
   accepted?: string[];
   /** correction affichée après la réponse ; `say` : ce que la voix prononce quand ce n'est pas le texte (nom d'une lettre) */
   solution: { t: string; g: string; say?: string };
@@ -55,11 +56,24 @@ export function wordKinds(w: Word): WordKind[] {
 
 const sameText = (a: string, b: string) => a.trim().toLowerCase() === b.trim().toLowerCase();
 
-function clashes(ix: CourseIndex, a: Word, b: Word): boolean {
+const known = new WeakMap<Word, { senses: string[]; forms: string[] }>();
+function sensesAndForms(ix: CourseIndex, w: Word) {
+  let k = known.get(w);
+  if (!k) {
+    const forms = [w.t, splitMarked(w.s)[1], ...(w.a ?? []), ...(w.m ?? [])].map((x) => splitArticle(ix.lang, x)[1]);
+    k = { senses: meanings(baseOf(ix.lang), w.g), forms: forms.filter(Boolean) };
+    known.set(w, k);
+  }
+  return k;
+}
+
+/** Deux mots trop proches pour être proposés ensemble : même son, un sens commun, ou l'un irait à la place de l'autre. */
+export function clashes(ix: CourseIndex, a: Word, b: Word): boolean {
   if (a.id === b.id || sameText(a.g, b.g)) return true;
   if (sameSound(ix.lang, a.t, b.t)) return true;
-  const all = [b.t, ...(b.a ?? [])].map((x) => splitArticle(ix.lang, x)[1]);
-  return [a.t, ...(a.a ?? [])].some((x) => all.includes(splitArticle(ix.lang, x)[1]));
+  const x = sensesAndForms(ix, a);
+  const y = sensesAndForms(ix, b);
+  return x.senses.some((s) => y.senses.includes(s)) || x.forms.some((f) => y.forms.includes(f));
 }
 
 /** Mots proches dans le parcours, pour que les mauvaises réponses soient plausibles. */
@@ -86,11 +100,11 @@ function orderParts(ix: CourseIndex, s: string) {
   return { start: ts[0], rest: ts.slice(1) };
 }
 
-function orderQuestion(ix: CourseIndex, s: string, rng: Rng) {
+function orderQuestion(ix: CourseIndex, s: string, others: string[] | undefined, rng: Rng) {
   const { start, rest } = orderParts(ix, s);
   let tiles = shuffle(rest, rng);
   for (let i = 0; i < 5 && tiles.join(' ') === rest.join(' '); i++) tiles = shuffle(rest, rng);
-  return { start, tiles, answer: [start, ...rest].join(' ') };
+  return { start, tiles, answer: [start, ...rest].join(' '), ...(others ? { accepted: others } : {}) };
 }
 
 export function wordQuestion(ix: CourseIndex, w: Word, kind: WordKind, rng: Rng): Question {
@@ -118,21 +132,11 @@ export function wordQuestion(ix: CourseIndex, w: Word, kind: WordKind, rng: Rng)
     }
     case 'cloze_write': {
       const [a, m, b] = splitMarked(w.s);
-      return { ...base, gap: [a, b], help: w.sg, answer: m, accepted: acceptedForGap(ix, w, m), solution: sentence };
+      return { ...base, gap: [a, b], help: w.sg, answer: m, accepted: [m, ...(w.m ?? [])], solution: sentence };
     }
     case 'order':
-      return { ...base, prompt: plain(w.sg), promptIs: 'base', ...orderQuestion(ix, w.s, rng), solution: sentence };
+      return { ...base, prompt: plain(w.sg), promptIs: 'base', ...orderQuestion(ix, w.s, w.o, rng), solution: sentence };
   }
-}
-
-/** Dans une phrase à trou, un synonyme accepté pour le mot l'est aussi s'il est à la même forme. */
-function acceptedForGap(ix: CourseIndex, w: Word, marked: string): string[] {
-  const out = [marked];
-  const [art, bare] = splitArticle(ix.lang, w.t);
-  const m = norm(ix.lang, marked);
-  if (m === norm(ix.lang, w.t)) out.push(...(w.a ?? []));
-  else if (art && m === bare) for (const x of w.a ?? []) if (splitArticle(ix.lang, x)[0] === art) out.push(splitArticle(ix.lang, x)[1]);
-  return out;
 }
 
 export function grammarQuestions(l: LessonRef): { id: string; kind: GrammarKind; i: number }[] {
@@ -161,7 +165,7 @@ export function grammarQuestion(ix: CourseIndex, l: LessonRef, ref: { id: string
   }
   const e = l.lesson.grammar.ex[ref.i];
   const solution = { t: e.s, g: e.g };
-  if (ref.kind === 'grammar_order') return { ...base, prompt: plain(e.g), promptIs: 'base', ...orderQuestion(ix, e.s, rng), solution };
+  if (ref.kind === 'grammar_order') return { ...base, prompt: plain(e.g), promptIs: 'base', ...orderQuestion(ix, e.s, e.o, rng), solution };
   const others: string[] = [];
   const near = [l, ...ix.lessons.slice(Math.max(0, l.index - 4), l.index + 5)];
   for (const x of shuffle(near.flatMap((r) => r.lesson.grammar.ex), rng)) {
@@ -293,6 +297,6 @@ export function reviewQuestion(ix: CourseIndex, key: string, strength: number, l
 }
 
 export function isRight(ix: CourseIndex, q: Question, given: string): boolean {
-  if (q.tiles) return norm(ix.lang, given) === norm(ix.lang, q.answer);
+  if (q.tiles) return [q.answer, ...(q.accepted ?? [])].some((x) => norm(ix.lang, given) === norm(ix.lang, x));
   return given === q.answer;
 }

@@ -3,7 +3,7 @@
 import { LANGS, LEVEL_IDS, type Lang, type LevelId } from '../content/types';
 import type { CourseIndex, LessonRef, UnitRef } from './course';
 import { passed, wordKey, grammarKey, type Question } from './questions';
-import { isDue, knownMemo, newMemo, rate, DAY, type Memo } from './srs';
+import { isDue, isMissed, knownMemo, newMemo, rate, DAY, type Memo } from './srs';
 
 export const STAGES = ['vocab', 'grammar', 'exos', 'review', 'done'] as const;
 export type Stage = (typeof STAGES)[number];
@@ -182,22 +182,46 @@ export function finishTest(cs: CourseState, id: string, rs: Result[], now: numbe
 
 // ---------- Révisions ----------
 
-export function dueKeys(cs: CourseState, now: number, only?: (key: string) => boolean): string[] {
-  return Object.entries(cs.cards)
-    .filter(([k, m]) => (!only || only(k)) && isDue(m, now))
-    .sort((a, b) => a[1].d - b[1].d)
-    .map(([k]) => k);
+const cardsOf = (cs: CourseState, only?: (key: string) => boolean) => Object.entries(cs.cards).filter(([k]) => !only || only(k));
+
+/** Les fautes à rattraper, la plus ancienne d'abord : elles passent avant tout le reste. */
+export function missedKeys(cs: CourseState, now: number, only?: (key: string) => boolean): string[] {
+  return cardsOf(cs, only).filter(([, m]) => isMissed(m, now)).sort((a, b) => a[1].e! - b[1].e!).map(([k]) => k);
 }
 
-/** À revoir : d'abord ce qui est dû, puis le plus fragile. */
+/** Ce qui est à revoir maintenant : d'abord les fautes, puis ce qui attend depuis le plus longtemps. */
+export function dueKeys(cs: CourseState, now: number, only?: (key: string) => boolean): string[] {
+  const missed = missedKeys(cs, now, only);
+  const first = new Set(missed);
+  const due = cardsOf(cs, only).filter(([k, m]) => !first.has(k) && isDue(m, now)).sort((a, b) => a[1].d - b[1].d).map(([k]) => k);
+  return [...missed, ...due];
+}
+
+/** À revoir : d'abord les fautes, puis ce qui est dû, puis le plus fragile. */
 export function reviewKeys(cs: CourseState, now: number, count: number, only?: (key: string) => boolean): string[] {
   const due = dueKeys(cs, now, only).slice(0, count);
   if (due.length >= count) return due;
-  const rest = Object.entries(cs.cards)
-    .filter(([k]) => (!only || only(k)) && !due.includes(k))
+  const rest = cardsOf(cs, only)
+    .filter(([k]) => !due.includes(k))
     .sort((a, b) => a[1].s - b[1].s || a[1].d - b[1].d)
     .map(([k]) => k);
   return [...due, ...rest.slice(0, count - due.length)];
+}
+
+const REVIEW_MIN = 8;
+const REVIEW_MAX = 16;
+/** Au moins quatre cartes de la révision vont aux mots plus anciens, même après beaucoup de fautes. */
+const REVIEW_OLD = 4;
+
+/** La révision en fin de leçon, sans les cartes de la leçon elle-même. Elle s'allonge pour reprendre toutes les fautes d'avant. */
+export function lessonReviewKeys(cs: CourseState, l: LessonRef, now: number): string[] {
+  const mine = new Set([grammarKey(l), ...l.lesson.words.map(wordKey)]);
+  const only = (k: string) => !mine.has(k);
+  const missed = missedKeys(cs, now, only);
+  const count = Math.min(REVIEW_MAX, Math.max(REVIEW_MIN, missed.length + REVIEW_OLD));
+  const kept = missed.slice(0, REVIEW_MAX - REVIEW_OLD);
+  const rest = reviewKeys(cs, now, count, (k) => only(k) && !missed.includes(k));
+  return [...kept, ...rest].slice(0, count);
 }
 
 // ---------- Test de niveau ----------

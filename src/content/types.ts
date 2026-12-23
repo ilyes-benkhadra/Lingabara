@@ -21,6 +21,10 @@ export interface Word {
   s: string;
   /** traduction de la phrase */
   sg: string;
+  /** autres mots justes à la place du mot étudié, dans cette phrase */
+  m?: string[];
+  /** autres ordres corrects de la phrase */
+  o?: string[];
   letter?: 1;
   /** ce que la voix prononce quand ce n'est pas le texte affiché (nom d'une lettre) */
   say?: string;
@@ -41,7 +45,8 @@ export interface Grammar {
   text: string[];
   table?: string[][];
   warn?: string;
-  ex: { s: string; g: string }[];
+  /** `o` : autres ordres corrects de l'exemple */
+  ex: { s: string; g: string; o?: string[] }[];
   q: GQuestion[];
 }
 
