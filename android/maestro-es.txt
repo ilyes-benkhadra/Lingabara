@@ -37,7 +37,7 @@ Take screenshot ${LANGUE}-05-grammaire... COMPLETED
 Tap on id: grammaire-finie... COMPLETED
 Assert that id: valider is visible... COMPLETED
 Take screenshot ${LANGUE}-06-exercice... COMPLETED
-Repeat while id: score is not visible (up to 14 times)...
+Repeat while id: score is not visible (up to 30 times)...
   Run repondre.yaml when id: valider is visible...
     Run flow when id: option is visible...
       Tap on id: option, Index: 0... COMPLETED
@@ -51,16 +51,12 @@ Repeat while id: score is not visible (up to 14 times)...
     Take screenshot ${LANGUE}-correction... COMPLETED
     Tap on id: continuer... COMPLETED
   Run repondre.yaml when id: valider is visible... COMPLETED
-      Repeat while id: valider, disabled is visible (up to 9 times)...
-        Tap on (Optional) id: etiquette, Index: 0... COMPLETED
-      Repeat while id: valider, disabled is visible (up to 9 times)... COMPLETED
-      Take screenshot ${LANGUE}-ordre... COMPLETED
       Take screenshot ${LANGUE}-ecrire... COMPLETED
       Tap on id: saisie... COMPLETED
       Take screenshot ${LANGUE}-ecrire-touche... COMPLETED
       Input text a... COMPLETED
       Take screenshot ${LANGUE}-ecrire-clavier... COMPLETED
-Repeat while id: score is not visible (up to 14 times)... COMPLETED
+Repeat while id: score is not visible (up to 30 times)... COMPLETED
 Assert that id: score is visible... COMPLETED
 Take screenshot ${LANGUE}-07-score... COMPLETED
 Stop app.lingabara.mobile... COMPLETED
