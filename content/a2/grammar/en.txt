@@ -1180,7 +1180,7 @@ Q Be careful ___ to fall! [pour ne pas] = Fais attention à ne pas tomber ! > no
 Q We opened the window so that the bird ___ fly away. [can, passé] = Nous avons ouvert la fenêtre pour que l'oiseau puisse s'envoler. > could / cans / couldn't
 Q I'm writing it down so as ___ to forget. [négatif] = Je l'écris pour ne pas oublier. > not / don't / no
 Q We went to the vet ___ some medicine. [get] = Nous sommes allés chez le vétérinaire pour avoir un médicament. > to get / for get / getting
-Q Give him water so that he ___ thirsty. [be, négatif] = Donne-lui de l'eau pour qu'il n'ait pas soif. > isn't~is not / aren't / don't
+Q Give him water so that he ___ thirsty. [be, négatif] = Donne-lui de l'eau pour qu'il n'ait pas soif. > isn't~is not~'s not~won't be~will not be / aren't / don't
 ## Raconter au passé : quel temps ?
 T| suite d'événements | prétérit simple | He opened the door and went in.
 T| décor, action en cours | was / were + -ing | It was raining.
@@ -1447,7 +1447,7 @@ T| avenir | will, going to | I'll help you.
 E I'*ve learned* a lot since January. = J'ai beaucoup appris depuis janvier.
 E Last year I *couldn't* say a word. = L'année dernière, je ne savais pas dire un mot.
 E Next month I'*m going to* start B1. = Le mois prochain, je vais commencer le B1.
-Q I ___ English for two years. [learn] = J'apprends l'anglais depuis deux ans. > have learned~have been learning~'ve been learning~'ve learned / learn / am learning
+Q I ___ English for two years. [learn] = J'apprends l'anglais depuis deux ans. > have learned~have been learning~'ve been learning~'ve learned~have learnt~'ve learnt / learn / am learning
 Q She ___ to London in 2020. [move] = Elle a déménagé à Londres en 2020. > moved / has moved / moves
 Q Be quiet, the baby ___! [sleep] = Silence, le bébé dort ! > is sleeping~'s sleeping / sleeps / slept
 Q Water ___ at 100 degrees. [boil] = L'eau bout à 100 degrés. > boils / is boiling / boiled

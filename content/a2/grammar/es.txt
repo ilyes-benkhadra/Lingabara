@@ -270,7 +270,7 @@ T| la mitad de | la moitié de
 T| el doble de | le double de
 T| un par de huevos | deux œufs, une paire d'œufs
 T| un cuarto de kilo | un quart de kilo
-**Medio** et **media** s'accordent et ne prennent jamais d'article devant eux : « media cebolla ».
+**Medio** et **media** s'accordent et s'emploient sans « un, una » : « media cebolla ».
 ! « Une demi-heure » : « **media** hora », sans « una ».
 E Añade *medio* litro de leche. = Ajoute un demi-litre de lait.
 E Cuesta *el doble de* lo normal. = Ça coûte le double du prix normal.
@@ -402,7 +402,7 @@ Q La película está a punto ___ empezar. = Le film est sur le point de commence
 T| Llevo dos años viviendo aquí. | J'habite ici depuis deux ans.
 T| Llevo una hora esperando. | Ça fait une heure que j'attends.
 T| Sigo trabajando en el banco. | Je travaille toujours à la banque.
-! Avec « seguir », jamais d'infinitif : « Sigo **esperando** », pas « sigo esperar ».
+! On dit « Sigo **esperando** », pas « sigo esperar ».
 E *Llevo* media hora *esperando*. = J'attends depuis une demi-heure.
 E Mi hermano *sigue viviendo* en Lima. = Mon frère vit toujours à Lima.
 E ¿Cuánto tiempo *llevas estudiando* español? = Depuis combien de temps étudies-tu l'espagnol ?
@@ -643,7 +643,7 @@ Q ___ no funciona el ordenador, escribo a mano. = Comme l'ordinateur ne marche p
 Q Encontré el piso gracias ___ anuncio. [à + l'] = J'ai trouvé l'appartement grâce à l'annonce. > al / a / del
 Q Quería viajar, por ___ aprendí idiomas. = Je voulais voyager, c'est pour ça que j'ai appris des langues. > eso / esto que / que
 ## Vraiment très : -ísimo
-Pour insister, on remplace la dernière voyelle de l'adjectif par **-ísimo**. Il s'accorde.
+Pour insister, on ajoute **-ísimo** à l'adjectif ; s'il finit par une voyelle, elle tombe. Il s'accorde.
 T| difícil | dificilísimo | vraiment très difficile
 T| caro | carísimo, carísima | vraiment très cher
 T| interesante | interesantísimo | vraiment très intéressant

@@ -18,8 +18,8 @@ the purpose | le but, la raison
 What's the *purpose* of your trip? | Quel est le *but* de votre voyage ?
 get ready | se préparer
 We have ten minutes to *get ready*. | Nous avons dix minutes pour nous *préparer*.
-the driving licence~the driver's license | le permis de conduire
-You need a *driving licence* to rent a car. | Il faut un *permis de conduire* pour louer une voiture.
+the driving licence~the driving license~the driver's license~the driver's licence | le permis de conduire
+You need a *driving licence~driving license~driver's license~driver's licence* to rent a car. | Il faut un *permis de conduire* pour louer une voiture.
 ## Des promesses | Promises
 promise | promettre
 I *promise* I'll write every week. | Je *promets* d'écrire toutes les semaines.

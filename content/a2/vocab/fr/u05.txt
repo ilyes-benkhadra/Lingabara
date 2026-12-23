@@ -19,7 +19,7 @@ Je n'ai plus de *batterie*. | My *battery* is dead.
 laisser un message | to leave a message
 Vous voulez *laisser un message* ? | Would you like to *leave a message*?
 se tromper | to make a mistake
-Pardon, je me suis *trompé* de numéro. | Sorry, I got the *wrong* number.
+Pardon, je me suis *trompé~trompée* de numéro. | Sorry, I got the *wrong* number.
 ## Fixer une date | Setting a date
 fixer | to fix, to arrange
 On peut *fixer* une date pour la réunion ? | Can we *arrange* a date for the meeting?
@@ -103,4 +103,4 @@ Je peux t'appeler ? C'est *urgent*. | Can I call you? It's *urgent*.
 le retard | the delay
 Le train a une heure de *retard*. | The train has an hour's *delay*.
 être désolé | to be sorry
-Tu n'as pas à *être désolé*. | You don't have to *be sorry*.
+Tu n'as pas à *être désolé~être désolée~être désolés~être désolées*. | You don't have to *be sorry*.

@@ -58,8 +58,8 @@ the musician | le musicien
 The *musicians* played until midnight. | Les *musiciens* ont joué jusqu'à minuit.
 the piano | le piano
 She plays the *piano* beautifully. | Elle joue merveilleusement du *piano*.
-the neighbours | le voisinage, les voisins
-Loud music disturbs the *neighbours*. | La musique forte dérange les *voisins*.
+the neighbours~the neighbors | le voisinage, les voisins
+Loud music disturbs the *neighbours~neighbors*. | La musique forte dérange les *voisins*.
 cosy~cozy | douillet, chaleureux
 Your living room is so *cosy~cozy*! | Ton salon est si *chaleureux* !
 ## Accepter ou refuser | Saying yes or no

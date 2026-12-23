@@ -36,7 +36,7 @@ Nous jouons dans la *cour* de l'école. | We play in the school *playground*.
 la bêtise | the silly thing
 Mon frère faisait toujours des *bêtises*. | My brother was always doing *silly things*.
 punir | to punish
-Mes parents ne m'ont jamais *puni*. | My parents never *punished* me.
+Mes parents ne m'ont jamais *puni~punie*. | My parents never *punished* me.
 le jeu vidéo[les jeux vidéo] | the video game
 Il joue aux *jeux vidéo* avec sa cousine. | He plays *video games* with his cousin.
 s'amuser | to have fun
@@ -87,7 +87,7 @@ l'époque[féminin] | the time, the period
 fier[fière] | proud
 Mon grand-père est *fier* de nous. | My grandfather is *proud* of us.
 jaloux[jalouse] | jealous
-J'étais un peu *jaloux* de mon frère. | I was a bit *jealous* of my brother.
+J'étais un peu *jaloux~jalouse* de mon frère. | I was a bit *jealous* of my brother.
 se fâcher | to get angry
 Ma mère *se fâche* rarement. | My mother rarely *gets angry*.
 avoir honte | to be ashamed

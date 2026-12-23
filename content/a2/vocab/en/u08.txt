@@ -3,9 +3,9 @@
 the news[au singulier] | la nouvelle, les nouvelles
 I've got some good *news* for you! | J'ai une bonne *nouvelle* pour toi !
 what's new? | quoi de neuf ?
-Hi Kate, *what's new*? | Salut Kate, *quoi de neuf* ?
+Hi Kate, *what's new~what is new*? | Salut Kate, *quoi de neuf* ?
 everything's fine~all is well | tout va bien
-Don't worry, *everything's fine~all is well*. | Ne t'inquiète pas, *tout va bien*.
+Don't worry, *everything's fine~everything is fine~all is well*. | Ne t'inquiète pas, *tout va bien*.
 see each other | se voir
 We don't *see each other* very often. | Nous ne nous *voyons* pas très souvent.
 the relative | le proche, le parent
@@ -59,7 +59,7 @@ The children were very *disappointed*. | Les enfants étaient très *déçus*.
 the sadness | la tristesse
 There was *sadness* in his eyes. | Il y avait de la *tristesse* dans ses yeux.
 no kidding!~you're joking! | sans blague !
-You won? *No kidding~You're joking*! | Tu as gagné ? *Sans blague* !
+You won? *No kidding~You're joking~You are joking~You're kidding~You are kidding*! | Tu as gagné ? *Sans blague* !
 cheer up | remonter le moral à
 Let's sing a song to *cheer up* Grandma. | Chantons une chanson pour *remonter le moral à* mamie.
 ## Garder le contact | Keeping in touch

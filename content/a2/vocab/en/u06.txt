@@ -18,8 +18,8 @@ the coin | la pièce (de monnaie)
 Have you got a one-pound *coin*? | Tu as une *pièce* d'une livre ?
 the wallet | le portefeuille
 My *wallet* was in my coat. | Mon *portefeuille* était dans mon manteau.
-the shopping centre~the shopping mall | le centre commercial
-The new *shopping centre~shopping mall* is huge. | Le nouveau *centre commercial* est immense.
+the shopping centre~the shopping center~the shopping mall | le centre commercial
+The new *shopping centre~shopping center~shopping mall* is huge. | Le nouveau *centre commercial* est immense.
 ## Ça ne marche pas | It doesn't work
 work{fonctionner} | marcher, fonctionner
 My new phone doesn't *work*. | Mon nouveau téléphone ne *marche* pas.

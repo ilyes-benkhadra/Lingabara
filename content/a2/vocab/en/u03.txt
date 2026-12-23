@@ -98,8 +98,8 @@ the fat | la graisse, le gras
 There's a lot of *fat* in this cheese. | Il y a beaucoup de *gras* dans ce fromage.
 the smell | l'odeur
 I love the *smell* of fresh bread. | J'adore l'*odeur* du pain frais.
-the taste~the flavour | le goût
-This tomato has no *taste~flavour*. | Cette tomate n'a aucun *goût*.
+the taste~the flavour~the flavor | le goût
+This tomato has no *taste~flavour~flavor*. | Cette tomate n'a aucun *goût*.
 serve | servir
 *Serve* the soup with a little cream. | *Sers* la soupe avec un peu de crème.
 cool down | refroidir

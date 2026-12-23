@@ -48,8 +48,8 @@ fat~overweight | gros
 Our cat is too *fat~overweight*. | Notre chat est trop *gros*.
 the beard | la barbe
 My uncle has a long grey *beard*. | Mon oncle a une longue *barbe* grise.
-the moustache | la moustache
-He looks older with a *moustache*. | Il fait plus vieux avec une *moustache*.
+the moustache~the mustache | la moustache
+He looks older with a *moustache~mustache*. | Il fait plus vieux avec une *moustache*.
 the glasses[au pluriel] | les lunettes
 I can't read without my *glasses*. | Je ne peux pas lire sans mes *lunettes*.
 fair~blond | blond

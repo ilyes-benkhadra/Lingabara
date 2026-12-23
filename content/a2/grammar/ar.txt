@@ -1040,7 +1040,7 @@ T| إِذَا + passé, présent | habitude | إِذَا شَرِبْتُ قَه
 T| إِذَا + passé, فَـ + ordre | conseil | إِذَا مَرِضْتَ، فَاتَّصِلْ بِي
 T| إِذَا + passé, فَسَـ + présent | futur | إِذَا تَدَرَّبْتَ، فَسَتَنْجَحُ
 « Si je suis… » se dit إِذَا **كُنْتُ**… : إِذَا كُنْتَ مُتْعَبًا (si tu es fatigué).
-! On traduit « si tu **veux** » par إِذَا **أَرَدْتَ** ou إِذَا كُنْتَ تُرِيدُ : jamais de présent tout seul après إِذَا.
+! On traduit « si tu **veux** » par إِذَا **أَرَدْتَ** ou إِذَا كُنْتَ تُرِيدُ : on évite le présent tout seul après إِذَا.
 E *إِذَا كُنْتَ* مُتْعَبًا، فَاسْتَرِحْ. = Si tu es fatigué, repose-toi.
 E *إِذَا أَكَلْتُ* مُتَأَخِّرًا، لَا أَنَامُ جَيِّدًا. = Si je mange tard, je ne dors pas bien.
 E سَتَشْعُرُ بِتَحَسُّنٍ *إِذَا مَشَيْتَ* قَلِيلًا. = Tu te sentiras mieux si tu marches un peu.

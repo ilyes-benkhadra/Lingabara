@@ -573,7 +573,7 @@ T| mit achtzehn (Jahren) | à dix-huit ans
 T| vor drei Jahren | il y a trois ans
 T| im Mai, im Sommer | en mai, en été
 T| in den Neunzigerjahren | dans les années quatre-vingt-dix
-! On ne dit jamais « in 2015 » : on dit « 2015 » ou « im Jahr 2015 ».
+! « In 2015 », calqué sur l'anglais, est à éviter : on dit « 2015 » ou « im Jahr 2015 ».
 E Ich bin *1998* geboren. = Je suis né en 1998.
 E *Mit sechzehn* hat er die Schule verlassen. = À seize ans, il a quitté l'école.
 E *Vor zwei Jahren* war ich noch Schülerin. = Il y a deux ans, j'étais encore élève.
@@ -778,13 +778,13 @@ Q Gibt es einen ___ Weg? [kurz, plus] = Y a-t-il un chemin plus court ? > kürze
 Q Er ist nicht so höflich ___ du. = Il n'est pas aussi poli que toi. > wie / als / dass
 Q Adam ist größer ___ sein Vater. = Adam est plus grand que son père. > als / wie / dass
 ## Le superlatif devant un nom : der netteste
-Devant un nom, le superlatif se forme avec **-(e)st** + terminaison, après l'article défini.
+Devant un nom, le superlatif se forme avec **-(e)st** + terminaison, le plus souvent après l'article défini.
 T| nett | der netteste Kollege | le collègue le plus gentil
 T| groß | die größte Stadt | la plus grande ville
 T| gut | das beste Restaurant | le meilleur restaurant
 T| viel | die meisten Leute | la plupart des gens
 T| sans nom | am nettesten, am besten | le plus gentil, le mieux
-! On ajoute **-est** après t, d, s, ß, z : « der net**test**e, der kür**zest**e ». Exception : « größte ».
+! On ajoute le plus souvent **-est** après t, d, s, ß, z : « der net**test**e, der kür**zest**e ». Exception : « größte ».
 E Er ist mein *bester* Freund. = C'est mon meilleur ami.
 E Das ist die *lauteste* Straße der Stadt. = C'est la rue la plus bruyante de la ville.
 E *Die meisten* Leute sind höflich. = La plupart des gens sont polis.

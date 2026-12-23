@@ -39,7 +39,7 @@ Q La lezione ___ alle quattro. [finire] = Le cours finissait à quatre heures. >
 Q Io non ___ andare a letto presto. [volere] = Je ne voulais pas me coucher tôt. > volevo / vogliovo / volevamo
 Q Sara ___ lettere a sua nonna. [scrivere] = Sara écrivait des lettres à sa grand-mère. > scriveva / scriviva / scrivevano
 ## Imparfaits irréguliers : ero, facevo, dicevo
-Quatre verbes ont une forme particulière à l'imparfait.
+Quatre verbes courants ont une forme particulière à l'imparfait.
 T| essere | fare | dire | bere
 T| ero | facevo | dicevo | bevevo
 T| eri | facevi | dicevi | bevevi
@@ -194,10 +194,10 @@ T| aprire | apri! | ouvre !
 T| finire | finisci! | finis !
 T| fare, andare | fa' ou fai, va' ou vai | fais, va
 T| dire, dare, stare | di', da' ou dai, sta' ou stai | dis, donne, reste
-! Seuls « avere » et « essere » sont vraiment irréguliers : « abbi pazienza », « sii gentile ».
+! « Avere », « essere » et « sapere » ont une forme à part : « abbi pazienza », « sii gentile », « sappi che… ».
 E *Taglia* le cipolle, per favore. = Coupe les oignons, s'il te plaît.
 E *Metti* il sale nell'acqua. = Mets le sel dans l'eau.
-E *Fa'~Fai* attenzione al forno! = Fais attention au four !
+E *Fa'* attenzione al forno! = Fais attention au four !
 Q ___ la farina nella ciotola. [mettere] = Mets la farine dans le bol. > Metti / Metta / Mette
 Q ___ la porta, per favore. [aprire] = Ouvre la porte, s'il te plaît. > Apri / Apra / Apre
 Q ___ la verità! [dire] = Dis la vérité ! > Di'~Dì / Dici / Dice
@@ -292,13 +292,13 @@ E A che ora *partite* domani? = À quelle heure partez-vous demain ?
 E Voi *prendete* il treno o l'aereo? = Vous prenez le train ou l'avion ?
 E Dove *andate* in vacanza quest'anno? = Où allez-vous en vacances cette année ?
 Q Ragazzi, ___ i passaporti? [avere] = Les amis, vous avez les passeports ? > avete / hanno / hai
-Q Quanto tempo ___ a Roma? [restare] = Combien de temps restez-vous à Rome ? > restate / restano / resta
+Q Quanto tempo ___ a Roma? [restare, voi] = Combien de temps restez-vous à Rome ? > restate / restano / resta
 Q Voi ___ di Torino? [essere] = Vous êtes de Turin ? > siete / sono / sei
 Q Domani noi ___ in Sicilia. [andare] = Demain, nous allons en Sicile. > andiamo / andate / vanno
-Q Che cosa ___ stasera? [fare] = Qu'est-ce que vous faites ce soir ? > fate / fanno / fai
-Q ___ in aereo o in macchina? [venire] = Vous venez en avion ou en voiture ? > Venite / Vengono / Venete
-Q Perché non ___ la mappa? [leggere] = Pourquoi ne lisez-vous pas la carte ? > leggete / leggono / leggite
-Q Quando ___ le valigie? [finire] = Quand finissez-vous les valises ? > finite / finiscono / finiscite
+Q Che cosa ___ stasera? [fare, voi] = Qu'est-ce que vous faites ce soir ? > fate / fanno / fai
+Q ___ in aereo o in macchina? [venire, voi] = Vous venez en avion ou en voiture ? > Venite / Vengono / Venete
+Q Perché non ___ la mappa? [leggere, voi] = Pourquoi ne lisez-vous pas la carte ? > leggete / leggono / leggite
+Q Quando ___ le valigie? [finire, voi] = Quand finissez-vous les valises ? > finite / finiscono / finiscite
 ## Participes irréguliers
 Beaucoup de verbes en **-ere** ont un participe passé court, à apprendre par cœur.
 T| prendere, scendere | preso, sceso
@@ -309,7 +309,7 @@ T| chiudere, rispondere, chiedere | chiuso, risposto, chiesto
 T| aprire, dire, fare, venire | aperto, detto, fatto, venuto
 ! « Vedere » et « perdere » ont deux formes correctes : « visto / veduto », « perso / perduto ».
 E Abbiamo *preso* il treno sbagliato. = Nous avons pris le mauvais train.
-E Ho *perso~perduto* il biglietto. = J'ai perdu le billet.
+E Ho *perso* il biglietto. = J'ai perdu le billet.
 E Che cosa è *successo*? = Que s'est-il passé ?
 Q Ho ___ la valigia in macchina. [mettere] = J'ai mis la valise dans la voiture. > messo / mettuto / misso
 Q Lina ha ___ una cartolina. [scrivere] = Lina a écrit une carte postale. > scritto / scrivuto / scritta
@@ -1005,7 +1005,7 @@ T| ci vuole pazienza | il faut de la patience
 T| ci vogliono due ore | il faut deux heures
 T| è meglio riposarsi | il vaut mieux se reposer
 T| basta camminare | il suffit de marcher
-! « Bisogna » ne change jamais. « Ci vuole » devient « ci vogliono » avec un pluriel.
+! « Bisogna » n'a pas de pluriel. « Ci vuole » devient « ci vogliono » avec un pluriel.
 E *Bisogna* bere molta acqua. = Il faut boire beaucoup d'eau.
 E *Ci vuole* tempo per guarire. = Il faut du temps pour guérir.
 E *È meglio* evitare i dolci. = Il vaut mieux éviter les sucreries.
@@ -1057,7 +1057,7 @@ Q Qui si ___ italiano. [parlare] = Ici, on parle italien. > parla / parlano / pa
 Q Non si ___ animali. [accettare] = On n'accepte pas les animaux. > accettano / accetta / accettate
 Q Si ___ una stanza a studenti. [affittare] = On loue une chambre à des étudiants. > affitta / affittano / affitti
 ## Le conditionnel : lavorerei, sarei
-Le conditionnel exprime un souhait ou une possibilité. Les verbes en -are changent le **a** en **e**.
+Le conditionnel exprime un souhait ou une possibilité. Les verbes en -are changent le **a** en **e**, sauf dare, fare et stare : « darei, farei, starei ».
 T| lavorare | lavorerei | je travaillerais
 T| prendere | prenderei | je prendrais
 T| partire | partirei | je partirais
@@ -1325,7 +1325,7 @@ Q Il film è bello? Credo ___ no. = Le film est bien ? Je crois que non. > di / 
 Q Secondo Karim il finale ___ sorprendente. [essere] = Selon Karim, la fin est surprenante. > è / essere / sono
 Q Mi dispiace, ma hai ___. [tort] = Désolé, mais tu as tort. > torto / sbagliato / ragione
 ## Le futur simple : parlerò, prenderò
-On enlève le **-e** final de l'infinitif et on ajoute **-ò, -ai, -à, -emo, -ete, -anno**. Les verbes en -are changent le **a** en **e**.
+On enlève le **-e** final de l'infinitif et on ajoute **-ò, -ai, -à, -emo, -ete, -anno**. Les verbes en -are changent le **a** en **e**, sauf dare, fare et stare.
 T| parlare | prendere | partire
 T| parlerò | prenderò | partirò
 T| parlerai | prenderai | partirai

@@ -36,7 +36,7 @@ Ce chien n'est pas *méchant*, il a peur. | This dog isn't *nasty*, he's afraid.
 le menteur[la menteuse] | the liar
 Ne l'écoute pas, c'est un *menteur* ! | Don't listen to him, he's a *liar*!
 nerveux[nerveuse] | nervous
-Je suis toujours *nerveux* avant un examen. | I'm always *nervous* before an exam.
+Je suis toujours *nerveux~nerveuse* avant un examen. | I'm always *nervous* before an exam.
 désordonné | untidy
 Mon frère est très *désordonné*. | My brother is very *untidy*.
 impoli | rude

@@ -10,12 +10,12 @@ the tenant | le locataire
 The new *tenant* is very quiet. | Le nouveau *locataire* est très calme.
 the building | l'immeuble
 There are ten flats in our *building*. | Il y a dix appartements dans notre *immeuble*.
-the neighbourhood~the area | le quartier
-This *neighbourhood~area* is safe at night. | Ce *quartier* est sûr la nuit.
+the neighbourhood~the neighborhood~the area | le quartier
+This *neighbourhood~neighborhood~area* is safe at night. | Ce *quartier* est sûr la nuit.
 furnished | meublé
 I'm looking for a *furnished* room. | Je cherche une chambre *meublée*.
-the square metre | le mètre carré
-The living room is twenty *square metres*. | Le salon fait vingt *mètres carrés*.
+the square metre~the square meter | le mètre carré
+The living room is twenty *square metres~square meters*. | Le salon fait vingt *mètres carrés*.
 the agency | l'agence
 The *agency* is closed on Saturdays. | L'*agence* est fermée le samedi.
 share a flat | vivre en colocation

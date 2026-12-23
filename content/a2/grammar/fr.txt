@@ -220,7 +220,7 @@ Q Il y a des fraises, prends-___ ! [some] = There are strawberries, take some! >
 Q Le plateau est lourd, ne ___ porte pas seul. [it] = The tray is heavy, don't carry it on your own. > le / lui / la
 Q Appelle-___ quand c'est prêt. [us] = Call us when it's ready. > nous / on / notre
 ## Avant de, après avoir, sans + infinitive
-Where English uses "-ing" after a preposition, French uses the **infinitive**.
+Where English uses "-ing" after a preposition, French nearly always uses the **infinitive**.
 T| avant de manger | before eating
 T| sans regarder | without looking
 T| pour réussir | in order to succeed
@@ -909,7 +909,7 @@ Q Il ne reste ___ de jus. [no more] = There's no juice left. > plus / rien / que
 Q Il vaut mieux ___ maintenant. [se décider, nous] = We had better decide now. > nous décider / nous décidons / se décide
 Q Il ___ manque trois euros pour payer. [à lui] = He is three euros short to pay. > lui / le / il
 ## Ça me plaît: plaire, manquer, intéresser
-With these verbs the **thing** is the subject and the **person** is the indirect object.
+With these verbs the **thing** is the subject and the **person** is the object: *me, te, nous, vous*, or *lui, leur* (but *ça l'intéresse*).
 T| plaire à | Cette fête me plaît. | I like this party.
 T| manquer à | Tu me manques. | I miss you.
 T| aller à | Ce chapeau te va bien. | That hat suits you.
@@ -987,7 +987,7 @@ T| Si + present, present | Si tu es fatigué, tu dors. | If you're tired, you sl
 T| Si + present, imperative | Si tu as mal, repose-toi ! | If it hurts, rest!
 T| Si + present, future / aller | Si tu manges mieux, tu vas maigrir. | If you eat better, you'll lose weight.
 T| si + il(s) | s'il, s'ils (but si elle, si on)
-! Never use the future after **si**: "Si tu **viens** demain…", not "si tu viendras".
+! In a condition, never use the future after **si**: "Si tu **viens** demain…", not "si tu viendras".
 E *Si* tu veux maigrir, mange moins de sucre. = If you want to lose weight, eat less sugar.
 E *S'*il pleut, on va à la salle de sport. = If it rains, we go to the gym.
 E Vous allez guérir *si* vous vous reposez. = You'll get better if you rest.
@@ -1415,7 +1415,7 @@ Q Merci ___ ton cadeau ! [before a noun] = Thank you for your present! > pour / 
 Q Merci ___ avoir invité mes parents. = Thank you for inviting my parents. > d' / pour / à
 Q Merci de ___ avant lundi. [répondre] = Please reply before Monday. > répondre / répondu / répondez
 Q J'ai hâte ___ partir en vacances ! = I can't wait to go on holiday! > de / à / pour
-Q Merci de m'avoir ___. [aider] = Thank you for helping me. > aidé / aider / aidez
+Q Merci de m'avoir ___. [aider] = Thank you for helping me. > aidé~aidée~aidés~aidées / aider / aidez
 Q Désolé ___ vous déranger. = Sorry to disturb you. > de / à / pour
 Q Je vous remercie ___ votre aide. = Thank you for your help. > pour~de / à / en
 Q Merci d'___ venus ! [être, avoir] = Thank you for coming! > être / avoir / êtes
