@@ -11,9 +11,14 @@ content/
     vocab/ar/u00.txt       unité propre à une langue (l'alphabet arabe)
     grammar/<langue>.txt   les points de grammaire, un par leçon, dans l'ordre
     ordres/<langue>.txt    les autres ordres corrects des phrases à remettre en ordre
+  a2/ …
+    vocab/<langue>/u01.txt les mots d'une langue, un fichier par unité
+    grammar/  ordres/      comme au A1
 ```
 
-Pour le A2 : créer `content/a2/vocab/` et `content/a2/grammar/`, puis lancer `npm run contenu`. Rien à changer dans `src/`.
+À partir du A2, chaque langue a ses propres fichiers de mots : les mots et les phrases sont écrits pour elle, pas traduits d'une autre langue. Les unités et leurs objectifs, eux, restent les mêmes partout.
+
+Pour ajouter un niveau : créer `content/<niveau>/vocab/<langue>/` et `content/<niveau>/grammar/`, puis lancer `npm run contenu`. Rien à changer dans `src/`.
 
 ## Vocabulaire
 
@@ -24,7 +29,14 @@ français | espagnol | italien | allemand | anglais | arabe
 *Phrase* fr | *Frase* es | … dans le même ordre, le mot étudié entre étoiles
 ```
 
-Dix mots par leçon, deux lignes par mot. Dans une case :
+Dix mots par leçon, deux lignes par mot. Un fichier propre à une langue n'a que deux colonnes, la langue apprise puis celle des explications (l'anglais pour le français, le français pour les autres) :
+
+```
+aîné[aînée] | eldest
+Ma sœur *aînée* est médecin. | My *eldest* sister is a doctor.
+```
+
+Dans une case :
 
 | Signe | Sens |
 | --- | --- |
@@ -86,7 +98,7 @@ Huit questions par niveau. Une seule réponse doit être possible.
 
 ```
 npm run contenu -- --sans-voix   vérifie tout et écrit src/content/generated/ (les voix absentes sont permises)
-npx tsx scripts/clips.ts         liste les textes à lire dans build/clips.json
+npx tsx scripts/clips.ts es it   liste les textes à lire dans build/clips.json (toutes les langues si rien n'est précisé)
 python tools/voix.py es it       fabrique les voix qui manquent (modèles à télécharger, voir tools/voix.py)
 npm run contenu                  fabrique tout et range les voix dans assets/audio/
 npm run verifier                 types et essais automatiques
