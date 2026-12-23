@@ -1,10 +1,20 @@
-// Liste des sons à générer : tsx scripts/clips.ts > build/clips.json
+// Liste des sons à générer, tous niveaux écrits confondus : npx tsx scripts/clips.ts [langue …]
 import fs from 'node:fs';
-import { LANGS, buildCourse, clipsOf, takeErrors } from './parse';
+import { LANGS, buildCourse, clipsOf, takeErrors, type Lang } from './parse';
+import { LEVEL_IDS } from '../src/content/types';
+const wanted = process.argv.slice(2);
+const seen = new Set<string>();
 const out: any[] = [];
-for (const lang of LANGS) {
-  const c = buildCourse('content', 'a1', lang);
-  for (const u of c.units) for (const l of u.lessons) for (const k of clipsOf(lang, l)) out.push({ lang, lesson: l.id, ...k });
+for (const lang of LANGS.filter((l) => !wanted.length || wanted.includes(l)) as Lang[]) {
+  for (const level of LEVEL_IDS.map((l) => l.toLowerCase())) {
+    if (!fs.existsSync(`content/${level}/grammar/${lang}.txt`)) continue;
+    const c = buildCourse('content', level, lang);
+    for (const u of c.units) for (const l of u.lessons) for (const k of clipsOf(lang, l)) {
+      if (seen.has(k.key)) continue;
+      seen.add(k.key);
+      out.push({ lang, level, lesson: l.id, ...k });
+    }
+  }
 }
 const e = takeErrors();
 if (e.length) console.error(e.slice(0, 40).join('\n'), `\n${e.length} remarques`);
