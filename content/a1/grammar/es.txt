@@ -695,7 +695,7 @@ T| en autobús | en bus
 T| en bicicleta | à vélo
 T| a pie | à pied
 Avec **tomar** ou **coger**, on garde l'article : « Tomo el metro ».
-! Une seule exception à **en** : **a pie**.
+! À retenir : pour la marche, on ne dit pas « en » mais **a pie**.
 E Voy al trabajo *en* metro. = Je vais au travail en métro.
 E Vamos *a* pie. = Nous y allons à pied.
 E *Tomo el* tren de las ocho. = Je prends le train de huit heures.
@@ -809,7 +809,7 @@ E *Siempre* desayuno en casa. = Je prends toujours le petit déjeuner chez moi.
 E *Nunca* llego tarde. = Je n'arrive jamais en retard.
 E Leo *todos los días*. = Je lis tous les jours.
 Q ___ bebo café. = Je ne bois jamais de café. > Nunca / Siempre / No nunca
-Q No trabajo ___ el domingo. = Je ne travaille jamais le dimanche. > nunca / siempre / a menudo
+Q No trabajo ___ los domingos. = Je ne travaille jamais le dimanche. > nunca / siempre / a menudo
 Q Estudio ___ los días. = J'étudie tous les jours. > todos / todas / todo
 Q Nado dos veces ___ semana. = Je nage deux fois par semaine. > a la / en la / de la
 Q ___ veces como en un restaurante. = Parfois, je mange au restaurant. > A / En / De

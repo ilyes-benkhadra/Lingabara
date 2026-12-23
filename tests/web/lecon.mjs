@@ -24,6 +24,12 @@ check(await id(`lecon-${second}`).isDisabled(), 'la leçon 2 est fermée au dép
 
 await id('suite').click();
 await shot(`${lang}-06-lecon`);
+if (lang === 'ar') {
+  await text('Pas de clavier arabe ?').click();
+  await text('Ajouter le clavier arabe').waitFor();
+  await shot('ar-06-clavier');
+  await text("J'ai compris").click();
+}
 await id('demarrer').click();
 let words = 0;
 for (let i = 0; i < 40 && !(await page.locator('[data-testid="grammaire-finie"]:visible').count()); i++) {
@@ -42,14 +48,14 @@ await shot(`${lang}-09-exercice`);
 const seen = [];
 seen.push(await p.answer(false, { shotName: `${lang}-10-faute` }));
 seen.push(await p.answer(true, { shotName: `${lang}-11-juste` }));
-seen.push(...await p.quiz(8, 1));
-check((await id('score').innerText()).startsWith('8'), 'deux fautes : 8 sur 10');
+seen.push(...await p.quiz(22, 2));
+check((await id('score').innerText()).startsWith('21'), 'trois fautes : 21 sur 24');
 await shot(`${lang}-12-rate`);
 check((await p.state()).courses[lang].lessons[first].st === 'exos', 'sous 90 %, on reste aux exercices');
 await id('refaire').click();
-const again = await p.quiz(10, 1);
+const again = await p.quiz(24, 2);
 check(again.every((q) => !seen.some((s) => s.id === q.id)), 'le deuxième essai ne repose aucune question du premier');
-check((await id('score').innerText()).startsWith('9'), 'une faute : 9 sur 10');
+check((await id('score').innerText()).startsWith('22'), 'deux fautes : 22 sur 24');
 await shot(`${lang}-13-reussi`);
 await id('vers-revision').click();
 await id('lecon-finie').waitFor();
@@ -69,7 +75,12 @@ for (let i = 0; i < 40 && !(await page.locator('[data-testid="grammaire-finie"]:
 }
 await id('grammaire-finie').click();
 await id('valider').waitFor();
-await p.quiz(10);
+const before = Object.keys(st.courses[lang].cards);
+const missed = [seen[0], ...seen.slice(2, 4), ...again.slice(0, 2)].map((q) => q.key).filter((k) => k.startsWith('w:'));
+const next = (await p.quiz(24)).map((q) => q.key);
+check(next.filter((k) => k.startsWith('w:')).length === 20, 'leçon 2 : 20 mots aux exercices');
+check(next.filter((k) => before.includes(k)).length >= 8, `leçon 2 : ${next.filter((k) => before.includes(k)).length} mots de la leçon 1`);
+check(missed.length && missed.every((k) => next.includes(k)), `les mots ratés à la leçon 1 reviennent tous (${new Set(missed).size})`);
 await id('vers-revision').click();
 await id('valider').waitFor();
 const review = await p.quiz(8);

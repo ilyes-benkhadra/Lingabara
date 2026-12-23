@@ -4,11 +4,12 @@ import { Pressable, StyleSheet, View } from 'react-native';
 import { play } from '../../audio/sounds';
 import type { LessonRef } from '../../engine/course';
 import {
-  finishExercises, finishGrammar, finishLesson, finishVocab, lessonReviewKeys, recordAnswer, saveVocab, score, STAGES, streak, testOpen, lessonOpen, type Result, type Stage,
+  exerciseKeys, finishExercises, finishGrammar, finishLesson, finishVocab, lessonReviewKeys, recordAnswer, saveVocab, score, STAGES, streak, testOpen, lessonOpen, type Result, type Stage,
 } from '../../engine/progress';
-import { grammarKey, lessonExercises, LESSON_QUESTIONS, PASS, reviewQuestion, wordKey, type Question } from '../../engine/questions';
+import { grammarKey, lessonExercises, LESSON_GRAMMAR, LESSON_QUESTIONS, LESSON_WORDS, PASS, reviewQuestion, wordKey, type Question } from '../../engine/questions';
 import { useL } from '../../i18n';
 import { getState, now, touchTime, updateCourse, useApp, useCourse } from '../../state/store';
+import { ArabicKeyboard } from '../../ui/ArabicKeyboard';
 import { Icon } from '../../ui/Icon';
 import { Btn, IconBtn, Link, Screen } from '../../ui/kit';
 import { GrammarStage, VocabStage } from '../../ui/Lesson';
@@ -48,7 +49,10 @@ function Lesson({ l }: { l: LessonRef }) {
   const course = () => { const s = getState(); return s.courses[s.lang!]!; };
   const startExos = () => {
     const missed = new Set(results.filter((r) => !r.ok).map((r) => r.question.key));
-    setQuiz(lessonExercises(ix, l, course().lessons[l.id]?.used ?? [], missed, Math.random));
+    const c = course();
+    const older = exerciseKeys(c, l, now());
+    const used = [...older.flatMap((k) => c.cards[k].q ?? []), ...(c.lessons[l.id]?.used ?? [])];
+    setQuiz(lessonExercises(ix, l, used, missed, Math.random, older));
     setView('exos');
   };
   /** Révision des leçons d'avant : d'abord les fautes, puis ce qui est dû, puis le plus fragile. */
@@ -152,7 +156,7 @@ function Lesson({ l }: { l: LessonRef }) {
   const rows: { stage: Stage; title: string; detail: string }[] = [
     { stage: 'vocab', title: L('Vocabulaire', 'Vocabulary'), detail: L(`${l.lesson.words.length} mots, avec la voix et une phrase`, `${l.lesson.words.length} words, with audio and a sentence`) },
     { stage: 'grammar', title: L('Grammaire', 'Grammar'), detail: l.lesson.grammar.title },
-    { stage: 'exos', title: L('Exercices', 'Exercises'), detail: L(`${LESSON_QUESTIONS} questions, ${need} bonnes réponses pour passer`, `${LESSON_QUESTIONS} questions, ${need} right answers to pass`) },
+    { stage: 'exos', title: L('Exercices', 'Exercises'), detail: L(`${LESSON_WORDS} mots et ${LESSON_GRAMMAR} questions de grammaire, ${need} bonnes réponses pour passer`, `${LESSON_WORDS} words and ${LESSON_GRAMMAR} grammar questions, ${need} right answers to pass`) },
     { stage: 'review', title: L('Révision', 'Review'), detail: L("Quelques questions des leçons d'avant", 'A few questions from earlier lessons') },
   ];
   return (
@@ -187,6 +191,7 @@ function Lesson({ l }: { l: LessonRef }) {
           );
         })}
       </View>
+      {lang === 'ar' && !l.unit.n && <ArabicKeyboard />}
       {!!cs.lessons[l.id]?.best && <T look="small">{L(`Meilleur score : ${cs.lessons[l.id].best} %`, `Best score: ${cs.lessons[l.id].best}%`)}</T>}
       {st === 'done' && <Link label={L('Voir les cartes de cette unité', 'See the cards of this unit')} onPress={() => router.push(`/paquet/${l.unit.id}`)} />}
     </Screen>

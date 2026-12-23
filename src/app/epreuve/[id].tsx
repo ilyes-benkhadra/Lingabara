@@ -5,10 +5,10 @@ import { play } from '../../audio/sounds';
 import { PROGRAMME } from '../../content/generated';
 import { LEVEL_IDS, type LevelId } from '../../content/types';
 import { examOpen, finishTest, recordAnswer, score, testOk, testOpen, type Result } from '../../engine/progress';
-import { EXAM_QUESTIONS, levelExam, PASS, UNIT_QUESTIONS, unitTest, type Question } from '../../engine/questions';
+import { EXAM_MINUTES, EXAM_PHRASES, EXAM_QUESTIONS, EXAM_WORDS, levelExam, PASS, UNIT_QUESTIONS, unitTest, type Question } from '../../engine/questions';
 import { useL } from '../../i18n';
 import { getState, now, touchTime, updateCourse, useCourse } from '../../state/store';
-import { Btn, IconBtn, Panel, Screen } from '../../ui/kit';
+import { Btn, Confirm, IconBtn, Panel, Screen } from '../../ui/kit';
 import { Mistakes } from '../../ui/Mistakes';
 import { Moka } from '../../ui/Moka';
 import { Quiz } from '../../ui/Quiz';
@@ -25,6 +25,7 @@ export default function TestScreen() {
   const [quiz, setQuiz] = useState<Question[]>([]);
   const [results, setResults] = useState<Result[]>([]);
   const [ok, setOk] = useState(false);
+  const [warning, setWarning] = useState(false);
   useEffect(() => { touchTime(true); }, []);
 
   const unit = ix.unitById.get(id);
@@ -41,6 +42,15 @@ export default function TestScreen() {
     setQuiz(unit ? unitTest(ix, unit, used, Math.random) : levelExam(ix, level!.units.filter((u) => u.n > 0), used, Math.random));
     setView('quiz');
   };
+  /** Un examen est long : on prévient toujours du temps avant de le lancer. */
+  const begin = () => (unit ? start() : setWarning(true));
+  const [from, to] = EXAM_MINUTES;
+  const warn = (
+    <Confirm open={warning} title={L(`Prévois ${from} à ${to} minutes`, `Allow ${from} to ${to} minutes`)}
+      text={L(`L'examen se fait d'une traite : ${EXAM_WORDS} mots, puis ${EXAM_PHRASES} phrases. Mets-toi au calme, avec le son. Si tu t'arrêtes avant la fin, il faudra tout recommencer.`,
+        `You take the exam in one go: ${EXAM_WORDS} words, then ${EXAM_PHRASES} sentences. Find a quiet place and turn the sound on. If you stop before the end, you will have to start over.`)}
+      yes={L("Commencer l'examen", 'Start the exam')} no={L('Plus tard', 'Later')} onNo={() => setWarning(false)} onYes={() => { setWarning(false); start(); }} />
+  );
   const title = unit ? (unit.n ? L(`Test de l'unité ${unit.n}`, `Unit ${unit.n} test`) : L("Test de l'alphabet", 'Alphabet test')) : L(`Examen ${id}`, `${id} exam`);
 
   if (view === 'quiz') {
@@ -69,7 +79,7 @@ export default function TestScreen() {
         ? <Btn testID="epreuve-finie" kind="next" label={L('Retour au parcours', 'Back to the path')} onPress={home} />
         : (
           <>
-            <Btn testID="refaire" kind="next" label={L('Réessayer avec de nouvelles questions', 'Try again with new questions')} onPress={start} />
+            <Btn testID="refaire" kind="next" label={L('Réessayer avec de nouvelles questions', 'Try again with new questions')} onPress={begin} />
             <Btn kind="plain" label={L("Réviser d'abord", 'Review first')} onPress={() => router.replace(unit ? `/paquet/${unit.id}` : '/revision')} />
           </>
         )}>
@@ -90,6 +100,7 @@ export default function TestScreen() {
           </Panel>
         )}
         <Mistakes lang={lang} results={results} />
+        {warn}
       </Screen>
     );
   }
@@ -98,14 +109,17 @@ export default function TestScreen() {
   const best = cs.tests[id]?.best;
   return (
     <Screen header={<IconBtn icon="back" label={L('Retour au parcours', 'Back to the path')} onPress={home} />}
-      footer={<Btn testID="demarrer" kind={done ? 'main' : 'next'} label={done ? L('Repasser le test', 'Take it again') : L('Commencer', 'Start')} onPress={start} />} center>
+      footer={<Btn testID="demarrer" kind={done ? 'main' : 'next'} label={done ? L('Repasser le test', 'Take it again') : L('Commencer', 'Start')} onPress={begin} />} center>
       <View style={{ alignItems: 'center' }}><Moka pose="lit" width={190} /></View>
       <T look="title">{title}</T>
       <T look="lead">{unit ? unit.unit.goal : PROGRAMME.find((p) => p.id === id)!.goal[base]}</T>
-      <T>{L(
-        `${total} questions sur ${unit ? "toute l'unité" : 'tout le niveau'}, une seule réponse par question. Il en faut ${need} justes pour ${unit ? "ouvrir l'unité suivante" : 'débloquer le niveau suivant'}.`,
-        `${total} questions on the whole ${unit ? 'unit' : 'level'}, one answer per question. You need ${need} right to ${unit ? 'open the next unit' : 'unlock the next level'}.`)}</T>
+      <T>{unit
+        ? L(`${total} questions sur toute l'unité, une seule réponse par question. Il en faut ${need} justes pour ouvrir l'unité suivante.`,
+          `${total} questions on the whole unit, one answer per question. You need ${need} right to open the next unit.`)
+        : L(`${EXAM_WORDS} mots de vocabulaire et ${EXAM_PHRASES} phrases, pris dans tout le niveau. Une seule réponse par question. Il en faut ${need} justes sur ${total} pour débloquer le niveau suivant.`,
+          `${EXAM_WORDS} vocabulary words and ${EXAM_PHRASES} sentences, from the whole level. One answer per question. You need ${need} right out of ${total} to unlock the next level.`)}</T>
       {best !== undefined && <T look="small">{L(`Meilleur score : ${best} %`, `Best score: ${best}%`)}</T>}
+      {warn}
     </Screen>
   );
 }

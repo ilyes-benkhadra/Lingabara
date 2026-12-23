@@ -41,9 +41,11 @@ async function sweep(lang, units, part) {
       await p.id('etape-grammar').click();
       await p.id('grammaire-finie').click();
       await p.id('demarrer').click();
-      questions += (await p.quiz(10, 2)).length;
+      questions += (await p.quiz(24, 3)).length;
+      await p.id('refaire').waitFor();
+      if (l !== u.lessons[0]) return; // un deuxième essai par unité suffit
       await p.id('refaire').click();
-      questions += (await p.quiz(10)).length;
+      questions += (await p.quiz(24)).length;
     });
     await step(`test-${u.id}`, async () => {
       await p.page.goto(`${BASE}/epreuve/A1.${u.id}`);
@@ -54,7 +56,8 @@ async function sweep(lang, units, part) {
   if (part === 0) await step('examen', async () => {
     await p.page.goto(`${BASE}/epreuve/A1`);
     await p.id('demarrer').click();
-    questions += (await p.quiz(30)).length;
+    await p.text(lang === 'fr' ? 'Start the exam' : "Commencer l'examen").click();
+    questions += (await p.quiz(60)).length;
   });
   await p.ctx.close();
   return questions;

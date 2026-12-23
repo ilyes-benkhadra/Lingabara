@@ -127,7 +127,7 @@ Q ___ فِي بَارِيس. [ils] = Ils sont à Paris. > هُمْ / نَحْن�
 Q ___ كَرِيم. [il] = Il est Karim. > هُوَ / هِيَ / هُمْ
 Q ___ صَدِيقَتِي. [elle] = Elle est mon amie. > هِيَ / هُوَ / أَنْتِ
 Q ___ فِي الْمَغْرِبِ. [vous, plusieurs] = Vous êtes au Maroc. > أَنْتُمْ / أَنْتَ / هُمْ
-Q ___ وَأَنْتَ أَصْدِقَاءُ. = Toi et moi sommes amis. > أَنَا / هُوَ / نَحْنُ
+Q ___ وَأَنْتُمْ أَصْدِقَاءُ. = Vous et moi sommes amis. > أَنَا / هُوَ / نَحْنُ
 ## Mon nom, ton nom : les terminaisons
 Pour dire « mon, ton, son », on colle une terminaison à la fin du nom.
 T| اِسْمِي | mon nom
@@ -345,7 +345,7 @@ Q مَا هُوَ ___؟ = Quel jour sommes-nous ? > الْيَوْمُ / الس�
 Q كُلَّ ___ سَبْتٍ = tous les samedis > يَوْمِ / أَيَّامِ / الْيَوْمِ
 Q الْيَوْمُ يَوْمُ ___. = Aujourd'hui, c'est dimanche. > الْأَحَدِ / السَّبْتِ / الِاثْنَيْنِ
 Q عِنْدِي عَمَلٌ يَوْمَ ___. = J'ai du travail mercredi. > الْأَرْبِعَاءِ / الْخَمِيسِ / الثُّلَاثَاءِ
-Q ___ كَانَ يَوْمُ السَّبْتِ. = Hier, c'était samedi. > أَمْسِ / غَدًا / الْآنَ
+Q ___ كَانَ يَوْمَ السَّبْتِ. = Hier, c'était samedi. > أَمْسِ / غَدًا / الْآنَ
 ## Dire l'heure : السَّاعَةُ
 On dit « l'heure la troisième ». Sauf pour une heure, on utilise le nombre ordinal.
 T| السَّاعَةُ الْوَاحِدَةُ | 1 h 00
@@ -374,7 +374,7 @@ T| فِي الْعَاشِرِ مِنْ يُولْيُو | le 10 juillet (quand 
 T| فِي عَامِ أَلْفَيْنِ | en l'an 2000
 T| مَتَى؟ | quand ?
 Les ordinaux au masculin : الْأَوَّلُ (1er), الثَّانِي (2e), الثَّالِثُ (3e), الرَّابِعُ (4e), الْخَامِسُ (5e).
-! Les noms des mois changent selon les pays. En Égypte et dans le Golfe : يَنَايِر, فَبْرَايِر… Au Liban ou en Syrie : كَانُون, شُبَاط…
+! Les noms des mois changent selon les pays. En Égypte et dans le Golfe : يَنَايِر, فِبْرَايِر… Au Liban ou en Syrie : كَانُون, شُبَاط…
 E عِيدُ مِيلَادِي *فِي* شَهْرِ مَايُو. = Mon anniversaire est au mois de mai.
 E *مَتَى* عِيدُ مِيلَادِكَ؟ = Quand est ton anniversaire ?
 E الْيَوْمُ *الْأَوَّلُ* مِنْ يُونْيُو. = Aujourd'hui, c'est le 1er juin.
@@ -586,7 +586,7 @@ Q الدَّجَاجُ ___ جِدًّا. = Le poulet est très bon. > لَذِي
 T| أُرِيدُ قَهْوَةً | Je veux un café.
 T| أَوَدُّ قَهْوَةً، مِنْ فَضْلِكَ | Je voudrais un café, s'il vous plaît.
 T| أُرِيدُ أَنْ أَدْفَعَ | Je veux payer.
-T| الْحِسَابُ، مِنْ فَضْلِكَ | L'addition, s'il vous plaît.
+T| الْحِسَابَ، مِنْ فَضْلِكَ | L'addition, s'il vous plaît.
 **Vouloir** : أُرِيدُ, تُرِيدُ, تُرِيدِينَ, يُرِيدُ, تُرِيدُ, نُرِيدُ, تُرِيدُونَ, يُرِيدُونَ.
 Devant un verbe, on ajoute **أَنْ** et le verbe finit par **-a**.
 ! « S'il vous plaît » : **مِنْ فَضْلِكَ** à un homme, **مِنْ فَضْلِكِ** à une femme.
@@ -598,7 +598,7 @@ Q مَاذَا ___؟ [أَرَادَ, tu, homme] = Que veux-tu ? > تُرِيد�
 Q أُرِيدُ ___ أَطْلُبَ. = Je veux commander. > أَنْ / لَا / مِنْ
 Q نُرِيدُ أَنْ ___. [دَفَعَ] = Nous voulons payer. > نَدْفَعَ / أَدْفَعَ / يَدْفَعَ
 Q هِيَ ___ سَلَطَةً. [أَرَادَ] = Elle veut une salade. > تُرِيدُ / يُرِيدُ / أُرِيدُ
-Q الْحِسَابُ، ___ فَضْلِكَ. = L'addition, s'il vous plaît. > مِنْ / فِي / عَلَى
+Q الْحِسَابَ، ___ فَضْلِكَ. = L'addition, s'il vous plaît. > مِنْ / فِي / عَلَى
 Q هُمْ ___ مَشْرُوبًا. [أَرَادَ] = Ils veulent une boisson. > يُرِيدُونَ / يُرِيدُ / نُرِيدُ
 Q أُرِيدُ أَنْ ___ طَاوِلَةً. [حَجَزَ] = Je veux réserver une table. > أَحْجِزَ / يَحْجِزَ / نَحْجِزَ
 ## Pouvoir et devoir : أَسْتَطِيعُ, يَجِبُ
@@ -621,7 +621,7 @@ Q يَجِبُ أَنْ ___ طَاوِلَةً. [حَجَزَ, nous] = Nous devo
 Q لَا أَسْتَطِيعُ أَنْ ___ هَذَا. [أَكَلَ] = Je ne peux pas manger ça. > آكُلَ / يَأْكُلَ / نَأْكُلَ
 Q ___ أَنْ تَأْكُلَ. = Tu dois manger. > يَجِبُ / تَجِبُ / يَجِبُونَ
 ## Poser une question : هَلْ, مَاذَا, أَيّ
-T| هَلْ | est-ce que | هَلِ الْمَكَانُ حُرٌّ؟
+T| هَلْ | est-ce que | هَلِ الْمَكَانُ شَاغِرٌ؟
 T| مَاذَا | que (+ verbe) | مَاذَا تَطْلُبُ؟
 T| مَا | qu'est-ce que (+ nom) | مَا هَذَا الطَّبَقُ؟
 T| مَنْ | qui | مَنِ النَّادِلُ؟
@@ -872,7 +872,7 @@ Q ___ شَارِعٍ عَلَى الْيَسَارِ [1] = la première rue à g
 Q الْمَرَّةُ ___ [2] = la deuxième fois > الثَّانِيَةُ / الثَّانِي / اِثْنَتَانِ
 ## Il faut, il est interdit : يَجِبُ, مَمْنُوعٌ, لَا
 T| يَجِبُ أَنْ تَنْعَطِفَ | Tu dois tourner.
-T| لَا يَجِبُ أَنْ… | il ne faut pas que…
+T| يَجِبُ أَلَّا تَعْبُرَ. | Tu ne dois pas traverser.
 T| يُمْكِنُكَ أَنْ تَعْبُرَ | Tu peux traverser.
 T| لَا تَعْبُرْ! | Ne traverse pas !
 T| التَّدْخِينُ مَمْنُوعٌ | Il est interdit de fumer.
@@ -1099,7 +1099,7 @@ T| تُؤْلِمُنِي يَدِي | J'ai mal à la main. (féminin)
 T| هَلْ يُؤْلِمُكَ ظَهْرُكَ؟ | As-tu mal au dos ?
 T| عِنْدِي أَلَمٌ فِي بَطْنِي | J'ai une douleur au ventre.
 T| عِنْدِي حُمَّى | J'ai de la fièvre.
-! Les parties du corps qui vont par deux sont **féminines** : يَدٌ, عَيْنٌ, أُذُنٌ, رِجْلٌ, قَدَمٌ.
+! Les parties du corps qui vont par deux sont presque toujours **féminines** : يَدٌ, عَيْنٌ, أُذُنٌ, رِجْلٌ, قَدَمٌ.
 E *يُؤْلِمُنِي* رَأْسِي. = J'ai mal à la tête.
 E *تُؤْلِمُنِي* قَدَمِي. = J'ai mal au pied.
 E عِنْدِي *أَلَمٌ* فِي ظَهْرِي. = J'ai une douleur au dos.
@@ -1225,7 +1225,7 @@ Q هَذَا أَجْمَلُ ___. [بَلَد] = C'est le plus beau pays. > ب�
 Q هَذَا ___ فُنْدُقٍ. [meilleur] = C'est le meilleur hôtel. > أَفْضَلُ~أَحْسَنُ~خَيْرُ / جَيِّدٌ / أَكْثَرُ
 Q هُوَ ___ طَالِبٍ فِي الْفَصْلِ. [صَغِيرٌ] = C'est le plus petit élève de la classe. > أَصْغَرُ / صَغِيرٌ / الصَّغِيرُ
 Q أَجْمَلُ شَاطِئٍ ___ الْعَالَمِ = la plus belle plage du monde > فِي / مِنْ أَيْنَ / عَلَى
-Q بَارِيس أَكْبَرُ ___ رُومَا. = Paris est plus grand que Rome. > مِنْ / فِي / إِلَى
+Q الْمَغْرِبُ أَكْبَرُ ___ إِيطَالِيَا. = Le Maroc est plus grand que l'Italie. > مِنْ / فِي / إِلَى
 Q أُغُسْطُس ___ شَهْرٍ. [حَارٌّ] = Août est le mois le plus chaud. > أَحَرُّ / حَارٌّ / الْحَارُّ
 Q هَذَا أَطْوَلُ ___. [يَوْم] = C'est le jour le plus long. > يَوْمٍ / الْيَوْمُ / أَيَّامٌ
 ## En été, à la mer : فِي et إِلَى

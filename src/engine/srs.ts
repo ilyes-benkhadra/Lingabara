@@ -28,6 +28,8 @@ export interface Memo {
   q?: string;
   /** date de la dernière faute (ms), tant qu'elle n'est pas rattrapée */
   e?: number;
+  /** bonnes réponses espacées depuis cette faute */
+  g?: number;
 }
 
 const engine = fsrs(generatorParameters({
@@ -52,15 +54,18 @@ const toMemo = (c: Card, q?: string): Memo => ({
 
 export const newMemo = (now: number): Memo => toMemo(createEmptyCard(new Date(now)));
 
-/** Une bonne réponse juste après la faute ne prouve rien : il faut la donner au moins quatre heures plus tard. */
-const RECOVERED = 4 * 60 * MIN;
+/** Une bonne réponse juste après avoir revu le mot ne prouve rien : elle compte si le mot n'a pas été vu depuis quatre heures. */
+const APART = 4 * 60 * MIN;
+/** Une faute est rattrapée après deux de ces bonnes réponses : d'ici là, le mot repasse avant les autres. */
+const RECOVERED = 2;
 
 /** Raté : la carte revient dans quelques minutes. Su : elle revient de plus en plus tard. */
 export function rate(m: Memo, ok: boolean, now: number, question?: string): Memo {
-  const missed = !ok ? now : m.e !== undefined && now - m.e < RECOVERED ? m.e : undefined;
+  const good = ok && m.e !== undefined ? (m.g ?? 0) + (now - m.v >= APART ? 1 : 0) : 0;
+  const missed = !ok ? now : good < RECOVERED ? m.e : undefined;
   return {
     ...toMemo(engine.next(toCard(m), new Date(now), ok ? Rating.Good : Rating.Again).card, question ?? m.q),
-    ...(missed === undefined ? {} : { e: missed }),
+    ...(missed === undefined ? {} : { e: missed, ...(good ? { g: good } : {}) }),
   };
 }
 
@@ -71,6 +76,8 @@ export function knownMemo(now: number, spread: number): Memo {
 }
 
 export const isDue = (m: Memo, now: number) => m.d <= now;
-/** Une faute à rattraper maintenant : la carte est à revoir, ou sa dernière réponse était fausse. */
-export const isMissed = (m: Memo, now: number) => m.e !== undefined && (isDue(m, now) || m.v === m.e);
+/** Faute pas encore suivie d'une bonne réponse. */
+export const isWrong = (m: Memo) => m.e !== undefined && m.v === m.e;
+/** Une faute à rattraper maintenant, même si le calcul des révisions remettait la carte à plus tard. */
+export const isMissed = (m: Memo, now: number) => m.e !== undefined && (isWrong(m) || isDue(m, now) || now - m.v >= APART);
 export const isSolid = (m: Memo) => m.s >= 21;

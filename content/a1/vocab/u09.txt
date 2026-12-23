@@ -5,7 +5,7 @@ Je dois me *réveiller* à six heures.{I have to *wake up* at six.} | Tengo que 
 se lever | levantarse | alzarsi | aufstehen | get up | نَهَضَ[يَنْهَضُ]
 Il faut se *lever* !{We have to *get up*!} | ¡Hay que *levantarse*! | Bisogna *alzarsi*! | Du musst jetzt *aufstehen*!{Tu dois te *lever* maintenant !} | It is time to *get up*!{C'est l'heure de se *lever* !} | *أَنْهَضُ~أَقُومُ* مِنَ السَّرِير.{Je me *lève* du lit.}
 se laver | lavarse | lavarsi | sich waschen | wash | اِغْتَسَلَ[يَغْتَسِلُ]
-L'enfant va se *laver*.{The child is going to *wash*.} | El niño va a *lavarse*. | Il bambino va a *lavarsi*. | Das Kind will *sich waschen*.{L'enfant veut *se laver*.} | The child goes to *wash*. | *أَغْتَسِلُ* فِي الصَّبَاح.{Je me *lave* le matin.}
+L'enfant va se *laver*.{The child is going to *wash*.} | El niño va a *lavarse*. | Il bambino va a *lavarsi*. | Das Kind will *sich waschen*.{L'enfant veut *se laver*.} | I *wash* in the morning.{Je me *lave* le matin.} | *أَغْتَسِلُ* فِي الصَّبَاح.{Je me *lave* le matin.}
 s'habiller | vestirse | vestirsi | sich anziehen | get dressed | اِرْتَدَى مَلَابِسَهُ[يَرْتَدِي مَلَابِسَهُ]
 Tu dois t'*habiller* vite. | Tienes que *vestirte* rápido. | Devi *vestirti* in fretta. | Er muss *sich anziehen*.{Il doit *s'habiller*.} | You have to *get dressed~dress* quickly. | *يَرْتَدِي مَلَابِسَهُ* بِسُرْعَة.{Il *s'habille* vite.}
 la douche | la ducha | la doccia | die Dusche[die Duschen] | the shower | الدُّشُّ
@@ -39,7 +39,7 @@ le policier | el policía | il poliziotto | der Polizist[die Polizisten] | the p
 Demande au *policier*. | Pregunta al *policía*. | Chiedi al *poliziotto*. | Frag den *Polizisten*. | Ask the *police officer*. | *الشُّرْطِيُّ* أَمَامَ الْبَنْك.{Le *policier* est devant la banque.}
 le collègue | el compañero de trabajo~el colega | il collega | der Kollege[die Kollegen] | the colleague | الزَّمِيلُ[الزُّمَلَاء]
 Mon *collègue* est malade. | Mi *compañero de trabajo~compañero* está enfermo. | Il mio *collega* è malato. | Mein *Kollege~Arbeitskollege* ist krank. | My *colleague~coworker~co-worker* is ill. | *زَمِيلِي* مَرِيض.
-le directeur | el director | il direttore | der Chef~der Direktor[die Chefs] | the manager~the boss | الْمُدِيرُ[الْمُدَرَاء]
+le directeur | el director | il direttore | der Chef~der Direktor[die Chefs] | the manager~the boss | الْمُدِيرُ[الْمُدِيرُون]
 Le *directeur~patron~chef* est en réunion. | El *director~jefe* está en una reunión. | Il *direttore~capo* è in riunione. | Der *Chef* ist in einer Besprechung. | The *manager~director* is in a meeting. | *الْمُدِيرُ* فِي اجْتِمَاع.
 ## À l'école | At school
 la classe | la clase{la classe, le cours} | la classe | die Klasse[die Klassen] | the class | الصَّفُّ[الصُّفُوف]
@@ -76,7 +76,7 @@ Lave-toi les mains *avant* le repas. | Lávate las manos *antes~!* de comer.{Lav
 après | después~después de | dopo | nach{après (devant un nom)} | after | بَعْدَ
 *Après* le cours, je rentre. | *Después~!* de la clase vuelvo a casa. | *Dopo* la lezione torno a casa. | *Nach* der Arbeit gehe ich nach Hause.{*Après* le travail, je rentre.} | *After* the lesson I go home. | *بَعْدَ* الدَّرْسِ أَرْجِعُ إِلَى الْبَيْت.
 d'abord | primero de todo~primero~al principio | prima di tutto~innanzitutto | zuerst | first of all~first | أَوَّلًا
-*D'abord~Tout d'abord~Premièrement~Avant tout*, un café ! | ¡*Primero de todo~Antes que nada~Ante todo~En primer lugar*, un café! | *Prima di tutto*, un caffè! | *Zuerst~Erst~Erst einmal~Als Erstes* ein Kaffee! | *First of all~Firstly*, a coffee! | *أَوَّلًا*، أَشْرَبُ الْقَهْوَة.{*D'abord*, je bois le café.}
+*D'abord~Tout d'abord~Premièrement~Avant tout*, un café ! | ¡*Primero de todo~Antes que nada~Ante todo~En primer lugar*, un café! | *Prima di tutto*, un caffè! | *Zuerst~Erst~Erst einmal~Als Erstes* einen Kaffee! | *First of all~Firstly*, a coffee! | *أَوَّلًا*، أَشْرَبُ الْقَهْوَة.{*D'abord*, je bois le café.}
 puis | luego~después | poi | dann | then | ثُمَّ
 Je mange, *puis~ensuite~après~et puis~et ensuite* je dors. | Como y *luego* duermo. | Mangio e *poi~dopo* dormo. | Ich esse und *dann~danach* schlafe ich. | I eat, *then~and then~after that* I sleep. | آكُلُ *ثُمَّ~بَعْدَ ذَلِكَ~وَبَعْدَ ذَلِكَ* أَنَام.
 la pause | la pausa~el descanso | la pausa | die Pause[die Pausen] | the break | الِاسْتِرَاحَةُ

@@ -24,7 +24,7 @@ J'ai froid aux *pieds*.{My *feet* are cold.} | Tengo los *pies* fríos.{J'ai les
 malade | enfermo | malato | krank | ill~sick | مَرِيضٌ
 Je suis *malade* depuis lundi. | Estoy *enfermo~enferma* desde el lunes. | Sono *malato~malata~ammalato~ammalata* da lunedì. | Ich bin seit Montag *krank*. | I have been *ill* since Monday. | أَنَا *مَرِيضٌ~مَرِيضَةٌ* مُنْذُ أَمْس.{Je suis *malade* depuis hier.}
 avoir mal | doler{avoir mal (faire mal)} | avere mal di{avoir mal à} | wehtun{avoir mal (faire mal)} | hurt | آلَمَ[يُؤْلِمُ]{avoir mal (faire mal)}
-J'*ai mal* à la tête.{My head *hurts*.} | Me *duele* la cabeza. | *Ho mal di* testa. | Mein Kopf kann *wehtun~schmerzen*.{Ma tête peut me *faire mal*.} | My legs *hurt*.{Mes jambes me *font mal*.} | رَأْسِي *يُؤْلِمُنِي*.
+J'*ai mal* à la tête.{My head *hurts*.} | Me *duele* la cabeza. | *Ho mal di* testa. | Das kann *wehtun~schmerzen*.{Ça peut *faire mal*.} | My legs *hurt*.{Mes jambes me *font mal*.} | رَأْسِي *يُؤْلِمُنِي*.
 la fièvre | la fiebre | la febbre | das Fieber | the fever | الْحُمَّى
 L'enfant a de la *fièvre*. | El niño tiene *fiebre*. | Il bambino ha la *febbre*. | Das Kind hat *Fieber*. | The child has a *fever~temperature*. | عِنْدَ الطِّفْلِ *حُمَّى*.
 le rhume | el resfriado | il raffreddore | die Erkältung~der Schnupfen[die Erkältungen] | the cold{the cold (illness)} | الزُّكَامُ
@@ -66,7 +66,7 @@ J'ai *rendez-vous* chez le médecin. | Tengo *cita* con el médico. | Ho un *app
 l'urgence | la emergencia | l'emergenza | der Notfall[die Notfälle] | the emergency | الطَّوَارِئُ
 C'est une *urgence* ! | ¡Es una *emergencia~urgencia*! | È un'*emergenza~urgenza*! | Das ist ein *Notfall*! | It is an *emergency*! | هَذِهِ حَالَةُ *طَوَارِئ*!
 l'accident | el accidente | l'incidente | der Unfall[die Unfälle] | the accident | الْحَادِثُ[الْحَوَادِث]
-Il y a un *accident* dans la rue. | Hay un *accidente* en la calle. | C'è un *incidente* in strada. | Es gibt einen *Unfall* auf der Straße. | There is an *accident* in the street. | هُنَاكَ *حَادِثٌ* فِي الشَّارِع.
+Il y a un *accident* dans la rue. | Hay un *accidente* en la calle. | C'è un *incidente* in strada. | Auf der Straße ist ein *Unfall*. | There is an *accident* in the street. | هُنَاكَ *حَادِثٌ* فِي الشَّارِع.
 tomber | caerse | cadere | fallen~hinfallen | fall | وَقَعَ~سَقَطَ[يَقَعُ]
 Attention, tu vas *tomber* !{Be careful, you are going to *fall*!} | Cuidado, ¡vas a *caerte*! | Attento, puoi *cadere*!{Attention, tu peux *tomber* !} | Vorsicht, du kannst *fallen~stürzen*!{Attention, tu peux *tomber* !} | Be careful, don't *fall*!{Attention, ne *tombe* pas !} | *يَقَعُ~يَسْقُطُ* الْوَلَدُ عَلَى الْأَرْض.{Le garçon *tombe* par terre.}
 perdre | perder | perdere | verlieren | lose | فَقَدَ[يَفْقِدُ]

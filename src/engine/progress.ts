@@ -2,8 +2,8 @@
 // Fonctions pures : elles prennent un état et en rendent un nouveau.
 import { LANGS, LEVEL_IDS, type Lang, type LevelId } from '../content/types';
 import type { CourseIndex, LessonRef, UnitRef } from './course';
-import { passed, wordKey, grammarKey, type Question } from './questions';
-import { isDue, isMissed, knownMemo, newMemo, rate, DAY, type Memo } from './srs';
+import { LESSON_WORDS, passed, wordKey, grammarKey, type Question } from './questions';
+import { isDue, isMissed, isWrong, knownMemo, newMemo, rate, DAY, type Memo } from './srs';
 
 export const STAGES = ['vocab', 'grammar', 'exos', 'review', 'done'] as const;
 export type Stage = (typeof STAGES)[number];
@@ -147,10 +147,11 @@ export function recordAnswer(cs: CourseState, r: Result, now: number): CourseSta
 export const score = (rs: Result[]) => ({ good: rs.filter((r) => r.ok).length, total: rs.length });
 const percent = (good: number, total: number) => Math.round((good / total) * 100);
 
-/** 90 % aux exercices ouvre la suite. En dessous, on reste à l'étape des exercices. */
+/** 90 % aux exercices, et 90 % des mots, ouvrent la suite. En dessous, on reste à l'étape des exercices. */
 export function finishExercises(cs: CourseState, l: LessonRef, rs: Result[]): { cs: CourseState; ok: boolean } {
   const { good, total } = score(rs);
-  const ok = passed(good, total);
+  const words = score(rs.filter((r) => r.question.key.startsWith('w:')));
+  const ok = passed(good, total) && passed(words.good, words.total);
   const s = lessonState(cs, l.id);
   const next: LessonState = {
     ...s,
@@ -184,9 +185,10 @@ export function finishTest(cs: CourseState, id: string, rs: Result[], now: numbe
 
 const cardsOf = (cs: CourseState, only?: (key: string) => boolean) => Object.entries(cs.cards).filter(([k]) => !only || only(k));
 
-/** Les fautes à rattraper, la plus ancienne d'abord : elles passent avant tout le reste. */
+/** Les fautes à rattraper passent avant tout le reste : d'abord les réponses encore fausses, puis la plus ancienne. */
 export function missedKeys(cs: CourseState, now: number, only?: (key: string) => boolean): string[] {
-  return cardsOf(cs, only).filter(([, m]) => isMissed(m, now)).sort((a, b) => a[1].e! - b[1].e!).map(([k]) => k);
+  return cardsOf(cs, only).filter(([, m]) => isMissed(m, now))
+    .sort((a, b) => Number(isWrong(b[1])) - Number(isWrong(a[1])) || a[1].e! - b[1].e!).map(([k]) => k);
 }
 
 /** Ce qui est à revoir maintenant : d'abord les fautes, puis ce qui attend depuis le plus longtemps. */
@@ -197,15 +199,24 @@ export function dueKeys(cs: CourseState, now: number, only?: (key: string) => bo
   return [...missed, ...due];
 }
 
+/** Vu dans la même séance : inutile de le redemander tout de suite s'il y a autre chose. */
+const JUST_SEEN = DAY / 24;
+
 /** À revoir : d'abord les fautes, puis ce qui est dû, puis le plus fragile. */
 export function reviewKeys(cs: CourseState, now: number, count: number, only?: (key: string) => boolean): string[] {
   const due = dueKeys(cs, now, only).slice(0, count);
   if (due.length >= count) return due;
   const rest = cardsOf(cs, only)
     .filter(([k]) => !due.includes(k))
-    .sort((a, b) => a[1].s - b[1].s || a[1].d - b[1].d)
+    .sort((a, b) => Number(now - a[1].v < JUST_SEEN) - Number(now - b[1].v < JUST_SEEN) || a[1].s - b[1].s || a[1].d - b[1].d)
     .map(([k]) => k);
   return [...due, ...rest.slice(0, count - due.length)];
+}
+
+/** Les mots d'avant qui complètent les exercices d'une leçon : les ratés d'abord. */
+export function exerciseKeys(cs: CourseState, l: LessonRef, now: number): string[] {
+  const mine = new Set(l.lesson.words.map(wordKey));
+  return reviewKeys(cs, now, Math.max(0, LESSON_WORDS - mine.size), (k) => k.startsWith('w:') && !mine.has(k));
 }
 
 const REVIEW_MIN = 8;

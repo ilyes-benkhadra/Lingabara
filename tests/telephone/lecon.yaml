@@ -36,7 +36,7 @@ env:
 - takeScreenshot: ${LANGUE}-06-exercice
 - repeat:
     while: { notVisible: { id: "score" } }
-    times: 14
+    times: 30
     commands:
       - runFlow: { when: { visible: { id: "valider" } }, file: repondre.yaml }
 - assertVisible: { id: "score" }

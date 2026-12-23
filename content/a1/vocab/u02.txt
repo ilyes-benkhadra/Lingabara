@@ -40,7 +40,7 @@ Mon frère est *marié*. | Mi hermano está *casado*. | Mio fratello è *sposato
 célibataire | soltero | single~celibe | ledig~single | single | أَعْزَبُ
 Karim est *célibataire*. | Karim está *soltero*. | Karim è *single~scapolo*. | Karim ist *ledig*. | Karim is *single*. | كَرِيم *أَعْزَب~عَازِبٌ*.
 l'âge | la edad | l'età | das Alter | the age | الْعُمْرُ[الْأَعْمَار]
-Quel est ton *âge* ? | ¿Qué *edad* tienes? | Qual è la tua *età*? | Wie ist dein *Alter*? | What is your *age*? | كَمْ *عُمْرُكَ*؟
+Quel est ton *âge* ? | ¿Qué *edad* tienes? | Qual è la tua *età*? | Das *Alter* ist nicht wichtig.{L'*âge* n'est pas important.} | What is your *age*? | كَمْ *عُمْرُكَ*؟
 ## Les gens et les animaux | People and animals
 l'homme | el hombre | l'uomo | der Mann{l'homme, le mari}[die Männer] | the man | الرَّجُلُ[الرِّجَال]
 Cet *homme* est grand. | Este *hombre* es alto. | Quest'*uomo* è alto. | Dieser *Mann* ist groß. | This *man* is tall. | هَذَا *الرَّجُلُ* طَوِيل.
