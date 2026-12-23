@@ -961,7 +961,7 @@ E Sabato mangiamo *da* Karim. = Samedi, nous mangeons chez Karim.
 Q Vieni al cinema con ___? [moi] = Tu viens au cinéma avec moi ? > me / io / mi
 Q Questo è per ___. [toi] = C'est pour toi. > te / tu / ti
 Q Vado alla festa con ___. [elle] = Je vais à la fête avec elle. > lei / la / le
-Q Stasera ceniamo ___ Sara. [chez] = Ce soir, nous dînons chez Sara. > da / a / in
+Q Stasera ceniamo ___ Sara. [chez] = Ce soir, nous dînons chez Sara. > da~a casa di / a / in
 Q È per ___? [moi] = C'est pour moi ? > me / mi / io
 Q Giocano con ___. [eux] = Ils jouent avec eux. > loro / li / gli
 Q Non vado senza di ___. [toi] = Je n'y vais pas sans toi. > te / tu / ti
@@ -1138,10 +1138,10 @@ Q Abbiamo ___ Roma. [visitare] = Nous avons visité Rome. > visitato / visitata 
 Q Sara ha ___ un libro. [leggere] = Sara a lu un livre. > letto / leggiuto / leggato
 Q Loro ___ mangiato la pizza. [avere] = Ils ont mangé la pizza. > hanno / sono / abbiamo
 Q Ho ___ una foto. [fare] = J'ai fait une photo. > fatto / fato / facuto
-Q Hai ___ il mare? [vedere] = Tu as vu la mer ? > visto / vedito / vedato
+Q Hai ___ il mare? [vedere] = Tu as vu la mer ? > visto~veduto / vedito / vedato
 Q Ho ___ la macchina. [vendere] = J'ai vendu la voiture. > venduto / vendato / vendito
 ## Le passé composé avec essere : sono andato
-Avec tous les verbes pronominaux et beaucoup de verbes de déplacement, on utilise **essere**. Mais « ho viaggiato » et « ho camminato » gardent **avere**. Le participe s'accorde alors avec le sujet.
+Avec tous les verbes pronominaux et beaucoup de verbes de déplacement, on utilise **essere**, et le participe s'accorde avec le sujet. Mais « ho viaggiato » et « ho camminato » gardent **avere**.
 T| Un homme | sono andato
 T| Une femme | sono andata
 T| Un groupe | siamo andati

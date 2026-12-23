@@ -3,7 +3,6 @@ import { AtkinsonHyperlegibleNext_700Bold } from '@expo-google-fonts/atkinson-hy
 import { Gabarito_600SemiBold } from '@expo-google-fonts/gabarito/600SemiBold';
 import { Gabarito_700Bold } from '@expo-google-fonts/gabarito/700Bold';
 import { NotoNaskhArabic_500Medium } from '@expo-google-fonts/noto-naskh-arabic/500Medium';
-import { NotoNaskhArabic_700Bold } from '@expo-google-fonts/noto-naskh-arabic/700Bold';
 import { useFonts } from 'expo-font';
 import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
@@ -22,7 +21,10 @@ SplashScreen.preventAutoHideAsync().catch(() => {});
 export default function Layout() {
   const [fonts, fontError] = useFonts({
     AtkinsonHyperlegibleNext_400Regular, AtkinsonHyperlegibleNext_700Bold, Gabarito_600SemiBold, Gabarito_700Bold,
-    NotoNaskhArabic_500Medium, NotoNaskhArabic_700Bold,
+    NotoNaskhArabic_500Medium,
+    // Noto Naskh Arabic, avec moins de place réservée sous la ligne (scripts/police-arabe.py)
+    LingabaraNaskh_500Medium: require('../../assets/fonts/LingabaraNaskh_500Medium.ttf'),
+    LingabaraNaskh_700Bold: require('../../assets/fonts/LingabaraNaskh_700Bold.ttf'),
   });
   const ready = useReady() && (fonts || !!fontError);
 

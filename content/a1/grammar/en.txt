@@ -260,7 +260,7 @@ Q What ___ is it? = Quelle heure est-il ? > time / hour / o'clock
 Q ___ five o'clock. = Il est cinq heures. > It's / Its / He's
 Q The party starts ___ eight. = La fête commence à huit heures. > at / on / in
 Q It's half ___ two. [2:30] = Il est deux heures et demie. > past / to / and
-Q It's quarter ___ six. [5:45] = Il est six heures moins le quart. > to~till~of / past / less
+Q It's quarter ___ six. [5:45] = Il est six heures moins le quart. > to~till~of~before / past / less
 Q It's quarter ___ one. [1:15] = Il est une heure et quart. > past~after / to / and
 Q I eat at seven ___. = Je mange à sept heures. > o'clock / hours / clock
 Q It's ___ past ten. [10:20] = Il est dix heures vingt. > twenty / twelve / quarter
@@ -437,7 +437,7 @@ T| Sujet | Verbe | Complément | Où, quand
 T| I | drink | coffee | in the morning.
 T| She | eats | an apple | at home every day.
 On ne sépare jamais le verbe et son complément. Le moment peut aussi passer en tête : « In the evening I read ».
-**Always**, **often** et **never** se placent avant le verbe : « I **always** drink coffee ».
+**Always**, **often** et **never** se placent avant le verbe, mais après **be** : « I **always** drink coffee », « I'm **always** hungry ».
 ! « J'aime beaucoup le thé » : « I like tea **a lot** », jamais « I like a lot tea ».
 E I eat *bread* in the morning. = Je mange du pain le matin.
 E She drinks *tea* every day. = Elle boit du thé tous les jours.
@@ -488,7 +488,7 @@ Q What ___ you like to drink? = Que voulez-vous boire ? > would / have / are
 Q A bottle of water, ___. = Une bouteille d'eau, s'il vous plaît. > please / thanks to / sorry
 Q I'd like to ___ a table. [book] = Je voudrais réserver une table. > book / booking / books
 ## Can : pouvoir et savoir faire
-**Can** ne change jamais et le verbe qui suit reste à la forme de base, sans « to ».
+**Can** garde la même forme à toutes les personnes et le verbe qui suit reste à la forme de base, sans « to ».
 T| Je peux, je sais | I can cook.
 T| Elle peut, elle sait | She can cook.
 T| Négation | He can't come.
@@ -828,7 +828,7 @@ Q I ___ coffee. = Je bois toujours du café. > always drink / drink always / am 
 Q He ___ late. = Il est souvent en retard. > is often / often is being / often
 Q They ___ meat. = Ils ne mangent jamais de viande. > never eat / don't never eat / eat never
 Q I study every ___. = J'étudie tous les jours. > day / days / the day
-Q We go there ___ a week. [1 x] = Nous y allons une fois par semaine. > once / one / first
+Q We go there ___ a week. [1 x] = Nous y allons une fois par semaine. > once~one time / one / first
 Q She ___ cooks. [parfois] = Elle cuisine parfois. > sometimes~occasionally / never / always
 Q I call her three times ___ month. = Je l'appelle trois fois par mois. > a / the / of
 Q You are ___ busy! = Tu es toujours occupé ! > always / every / ever
@@ -1015,7 +1015,7 @@ En urgence : « **Help!** », « **Call** an ambulance! ».
 E *Could you* call a doctor? = Pourriez-vous appeler un médecin ?
 E *Can I* sit down? = Je peux m'asseoir ?
 E I *need* help! = J'ai besoin d'aide !
-Q ___ you help me, please? [très poli] = Pourriez-vous m'aider, s'il vous plaît ? > Could / Do / Are
+Q ___ you help me, please? [très poli] = Pourriez-vous m'aider, s'il vous plaît ? > Could~Would / Do / Are
 Q Could you ___ the police? [call] = Pourriez-vous appeler la police ? > call / calls / to call
 Q ___ I come in? = Puis-je entrer ? > May / Do / Am
 Q ___ an ambulance! [call] = Appelez une ambulance ! > Call / Calls / Calling
