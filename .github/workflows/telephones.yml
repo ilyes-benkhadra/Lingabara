@@ -81,7 +81,7 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           version=$(node -p "require('./app.json').expo.version")
-          gh release create "v$version-${{ github.run_number }}" sortie/Lingabara.apk --target "$GITHUB_SHA" \
+          gh release create "v$version-${{ github.run_number }}" sortie/Lingabara.apk \
             --title "Lingabara $version (essai ${{ github.run_number }})" --notes "Ouvre cette page sur ton téléphone Android et télécharge Lingabara.apk."
 
   iphone:
