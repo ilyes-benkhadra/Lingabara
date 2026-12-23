@@ -232,7 +232,7 @@ Q هَذِهِ تُفَّاحَةٌ لَذِيذَةٌ، ___! [أَكَلَ, man
 Q لَا أَفْهَمُ الْوَصْفَةَ، ___! [سَاعَدَ, aide-moi] = Je ne comprends pas la recette, aide-moi ! > سَاعِدْنِي / سَاعِدْهُ / سَاعِدْهُمْ
 Q الصُّحُونُ وَسِخَةٌ، ___. [غَسَلَ, lave-les] = Les assiettes sont sales, lave-les. > اِغْسِلْهَا / اِغْسِلْهُمْ / اِغْسِلْهُ
 Q الْحَلِيبُ بَارِدٌ، ___. [سَخَّنَ, chauffe-le] = Le lait est froid, fais-le chauffer. > سَخِّنْهُ / سَخِّنْهَا / تُسَخِّنُهُ
-Q نَحْنُ عَطْشَانُونَ، ___ مَاءً. [أَعْطَى, donne-nous] = Nous avons soif, donne-nous de l'eau. > أَعْطِنَا / أَعْطِنِي / أَعْطِهِمْ
+Q نَحْنُ عِطَاشٌ، ___ مَاءً. [أَعْطَى, donne-nous] = Nous avons soif, donne-nous de l'eau. > أَعْطِنَا / أَعْطِنِي / أَعْطِهِمْ
 Q هَذَا كِتَابُ أُخْتِي، ___ لَهَا. [أَرْسَلَ, envoie-le] = C'est le livre de ma sœur, envoie-le-lui. > أَرْسِلْهُ / أَرْسِلْهَا / أَرْسَلَتْهُ
 ## Avant de, après avoir, sans : قَبْلَ أَنْ
 Pour relier deux actions, on ajoute **أَنْ** devant le verbe.
