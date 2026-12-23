@@ -1,0 +1,106 @@
+# Écrire un courriel simple | Write a simple email
+## La boîte mail | The inbox
+l'e-mail~la mail~l'email | le courriel
+Ti mando un'*e-mail~email* con le foto. | Je t'envoie un *courriel* avec les photos.
+l'oggetto (di un messaggio) | l'objet (d'un message)
+Scrivi l'*oggetto* prima di inviare. | Écris l'*objet* avant d'envoyer.
+il file[invariable] | le fichier
+Questo *file* è troppo pesante. | Ce *fichier* est trop lourd.
+allegare | joindre (un fichier)
+Hai dimenticato di *allegare* il documento. | Tu as oublié de *joindre* le document.
+cliccare | cliquer
+*Clicca* due volte sull'immagine. | *Clique* deux fois sur l'image.
+cancellare | supprimer
+Ho *cancellato* il messaggio per errore. | J'ai *supprimé* le message par erreur.
+salvare{enregistrer (un fichier)} | enregistrer (un fichier)
+Non dimenticare di *salvare* il file. | N'oublie pas d'*enregistrer* le fichier.
+inoltrare | transférer (un message)
+Puoi *inoltrarmi* la sua risposta? | Tu peux me *transférer* sa réponse ?
+la chiocciola | l'arobase
+Il mio indirizzo è sara *chiocciola* posta punto it. | Mon adresse est sara *arobase* posta point it.
+la casella di posta | la boîte de réception
+La mia *casella di posta* è piena. | Ma *boîte de réception* est pleine.
+## Les formules | Opening and closing a message
+ringraziare | remercier
+La *ringrazio* per la Sua risposta. | Je vous *remercie* pour votre réponse.
+cordialmente | cordialement
+Può rispondere più *cordialmente*. | Vous pouvez répondre plus *cordialement*.
+il saluto | la salutation
+Tanti *saluti* dalla Sardegna! | Bien des *salutations* de Sardaigne !
+il bacio[i baci] | la bise
+Un *bacio* a tutta la famiglia. | Une *bise* à toute la famille.
+l'abbraccio[gli abbracci] | l'accolade, le câlin
+Ho proprio bisogno di un *abbraccio*. | J'ai vraiment besoin d'un *câlin*.
+a presto | à bientôt
+Grazie di tutto e *a presto*! | Merci pour tout et *à bientôt* !
+in attesa di | dans l'attente de
+*In attesa di* una risposta, La saluto. | *Dans l'attente d'*une réponse, je vous salue.
+il destinatario | le destinataire
+Controlla il nome del *destinatario*. | Vérifie le nom du *destinataire*.
+formale | formel
+Questa lettera è troppo *formale* per un amico. | Cette lettre est trop *formelle* pour un ami.
+dare del tu (a qualcuno) | tutoyer
+Possiamo *darci del tu*? | On peut se *tutoyer* ?
+## Le contenu du message | What the message says
+informare | informer
+La *informo* che il corso è pieno. | Je vous *informe* que le cours est complet.
+l'argomento | le sujet
+L'*argomento* della lettera è chiaro. | Le *sujet* de la lettre est clair.
+la richiesta | la demande
+Abbiamo ricevuto la Sua *richiesta*. | Nous avons reçu votre *demande*.
+la scadenza | la date limite
+La *scadenza* è il trenta giugno. | La *date limite* est le trente juin.
+riguardo a | au sujet de
+Le scrivo *riguardo alla* Sua richiesta. | Je vous écris *au sujet de* votre demande.
+in allegato | ci-joint
+*In allegato* trova il mio curriculum. | Vous trouverez *ci-joint* mon CV.
+risolvere[risolto] | résoudre
+Speriamo di *risolvere* presto il problema. | Nous espérons *résoudre* bientôt le problème.
+il motivo~la ragione | la raison
+Il *motivo* della mia lettera è semplice. | La *raison* de ma lettre est simple.
+appena possibile | dès que possible
+Ci risponda *appena possibile*, per favore. | Répondez-nous *dès que possible*, s'il vous plaît.
+a disposizione | à disposition
+Siamo *a disposizione* per ogni domanda. | Nous sommes *à disposition* pour toute question.
+## Bien écrire | Writing well
+la frase | la phrase
+Questa *frase* non è chiara. | Cette *phrase* n'est pas claire.
+l'errore di ortografia | la faute d'orthographe
+C'è un *errore di ortografia* nel titolo. | Il y a une *faute d'orthographe* dans le titre.
+la grammatica | la grammaire
+La *grammatica* mi sembra più facile adesso. | La *grammaire* me semble plus facile maintenant.
+la virgola | la virgule
+Qui manca una *virgola*. | Ici, il manque une *virgule*.
+la maiuscola | la majuscule
+In italiano i giorni non hanno la *maiuscola*. | En italien, les jours ne prennent pas de *majuscule*.
+il paragrafo | le paragraphe
+Ho riscritto il primo *paragrafo*. | J'ai réécrit le premier *paragraphe*.
+la bozza | le brouillon
+È solo una *bozza*, non inviarla. | C'est seulement un *brouillon*, ne l'envoie pas.
+rileggere[riletto] | relire
+*Rileggi* il testo prima di inviarlo. | *Relis* le texte avant de l'envoyer.
+l'accento | l'accent
+L'*accento* cambia il senso della parola. | L'*accent* change le sens du mot.
+il punto | le point
+Alla fine della frase metti un *punto*. | À la fin de la phrase, mets un *point*.
+## Le chemin parcouru | How far I've come
+il livello | le niveau
+Hai raggiunto un buon *livello*. | Tu as atteint un bon *niveau*.
+continuare | continuer
+Voglio *continuare* a studiare l'italiano. | Je veux *continuer* à étudier l'italien.
+correntemente~fluentemente | couramment
+Sara parla *correntemente* tre lingue. | Sara parle *couramment* trois langues.
+esprimersi[espresso] | s'exprimer
+Ora riesco a *esprimermi* con poche parole. | Maintenant, j'arrive à m'*exprimer* avec peu de mots.
+la conversazione | la conversation
+Abbiamo avuto una lunga *conversazione*. | Nous avons eu une longue *conversation*.
+la pronuncia | la prononciation
+La tua *pronuncia* è molto chiara. | Ta *prononciation* est très claire.
+fare pratica | pratiquer, s'exercer
+Per *fare pratica* parlo con i vicini. | Pour *pratiquer*, je parle avec les voisins.
+la tappa | l'étape
+La prossima *tappa* è il livello B1. | La prochaine *étape* est le niveau B1.
+la sfida | le défi
+Imparare l'italiano è una bella *sfida*. | Apprendre l'italien est un beau *défi*.
+osare | oser
+Bisogna *osare* parlare, anche con errori. | Il faut *oser* parler, même avec des fautes.
