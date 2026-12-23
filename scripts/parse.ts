@@ -8,7 +8,7 @@ export type Lang = (typeof LANGS)[number];
 export const baseOf = (l: Lang): 'fr' | 'en' => (l === 'fr' ? 'en' : 'fr');
 
 export interface Word {
-  id: string; t: string; a?: string[]; g: string; n?: string; s: string; sg: string; letter?: 1;
+  id: string; t: string; a?: string[]; g: string; n?: string; s: string; sg: string; letter?: 1; say?: string;
 }
 export interface GQuestion { q: string; o: string[]; a?: string[]; c?: string; g: string }
 export interface Grammar {
@@ -28,7 +28,7 @@ const errors: string[] = [];
 export const fail = (m: string) => { errors.push(m); };
 export const takeErrors = () => errors.splice(0);
 
-interface Cell { main: string; alts: string[]; gloss?: string; note?: string; skip: boolean }
+interface Cell { main: string; alts: string[]; gloss?: string; note?: string; say?: string; skip: boolean }
 
 function cell(raw: string): Cell {
   let s = raw.trim();
@@ -36,9 +36,10 @@ function cell(raw: string): Cell {
   if (skip) s = s.slice(1);
   const note = s.match(/\[([^\]]*)\]/)?.[1];
   const gloss = s.match(/\{([^}]*)\}/)?.[1];
-  s = s.replace(/\[[^\]]*\]/, '').replace(/\{[^}]*\}/, '').trim();
+  const say = s.match(/<([^>]*)>/)?.[1]; // ce que dit la voix, si ce n'est pas le texte (nom d'une lettre)
+  s = s.replace(/\[[^\]]*\]/, '').replace(/\{[^}]*\}/, '').replace(/<[^>]*>/, '').trim();
   const [main, ...alts] = s.split('~').map((x) => x.trim());
-  return { main, alts, gloss, note: note?.replace(/~/g, ', '), skip };
+  return { main, alts, gloss, note: note?.replace(/~/g, ', '), say, skip };
 }
 
 /** Un nom arabe cité avec l'article se lit sans sa voyelle finale (forme de pause). */
@@ -149,6 +150,7 @@ export function buildCourse(root: string, level: string, lang: Lang): Course {
             ...(c.alts.length ? { a: c.alts.map((x) => (lang === 'ar' ? pause(x) : x)) } : {}),
             ...(c.note ? { n: c.note } : {}),
             ...(row.letter ? { letter: 1 as const } : {}),
+            ...(c.say ? { say: c.say } : {}),
           });
         }
         return { id: `${uid}l${li + 1}`, title: base === 'fr' ? l.fr : l.en, words, grammar: null as unknown as Grammar };
@@ -171,7 +173,7 @@ export function clipsOf(lang: Lang, l: Lesson): { key: string; text: string; kin
     const key = clipKey(lang, t);
     if (!seen.has(key)) seen.set(key, { key, text: t, kind });
   };
-  for (const w of l.words) { add(w.t, 'word'); if (w.n) add(w.n, 'note'); add(w.s, 'sentence'); }
+  for (const w of l.words) { add(w.say ?? w.t, 'word'); if (w.n) add(w.n, 'note'); add(w.s, 'sentence'); }
   for (const e of l.grammar?.ex ?? []) add(e.s, 'sentence');
   return [...seen.values()];
 }

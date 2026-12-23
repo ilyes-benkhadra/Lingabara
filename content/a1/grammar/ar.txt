@@ -1,0 +1,1288 @@
+## Le sens de lecture et les voyelles courtes
+L'arabe se lit de **droite à gauche**. Les lettres sont surtout des consonnes. Les voyelles courtes sont de petits signes au-dessus ou en dessous.
+T| Signe | Nom | Son | Avec ب
+T| َ | fatha | a | بَ (ba)
+T| ِ | kasra | i | بِ (bi)
+T| ُ | damma | ou | بُ (bou)
+T| ْ | soukoun | rien | بْ (b)
+Une lettre change un peu de forme selon sa place : ب seul, بـ au début, ـبـ au milieu, ـب à la fin. Les points ne bougent pas : ils te disent quelle lettre c'est.
+! Dans les livres et les journaux, ces signes sont presque toujours absents. Ici, on les écrit pour t'aider.
+E *بِنْتٌ* = une fille
+E هَذَا *بَابٌ*. = C'est une porte.
+E *نَبَاتٌ* = une plante
+Q ___نْتٌ = une fille > بِ / بَ / بُ
+Q ___ابٌ = une porte > بَ / تَ / نَ
+Q ___ينٌ = des figues > تِ / بِ / ثِ
+Q نَبَا___ = une plante > تٌ / نٌ / بٌ
+Q بِنْ___ = une fille > تٌ / ثٌ / يٌ
+Q ___بَاتٌ = une plante > نَ / نِ / تَ
+Q بَا___ = une porte > بٌ / تٌ / نٌ
+Q تِي___ = des figues > نٌ / بٌ / تٌ
+## Six lettres qui n'attachent pas à gauche
+Presque toutes les lettres s'attachent à leur voisine. Six s'attachent à celle d'avant, mais **jamais à celle d'après** :
+T| ا | د | ذ | ر | ز | و
+T| â | d | dh | r | z | w, ou
+Il reste donc un petit espace dans le mot : زُجَاج, بَدْر.
+Un seul point change tout : ج (j), ح (h soufflé), خ (kh) ; د (d) et ذ (dh) ; ر (r) et ز (z).
+! Un espace dans un mot ne veut pas dire que le mot est fini.
+E هَذَا *بَدْرٌ*. = C'est une pleine lune.
+E هَذَا *خُبْزٌ*. = C'est du pain.
+E هَذَا *زُجَاجٌ*. = C'est du verre.
+Q ___بْزٌ = du pain > خُ / حُ / جُ
+Q بَدْ___ = une pleine lune > رٌ / زٌ / دٌ
+Q زُجَا___ = du verre > جٌ / حٌ / خٌ
+Q ___جَاجٌ = du verre > زُ / رُ / ذُ
+Q خُبْ___ = du pain > زٌ / رٌ / ذٌ
+Q بَ___رٌ = une pleine lune > دْ / ذْ / زْ
+Q ___بٌّ = de l'amour > حُ / خُ / جُ
+Q ___هَبٌ = de l'or > ذَ / دَ / زَ
+## Les voyelles longues : ا و ي
+Une voyelle peut durer deux fois plus longtemps. On l'écrit alors avec une lettre.
+T| Courte | Longue | Exemple
+T| بَ (ba) | بَا (bâ) | بَابٌ
+T| بِ (bi) | بِي (bî) | تِينٌ
+T| بُ (bou) | بُو (boû) | نُورٌ
+La longueur change le sens : *جَمَل* est un chameau, *جَمَال* veut dire beauté.
+! Écoute la durée, pas seulement le son. C'est un piège pour les francophones.
+E هَذَا *حِصَانٌ*. = C'est un cheval.
+E هَذَا *ضَبَابٌ*. = C'est du brouillard.
+E هَذَا *تِينٌ*. = Ce sont des figues.
+Q حِصَ___نٌ = un cheval > ا / و / ي
+Q ضَبَ___بٌ = du brouillard > ا / ي / و
+Q تِ___نٌ = des figues > ي / ا / و
+Q نُ___رٌ = une lumière > و / ا / ي
+Q شَ___رٌ = des arbres > جَ / حَ / خَ
+Q ___بَابٌ = du brouillard > ضَ / صَ / طَ
+Q حِ___انٌ = un cheval > صَ / ضَ / سَ
+Q بَ___ = des canards > طٌّ / تٌّ / ظٌّ
+## Doubler une lettre, et le son -un
+**Chadda** ّ : la lettre est doublée. On appuie dessus : بَطّ (batt).
+**Tanwin** : la voyelle finale est écrite deux fois et on entend un **n**. C'est la marque de « un, une ».
+T| ٌ | -oun | قَمَرٌ | une lune
+T| ًا | -an | شُكْرًا | merci
+T| ٍ | -in | بِخَيْرٍ | (je vais) bien
+! À la fin d'une phrase, la voix s'arrête et on n'entend souvent plus la terminaison : on lit « qamar ».
+E *شُكْرًا*! = Merci !
+E هَذَا *قَمَرٌ*. = C'est une lune.
+E هَذَا *بَطٌّ*. = Ce sont des canards.
+Q ___! = Merci ! > شُكْرًا / شُكْرٌ / شُكْرٍ
+Q ___مَرٌ = une lune > قَ / فَ / غَ
+Q ___يلٌ = un éléphant > فِ / قِ / عِ
+Q ___نَبٌ = du raisin > عِ / غِ / فِ
+Q جَ___لٌ = un chameau > مَ / لَ / نَ
+Q ___تَابٌ = un livre > كِ / قِ / لِ
+Q ___رْفَةٌ = une pièce > غُ / عُ / فُ
+Q قَلْ___ = un cœur > بٌ / تٌ / نٌ
+## L'article الـ et la lettre ة
+**الـ** (al-) veut dire « le, la, les ». Il est collé au mot, et le **n** final disparaît : قَمَرٌ (une lune), الْقَمَرُ (la lune).
+Devant la moitié des lettres, dites « solaires », le **l** ne s'entend pas et la lettre est doublée.
+T| Lettre lunaire | الْقَمَرُ | al-qamar
+T| Lettre solaire | الشَّمْسُ | ach-chams
+**ة** se trouve à la fin des mots et marque presque toujours le **féminin** : كُرَةٌ (un ballon), مَدِينَةٌ (une ville).
+! On écrit toujours le ل, même quand on ne l'entend pas.
+E *الْقَمَرُ* جَمِيلٌ. = La lune est belle.
+E *الشَّمْسُ* = le soleil
+E هَذِهِ *كُرَةٌ*. = C'est un ballon.
+Q ___ جَمِيلٌ. = La lune est belle. > الْقَمَرُ / قَمَرٌ / الْقَمَرٌ
+Q هَذَا ___. = C'est un fleuve. > نَهْرٌ / النَّهْرُ / النَّهْرٌ
+Q كُرَ___ = un ballon > ةٌ / هٌ / تٌ
+Q مَدِينَ___ = une ville > ةٌ / ىٌ / هٌ
+Q ___رْدٌ = des roses > وَ / رَ / هَ
+Q مَتَ___ = quand > ى / ي / ة
+Q ___هْرٌ = un fleuve > نَ / بَ / تَ
+Q ضَوْ___ = une lumière > ءٌ / عٌ / هٌ
+## Être sans verbe « être »
+Au présent, l'arabe n'a **pas de verbe être**. On met simplement les deux mots côte à côte.
+T| أَنَا سَارَة | Je suis Sara.
+T| هُوَ آدَم | Il est Adam.
+T| هِيَ فِي بَارِيس | Elle est à Paris.
+Pour poser la question « est-ce que », on commence par **هَلْ** : هَلْ أَنْتَ آدَم؟
+! N'essaie pas de traduire « suis » ou « est » : il n'y a rien à mettre.
+E *أَنَا* كَرِيم. = Je suis Karim.
+E *هَلْ* أَنْتَ آدَم؟ = Est-ce que tu es Adam ?
+E *هُوَ* فِي بَارِيس. = Il est à Paris.
+Q ___ سَارَة. = Je suis Sara. > أَنَا / أَنْتَ / هُوَ
+Q ___ أَنْتَ كَرِيم؟ = Est-ce que tu es Karim ? > هَلْ / مَنْ / أَنَا
+Q ___ أَنْتَ؟ = Qui es-tu ? > مَنْ / هَلْ / أَيْنَ
+Q ___ فِي بَارِيس. [elle] = Elle est à Paris. > هِيَ / هُوَ / هُمْ
+Q ___ آدَم. [il] = Il est Adam. > هُوَ / هِيَ / نَحْنُ
+Q نَعَمْ، ___ آدَم. = Oui, je suis Adam. > أَنَا / هُوَ / أَنْتَ
+Q ___ هِيَ؟ = Qui est-elle ? > مَنْ / هَلْ / نَعَمْ
+Q أَنَا كَرِيم ___ هِيَ سَارَة. = Je suis Karim et elle est Sara. > وَ / مِنْ / هَلْ
+## Les pronoms personnels
+T| أَنَا | je | نَحْنُ | nous
+T| أَنْتَ | tu (à un homme) | أَنْتُمْ | vous (plusieurs)
+T| أَنْتِ | tu (à une femme)
+T| هُوَ | il | هُمْ | ils
+T| هِيَ | elle
+Pour être très poli avec un inconnu, on dit **حَضْرَتُكَ** à un homme et **حَضْرَتُكِ** à une femme.
+! « Tu » change selon la personne : **أَنْتَ** pour un homme, **أَنْتِ** pour une femme. Sans les voyelles, les deux s'écrivent pareil.
+E *أَنْتِ* سَارَة. = Tu es Sara.
+E *نَحْنُ* أَصْدِقَاءُ. = Nous sommes amis.
+E *هُمْ* فِي الْبَيْتِ. = Ils sont à la maison.
+Q ___ أَصْدِقَاءُ. = Nous sommes amis. > نَحْنُ / هُمْ / أَنَا
+Q ___ لِينَا؟ [à une femme] = Tu es Lina ? > أَنْتِ / أَنْتَ / هِيَ
+Q ___ آدَم؟ [à un homme] = Tu es Adam ? > أَنْتَ / أَنْتِ / هُوَ
+Q ___ فِي بَارِيس. [ils] = Ils sont à Paris. > هُمْ / نَحْنُ / هِيَ
+Q ___ كَرِيم. [il] = Il est Karim. > هُوَ / هِيَ / هُمْ
+Q ___ صَدِيقَتِي. [elle] = Elle est mon amie. > هِيَ / هُوَ / أَنْتِ
+Q ___ فِي الْمَغْرِبِ. [vous, plusieurs] = Vous êtes au Maroc. > أَنْتُمْ / أَنْتَ / هُمْ
+Q ___ وَأَنْتَ أَصْدِقَاءُ. = Toi et moi sommes amis. > أَنَا / هُوَ / نَحْنُ
+## Mon nom, ton nom : les terminaisons
+Pour dire « mon, ton, son », on colle une terminaison à la fin du nom.
+T| اِسْمِي | mon nom
+T| اِسْمُكَ | ton nom (à un homme)
+T| اِسْمُكِ | ton nom (à une femme)
+T| اِسْمُهُ | son nom (à lui)
+T| اِسْمُهَا | son nom (à elle)
+Pour demander : **مَا اسْمُكَ؟** (quel est ton nom ?). Même modèle : كَيْفَ حَالُكَ؟ (comment vas-tu ?).
+! Quand un mot porte cette terminaison, il ne prend jamais l'article **الـ**.
+E *اِسْمِي* لِينَا. = Je m'appelle Lina.
+E مَا *اسْمُكَ*؟ = Comment t'appelles-tu ?
+E *اِسْمُهَا* نُورَا. = Elle s'appelle Nora.
+Q ___ كَرِيم. [je] = Je m'appelle Karim. > اِسْمِي / اِسْمُكَ / اِسْمُهُ
+Q مَا ___؟ [à un homme] = Comment t'appelles-tu ? > اسْمُكَ / اسْمِي / اسْمُهَا
+Q ___ سَارَة. [elle] = Elle s'appelle Sara. > اِسْمُهَا / اِسْمُهُ / اِسْمِي
+Q ___ آدَم. [il] = Il s'appelle Adam. > اِسْمُهُ / اِسْمُهَا / اِسْمُكَ
+Q ___ اسْمُكَ؟ = Quel est ton nom ? > مَا / مَنْ / هَلْ
+Q كَيْفَ ___؟ [à une femme] = Comment vas-tu ? > حَالُكِ / حَالُكَ / حَالِي
+Q ___ حَالُكَ؟ = Comment vas-tu ? > كَيْفَ / مَا / أَيْنَ
+Q مَا ___؟ [il] = Comment s'appelle-t-il ? > اسْمُهُ / اسْمُهَا / اسْمُكَ
+## Dire d'où on vient : مِنْ et فِي
+T| أَنَا مِنَ الْمَغْرِبِ | Je viens du Maroc.
+T| أَسْكُنُ فِي بَارِيس | J'habite à Paris.
+T| مِنْ أَيْنَ أَنْتَ؟ | D'où viens-tu ?
+T| أَيْنَ تَسْكُنُ؟ | Où habites-tu ?
+**مِنْ** : de. **فِي** : à, dans, en. Devant **الـ**, « مِنْ » devient **مِنَ**.
+! Après une préposition, un mot avec l'article finit par **-i** : الْمَغْرِبُ devient فِي الْمَغْرِبِ.
+E أَنَا *مِنْ* فَرَنْسَا. = Je viens de France.
+E أَسْكُنُ *فِي* بَارِيس. = J'habite à Paris.
+E مِنْ *أَيْنَ* أَنْتَ؟ = D'où viens-tu ?
+Q أَنَا ___ إِسْبَانِيَا. = Je viens d'Espagne. > مِنْ / فِي / أَيْنَ
+Q أَسْكُنُ ___ بَارِيس. = J'habite à Paris. > فِي / مِنْ / هَلْ
+Q مِنْ ___ أَنْتَ؟ = D'où viens-tu ? > أَيْنَ / مَنْ / مَا
+Q ___ تَسْكُنُ؟ = Où habites-tu ? > أَيْنَ / مِنْ / كَيْفَ
+Q هُوَ ___ الْمَغْرِبِ. = Il vient du Maroc. > مِنَ / أَيْنَ / هَلْ
+Q أَسْكُنُ فِي ___. = J'habite au Maroc. > الْمَغْرِبِ / الْمَغْرِبُ / الْمَغْرِبَ
+Q بَارِيس ___ فَرَنْسَا. = Paris est en France. > فِي / مِنْ / إِلَى أَيْنَ
+Q هَلْ أَنْتِ ___ إِيطَالِيَا؟ = Tu viens d'Italie ? > مِنْ / فِي / أَيْنَ
+## Le présent : la lettre du début change
+Au présent, la personne se voit au **début** du verbe.
+T| أَنَا | أَسْكُنُ | j'habite
+T| أَنْتَ | تَسْكُنُ | tu habites
+T| هُوَ | يَسْكُنُ | il habite
+T| هِيَ | تَسْكُنُ | elle habite
+T| نَحْنُ | نَسْكُنُ | nous habitons
+À une femme, on ajoute une fin : أَنْتِ تَسْكُنِينَ. Dans les listes de mots, le verbe est donné au passé avec « il », et le présent est entre crochets.
+! **أَنْتَ** et **هِيَ** ont la même forme : le contexte aide.
+E أَنَا *أَتَكَلَّمُ* الْعَرَبِيَّةَ. = Je parle arabe.
+E هُوَ *يَسْكُنُ* هُنَا. = Il habite ici.
+E هَلْ *تَفْهَمُ*؟ = Tu comprends ?
+Q أَنَا ___ فِي بَارِيس. [سَكَنَ] = J'habite à Paris. > أَسْكُنُ / تَسْكُنُ / يَسْكُنُ
+Q هُوَ ___ الْعَرَبِيَّةَ. [تَكَلَّمَ] = Il parle arabe. > يَتَكَلَّمُ / أَتَكَلَّمُ / نَتَكَلَّمُ
+Q هِيَ ___ الْجَوَابَ. [عَرَفَ] = Elle connaît la réponse. > تَعْرِفُ / يَعْرِفُ / أَعْرِفُ
+Q نَحْنُ ___ السُّؤَالَ. [فَهِمَ] = Nous comprenons la question. > نَفْهَمُ / تَفْهَمُ / أَفْهَمُ
+Q أَنْتَ ___ بِبُطْءٍ. [تَكَلَّمَ] = Tu parles lentement. > تَتَكَلَّمُ / يَتَكَلَّمُ / أَتَكَلَّمُ
+Q أَنَا ___ الْكَلِمَةَ. [فَهِمَ] = Je comprends le mot. > أَفْهَمُ / نَفْهَمُ / يَفْهَمُ
+Q كَرِيم ___ فِي إِيطَالِيَا. [سَكَنَ] = Karim habite en Italie. > يَسْكُنُ / تَسْكُنُ / نَسْكُنُ
+Q أَنْتِ ___ فِي فَرَنْسَا. [سَكَنَ] = Tu habites en France. > تَسْكُنِينَ / تَسْكُنُ / يَسْكُنُ
+## Avoir : عِنْدِي
+Il n'y a pas de verbe « avoir ». On dit « chez moi » : **عِنْدَ** + terminaison.
+T| عِنْدِي | j'ai | عِنْدَنَا | nous avons
+T| عِنْدَكَ | tu as (homme) | عِنْدَكُمْ | vous avez
+T| عِنْدَكِ | tu as (femme) | عِنْدَهُمْ | ils ont
+T| عِنْدَهُ | il a
+T| عِنْدَهَا | elle a
+La négation : **لَيْسَ عِنْدِي** (je n'ai pas).
+! Ces terminaisons sont les mêmes que pour اِسْمِي, اِسْمُكَ. Tu les retrouveras partout.
+E *عِنْدِي* أَخٌ. = J'ai un frère.
+E هَلْ *عِنْدَكَ* أَطْفَالٌ؟ = Tu as des enfants ?
+E *عِنْدَهَا* ابْنٌ. = Elle a un fils.
+Q ___ أُخْتٌ. [je] = J'ai une sœur. > عِنْدِي / عِنْدَكَ / عِنْدَهُ
+Q ___ أَخٌ وَأُخْتٌ. [il] = Il a un frère et une sœur. > عِنْدَهُ / عِنْدَهَا / عِنْدِي
+Q ___ ابْنٌ. [elle] = Elle a un fils. > عِنْدَهَا / عِنْدَهُ / عِنْدَنَا
+Q هَلْ ___ أَخٌ؟ [tu, homme] = Tu as un frère ? > عِنْدَكَ / عِنْدِي / عِنْدَهُمْ
+Q ___ عَائِلَةٌ كَبِيرَةٌ. [nous] = Nous avons une grande famille. > عِنْدَنَا / عِنْدَهُمْ / عِنْدَكُمْ
+Q ___ طِفْلٌ. [ils] = Ils ont un enfant. > عِنْدَهُمْ / عِنْدَهُ / عِنْدَنَا
+Q ___ عِنْدِي أَطْفَالٌ. = Je n'ai pas d'enfants. > لَيْسَ / لَا / هَلْ
+Q كَمْ ___؟ [ton âge] = Quel âge as-tu ? > عُمْرُكَ / اسْمُكَ / حَالُكَ
+## Mon père, ta sœur : les possessifs
+On colle la terminaison au nom, sans l'article.
+T| أُخْتٌ | une sœur
+T| أُخْتِي | ma sœur
+T| أُخْتُكَ | ta sœur (à un homme)
+T| أُخْتُكِ | ta sœur (à une femme)
+T| أُخْتُهُ | sa sœur (à lui)
+T| أُخْتُهَا | sa sœur (à elle)
+T| أُخْتُنَا | notre sœur
+T| أُخْتُهُمْ | leur sœur
+Le **ة** devient **ت** devant la terminaison : جَدَّةٌ, جَدَّتِي (ma grand-mère).
+! « Père » et « frère » prennent un ou long : أَبِي (mon père), mais أَبُوكَ (ton père), أَخُوكَ (ton frère).
+E *أُمِّي* فِي الْبَيْتِ. = Ma mère est à la maison.
+E أَيْنَ *أُخْتُكَ*؟ = Où est ta sœur ?
+E هَذِهِ *جَدَّتِي*. = C'est ma grand-mère.
+Q ___ فِي الْبَيْتِ. [أُمّ, je] = Ma mère est à la maison. > أُمِّي / أُمُّكَ / الْأُمِّي
+Q هَذَا ___. [أَب, je] = C'est mon père. > أَبِي / أَبُوكَ / الْأَبِي
+Q أَيْنَ ___؟ [أُخْت, tu, homme] = Où est ta sœur ? > أُخْتُكَ / أُخْتِي / أُخْتُهَا
+Q هَذِهِ ___. [جَدَّة, je] = C'est ma grand-mère. > جَدَّتِي / جَدَّةِي / الْجَدَّتِي
+Q سَارَة وَ___. [زَوْج, elle] = Sara et son mari. > زَوْجُهَا / زَوْجُهُ / زَوْجِي
+Q كَرِيم وَ___. [اِبْن, il] = Karim et son fils. > ابْنُهُ / ابْنُهَا / ابْنِي
+Q هَلْ هَذَا ___؟ [أَخ, tu, homme] = C'est ton frère ? > أَخُوكَ / أَخِي / الْأَخُكَ
+Q ___ جَمِيلَةٌ. [عَائِلَة, nous] = Notre famille est belle. > عَائِلَتُنَا / عَائِلَتِي / الْعَائِلَتُنَا
+## Un ou le : ـٌ et الـ
+T| Sans article | قِطٌّ | un chat
+T| Avec الـ | الْقِطُّ | le chat
+« Un, une » ne se traduit pas : on entend seulement le **n** final. Avec **الـ**, ce n disparaît.
+Comme il n'y a pas de verbe être, l'article change toute la phrase :
+T| الرَّجُلُ طَوِيلٌ | L'homme est grand. (phrase complète)
+T| رَجُلٌ طَوِيلٌ | un homme grand
+T| الرَّجُلُ الطَّوِيلُ | l'homme grand
+! L'adjectif se place **après** le nom et prend l'article avec lui : الْكَلْبُ الصَّغِيرُ (le petit chien).
+E *الْوَلَدُ* صَغِيرٌ. = Le garçon est petit.
+E هَذَا *كَلْبٌ*. = C'est un chien.
+E الرَّجُلُ *الطَّوِيلُ* أَبِي. = L'homme grand est mon père.
+Q ___ صَغِيرٌ. [كَلْب] = Le chien est petit. > الْكَلْبُ / كَلْبٌ / الْكَلْبٌ
+Q هَذَا ___. = C'est un chat. > قِطٌّ / الْقِطُّ / الْقِطٌّ
+Q عِنْدِي ___. = J'ai un voisin. > جَارٌ / الْجَارٌ / الْجَارِي
+Q الْوَلَدُ ___. = Le garçon est beau. > جَمِيلٌ / الْجَمِيلُ / الْجَمِيلٌ
+Q الْكَلْبُ ___ هُنَا. = Le petit chien est ici. > الصَّغِيرُ / صَغِيرٌ / الصَّغِيرٌ
+Q هُوَ ___ لَطِيفٌ. = C'est un homme gentil. > رَجُلٌ / الرَّجُلُ / الرَّجُلٌ
+Q ___ فِي الْبَيْتِ. = Les gens sont à la maison. > النَّاسُ / نَاسٌ / النَّاسٌ
+Q عِنْدَهُ كَلْبٌ ___. = Il a un petit chien. > صَغِيرٌ / الصَّغِيرُ / الصَّغِيرٌ
+## Masculin et féminin
+Un mot qui finit par **ة** est presque toujours féminin. L'adjectif s'accorde en ajoutant aussi **ة**.
+T| Masculin | Féminin
+T| الْوَلَدُ صَغِيرٌ | الْبِنْتُ صَغِيرَةٌ
+T| الْجَدُّ لَطِيفٌ | الْجَدَّةُ لَطِيفَةٌ
+T| طَالِبٌ جَدِيدٌ | طَالِبَةٌ جَدِيدَةٌ
+Certains mots sont féminins sans ة : أُمٌّ, أُخْتٌ, بِنْتٌ, شَمْسٌ, يَدٌ.
+! L'adjectif suit le nom, jamais l'inverse : « une belle fille » se dit بِنْتٌ جَمِيلَةٌ.
+E الْمَرْأَةُ *ذَكِيَّةٌ*. = La femme est intelligente.
+E أُخْتِي *طَوِيلَةٌ*. = Ma sœur est grande.
+E أَخِي *طَوِيلٌ*. = Mon frère est grand.
+Q الْبِنْتُ ___. [صَغِيرٌ] = La fille est petite. > صَغِيرَةٌ / صَغِيرٌ / الصَّغِيرُ
+Q الْوَلَدُ ___. [قَوِيٌّ] = Le garçon est fort. > قَوِيٌّ / قَوِيَّةٌ / الْقَوِيَّةُ
+Q أُمِّي ___. [لَطِيفٌ] = Ma mère est gentille. > لَطِيفَةٌ / لَطِيفٌ / اللَّطِيفُ
+Q جَدِّي ___. [ذَكِيٌّ] = Mon grand-père est intelligent. > ذَكِيٌّ / ذَكِيَّةٌ / الذَّكِيَّةُ
+Q الْمَرْأَةُ ___. [جَمِيلٌ] = La femme est belle. > جَمِيلَةٌ / جَمِيلٌ / الْجَمِيلُ
+Q أُخْتِي ___. [طَوِيلٌ] = Ma sœur est grande. > طَوِيلَةٌ / طَوِيلٌ / الطَّوِيلُ
+Q هِيَ بِنْتٌ ___. [مُضْحِكٌ] = C'est une fille drôle. > مُضْحِكَةٌ / مُضْحِكٌ / الْمُضْحِكُ
+Q الْقِطَّةُ ___. [صَغِيرٌ] = La chatte est petite. > صَغِيرَةٌ / صَغِيرٌ / الصَّغِيرَ
+## Je suis fatigué, je ne suis pas triste
+Faim, soif, peur : ce sont des **adjectifs**. Une femme ajoute **ة** : أَنَا جَائِعَةٌ.
+Pour dire « ne pas être », on utilise **لَيْسَ**, et l'adjectif finit alors par **-an**.
+T| لَسْتُ | je ne suis pas
+T| لَسْتَ | tu n'es pas (homme)
+T| لَيْسَ | il n'est pas
+T| لَيْسَتْ | elle n'est pas
+T| لَسْنَا | nous ne sommes pas
+! لَيْسَ sert pour les phrases **sans verbe**. Avec un verbe, on dira **لَا** (plus tard).
+E أَنَا *جَائِعٌ*. = J'ai faim. (un homme)
+E *لَسْتُ* حَزِينًا. = Je ne suis pas triste.
+E هِيَ *لَيْسَتْ* هُنَا. = Elle n'est pas ici.
+Q أَنَا ___. [un homme] = J'ai faim. > جَائِعٌ / جَائِعَةٌ / الْجَائِعُ
+Q سَارَة ___. [سَعِيدٌ] = Sara est contente. > سَعِيدَةٌ / سَعِيدٌ / السَّعِيدُ
+Q ___ حَزِينًا. [je] = Je ne suis pas triste. > لَسْتُ / لَيْسَ / لَا
+Q هُوَ ___ وَحِيدًا. = Il n'est pas seul. > لَيْسَ / لَسْتُ / لَيْسَتْ
+Q هِيَ ___ جَائِعَةً. = Elle n'a pas faim. > لَيْسَتْ / لَيْسَ / لَسْتَ
+Q الطِّفْلُ ___. [خَائِفٌ] = L'enfant a peur. > خَائِفٌ / خَائِفَةٌ / خَائِفَاتٌ
+Q ___ خَائِفِينَ. [nous] = Nous n'avons pas peur. > لَسْنَا / لَسْتُ / لَيْسَ
+Q هَلْ أَنْتِ ___؟ [سَعِيدٌ] = Tu es contente ? > سَعِيدَةٌ / سَعِيدٌ / سَعِيدًا
+## Un, deux, plusieurs
+L'arabe a une forme spéciale pour **deux** : on ajoute **-âni** (ou **-ayni** après un verbe ou une préposition).
+T| Un | Deux | Plusieurs
+T| يَوْمٌ | يَوْمَانِ | أَيَّامٌ
+T| وَلَدٌ | وَلَدَانِ | أَوْلَادٌ
+T| سَاعَةٌ | سَاعَتَانِ | سَاعَاتٌ
+T| مُعَلِّمٌ | مُعَلِّمَانِ | مُعَلِّمُونَ
+Beaucoup de mots en ة font leur pluriel en **-ât**. Les autres changent souvent de l'intérieur : il faut apprendre le pluriel avec le mot.
+! Le pluriel est donné entre crochets dans chaque liste de vocabulaire.
+E عِنْدِي *وَلَدَانِ*. = J'ai deux garçons.
+E هُنَاكَ سَبْعَةُ *أَيَّامٍ*. = Il y a sept jours.
+E ثَلَاثُ *سَاعَاتٍ* = trois heures
+Q عِنْدِي ___. [وَلَد, 2] = J'ai deux garçons. > وَلَدَانِ / أَوْلَادٌ / وَلَدٌ
+Q عِنْدِي ___. [بِنْت, 2] = J'ai deux filles. > بِنْتَانِ / بَنَاتٌ / بِنْتٌ
+Q سَبْعَةُ ___. [يَوْم] = sept jours > أَيَّامٍ / يَوْمٍ / يَوْمَانِ
+Q ثَلَاثُ ___. [سَاعَة] = trois heures > سَاعَاتٍ / سَاعَةٍ / سَاعَتَانِ
+Q عِنْدَهُ ___. [أَخ, plusieurs] = Il a des frères. > إِخْوَةٌ / أَخٌ / أَخَوَانِ
+Q هُمْ ___. [وَلَد, plusieurs] = Ce sont des garçons. > أَوْلَادٌ / وَلَدَانِ / وَلَدٌ
+Q خَمْسُ ___. [دَقِيقَة] = cinq minutes > دَقَائِقَ / دَقِيقَةٍ / دَقِيقَتَانِ
+Q ___ [يَوْم, 2] = deux jours > يَوْمَانِ / أَيَّامٌ / يَوْمٌ
+## Compter des choses
+De 3 à 10, le nom est au **pluriel** et le nombre fait l'inverse du genre : avec un nom masculin, le nombre garde son ة ; avec un nom féminin, il la perd.
+T| Masculin | ثَلَاثَةُ أَيَّامٍ | trois jours
+T| Féminin | ثَلَاثُ سَاعَاتٍ | trois heures
+T| Masculin | خَمْسَةُ أَوْلَادٍ | cinq garçons
+T| Féminin | خَمْسُ بَنَاتٍ | cinq filles
+Après 10, le nom revient au **singulier** et finit par -an : عِشْرُونَ يَوْمًا (vingt jours).
+Pour 21, 22… on dit l'unité d'abord : وَاحِدٌ وَعِشْرُونَ.
+! Les chiffres isolés se disent avec ة : وَاحِدٌ, اِثْنَانِ, ثَلَاثَةٌ, أَرْبَعَةٌ.
+E عِنْدِي *ثَلَاثَةُ* أَوْلَادٍ. = J'ai trois garçons.
+E عِنْدَهَا *أَرْبَعُ* بَنَاتٍ. = Elle a quatre filles.
+E عِشْرُونَ *يَوْمًا* = vingt jours
+Q ___ أَوْلَادٍ [5] = cinq garçons > خَمْسَةُ / خَمْسُ / خَمْسُونَ
+Q ___ بَنَاتٍ [5] = cinq filles > خَمْسُ / خَمْسَةُ / خَمْسُونَ
+Q ثَلَاثَةُ ___ [يَوْم] = trois jours > أَيَّامٍ / يَوْمًا / يَوْمَانِ
+Q عِشْرُونَ ___ [يَوْم] = vingt jours > يَوْمًا / أَيَّامٍ / يَوْمَانِ
+Q ___ وَعِشْرُونَ [25] = vingt-cinq > خَمْسَةٌ / خَمْسُونَ / خَمْسَ عَشْرَةَ
+Q ___ [40] = quarante > أَرْبَعُونَ / أَرْبَعَةٌ / أَرْبَعَةَ عَشَرَ
+Q أَرْبَعُ ___ [سَاعَة] = quatre heures > سَاعَاتٍ / سَاعَةً / سَاعَتَانِ
+Q ثَلَاثُونَ ___ [دَقِيقَة] = trente minutes > دَقِيقَةً / دَقَائِقَ / دَقِيقَتَانِ
+## Les jours : يَوْمَ الِاثْنَيْنِ
+On dit « jour de… » : **يَوْم** + le nom du jour. Pour dire « lundi, ce lundi-là », يَوْم prend **-a** : يَوْمَ الِاثْنَيْنِ.
+T| الْيَوْمُ يَوْمُ الْأَحَدِ | Aujourd'hui, c'est dimanche.
+T| أَعْمَلُ يَوْمَ الِاثْنَيْنِ | Je travaille lundi.
+T| كُلَّ يَوْمِ جُمُعَةٍ | tous les vendredis
+T| الْيَوْمَ، غَدًا، أَمْسِ | aujourd'hui, demain, hier
+! La semaine commence souvent le **dimanche** : les noms viennent des chiffres. الْأَحَد vient de « un », الِاثْنَيْن de « deux », الثُّلَاثَاء de « trois ».
+E الْيَوْمُ *يَوْمُ* الثُّلَاثَاءِ. = Aujourd'hui, c'est mardi.
+E أَعْمَلُ *يَوْمَ* السَّبْتِ. = Je travaille samedi.
+E *غَدًا* يَوْمُ الْأَحَدِ. = Demain, c'est dimanche.
+Q الْيَوْمُ يَوْمُ ___. = Aujourd'hui, c'est lundi. > الِاثْنَيْنِ / الْأَحَدِ / الثُّلَاثَاءِ
+Q ___ يَوْمُ الْجُمُعَةِ. = Demain, c'est vendredi. > غَدًا / أَمْسِ / الْآنَ
+Q أَعْمَلُ ___ الْخَمِيسِ. = Je travaille jeudi. > يَوْمَ / سَاعَةَ / شَهْرَ
+Q مَا هُوَ ___؟ = Quel jour sommes-nous ? > الْيَوْمُ / السَّاعَةُ / الشَّهْرُ
+Q كُلَّ ___ سَبْتٍ = tous les samedis > يَوْمِ / أَيَّامِ / الْيَوْمِ
+Q الْيَوْمُ يَوْمُ ___. = Aujourd'hui, c'est dimanche. > الْأَحَدِ / السَّبْتِ / الِاثْنَيْنِ
+Q عِنْدِي عَمَلٌ يَوْمَ ___. = J'ai du travail mercredi. > الْأَرْبِعَاءِ / الْخَمِيسِ / الثُّلَاثَاءِ
+Q ___ كَانَ يَوْمُ السَّبْتِ. = Hier, c'était samedi. > أَمْسِ / غَدًا / الْآنَ
+## Dire l'heure : السَّاعَةُ
+On dit « l'heure la troisième ». Sauf pour une heure, on utilise le nombre ordinal.
+T| السَّاعَةُ الْوَاحِدَةُ | 1 h 00
+T| السَّاعَةُ الثَّانِيَةُ | 2 h 00
+T| السَّاعَةُ الثَّالِثَةُ وَالرُّبْعُ | 3 h 15
+T| السَّاعَةُ الرَّابِعَةُ وَالنِّصْفُ | 4 h 30
+T| السَّاعَةُ السَّادِسَةُ إِلَّا رُبْعًا | 5 h 45
+T| السَّاعَةُ الْعَاشِرَةُ وَخَمْسُ دَقَائِقَ | 10 h 05
+Pour demander : **كَمِ السَّاعَةُ؟** À quelle heure : **فِي السَّاعَةِ** …
+! Les heures suivantes : الْخَامِسَةُ (5), السَّابِعَةُ (7), الثَّامِنَةُ (8), التَّاسِعَةُ (9).
+E كَمِ *السَّاعَةُ*؟ = Quelle heure est-il ?
+E السَّاعَةُ *الْخَامِسَةُ*. = Il est cinq heures.
+E السَّاعَةُ الثَّامِنَةُ *وَالنِّصْفُ*. = Il est huit heures et demie.
+Q ___ السَّاعَةُ؟ = Quelle heure est-il ? > كَمِ / مَتَى / مَا هِيَ أَيْنَ
+Q السَّاعَةُ ___. [3] = Il est trois heures. > الثَّالِثَةُ / ثَلَاثَةٌ / الثَّلَاثُونَ
+Q السَّاعَةُ ___. [1] = Il est une heure. > الْوَاحِدَةُ / وَاحِدٌ / الْأُولَى
+Q السَّاعَةُ الرَّابِعَةُ ___. [4:30] = Il est quatre heures et demie. > وَالنِّصْفُ / وَالرُّبْعُ / إِلَّا رُبْعًا
+Q السَّاعَةُ الثَّانِيَةُ ___. [2:15] = Il est deux heures et quart. > وَالرُّبْعُ / وَالنِّصْفُ / إِلَّا رُبْعًا
+Q السَّاعَةُ السَّابِعَةُ ___. [6:45] = Il est sept heures moins le quart. > إِلَّا رُبْعًا / وَالرُّبْعُ / وَالنِّصْفُ
+Q الْبِدَايَةُ ___ السَّاعَةِ التَّاسِعَةِ. = Le début est à neuf heures. > فِي / مِنْ أَيْنَ / عَلَى
+Q السَّاعَةُ ___. [10] = Il est dix heures. > الْعَاشِرَةُ / عَشَرَةٌ / الْعِشْرُونَ
+## Donner une date
+T| فِي شَهْرِ مَايُو | au mois de mai
+T| الْخَامِسُ مِنْ مَايُو | le 5 mai
+T| فِي الْعَاشِرِ مِنْ يُولْيُو | le 10 juillet (quand ?)
+T| فِي عَامِ أَلْفَيْنِ | en l'an 2000
+T| مَتَى؟ | quand ?
+Les ordinaux au masculin : الْأَوَّلُ (1er), الثَّانِي (2e), الثَّالِثُ (3e), الرَّابِعُ (4e), الْخَامِسُ (5e).
+! Les noms des mois changent selon les pays. En Égypte et dans le Golfe : يَنَايِر, فَبْرَايِر… Au Liban ou en Syrie : كَانُون, شُبَاط…
+E عِيدُ مِيلَادِي *فِي* شَهْرِ مَايُو. = Mon anniversaire est au mois de mai.
+E *مَتَى* عِيدُ مِيلَادِكَ؟ = Quand est ton anniversaire ?
+E الْيَوْمُ *الْأَوَّلُ* مِنْ يُونْيُو. = Aujourd'hui, c'est le 1er juin.
+Q ___ عِيدُ مِيلَادِكَ؟ = Quand est ton anniversaire ? > مَتَى / أَيْنَ / كَمْ
+Q عِيدُ مِيلَادِي ___ شَهْرِ مَارِس. = Mon anniversaire est au mois de mars. > فِي / مِنْ / عَلَى
+Q الْيَوْمُ ___ مِنْ مَايُو. [1] = Aujourd'hui, c'est le 1er mai. > الْأَوَّلُ / الْوَاحِدُ / الْوَاحِدَةُ
+Q الْيَوْمُ ___ مِنْ يُونْيُو. [3] = Aujourd'hui, c'est le 3 juin. > الثَّالِثُ / ثَلَاثَةٌ / الثَّالِثَةُ
+Q الْخَامِسُ ___ مَايُو = le 5 mai > مِنْ / فِي / إِلَى أَيْنَ
+Q فِي ___ أُغُسْطُس = au mois d'août > شَهْرِ / يَوْمِ / سَاعَةِ
+Q مَا هُوَ ___ الْيَوْمَ؟ = Quelle est la date d'aujourd'hui ? > التَّارِيخُ / السَّاعَةُ / الشَّهْرُ
+Q الْيَوْمُ ___ مِنْ أَبْرِيل. [2] = Aujourd'hui, c'est le 2 avril. > الثَّانِي / اِثْنَانِ / الثَّانِيَةُ
+## Il y a : هُنَاكَ et يُوجَدُ
+T| هُنَاكَ حَدِيقَةٌ | Il y a un jardin.
+T| يُوجَدُ بَابٌ | Il y a une porte.
+T| تُوجَدُ نَافِذَةٌ | Il y a une fenêtre. (féminin)
+T| لَيْسَ هُنَاكَ حَمَّامٌ | Il n'y a pas de salle de bains.
+T| لَا يُوجَدُ مَاءٌ | Il n'y a pas d'eau.
+**هُنَاكَ** ne change jamais. **يُوجَدُ** devient **تُوجَدُ** devant un féminin.
+! هُنَاكَ veut aussi dire « là-bas » : الْبَيْتُ هُنَاكَ (la maison est là-bas).
+E *هُنَاكَ* طَاوِلَةٌ فِي الْمَطْبَخِ. = Il y a une table dans la cuisine.
+E هَلْ *تُوجَدُ* حَدِيقَةٌ؟ = Y a-t-il un jardin ?
+E *لَا يُوجَدُ* كُرْسِيٌّ. = Il n'y a pas de chaise.
+Q ___ حَدِيقَةٌ. = Il y a un jardin. > هُنَاكَ / هُنَا / هُوَ
+Q ___ بَابٌ. [وُجِدَ] = Il y a une porte. > يُوجَدُ / تُوجَدُ / أَجِدُ
+Q ___ نَافِذَةٌ. [وُجِدَ] = Il y a une fenêtre. > تُوجَدُ / يُوجَدُ / نَجِدُ
+Q لَيْسَ ___ حَمَّامٌ. = Il n'y a pas de salle de bains. > هُنَاكَ / هَلْ / لَا
+Q ___ يُوجَدُ سَرِيرٌ. = Il n'y a pas de lit. > لَا / لَيْسَ / لَسْتُ
+Q ___ هُنَاكَ مِصْبَاحٌ؟ = Y a-t-il une lampe ? > هَلْ / لَا / مَنْ
+Q ___ هُنَاكَ مُشْكِلَةٌ. = Il n'y a pas de problème. > لَيْسَ / لَسْتُ / هَلْ
+Q الْبَيْتُ ___. = La maison est là-bas. > هُنَاكَ / يُوجَدُ / هَلْ
+## Dans, sur, sous : le mot finit par -i
+Après une préposition ou un mot de lieu, le nom finit par **-i** (ou **-in** sans article).
+T| فِي | dans | فِي الْمَطْبَخِ
+T| عَلَى | sur | عَلَى الطَّاوِلَةِ
+T| تَحْتَ | sous | تَحْتَ السَّرِيرِ
+T| أَمَامَ | devant | أَمَامَ الْبَابِ
+T| وَرَاءَ | derrière | وَرَاءَ الْبَيْتِ
+T| بِجَانِبِ | à côté de | بِجَانِبِ النَّافِذَةِ
+T| بَيْنَ | entre | بَيْنَ الْبَابِ وَالنَّافِذَةِ
+! Sujet : الْبَيْتُ. Après une préposition : فِي الْبَيْتِ. À l'oral de tous les jours, cette voyelle disparaît souvent.
+E الْقِطُّ *تَحْتَ* الطَّاوِلَةِ. = Le chat est sous la table.
+E الْكِتَابُ *عَلَى* الْكُرْسِيِّ. = Le livre est sur la chaise.
+E أُمِّي فِي *الْمَطْبَخِ*. = Ma mère est dans la cuisine.
+Q الْكِتَابُ ___ الطَّاوِلَةِ. = Le livre est sur la table. > عَلَى / تَحْتَ / فِي
+Q الْقِطُّ ___ السَّرِيرِ. = Le chat est sous le lit. > تَحْتَ / عَلَى / بَيْنَ
+Q أَنَا فِي ___. = Je suis dans la maison. > الْبَيْتِ / الْبَيْتُ / الْبَيْتَ
+Q السَّيَّارَةُ ___ الْبَيْتِ. = La voiture est devant la maison. > أَمَامَ / وَرَاءَ / تَحْتَ
+Q الْحَدِيقَةُ ___ الْبَيْتِ. = Le jardin est derrière la maison. > وَرَاءَ / أَمَامَ / عَلَى
+Q الْمِصْبَاحُ بِجَانِبِ ___. = La lampe est à côté du lit. > السَّرِيرِ / السَّرِيرُ / السَّرِيرَ
+Q الْكُرْسِيُّ ___ الْبَابِ وَالنَّافِذَةِ. = La chaise est entre la porte et la fenêtre. > بَيْنَ / تَحْتَ / عَلَى
+Q الْمِفْتَاحُ عَلَى ___. = La clé est sur la table. > الطَّاوِلَةِ / الطَّاوِلَةُ / الطَّاوِلَةَ
+## La clé de la maison : deux noms côte à côte
+Pour dire « le … de … », on met deux noms l'un après l'autre. Le premier ne prend **jamais الـ**, le deuxième finit par **-i**.
+T| مِفْتَاحُ الْبَيْتِ | la clé de la maison
+T| بَابُ الْحَدِيقَةِ | la porte du jardin
+T| غُرْفَةُ النَّوْمِ | la chambre (pièce du sommeil)
+T| بَيْتُ كَرِيم | la maison de Karim
+On ne traduit pas « de ». Le ة du premier mot se prononce alors **t** : ghourfa**t**ou.
+! « الْمِفْتَاحُ الْبَيْتِ » est faux : un seul article, sur le deuxième mot.
+E أَيْنَ *مِفْتَاحُ* الْبَيْتِ؟ = Où est la clé de la maison ?
+E هَذَا *بَيْتُ* كَرِيم. = C'est la maison de Karim.
+E *بَابُ* الْحَدِيقَةِ أَخْضَرُ. = La porte du jardin est verte.
+Q أَيْنَ ___ الْبَيْتِ؟ [مِفْتَاح] = Où est la clé de la maison ? > مِفْتَاحُ / الْمِفْتَاحُ / مِفْتَاحٌ
+Q هَذَا بَيْتُ ___. [أَب, je] = C'est la maison de mon père. > أَبِي / أَبُوكَ / الْأَبُ
+Q ___ الْحَدِيقَةِ جَمِيلٌ. [بَاب] = La porte du jardin est belle. > بَابُ / الْبَابُ / بَابٌ
+Q بَابُ ___ مَفْتُوحٌ. = La porte de la cuisine est ouverte. > الْمَطْبَخِ / الْمَطْبَخُ / مَطْبَخٌ
+Q ___ النَّوْمِ صَغِيرَةٌ. [غُرْفَة] = La chambre est petite. > غُرْفَةُ / الْغُرْفَةُ / غُرْفَةٌ
+Q هَذِهِ ___ سَارَة. [صُورَة] = C'est la photo de Sara. > صُورَةُ / الصُّورَةُ / صُورَةٌ
+Q لَوْنُ ___ أَبْيَضُ. = La couleur de la porte est blanche. > الْبَابِ / الْبَابُ / بَابٌ
+Q ___ كَرِيم جَدِيدٌ. [كِتَاب] = Le livre de Karim est neuf. > كِتَابُ / الْكِتَابُ / كِتَابٌ
+## Les couleurs : أَبْيَضُ, بَيْضَاءُ
+Les couleurs principales ont une forme spéciale au féminin.
+T| | Masculin | Féminin
+T| blanc | أَبْيَضُ | بَيْضَاءُ
+T| noir | أَسْوَدُ | سَوْدَاءُ
+T| rouge | أَحْمَرُ | حَمْرَاءُ
+T| bleu | أَزْرَقُ | زَرْقَاءُ
+T| vert | أَخْضَرُ | خَضْرَاءُ
+T| jaune | أَصْفَرُ | صَفْرَاءُ
+Les autres sont régulières : رَمَادِيٌّ, رَمَادِيَّةٌ (gris) ; بُنِّيٌّ, بُنِّيَّةٌ (marron).
+! Un groupe de choses compte comme un **féminin singulier** : الْأَبْوَابُ بَيْضَاءُ (les portes sont blanches).
+E الْبَابُ *أَبْيَضُ*. = La porte est blanche.
+E السَّيَّارَةُ *حَمْرَاءُ*. = La voiture est rouge.
+E عِنْدِي طَاوِلَةٌ *سَوْدَاءُ*. = J'ai une table noire.
+Q الْبَابُ ___. [bleu] = La porte est bleue. > أَزْرَقُ / زَرْقَاءُ / أَزْرَقَةٌ
+Q الطَّاوِلَةُ ___. [blanc] = La table est blanche. > بَيْضَاءُ / أَبْيَضُ / أَبْيَضَةٌ
+Q الْكُرْسِيُّ ___. [noir] = La chaise est noire. > أَسْوَدُ / سَوْدَاءُ / أَسْوَدَةٌ
+Q السَّيَّارَةُ ___. [rouge] = La voiture est rouge. > حَمْرَاءُ / أَحْمَرُ / أَحْمَرَةٌ
+Q الْبَيْتُ ___. [jaune] = La maison est jaune. > أَصْفَرُ / صَفْرَاءُ / أَصْفَرَةٌ
+Q عِنْدِي أَرِيكَةٌ ___. [vert] = J'ai un canapé vert. > خَضْرَاءُ / أَخْضَرُ / أَخْضَرَةٌ
+Q الْأَبْوَابُ ___. [blanc] = Les portes sont blanches. > بَيْضَاءُ / أَبْيَضُ / أَبْيَضُونَ
+Q الصُّورَةُ ___. [bleu] = La photo est bleue. > زَرْقَاءُ / أَزْرَقُ / أَزْرَقَةٌ
+## Ce, cette : هَذَا et هَذِهِ
+T| Près, masculin | هَذَا | هَذَا الْبَيْتُ
+T| Près, féminin | هَذِهِ | هَذِهِ الْغُرْفَةُ
+T| Loin, masculin | ذَلِكَ | ذَلِكَ الْبَيْتُ
+T| Loin, féminin | تِلْكَ | تِلْكَ الْغُرْفَةُ
+Avec ou sans article, le sens change :
+T| هَذَا بَيْتٌ | C'est une maison.
+T| هَذَا الْبَيْتُ جَدِيدٌ | Cette maison est neuve.
+! Un groupe de choses prend **هَذِهِ** : هَذِهِ الْكُتُبُ (ces livres).
+E *هَذَا* الْبَيْتُ جَدِيدٌ. = Cette maison est neuve.
+E *هَذِهِ* غُرْفَتِي. = C'est ma pièce.
+E *هَذِهِ* الْكُتُبُ لِي. = Ces livres sont à moi.
+Q ___ كِتَابٌ. [près] = C'est un livre. > هَذَا / هَذِهِ / تِلْكَ
+Q ___ شَقَّةٌ جَدِيدَةٌ. [près] = C'est un appartement neuf. > هَذِهِ / هَذَا / ذَلِكَ
+Q ___ الْكُرْسِيُّ قَدِيمٌ. [près] = Cette chaise est vieille. > هَذَا / هَذِهِ / تِلْكَ
+Q ___ الْحَدِيقَةُ هَادِئَةٌ. [près] = Ce jardin est tranquille. > هَذِهِ / هَذَا / ذَلِكَ
+Q ___ الْبَيْتُ هُنَاكَ جَمِيلٌ. [loin] = Cette maison là-bas est belle. > ذَلِكَ / تِلْكَ / هَذِهِ
+Q ___ الْكُتُبُ جَدِيدَةٌ. [près] = Ces livres sont neufs. > هَذِهِ / هَذَا / ذَلِكَ
+Q هَذَا ___ نَظِيفٌ. = Cette cuisine est propre. > الْمَطْبَخُ / مَطْبَخٌ / مَطْبَخِي الْ
+Q ___ السَّيَّارَةُ هُنَاكَ حَمْرَاءُ. [loin] = Cette voiture là-bas est rouge. > تِلْكَ / ذَلِكَ / هَذَا
+## Le présent en entier : ils mangent, vous buvez
+Au pluriel et au féminin « tu », le verbe change aussi à la **fin**.
+T| أَنَا | آكُلُ | أَشْرَبُ
+T| أَنْتَ | تَأْكُلُ | تَشْرَبُ
+T| أَنْتِ | تَأْكُلِينَ | تَشْرَبِينَ
+T| هُوَ | يَأْكُلُ | يَشْرَبُ
+T| هِيَ | تَأْكُلُ | تَشْرَبُ
+T| نَحْنُ | نَأْكُلُ | نَشْرَبُ
+T| أَنْتُمْ | تَأْكُلُونَ | تَشْرَبُونَ
+T| هُمْ | يَأْكُلُونَ | يَشْرَبُونَ
+! « Je mange » s'écrit **آكُلُ** : les deux hamzas se fondent en un â long.
+E أَنَا *آكُلُ* التُّفَّاحَةَ. = Je mange la pomme.
+E هُمْ *يَشْرَبُونَ* الْمَاءَ. = Ils boivent de l'eau.
+E مَاذَا *تَأْكُلِينَ*؟ = Que manges-tu ? (à une femme)
+Q أَنَا ___ الْخُبْزَ. [أَكَلَ] = Je mange du pain. > آكُلُ / يَأْكُلُ / نَأْكُلُ
+Q هُمْ ___ الْحَلِيبَ. [شَرِبَ] = Ils boivent du lait. > يَشْرَبُونَ / يَشْرَبُ / تَشْرَبُونَ
+Q أَنْتِ ___ السَّمَكَ. [أَكَلَ] = Tu manges du poisson. (à une femme) > تَأْكُلِينَ / تَأْكُلُ / تَأْكُلُونَ
+Q نَحْنُ ___ الْمَاءَ. [شَرِبَ] = Nous buvons de l'eau. > نَشْرَبُ / يَشْرَبُ / نَشْرَبُونَ
+Q هِيَ ___ الْأُرْزَ. [أَكَلَ] = Elle mange du riz. > تَأْكُلُ / يَأْكُلُ / تَأْكُلِينَ
+Q أَنْتُمْ ___ اللَّحْمَ. [أَكَلَ] = Vous mangez de la viande. > تَأْكُلُونَ / يَأْكُلُونَ / تَأْكُلُ
+Q هُوَ ___ الْمَاءَ. [شَرِبَ] = Il boit de l'eau. > يَشْرَبُ / تَشْرَبُ / يَشْرَبُونَ
+Q أَنَا ___ الْحَلِيبَ. [شَرِبَ] = Je bois du lait. > أَشْرَبُ / نَشْرَبُ / يَشْرَبُ
+## Le complément direct finit par -a
+Ce que l'on mange, achète ou voit prend la voyelle **-a** (ou **-an** sans article).
+T| Sujet | الْخُبْزُ لَذِيذٌ | Le pain est délicieux.
+T| Complément | آكُلُ الْخُبْزَ | Je mange le pain.
+T| Complément sans article | آكُلُ خُبْزًا | Je mange du pain.
+T| Mot en ة | آكُلُ تُفَّاحَةً | Je mange une pomme.
+Tu connais maintenant les trois fins : **-ou** sujet, **-a** complément, **-i** après une préposition.
+! Avec -an, on ajoute un **ا** à l'écrit : خُبْزًا. Mais pas après ة : تُفَّاحَةً.
+E أُرِيدُ *تُفَّاحَةً*. = Je veux une pomme.
+E هُوَ يَأْكُلُ *الْمَوْزَ*. = Il mange les bananes.
+E نَشْرَبُ *عَصِيرًا*. = Nous buvons du jus.
+Q آكُلُ ___. = Je mange la pomme. > التُّفَّاحَةَ / التُّفَّاحَةُ / التُّفَّاحَةِ
+Q يَشْرَبُ ___. = Il boit du jus. > عَصِيرًا / عَصِيرٌ / عَصِيرٍ
+Q ___ لَذِيذٌ. = Le pain est délicieux. > الْخُبْزُ / الْخُبْزَ / الْخُبْزِ
+Q نَأْكُلُ ___. = Nous mangeons du pain. > خُبْزًا / خُبْزٌ / خُبْزٍ
+Q أُرِيدُ ___. = Je veux une orange. > بُرْتُقَالَةً / بُرْتُقَالَةٌ / بُرْتُقَالَةٍ
+Q ___ بَارِدٌ. = L'eau est froide. > الْمَاءُ / الْمَاءَ / الْمَاءِ
+Q تَأْكُلُ سَارَة ___. = Sara mange le riz. > الْأُرْزَ / الْأُرْزُ / الْأُرْزِ
+Q هُمْ يَأْكُلُونَ ___. = Ils mangent le poisson. > السَّمَكَ / السَّمَكُ / السَّمَكِ
+## Dire ce qu'on aime : أُحِبُّ
+T| أُحِبُّ الشَّايَ | J'aime le thé.
+T| أُحِبُّ أَنْ أَطْبُخَ | J'aime cuisiner.
+T| أُفَضِّلُ الْقَهْوَةَ | Je préfère le café.
+T| أُفَضِّلُ الْقَهْوَةَ عَلَى الشَّايِ | Je préfère le café au thé.
+Pour aimer **faire** quelque chose : **أَنْ** + verbe au présent, qui finit alors par **-a**.
+! Après أَنْ, le verbe garde sa personne : أُحِبُّ أَنْ **أَ**طْبُخَ (j'aime que je cuisine).
+E *أُحِبُّ* الشُّوكُولَاتَةَ. = J'aime le chocolat.
+E هَلْ *تُحِبُّ* السَّمَكَ؟ = Tu aimes le poisson ?
+E أُحِبُّ *أَنْ* أَطْبُخَ. = J'aime cuisiner.
+Q أَنَا ___ الْقَهْوَةَ. [أَحَبَّ] = J'aime le café. > أُحِبُّ / يُحِبُّ / تُحِبُّ
+Q هُوَ ___ الشَّايَ. [أَحَبَّ] = Il aime le thé. > يُحِبُّ / أُحِبُّ / نُحِبُّ
+Q أُحِبُّ ___ أَطْبُخَ. = J'aime cuisiner. > أَنْ / لَا / هَلْ
+Q أُحِبُّ أَنْ ___. [طَبَخَ] = J'aime cuisiner. > أَطْبُخَ / يَطْبُخَ / طَبَخَ
+Q أُفَضِّلُ الْقَهْوَةَ ___ الشَّايِ. = Je préfère le café au thé. > عَلَى / مِنْ / فِي
+Q سَارَة ___ الْفَاكِهَةَ. [أَحَبَّ] = Sara aime les fruits. > تُحِبُّ / يُحِبُّ / أُحِبُّ
+Q نَحْنُ ___ السَّمَكَ. [فَضَّلَ] = Nous préférons le poisson. > نُفَضِّلُ / أُفَضِّلُ / يُفَضِّلُ
+Q هَلْ ___ السَّلَطَةَ؟ [أَحَبَّ, tu, homme] = Tu aimes la salade ? > تُحِبُّ / يُحِبُّ / تُحِبِّينَ
+## Dire non avec un verbe : لَا
+Devant un verbe au présent, on met **لَا**. Rien d'autre ne change.
+T| أَشْرَبُ الْقَهْوَةَ | Je bois du café.
+T| لَا أَشْرَبُ الْقَهْوَةَ | Je ne bois pas de café.
+T| لَا آكُلُ اللَّحْمَ أَبَدًا | Je ne mange jamais de viande.
+Rappel : sans verbe, c'est لَيْسَ. الْحَسَاءُ لَيْسَ سَاخِنًا (la soupe n'est pas chaude).
+! لَا seul veut aussi dire « non ». On entend donc souvent : « لَا، لَا أُرِيدُ. »
+E *لَا* آكُلُ اللَّحْمَ. = Je ne mange pas de viande.
+E هِيَ *لَا* تُحِبُّ الْحَلِيبَ. = Elle n'aime pas le lait.
+E الْقَهْوَةُ *لَيْسَتْ* سَاخِنَةً. = Le café n'est pas chaud.
+Q ___ أَشْرَبُ الْحَلِيبَ. = Je ne bois pas de lait. > لَا / لَيْسَ / لَسْتُ
+Q الْحَسَاءُ ___ سَاخِنًا. = La soupe n'est pas chaude. > لَيْسَ / لَا / لَسْتُ
+Q هُوَ ___ يُحِبُّ السَّمَكَ. = Il n'aime pas le poisson. > لَا / لَيْسَ / لَيْسَتْ
+Q الْقَهْوَةُ ___ حُلْوَةً. = Le café n'est pas sucré. > لَيْسَتْ / لَا / لَسْنَا
+Q نَحْنُ لَا ___ اللَّحْمَ. [أَكَلَ] = Nous ne mangeons pas de viande. > نَأْكُلُ / يَأْكُلُ / آكُلُ
+Q لَا آكُلُ السُّكَّرَ ___. = Je ne mange jamais de sucre. > أَبَدًا / كَثِيرًا / جِدًّا
+Q ___ أُرِيدُ السُّكَّرَ. = Je ne veux pas de sucre. > لَا / لَسْتُ / لَيْسَ
+Q هُمْ لَا ___ الْقَهْوَةَ. [شَرِبَ] = Ils ne boivent pas de café. > يَشْرَبُونَ / يَشْرَبُ / نَشْرَبُ
+## Beaucoup, un peu, très
+T| Verbe + كَثِيرًا | يَأْكُلُ كَثِيرًا | il mange beaucoup
+T| Verbe + قَلِيلًا | يَأْكُلُ قَلِيلًا | il mange peu
+T| الْكَثِيرُ مِنَ + nom | الْكَثِيرُ مِنَ السُّكَّرِ | beaucoup de sucre
+T| الْقَلِيلُ مِنَ + nom | الْقَلِيلُ مِنَ الْحَلِيبِ | un peu de lait
+T| Adjectif + جِدًّا | لَذِيذٌ جِدًّا | très bon
+! **جِدًّا** (très) se place **après** l'adjectif, à l'inverse du français.
+E الْحَسَاءُ لَذِيذٌ *جِدًّا*. = La soupe est très bonne.
+E أَشْرَبُ الْمَاءَ *كَثِيرًا*. = Je bois beaucoup d'eau.
+E أُرِيدُ الْقَلِيلَ *مِنَ* السُّكَّرِ. = Je veux un peu de sucre.
+Q الْكَعْكَةُ حُلْوَةٌ ___. = Le gâteau est très sucré. > جِدًّا / كَثِيرًا / مِنَ
+Q كَرِيم يَأْكُلُ ___. = Karim mange beaucoup. > كَثِيرًا / جِدًّا / الْكَثِيرُ مِنَ
+Q الْكَثِيرُ ___ السُّكَّرِ = beaucoup de sucre > مِنَ / فِي / عَلَى
+Q ___ مِنَ الْمِلْحِ = un peu de sel > الْقَلِيلُ / جِدًّا / قَلِيلًا جِدًّا فِي
+Q الْمَاءُ بَارِدٌ ___. = L'eau est très froide. > جِدًّا / كَثِيرًا / الْكَثِيرُ
+Q الْكَثِيرُ مِنَ ___ = beaucoup d'eau > الْمَاءِ / الْمَاءُ / الْمَاءَ
+Q أَنَا آكُلُ ___. [un peu] = Je mange peu. > قَلِيلًا / كَثِيرًا / جِدًّا
+Q الدَّجَاجُ ___ جِدًّا. = Le poulet est très bon. > لَذِيذٌ / لَذِيذَةٌ / اللَّذِيذُ
+## Commander : أُرِيدُ, أَوَدُّ
+T| أُرِيدُ قَهْوَةً | Je veux un café.
+T| أَوَدُّ قَهْوَةً، مِنْ فَضْلِكَ | Je voudrais un café, s'il vous plaît.
+T| أُرِيدُ أَنْ أَدْفَعَ | Je veux payer.
+T| الْحِسَابُ، مِنْ فَضْلِكَ | L'addition, s'il vous plaît.
+**Vouloir** : أُرِيدُ, تُرِيدُ, تُرِيدِينَ, يُرِيدُ, تُرِيدُ, نُرِيدُ, تُرِيدُونَ, يُرِيدُونَ.
+Devant un verbe, on ajoute **أَنْ** et le verbe finit par **-a**.
+! « S'il vous plaît » : **مِنْ فَضْلِكَ** à un homme, **مِنْ فَضْلِكِ** à une femme.
+E *أَوَدُّ* حَسَاءً، مِنْ فَضْلِكَ. = Je voudrais une soupe, s'il vous plaît.
+E مَاذَا *تُرِيدُ*؟ = Que veux-tu ?
+E نُرِيدُ *أَنْ* نَدْفَعَ. = Nous voulons payer.
+Q ___ قَهْوَةً، مِنْ فَضْلِكَ. = Je voudrais un café, s'il vous plaît. > أَوَدُّ / يُرِيدُ / هَلْ
+Q مَاذَا ___؟ [أَرَادَ, tu, homme] = Que veux-tu ? > تُرِيدُ / أُرِيدُ / يُرِيدُ
+Q أُرِيدُ ___ أَطْلُبَ. = Je veux commander. > أَنْ / لَا / مِنْ
+Q نُرِيدُ أَنْ ___. [دَفَعَ] = Nous voulons payer. > نَدْفَعَ / أَدْفَعَ / يَدْفَعَ
+Q هِيَ ___ سَلَطَةً. [أَرَادَ] = Elle veut une salade. > تُرِيدُ / يُرِيدُ / أُرِيدُ
+Q الْحِسَابُ، ___ فَضْلِكَ. = L'addition, s'il vous plaît. > مِنْ / فِي / عَلَى
+Q هُمْ ___ مَشْرُوبًا. [أَرَادَ] = Ils veulent une boisson. > يُرِيدُونَ / يُرِيدُ / نُرِيدُ
+Q أُرِيدُ أَنْ ___ طَاوِلَةً. [حَجَزَ] = Je veux réserver une table. > أَحْجِزَ / يَحْجِزَ / نَحْجِزَ
+## Pouvoir et devoir : أَسْتَطِيعُ, يَجِبُ
+Les deux sont suivis de **أَنْ** + verbe en **-a**.
+T| أَسْتَطِيعُ أَنْ أَدْفَعَ | Je peux payer.
+T| هَلْ تَسْتَطِيعُ أَنْ تَنْتَظِرَ؟ | Peux-tu attendre ?
+T| يَجِبُ أَنْ أَذْهَبَ | Je dois partir.
+T| يَجِبُ أَنْ نَنْتَظِرَ | Nous devons attendre.
+**يَجِبُ** ne change jamais : c'est le verbe d'après qui dit qui doit agir.
+! Avec أَنْ, les formes en -ouna perdent leur n : يَدْفَعُونَ devient أَنْ يَدْفَعُوا.
+E *أَسْتَطِيعُ* أَنْ أَنْتَظِرَ. = Je peux attendre.
+E *يَجِبُ* أَنْ أَدْفَعَ الْآنَ. = Je dois payer maintenant.
+E هَلْ يَسْتَطِيعُ أَنْ *يَخْتَارَ*؟ = Il peut choisir ?
+Q ___ أَنْ أَدْفَعَ بِالْبِطَاقَةِ. [اِسْتَطَاعَ] = Je peux payer par carte. > أَسْتَطِيعُ / يَسْتَطِيعُ / نَسْتَطِيعُ
+Q ___ أَنْ نَنْتَظِرَ. = Nous devons attendre. > يَجِبُ / نَجِبُ / أَجِبُ
+Q هَلْ تَسْتَطِيعُ ___ تَنْتَظِرَ؟ = Tu peux attendre ? > أَنْ / لَا / مَا
+Q يَجِبُ أَنْ ___. [دَفَعَ, je] = Je dois payer. > أَدْفَعَ / يَدْفَعَ / نَدْفَعَ
+Q هُوَ ___ أَنْ يَخْتَارَ. [اِسْتَطَاعَ] = Il peut choisir. > يَسْتَطِيعُ / تَسْتَطِيعُ / أَسْتَطِيعُ
+Q يَجِبُ أَنْ ___ طَاوِلَةً. [حَجَزَ, nous] = Nous devons réserver une table. > نَحْجِزَ / أَحْجِزَ / تَحْجِزَ
+Q لَا أَسْتَطِيعُ أَنْ ___ هَذَا. [أَكَلَ] = Je ne peux pas manger ça. > آكُلَ / يَأْكُلَ / نَأْكُلَ
+Q ___ أَنْ تَأْكُلَ. = Tu dois manger. > يَجِبُ / تَجِبُ / يَجِبُونَ
+## Poser une question : هَلْ, مَاذَا, أَيُّ
+T| هَلْ | est-ce que | هَلِ الْمَكَانُ حُرٌّ؟
+T| مَاذَا | que (+ verbe) | مَاذَا تَطْلُبُ؟
+T| مَا | qu'est-ce que (+ nom) | مَا هَذَا الطَّبَقُ؟
+T| أَيُّ | quel | أَيُّ طَبَقٍ تُرِيدُ؟
+T| مَنْ | qui | مَنِ النَّادِلُ؟
+Avec هَلْ, la phrase ne change pas d'ordre. On répond نَعَمْ ou لَا.
+! **مَا** devant un nom, **مَاذَا** devant un verbe.
+E *مَاذَا* تَطْلُبُ؟ = Que commandes-tu ?
+E *هَلِ* الْمَطْعَمُ مَفْتُوحٌ؟ = Le restaurant est-il ouvert ?
+E *مَا* هَذَا؟ = Qu'est-ce que c'est ?
+Q ___ تَشْرَبُ؟ = Que bois-tu ? > مَاذَا / مَا / مَنْ
+Q ___ هَذَا الطَّبَقُ؟ = Quel est ce plat ? > مَا / مَاذَا / هَلْ
+Q ___ عِنْدَكُمْ حَسَاءٌ؟ = Avez-vous de la soupe ? > هَلْ / مَا / مَاذَا
+Q ___ يَدْفَعُ الْحِسَابَ؟ = Qui paie l'addition ? > مَنْ / مَاذَا / مَا
+Q ___ مَشْرُوبٍ تُرِيدُ؟ = Quelle boisson veux-tu ? > أَيَّ / مَاذَا / هَلْ
+Q ___ تُرِيدُونَ؟ = Que voulez-vous ? > مَاذَا / مَا / مَنْ
+Q ___ الطَّعَامُ حَارٌّ؟ = Est-ce que la nourriture est épicée ? > هَلِ / مَاذَا / مَنْ
+Q ___ اسْمُ هَذَا الْمَطْعَمِ؟ = Quel est le nom de ce restaurant ? > مَا / مَاذَا / هَلْ
+## Avec moi, pour toi : مَعِي, لَكَ
+Les prépositions prennent les mêmes terminaisons que les noms.
+T| | مَعَ (avec) | لِـ (pour, à) | مِنْ (de)
+T| moi | مَعِي | لِي | مِنِّي
+T| toi (homme) | مَعَكَ | لَكَ | مِنْكَ
+T| toi (femme) | مَعَكِ | لَكِ | مِنْكِ
+T| lui | مَعَهُ | لَهُ | مِنْهُ
+T| elle | مَعَهَا | لَهَا | مِنْهَا
+T| nous | مَعَنَا | لَنَا | مِنَّا
+T| eux | مَعَهُمْ | لَهُمْ | مِنْهُمْ
+**لِي** veut aussi dire « à moi » : هَذَا لِي (c'est à moi).
+! **لِـ** se colle au mot suivant, et avec الـ il donne **لِلْـ** : لِلزَّبُونِ (pour le client).
+E هَلْ تَأْكُلُ *مَعِي*؟ = Tu manges avec moi ?
+E هَذَا الطَّبَقُ *لَكَ*. = Ce plat est pour toi.
+E الشَّايُ *لَهُمْ*. = Le thé est pour eux.
+Q الْقَهْوَةُ ___. [لِـ, je] = Le café est pour moi. > لِي / لَكَ / لَهُ
+Q كَرِيم ___. [مَعَ, nous] = Karim est avec nous. > مَعَنَا / مَعَهُمْ / مَعِي
+Q الْحَلْوَى ___. [لِـ, elle] = Le dessert est pour elle. > لَهَا / لَهُ / لِي
+Q أَنَا آكُلُ ___. [مَعَ, lui] = Je mange avec lui. > مَعَهُ / مَعَهَا / مَعِي
+Q هَذَا ___، يَا لِينَا. [لِـ] = C'est pour toi, Lina. > لَكِ / لَكَ / لَهَا
+Q الطَّبَقُ ___. = Le plat est pour le client. > لِلزَّبُونِ / لِالزَّبُونُ / الزَّبُونُ لِـ
+Q هَلْ تَأْتِي ___؟ [مَعَ, je] = Tu viens avec moi ? > مَعِي / لِي / مِنِّي
+Q الْمَشْرُوبَاتُ ___. [لِـ, eux] = Les boissons sont pour eux. > لَهُمْ / لَنَا / لَهُ
+## Quelque chose, rien, personne
+T| شَيْءٌ | une chose, quelque chose
+T| أُرِيدُ شَيْئًا | Je veux quelque chose.
+T| لَا أُرِيدُ شَيْئًا | Je ne veux rien.
+T| أَحَدٌ | quelqu'un, personne (dans une négation)
+T| لَا أَحَدَ هُنَا | Il n'y a personne ici.
+T| كُلُّ شَيْءٍ | tout
+**أَيْضًا** (aussi) se met à la fin : أُرِيدُ شَايًا أَيْضًا. « Moi aussi » : وَأَنَا أَيْضًا.
+! Le même mot شَيْئًا veut dire « quelque chose » ou « rien » : c'est **لَا** qui fait la différence.
+E لَا أُرِيدُ *شَيْئًا*. = Je ne veux rien.
+E *لَا أَحَدَ* فِي الْمَطْعَمِ. = Il n'y a personne au restaurant.
+E أُرِيدُ حَلْوَى *أَيْضًا*. = Je veux aussi un dessert.
+Q ___ أُرِيدُ شَيْئًا. = Je ne veux rien. > لَا / لَيْسَ / نَعَمْ
+Q هَلْ تُرِيدُ ___؟ = Tu veux quelque chose ? > شَيْئًا / أَحَدًا / أَيْضًا
+Q لَا ___ هُنَا. = Il n'y a personne ici. > أَحَدَ / شَيْئًا / كُلَّ
+Q أُرِيدُ قَهْوَةً ___. = Je veux aussi un café. > أَيْضًا / شَيْئًا / أَحَدٌ
+Q ___ شَيْءٍ لَذِيذٌ. = Tout est délicieux. > كُلُّ / أَيُّ / لَا
+Q لَا آكُلُ ___ الْآنَ. = Je ne mange rien maintenant. > شَيْئًا / أَحَدًا / أَيْضًا
+Q أَنَا جَائِعٌ. ___! = J'ai faim. Moi aussi ! > وَأَنَا أَيْضًا / وَأَنَا لَا / وَلَا أَحَدَ
+Q هَلْ هُنَاكَ ___ فِي الْمَطْبَخِ؟ [personne] = Il y a quelqu'un dans la cuisine ? > أَحَدٌ / شَيْءٌ / كُلٌّ
+## Demander un prix : بِكَمْ
+T| بِكَمْ هَذَا؟ | Combien coûte ceci ?
+T| كَمْ سِعْرُ الْقَمِيصِ؟ | Quel est le prix de la chemise ?
+T| بِعَشَرَةِ يُورُوهَاتٍ | à dix euros
+T| كَمْ قَمِيصًا تُرِيدُ؟ | Combien de chemises veux-tu ?
+**كَمْ** : combien. **بِكَمْ** : à combien, pour un prix.
+! Après كَمْ, le nom est au **singulier** et finit par -an : كَمْ **كِتَابًا**؟ (combien de livres ?).
+E *بِكَمْ* هَذَا الْقَمِيصُ؟ = Combien coûte cette chemise ?
+E كَمْ *حَقِيبَةً* عِنْدَكَ؟ = Combien de sacs as-tu ?
+E هَذَا *بِخَمْسَةِ* يُورُوهَاتٍ. = C'est à cinq euros.
+Q ___ هَذَا؟ = Combien ça coûte ? > بِكَمْ / مَاذَا / مَنْ
+Q كَمْ ___ الْفُسْتَانِ؟ = Quel est le prix de la robe ? > سِعْرُ / السِّعْرُ / سِعْرٌ
+Q كَمْ ___ تُرِيدُ؟ [قَمِيص] = Combien de chemises veux-tu ? > قَمِيصًا / قُمْصَانٌ / الْقَمِيصُ
+Q هَذَا ___ عَشَرَةِ يُورُوهَاتٍ. = C'est à dix euros. > بِـ / فِي / عَلَى
+Q ___ مَحَلًّا هُنَا؟ = Combien de magasins y a-t-il ici ? > كَمْ / بِكَمْ / مَا
+Q هَذَا الْمِعْطَفُ ___ جِدًّا. = Ce manteau est très cher. > غَالٍ / غَالِيَةٌ / الْغَالِي
+Q كَمْ ___ عِنْدَكَ؟ [كِتَاب] = Combien de livres as-tu ? > كِتَابًا / كُتُبٌ / الْكِتَابُ
+Q ___ هَذِهِ التَّنُّورَةُ؟ = Combien coûte cette jupe ? > بِكَمْ / كَمْ / مَاذَا
+## Plus grand que : أَكْبَرُ مِنْ
+Pour comparer, l'adjectif prend toujours le même modèle : **أَ + ـْ + َ** … **مِنْ**.
+T| كَبِيرٌ | أَكْبَرُ مِنْ | plus grand que
+T| صَغِيرٌ | أَصْغَرُ مِنْ | plus petit que
+T| جَمِيلٌ | أَجْمَلُ مِنْ | plus beau que
+T| رَخِيصٌ | أَرْخَصُ مِنْ | moins cher que
+T| غَالٍ | أَغْلَى مِنْ | plus cher que
+T| كَثِيرٌ, قَلِيلٌ | أَكْثَرُ, أَقَلُّ | plus, moins
+T| جَيِّدٌ | أَفْضَلُ مِنْ | meilleur que
+Il ne change **pas** au féminin : هِيَ أَكْبَرُ مِنِّي (elle est plus grande que moi).
+! On ne met pas l'article à cette forme quand on compare.
+E هَذَا الْفُسْتَانُ *أَجْمَلُ* مِنْ ذَلِكَ. = Cette robe est plus belle que celle-là.
+E السُّوقُ *أَرْخَصُ* مِنَ الْمَحَلِّ. = Le marché est moins cher que le magasin.
+E أُخْتِي أَكْبَرُ *مِنِّي*. = Ma sœur est plus grande que moi.
+Q هَذَا الْحِذَاءُ ___ مِنْ ذَلِكَ. [غَالٍ] = Ces chaussures sont plus chères que celles-là. > أَغْلَى / غَالٍ / غَالِيَةٌ
+Q كَرِيم ___ مِنْ آدَم. [كَبِيرٌ] = Karim est plus grand qu'Adam. > أَكْبَرُ / كَبِيرٌ / كَبِيرَةٌ
+Q الْقَمِيصُ أَرْخَصُ ___ الْمِعْطَفِ. = La chemise est moins chère que le manteau. > مِنَ / فِي / عَلَى
+Q سَارَة ___ مِنْ لِينَا. [صَغِيرٌ] = Sara est plus petite que Lina. > أَصْغَرُ / صَغِيرَةٌ / أَصْغَرَةُ
+Q هَذِهِ الْحَقِيبَةُ ___ مِنْ تِلْكَ. [جَمِيلٌ] = Ce sac est plus beau que celui-là. > أَجْمَلُ / جَمِيلَةٌ / الْأَجْمَلُ
+Q أَخِي أَكْبَرُ ___. [je] = Mon frère est plus grand que moi. > مِنِّي / مَعِي / لِي
+Q هَذَا الْمَحَلُّ ___ مِنْ ذَلِكَ. [mieux] = Ce magasin est meilleur que celui-là. > أَفْضَلُ / جَيِّدٌ / أَكْثَرُ
+Q أُرِيدُ ___ مِنْ هَذَا. [plus] = J'en veux plus que ça. > أَكْثَرَ / كَثِيرًا / أَقَلَّ
+## Je le veux : les pronoms compléments
+« Me, te, le, la, les » se collent à la **fin** du verbe.
+T| ـنِي | me | يَفْهَمُنِي
+T| ـكَ, ـكِ | te | أَفْهَمُكَ
+T| ـهُ | le | أُرِيدُهُ
+T| ـهَا | la, les (choses) | أُرِيدُهَا
+T| ـنَا | nous | يَفْهَمُنَا
+T| ـهُمْ | les (personnes) | أَعْرِفُهُمْ
+Un groupe de choses compte comme un féminin : « les livres, je **les** veux » : أُرِيدُ**هَا**.
+! « Moi » après un verbe, c'est **-nî** : يُحِبُّنِي (il m'aime). Après un nom, c'est -î : كِتَابِي.
+E الْقَمِيصُ جَمِيلٌ. *أُرِيدُهُ*. = La chemise est belle. Je la veux.
+E التَّنُّورَةُ جَمِيلَةٌ. *أُرِيدُهَا*. = La jupe est belle. Je la veux.
+E هَلْ *تَفْهَمُنِي*؟ = Tu me comprends ?
+Q الْمِعْطَفُ جَمِيلٌ. ___. [أُرِيدُ] = Le manteau est beau. Je le veux. > أُرِيدُهُ / أُرِيدُهَا / أُرِيدُنِي
+Q الْحَقِيبَةُ جَمِيلَةٌ. ___. [أُرِيدُ] = Le sac est beau. Je le veux. > أُرِيدُهَا / أُرِيدُهُ / أُرِيدُهُمْ
+Q هُوَ ___. [يَفْهَمُ, je] = Il me comprend. > يَفْهَمُنِي / يَفْهَمُهُ / يَفْهَمِي
+Q أَنَا ___، يَا كَرِيم. [أَفْهَمُ] = Je te comprends, Karim. > أَفْهَمُكَ / أَفْهَمُكِ / أَفْهَمُهُ
+Q سَارَة هُنَا. هَلْ ___؟ [تَعْرِفُ] = Sara est ici. Tu la connais ? > تَعْرِفُهَا / تَعْرِفُهُ / تَعْرِفُنِي
+Q الْكُتُبُ جَدِيدَةٌ. ___. [أَشْتَرِي] = Les livres sont neufs. Je les achète. > أَشْتَرِيهَا / أَشْتَرِيهِ / أَشْتَرِيهِمْ
+Q أُمِّي ___. [تُحِبُّ, nous] = Ma mère nous aime. > تُحِبُّنَا / تُحِبُّهُمْ / تُحِبُّنِي
+Q أَصْدِقَائِي هُنَا. أَنَا ___. [أُحِبُّ] = Mes amis sont ici. Je les aime. > أُحِبُّهُمْ / أُحِبُّهَا / أُحِبُّهُ
+## Dire où, quand, comment, pourquoi
+T| أَيْنَ | où | أَيْنَ السُّوقُ؟
+T| مَتَى | quand | مَتَى يَفْتَحُ الْمَحَلُّ؟
+T| كَيْفَ | comment | كَيْفَ أَدْفَعُ؟
+T| لِمَاذَا | pourquoi | لِمَاذَا هَذَا غَالٍ؟
+T| أَيُّ | quel, quelle | أَيُّ مَقَاسٍ تُرِيدُ؟
+T| لِمَنْ | à qui | لِمَنْ هَذِهِ الْحَقِيبَةُ؟
+Le mot interrogatif est toujours en premier.
+! On répond à **لِمَاذَا** par **لِأَنَّ** (parce que).
+E *أَيْنَ* الْمَخْبَزُ؟ = Où est la boulangerie ?
+E *مَتَى* يَفْتَحُ السُّوقُ؟ = Quand ouvre le marché ?
+E *لِمَنْ* هَذَا الْقَمِيصُ؟ = À qui est cette chemise ?
+Q ___ الْبَائِعُ؟ = Où est le vendeur ? > أَيْنَ / مَتَى / كَيْفَ
+Q ___ يَفْتَحُ الْمَحَلُّ؟ = Quand ouvre le magasin ? > مَتَى / أَيْنَ / لِمَنْ
+Q ___ أَدْفَعُ؟ = Comment est-ce que je paie ? > كَيْفَ / مَتَى / مَنْ
+Q ___ هَذَا الْمَحَلُّ مُغْلَقٌ؟ = Pourquoi ce magasin est-il fermé ? > لِمَاذَا / مَاذَا / لِمَنْ
+Q ___ هَذِهِ الْحَقِيبَةُ؟ = À qui est ce sac ? > لِمَنْ / مَنْ / لِمَاذَا
+Q ___ مَقَاسٍ تُرِيدُ؟ = Quelle taille veux-tu ? > أَيَّ / مَا / كَيْفَ
+Q ___ أَجِدُ الْخُبْزَ؟ = Où est-ce que je trouve le pain ? > أَيْنَ / كَمْ / مَاذَا
+Q ___ تَشْتَرِي هَذَا؟ = Pourquoi achètes-tu ça ? > لِمَاذَا / أَيْنَ / كَمْ
+## Les quantités : كِيلُو مِنَ التُّفَّاحِ
+Deux façons de dire « un kilo de… ».
+T| Avec مِنَ | كِيلُو مِنَ التُّفَّاحِ | un kilo de pommes
+T| Deux noms côte à côte | زُجَاجَةُ مَاءٍ | une bouteille d'eau
+T| | عُلْبَةُ شَايٍ | un paquet de thé
+T| La moitié | نِصْفُ كِيلُو | un demi-kilo
+T| Deux | زُجَاجَتَانِ | deux bouteilles
+Pour dire ce dont tu as besoin : **أَحْتَاجُ إِلَى** + nom en -i.
+! Deux bouteilles se dit d'un seul mot, زُجَاجَتَانِ : pas besoin de « deux ».
+E أُرِيدُ كِيلُو *مِنَ* الطَّمَاطِمِ. = Je veux un kilo de tomates.
+E أَحْتَاجُ *إِلَى* حَقِيبَةٍ. = J'ai besoin d'un sac.
+E *نِصْفُ* كِيلُو مِنَ الْجُبْنِ. = Un demi-kilo de fromage.
+Q كِيلُو ___ التُّفَّاحِ = un kilo de pommes > مِنَ / فِي / إِلَى
+Q ___ مَاءٍ [زُجَاجَة] = une bouteille d'eau > زُجَاجَةُ / الزُّجَاجَةُ / زُجَاجَةٌ
+Q ___ كِيلُو مِنَ الْجُبْنِ [1/2] = un demi-kilo de fromage > نِصْفُ / رُبْعُ / اِثْنَانِ
+Q أَحْتَاجُ ___ الْمَالِ. = J'ai besoin d'argent. > إِلَى / مِنَ / عَلَى
+Q كِيلُو مِنَ ___ = un kilo de viande > اللَّحْمِ / اللَّحْمُ / اللَّحْمَ
+Q ___ مِنَ الْكَعْكِ [قِطْعَة] = un morceau de gâteau > قِطْعَةٌ / الْقِطْعَةِ / قِطَعًا
+Q نَحْنُ ___ إِلَى خُبْزٍ. [اِحْتَاجَ] = Nous avons besoin de pain. > نَحْتَاجُ / أَحْتَاجُ / يَحْتَاجُ
+Q زُجَاجَةُ ___ = une bouteille de lait > حَلِيبٍ / حَلِيبٌ / حَلِيبًا
+## Aller à : أَذْهَبُ إِلَى
+T| أَذْهَبُ إِلَى الْمَدْرَسَةِ | Je vais à l'école.
+T| تَذْهَبُ إِلَى الْبَنْكِ | Tu vas à la banque.
+T| يَذْهَبُونَ إِلَى الْمَتْحَفِ | Ils vont au musée.
+T| أَرْجِعُ مِنَ الْعَمَلِ | Je reviens du travail.
+**إِلَى** : vers, à (on y va). **فِي** : à, dans (on y est). **مِنْ** : de (on en vient).
+Le verbe peut venir avant le sujet, c'est même très courant : يَذْهَبُ كَرِيم إِلَى الْبَيْتِ.
+! Quand le verbe est avant un sujet pluriel, il reste au **singulier** : يَذْهَبُ الْأَوْلَادُ (les garçons vont).
+E *أَذْهَبُ* إِلَى الْمَحَطَّةِ. = Je vais à la gare.
+E هَلْ تَذْهَبِينَ *إِلَى* الْمَتْحَفِ؟ = Tu vas au musée ? (à une femme)
+E *يَذْهَبُ* الْأَوْلَادُ إِلَى الْمَدْرَسَةِ. = Les garçons vont à l'école.
+Q أَنَا ___ إِلَى الْبَنْكِ. [ذَهَبَ] = Je vais à la banque. > أَذْهَبُ / يَذْهَبُ / نَذْهَبُ
+Q نَذْهَبُ ___ الْمُتَنَزَّهِ. = Nous allons au parc. > إِلَى / مِنَ / فِي أَيْنَ
+Q هُمْ ___ إِلَى الْفُنْدُقِ. [ذَهَبَ] = Ils vont à l'hôtel. > يَذْهَبُونَ / يَذْهَبُ / نَذْهَبُ
+Q نَحْنُ الْآنَ ___ الْمَتْحَفِ. = Nous sommes maintenant au musée. > فِي / إِلَى / مِنْ إِلَى
+Q ___ الْأَوْلَادُ إِلَى الْمَدْرَسَةِ. [ذَهَبَ] = Les garçons vont à l'école. > يَذْهَبُ / يَذْهَبُونَ / تَذْهَبُونَ
+Q أَذْهَبُ إِلَى ___. = Je vais à l'hôpital. > الْمُسْتَشْفَى / مُسْتَشْفًى الْ / هُوَ مُسْتَشْفَى
+Q أَيْنَ ___، يَا سَارَة؟ [ذَهَبَ] = Où vas-tu, Sara ? > تَذْهَبِينَ / تَذْهَبُ / يَذْهَبُ
+Q هِيَ ___ إِلَى الْبَرِيدِ. [ذَهَبَ] = Elle va à la poste. > تَذْهَبُ / يَذْهَبُ / تَذْهَبِينَ
+## Donner un ordre : اِذْهَبْ
+On part du présent, on enlève le **ta-** et la voyelle finale. Si le mot commence par deux consonnes, on ajoute une petite voyelle devant.
+T| Verbe | À un homme | À une femme | À plusieurs
+T| aller | اِذْهَبْ | اِذْهَبِي | اِذْهَبُوا
+T| tourner | اِنْعَطِفْ | اِنْعَطِفِي | اِنْعَطِفُوا
+T| traverser | اُعْبُرْ | اُعْبُرِي | اُعْبُرُوا
+T| prendre | خُذْ | خُذِي | خُذُوا
+T| s'arrêter | قِفْ | قِفِي | قِفُوا
+! Avec quelqu'un qu'on ne connaît pas, ajoute **مِنْ فَضْلِكَ**.
+E *اِذْهَبْ* إِلَى الْأَمَامِ. = Va tout droit.
+E *اِنْعَطِفِي* عَلَى الْيَمِينِ. = Tourne à droite. (à une femme)
+E *خُذِ* الْحَافِلَةَ. = Prends le bus.
+Q ___ إِلَى الْأَمَامِ، يَا آدَم. [ذَهَبَ] = Va tout droit, Adam. > اِذْهَبْ / اِذْهَبِي / تَذْهَبُ
+Q ___ الشَّارِعَ، يَا سَارَة. [عَبَرَ] = Traverse la rue, Sara. > اُعْبُرِي / اُعْبُرْ / تَعْبُرِينَ
+Q ___ عَلَى الْيَسَارِ، يَا كَرِيم. [اِنْعَطَفَ] = Tourne à gauche, Karim. > اِنْعَطِفْ / اِنْعَطِفِي / يَنْعَطِفُ
+Q ___ الْخَرِيطَةَ، يَا لِينَا. [أَخَذَ] = Prends le plan, Lina. > خُذِي / خُذْ / تَأْخُذِينَ
+Q ___ إِلَى الْبَيْتِ، يَا أَوْلَادُ. [ذَهَبَ] = Allez à la maison, les enfants. > اِذْهَبُوا / اِذْهَبْ / يَذْهَبُونَ
+Q اِنْعَطِفْ ___ الْيَمِينِ. = Tourne à droite. > عَلَى / مِنَ / فِي
+Q ___ هُنَا، يَا آدَم! [وَقَفَ] = Arrête-toi ici, Adam ! > قِفْ / قِفِي / تَقِفُ
+Q ___ الْحَافِلَةَ، يَا آدَم. [أَخَذَ] = Prends le bus, Adam. > خُذِ / خُذِي / تَأْخُذُ
+## En bus, en train : بِـ
+Le moyen de transport se dit avec **بِـ** collé au mot.
+T| بِالْحَافِلَةِ | en bus
+T| بِالْقِطَارِ | en train
+T| بِالسَّيَّارَةِ | en voiture
+T| بِالطَّائِرَةِ | en avion
+T| سَيْرًا عَلَى الْأَقْدَامِ | à pied
+Autres verbes utiles : يَصِلُ (il arrive), يُغَادِرُ (il part), يَسْتَغْرِقُ (ça dure).
+! **بِـ** + **الـ** s'écrit **بِالْـ**, et le mot finit par -i.
+E أَذْهَبُ إِلَى الْعَمَلِ *بِالْحَافِلَةِ*. = Je vais au travail en bus.
+E نَذْهَبُ *سَيْرًا* عَلَى الْأَقْدَامِ. = Nous y allons à pied.
+E *يَصِلُ* الْقِطَارُ فِي السَّاعَةِ التَّاسِعَةِ. = Le train arrive à neuf heures.
+Q أَذْهَبُ ___. [قِطَار] = J'y vais en train. > بِالْقِطَارِ / فِي الْقِطَارُ / الْقِطَارِ
+Q تَذْهَبُ سَارَة ___. [سَيَّارَة] = Sara y va en voiture. > بِالسَّيَّارَةِ / السَّيَّارَةُ / مِنَ السَّيَّارَةِ
+Q نَذْهَبُ سَيْرًا عَلَى ___. = Nous y allons à pied. > الْأَقْدَامِ / الْأَقْدَامُ / الْيَمِينِ
+Q ___ الْقِطَارُ الْآنَ. [وَصَلَ] = Le train arrive maintenant. > يَصِلُ / تَصِلُ / أَصِلُ
+Q ___ الطَّائِرَةُ غَدًا. [غَادَرَ] = L'avion part demain. > تُغَادِرُ / يُغَادِرُ / أُغَادِرُ
+Q أَذْهَبُ إِلَى الْمَدْرَسَةِ ___. [دَرَّاجَة] = Je vais à l'école à vélo. > بِالدَّرَّاجَةِ / فِي الدَّرَّاجَةُ / الدَّرَّاجَةَ
+Q مَتَى ___ الْحَافِلَةُ؟ [وَصَلَ] = Quand arrive le bus ? > تَصِلُ / يَصِلُ / يَصِلُونَ
+Q نُسَافِرُ ___. [طَائِرَة] = Nous voyageons en avion. > بِالطَّائِرَةِ / عَلَى الطَّائِرَةُ / الطَّائِرَةُ
+## Premier, deuxième, dernier
+L'ordinal suit le nom et s'accorde comme un adjectif.
+T| | Masculin | Féminin
+T| 1er | الْأَوَّلُ | الْأُولَى
+T| 2e | الثَّانِي | الثَّانِيَةُ
+T| 3e | الثَّالِثُ | الثَّالِثَةُ
+T| 4e | الرَّابِعُ | الرَّابِعَةُ
+T| 5e | الْخَامِسُ | الْخَامِسَةُ
+T| prochain | الْقَادِمُ | الْقَادِمَةُ
+T| dernier | الْأَخِيرُ | الْأَخِيرَةُ
+Exemples : الشَّارِعُ **الثَّانِي** (la deuxième rue), الْمَحَطَّةُ **الْقَادِمَةُ** (la prochaine station).
+! On peut aussi dire أَوَّلُ شَارِعٍ (la première rue) et آخِرُ حَافِلَةٍ (le dernier bus) : le mot passe alors devant et ne change pas.
+E خُذِ الشَّارِعَ *الثَّانِيَ* عَلَى الْيَمِينِ. = Prends la deuxième rue à droite.
+E الْقِطَارُ *الْقَادِمُ* مُتَأَخِّرٌ. = Le prochain train est en retard.
+E هَذِهِ *آخِرُ* حَافِلَةٍ. = C'est le dernier bus.
+Q الشَّارِعُ ___ [2] = la deuxième rue > الثَّانِي / الثَّانِيَةُ / اِثْنَانِ
+Q الْمَحَطَّةُ ___ [1] = la première gare > الْأُولَى / الْأَوَّلُ / الْوَاحِدُ
+Q الْقِطَارُ ___ = le prochain train > الْقَادِمُ / الْقَادِمَةُ / قَادِمٌ
+Q الْحَافِلَةُ ___ = le prochain bus > الْقَادِمَةُ / الْقَادِمُ / قَادِمَةٌ
+Q ___ قِطَارٍ [dernier] = le dernier train > آخِرُ / الْآخِرُ / أَخِيرَةُ
+Q الْيَوْمُ ___ [3] = le troisième jour > الثَّالِثُ / الثَّالِثَةُ / ثَلَاثَةٌ
+Q ___ شَارِعٍ عَلَى الْيَسَارِ [1] = la première rue à gauche > أَوَّلُ / الْأَوَّلُ / الْأُولَى
+Q الْمَرَّةُ ___ [2] = la deuxième fois > الثَّانِيَةُ / الثَّانِي / اِثْنَتَانِ
+## Il faut, il est interdit : يَجِبُ, مَمْنُوعٌ, لَا
+T| يَجِبُ أَنْ تَنْعَطِفَ | Tu dois tourner.
+T| لَا يَجِبُ أَنْ… | il ne faut pas que…
+T| يُمْكِنُكَ أَنْ تَعْبُرَ | Tu peux traverser.
+T| لَا تَعْبُرْ! | Ne traverse pas !
+T| التَّدْخِينُ مَمْنُوعٌ | Il est interdit de fumer.
+Pour défendre quelque chose : **لَا** + présent sans voyelle finale. لَا تَذْهَبْ (n'y va pas), à une femme : لَا تَذْهَبِي.
+! Compare : لَا تَعْبُرُ (tu ne traverses pas) et لَا تَعْبُرْ (ne traverse pas). La fin change tout.
+E *يَجِبُ* أَنْ تَنْزِلَ هُنَا. = Tu dois descendre ici.
+E *لَا تَعْبُرِ* الشَّارِعَ! = Ne traverse pas la rue !
+E الدُّخُولُ *مَمْنُوعٌ*. = L'entrée est interdite.
+Q ___ أَنْ تَنْزِلَ هُنَا. = Tu dois descendre ici. > يَجِبُ / مَمْنُوعٌ / لَا
+Q التَّدْخِينُ ___ هُنَا. = Il est interdit de fumer ici. > مَمْنُوعٌ / يَجِبُ / يُمْكِنُ
+Q ___ تَقُدْ بِسُرْعَةٍ! = Ne conduis pas vite ! > لَا / لَيْسَ / يَجِبُ
+Q يَجِبُ أَنْ ___ عَلَى الْيَمِينِ. [اِنْعَطَفَ, tu] = Tu dois tourner à droite. > تَنْعَطِفَ / اِنْعَطِفْ / يَنْعَطِفَ
+Q لَا ___ هُنَا، يَا آدَم! = Ne traverse pas ici, Adam ! > تَعْبُرْ / اُعْبُرْ / يَعْبُرُ
+Q ___ أَنْ تَعْبُرَ الْآنَ. = Tu peux traverser maintenant. > يُمْكِنُكَ / مَمْنُوعٌ / لَا تَـ
+Q لَا ___، يَا سَارَة! [ذَهَبَ] = N'y va pas, Sara ! > تَذْهَبِي / اِذْهَبِي / تَذْهَبِينَ
+Q يَجِبُ أَنْ ___ الْقِطَارَ. [أَخَذَ, nous] = Nous devons prendre le train. > نَأْخُذَ / أَخَذَ / يَأْخُذَ
+## Raconter sa journée
+Les verbes « se lever, se laver » n'ont pas de pronom en plus : le sens est déjà dans le verbe.
+T| أَسْتَيْقِظُ | je me réveille
+T| أَنْهَضُ | je me lève
+T| أَغْتَسِلُ | je me lave
+T| أَرْتَدِي مَلَابِسِي | je m'habille (je mets **mes** vêtements)
+T| أَنَامُ | je dors
+Les moments : **فِي الصَّبَاحِ** (le matin), **فِي الْمَسَاءِ** (le soir), **فِي اللَّيْلِ** (la nuit).
+! « S'habiller » : la terminaison de مَلَابِس change avec la personne. يَرْتَدِي مَلَابِسَ**هُ**, تَرْتَدِي مَلَابِسَ**هَا**.
+E *أَسْتَيْقِظُ* فِي السَّاعَةِ السَّابِعَةِ. = Je me réveille à sept heures.
+E هُوَ يَعْمَلُ *فِي* الصَّبَاحِ. = Il travaille le matin.
+E هِيَ تَرْتَدِي *مَلَابِسَهَا*. = Elle s'habille.
+Q أَنَا ___ مُبَكِّرًا. [اِسْتَيْقَظَ] = Je me réveille tôt. > أَسْتَيْقِظُ / يَسْتَيْقِظُ / تَسْتَيْقِظُ
+Q هُوَ ___ فِي السَّاعَةِ السَّابِعَةِ. [نَهَضَ] = Il se lève à sept heures. > يَنْهَضُ / أَنْهَضُ / تَنْهَضُ
+Q أَنَا أَرْتَدِي ___. = Je m'habille. > مَلَابِسِي / مَلَابِسَهُ / مَلَابِسَهَا
+Q نَحْنُ ___ فِي اللَّيْلِ. [نَامَ] = Nous dormons la nuit. > نَنَامُ / يَنَامُ / أَنَامُ
+Q أَعْمَلُ ___ الصَّبَاحِ. = Je travaille le matin. > فِي / مِنْ أَيْنَ / إِلَى
+Q هِيَ ___ مِنَ الْعَمَلِ مُتَأَخِّرَةً. [رَجَعَ] = Elle rentre tard du travail. > تَرْجِعُ / يَرْجِعُ / أَرْجِعُ
+Q هُمْ ___ فِي الْمَسَاءِ. [عَمِلَ] = Ils travaillent le soir. > يَعْمَلُونَ / يَعْمَلُ / نَعْمَلُ
+Q كَرِيم يَرْتَدِي ___. = Karim s'habille. > مَلَابِسَهُ / مَلَابِسِي / مَلَابِسَهَا
+## Dire son métier, au masculin et au féminin
+On ajoute **ة** pour une femme. Au pluriel : **-oûna** pour des hommes ou un groupe mixte, **-ât** pour des femmes.
+T| Homme | Femme | Pluriel
+T| مُعَلِّمٌ | مُعَلِّمَةٌ | مُعَلِّمُونَ, مُعَلِّمَاتٌ
+T| مُهَنْدِسٌ | مُهَنْدِسَةٌ | مُهَنْدِسُونَ
+T| مُمَرِّضٌ | مُمَرِّضَةٌ | مُمَرِّضُونَ
+T| طَبِيبٌ | طَبِيبَةٌ | أَطِبَّاءُ
+T| طَالِبٌ | طَالِبَةٌ | طُلَّابٌ
+Pas de verbe être : أَنَا مُهَنْدِسٌ. Ou bien : أَعْمَلُ **مُهَنْدِسًا** (je travaille comme ingénieur).
+! Pour demander : **مَا عَمَلُكَ؟** (quel est ton travail ?).
+E أُمِّي *طَبِيبَةٌ*. = Ma mère est médecin.
+E هُوَ *مُعَلِّمٌ*. = Il est professeur.
+E هُمْ *مُهَنْدِسُونَ*. = Ils sont ingénieurs.
+Q سَارَة ___. [مُهَنْدِسٌ] = Sara est ingénieure. > مُهَنْدِسَةٌ / مُهَنْدِسٌ / مُهَنْدِسُونَ
+Q أَبِي ___. [طَبِيبٌ] = Mon père est médecin. > طَبِيبٌ / طَبِيبَةٌ / الطَّبِيبَةُ
+Q هُمْ ___. [مُمَرِّضٌ] = Ils sont infirmiers. > مُمَرِّضُونَ / مُمَرِّضٌ / مُمَرِّضَةٌ
+Q أُخْتِي ___. [طَالِبٌ] = Ma sœur est étudiante. > طَالِبَةٌ / طَالِبٌ / طُلَّابٌ
+Q مَا ___؟ [à un homme] = Quel est ton travail ? > عَمَلُكَ / اسْمُكَ / عُمْرُكَ
+Q هُنَّ ___. [مُعَلِّمَةٌ] = Elles sont professeures. > مُعَلِّمَاتٌ / مُعَلِّمُونَ / مُعَلِّمٌ
+Q أَعْمَلُ ___. [مُهَنْدِسٌ] = Je travaille comme ingénieur. > مُهَنْدِسًا / الْمُهَنْدِسُ / مُهَنْدِسٍ
+Q لِينَا ___. [مُمَرِّضٌ] = Lina est infirmière. > مُمَرِّضَةٌ / مُمَرِّضٌ / مُمَرِّضُونَ
+## Savoir, connaître : أَعْرِفُ
+Un seul verbe pour les deux : **عَرَفَ**, présent يَعْرِفُ.
+T| أَعْرِفُ كَرِيمًا | Je connais Karim.
+T| أَعْرِفُ الْجَوَابَ | Je connais la réponse.
+T| لَا أَعْرِفُ | Je ne sais pas.
+T| أَعْرِفُ أَنَّهُ هُنَا | Je sais qu'il est ici.
+T| أَعْرِفُ الْقِرَاءَةَ | Je sais lire (je connais la lecture).
+Pour « savoir que », on ajoute **أَنَّ**, avec la terminaison de la personne : أَنَّهُ, أَنَّهَا, أَنَّكَ.
+! Beaucoup de verbes ont un **nom** qui sert d'infinitif : يَقْرَأُ, الْقِرَاءَةُ (la lecture) ; يَكْتُبُ, الْكِتَابَةُ (l'écriture).
+E *لَا أَعْرِفُ*. = Je ne sais pas.
+E هَلْ *تَعْرِفُ* الْمُعَلِّمَ؟ = Tu connais le professeur ?
+E أَعْرِفُ *أَنَّهُ* طَبِيبٌ. = Je sais qu'il est médecin.
+Q أَنَا ___ الْجَوَابَ. [عَرَفَ] = Je connais la réponse. > أَعْرِفُ / يَعْرِفُ / نَعْرِفُ
+Q هِيَ ___ أَبِي. [عَرَفَ] = Elle connaît mon père. > تَعْرِفُ / يَعْرِفُ / أَعْرِفُ
+Q أَعْرِفُ ___ هُنَا. [il] = Je sais qu'il est ici. > أَنَّهُ / أَنَّهَا / أَنْ
+Q نَحْنُ لَا ___. [عَرَفَ] = Nous ne savons pas. > نَعْرِفُ / أَعْرِفُ / يَعْرِفُ
+Q هَلْ تَعْرِفُ ___؟ = Tu sais écrire ? > الْكِتَابَةَ / الْكِتَابُ / يَكْتُبُ
+Q أَعْرِفُ ___ طَبِيبَةٌ. [elle] = Je sais qu'elle est médecin. > أَنَّهَا / أَنَّهُ / أَنْ
+Q هُمْ ___ الْمُدِيرَ. [عَرَفَ] = Ils connaissent le directeur. > يَعْرِفُونَ / يَعْرِفُ / نَعْرِفُ
+Q ___ أَعْرِفُ. = Je ne sais pas. > لَا / لَيْسَ / لَسْتُ
+## Dire à quelle fréquence
+T| دَائِمًا | toujours
+T| غَالِبًا | souvent
+T| أَحْيَانًا | parfois
+T| لَا … أَبَدًا | ne… jamais
+T| كُلَّ يَوْمٍ | tous les jours
+T| كُلَّ أُسْبُوعٍ | chaque semaine
+T| مَرَّةً فِي الْأُسْبُوعِ | une fois par semaine
+T| مَرَّتَيْنِ فِي الشَّهْرِ | deux fois par mois
+Ces mots se placent en début ou en fin de phrase.
+! **كُلَّ** + nom singulier **sans article** : chaque. كُلَّ يَوْمٍ (chaque jour).
+E أَقْرَأُ *كُلَّ* يَوْمٍ. = Je lis tous les jours.
+E هُوَ *لَا* يَنَامُ *أَبَدًا*. = Il ne dort jamais.
+E نَذْهَبُ *أَحْيَانًا* إِلَى الْمَكْتَبَةِ. = Nous allons parfois à la bibliothèque.
+Q أَدْرُسُ كُلَّ ___. = J'étudie tous les jours. > يَوْمٍ / الْيَوْمِ / أَيَّامٍ
+Q لَا يَأْكُلُ اللَّحْمَ ___. = Il ne mange jamais de viande. > أَبَدًا / دَائِمًا / أَحْيَانًا
+Q هُوَ ___ مُتَأَخِّرٌ. [toujours] = Il est toujours en retard. > دَائِمًا / أَبَدًا / كُلَّ
+Q ___ أُسْبُوعٍ عِنْدِي دَرْسٌ. = Chaque semaine, j'ai un cours. > كُلَّ / مَرَّةً / دَائِمًا
+Q أَسْبَحُ ___ فِي الْأُسْبُوعِ. [1 x] = Je nage une fois par semaine. > مَرَّةً / كُلَّ / وَاحِدٌ
+Q أَسْبَحُ ___ فِي الْأُسْبُوعِ. [2 x] = Je nage deux fois par semaine. > مَرَّتَيْنِ / مَرَّةً / اِثْنَانِ
+Q ___ أَعْمَلُ فِي الْمَسَاءِ. [parfois] = Parfois, je travaille le soir. > أَحْيَانًا / أَبَدًا / كُلَّ يَوْمٍ
+Q ___ يَشْرَبُ الْقَهْوَةَ أَبَدًا. = Il ne boit jamais de café. > لَا / لَيْسَ / كُلَّ
+## Maintenant, encore, déjà fini
+L'arabe n'a pas de forme « en train de ». Le présent suffit, avec **الْآنَ**.
+T| أَعْمَلُ الْآنَ | Je suis en train de travailler.
+T| مَاذَا تَفْعَلُ الْآنَ؟ | Que fais-tu maintenant ?
+T| مَا زِلْتُ أَعْمَلُ | Je travaille encore.
+T| مَا زَالَ فِي الْمَكْتَبِ | Il est encore au bureau.
+T| لَمْ أَعُدْ أَعْمَلُ | Je ne travaille plus.
+**مَا زِلْتُ** (moi), **مَا زِلْتَ** (toi), **مَا زَالَ** (lui), **مَا زَالَتْ** (elle), **مَا زِلْنَا** (nous).
+! Pour relier deux moments : **قَبْلَ** (avant), **بَعْدَ** (après), suivis d'un nom en -i : بَعْدَ الْعَمَلِ.
+E أَنَا أَكْتُبُ *الْآنَ*. = Je suis en train d'écrire.
+E *مَا زِلْتُ* فِي الْمَكْتَبِ. = Je suis encore au bureau.
+E أَرْتَاحُ *بَعْدَ* الْعَمَلِ. = Je me repose après le travail.
+Q مَاذَا تَفْعَلُ ___؟ = Que fais-tu maintenant ? > الْآنَ / أَمْسِ / غَدًا
+Q ___ أَعْمَلُ. [encore, je] = Je travaille encore. > مَا زِلْتُ / مَا زَالَ / مَا زِلْنَا
+Q ___ فِي الْمَكْتَبِ. [encore, il] = Il est encore au bureau. > مَا زَالَ / مَا زِلْتُ / مَا زَالَتْ
+Q أَشْرَبُ الْقَهْوَةَ ___ الْعَمَلِ. [avant] = Je bois un café avant le travail. > قَبْلَ / بَعْدَ / فِي
+Q بَعْدَ ___ أَذْهَبُ إِلَى الْبَيْتِ. = Après le travail, je rentre à la maison. > الْعَمَلِ / الْعَمَلُ / الْعَمَلَ
+Q هِيَ ___ الْآنَ. [كَتَبَ] = Elle est en train d'écrire. > تَكْتُبُ / يَكْتُبُ / كَتَبَتْ
+Q نَحْنُ ___ الْآنَ. [عَمِلَ] = Nous sommes en train de travailler. > نَعْمَلُ / يَعْمَلُ / أَعْمَلُ
+Q سَارَة ___ فِي الْمَدْرَسَةِ. [encore, elle] = Sara est encore à l'école. > مَا زَالَتْ / مَا زَالَ / مَا زِلْتُ
+## Jouer à, jouer de
+Deux verbes différents : **لَعِبَ** pour un jeu, **عَزَفَ عَلَى** pour un instrument.
+T| أَلْعَبُ كُرَةَ الْقَدَمِ | Je joue au football.
+T| أَعْزِفُ عَلَى الْغِيتَارِ | Je joue de la guitare.
+T| أُمَارِسُ الرِّيَاضَةَ | Je fais du sport.
+T| أُحِبُّ الرَّقْصَ | J'aime la danse.
+Après أُحِبُّ, on peut utiliser le nom de l'activité : السِّبَاحَةُ (la natation), الرَّقْصُ (la danse), الْغِنَاءُ (le chant).
+! « Jouer au football » se dit sans « à » : le jeu est un complément direct.
+E *أَلْعَبُ* كُرَةَ الْقَدَمِ. = Je joue au football.
+E هِيَ *تَعْزِفُ عَلَى* الْغِيتَارِ. = Elle joue de la guitare.
+E نُحِبُّ *السِّبَاحَةَ*. = Nous aimons la natation.
+Q نَحْنُ ___ كُرَةَ الْقَدَمِ. [لَعِبَ] = Nous jouons au football. > نَلْعَبُ / نَعْزِفُ / يَلْعَبُ
+Q هُوَ ___ عَلَى الْغِيتَارِ. [عَزَفَ] = Il joue de la guitare. > يَعْزِفُ / يَلْعَبُ / أَعْزِفُ
+Q أَعْزِفُ ___ الْغِيتَارِ. = Je joue de la guitare. > عَلَى / فِي / إِلَى
+Q أُحِبُّ ___. = J'aime la danse. > الرَّقْصَ / الرَّقْصُ / الرَّقْصِ
+Q هَلْ ___ الرِّيَاضَةَ؟ [مَارَسَ, tu, homme] = Tu fais du sport ? > تُمَارِسُ / يُمَارِسُ / أُمَارِسُ
+Q الْأَوْلَادُ ___ فِي الْحَدِيقَةِ. [لَعِبَ] = Les garçons jouent dans le jardin. > يَلْعَبُونَ / يَلْعَبُ / نَلْعَبُ
+Q سَارَة ___ جَيِّدًا. [غَنَّى] = Sara chante bien. > تُغَنِّي / يُغَنِّي / أُغَنِّي
+Q أَلْعَبُ ___ الْقَدَمِ. = Je joue au football. > كُرَةَ / الْكُرَةَ / عَلَى كُرَةِ
+## Le futur : سَـ et سَوْفَ
+On colle **سَـ** devant le verbe au présent, ou on met **سَوْفَ** avant.
+T| سَأَذْهَبُ | j'irai, je vais aller
+T| سَوْفَ أَذْهَبُ | j'irai
+T| سَتَذْهَبُ | tu iras, elle ira
+T| سَيَذْهَبُ | il ira
+T| سَنَذْهَبُ | nous irons
+Au négatif : **لَنْ** + verbe en -a. لَنْ أَذْهَبَ (je n'irai pas).
+Pour proposer : **هَيَّا** بِنَا! (allons-y !), **هَلْ تُرِيدُ أَنْ…** (tu veux… ?).
+! سَـ s'attache toujours au verbe. سَوْفَ reste séparé.
+E *سَأَذْهَبُ* إِلَى السِّينِمَا غَدًا. = J'irai au cinéma demain.
+E *لَنْ* أَخْرُجَ الْيَوْمَ. = Je ne sortirai pas aujourd'hui.
+E *هَيَّا* نَرْقُصْ! = Allons danser !
+Q ___ إِلَى الْحَفْلَةِ غَدًا. [ذَهَبَ, je] = J'irai à la fête demain. > سَأَذْهَبُ / أَذْهَبْ / ذَهَبَ
+Q هُوَ ___ أَصْدِقَاءَهُ. [دَعَا] = Il invitera ses amis. > سَيَدْعُو / سَأَدْعُو / دَعَا
+Q ___ أَذْهَبَ غَدًا. = Je n'irai pas demain. > لَنْ / لَا / سَوْفَ
+Q ___ نُشَاهِدُ الْفِيلْمَ. = Nous regarderons le film. > سَوْفَ / لَنْ / سَـ أَنْ
+Q نَحْنُ ___ غَدًا. [خَرَجَ] = Nous sortirons demain. > سَنَخْرُجُ / سَيَخْرُجُ / سَأَخْرُجُ
+Q ___ بِنَا إِلَى الْمَسْرَحِ! = Allons au théâtre ! > هَيَّا / لَنْ / سَوْفَ
+Q هِيَ ___ مَعَنَا. [رَقَصَ] = Elle dansera avec nous. > سَتَرْقُصُ / سَيَرْقُصُ / سَأَرْقُصُ
+Q هَلْ ___ أَنْ تَخْرُجَ؟ [أَرَادَ, tu, homme] = Tu veux sortir ? > تُرِيدُ / يُرِيدُ / سَتُرِيدُ
+## Écrire à, appeler : أَكْتُبُ لَهُ
+Chaque verbe a sa préposition. La personne se colle à cette préposition.
+T| أَكْتُبُ لَهُ | je lui écris (à lui)
+T| أُرْسِلُ لَهَا رِسَالَةً | je lui envoie un message (à elle)
+T| أَتَّصِلُ بِكَ | je t'appelle
+T| أَتَكَلَّمُ مَعَهُمْ | je parle avec eux
+T| قُلْ لِي | dis-moi
+Avec **بِـ** : بِي (moi), بِكَ (toi), بِهِ (lui), بِهَا (elle), بِنَا (nous), بِهِمْ (eux).
+! « Donner » prend deux compléments directs : أُعْطِيكَ الْكِتَابَ (je te donne le livre).
+E سَأَتَّصِلُ *بِكَ* غَدًا. = Je t'appellerai demain.
+E هِيَ تَكْتُبُ *لِي*. = Elle m'écrit.
+E نُرْسِلُ *لَهُمْ* صُورَةً. = Nous leur envoyons une photo.
+Q سَأَتَّصِلُ ___ غَدًا. [toi, homme] = Je t'appellerai demain. > بِكَ / لَكَ / مَعَكَ
+Q أَكْتُبُ ___ رِسَالَةً. [lui] = Je lui écris un message. > لَهُ / بِهِ / هُوَ
+Q هَلْ تَتَّصِلُ ___؟ [moi] = Tu m'appelles ? > بِي / لِي / مَعِي
+Q أُرْسِلُ ___ الصُّورَةَ. [elle] = Je lui envoie la photo. > لَهَا / بِهَا / هِيَ
+Q قُلْ ___ اسْمَكَ. [moi] = Dis-moi ton nom. > لِي / بِي / أَنَا
+Q أَتَكَلَّمُ ___. [مَعَ, eux] = Je parle avec eux. > مَعَهُمْ / بِهِمْ / مَعَهُ
+Q هُوَ يُرْسِلُ ___ رِسَالَةً. [nous] = Il nous envoie un message. > لَنَا / بِنَا / نَحْنُ
+Q سَنَتَّصِلُ ___. [elle] = Nous l'appellerons. > بِهَا / لَهَا / هَا
+## Donner son avis : أَعْتَقِدُ أَنَّ, لِأَنَّ
+T| أَعْتَقِدُ أَنَّ الْفِيلْمَ جَيِّدٌ | Je pense que le film est bon.
+T| فِي رَأْيِي | à mon avis
+T| لِأَنَّ الْفِيلْمَ مُمِلٌّ | parce que le film est ennuyeux
+T| لِأَنَّهُ مُمِلٌّ | parce qu'il est ennuyeux
+T| لِأَنَّنِي مُتْعَبٌ | parce que je suis fatigué
+Après **أَنَّ** et **لِأَنَّ**, il faut un **nom** (en -a) ou un **pronom collé**, jamais directement un verbe.
+! On entend لِأَنَّنِي ou لِأَنِّي : les deux sont corrects.
+E *أَعْتَقِدُ أَنَّ* هَذَا صَحِيحٌ. = Je pense que c'est vrai.
+E أُحِبُّهُ *لِأَنَّهُ* مُضْحِكٌ. = Je l'aime parce qu'il est drôle.
+E *فِي رَأْيِي*، الْفِيلْمُ مُمِلٌّ. = À mon avis, le film est ennuyeux.
+Q أَعْتَقِدُ ___ الْفِيلْمَ جَيِّدٌ. = Je pense que le film est bon. > أَنَّ / لِأَنَّ / أَنْ
+Q لَا أَخْرُجُ ___ مُتْعَبٌ. [je] = Je ne sors pas parce que je suis fatigué. > لِأَنَّنِي / لِأَنَّهُ / لِأَنَّهَا
+Q أُحِبُّ الْكِتَابَ ___ مُضْحِكٌ. = J'aime le livre parce qu'il est drôle. > لِأَنَّهُ / لِأَنَّهَا / لِمَاذَا
+Q ___ رَأْيِي، هَذَا خَطَأٌ. = À mon avis, c'est faux. > فِي / مِنْ / عَلَى
+Q ___ لَا تَأْتِي؟ = Pourquoi ne viens-tu pas ? > لِمَاذَا / لِأَنَّ / مَاذَا
+Q أَعْتَقِدُ أَنَّ ___ مُمِلٌّ. = Je pense que le film est ennuyeux. > الْفِيلْمَ / الْفِيلْمُ / الْفِيلْمِ
+Q أُحِبُّ الْمُوسِيقَى ___ جَمِيلَةٌ. = J'aime la musique parce qu'elle est belle. > لِأَنَّهَا / لِأَنَّهُ / لِأَنَّنِي
+Q أَعْتَقِدُ ___ مَرِيضَةٌ. [elle] = Je pense qu'elle est malade. > أَنَّهَا / أَنَّهُ / أَنْ
+## Relier ses idées : et, puis, mais, donc
+T| وَ | et | collé au mot suivant
+T| ثُمَّ | puis | أَقْرَأُ ثُمَّ أَنَامُ
+T| فَـ | alors, donc | collé au mot suivant
+T| أَوْ | ou | الْيَوْمَ أَوْ غَدًا
+T| لَكِنْ | mais | جَمِيلٌ لَكِنْ غَالٍ
+T| لِذَلِكَ | c'est pourquoi | أَنَا مُتْعَبٌ، لِذَلِكَ أَرْتَاحُ
+T| عِنْدَمَا | quand, lorsque | عِنْدَمَا أَعْمَلُ
+L'arabe répète souvent **وَ** entre tous les éléments d'une liste : خُبْزٌ وَجُبْنٌ وَمَاءٌ.
+! **أَوْ** sert dans une phrase. Dans une vraie question « ceci ou cela ? », on dit **أَمْ** : شَايٌ أَمْ قَهْوَةٌ؟
+E أَقْرَأُ *ثُمَّ* أَنَامُ. = Je lis, puis je dors.
+E أُحِبُّ الرَّقْصَ *لَكِنْ* لَا أُحِبُّ الْغِنَاءَ. = J'aime la danse, mais je n'aime pas le chant.
+E أَنَا مُتْعَبٌ، *لِذَلِكَ* سَأَبْقَى هُنَا. = Je suis fatigué, donc je resterai ici.
+Q أَلْعَبُ ___ أَرْتَاحُ. = Je joue, puis je me repose. > ثُمَّ / أَوْ / لَكِنْ
+Q الْفِيلْمُ طَوِيلٌ ___ جَمِيلٌ. = Le film est long mais beau. > لَكِنْ / ثُمَّ / أَوْ
+Q سَنَخْرُجُ الْيَوْمَ ___ غَدًا. = Nous sortirons aujourd'hui ou demain. > أَوْ / ثُمَّ / لَكِنْ
+Q أَنَا مَرِيضٌ، ___ لَا أَعْمَلُ. = Je suis malade, donc je ne travaille pas. > لِذَلِكَ / عِنْدَمَا / أَوْ
+Q شَايٌ ___ قَهْوَةٌ؟ = Thé ou café ? > أَمْ / ثُمَّ / لَكِنْ
+Q ___ أَكُونُ وَحِيدًا، أَقْرَأُ. = Quand je suis seul, je lis. > عِنْدَمَا / لِذَلِكَ / مَتَى
+Q أَبِي ___ أُمِّي فِي الْبَيْتِ. = Mon père et ma mère sont à la maison. > وَ / أَوْ / ثُمَّ
+Q هُوَ مُتْعَبٌ ___ سَعِيدٌ. = Il est fatigué mais content. > لَكِنَّهُ / أَوْ / لِذَلِكَ
+## Dire où on a mal : يُؤْلِمُنِي
+On dit « ma tête me fait mal » : verbe **يُؤْلِمُ** + pronom collé + la partie du corps.
+T| يُؤْلِمُنِي رَأْسِي | J'ai mal à la tête.
+T| تُؤْلِمُنِي يَدِي | J'ai mal à la main. (féminin)
+T| هَلْ يُؤْلِمُكَ ظَهْرُكَ؟ | As-tu mal au dos ?
+T| عِنْدِي أَلَمٌ فِي بَطْنِي | J'ai une douleur au ventre.
+T| عِنْدِي حُمَّى | J'ai de la fièvre.
+! Les parties du corps qui vont par deux sont **féminines** : يَدٌ, عَيْنٌ, أُذُنٌ, رِجْلٌ, قَدَمٌ.
+E *يُؤْلِمُنِي* رَأْسِي. = J'ai mal à la tête.
+E *تُؤْلِمُنِي* قَدَمِي. = J'ai mal au pied.
+E عِنْدِي *أَلَمٌ* فِي ظَهْرِي. = J'ai une douleur au dos.
+Q ___ رَأْسِي. = J'ai mal à la tête. > يُؤْلِمُنِي / تُؤْلِمُنِي / أُؤْلِمُنِي
+Q ___ يَدِي. = J'ai mal à la main. > تُؤْلِمُنِي / يُؤْلِمُنِي / نُؤْلِمُنِي
+Q ___ أَلَمٌ فِي بَطْنِي. = J'ai une douleur au ventre. > عِنْدِي / أَنَا / لَيْسَ
+Q هَلْ ___ رَأْسُكَ؟ = Tu as mal à la tête ? > يُؤْلِمُكَ / يُؤْلِمُنِي / يُؤْلِمُهَا
+Q يُؤْلِمُهُ ___. [ظَهْر] = Il a mal au dos. > ظَهْرُهُ / ظَهْرِي / ظَهْرُكَ
+Q ___ حُمَّى. [elle] = Elle a de la fièvre. > عِنْدَهَا / عِنْدَهُ / هِيَ
+Q تُؤْلِمُنِي ___. = J'ai mal aux yeux. (à l'œil) > عَيْنِي / رَأْسِي / ظَهْرِي
+Q عِنْدِي أَلَمٌ ___ رِجْلِي. = J'ai une douleur à la jambe. > فِي / مِنْ أَيْنَ / إِلَى
+## Conseiller : عَلَيْكَ أَنْ, مِنَ الْأَفْضَلِ
+T| عَلَيْكَ أَنْ تَرْتَاحَ | Tu dois te reposer. (à un homme)
+T| عَلَيْكِ أَنْ تَرْتَاحِي | Tu dois te reposer. (à une femme)
+T| مِنَ الْأَفْضَلِ أَنْ تَنَامَ | Il vaut mieux que tu dormes.
+T| اِشْرَبِ الْمَاءَ | Bois de l'eau.
+T| لَا تُدَخِّنْ | Ne fume pas.
+**عَلَى** prend une terminaison : عَلَيَّ (moi), عَلَيْكَ, عَلَيْهِ, عَلَيْهَا, عَلَيْنَا.
+! Après أَنْ, à une femme, le verbe perd son n : تَرْتَاحِينَ devient أَنْ تَرْتَاحِي.
+E *عَلَيْكَ أَنْ* تَنَامَ. = Tu dois dormir.
+E *مِنَ الْأَفْضَلِ* أَنْ تَذْهَبَ إِلَى الطَّبِيبِ. = Il vaut mieux que tu ailles chez le médecin.
+E *لَا تُدَخِّنْ*! = Ne fume pas !
+Q ___ أَنْ تَرْتَاحَ. [à un homme] = Tu dois te reposer. > عَلَيْكَ / عَلَيَّ / عَلَيْهِ
+Q ___ أَنْ أَنَامَ. [moi] = Je dois dormir. > عَلَيَّ / عَلَيْكَ / عَلَيْنَا
+Q مِنَ ___ أَنْ تَشْرَبَ الْمَاءَ. = Il vaut mieux que tu boives de l'eau. > الْأَفْضَلِ / الْأَكْبَرِ / الْكَثِيرِ
+Q عَلَيْكَ ___ تَذْهَبَ إِلَى الطَّبِيبِ. = Tu dois aller chez le médecin. > أَنْ / أَنَّ / لَا
+Q ___ تُدَخِّنْ! = Ne fume pas ! > لَا / لَنْ / لَيْسَ
+Q عَلَيْكِ أَنْ ___، يَا سَارَة. [نَامَ] = Tu dois dormir, Sara. > تَنَامِي / تَنَامَ / تَنَامِينَ
+Q ___ الدَّوَاءَ، يَا آدَم. [أَخَذَ] = Prends le médicament, Adam. > خُذِ / خُذِي / يَأْخُذُ
+Q ___ أَنْ يَمْشِيَ كَثِيرًا. [lui] = Il doit beaucoup marcher. > عَلَيْهِ / عَلَيْهَا / عَلَيَّ
+## Bien, lentement, vite : les adverbes
+Pour décrire une action, on met l'adjectif avec la fin **-an**, ou on utilise **بِـ** + nom.
+T| جَيِّدٌ | bon | جَيِّدًا | bien
+T| كَثِيرٌ | nombreux | كَثِيرًا | beaucoup
+T| بُطْءٌ | lenteur | بِبُطْءٍ | lentement
+T| سُرْعَةٌ | vitesse | بِسُرْعَةٍ | vite
+T| أَفْضَلُ | meilleur | أَشْعُرُ بِتَحَسُّنٍ | je me sens mieux
+« Se sentir » : **أَشْعُرُ بِـ** + nom : أَشْعُرُ بِالتَّعَبِ (je me sens fatigué).
+! جَيِّدٌ décrit une chose, جَيِّدًا décrit une action.
+E أَنَامُ *جَيِّدًا*. = Je dors bien.
+E تَنَفَّسْ *بِبُطْءٍ*. = Respire lentement.
+E *أَشْعُرُ* بِالتَّعَبِ. = Je me sens fatigué.
+Q لَا أَنَامُ ___. = Je ne dors pas bien. > جَيِّدًا / جَيِّدٌ / الْجَيِّدُ
+Q تَنَفَّسْ ___. [lent] = Respire lentement. > بِبُطْءٍ / بِسُرْعَةٍ / جِدًّا
+Q هَذَا طَبِيبٌ ___. = C'est un bon médecin. > جَيِّدٌ / جَيِّدًا / الْجَيِّدُ
+Q ___ بِالتَّعَبِ. [شَعَرَ, je] = Je me sens fatigué. > أَشْعُرُ / يَشْعُرُ / تَشْعُرُ
+Q هُوَ يَمْشِي ___. [vite] = Il marche vite. > بِسُرْعَةٍ / بِبُطْءٍ / سَرِيعٌ
+Q أَشْعُرُ ___ الْبَرْدِ. = J'ai froid. (je sens le froid) > بِـ / فِي / عَلَى
+Q هِيَ تَتَكَلَّمُ ___. = Elle parle bien. > جَيِّدًا / جَيِّدَةٌ / الْجَيِّدَةُ
+Q هَذِهِ نَصِيحَةٌ ___. [جَيِّدٌ] = C'est un bon conseil. > جَيِّدَةٌ / جَيِّدًا / جَيِّدٌ
+## Demander de l'aide
+T| النَّجْدَةُ! | Au secours !
+T| سَاعِدْنِي! | Aide-moi !
+T| هَلْ يُمْكِنُكَ أَنْ تُسَاعِدَنِي؟ | Peux-tu m'aider ?
+T| أَحْتَاجُ إِلَى مُسَاعَدَةٍ | J'ai besoin d'aide.
+T| اِتَّصِلْ بِالْإِسْعَافِ! | Appelle une ambulance !
+**يُمْكِنُ** (il est possible) + pronom collé : يُمْكِنُنِي (je peux), يُمْكِنُكَ (tu peux), يُمْكِنُكِ, يُمْكِنُهُ.
+! Pour s'adresser à quelqu'un, on commence par **يَا** : يَا سَيِّدِي (monsieur), يَا آنِسَةُ (mademoiselle).
+E *سَاعِدْنِي*، مِنْ فَضْلِكَ! = Aide-moi, s'il te plaît !
+E هَلْ *يُمْكِنُكَ* أَنْ تَنْتَظِرَ؟ = Peux-tu attendre ?
+E *أَحْتَاجُ إِلَى* طَبِيبٍ. = J'ai besoin d'un médecin.
+Q ___، مِنْ فَضْلِكَ! = Aide-moi, s'il te plaît ! > سَاعِدْنِي / سَاعِدْهُ / أُسَاعِدُكَ
+Q هَلْ ___ أَنْ تُسَاعِدَنِي؟ [à un homme] = Peux-tu m'aider ? > يُمْكِنُكَ / يُمْكِنُنِي / يُمْكِنُهُ
+Q أَحْتَاجُ ___ مُسَاعَدَةٍ. = J'ai besoin d'aide. > إِلَى / مِنْ / عَلَى
+Q اِتَّصِلْ ___! = Appelle l'ambulance ! > بِالْإِسْعَافِ / الْإِسْعَافُ / لِلْإِسْعَافِ
+Q هَلْ ___ أَنْ أَدْخُلَ؟ [moi] = Est-ce que je peux entrer ? > يُمْكِنُنِي / يُمْكِنُكَ / يُمْكِنُهُ
+Q يَجِبُ أَنْ ___. [سَاعَدَ, il, je] = Il doit m'aider. > يُسَاعِدَنِي / أُسَاعِدَهُ / يُسَاعِدَكَ
+Q ___ سَيِّدِي! = Monsieur ! > يَا / هَلْ / أَنْتَ
+Q هَلْ ___ أَنْ تَنْتَظِرِي؟ [à une femme] = Peux-tu attendre ? > يُمْكِنُكِ / يُمْكِنُكَ / يُمْكِنُهُ
+## Depuis, il y a, pendant
+T| مُنْذُ يَوْمَيْنِ | depuis deux jours
+T| مُنْذُ يَوْمِ الِاثْنَيْنِ | depuis lundi
+T| قَبْلَ أُسْبُوعٍ | il y a une semaine
+T| بَعْدَ أُسْبُوعٍ | dans une semaine
+T| لِمُدَّةِ سَاعَةٍ | pendant une heure
+Avec **مُنْذُ**, on garde le présent si l'action continue : أَنَا مَرِيضٌ مُنْذُ أَمْسِ.
+! Après ces mots, « deux jours » devient **يَوْمَيْنِ** et « deux semaines » **أُسْبُوعَيْنِ** : la forme en -ayn.
+E أَنَا مَرِيضٌ *مُنْذُ* يَوْمَيْنِ. = Je suis malade depuis deux jours.
+E وَقَعَ الْحَادِثُ *قَبْلَ* أُسْبُوعٍ. = L'accident a eu lieu il y a une semaine.
+E *مُنْذُ مَتَى* تَشْعُرُ بِالْأَلَمِ؟ = Depuis quand as-tu mal ?
+Q أَنَا مَرِيضٌ ___ أَمْسِ. = Je suis malade depuis hier. > مُنْذُ / قَبْلَ / بَعْدَ
+Q ___ مَتَى أَنْتَ هُنَا؟ = Depuis quand es-tu ici ? > مُنْذُ / بَعْدَ / فِي
+Q سَأَذْهَبُ إِلَى الطَّبِيبِ ___ يَوْمَيْنِ. = J'irai chez le médecin dans deux jours. > بَعْدَ / مُنْذُ / قَبْلَ
+Q رَأَيْتُهُ ___ أُسْبُوعٍ. = Je l'ai vu il y a une semaine. > قَبْلَ / مُنْذُ / بَعْدَ
+Q مُنْذُ ___ [يَوْم, 2] = depuis deux jours > يَوْمَيْنِ / يَوْمَانِ / أَيَّامٍ
+Q اِرْتَحْ ___ سَاعَةٍ. = Repose-toi pendant une heure. > لِمُدَّةِ / مُنْذُ / مَتَى
+Q مُنْذُ ثَلَاثَةِ ___ [يَوْم] = depuis trois jours > أَيَّامٍ / يَوْمًا / يَوْمَيْنِ
+Q هِيَ مَرِيضَةٌ مُنْذُ ___. = Elle est malade depuis une semaine. > أُسْبُوعٍ / الْأُسْبُوعُ / أُسْبُوعًا
+## Le temps qu'il fait : الْجَوُّ
+Pas de « il fait » : on dit « le temps est… ».
+T| الْجَوُّ حَارٌّ | Il fait chaud.
+T| الْجَوُّ بَارِدٌ | Il fait froid.
+T| الْجَوُّ جَمِيلٌ | Il fait beau.
+T| الْجَوُّ مُشْمِسٌ | Il y a du soleil.
+T| تُمْطِرُ السَّمَاءُ | Il pleut. (le ciel pleut)
+T| يَنْزِلُ الثَّلْجُ | Il neige.
+Pour demander : **كَيْفَ الْجَوُّ؟** Degrés : دَرَجَةُ الْحَرَارَةِ عِشْرُونَ (il fait vingt degrés).
+! **الْجَوُّ** est masculin, **السَّمَاءُ** et **الشَّمْسُ** sont féminins, même sans ة.
+E *الْجَوُّ* بَارِدٌ الْيَوْمَ. = Il fait froid aujourd'hui.
+E *تُمْطِرُ* السَّمَاءُ. = Il pleut.
+E *كَيْفَ* الْجَوُّ؟ = Quel temps fait-il ?
+Q الْجَوُّ ___ فِي يُولْيُو. [chaud] = Il fait chaud en juillet. > حَارٌّ / حَارَّةٌ / الْحَارُّ
+Q ___ السَّمَاءُ. [أَمْطَرَ] = Il pleut. > تُمْطِرُ / يُمْطِرُ / أُمْطِرُ
+Q ___ الْجَوُّ الْيَوْمَ؟ = Quel temps fait-il aujourd'hui ? > كَيْفَ / مَنْ / أَيْنَ
+Q ___ بَارِدٌ. = Il fait froid. > الْجَوُّ / السَّمَاءُ / الشَّمْسُ
+Q السَّمَاءُ ___. [bleu] = Le ciel est bleu. > زَرْقَاءُ / أَزْرَقُ / أَزْرَقَةٌ
+Q يَنْزِلُ ___ فِي الشِّتَاءِ. = Il neige en hiver. > الثَّلْجُ / الشَّمْسُ / الْجَوُّ
+Q دَرَجَةُ الْحَرَارَةِ ___. [20] = Il fait vingt degrés. > عِشْرُونَ / عَشَرَةٌ / الثَّانِيَةُ
+Q الْجَوُّ ___ الْيَوْمَ. [beau] = Il fait beau aujourd'hui. > جَمِيلٌ / جَمِيلَةٌ / الْجَمِيلُ
+## Le plus beau pays : أَجْمَلُ بَلَدٍ
+On prend la même forme que pour comparer, et on met le nom juste après, **au singulier et en -in**.
+T| أَجْمَلُ بَلَدٍ | le plus beau pays
+T| أَكْبَرُ مَدِينَةٍ | la plus grande ville
+T| أَفْضَلُ فُنْدُقٍ | le meilleur hôtel
+T| أَبْرَدُ شَهْرٍ | le mois le plus froid
+Pour dire « dans le monde » : **فِي الْعَالَمِ**.
+! Compare : أَجْمَلُ **مِنْ** (plus beau que) et أَجْمَلُ **بَلَدٍ** (le plus beau pays). C'est le mot d'après qui change le sens.
+E هَذَا *أَجْمَلُ* شَاطِئٍ. = C'est la plus belle plage.
+E يَنَايِر *أَبْرَدُ* شَهْرٍ. = Janvier est le mois le plus froid.
+E هَذَا أَفْضَلُ *فُنْدُقٍ* فِي الْمَدِينَةِ. = C'est le meilleur hôtel de la ville.
+Q هَذِهِ ___ مَدِينَةٍ. [كَبِيرٌ] = C'est la plus grande ville. > أَكْبَرُ / كَبِيرَةٌ / الْكَبِيرَةُ
+Q هَذَا أَجْمَلُ ___. [بَلَد] = C'est le plus beau pays. > بَلَدٍ / الْبَلَدُ / بَلَدٌ
+Q هَذَا ___ فُنْدُقٍ. [meilleur] = C'est le meilleur hôtel. > أَفْضَلُ / جَيِّدٌ / أَكْثَرُ
+Q هُوَ ___ طَالِبٍ فِي الْفَصْلِ. [صَغِيرٌ] = C'est le plus petit élève de la classe. > أَصْغَرُ / صَغِيرٌ / الصَّغِيرُ
+Q أَجْمَلُ شَاطِئٍ ___ الْعَالَمِ = la plus belle plage du monde > فِي / مِنْ أَيْنَ / عَلَى
+Q بَارِيس أَكْبَرُ ___ رُومَا. = Paris est plus grand que Rome. > مِنْ / فِي / إِلَى
+Q أُغُسْطُس ___ شَهْرٍ. [حَارٌّ] = Août est le mois le plus chaud. > أَحَرُّ / حَارٌّ / الْحَارُّ
+Q هَذَا أَطْوَلُ ___. [يَوْم] = C'est le jour le plus long. > يَوْمٍ / الْيَوْمُ / أَيَّامٌ
+## En été, à la mer : فِي et إِلَى
+T| فِي الصَّيْفِ | en été
+T| فِي الشِّتَاءِ | en hiver
+T| فِي الرَّبِيعِ | au printemps
+T| فِي الْخَرِيفِ | en automne
+T| أُسَافِرُ إِلَى الْبَحْرِ | je vais à la mer
+T| أَنَا عَلَى الشَّاطِئِ | je suis à la plage
+T| أَسْكُنُ فِي الرِّيفِ | j'habite à la campagne
+**سَافَرَ إِلَى** : voyager vers. **زَارَ** : visiter, sans préposition (أَزُورُ الْمَغْرِبَ).
+! Les noms de pays sont le plus souvent **féminins**, sauf quelques-uns comme الْمَغْرِبُ et لُبْنَانُ.
+E نُسَافِرُ إِلَى الْبَحْرِ *فِي* الصَّيْفِ. = Nous allons à la mer en été.
+E أُحِبُّ أَنْ *أَزُورَ* الْمَغْرِبَ. = J'aimerais visiter le Maroc.
+E نَحْنُ *عَلَى* الشَّاطِئِ. = Nous sommes à la plage.
+Q يَنْزِلُ الثَّلْجُ فِي ___. = Il neige en hiver. > الشِّتَاءِ / الصَّيْفِ / الشِّتَاءُ
+Q نُسَافِرُ ___ الْجَبَلِ. = Nous partons à la montagne. > إِلَى / عَلَى / مُنْذُ
+Q نَحْنُ ___ الشَّاطِئِ. = Nous sommes à la plage. > عَلَى / إِلَى / مِنْ
+Q أُرِيدُ أَنْ ___ الْمَغْرِبَ. [زَارَ] = Je veux visiter le Maroc. > أَزُورَ / زَارَ / يَزُورَ
+Q ___ الصَّيْفِ الْجَوُّ حَارٌّ. = En été, il fait chaud. > فِي / إِلَى / عَلَى
+Q هُوَ ___ إِلَى إِسْبَانِيَا. [سَافَرَ] = Il voyage en Espagne. > يُسَافِرُ / أُسَافِرُ / تُسَافِرُ
+Q تَسْكُنُ جَدَّتِي ___ الرِّيفِ. = Ma grand-mère habite à la campagne. > فِي / إِلَى / مُنْذُ
+Q ___ الْبَحْرَ فِي الصَّيْفِ. [زَارَ, nous] = Nous allons voir la mer en été. > نَزُورُ / أَزُورُ / يَزُورُ
+## Le passé : la fin du verbe change
+Au passé, la personne se voit à la **fin**. La forme « il » est celle des listes de mots.
+T| أَنَا | ذَهَبْتُ | je suis allé
+T| أَنْتَ | ذَهَبْتَ | tu es allé
+T| أَنْتِ | ذَهَبْتِ | tu es allée
+T| هُوَ | ذَهَبَ | il est allé
+T| هِيَ | ذَهَبَتْ | elle est allée
+T| نَحْنُ | ذَهَبْنَا | nous sommes allés
+T| أَنْتُمْ | ذَهَبْتُمْ | vous êtes allés
+T| هُمْ | ذَهَبُوا | ils sont allés
+! Avec une voyelle longue au milieu, elle se raccourcit : زَارَ, mais زُرْتُ (j'ai visité) ; نَامَ, mais نِمْتُ (j'ai dormi).
+E *ذَهَبْتُ* إِلَى الْبَحْرِ. = Je suis allé à la mer.
+E هِيَ *سَافَرَتْ* أَمْسِ. = Elle a voyagé hier.
+E *أَكَلْنَا* السَّمَكَ. = Nous avons mangé du poisson.
+Q أَنَا ___ إِلَى الْمَغْرِبِ. [سَافَرَ] = J'ai voyagé au Maroc. > سَافَرْتُ / سَافَرَ / سَافَرْنَا
+Q هُوَ ___ إِلَى الْمَتْحَفِ. [ذَهَبَ] = Il est allé au musée. > ذَهَبَ / ذَهَبَتْ / ذَهَبُوا
+Q سَارَة ___ الْقَهْوَةَ. [شَرِبَ] = Sara a bu le café. > شَرِبَتْ / شَرِبَ / شَرِبْنَا
+Q نَحْنُ ___ السَّمَكَ. [أَكَلَ] = Nous avons mangé du poisson. > أَكَلْنَا / أَكَلْتُ / أَكَلُوا
+Q هُمْ ___ أَمْسِ. [وَصَلَ] = Ils sont arrivés hier. > وَصَلُوا / وَصَلَ / وَصَلْنَا
+Q أَنَا ___ الْمَتْحَفَ. [زَارَ] = J'ai visité le musée. > زُرْتُ / زَارَ / زُرْنَا
+Q مَاذَا ___ أَمْسِ، يَا آدَم؟ [فَعَلَ] = Qu'as-tu fait hier, Adam ? > فَعَلْتَ / فَعَلَ / فَعَلْنَا
+Q هِيَ ___ رِسَالَةً. [كَتَبَ] = Elle a écrit un message. > كَتَبَتْ / كَتَبَ / كَتَبُوا
+## كَانَ et لَمْ : c'était, je n'ai pas
+Pour mettre une phrase sans verbe au passé, on ajoute **كَانَ**. L'adjectif finit alors par **-an**.
+T| كُنْتُ | j'étais | كَانَ | il était
+T| كُنْتَ | tu étais | كَانَتْ | elle était
+T| كُنَّا | nous étions | كَانُوا | ils étaient
+T| كَانَ الْجَوُّ جَمِيلًا | Il faisait beau.
+T| كَانَ عِنْدِي وَقْتٌ | J'avais du temps.
+Pour nier au passé : **لَمْ** + verbe au **présent**, sans voyelle finale. لَمْ أَذْهَبْ (je ne suis pas allé).
+! Le verbe après لَمْ est au présent, mais le sens est au passé.
+E *كَانَتِ* الرِّحْلَةُ جَمِيلَةً. = Le voyage était beau.
+E *كُنْتُ* مُتْعَبًا. = J'étais fatigué.
+E *لَمْ* أَذْهَبْ إِلَى الشَّاطِئِ. = Je ne suis pas allé à la plage.
+Q ___ الْجَوُّ جَمِيلًا. = Il faisait beau. > كَانَ / كَانَتْ / كُنْتُ
+Q ___ سَعِيدًا. [je] = J'étais heureux. > كُنْتُ / كَانَ / كُنَّا
+Q ___ الرِّحْلَةُ طَوِيلَةً. = Le voyage était long. > كَانَتِ / كَانَ / كُنَّا
+Q ___ أَذْهَبْ إِلَى الْبَحْرِ. = Je ne suis pas allé à la mer. > لَمْ / لَا / لَنْ
+Q ___ فِي الْفُنْدُقِ. [nous] = Nous étions à l'hôtel. > كُنَّا / كَانُوا / كُنْتُ
+Q لَمْ ___ الْمَتْحَفَ. [زَارَ, je] = Je n'ai pas visité le musée. > أَزُرِ / زُرْتُ / أَزُورُ
+Q هُمْ ___ مُتْعَبِينَ. = Ils étaient fatigués. > كَانُوا / كَانَ / كُنَّا
+Q كَانَ الْفُنْدُقُ ___. [جَمِيلٌ] = L'hôtel était beau. > جَمِيلًا / جَمِيلٌ / الْجَمِيلُ
