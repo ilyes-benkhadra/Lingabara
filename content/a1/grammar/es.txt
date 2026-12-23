@@ -1,0 +1,1115 @@
+## Lire et prononcer l'espagnol
+En espagnol, on prononce presque toutes les lettres, et chaque lettre a presque toujours le même son.
+T| On écrit | On dit | Exemple
+T| ñ | « gn » | España
+T| j | un « r » soufflé | jardín
+T| ll | « y » | me llamo
+T| u | « ou » | uno
+T| h | rien | hola
+! Une question s'ouvre avec ¿ et une exclamation avec ¡. On les met au début et on termine avec ? ou !.
+E ¿*Qué* tal? = Comment ça va ?
+E ¡*Hola*, Sara! = Bonjour Sara !
+E Buenos *días*, señora. = Bonjour madame.
+Q ___Cómo estás? = Comment vas-tu ? > ¿ / ¡ / ?
+Q ___Hola, Adam! = Bonjour Adam ! > ¡ / ¿ / !
+Q Buenas ___, papá. = Bonne nuit papa. > noches / nochés / nochez
+Q Hasta ma___ana. = À demain. > ñ / n / gn
+Q Muchas ___. = Merci beaucoup. > gracias / grazie / grácias
+Q Vivo en Espa___a. = J'habite en Espagne. > ñ / n / gn
+Q Me ___amo Lina. = Je m'appelle Lina. > ll / l / y
+Q ___ola, soy Karim. = Salut, je suis Karim. > H / J / LL
+## Le verbe ser : être (qui on est)
+**Ser** sert à dire qui on est, d'où on vient et comment on est en général.
+T| Pronom | ser |
+T| yo | soy | je suis
+T| tú | eres | tu es
+T| él, ella, usted | es | il, elle est
+T| nosotros | somos | nous sommes
+T| vosotros | sois | vous êtes
+T| ellos, ustedes | son | ils sont
+! Le pronom est souvent absent : « Soy Sara » suffit, car le verbe dit déjà qui parle.
+E *Soy* estudiante. = Je suis étudiant.
+E ¿*Eres* Adam? = Tu es Adam ?
+E *Somos* amigos. = Nous sommes amis.
+Q Yo ___ Sara. [ser] = Je suis Sara. > soy / eres / es
+Q ¿Tú ___ Karim? [ser] = Tu es Karim ? > eres / es / soy
+Q Ella ___ mi amiga. [ser] = Elle est mon amie. > es / son / eres
+Q Nosotros ___ amigos. [ser] = Nous sommes amis. > somos / son / sois
+Q Ellos ___ de París. [ser] = Ils sont de Paris. > son / somos / es
+Q ¿Quién ___? [ser] = Qui est-ce ? > es / eres / soy
+Q Adam y yo ___ estudiantes. [ser] = Adam et moi sommes étudiants. > somos / son / soy
+Q Usted ___ el señor Martin. [ser] = Vous êtes monsieur Martin. > es / eres / son
+## Se présenter : me llamo
+**Llamarse** veut dire « s'appeler ». Un petit mot change avec la personne et se place devant le verbe.
+T| Personne | Forme |
+T| yo | me llamo | je m'appelle
+T| tú | te llamas | tu t'appelles
+T| él, ella, usted | se llama | il s'appelle
+T| nosotros | nos llamamos | nous nous appelons
+T| ellos | se llaman | ils s'appellent
+E Me *llamo* Lina. = Je m'appelle Lina.
+E ¿Cómo te *llamas*? = Comment t'appelles-tu ?
+E Mi amigo se *llama* Adam. = Mon ami s'appelle Adam.
+Q ___ llamo Karim. = Je m'appelle Karim. > Me / Te / Se
+Q ¿Cómo te ___? [llamarse] = Comment t'appelles-tu ? > llamas / llama / llamo
+Q Mi hermana ___ llama Sara. = Ma sœur s'appelle Sara. > se / me / te
+Q Él se ___ Adam. [llamarse] = Il s'appelle Adam. > llama / llamas / llamo
+Q Nosotros ___ llamamos Lina y Sara. = Nous nous appelons Lina et Sara. > nos / se / me
+Q Ellos se ___ Adam y Karim. [llamarse] = Ils s'appellent Adam et Karim. > llaman / llama / llamamos
+Q ¿___ se llama usted? = Comment vous appelez-vous ? > Cómo / Qué / Quién
+Q Yo me ___ Nora. [llamarse] = Je m'appelle Nora. > llamo / llama / llamas
+## Dire d'où on vient et où on est
+Pour l'origine, on utilise **ser de**. Pour dire où se trouve quelque chose ou quelqu'un, on utilise **estar en**.
+T| Personne | estar |
+T| yo | estoy | je suis (quelque part)
+T| tú | estás | tu es
+T| él, ella | está | il est
+T| nosotros | estamos | nous sommes
+T| ellos | están | ils sont
+! « Soy de Madrid » dit l'origine. « Estoy en Madrid » dit où je suis maintenant.
+E *Soy de* Francia. = Je viens de France.
+E Ahora *estoy en* España. = Maintenant je suis en Espagne.
+E ¿De dónde *eres*? = D'où viens-tu ?
+Q Soy ___ Marruecos. = Je viens du Maroc. > de / en / a
+Q París está ___ Francia. = Paris est en France. > en / de / a
+Q Yo ___ en Roma ahora. = Je suis à Rome maintenant. > estoy / soy / eres
+Q ¿De dónde ___? = D'où viens-tu ? > eres / estás / está
+Q Berlín ___ en Alemania. [estar] = Berlin est en Allemagne. > está / es / están
+Q Nosotros ___ en casa. [estar] = Nous sommes à la maison. > estamos / somos / están
+Q Ellos ___ de Italia. = Ils viennent d'Italie. > son / están / somos
+Q ¿Dónde ___ tú? [estar] = Où es-tu ? > estás / eres / está
+## Le présent des verbes en -ar
+On enlève **-ar** et on ajoute la terminaison de la personne. **Hablar** devient « habl- ».
+T| Personne | Terminaison | hablar
+T| yo | -o | hablo
+T| tú | -as | hablas
+T| él, ella, usted | -a | habla
+T| nosotros | -amos | hablamos
+T| vosotros | -áis | habláis
+T| ellos, ustedes | -an | hablan
+E *Hablo* español. = Je parle espagnol.
+E ¿*Hablas* francés? = Tu parles français ?
+E Ellos *trabajan* mucho. = Ils travaillent beaucoup.
+Q Yo ___ inglés. [hablar] = Je parle anglais. > hablo / habla / hablas
+Q ¿Tú ___ italiano? [hablar] = Tu parles italien ? > hablas / habla / hablan
+Q Sara ___ en una escuela. [trabajar] = Sara travaille dans une école. > trabaja / trabajas / trabajo
+Q Nosotros ___ una casa. [buscar] = Nous cherchons une maison. > buscamos / buscan / busca
+Q Ellos ___ italiano. [estudiar] = Ils étudient l'italien. > estudian / estudia / estudiamos
+Q Usted ___ muy bien. [cantar] = Vous chantez très bien. > canta / cantas / cantan
+Q Mis amigos ___ árabe. [hablar] = Mes amis parlent arabe. > hablan / hablamos / habla
+Q Yo ___ una palabra. [buscar] = Je cherche un mot. > busco / busca / buscas
+## Avoir : tener
+**Tener** veut dire « avoir ». Il est irrégulier, donc on l'apprend par cœur.
+T| Personne | tener |
+T| yo | tengo | j'ai
+T| tú | tienes | tu as
+T| él, ella, usted | tiene | il a
+T| nosotros | tenemos | nous avons
+T| ellos, ustedes | tienen | ils ont
+! Pour l'âge, on dit aussi « avoir » : « Tengo diez años ».
+E *Tengo* dos hermanos. = J'ai deux frères.
+E ¿*Tienes* hijos? = Tu as des enfants ?
+E Mi padre *tiene* cuarenta años. = Mon père a quarante ans.
+Q Yo ___ una hermana. [tener] = J'ai une sœur. > tengo / tiene / tienes
+Q ¿Tú ___ un gato? [tener] = Tu as un chat ? > tienes / tiene / tengo
+Q Ella ___ tres hijos. [tener] = Elle a trois enfants. > tiene / tienen / tienes
+Q Nosotros ___ una casa. [tener] = Nous avons une maison. > tenemos / tienen / tengo
+Q Mis padres ___ un perro. [tener] = Mes parents ont un chien. > tienen / tiene / tenemos
+Q ¿Cuántos años ___ tú? [tener] = Quel âge as-tu ? > tienes / eres / tiene
+Q ___ veinte años. [yo, tener] = J'ai vingt ans. > Tengo / Soy / Estoy
+Q Usted ___ una familia grande. [tener] = Vous avez une grande famille. > tiene / tienes / tienen
+## Les possessifs : mi, tu, su
+Le possessif s'accorde avec ce qu'on possède. Au pluriel, on ajoute **-s**.
+T| À qui ? | Un seul | Plusieurs
+T| à moi | mi | mis
+T| à toi | tu | tus
+T| à lui, à elle, à vous (poli) | su | sus
+T| à nous | nuestro, nuestra | nuestros, nuestras
+! **Su** peut vouloir dire son, sa, leur ou votre. Le contexte aide.
+E *Mi* abuela cocina. = Ma grand-mère cuisine.
+E *Tus* primos son simpáticos. = Tes cousins sont sympas.
+E *Nuestra* casa es pequeña. = Notre maison est petite.
+Q ___ madre se llama Nora. = Ma mère s'appelle Nora. > Mi / Mis / Me
+Q ¿Dónde están ___ padres? = Où sont tes parents ? > tus / tu / te
+Q Ana y ___ marido viven aquí. = Ana et son mari habitent ici. > su / sus / se
+Q ___ hermanos son altos. = Mes frères sont grands. > Mis / Mi / Me
+Q ___ tía es joven. = Notre tante est jeune. > Nuestra / Nuestro / Nuestros
+Q Karim ama a ___ hijos. = Karim aime ses enfants. > sus / su / tus
+Q ¿Es ___ hermano? = C'est ton frère ? > tu / tus / te
+Q ___ abuelos están en casa. = Nos grands-parents sont à la maison. > Nuestros / Nuestro / Nuestras
+## Masculin et féminin : el, la, un, una
+Un nom est masculin ou féminin. En **-o**, il est presque toujours masculin. En **-a**, presque toujours féminin.
+T| | Masculin | Féminin
+T| le, la | el gato | la casa
+T| un, une | un gato | una casa
+! Le genre change parfois par rapport au français : « la leche » (le lait), « el coche » (la voiture). Exception à retenir : « la mano » (la main).
+E *El* chico tiene *un* perro. = Le garçon a un chien.
+E *La* mujer tiene *una* casa. = La femme a une maison.
+E Es *un* problema. = C'est un problème.
+Q ___ gato duerme. = Le chat dort. > El / La / Una
+Q ___ mujer habla. = La femme parle. > La / El / Un
+Q Tengo ___ vecino simpático. = J'ai un voisin sympa. > un / una / la
+Q Es ___ persona joven. = C'est une personne jeune. > una / un / el
+Q ___ hombre es alto. = L'homme est grand. > El / La / Una
+Q Busco ___ casa. = Je cherche une maison. > una / un / el
+Q ___ mano es pequeña. = La main est petite. > La / El / Un
+Q Hay ___ perro aquí. = Il y a un chien ici. > un / una / la
+## L'accord des adjectifs
+L'adjectif s'accorde avec le nom, en genre et en nombre.
+T| | Masculin | Féminin
+T| Un seul | alto | alta
+T| Plusieurs | altos | altas
+Un adjectif en **-e** ou en consonne ne change pas au féminin : « inteligente », « joven ».
+! L'adjectif se place presque toujours après le nom : « una casa grande ».
+E Mi hermana es *alta*. = Ma sœur est grande.
+E Los perros son *pequeños*. = Les chiens sont petits.
+E Es una mujer *inteligente*. = C'est une femme intelligente.
+Q Mi abuela es ___. [viejo] = Ma grand-mère est vieille. > vieja / viejo / viejas
+Q Los chicos son ___. [guapo] = Les garçons sont beaux. > guapos / guapo / guapas
+Q Es una casa ___. [pequeño] = C'est une petite maison. > pequeña / pequeño / pequeñas
+Q Mis tías son ___. [divertido] = Mes tantes sont drôles. > divertidas / divertidos / divertida
+Q Sara es muy ___. [inteligente] = Sara est très intelligente. > inteligente / inteligenta / inteligentes
+Q Tengo dos gatos ___. [negro] = J'ai deux chats noirs. > negros / negro / negras
+Q La gente es ___. [amable] = Les gens sont aimables. > amable / amabla / amables
+Q Mi padre es ___. [alto] = Mon père est grand. > alto / alta / altos
+## Dire comment on se sent : estar et tener
+Pour un état du moment, on utilise **estar** : « estoy cansado ».
+Pour la faim, la soif, la peur, le froid, on utilise **tener** : « tengo hambre ».
+T| estar + adjectif | tener + nom
+T| estoy contento | tengo hambre (faim)
+T| estoy triste | tengo sed (soif)
+T| estoy cansado | tengo miedo (peur)
+! Jamais « soy cansado » : la fatigue est un état, donc **estar**.
+E *Estoy* muy cansada. = Je suis très fatiguée.
+E *Tengo* mucha sed. = J'ai très soif.
+E ¿*Estás* triste? = Tu es triste ?
+Q Yo ___ cansado. = Je suis fatigué. > estoy / soy / tengo
+Q Yo ___ hambre. = J'ai faim. > tengo / estoy / soy
+Q ¿Por qué ___ triste? = Pourquoi es-tu triste ? > estás / eres / tienes
+Q El niño ___ miedo. = L'enfant a peur. > tiene / está / es
+Q Nosotros ___ sed. = Nous avons soif. > tenemos / estamos / somos
+Q Mis padres ___ contentos. = Mes parents sont contents. > están / son / tienen
+Q Sara está muy ___. = Sara est très fatiguée. > cansada / cansado / hambre
+Q ¿Tú ___ frío? = Tu as froid ? > tienes / estás / eres
+## Le pluriel des noms
+On ajoute **-s** après une voyelle et **-es** après une consonne.
+T| Un | Plusieurs |
+T| el gato | los gatos | les chats
+T| la mesa | las mesas | les tables
+T| el color | los colores | les couleurs
+T| la ciudad | las ciudades | les villes
+! Un **z** final devient **c** : « una vez, dos veces ».
+E Tengo dos *gatos*. = J'ai deux chats.
+E Las *ciudades* son grandes. = Les villes sont grandes.
+E Hay tres *hoteles*. = Il y a trois hôtels.
+Q Tengo tres ___. [libro] = J'ai trois livres. > libros / libroes / libro
+Q Hay dos ___ aquí. [ciudad] = Il y a deux villes ici. > ciudades / ciudads / ciudad
+Q ___ perros duermen. = Les chiens dorment. > Los / Las / El
+Q ___ casas son blancas. = Les maisons sont blanches. > Las / Los / La
+Q Cuatro ___, por favor. [café] = Quatre cafés, s'il vous plaît. > cafés / cafées / café
+Q Veo diez ___. [color] = Je vois dix couleurs. > colores / colors / color
+Q Dos ___ al día. [vez] = Deux fois par jour. > veces / vezes / vez
+Q ___ profesores hablan. = Les professeurs parlent. > Los / Las / El
+## Compter jusqu'à cent
+De 16 à 29, le nombre s'écrit en un mot : dieciséis, veintidós. À partir de 31, on dit la dizaine, puis **y**, puis l'unité.
+T| 16 | dieciséis | 40 | cuarenta
+T| 21 | veintiuno | 70 | setenta
+T| 25 | veinticinco | 80 | ochenta
+T| 31 | treinta y uno | 90 | noventa
+! 70, 80 et 90 sont simples : « setenta », « ochenta », « noventa ». Pas de calcul comme en français.
+E Tengo *treinta y dos* años. = J'ai trente-deux ans.
+E Cuesta *setenta* euros. = Ça coûte soixante-dix euros.
+E Somos *veinticinco*. = Nous sommes vingt-cinq.
+Q 31 : treinta ___ uno. = trente et un > y / e / con
+Q 70 : ___. = soixante-dix > setenta / sesenta / siete
+Q 60 : ___. = soixante > sesenta / setenta / seis
+Q 22 : ___. = vingt-deux > veintidós / veinte dos / doce
+Q 45 : cuarenta y ___. = quarante-cinq > cinco / quince / cincuenta
+Q 90 : ___. = quatre-vingt-dix > noventa / nueve / ochenta
+Q 16 : ___. = seize > dieciséis / diez seis / sesenta
+Q 88 : ochenta y ___. = quatre-vingt-huit > ocho / ochenta / dieciocho
+## Les jours : el lunes ou los lunes
+**El lunes** veut dire « lundi, ce lundi ». **Los lunes** veut dire « le lundi, tous les lundis ».
+T| Une fois | Chaque semaine
+T| el lunes | los lunes
+T| el sábado | los sábados
+T| el fin de semana | los fines de semana
+! Pas de préposition devant le jour : on ne dit pas « en lunes ». Les jours s'écrivent sans majuscule.
+E *El viernes* salimos. = Vendredi, nous sortons.
+E *Los domingos* duermo. = Le dimanche, je dors.
+E Hoy *es* martes. = Aujourd'hui, c'est mardi.
+Q ___ lunes tengo un examen. = Lundi, j'ai un examen. > El / Los / En
+Q ___ sábados voy al mercado. = Le samedi, je vais au marché. > Los / El / Las
+Q Hoy ___ jueves. = Aujourd'hui, c'est jeudi. > es / está / hay
+Q Trabajo ___ martes y los jueves. = Je travaille le mardi et le jeudi. > los / el / en
+Q La fiesta es ___ domingo. = La fête est dimanche. > el / en / la
+Q ¿Qué día ___ hoy? = Quel jour sommes-nous ? > es / está / son
+Q Todos los ___ nado. [viernes] = Tous les vendredis, je nage. > viernes / vierneses / viernos
+Q ___ miércoles estoy libre. = Mercredi, je suis libre. > El / La / En
+## Dire l'heure
+Pour une heure, on dit **es la una**. Pour toutes les autres, **son las** et le nombre.
+T| 1 h 00 | Es la una
+T| 2 h 00 | Son las dos
+T| 3 h 15 | Son las tres y cuarto
+T| 4 h 30 | Son las cuatro y media
+T| 5 h 45 | Son las seis menos cuarto
+! Pour dire « à huit heures », on dit **a las ocho**.
+E *Son las* diez. = Il est dix heures.
+E *Es la* una y media. = Il est une heure et demie.
+E Como *a las* dos. = Je mange à deux heures.
+Q ¿Qué hora ___? = Quelle heure est-il ? > es / está / hay
+Q ___ las cinco. = Il est cinq heures. > Son / Es / Están
+Q ___ la una. = Il est une heure. > Es / Son / Está
+Q Son las tres y ___. [30] = Il est trois heures et demie. > media / medio / cuarto
+Q Son las dos y ___. [15] = Il est deux heures et quart. > cuarto / media / cuatro
+Q La clase es ___ las nueve. = Le cours est à neuf heures. > a / en / por
+Q Son las ocho ___ cuarto. [7 h 45] = Il est huit heures moins le quart. > menos / y / más
+Q El tren sale a ___ once. = Le train part à onze heures. > las / los / la
+## Donner une date
+On dit **el**, le nombre, **de**, le mois : « el 3 de mayo ». L'année suit avec **de** : « de 2026 ».
+T| Question | Réponse
+T| ¿Qué día es hoy? | Es 5 de abril.
+T| ¿Cuándo es tu cumpleaños? | Es el 12 de junio.
+! Pour le premier du mois : « el uno » ou « el primero ». Le mois s'écrit sans majuscule.
+E Mi cumpleaños es *el 8 de* marzo. = Mon anniversaire est le 8 mars.
+E Hoy es 20 *de* enero. = Aujourd'hui, nous sommes le 20 janvier.
+E La fiesta es *en* julio. = La fête est en juillet.
+Q Es el 4 ___ mayo. = C'est le 4 mai. > de / en / del
+Q Mi cumpleaños es ___ 10 de julio. = Mon anniversaire est le 10 juillet. > el / en / al
+Q Las vacaciones son ___ agosto. = Les vacances sont en août. > en / de / a
+Q ¿___ es la fiesta? = Quand est la fête ? > Cuándo / Quién / Dónde
+Q Hoy es 1 de enero ___ 2027. = Nous sommes le 1er janvier 2027. > de / en / el
+Q ¿Qué ___ es hoy? = Quel jour sommes-nous ? > día / hora / mes
+Q El examen es el 15 de ___. = L'examen est le 15 avril. > abril / Avril / aprile
+Q Mañana ___ 3 de junio. = Demain, c'est le 3 juin. > es / está / hay
+## Il y a ou être quelque part : hay, está
+**Hay** veut dire « il y a ». On l'utilise avec un, una, un nombre ou un nom seul.
+**Está** dit où se trouve une chose précise, avec el, la, mi…
+T| hay | está, están
+T| Hay un baño. | El baño está aquí.
+T| Hay tres sillas. | Las sillas están allí.
+! Jamais « hay el » ou « hay la ».
+E *Hay* un jardín. = Il y a un jardin.
+E El jardín *está* detrás. = Le jardin est derrière.
+E ¿Dónde *están* las llaves? = Où sont les clés ?
+Q ___ una mesa en el salón. = Il y a une table au salon. > Hay / Está / Es
+Q La cocina ___ aquí. = La cuisine est ici. > está / hay / es
+Q Las llaves ___ en la mesa. = Les clés sont sur la table. > están / hay / son
+Q ¿Dónde ___ el baño? = Où est la salle de bains ? > está / hay / es
+Q ___ dos camas en la habitación. = Il y a deux lits dans la chambre. > Hay / Están / Son
+Q Mi casa ___ en el centro. = Ma maison est au centre. > está / hay / estás
+Q No ___ leche. = Il n'y a pas de lait. > hay / está / es
+Q ¿___ un banco cerca? = Il y a une banque près d'ici ? > Hay / Está / Es
+## Les articles au pluriel : los, las, unos, unas
+T| | Masculin | Féminin
+T| les | los libros | las sillas
+T| des, quelques | unos libros | unas sillas
+« Des » ne se traduit souvent pas : « Tengo libros » (j'ai des livres). **Unos, unas** veut plutôt dire « quelques ».
+! Devant un nom féminin qui commence par un **a** accentué, on dit **el** : « el agua fría ».
+E *Los* libros son nuevos. = Les livres sont neufs.
+E Compro *unas* sillas. = J'achète quelques chaises.
+E *El* agua está fría. = L'eau est froide.
+Q ___ mesas son bonitas. = Les tables sont jolies. > Las / Los / La
+Q ___ libros están aquí. = Les livres sont ici. > Los / Las / El
+Q Tengo ___ fotos de mi hijo. = J'ai quelques photos de mon fils. > unas / unos / una
+Q Hay ___ vasos en la mesa. = Il y a quelques verres sur la table. > unos / unas / un
+Q ___ agua está en la nevera. = L'eau est au réfrigérateur. > El / La / Los
+Q ___ ventanas están abiertas. = Les fenêtres sont ouvertes. > Las / Los / Unos
+Q ___ sofá es cómodo. = Le canapé est confortable. > El / La / Los
+Q Busco ___ zapatos negros. = Je cherche des chaussures noires. > unos / unas / una
+## Les prépositions de lieu : del, al
+Beaucoup de mots de lieu se construisent avec **de** : « al lado de », « detrás de », « cerca de ».
+T| de + el | del | al lado del banco
+T| a + el | al | voy al parque
+T| de + la | de la | detrás de la casa
+! Seul **el** se contracte. « De la », « de los », « a la » ne changent pas.
+E El gato está debajo *de la* cama. = Le chat est sous le lit.
+E Estoy delante *del* cine. = Je suis devant le cinéma.
+E La silla está al lado *de la* ventana. = La chaise est à côté de la fenêtre.
+Q El perro está debajo ___ sofá. = Le chien est sous le canapé. > del / de la / de el
+Q La farmacia está al lado ___ escuela. = La pharmacie est à côté de l'école. > de la / del / la
+Q Estoy detrás ___ puerta. = Je suis derrière la porte. > de la / del / a la
+Q El coche está delante ___ hotel. = La voiture est devant l'hôtel. > del / de la / de el
+Q El libro está ___ la mesa. = Le livre est sur la table. > sobre / entre / dentro
+Q La leche está ___ la nevera. = Le lait est dans le réfrigérateur. > en / a / de
+Q El banco está ___ el hotel y el parque. = La banque est entre l'hôtel et le parc. > entre / sobre / debajo
+Q La casa está cerca ___ mar. = La maison est près de la mer. > del / de la / al
+## Les couleurs s'accordent
+Les couleurs en **-o** changent en genre et en nombre. Les autres changent seulement au pluriel.
+T| Un | Une | Plusieurs
+T| rojo | roja | rojos, rojas
+T| blanco | blanca | blancos, blancas
+T| verde | verde | verdes
+T| azul | azul | azules
+! « Rosa » et « naranja » restent souvent invariables : « zapatos rosa ».
+E La puerta es *roja*. = La porte est rouge.
+E Tengo zapatos *azules*. = J'ai des chaussures bleues.
+E Las paredes son *blancas*. = Les murs sont blancs.
+Q La silla es ___. [amarillo] = La chaise est jaune. > amarilla / amarillo / amarillas
+Q Los gatos son ___. [negro] = Les chats sont noirs. > negros / negro / negras
+Q Tengo dos camisas ___. [azul] = J'ai deux chemises bleues. > azules / azulas / azul
+Q La mesa es ___. [verde] = La table est verte. > verde / verda / verdes
+Q Las flores son ___. [rojo] = Les fleurs sont rouges. > rojas / rojos / roja
+Q Mi coche es ___. [blanco] = Ma voiture est blanche. > blanco / blanca / blancos
+Q ¿De qué color ___ la puerta? = De quelle couleur est la porte ? > es / está / hay
+Q Los sofás son ___. [gris] = Les canapés sont gris. > grises / gris / grisos
+## Ce, cette, ces : este, ese, aquel
+**Este** désigne ce qui est près de moi, **ese** ce qui est un peu plus loin ou près de toi.
+T| | Masculin | Féminin
+T| près | este piso | esta casa
+T| près, pluriel | estos pisos | estas casas
+T| plus loin | ese piso | esa casa
+T| plus loin, pluriel | esos pisos | esas casas
+! « Esto » et « eso », sans nom après, veulent dire « ceci » et « cela » : « ¿Qué es esto? »
+E *Esta* calle es tranquila. = Cette rue est tranquille.
+E *Esos* niños son mis hijos. = Ces enfants-là sont mes enfants.
+E ¿Qué es *esto*? = Qu'est-ce que c'est ?
+Q ___ casa es nueva. = Cette maison est neuve. > Esta / Este / Estos
+Q ___ piso es caro. = Cet appartement est cher. > Este / Esta / Esto
+Q ¿Qué es ___? = Qu'est-ce que c'est ? > esto / este / esta
+Q ___ libros son interesantes. = Ces livres sont intéressants. > Estos / Estas / Esto
+Q ___ sillas están sucias. [près] = Ces chaises sont sales. > Estas / Estos / Esta
+Q ___ chico de allí es mi primo. = Ce garçon là-bas est mon cousin. > Ese / Esa / Esos
+Q ___ mujer de allí es mi tía. = Cette femme là-bas est ma tante. > Esa / Ese / Esos
+Q Me gusta ___ color. [près] = J'aime cette couleur. > este / esta / estos
+## Le présent des verbes en -er et -ir
+Les deux groupes ont presque les mêmes terminaisons. Seul « nous » change.
+T| Personne | comer | vivir
+T| yo | como | vivo
+T| tú | comes | vives
+T| él, ella | come | vive
+T| nosotros | comemos | vivimos
+T| ellos | comen | viven
+E *Como* pan. = Je mange du pain.
+E *Bebemos* agua. = Nous buvons de l'eau.
+E ¿Dónde *vives*? = Où habites-tu ?
+Q Yo ___ pescado. [comer] = Je mange du poisson. > como / come / comes
+Q ¿Tú ___ café? [beber] = Tu bois du café ? > bebes / bebe / bebas
+Q Nosotros ___ en Madrid. [vivir] = Nous habitons à Madrid. > vivimos / vivemos / viven
+Q Ellos ___ mucho. [comer] = Ils mangent beaucoup. > comen / coman / comemos
+Q Ella ___ un libro. [leer] = Elle lit un livre. > lee / lees / lea
+Q Nosotros ___ leche. [beber] = Nous buvons du lait. > bebemos / bebimos / beben
+Q Yo ___ una carta. [escribir] = J'écris une lettre. > escribo / escribe / escriba
+Q ¿Dónde ___ usted? [vivir] = Où habitez-vous ? > vive / vives / viven
+## Dire ce qu'on aime : gustar
+**Gustar** fonctionne comme « plaire ». On dit « me plaît le fromage ».
+T| À qui ? | Une chose, un verbe | Plusieurs choses
+T| à moi | me gusta | me gustan
+T| à toi | te gusta | te gustan
+T| à lui, à elle | le gusta | le gustan
+T| à nous | nos gusta | nos gustan
+! Garde l'article : « Me gusta el queso », « Me gustan las manzanas ».
+E *Me gusta* el pan. = J'aime le pain.
+E *¿Te gustan* los tomates? = Tu aimes les tomates ?
+E *Nos gusta* cocinar. = Nous aimons cuisiner.
+Q Me ___ el queso. [gustar] = J'aime le fromage. > gusta / gustan / gusto
+Q Me ___ las naranjas. [gustar] = J'aime les oranges. > gustan / gusta / gustas
+Q ¿___ gusta la fruta? = Tu aimes les fruits ? > Te / Tú / Se
+Q A Sara ___ gusta el té. = Sara aime le thé. > le / se / la
+Q No me gusta ___ carne. = Je n'aime pas la viande. > la / el / (rien)
+Q Nos ___ comer juntos. [gustar] = Nous aimons manger ensemble. > gusta / gustan / gustamos
+Q ___ mí me gusta el arroz. = Moi, j'aime le riz. > A / De / Por
+Q ¿Te ___ los plátanos? [gustar] = Tu aimes les bananes ? > gustan / gusta / gustas
+## Dire non : la négation
+On met simplement **no** devant le verbe.
+T| Oui | Non
+T| Como carne. | No como carne.
+T| Me gusta. | No me gusta.
+T| Tengo sal. | No tengo sal.
+! « Pas de » ne se traduit pas : « No tengo azúcar » (je n'ai pas de sucre).
+E *No* bebo café. = Je ne bois pas de café.
+E *No* me gusta el té. = Je n'aime pas le thé.
+E No, *no* quiero azúcar. = Non, je ne veux pas de sucre.
+Q Yo ___ como carne. = Je ne mange pas de viande. > no / nada / ni
+Q No ___ gusta el café. = Je n'aime pas le café. > me / mi / yo
+Q No tengo ___. = Je n'ai pas de sel. > sal / de sal / la de sal
+Q ¿Quieres azúcar? No, ___ quiero. = Tu veux du sucre ? Non, je n'en veux pas. > no / nada / nunca
+Q Sara ___ bebe leche. = Sara ne boit pas de lait. > no / non / nada
+Q No ___ pan en casa. = Il n'y a pas de pain à la maison. > hay / está / es
+Q ___ hablo alemán. = Je ne parle pas allemand. > No / Non / Nada
+Q A Karim no ___ gusta el chocolate. = Karim n'aime pas le chocolat. > le / se / lo
+## Les verbes qui changent : e devient ie
+Dans certains verbes, le **e** de la racine devient **ie**, sauf à « nous ».
+T| Personne | querer | empezar | preferir
+T| yo | quiero | empiezo | prefiero
+T| tú | quieres | empiezas | prefieres
+T| él, ella | quiere | empieza | prefiere
+T| nosotros | queremos | empezamos | preferimos
+T| ellos | quieren | empiezan | prefieren
+E *Quiero* un vaso de agua. = Je veux un verre d'eau.
+E La cena *empieza* a las nueve. = Le dîner commence à neuf heures.
+E *Preferimos* el pescado. = Nous préférons le poisson.
+Q Yo ___ un café. [querer] = Je veux un café. > quiero / quero / quiere
+Q ¿Tú ___ té o café? [preferir] = Tu préfères du thé ou du café ? > prefieres / preferes / prefiere
+Q Nosotros ___ comer. [querer] = Nous voulons manger. > queremos / quieremos / quieren
+Q El desayuno ___ a las ocho. [empezar] = Le petit déjeuner commence à huit heures. > empieza / empeza / empiezas
+Q Ellos ___ la sopa. [preferir] = Ils préfèrent la soupe. > prefieren / preferen / preferimos
+Q Yo ___ la ventana. [cerrar] = Je ferme la fenêtre. > cierro / cerro / cierra
+Q ¿Qué ___ usted? [querer] = Que voulez-vous ? > quiere / quieres / quere
+Q Nosotros ___ a las diez. [empezar] = Nous commençons à dix heures. > empezamos / empiezamos / empiezan
+## Très ou beaucoup : muy, mucho
+**Muy** se met devant un adjectif ou un adverbe. **Mucho** se met après un verbe ou devant un nom, et s'accorde avec le nom.
+T| muy | muy caliente | très chaud
+T| verbe + mucho | come mucho | il mange beaucoup
+T| mucho + nom | mucho pan, mucha agua | beaucoup de pain, d'eau
+T| | muchos platos, muchas frutas | beaucoup de plats, de fruits
+! « Très faim » se dit « mucha hambre », car « hambre » est un nom.
+E La sopa está *muy* salada. = La soupe est très salée.
+E Bebo *mucha* agua. = Je bois beaucoup d'eau.
+E Mi hijo come *mucho*. = Mon fils mange beaucoup.
+Q El café está ___ caliente. = Le café est très chaud. > muy / mucho / mucha
+Q Como ___ pan. = Je mange beaucoup de pain. > mucho / muy / muchos
+Q Tengo ___ sed. = J'ai très soif. > mucha / muy / mucho
+Q Hay ___ manzanas. = Il y a beaucoup de pommes. > muchas / muchos / muy
+Q Karim trabaja ___. = Karim travaille beaucoup. > mucho / muy / mucha
+Q Este pastel es ___ dulce. = Ce gâteau est très sucré. > muy / mucho / muchos
+Q Tenemos ___ platos. = Nous avons beaucoup d'assiettes. > muchos / muchas / muy
+Q Cocinas ___ bien. = Tu cuisines très bien. > muy / mucho / mucha
+## Demander : pedir (e devient i)
+**Pedir** sert à commander ou à demander quelque chose. Le **e** devient **i**, sauf à « nous ».
+T| Personne | pedir | servir
+T| yo | pido | sirvo
+T| tú | pides | sirves
+T| él, ella | pide | sirve
+T| nosotros | pedimos | servimos
+T| ellos | piden | sirven
+! **Pedir** : demander un objet. **Preguntar** : poser une question.
+E *Pido* la cuenta. = Je demande l'addition.
+E ¿Qué *pides* tú? = Qu'est-ce que tu commandes ?
+E Aquí *sirven* buen pescado. = Ici, on sert du bon poisson.
+Q Yo ___ una ensalada. [pedir] = Je commande une salade. > pido / pedo / pide
+Q ¿Tú ___ postre? [pedir] = Tu commandes un dessert ? > pides / pedes / pide
+Q Nosotros ___ la carta. [pedir] = Nous demandons le menu. > pedimos / pidimos / piden
+Q El camarero ___ la sopa. [servir] = Le serveur sert la soupe. > sirve / serve / sirves
+Q Ellos ___ dos cafés. [pedir] = Ils commandent deux cafés. > piden / peden / pedimos
+Q Quiero ___ a mi madre dónde está. = Je veux demander à ma mère où il est. > preguntar / pedir / servir
+Q Sara ___ agua. [pedir] = Sara demande de l'eau. > pide / pido / pede
+Q Aquí ___ el desayuno a las ocho. [servir, ellos] = Ici, on sert le petit déjeuner à huit heures. > sirven / serven / servimos
+## Pouvoir : poder (o devient ue)
+Le **o** devient **ue**, sauf à « nous ». Après **poder**, le verbe reste à l'infinitif.
+T| Personne | poder | dormir
+T| yo | puedo | duermo
+T| tú | puedes | duermes
+T| él, ella | puede | duerme
+T| nosotros | podemos | dormimos
+T| ellos | pueden | duermen
+E ¿*Puedo* pagar con tarjeta? = Je peux payer par carte ?
+E No *podemos* ir. = Nous ne pouvons pas y aller.
+E ¿*Puede* traer agua? = Pouvez-vous apporter de l'eau ?
+Q ¿Tú ___ ayudarme? [poder] = Tu peux m'aider ? > puedes / podes / puede
+Q Yo no ___ comer carne. [poder] = Je ne peux pas manger de viande. > puedo / podo / puede
+Q Nosotros ___ pagar. [poder] = Nous pouvons payer. > podemos / puedemos / pueden
+Q ¿Puedes ___ despacio? [hablar] = Tu peux parler lentement ? > hablar / hablas / habla
+Q El bebé ___ mucho. [dormir] = Le bébé dort beaucoup. > duerme / dorme / duermes
+Q Ellos ___ esperar. [poder] = Ils peuvent attendre. > pueden / poden / podemos
+Q ¿Se ___ entrar? [poder] = On peut entrer ? > puede / puedes / pueden
+Q Nosotros ___ en un hotel. [dormir] = Nous dormons dans un hôtel. > dormimos / duermimos / duermen
+## Ser ou estar : le résumé
+**Ser** dit ce qu'est une chose : identité, origine, matière, caractère. **Estar** dit son état ou l'endroit où elle se trouve.
+T| ser | estar
+T| La sopa es una entrada. | La sopa está fría.
+T| Karim es simpático. | Karim está enfermo.
+T| Soy de Roma. | Estoy en Roma.
+! Le sens change parfois : « es listo » (il est malin), « está listo » (il est prêt).
+E El restaurante *está* lleno. = Le restaurant est plein.
+E El camarero *es* muy amable. = Le serveur est très aimable.
+E La comida *está* lista. = Le repas est prêt.
+Q La tienda ___ cerrada. = Le magasin est fermé. > está / es / hay
+Q Mi hermana ___ médica. = Ma sœur est médecin. > es / está / tiene
+Q El café ___ frío. = Le café est froid. > está / es / tiene
+Q ¿La mesa ___ libre? = La table est libre ? > está / es / hay
+Q Nosotros ___ franceses. = Nous sommes français. > somos / estamos / tenemos
+Q El pan ___ fresco hoy. = Le pain est frais aujourd'hui. > está / es / hay
+Q El español ___ fácil. = L'espagnol est facile. > es / está / son
+Q Los vasos ___ vacíos. = Les verres sont vides. > están / son / hay
+## Quelque chose, rien : algo, nada, alguien, nadie
+T| Oui | Non
+T| algo : quelque chose | nada : rien
+T| alguien : quelqu'un | nadie : personne
+Quand **nada** ou **nadie** est après le verbe, on garde **no** devant : « No quiero nada ».
+! Placé avant le verbe, **nadie** suffit : « Nadie viene ».
+E ¿Quieres *algo*? = Tu veux quelque chose ?
+E *No* tengo *nada*. = Je n'ai rien.
+E ¿Hay *alguien*? = Il y a quelqu'un ?
+Q No quiero ___, gracias. = Je ne veux rien, merci. > nada / algo / nadie
+Q ¿Quieres comer ___? = Tu veux manger quelque chose ? > algo / nada / alguien
+Q No hay ___ en casa. [personne] = Il n'y a personne à la maison. > nadie / nada / alguien
+Q ¿Conoces a ___ en Madrid? = Tu connais quelqu'un à Madrid ? > alguien / algo / nadie
+Q ___ quiero nada. = Je ne veux rien. > No / Nada / Ni
+Q ___ habla francés aquí. = Personne ne parle français ici. > Nadie / Nada / No nadie
+Q No hay ___ en la nevera. = Il n'y a rien dans le frigo. > nada / nadie / algo
+Q ¿Hay ___ problema? = Il y a un problème ? > algún / algo / alguien
+## Moi aussi, moi non plus : también, tampoco
+On répond **también** à une phrase positive et **tampoco** à une phrase négative.
+T| On dit | D'accord | Pas d'accord
+T| Como carne. | Yo también. | Yo no.
+T| No como carne. | Yo tampoco. | Yo sí.
+T| Me gusta. | A mí también. | A mí no.
+T| No me gusta. | A mí tampoco. | A mí sí.
+! Avec **gustar**, on répond « a mí », jamais « yo ».
+E Me gusta el té. A mí *también*. = J'aime le thé. Moi aussi.
+E No bebo café. Yo *tampoco*. = Je ne bois pas de café. Moi non plus.
+E A Sara *también* le gusta. = Sara aime ça aussi.
+Q Me gusta el arroz. A mí ___. = J'aime le riz. Moi aussi. > también / tampoco / sí
+Q No tengo hambre. Yo ___. = Je n'ai pas faim. Moi non plus. > tampoco / también / no
+Q Me gusta bailar. ___ también. = J'aime danser. Moi aussi. > A mí / Yo / Me
+Q Hablo inglés. ___ también. = Je parle anglais. Moi aussi. > Yo / A mí / Me
+Q No me gusta la sopa. A mí ___. = Je n'aime pas la soupe. Moi non plus. > tampoco / también / nada
+Q No como pescado. Yo ___. = Je ne mange pas de poisson. Moi, si. > sí / no / tampoco
+Q Me gusta la leche. A mí ___. = J'aime le lait. Moi, non. > no / tampoco / nada
+Q Mi hermano ___ viene. = Mon frère vient aussi. > también / tampoco / nada
+## Combien : cuánto
+**Cuánto** s'accorde avec le nom qui suit. Seul, avec un verbe, il ne change pas.
+T| Avec un nom | Masculin | Féminin
+T| Un seul | cuánto dinero | cuánta agua
+T| Plusieurs | cuántos euros | cuántas manzanas
+T| Avec un verbe | ¿Cuánto cuesta? | ¿Cuánto cuestan?
+! Une chose : « ¿Cuánto cuesta? ». Plusieurs : « ¿Cuánto cuestan? ».
+E ¿*Cuánto* cuesta el pan? = Combien coûte le pain ?
+E ¿*Cuántas* manzanas quieres? = Combien de pommes veux-tu ?
+E ¿*Cuántos* años tienes? = Quel âge as-tu ?
+Q ¿___ cuesta esto? = Combien ça coûte ? > Cuánto / Cuánta / Cuántos
+Q ¿___ hermanos tienes? = Combien de frères as-tu ? > Cuántos / Cuántas / Cuánto
+Q ¿___ agua bebes? = Combien d'eau bois-tu ? > Cuánta / Cuánto / Cuántas
+Q ¿___ tiendas hay? = Combien de magasins y a-t-il ? > Cuántas / Cuántos / Cuánta
+Q ¿Cuánto ___ las naranjas? [costar] = Combien coûtent les oranges ? > cuestan / cuesta / costan
+Q ¿___ dinero tienes? = Combien d'argent as-tu ? > Cuánto / Cuánta / Cuántos
+Q ¿Cuánto ___ el libro? [costar] = Combien coûte le livre ? > cuesta / cuestan / costa
+Q ¿___ euros necesitas? = De combien d'euros as-tu besoin ? > Cuántos / Cuántas / Cuánto
+## Les mots pour poser une question
+Les mots interrogatifs portent toujours un accent. Le sujet se met après le verbe.
+T| qué | que, quel | ¿Qué quieres?
+T| cuál, cuáles | lequel, quel | ¿Cuál es tu talla?
+T| dónde | où | ¿Dónde está la caja?
+T| cómo | comment | ¿Cómo es la camisa?
+T| quién, quiénes | qui | ¿Quién paga?
+! « Quel est… ? » se dit **¿Cuál es…?**. Devant un nom, on dit **qué** : « ¿Qué color? ».
+E ¿*Cuál* es el precio? = Quel est le prix ?
+E ¿*Qué* talla tienes? = Quelle taille fais-tu ?
+E ¿*Quién* es el vendedor? = Qui est le vendeur ?
+Q ¿___ es tu número? = Quel est ton numéro ? > Cuál / Qué / Quién
+Q ¿___ color prefieres? = Quelle couleur préfères-tu ? > Qué / Cuál / Cómo
+Q ¿___ está el mercado? = Où est le marché ? > Dónde / Quién / Qué
+Q ¿___ es esa mujer? = Qui est cette femme ? > Quién / Qué / Cuál
+Q ¿___ compras? = Qu'est-ce que tu achètes ? > Qué / Cuál / Quién
+Q ¿___ son tus zapatos? [les tiens, parmi d'autres] = Lesquelles sont tes chaussures ? > Cuáles / Cuál / Qué
+Q ¿___ estás? = Comment vas-tu ? > Cómo / Qué / Cuál
+Q ¿___ son esos chicos? = Qui sont ces garçons ? > Quiénes / Quién / Cuáles
+## Comparer : más que, menos que, tan como
+T| plus… que | más caro que | plus cher que
+T| moins… que | menos caro que | moins cher que
+T| aussi… que | tan caro como | aussi cher que
+Quelques formes sont irrégulières : **mejor** (meilleur), **peor** (pire), **mayor** (plus âgé), **menor** (plus jeune).
+! On ne dit pas « más bueno » pour la qualité, mais **mejor**.
+E Este abrigo es *más* caro *que* el otro. = Ce manteau est plus cher que l'autre.
+E Mi casa es *tan* grande *como* la tuya. = Ma maison est aussi grande que la tienne.
+E Este café es *mejor*. = Ce café est meilleur.
+Q El tren es más rápido ___ el autobús. = Le train est plus rapide que le bus. > que / como / de
+Q Sara es tan alta ___ su madre. = Sara est aussi grande que sa mère. > como / que / de
+Q Esta camisa es ___ cara que el vestido. = Cette chemise est moins chère que la robe. > menos / más / tan
+Q Este pan es ___ que el otro. [bueno] = Ce pain est meilleur que l'autre. > mejor / más bueno / peor
+Q Mi hermano ___ tiene veinte años. [plus âgé] = Mon frère aîné a vingt ans. > mayor / mejor / menor
+Q Roma es ___ grande que Pisa. = Rome est plus grande que Pise. > más / tan / mucho
+Q Este zapato no es ___ cómodo como el otro. = Cette chaussure n'est pas aussi confortable que l'autre. > tan / más / tanto
+Q El jueves es ___ que el lunes. [malo] = Le jeudi est pire que le lundi. > peor / más mal / mejor
+## Le, la, les devant le verbe : lo, la, los, las
+Pour ne pas répéter un nom, on le remplace par un pronom, placé devant le verbe.
+T| | Masculin | Féminin
+T| Un seul | lo | la
+T| Plusieurs | los | las
+Avec un infinitif, le pronom peut se coller à la fin : « Quiero comprarlo ».
+! Dans un magasin : « Me lo llevo » (je le prends).
+E ¿El pan? *Lo* compro yo. = Le pain ? C'est moi qui l'achète.
+E ¿Las llaves? No *las* encuentro. = Les clés ? Je ne les trouve pas.
+E Quiero ver*la*. = Je veux la voir.
+Q ¿La camisa? ___ compro. = La chemise ? Je l'achète. > La / Lo / Le
+Q ¿El libro? ___ leo hoy. = Le livre ? Je le lis aujourd'hui. > Lo / La / Los
+Q ¿Los zapatos? No ___ quiero. = Les chaussures ? Je ne les veux pas. > los / las / lo
+Q ¿Las manzanas? ___ compro en el mercado. = Les pommes ? Je les achète au marché. > Las / Los / La
+Q Quiero comprar___. [el abrigo] = Je veux l'acheter. > lo / la / le
+Q ¿Ves a mi madre? No, no ___ veo. = Tu vois ma mère ? Non, je ne la vois pas. > la / lo / los
+Q ¿El té? ___ bebo sin azúcar. = Le thé ? Je le bois sans sucre. > Lo / La / Le
+Q ¿Tienes las fotos? Sí, ___ tengo. = Tu as les photos ? Oui, je les ai. > las / los / la
+## Les quantités avec de
+Après une mesure ou un récipient, on met **de** et le nom sans article.
+T| un kilo de | un kilo de patatas
+T| medio kilo de | medio kilo de queso
+T| una botella de | una botella de agua
+T| un poco de | un poco de sal
+! « Un demi » se dit **medio** ou **media**, sans « un » : « medio litro », « media hora ».
+E Un kilo *de* tomates, por favor. = Un kilo de tomates, s'il vous plaît.
+E Quiero *medio* kilo de carne. = Je veux un demi-kilo de viande.
+E Necesito un paquete *de* arroz. = Il me faut un paquet de riz.
+Q Un kilo ___ naranjas. = Un kilo d'oranges. > de / des / del
+Q ___ kilo de queso, por favor. [1/2] = Un demi-kilo de fromage, s'il vous plaît. > Medio / Media / Un medio
+Q Una botella ___ leche. = Une bouteille de lait. > de / con la / del
+Q Espero ___ hora. [1/2] = J'attends une demi-heure. > media / medio / una media
+Q Un poco ___ azúcar. = Un peu de sucre. > de / del / a
+Q ___ dos paquetes de café. [necesitar, yo] = J'ai besoin de deux paquets de café. > Necesito / Necesita / Necesitas
+Q ¿Quieres un trozo ___ pastel? = Tu veux un morceau de gâteau ? > de / del / en
+Q Un vaso ___ agua, por favor. = Un verre d'eau, s'il vous plaît. > de / del / a
+## Aller : ir a
+**Ir** est très irrégulier. On l'utilise avec **a** pour dire où l'on va. **A + el** devient **al**.
+T| yo | voy | je vais
+T| tú | vas | tu vas
+T| él, ella | va | il va
+T| nosotros | vamos | nous allons
+T| ellos | van | ils vont
+! « ¡Vamos! » veut aussi dire « Allons-y ! ».
+E *Voy al* mercado. = Je vais au marché.
+E ¿*Vas a la* playa? = Tu vas à la plage ?
+E Los niños *van a la* escuela. = Les enfants vont à l'école.
+Q Yo ___ a la estación. [ir] = Je vais à la gare. > voy / va / vo
+Q ¿Tú ___ al museo? [ir] = Tu vas au musée ? > vas / va / ves
+Q Nosotros ___ al parque. [ir] = Nous allons au parc. > vamos / vemos / van
+Q Karim va ___ hospital. = Karim va à l'hôpital. > al / a la / en el
+Q Vamos ___ escuela. = Nous allons à l'école. > a la / al / en la
+Q Mis padres ___ a París. [ir] = Mes parents vont à Paris. > van / vamos / va
+Q Usted ___ al banco. [ir] = Vous allez à la banque. > va / vas / van
+Q Voy ___ centro. = Je vais au centre. > al / a la / a el
+## Donner un ordre simple : l'impératif avec tú
+Pour un verbe régulier, l'ordre à **tú** est la forme de « il » au présent.
+T| -ar | gira | tourne
+T| -er | come | mange
+T| -ir | abre | ouvre
+Huit verbes sont courts et irréguliers.
+T| di (dis) | haz (fais) | ve (va)
+T| pon (mets) | sal (sors) | sé (sois)
+T| ten (tiens) | ven (viens) | 
+! Les pronoms se collent derrière : « dime » (dis-moi), « siéntate » (assieds-toi).
+E *Gira* a la izquierda. = Tourne à gauche.
+E *Ve* todo recto. = Va tout droit.
+E *Dime* la dirección. = Dis-moi l'adresse.
+Q ___ a la derecha. [girar, tú] = Tourne à droite. > Gira / Giras / Giro
+Q ___ la calle. [cruzar, tú] = Traverse la rue. > Cruza / Cruzas / Cruzar
+Q ___ aquí, por favor. [venir, tú] = Viens ici, s'il te plaît. > Ven / Viene / Vienes
+Q ___ la puerta. [abrir, tú] = Ouvre la porte. > Abre / Abres / Abra
+Q ___ todo recto. [ir, tú] = Va tout droit. > Ve / Vas / Va
+Q ___ los deberes. [hacer, tú] = Fais tes devoirs. > Haz / Hace / Haces
+Q ___ la sopa. [comer, tú] = Mange la soupe. > Come / Coma / Comes
+Q ___ cuidado. [tener, tú] = Fais attention. > Ten / Tiene / Tienes
+## Les transports : en, a pie
+On dit **en** devant tous les moyens de transport, sans article.
+T| en coche | en voiture
+T| en autobús | en bus
+T| en bicicleta | à vélo
+T| a pie | à pied
+Avec **tomar** ou **coger**, on garde l'article : « Tomo el metro ».
+! Une seule exception à **en** : **a pie**.
+E Voy al trabajo *en* metro. = Je vais au travail en métro.
+E Vamos *a* pie. = Nous y allons à pied.
+E *Tomo el* tren de las ocho. = Je prends le train de huit heures.
+Q Voy ___ coche. = Je vais en voiture. > en / a / con
+Q Vamos ___ pie. = Nous allons à pied. > a / en / de
+Q Sara viaja ___ avión. = Sara voyage en avion. > en / por el / a
+Q Tomo ___ autobús todos los días. = Je prends le bus tous les jours. > el / en / al
+Q ¿Vas ___ bicicleta? = Tu y vas à vélo ? > en / a / por
+Q El autobús va ___ centro. = Le bus va au centre. > al / en / del
+Q El tren sale ___ Madrid a las diez. = Le train part de Madrid à dix heures. > de / en / a
+Q Llego ___ la estación a las nueve. = J'arrive à la gare à neuf heures. > a / en / por
+## Premier, deuxième, troisième
+Les ordinaux s'accordent avec le nom.
+T| 1er | primero, primera | 2e | segundo, segunda
+T| 3e | tercero, tercera | 4e | cuarto, cuarta
+T| 5e | quinto, quinta | dernier | último, última
+! Devant un nom masculin singulier, **primero** et **tercero** perdent leur **-o** : « el primer tren », « el tercer piso ».
+E Es la *primera* calle. = C'est la première rue.
+E Vivo en el *tercer* piso. = J'habite au troisième étage.
+E Es el *último* autobús. = C'est le dernier bus.
+Q Es el ___ día. [1.º] = C'est le premier jour. > primer / primero / primera
+Q Toma la ___ calle. [2.ª] = Prends la deuxième rue. > segunda / segundo / segundas
+Q Vivo en el ___ piso. [3.º] = J'habite au troisième étage. > tercer / tercero / tercera
+Q Es la ___ vez. [1.ª] = C'est la première fois. > primera / primer / primero
+Q Hoy es el ___ día. [último] = Aujourd'hui, c'est le dernier jour. > último / última / últimos
+Q Es la ___ puerta. [4.ª] = C'est la quatrième porte. > cuarta / cuatro / cuarto
+Q Somos los ___. [1.º, pluriel] = Nous sommes les premiers. > primeros / primer / primeras
+Q La ___ parada es el museo. [próximo] = Le prochain arrêt est le musée. > próxima / próximo / próximas
+## Il faut, je dois : tener que, hay que
+**Tener que** + infinitif : quelqu'un doit faire quelque chose. **Hay que** + infinitif : il faut, en général.
+T| Tengo que salir. | Je dois partir.
+T| Tienes que girar. | Tu dois tourner.
+T| Hay que esperar. | Il faut attendre.
+! N'oublie pas **que**. « Tengo salir » est une faute.
+E *Tengo que* comprar un billete. = Je dois acheter un billet.
+E *Hay que* cruzar aquí. = Il faut traverser ici.
+E *Tenemos que* bajar. = Nous devons descendre.
+Q Yo ___ que trabajar. [tener] = Je dois travailler. > tengo / tiene / hay
+Q ___ que esperar aquí. [en général] = Il faut attendre ici. > Hay / Tiene / Es
+Q Tenemos ___ salir. = Nous devons partir. > que / de / a
+Q Tienes que ___ a la izquierda. [girar] = Tu dois tourner à gauche. > girar / giras / gira
+Q Ellos ___ que estudiar. [tener] = Ils doivent étudier. > tienen / tenemos / hay
+Q En la ciudad ___ que tener cuidado. [en général] = En ville, il faut faire attention. > hay / está / tengo
+Q ¿A qué hora tienes que ___? [llegar] = À quelle heure dois-tu arriver ? > llegar / llegas / llega
+Q Sara ___ que tomar el tren. [tener] = Sara doit prendre le train. > tiene / tienes / hay
+## Les verbes pronominaux : me levanto
+Le pronom se place devant le verbe conjugué et change avec la personne.
+T| Personne | levantarse |
+T| yo | me levanto | je me lève
+T| tú | te levantas | tu te lèves
+T| él, ella | se levanta | il se lève
+T| nosotros | nos levantamos | nous nous levons
+T| ellos | se levantan | ils se lèvent
+! À l'infinitif, le pronom se colle à la fin : « Tengo que levantarme ».
+E *Me levanto* a las siete. = Je me lève à sept heures.
+E Karim *se ducha* por la noche. = Karim se douche le soir.
+E *Nos acostamos* tarde. = Nous nous couchons tard.
+Q Yo ___ levanto temprano. = Je me lève tôt. > me / se / te
+Q ¿A qué hora ___ levantas? = À quelle heure te lèves-tu ? > te / se / me
+Q Sara ___ viste rápido. = Sara s'habille vite. > se / me / le
+Q Nosotros ___ despertamos a las ocho. = Nous nous réveillons à huit heures. > nos / se / me
+Q Los niños se ___ las manos. [lavar] = Les enfants se lavent les mains. > lavan / lava / lavamos
+Q Yo me ___ a las once. [acostar] = Je me couche à onze heures. > acuesto / acosto / acuesta
+Q Tengo que levantar___. [yo] = Je dois me lever. > me / se / te
+Q Tú te ___ a las seis. [despertar] = Tu te réveilles à six heures. > despiertas / despertas / despierta
+## Parler de son métier
+On dit le métier avec **ser**, sans article : « Soy médico ». Beaucoup de métiers ont un masculin et un féminin.
+T| -o, -a | el cocinero | la cocinera
+T| consonne, +a | el profesor | la profesora
+T| -ista, -ante | el taxista | la taxista
+! Pour demander : « ¿A qué te dedicas? » ou « ¿En qué trabajas? ».
+E Mi madre es *profesora*. = Ma mère est professeure.
+E Trabajo *de* camarero. = Je travaille comme serveur.
+E Lina es *estudiante*. = Lina est étudiante.
+Q Mi hermana es ___. [cocinero] = Ma sœur est cuisinière. > cocinera / cocinero / cocineras
+Q Karim ___ ingeniero. = Karim est ingénieur. > es / está / es un
+Q Soy ___. [estudiante] = Je suis étudiant. > estudiante / un estudiante / estudianto
+Q Nora es ___. [profesor] = Nora est professeure. > profesora / profesor / profesores
+Q Mis tíos son ___. [médico] = Mes oncles sont médecins. > médicos / médico / médicas
+Q Trabajo ___ una empresa grande. = Je travaille dans une grande entreprise. > en / a / de
+Q ¿A qué te ___? [dedicarse] = Que fais-tu dans la vie ? > dedicas / trabajas / eres
+Q Trabajo ___ camarero los sábados. = Je travaille comme serveur le samedi. > de / en / a
+## Savoir : saber et conocer
+**Saber** : savoir une information, savoir faire. **Conocer** : connaître une personne, un lieu.
+T| Personne | saber | conocer
+T| yo | sé | conozco
+T| tú | sabes | conoces
+T| él, ella | sabe | conoce
+T| nosotros | sabemos | conocemos
+T| ellos | saben | conocen
+! Devant une personne, on ajoute **a** : « Conozco a tu profesor ».
+E *Sé* leer en español. = Je sais lire en espagnol.
+E *Conozco a* tu profesor. = Je connais ton professeur.
+E ¿*Sabes* la respuesta? = Tu sais la réponse ?
+Q Yo no ___ la respuesta. = Je ne sais pas la réponse. > sé / conozco / sabo
+Q ¿Tú ___ nadar? = Tu sais nager ? > sabes / conoces / sabe
+Q Yo ___ Madrid. = Je connais Madrid. > conozco / sé / conoco
+Q ¿___ a mi hermana? [tú] = Tu connais ma sœur ? > Conoces / Sabes / Conoce
+Q Ellos ___ escribir. = Ils savent écrire. > saben / conocen / sabemos
+Q Conozco ___ tu padre. = Je connais ton père. > a / de / (rien)
+Q Nosotros ___ este museo. = Nous connaissons ce musée. > conocemos / sabemos / conocen
+Q Sara ___ dónde está. = Sara sait où c'est. > sabe / conoce / sé
+## Dire à quelle fréquence
+T| siempre | toujours | a veces | parfois
+T| casi siempre | presque toujours | casi nunca | presque jamais
+T| a menudo | souvent | nunca | jamais
+T| todos los días | tous les jours | dos veces al día | deux fois par jour
+**Nunca** se place avant le verbe, tout seul, ou après le verbe avec **no**.
+! « Nunca como carne » et « No como carne nunca » veulent dire la même chose.
+E *Siempre* desayuno en casa. = Je prends toujours le petit déjeuner chez moi.
+E *Nunca* llego tarde. = Je n'arrive jamais en retard.
+E Leo *todos los días*. = Je lis tous les jours.
+Q ___ bebo café. = Je ne bois jamais de café. > Nunca / Siempre / No nunca
+Q No trabajo ___ el domingo. = Je ne travaille jamais le dimanche. > nunca / siempre / a menudo
+Q Estudio ___ los días. = J'étudie tous les jours. > todos / todas / todo
+Q Nado dos veces ___ semana. = Je nage deux fois par semaine. > a la / en la / por
+Q ___ veces como en un restaurante. = Parfois, je mange au restaurant. > A / En / De
+Q ___ me levanto a las siete. [100 %] = Je me lève toujours à sept heures. > Siempre / Nunca / A veces
+Q Voy al cine una ___ al mes. = Je vais au cinéma une fois par mois. > vez / veces / hora
+Q Mi hijo llora muy a ___. = Mon fils pleure très souvent. > menudo / veces / siempre
+## En train de : estar + gerundio
+Pour une action en cours, on met **estar** au présent et le gérondif.
+T| -ar | hablar | hablando
+T| -er, -ir | comer, escribir | comiendo, escribiendo
+T| Irréguliers | leer, dormir, decir | leyendo, durmiendo, diciendo
+! Le gérondif ne change jamais : « Ella está comiendo », « Ellos están comiendo ».
+E *Estoy trabajando*. = Je suis en train de travailler.
+E ¿Qué *estás haciendo*? = Qu'es-tu en train de faire ?
+E Los niños *están durmiendo*. = Les enfants sont en train de dormir.
+Q Estoy ___ con mi jefe. [hablar] = Je suis en train de parler avec mon chef. > hablando / hablar / hablendo
+Q Sara ___ comiendo. [estar] = Sara est en train de manger. > está / es / estoy
+Q Estamos ___ un café. [beber] = Nous sommes en train de boire un café. > bebiendo / bebando / beber
+Q El bebé está ___. [dormir] = Le bébé est en train de dormir. > durmiendo / dormiendo / dormir
+Q ¿Qué estás ___? [hacer] = Qu'est-ce que tu fais ? > haciendo / hacer / haces
+Q Ellos ___ escribiendo. [estar] = Ils sont en train d'écrire. > están / son / estamos
+Q Estoy ___ un libro. [leer] = Je suis en train de lire un livre. > leyendo / leiendo / leer
+Q Estamos ___ la reunión. [preparar] = Nous préparons la réunion. > preparando / preparendo / preparar
+## Jouer : jugar a, tocar
+Pour un sport ou un jeu, on dit **jugar a**. Pour un instrument, on dit **tocar**.
+T| yo | juego | toco
+T| tú | juegas | tocas
+T| él, ella | juega | toca
+T| nosotros | jugamos | tocamos
+T| ellos | juegan | tocan
+! **A + el** devient **al** : « jugar al fútbol ».
+E *Juego al* fútbol los sábados. = Je joue au football le samedi.
+E Lina *toca la* guitarra. = Lina joue de la guitare.
+E *Hago* deporte. = Je fais du sport.
+Q Yo ___ al fútbol. [jugar] = Je joue au football. > juego / jugo / toco
+Q Mi hermana ___ la guitarra. = Ma sœur joue de la guitare. > toca / juega / tocas
+Q ¿Tú ___ al tenis? [jugar] = Tu joues au tennis ? > juegas / jugas / juega
+Q Jugamos ___ fútbol. = Nous jouons au football. > al / el / a la
+Q Los niños ___ en el jardín. = Les enfants jouent dans le jardin. > juegan / tocan / jugan
+Q Yo ___ el piano. = Je joue du piano. > toco / juego / toca
+Q Nosotros ___ a las cartas. [jugar] = Nous jouons aux cartes. > jugamos / juegamos / tocamos
+Q ¿___ deporte? [hacer, tú] = Tu fais du sport ? > Haces / Juegas / Hace
+## Le futur proche : ir a + infinitif
+Pour parler de ce qu'on va faire, on met **ir** au présent, puis **a**, puis l'infinitif.
+T| voy a salir | je vais sortir
+T| vas a bailar | tu vas danser
+T| va a cantar | il va chanter
+T| vamos a ver | nous allons voir
+T| van a venir | ils vont venir
+! N'oublie pas le **a** : « Voy salir » est une faute.
+E *Voy a ver* una película. = Je vais voir un film.
+E ¿*Vas a salir* esta noche? = Tu vas sortir ce soir ?
+E *Vamos a invitar* a Karim. = Nous allons inviter Karim.
+Q Yo ___ a llamar a Sara. [ir] = Je vais appeler Sara. > voy / va / vas
+Q Vamos ___ bailar. = Nous allons danser. > a / de / (rien)
+Q Ellos van a ___ mañana. [venir] = Ils vont venir demain. > venir / vienen / viniendo
+Q ¿Qué ___ a hacer tú? [ir] = Que vas-tu faire ? > vas / va / haces
+Q Mi padre ___ a cocinar. [ir] = Mon père va cuisiner. > va / vas / voy
+Q El concierto va a ___. [empezar] = Le concert va commencer. > empezar / empieza / empezando
+Q Mañana ___ a visitar un museo. [nosotros, ir] = Demain, nous allons visiter un musée. > vamos / van / voy
+Q No voy ___ salir hoy. = Je ne vais pas sortir aujourd'hui. > a / de / en
+## À moi, à toi, à lui : me, te, le
+Ces pronoms disent à qui on donne, on parle, on écrit. Ils se placent devant le verbe.
+T| à moi | me | Me escribe.
+T| à toi | te | Te llamo.
+T| à lui, à elle, à vous | le | Le hablo.
+T| à nous | nos | Nos responde.
+T| à eux, à elles | les | Les envío una foto.
+! Avec un infinitif, ils peuvent se coller à la fin : « Quiero escribirte ».
+E *Te* envío un mensaje. = Je t'envoie un message.
+E ¿*Me* das tu número? = Tu me donnes ton numéro ?
+E *Les* escribo a mis padres. = J'écris à mes parents.
+Q ___ envío una foto. [à toi] = Je t'envoie une photo. > Te / Me / Le
+Q ¿___ das agua? [à moi] = Tu me donnes de l'eau ? > Me / Mi / Yo
+Q ___ escribo a mi madre. = J'écris à ma mère. > Le / La / Les
+Q ___ hablo a mis amigos. = Je parle à mes amis. > Les / Le / Los
+Q Karim ___ responde. [à nous] = Karim nous répond. > nos / nosotros / se
+Q Quiero dar___ un regalo. [à toi] = Je veux te donner un cadeau. > te / tú / ti
+Q ¿___ puede ayudar? [à moi] = Pouvez-vous m'aider ? > Me / Yo / Mí
+Q ___ digo la verdad a Lina. = Je dis la vérité à Lina. > Le / La / Lo
+## Donner son avis et une raison
+T| Creo que… | Je crois que…
+T| Pienso que… | Je pense que…
+T| Para mí… | Pour moi…
+T| ¿Por qué? | Pourquoi ?
+T| Porque… | Parce que…
+! **Por qué** (deux mots, accent) pose la question. **Porque** (un mot) donne la raison.
+E *Creo que* es interesante. = Je crois que c'est intéressant.
+E ¿*Por qué* no vienes? = Pourquoi ne viens-tu pas ?
+E No voy *porque* estoy cansado. = Je n'y vais pas parce que je suis fatigué.
+Q ¿___ lloras? = Pourquoi pleures-tu ? > Por qué / Porque / Para qué que
+Q Duermo ___ estoy cansado. = Je dors parce que je suis fatigué. > porque / por qué / que
+Q Creo ___ es verdad. = Je crois que c'est vrai. > que / de / porque
+Q ___ mí, es aburrido. = Pour moi, c'est ennuyeux. > Para / Por / A
+Q Yo ___ que sí. [pensar] = Je pense que oui. > pienso / penso / piensa
+Q ¿Qué ___ tú? [creer] = Qu'en penses-tu ? > crees / cree / creas
+Q Me gusta ___ es divertido. = Ça me plaît parce que c'est drôle. > porque / por qué / por
+Q Creo que ___. = Je crois que non. > no / nada / non
+## Inviter et répondre : conmigo, contigo
+Après une préposition, on dit **mí** et **ti**. Mais « avec moi » et « avec toi » ont une forme spéciale.
+T| avec moi | conmigo
+T| avec toi | contigo
+T| avec lui, avec elle | con él, con ella
+T| pour moi, pour toi | para mí, para ti
+! « Con mí » et « con ti » n'existent pas.
+E ¿Quieres venir *conmigo*? = Tu veux venir avec moi ?
+E Me gusta hablar *contigo*. = J'aime parler avec toi.
+E El regalo es *para ti*. = Le cadeau est pour toi.
+Q ¿Vienes al cine ___? [avec moi] = Tu viens au cinéma avec moi ? > conmigo / con mí / contigo
+Q Quiero bailar ___. [avec toi] = Je veux danser avec toi. > contigo / con ti / conmigo
+Q Voy a la fiesta con ___. [elle] = Je vais à la fête avec elle. > ella / la / su
+Q Esto es para ___. [toi] = C'est pour toi. > ti / tú / te
+Q ¿Es para ___? [moi] = C'est pour moi ? > mí / yo / me
+Q ¿Quieres ___ con nosotros? [salir] = Tu veux sortir avec nous ? > salir / sales / sale
+Q Lo siento, no ___. [poder, yo] = Désolé, je ne peux pas. > puedo / puede / podo
+Q Juegan con ___. [eux] = Ils jouent avec eux. > ellos / los / les
+## Avoir mal : me duele
+**Doler** fonctionne comme **gustar** : la partie du corps est le sujet.
+T| À qui ? | Une partie | Plusieurs parties
+T| à moi | me duele | me duelen
+T| à toi | te duele | te duelen
+T| à lui, à elle | le duele | le duelen
+! On dit « me duele **la** cabeza », avec l'article, jamais « mi cabeza ».
+E *Me duele* la cabeza. = J'ai mal à la tête.
+E *Me duelen* los pies. = J'ai mal aux pieds.
+E ¿*Te duele* el brazo? = Tu as mal au bras ?
+Q Me ___ la mano. [doler] = J'ai mal à la main. > duele / duelen / duelo
+Q Me ___ las piernas. [doler] = J'ai mal aux jambes. > duelen / duele / dolen
+Q A Karim ___ duele la boca. = Karim a mal à la bouche. > le / se / lo
+Q ¿___ duele aquí? [à toi] = Tu as mal ici ? > Te / Tú / Se
+Q Me duele ___ cabeza. = J'ai mal à la tête. > la / mi / el
+Q A los niños ___ duelen los pies. = Les enfants ont mal aux pieds. > les / le / se
+Q ¿Qué te ___? [doler] = Où as-tu mal ? > duele / duelen / dueles
+Q Nos ___ los dientes. [doler] = Nous avons mal aux dents. > duelen / duele / dolemos
+## L'ordre poli : l'impératif avec usted
+Pour parler poliment, la voyelle change : les verbes en **-ar** prennent **-e**, les verbes en **-er, -ir** prennent **-a**.
+T| Verbe | tú | usted
+T| tomar | toma | tome
+T| beber | bebe | beba
+T| abrir | abre | abra
+T| venir | ven | venga
+T| decir | di | diga
+! Le médecin dira : « Tome esta medicina », « Abra la boca ».
+E *Tome* esta medicina. = Prenez ce médicament.
+E *Beba* mucha agua. = Buvez beaucoup d'eau.
+E *Abra* la boca, por favor. = Ouvrez la bouche, s'il vous plaît.
+Q ___ aquí, por favor. [esperar, usted] = Attendez ici, s'il vous plaît. > Espere / Espera / Esperas
+Q ___ mucha agua. [beber, usted] = Buvez beaucoup d'eau. > Beba / Bebe / Bebes
+Q ___ la ventana. [abrir, usted] = Ouvrez la fenêtre. > Abra / Abre / Abres
+Q ___ la medicina por la noche. [tomar, usted] = Prenez le médicament le soir. > Tome / Toma / Tomas
+Q ___ mañana. [venir, usted] = Venez demain. > Venga / Ven / Viene
+Q ___ su nombre aquí. [escribir, usted] = Écrivez votre nom ici. > Escriba / Escribe / Escribes
+Q ___ despacio. [hablar, usted] = Parlez lentement. > Hable / Habla / Hablas
+Q ___ menos sal. [comer, usted] = Mangez moins de sel. > Coma / Come / Comes
+## Pour : por ou para
+**Para** regarde vers le but ou la personne. **Por** regarde la cause, le moment ou le passage.
+T| para | but, destinataire | para dormir, para ti
+T| por | cause | por el ruido
+T| por | moment de la journée | por la mañana
+T| por | passage, échange | por el parque
+! « Merci pour » se dit **gracias por**.
+E Es bueno *para* la salud. = C'est bon pour la santé.
+E Camino *por* la mañana. = Je marche le matin.
+E Gracias *por* tu consejo. = Merci pour ton conseil.
+Q Esta medicina es ___ la fiebre. [but] = Ce médicament est pour la fièvre. > para / por / a
+Q Gracias ___ todo. = Merci pour tout. > por / para / de
+Q Trabajo ___ la noche. = Je travaille le soir. > por / para / en
+Q Este regalo es ___ mi madre. = Ce cadeau est pour ma mère. > para / por / de
+Q Como fruta ___ estar sano. = Je mange des fruits pour être en bonne santé. > para / por / a
+Q Paseamos ___ el parque. = Nous nous promenons dans le parc. > por / para / a
+Q ¿___ quién es esto? = Pour qui est-ce ? > Para / Por / A
+Q ___ la mañana me siento mejor. = Le matin, je me sens mieux. > Por / Para / A
+## On peut, c'est interdit : se puede, está prohibido
+Pour parler d'une règle, on n'a pas besoin de dire qui.
+T| Se puede entrar. | On peut entrer.
+T| No se puede fumar. | On ne peut pas fumer.
+T| Está prohibido fumar. | Il est interdit de fumer.
+T| Es necesario esperar. | Il est nécessaire d'attendre.
+! Après toutes ces expressions, le verbe est à l'infinitif, sans « de ».
+E ¿*Se puede* entrar? = On peut entrer ?
+E Aquí *no se puede* correr. = Ici, on ne peut pas courir.
+E *Está prohibido* hacer fotos. = Il est interdit de prendre des photos.
+Q No ___ puede fumar aquí. = On ne peut pas fumer ici. > se / me / le
+Q Está ___ entrar. [prohibir] = Il est interdit d'entrer. > prohibido / prohibir / prohibida
+Q ¿Se puede ___ aquí? [aparcar] = On peut se garer ici ? > aparcar / aparca / aparco
+Q ___ prohibido fumar. = Il est interdit de fumer. > Está / Se / Hay
+Q Es necesario ___ al médico. [llamar] = Il est nécessaire d'appeler le médecin. > llamar / de llamar / llama
+Q En el hospital no se ___ gritar. [poder] = À l'hôpital, on ne peut pas crier. > puede / pueden / puedes
+Q ¿___ puede pagar con tarjeta? = On peut payer par carte ? > Se / Te / Es
+Q Es posible ___ hoy. [venir] = Il est possible de venir aujourd'hui. > venir / de venir / viene
+## Depuis : desde, desde hace
+**Desde** + un moment précis. **Desde hace** + une durée.
+T| desde | desde el lunes | depuis lundi
+T| desde hace | desde hace dos días | depuis deux jours
+T| hace… que | hace dos días que… | ça fait deux jours que…
+! Le verbe reste au présent : « Estoy enfermo desde el lunes ».
+E Estoy enferma *desde* ayer. = Je suis malade depuis hier.
+E Me duele *desde hace* una semana. = J'ai mal depuis une semaine.
+E *Hace* un año *que* vivo aquí. = Ça fait un an que j'habite ici.
+Q Tengo fiebre ___ el martes. = J'ai de la fièvre depuis mardi. > desde / desde hace / hace
+Q Vivo aquí ___ tres años. = J'habite ici depuis trois ans. > desde hace / desde / por
+Q ___ dos horas que espero. = Ça fait deux heures que j'attends. > Hace / Desde / Es
+Q No fumo ___ enero. = Je ne fume plus depuis janvier. > desde / desde hace / en
+Q Estudio español ___ un mes. = J'étudie l'espagnol depuis un mois. > desde hace / desde / hace que
+Q Hace una semana ___ no duermo bien. = Ça fait une semaine que je dors mal. > que / de / desde
+Q ¿___ cuándo te duele? = Depuis quand as-tu mal ? > Desde / Hace / Por
+Q ___ enfermo desde ayer. [estar, yo] = Je suis malade depuis hier. > Estoy / Soy / Está
+## Parler du temps qu'il fait
+Le verbe change selon l'expression.
+T| hace | hace calor, hace frío, hace sol, hace viento
+T| está | está nublado
+T| hay | hay nubes, hay niebla
+T| verbe seul | llueve (il pleut), nieva (il neige)
+! « Il fait très chaud » : **hace mucho calor**, car « calor » est un nom.
+E En enero *hace* frío. = En janvier, il fait froid.
+E Hoy *llueve*. = Aujourd'hui, il pleut.
+E ¿Qué tiempo *hace*? = Quel temps fait-il ?
+Q Hoy ___ sol. = Aujourd'hui, il y a du soleil. > hace / está / es
+Q En abril ___ mucho. [llover] = En avril, il pleut beaucoup. > llueve / llove / hace
+Q El cielo ___ nublado. = Le ciel est nuageux. > está / es / hace
+Q Hace ___ calor. = Il fait très chaud. > mucho / muy / mucha
+Q En diciembre ___. [nevar] = En décembre, il neige. > nieva / neva / nieve
+Q ¿Qué ___ hace hoy? = Quel temps fait-il aujourd'hui ? > tiempo / calor / hora
+Q ___ mucho viento. = Il y a beaucoup de vent. > Hace / Está / Es
+Q ___ nubes en el cielo. = Il y a des nuages dans le ciel. > Hay / Está / Hace
+## Le plus, la plus : el más, la más
+Pour dire « le plus », on met l'article et **más**. « De » introduit le groupe.
+T| el mes más frío | le mois le plus froid
+T| la playa más bonita | la plus belle plage
+T| los días más largos | les jours les plus longs
+T| el mejor, la mejor | le meilleur, la meilleure
+Pour insister, on ajoute **-ísimo** : « buenísimo » (très très bon).
+! L'article ne se répète pas : « el mes más frío », jamais « el mes el más frío ».
+E Agosto es *el* mes *más* caluroso. = Août est le mois le plus chaud.
+E Es *la mejor* estación *del* año. = C'est la meilleure saison de l'année.
+E La película es *buenísima*. = Le film est vraiment très bon.
+Q Enero es el mes ___ frío. = Janvier est le mois le plus froid. > más / el más / muy
+Q Es ___ ciudad más grande de España. = C'est la plus grande ville d'Espagne. > la / el / una
+Q Es el ___ hotel de la ciudad. [bueno] = C'est le meilleur hôtel de la ville. > mejor / más bueno / peor
+Q Es la montaña más alta ___ país. = C'est la montagne la plus haute du pays. > del / en el / que el
+Q El pastel está ___. [bueno, + ísimo] = Le gâteau est vraiment très bon. > buenísimo / buenoísimo / más bueno
+Q Son ___ playas más bonitas. = Ce sont les plus belles plages. > las / los / la
+Q Es el día ___ corto del año. [−] = C'est le jour le moins court de l'année. > menos / más / tan
+Q Febrero es el mes más ___. [corto] = Février est le mois le plus court. > corto / corta / cortos
+## En été, à la plage : en, a, por
+Pour les saisons, les mois et les années, on utilise **en**. Pour aller vers un lieu, on utilise **a**.
+T| quand | en verano, en julio, en 2027
+T| où on est | en la playa, en la montaña
+T| où on va | a la playa, al bosque
+T| en traversant | por el bosque
+! « Être à la plage » : **estar en** la playa. « Aller à la plage » : **ir a** la playa.
+E *En* verano voy *a* la playa. = En été, je vais à la plage.
+E Estamos *en* la montaña. = Nous sommes à la montagne.
+E Caminamos *por* el bosque. = Nous marchons à travers la forêt.
+Q ___ invierno hace frío. = En hiver, il fait froid. > En / A / Por
+Q Vamos ___ la playa. = Nous allons à la plage. > a / en / por
+Q Estoy ___ la playa. = Je suis à la plage. > en / a / de
+Q ___ otoño llueve mucho. = En automne, il pleut beaucoup. > En / El / A
+Q Paseo ___ la playa. = Je me promène le long de la plage. > por / a / para
+Q Voy ___ mar. = Je vais à la mer. > al / en el / a la
+Q Nieva mucho ___ la montaña. = Il neige beaucoup à la montagne. > en / a / por
+Q Las vacaciones son ___ agosto. = Les vacances sont en août. > en / a / de
+## Le passé composé : he visitado
+On met **haber** au présent, puis le participe. Il sert pour un passé lié à aujourd'hui.
+T| yo | he | hablado
+T| tú | has | comido
+T| él, ella | ha | salido
+T| nosotros | hemos | visitado
+T| ellos | han | viajado
+Le participe : **-ar** donne **-ado**, **-er** et **-ir** donnent **-ido**.
+! Toujours **haber**, jamais « être » : « He ido » (je suis allé). Le participe ne s'accorde pas.
+E Hoy *he visitado* un museo. = Aujourd'hui, j'ai visité un musée.
+E ¿*Has comido* ya? = Tu as déjà mangé ?
+E *Hemos ido* a la playa. = Nous sommes allés à la plage.
+Q Yo ___ comprado un billete. [haber] = J'ai acheté un billet. > he / ha / tengo
+Q ¿Tú ___ comido? [haber] = Tu as mangé ? > has / he / eres
+Q Hemos ___ en un hotel. [dormir] = Nous avons dormi dans un hôtel. > dormido / dormado / dormir
+Q Sara ha ___ a Roma. [viajar] = Sara a voyagé à Rome. > viajado / viajada / viajido
+Q Ellos ___ salido. [haber] = Ils sont sortis. > han / son / hemos
+Q Nosotros ___ llegado hoy. [haber] = Nous sommes arrivés aujourd'hui. > hemos / somos / han
+Q He ___ mucha agua. [beber] = J'ai bu beaucoup d'eau. > bebido / bebado / bebida
+Q Lina y Nora han ___. [ir] = Lina et Nora y sont allées. > ido / idas / iré
+## Raconter hier : fui, comí, hablé
+Pour une action finie, avec **ayer** ou **la semana pasada**, on utilise le passé simple espagnol. Il est très courant à l'oral.
+T| Personne | hablar | comer | ir, ser
+T| yo | hablé | comí | fui
+T| tú | hablaste | comiste | fuiste
+T| él, ella | habló | comió | fue
+T| nosotros | hablamos | comimos | fuimos
+T| ellos | hablaron | comieron | fueron
+Participes irréguliers à connaître aussi : **visto** (vu), **hecho** (fait), **escrito** (écrit).
+! Hoy : « he comido ». Ayer : « comí ».
+E Ayer *fui* a la playa. = Hier, je suis allé à la plage.
+E Sara *comió* con nosotros. = Sara a mangé avec nous.
+E Hoy he *visto* el mar. = Aujourd'hui, j'ai vu la mer.
+Q Ayer yo ___ al cine. [ir] = Hier, je suis allé au cinéma. > fui / he ido a / voy
+Q Ayer Karim ___ mucho. [comer] = Hier, Karim a beaucoup mangé. > comió / come / comí
+Q Hoy he ___ una buena película. [ver] = Aujourd'hui, j'ai vu un bon film. > visto / vido / verado
+Q La semana pasada nosotros ___ a Roma. [ir] = La semaine dernière, nous sommes allés à Rome. > fuimos / vamos / fueron
+Q ¿Qué has ___ hoy? [hacer] = Qu'as-tu fait aujourd'hui ? > hecho / hacido / haces
+Q Ayer yo ___ con mi abuela. [hablar] = Hier, j'ai parlé avec ma grand-mère. > hablé / habló / hablo
+Q Ellos ___ en un restaurante ayer. [comer] = Ils ont mangé au restaurant hier. > comieron / comen / comió
+Q ___ un viaje increíble. [ser] = Ça a été un voyage incroyable. > Fue / Es / Fui

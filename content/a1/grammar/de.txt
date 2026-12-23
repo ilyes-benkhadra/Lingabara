@@ -1,0 +1,1171 @@
+## Lire et prononcer l'allemand
+L'allemand s'écrit presque comme il se prononce. Voici les sons à connaître tout de suite.
+T| On écrit | On dit | Exemple
+T| ei | « aï » | nein
+T| ie | « i » long | auf Wiedersehen
+T| eu, äu | « oï » | Freund
+T| w | « v » | Wasser
+T| v | souvent « f » | Vater
+T| z | « ts » | zwei
+T| sch | « ch » | schön
+T| ch | un souffle doux ou râpeux | ich, Nacht
+T| ß | « ss » | heißen
+! Tous les noms prennent une majuscule, même au milieu de la phrase : « Guten Morgen ».
+E Nein, *danke*. = Non, merci.
+E Gute *Nacht*! = Bonne nuit !
+E Auf *Wiedersehen*! = Au revoir !
+Q N___n, danke. = Non, merci. > ei / ie / ai
+Q Auf W___dersehen! = Au revoir ! > ie / ei / i
+Q Guten ___! = Bonsoir ! > Abend / abend / Abent
+Q Gute Na___t! = Bonne nuit ! > ch / sch / k
+Q Vielen ___! = Merci beaucoup ! > Dank / dank / Danke
+Q Ich hei___e Lina. = Je m'appelle Lina. > ß / z / b
+Q Ent___uldigung! = Pardon ! > sch / ch / s
+Q Bis ___! = À demain ! > morgen / Morgen / morgens
+## Le verbe sein : être
+T| Pronom | sein |
+T| ich | bin | je suis
+T| du | bist | tu es
+T| er, sie, es | ist | il, elle est
+T| wir | sind | nous sommes
+T| ihr | seid | vous êtes (des amis)
+T| sie, Sie | sind | ils sont ; vous êtes (poli)
+! Le pronom est obligatoire : on dit toujours « Ich bin Sara », jamais « Bin Sara ».
+E Ich *bin* Sara. = Je suis Sara.
+E *Bist* du Adam? = Tu es Adam ?
+E Wir *sind* Freunde. = Nous sommes amis.
+Q Ich ___ Karim. [sein] = Je suis Karim. > bin / ist / bist
+Q Du ___ mein Freund. [sein] = Tu es mon ami. > bist / bin / ist
+Q Sie ___ hier. [sein, elle] = Elle est ici. > ist / bist / seid
+Q Wir ___ in Paris. [sein] = Nous sommes à Paris. > sind / seid / bin
+Q Wer ___ das? [sein] = Qui est-ce ? > ist / sind / bist
+Q Ihr ___ nett. [sein] = Vous êtes sympas. > seid / sind / ist
+Q ___ Sie Herr Martin? [sein] = Êtes-vous monsieur Martin ? > Sind / Ist / Seid
+Q Adam und Lina ___ Freunde. [sein] = Adam et Lina sont amis. > sind / ist / seid
+## Se présenter : heißen
+**Heißen** veut dire « s'appeler ». Pas de petit mot en plus, contrairement au français.
+T| ich | heiße | je m'appelle
+T| du | heißt | tu t'appelles
+T| er, sie | heißt | il s'appelle
+T| wir | heißen | nous nous appelons
+T| sie, Sie | heißen | ils s'appellent ; vous vous appelez
+! Entre amis : « Wie heißt du? ». Poliment : « Wie heißen Sie? ». Le **Sie** poli a toujours une majuscule.
+E Ich *heiße* Lina. = Je m'appelle Lina.
+E Wie *heißt* du? = Comment t'appelles-tu ?
+E Mein Name *ist* Adam. = Mon nom est Adam.
+Q Ich ___ Sara. [heißen] = Je m'appelle Sara. > heiße / heißt / heißen
+Q Wie ___ du? [heißen] = Comment t'appelles-tu ? > heißt / heiße / heißen
+Q Wie ___ Sie? [heißen] = Comment vous appelez-vous ? > heißen / heißt / heiße
+Q Er ___ Karim. [heißen] = Il s'appelle Karim. > heißt / heiße / heißen
+Q ___ heißt du? = Comment t'appelles-tu ? > Wie / Was / Wer
+Q Mein Name ___ Nora. = Mon nom est Nora. > ist / heißt / bin
+Q Meine Freunde ___ Adam und Lina. [heißen] = Mes amis s'appellent Adam et Lina. > heißen / heißt / heiße
+Q Das ___ Frau Martin. = Voici madame Martin. > ist / heißt / sind
+## Dire d'où on vient : aus, in
+T| Ich komme aus Frankreich. | Je viens de France.
+T| Ich wohne in Paris. | J'habite à Paris.
+T| Woher kommst du? | D'où viens-tu ?
+T| Wo wohnst du? | Où habites-tu ?
+**Aus** pour l'origine, **in** pour l'endroit, devant une ville comme devant un pays.
+! **Wo** : où (on est). **Woher** : d'où.
+E Ich *komme aus* Marokko. = Je viens du Maroc.
+E Wir *wohnen in* Berlin. = Nous habitons à Berlin.
+E *Woher* kommen Sie? = D'où venez-vous ?
+Q Ich komme ___ Italien. = Je viens d'Italie. > aus / in / von
+Q Ich wohne ___ Berlin. = J'habite à Berlin. > in / aus / zu
+Q ___ kommst du? = D'où viens-tu ? > Woher / Wo / Wer
+Q ___ wohnst du? = Où habites-tu ? > Wo / Woher / Was
+Q Paris ist ___ Frankreich. = Paris est en France. > in / aus / an
+Q Kommst du ___ Spanien? = Tu viens d'Espagne ? > aus / in / nach
+Q Lina wohnt ___ Deutschland. = Lina habite en Allemagne. > in / aus / nach
+Q ___ sind Sie? = Où êtes-vous ? > Wo / Woher / Wie
+## Le présent des verbes réguliers
+On enlève **-en** et on ajoute la terminaison.
+T| Personne | Terminaison | lernen
+T| ich | -e | lerne
+T| du | -st | lernst
+T| er, sie, es | -t | lernt
+T| wir | -en | lernen
+T| ihr | -t | lernt
+T| sie, Sie | -en | lernen
+! Si la racine finit par **-t** ou **-d**, on ajoute un **e** : « du arbeitest », « er arbeitet ».
+E Ich *lerne* Deutsch. = J'apprends l'allemand.
+E *Verstehst* du? = Tu comprends ?
+E Er *wohnt* hier. = Il habite ici.
+Q Ich ___ in Rom. [wohnen] = J'habite à Rome. > wohne / wohnt / wohnst
+Q Du ___ Deutsch. [lernen] = Tu apprends l'allemand. > lernst / lernt / lerne
+Q Sara ___ aus Paris. [kommen] = Sara vient de Paris. > kommt / kommst / komme
+Q Wir ___ das Wort. [suchen] = Nous cherchons le mot. > suchen / sucht / suche
+Q Sie ___ gut Deutsch. [verstehen, ils] = Ils comprennent bien l'allemand. > verstehen / versteht / verstehst
+Q Er ___ in Berlin. [arbeiten] = Il travaille à Berlin. > arbeitet / arbeitt / arbeite
+Q ___ Sie das? [verstehen] = Vous comprenez ? > Verstehen / Verstehst / Versteht
+Q Ich ___ die Frage. [wiederholen] = Je répète la question. > wiederhole / wiederholt / wiederholen
+## Avoir : haben
+T| ich | habe | j'ai
+T| du | hast | tu as
+T| er, sie, es | hat | il a
+T| wir | haben | nous avons
+T| ihr | habt | vous avez
+T| sie, Sie | haben | ils ont ; vous avez (poli)
+! Pour l'âge, on dit « être » : « Ich **bin** zehn Jahre alt ».
+E Ich *habe* einen Bruder. = J'ai un frère.
+E *Hast* du Kinder? = Tu as des enfants ?
+E Mein Vater *ist* vierzig Jahre alt. = Mon père a quarante ans.
+Q Ich ___ eine Schwester. [haben] = J'ai une sœur. > habe / hat / hast
+Q Du ___ zwei Brüder. [haben] = Tu as deux frères. > hast / hat / habst
+Q Sie ___ drei Kinder. [haben, elle] = Elle a trois enfants. > hat / habt / haben
+Q Wir ___ eine Katze. [haben] = Nous avons un chat. > haben / habt / hat
+Q Ich ___ zwanzig Jahre alt. = J'ai vingt ans. > bin / habe / hat
+Q Meine Eltern ___ einen Hund. [haben] = Mes parents ont un chien. > haben / hat / habt
+Q Wie alt ___ du? = Quel âge as-tu ? > bist / hast / ist
+Q ___ ihr eine Frage? [haben] = Vous avez une question ? > Habt / Haben / Hast
+## Les possessifs : mein, dein, sein, ihr
+Le possessif prend un **-e** devant un nom féminin ou pluriel.
+T| À qui ? | Masculin, neutre | Féminin, pluriel
+T| à moi | mein | meine
+T| à toi | dein | deine
+T| à lui | sein | seine
+T| à elle, à eux | ihr | ihre
+T| à nous | unser | unsere
+T| à vous (poli) | Ihr | Ihre
+! « Son frère » dépend de la personne : **sein** Bruder (à lui), **ihr** Bruder (à elle).
+E *Meine* Oma kocht gut. = Ma grand-mère cuisine bien.
+E Wie heißt *dein* Onkel? = Comment s'appelle ton oncle ?
+E Sara liebt *ihren* Mann. = Sara aime son mari.
+Q ___ Mutter heißt Nora. [ich] = Ma mère s'appelle Nora. > Meine / Mein / Meiner
+Q ___ Vater ist groß. [ich] = Mon père est grand. > Mein / Meine / Meinen
+Q Wo ist ___ Schwester? [du] = Où est ta sœur ? > deine / dein / deinen
+Q Karim und ___ Frau sind hier. [er] = Karim et sa femme sont ici. > seine / ihre / sein
+Q Lina und ___ Bruder sind hier. [sie] = Lina et son frère sont ici. > ihr / sein / ihre
+Q ___ Eltern wohnen in Rom. [wir] = Nos parents habitent à Rome. > Unsere / Unser / Unseren
+Q Ist das ___ Kind? [Sie] = C'est votre enfant ? > Ihr / Ihre / ihre
+Q ___ Kinder sind klein. [ich] = Mes enfants sont petits. > Meine / Mein / Meinen
+## Der, die, das : trois genres
+Un nom allemand est masculin (**der**), féminin (**die**) ou neutre (**das**). Il faut apprendre l'article avec le mot.
+T| | le, la | un, une
+T| Masculin | der Hund | ein Hund
+T| Féminin | die Katze | eine Katze
+T| Neutre | das Tier | ein Tier
+Quelques indices : **-ung, -heit, -keit, -ion, -e** sont souvent féminins, **-chen** est toujours neutre.
+! Le genre change souvent par rapport au français : « die Sonne » (le soleil), « das Mädchen » (la fille).
+E *Der* Mann ist groß. = L'homme est grand.
+E Das ist *eine* Frau. = C'est une femme.
+E *Das* Kind schläft. = L'enfant dort.
+Q ___ Hund schläft. = Le chien dort. > Der / Die / Das
+Q ___ Katze ist schwarz. = Le chat est noir. > Die / Der / Das
+Q ___ Tier ist klein. = L'animal est petit. > Das / Der / Die
+Q Das ist ___ Frau. = C'est une femme. > eine / ein / einen
+Q Das ist ___ Junge. = C'est un garçon. > ein / eine / die
+Q ___ Mädchen ist nett. = La fille est gentille. > Das / Die / Der
+Q Das ist ___ Kind. = C'est un enfant. > ein / eine / der
+Q ___ Familie ist groß. = La famille est grande. > Die / Der / Das
+## L'adjectif après sein ne change pas
+Après **sein**, l'adjectif reste toujours pareil, au masculin, au féminin et au pluriel. C'est plus simple qu'en français.
+T| Der Mann ist alt. | L'homme est vieux.
+T| Die Frau ist alt. | La femme est vieille.
+T| Die Leute sind alt. | Les gens sont vieux.
+Pour dire le contraire, on met **nicht** devant l'adjectif : « Er ist nicht alt ».
+! Devant un nom, en revanche, l'adjectif prend une terminaison : « ein alter Mann ». On verra ça petit à petit.
+E Meine Schwester ist *groß*. = Ma sœur est grande.
+E Die Hunde sind *klein*. = Les chiens sont petits.
+E Er ist *nicht* nett. = Il n'est pas gentil.
+Q Meine Oma ist ___. [alt] = Ma grand-mère est vieille. > alt / alte / alter
+Q Die Kinder sind ___. [klein] = Les enfants sont petits. > klein / kleine / kleinen
+Q Der Nachbar ist sehr ___. [nett] = Le voisin est très gentil. > nett / netter / nette
+Q Er ist ___ groß. = Il n'est pas grand. > nicht / kein / nein
+Q Sara ist ___. [klug] = Sara est intelligente. > klug / kluge / kluger
+Q Die Katzen ___ schwarz. [sein] = Les chats sont noirs. > sind / ist / seid
+Q Mein Opa ist nicht ___. [jung] = Mon grand-père n'est pas jeune. > jung / junger / junge
+Q Deine Haare sind ___. [lang] = Tes cheveux sont longs. > lang / lange / langen
+## Dire comment on se sent : sein et haben
+Avec un adjectif, on utilise **sein** : « Ich bin müde ». Avec la faim, la soif, la peur, on utilise **haben** et un nom : « Ich habe Hunger ».
+T| sein + adjectif | haben + nom
+T| ich bin froh | ich habe Hunger (faim)
+T| ich bin traurig | ich habe Durst (soif)
+T| ich bin müde | ich habe Angst (peur)
+! « Avoir froid » se dit autrement : « Mir ist kalt ».
+E Ich *bin* müde. = Je suis fatigué.
+E *Hast* du *Hunger*? = Tu as faim ?
+E Das Kind *hat Angst*. = L'enfant a peur.
+Q Ich ___ müde. = Je suis fatigué. > bin / habe / hat
+Q Ich ___ Hunger. = J'ai faim. > habe / bin / ist
+Q Warum ___ du traurig? = Pourquoi es-tu triste ? > bist / hast / ist
+Q Das Kind ___ Angst. = L'enfant a peur. > hat / ist / habe
+Q Wir ___ Durst. = Nous avons soif. > haben / sind / habt
+Q ___ ist kalt. [moi] = J'ai froid. > Mir / Ich / Mich
+Q ___ du Durst? = Tu as soif ? > Hast / Bist / Hat
+Q Die Kinder ___ froh. = Les enfants sont contents. > sind / haben / seid
+## Le pluriel des noms
+Au pluriel, l'article est toujours **die**. La fin du mot change selon plusieurs modèles, donc on apprend le pluriel avec le mot.
+T| Modèle | Un | Plusieurs
+T| -e | der Hund | die Hunde
+T| -n, -en | die Katze | die Katzen
+T| -er (souvent avec tréma) | das Buch | die Bücher
+T| rien ou tréma | der Bruder | die Brüder
+T| -s | das Auto | die Autos
+! Presque tous les noms féminins font **-n** ou **-en** : « die Frau, die Frauen ».
+E Ich habe zwei *Katzen*. = J'ai deux chats.
+E *Die* Kinder spielen. = Les enfants jouent.
+E Das sind meine *Brüder*. = Ce sont mes frères.
+Q Ich habe zwei ___. [Hund] = J'ai deux chiens. > Hunde / Hunden / Hunds
+Q Sie hat drei ___. [Kind] = Elle a trois enfants. > Kinder / Kinde / Kinds
+Q ___ Katzen schlafen. = Les chats dorment. > Die / Der / Das
+Q Wir haben zwei ___. [Auto] = Nous avons deux voitures. > Autos / Auto / Autoen
+Q Hier sind fünf ___. [Frau] = Il y a cinq femmes ici. > Frauen / Fraue / Fraus
+Q Ich habe zwei ___. [Bruder] = J'ai deux frères. > Brüder / Bruders / Bruder
+Q Das sind zehn ___. [Buch] = Ce sont dix livres. > Bücher / Buche / Buchs
+Q Sie hat vier ___. [Schwester] = Elle a quatre sœurs. > Schwestern / Schwester / Schwesters
+## Compter jusqu'à cent
+De 13 à 19, on ajoute **-zehn**. À partir de 21, on dit l'unité **avant** la dizaine : 21 se dit « un-et-vingt ».
+T| 13 | dreizehn | 40 | vierzig
+T| 16 | sechzehn | 70 | siebzig
+T| 21 | einundzwanzig | 80 | achtzig
+T| 45 | fünfundvierzig | 90 | neunzig
+! Écoute bien la fin : « fünf**zehn** » (15) et « fünf**zig** » (50).
+E Ich bin *einundzwanzig*. = J'ai vingt et un ans.
+E Das kostet *siebzig* Euro. = Ça coûte soixante-dix euros.
+E Er ist *fünfundvierzig*. = Il a quarante-cinq ans.
+Q 21 : ein___zwanzig. = vingt et un > und / zehn / en
+Q 70 : ___. = soixante-dix > siebzig / siebzehn / sechzig
+Q 16 : ___. = seize > sechzehn / sechzig / sechszehn
+Q 34 : ___unddreißig. = trente-quatre > vier / drei / vierzig
+Q 90 : ___. = quatre-vingt-dix > neunzig / neunzehn / neun
+Q 25 : fünfund___. = vingt-cinq > zwanzig / zwei / zwölf
+Q 17 : ___. = dix-sept > siebzehn / siebzig / siebenzehn
+Q 30 : ___. = trente > dreißig / dreizig / dreizehn
+## Les jours : am Montag, montags
+**Am** + jour veut dire « lundi, ce lundi ». **montags** (minuscule, avec -s) veut dire « tous les lundis ».
+T| Une fois | Chaque semaine
+T| am Montag | montags
+T| am Samstag | samstags
+T| am Wochenende | jedes Wochenende
+! Quand la phrase commence par le jour, le verbe vient juste après : « Am Montag **arbeite** ich ».
+E *Am Freitag* gehen wir aus. = Vendredi, nous sortons.
+E *Sonntags* schlafe ich lange. = Le dimanche, je dors longtemps.
+E Heute *ist* Dienstag. = Aujourd'hui, c'est mardi.
+Q ___ Montag habe ich einen Kurs. = Lundi, j'ai un cours. > Am / Im / Um
+Q Heute ___ Donnerstag. = Aujourd'hui, c'est jeudi. > ist / hat / sind
+Q ___ arbeite ich nicht. [chaque dimanche] = Le dimanche, je ne travaille pas. > Sonntags / Am sonntags / Sonntag's
+Q Am Samstag ___ ich. [arbeiten] = Samedi, je travaille. > arbeite / arbeiten / ich arbeite
+Q Welcher ___ ist heute? = Quel jour sommes-nous ? > Tag / Woche / Uhr
+Q Die Party ist ___ Freitag. = La fête est vendredi. > am / im / in
+Q Am Mittwoch ___ wir Zeit. [haben] = Mercredi, nous avons du temps. > haben / wir haben / habe
+Q ___ Wochenende schlafe ich. = Le week-end, je dors. > Am / Im / Um
+## Dire l'heure
+Au quotidien, on dit **Es ist** et l'heure. **Vor** veut dire « avant », **nach** veut dire « après ».
+T| 2 h 00 | Es ist zwei Uhr.
+T| 3 h 15 | Es ist Viertel nach drei.
+T| 4 h 30 | Es ist halb fünf.
+T| 5 h 45 | Es ist Viertel vor sechs.
+T| 6 h 10 | Es ist zehn nach sechs.
+! **Halb fünf** veut dire 4 h 30 : on est « à moitié de cinq ». C'est le piège le plus connu.
+E *Es ist* zehn Uhr. = Il est dix heures.
+E Es ist *halb* acht. = Il est sept heures et demie.
+E Der Kurs beginnt *um* neun. = Le cours commence à neuf heures.
+Q Wie ___ ist es? = Quelle heure est-il ? > spät / Uhr / früh Uhr
+Q Es ist halb ___. [2 h 30] = Il est deux heures et demie. > drei / zwei / vier
+Q Der Kurs beginnt ___ acht Uhr. = Le cours commence à huit heures. > um / am / im
+Q Es ist Viertel ___ drei. [3 h 15] = Il est trois heures et quart. > nach / vor / um
+Q Es ist Viertel ___ zehn. [9 h 45] = Il est dix heures moins le quart. > vor / nach / halb
+Q Es ist fünf ___. = Il est cinq heures. > Uhr / Stunde / Stunden
+Q Es ist halb ___. [11 h 30] = Il est onze heures et demie. > zwölf / elf / zehn
+Q Ich esse ___ ein Uhr. = Je mange à une heure. > um / am / nach dem
+## Donner une date
+On utilise les nombres ordinaux : **-te** jusqu'à 19, **-ste** à partir de 20. Avec **am**, ils prennent **-n**.
+T| der erste Mai | le 1er mai
+T| der dritte Mai | le 3 mai
+T| der siebte Mai | le 7 mai
+T| der zwanzigste Mai | le 20 mai
+T| am dritten Mai | le 3 mai (quand ?)
+! On écrit un point après le chiffre : « am 3. Mai ». **Am** pour un jour, **im** pour un mois.
+E Heute ist *der vierte* April. = Aujourd'hui, nous sommes le 4 avril.
+E Ich habe *am zehnten* Juli Geburtstag. = Mon anniversaire est le 10 juillet.
+E Die Party ist *im* Juni. = La fête est en juin.
+Q Heute ist der ___ Mai. [2.] = Aujourd'hui, c'est le 2 mai. > zweite / zwei / zweiten
+Q Ich komme am ___ Juli. [5.] = Je viens le 5 juillet. > fünften / fünfte / fünf
+Q Mein Geburtstag ist ___ März. = Mon anniversaire est en mars. > im / am / um
+Q Die Party ist ___ 12. August. = La fête est le 12 août. > am / im / der
+Q Heute ist der ___ Januar. [1.] = Aujourd'hui, c'est le 1er janvier. > erste / eins / einste
+Q ___ hast du Geburtstag? = Quand est ton anniversaire ? > Wann / Wenn / Was
+Q Heute ist der ___ Mai. [20.] = Aujourd'hui, c'est le 20 mai. > zwanzigste / zwanzigte / zwanzig
+Q ___ Sommer habe ich Urlaub. = En été, je suis en vacances. > Im / Am / Um
+## Il y a : es gibt
+**Es gibt** dit que quelque chose existe. Il ne change jamais, au singulier comme au pluriel. Un masculin y devient **einen**.
+T| Es gibt einen Garten. | Il y a un jardin. (m.)
+T| Es gibt eine Küche. | Il y a une cuisine. (f.)
+T| Es gibt ein Bad. | Il y a une salle de bains. (n.)
+T| Es gibt keinen Garten. | Il n'y a pas de jardin.
+Pour dire où se trouve une chose : « Der Garten **ist** dort ».
+! Pour nier un nom, on utilise **kein**, pas « nicht ein ».
+E *Es gibt* einen Tisch. = Il y a une table.
+E *Es gibt* drei Zimmer. = Il y a trois pièces.
+E Es gibt *kein* Fenster. = Il n'y a pas de fenêtre.
+Q Es ___ eine Küche. [geben] = Il y a une cuisine. > gibt / geben / ist
+Q Es gibt ___ Garten. = Il y a un jardin. > einen / ein / eine
+Q Es gibt ___ Badezimmer. = Il y a une salle de bains. > ein / einen / eine
+Q ___ gibt zwei Zimmer. = Il y a deux pièces. > Es / Er / Das es
+Q Es gibt ___ Milch. = Il n'y a pas de lait. > keine / kein / nicht
+Q Der Schlüssel ___ hier. = La clé est ici. > ist / gibt / es gibt
+Q Gibt ___ eine Bank? = Y a-t-il une banque ? > es / er / sie
+Q Es gibt ___ Tisch. = Il n'y a pas de table. > keinen / kein / nicht
+## L'accusatif : den, einen
+Le complément direct se met à l'accusatif. Seul le **masculin** change.
+T| | Sujet | Complément direct
+T| Masculin | der, ein Tisch | den, einen Tisch
+T| Féminin | die, eine Lampe | die, eine Lampe
+T| Neutre | das, ein Bett | das, ein Bett
+T| Pluriel | die Stühle | die Stühle
+Après haben, kaufen, suchen, sehen, brauchen, möchten, on utilise l'accusatif.
+! Même règle pour **meinen, deinen, keinen** : « Ich suche meinen Schlüssel ».
+E Ich kaufe *einen* Stuhl. = J'achète une chaise.
+E Siehst du *den* Schrank? = Tu vois l'armoire ?
+E Wir haben *eine* Lampe. = Nous avons une lampe.
+Q Ich brauche ___ Tisch. = J'ai besoin d'une table. > einen / ein / eine
+Q Ich habe ___ Computer. = J'ai un ordinateur. > einen / ein / eine
+Q Wir suchen ___ Schlüssel. = Nous cherchons la clé. > den / der / das
+Q Er kauft ___ Lampe. = Il achète une lampe. > eine / einen / ein
+Q Ich lese ___ Buch. = Je lis le livre. > das / den / der
+Q Hast du ___ Stuhl? = Tu as une chaise ? > einen / eine / ein
+Q Ich finde ___ Kühlschrank schön. = Je trouve le réfrigérateur beau. > den / der / die
+Q Sie sucht ___ Hund. [mein] = Elle cherche mon chien. > meinen / mein / meine
+## Où ? in, auf, unter + datif
+Pour dire **où se trouve** une chose, ces prépositions demandent le **datif** : l'article change.
+T| | Sujet | Datif
+T| Masculin | der Tisch | auf dem Tisch
+T| Neutre | das Bett | in dem Bett
+T| Féminin | die Küche | in der Küche
+T| Pluriel | die Stühle | auf den Stühlen
+**In dem** se dit **im**, **an dem** se dit **am** : « im Garten », « am Fenster ».
+! Les neuf prépositions : in, an, auf, unter, über, vor, hinter, neben, zwischen.
+E Die Katze ist *unter dem* Tisch. = Le chat est sous la table.
+E Mama ist *in der* Küche. = Maman est dans la cuisine.
+E Das Auto steht *vor dem* Haus. = La voiture est devant la maison.
+Q Das Buch liegt auf ___ Tisch. = Le livre est sur la table. > dem / den / der
+Q Wir sind in ___ Küche. = Nous sommes dans la cuisine. > der / die / dem
+Q Der Hund ist ___ Garten. = Le chien est dans le jardin. > im / in der / am
+Q Die Lampe steht neben ___ Bett. = La lampe est à côté du lit. > dem / das / der
+Q Der Schlüssel ist in ___ Tasche. = La clé est dans le sac. > der / die / dem
+Q Der Garten ist hinter ___ Haus. = Le jardin est derrière la maison. > dem / das / den
+Q Die Bank ist ___ dem Park und dem Hotel. = La banque est entre le parc et l'hôtel. > zwischen / neben / unter
+Q Der Stuhl steht ___ Fenster. = La chaise est près de la fenêtre. > am / an der / ins
+## Dire non : nicht ou kein
+**Kein** nie un nom avec **ein** ou sans article. **Nicht** nie tout le reste.
+T| Das ist ein Hund. | Das ist kein Hund.
+T| Ich habe Zeit. | Ich habe keine Zeit.
+T| Die Tür ist rot. | Die Tür ist nicht rot.
+T| Ich komme. | Ich komme nicht.
+**Kein** se décline comme **ein** : kein, keine, keinen.
+! Avec un nom défini, on garde **nicht** : « Das ist nicht mein Haus ».
+E Das ist *kein* Problem. = Ce n'est pas un problème.
+E Die Wand ist *nicht* weiß. = Le mur n'est pas blanc.
+E Ich habe *keine* Lampe. = Je n'ai pas de lampe.
+Q Die Tür ist ___ blau. = La porte n'est pas bleue. > nicht / kein / keine
+Q Ich habe ___ Zeit. = Je n'ai pas le temps. > keine / nicht / kein
+Q Das ist ___ Katze. = Ce n'est pas un chat. > keine / nicht / kein
+Q Ich verstehe ___. = Je ne comprends pas. > nicht / kein / nein
+Q Er hat ___ Bruder. = Il n'a pas de frère. > keinen / kein / nicht
+Q Das ist ___ mein Auto. = Ce n'est pas ma voiture. > nicht / kein / keine
+Q Wir haben ___ Garten. = Nous n'avons pas de jardin. > keinen / nicht / kein
+Q Die Farbe ist ___ schön. = La couleur n'est pas belle. > nicht / keine / kein
+## Ce, quel : dieser, welcher
+**Dieser** (ce) et **welcher** (quel) prennent les terminaisons de **der, die, das**.
+T| | ce, cette | quel, quelle
+T| Masculin | dieser Tisch | welcher Tisch
+T| Masculin, complément | diesen Tisch | welchen Tisch
+T| Féminin | diese Lampe | welche Lampe
+T| Neutre | dieses Haus | welches Haus
+T| Pluriel | diese Häuser | welche Häuser
+! Pour présenter quelque chose, **das** suffit et ne change pas : « Das ist mein Haus », « Das sind meine Stühle ».
+E *Dieses* Haus ist neu. = Cette maison est neuve.
+E *Welche* Adresse hast du? = Quelle adresse as-tu ?
+E *Das* sind meine Bücher. = Ce sont mes livres.
+Q ___ Wohnung ist teuer. [ce] = Cet appartement est cher. > Diese / Dieser / Dieses
+Q ___ Tisch ist alt. [ce] = Cette table est vieille. > Dieser / Diese / Diesen
+Q ___ Zimmer ist sauber. [ce] = Cette pièce est propre. > Dieses / Diese / Dieser
+Q ___ Farbe magst du? [quel] = Quelle couleur aimes-tu ? > Welche / Welcher / Welches
+Q ___ ist meine Küche. = Voici ma cuisine. > Das / Der / Diese
+Q ___ Stühle sind schmutzig. [ce] = Ces chaises sont sales. > Diese / Dieser / Dieses
+Q ___ Haus ist das? [quel] = Quelle maison est-ce ? > Welches / Welche / Welcher
+Q Ich nehme ___ Stuhl. [ce] = Je prends cette chaise. > diesen / dieser / dieses
+## Les verbes qui changent de voyelle
+Dans certains verbes, la voyelle change à **du** et à **er, sie, es**, et seulement là.
+T| Personne | essen | sprechen | schlafen
+T| ich | esse | spreche | schlafe
+T| du | isst | sprichst | schläfst
+T| er, sie | isst | spricht | schläft
+T| wir | essen | sprechen | schlafen
+Même modèle : lesen (liest), sehen (sieht), nehmen (nimmt), geben (gibt), fahren (fährt), laufen (läuft).
+! « Nehmen » change beaucoup : du nimmst, er nimmt.
+E Er *isst* Fleisch. = Il mange de la viande.
+E *Sprichst* du Deutsch? = Tu parles allemand ?
+E Das Baby *schläft*. = Le bébé dort.
+Q Er ___ einen Apfel. [essen] = Il mange une pomme. > isst / esst / esse
+Q Du ___ viel. [essen] = Tu manges beaucoup. > isst / esst / essst
+Q Sara ___ ein Buch. [lesen] = Sara lit un livre. > liest / lest / lese
+Q Ich ___ den Fisch. [nehmen] = Je prends le poisson. > nehme / nimme / nimmt
+Q Er ___ den Bus. [nehmen] = Il prend le bus. > nimmt / nehmt / nimmst
+Q Du ___ gut Deutsch. [sprechen] = Tu parles bien allemand. > sprichst / sprechst / spricht
+Q Wir ___ Käse. [essen] = Nous mangeons du fromage. > essen / issen / isst
+Q Das Kind ___ lange. [schlafen] = L'enfant dort longtemps. > schläft / schlaft / schläfst
+## Dire ce qu'on aime : mögen, gern
+**Mögen** + nom : aimer une chose. Verbe + **gern** : aimer faire une chose.
+T| ich | mag | wir | mögen
+T| du | magst | ihr | mögt
+T| er, sie | mag | sie, Sie | mögen
+T| Je préfère | lieber | Ich trinke lieber Tee.
+T| J'aime par-dessus tout | am liebsten | Am liebsten esse ich Eis.
+! On ne met pas d'article : « Ich mag Käse » (j'aime le fromage).
+E Ich *mag* Obst. = J'aime les fruits.
+E Ich koche *gern*. = J'aime cuisiner.
+E Ich trinke *lieber* Wasser. = Je préfère boire de l'eau.
+Q Ich ___ Tomaten. [mögen] = J'aime les tomates. > mag / möge / magst
+Q Du ___ Bananen. [mögen] = Tu aimes les bananes. > magst / mag / mögst
+Q Ich esse ___ Fisch. = J'aime manger du poisson. > gern / mag / gut
+Q Die Kinder ___ Eis. [mögen] = Les enfants aiment la glace. > mögen / mag / mögt
+Q Ich trinke ___ Tee. [je préfère] = Je préfère boire du thé. > lieber / liebe / gerner
+Q Sara ___ keinen Käse. [mögen] = Sara n'aime pas le fromage. > mag / mögt / magt
+Q Was isst du am ___? = Qu'est-ce que tu préfères manger ? > liebsten / lieber / gern
+Q Spielst du ___ Fußball? = Tu aimes jouer au football ? > gern / mag / liebe
+## L'article zéro : Ich trinke Wasser
+Pour « du, de la, des » avec une quantité non précisée, l'allemand ne met **rien**.
+T| Français | Allemand
+T| Je bois de l'eau. | Ich trinke Wasser.
+T| Je mange du pain. | Ich esse Brot.
+T| J'achète des œufs. | Ich kaufe Eier.
+T| Je ne bois pas de lait. | Ich trinke keine Milch.
+Avec une quantité, on ne met rien non plus : « ein Glas Wasser », « eine Tasse Kaffee ».
+! On ne traduit pas « de » : jamais « ein Glas von Wasser ».
+E Ich trinke *Saft*. = Je bois du jus.
+E Ein Glas *Wasser*, bitte. = Un verre d'eau, s'il vous plaît.
+E Er isst *kein* Fleisch. = Il ne mange pas de viande.
+Q Ich trinke ___. = Je bois du thé. > Tee / den Tee von / von Tee
+Q Eine Tasse ___, bitte. = Une tasse de café, s'il vous plaît. > Kaffee / von Kaffee / der Kaffee
+Q Ich esse ___ Fleisch. = Je ne mange pas de viande. > kein / nicht / keine
+Q Wir kaufen ___. = Nous achetons des pommes. > Äpfel / die Äpfeln / von Äpfel
+Q Trinkst du ___ Milch? = Tu ne bois pas de lait ? > keine / nicht / kein
+Q Ein Stück ___, bitte. = Un morceau de gâteau, s'il vous plaît. > Kuchen / von Kuchen / des Kuchens
+Q Er trinkt ___ Kaffee. = Il ne boit pas de café. > keinen / kein / nicht
+Q Haben Sie ___? = Avez-vous du sel ? > Salz / von Salz / einen Salz
+## Les verbes à particule : aufstehen, einkaufen
+Certains verbes se coupent en deux. Au présent, la particule part **à la fin** de la phrase.
+T| einkaufen | Ich kaufe heute ein. | faire les courses
+T| aufstehen | Ich stehe um sieben auf. | se lever
+T| anfangen | Der Kurs fängt um neun an. | commencer
+T| mitkommen | Kommst du mit? | venir avec
+Après un verbe comme **möchten** ou **müssen**, le verbe reste entier : « Ich möchte einkaufen ».
+! L'accent tonique est sur la particule : « ÉINkaufen ».
+E Ich *kaufe* am Samstag *ein*. = Je fais les courses samedi.
+E *Kommst* du *mit*? = Tu viens avec nous ?
+E Das Essen *fängt* um acht *an*. = Le repas commence à huit heures.
+Q Ich stehe um sieben ___. [aufstehen] = Je me lève à sept heures. > auf / an / ein
+Q Wir ___ heute ein. [einkaufen] = Nous faisons les courses aujourd'hui. > kaufen / einkaufen / kauft
+Q Kommst du ___? [mitkommen] = Tu viens avec nous ? > mit / an / auf
+Q Der Film fängt um acht ___. [anfangen] = Le film commence à huit heures. > an / auf / ein
+Q Ich möchte heute ___. [einkaufen] = Je voudrais faire les courses aujourd'hui. > einkaufen / kaufen ein / kaufe ein
+Q Wann ___ du auf? [aufstehen] = Quand te lèves-tu ? > stehst / aufstehst / steht
+Q Ich rufe meine Mutter ___. [anrufen] = J'appelle ma mère. > an / auf / mit
+Q Er ___ das Fenster auf. [aufmachen] = Il ouvre la fenêtre. > macht / aufmacht / machen
+## Très, trop, beaucoup : sehr, zu, viel
+T| sehr + adjectif | sehr heiß | très chaud
+T| zu + adjectif | zu süß | trop sucré
+T| viel + nom au singulier | viel Zucker | beaucoup de sucre
+T| viele + nom au pluriel | viele Äpfel | beaucoup de pommes
+T| verbe + viel | er isst viel | il mange beaucoup
+« Un peu » se dit **ein bisschen** ou **ein wenig**.
+! « J'aime beaucoup » se dit « Ich mag … **sehr** », pas « viel ».
+E Die Suppe ist *zu* salzig. = La soupe est trop salée.
+E Ich trinke *viel* Wasser. = Je bois beaucoup d'eau.
+E Es gibt *viele* Äpfel. = Il y a beaucoup de pommes.
+Q Der Kaffee ist ___ heiß. = Le café est très chaud. > sehr / viel / viele
+Q Ich esse ___ Obst. = Je mange beaucoup de fruits. > viel / viele / sehr
+Q Hier sind ___ Leute. = Il y a beaucoup de gens ici. > viele / viel / sehr
+Q Der Saft ist ___ süß. = Le jus est trop sucré. > zu / viel / viele
+Q Karim arbeitet ___. = Karim travaille beaucoup. > viel / viele / sehr viele
+Q Ich mag dich ___. = Je t'aime beaucoup. > sehr / viel / zu
+Q Ich habe ___ Eier. = J'ai beaucoup d'œufs. > viele / viel / sehr
+Q Das ist ein ___ salzig. = C'est un peu salé. > bisschen / viel / wenige
+## Demander poliment : ich möchte
+**Möchten** est la forme polie de « vouloir ». L'infinitif, s'il y en a un, va **à la fin**.
+T| ich, er, sie | möchte
+T| du | möchtest
+T| wir, sie, Sie | möchten
+T| ihr | möchtet
+Une chose commandée est un complément direct : « **einen** Kaffee », « **eine** Suppe », « **ein** Wasser ».
+! « Ich will » est correct mais sec. Au restaurant, on dit « ich möchte » ou « ich hätte gern ».
+E Ich *möchte einen* Kaffee, bitte. = Je voudrais un café, s'il vous plaît.
+E Was *möchten* Sie *trinken*? = Que voulez-vous boire ?
+E Wir *möchten* einen Tisch *reservieren*. = Nous voudrions réserver une table.
+Q Ich ___ eine Suppe. [möchten] = Je voudrais une soupe. > möchte / möchten / möchtet
+Q Was ___ Sie essen? [möchten] = Que voulez-vous manger ? > möchten / möchte / möchtest
+Q Ich möchte ___ Salat. = Je voudrais une salade. > einen / ein / eine
+Q ___ du ein Eis? [möchten] = Tu voudrais une glace ? > Möchtest / Möchte / Möchtet
+Q Wir möchten bitte ___. [zahlen] = Nous voudrions payer, s'il vous plaît. > zahlen / zahlt / zu zahlen
+Q Ich möchte ___ Tee, bitte. = Je voudrais un thé, s'il vous plaît. > einen / eine / ein
+Q Ich möchte Wasser ___. [trinken] = Je voudrais boire de l'eau. > trinken / trinke / zu trinken
+Q Sara ___ den Fisch. [möchten] = Sara voudrait le poisson. > möchte / möchtet / möchten
+## Pouvoir, vouloir, devoir : le verbe à la fin
+Avec un verbe de modalité, le deuxième verbe reste à l'infinitif et va **à la fin**.
+T| Personne | können | wollen | müssen
+T| ich, er, sie | kann | will | muss
+T| du | kannst | willst | musst
+T| wir, sie, Sie | können | wollen | müssen
+T| ihr | könnt | wollt | müsst
+! « Ich » et « er » ont la même forme, sans terminaison : « er kann », jamais « er kannt ».
+E *Kann* ich mit Karte *zahlen*? = Je peux payer par carte ?
+E Wir *wollen* hier *essen*. = Nous voulons manger ici.
+E Ich *muss* jetzt *gehen*. = Je dois partir maintenant.
+Q ___ Sie mir helfen? [können] = Pouvez-vous m'aider ? > Können / Kann / Kannst
+Q Ich ___ jetzt zahlen. [müssen] = Je dois payer maintenant. > muss / müsse / müssen
+Q Du ___ wählen. [können] = Tu peux choisir. > kannst / kann / könnst
+Q Sara ___ den Fisch nehmen. [wollen] = Sara veut prendre le poisson. > will / wollt / wille
+Q Ich kann gut ___. [kochen] = Je sais bien cuisiner. > kochen / koche / zu kochen
+Q Wir ___ warten. [müssen] = Nous devons attendre. > müssen / muss / müsst
+Q Er kann nicht ___. [kommen] = Il ne peut pas venir. > kommen / kommt / zu kommen
+Q ___ du Kaffee trinken? [wollen] = Tu veux boire un café ? > Willst / Will / Wollst
+## La place du verbe : toujours en deuxième
+Dans une phrase simple, le verbe conjugué est toujours en **deuxième position**. Si on commence par autre chose que le sujet, le sujet passe derrière le verbe.
+T| 1 | 2 | 3
+T| Ich | esse | heute Fisch.
+T| Heute | esse | ich Fisch.
+T| Hier | ist | ein Platz frei.
+T| Am Abend | trinken | wir Tee.
+Dans une question sans mot interrogatif, le verbe est en premier : « Ist der Tisch frei? »
+! « Heute ich esse Fisch » est l'erreur la plus fréquente des francophones.
+E Heute *ist* das Restaurant voll. = Aujourd'hui, le restaurant est plein.
+E Dann *nehmen wir* den Bus. = Alors nous prenons le bus.
+E *Ist* der Platz frei? = La place est libre ?
+Q Heute ___ Fisch. = Aujourd'hui, je mange du poisson. > esse ich / ich esse / esse
+Q Am Montag ___ geschlossen. = Lundi, le restaurant est fermé. > ist das Restaurant / das Restaurant ist / das Restaurant
+Q ___ der Tisch frei? = La table est libre ? > Ist / Der ist / Es
+Q Hier ___ gut. = Ici, on mange bien. > isst man / man isst / essen
+Q Jetzt ___ bestellen. = Maintenant, nous voulons commander. > wollen wir / wir wollen / wir
+Q ___ Sie einen Kaffee? = Vous prenez un café ? > Nehmen / Sie nehmen / Nimmt
+Q Am Abend ___ Tee. = Le soir, Sara boit du thé. > trinkt Sara / Sara trinkt / trinken Sara
+Q Morgen ___ wir. = Demain, nous venons. > kommen / wir kommen / kommt
+## Rien, quelque chose, quelqu'un, on
+T| etwas | quelque chose | Möchtest du etwas trinken?
+T| nichts | rien | Ich möchte nichts.
+T| jemand | quelqu'un | Ist da jemand?
+T| niemand | personne | Niemand ist hier.
+T| man | on | Hier isst man gut.
+Il n'y a pas de double négation : **nichts** et **niemand** suffisent, sans « nicht ».
+! **Man** (on) s'écrit avec un seul n et en minuscule. **Mann** veut dire « homme ».
+E Ich möchte *nichts*, danke. = Je ne veux rien, merci.
+E Möchten Sie noch *etwas*? = Voulez-vous autre chose ?
+E *Man* zahlt hier. = On paie ici.
+Q Ich habe ___ gegessen. = Je n'ai rien mangé. > nichts / nicht / niemand
+Q Möchtest du ___ trinken? = Tu veux boire quelque chose ? > etwas / nichts was / jemand
+Q ___ ist im Restaurant. = Il n'y a personne au restaurant. > Niemand / Nichts / Kein
+Q Hier isst ___ gut. = Ici, on mange bien. > man / Mann / wir
+Q Ist da ___? = Il y a quelqu'un ? > jemand / etwas / man
+Q Das kostet ___. = Ça ne coûte rien. > nichts / nicht / niemand
+Q ___ kann hier warten. = On peut attendre ici. > Man / Mann / Es gibt
+Q Der Kunde sagt ___. = Le client ne dit rien. > nichts / nicht / kein
+## Me, te, le : mich, dich, ihn
+Le pronom complément direct se place après le verbe conjugué.
+T| ich, du | mich, dich | me, te
+T| er | ihn | le
+T| sie | sie | la
+T| es | es | le (neutre)
+T| wir, ihr | uns, euch | nous, vous
+T| sie, Sie | sie, Sie | les, vous (poli)
+Pour une chose, on suit le genre allemand : « der Kuchen » devient **ihn**.
+! **Für** et **ohne** sont suivis de l'accusatif : « für mich », « ohne dich ».
+E Der Kaffee ist gut. Ich trinke *ihn*. = Le café est bon. Je le bois.
+E Ich liebe *dich*. = Je t'aime.
+E Das ist *für mich*. = C'est pour moi.
+Q Der Fisch? Ich nehme ___. = Le poisson ? Je le prends. > ihn / er / es
+Q Die Suppe? Ich mag ___. = La soupe ? Je l'aime. > sie / ihn / ihr
+Q Das Brot? Ich esse ___. = Le pain ? Je le mange. > es / ihn / sie
+Q Das ist für ___. [du] = C'est pour toi. > dich / du / dir
+Q Verstehst du ___? [ich] = Tu me comprends ? > mich / ich / mir
+Q Ohne ___ gehe ich nicht. [er] = Sans lui, je n'y vais pas. > ihn / er / ihm
+Q Die Äpfel? Ich kaufe ___. = Les pommes ? Je les achète. > sie / ihn / ihnen
+Q Er besucht ___. [wir] = Il nous rend visite. > uns / wir / euch
+## Demander un prix
+T| Was kostet das? | Combien ça coûte ?
+T| Was kosten die Äpfel? | Combien coûtent les pommes ?
+T| Wie viel Geld? | Combien d'argent ?
+T| Wie viele Äpfel? | Combien de pommes ?
+**Wie viel** avec ce qui ne se compte pas, **wie viele** avec ce qui se compte.
+! On écrit « 2,50 € » et on dit « zwei Euro fünfzig ». Le mot « Euro » ne prend pas de pluriel.
+E Was *kostet* das Brot? = Combien coûte le pain ?
+E *Wie viele* Eier brauchst du? = De combien d'œufs as-tu besoin ?
+E Das *macht* zehn *Euro*. = Ça fait dix euros.
+Q Was ___ die Lampe? [kosten] = Combien coûte la lampe ? > kostet / kosten / koste
+Q Was ___ die Tomaten? [kosten] = Combien coûtent les tomates ? > kosten / kostet / kostest
+Q Wie ___ Geld hast du? = Combien d'argent as-tu ? > viel / viele / vielen
+Q Wie ___ Geschäfte gibt es? = Combien de magasins y a-t-il ? > viele / viel / vieler
+Q Das kostet fünf ___. = Ça coûte cinq euros. > Euro / Euros / euro
+Q ___ kostet das? = Combien ça coûte ? > Was / Wer / Welche
+Q Das ___ zwanzig Euro, bitte. = Ça fait vingt euros, s'il vous plaît. > macht / ist macht / machen
+Q Wie viele ___ möchten Sie? [Apfel] = Combien de pommes voulez-vous ? > Äpfel / Apfel / Apfels
+## Les mots pour poser une question
+Le mot interrogatif est en premier, le verbe en deuxième, puis le sujet.
+T| was | que, quoi | Was kaufst du?
+T| wer | qui | Wer ist das?
+T| wen | qui (complément) | Wen siehst du?
+T| wo | où | Wo ist die Kasse?
+T| wohin | où (on va) | Wohin gehst du?
+T| wie | comment | Wie ist das Hemd?
+T| wann | quand | Wann öffnet der Laden?
+! **Wer** ressemble à « where » mais veut dire « qui ». **Wo** veut dire « où ».
+E *Wann* öffnet das Geschäft? = Quand ouvre le magasin ?
+E *Wer* zahlt heute? = Qui paie aujourd'hui ?
+E *Wohin* gehst du? = Où vas-tu ?
+Q ___ ist das? Das ist Karim. = Qui est-ce ? C'est Karim. > Wer / Wo / Was
+Q ___ ist der Markt? = Où est le marché ? > Wo / Wer / Wohin
+Q ___ kaufst du? = Qu'est-ce que tu achètes ? > Was / Wer / Wie
+Q ___ beginnt der Kurs? = Quand commence le cours ? > Wann / Wenn / Wo
+Q ___ gehst du? = Où vas-tu ? > Wohin / Wo / Woher
+Q ___ geht es dir? = Comment vas-tu ? > Wie / Was / Wer
+Q ___ kommst du? Aus Rom. = D'où viens-tu ? De Rome. > Woher / Wohin / Wo
+Q ___ suchst du? Meine Mutter. = Qui cherches-tu ? Ma mère. > Wen / Wer / Wo
+## Comparer : -er als, so wie
+Pour « plus », on ajoute **-er** à l'adjectif. Souvent, la voyelle prend un tréma.
+T| klein | kleiner als | plus petit que
+T| groß | größer als | plus grand que
+T| teuer | teurer als | plus cher que
+T| gleich | so groß wie | aussi grand que
+Formes irrégulières : gut, **besser** ; viel, **mehr** ; gern, **lieber** ; hoch, **höher**.
+! « Plus » ne se traduit jamais par « mehr » devant un adjectif : « teurer », pas « mehr teuer ».
+E Dieses Hemd ist *teurer als* das andere. = Cette chemise est plus chère que l'autre.
+E Lina ist *so* groß *wie* Sara. = Lina est aussi grande que Sara.
+E Der Kaffee ist hier *besser*. = Le café est meilleur ici.
+Q Adam ist größer ___ Karim. = Adam est plus grand que Karim. > als / wie / dass
+Q Das Kleid ist ___ als der Rock. [schön] = La robe est plus belle que la jupe. > schöner / mehr schön / schön
+Q Der Zug ist so teuer ___ der Bus. = Le train est aussi cher que le bus. > wie / als / so
+Q Dieses Brot ist ___. [gut] = Ce pain est meilleur. > besser / guter / mehr gut
+Q Mein Bruder ist ___ als ich. [alt] = Mon frère est plus âgé que moi. > älter / alter / mehr alt
+Q Ich möchte ___ Brot. [viel] = Je voudrais plus de pain. > mehr / vieler / viel als
+Q Die Schuhe sind ___ als die Socken. [teuer] = Les chaussures sont plus chères que les chaussettes. > teurer / mehr teuer / teuer
+Q Paris ist ___ als Rom. [groß] = Paris est plus grand que Rome. > größer / großer / mehr groß
+## Mir, dir, ihm : à moi, à toi, à lui
+Pour dire **à qui** on donne, on montre ou on plaît, on utilise le datif.
+T| ich | mir | à moi
+T| du | dir | à toi
+T| er, es | ihm | à lui
+T| sie | ihr | à elle
+T| wir | uns | à nous
+T| sie, Sie | ihnen, Ihnen | à eux ; à vous (poli)
+Verbes utiles : geben (donner), zeigen (montrer), helfen (aider), gefallen (plaire), passen (aller).
+! « J'aime cette robe » se dit souvent « Das Kleid **gefällt mir** ».
+E Können Sie *mir* helfen? = Pouvez-vous m'aider ?
+E Das Hemd gefällt *mir*. = La chemise me plaît.
+E Ich gebe *dir* das Geld. = Je te donne l'argent.
+Q Ich gebe ___ das Buch. [du] = Je te donne le livre. > dir / dich / du
+Q Die Schuhe gefallen ___. [ich] = Les chaussures me plaisent. > mir / mich / ich
+Q Das ist Karim. Ich helfe ___. = Voici Karim. Je l'aide. > ihm / ihn / er
+Q Das ist Sara. Ich helfe ___. = Voici Sara. Je l'aide. > ihr / sie / ihm
+Q Wie gefällt ___ das Kleid? [Sie] = Comment trouvez-vous la robe ? > Ihnen / Sie / Ihr
+Q Zeigst du ___ das Foto? [wir] = Tu nous montres la photo ? > uns / wir / unser
+Q Die Hose ___ mir gut. [passen] = Le pantalon me va bien. > passt / passe / passen
+Q Können Sie ___ das zeigen? [ich] = Pouvez-vous me montrer cela ? > mir / mich / ich
+## Les quantités : ein Kilo Äpfel
+Après une mesure, le nom suit directement, sans « de ». L'unité reste au singulier.
+T| ein Kilo Äpfel | un kilo de pommes
+T| zwei Kilo Kartoffeln | deux kilos de pommes de terre
+T| hundert Gramm Käse | cent grammes de fromage
+T| eine Flasche Milch | une bouteille de lait
+T| zwei Flaschen Milch | deux bouteilles de lait
+Les mots féminins comme **Flasche** et **Packung** prennent quand même le pluriel.
+! « Un demi-kilo » se dit « ein halbes Kilo », « une demi-heure » se dit « eine halbe Stunde ».
+E Zwei *Kilo Äpfel*, bitte. = Deux kilos de pommes, s'il vous plaît.
+E Ich brauche *eine Packung Reis*. = J'ai besoin d'un paquet de riz.
+E *Ein halbes* Kilo Käse. = Un demi-kilo de fromage.
+Q Drei ___ Kartoffeln, bitte. = Trois kilos de pommes de terre, s'il vous plaît. > Kilo / Kilos / Kilo von
+Q Eine Flasche ___. = Une bouteille d'eau. > Wasser / von Wasser / des Wassers
+Q Zwei ___ Milch. = Deux bouteilles de lait. > Flaschen / Flasche / Flasches
+Q Ein ___ Kilo Tomaten. [1/2] = Un demi-kilo de tomates. > halbes / halbe / halb
+Q Zweihundert ___ Käse. = Deux cents grammes de fromage. > Gramm / Gramms / Grammen
+Q Ich warte eine ___ Stunde. [1/2] = J'attends une demi-heure. > halbe / halbes / halb
+Q Ein Stück ___, bitte. = Un morceau de pain, s'il vous plaît. > Brot / von Brot / Brotes
+Q Ich ___ zwei Kilo Mehl. [brauchen] = J'ai besoin de deux kilos de farine. > brauche / brauchen / braucht
+## Aller : gehen, fahren et l'accusatif
+**Gehen** : aller à pied, ou aller quelque part en général. **Fahren** : aller en véhicule (du fährst, er fährt).
+Pour dire **où l'on va**, « in » demande l'accusatif. Pour dire **où l'on est**, il demande le datif.
+T| | On y va (accusatif) | On y est (datif)
+T| Masculin | in den Park | im Park
+T| Neutre | ins Museum | im Museum
+T| Féminin | in die Schule | in der Schule
+T| Une personne, un lieu précis | zum Arzt, zur Bank | beim Arzt, in der Bank
+T| Une ville, un pays | nach Berlin | in Berlin
+! « Je vais à la maison » : « Ich gehe **nach Hause** ». « Je suis à la maison » : « Ich bin **zu Hause** ».
+E Ich *gehe in den* Park. = Je vais au parc.
+E Wir *fahren nach* Berlin. = Nous allons à Berlin.
+E Ich gehe *zur* Bank. = Je vais à la banque.
+Q Ich gehe ___ Museum. = Je vais au musée. > ins / im / in den
+Q Wir sind ___ Park. = Nous sommes au parc. > im / in den / ins
+Q Sara fährt ___ Italien. = Sara va en Italie. > nach / in / zu
+Q Ich gehe ___ Post. = Je vais à la poste. > zur / zum / nach
+Q Die Kinder gehen in ___ Schule. = Les enfants vont à l'école. > die / der / dem
+Q Er ___ mit dem Auto. [fahren] = Il y va en voiture. > fährt / fahrt / geht
+Q Ich gehe jetzt nach ___. = Je rentre à la maison maintenant. > Hause / Haus / dem Haus
+Q Wir gehen ___ Bahnhof. = Nous allons à la gare. > zum / zur / nach
+## Donner une indication : l'impératif
+T| À qui ? | Forme | Exemple
+T| du | la racine, sans « du » | Geh geradeaus!
+T| ihr | comme au présent, sans « ihr » | Geht geradeaus!
+T| Sie | infinitif + Sie | Gehen Sie geradeaus!
+Les verbes à particule se coupent : « Biegen Sie links **ab**! », « Steig hier **aus**! ».
+! Les verbes qui passent de e à i gardent ce i : « Nimm den Bus! », « Lies das! ». Ceux en ä perdent le tréma : « Fahr langsam! ».
+E *Gehen Sie* geradeaus. = Allez tout droit.
+E *Nimm* den Bus! = Prends le bus !
+E *Biegen Sie* rechts *ab*. = Tournez à droite.
+Q ___ Sie die Straße. [überqueren] = Traversez la rue. > Überqueren / Überquert / Überquere
+Q ___ geradeaus! [gehen, du] = Va tout droit ! > Geh / Gehst / Gehen
+Q ___ die U-Bahn! [nehmen, du] = Prends le métro ! > Nimm / Nehm / Nimmst
+Q Biegen Sie an der Ecke links ___. = Tournez à gauche au coin de la rue. > ab / auf / aus
+Q ___ hier, Kinder! [warten, ihr] = Attendez ici, les enfants ! > Wartet / Warten / Warte
+Q ___ langsam! [fahren, du] = Conduis lentement ! > Fahr / Fähr / Fährst
+Q Kommen ___ bitte! [poli] = Venez, s'il vous plaît ! > Sie / du / ihr
+Q ___ das Wort! [lesen, du] = Lis le mot ! > Lies / Les / Liest
+## En train, à pied : mit dem Zug
+Le moyen de transport se dit avec **mit** + datif.
+T| Masculin | mit dem Bus, mit dem Zug
+T| Neutre | mit dem Auto, mit dem Fahrrad
+T| Féminin | mit der U-Bahn
+T| À pied | zu Fuß
+**Mit, aus, von, zu, nach, bei, seit** sont toujours suivis du datif.
+! À pied, on ne met pas « mit » : « Ich gehe zu Fuß ».
+E Ich fahre *mit dem* Zug. = Je prends le train.
+E Wir fahren *mit der* U-Bahn. = Nous y allons en métro.
+E Lina geht *zu Fuß*. = Lina va à pied.
+Q Ich fahre mit ___ Bus. = J'y vais en bus. > dem / den / der
+Q Sara fährt mit ___ U-Bahn. = Sara y va en métro. > der / die / dem
+Q Wir gehen ___ Fuß. = Nous allons à pied. > zu / mit / am
+Q Er fährt ___ dem Fahrrad. = Il y va à vélo. > mit / in / auf
+Q Fliegst du mit ___ Flugzeug? = Tu y vas en avion ? > dem / das / der
+Q Ich komme mit ___ Freund. [mein] = Je viens avec mon ami. > meinem / meinen / mein
+Q Ich fahre ___ dem Taxi nach Hause. = Je rentre en taxi. > mit / zu / im
+Q Sie wohnt bei ___ Mutter. [ihr] = Elle habite chez sa mère. > ihrer / ihre / ihrem
+## Premier, dernier, prochain
+Devant un nom, ces mots s'accordent comme des adjectifs. Après **der, die, das**, ils finissent par **-e**.
+T| der erste Zug | le premier train
+T| die zweite Straße | la deuxième rue
+T| das dritte Haus | la troisième maison
+T| die letzte Haltestelle | le dernier arrêt
+T| den nächsten Bus | le prochain bus (complément)
+Quand l'article change (den, dem, der au datif), la terminaison devient **-en**.
+! Retiens des morceaux entiers : « an der ersten Ampel », « nächste Woche ».
+E Der *nächste* Zug kommt um neun. = Le prochain train arrive à neuf heures.
+E Nehmen Sie die *zweite* Straße links. = Prenez la deuxième rue à gauche.
+E Ich nehme den *letzten* Bus. = Je prends le dernier bus.
+Q Das ist die ___ Straße. [1.] = C'est la première rue. > erste / ersten / eins
+Q Der ___ Bus fährt um acht ab. [prochain] = Le prochain bus part à huit heures. > nächste / nächsten / nächster
+Q Wir nehmen den ___ Zug. [prochain] = Nous prenons le prochain train. > nächsten / nächste / nächster
+Q Es ist das ___ Haus rechts. [3.] = C'est la troisième maison à droite. > dritte / dritten / dreite
+Q Biegen Sie an der ___ Ampel ab. [2.] = Tournez au deuxième feu. > zweiten / zweite / zweiter
+Q Das ist der ___ Tag. [dernier] = C'est le dernier jour. > letzte / letzten / letzter
+Q ___ Woche fahre ich nach Rom. [prochain] = La semaine prochaine, je vais à Rome. > Nächste / Nächsten / Nächster
+Q Heute ist mein ___ Tag. [1.] = Aujourd'hui, c'est mon premier jour. > erster / erste / ersten
+## Il faut, on doit, on peut : müssen, dürfen
+T| ich muss | je dois, il faut que je
+T| man muss | il faut, on doit
+T| man darf | on peut, on a le droit
+T| man darf nicht | il est interdit de
+T| man muss nicht | on n'est pas obligé de
+**Dürfen** : ich darf, du darfst, er darf, wir dürfen.
+! « Du musst nicht » veut dire « tu n'es pas obligé ». Pour interdire, on dit « du **darfst** nicht ».
+E Sie *müssen* hier aussteigen. = Vous devez descendre ici.
+E Hier *darf* man *nicht* fahren. = Il est interdit de rouler ici.
+E *Darf* ich hier warten? = Je peux attendre ici ?
+Q Man ___ eine Fahrkarte kaufen. [müssen] = Il faut acheter un billet. > muss / müssen / musst
+Q Hier ___ man nicht rauchen. [dürfen] = Il est interdit de fumer ici. > darf / muss / dürft
+Q ___ ich hier sitzen? [dürfen] = J'ai le droit de m'asseoir ici ? > Darf / Dürfe / Darfst
+Q Du ___ nicht kommen, wenn du müde bist. = Tu n'es pas obligé de venir si tu es fatigué. > musst / darfst / kannst
+Q Wir ___ schnell gehen. [müssen] = Nous devons marcher vite. > müssen / müsst / muss
+Q Man muss an der Ampel ___. [warten] = Il faut attendre au feu. > warten / wartet / zu warten
+Q Du ___ hier nicht fahren. [dürfen] = Tu n'as pas le droit de rouler ici. > darfst / darf / dürfst
+Q Kinder ___ hier spielen. [dürfen] = Les enfants ont le droit de jouer ici. > dürfen / darf / dürft
+## Les verbes pronominaux : sich waschen
+T| ich | wasche mich
+T| du | wäschst dich
+T| er, sie | wäscht sich
+T| wir | waschen uns
+T| ihr | wascht euch
+T| sie, Sie | waschen sich
+Le pronom vient juste après le verbe conjugué. Avec une particule : « Ich ziehe **mich an** ».
+! Tous les verbes pronominaux français ne le sont pas en allemand : « je me lève » se dit « ich stehe auf », sans « mich ».
+E Ich wasche *mich*. = Je me lave.
+E Sara zieht *sich* an. = Sara s'habille.
+E Ich *stehe* um sechs *auf*. = Je me lève à six heures.
+Q Ich ziehe ___ an. = Je m'habille. > mich / sich / mir
+Q Er wäscht ___. = Il se lave. > sich / ihn / mich
+Q Wir ruhen ___ aus. = Nous nous reposons. > uns / sich / wir
+Q Wie fühlst du ___? = Comment te sens-tu ? > dich / sich / dir
+Q Ich ___ um sieben Uhr auf. = Je me lève à sept heures. > stehe / stehe mich / mich stehe
+Q Die Kinder ziehen ___ an. = Les enfants s'habillent. > sich / ihnen / uns
+Q Wäschst du ___ jetzt? = Tu te laves maintenant ? > dich / du / sich
+Q Sie fühlt ___ gut. = Elle se sent bien. > sich / sie / ihr
+## Dire son métier, au masculin et au féminin
+On ne met **pas d'article** devant un métier : « Ich bin Lehrer ». Au féminin, on ajoute **-in**.
+T| Homme | Femme
+T| der Lehrer | die Lehrerin
+T| der Student | die Studentin
+T| der Arzt | die Ärztin
+T| der Koch | die Köchin
+T| der Kollege | die Kollegin
+Au pluriel, **-in** devient **-innen** : « zwei Lehrerinnen ».
+! « Je travaille comme… » se dit « Ich arbeite **als** … », sans article non plus.
+E Meine Mutter ist *Ärztin*. = Ma mère est médecin.
+E Ich arbeite *als* Koch. = Je travaille comme cuisinier.
+E Was sind Sie *von Beruf*? = Quel est votre métier ?
+Q Sara ist ___. [Student] = Sara est étudiante. > Studentin / Student / eine Student
+Q Er ist ___. = Il est ingénieur. > Ingenieur / der Ingenieur / ein Ingenieurin
+Q Meine Schwester ist ___. [Lehrer] = Ma sœur est professeure. > Lehrerin / Lehrer / Lehrere
+Q Ich arbeite ___ Koch. = Je travaille comme cuisinier. > als / wie / für
+Q Nora ist ___. [Arzt] = Nora est médecin. > Ärztin / Arztin / Arzt
+Q Das sind zwei ___. [Lehrerin] = Ce sont deux professeures. > Lehrerinnen / Lehrerins / Lehrerinen
+Q Was sind Sie von ___? = Quel est votre métier ? > Beruf / Arbeit / Job
+Q Meine ___ heißt Lina. [Kollege] = Ma collègue s'appelle Lina. > Kollegin / Kollege / Kollegen
+## Savoir, connaître : wissen, kennen, können
+T| wissen | savoir une information | Ich weiß es nicht.
+T| kennen | connaître une personne, un lieu | Ich kenne Berlin.
+T| können | savoir faire, pouvoir | Ich kann schwimmen.
+**Wissen** est irrégulier : ich weiß, du weißt, er weiß, wir wissen, ihr wisst, sie wissen.
+! « Je sais parler allemand » : « Ich **kann** Deutsch ». Ni « wissen », ni « kennen ».
+E Ich *weiß* es nicht. = Je ne sais pas.
+E *Kennst* du Karim? = Tu connais Karim ?
+E Ich *kann* gut schreiben. = Je sais bien écrire.
+Q Ich ___ es nicht. [wissen] = Je ne sais pas. > weiß / wisse / kenne
+Q ___ du meinen Lehrer? = Tu connais mon professeur ? > Kennst / Weißt / Kannst
+Q Sara ___ gut lesen. = Sara sait bien lire. > kann / weiß / kennt
+Q ___ Sie, wo der Bahnhof ist? = Savez-vous où est la gare ? > Wissen / Kennen / Können
+Q Wir ___ Paris gut. = Nous connaissons bien Paris. > kennen / wissen / können
+Q Du ___ die Antwort. [wissen] = Tu connais la réponse. > weißt / weiß / wisst
+Q ___ du Englisch? = Tu parles anglais ? > Kannst / Kennst / Weißt
+Q Er ___ meinen Namen. = Il connaît mon nom. > kennt / weiß / kann
+## Dire à quelle fréquence
+T| immer | toujours
+T| oft | souvent
+T| manchmal | parfois
+T| selten | rarement
+T| nie | jamais
+T| jeden Tag, jede Woche | tous les jours, chaque semaine
+T| einmal pro Woche | une fois par semaine
+Ces mots se placent après le verbe conjugué : « Ich trinke **immer** Tee ». Placés en tête, ils font passer le sujet derrière le verbe.
+! **Nie** suffit pour la négation. On ne dit pas « nie nicht ».
+E Ich trinke *immer* Kaffee. = Je bois toujours du café.
+E Er kommt *nie* zu spät. = Il n'arrive jamais en retard.
+E Ich lerne *jeden Tag*. = J'apprends tous les jours.
+Q Ich esse ___ Fleisch. [jamais] = Je ne mange jamais de viande. > nie / immer / nicht nie
+Q Ich lerne ___ Tag Deutsch. = J'apprends l'allemand tous les jours. > jeden / jeder / alle
+Q Manchmal ___ zu Fuß. = Parfois, je vais à pied. > gehe ich / ich gehe / gehe
+Q Wir haben ___ Woche einen Test. = Nous avons un test chaque semaine. > jede / jeden / jeder
+Q Sie kommt ___ pro Woche. [1 x] = Elle vient une fois par semaine. > einmal / eine Mal / ein
+Q Karim arbeitet ___ am Sonntag. [souvent] = Karim travaille souvent le dimanche. > oft / nie / selten
+Q Ich gehe zweimal ___ Monat ins Kino. = Je vais au cinéma deux fois par mois. > pro / für / der
+Q Er ___ immer Musik. [hören] = Il écoute toujours de la musique. > hört / hören / immer hört
+## Être en train de : gerade
+L'allemand n'a pas de forme spéciale. On met le présent et on ajoute **gerade** (« justement, en ce moment »).
+T| Ich arbeite gerade. | Je suis en train de travailler.
+T| Was machst du gerade? | Qu'est-ce que tu fais, là ?
+T| Sie schreibt gerade eine Nachricht. | Elle est en train d'écrire un message.
+Autres repères : **jetzt** (maintenant), **noch** (encore), **schon** (déjà).
+! **Noch nicht** : pas encore. **Nicht mehr** : ne… plus. « Ich arbeite nicht mehr » : je ne travaille plus.
+E Ich *arbeite gerade*. = Je suis en train de travailler.
+E Er ist *noch nicht* fertig. = Il n'a pas encore fini.
+E Sara ist *schon* im Büro. = Sara est déjà au bureau.
+Q Was machst du ___? = Qu'est-ce que tu es en train de faire ? > gerade / geradeaus / schon
+Q Ich ___ gerade. [lesen] = Je suis en train de lire. > lese / bin lesen / lesen
+Q Er ist ___ nicht da. = Il n'est pas encore là. > noch / schon / mehr
+Q Sie arbeitet nicht ___ hier. = Elle ne travaille plus ici. > mehr / noch / schon
+Q Bist du ___ fertig? = Tu as déjà fini ? > schon / noch / mehr
+Q Wir ___ gerade. [essen] = Nous sommes en train de manger. > essen / sind essen / isst
+Q Ich bin ___ im Büro. = Je suis encore au bureau. > noch / schon / mehr
+Q Karim ___ gerade eine E-Mail. [schreiben] = Karim est en train d'écrire un e-mail. > schreibt / ist schreiben / schreiben
+## Spielen, et « aimer faire »
+**Spielen** s'utilise sans article, pour un sport comme pour un instrument.
+T| Fußball spielen | jouer au football
+T| Gitarre spielen | jouer de la guitare
+T| Musik machen | faire de la musique
+T| Sport machen | faire du sport
+Pour dire qu'on aime une activité, ajoute **gern** : « Ich spiele gern Fußball ». Pour la négation : « Ich spiele **nicht gern** Fußball ».
+! « Faire du vélo » se dit avec un verbe entier : « Rad fahren ». « Ich fahre gern Rad ».
+E Ich *spiele* Gitarre. = Je joue de la guitare.
+E Sie *spielen gern* Fußball. = Ils aiment jouer au football.
+E Ich tanze *nicht gern*. = Je n'aime pas danser.
+Q Er spielt ___. = Il joue de la guitare. > Gitarre / die Gitarre / von Gitarre
+Q Ich schwimme ___. = J'aime nager. > gern / mag / gut gern
+Q Wir ___ Fußball. [spielen] = Nous jouons au football. > spielen / spielt / machen
+Q Ich singe ___ gern. = Je n'aime pas chanter. > nicht / kein / nie nicht
+Q ___ du Sport? = Tu fais du sport ? > Machst / Spielst / Gehst
+Q Sara ___ gern Musik. [hören] = Sara aime écouter de la musique. > hört / hören / höre
+Q Fährst du gern ___? = Tu aimes faire du vélo ? > Rad / das Rad / mit Rad
+Q Das Kind ___ im Garten. [spielen] = L'enfant joue dans le jardin. > spielt / spielen / spiele
+## Proposer et parler du futur
+Pour le futur proche, le **présent suffit** avec un mot de temps : « Morgen gehen wir ins Kino ».
+T| Wollen wir tanzen? | On danse ?
+T| Gehen wir ins Kino! | Allons au cinéma !
+T| Hast du Lust? | Ça te dit ?
+T| Ich komme gern. | Je viens avec plaisir.
+T| Ich kann leider nicht. | Je ne peux pas, malheureusement.
+Pour un projet plus lointain, on peut dire **werden** + infinitif : « Ich **werde** kommen ».
+! « Je vais manger » ne se traduit pas par « gehen » s'il s'agit du futur : « Ich esse gleich ».
+E Morgen *gehen* wir ins Theater. = Demain, nous allons au théâtre.
+E *Wollen wir* einen Film sehen? = On regarde un film ?
+E Ich *lade* dich *ein*. = Je t'invite.
+Q Morgen ___ ich dich an. [anrufen] = Demain, je t'appellerai. > rufe / werde / anrufe
+Q ___ wir ins Kino gehen? = On va au cinéma ? > Wollen / Will / Möchtet
+Q ___ du Lust? = Ça te dit ? > Hast / Bist / Machst
+Q Am Samstag ___ ein Konzert. = Samedi, il y a un concert. > gibt es / es gibt / gibt
+Q Gehen ___ tanzen! = Allons danser ! > wir / uns / wir uns
+Q Ich ___ morgen kommen. [werden] = Je viendrai demain. > werde / wird / werden
+Q Ich kann ___ nicht kommen. = Je ne peux pas venir, malheureusement. > leider / gern / bitte
+Q Wir laden dich ___. [einladen] = Nous t'invitons. > ein / an / auf
+## Pronoms : à qui ? Ich schicke dir eine Nachricht
+Avec deux compléments, la personne (datif) vient avant la chose (accusatif).
+T| Ich schicke **dir** eine Nachricht. | Je t'envoie un message.
+T| Er schreibt **mir** oft. | Il m'écrit souvent.
+T| Ich antworte **ihm** morgen. | Je lui réponds demain.
+Mais « appeler » et « demander » prennent l'accusatif : « Ich rufe **dich** an », « Ich frage **ihn** ».
+! Deux verbes à ne pas confondre : **antworten** + datif, **fragen** + accusatif.
+E Ich schicke *dir* ein Foto. = Je t'envoie une photo.
+E Ruf *mich* an! = Appelle-moi !
+E Sie antwortet *mir* nicht. = Elle ne me répond pas.
+Q Ich schreibe ___ heute. [du] = Je t'écris aujourd'hui. > dir / dich / du
+Q Ich rufe ___ morgen an. [du] = Je t'appelle demain. > dich / dir / du
+Q Antwortest du ___? [er] = Tu lui réponds ? > ihm / ihn / er
+Q Er schickt ___ eine Nachricht. [wir] = Il nous envoie un message. > uns / wir / unser
+Q Ich frage ___. [er] = Je lui demande. > ihn / ihm / er
+Q Kannst du ___ das Passwort geben? [ich] = Tu peux me donner le mot de passe ? > mir / mich / ich
+Q Ruf ___ an! [sie, elle] = Appelle-la ! > sie / ihr / ihnen
+Q Ich schicke ___ das Foto. [Lina] = Je lui envoie la photo. > ihr / sie / ihm
+## Donner son avis et dire pourquoi
+T| Ich finde, … | Je trouve que…
+T| Ich denke, … | Je pense que…
+T| Meiner Meinung nach … | À mon avis…
+Pour donner la raison, deux solutions. Après **denn** (car), l'ordre ne change pas. Après **weil** (parce que), le verbe va **à la fin**.
+T| denn | Ich bleibe hier, denn ich **bin** müde.
+T| weil | Ich bleibe hier, weil ich müde **bin**.
+! Pas de « que » : « Ich finde, der Film ist gut ». On met une virgule.
+E *Ich finde*, der Film ist langweilig. = Je trouve que le film est ennuyeux.
+E Ich komme nicht, *weil* ich müde *bin*. = Je ne viens pas parce que je suis fatigué.
+E Ich lerne, *denn* es ist wichtig. = J'apprends, car c'est important.
+Q Ich bleibe hier, weil ich krank ___. = Je reste ici parce que je suis malade. > bin / ist / habe
+Q Ich mag den Film, ___ er ist lustig. = J'aime le film, car il est drôle. > denn / weil / warum
+Q Ich finde das Buch ___. = Je trouve le livre intéressant. > interessant / interessantes / ist interessant
+Q ___ kommst du nicht? = Pourquoi ne viens-tu pas ? > Warum / Weil / Wer
+Q Er geht nach Hause, weil er ___. = Il rentre chez lui parce qu'il a faim. > Hunger hat / hat Hunger / Hunger ist
+Q Meiner ___ nach ist das falsch. = À mon avis, c'est faux. > Meinung / Idee / Frage
+Q Ich denke, das ___ wahr. = Je pense que c'est vrai. > ist / sein / dass
+Q Sie lernt Deutsch, ___ sie in Berlin wohnt. = Elle apprend l'allemand parce qu'elle habite à Berlin. > weil / denn / warum
+## Avec moi, pour toi : prépositions et pronoms
+T| Datif | mit mir, mit dir, mit ihm, mit ihr, mit uns
+T| Datif | von mir, zu dir, bei uns
+T| Accusatif | für mich, für dich, für ihn, für sie, für uns
+T| Accusatif | ohne mich, ohne dich
+**Zu mir** : chez moi (j'y vais). **Bei mir** : chez moi (j'y suis).
+! Les pronoms de « für » et de « mit » sont différents : « **für dich** », mais « **mit dir** ».
+E Kommst du *mit mir*? = Tu viens avec moi ?
+E Das Geschenk ist *für dich*. = Le cadeau est pour toi.
+E Heute essen wir *bei uns*. = Aujourd'hui, nous mangeons chez nous.
+Q Ich spiele mit ___. [du] = Je joue avec toi. > dir / dich / du
+Q Das ist für ___. [ich] = C'est pour moi. > mich / mir / ich
+Q Kommt ihr zu ___? [wir] = Vous venez chez nous ? > uns / wir / unser
+Q Ohne ___ gewinnen wir nicht. [du] = Sans toi, nous ne gagnons pas. > dich / dir / du
+Q Ich gehe mit ___ aus. [er] = Je sors avec lui. > ihm / ihn / er
+Q Die Karten sind für ___. [sie, elle] = Les billets sont pour elle. > sie / ihr / ihnen
+Q Er wohnt bei ___. [ich] = Il habite chez moi. > mir / mich / mein
+Q Ich möchte mit ___ sprechen. [Sie] = Je voudrais parler avec vous. > Ihnen / Sie / Ihr
+## Dire où on a mal : wehtun, Schmerzen
+T| Mein Kopf tut weh. | J'ai mal à la tête.
+T| Meine Füße tun weh. | J'ai mal aux pieds.
+T| Ich habe Kopfschmerzen. | J'ai mal à la tête.
+T| Ich habe Bauchschmerzen. | J'ai mal au ventre.
+**Wehtun** se coupe : *tut … weh* au singulier, *tun … weh* au pluriel.
+! Avec « mir », on met l'article : « **Mir** tut **der** Rücken weh » (j'ai mal au dos).
+E Mein Bein *tut weh*. = J'ai mal à la jambe.
+E Meine Augen *tun weh*. = J'ai mal aux yeux.
+E Ich *habe* Bauch*schmerzen*. = J'ai mal au ventre.
+Q Mein Kopf ___ weh. [tun] = J'ai mal à la tête. > tut / tun / macht
+Q Meine Zähne ___ weh. [tun] = J'ai mal aux dents. > tun / tut / tust
+Q Ich habe Hals___. = J'ai mal à la gorge. > schmerzen / weh / krank
+Q Mir tut der Rücken ___. = J'ai mal au dos. > weh / schmerz / schlecht
+Q Was ___ Ihnen weh? [tun] = Où avez-vous mal ? > tut / tun / hat
+Q ___ Arm tut weh. [ich] = J'ai mal au bras. > Mein / Meine / Mich
+Q Ich ___ Kopfschmerzen. = J'ai mal à la tête. > habe / bin / tue
+Q ___ tun die Füße weh. [er] = Il a mal aux pieds. > Ihm / Ihn / Er
+## Conseiller : sollen, sollte
+**Sollen** dit ce qu'une autre personne demande ou conseille. **Du solltest** donne un conseil doux.
+T| Der Arzt sagt, ich soll schlafen. | Le médecin dit que je dois dormir.
+T| Du solltest mehr trinken. | Tu devrais boire plus.
+T| Sie sollten zum Arzt gehen. | Vous devriez aller chez le médecin.
+T| Trinken Sie viel Wasser! | Buvez beaucoup d'eau !
+! Formes de **sollte** : ich sollte, du solltest, er sollte, wir sollten, Sie sollten.
+E Du *solltest* zum Arzt *gehen*. = Tu devrais aller chez le médecin.
+E Ich *soll* im Bett *bleiben*. = On me dit de rester au lit.
+E *Nehmen Sie* das Medikament. = Prenez le médicament.
+Q Du ___ mehr schlafen. [sollte] = Tu devrais dormir plus. > solltest / sollte / sollten
+Q Sie ___ nicht rauchen. [sollte, poli] = Vous ne devriez pas fumer. > sollten / solltest / sollte
+Q Du solltest zum Arzt ___. [gehen] = Tu devrais aller chez le médecin. > gehen / geh / gehst
+Q ___ Sie dreimal am Tag eine Tablette. [nehmen] = Prenez un comprimé trois fois par jour. > Nehmen / Nimm / Nehmt
+Q Der Arzt sagt, ich ___ viel trinken. [sollen] = Le médecin dit que je dois boire beaucoup. > soll / solle / sollst
+Q ___ im Bett! [bleiben, du] = Reste au lit ! > Bleib / Bleibst / Bleiben
+Q Wir ___ mehr laufen. [sollte] = Nous devrions marcher plus. > sollten / solltet / sollte
+Q Was ___ ich tun? [sollen] = Qu'est-ce que je dois faire ? > soll / solle / sollen
+## Gut et besser : bien, mieux
+En allemand, **gut** sert d'adjectif (bon) et d'adverbe (bien). Tous les adjectifs marchent ainsi.
+T| Der Kaffee ist gut. | Le café est bon.
+T| Ich schlafe gut. | Je dors bien.
+T| Heute geht es mir besser. | Je vais mieux aujourd'hui.
+T| Ich fühle mich schlecht. | Je me sens mal.
+Pour dire comment on va : **Es geht mir** gut. La personne est au datif : mir, dir, ihm, ihr, Ihnen.
+! « Je vais bien » : « **Mir** geht es gut », jamais « ich gehe gut ».
+E Ich fühle mich *besser*. = Je me sens mieux.
+E *Mir geht es* nicht *gut*. = Je ne vais pas bien.
+E Atmen Sie *langsam*. = Respirez lentement.
+Q Wie geht es ___? [du] = Comment vas-tu ? > dir / dich / du
+Q Heute geht es mir ___. [gut, plus] = Je vais mieux aujourd'hui. > besser / guter / mehr gut
+Q Ich schlafe sehr ___. = Je dors très bien. > gut / gute / guten
+Q Es ___ mir schlecht. = Je vais mal. > geht / ist / habe
+Q Wie geht es ___? [Sie] = Comment allez-vous ? > Ihnen / Sie / Ihr
+Q Ich fühle ___ krank. = Je me sens malade. > mich / mir / sich
+Q Sprechen Sie bitte ___. = Parlez lentement, s'il vous plaît. > langsam / langsame / langsamer Weise
+Q ___ geht es gut. [er] = Il va bien. > Ihm / Er / Ihn
+## Demander de l'aide : können Sie, könnten Sie
+T| Können Sie mir helfen? | Pouvez-vous m'aider ?
+T| Könnten Sie mir helfen? | Pourriez-vous m'aider ?
+T| Kannst du bitte kommen? | Tu peux venir, s'il te plaît ?
+T| Rufen Sie einen Krankenwagen! | Appelez une ambulance !
+T| Hilfe! | Au secours !
+**Helfen** est suivi du datif : « Hilf **mir** », « Können Sie **ihm** helfen? ».
+! « Helfen » change de voyelle : du hilfst, er hilft, **hilf!**
+E *Könnten Sie* den Arzt rufen? = Pourriez-vous appeler le médecin ?
+E *Hilf mir*, bitte! = Aide-moi, s'il te plaît !
+E Ich *brauche* Hilfe. = J'ai besoin d'aide.
+Q ___ Sie mir helfen? [können, très poli] = Pourriez-vous m'aider ? > Könnten / Könntest / Konnten
+Q Kannst du ___ helfen? [ich] = Tu peux m'aider ? > mir / mich / ich
+Q ___ mir! [helfen, du] = Aide-moi ! > Hilf / Helf / Hilfst
+Q Rufen Sie ___ Krankenwagen! = Appelez une ambulance ! > einen / ein / eine
+Q Ich ___ Hilfe. [brauchen] = J'ai besoin d'aide. > brauche / braucht / habe
+Q Er ___ mir oft. [helfen] = Il m'aide souvent. > hilft / helft / hilfst
+Q Könnten Sie bitte ___? [warten] = Pourriez-vous attendre, s'il vous plaît ? > warten / wartet / zu warten
+Q Wir müssen ___ helfen. [er] = Nous devons l'aider. > ihm / ihn / er
+## Depuis quand : seit + datif et le présent
+Pour une action qui continue, on garde le **présent** et on utilise **seit** + datif.
+T| seit gestern | depuis hier
+T| seit einem Tag | depuis un jour (m.)
+T| seit einer Woche | depuis une semaine (f.)
+T| seit einem Jahr | depuis un an (n.)
+T| seit zwei Tagen | depuis deux jours
+Au datif pluriel, le nom prend **-n** : zwei Tage, seit zwei Tage**n**.
+! **Vor** + datif veut dire « il y a » : « vor zwei Tagen » (il y a deux jours).
+E *Seit wann* sind Sie krank? = Depuis quand êtes-vous malade ?
+E Ich habe *seit zwei Tagen* Fieber. = J'ai de la fièvre depuis deux jours.
+E Der Unfall war *vor einer* Woche. = L'accident a eu lieu il y a une semaine.
+Q ___ wann hast du Fieber? = Depuis quand as-tu de la fièvre ? > Seit / Vor / Ab
+Q Ich bin seit ___ Woche krank. = Je suis malade depuis une semaine. > einer / eine / einem
+Q Er ist ___ zwei Tagen gekommen. = Il est venu il y a deux jours. > vor / seit / nach
+Q Seit drei ___ tut mein Bein weh. [Tag] = J'ai mal à la jambe depuis trois jours. > Tagen / Tage / Tag
+Q Ich wohne seit ___ Jahr hier. = J'habite ici depuis un an. > einem / ein / einer
+Q Wir ___ seit Montag hier. [sein] = Nous sommes ici depuis lundi. > sind / waren / ist
+Q Sara lernt ___ einem Monat Deutsch. = Sara apprend l'allemand depuis un mois. > seit / vor / für
+Q Seit zwei ___ rauche ich nicht mehr. [Jahr] = Je ne fume plus depuis deux ans. > Jahren / Jahre / Jahr
+## Le temps qu'il fait : es
+Le temps se décrit avec **es**, comme « il » en français.
+T| Es regnet. | Il pleut.
+T| Es schneit. | Il neige.
+T| Es ist kalt, warm, heiß. | Il fait froid, bon, chaud.
+T| Es ist windig, sonnig. | Il y a du vent, du soleil.
+T| Es sind zwanzig Grad. | Il fait vingt degrés.
+Avec les mois et les saisons : **im** Januar, **im** Sommer.
+! « Il fait » se dit « es **ist** », jamais « es macht ».
+E Heute *regnet es*. = Aujourd'hui, il pleut.
+E Im Januar *ist es* kalt. = En janvier, il fait froid.
+E *Es sind* dreißig Grad. = Il fait trente degrés.
+Q Es ___ heiß. = Il fait chaud. > ist / macht / hat
+Q ___ schneit. = Il neige. > Es / Er / Das Wetter
+Q ___ Juli ist es warm. = En juillet, il fait bon. > Im / Am / In
+Q Wie ___ das Wetter? = Quel temps fait-il ? > ist / macht / hat
+Q Es ___ zehn Grad. = Il fait dix degrés. > sind / ist / macht
+Q Im Winter ___ oft. [schneien] = En hiver, il neige souvent. > schneit es / es schneit / schneien
+Q Heute ist es ___. [Wind] = Aujourd'hui, il y a du vent. > windig / Wind / windige
+Q Morgen ___ es. [regnen] = Demain, il pleuvra. > regnet / regnen / regnt
+## Le plus : am schönsten, der schönste
+T| | Plus | Le plus
+T| schön | schöner | am schönsten
+T| groß | größer | am größten
+T| kalt | kälter | am kältesten
+T| gut | besser | am besten
+T| viel | mehr | am meisten
+Devant un nom, on dit **der, die, das** + **-ste** : « der **höchste** Berg », « das **beste** Hotel ».
+! « Ce que je préfère » se dit avec **am liebsten** : « Am liebsten mag ich den Sommer ».
+E Im August ist es *am wärmsten*. = C'est en août qu'il fait le plus chaud.
+E Das ist *der schönste* Strand. = C'est la plus belle plage.
+E Der Zug ist *am schnellsten*. = Le train est le plus rapide.
+Q Das ist das ___ Hotel. [gut] = C'est le meilleur hôtel. > beste / besser / gutste
+Q Im Januar ist es am ___. [kalt] = C'est en janvier qu'il fait le plus froid. > kältesten / kalteste / kälter
+Q Wer ist am ___? [groß] = Qui est le plus grand ? > größten / größer / großten
+Q Das ist der ___ Tag. [schön] = C'est le plus beau jour. > schönste / schöner / am schönsten
+Q Das Flugzeug ist ___ schnellsten. = L'avion est le plus rapide. > am / das / im
+Q Ich mag ___ liebsten den Frühling. = Je préfère le printemps. > am / die / zum
+Q Das ist die ___ Stadt. [klein] = C'est la plus petite ville. > kleinste / kleiner / kleinsten
+Q Mein Bruder isst am ___. [viel] = C'est mon frère qui mange le plus. > meisten / mehr / vielsten
+## Où partir ? ans Meer, in die Berge, nach
+T| Destination | On y va | On y est
+T| la mer | ans Meer | am Meer
+T| la plage | an den Strand | am Strand
+T| la montagne | in die Berge | in den Bergen
+T| la forêt | in den Wald | im Wald
+T| la campagne | aufs Land | auf dem Land
+T| une île | auf eine Insel | auf einer Insel
+T| un pays, une ville | nach Spanien | in Spanien
+! Quelques pays ont un article : « in **die** Schweiz » (en Suisse), « in **die** Türkei » (en Turquie).
+E Wir fahren *ans Meer*. = Nous allons à la mer.
+E Ich bin gern *am* Strand. = J'aime être à la plage.
+E Im Winter fahren sie *in die Berge*. = En hiver, ils vont à la montagne.
+Q Im Sommer fahren wir ___ Meer. = En été, nous allons à la mer. > ans / am / im
+Q Wir sind ___ Strand. = Nous sommes à la plage. > am / an den / im
+Q Ich fahre ___ Spanien. = Je vais en Espagne. > nach / in / zu
+Q Sie wohnen auf ___ Land. = Ils habitent à la campagne. > dem / das / der
+Q Wir gehen in ___ Wald. [on y va] = Nous allons dans la forêt. > den / dem / der
+Q Im Winter fahren sie in ___ Berge. = En hiver, ils vont à la montagne. > die / den / der
+Q Er wohnt auf ___ Insel. = Il habite sur une île. > einer / eine / einem
+Q Ich fahre in ___ Schweiz. = Je vais en Suisse. > die / der / nach
+## Le passé avec haben : ich habe gemacht
+Le passé courant se forme avec **haben** au présent et un participe **à la fin**.
+T| Verbe | Participe
+T| machen | gemacht
+T| kaufen | gekauft
+T| arbeiten | gearbeitet
+T| besuchen | besucht
+T| einkaufen | eingekauft
+Verbes irréguliers fréquents : essen, **gegessen** ; sehen, **gesehen** ; trinken, **getrunken** ; schreiben, **geschrieben** ; nehmen, **genommen**.
+! Pas de **ge-** pour les verbes en be-, ver-, er- et en -ieren : besucht, verstanden, telefoniert.
+E Ich *habe* das Museum *besucht*. = J'ai visité le musée.
+E Was *hast* du *gemacht*? = Qu'est-ce que tu as fait ?
+E Wir *haben* gut *gegessen*. = Nous avons bien mangé.
+Q Ich habe ein Buch ___. [kaufen] = J'ai acheté un livre. > gekauft / kaufte / gekaufen
+Q Was ___ du gemacht? [haben] = Qu'est-ce que tu as fait ? > hast / bist / hat
+Q Wir haben Fisch ___. [essen] = Nous avons mangé du poisson. > gegessen / geesst / essen
+Q Sie hat den Film ___. [sehen] = Elle a vu le film. > gesehen / geseht / sehen
+Q Er ___ viel gearbeitet. [haben] = Il a beaucoup travaillé. > hat / ist / habt
+Q Ich habe meine Oma ___. [besuchen] = J'ai rendu visite à ma grand-mère. > besucht / gebesucht / besuchen
+Q Habt ihr Tee ___? [trinken] = Vous avez bu du thé ? > getrunken / getrinkt / trinken
+Q Ich habe eine Karte ___. [schreiben] = J'ai écrit une carte. > geschrieben / geschreibt / schreiben
+## Le passé avec sein : ich bin gefahren, ich war
+Les verbes de **déplacement** ou de **changement** prennent **sein**.
+T| gehen | ich bin gegangen
+T| fahren | ich bin gefahren
+T| kommen | ich bin gekommen
+T| fliegen | ich bin geflogen
+T| bleiben | ich bin geblieben
+T| aufstehen | ich bin aufgestanden
+Pour « être » et « avoir », on préfère une forme courte : ich **war** (j'étais), ich **hatte** (j'avais).
+T| ich, er | war | hatte
+T| du | warst | hattest
+T| wir, sie, Sie | waren | hatten
+! Le participe ne s'accorde jamais : « Sie ist gekommen », « Sie sind gekommen ».
+E Ich *bin* nach Berlin *gefahren*. = Je suis allé à Berlin.
+E Es *war* unglaublich. = C'était incroyable.
+E Wir *hatten* viel Spaß. = Nous nous sommes bien amusés.
+Q Ich ___ nach Rom gefahren. = Je suis allé à Rome. > bin / habe / war
+Q Sara ist gestern ___. [kommen] = Sara est venue hier. > gekommen / gekommt / kommen
+Q Wir ___ zu Hause geblieben. = Nous sommes restés à la maison. > sind / haben / waren
+Q Es ___ sehr schön. [sein, passé] = C'était très beau. > war / wart / ist gewesen war
+Q Ich ___ keine Zeit. [haben, passé] = Je n'avais pas le temps. > hatte / habe / hattest
+Q Wo ___ du gestern? [sein, passé] = Où étais-tu hier ? > warst / war / bist
+Q Er ist ins Kino ___. [gehen] = Il est allé au cinéma. > gegangen / gegeht / gehen
+Q Die Kinder ___ müde. [sein, passé] = Les enfants étaient fatigués. > waren / war / wart

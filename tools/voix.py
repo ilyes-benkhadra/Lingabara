@@ -1,0 +1,139 @@
+"""Génère la voix de chaque mot et de chaque phrase (build/clips.json -> build/audio/<langue>/<clé>.mp3).
+
+Voix libres, sans coût à l'usage : Kokoro 82M (fr, es, it, en) et Piper (de, ar), via sherpa-onnx.
+Chaque mot isolé est relu par une reconnaissance vocale (Whisper) ; si elle ne le reconnaît pas,
+le script essaie d'autres débits et garde la meilleure prise. Les scores vont dans build/voix-<langue>.json.
+"""
+import json, os, re, subprocess, sys, unicodedata, zlib
+from difflib import SequenceMatcher
+import numpy as np
+import sherpa_onnx as so
+
+MODELS = os.environ.get('VOIX_MODELES', os.path.expanduser('~/dl/models')) + '/'
+THREADS = int(os.environ.get('VOIX_THREADS', '2'))
+VOICES = {'fr': [30], 'es': [28, 29], 'it': [35, 36], 'en': [3, 16], 'de': [0], 'ar': [0]}
+K = {'fr': 'fr', 'es': 'es', 'it': 'it', 'en': 'en-us'}
+
+
+def engine(lang):
+    if lang in K:
+        d = MODELS + 'kokoro-multi-lang-v1_0/'
+        m = so.OfflineTtsModelConfig(num_threads=THREADS, kokoro=so.OfflineTtsKokoroModelConfig(
+            model=d + 'model.onnx', voices=d + 'voices.bin', tokens=d + 'tokens.txt',
+            data_dir=d + 'espeak-ng-data', lexicon=d + 'lexicon-us-en.txt', lang=K[lang]))
+    else:
+        n = {'de': 'de_DE-thorsten-high', 'ar': 'ar_JO-kareem-medium'}[lang]
+        d = MODELS + f'vits-piper-{n}/'
+        m = so.OfflineTtsModelConfig(num_threads=THREADS, vits=so.OfflineTtsVitsModelConfig(
+            model=d + n + '.onnx', tokens=d + 'tokens.txt', data_dir=d + 'espeak-ng-data'))
+    return so.OfflineTts(so.OfflineTtsConfig(model=m))
+
+
+def asr_engine(lang, size):
+    d = MODELS + f'sherpa-onnx-whisper-{size}/{size}-'
+    return so.OfflineRecognizer.from_whisper(encoder=d + 'encoder.int8.onnx', decoder=d + 'decoder.int8.onnx',
+                                             tokens=d + 'tokens.txt', language=lang, num_threads=THREADS)
+
+
+def norm(s, lang):
+    if lang == 'ar':
+        s = re.sub('[\u064b-\u0652\u0670\u0640]', '', s)
+        s = re.sub('[أإآ]', 'ا', s).replace('ة', 'ه').replace('ى', 'ي')
+    s = unicodedata.normalize('NFD', s.lower())
+    return re.sub(r'[^\w]', '', ''.join(c for c in s if not unicodedata.combining(c)))
+
+
+def clean(x, sr):
+    x = np.asarray(x, dtype=np.float32)
+    if not len(x):
+        return x
+    e = np.abs(x) > 0.012 * max(1e-6, np.abs(x).max())
+    i = np.flatnonzero(e)
+    a, b = max(0, i[0] - int(.05 * sr)), min(len(x), i[-1] + int(.12 * sr))
+    x = x[a:b].copy()
+    rms = np.sqrt((x ** 2).mean())
+    x *= min(0.11 / max(rms, 1e-6), 0.89 / max(np.abs(x).max(), 1e-6))
+    f = int(.01 * sr)
+    x[:f] *= np.linspace(0, 1, f); x[-3 * f:] *= np.linspace(1, 0, 3 * f)
+    return x
+
+
+def save(x, sr, path):
+    pcm = (x * 32767).astype('<i2').tobytes()
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(sr), '-ac', '1', '-i', '-', '-ar', '24000',
+                    '-codec:a', 'libmp3lame', '-b:a', '32k', '-write_xing', '0', '-id3v2_version', '0', path], input=pcm, check=True)
+
+
+def main(lang):
+    clips = [c for c in json.load(open('build/clips.json')) if c['lang'] == lang]
+    done = {}
+    todo = []
+    os.makedirs(f'build/audio/{lang}', exist_ok=True)
+    rep = f'build/voix-{lang}.json'
+    if os.path.exists(rep):
+        done = json.load(open(rep))
+    for c in clips:
+        p = f"build/audio/{lang}/{c['key']}.mp3"
+        if c['key'] in done and os.path.exists(p):
+            continue
+        done.pop(c['key'], None)
+        if c['key'] not in {t['key'] for t in todo}:
+            todo.append(c)
+    print(lang, len(todo), 'à faire', flush=True)
+    if not todo:
+        return
+    tts, quick, careful = engine(lang), asr_engine(lang, 'small'), asr_engine(lang, 'turbo')
+
+    def hear(x, sr, asr):
+        st = asr.create_stream()
+        z = np.zeros(int(.4 * sr), np.float32)
+        st.accept_waveform(sr, np.concatenate([z, x, z]))
+        asr.decode_stream(st)
+        return st.result.text.strip()
+
+    def score(want, got):
+        a, b = norm(want, lang), norm(got, lang)
+        if re.search(r'\d', got) and not re.search(r'\d', want):
+            return 1.0
+        if a and a in b:
+            return 1.0
+        return SequenceMatcher(None, a, b).ratio()
+
+    for n, c in enumerate(todo):
+        text = c['text']
+        v = VOICES[lang]
+        short = c['kind'] != 'sentence'
+        sid = v[0] if short else v[zlib.crc32(c['key'].encode()) % len(v)]
+        end = '' if re.search(r'[.!?؟…]$', text) else '.'
+        tries = [(text + end, .88), (text, .8), (text + end, 1.0)] if short else [(text, .92), (text, .85)]
+        best = (-1, None, 0, '')
+        for i, (t, sp) in enumerate(tries):
+            a = tts.generate(t, sid=sid, speed=sp)
+            x = clean(a.samples, a.sample_rate)
+            if not len(x):
+                continue
+            if not short and n % 5:  # une phrase sur cinq est relue
+                best = (None, x, a.sample_rate, ''); break
+            ok = .99 if short else .8
+            got = hear(x, a.sample_rate, quick)
+            s = score(text, got)
+            if s < ok:  # le petit modèle doute : on demande l'avis du grand
+                got2 = hear(x, a.sample_rate, careful)
+                s2 = score(text, got2)
+                if s2 > s:
+                    s, got = s2, got2
+            if s > best[0]:
+                best = (s, x, a.sample_rate, got)
+            if s >= ok:
+                break
+        save(best[1], best[2], f"build/audio/{lang}/{c['key']}.mp3")
+        done[c['key']] = {'t': text, 'k': c['kind'], 's': None if best[0] is None else round(best[0], 2), 'h': best[3]}
+        if n % 50 == 49:
+            json.dump(done, open(rep, 'w'), ensure_ascii=False); print(lang, n + 1, '/', len(todo), flush=True)
+    json.dump(done, open(rep, 'w'), ensure_ascii=False)
+    print(lang, 'fini', flush=True)
+
+
+if __name__ == '__main__':
+    for l in sys.argv[1:] or ['ar', 'de', 'fr', 'es', 'it', 'en']:
+        main(l)

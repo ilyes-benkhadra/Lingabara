@@ -1,0 +1,106 @@
+# Saluer et me présenter | Greet people and introduce myself
+## Premiers mots | First words
+bonjour | hola~buenos días | ciao~buongiorno | hallo~guten Tag | hello | مَرْحَبًا
+*Bonjour* Sara ! | ¡*Hola*, Sara! | *Ciao*, Sara! | *Hallo*, Sara! | *Hello*, Sara! | *مَرْحَبًا* يَا سَارَة!
+bonsoir | buenas tardes{bonsoir (en fin de journée)} | buonasera | guten Abend | good evening | مَسَاءُ الْخَيْرِ
+*Bonsoir*, Adam. | *Buenas tardes*, Adam. | *Buonasera*, Adam. | *Guten Abend*, Adam. | *Good evening*, Adam. | *مَسَاءُ الْخَيْرِ* يَا آدَم.
+bonne nuit | buenas noches | buonanotte | gute Nacht | good night | تُصْبِحُ عَلَى خَيْر
+*Bonne nuit*, papa. | *Buenas noches*, papá. | *Buonanotte*, papà. | *Gute Nacht*, Papa. | *Good night*, Dad. | *تُصْبِحُ عَلَى خَيْر* يَا أَبِي.
+au revoir | adiós | arrivederci | auf Wiedersehen | goodbye~bye | مَعَ السَّلَامَة
+*Au revoir* et merci ! | ¡*Adiós* y gracias! | *Arrivederci* e grazie! | *Auf Wiedersehen* und danke! | *Goodbye* and thank you! | *مَعَ السَّلَامَة* وَشُكْرًا!
+oui | sí | sì | ja | yes | نَعَمْ
+*Oui*, c'est moi. | *Sí*, soy yo. | *Sì*, sono io. | *Ja*, das bin ich. | *Yes*, it's me. | *نَعَمْ*، هَذَا أَنَا.
+non | no | no | nein | no | لَا
+*Non*, merci. | *No*, gracias. | *No*, grazie. | *Nein*, danke. | *No*, thank you. | *لَا*، شُكْرًا.
+merci | gracias | grazie | danke | thank you~thanks | شُكْرًا
+*Merci* beaucoup ! | ¡Muchas *gracias*! | *Grazie* mille! | Vielen *Dank*! | *Thank you* very much! | *شُكْرًا* جَزِيلًا!
+s'il te plaît | por favor | per favore | bitte | please | مِنْ فَضْلِكَ
+Un café, *s'il te plaît*. | Un café, *por favor*. | Un caffè, *per favore*. | Einen Kaffee, *bitte*. | A coffee, *please*. | قَهْوَة، *مِنْ فَضْلِكَ*.
+pardon | perdón | scusa | Entschuldigung | sorry | عَفْوًا
+*Pardon*, je ne comprends pas. | *Perdón*, no entiendo. | *Scusa*, non capisco. | *Entschuldigung*, ich verstehe nicht. | *Sorry*, I don't understand. | *عَفْوًا*، لَا أَفْهَم.
+à demain | hasta mañana | a domani | bis morgen | see you tomorrow | إِلَى الْغَد
+Au revoir, *à demain* ! | ¡Adiós, *hasta mañana*! | Ciao, *a domani*! | Tschüss, *bis morgen*! | Bye, *see you tomorrow*! | مَعَ السَّلَامَة، *إِلَى الْغَد*!
+## Toi et moi | You and me
+je | yo | io | ich | I | أَنَا
+*Je* suis Sara. | *Yo* soy Sara. | *Io* sono Sara. | *Ich* bin Sara. | *I* am Sara. | *أَنَا* سَارَة.
+tu{tu (à un ami)} | tú | tu | du | you{you (to a friend)} | أَنْتَ{tu (à un homme)}[أَنْتِ (à une femme)]
+*Tu* es Adam ? | ¿*Tú* eres Adam? | *Tu* sei Adam? | Bist *du* Adam? | Are *you* Adam? | هَلْ *أَنْتَ* آدَم؟
+il | él | lui~egli | er | he | هُوَ
+*Il* est ici. | *Él* está aquí. | *Lui* è qui. | *Er* ist hier. | *He* is here. | *هُوَ* هُنَا.
+elle | ella | lei~ella | sie{elle} | she | هِيَ
+*Elle* est ici. | *Ella* está aquí. | *Lei* è qui. | *Sie* ist hier. | *She* is here. | *هِيَ* هُنَا.
+nous | nosotros~nosotras | noi | wir | we | نَحْنُ
+*Nous* sommes amis. | *Nosotros* somos amigos. | *Noi* siamo amici. | *Wir* sind Freunde. | *We* are friends. | *نَحْنُ* أَصْدِقَاء.
+vous{vous (poli)} | usted{vous (poli)} | Lei{vous (poli)} | Sie{vous (poli)} | !you{you (polite)} | حَضْرَتُكَ{vous (poli, à un homme)}
+Comment allez-*vous* ? | ¿Cómo está *usted*? | Come sta *Lei*? | Wie geht es *Ihnen*? | How are *you*, sir? | كَيْفَ حَالُ *حَضْرَتِكَ*؟
+ils | ellos | loro | sie{ils, elles} | they | هُمْ
+*Ils* sont à Paris. | *Ellos* están en París. | *Loro* sono a Parigi. | *Sie* sind in Paris. | *They* are in Paris. | *هُمْ* فِي بَارِيس.
+qui | quién | chi | wer | who | مَنْ
+*Qui* est-ce ? | ¿*Quién* es? | *Chi* è? | *Wer* ist das? | *Who* is it? | *مَنْ* هَذَا؟
+et | y | e | und | and | وَ
+Toi *et* moi. | Tú *y* yo. | Tu *e* io. | Du *und* ich. | You *and* me. | أَنْتَ *وَ* أَنَا.
+aussi | también | anche | auch | also~too | أَيْضًا
+Moi *aussi* ! | ¡Yo *también*! | *Anche* io! | Ich *auch*! | I *also* speak French. | أَنَا *أَيْضًا*!
+## Je me présente | Introducing myself
+je m'appelle | me llamo | mi chiamo | ich heiße | my name is | اِسْمِي
+*Je m'appelle* Karim. | *Me llamo* Karim. | *Mi chiamo* Karim. | *Ich heiße* Karim. | *My name is* Karim. | *اِسْمِي* كَرِيم.
+le prénom | el nombre | il nome | der Vorname[die Vornamen] | the first name | الِاسْمُ[الْأَسْمَاء]
+Quel est ton *prénom* ? | ¿Cuál es tu *nombre*? | Qual è il tuo *nome*? | Wie ist dein *Vorname*? | What is your *first name*? | مَا *اسْمُكَ*؟
+ça va ? | ¿qué tal? | come va? | wie geht's? | how are you? | كَيْفَ حَالُكَ؟
+Salut, *ça va* ? | Hola, ¿*qué tal*? | Ciao, *come va*? | Hallo, *wie geht's*? | Hi, *how are you*? | مَرْحَبًا، *كَيْفَ حَالُكَ*؟
+très bien | muy bien | molto bene | sehr gut | very well | بِخَيْرٍ
+Je vais *très bien*. | Estoy *muy bien*. | Sto *molto bene*. | Mir geht es *sehr gut*. | I am *very well*. | أَنَا *بِخَيْرٍ*، شُكْرًا.
+enchanté | encantado~encantada~mucho gusto | piacere | freut mich | nice to meet you | تَشَرَّفْنَا
+*Enchanté*, Sara. | *Encantado*, Sara. | *Piacere*, Sara. | *Freut mich*, Sara. | *Nice to meet you*, Sara. | *تَشَرَّفْنَا* يَا سَارَة.
+monsieur | señor | signore | Herr | mister~sir | السَّيِّدُ[السَّادَة]
+Bonjour *monsieur* Martin. | Buenos días, *señor* Martin. | Buongiorno, *signor* Martin. | Guten Tag, *Herr* Martin. | Good morning, *Mr* Martin. | مَرْحَبًا يَا *سَيِّدُ* مَارْتِين.
+madame | señora | signora | Frau{madame} | madam~Mrs | السَّيِّدَةُ[السَّيِّدَات]
+Merci, *madame*. | Gracias, *señora*. | Grazie, *signora*. | Danke, *Frau* Martin. | Thank you, *madam*. | شُكْرًا يَا *سَيِّدَتِي*.
+l'ami | el amigo | l'amico | der Freund[die Freunde] | the friend | الصَّدِيقُ[الْأَصْدِقَاء]
+Adam est mon *ami*. | Adam es mi *amigo*. | Adam è il mio *amico*. | Adam ist mein *Freund*. | Adam is my *friend*. | آدَم *صَدِيقِي*.
+la personne | la persona | la persona | die Person[die Personen] | the person | الشَّخْصُ[الْأَشْخَاص]
+C'est une *personne* importante. | Es una *persona* importante. | È una *persona* importante. | Das ist eine wichtige *Person*. | She is an important *person*. | هَذَا *شَخْصٌ* مُهِمّ.
+bienvenue | bienvenido~bienvenida | benvenuto~benvenuta | willkommen | welcome | أَهْلًا وَسَهْلًا
+*Bienvenue* à Paris ! | ¡*Bienvenido* a París! | *Benvenuto* a Parigi! | *Willkommen* in Paris! | *Welcome* to Paris! | *أَهْلًا وَسَهْلًا* فِي بَارِيس!
+## D'où viens-tu ? | Where are you from?
+le pays | el país | il paese | das Land[die Länder] | the country | الْبَلَدُ[الْبِلَاد]
+C'est un beau *pays*. | Es un *país* bonito. | È un bel *paese*. | Das ist ein schönes *Land*. | It is a beautiful *country*. | هَذَا *بَلَدٌ* جَمِيل.
+la ville | la ciudad | la città | die Stadt[die Städte] | the city | الْمَدِينَةُ[الْمُدُن]
+La *ville* est grande. | La *ciudad* es grande. | La *città* è grande. | Die *Stadt* ist groß. | The *city* is big. | *الْمَدِينَةُ* كَبِيرَة.
+la France | Francia | la Francia | Frankreich | France | فَرَنْسَا
+Paris est en *France*. | París está en *Francia*. | Parigi è in *Francia*. | Paris ist in *Frankreich*. | Paris is in *France*. | بَارِيس فِي *فَرَنْسَا*.
+l'Espagne | España | la Spagna | Spanien | Spain | إِسْبَانِيَا
+Madrid est en *Espagne*. | Madrid está en *España*. | Madrid è in *Spagna*. | Madrid ist in *Spanien*. | Madrid is in *Spain*. | مَدْرِيد فِي *إِسْبَانِيَا*.
+l'Italie | Italia | l'Italia | Italien | Italy | إِيطَالِيَا
+J'aime l'*Italie*. | Me gusta *Italia*. | Amo l'*Italia*. | Ich mag *Italien*. | I like *Italy*. | أُحِبُّ *إِيطَالِيَا*.
+l'Allemagne | Alemania | la Germania | Deutschland | Germany | أَلْمَانِيَا
+Berlin est en *Allemagne*. | Berlín está en *Alemania*. | Berlino è in *Germania*. | Berlin ist in *Deutschland*. | Berlin is in *Germany*. | بَرْلِين فِي *أَلْمَانِيَا*.
+l'Angleterre | Inglaterra | l'Inghilterra | England | England | إِنْجِلْتِرَا
+Londres est en *Angleterre*. | Londres está en *Inglaterra*. | Londra è in *Inghilterra*. | London ist in *England*. | London is in *England*. | لَنْدَن فِي *إِنْجِلْتِرَا*.
+le Maroc | Marruecos | il Marocco | Marokko | Morocco | الْمَغْرِبُ
+Le *Maroc* est un pays. | *Marruecos* es un país. | Il *Marocco* è un paese. | *Marokko* ist ein Land. | *Morocco* is a country. | *الْمَغْرِبُ* بَلَدٌ جَمِيل{Le *Maroc* est un beau pays.}.
+venir | venir | venire | kommen | come | جَاءَ[يَجِيءُ]{venir}
+Tu veux *venir* ? | ¿Quieres *venir*? | Vuoi *venire*? | Möchtest du *kommen*? | Do you want to *come*? | هَلْ تُرِيدُ أَنْ *تَجِيءَ*؟
+habiter | vivir | abitare | wohnen | live | سَكَنَ[يَسْكُنُ]{habiter}
+J'*habite* à Paris. | *Vivo* en París. | *Abito* a Parigi. | Ich *wohne* in Paris. | I *live* in Paris. | *أَسْكُنُ* فِي بَارِيس.
+## Se faire comprendre | Making myself understood
+parler | hablar | parlare | sprechen | speak | تَكَلَّمَ[يَتَكَلَّمُ]
+Je *parle* un peu français. | *Hablo* un poco de francés. | *Parlo* un po' di francese. | Ich *spreche* ein bisschen Französisch. | I *speak* a little French. | *أَتَكَلَّمُ* الْفَرَنْسِيَّةَ قَلِيلًا.
+la langue | el idioma~la lengua | la lingua | die Sprache[die Sprachen] | the language | اللُّغَةُ[اللُّغَات]
+C'est une belle *langue*. | Es un *idioma* bonito. | È una bella *lingua*. | Das ist eine schöne *Sprache*. | It is a beautiful *language*. | هَذِهِ *لُغَةٌ* جَمِيلَة.
+comprendre | entender~comprender | capire | verstehen | understand | فَهِمَ[يَفْهَمُ]
+Je ne *comprends* pas. | No *entiendo*. | Non *capisco*. | Ich *verstehe* nicht. | I don't *understand*. | أَنَا لَا *أَفْهَمُ*.
+répéter | repetir | ripetere | wiederholen | repeat | كَرَّرَ[يُكَرِّرُ]
+Tu peux *répéter* ? | ¿Puedes *repetir*? | Puoi *ripetere*? | Kannst du das *wiederholen*? | Can you *repeat* that? | هَلْ يُمْكِنُ أَنْ *تُكَرِّرَ*؟
+lentement | despacio~lentamente | lentamente~piano | langsam | slowly | بِبُطْءٍ
+Parle *lentement*, s'il te plaît. | Habla *despacio*, por favor. | Parla *lentamente*, per favore. | Sprich bitte *langsam*. | Please speak *slowly*. | تَكَلَّمْ *بِبُطْءٍ* مِنْ فَضْلِكَ.
+le mot | la palabra | la parola | das Wort[die Wörter] | the word | الْكَلِمَةُ[الْكَلِمَات]
+Je cherche un *mot*. | Busco una *palabra*. | Cerco una *parola*. | Ich suche ein *Wort*. | I am looking for a *word*. | أَبْحَثُ عَنْ *كَلِمَة*.
+la question | la pregunta | la domanda | die Frage[die Fragen] | the question | السُّؤَالُ[الْأَسْئِلَة]
+J'ai une *question*. | Tengo una *pregunta*. | Ho una *domanda*. | Ich habe eine *Frage*. | I have a *question*. | عِنْدِي *سُؤَال*.
+la réponse | la respuesta | la risposta | die Antwort[die Antworten] | the answer | الْجَوَابُ[الْأَجْوِبَة]
+La *réponse* est simple. | La *respuesta* es simple. | La *risposta* è semplice. | Die *Antwort* ist einfach. | The *answer* is simple. | *الْجَوَابُ* بَسِيط.
+savoir | saber | sapere | wissen | know | عَرَفَ[يَعْرِفُ]
+Je ne *sais* pas. | No lo *sé*. | Non lo *so*. | Ich *weiß* es nicht. | I don't *know*. | أَنَا لَا *أَعْرِفُ*.
+où | dónde | dove | wo | where | أَيْنَ
+*Où* es-tu ? | ¿*Dónde* estás? | *Dove* sei? | *Wo* bist du? | *Where* are you? | *أَيْنَ* أَنْتَ؟

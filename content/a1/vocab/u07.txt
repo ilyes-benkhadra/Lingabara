@@ -1,0 +1,106 @@
+# Faire mes achats et demander un prix | Go shopping and ask for prices
+## Les magasins | Shops
+le magasin | la tienda | il negozio | das Geschäft~der Laden[die Geschäfte] | the shop~the store | الْمَحَلُّ[الْمَحَلَّات]
+Le *magasin* ouvre à neuf heures. | La *tienda* abre a las nueve. | Il *negozio* apre alle nove. | Das *Geschäft* öffnet um neun. | The *shop* opens at nine. | *الْمَحَلُّ* قَرِيبٌ مِنْ هُنَا.{Le *magasin* est près d'ici.}
+le marché | el mercado | il mercato | der Markt[die Märkte] | the market | السُّوقُ[الْأَسْوَاق]
+J'achète des fruits au *marché*. | Compro fruta en el *mercado*. | Compro la frutta al *mercato*. | Ich kaufe Obst auf dem *Markt*. | I buy fruit at the *market*. | أَشْتَرِي الْفَوَاكِهَ مِنَ *السُّوق*.
+le supermarché | el supermercado | il supermercato | der Supermarkt[die Supermärkte] | the supermarket | السُّوبَرْمَارْكِت
+Le *supermarché* est grand. | El *supermercado* es grande. | Il *supermercato* è grande. | Der *Supermarkt* ist groß. | The *supermarket* is big. | *السُّوبَرْمَارْكِت* كَبِير.
+la boulangerie | la panadería | il panificio~la panetteria | die Bäckerei[die Bäckereien] | the bakery | الْمَخْبَزُ[الْمَخَابِز]
+La *boulangerie* vend du bon pain. | La *panadería* vende buen pan. | Il *panificio* vende del buon pane. | Die *Bäckerei* verkauft gutes Brot. | The *bakery* sells good bread. | أَشْتَرِي الْخُبْزَ مِنَ *الْمَخْبَز*.{J'achète le pain à la *boulangerie*.}
+acheter | comprar | comprare | kaufen | buy | اِشْتَرَى[يَشْتَرِي]
+Je veux *acheter* un livre. | Quiero *comprar* un libro. | Voglio *comprare* un libro. | Ich will ein Buch *kaufen*. | I want to *buy* a book. | أُرِيدُ أَنْ *أَشْتَرِيَ* كِتَابًا.
+vendre | vender | vendere | verkaufen | sell | بَاعَ[يَبِيعُ]
+Il *vend* sa voiture. | *Vende* su coche. | *Vende* la sua macchina. | Er will sein Auto *verkaufen*.{Il veut *vendre* sa voiture.} | They *sell* fish here.{Ils *vendent* du poisson ici.} | *يَبِيعُ* سَيَّارَتَهُ.
+le prix | el precio | il prezzo | der Preis[die Preise] | the price | السِّعْرُ~الثَّمَنُ[الْأَسْعَار]
+Quel est le *prix* ? | ¿Cuál es el *precio*? | Qual è il *prezzo*? | Wie ist der *Preis*? | What is the *price*? | مَا *السِّعْر*؟
+l'argent | el dinero | i soldi | das Geld | the money | الْمَالُ~النُّقُودُ
+Je n'ai pas d'*argent*. | No tengo *dinero*. | Non ho *soldi*. | Ich habe kein *Geld*. | I don't have any *money*. | لَيْسَ عِنْدِي *مَال*.
+coûter | costar | costare | kosten | cost | كَلَّفَ[يُكَلِّفُ]
+Ça *coûte* vingt euros. | *Cuesta* veinte euros. | *Costa* venti euro. | Das *kostet* zwanzig Euro. | How much does it *cost*?{Combien ça *coûte* ?} | هَذَا *يُكَلِّفُ* كَثِيرًا.{Ça *coûte* beaucoup.}
+cher | caro | caro | teuer | expensive | غَالٍ
+C'est trop *cher*. | Es muy *caro*. | È troppo *caro*. | Das ist zu *teuer*. | It is too *expensive*. | هَذَا *غَالٍ* جِدًّا.{C'est très *cher*.}
+## Les vêtements | Clothes
+les vêtements | la ropa | i vestiti | die Kleidung | the clothes | الْمَلَابِسُ
+Ces *vêtements* sont neufs. | Esta *ropa* es nueva. | Questi *vestiti* sono nuovi. | Diese *Kleidung* ist neu. | These *clothes* are new. | هَذِهِ *الْمَلَابِسُ* جَدِيدَة.
+la chemise | la camisa | la camicia | das Hemd[die Hemden] | the shirt | الْقَمِيصُ[الْقُمْصَان]
+Ta *chemise* est belle. | Tu *camisa* es bonita. | La tua *camicia* è bella. | Dein *Hemd* ist schön. | Your *shirt* is nice. | *قَمِيصُكَ* جَمِيل.
+le pantalon | el pantalón~los pantalones | i pantaloni | die Hose[die Hosen] | the trousers~the pants | الْبَنْطَلُونُ[الْبَنْطَلُونَات]
+Ce *pantalon* est trop long. | Este *pantalón* es muy largo. | Questi *pantaloni* sono troppo lunghi. | Diese *Hose* ist zu lang. | These *trousers* are too long. | هَذَا *الْبَنْطَلُونُ* طَوِيل.{Ce *pantalon* est long.}
+la robe | el vestido | il vestito | das Kleid[die Kleider] | the dress | الْفُسْتَانُ[الْفَسَاتِين]
+J'aime ta *robe* bleue. | Me gusta tu *vestido* azul. | Mi piace il tuo *vestito* blu. | Ich mag dein *Kleid*.{J'aime ta *robe*.} | I like your blue *dress*. | *فُسْتَانُكِ* جَمِيل.{Ta *robe* est belle.}
+la jupe | la falda | la gonna | der Rock[die Röcke] | the skirt | التَّنُّورَةُ[التَّنَانِير]
+Elle achète une *jupe*. | Compra una *falda*. | Compra una *gonna*. | Sie kauft einen *Rock*. | She is buying a *skirt*. | تَشْتَرِي *تَنُّورَةً* جَدِيدَة.{Elle achète une nouvelle *jupe*.}
+les chaussures | los zapatos | le scarpe | die Schuhe | the shoes | الْحِذَاءُ[الْأَحْذِيَة]
+Où sont mes *chaussures* ? | ¿Dónde están mis *zapatos*? | Dove sono le mie *scarpe*? | Wo sind meine *Schuhe*? | Where are my *shoes*? | أَيْنَ *حِذَائِي*؟
+le manteau | el abrigo | il cappotto | der Mantel[die Mäntel] | the coat | الْمِعْطَفُ[الْمَعَاطِف]
+Prends ton *manteau* ! | ¡Toma tu *abrigo*! | Prendi il *cappotto*! | Nimm deinen *Mantel*! | Take your *coat*! | خُذْ *مِعْطَفَكَ*!
+le pull | el jersey~el suéter | il maglione | der Pullover~der Pulli[die Pullover] | the jumper~the sweater | السُّتْرَةُ[السُّتَر]
+Mon *pull* est chaud. | Mi *jersey* es calentito. | Il mio *maglione* è caldo. | Mein *Pullover* ist warm. | My *jumper* is warm. | *سُتْرَتِي* دَافِئَة.
+le chapeau | el sombrero | il cappello | der Hut[die Hüte] | the hat | الْقُبَّعَةُ[الْقُبَّعَات]
+Le *chapeau* est noir. | El *sombrero* es negro. | Il *cappello* è nero. | Der *Hut* ist schwarz. | The *hat* is black. | *الْقُبَّعَةُ* سَوْدَاء.
+les chaussettes | los calcetines | i calzini | die Socken | the socks | الْجَوَارِبُ
+Il me faut des *chaussettes*. | Necesito *calcetines*. | Mi servono dei *calzini*. | Ich brauche *Socken*. | I need *socks*. | أَحْتَاجُ إِلَى *جَوَارِب*.
+## Essayer et comparer | Trying on and comparing
+essayer | !probar | provare | anprobieren{essayer (un vêtement)} | try on | جَرَّبَ[يُجَرِّبُ]
+Je peux *essayer* cette robe ? | ¿Puedo *probarme* este vestido? | Posso *provare* questo vestito? | Kann ich das Kleid *anprobieren*? | Can I *try on* this dress? | هَلْ يُمْكِنُ أَنْ *أُجَرِّبَ* هَذَا؟{Est-ce que je peux *essayer* ça ?}
+porter | llevar | indossare{porter (un vêtement)} | tragen | wear | لَبِسَ[يَلْبَسُ]
+Il *porte* une chemise blanche. | *Lleva* una camisa blanca. | *Indossa* una camicia bianca. | Du kannst das rote Kleid *tragen*.{Tu peux *porter* la robe rouge.} | I *wear* a hat in summer.{Je *porte* un chapeau en été.} | *يَلْبَسُ* قَمِيصًا أَبْيَض.
+la taille | la talla | la taglia | die Größe[die Größen] | the size | الْمَقَاسُ[الْمَقَاسَات]
+Quelle est votre *taille* ? | ¿Cuál es su *talla*? | Qual è la Sua *taglia*? | Welche *Größe* haben Sie? | What *size* are you? | مَا *مَقَاسُكَ*؟{Quelle est ta *taille* ?}
+long | largo{long (attention, pas « large »)} | lungo | lang | long | !طَوِيلٌ
+Le manteau est trop *long*. | El abrigo es muy *largo*. | Il cappotto è troppo *lungo*. | Der Mantel ist zu *lang*. | The coat is too *long*. | الْمِعْطَفُ *طَوِيل*.
+court | corto | corto | kurz | short | قَصِيرٌ
+Cette jupe est *courte*. | Esta falda es *corta*. | Questa gonna è *corta*. | Der Rock ist *kurz*. | This skirt is *short*. | التَّنُّورَةُ *قَصِيرَة*.
+autre | otro | altro | andere | other | آخَرُ
+Vous avez une *autre* couleur ? | ¿Tiene *otro* color? | Avete un *altro* colore? | Haben Sie eine *andere* Farbe? | Do you have any *other* colours? | هَلْ عِنْدَكَ لَوْنٌ *آخَر*؟
+trop | demasiado | troppo | zu{trop (devant un adjectif)}~zu viel | too{too (excessively)} | أَكْثَرُ مِنَ اللَّازِمِ
+C'est *trop* petit pour moi. | Es *demasiado* pequeño para mí. | È *troppo* piccolo per me. | Das ist *zu* klein für mich. | It is *too* small for me. | هَذَا كَبِيرٌ *أَكْثَرَ مِنَ اللَّازِم*.{C'est *trop* grand.}
+plus | !más | più | mehr | more{more (comparison)} | أَكْثَرُ
+Je veux *plus* de temps. | Quiero *más* tiempo. | Voglio *più* tempo. | Ich möchte *mehr* Zeit. | It is *more* expensive.{C'est *plus* cher.} | أُحِبُّ هَذَا *أَكْثَر*.{J'aime *plus* celui-ci.}
+moins | menos | meno | weniger | less | أَقَلُّ
+Mange *moins* de sucre. | Come *menos* azúcar. | Mangia *meno* zucchero. | Iss *weniger* Zucker. | Eat *less* sugar. | هَذَا السِّعْرُ *أَقَلّ*.{Ce prix est *moins* élevé.}
+assez | bastante~suficiente | abbastanza | genug | enough | كَافٍ
+J'ai *assez* d'argent. | Tengo *bastante* dinero. | Ho *abbastanza* soldi. | Ich habe *genug* Geld. | I have *enough* money. | هَذَا *كَافٍ*، شُكْرًا.{C'est *assez*, merci.}
+## À la caisse | At the checkout
+combien | cuánto | quanto | wie viel | how much | كَمْ~بِكَمْ
+*Combien* ça coûte ? | ¿*Cuánto* cuesta? | *Quanto* costa? | *Wie viel* kostet das? | *How much* is it? | *بِكَمْ* هَذَا؟
+le vendeur | el vendedor | il commesso | der Verkäufer[die Verkäufer] | the shop assistant | الْبَائِعُ[الْبَائِعُون]
+Je parle au *vendeur*. | Hablo con el *vendedor*. | Parlo con il *commesso*. | Ich spreche mit dem *Verkäufer*. | I am talking to the *shop assistant*. | أَتَكَلَّمُ مَعَ *الْبَائِع*.
+la caisse | la caja | la cassa | die Kasse[die Kassen] | the checkout | صُنْدُوقُ الدَّفْعِ
+La *caisse* est là-bas. | La *caja* está allí. | La *cassa* è là. | Die *Kasse* ist dort. | The *checkout* is over there. | *صُنْدُوقُ الدَّفْعِ* هُنَاكَ.
+le ticket{le ticket (de caisse)} | el recibo~el tique | lo scontrino | der Kassenzettel~die Quittung | the receipt | الْإِيصَالُ[الْإِيصَالَات]
+Voici votre *ticket*. | Aquí tiene su *recibo*. | Ecco il Suo *scontrino*. | Hier ist Ihr *Kassenzettel*. | Here is your *receipt*. | هَذَا هُوَ *الْإِيصَال*.{Voici le *ticket*.}
+la carte bancaire | la tarjeta | la carta di credito~il bancomat | die Kreditkarte~die Karte[die Kreditkarten] | the bank card~the card | الْبِطَاقَةُ الْمَصْرِفِيَّةُ[الْبِطَاقَاتُ الْمَصْرِفِيَّة]
+Je paie avec la *carte bancaire*. | Pago con *tarjeta*. | Pago con la *carta di credito*. | Ich zahle mit *Kreditkarte*. | I pay with my *bank card*. | أَدْفَعُ *بِالْبِطَاقَةِ الْمَصْرِفِيَّة*.
+donner | dar | dare | geben | give | أَعْطَى[يُعْطِي]
+Tu peux me *donner* un sac ? | ¿Me puedes *dar* una bolsa? | Mi puoi *dare* un sacchetto? | Kannst du mir eine Tüte *geben*? | Can you *give* me a bag? | هَلْ يُمْكِنُ أَنْ *تُعْطِيَنِي* كِيسًا؟
+montrer | mostrar~enseñar | mostrare | zeigen | show | أَرَى[يُرِي]
+Je vais te *montrer* la photo. | Te voy a *mostrar* la foto. | Ti posso *mostrare* la foto?{Je peux te *montrer* la photo ?} | Ich *zeige* dir das Foto. | I will *show* you the photo. | هَلْ يُمْكِنُ أَنْ *تُرِيَنِي* الصُّورَة؟{Est-ce que tu peux me *montrer* la photo ?}
+le sac | el bolso~la bolsa | la borsa | die Tasche[die Taschen] | the bag | الْحَقِيبَةُ[الْحَقَائِب]
+Mon *sac* est lourd. | Mi *bolso* pesa mucho. | La mia *borsa* è pesante. | Meine *Tasche* ist schwer. | My *bag* is heavy. | *حَقِيبَتِي* ثَقِيلَة.
+gratuit | gratis~gratuito | gratis~gratuito | kostenlos | free{free (no charge)} | مَجَّانِيٌّ
+L'entrée est *gratuite*. | La entrada es *gratis*. | L'ingresso è *gratis*. | Der Eintritt ist *kostenlos*. | Entry is *free*. | الدُّخُولُ *مَجَّانِيّ*.
+bon marché | barato | economico | billig~günstig | cheap | رَخِيصٌ
+Ce marché est *bon marché*. | Este mercado es *barato*. | Questo mercato è *economico*. | Die Schuhe sind *billig*.{Les chaussures sont *bon marché*.} | These shoes are *cheap*.{Ces chaussures sont *bon marché*.} | هَذَا الْقَمِيصُ *رَخِيص*.{Cette chemise est *bon marché*.}
+## Les quantités | Quantities
+le kilo | el kilo | il chilo | das Kilo | the kilo | الْكِيلُو
+Un *kilo* de pommes, s'il vous plaît. | Un *kilo* de manzanas, por favor. | Un *chilo* di mele, per favore. | Ein *Kilo* Äpfel, bitte. | A *kilo* of apples, please. | *كِيلُو* تُفَّاحٍ مِنْ فَضْلِكَ.
+le paquet | el paquete | il pacco | das Paket~die Packung[die Pakete] | the packet~the package | الْعُلْبَةُ[الْعُلَب]
+Il y a un *paquet* pour toi. | Hay un *paquete* para ti. | C'è un *pacco* per te. | Hier ist ein *Paket* für dich. | There is a *packet* of rice here.{Il y a un *paquet* de riz ici.} | هَذِهِ *الْعُلْبَةُ* فَارِغَة.{Ce *paquet* est vide.}
+le morceau | el trozo | il pezzo | das Stück[die Stücke] | the piece | الْقِطْعَةُ[الْقِطَع]
+Tu veux un *morceau* de gâteau ? | ¿Quieres un *trozo* de pastel? | Vuoi un *pezzo* di torta? | Möchtest du ein *Stück* Kuchen? | Do you want a *piece* of cake? | هَلْ تُرِيدُ *قِطْعَةَ* كَعْك؟
+la moitié | la mitad | la metà | die Hälfte | the half | النِّصْفُ
+Je mange la *moitié* du pain. | Como la *mitad* del pan. | Mangio la *metà* del pane. | Ich esse die *Hälfte* vom Brot. | I eat *half* of the bread. | آكُلُ *نِصْفَ* الْخُبْز.
+avoir besoin de | necesitar | avere bisogno di | brauchen | need | اِحْتَاجَ إِلَى[يَحْتَاجُ إِلَى]
+J'*ai besoin de* lait. | *Necesito* leche. | *Ho bisogno di* latte. | Ich *brauche* Milch. | I *need* some milk. | *أَحْتَاجُ إِلَى* الْحَلِيب.
+le cadeau | el regalo | il regalo | das Geschenk[die Geschenke] | the present~the gift | الْهَدِيَّةُ[الْهَدَايَا]
+C'est un *cadeau* pour ma mère. | Es un *regalo* para mi madre. | È un *regalo* per mia madre. | Das ist ein *Geschenk* für meine Mutter. | It is a *present* for my mother. | هَذِهِ *هَدِيَّةٌ* لِأُمِّي.
+lourd | pesado | pesante | schwer{lourd, difficile} | heavy | ثَقِيلٌ
+Cette valise est *lourde*. | Esta maleta es *pesada*. | Questa valigia è *pesante*. | Der Koffer ist *schwer*. | This suitcase is *heavy*. | الْكِتَابُ *ثَقِيل*.{Le livre est *lourd*.}
+léger | ligero | leggero | leicht{léger, facile} | light | خَفِيفٌ
+Ce sac est *léger*. | Este bolso es *ligero*. | Questa borsa è *leggera*. | Die Tasche ist *leicht*. | This bag is *light*. | الْحَقِيبَةُ *خَفِيفَة*.
+la liste | la lista | la lista | die Liste[die Listen] | the list | الْقَائِمَةُ[الْقَوَائِم]
+J'ai une *liste* de courses. | Tengo una *lista* de la compra. | Ho una *lista* della spesa. | Ich habe eine *Liste*.{J'ai une *liste*.} | I have a shopping *list*. | أَكْتُبُ *قَائِمَةً* طَوِيلَة.{J'écris une longue *liste*.}
+la qualité | la calidad | la qualità | die Qualität[die Qualitäten] | the quality | الْجَوْدَةُ
+C'est de bonne *qualité*. | Es de buena *calidad*. | È di buona *qualità*. | Die *Qualität* ist gut. | It is good *quality*. | *الْجَوْدَةُ* مُمْتَازَة.{La *qualité* est excellente.}
