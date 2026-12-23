@@ -29,6 +29,7 @@ export default function Profile() {
   const words = Object.entries(cs.cards).filter(([k, m]) => k.startsWith('w:') && m.r > 0);
   const done = ix.lessons.filter((l) => isDone(cs, l.id)).length;
   const set = app.settings;
+  const run = streak(app, t);
   const days = L('D L M M J V S', 'S M T W T F S').split(' ');
 
   const confirm = async () => {
@@ -49,7 +50,7 @@ export default function Profile() {
         <Stat n={`${done}/${ix.lessons.length}`} label={L('leçons', 'lessons')} />
         <Stat n={String(words.length)} label={L('mots vus', 'words seen')} />
         <Stat n={String(words.filter(([, m]) => isSolid(m)).length)} label={L('bien ancrés', 'well learned')} />
-        <Stat n={String(streak(app, t))} label={L("jours d'affilée", 'days in a row')} />
+        <Stat n={String(run)} label={run > 1 ? L("jours d'affilée", 'days in a row') : L("jour d'affilée", run ? 'day in a row' : 'days in a row')} />
       </View>
 
       <View style={{ gap: 8 }}>

@@ -33,6 +33,7 @@ const HIDDEN: [RegExp, string][] = [
 function word(w: string, first: boolean): string {
   for (const [re, r] of HIDDEN) if (re.test(w)) return r;
   const ls = letters(w);
+  if (!ls.length) return ''; // de la ponctuation seule
   let out = '';
   let prevV = '';
   let i = 0;

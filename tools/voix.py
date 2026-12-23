@@ -58,6 +58,28 @@ def clean(x, sr):
     return x
 
 
+def middle_of_three(x, sr):
+    """Coupe « mot, mot, mot » aux silences et rend le deuxième. Vide si on ne trouve pas trois morceaux nets."""
+    w = int(sr * .01)
+    e = np.array([np.sqrt(np.mean(x[i:i + w] ** 2)) for i in range(0, len(x) - w, w)])
+    loud = e > .06 * e.max()
+    parts, start, quiet = [], None, 0
+    for i, on in enumerate(np.append(loud, [False] * 12)):
+        if on:
+            if start is None:
+                start = i
+            quiet = 0
+        elif start is not None:
+            quiet += 1
+            if quiet >= 9:
+                parts.append((start, i - quiet + 1)); start = None
+    parts = [p for p in parts if p[1] - p[0] >= 8]
+    if len(parts) != 3:
+        return x[:0]
+    a, b = parts[1]
+    return x[max(0, a - 2) * w:(b + 5) * w]
+
+
 def save(x, sr, path):
     pcm = (x * 32767).astype('<i2').tobytes()
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(sr), '-ac', '1', '-i', '-', '-ar', '24000',
@@ -108,11 +130,17 @@ def main(lang, check):
         short = c['kind'] != 'sentence'
         sid = v[0] if short else v[zlib.crc32(c['key'].encode()) % len(v)]
         end = '' if re.search(r'[.!?؟…]$', text) else '.'
-        tries = [(text + end, .88), (text, .8), (text + end, 1.0)] if short else [(text, .92), (text, .85)]
+        tries = [(text + end, .88, False), (text, .8, False), (text + end, 1.0, False)] if short else [(text, .92, False), (text, .85, False)]
+        if short:  # un mot très court sort mieux au milieu d'une répétition : on garde celui du milieu
+            again = text.rstrip('.!?')
+            tries += [(f'{again}, {again}, {again}.', .85, True), (f'{again}. {again}. {again}.', .9, True)]
         best = (-1, None, 0, '')
-        for i, (t, sp) in enumerate(tries):
+        for i, (t, sp, middle) in enumerate(tries):
             a = tts.generate(t, sid=sid, speed=sp)
-            x = clean(a.samples, a.sample_rate)
+            x = np.asarray(a.samples, np.float32)
+            if middle:
+                x = middle_of_three(x, a.sample_rate)
+            x = clean(x, a.sample_rate) if len(x) else x
             if not len(x):
                 continue
             if not check:

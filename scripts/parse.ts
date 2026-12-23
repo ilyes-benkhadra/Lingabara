@@ -4,6 +4,7 @@ import path from 'node:path';
 import { createHash } from 'node:crypto';
 
 import { LANGS, baseOf, type Lang, type Word, type Grammar, type Lesson, type Unit, type Course, type LevelId } from '../src/content/types';
+import { spokenForm } from '../src/engine/text';
 export { LANGS, baseOf };
 export type { Lang, Word, Grammar, Lesson, Unit, Course };
 
@@ -154,7 +155,7 @@ export function buildCourse(root: string, level: string, lang: Lang): Course {
   return { level: level.toUpperCase() as LevelId, lang, units };
 }
 
-/** Tous les textes à lire à voix haute dans une leçon : mots, formes utiles, phrases d'exemple. */
+/** Tous les textes à lire à voix haute dans une leçon : mots, formes utiles, phrases d'exemple, corrections. */
 export function clipsOf(lang: Lang, l: Lesson): { key: string; text: string; kind: 'word' | 'note' | 'sentence' }[] {
   const seen = new Map<string, { key: string; text: string; kind: 'word' | 'note' | 'sentence' }>();
   const add = (text: string, kind: 'word' | 'note' | 'sentence') => {
@@ -162,7 +163,8 @@ export function clipsOf(lang: Lang, l: Lesson): { key: string; text: string; kin
     const key = clipKey(lang, t);
     if (!seen.has(key)) seen.set(key, { key, text: t, kind });
   };
-  for (const w of l.words) { add(w.say ?? w.t, 'word'); if (w.n) add(w.n, 'note'); add(w.s, 'sentence'); }
+  for (const w of l.words) { add(w.say ?? w.t, 'word'); if (w.n) add(spokenForm(w.n), 'note'); add(w.s, 'sentence'); }
   for (const e of l.grammar?.ex ?? []) add(e.s, 'sentence');
+  for (const q of l.grammar?.q ?? []) add(q.q.replace('___', q.o[0]), 'sentence'); // lue à la correction
   return [...seen.values()];
 }

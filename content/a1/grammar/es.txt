@@ -430,12 +430,12 @@ Q ___ hablo alemán. = Je ne parle pas allemand. > No / Non / Nada
 Q A Karim no ___ gusta el chocolate. = Karim n'aime pas le chocolat. > le / se / lo
 ## Les verbes qui changent : e devient ie
 Dans certains verbes, le **e** de la racine devient **ie**, sauf à « nous ».
-T| Personne | querer | empezar | preferir
-T| yo | quiero | empiezo | prefiero
-T| tú | quieres | empiezas | prefieres
-T| él, ella | quiere | empieza | prefiere
-T| nosotros | queremos | empezamos | preferimos
-T| ellos | quieren | empiezan | prefieren
+T| Personne | querer | empezar
+T| yo | quiero | empiezo
+T| tú | quieres | empiezas
+T| él, ella | quiere | empieza
+T| nosotros | queremos | empezamos
+T| ellos | quieren | empiezan
 E *Quiero* un vaso de agua. = Je veux un verre d'eau.
 E La cena *empieza* a las nueve. = Le dîner commence à neuf heures.
 E *Preferimos* el pescado. = Nous préférons le poisson.

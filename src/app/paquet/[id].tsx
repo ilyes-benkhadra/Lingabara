@@ -9,6 +9,7 @@ import { useL } from '../../i18n';
 import { getState, now, touchTime, updateCourse, useApp, useCourse } from '../../state/store';
 import { deckSession } from '../../ui/decks';
 import { Bar, Btn, IconBtn, Link, Screen, Speak } from '../../ui/kit';
+import { Forms } from '../../ui/Lesson';
 import { Moka } from '../../ui/Moka';
 import { Rich, T, Target } from '../../ui/Text';
 import { C, F, R } from '../../ui/theme';
@@ -85,8 +86,10 @@ export default function Deck() {
         </>
       )}>
         <View style={{ alignItems: 'center' }}><Moka pose={total ? 'bravo' : 'dort'} width={210} /></View>
-        <T look="title" center>{total ? L(`${total} mots revus`, `${total} words reviewed`) : L('Rien dans ce paquet', 'Nothing in this deck')}</T>
-        {missed.length > 0 && <T look="lead" center>{L(`${missed.length} à consolider : ils reviendront bientôt.`, `${missed.length} to strengthen: they will be back soon.`)}</T>}
+        <T look="title" center>{total ? L(`${total} mot${total > 1 ? 's' : ''} revu${total > 1 ? 's' : ''}`, `${total} word${total > 1 ? 's' : ''} reviewed`) : L('Rien dans ce paquet', 'Nothing in this deck')}</T>
+        {missed.length > 0 && <T look="lead" center>{missed.length > 1
+          ? L(`${missed.length} à consolider : ils reviendront bientôt.`, `${missed.length} to strengthen: they will be back soon.`)
+          : L('Un seul à consolider : il reviendra bientôt.', 'Just one to strengthen: it will be back soon.')}</T>}
       </Screen>
     );
   }
@@ -135,11 +138,11 @@ export default function Deck() {
         {flipped && (
           <>
             {front ? meaning : target}
-            {word.n && <Rich look="body" center color={C.soft}>{word.n}</Rich>}
+            {word.n && <Forms lang={lang} text={word.n} />}
             <View style={s.example}>
               <View style={{ flex: 1, gap: 2 }}>
                 <Target lang={lang} size={20}>{word.s}</Target>
-                {roman && <T look="small">{romanize(word.s)}</T>}
+                {roman && <T look="small" style={{ textAlign: 'right' }}>{romanize(word.s)}</T>}
                 <Rich color={C.soft}>{word.sg}</Rich>
               </View>
               <Speak lang={lang} text={word.s} tone="white" size={48} />

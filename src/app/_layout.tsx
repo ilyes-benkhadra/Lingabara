@@ -15,6 +15,8 @@ import { flush, load, useReady } from '../state/store';
 import { startSync } from '../sync/sync';
 import { C } from '../ui/theme';
 
+export { Oops as ErrorBoundary } from '../ui/Oops';
+
 SplashScreen.preventAutoHideAsync().catch(() => {});
 
 export default function Layout() {

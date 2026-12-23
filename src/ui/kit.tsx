@@ -193,9 +193,9 @@ const s = StyleSheet.create({
   header: { width: '100%', maxWidth: MAX, alignSelf: 'center', paddingHorizontal: 12, paddingTop: 6, minHeight: 54, flexDirection: 'row', alignItems: 'center', gap: 10 },
   footer: { width: '100%', maxWidth: MAX, alignSelf: 'center', paddingHorizontal: 20, paddingTop: 10, paddingBottom: 14, gap: 10 },
   panel: { borderRadius: R.l, borderWidth: 2, padding: 18, gap: 12 },
-  input: { minHeight: 58, borderRadius: R.m, borderWidth: 2, borderColor: C.line, backgroundColor: C.white, paddingHorizontal: 16, fontFamily: F.body, fontSize: 19, color: C.ink },
+  input: { minHeight: 58, borderRadius: R.m, borderWidth: 2, borderColor: C.line, backgroundColor: C.white, paddingHorizontal: 16, fontFamily: F.body, fontSize: 19, color: C.ink, outlineStyle: 'solid', outlineWidth: 0 },
   row: { flexDirection: 'row', alignItems: 'center', gap: 14, minHeight: 52 },
-  chip: { minHeight: 48, paddingHorizontal: 16, borderRadius: R.m, borderWidth: 2, borderColor: C.line, backgroundColor: C.white, alignItems: 'center', justifyContent: 'center' },
+  chip: { minHeight: 48, paddingHorizontal: 13, borderRadius: R.m, borderWidth: 2, borderColor: C.line, backgroundColor: C.white, alignItems: 'center', justifyContent: 'center' },
   veil: { flex: 1, backgroundColor: 'rgba(23,51,75,0.45)', alignItems: 'center', justifyContent: 'center', padding: 20 },
   dialog: { width: '100%', maxWidth: 420, backgroundColor: C.white, borderRadius: R.l, padding: 22, gap: 12 },
 });

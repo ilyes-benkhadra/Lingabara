@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { LANGS, index } from './load';
 import { grammarQuestions, isRight, isWritten, isListening, lessonExercises, levelExam, passed, reviewQuestion, unitTest, wordKinds, wordQuestion, grammarQuestion, type Question } from '../../src/engine/questions';
+import { romanize } from '../../src/engine/romanize';
 import { seeded } from '../../src/engine/random';
 import { checkTyped, norm } from '../../src/engine/text';
 import type { Lang } from '../../src/content/types';
@@ -19,6 +20,10 @@ function valid(lang: Lang, q: Question) {
     expect(checkTyped(lang, q.answer, q.accepted!).ok, at).toBe(true);
   }
   if (isListening(q.kind)) expect(q.audio, at).toBeTruthy();
+  // tout ce que l'écran transcrit en lettres latines
+  if (lang === 'ar') for (const t of [q.promptIs === 'target' ? q.prompt : '', ...(q.gap ?? []), ...(q.optionsAre === 'target' ? q.options! : []), ...(q.tiles ?? []), q.start, q.solution.t]) {
+    if (t) expect(romanize(t), `${at} : ${t}`).not.toMatch(/undefined|NaN/);
+  }
 }
 
 describe('questions', () => {

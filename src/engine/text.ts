@@ -4,6 +4,8 @@ export const HARAKAT = /[\u064B-\u0652\u0670\u0640]/g;
 export const stripHarakat = (s: string) => s.replace(HARAKAT, '');
 /** Retire les étoiles qui marquent le mot étudié. */
 export const plain = (s: string) => s.replace(/\*/g, '');
+/** Ce que la voix lit d'une forme utile : sans la précision entre parenthèses. */
+export const spokenForm = (n: string) => n.replace(/\s*\([^)]*\)/g, '').trim();
 export const isArabic = (s: string) => /[\u0600-\u06FF]/.test(s);
 
 const ARTICLES: Record<Lang, RegExp> = {

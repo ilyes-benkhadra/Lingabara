@@ -140,7 +140,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
               {sayPrompt && <Speak lang={lang} text={q.prompt} />}
               <View style={{ flex: 1 }}>
                 <Target lang={lang} size={isLetter(q) ? 64 : 32} bold center={isLetter(q)}>{q.prompt}</Target>
-                {roman && <T look="small">{romanize(q.prompt)}</T>}
+                {roman && <T look="small" center={isLetter(q)} style={isLetter(q) ? null : { textAlign: 'right' }}>{romanize(q.prompt)}</T>}
               </View>
             </View>
           )
@@ -149,7 +149,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
         {gapText && (
           <View style={{ gap: 6 }}>
             <Target lang={lang} size={26} mark={{ color: C.blueEdge }}>{gapText}</Target>
-            {roman && <T look="small">{romanize(`${q.gap![0]}`)}{' … '}{romanize(q.gap![1])}</T>}
+            {roman && <T look="small" style={{ textAlign: 'right' }}>{romanize(`${q.gap![0]}`)}{' … '}{romanize(q.gap![1])}</T>}
             {q.help ? <Rich color={C.soft} mark={{ color: C.deep }}>{q.help}</Rich> : null}
             {q.cue && (q.kind === 'grammar_write' || !q.options) && <T look="lead">{L('Avec : ', 'Using: ')}<T look="lead" style={{ fontFamily: F.bodyBold }}>{q.cue}</T></T>}
           </View>
@@ -203,7 +203,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
               submitBehavior="submit"
               returnKeyType="done"
               accessibilityLabel={L('Ta réponse', 'Your answer')}
-              placeholder={L('Ta réponse', 'Your answer')}
+              placeholder={lang === 'ar' ? undefined : L('Ta réponse', 'Your answer')}
               placeholderTextColor={C.faint}
               style={[s.input, lang === 'ar' && { fontFamily: F.ar, fontSize: 28, textAlign: 'right', writingDirection: 'rtl', minHeight: 72 },
                 verdict && { backgroundColor: verdict.ok ? C.leaf : C.coral, borderColor: verdict.ok ? C.leafEdge : C.coralEdge }]}
@@ -240,8 +240,8 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
                 <T look="h2" color={verdict.ok ? C.leafInk : C.coralInk}>
                   {verdict.ok ? L("C'est juste", 'Correct') : L('La bonne réponse', 'The right answer')}
                 </T>
-                <Target lang={lang} size={21} color={C.ink} mark={{ color: verdict.ok ? C.leafInk : C.coralInk }} style={lang === 'ar' ? { textAlign: 'left' } : null}>{q.solution.t}</Target>
-                {roman && <T look="small" color={C.ink}>{romanize(q.solution.t)}</T>}
+                <Target lang={lang} size={21} color={C.ink} mark={{ color: verdict.ok ? C.leafInk : C.coralInk }}>{q.solution.t}</Target>
+                {roman && <T look="small" color={C.ink} style={{ textAlign: 'right' }}>{romanize(q.solution.t)}</T>}
                 {q.solution.g ? <Rich color={C.ink}>{plain(q.solution.g)}</Rich> : null}
               </View>
               <Speak lang={lang} text={spoken(q)} tone="white" />
@@ -290,7 +290,7 @@ const s = StyleSheet.create({
   listen: { flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'center', gap: 16, paddingVertical: 8 },
   prompt: { flexDirection: 'row', alignItems: 'center', gap: 14 },
   option: { minHeight: 62, borderRadius: R.m, borderWidth: 2, borderBottomWidth: 4, borderColor: C.line, backgroundColor: C.white, paddingHorizontal: 18, paddingVertical: 12, flexDirection: 'row', alignItems: 'center', gap: 10 },
-  input: { minHeight: 64, borderRadius: R.m, borderWidth: 2, borderColor: C.blue, backgroundColor: C.white, paddingHorizontal: 18, fontFamily: F.titleMid, fontSize: 23, color: C.ink },
+  input: { minHeight: 64, borderRadius: R.m, borderWidth: 2, borderColor: C.blue, backgroundColor: C.white, paddingHorizontal: 18, fontFamily: F.titleMid, fontSize: 23, color: C.ink, outlineStyle: 'solid', outlineWidth: 0 },
   line: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, minHeight: 70, alignItems: 'center', borderBottomWidth: 2, borderBottomColor: C.line, paddingBottom: 10 },
   pool: { flexDirection: 'row', flexWrap: 'wrap', gap: 8, justifyContent: 'center' },
   tile: { minHeight: 52, minWidth: 48, paddingHorizontal: 14, paddingVertical: 8, borderRadius: R.s + 2, borderWidth: 2, borderBottomWidth: 4, borderColor: C.line, backgroundColor: C.white, alignItems: 'center', justifyContent: 'center' },
