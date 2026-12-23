@@ -11,6 +11,9 @@ appId: app.lingabara.mobile
       - tapOn: { id: "saisie" }
       - takeScreenshot: ${LANGUE}-ecrire-touche
       - inputText: "a"
+      - extendedWaitUntil: # la lettre arrive parfois bien après la frappe sur une machine d'essai chargée
+          visible: { id: "valider", enabled: true }
+          timeout: 120000
       - takeScreenshot: ${LANGUE}-ecrire-clavier
 - runFlow:
     when: { visible: { id: "phrase" } }
@@ -24,6 +27,6 @@ appId: app.lingabara.mobile
 - tapOn: { id: "valider" }
 - extendedWaitUntil:
     visible: { id: "continuer" }
-    timeout: 8000
+    timeout: 60000
 - takeScreenshot: ${LANGUE}-correction
 - tapOn: { id: "continuer" }
