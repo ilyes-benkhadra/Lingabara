@@ -53,6 +53,7 @@ Repeat while id: score is not visible (up to 14 times)...
   Run repondre.yaml when id: valider is visible... COMPLETED
       Take screenshot ${LANGUE}-ecrire... COMPLETED
       Tap on id: saisie... COMPLETED
+      Take screenshot ${LANGUE}-ecrire-touche... COMPLETED
       Input text a... COMPLETED
       Take screenshot ${LANGUE}-ecrire-clavier... COMPLETED
 Repeat while id: score is not visible (up to 14 times)... COMPLETED
