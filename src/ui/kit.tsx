@@ -96,7 +96,7 @@ export function Screen({ children, footer, header, bg = C.paper, edges = ['top',
   const inner = [s.inner, wide && { paddingHorizontal: 0 }, center && { flexGrow: 1, justifyContent: 'center' as const }];
   return (
     <SafeAreaView edges={edges} style={{ flex: 1, backgroundColor: bg }}>
-      <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+      <KeyboardAvoidingView style={{ flex: 1 }} behavior="padding">
         {header && <View style={s.header}>{header}</View>}
         {scroll
           ? <ScrollView style={{ flex: 1 }} contentContainerStyle={inner} keyboardShouldPersistTaps="handled">{children}</ScrollView>

@@ -123,7 +123,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
   const gapText = q.gap ? `${q.gap[0]}*${lang === 'ar' ? 'ـــــــ' : '____'}*${q.gap[1]}` : null;
 
   return (
-    <KeyboardAvoidingView style={{ flex: 1 }} behavior={Platform.OS === 'ios' ? 'padding' : undefined}>
+    <KeyboardAvoidingView style={{ flex: 1 }} behavior="padding">
       <ScrollView style={{ flex: 1 }} contentContainerStyle={s.body} keyboardShouldPersistTaps="handled">
         <T look="h2" accessibilityRole="header">{ask(q, L)}</T>
 

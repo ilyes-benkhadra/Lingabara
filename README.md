@@ -6,7 +6,7 @@ Une leçon : dix mots, un point de grammaire, dix exercices à réussir à 90 %,
 
 ## Essayer sur ton téléphone
 
-**Android** : ouvre la [dernière version](../../releases) sur le téléphone, télécharge `Lingabara.apk`, puis accepte l'installation.
+**Android** : sur le téléphone, télécharge [Lingabara.apk](../../releases/latest/download/Lingabara.apk), ouvre le fichier, puis accepte l'installation.
 
 **iPhone** (et Android) depuis un PC Windows, avec l'app gratuite Expo Go :
 
@@ -53,6 +53,6 @@ Un pseudo et un mot de passe, sans nom ni e-mail. Avant 15 ans, l'accord d'un pa
 ## Origine des éléments
 
 - Mascotte, icône et sons : créés pour l'app (`src/ui/Moka.tsx`, `tools/sons.py`).
-- Voix : [Kokoro 82M](https://huggingface.co/hexgrad/Kokoro-82M) (fr, es, it, en) et [Piper](https://github.com/rhasspy/piper) (de : thorsten, ar : kareem), générées une fois pour toutes. Avant une sortie sur les stores, vérifier la licence de la voix arabe.
+- Voix : [Kokoro 82M](https://huggingface.co/hexgrad/Kokoro-82M) (fr, es, it, en), [Nabra 82M](https://huggingface.co/oddadmix/Nabra-82M-v0.1) (ar) et [Piper thorsten](https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/thorsten/high) (de), générées une fois pour toutes par `tools/voix.py`.
 - Révision espacée : [FSRS](https://github.com/open-spaced-repetition/ts-fsrs).
 - Polices : Gabarito, Atkinson Hyperlegible Next, Noto Naskh Arabic (licence OFL).

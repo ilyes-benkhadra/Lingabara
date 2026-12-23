@@ -76,6 +76,13 @@ jobs:
           ls -la ../sortie
       - uses: actions/upload-artifact@v4
         with: { name: Lingabara-android, path: sortie/Lingabara.apk }
+      - name: Publier l'APK
+        if: hashFiles('assets/audio/a1/**') != ''
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          version=$(node -p "require('./app.json').expo.version")
+          gh release create "v$version-${{ github.run_number }}" sortie/Lingabara.apk --target "$GITHUB_SHA" \
+            --title "Lingabara $version (essai ${{ github.run_number }})" --notes "Ouvre cette page sur ton téléphone Android et télécharge Lingabara.apk."
 
   iphone:
     if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[app]') || contains(github.event.head_commit.message, '[iphone]')
