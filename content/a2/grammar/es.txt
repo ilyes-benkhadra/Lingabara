@@ -223,7 +223,7 @@ Q ¿Los huevos? ___ en un bol. [poner] = Les œufs ? Mets-les dans un bol. > Pon
 Q ¿El pescado? ___ bien. [lavar] = Le poisson ? Lave-le bien. > Lávalo / Lávala / Lo lavar
 Q ___ la olla, por favor. [dar, à moi] = Donne-moi la marmite, s'il te plaît. > Dame / Me da / Dale
 Q ¿Las verduras? ___ ahora. [comprar] = Les légumes ? Achète-les maintenant. > Cómpralas / Cómpralos / Las comprar
-Q ___ la receta, está en la mesa. [leer] = Lis-la, la recette, elle est sur la table. > Léela / Léelo / La lee
+Q ¿La receta? ___, está en la mesa. [leer] = La recette ? Lis-la, elle est sur la table. > Léela / Léelo / La lee
 Q Karim tiene hambre: ___ un plato de sopa. [dar, à lui] = Karim a faim : donne-lui une assiette de soupe. > dale / dalo / dame
 Q ¿El vaso? ___ en la mesa. [dejar] = Le verre ? Laisse-le sur la table. > Déjalo / Déjala / Lo deja
 ## On coupe, on ajoute : se corta, se añaden
@@ -273,14 +273,14 @@ T| un cuarto de kilo | un quart de kilo
 **Medio** et **media** s'accordent et ne prennent jamais d'article devant eux : « media cebolla ».
 ! « Une demi-heure » : « **media** hora », sans « una ».
 E Añade *medio* litro de leche. = Ajoute un demi-litre de lait.
-E Cuesta *el doble de* lo normal. = Ça coûte le double de la normale.
+E Cuesta *el doble de* lo normal. = Ça coûte le double du prix normal.
 E Necesito *un par de* huevos. = Il me faut deux œufs.
 Q Espera ___ hora. [½] = Attends une demi-heure. > media / medio / una media
 Q Quiero ___ kilo de arroz. [½] = Je veux un demi-kilo de riz. > medio / media / la mitad
 Q Un kilo y ___ de patatas. [½] = Un kilo et demi de pommes de terre. > medio / media / mitad
 Q Usa solo la ___ del azúcar. [½] = N'utilise que la moitié du sucre. > mitad / media / medio
 Q Hoy cocinamos el ___ de pasta: somos ocho. [2 x] = Aujourd'hui, nous cuisinons le double de pâtes : nous sommes huit. > doble / par / mitad
-Q Compra un ___ de tomates. = Achète une paire de tomates. > par / doble / medio
+Q Compra un ___ de tomates. [deux] = Achète deux tomates. > par / doble / medio
 Q Añade ___ cebolla. [½] = Ajoute un demi-oignon. > media / medio / la media
 Q Un ___ de litro de aceite. [¼] = Un quart de litre d'huile. > cuarto / cuatro / medio
 ## Parler à plusieurs : vosotros
@@ -377,7 +377,7 @@ Q ¿Alguna vez ___ en México? [estar, tú] = As-tu déjà été au Mexique ? > 
 Q En 2019 mis padres ___ a Japón. [viajar] = En 2019, mes parents ont voyagé au Japon. > viajaron / han viajado / viajaban
 Q Todavía no ___ el billete. [comprar, yo] = Je n'ai pas encore acheté le billet. > he comprado~compré / compraba / compro
 Q La semana pasada ___ un accidente en la carretera. [haber] = La semaine dernière, il y a eu un accident sur la route. > hubo / ha habido / hay
-Q Nunca ___ comida japonesa. [probar, nosotros] = Nous n'avons jamais goûté la cuisine japonaise. > hemos probado / probábamos / probamos a
+Q Nunca ___ comida japonesa. [probar, nosotros] = Nous n'avons jamais goûté la cuisine japonaise. > hemos probado~probamos / probábamos / probando
 Q El lunes pasado ___ el castillo. [visitar, ellos] = Lundi dernier, ils ont visité le château. > visitaron / han visitado / visitaban
 Q ¿A qué hora ___ el tren ayer? [salir] = À quelle heure le train est-il parti hier ? > salió / ha salido / salía
 ## Venir de, refaire : acabar de, volver a
@@ -535,7 +535,7 @@ Avec l'article, on compare : « Mi abrigo es negro, **el tuyo** es gris ».
 E Este bolso es *mío*. = Ce sac est à moi.
 E Mi camisa es blanca, *la tuya* es azul. = Ma chemise est blanche, la tienne est bleue.
 E Voy de compras con una amiga *mía*. = Je vais faire les courses avec une amie à moi.
-Q ¿Es ___ este abrigo, señora? [suyo] = Ce manteau est à vous, madame ? > suyo / suya / tuyo
+Q ¿Es ___ este abrigo, señora? [usted] = Ce manteau est à vous, madame ? > suyo / suya / tuyo
 Q Las llaves son ___. [mío] = Les clés sont à moi. > mías / míos / mis
 Q Mi casa es pequeña, la ___ es grande. [tú] = Ma maison est petite, la tienne est grande. > tuya / tuyo / tu
 Q Es un compañero ___. [nosotros] = C'est un collègue à nous. > nuestro / nuestra / nuestros
@@ -558,7 +558,7 @@ Q Gasto ___ dinero. [trop] = Je dépense trop d'argent. > demasiado / demasiada 
 Q Tienes ___ camisas. [trop] = Tu as trop de chemises. > demasiadas / demasiado / demasiados
 Q Estos zapatos son ___ caros. [trop] = Ces chaussures sont trop chères. > demasiado / demasiados / demasiadas
 Q Hay ___ clientes hoy. [peu] = Il y a peu de clients aujourd'hui. > pocos / poco / pocas
-Q ¿Tenemos ___ sillas? [assez] = Avons-nous assez de chaises ? > bastantes / bastante / bastantas
+Q ¿Tenemos ___ sillas? [assez] = Avons-nous assez de chaises ? > bastantes~suficientes / bastante / bastantas
 Q Mi hermano trabaja ___. [peu] = Mon frère travaille peu. > poco / pocos / pocas
 Q Tengo ___ tiempo para ir al banco. [peu] = J'ai peu de temps pour aller à la banque. > poco / poca / un poco
 Q En la calle hay ___ ruido. [trop] = Dans la rue, il y a trop de bruit. > demasiado / demasiada / demasiados
@@ -1239,7 +1239,7 @@ Q Lina tiene una ___ en la montaña. [casa + ita] = Lina a une petite maison à 
 Q Espera un ___, por favor. [momento + ito] = Attends un petit moment, s'il te plaît. > momentito / momentecito / momentita
 Q Mi ___ cumple tres años. [hermano + ito] = Mon petit frère a trois ans. > hermanito / hermancito / hermanita
 Q Dame un ___ de agua. [poco + ito] = Donne-moi un tout petit peu d'eau. > poquito / pocito / poquita
-Q ¡Qué ___ tan bonita! [flor + ita] = Quelle jolie petite fleur ! > florecita / florita / florcito
+Q ¡Qué ___ tan bonita! [flor + ita] = Quelle jolie petite fleur ! > florecita~florcita / florita / florcito
 Q Los ___ duermen con su madre. [gato + ito] = Les chatons dorment avec leur mère. > gatitos / gatecitos / gatitas
 Q Mi ___ me cuenta historias. [abuela + ita] = Ma petite mamie me raconte des histoires. > abuelita / abuelecita / abuelito
 ## Raconter une histoire : imparfait et passé simple ensemble

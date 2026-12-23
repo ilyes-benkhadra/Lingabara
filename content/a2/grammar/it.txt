@@ -182,7 +182,7 @@ Q Ho visto ___ appartamento interessante. [quelques] = J'ai vu quelques appartem
 Q ___ stanze sono già arredate. = Quelques pièces sont déjà meublées. > Alcune / Qualche / Alcuni
 Q Non ho ricevuto ___ risposta. [nessuno] = Je n'ai reçu aucune réponse. > nessuna / nessun / qualche
 Q Non c'è ___ problema con il contratto. [nessuno] = Il n'y a aucun problème avec le contrat. > nessun / nessuno / nessuna
-Q C'è ___ in casa? [quelqu'un] = Y a-t-il quelqu'un à la maison ? > qualcuno / qualche / alcuni
+Q C'è ___ in casa? [quelqu'un] = Y a-t-il quelqu'un à la maison ? > qualcuno~nessuno / qualche / alcuni
 Q Ho bisogno di ___ giorno per decidere. = J'ai besoin de quelques jours pour décider. > qualche / alcuni / nessun
 Q Non è venuto ___ a vedere la casa. = Personne n'est venu voir la maison. > nessuno / qualcuno / nessun
 Q Ci sono ___ mobili in cantina. = Il y a quelques meubles à la cave. > alcuni~dei / qualche / alcune
@@ -203,7 +203,7 @@ Q ___ la porta, per favore. [aprire] = Ouvre la porte, s'il te plaît. > Apri / 
 Q ___ la verità! [dire] = Dis la vérité ! > Di'~Dì / Dici / Dice
 Q ___ la carne in piccoli pezzi. [tagliare] = Coupe la viande en petits morceaux. > Taglia / Tagli / Tagliare
 Q ___ pazienza, è quasi pronto. [avere] = Sois patient, c'est presque prêt. > Abbi / Hai / Ha
-Q ___ a comprare il latte! [andare] = Va acheter le lait ! > Va'~Vai / Va a / Andare
+Q ___ a comprare il latte! [andare] = Va acheter le lait ! > Va'~Vai / Vanno / Andare
 Q ___ la pasta, è deliziosa. [assaggiare] = Goûte les pâtes, elles sont délicieuses. > Assaggia / Assaggi / Assaggiare
 Q ___ tutto quello che c'è nel piatto. [finire] = Finis tout ce qu'il y a dans l'assiette. > Finisci / Fini / Finisce
 ## Impératif + pronom : tagliala, dimmi
@@ -632,14 +632,14 @@ T| a causa di | à cause de
 E *Siccome* pioveva, ho preso l'autobus. = Comme il pleuvait, j'ai pris le bus.
 E Non ho l'auto, *quindi* prendo il treno. = Je n'ai pas de voiture, donc je prends le train.
 E *Grazie a* te ho trovato lavoro. = Grâce à toi, j'ai trouvé du travail.
-Q ___ non avevo esperienza, ho fatto un tirocinio. [comme] = Comme je n'avais pas d'expérience, j'ai fait un stage. > Siccome~Poiché / Quindi / Grazie
+Q ___ non avevo esperienza, ho fatto un tirocinio. [comme] = Comme je n'avais pas d'expérience, j'ai fait un stage. > Siccome~Poiché~Dato che~Visto che / Quindi / Grazie
 Q Sono arrivata tardi a ___ del traffico. = Je suis arrivée en retard à cause de la circulation. > causa / perché / grazie
 Q ___ al professore ho capito tutto. = Grâce au professeur, j'ai tout compris. > Grazie / Causa / Perché
-Q Lo stipendio era basso, ___ ho cambiato lavoro. [donc] = Le salaire était bas, donc j'ai changé de travail. > quindi~perciò~così / siccome / perché
+Q Lo stipendio era basso, ___ ho cambiato lavoro. [donc] = Le salaire était bas, donc j'ai changé de travail. > quindi~perciò~così~dunque / siccome / perché
 Q Non vengo ___ devo studiare. [parce que] = Je ne viens pas parce que je dois étudier. > perché / quindi / perciò
 Q A causa ___ sciopero la fabbrica è chiusa. = À cause de la grève, l'usine est fermée. > dello / allo / lo
 Q Grazie ___ tua lettera mi hanno assunto. = Grâce à ta lettre, ils m'ont embauché. > alla / della / la
-Q Ho perso il treno, ___ sono in ritardo. [donc] = J'ai raté le train, donc je suis en retard. > quindi~perciò~così / siccome / perché
+Q Ho perso il treno, ___ sono in ritardo. [donc] = J'ai raté le train, donc je suis en retard. > quindi~perciò~così~dunque / siccome / perché
 ## Dovere, potere, volere au passé
 Au passato prossimo, ces verbes prennent en général l'auxiliaire du verbe qui suit : **avere** ou **essere**.
 T| ho dovuto studiare | j'ai dû étudier
@@ -690,7 +690,7 @@ E *Che bella* sorpresa! = Quelle belle surprise !
 E *Come* sono cresciuti i bambini! = Comme les enfants ont grandi !
 E *Quanti* regali hai ricevuto! = Que de cadeaux tu as reçus !
 Q ___ peccato, non può venire! [quel] = Quel dommage, il ne peut pas venir ! > Che / Come / Quale
-Q ___ è piccolo il mondo! [comme] = Comme le monde est petit ! > Com' / Che / Quale
+Q ___ è piccolo il mondo! [comme] = Comme le monde est petit ! > Com'~Quant' / Che / Quale
 Q Che ___ coppia! [bello] = Quel beau couple ! > bella / bello / bel
 Q Che ___ occhi ha tuo figlio! [bello] = Quels beaux yeux a ton fils ! > begli / belli / bella
 Q ___ gente al matrimonio! [que de] = Que de monde au mariage ! > Quanta / Quanto / Quante
@@ -1450,7 +1450,7 @@ T| di niente, prego | de rien
 E *Grazie per* la tua lettera. = Merci pour ta lettre.
 E *La ringrazio* per l'informazione. = Je vous remercie pour l'information.
 E Grazie *per avermi* risposto subito. = Merci de m'avoir répondu tout de suite.
-Q Grazie ___ tuo aiuto. [per + il] = Merci pour ton aide. > per il / per lo / per i
+Q Grazie ___ tuo aiuto. [pour] = Merci pour ton aide. > per il~del / per lo / per i
 Q Signora, ___ ringrazio per tutto. [Lei] = Madame, je vous remercie pour tout. > La / Le / Ti
 Q Grazie per ___ chiamato. [avere + mi] = Merci de m'avoir appelé. > avermi / averti / mi avere
 Q Vorrei ___ i miei colleghi. [ringraziare] = Je voudrais remercier mes collègues. > ringraziare / ringrazio / ringraziare a

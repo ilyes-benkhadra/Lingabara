@@ -91,7 +91,7 @@ Tiene que *firmar* aquí, por favor. | Vous devez *signer* ici, s'il vous plaît
 la fianza | la caution
 La *fianza* es de dos meses de alquiler. | La *caution* est de deux mois de loyer.
 disponible | disponible
-El piso está *disponible* desde el uno de marzo. | L'appartement est *disponible* à partir du premier mars.
+El piso está *disponible* a partir del uno de marzo. | L'appartement est *disponible* à partir du premier mars.
 la mudanza | le déménagement
 Mis amigos me ayudan con la *mudanza*. | Mes amis m'aident pour le *déménagement*.
 la caja de cartón | le carton
