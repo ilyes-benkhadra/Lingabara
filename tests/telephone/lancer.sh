@@ -24,13 +24,13 @@ etat=0
 for langue in es ar; do
   (cd "captures/$quoi" && maestro test -e LANGUE=$langue "$racine/tests/telephone/lecon.yaml") 2>&1 | tee "captures/$quoi/maestro-$langue.txt"
   [ "${PIPESTATUS[0]}" = 0 ] || etat=1
+  # Maestro range ses captures dans son propre dossier.
+  find "$HOME/.maestro/tests" -name '*.png' -exec cp {} "captures/$quoi/" \;
 done
-# Maestro range ses captures dans son propre dossier, une série par langue.
-find "$HOME/.maestro/tests" -name '*.png' -exec cp {} "captures/$quoi/" \;
 if [ "$quoi" = android ]; then
   adb logcat -d | grep -E 'ReactNativeJS|AndroidRuntime|FATAL' > "captures/$quoi/journal.txt"
 else
-  grep -iE 'voix|error|fatal|exception' "captures/$quoi/journal-brut.txt" | head -300 > "captures/$quoi/journal.txt"; rm -f "captures/$quoi/journal-brut.txt"
+  grep -E 'react.log|Fatal|SIGABRT' "captures/$quoi/journal-brut.txt" | head -300 > "captures/$quoi/journal.txt"; rm -f "captures/$quoi/journal-brut.txt"
 fi
 grep -c 'voix entendue' "captures/$quoi/journal.txt"
 exit $etat
