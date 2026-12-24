@@ -1,5 +1,5 @@
 import { Redirect, useLocalSearchParams, useRouter } from 'expo-router';
-import { useEffect, useState } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { Platform, Pressable, StyleSheet, View } from 'react-native';
 import { play } from '../../audio/sounds';
 import { speak, stopVoice } from '../../audio/voice';
@@ -127,7 +127,7 @@ export default function Deck() {
         </View>
       ) : <Btn testID="retourner" sound={false} label={L('Retourner la carte', 'Flip the card')} onPress={flip} />}
     >
-      <Pressable accessibilityRole="button" accessibilityLabel={flipped ? undefined : L('Retourner la carte', 'Flip the card')} onPress={flip} disabled={flipped} style={s.card}>
+      <Card onFlip={flipped ? undefined : flip} label={L('Retourner la carte', 'Flip the card')}>
         {front ? target : meaning}
         {(front || flipped) && (
           <View style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-end' }}>
@@ -149,10 +149,16 @@ export default function Deck() {
             </View>
           </>
         )}
-      </Pressable>
+      </Card>
       <Link center label={reverse ? L('Voir le mot étranger en premier', 'Show the foreign word first') : L('Voir le sens en premier', 'Show the meaning first')} onPress={() => { setReverse(!reverse); setFlipped(false); }} />
     </Screen>
   );
+}
+
+/** La carte se retourne au toucher. Une fois retournée, ce n'est plus un bouton : un bouton inactif rendait muets ceux du dos. */
+function Card({ onFlip, label, children }: { onFlip?: () => void; label: string; children: ReactNode }) {
+  if (!onFlip) return <View style={s.card}>{children}</View>;
+  return <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={onFlip} style={s.card}>{children}</Pressable>;
 }
 
 /** Quand la carte reviendra si on la sait. */

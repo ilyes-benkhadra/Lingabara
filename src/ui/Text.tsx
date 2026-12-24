@@ -2,15 +2,18 @@ import { Children } from 'react';
 import { StyleSheet, Text, type StyleProp, type TextProps, type TextStyle } from 'react-native';
 import type { Lang } from '../content/types';
 import { joined, pieces, runs, tied } from './morceaux';
-import { C, F } from './theme';
+import { ARABIC_SIZE, C, F } from './theme';
 
 type Look = 'hero' | 'title' | 'h2' | 'lead' | 'body' | 'small' | 'button' | 'label';
+
+/** Le plus fort agrandissement suivi, quand la personne agrandit les textes dans les réglages du téléphone. */
+export const LARGEST = 1.6;
 
 /** Texte de l'interface. Suit la taille de police réglée dans le téléphone, avec une limite pour les gros titres. */
 export function T({ look = 'body', color, center, style, children, ...p }: TextProps & { look?: Look; color?: string; center?: boolean }) {
   return (
     <Text
-      maxFontSizeMultiplier={look === 'hero' || look === 'title' ? 1.3 : 1.6}
+      maxFontSizeMultiplier={look === 'hero' || look === 'title' ? 1.3 : LARGEST}
       {...p}
       style={[looks[look], color ? { color } : null, center ? { textAlign: 'center' } : null, style]}
     >
@@ -47,7 +50,7 @@ export function Rich({ children, look = 'body', color, center, style, mark }: {
     <T look={look} color={color} center={center} style={[style, ar && { lineHeight: Math.round(size * 1.85), ...airy(size * 0.6) }]}>
       {ar ? LRM : ''}
       {parts.map((r, k) => (
-        <Text key={k} style={r.ar && { fontFamily: F.ar, fontSize: size * 1.38 }}>
+        <Text key={k} style={r.ar && { fontFamily: F.ar, fontSize: size * ARABIC_SIZE }}>
           {r.ar ? ISOLATE[0] : ''}
           {r.pieces.map((p, i) => (p.look === 'plain' ? p.text
             : <Text key={i} style={[{ fontFamily: r.ar ? F.arBold : F.bodyBold }, p.look === 'mark' && mark]}>{p.text}</Text>))}
