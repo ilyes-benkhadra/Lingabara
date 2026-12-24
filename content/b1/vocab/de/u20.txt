@@ -1,36 +1,36 @@
 # Parler des écrans et des réseaux | Talk about screens and social media
 ## Toujours connectés | Always connected
 das Smartphone[die Smartphones] | le smartphone
-Mein *Smartphone* weckt mich, führt mich und nervt mich. | Mon *smartphone* me réveille, me guide et m'énerve.
+Mein *Smartphone~Handy* weckt mich, führt mich und nervt mich. | Mon *smartphone* me réveille, me guide et m'énerve.
 die App[die Apps] | l'application
 Diese *App* zählt meine Schritte, auch wenn ich nur koche. | Cette *application* compte mes pas, même quand je ne fais que cuisiner.
 herunterladen[lädt herunter, hat heruntergeladen] | télécharger
-Kann man die Karte *herunterladen* und offline benutzen? | Peut-on *télécharger* la carte et l'utiliser hors ligne ?
+Kann man die Karte *herunterladen~downloaden* und offline benutzen? | Peut-on *télécharger* la carte et l'utiliser hors ligne ?
 die Benachrichtigung[die Benachrichtigungen] | la notification
-Nach neun Uhr schalte ich alle *Benachrichtigungen* aus. | Après neuf heures, je désactive toutes les *notifications*.
+Nach neun Uhr schalte ich alle *Benachrichtigungen~Mitteilungen* aus. | Après neuf heures, je désactive toutes les *notifications*.
 online | en ligne
 Meine Kinder sind sogar beim Essen *online*. | Mes enfants sont *en ligne* même pendant les repas.
 süchtig (nach) | accro (à)
 Ich glaube, du bist *süchtig* nach deinem Handy. | Je crois que tu es *accro* à ton portable.
 tippen | taper (au clavier)
-Mein Neffe *tippt* schneller, als ich spreche. | Mon neveu *tape* plus vite que je ne parle.
+Mein Neffe *tippt~schreibt* schneller, als ich spreche. | Mon neveu *tape* plus vite que je ne parle.
 der Kopfhörer[die Kopfhörer] | le casque audio, les écouteurs
-Mit *Kopfhörern* hört man den Verkehr nicht. | Avec des *écouteurs*, on n'entend pas la circulation.
+Mit *Kopfhörern~Ohrhörern* hört man den Verkehr nicht. | Avec des *écouteurs*, on n'entend pas la circulation.
 das Tablet[die Tablets] | la tablette (numérique)
 Mein Opa liest die Zeitung nur noch auf dem *Tablet*. | Mon papi ne lit plus le journal que sur sa *tablette*.
 ununterbrochen | sans interruption
-Das Telefon klingelt heute *ununterbrochen*. | Aujourd'hui, le téléphone sonne *sans interruption*.
+Das Telefon klingelt heute *ununterbrochen~ständig~pausenlos~ohne Pause~die ganze Zeit~dauernd*. | Aujourd'hui, le téléphone sonne *sans interruption*.
 ## Publier et partager | Posting and sharing
 posten | publier (un message en ligne)
-Sie *postet* jeden Tag ein Foto von ihrem Frühstück. | Elle *publie* tous les jours une photo de son petit-déjeuner.
+Sie *postet~veröffentlicht* jeden Tag ein Foto von ihrem Frühstück. | Elle *publie* tous les jours une photo de son petit-déjeuner.
 das Profil[die Profile] | le profil
 Auf seinem *Profil* sieht man nur Katzen und Sonnenuntergänge. | Sur son *profil*, on ne voit que des chats et des couchers de soleil.
 hochladen[lädt hoch, hat hochgeladen] | mettre en ligne, téléverser
-Kannst du die Fotos vom Ausflug heute noch *hochladen*? | Peux-tu *mettre en ligne* les photos de l'excursion aujourd'hui encore ?
+Kannst du die Fotos vom Ausflug heute noch *hochladen~online stellen~ins Netz stellen~posten*? | Peux-tu *mettre en ligne* les photos de l'excursion aujourd'hui encore ?
 das Video[die Videos] | la vidéo
 Das lustige *Video* wurde millionenfach angeklickt. | Cette *vidéo* drôle a été vue des millions de fois.
 der Abonnent[die Abonnenten] | l'abonné
-Mit fünfzehn hatte er schon hunderttausend *Abonnenten*. | À quinze ans, il avait déjà cent mille *abonnés*.
+Mit fünfzehn hatte er schon hunderttausend *Abonnenten~Follower*. | À quinze ans, il avait déjà cent mille *abonnés*.
 der Inhalt[die Inhalte] | le contenu
 Wer entscheidet eigentlich, welche *Inhalte* ich sehe? | Au fait, qui décide quels *contenus* je vois ?
 der Hass | la haine
@@ -49,11 +49,11 @@ In Deutschland nimmt man den *Datenschutz* sehr ernst. | En Allemagne, on prend 
 die Daten | les données
 Niemand weiß, was mit unseren *Daten* passiert. | Personne ne sait ce que deviennent nos *données*.
 persönlich | personnel
-Geben Sie im Netz keine *persönlichen* Informationen weiter. | Ne communiquez pas d'informations *personnelles* sur Internet.
+Geben Sie im Netz keine *persönlichen~privaten* Informationen weiter. | Ne communiquez pas d'informations *personnelles* sur Internet.
 sich einloggen~sich anmelden[hat sich eingeloggt] | se connecter (à un compte)
 Ich kann mich seit heute Morgen nicht mehr *einloggen~anmelden*. | Je n'arrive plus à *me connecter* depuis ce matin.
 der Zugang[die Zugänge] | l'accès
-Nur zwei Personen haben *Zugang* zu diesem Raum. | Seules deux personnes ont *accès* à cette pièce.
+Nur zwei Personen haben *Zugang~Zutritt* zu diesem Raum. | Seules deux personnes ont *accès* à cette pièce.
 der Hacker[die Hacker] | le pirate informatique
 Ein *Hacker* hat unsere ganze Website lahmgelegt. | Un *pirate informatique* a paralysé tout notre site.
 verschlüsselt | chiffré, crypté
@@ -66,17 +66,17 @@ Der Chef darf uns nicht heimlich *überwachen*. | Le chef n'a pas le droit de no
 der Betrüger[die Betrüger] | l'escroc
 Der *Betrüger* gab sich als Polizist aus. | L'*escroc* se faisait passer pour un policier.
 betrügen[hat betrogen] | escroquer, tromper
-Man hat meine Oma um viertausend Euro *betrogen*. | On a *escroqué* quatre mille euros à ma mamie.
+Man hat meine Oma um viertausend Euro *betrogen~gebracht*. | On a *escroqué* quatre mille euros à ma mamie.
 sich ausgeben als[gibt sich aus] | se faire passer pour
 Am Telefon kann sich jeder als Bankmitarbeiter *ausgeben*. | Au téléphone, n'importe qui peut *se faire passer pour* un employé de banque.
 die Falle[die Fallen] | le piège
 Fast wäre ich in die *Falle* getappt. | J'ai failli tomber dans le *piège*.
 hereinfallen auf[ist hereingefallen] | se faire avoir par
-Auf diesen alten Trick sind schon viele *hereingefallen*. | Beaucoup se sont déjà *fait avoir* par cette vieille ruse.
+Auf diesen alten Trick sind schon viele *hereingefallen~reingefallen*. | Beaucoup se sont déjà *fait avoir* par cette vieille ruse.
 der Trick[die Tricks] | la ruse, l'astuce
 Kennst du schon den *Trick* mit der falschen Rechnung? | Connais-tu déjà la *ruse* de la fausse facture ?
 stehlen[stiehlt, hat gestohlen] | voler
-Im Zug hat man mir das Portemonnaie *gestohlen*. | On m'a *volé* mon portefeuille dans le train.
+Im Zug hat man mir das Portemonnaie *gestohlen~geklaut*. | On m'a *volé* mon portefeuille dans le train.
 verdächtig | suspect
 Diese E-Mail kommt mir sehr *verdächtig* vor. | Ce courriel me paraît très *suspect*.
 die Anzeige (Polizei)[die Anzeigen] | la plainte (police)
@@ -85,7 +85,7 @@ das Virus~der Virus[die Viren] | le virus
 Ein *Virus* hat alle meine Dateien gelöscht. | Un *virus* a supprimé tous mes fichiers.
 ## Se déconnecter | Switching off
 abschalten | décrocher, se détendre
-Im Urlaub kann ich endlich richtig *abschalten*. | En vacances, je peux enfin vraiment *décrocher*.
+Im Urlaub kann ich endlich richtig *abschalten~entspannen*. | En vacances, je peux enfin vraiment *décrocher*.
 offline | hors ligne
 Einen Tag pro Woche bleibt die ganze Familie *offline*. | Un jour par semaine, toute la famille reste *hors ligne*.
 die Langeweile | l'ennui
@@ -93,7 +93,7 @@ Aus *Langeweile* entstehen oft die besten Ideen. | C'est souvent de l'*ennui* qu
 sich langweilen | s'ennuyer
 Ohne Handy *langweilt* er sich nach fünf Minuten. | Sans portable, il *s'ennuie* au bout de cinq minutes.
 das Brettspiel[die Brettspiele] | le jeu de société
-Am Abend holen wir die *Brettspiele* aus dem Schrank. | Le soir, nous sortons les *jeux de société* du placard.
+Am Abend holen wir die *Brettspiele~Gesellschaftsspiele* aus dem Schrank. | Le soir, nous sortons les *jeux de société* du placard.
 bewusst | conscient, consciemment
 Ich versuche, das Internet *bewusster* zu nutzen. | J'essaie d'utiliser Internet plus *consciemment*.
 die Ruhe | le calme, le repos
@@ -101,6 +101,6 @@ Lass mich bitte fünf Minuten in *Ruhe*. | Laisse-moi *tranquille* cinq minutes,
 erreichbar | joignable
 Am Wochenende bin ich nicht *erreichbar*. | Le week-end, je ne suis pas *joignable*.
 die Auszeit[die Auszeiten] | la pause, la parenthèse
-Nach dem Stress brauche ich dringend eine *Auszeit*. | Après ce stress, j'ai vraiment besoin d'une *pause*.
+Nach dem Stress brauche ich dringend eine *Auszeit~Pause*. | Après ce stress, j'ai vraiment besoin d'une *pause*.
 der Spaziergang[die Spaziergänge] | la promenade
 Ein *Spaziergang* ohne Handy wirkt Wunder. | Une *promenade* sans portable fait des miracles.

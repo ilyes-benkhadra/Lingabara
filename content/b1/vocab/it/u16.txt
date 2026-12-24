@@ -5,24 +5,24 @@ L'indirizzo del *mittente* va in alto a sinistra. | L'adresse de l'*expéditeur*
 l'intestazione | l'en-tête
 Il nome dell'azienda compare nell'*intestazione*. | Le nom de l'entreprise figure dans l'*en-tête*.
 egregio | cher (formule officielle)
-*Egregio* dottor Bianchi, Le scrivo per una richiesta. | *Cher* docteur Bianchi, je vous écris pour une demande.
+*Egregio~Gentile~Caro~Gentilissimo* dottor Bianchi, Le scrivo per una richiesta. | *Cher* docteur Bianchi, je vous écris pour une demande.
 in oggetto | en objet (d'un courrier)
 Scriva il numero della pratica *in oggetto*. | Écrivez le numéro du dossier *en objet*.
 il timbro | le tampon, le cachet
 Senza *timbro* il documento non vale niente. | Sans *tampon*, le document ne vaut rien.
 porgere | présenter, adresser (des salutations)
-Le *porgo* i miei più cordiali saluti. | Je vous *adresse* mes plus cordiales salutations.
+Le *porgo~invio~mando* i miei più cordiali saluti. | Je vous *adresse* mes plus cordiales salutations.
 in calce | au bas (d'un document)
-La firma va messa *in calce* alla lettera. | La signature se met *au bas* de la lettre.
+La firma va messa *in calce~in fondo* alla lettera. | La signature se met *au bas* de la lettre.
 la raccomandata | la lettre recommandée
 Ho mandato la disdetta con una *raccomandata*. | J'ai envoyé la résiliation par *lettre recommandée*.
 la formula di saluto | la formule de politesse
 Scegli una *formula di saluto* adatta al destinatario. | Choisis une *formule de politesse* adaptée au destinataire.
 adatto a | adapté à
-Questo tono non è *adatto a* una lettera ufficiale. | Ce ton n'est pas *adapté à* une lettre officielle.
+Questo tono non è *adatto a~adeguato a~appropriato a* una lettera ufficiale. | Ce ton n'est pas *adapté à* une lettre officielle.
 ## Demander un document | Requesting a document
 il certificato | le certificat, l'acte
-Mi serve un *certificato* di nascita recente. | J'ai besoin d'un *acte* de naissance récent.
+Mi serve un *certificato~atto* di nascita recente. | J'ai besoin d'un *acte* de naissance récent.
 il permesso di soggiorno | le permis de séjour
 Rinnovo il *permesso di soggiorno* ogni due anni. | Je renouvelle mon *permis de séjour* tous les deux ans.
 rinnovare | renouveler
@@ -38,26 +38,26 @@ Senza *codice fiscale* non puoi aprire un conto. | Sans *numéro fiscal*, tu ne 
 la marca da bollo | le timbre fiscal
 Serve una *marca da bollo* da sedici euro. | Il faut un *timbre fiscal* de seize euros.
 ritirare | retirer (un document)
-Può *ritirare* il documento tra una settimana. | Vous pouvez *retirer* le document dans une semaine.
+Può *ritirare~prendere~venire a prendere* il documento tra una settimana. | Vous pouvez *retirer* le document dans une semaine.
 tramite | par l'intermédiaire de, via
-Può fare la domanda *tramite* il nostro sito. | Vous pouvez faire la demande *via* notre site.
+Può fare la domanda *tramite~attraverso~con* il nostro sito. | Vous pouvez faire la demande *via* notre site.
 ## Justifier une demande | Justifying a request
 dovuto a | dû à
-Il ritardo è *dovuto a* problemi tecnici. | Le retard est *dû à* des problèmes techniques.
+Il ritardo è *dovuto a~causato da* problemi tecnici. | Le retard est *dû à* des problèmes techniques.
 per motivi di salute | pour raisons de santé
-Ha lasciato l'incarico *per motivi di salute*. | Il a quitté son poste *pour raisons de santé*.
+Ha lasciato l'incarico *per motivi di salute~per ragioni di salute*. | Il a quitté son poste *pour raisons de santé*.
 la proroga | la prolongation, le délai supplémentaire
 Ho chiesto una *proroga* di due settimane. | J'ai demandé un *délai supplémentaire* de deux semaines.
 il giustificativo | le justificatif
 Allego i *giustificativi* delle spese di viaggio. | Je joins les *justificatifs* des frais de voyage.
 in seguito a | à la suite de
-*In seguito a* un incidente non posso lavorare. | *À la suite d'*un accident, je ne peux pas travailler.
+*In seguito a~A seguito di~Dopo* un incidente non posso lavorare. | *À la suite d'*un accident, je ne peux pas travailler.
 inevitabile | inévitable
 Il ritardo era purtroppo *inevitabile*. | Le retard était malheureusement *inévitable*.
 la circostanza | la circonstance
 Date le *circostanze*, vi chiedo di essere comprensivi. | Vu les *circonstances*, je vous demande d'être compréhensifs.
 comprensivo | compréhensif
-Il mio professore è stato molto *comprensivo*. | Mon professeur a été très *compréhensif*.
+Il mio professore è stato molto *comprensivo~disponibile*. | Mon professeur a été très *compréhensif*.
 il trasferimento | la mutation
 Ha chiesto il *trasferimento* per stare vicino ai genitori. | Elle a demandé sa *mutation* pour être près de ses parents.
 la pratica urgente | le dossier urgent
@@ -74,7 +74,7 @@ Quando verrà comunicata la *decisione* finale? | Quand la *décision* finale se
 il contribuente | le contribuable
 Ogni *contribuente* riceve una lettera a maggio. | Chaque *contribuable* reçoit une lettre en mai.
 la residenza | le domicile, la résidence
-Ho cambiato *residenza* il mese scorso. | J'ai changé de *domicile* le mois dernier.
+Ho cambiato *residenza~domicilio* il mese scorso. | J'ai changé de *domicile* le mois dernier.
 la dichiarazione | la déclaration
 La *dichiarazione* va firmata su ogni pagina. | La *déclaration* doit être signée sur chaque page.
 in conformità con | conformément à
@@ -85,7 +85,7 @@ sollecitare | relancer, réclamer
 Vi scrivo per *sollecitare* una vostra risposta. | Je vous écris pour *réclamer* une réponse de votre part.
 ## Résilier un contrat | Cancelling a contract
 disdire | résilier, annuler
-Vorrei *disdire* l'abbonamento alla palestra. | Je voudrais *résilier* mon abonnement à la salle de sport.
+Vorrei *disdire~annullare~rescindere* l'abbonamento alla palestra. | Je voudrais *résilier* mon abonnement à la salle de sport.
 l'abbonamento | l'abonnement
 L'*abbonamento* si rinnova ogni anno in automatico. | L'*abonnement* se renouvelle chaque année automatiquement.
 la disdetta | la résiliation
@@ -101,6 +101,6 @@ Una volta all'anno qualcuno viene a leggere il *contatore*. | Une fois par an, q
 la decorrenza | la prise d'effet
 La disdetta ha *decorrenza* dal primo marzo. | La résiliation *prend effet* le premier mars.
 interrompersi | s'interrompre
-Il servizio *si interromperà* alla fine del mese. | Le service *s'interrompra* à la fin du mois.
+Il servizio *si interromperà~verrà interrotto~sarà interrotto~cesserà* alla fine del mese. | Le service *s'interrompra* à la fin du mois.
 scritto a mano | écrit à la main
-Una lettera *scritta a mano* va bene lo stesso. | Une lettre *écrite à la main* convient aussi.
+Una lettera *scritta a mano~manoscritta* va bene lo stesso. | Une lettre *écrite à la main* convient aussi.

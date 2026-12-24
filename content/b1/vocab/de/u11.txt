@@ -3,13 +3,13 @@
 der Klimawandel | le changement climatique
 Der *Klimawandel* betrifft längst nicht mehr nur ferne Länder. | Le *changement climatique* ne concerne plus seulement des pays lointains.
 die Erderwärmung | le réchauffement climatique
-Ohne neue Gesetze lässt sich die *Erderwärmung* nicht stoppen. | Sans nouvelles lois, on ne peut pas arrêter le *réchauffement climatique*.
+Ohne neue Gesetze lässt sich die *Erderwärmung~globale Erwärmung* nicht stoppen. | Sans nouvelles lois, on ne peut pas arrêter le *réchauffement climatique*.
 der Gletscher[die Gletscher] | le glacier
 Die *Gletscher* in den Alpen schmelzen immer schneller. | Les *glaciers* des Alpes fondent de plus en plus vite.
 schmelzen[schmilzt, ist geschmolzen] | fondre
-Der Schnee ist über Nacht *geschmolzen*. | La neige a *fondu* pendant la nuit.
+Der Schnee ist über Nacht *geschmolzen~getaut*. | La neige a *fondu* pendant la nuit.
 die Dürre[die Dürren] | la sécheresse
-Wegen der *Dürre* gab es kaum Weizen. | À cause de la *sécheresse*, il n'y a presque pas eu de blé.
+Wegen der *Dürre~Trockenheit* gab es kaum Weizen. | À cause de la *sécheresse*, il n'y a presque pas eu de blé.
 das Hochwasser | la crue
 Beim letzten *Hochwasser* mussten wir das Haus verlassen. | Lors de la dernière *crue*, nous avons dû quitter la maison.
 der Meeresspiegel | le niveau de la mer
@@ -19,54 +19,54 @@ Während der *Hitzewelle* bleiben die Schulen nachmittags geschlossen. | Pendant
 extrem | extrême
 *Extreme* Wetterlagen kommen heute viel öfter vor. | Les situations météo *extrêmes* sont bien plus fréquentes aujourd'hui.
 der Sturm[die Stürme] | la tempête
-Der *Sturm* hat mehrere Bäume auf die Straße geworfen. | La *tempête* a jeté plusieurs arbres sur la route.
+Der *Sturm~Orkan* hat mehrere Bäume auf die Straße geworfen. | La *tempête* a jeté plusieurs arbres sur la route.
 ## Déchets et recyclage | Waste and recycling
 der Abfall[die Abfälle] | le déchet
-Jeder Deutsche produziert viel zu viel *Abfall*. | Chaque Allemand produit beaucoup trop de *déchets*.
+Jeder Deutsche produziert viel zu viel *Abfall~Müll*. | Chaque Allemand produit beaucoup trop de *déchets*.
 der Container[die Container] | le conteneur
 Die *Container* für Altglas stehen hinter dem Supermarkt. | Les *conteneurs* à verre sont derrière le supermarché.
 das Pfand | la consigne (bouteille)
 Für diese Flasche bekommt man fünfundzwanzig Cent *Pfand* zurück. | Pour cette bouteille, on récupère vingt-cinq centimes de *consigne*.
 die Tonne[die Tonnen] | la poubelle (grande), la tonne
-Papier gehört in die blaue *Tonne*. | Le papier va dans la *poubelle* bleue.
+Papier gehört in die blaue *Tonne~Mülltonne*. | Le papier va dans la *poubelle* bleue.
 der Kompost | le compost
 Aus Kaffeesatz und Gemüseresten wird bald guter *Kompost*. | Le marc de café et les restes de légumes deviendront bientôt du bon *compost*.
 wegwerfen[wirft weg, hat weggeworfen] | jeter
-Alte Batterien darf man nicht einfach *wegwerfen*. | On n'a pas le droit de *jeter* simplement les piles usagées.
+Alte Batterien darf man nicht einfach *wegwerfen~wegschmeißen~in den Müll werfen*. | On n'a pas le droit de *jeter* simplement les piles usagées.
 wiederverwenden | réutiliser
-Diese Gläser kann man problemlos *wiederverwenden*. | On peut *réutiliser* ces bocaux sans problème.
+Diese Gläser kann man problemlos *wiederverwenden~wieder verwenden~noch einmal verwenden*. | On peut *réutiliser* ces bocaux sans problème.
 die Tüte[die Tüten] | le sachet, le sac en plastique
-Brauchen Sie eine *Tüte*? | Avez-vous besoin d'un *sac* ?
+Brauchen Sie eine *Tüte~Tasche*? | Avez-vous besoin d'un *sac* ?
 umweltfreundlich | écologique
-Diese Verpackung ist leider nicht sehr *umweltfreundlich*. | Cet emballage n'est malheureusement pas très *écologique*.
+Diese Verpackung ist leider nicht sehr *umweltfreundlich~ökologisch~umweltschonend*. | Cet emballage n'est malheureusement pas très *écologique*.
 giftig | toxique
-Manche Farben enthalten *giftige* Stoffe. | Certaines peintures contiennent des substances *toxiques*.
+Manche Farben enthalten *giftige~toxische* Stoffe. | Certaines peintures contiennent des substances *toxiques*.
 ## Les énergies | Sources of energy
 die Kohle | le charbon
 In dieser Region lebten früher alle von der *Kohle*. | Autrefois, tout le monde vivait du *charbon* dans cette région.
 das Erdöl | le pétrole
-Aus *Erdöl* macht man Benzin, aber auch Plastik. | Avec le *pétrole*, on fait de l'essence, mais aussi du plastique.
+Aus *Erdöl~Öl* macht man Benzin, aber auch Plastik. | Avec le *pétrole*, on fait de l'essence, mais aussi du plastique.
 die Windkraft | l'énergie éolienne
-Im Norden wird viel Strom aus *Windkraft* gewonnen. | Dans le nord, on produit beaucoup d'électricité grâce à l'*énergie éolienne*.
+Im Norden wird viel Strom aus *Windkraft~Windenergie* gewonnen. | Dans le nord, on produit beaucoup d'électricité grâce à l'*énergie éolienne*.
 das Kernkraftwerk~das Atomkraftwerk[die Kernkraftwerke] | la centrale nucléaire
 Das letzte deutsche *Kernkraftwerk~Atomkraftwerk* wurde 2023 abgeschaltet. | La dernière *centrale nucléaire* allemande a été arrêtée en 2023.
 erneuerbar | renouvelable
 Mehr als die Hälfte des Stroms ist schon *erneuerbar*. | Plus de la moitié de l'électricité est déjà *renouvelable*.
 verbrauchen | consommer
-Alte Kühlschränke *verbrauchen* viel zu viel Strom. | Les vieux réfrigérateurs *consomment* beaucoup trop d'électricité.
+Alte Kühlschränke *verbrauchen~brauchen* viel zu viel Strom. | Les vieux réfrigérateurs *consomment* beaucoup trop d'électricité.
 der Verbrauch | la consommation
 Unser *Verbrauch* ist um ein Drittel gesunken. | Notre *consommation* a baissé d'un tiers.
 erzeugen | produire (de l'énergie)
-Die Anlage auf dem Dach *erzeugt* genug Strom für zwei Familien. | L'installation sur le toit *produit* assez d'électricité pour deux familles.
+Die Anlage auf dem Dach *erzeugt~produziert~liefert* genug Strom für zwei Familien. | L'installation sur le toit *produit* assez d'électricité pour deux familles.
 das Gas[die Gase] | le gaz
 Wir heizen noch mit *Gas*, aber nicht mehr lange. | Nous nous chauffons encore au *gaz*, mais plus pour longtemps.
 heizen | chauffer
 Im Schlafzimmer *heizen* wir nie. | Nous ne *chauffons* jamais dans la chambre.
 ## Des espèces en danger | Endangered species
 die Art[die Arten] | l'espèce, la sorte
-Jeden Tag verschwinden Dutzende von *Arten* für immer. | Chaque jour, des dizaines d'*espèces* disparaissent à jamais.
+Jeden Tag verschwinden Dutzende von *Arten~Tierarten* für immer. | Chaque jour, des dizaines d'*espèces* disparaissent à jamais.
 bedroht | menacé
-Der Eisbär ist vom Klimawandel besonders *bedroht*. | L'ours polaire est particulièrement *menacé* par le changement climatique.
+Der Eisbär ist vom Klimawandel besonders *bedroht~gefährdet*. | L'ours polaire est particulièrement *menacé* par le changement climatique.
 der Lebensraum[die Lebensräume] | l'habitat naturel
 Die Tiere verlieren ihren *Lebensraum*, weil der Wald abgeholzt wird. | Les animaux perdent leur *habitat* parce qu'on abat la forêt.
 der Wal[die Wale] | la baleine
@@ -93,13 +93,13 @@ Diese Marke wirbt mit *nachhaltiger* Mode. | Cette marque fait sa publicité ave
 der Fußabdruck[die Fußabdrücke] | l'empreinte
 Mit der Bahn ist der ökologische *Fußabdruck* viel kleiner. | En train, l'*empreinte* écologique est bien plus petite.
 regional | régional, local
-Wir kaufen lieber *regionales* Gemüse als Avocados aus Übersee. | Nous préférons acheter des légumes *locaux* plutôt que des avocats d'outre-mer.
+Wir kaufen lieber *regionales~lokales* Gemüse als Avocados aus Übersee. | Nous préférons acheter des légumes *locaux* plutôt que des avocats d'outre-mer.
 auf die Herkunft achten | faire attention à la provenance
 Beim Einkaufen muss man *auf die Herkunft achten*. | Quand on fait ses courses, il faut *faire attention à la provenance*.
 ausschalten | éteindre
-Vergiss nicht, abends den Computer *auszuschalten*. | N'oublie pas d'*éteindre* l'ordinateur le soir.
+Vergiss nicht, abends den Computer *auszuschalten~auszumachen*. | N'oublie pas d'*éteindre* l'ordinateur le soir.
 der Aufkleber[die Aufkleber] | l'autocollant
-Auf seinem Fahrrad klebt ein *Aufkleber* gegen Atomkraft. | Sur son vélo, il y a un *autocollant* contre le nucléaire.
+Auf seinem Fahrrad klebt ein *Aufkleber~Sticker* gegen Atomkraft. | Sur son vélo, il y a un *autocollant* contre le nucléaire.
 das Engagement | l'engagement
 Für ihr *Engagement* bekam die Klasse einen Preis. | La classe a reçu un prix pour son *engagement*.
 spenden | faire un don, donner

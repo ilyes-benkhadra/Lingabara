@@ -1,7 +1,7 @@
 # Donner des instructions précises | Give precise instructions
 ## Étape par étape | Step by step
 la méthode[les méthodes] | the method
-Chaque grand-mère a sa *méthode* pour plier les draps. | Every grandmother has her own *method* for folding sheets.
+Chaque grand-mère a sa *méthode~technique* pour plier les draps. | Every grandmother has her own *method* for folding sheets.
 plier | to fold
 *Pliez* la feuille en deux, puis encore en deux. | *Fold* the sheet in half, then in half again.
 simultanément~en même temps | at the same time
@@ -17,9 +17,9 @@ Les enfants *découpent* des étoiles en papier. | The children are *cutting out
 la ficelle[les ficelles] | the string
 Attache le paquet avec de la *ficelle*. | Tie the parcel with *string*.
 attacher | to tie, to fasten
-*Attachez* votre ceinture, nous allons atterrir. | *Fasten* your seat belts, we're about to land.
+*Attachez~Bouclez~Mettez* votre ceinture, nous allons atterrir. | *Fasten* your seat belts, we're about to land.
 délicatement | gently, delicately
-Soulevez *délicatement* le bord du papier. | *Gently* lift the edge of the paper.
+Soulevez *délicatement~doucement* le bord du papier. | *Gently* lift the edge of the paper.
 ## Bricoler | Do-it-yourself
 la perceuse[les perceuses] | the drill
 La *perceuse* du voisin me réveille chaque samedi. | The neighbour's *drill* wakes me up every Saturday.
@@ -32,7 +32,7 @@ Nous avons *repeint* la chambre en un week-end. | We *repainted* the bedroom in 
 la vis[les vis] | the screw
 Il me reste trois *vis*, est-ce normal ? | I have three *screws* left, is that normal?
 scier | to saw
-Mon grand-père *scie* son bois lui-même. | My grandfather *saws* his own wood.
+Mon grand-père *scie~coupe* son bois lui-même. | My grandfather *saws* his own wood.
 le pinceau[les pinceaux] | the paintbrush
 Nettoie ton *pinceau* avant qu'il ne sèche. | Clean your *paintbrush* before it dries.
 le plombier[la plombière] | the plumber
@@ -66,7 +66,7 @@ Il a fallu *évacuer* tout l'immeuble. | The whole building had to be *evacuated
 la pâte (à tarte)[les pâtes] | the dough, the pastry
 Laissez reposer la *pâte* une heure au frais. | Let the *dough* rest for an hour in the cool.
 fouetter | to whisk, to whip
-*Fouettez* la crème jusqu'à ce qu'elle soit ferme. | *Whip* the cream until it is stiff.
+*Fouettez~Battez~Montez* la crème jusqu'à ce qu'elle soit ferme. | *Whip* the cream until it is stiff.
 la levure | the yeast
 Sans *levure*, le pain ne monte pas. | Without *yeast*, the bread doesn't rise.
 le fouet[les fouets] | the whisk
@@ -74,7 +74,7 @@ Je n'ai pas de *fouet*, une fourchette suffira. | I don't have a *whisk*, a fork
 râper | to grate
 *Râpez* un peu de fromage par-dessus. | *Grate* a little cheese on top.
 mijoter | to simmer
-Le plat doit *mijoter* au moins trois heures. | The dish has to *simmer* for at least three hours.
+Le plat doit *mijoter~cuire à feu doux~cuire doucement* au moins trois heures. | The dish has to *simmer* for at least three hours.
 préchauffer | to preheat
 *Préchauffez* le four à cent quatre-vingts degrés. | *Preheat* the oven to a hundred and eighty degrees.
 le moule[les moules] | the cake tin, the mould

@@ -3,23 +3,23 @@
 el remitente | l'expéditeur
 El *remitente* olvidó escribir su dirección. | L'*expéditeur* a oublié d'écrire son adresse.
 la carta certificada | la lettre recommandée
-Mande la solicitud por *carta certificada*. | Envoyez la demande par *lettre recommandée*.
+Mande la solicitud por *carta certificada~correo certificado*. | Envoyez la demande par *lettre recommandée*.
 el encabezamiento | l'en-tête
-En el *encabezamiento* se ponen la fecha y el lugar. | Dans l'*en-tête*, on met la date et le lieu.
+En el *encabezamiento~encabezado* se ponen la fecha y el lugar. | Dans l'*en-tête*, on met la date et le lieu.
 la despedida | la formule de politesse finale
 Tu carta es correcta, pero falta la *despedida*. | Ta lettre est correcte, mais il manque la *formule de politesse finale*.
 estimado | cher (lettre formelle)
-*Estimada* señora: le escribo por el anuncio. | *Chère* Madame, je vous écris au sujet de l'annonce.
+*Estimada~Apreciada~Querida* señora: le escribo por el anuncio. | *Chère* Madame, je vous écris au sujet de l'annonce.
 afectuosamente | affectueusement
-Te saluda *afectuosamente* tu antigua profesora de música. | Ton ancienne professeure de musique te salue *affectueusement*.
+Te saluda *afectuosamente~cariñosamente* tu antigua profesora de música. | Ton ancienne professeure de musique te salue *affectueusement*.
 en nombre de | au nom de
 Escribo *en nombre de* todos los vecinos. | J'écris *au nom de* tous les voisins.
 el buzón | la boîte aux lettres
 He echado la carta en el *buzón*. | J'ai mis la lettre dans la *boîte aux lettres*.
 el correo postal | le courrier postal
-Contestan solo por *correo postal*. | Ils répondent seulement par *courrier postal*.
+Contestan solo por *correo postal~correo*. | Ils répondent seulement par *courrier postal*.
 con respecto a | concernant, au sujet de
-Le escribo *con respecto a* su factura. | Je vous écris *au sujet de* votre facture.
+Le escribo *con respecto a~respecto a~en relación con~acerca de~sobre* su factura. | Je vous écris *au sujet de* votre facture.
 ## Demander un document | Requesting a document
 el duplicado | le duplicata
 He perdido la tarjeta y necesito un *duplicado*. | J'ai perdu ma carte et j'ai besoin d'un *duplicata*.
@@ -34,16 +34,16 @@ Este *trámite* se puede hacer por internet. | Cette *démarche* peut se faire p
 el expediente | le dossier (administratif)
 Su *expediente* está incompleto. | Votre *dossier* est incomplet.
 expedir | délivrer (un document)
-El ayuntamiento *expide* el documento en el acto. | La mairie *délivre* le document sur-le-champ.
+El ayuntamiento *expide~emite~entrega* el documento en el acto. | La mairie *délivre* le document sur-le-champ.
 vigente | en cours de validité, en vigueur
-Se necesita un pasaporte *vigente*. | Il faut un passeport *en cours de validité*.
+Se necesita un pasaporte *vigente~en vigor~válido*. | Il faut un passeport *en cours de validité*.
 renovar | renouveler
 Tengo que *renovar* el carné antes del verano. | Je dois *renouveler* ma carte avant l'été.
 el original | l'original
 Traiga el *original* y dos copias. | Apportez l'*original* et deux copies.
 ## Justifier une demande | Justifying a request
 la baja médica | l'arrêt maladie
-Estoy de *baja médica* desde el lunes. | Je suis en *arrêt maladie* depuis lundi.
+Estoy de *baja médica~baja* desde el lunes. | Je suis en *arrêt maladie* depuis lundi.
 la circunstancia | la circonstance
 Dadas las *circunstancias*, le concedemos una semana más. | Vu les *circonstances*, nous vous accordons une semaine de plus.
 la discapacidad | le handicap
@@ -51,7 +51,7 @@ El edificio está adaptado a personas con *discapacidad*. | Le bâtiment est ada
 el recargo | la majoration, le supplément
 Pagar tarde supone un *recargo* del diez por ciento. | Payer en retard entraîne une *majoration* de dix pour cent.
 la subvención | la subvention
-La asociación recibe una *subvención* de la región. | L'association reçoit une *subvention* de la région.
+La asociación recibe una *subvención~ayuda* de la región. | L'association reçoit une *subvention* de la région.
 tener derecho a | avoir droit à
 *Tiene derecho a* una reducción de la tarifa. | Vous *avez droit à* une réduction de tarif.
 la tarifa | le tarif
@@ -59,20 +59,20 @@ Los estudiantes pagan una *tarifa* reducida. | Les étudiants paient un *tarif* 
 excepcional | exceptionnel
 Se trata de una situación *excepcional*. | Il s'agit d'une situation *exceptionnelle*.
 acreditar | justifier de, attester
-Debe *acreditar* dos años de experiencia. | Vous devez *justifier de* deux ans d'expérience.
+Debe *acreditar~demostrar~justificar* dos años de experiencia. | Vous devez *justifier de* deux ans d'expérience.
 la fecha límite | la date limite
-La *fecha límite* es el quince de marzo. | La *date limite* est le quinze mars.
+La *fecha límite~fecha tope* es el quince de marzo. | La *date limite* est le quinze mars.
 ## Répondre à l'administration | Replying to the authorities
 el contribuyente | le contribuable
 Cada *contribuyente* recibe una carta en abril. | Chaque *contribuable* reçoit une lettre en avril.
 la hacienda pública | le fisc, l'administration fiscale
 Le debe dinero a la *hacienda pública*. | Il doit de l'argent au *fisc*.
 la declaración de la renta | la déclaration de revenus
-Mi hermana me ayuda con la *declaración de la renta*. | Ma sœur m'aide pour ma *déclaration de revenus*.
+Mi hermana me ayuda con la *declaración de la renta~declaración de impuestos*. | Ma sœur m'aide pour ma *déclaration de revenus*.
 la multa | l'amende
 Hay que pagar la *multa* antes de fin de mes. | Il faut payer l'*amende* avant la fin du mois.
 comunicar | communiquer, faire savoir
-Le *comunicamos* que su solicitud ha sido aceptada. | Nous vous *informons* que votre demande a été acceptée.
+Le *comunicamos~informamos* que su solicitud ha sido aceptada. | Nous vous *informons* que votre demande a été acceptée.
 el recurso | le recours
 Voy a presentar un *recurso* contra esta decisión. | Je vais déposer un *recours* contre cette décision.
 la notificación | la notification, l'avis
@@ -82,10 +82,10 @@ La *funcionaria* fue muy amable conmigo. | La *fonctionnaire* a été très aima
 la domiciliación bancaria | le prélèvement automatique
 Prefiero pagar por *domiciliación bancaria*. | Je préfère payer par *prélèvement automatique*.
 abonar | régler (une somme)
-Puede *abonar* la multa por internet. | Vous pouvez *régler* l'amende par Internet.
+Puede *abonar~pagar* la multa por internet. | Vous pouvez *régler* l'amende par Internet.
 ## Résilier un contrat | Cancelling a contract
 rescindir | résilier
-Quiero *rescindir* mi contrato de teléfono. | Je veux *résilier* mon contrat de téléphone.
+Quiero *rescindir~cancelar~anular* mi contrato de teléfono. | Je veux *résilier* mon contrat de téléphone.
 darse de baja | se désinscrire, résilier son abonnement
 Me *di de baja* del gimnasio en junio. | Je me suis *désinscrite* de la salle de sport en juin.
 la permanencia | la durée d'engagement
@@ -99,8 +99,8 @@ No me cobraron ninguna *penalización*. | On ne m'a fait payer aucune *pénalit�
 cobrar | faire payer, encaisser
 Me han *cobrado* dos veces la misma factura. | On m'a *fait payer* deux fois la même facture.
 a partir de | à partir de
-El servicio se corta *a partir del* lunes. | Le service est coupé *à partir de* lundi.
+El servicio se corta *a partir del~desde el* lunes. | Le service est coupé *à partir de* lundi.
 el consentimiento | le consentement
-Cambiaron la tarifa sin mi *consentimiento*. | Ils ont changé le tarif sans mon *consentement*.
+Cambiaron la tarifa sin mi *consentimiento~permiso~acuerdo*. | Ils ont changé le tarif sans mon *consentement*.
 automático | automatique
 La renovación es *automática* si no avisa antes. | Le renouvellement est *automatique* si vous ne prévenez pas avant.

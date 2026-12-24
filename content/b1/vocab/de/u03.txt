@@ -3,21 +3,21 @@
 die Spezialität[die Spezialitäten] | la spécialité
 Maultaschen sind eine *Spezialität* aus Schwaben. | Les Maultaschen sont une *spécialité* de Souabe.
 der Knödel[die Knödel] | la boulette, la quenelle
-Zu Weihnachten gibt es bei uns Gans mit *Knödeln*. | À Noël, chez nous, il y a de l'oie avec des *boulettes*.
+Zu Weihnachten gibt es bei uns Gans mit *Knödeln~Klößen*. | À Noël, chez nous, il y a de l'oie avec des *boulettes*.
 die Soße~die Sauce[die Soßen] | la sauce
 Ohne *Soße~Sauce* schmecken mir diese Nudeln einfach nicht. | Sans *sauce*, ces pâtes ne me plaisent tout simplement pas.
 das Gewürz[die Gewürze] | l'épice
 Auf dem Markt in Tunis duftet es nach tausend *Gewürzen*. | Au marché de Tunis, cela sent bon mille *épices*.
 duften | sentir bon
-Die ganze Küche *duftet* nach frischem Brot. | Toute la cuisine *sent bon* le pain frais.
+Die ganze Küche *duftet~riecht* nach frischem Brot. | Toute la cuisine *sent bon* le pain frais.
 das Grillfest[die Grillfeste] | le barbecue (fête)
-Zu unserem *Grillfest* bringt jeder etwas zu essen mit. | À notre *barbecue*, chacun apporte quelque chose à manger.
+Zu unserem *Grillfest~Barbecue~Grillabend* bringt jeder etwas zu essen mit. | À notre *barbecue*, chacun apporte quelque chose à manger.
 satt | rassasié
 Nein danke, ich bin wirklich *satt*. | Non merci, je suis vraiment *rassasié*.
 der Nachschlag | le rab
 Möchte noch jemand einen *Nachschlag*? | Quelqu'un veut-il encore du *rab* ?
 die Tischmanieren | les bonnes manières à table
-Bei Oma mussten wir auf unsere *Tischmanieren* achten. | Chez mamie, nous devions faire attention à nos *manières à table*.
+Bei Oma mussten wir auf unsere *Tischmanieren~Manieren* achten. | Chez mamie, nous devions faire attention à nos *manières à table*.
 schmatzen | manger bruyamment
 In manchen Ländern ist es höflich, beim Essen zu *schmatzen*. | Dans certains pays, il est poli de *manger bruyamment*.
 ## Saluer et recevoir | Greeting and hosting
@@ -32,30 +32,30 @@ Nach der *Begrüßung* gab es Kaffee und selbst gebackenen Kuchen. | Après les 
 sich verabschieden | prendre congé, dire au revoir
 Er ging, ohne sich zu *verabschieden*. | Il est parti sans *dire au revoir*.
 der Blumenstrauß[die Blumensträuße] | le bouquet de fleurs
-Wir haben ihr zum Dank einen *Blumenstrauß* mitgebracht. | Nous lui avons apporté un *bouquet de fleurs* en remerciement.
+Wir haben ihr zum Dank einen *Blumenstrauß~Strauß* mitgebracht. | Nous lui avons apporté un *bouquet de fleurs* en remerciement.
 anbieten[bietet an, hat angeboten] | proposer, offrir (à boire)
 Darf ich Ihnen eine Tasse Tee *anbieten*? | Puis-je vous *offrir* une tasse de thé ?
 siezen | vouvoyer
 Meine Schwiegereltern *sieze* ich bis heute. | Mes beaux-parents, je les *vouvoie* encore aujourd'hui.
 der Hausschuh[die Hausschuhe] | le chausson
-Für Gäste stehen neben der Tür *Hausschuhe* bereit. | Des *chaussons* sont à la disposition des invités près de la porte.
+Für Gäste stehen neben der Tür *Hausschuhe~Pantoffeln* bereit. | Des *chaussons* sont à la disposition des invités près de la porte.
 der Handschlag | la poignée de main
-Das Geschäft wurde mit einem *Handschlag* besiegelt. | L'affaire a été conclue par une *poignée de main*.
+Das Geschäft wurde mit einem *Handschlag~Händedruck* besiegelt. | L'affaire a été conclue par une *poignée de main*.
 ## Coutumes et cérémonies | Customs and ceremonies
 der Brauch[die Bräuche] | la coutume
 Dieser *Brauch* ist über fünfhundert Jahre alt. | Cette *coutume* a plus de cinq cents ans.
 die Zeremonie[die Zeremonien] | la cérémonie
 Die *Zeremonie* fand in einer kleinen Kapelle statt. | La *cérémonie* a eu lieu dans une petite chapelle.
 das Brautpaar[die Brautpaare] | les mariés
-Alle warfen Reis auf das *Brautpaar*. | Tout le monde a lancé du riz sur les *mariés*.
+Alle warfen Reis auf das *Brautpaar~Hochzeitspaar*. | Tout le monde a lancé du riz sur les *mariés*.
 die Taufe[die Taufen] | le baptême
 Zur *Taufe* bekam das Baby eine silberne Kette. | Pour son *baptême*, le bébé a reçu une chaîne en argent.
 das Fasten | le jeûne
 Am Ende des *Fastens* wird drei Tage lang gefeiert. | À la fin du *jeûne*, on fait la fête pendant trois jours.
 die Menge[die Mengen] | la foule
-In der *Menge* habe ich meine Freunde verloren. | J'ai perdu mes amis dans la *foule*.
+In der *Menge~Menschenmenge* habe ich meine Freunde verloren. | J'ai perdu mes amis dans la *foule*.
 der Karneval | le carnaval
-Im *Karneval* verkleidet sich in Köln fast jeder. | Pendant le *carnaval*, presque tout le monde se déguise à Cologne.
+Im *Karneval~Fasching* verkleidet sich in Köln fast jeder. | Pendant le *carnaval*, presque tout le monde se déguise à Cologne.
 sich verkleiden | se déguiser
 Ich möchte mich dieses Jahr als Pirat *verkleiden*. | Cette année, j'aimerais me *déguiser* en pirate.
 das Ritual[die Rituale] | le rituel
@@ -66,11 +66,11 @@ Der Freitag ist für viele Muslime ein *heiliger* Tag. | Le vendredi est un jour
 das Vorurteil[die Vorurteile] | le préjugé
 Das *Vorurteil*, alle Deutschen seien pünktlich, ist falsch. | Le *préjugé* selon lequel tous les Allemands sont ponctuels est faux.
 das Klischee[die Klischees] | le cliché
-Lederhosen und Bier sind ein altes *Klischee*. | Les culottes de cuir et la bière sont un vieux *cliché*.
+Lederhosen und Bier sind ein altes *Klischee~Stereotyp*. | Les culottes de cuir et la bière sont un vieux *cliché*.
 verallgemeinern | généraliser
 Man sollte nie nach einer einzigen Reise *verallgemeinern*. | On ne devrait jamais *généraliser* après un seul voyage.
 geizig | radin
-In vielen Witzen sind die Schotten *geizig*. | Dans beaucoup de blagues, les Écossais sont *radins*.
+In vielen Witzen sind die Schotten *geizig~knauserig~knausrig*. | Dans beaucoup de blagues, les Écossais sont *radins*.
 humorvoll | plein d'humour
 Entgegen dem Klischee sind meine deutschen Kollegen sehr *humorvoll*. | Contrairement au cliché, mes collègues allemands sont *pleins d'humour*.
 die Mentalität[die Mentalitäten] | la mentalité
@@ -78,14 +78,14 @@ Zwischen Nord und Süd ist die *Mentalität* sehr unterschiedlich. | Entre le no
 das Missverständnis[die Missverständnisse] | le malentendu
 Aus einem kleinen *Missverständnis* wurde ein großer Streit. | Un petit *malentendu* est devenu une grosse dispute.
 weltoffen | ouvert sur le monde
-Hamburg gilt als eine besonders *weltoffene* Stadt. | Hambourg passe pour une ville particulièrement *ouverte sur le monde*.
+Hamburg gilt als eine besonders *weltoffene~offene~aufgeschlossene* Stadt. | Hambourg passe pour une ville particulièrement *ouverte sur le monde*.
 übertrieben | exagéré
 Was im Reiseführer steht, ist völlig *übertrieben*. | Ce qu'il y a dans le guide est complètement *exagéré*.
 sich irren | se tromper
-Ich habe gedacht, er sei arrogant, aber ich habe mich *geirrt*. | Je pensais qu'il était arrogant, mais je me suis *trompé*.
+Ich habe gedacht, er sei arrogant, aber ich habe mich *geirrt~getäuscht*. | Je pensais qu'il était arrogant, mais je me suis *trompé*.
 ## Ce qui se fait, ce qui ne se fait pas | What is done and what isn't
 sich gehören | être convenable
-Es *gehört sich* nicht, Leute anzustarren. | Il n'est pas *convenable* de fixer les gens.
+Es *gehört sich~schickt sich* nicht, Leute anzustarren. | Il n'est pas *convenable* de fixer les gens.
 anstarren[hat angestarrt] | fixer du regard
 Warum *starrst* du mich so an? | Pourquoi est-ce que tu me *fixes* comme ça ?
 das Trinkgeld | le pourboire
@@ -95,7 +95,7 @@ Von einem Gast *erwartet* man ein wenig Höflichkeit. | On *attend* d'un invité
 die Höflichkeit | la politesse
 Aus *Höflichkeit* habe ich alles aufgegessen. | Par *politesse*, j'ai tout mangé.
 peinlich | gênant
-Es war mir *peinlich*, seinen Namen vergessen zu haben. | C'était *gênant* pour moi d'avoir oublié son nom.
+Es war mir *peinlich~unangenehm*, seinen Namen vergessen zu haben. | C'était *gênant* pour moi d'avoir oublié son nom.
 das Tabu[die Tabus] | le tabou
 In vielen Familien ist Geld immer noch ein *Tabu*. | Dans beaucoup de familles, l'argent est encore un *tabou*.
 rücksichtsvoll | respectueux, prévenant
@@ -103,4 +103,4 @@ Bitte seien Sie nachts *rücksichtsvoll* und machen Sie leise. | La nuit, soyez 
 sich benehmen[benimmt sich] | se comporter
 Er kann sich im Restaurant einfach nicht *benehmen*. | Il ne sait tout simplement pas se *comporter* au restaurant.
 sich anpassen (an)[passt sich an] | s'adapter (à)
-Nach einem Jahr habe ich mich gut *angepasst*. | Au bout d'un an, je me suis bien *adapté*.
+Nach einem Jahr habe ich mich gut *angepasst~eingelebt*. | Au bout d'un an, je me suis bien *adapté*.

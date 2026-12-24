@@ -1,32 +1,32 @@
 # Me présenter en détail dans un groupe | Introduce myself in detail to a group
 ## Mon parcours | My background
 la trayectoria | le parcours (de vie, professionnel)
-Cuéntanos tu *trayectoria* en dos minutos. | Raconte-nous ton *parcours* en deux minutes.
+Cuéntanos tu *trayectoria~recorrido* en dos minutos. | Raconte-nous ton *parcours* en deux minutes.
 criarse | être élevé, grandir (quelque part)
 Nací en Lima, pero me *crié* en un pueblo de pescadores. | Je suis né à Lima, mais j'ai *grandi* dans un village de pêcheurs.
 establecerse | s'établir
-Mis padres se *establecieron* en Valencia hace treinta años. | Mes parents se sont *établis* à Valence il y a trente ans.
+Mis padres se *establecieron~instalaron~asentaron* en Valencia hace treinta años. | Mes parents se sont *établis* à Valence il y a trente ans.
 el origen[los orígenes] | l'origine
 Mi apellido es de *origen* portugués. | Mon nom de famille est d'*origine* portugaise.
 la carrera | les études supérieures
 Tardó seis años en terminar la *carrera* de Medicina. | Il a mis six ans à finir ses *études* de médecine.
 graduarse~licenciarse | obtenir son diplôme universitaire
-Me *gradué* en Historia el verano pasado. | J'ai *obtenu mon diplôme* d'histoire l'été dernier.
+Me *gradué~licencié* en Historia el verano pasado. | J'ai *obtenu mon diplôme* d'histoire l'été dernier.
 actualmente | actuellement
-*Actualmente* trabajo en una editorial pequeña. | *Actuellement*, je travaille dans une petite maison d'édition.
+*Actualmente~Ahora~Hoy en día* trabajo en una editorial pequeña. | *Actuellement*, je travaille dans une petite maison d'édition.
 dedicarse a | faire (comme métier)
 Mi mujer *se dedica a* la fotografía desde muy joven. | Ma femme *fait* de la photographie son métier depuis toute jeune.
 bilingüe | bilingue
 Mis hijos son *bilingües* porque en casa hablamos árabe. | Mes enfants sont *bilingues* parce qu'à la maison nous parlons arabe.
 la lengua materna | la langue maternelle
-¿Cuál es tu *lengua materna*? | Quelle est ta *langue maternelle* ?
+¿Cuál es tu *lengua materna~idioma materno*? | Quelle est ta *langue maternelle* ?
 ## Mes qualités et mes défauts | My strengths and weaknesses
 la cualidad | la qualité (morale)
-Su mejor *cualidad* es la paciencia. | Sa plus grande *qualité*, c'est la patience.
+Su mejor *cualidad~virtud* es la paciencia. | Sa plus grande *qualité*, c'est la patience.
 el punto débil | le point faible
-La puntualidad es mi *punto débil*. | La ponctualité est mon *point faible*.
+La puntualidad es mi *punto débil~punto flaco*. | La ponctualité est mon *point faible*.
 constante | persévérant
-Hay que ser *constante* para aprender a tocar un instrumento. | Il faut être *persévérant* pour apprendre à jouer d'un instrument.
+Hay que ser *constante~perseverante* para aprender a tocar un instrumento. | Il faut être *persévérant* pour apprendre à jouer d'un instrument.
 espontáneo | spontané
 Es tan *espontánea* que siempre dice lo primero que piensa. | Elle est si *spontanée* qu'elle dit toujours la première chose qu'elle pense.
 reservado | réservé
@@ -34,16 +34,16 @@ Al principio parece *reservado*, pero luego habla con todos. | Au début, il a l
 perfeccionista | perfectionniste
 Soy demasiado *perfeccionista* y nunca acabo a tiempo. | Je suis trop *perfectionniste* et je ne finis jamais à temps.
 la sinceridad | la sincérité
-Agradezco tu *sinceridad*, aunque me duela un poco. | Je te remercie de ta *sincérité*, même si elle me fait un peu mal.
+Agradezco tu *sinceridad~franqueza~honestidad*, aunque me duela un poco. | Je te remercie de ta *sincérité*, même si elle me fait un peu mal.
 despistado~distraído | étourdi, distrait
 Mi hermano es tan *despistado~distraído* que olvidó su propia boda. | Mon frère est si *étourdi* qu'il a oublié son propre mariage.
 tener paciencia | avoir de la patience
-Hay que *tener paciencia* con los niños pequeños. | Il faut *avoir de la patience* avec les petits enfants.
+Hay que *tener paciencia~ser paciente* con los niños pequeños. | Il faut *avoir de la patience* avec les petits enfants.
 adaptarse a | s'adapter à
 Nora *se adapta a* cualquier situación. | Nora *s'adapte à* n'importe quelle situation.
 ## D'où vient ma famille | Where my family comes from
 el antepasado | l'ancêtre
-Mis *antepasados* llegaron a Argentina en barco. | Mes *ancêtres* sont arrivés en Argentine en bateau.
+Mis *antepasados~ancestros* llegaron a Argentina en barco. | Mes *ancêtres* sont arrivés en Argentine en bateau.
 la raíz[las raíces]{les racines}~la raíz | les racines
 Volvió a su pueblo para conocer sus *raíces*. | Elle est retournée dans son village pour connaître ses *racines*.
 emigrar | émigrer
@@ -53,7 +53,7 @@ Mi bisabuelo era un *emigrante* gallego. | Mon arrière-grand-père était un *�
 la bisabuela | l'arrière-grand-mère
 Mi *bisabuela* vivió hasta los ciento dos años. | Mon *arrière-grand-mère* a vécu jusqu'à cent deux ans.
 el pariente~el familiar | le parent (membre de la famille)
-Tengo *parientes* en tres países distintos. | J'ai des *parents* dans trois pays différents.
+Tengo *parientes~familiares* en tres países distintos. | J'ai des *parents* dans trois pays différents.
 la rama | la branche
 Una *rama* de la familia se quedó en Marruecos. | Une *branche* de la famille est restée au Maroc.
 heredar | hériter (de)
@@ -64,7 +64,7 @@ el refugiado | le réfugié
 El pueblo recibió a varias familias de *refugiados*. | Le village a accueilli plusieurs familles de *réfugiés*.
 ## Mes centres d'intérêt | My interests
 la afición~el pasatiempo~el hobby | le loisir, le passe-temps
-Mi *afición~pasatiempo~hobby* favorita es la jardinería. | Mon *passe-temps* préféré, c'est le jardinage.
+Mi *afición~!* favorita es la jardinería. | Mon *passe-temps* préféré, c'est le jardinage.
 coleccionar | collectionner
 De niño *coleccionaba* sellos de todo el mundo. | Enfant, je *collectionnais* les timbres du monde entier.
 el ajedrez | les échecs (jeu)
@@ -74,7 +74,7 @@ La *jardinería* me relaja después del trabajo. | Le *jardinage* me détend apr
 el taller | l'atelier
 Me he apuntado a un *taller* de cerámica. | Je me suis inscrite à un *atelier* de céramique.
 apuntarse a | s'inscrire à (une activité)
-¿Te *apuntas a* la excursión del sábado? | Tu t'*inscris à* la sortie de samedi ?
+¿Te *apuntas a~inscribes en* la excursión del sábado? | Tu t'*inscris à* la sortie de samedi ?
 al aire libre | en plein air
 Prefiero las actividades *al aire libre*. | Je préfère les activités *en plein air*.
 la pintura | la peinture
@@ -82,25 +82,25 @@ Descubrí la *pintura* gracias a mi profesora de instituto. | J'ai découvert la
 el aficionado | l'amateur, le passionné
 Es un gran *aficionado* al jazz y va a muchos conciertos. | C'est un grand *amateur* de jazz et il va à beaucoup de concerts.
 entretenido~ameno | distrayant
-Es un juego muy *entretenido~ameno* para toda la familia. | C'est un jeu très *distrayant* pour toute la famille.
+Es un juego muy *entretenido~ameno~divertido* para toda la familia. | C'est un jeu très *distrayant* pour toute la famille.
 ## Trouver sa place dans un groupe | Finding your place in a group
 presentarse | se présenter
 Vamos a *presentarnos* uno por uno. | Nous allons nous *présenter* un par un.
 el ambiente de trabajo | l'ambiance de travail
-Aquí el *ambiente de trabajo* es muy relajado. | Ici, l'*ambiance de travail* est très détendue.
+Aquí el *ambiente de trabajo~ambiente laboral~clima laboral* es muy relajado. | Ici, l'*ambiance de travail* est très détendue.
 integrarse | s'intégrer
 Tardé unos meses en *integrarme* en el equipo. | J'ai mis quelques mois à m'*intégrer* dans l'équipe.
 el miembro | le membre
-Los *miembros* del club se reúnen los jueves. | Les *membres* du club se réunissent le jeudi.
+Los *miembros~socios* del club se reúnen los jueves. | Les *membres* du club se réunissent le jeudi.
 romper el hielo | briser la glace
 Un chiste es una buena forma de *romper el hielo*. | Une blague est une bonne façon de *briser la glace*.
 tener en común | avoir en commun
-Mi suegra y yo *tenemos en común* el amor por la cocina. | Ma belle-mère et moi *avons en commun* l'amour de la cuisine.
+Mi suegra y yo *tenemos en común~compartimos* el amor por la cocina. | Ma belle-mère et moi *avons en commun* l'amour de la cuisine.
 participar en | participer à
-Todos *participan en* las decisiones importantes. | Tout le monde *participe aux* décisions importantes.
+Todos *participan en~toman parte en* las decisiones importantes. | Tout le monde *participe aux* décisions importantes.
 el recién llegado | le nouveau venu
-Los *recién llegados* reciben un pequeño mapa. | Les *nouveaux venus* reçoivent un petit plan.
+Los *recién llegados~nuevos* reciben un pequeño mapa. | Les *nouveaux venus* reçoivent un petit plan.
 hacer amigos | se faire des amis
 Es fácil *hacer amigos* cuando se practica un deporte. | Il est facile de *se faire des amis* quand on pratique un sport.
 a gusto | à l'aise, bien
-Me siento muy *a gusto* con vosotros. | Je me sens très *à l'aise* avec vous.
+Me siento muy *a gusto~cómodo~cómoda~bien* con vosotros. | Je me sens très *à l'aise* avec vous.

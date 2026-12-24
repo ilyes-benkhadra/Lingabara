@@ -7,11 +7,11 @@ Ho disattivato tutte le *notifiche* dopo le nove. | J'ai désactivé toutes les 
 disattivare | désactiver
 Come si *disattiva* questa funzione? | Comment *désactive*-t-on cette fonction ?
 essere connesso | être connecté
-I ragazzi *sono connessi* anche durante i pasti. | Les adolescents *sont connectés* même pendant les repas.
+I ragazzi *sono connessi~sono collegati~sono online* anche durante i pasti. | Les adolescents *sont connectés* même pendant les repas.
 la dipendenza | la dépendance
 Il gioco può diventare una vera *dipendenza*. | Le jeu peut devenir une véritable *dépendance*.
 scorrere | faire défiler
-*Scorro* le notizie senza leggerle davvero. | Je *fais défiler* les informations sans vraiment les lire.
+*Scorro~Faccio scorrere* le notizie senza leggerle davvero. | Je *fais défiler* les informations sans vraiment les lire.
 scaricare | télécharger
 Ho *scaricato* una mappa per usarla senza rete. | J'ai *téléchargé* une carte pour l'utiliser sans réseau.
 l'applicazione~l'app | l'application
@@ -19,14 +19,14 @@ Questa *applicazione~app* riconosce le piante da una foto. | Cette *application*
 l'auricolare | l'écouteur
 Ho perso l'*auricolare* sinistro sul treno. | J'ai perdu l'*écouteur* gauche dans le train.
 di continuo | sans arrêt
-Guarda il telefono *di continuo*, anche al cinema. | Il regarde son téléphone *sans arrêt*, même au cinéma.
+Guarda il telefono *di continuo~continuamente~in continuazione~senza sosta*, anche al cinema. | Il regarde son téléphone *sans arrêt*, même au cinéma.
 ## Publier et partager | Posting and sharing
 il profilo | le profil
 Il suo *profilo* è pieno di foto di gatti. | Son *profil* est plein de photos de chats.
 il follower~il seguace | l'abonné (réseaux)
-Ha più di un milione di *follower*. | Elle a plus d'un million d'*abonnés*.
+Ha più di un milione di *follower~seguaci~iscritti~abbonati*. | Elle a plus d'un million d'*abonnés*.
 mettere mi piace | liker, aimer (en ligne)
-Mia zia *mette mi piace* a tutte le foto. | Ma tante *like* toutes les photos.
+Mia zia *mette mi piace~mette like~mette un mi piace~mette un like* a tutte le foto. | Ma tante *like* toutes les photos.
 il contenuto | le contenu
 Crea *contenuti* divertenti sulla vita in ufficio. | Elle crée des *contenus* drôles sur la vie de bureau.
 virale | viral
@@ -38,22 +38,22 @@ Scrivi una *didascalia* breve sotto la foto. | Écris une courte *légende* sous
 il pubblico | le public
 Prima di scrivere, pensa al tuo *pubblico*. | Avant d'écrire, pense à ton *public*.
 l'odio online | la haine en ligne
-Contro l'*odio online* servono regole chiare. | Contre la *haine en ligne*, il faut des règles claires.
+Contro l'*odio online~odio in rete~odio sul web* servono regole chiare. | Contre la *haine en ligne*, il faut des règles claires.
 rendere pubblico | rendre public
-Non *rendere pubblico* il tuo numero di telefono. | Ne *rends* pas *public* ton numéro de téléphone.
+Non *rendere pubblico~divulgare~pubblicare* il tuo numero di telefono. | Ne *rends* pas *public* ton numéro de téléphone.
 ## Vie privée et mots de passe | Privacy and passwords
 la privacy | la vie privée
-Su internet la *privacy* non esiste quasi più. | Sur internet, la *vie privée* n'existe presque plus.
+Su internet la *privacy~vita privata~riservatezza* non esiste quasi più. | Sur internet, la *vie privée* n'existe presque plus.
 l'utente | l'utilisateur
-Ogni *utente* può cancellare i propri dati. | Chaque *utilisateur* peut supprimer ses données.
+Ogni *utente~utilizzatore* può cancellare i propri dati. | Chaque *utilisateur* peut supprimer ses données.
 il cookie | le cookie
 Rifiuto sempre i *cookie* che non servono. | Je refuse toujours les *cookies* inutiles.
 l'impostazione | le réglage, le paramètre
 Cambia le *impostazioni* del tuo account. | Change les *paramètres* de ton compte.
 l'account | le compte (en ligne)
-Qualcuno è entrato nel mio *account*. | Quelqu'un est entré dans mon *compte*.
+Qualcuno è entrato nel mio *account~profilo*. | Quelqu'un est entré dans mon *compte*.
 criptato | chiffré (données)
-I messaggi sono *criptati* dal primo all'ultimo. | Les messages sont *chiffrés* du premier au dernier.
+I messaggi sono *criptati~cifrati~crittografati* dal primo all'ultimo. | Les messages sont *chiffrés* du premier au dernier.
 l'accesso | l'accès
 L'*accesso* è riservato ai membri. | L'*accès* est réservé aux membres.
 la sicurezza | la sécurité
@@ -66,36 +66,36 @@ Ogni clic lascia una *traccia*. | Chaque clic laisse une *trace*.
 il truffatore | l'escroc
 Il *truffatore* si è finto un impiegato di banca. | L'*escroc* s'est fait passer pour un employé de banque.
 fingersi | se faire passer pour
-*Si finge* un medico per vendere pillole. | Il *se fait passer pour* un médecin pour vendre des pilules.
+*Si finge~Si spaccia per~Si fa passare per* un medico per vendere pillole. | Il *se fait passer pour* un médecin pour vendre des pilules.
 sospetto | suspect
 Ho ricevuto un messaggio *sospetto* dalla posta. | J'ai reçu un message *suspect* de la poste.
 la trappola | le piège
 Era una *trappola* e ci sono cascato. | C'était un *piège* et je suis tombé dedans.
 cascarci | se faire avoir
-Mia nonna *ci è cascata* due volte. | Ma grand-mère *s'est fait avoir* deux fois.
+Mia nonna *ci è cascata~ci è caduta~si è fatta fregare* due volte. | Ma grand-mère *s'est fait avoir* deux fois.
 segnalare | signaler
 *Segnala* subito il messaggio e poi cancellalo. | *Signale* tout de suite le message, puis supprime-le.
 diffidare di | se méfier de
-*Diffida di* chi ti chiede soldi in fretta. | *Méfie-toi de* ceux qui te réclament de l'argent rapidement.
+*Diffida di~Non fidarti di~Sta' attento a* chi ti chiede soldi in fretta. | *Méfie-toi de* ceux qui te réclament de l'argent rapidement.
 rubare | voler
-Gli hanno *rubato* l'identità su internet. | On lui a *volé* son identité sur internet.
+Gli hanno *rubato~sottratto* l'identità su internet. | On lui a *volé* son identité sur internet.
 la minaccia | la menace
 Ha ricevuto delle *minacce* e ha chiamato la polizia. | Elle a reçu des *menaces* et a appelé la police.
 la denuncia | la plainte
 Ho fatto *denuncia* alla polizia postale. | J'ai porté *plainte* auprès de la police du numérique.
 ## Se déconnecter | Switching off
 staccare la spina | décrocher, déconnecter
-Una volta al mese ho bisogno di *staccare la spina*. | Une fois par mois, j'ai besoin de *décrocher*.
+Una volta al mese ho bisogno di *staccare la spina~staccare~disconnettermi*. | Une fois par mois, j'ai besoin de *décrocher*.
 la quiete | la quiétude, le calme
-Dopo dieci giorni di *quiete* non volevo tornare. | Après dix jours de *calme*, je ne voulais pas rentrer.
+Dopo dieci giorni di *quiete~calma~tranquillità~pace* non volevo tornare. | Après dix jours de *calme*, je ne voulais pas rentrer.
 annoiarsi | s'ennuyer
 I bambini devono imparare anche ad *annoiarsi*. | Les enfants doivent aussi apprendre à *s'ennuyer*.
 faccia a faccia | face à face
-Certe cose si dicono solo *faccia a faccia*. | Certaines choses ne se disent que *face à face*.
+Certe cose si dicono solo *faccia a faccia~di persona~a quattr'occhi*. | Certaines choses ne se disent que *face à face*.
 la concentrazione | la concentration
 Senza telefono la mia *concentrazione* è migliorata. | Sans téléphone, ma *concentration* s'est améliorée.
 il segnale | le signal
-In cima alla montagna non c'è *segnale*. | En haut de la montagne, il n'y a pas de *signal*.
+In cima alla montagna non c'è *segnale~campo~rete*. | En haut de la montagne, il n'y a pas de *signal*.
 disintossicarsi | se désintoxiquer
 Ha deciso di *disintossicarsi* dai social per un mese. | Elle a décidé de *se désintoxiquer* des réseaux sociaux pendant un mois.
 lontano dagli schermi | loin des écrans
@@ -103,4 +103,4 @@ Passiamo le domeniche *lontano dagli schermi*. | Nous passons nos dimanches *loi
 la natura | la nature
 Nella *natura* perdo la nozione del tempo. | Dans la *nature*, je perds la notion du temps.
 ritrovare | retrouver
-Voglio *ritrovare* il piacere di leggere. | Je veux *retrouver* le plaisir de lire.
+Voglio *ritrovare~riscoprire* il piacere di leggere. | Je veux *retrouver* le plaisir de lire.

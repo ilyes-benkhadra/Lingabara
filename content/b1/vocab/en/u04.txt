@@ -1,7 +1,7 @@
 # Demander un remboursement | Ask for a refund
 ## Un produit défectueux | A faulty product
 faulty~defective | défectueux
-The heater was *faulty~defective* when I bought it. | Le radiateur était *défectueux* quand je l'ai acheté.
+The heater was *faulty~defective~broken* when I bought it. | Le radiateur était *défectueux* quand je l'ai acheté.
 the scratch[the scratches] | la rayure
 There's a long *scratch* on the left side of the screen. | Il y a une longue *rayure* sur le côté gauche de l'écran.
 the zip~the zipper[the zips] | la fermeture éclair
@@ -13,32 +13,32 @@ The parcel arrived late and badly *damaged*. | Le colis est arrivé en retard et
 the parcel~the package[the parcels] | le colis
 A neighbour kindly took in the *parcel~package* for us. | Un voisin a gentiment pris le *colis* pour nous.
 constantly | sans arrêt
-My phone *constantly* asks me to update something. | Mon téléphone me demande *sans arrêt* de mettre quelque chose à jour.
+My phone *constantly~always~continually~continuously* asks me to update something. | Mon téléphone me demande *sans arrêt* de mettre quelque chose à jour.
 overheat | surchauffer
-The laptop *overheats* after ten minutes. | L'ordinateur portable *surchauffe* au bout de dix minutes.
+The laptop *overheats~gets too hot* after ten minutes. | L'ordinateur portable *surchauffe* au bout de dix minutes.
 switch off~turn off | éteindre
 Did you remember to *switch off~turn off* the heater? | As-tu pensé à *éteindre* le radiateur ?
 the manufacturer[the manufacturers] | le fabricant
-The shop told me to contact the *manufacturer* directly. | Le magasin m'a dit de contacter directement le *fabricant*.
+The shop told me to contact the *manufacturer~maker* directly. | Le magasin m'a dit de contacter directement le *fabricant*.
 ## Au service client | At customer service
 the customer service | le service client
-*Customer service* closes at six on weekdays. | Le *service client* ferme à dix-huit heures en semaine.
+*Customer service~Customer services~Customer support* closes at six on weekdays. | Le *service client* ferme à dix-huit heures en semaine.
 the hotline[the hotlines] | l'assistance téléphonique
-The *hotline* is free, but nobody ever answers. | L'*assistance téléphonique* est gratuite, mais personne ne répond jamais.
+The *hotline~helpline* is free, but nobody ever answers. | L'*assistance téléphonique* est gratuite, mais personne ne répond jamais.
 on hold | en attente (au téléphone)
 They kept me *on hold* for forty minutes. | Ils m'ont laissé *en attente* pendant quarante minutes.
 the reference number[the reference numbers] | le numéro de référence
 Please have your *reference number* ready. | Veuillez préparer votre *numéro de référence*.
 transfer | transférer
-I'll *transfer* your call to the technical department. | Je *transfère* votre appel au service technique.
+I'll *transfer~forward~redirect* your call to the technical department. | Je *transfère* votre appel au service technique.
 the patience | la patience
 Thank you for your *patience*, madam. | Merci de votre *patience*, madame.
 look into | se renseigner sur, examiner
-We're *looking into* the problem right now. | Nous *examinons* le problème en ce moment même.
+We're *looking into~examining~investigating* the problem right now. | Nous *examinons* le problème en ce moment même.
 the technician[the technicians] | le technicien
 A *technician* will come between eight and noon. | Un *technicien* passera entre huit heures et midi.
 the inconvenience | la gêne, le désagrément
-We're sorry for the *inconvenience*. | Nous sommes désolés pour la *gêne* occasionnée.
+We're sorry for the *inconvenience~trouble*. | Nous sommes désolés pour la *gêne* occasionnée.
 under guarantee~under warranty | sous garantie
 Is your printer still *under guarantee~under warranty*? | Votre imprimante est-elle encore *sous garantie* ?
 ## Mes droits de client | My rights as a customer
@@ -47,7 +47,7 @@ As a *consumer*, you have more rights than you think. | En tant que *consommateu
 the right[the rights] | le droit
 You have the *right* to change your mind within fourteen days. | Vous avez le *droit* de changer d'avis dans les quatorze jours.
 legal | légal
-The *legal* guarantee lasts two years in Europe. | La garantie *légale* dure deux ans en Europe.
+The *legal~statutory* guarantee lasts two years in Europe. | La garantie *légale* dure deux ans en Europe.
 the compensation | l'indemnisation, le dédommagement
 The airline offered us two hundred euros in *compensation*. | La compagnie aérienne nous a proposé deux cents euros de *dédommagement*.
 valid | valable
@@ -57,24 +57,24 @@ Would you prefer a refund or a *voucher*? | Préférez-vous un remboursement ou 
 the proof of purchase | la preuve d'achat
 Without *proof of purchase*, we can't do anything. | Sans *preuve d'achat*, nous ne pouvons rien faire.
 expire | expirer
-My passport *expires* in three weeks! | Mon passeport *expire* dans trois semaines !
+My passport *expires~runs out* in three weeks! | Mon passeport *expire* dans trois semaines !
 the small print | les petits caractères
-Always read the *small print* before you sign. | Lisez toujours les *petits caractères* avant de signer.
+Always read the *small print~fine print* before you sign. | Lisez toujours les *petits caractères* avant de signer.
 responsible (for) | responsable (de)
-The seller is *responsible* for any damage. | Le vendeur est *responsable* de tout dommage.
+The seller is *responsible~liable* for any damage. | Le vendeur est *responsable* de tout dommage.
 ## Une réclamation écrite | A written complaint
 dissatisfied (with)~unhappy (with) | mécontent (de)
-I am very *dissatisfied~unhappy* with the service I received. | Je suis très *mécontent* du service que j'ai reçu.
+I am very *dissatisfied~unhappy~displeased* with the service I received. | Je suis très *mécontent* du service que j'ai reçu.
 the letter of complaint[the letters of complaint] | la lettre de réclamation
-It took me an hour to write this *letter of complaint*. | J'ai mis une heure à écrire cette *lettre de réclamation*.
+It took me an hour to write this *letter of complaint~complaint letter*. | J'ai mis une heure à écrire cette *lettre de réclamation*.
 the amount[the amounts] | la somme, le montant
-Please refund the full *amount* to my card. | Veuillez rembourser la *somme* totale sur ma carte.
+Please refund the full *amount~sum* to my card. | Veuillez rembourser la *somme* totale sur ma carte.
 demand | exiger
 The passengers *demanded* an explanation. | Les passagers ont *exigé* une explication.
 the evidence | les preuves
-I have photos as *evidence* of the damage. | J'ai des photos comme *preuves* des dégâts.
+I have photos as *evidence~proof* of the damage. | J'ai des photos comme *preuves* des dégâts.
 promptly | rapidement
-I expect you to reply *promptly*. | J'attends de vous une réponse *rapide*.
+I expect you to reply *promptly~quickly~soon~without delay*. | J'attends de vous une réponse *rapide*.
 unacceptable | inacceptable
 A delay of six weeks is totally *unacceptable*. | Un retard de six semaines est totalement *inacceptable*.
 in writing | par écrit
@@ -82,25 +82,25 @@ Could you confirm that *in writing*, please? | Pourriez-vous confirmer cela *par
 the copy[the copies] | la copie, l'exemplaire
 Keep a *copy* of every letter you send. | Gardez une *copie* de chaque lettre envoyée.
 take legal action | engager des poursuites
-If I receive no answer, I will *take legal action*. | Sans réponse de votre part, j'*engagerai des poursuites*.
+If I receive no answer, I will *take legal action~go to court~sue*. | Sans réponse de votre part, j'*engagerai des poursuites*.
 ## Trouver une solution | Finding a solution
 the solution[the solutions] | la solution
 There's always a *solution* if both people listen. | Il y a toujours une *solution* si les deux personnes s'écoutent.
 the replacement[the replacements] | le remplacement, l'article de remplacement
 They sent me a *replacement* the very next day. | Ils m'ont envoyé un *article de remplacement* dès le lendemain.
 replace | remplacer
-We can *replace* the broken part for free. | Nous pouvons *remplacer* gratuitement la pièce cassée.
+We can *replace~change* the broken part for free. | Nous pouvons *remplacer* gratuitement la pièce cassée.
 the gesture of goodwill | le geste commercial
-As a *gesture of goodwill*, we'll pay for the postage. | En guise de *geste commercial*, nous paierons les frais d'envoi.
+As a *gesture of goodwill~goodwill gesture*, we'll pay for the postage. | En guise de *geste commercial*, nous paierons les frais d'envoi.
 the postage | les frais d'envoi
-Does the price include *postage*? | Le prix comprend-il les *frais d'envoi* ?
+Does the price include *postage~shipping~delivery*? | Le prix comprend-il les *frais d'envoi* ?
 settle | régler (un problème)
-Let's *settle* this problem without shouting. | *Réglons* ce problème sans crier.
+Let's *settle~solve~resolve~sort out* this problem without shouting. | *Réglons* ce problème sans crier.
 the store credit | l'avoir (en magasin)
-I'd rather have my money back than a *store credit*. | Je préfère récupérer mon argent plutôt qu'un *avoir*.
+I'd rather have my money back than a *store credit~credit note*. | Je préfère récupérer mon argent plutôt qu'un *avoir*.
 satisfied | satisfait
-I'm finally *satisfied* with their answer. | Je suis enfin *satisfait* de leur réponse.
+I'm finally *satisfied~happy~pleased* with their answer. | Je suis enfin *satisfait* de leur réponse.
 the estimate[the estimates] | le devis
 The garage gave me an *estimate* of four hundred pounds. | Le garage m'a fait un *devis* de quatre cents livres.
 get back to | recontacter, revenir vers
-Someone will *get back to* you before Friday. | Quelqu'un vous *recontactera* avant vendredi.
+Someone will *get back to~contact* you before Friday. | Quelqu'un vous *recontactera* avant vendredi.

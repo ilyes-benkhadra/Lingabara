@@ -1,13 +1,13 @@
 # Raconter ce que quelqu'un a dit | Report what someone said
 ## Il a dit que… | He said that…
 afirmar | affirmer
-La actriz *afirma* que nunca ha dicho eso. | L'actrice *affirme* qu'elle n'a jamais dit cela.
+La actriz *afirma~asegura~sostiene~declara* que nunca ha dicho eso. | L'actrice *affirme* qu'elle n'a jamais dit cela.
 mencionar | mentionner
-No *mencionó* tu nombre en ningún momento. | Il n'a *mentionné* ton nom à aucun moment.
+No *mencionó~citó* tu nombre en ningún momento. | Il n'a *mentionné* ton nom à aucun moment.
 aclarar | préciser, éclaircir
-El director *aclaró* que no habría despidos. | Le directeur a *précisé* qu'il n'y aurait pas de licenciements.
+El director *aclaró~precisó~especificó* que no habría despidos. | Le directeur a *précisé* qu'il n'y aurait pas de licenciements.
 textualmente | textuellement, mot pour mot
-Me dijo *textualmente*: «No vuelvas». | Il m'a dit *mot pour mot* : « Ne reviens pas ».
+Me dijo *textualmente~literalmente~palabra por palabra*: «No vuelvas». | Il m'a dit *mot pour mot* : « Ne reviens pas ».
 la frase hecha | l'expression toute faite
 Contestó con una *frase hecha* y se marchó. | Il a répondu par une *expression toute faite* et il est parti.
 el rodeo[los rodeos] | le détour (en parlant)
@@ -15,9 +15,9 @@ Dímelo sin *rodeos*, por favor. | Dis-le-moi sans *détour*, s'il te plaît.
 susurrar | chuchoter
 Me *susurró* algo al oído. | Elle m'a *chuchoté* quelque chose à l'oreille.
 las palabras exactas | les mots exacts
-No recuerdo sus *palabras exactas*. | Je ne me souviens pas de ses *mots exacts*.
+No recuerdo sus *palabras exactas~palabras textuales*. | Je ne me souviens pas de ses *mots exacts*.
 comentar | dire en passant, faire remarquer
-Lina me *comentó* que buscaba piso. | Lina m'a *dit en passant* qu'elle cherchait un appartement.
+Lina me *comentó~dijo~mencionó* que buscaba piso. | Lina m'a *dit en passant* qu'elle cherchait un appartement.
 el portavoz | le porte-parole
 El *portavoz* dijo que no había novedades. | Le *porte-parole* a dit qu'il n'y avait rien de nouveau.
 ## Rapporter une question | Reporting a question
@@ -28,34 +28,34 @@ En la *encuesta* preguntaban la edad y la profesión. | Dans le *sondage*, on de
 interrogar | interroger
 La policía *interrogó* al conductor durante horas. | La police a *interrogé* le conducteur pendant des heures.
 desorientado | désorienté
-Un señor *desorientado* me preguntó dónde estaba. | Un monsieur *désorienté* m'a demandé où il était.
+Un señor *desorientado~perdido* me preguntó dónde estaba. | Un monsieur *désorienté* m'a demandé où il était.
 averiguar | chercher à savoir, découvrir
-Quiero *averiguar* quién escribió esta nota. | Je veux *découvrir* qui a écrit ce mot.
+Quiero *averiguar~descubrir~saber* quién escribió esta nota. | Je veux *découvrir* qui a écrit ce mot.
 la nota | le mot (petit message)
 Dejó una *nota* encima de la mesa. | Elle a laissé un *mot* sur la table.
 extrañado | étonné
-Me miró *extrañado* y no contestó. | Il m'a regardé, *étonné*, et n'a pas répondu.
+Me miró *extrañado~sorprendido~asombrado* y no contestó. | Il m'a regardé, *étonné*, et n'a pas répondu.
 insistir | insister
 *Insistió* tanto que acabé contestando. | Il a tellement *insisté* que j'ai fini par répondre.
 la pregunta trampa | la question piège
-Creo que era una *pregunta trampa*. | Je crois que c'était une *question piège*.
+Creo que era una *pregunta trampa~pregunta con trampa*. | Je crois que c'était une *question piège*.
 en voz baja | à voix basse
 Me lo preguntó *en voz baja*. | Il me l'a demandé *à voix basse*.
 ## Rapporter un ordre ou une promesse | Reporting an order or a promise
 la orden | l'ordre (commandement)
 El capitán dio la *orden* de parar. | Le capitaine a donné l'*ordre* de s'arrêter.
 obedecer | obéir
-Mi perro solo *obedece* a mi madre. | Mon chien n'*obéit* qu'à ma mère.
+Mi perro solo *obedece~hace caso* a mi madre. | Mon chien n'*obéit* qu'à ma mère.
 cumplir una promesa | tenir une promesse
-Siempre *cumple sus promesas*. | Elle *tient* toujours *ses promesses*.
+Siempre *cumple sus promesas~mantiene sus promesas~cumple lo que promete*. | Elle *tient* toujours *ses promesses*.
 advertir | mettre en garde
-Te *advertí* que era peligroso. | Je t'avais *mis en garde* : c'était dangereux.
+Te *advertí~avisé* que era peligroso. | Je t'avais *mis en garde* : c'était dangereux.
 ordenar~mandar | ordonner
 El médico me *ordenó~mandó* guardar cama. | Le médecin m'a *ordonné* de garder le lit.
 suplicar | supplier
-Me *suplicó* que no se lo contara a nadie. | Elle m'a *supplié* de ne le raconter à personne.
+Me *suplicó~rogó~imploró* que no se lo contara a nadie. | Elle m'a *supplié* de ne le raconter à personne.
 el permiso | la permission
-Salieron sin pedir *permiso*. | Ils sont sortis sans demander la *permission*.
+Salieron sin pedir *permiso~autorización*. | Ils sont sortis sans demander la *permission*.
 hacer caso | écouter, tenir compte de
 Nunca *hace caso* de lo que le digo. | Il ne *tient* jamais *compte* de ce que je lui dis.
 la amenaza | la menace
@@ -64,17 +64,17 @@ el capitán | le capitaine
 El *capitán* del barco habló por el altavoz. | Le *capitaine* du bateau a parlé dans le haut-parleur.
 ## Témoins et versions | Witnesses and versions
 declarar | déposer (au tribunal), déclarer
-El testigo *declaró* ante el juez. | Le témoin a *déposé* devant le juge.
+El testigo *declaró~testificó* ante el juez. | Le témoin a *déposé* devant le juge.
 la versión | la version
 Cada uno cuenta su *versión* de los hechos. | Chacun raconte sa *version* des faits.
 presenciar | assister à, être témoin de
-Tres personas *presenciaron* la pelea. | Trois personnes ont *assisté à* la bagarre.
+Tres personas *presenciaron~vieron* la pelea. | Trois personnes ont *assisté à* la bagarre.
 la pelea | la bagarre
-La *pelea* empezó por una tontería. | La *bagarre* a commencé pour une bêtise.
+La *pelea~riña~bronca* empezó por una tontería. | La *bagarre* a commencé pour une bêtise.
 la contradicción | la contradiction
 Hay muchas *contradicciones* en su relato. | Il y a beaucoup de *contradictions* dans son récit.
 el relato | le récit
-Su *relato* no coincide con las fotos. | Son *récit* ne correspond pas aux photos.
+Su *relato~testimonio* no coincide con las fotos. | Son *récit* ne correspond pas aux photos.
 el juez | le juge
 El *juez* no creyó ni una palabra. | Le *juge* n'a pas cru un seul mot.
 inocente | innocent
@@ -85,7 +85,7 @@ la coartada | l'alibi
 Tiene una *coartada* perfecta: estaba en directo. | Il a un *alibi* parfait : il était en direct.
 ## Un malentendu | A misunderstanding
 malinterpretar | mal interpréter
-*Malinterpretaste* mi silencio. | Tu as *mal interprété* mon silence.
+*Malinterpretaste~Interpretaste mal* mi silencio. | Tu as *mal interprété* mon silence.
 la confusión | la confusion
 Ha habido una *confusión* con las maletas. | Il y a eu une *confusion* avec les valises.
 confundir | confondre
@@ -95,11 +95,11 @@ Su frase tenía un *doble sentido*. | Sa phrase avait un *double sens*.
 querer decir | vouloir dire
 No era eso lo que *quería decir*. | Ce n'était pas ce que je *voulais dire*.
 aclarar las cosas | mettre les choses au clair
-Hablemos para *aclarar las cosas*. | Parlons pour *mettre les choses au clair*.
+Hablemos para *aclarar las cosas~poner las cosas en claro*. | Parlons pour *mettre les choses au clair*.
 sin querer | sans le vouloir
 Te ofendí *sin querer*. | Je t'ai vexé *sans le vouloir*.
 captar | saisir (comprendre)
-No *capté* la ironía hasta más tarde. | Je n'ai *saisi* l'ironie que plus tard.
+No *capté~entendí~pillé* la ironía hasta más tarde. | Je n'ai *saisi* l'ironie que plus tard.
 el tono | le ton
 Fue el *tono*, no las palabras. | C'était le *ton*, pas les mots.
 el intérprete | l'interprète

@@ -1,25 +1,25 @@
 # Donner mon avis et l'expliquer | Give and explain my opinion
 ## Être pour ou contre | For or against
 essere a favore di | être pour, favorable à
-*Sono a favore di* un orario più flessibile. | Je *suis pour* un horaire plus souple.
+*Sono a favore di~Sono per~Sono favorevole a* un orario più flessibile. | Je *suis pour* un horaire plus souple.
 essere contrario a | être contre, opposé à
-Mia moglie *è contraria a* questa scelta. | Ma femme *est opposée à* ce choix.
+Mia moglie *è contraria a~si oppone a~è contro* questa scelta. | Ma femme *est opposée à* ce choix.
 il dibattito | le débat
 Il *dibattito* è durato fino a mezzanotte. | Le *débat* a duré jusqu'à minuit.
 il punto di vista | le point de vue
-Capisco il tuo *punto di vista*, ma non lo condivido. | Je comprends ton *point de vue*, mais je ne le partage pas.
+Capisco il tuo *punto di vista~modo di vedere*, ma non lo condivido. | Je comprends ton *point de vue*, mais je ne le partage pas.
 sostenere | soutenir
-*Sostiene* da anni che bisogna mangiare meno carne. | Il *soutient* depuis des années qu'il faut manger moins de viande.
+*Sostiene~Afferma* da anni che bisogna mangiare meno carne. | Il *soutient* depuis des années qu'il faut manger moins de viande.
 i pro e i contro | le pour et le contre
-Prima di decidere, pesiamo bene *i pro e i contro*. | Avant de décider, pesons bien *le pour et le contre*.
+Prima di decidere, pesiamo bene *i pro e i contro~i vantaggi e gli svantaggi*. | Avant de décider, pesons bien *le pour et le contre*.
 l'uniforme~la divisa | l'uniforme
 Nella nostra scuola l'*uniforme* è obbligatoria. | Dans notre école, l'*uniforme* est obligatoire.
 proibire | interdire
-Vogliono *proibire* i telefoni in classe. | Ils veulent *interdire* les téléphones en classe.
+Vogliono *proibire~vietare* i telefoni in classe. | Ils veulent *interdire* les téléphones en classe.
 la libertà | la liberté
 La tua *libertà* finisce dove comincia la mia. | Ta *liberté* s'arrête là où commence la mienne.
 schierarsi | prendre parti
-Preferisco non *schierarmi* in questa discussione. | Je préfère ne pas *prendre parti* dans cette discussion.
+Preferisco non *schierarmi~prendere posizione* in questa discussione. | Je préfère ne pas *prendre parti* dans cette discussion.
 ## Donner des raisons | Giving reasons
 convincente | convaincant
 Il tuo discorso non è stato molto *convincente*. | Ton discours n'a pas été très *convaincant*.
@@ -28,11 +28,11 @@ La sua *argomentazione* non mi convince affatto. | Son *raisonnement* ne me conv
 giustificare | justifier
 Come puoi *giustificare* un comportamento simile? | Comment peux-tu *justifier* un comportement pareil ?
 il vantaggio | l'avantage
-Vivere in centro ha molti *vantaggi*. | Vivre en centre-ville a beaucoup d'*avantages*.
+Vivere in centro ha molti *vantaggi~lati positivi*. | Vivre en centre-ville a beaucoup d'*avantages*.
 lo svantaggio | l'inconvénient
-L'unico *svantaggio* è il prezzo. | Le seul *inconvénient*, c'est le prix.
+L'unico *svantaggio~inconveniente~difetto* è il prezzo. | Le seul *inconvénient*, c'est le prix.
 basarsi su | se fonder sur
-La sua teoria *si basa su* dati molto vecchi. | Sa théorie *se fonde sur* des données très anciennes.
+La sua teoria *si basa su~si fonda su~poggia su* dati molto vecchi. | Sa théorie *se fonde sur* des données très anciennes.
 la causa | la cause
 La *causa* principale dell'incidente è la velocità. | La *cause* principale de l'accident est la vitesse.
 l'effetto | l'effet
@@ -40,7 +40,7 @@ Questa medicina ha qualche *effetto* sul sonno. | Ce médicament a quelques *eff
 la prova concreta | la preuve concrète
 Ti faccio un esempio, così hai una *prova concreta*. | Je te donne un exemple, comme ça tu as une *preuve concrète*.
 in primo luogo | premièrement
-*In primo luogo* costa meno; in secondo luogo è più sicuro. | *Premièrement*, cela coûte moins cher ; deuxièmement, c'est plus sûr.
+*In primo luogo~Innanzitutto~Prima di tutto~Anzitutto* costa meno; in secondo luogo è più sicuro. | *Premièrement*, cela coûte moins cher ; deuxièmement, c'est plus sûr.
 ## Nuancer son avis | Qualifying your opinion
 in parte | en partie
 Hai ragione solo *in parte*. | Tu as raison *en partie* seulement.
@@ -49,19 +49,19 @@ Lo capisco, ma solo *fino a un certo punto*. | Je le comprends, mais seulement *
 la sfumatura | la nuance
 Tra queste due parole c'è una *sfumatura* importante. | Entre ces deux mots, il y a une *nuance* importante.
 complesso | complexe
-La situazione è più *complessa* di quanto sembra. | La situation est plus *complexe* qu'il n'y paraît.
+La situazione è più *complessa~complicata* di quanto sembra. | La situation est plus *complexe* qu'il n'y paraît.
 in generale | en général
-*In generale* sono d'accordo, ma ho un dubbio. | *En général*, je suis d'accord, mais j'ai un doute.
+*In generale~In genere~Generalmente* sono d'accordo, ma ho un dubbio. | *En général*, je suis d'accord, mais j'ai un doute.
 l'eccezione | l'exception
 Ogni regola ha le sue *eccezioni*. | Chaque règle a ses *exceptions*.
 ammettere | admettre
-*Ammetto* di avere sbagliato su questo punto. | J'*admets* m'être trompé sur ce point.
+*Ammetto~Riconosco* di avere sbagliato su questo punto. | J'*admets* m'être trompé sur ce point.
 relativamente | relativement
-È un quartiere *relativamente* sicuro anche di notte. | C'est un quartier *relativement* sûr, même la nuit.
+È un quartiere *relativamente~abbastanza* sicuro anche di notte. | C'est un quartier *relativement* sûr, même la nuit.
 piuttosto | plutôt, assez
-Il libro è *piuttosto* noioso all'inizio. | Le livre est *plutôt* ennuyeux au début.
+Il libro è *piuttosto~abbastanza* noioso all'inizio. | Le livre est *plutôt* ennuyeux au début.
 da un lato~da una parte | d'un côté
-*Da un lato* mi piace, dall'altro mi fa paura. | *D'un côté*, cela me plaît, de l'autre, cela me fait peur.
+*Da un lato~Da una parte~Da un verso* mi piace, dall'altro mi fa paura. | *D'un côté*, cela me plaît, de l'autre, cela me fait peur.
 ## Contredire poliment | Disagreeing politely
 contraddire | contredire
 Non mi *contraddire* davanti ai bambini! | Ne me *contredis* pas devant les enfants !
@@ -76,31 +76,31 @@ Scusi se la *interrompo*, ma non è esatto. | Excusez-moi de vous *interrompre*,
 la critica | la critique
 Accetto volentieri le *critiche*, se sono gentili. | J'accepte volontiers les *critiques*, si elles sont aimables.
 esatto | exact
-I dati di questo articolo non sono *esatti*. | Les données de cet article ne sont pas *exactes*.
+I dati di questo articolo non sono *esatti~corretti~precisi~giusti*. | Les données de cet article ne sont pas *exactes*.
 il malinteso | le malentendu
-Penso che ci sia un *malinteso* tra di noi. | Je pense qu'il y a un *malentendu* entre nous.
+Penso che ci sia un *malinteso~equivoco~fraintendimento* tra di noi. | Je pense qu'il y a un *malentendu* entre nous.
 ragionevole | raisonnable
-La tua richiesta mi sembra *ragionevole*. | Ta demande me semble *raisonnable*.
+La tua richiesta mi sembra *ragionevole~sensata*. | Ta demande me semble *raisonnable*.
 capirsi | se comprendre
-Parliamo la stessa lingua, ma non *ci capiamo*. | Nous parlons la même langue, mais nous ne *nous comprenons* pas.
+Parliamo la stessa lingua, ma non *ci capiamo~ci comprendiamo*. | Nous parlons la même langue, mais nous ne *nous comprenons* pas.
 ## Convaincre quelqu'un | Convincing someone
 persuadere | persuader
-Ha *persuaso* suo padre a smettere di fumare. | Elle a *persuadé* son père d'arrêter de fumer.
+Ha *persuaso~convinto* suo padre a smettere di fumare. | Elle a *persuadé* son père d'arrêter de fumer.
 l'influenza | l'influence
 Gli amici hanno una grande *influenza* sui ragazzi. | Les amis ont une grande *influence* sur les adolescents.
 la statistica | la statistique
 Le *statistiche* mostrano che la gente dorme meno. | Les *statistiques* montrent que les gens dorment moins.
 sottolineare | souligner
-Vorrei *sottolineare* un punto importante. | Je voudrais *souligner* un point important.
+Vorrei *sottolineare~evidenziare~mettere in evidenza* un punto importante. | Je voudrais *souligner* un point important.
 mettere in discussione | remettre en question
-Nessuno *mette in discussione* la sua onestà. | Personne ne *remet en question* son honnêteté.
+Nessuno *mette in discussione~mette in dubbio* la sua onestà. | Personne ne *remet en question* son honnêteté.
 l'onestà | l'honnêteté
 Con un po' di *onestà* tutto diventa più semplice. | Avec un peu d'*honnêteté*, tout devient plus simple.
 cambiare idea | changer d'avis
-Alla fine ho *cambiato idea* grazie a te. | Finalement, j'ai *changé d'avis* grâce à toi.
+Alla fine ho *cambiato idea~cambiato opinione~cambiato parere* grazie a te. | Finalement, j'ai *changé d'avis* grâce à toi.
 la testimonianza | le témoignage
 La sua *testimonianza* ha commosso tutto il pubblico. | Son *témoignage* a ému tout le public.
 avere torto | avoir tort
-Quando *ho torto*, lo riconosco senza problemi. | Quand j'*ai tort*, je le reconnais sans problème.
+Quando *ho torto~sbaglio~mi sbaglio*, lo riconosco senza problemi. | Quand j'*ai tort*, je le reconnais sans problème.
 evidente | évident
-È *evidente* che questa soluzione non funziona. | Il est *évident* que cette solution ne fonctionne pas.
+È *evidente~chiaro~ovvio* che questa soluzione non funziona. | Il est *évident* que cette solution ne fonctionne pas.

@@ -1,42 +1,42 @@
 # Négocier et trouver un compromis | Negotiate and find a compromise
 ## Exprimer un désaccord | Expressing disagreement
 der Konflikt[die Konflikte] | le conflit
-Der *Konflikt* zwischen den Nachbarn dauert schon Jahre. | Le *conflit* entre les voisins dure depuis des années déjà.
+Der *Konflikt~Streit* zwischen den Nachbarn dauert schon Jahre. | Le *conflit* entre les voisins dure depuis des années déjà.
 sauer (wütend) | fâché
-Bist du immer noch *sauer* auf mich? | Es-tu encore *fâché* contre moi ?
+Bist du immer noch *sauer~böse~wütend~verärgert* auf mich? | Es-tu encore *fâché* contre moi ?
 die Meinungsverschiedenheit[die Meinungsverschiedenheiten] | le désaccord, la divergence
 Trotz unserer *Meinungsverschiedenheiten* bleiben wir gute Freunde. | Malgré nos *désaccords*, nous restons bons amis.
 diskutieren | discuter, débattre
 Sie *diskutieren* stundenlang, ohne sich zu einigen. | Ils *discutent* pendant des heures sans se mettre d'accord.
 anderer Meinung | d'un autre avis
-Leider ist mein Chef oft *anderer Meinung*. | Malheureusement, mon chef est souvent *d'un autre avis*.
+Leider ist mein Chef oft *anderer Meinung~anderer Ansicht*. | Malheureusement, mon chef est souvent *d'un autre avis*.
 kritisieren | critiquer
 Du *kritisierst* mich den ganzen Tag, das nervt! | Tu me *critiques* toute la journée, c'est agaçant !
 nerven | énerver, agacer
-Sein ständiges Pfeifen *nervt* das ganze Büro. | Ses sifflements continuels *agacent* tout le bureau.
+Sein ständiges Pfeifen *nervt~stört* das ganze Büro. | Ses sifflements continuels *agacent* tout le bureau.
 beleidigen | insulter, vexer
-Ich wollte dich mit dem Witz nicht *beleidigen*. | Je ne voulais pas te *vexer* avec cette blague.
+Ich wollte dich mit dem Witz nicht *beleidigen~kränken~verletzen*. | Je ne voulais pas te *vexer* avec cette blague.
 der Ton[die Töne] | le ton
 Dieser *Ton* gefällt mir überhaupt nicht. | Je n'aime pas du tout ce *ton*.
 ignorieren | ignorer
-Statt zu antworten, hat sie mich einfach *ignoriert*. | Au lieu de répondre, elle m'a tout simplement *ignoré*.
+Statt zu antworten, hat sie mich einfach *ignoriert~nicht beachtet*. | Au lieu de répondre, elle m'a tout simplement *ignoré*.
 ## Demander une faveur | Asking a favour
 bitten um[hat gebeten] | demander (un service)
 Darf ich dich um einen kleinen Gefallen *bitten*? | Puis-je te *demander* un petit service ?
 die Bohrmaschine[die Bohrmaschinen] | la perceuse
 Mein Nachbar borgt mir immer seine *Bohrmaschine*. | Mon voisin me prête toujours sa *perceuse*.
 borgen | prêter, emprunter
-Kannst du mir bis morgen dein Rad *borgen*? | Peux-tu me *prêter* ton vélo jusqu'à demain ?
+Kannst du mir bis morgen dein Rad *borgen~leihen~ausleihen*? | Peux-tu me *prêter* ton vélo jusqu'à demain ?
 aufpassen auf[hat aufgepasst] | surveiller, garder
-Kannst du kurz auf meinen Koffer *aufpassen*? | Peux-tu *surveiller* ma valise un instant ?
+Kannst du kurz auf meinen Koffer *aufpassen~achten*? | Peux-tu *surveiller* ma valise un instant ?
 die Rücksicht | l'égard, la considération
 Nehmen Sie bitte *Rücksicht* auf die anderen Gäste. | Ayez des *égards* pour les autres clients, s'il vous plaît.
 sich revanchieren | rendre la pareille
 Danke fürs Essen, nächstes Mal *revanchiere* ich mich! | Merci pour le repas, la prochaine fois je te *rendrai la pareille* !
 die Umstände | le dérangement
-Mach dir wegen mir bitte keine *Umstände*. | Ne te donne pas de *mal* pour moi, s'il te plaît.
+Mach dir wegen mir bitte keine *Umstände~Mühe*. | Ne te donne pas de *mal* pour moi, s'il te plaît.
 selbstverständlich | bien sûr, évidemment
-*Selbstverständlich* kannst du bei uns übernachten. | *Bien sûr*, tu peux dormir chez nous.
+*Selbstverständlich~Natürlich~Klar~Sicher* kannst du bei uns übernachten. | *Bien sûr*, tu peux dormir chez nous.
 ausnahmsweise | exceptionnellement
 Könntest du mich *ausnahmsweise* zum Bahnhof fahren? | Pourrais-tu *exceptionnellement* me conduire à la gare ?
 einspringen (für)[ist eingesprungen] | remplacer au pied levé
@@ -47,42 +47,42 @@ Die Firma hat alle *Forderungen* der Mitarbeiter abgelehnt. | L'entreprise a ref
 bestehen auf | insister sur, exiger
 Ich *bestehe auf* einer schriftlichen Garantie. | J'*exige* une garantie écrite.
 akzeptieren | accepter
-Unter diesen Umständen kann ich das nicht *akzeptieren*. | Dans ces circonstances, je ne peux pas l'*accepter*.
+Unter diesen Umständen kann ich das nicht *akzeptieren~annehmen~hinnehmen*. | Dans ces circonstances, je ne peux pas l'*accepter*.
 der Verhandlungspartner[die Verhandlungspartner] | l'interlocuteur (dans une négociation)
-Mein *Verhandlungspartner* blieb ruhig und höflich. | Mon *interlocuteur* est resté calme et poli.
+Mein *Verhandlungspartner~Gesprächspartner* blieb ruhig und höflich. | Mon *interlocuteur* est resté calme et poli.
 drohen (jemandem) | menacer (quelqu'un)
 Er *drohte* mir mit seinem Anwalt. | Il m'a *menacé* de prendre son avocat.
 vorausgesetzt | à condition que
 Ich helfe dir, *vorausgesetzt*, du hörst mir zu. | Je t'aide, *à condition que* tu m'écoutes.
 unverhandelbar | non négociable
-Der Preis ist *unverhandelbar*, tut mir leid. | Le prix est *non négociable*, je suis désolé.
+Der Preis ist *unverhandelbar~nicht verhandelbar*, tut mir leid. | Le prix est *non négociable*, je suis désolé.
 einhalten[hält ein, hat eingehalten] | respecter (un accord, un délai)
-Wer Verträge nicht *einhält*, verliert seine Kunden. | Celui qui ne *respecte* pas ses contrats perd ses clients.
+Wer Verträge nicht *einhält~respektiert~erfüllt*, verliert seine Kunden. | Celui qui ne *respecte* pas ses contrats perd ses clients.
 das Druckmittel[die Druckmittel] | le moyen de pression
 Der Streik ist ihr einziges *Druckmittel*. | La grève est leur seul *moyen de pression*.
 die Gegenleistung[die Gegenleistungen] | la contrepartie
 Als *Gegenleistung* bekam er zwei freie Tage. | En *contrepartie*, il a obtenu deux jours de congé.
 ## Faire une concession | Making a concession
 zugeben[gibt zu, hat zugegeben] | admettre, avouer
-Ich muss *zugeben*, dass du recht hattest. | Je dois *admettre* que tu avais raison.
+Ich muss *zugeben~einräumen~gestehen~eingestehen*, dass du recht hattest. | Je dois *admettre* que tu avais raison.
 immerhin | tout de même, au moins
-Es ist nicht perfekt, aber *immerhin* ein Anfang. | Ce n'est pas parfait, mais c'est *tout de même* un début.
+Es ist nicht perfekt, aber *immerhin~doch~wenigstens~zumindest* ein Anfang. | Ce n'est pas parfait, mais c'est *tout de même* un début.
 das Zugeständnis[die Zugeständnisse] | la concession
-Beide Seiten mussten schmerzhafte *Zugeständnisse* machen. | Les deux parties ont dû faire des *concessions* douloureuses.
+Beide Seiten mussten schmerzhafte *Zugeständnisse~Konzessionen* machen. | Les deux parties ont dû faire des *concessions* douloureuses.
 einsehen[sieht ein, hat eingesehen] | reconnaître, se rendre compte
-Endlich hat er *eingesehen*, dass er zu streng war. | Il a enfin *reconnu* qu'il était trop sévère.
+Endlich hat er *eingesehen~zugegeben~erkannt*, dass er zu streng war. | Il a enfin *reconnu* qu'il était trop sévère.
 von mir aus | si tu veux, ça m'est égal
-*Von mir aus* können wir das Fenster offen lassen. | *Si vous voulez*, nous pouvons laisser la fenêtre ouverte.
+*Von mir aus~Meinetwegen* können wir das Fenster offen lassen. | *Si vous voulez*, nous pouvons laisser la fenêtre ouverte.
 berechtigt | justifié
-Deine Kritik ist vollkommen *berechtigt*. | Ta critique est tout à fait *justifiée*.
+Deine Kritik ist vollkommen *berechtigt~gerechtfertigt*. | Ta critique est tout à fait *justifiée*.
 die Kritik | la critique
 Mit *Kritik* kann mein Mann nur schwer umgehen. | Mon mari a du mal à accepter la *critique*.
 nachvollziehen[hat nachvollzogen] | comprendre (le raisonnement)
-Deine Reaktion kann ich gut *nachvollziehen*. | Je peux bien *comprendre* ta réaction.
+Deine Reaktion kann ich gut *nachvollziehen~verstehen*. | Je peux bien *comprendre* ta réaction.
 ehrlich gesagt | honnêtement, à vrai dire
-*Ehrlich gesagt* habe ich mich gelangweilt. | *Honnêtement*, je me suis ennuyé.
+*Ehrlich gesagt~Um ehrlich zu sein~Offen gesagt* habe ich mich gelangweilt. | *Honnêtement*, je me suis ennuyé.
 dennoch | pourtant, néanmoins
-Es war ein harter Tag und *dennoch* bin ich zufrieden. | C'était une dure journée et *pourtant* je suis satisfait.
+Es war ein harter Tag und *dennoch~trotzdem* bin ich zufrieden. | C'était une dure journée et *pourtant* je suis satisfait.
 ## Se mettre d'accord | Reaching an agreement
 die Einigung[die Einigungen] | l'accord
 Nach neun Stunden kam es endlich zu einer *Einigung*. | Au bout de neuf heures, un *accord* a enfin été trouvé.
@@ -91,16 +91,16 @@ Wir konnten uns nicht auf einen Termin *einigen*. | Nous n'avons pas pu *nous me
 vermitteln | servir d'intermédiaire
 Meine Tante versucht, zwischen den Brüdern zu *vermitteln*. | Ma tante essaie de *servir d'intermédiaire* entre les frères.
 gerecht | juste, équitable
-Ist es *gerecht*, dass der Älteste alles bekommt? | Est-il *juste* que l'aîné reçoive tout ?
+Ist es *gerecht~fair*, dass der Älteste alles bekommt? | Est-il *juste* que l'aîné reçoive tout ?
 die Vereinbarung[die Vereinbarungen] | l'accord, l'arrangement
-Laut unserer *Vereinbarung* putzt du diese Woche. | Selon notre *arrangement*, c'est toi qui fais le ménage cette semaine.
+Laut unserer *Vereinbarung~Abmachung~Absprache* putzt du diese Woche. | Selon notre *arrangement*, c'est toi qui fais le ménage cette semaine.
 beide Seiten | les deux parties
 *Beide Seiten* sind mit dem Ergebnis zufrieden. | *Les deux parties* sont satisfaites du résultat.
 das Ergebnis[die Ergebnisse] | le résultat
-Das *Ergebnis* der Gespräche bleibt vorerst geheim. | Le *résultat* des discussions reste secret pour l'instant.
+Das *Ergebnis~Resultat* der Gespräche bleibt vorerst geheim. | Le *résultat* des discussions reste secret pour l'instant.
 abmachen[hat abgemacht] | convenir
-Wir hatten doch *abgemacht*, dass du fährst! | Nous avions pourtant *convenu* que c'est toi qui conduirais !
+Wir hatten doch *abgemacht~vereinbart~ausgemacht~abgesprochen*, dass du fährst! | Nous avions pourtant *convenu* que c'est toi qui conduirais !
 die Lage[die Lagen] | la situation
-In dieser *Lage* hilft nur noch Humor. | Dans cette *situation*, il n'y a plus que l'humour qui aide.
+In dieser *Lage~Situation* hilft nur noch Humor. | Dans cette *situation*, il n'y a plus que l'humour qui aide.
 endgültig | définitif
-Das ist mein *endgültiges* Angebot. | C'est mon offre *définitive*.
+Das ist mein *endgültiges~letztes* Angebot. | C'est mon offre *définitive*.

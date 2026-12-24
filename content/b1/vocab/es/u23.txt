@@ -7,7 +7,7 @@ Mi *padrastro* me enseñó a conducir. | Mon *beau-père* m'a appris à conduire
 la madrastra | la belle-mère (femme du père)
 Mi *madrastra* y yo nos reímos mucho juntas. | Ma *belle-mère* et moi rions beaucoup ensemble.
 el hermanastro | le demi-frère (sans lien de sang)
-Mi *hermanastro* llegó a casa con ocho años. | Mon *demi-frère* est arrivé chez nous à huit ans.
+Mi *hermanastro~medio hermano* llegó a casa con ocho años. | Mon *demi-frère* est arrivé chez nous à huit ans.
 adoptar | adopter
 *Adoptaron* a dos hermanas en 2015. | Ils ont *adopté* deux sœurs en 2015.
 el hogar | le foyer
@@ -15,16 +15,16 @@ En este *hogar* viven tres generaciones. | Trois générations vivent dans ce *f
 el hijo único | l'enfant unique
 Soy *hija única*, pero tengo diez primos. | Je suis *fille unique*, mais j'ai dix cousins.
 numeroso | nombreux
-Vengo de una familia *numerosa*. | Je viens d'une famille *nombreuse*.
+Vengo de una familia *numerosa~grande*. | Je viens d'une famille *nombreuse*.
 el ahijado | le filleul
 Mi *ahijado* cumple tres años en mayo. | Mon *filleul* a trois ans en mai.
 convivir | vivre ensemble, cohabiter
-*Conviven* desde hace seis años. | Ils *vivent ensemble* depuis six ans.
+*Conviven~Viven juntos* desde hace seis años. | Ils *vivent ensemble* depuis six ans.
 ## Se marier ou pas | To marry or not
 el matrimonio | le mariage (institution), le couple marié
 El *matrimonio* no es para todos. | Le *mariage* n'est pas fait pour tout le monde.
 comprometerse | se fiancer
-Se *comprometieron* después de tres meses. | Ils se sont *fiancés* au bout de trois mois.
+Se *comprometieron~prometieron* después de tres meses. | Ils se sont *fiancés* au bout de trois mois.
 la pareja de hecho | les partenaires en union libre
 Somos *pareja de hecho*, no estamos casados. | Nous sommes *en union libre*, nous ne sommes pas mariés.
 el anillo | la bague, l'alliance
@@ -40,31 +40,31 @@ Mi *nuera* es de Marruecos. | Ma *belle-fille* vient du Maroc.
 la luna de miel | la lune de miel
 Pasaron la *luna de miel* en un camping. | Ils ont passé leur *lune de miel* dans un camping.
 pedir la mano | demander en mariage
-Le *pidió la mano* en lo alto de una montaña. | Il l'a *demandée en mariage* au sommet d'une montagne.
+Le *pidió la mano~pidió matrimonio~propuso matrimonio* en lo alto de una montaña. | Il l'a *demandée en mariage* au sommet d'une montagne.
 ## Élever des enfants | Raising children
 criar | élever (un enfant)
-*Criaron* a cinco hijos en un piso pequeño. | Ils ont *élevé* cinq enfants dans un petit appartement.
+*Criaron~Educaron* a cinco hijos en un piso pequeño. | Ils ont *élevé* cinq enfants dans un petit appartement.
 la educación | l'éducation
-La *educación* empieza en casa. | L'*éducation* commence à la maison.
+La *educación~crianza* empieza en casa. | L'*éducation* commence à la maison.
 mimar~consentir | gâter
-Los abuelos *miman* demasiado a los nietos. | Les grands-parents *gâtent* trop leurs petits-enfants.
+Los abuelos *miman~consienten~malcrían* demasiado a los nietos. | Les grands-parents *gâtent* trop leurs petits-enfants.
 la autoridad | l'autorité
 Tiene *autoridad* sin necesidad de gritar. | Elle a de l'*autorité* sans avoir besoin de crier.
 el castigo | la punition
 El *castigo* me pareció exagerado. | La *punition* m'a semblé exagérée.
 la recompensa | la récompense
-Como *recompensa*, eligió la película. | Comme *récompense*, elle a choisi le film.
+Como *recompensa~premio*, eligió la película. | Comme *récompense*, elle a choisi le film.
 la guardería | la crèche
 La *guardería* abre a las siete y media. | La *crèche* ouvre à sept heures et demie.
 el pañal | la couche
 Ya sabe cambiar un *pañal* con una mano. | Il sait déjà changer une *couche* d'une seule main.
 la rabieta | la crise de colère, le caprice
-Le dio una *rabieta* en el supermercado. | Il a fait une *crise de colère* au supermarché.
+Le dio una *rabieta~pataleta* en el supermercado. | Il a fait une *crise de colère* au supermarché.
 el chupete | la tétine
 El bebé ha tirado el *chupete* al suelo. | Le bébé a jeté sa *tétine* par terre.
 ## Partager les tâches | Sharing the chores
 la tarea doméstica | la tâche ménagère
-Las *tareas domésticas* son cosa de todos. | Les *tâches ménagères* sont l'affaire de tous.
+Las *tareas domésticas~tareas del hogar~tareas de la casa~labores del hogar* son cosa de todos. | Les *tâches ménagères* sont l'affaire de tous.
 planchar | repasser (le linge)
 Odio *planchar* camisas. | Je déteste *repasser* des chemises.
 barrer | balayer
@@ -72,17 +72,17 @@ barrer | balayer
 la aspiradora | l'aspirateur
 El gato huye cuando paso la *aspiradora*. | Le chat s'enfuit quand je passe l'*aspirateur*.
 tender la ropa | étendre le linge
-*Tiende la ropa* antes de que llueva. | *Étends le linge* avant qu'il ne pleuve.
+*Tiende la ropa~Cuelga la ropa* antes de que llueva. | *Étends le linge* avant qu'il ne pleuve.
 el polvo | la poussière
 Hay *polvo* debajo de todos los muebles. | Il y a de la *poussière* sous tous les meubles.
 el lavavajillas | le lave-vaisselle
-Se ha estropeado el *lavavajillas*. | Le *lave-vaisselle* est tombé en panne.
+Se ha estropeado el *lavavajillas~lavaplatos*. | Le *lave-vaisselle* est tombé en panne.
 desigual | inégal
 El reparto de las tareas es *desigual*. | La répartition des tâches est *inégale*.
 turnarse | se relayer
 Nos *turnamos* para bañar a los niños. | Nous nous *relayons* pour donner le bain aux enfants.
 la lista de la compra | la liste de courses
-Apunta los huevos en la *lista de la compra*. | Note les œufs sur la *liste de courses*.
+Apunta los huevos en la *lista de la compra~lista de compras~lista de las compras*. | Note les œufs sur la *liste de courses*.
 ## Entre générations | Between generations
 la generación | la génération
 Mi *generación* creció sin internet. | Ma *génération* a grandi sans Internet.
@@ -97,7 +97,7 @@ La *sabiduría* no siempre llega con la edad. | La *sagesse* ne vient pas toujou
 la brecha | le fossé, l'écart
 Hay una *brecha* entre jóvenes y mayores. | Il y a un *fossé* entre les jeunes et les plus âgés.
 la residencia de ancianos | la maison de retraite
-Trabaja en una *residencia de ancianos*. | Elle travaille dans une *maison de retraite*.
+Trabaja en una *residencia de ancianos~residencia de mayores~residencia*. | Elle travaille dans une *maison de retraite*.
 la rebeldía | la révolte, la rébellion
 La *rebeldía* es normal a los quince años. | La *révolte* est normale à quinze ans.
 el valor[los valores] | la valeur (morale)

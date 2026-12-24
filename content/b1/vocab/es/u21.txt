@@ -1,17 +1,17 @@
 # Présenter un projet devant d'autres | Present a project to others
 ## Commencer une présentation | Starting a presentation
 la presentación | la présentation, l'exposé
-Tengo una *presentación* delante de toda la clase. | J'ai un *exposé* devant toute la classe.
+Tengo una *presentación~exposición* delante de toda la clase. | J'ai un *exposé* devant toute la classe.
 la introducción | l'introduction
 Una buena *introducción* dura un minuto. | Une bonne *introduction* dure une minute.
 la charla | la conférence, la causerie
-La *charla* será en la biblioteca. | La *conférence* aura lieu à la bibliothèque.
+La *charla~conferencia* será en la biblioteca. | La *conférence* aura lieu à la bibliothèque.
 la diapositiva | la diapositive
 Pon menos texto en cada *diapositiva*. | Mets moins de texte sur chaque *diapositive*.
 abordar | aborder
-Hoy voy a *abordar* tres cuestiones. | Aujourd'hui, je vais *aborder* trois questions.
+Hoy voy a *abordar~tratar* tres cuestiones. | Aujourd'hui, je vais *aborder* trois questions.
 la cuestión | la question (sujet)
-La *cuestión* no es sencilla. | La *question* n'est pas simple.
+La *cuestión~pregunta* no es sencilla. | La *question* n'est pas simple.
 el oyente | l'auditeur
 Mira a los *oyentes*, no a tus papeles. | Regarde les *auditeurs*, pas tes papiers.
 los nervios | le trac, les nerfs
@@ -19,24 +19,24 @@ Los *nervios* desaparecen al empezar a hablar. | Le *trac* disparaît quand on c
 dar la bienvenida | souhaiter la bienvenue
 Les *doy la bienvenida* en nombre del equipo. | Je vous *souhaite la bienvenue* au nom de l'équipe.
 a continuación | ensuite, ci-après
-*A continuación* hablará nuestra compañera. | *Ensuite*, notre collègue prendra la parole.
+*A continuación~Luego~Después* hablará nuestra compañera. | *Ensuite*, notre collègue prendra la parole.
 ## Exposer les étapes | Setting out the stages
 la fase | la phase
-La primera *fase* terminará en mayo. | La première *phase* se terminera en mai.
+La primera *fase~etapa* terminará en mayo. | La première *phase* se terminera en mai.
 el proceso | le processus
 El *proceso* es más lento de lo previsto. | Le *processus* est plus lent que prévu.
 el calendario | le calendrier
 El *calendario* cambia cada año. | Le *calendrier* change chaque année.
 al mismo tiempo | en même temps
-Dos equipos trabajan *al mismo tiempo*. | Deux équipes travaillent *en même temps*.
+Dos equipos trabajan *al mismo tiempo~a la vez~simultáneamente*. | Deux équipes travaillent *en même temps*.
 previo | préalable
-Hace falta un estudio *previo*. | Il faut une étude *préalable*.
+Hace falta un estudio *previo~preliminar*. | Il faut une étude *préalable*.
 provisional | provisoire
-Estos datos son *provisionales*. | Ces données sont *provisoires*.
+Estos datos son *provisionales~temporales*. | Ces données sont *provisoires*.
 poner en marcha | mettre en route, lancer
-*Pusimos en marcha* el proyecto en enero. | Nous avons *lancé* le projet en janvier.
+*Pusimos en marcha~Lanzamos* el proyecto en enero. | Nous avons *lancé* le projet en janvier.
 llevar a cabo | mener à bien, réaliser
-Un equipo joven *llevó a cabo* la investigación. | Une jeune équipe a *mené à bien* la recherche.
+Un equipo joven *llevó a cabo~realizó* la investigación. | Une jeune équipe a *mené à bien* la recherche.
 el prototipo | le prototype
 Ya hemos probado el primer *prototipo*. | Nous avons déjà testé le premier *prototype*.
 previsto | prévu
@@ -59,12 +59,12 @@ La *población* mundial sigue creciendo. | La *population* mondiale continue d'a
 representar | représenter
 Las mujeres *representan* el sesenta por ciento. | Les femmes *représentent* soixante pour cent.
 superior a | supérieur à
-El gasto es *superior a* los ingresos. | La dépense est *supérieure aux* revenus.
+El gasto es *superior a~mayor que* los ingresos. | La dépense est *supérieure aux* revenus.
 la tabla | le tableau (de données)
 En la *tabla* aparecen todos los países. | Tous les pays figurent dans le *tableau*.
 ## Répondre aux questions | Answering questions
 la aclaración | l'éclaircissement
-¿Puedo pedir una *aclaración*? | Puis-je demander un *éclaircissement* ?
+¿Puedo pedir una *aclaración~precisión~explicación*? | Puis-je demander un *éclaircissement* ?
 la intervención | l'intervention, la prise de parole
 Gracias por su *intervención*, muy interesante. | Merci pour votre *intervention*, très intéressante.
 el turno de palabra | le tour de parole
@@ -78,11 +78,11 @@ Me gustaría *matizar* esa afirmación. | J'aimerais *nuancer* cette affirmation
 la afirmación | l'affirmation
 Su *afirmación* no se basa en nada. | Son *affirmation* ne repose sur rien.
 basarse en | se fonder sur
-*Me baso en* datos oficiales. | Je *me fonde sur* des données officielles.
+*Me baso en~Me apoyo en* datos oficiales. | Je *me fonde sur* des données officielles.
 desviarse del tema | s'écarter du sujet
-Perdón, me estoy *desviando del tema*. | Pardon, je m'*écarte du sujet*.
+Perdón, me estoy *desviando del tema~saliendo del tema~alejando del tema*. | Pardon, je m'*écarte du sujet*.
 en otras palabras | autrement dit
-*En otras palabras*, no hay dinero. | *Autrement dit*, il n'y a pas d'argent.
+*En otras palabras~Dicho de otro modo~Es decir~Dicho de otra manera~O sea*, no hay dinero. | *Autrement dit*, il n'y a pas d'argent.
 ## Conclure | Concluding
 la conclusión | la conclusion
 La *conclusión* es bastante clara. | La *conclusion* est assez claire.
@@ -91,7 +91,7 @@ Voy a *resumirlo* en tres frases. | Je vais le *résumer* en trois phrases.
 la atención | l'attention
 Muchas gracias por su *atención*. | Merci beaucoup de votre *attention*.
 recalcar | insister sur, souligner
-Quiero *recalcar* un punto positivo. | Je veux *insister sur* un point positif.
+Quiero *recalcar~subrayar~destacar~insistir en* un punto positivo. | Je veux *insister sur* un point positif.
 el aplauso | l'applaudissement
 El público respondió con un largo *aplauso*. | Le public a répondu par de longs *applaudissements*.
 la perspectiva | la perspective
@@ -101,6 +101,6 @@ Esta es la idea *principal* del libro. | C'est l'idée *principale* du livre.
 quedar por | rester à (faire)
 Todavía *queda por* resolver un problema. | Il *reste* encore un problème *à* résoudre.
 ceder la palabra | laisser la parole
-Ahora le *cedo la palabra* a mi compañera. | Je *laisse* maintenant *la parole* à ma collègue.
+Ahora le *cedo la palabra~doy la palabra~paso la palabra* a mi compañera. | Je *laisse* maintenant *la parole* à ma collègue.
 a grandes rasgos | dans les grandes lignes
-Este es, *a grandes rasgos*, nuestro plan. | Voilà, *dans les grandes lignes*, notre plan.
+Este es, *a grandes rasgos~en líneas generales*, nuestro plan. | Voilà, *dans les grandes lignes*, notre plan.

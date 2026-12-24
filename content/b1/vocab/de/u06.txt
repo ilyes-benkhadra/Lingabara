@@ -5,21 +5,21 @@ Ihre Hochzeit war wochenlang in den *Schlagzeilen*. | Son mariage a fait les *gr
 die Nachrichten | les informations (journal)
 Mein Opa verpasst nie die *Nachrichten* um acht. | Mon papi ne rate jamais les *informations* de vingt heures.
 der Bericht[die Berichte] | le reportage, le rapport
-Der *Bericht* über die Pflegeheime hat viele Menschen schockiert. | Le *reportage* sur les maisons de retraite a choqué beaucoup de gens.
+Der *Bericht~Beitrag* über die Pflegeheime hat viele Menschen schockiert. | Le *reportage* sur les maisons de retraite a choqué beaucoup de gens.
 berichten (über) | rapporter, faire un reportage
 Alle Sender *berichten* heute live aus Brüssel. | Aujourd'hui, toutes les chaînes *font des reportages* en direct de Bruxelles.
 die Quelle[die Quellen] | la source
 Ein guter Journalist prüft jede *Quelle* zweimal. | Un bon journaliste vérifie chaque *source* deux fois.
 der Sender[die Sender] | la chaîne (TV, radio)
-Auf welchem *Sender* kommt das Fußballspiel? | Sur quelle *chaîne* passe le match de foot ?
+Auf welchem *Sender~Kanal* kommt das Fußballspiel? | Sur quelle *chaîne* passe le match de foot ?
 abonnieren[hat abonniert] | s'abonner à
 Seit zwanzig Jahren haben meine Eltern dieselbe Zeitung *abonniert*. | Mes parents sont *abonnés* au même journal depuis vingt ans.
 veröffentlichen | publier
-Die Zeitung hat gestern ein geheimes Dokument *veröffentlicht*. | Le journal a *publié* hier un document secret.
+Die Zeitung hat gestern ein geheimes Dokument *veröffentlicht~publiziert*. | Le journal a *publié* hier un document secret.
 das Ereignis[die Ereignisse] | l'événement
 Das wichtigste *Ereignis* der Woche war der Besuch des Königs. | L'*événement* le plus important de la semaine a été la visite du roi.
 weltweit | dans le monde entier
-Über diesen Skandal wird *weltweit* berichtet. | On parle de ce scandale *dans le monde entier*.
+Über diesen Skandal wird *weltweit~auf der ganzen Welt~in der ganzen Welt~überall auf der Welt* berichtet. | On parle de ce scandale *dans le monde entier*.
 ## Accidents et faits divers | Accidents and local news
 die Katastrophe[die Katastrophen] | la catastrophe
 Die *Katastrophe* hätte man leicht verhindern können. | On aurait facilement pu empêcher cette *catastrophe*.
@@ -34,13 +34,13 @@ In unserer Straße gab es letzte Woche drei *Einbrüche*. | Il y a eu trois *cam
 verletzt | blessé
 Bei dem Unfall wurden zwei Kinder leicht *verletzt*. | Deux enfants ont été légèrement *blessés* dans l'accident.
 die Überschwemmung[die Überschwemmungen] | l'inondation
-Nach der *Überschwemmung* stand das Wasser bis zu den Fenstern. | Après l'*inondation*, l'eau arrivait jusqu'aux fenêtres.
+Nach der *Überschwemmung~Flut* stand das Wasser bis zu den Fenstern. | Après l'*inondation*, l'eau arrivait jusqu'aux fenêtres.
 der Verdächtige[die Verdächtigen] | le suspect
 Der *Verdächtige* wurde am Flughafen gefasst. | Le *suspect* a été arrêté à l'aéroport.
 verhaften | arrêter (police)
-Die Polizei hat gestern drei Männer *verhaftet*. | La police a *arrêté* trois hommes hier.
+Die Polizei hat gestern drei Männer *verhaftet~festgenommen*. | La police a *arrêté* trois hommes hier.
 die Ermittlung[die Ermittlungen] | l'enquête
-Die *Ermittlungen* haben monatelang gedauert. | L'*enquête* a duré des mois.
+Die *Ermittlungen~Untersuchungen* haben monatelang gedauert. | L'*enquête* a duré des mois.
 ## Élections et gouvernement | Elections and government
 die Regierung[die Regierungen] | le gouvernement
 Die neue *Regierung* verspricht niedrigere Steuern. | Le nouveau *gouvernement* promet des impôts plus bas.
@@ -68,7 +68,7 @@ Die *Wirtschaft* wächst zum ersten Mal seit drei Jahren. | L'*économie* est en
 steigen[ist gestiegen] | augmenter, monter
 Die Preise für Öl *steigen* schon wieder. | Les prix du pétrole *augmentent* encore.
 sinken[ist gesunken] | baisser, couler
-Zum ersten Mal ist die Zahl der Arbeitslosen *gesunken*. | Pour la première fois, le nombre de chômeurs a *baissé*.
+Zum ersten Mal ist die Zahl der Arbeitslosen *gesunken~gefallen~zurückgegangen*. | Pour la première fois, le nombre de chômeurs a *baissé*.
 die Arbeitslosigkeit | le chômage
 Im Osten ist die *Arbeitslosigkeit* höher als im Süden. | Dans l'est, le *chômage* est plus élevé que dans le sud.
 die Steuer[die Steuern] | l'impôt
@@ -85,11 +85,11 @@ das Prozent[die Prozente] | le pour cent
 Fast sechzig *Prozent* der Kunden bezahlen mit dem Handy. | Près de soixante *pour cent* des clients paient avec leur portable.
 ## Vrai ou faux ? | True or false?
 die Falschmeldung[die Falschmeldungen] | la fausse nouvelle
-Diese *Falschmeldung* wurde millionenfach geteilt. | Cette *fausse nouvelle* a été partagée des millions de fois.
+Diese *Falschmeldung~falsche Nachricht~Fake News~Falschnachricht* wurde millionenfach geteilt. | Cette *fausse nouvelle* a été partagée des millions de fois.
 angeblich | prétendument, soi-disant
 *Angeblich* hat der Star eine geheime Insel gekauft. | La star aurait *soi-disant* acheté une île secrète.
 glaubwürdig | crédible
-Die Geschichte klingt nicht sehr *glaubwürdig*. | L'histoire ne paraît pas très *crédible*.
+Die Geschichte klingt nicht sehr *glaubwürdig~glaubhaft*. | L'histoire ne paraît pas très *crédible*.
 die Tatsache[die Tatsachen] | le fait
 Eine Meinung ist noch lange keine *Tatsache*. | Une opinion est loin d'être un *fait*.
 beweisen[hat bewiesen] | prouver
@@ -97,10 +97,10 @@ Niemand konnte bisher *beweisen*, dass das Foto echt ist. | Personne n'a pu *pro
 der Beweis[die Beweise] | la preuve
 Ohne *Beweise* glaube ich dir kein Wort. | Sans *preuves*, je ne crois pas un mot de ce que tu dis.
 echt | authentique, vrai
-Ist dieses Bild *echt* oder hat es ein Computer gemacht? | Cette image est-elle *authentique* ou faite par un ordinateur ?
+Ist dieses Bild *echt~authentisch* oder hat es ein Computer gemacht? | Cette image est-elle *authentique* ou faite par un ordinateur ?
 erfunden | inventé
-Das ganze Interview war von Anfang bis Ende *erfunden*. | Toute l'interview était *inventée* du début à la fin.
+Das ganze Interview war von Anfang bis Ende *erfunden~ausgedacht*. | Toute l'interview était *inventée* du début à la fin.
 verbreiten | diffuser, propager
 Bitte *verbreite* keine Gerüchte über unsere Kollegen. | S'il te plaît, ne *propage* pas de rumeurs sur nos collègues.
 misstrauisch | méfiant
-Bei zu schönen Nachrichten werde ich sofort *misstrauisch*. | Quand les nouvelles sont trop belles, je deviens tout de suite *méfiant*.
+Bei zu schönen Nachrichten werde ich sofort *misstrauisch~skeptisch*. | Quand les nouvelles sont trop belles, je deviens tout de suite *méfiant*.

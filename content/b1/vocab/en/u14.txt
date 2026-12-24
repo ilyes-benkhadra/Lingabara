@@ -15,7 +15,7 @@ The *millionaire* still drives his old car. | Le *millionnaire* conduit toujours
 the yacht[the yachts] | le yacht
 A *yacht* costs a lot, even when it doesn't move. | Un *yacht* coûte cher, même quand il ne bouge pas.
 set up[set up] | créer, monter (une entreprise)
-With that money, I'd *set up* a school for cooks. | Avec cet argent, je *créerais* une école de cuisine.
+With that money, I'd *set up~create~open~start~found* a school for cooks. | Avec cet argent, je *créerais* une école de cuisine.
 carefree | insouciant
 Those *carefree* summers seem very far away. | Ces étés *insouciants* semblent bien loin.
 show off[showed off] | frimer, se vanter
@@ -30,38 +30,38 @@ Do I need a *visa* to visit your country? | Ai-je besoin d'un *visa* pour visite
 the foreigner[the foreigners] | l'étranger
 As a *foreigner*, I notice things that locals don't see. | En tant qu'*étranger*, je remarque des choses que les gens d'ici ne voient pas.
 the lifestyle[the lifestyles] | le mode de vie
-Their *lifestyle* is much slower than ours. | Leur *mode de vie* est bien plus lent que le nôtre.
+Their *lifestyle~way of life* is much slower than ours. | Leur *mode de vie* est bien plus lent que le nôtre.
 find one's way around | se repérer, s'orienter
 It took me weeks to *find my way around* the city. | Il m'a fallu des semaines pour *me repérer* dans la ville.
 lonely | seul, solitaire
-A big city can make you feel very *lonely*. | Dans une grande ville, on peut se sentir très *seul*.
+A big city can make you feel very *lonely~alone*. | Dans une grande ville, on peut se sentir très *seul*.
 the paperwork | les démarches administratives, la paperasse
-The *paperwork* was worse than the journey. | La *paperasse* a été pire que le voyage.
+The *paperwork~red tape* was worse than the journey. | La *paperasse* a été pire que le voyage.
 emigrate | émigrer
 Her family *emigrated* to Canada in the sixties. | Sa famille a *émigré* au Canada dans les années soixante.
 the immigrant[the immigrants] | l'immigré
-This district was built by *immigrants*. | Ce quartier a été construit par des *immigrés*.
+This district was built by *immigrants~migrants*. | Ce quartier a été construit par des *immigrés*.
 ## Changer de métier | Changing careers
 the career change[the career changes] | la reconversion professionnelle
-At forty-five, a *career change* takes courage. | À quarante-cinq ans, une *reconversion* demande du courage.
+At forty-five, a *career change~change of career* takes courage. | À quarante-cinq ans, une *reconversion* demande du courage.
 the carpenter[the carpenters] | le menuisier, le charpentier
-The *carpenter* made this staircase without a single nail. | Le *menuisier* a fait cet escalier sans un seul clou.
+The *carpenter~joiner* made this staircase without a single nail. | Le *menuisier* a fait cet escalier sans un seul clou.
 repetitive | répétitif
 My old job was *repetitive* and badly paid. | Mon ancien travail était *répétitif* et mal payé.
 the craft[the crafts] | l'artisanat, le métier manuel
-He learnt his *craft* from his grandfather. | Il a appris son *métier* auprès de son grand-père.
+He learnt his *craft~trade* from his grandfather. | Il a appris son *métier* auprès de son grand-père.
 rewarding | gratifiant
-Nursing is hard but *rewarding*. | Le métier d'infirmier est dur mais *gratifiant*.
+Nursing is hard but *rewarding~fulfilling~satisfying*. | Le métier d'infirmier est dur mais *gratifiant*.
 the fresh start[the fresh starts] | le nouveau départ
-After the divorce, she needed a *fresh start*. | Après le divorce, elle avait besoin d'un *nouveau départ*.
+After the divorce, she needed a *fresh start~new start~new beginning*. | Après le divorce, elle avait besoin d'un *nouveau départ*.
 take a risk | prendre un risque
-Sometimes you have to *take a risk* to be happy. | Il faut parfois *prendre un risque* pour être heureux.
+Sometimes you have to *take a risk~take risks* to be happy. | Il faut parfois *prendre un risque* pour être heureux.
 self-employed | à son compte, indépendant
 I've been *self-employed* since last summer. | Je suis *à mon compte* depuis l'été dernier.
 the routine[the routines] | la routine
 I'm tired of the same *routine* every day. | J'en ai assez de la même *routine* tous les jours.
 the business[the businesses] | l'entreprise, les affaires
-She started her *business* in a garage. | Elle a créé son *entreprise* dans un garage.
+She started her *business~company~firm* in a garage. | Elle a créé son *entreprise* dans un garage.
 ## Voyager dans le temps | Travelling through time
 the time machine[the time machines] | la machine à voyager dans le temps
 If you had a *time machine*, where would you go first? | Si tu avais une *machine à voyager dans le temps*, où irais-tu en premier ?
@@ -76,7 +76,7 @@ A *knight* in full armour could hardly walk. | Un *chevalier* en armure complèt
 invisible | invisible
 I'd love to be *invisible* for just one day. | J'adorerais être *invisible* rien qu'une journée.
 the era[the eras] | l'époque, l'ère
-In which *era* would you like to live? | À quelle *époque* aimerais-tu vivre ?
+In which *era~age~period* would you like to live? | À quelle *époque* aimerais-tu vivre ?
 the dinosaur[the dinosaurs] | le dinosaure
 Some *dinosaurs* were no bigger than a chicken. | Certains *dinosaures* n'étaient pas plus gros qu'une poule.
 undo[undid, undone] | annuler, défaire
@@ -89,13 +89,13 @@ There can be no peace without *justice*. | Il ne peut y avoir de paix sans *just
 the poverty | la pauvreté
 *Poverty* still exists in rich countries. | La *pauvreté* existe encore dans les pays riches.
 the freedom | la liberté
-He lost his job, but he found his *freedom*. | Il a perdu son travail, mais il a trouvé sa *liberté*.
+He lost his job, but he found his *freedom~liberty*. | Il a perdu son travail, mais il a trouvé sa *liberté*.
 the equality | l'égalité
 *Equality* between men and women takes time. | L'*égalité* entre les hommes et les femmes prend du temps.
 the hunger | la faim
-No child should suffer from *hunger*. | Aucun enfant ne devrait souffrir de la *faim*.
-the mankind~the humanity | l'humanité
-Water is the greatest treasure of *mankind~humanity*. | L'eau est le plus grand trésor de l'*humanité*.
+No child should suffer from *hunger~starvation*. | Aucun enfant ne devrait souffrir de la *faim*.
+mankind~humanity | l'humanité
+Water is the greatest treasure of *mankind~humanity~humankind*. | L'eau est le plus grand trésor de l'*humanité*.
 the paradise | le paradis
 This beach was a *paradise* before the hotels came. | Cette plage était un *paradis* avant l'arrivée des hôtels.
 homeless | sans abri

@@ -3,44 +3,44 @@
 die Hauptidee[die Hauptideen] | l'idée principale
 Die *Hauptidee* steht meistens im ersten Absatz. | L'*idée principale* se trouve généralement dans le premier paragraphe.
 der Absatz (Text)[die Absätze] | le paragraphe
-Der letzte *Absatz* fasst alles noch einmal zusammen. | Le dernier *paragraphe* résume tout encore une fois.
-handeln von | parler de (livre, film)
-Der Roman *handelt von* einer Reise ohne Ziel. | Le roman *parle d'*un voyage sans but.
+Der letzte *Absatz~Abschnitt* fasst alles noch einmal zusammen. | Le dernier *paragraphe* résume tout encore une fois.
+die Überschrift[die Überschriften] | le titre (d'un texte)
+Schon die *Überschrift~Schlagzeile* macht neugierig. | Rien que le *titre* donne envie de lire.
 der Artikel (Zeitung)[die Artikel] | l'article
 In der Zeitung steht ein langer *Artikel* über unser Dorf. | Il y a un long *article* sur notre village dans le journal.
 überfliegen[hat überflogen] | parcourir (un texte)
 Vor der Sitzung habe ich den Text nur *überflogen*. | Avant la réunion, je n'ai fait que *parcourir* le texte.
-der Leser[die Leser] | le lecteur
-Am Ende weiß der *Leser* mehr als der Detektiv. | À la fin, le *lecteur* en sait plus que le détective.
+die Gliederung[die Gliederungen] | le plan (d'un texte)
+Ohne klare *Gliederung~Struktur* verliert man schnell den Faden. | Sans *plan* clair, on perd vite le fil.
 wesentlich | essentiel
-Lass die Details weg, sag nur das *Wesentliche*! | Laisse tomber les détails, dis seulement l'*essentiel* !
+Lass die Details weg, sag nur das *Wesentliche~Wichtigste*! | Laisse tomber les détails, dis seulement l'*essentiel* !
 hervorheben[hat hervorgehoben] | mettre en évidence
-Wichtige Wörter sind im Text gelb *hervorgehoben*. | Les mots importants sont *mis en évidence* en jaune dans le texte.
+Wichtige Wörter sind im Text gelb *hervorgehoben~markiert*. | Les mots importants sont *mis en évidence* en jaune dans le texte.
 die Zeile[die Zeilen] | la ligne (de texte)
 Man muss auch zwischen den *Zeilen* lesen können. | Il faut aussi savoir lire entre les *lignes*.
 das Stichwort[die Stichwörter] | le mot-clé
-Notiert beim Lesen nur die wichtigsten *Stichwörter*. | En lisant, ne notez que les *mots-clés* les plus importants.
+Notiert beim Lesen nur die wichtigsten *Stichwörter~Stichworte~Schlüsselwörter*. | En lisant, ne notez que les *mots-clés* les plus importants.
 ## Qui, quoi, où, quand | Who, what, where, when
 die Angabe[die Angaben] | l'indication, la donnée
-Die *Angaben* im Prospekt sind leider falsch. | Les *indications* du prospectus sont malheureusement fausses.
-die Einzelheit[die Einzelheiten] | le détail
-An die *Einzelheiten* kann ich mich nicht mehr erinnern. | Je ne me souviens plus des *détails*.
-stattfinden[hat stattgefunden] | avoir lieu
-Das Konzert wird trotz des Regens *stattfinden*. | Le concert *aura lieu* malgré la pluie.
+Die *Angaben~Informationen* im Prospekt sind leider falsch. | Les *indications* du prospectus sont malheureusement fausses.
+der Augenzeuge[die Augenzeugen] | le témoin oculaire
+Ein *Augenzeuge* hat der Polizei alles beschrieben. | Un *témoin oculaire* a tout décrit à la police.
+chronologisch | chronologique, dans l'ordre
+Erzählen Sie die Ereignisse bitte *chronologisch~der Reihe nach~in chronologischer Reihenfolge*. | Racontez les événements *dans l'ordre chronologique*, s'il vous plaît.
 der Zeitpunkt[die Zeitpunkte] | le moment, la date
-Zu diesem *Zeitpunkt* war niemand mehr im Gebäude. | À ce *moment*-là, il n'y avait plus personne dans le bâtiment.
+Zu diesem *Zeitpunkt~Moment* war niemand mehr im Gebäude. | À ce *moment*-là, il n'y avait plus personne dans le bâtiment.
 der Beteiligte[die Beteiligten] | la personne impliquée
 Alle *Beteiligten* wurden noch am selben Abend befragt. | Toutes les *personnes impliquées* ont été interrogées le soir même.
 der Schauplatz[die Schauplätze] | le lieu de l'action
-*Schauplatz* der Geschichte ist ein kleines Dorf in Tirol. | Le *lieu de l'action* est un petit village du Tyrol.
+*Schauplatz~Ort* der Geschichte ist ein kleines Dorf in Tirol. | Le *lieu de l'action* est un petit village du Tyrol.
 betreffen[betrifft, hat betroffen] | concerner
 Diese Regel *betrifft* nur neue Mitarbeiter. | Cette règle ne *concerne* que les nouveaux employés.
 der Hintergrund[die Hintergründe] | l'arrière-plan, le contexte
-Ohne den *Hintergrund* versteht man den Streit nicht. | Sans le *contexte*, on ne comprend pas la dispute.
+Ohne den *Hintergrund~Kontext* versteht man den Streit nicht. | Sans le *contexte*, on ne comprend pas la dispute.
 der Anlass[die Anlässe] | l'occasion, le motif
-Aus welchem *Anlass* feiert ihr eigentlich? | À quelle *occasion* faites-vous la fête, au fait ?
+Aus welchem *Anlass~Grund* feiert ihr eigentlich? | À quelle *occasion* faites-vous la fête, au fait ?
 folgendermaßen | de la façon suivante
-Der Unfall hat sich *folgendermaßen* ereignet. | L'accident s'est produit *de la façon suivante*.
+Der Unfall hat sich *folgendermaßen~wie folgt~so~auf folgende Weise* ereignet. | L'accident s'est produit *de la façon suivante*.
 ## Citer et reformuler | Quoting and rephrasing
 zitieren | citer
 Mein Lehrer *zitiert* bei jeder Gelegenheit Goethe. | Mon professeur *cite* Goethe à la moindre occasion.
@@ -49,58 +49,58 @@ Dieses *Zitat* stammt nicht von Einstein. | Cette *citation* n'est pas d'Einstei
 laut | selon, d'après
 *Laut* Wetterbericht soll es morgen schneien. | *D'après* la météo, il devrait neiger demain.
 der Verfasser[die Verfasser] | l'auteur (d'un texte)
-Der *Verfasser* des Briefes ist unbekannt. | L'*auteur* de la lettre est inconnu.
+Der *Verfasser~Autor~Schreiber* des Briefes ist unbekannt. | L'*auteur* de la lettre est inconnu.
 umformulieren[hat umformuliert] | reformuler
-Diesen Satz sollten Sie noch einmal *umformulieren*. | Vous devriez *reformuler* encore une fois cette phrase.
+Diesen Satz sollten Sie noch einmal *umformulieren~neu formulieren~anders formulieren*. | Vous devriez *reformuler* encore une fois cette phrase.
 wiedergeben (Text)[gibt wieder] | restituer, rapporter
 Können Sie den Inhalt mit eigenen Worten *wiedergeben*? | Pouvez-vous *restituer* le contenu avec vos propres mots ?
 das Anführungszeichen[die Anführungszeichen] | le guillemet
 Zitate stehen immer in *Anführungszeichen*. | Les citations sont toujours entre *guillemets*.
 abschreiben[hat abgeschrieben] | recopier
-Wer einfach aus dem Internet *abschreibt*, fällt durch. | Celui qui *recopie* simplement Internet échoue.
+Wer einfach aus dem Internet *abschreibt~kopiert*, fällt durch. | Celui qui *recopie* simplement Internet échoue.
 feststellen[hat festgestellt] | constater
-Die Forscher haben etwas Interessantes *festgestellt*. | Les chercheurs ont *constaté* quelque chose d'intéressant.
-die Zusammenfassung[die Zusammenfassungen] | le résumé
-Ihre *Zusammenfassung* ist länger als der Text selbst. | Votre *résumé* est plus long que le texte lui-même.
+Die Forscher haben etwas Interessantes *festgestellt~bemerkt~herausgefunden*. | Les chercheurs ont *constaté* quelque chose d'intéressant.
+die Fußnote[die Fußnoten] | la note de bas de page
+In der *Fußnote* steht, woher das Zitat stammt. | La *note de bas de page* indique d'où vient la citation.
 ## Relier les idées | Linking ideas
 ergänzen | compléter
 Bitte *ergänzen* Sie die fehlenden Wörter. | Veuillez *compléter* les mots manquants.
 darüber hinaus | de plus, au-delà
-*Darüber hinaus* bietet die Schule kostenlose Kurse an. | *De plus*, l'école propose des cours gratuits.
+*Darüber hinaus~Außerdem~Zudem~Zusätzlich* bietet die Schule kostenlose Kurse an. | *De plus*, l'école propose des cours gratuits.
 hingegen | en revanche
-Mein Bruder ist ordentlich, ich *hingegen* bin chaotisch. | Mon frère est ordonné, moi *en revanche* je suis brouillon.
+Mein Bruder ist ordentlich, ich *hingegen~dagegen~jedoch~aber* bin chaotisch. | Mon frère est ordonné, moi *en revanche* je suis brouillon.
 ebenfalls | également
-Meine Frau war *ebenfalls* sehr zufrieden. | Ma femme a *également* été très satisfaite.
+Meine Frau war *ebenfalls~auch~ebenso~gleichfalls* sehr zufrieden. | Ma femme a *également* été très satisfaite.
 zusätzlich | en plus, supplémentaire
-Ich brauche *zusätzlich* noch zwei Fotos. | J'ai besoin de deux photos *en plus*.
+Ich brauche *zusätzlich~außerdem* noch zwei Fotos. | J'ai besoin de deux photos *en plus*.
 der Gegensatz[die Gegensätze] | le contraste, l'opposition
 Im *Gegensatz* zu dir stehe ich gern früh auf. | *Contrairement* à toi, j'aime me lever tôt.
 infolge | à la suite de
-*Infolge* des Sturms fielen viele Züge aus. | *À la suite de* la tempête, beaucoup de trains ont été supprimés.
+*Infolge~Wegen~Aufgrund* des Sturms fielen viele Züge aus. | *À la suite de* la tempête, beaucoup de trains ont été supprimés.
 der Übergang[die Übergänge] | la transition
 Zwischen den beiden Teilen fehlt ein *Übergang*. | Il manque une *transition* entre les deux parties.
 sich ergeben aus[ergibt sich] | résulter de
 Daraus *ergibt* sich eine ganz neue Frage. | Il en *résulte* une toute nouvelle question.
 schlüssig | cohérent, concluant
-Ihre Argumentation ist leider nicht *schlüssig*. | Votre argumentation n'est malheureusement pas *cohérente*.
+Ihre Argumentation ist leider nicht *schlüssig~logisch~überzeugend*. | Votre argumentation n'est malheureusement pas *cohérente*.
 ## Donner une conclusion | Drawing a conclusion
 die Schlussfolgerung[die Schlussfolgerungen] | la conclusion (déduction)
-Aus den Zahlen ziehen wir eine klare *Schlussfolgerung*. | Nous tirons des chiffres une *conclusion* claire.
+Aus den Zahlen ziehen wir eine klare *Schlussfolgerung~Konsequenz*. | Nous tirons des chiffres une *conclusion* claire.
 der Aspekt[die Aspekte] | l'aspect
 Diesen *Aspekt* haben alle anderen Autoren vergessen. | Tous les autres auteurs ont oublié cet *aspect*.
 abwägen[hat abgewogen] | peser (le pour et le contre)
 Vor dem Umzug sollten wir alle Vor- und Nachteile *abwägen*. | Avant de déménager, nous devrions *peser* tous les avantages et les inconvénients.
 überzeugend | convaincant
-Ihr letztes Argument finde ich besonders *überzeugend*. | Je trouve votre dernier argument particulièrement *convaincant*.
-die Voraussetzung[die Voraussetzungen] | la condition préalable
-Gute Deutschkenntnisse sind eine *Voraussetzung* für diese Stelle. | De bonnes connaissances en allemand sont une *condition* pour ce poste.
+Ihr letztes Argument finde ich besonders *überzeugend~stark*. | Je trouve votre dernier argument particulièrement *convaincant*.
+die Grundlage[die Grundlagen] | la base, le fondement
+Vertrauen ist die *Grundlage~Basis* jeder Freundschaft. | La confiance est la *base* de toute amitié.
 die Perspektive[die Perspektiven] | la perspective
-Aus dieser *Perspektive* habe ich das nie gesehen. | Je n'ai jamais vu les choses sous cette *perspective*.
+Aus dieser *Perspektive~Sicht* habe ich das nie gesehen. | Je n'ai jamais vu les choses sous cette *perspective*.
 die Sichtweise[die Sichtweisen] | la façon de voir
-Seine *Sichtweise* hat sich mit den Jahren geändert. | Sa *façon de voir* a changé avec les années.
+Seine *Sichtweise~Sicht~Perspektive* hat sich mit den Jahren geändert. | Sa *façon de voir* a changé avec les années.
 das Gesamtbild | la vue d'ensemble
 Erst am Ende ergibt sich ein klares *Gesamtbild*. | Ce n'est qu'à la fin que se dégage une *vue d'ensemble* claire.
 ausführlich | détaillé, en détail
-Darüber haben wir gestern *ausführlich* gesprochen. | Nous en avons parlé *en détail* hier.
+Darüber haben wir gestern *ausführlich~im Detail~detailliert* gesprochen. | Nous en avons parlé *en détail* hier.
 unterm Strich | au bout du compte
-*Unterm Strich* war das Jahr ein Erfolg. | *Au bout du compte*, l'année a été une réussite.
+*Unterm Strich~Letztendlich~Am Ende~Insgesamt~Alles in allem* war das Jahr ein Erfolg. | *Au bout du compte*, l'année a été une réussite.

@@ -3,11 +3,11 @@
 a favor de | pour, en faveur de
 Estoy *a favor de* prohibir los móviles en clase. | Je suis *pour* l'interdiction des portables en classe.
 en contra de | contre, opposé à
-Mucha gente está *en contra del* nuevo aeropuerto. | Beaucoup de gens sont *contre* le nouvel aéroport.
+Mucha gente está *en contra del~contra el* nuevo aeropuerto. | Beaucoup de gens sont *contre* le nouvel aéroport.
 apoyar | soutenir
 Mis amigos siempre me *apoyan*. | Mes amis me *soutiennent* toujours.
 oponerse a | s'opposer à
-Los vecinos *se oponen a* la construcción de la torre. | Les habitants *s'opposent à* la construction de la tour.
+Los vecinos *se oponen a~están en contra de* la construcción de la torre. | Les habitants *s'opposent à* la construction de la tour.
 el debate | le débat
 El *debate* duró hasta medianoche. | Le *débat* a duré jusqu'à minuit.
 prohibir | interdire
@@ -19,7 +19,7 @@ La principal *ventaja* es el precio. | Le principal *avantage*, c'est le prix.
 el inconveniente~la desventaja | l'inconvénient
 Vivir en el campo también tiene *inconvenientes~desventajas*. | Vivre à la campagne a aussi des *inconvénients*.
 polémico | polémique
-Es un tema muy *polémico* en nuestra familia. | C'est un sujet très *polémique* dans notre famille.
+Es un tema muy *polémico~controvertido* en nuestra familia. | C'est un sujet très *polémique* dans notre famille.
 ## Donner des raisons | Giving reasons
 la razón | la raison (l'argument)
 Tengo varias *razones* para decir que no. | J'ai plusieurs *raisons* de dire non.
@@ -36,9 +36,9 @@ Me gusta tu *actitud* positiva. | J'aime ton *attitude* positive.
 el hecho | le fait
 El *hecho* es que gastamos más de lo que ganamos. | Le *fait* est que nous dépensons plus que ce que nous gagnons.
 demostrar | démontrer, prouver
-Varios estudios *demuestran* que leer reduce el estrés. | Plusieurs études *démontrent* que la lecture réduit le stress.
+Varios estudios *demuestran~prueban~muestran* que leer reduce el estrés. | Plusieurs études *démontrent* que la lecture réduit le stress.
 sobre todo | surtout
-Me gusta la idea, *sobre todo* por el ahorro. | L'idée me plaît, *surtout* pour les économies.
+Me gusta la idea, *sobre todo~especialmente~principalmente* por el ahorro. | L'idée me plaît, *surtout* pour les économies.
 lógico | logique
 Su razonamiento me parece *lógico*. | Son raisonnement me semble *logique*.
 ## Nuancer son avis | Qualifying your opinion
@@ -49,7 +49,7 @@ Es una *excepción*, no la regla. | C'est une *exception*, pas la règle.
 en general~por lo general | en général
 *En general~Por lo general*, la gente prefiere el tren. | *En général*, les gens préfèrent le train.
 hasta cierto punto | jusqu'à un certain point
-Lo entiendo *hasta cierto punto*. | Je le comprends *jusqu'à un certain point*.
+Lo entiendo *hasta cierto punto~hasta un cierto punto*. | Je le comprends *jusqu'à un certain point*.
 el matiz[los matices] | la nuance
 Falta un *matiz* importante en tu explicación. | Il manque une *nuance* importante dans ton explication.
 relativo | relatif
@@ -61,33 +61,33 @@ por un lado | d'un côté
 el equilibrio | l'équilibre
 Hay que encontrar un *equilibrio* entre trabajo y familia. | Il faut trouver un *équilibre* entre travail et famille.
 complejo | complexe
-La situación es más *compleja* de lo que parece. | La situation est plus *complexe* qu'il n'y paraît.
+La situación es más *compleja~complicada* de lo que parece. | La situation est plus *complexe* qu'il n'y paraît.
 ## Contredire poliment | Disagreeing politely
 contradecir | contredire
-No quiero *contradecirte*, pero los datos dicen otra cosa. | Je ne veux pas te *contredire*, mais les chiffres disent autre chose.
+No quiero *contradecirte~llevarte la contraria*, pero los datos dicen otra cosa. | Je ne veux pas te *contredire*, mais les chiffres disent autre chose.
 el punto de vista | le point de vue
 Entiendo tu *punto de vista*, pero no lo comparto. | Je comprends ton *point de vue*, mais je ne le partage pas.
 con todo el respeto | sauf votre respect
-*Con todo el respeto*, creo que se equivoca. | *Sauf votre respect*, je crois que vous vous trompez.
+*Con todo el respeto~Con todos mis respetos~Con todo respeto*, creo que se equivoca. | *Sauf votre respect*, je crois que vous vous trompez.
 en absoluto | pas du tout
-¿Te molesta? No, *en absoluto*. | Ça te dérange ? Non, *pas du tout*.
+¿Te molesta? No, *en absoluto~para nada~de ningún modo*. | Ça te dérange ? Non, *pas du tout*.
 al contrario | au contraire
-No es aburrido, *al contrario*. | Ce n'est pas ennuyeux, *au contraire*.
+No es aburrido, *al contrario~todo lo contrario*. | Ce n'est pas ennuyeux, *au contraire*.
 admitir | admettre
-Tengo que *admitir* que no lo sabía. | Je dois *admettre* que je ne le savais pas.
+Tengo que *admitir~reconocer* que no lo sabía. | Je dois *admettre* que je ne le savais pas.
 la crítica | la critique
 Acepto las *críticas*, pero no los insultos. | J'accepte les *critiques*, mais pas les insultes.
 estar equivocado | avoir tort
-Puede que *esté equivocado*, pero no lo creo. | Il se peut que *j'aie tort*, mais je ne le crois pas.
+Puede que *esté equivocado~esté equivocada~me equivoque*, pero no lo creo. | Il se peut que *j'aie tort*, mais je ne le crois pas.
 insistir en | insister sur
 Mi hermano *insiste en* que tiene razón. | Mon frère *insiste sur* le fait qu'il a raison.
 el desacuerdo | le désaccord
 A pesar de nuestro *desacuerdo*, somos amigos. | Malgré notre *désaccord*, nous sommes amis.
 ## Convaincre quelqu'un | Convincing someone
 persuadir | persuader
-Intentó *persuadirme* con una sonrisa. | Il a essayé de me *persuader* avec un sourire.
+Intentó *persuadirme~convencerme* con una sonrisa. | Il a essayé de me *persuader* avec un sourire.
 influir en | influer sur, influencer
-Los padres *influyen en* las opiniones de sus hijos. | Les parents *influencent* les opinions de leurs enfants.
+Los padres *influyen en~tienen influencia en* las opiniones de sus hijos. | Les parents *influencent* les opinions de leurs enfants.
 el discurso | le discours
 Su *discurso* emocionó a todo el público. | Son *discours* a ému tout le public.
 infalible | infaillible
@@ -101,6 +101,6 @@ La gente *reacciona* mejor a las historias que a los números. | Les gens *réag
 plantearse | envisager, se poser la question de
 ¿Te has *planteado* cambiar de opinión? | As-tu *envisagé* de changer d'avis ?
 la solución de compromiso | la solution de compromis
-Al final aceptaron una *solución de compromiso*. | Finalement, ils ont accepté une *solution de compromis*.
+Al final aceptaron una *solución de compromiso~solución intermedia*. | Finalement, ils ont accepté une *solution de compromis*.
 tener en cuenta | tenir compte de
-Hay que *tener en cuenta* todas las opiniones. | Il faut *tenir compte de* toutes les opinions.
+Hay que *tener en cuenta~tomar en cuenta~considerar* todas las opiniones. | Il faut *tenir compte de* toutes les opinions.

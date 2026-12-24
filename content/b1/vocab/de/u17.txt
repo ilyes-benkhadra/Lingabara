@@ -5,9 +5,9 @@ Nach dem *Training* tut mir jeder Muskel weh. | Après l'*entraînement*, chaque
 der Muskel[die Muskeln] | le muscle
 Beim Schwimmen benutzt man fast alle *Muskeln*. | En nageant, on utilise presque tous les *muscles*.
 der Trainer[die Trainer] | l'entraîneur
-Unser *Trainer* schreit viel, ist aber sehr fair. | Notre *entraîneur* crie beaucoup, mais il est très juste.
+Unser *Trainer~Coach* schreit viel, ist aber sehr fair. | Notre *entraîneur* crie beaucoup, mais il est très juste.
 die Ausdauer | l'endurance
-Für einen Marathon braucht man vor allem *Ausdauer*. | Pour un marathon, il faut surtout de l'*endurance*.
+Für einen Marathon braucht man vor allem *Ausdauer~Kondition*. | Pour un marathon, il faut surtout de l'*endurance*.
 sich aufwärmen[hat sich aufgewärmt] | s'échauffer
 Wer sich nicht *aufwärmt*, verletzt sich leichter. | Celui qui ne *s'échauffe* pas se blesse plus facilement.
 sich dehnen | s'étirer
@@ -17,28 +17,28 @@ In der Sauna *schwitzt* man, ohne sich zu bewegen. | Au sauna, on *transpire* sa
 regelmäßig | régulièrement
 Es ist besser, *regelmäßig* und dafür kürzer zu trainieren. | Il vaut mieux s'entraîner *régulièrement*, quitte à le faire moins longtemps.
 die Mühe[die Mühen] | l'effort, la peine
-Die ganze *Mühe* hat sich am Ende gelohnt. | Tous ces *efforts* en ont finalement valu la peine.
+Die ganze *Mühe~Anstrengung* hat sich am Ende gelohnt. | Tous ces *efforts* en ont finalement valu la peine.
 außer Atem | essoufflé
 Nach drei Treppen bin ich schon völlig *außer Atem*. | Après trois escaliers, je suis déjà complètement *essoufflé*.
 ## Le match | The match
 der Schiedsrichter[die Schiedsrichter] | l'arbitre
-Der *Schiedsrichter* hat das Foul nicht gesehen. | L'*arbitre* n'a pas vu la faute.
+Der *Schiedsrichter~Schiri* hat das Foul nicht gesehen. | L'*arbitre* n'a pas vu la faute.
 das Tor (Fußball)[die Tore] | le but
 Das entscheidende *Tor* fiel in der letzten Minute. | Le *but* décisif est tombé à la dernière minute.
 der Torwart[die Torwarte] | le gardien de but
-Der *Torwart* hat drei Elfmeter gehalten. | Le *gardien de but* a arrêté trois penaltys.
+Der *Torwart~Torhüter~Tormann* hat drei Elfmeter gehalten. | Le *gardien de but* a arrêté trois penaltys.
 das Stadion[die Stadien] | le stade
 Das *Stadion* war bis auf den letzten Platz voll. | Le *stade* était plein jusqu'à la dernière place.
 schießen[hat geschossen] | tirer
 Er *schoss* den Ball direkt in die Arme des Gegners. | Il a *tiré* le ballon droit dans les bras de l'adversaire.
 der Fan[die Fans] | le supporter, le fan
-Die *Fans* sangen noch lange nach dem Spiel. | Les *supporters* ont chanté encore longtemps après le match.
+Die *Fans~Anhänger* sangen noch lange nach dem Spiel. | Les *supporters* ont chanté encore longtemps après le match.
 unentschieden | à égalité
 Das Spiel endete zwei zu zwei *unentschieden*. | Le match s'est terminé *à égalité*, deux à deux.
 die Halbzeit[die Halbzeiten] | la mi-temps
 In der zweiten *Halbzeit* wurden sie deutlich besser. | En seconde *mi-temps*, ils ont nettement mieux joué.
 anfeuern[hat angefeuert] | encourager (une équipe)
-Meine Oma kommt zu jedem Spiel, um mich *anzufeuern*. | Ma mamie vient à chaque match pour m'*encourager*.
+Meine Oma kommt zu jedem Spiel, um mich *anzufeuern~zu ermutigen*. | Ma mamie vient à chaque match pour m'*encourager*.
 der Pass (Ball)[die Pässe] | la passe
 Ein perfekter *Pass*, und der Stürmer stand allein vorm Tor. | Une *passe* parfaite, et l'attaquant s'est retrouvé seul devant le but.
 ## Gagner et perdre | Winning and losing
@@ -47,7 +47,7 @@ Mit diesem *Sieg* hatte vorher keiner gerechnet. | Personne ne s'attendait à ce
 die Niederlage[die Niederlagen] | la défaite
 Aus einer *Niederlage* lernt man oft am meisten. | C'est souvent d'une *défaite* qu'on apprend le plus.
 der Sieger[die Sieger] | le vainqueur
-Der *Sieger* bekommt einen Pokal und fünfhundert Euro. | Le *vainqueur* reçoit une coupe et cinq cents euros.
+Der *Sieger~Gewinner* bekommt einen Pokal und fünfhundert Euro. | Le *vainqueur* reçoit une coupe et cinq cents euros.
 der Pokal[die Pokale] | la coupe, le trophée
 Der *Pokal* steht jetzt bei meinen Eltern im Wohnzimmer. | Le *trophée* est maintenant dans le salon de mes parents.
 die Medaille[die Medaillen] | la médaille
@@ -72,13 +72,13 @@ Ich habe mir beim Tanzen den Knöchel *verstaucht*. | Je me suis *foulé* la che
 der Verband (Binde)[die Verbände] | le bandage
 Der *Verband* muss jeden zweiten Tag gewechselt werden. | Il faut changer le *bandage* tous les deux jours.
 geschwollen | enflé
-Mein Daumen ist ganz *geschwollen* und blau. | Mon pouce est tout *enflé* et tout bleu.
+Mein Daumen ist ganz *geschwollen~angeschwollen* und blau. | Mon pouce est tout *enflé* et tout bleu.
 der Gips | le plâtre
 Alle Freunde haben auf ihrem *Gips* unterschrieben. | Tous ses amis ont signé son *plâtre*.
 die Krücke[die Krücken] | la béquille
 Mit *Krücken* dauert der Weg zur Schule doppelt so lang. | Avec des *béquilles*, le trajet jusqu'à l'école prend deux fois plus de temps.
 sich schonen | se ménager
-Sie sollten sich noch zwei Wochen *schonen*. | Vous devriez *vous ménager* encore deux semaines.
+Sie sollten sich noch zwei Wochen *schonen~ausruhen*. | Vous devriez *vous ménager* encore deux semaines.
 die Vorsicht | la prudence
 *Vorsicht* ist besser als Nachsicht, sagt mein Trainer. | Mieux vaut *prévenir* que guérir, dit mon entraîneur.
 der Krampf[die Krämpfe] | la crampe
@@ -93,13 +93,13 @@ Nur noch zwei Kilometer, du musst *durchhalten*! | Plus que deux kilomètres, tu
 die Anstrengung[die Anstrengungen] | l'effort
 Nach dieser *Anstrengung* schlief er zwölf Stunden. | Après cet *effort*, il a dormi douze heures.
 sich anstrengen[hat sich angestrengt] | faire des efforts
-Du musst dich mehr *anstrengen*, wenn du gewinnen willst. | Tu dois *faire* plus d'*efforts* si tu veux gagner.
+Du musst dich mehr *anstrengen~bemühen*, wenn du gewinnen willst. | Tu dois *faire* plus d'*efforts* si tu veux gagner.
 der Gipfel[die Gipfel] | le sommet
 Auf dem *Gipfel* haben wir unsere Brote gegessen. | Nous avons mangé nos sandwichs au *sommet*.
 der Läufer[die Läufer] | le coureur
 Zwanzigtausend *Läufer* standen im Regen am Start. | Vingt mille *coureurs* étaient au départ sous la pluie.
 das Selbstvertrauen | la confiance en soi
-Seit dem Judo hat mein Sohn viel mehr *Selbstvertrauen*. | Depuis qu'il fait du judo, mon fils a bien plus *confiance en lui*.
+Seit dem Judo hat mein Sohn viel mehr *Selbstvertrauen~Selbstbewusstsein*. | Depuis qu'il fait du judo, mon fils a bien plus *confiance en lui*.
 sich überwinden[hat sich überwunden] | prendre sur soi, se forcer
 Vor dem Sprung musste ich mich wirklich *überwinden*. | Avant le saut, j'ai vraiment dû *prendre sur moi*.
 erschöpft | épuisé

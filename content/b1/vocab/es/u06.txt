@@ -5,17 +5,17 @@ Solo leo los *titulares* por la mañana. | Je lis seulement les *gros titres* le
 la prensa | la presse
 La *prensa* extranjera habla mucho de nuestro país. | La *presse* étrangère parle beaucoup de notre pays.
 el telediario | le journal télévisé
-Mis padres cenan viendo el *telediario*. | Mes parents dînent en regardant le *journal télévisé*.
+Mis padres cenan viendo el *telediario~informativo~noticiero*. | Mes parents dînent en regardant le *journal télévisé*.
 el presentador | le présentateur
-El *presentador* se equivocó de nombre en directo. | Le *présentateur* s'est trompé de nom en direct.
+El *presentador~locutor* se equivocó de nombre en directo. | Le *présentateur* s'est trompé de nom en direct.
 en directo | en direct
-El partido se emite *en directo* a las nueve. | Le match est diffusé *en direct* à neuf heures.
+El partido se emite *en directo~en vivo* a las nueve. | Le match est diffusé *en direct* à neuf heures.
 el reportaje | le reportage
 Vi un *reportaje* sobre los pescadores de Galicia. | J'ai vu un *reportage* sur les pêcheurs de Galice.
 el acontecimiento | l'événement
-Fue el *acontecimiento* más importante del año. | Ce fut l'*événement* le plus important de l'année.
+Fue el *acontecimiento~evento~suceso* más importante del año. | Ce fut l'*événement* le plus important de l'année.
 la portada | la une, la couverture
-Su foto salió en la *portada* de todos los periódicos. | Sa photo est parue à la *une* de tous les journaux.
+Su foto salió en la *portada~primera página~primera plana* de todos los periódicos. | Sa photo est parue à la *une* de tous les journaux.
 la fuente | la source
 ¿Cuál es la *fuente* de esta información? | Quelle est la *source* de cette information ?
 actual | actuel
@@ -26,7 +26,7 @@ El *choque* se produjo a las siete de la mañana. | La *collision* s'est produit
 el herido | le blessé
 Los tres *heridos* fueron trasladados al hospital. | Les trois *blessés* ont été transportés à l'hôpital.
 el incendio | l'incendie
-El *incendio* empezó en la cocina de un restaurante. | L'*incendie* a commencé dans la cuisine d'un restaurant.
+El *incendio~fuego* empezó en la cocina de un restaurante. | L'*incendie* a commencé dans la cuisine d'un restaurant.
 el humo | la fumée
 El *humo* se veía desde el puerto. | On voyait la *fumée* depuis le port.
 el robo | le vol (délit)
@@ -34,13 +34,13 @@ La policía investiga un *robo* en una joyería. | La police enquête sur un *vo
 robar | voler (dérober)
 Le *robaron* el bolso a plena luz del día. | On lui a *volé* son sac en plein jour.
 detener{arrêter} | arrêter (un suspect)
-La policía ha *detenido* a dos sospechosos. | La police a *arrêté* deux suspects.
+La policía ha *detenido~arrestado* a dos sospechosos. | La police a *arrêté* deux suspects.
 el sospechoso | le suspect
 El *sospechoso* niega haber entrado en la casa. | Le *suspect* nie être entré dans la maison.
 la víctima | la victime
 Por suerte, no hubo ninguna *víctima*. | Heureusement, il n'y a eu aucune *victime*.
 rescatar | secourir, sauver
-Los bomberos *rescataron* a una familia atrapada. | Les pompiers ont *secouru* une famille bloquée.
+Los bomberos *rescataron~salvaron~socorrieron* a una familia atrapada. | Les pompiers ont *secouru* une famille bloquée.
 ## Élections et gouvernement | Elections and government
 las elecciones[au pluriel] | les élections
 Las *elecciones* se celebran cada cuatro años. | Les *élections* ont lieu tous les quatre ans.
@@ -70,37 +70,37 @@ Durante la *crisis* cerraron muchas tiendas. | Pendant la *crise*, beaucoup de m
 el desempleo~el paro | le chômage
 El *desempleo~paro* ha bajado este trimestre. | Le *chômage* a baissé ce trimestre.
 aumentar | augmenter
-El precio de la luz ha *aumentado* otra vez. | Le prix de l'électricité a encore *augmenté*.
+El precio de la luz ha *aumentado~subido* otra vez. | Le prix de l'électricité a encore *augmenté*.
 disminuir | diminuer
-El número de turistas *disminuye* en otoño. | Le nombre de touristes *diminue* en automne.
+El número de turistas *disminuye~baja~desciende~se reduce* en otoño. | Le nombre de touristes *diminue* en automne.
 el sindicato | le syndicat
 Los *sindicatos* negocian con la dirección. | Les *syndicats* négocient avec la direction.
 la exportación | l'exportation
 Las *exportaciones* de aceite crecen cada año. | Les *exportations* d'huile augmentent chaque année.
 el beneficio | le bénéfice
-La empresa anunció *beneficios* récord. | L'entreprise a annoncé des *bénéfices* records.
+La empresa anunció *beneficios~ganancias* récord. | L'entreprise a annoncé des *bénéfices* records.
 la quiebra | la faillite
-Dos aerolíneas están al borde de la *quiebra*. | Deux compagnies aériennes sont au bord de la *faillite*.
+Dos aerolíneas están al borde de la *quiebra~bancarrota*. | Deux compagnies aériennes sont au bord de la *faillite*.
 la cifra | le chiffre
 Las *cifras* oficiales se publican cada mes. | Les *chiffres* officiels sont publiés chaque mois.
 ## Vrai ou faux ? | True or false?
 la noticia falsa~el bulo | la fausse nouvelle
-Comparten *noticias falsas~bulos* sin comprobar nada. | Ils partagent de *fausses nouvelles* sans rien vérifier.
+Comparten *noticias falsas~bulos~fake news* sin comprobar nada. | Ils partagent de *fausses nouvelles* sans rien vérifier.
 creíble | crédible
-La historia no me parece *creíble*. | L'histoire ne me semble pas *crédible*.
+La historia no me parece *creíble~verosímil*. | L'histoire ne me semble pas *crédible*.
 dudoso | douteux
 La foto viene de una página *dudosa*. | La photo vient d'un site *douteux*.
 desmentir | démentir
-El actor *desmintió* la noticia de su boda. | L'acteur a *démenti* la nouvelle de son mariage.
+El actor *desmintió~negó* la noticia de su boda. | L'acteur a *démenti* la nouvelle de son mariage.
 difundir | diffuser, répandre
-El vídeo se *difundió* en pocas horas. | La vidéo s'est *répandue* en quelques heures.
+El vídeo se *difundió~propagó~divulgó* en pocas horas. | La vidéo s'est *répandue* en quelques heures.
 el rumor infundado | la rumeur sans fondement
-Solo era un *rumor infundado* que circulaba en internet. | Ce n'était qu'une *rumeur sans fondement* qui circulait sur internet.
+Solo era un *rumor infundado~rumor sin fundamento* que circulaba en internet. | Ce n'était qu'une *rumeur sans fondement* qui circulait sur internet.
 manipular | manipuler
-La imagen ha sido *manipulada* con un programa. | L'image a été *manipulée* avec un logiciel.
+La imagen ha sido *manipulada~retocada~alterada* con un programa. | L'image a été *manipulée* avec un logiciel.
 ingenuo | naïf
-No seas *ingenuo*, nadie regala un coche. | Ne sois pas *naïf*, personne n'offre une voiture.
+No seas *ingenuo~ingenua~crédulo~inocente*, nadie regala un coche. | Ne sois pas *naïf*, personne n'offre une voiture.
 la exclusiva | le scoop
-La revista pagó mucho dinero por la *exclusiva*. | Le magazine a payé très cher ce *scoop*.
+La revista pagó mucho dinero por la *exclusiva~primicia*. | Le magazine a payé très cher ce *scoop*.
 la investigación | l'enquête, la recherche
 La *investigación* ha durado más de dos años. | L'*enquête* a duré plus de deux ans.

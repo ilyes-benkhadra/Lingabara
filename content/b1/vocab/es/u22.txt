@@ -1,19 +1,19 @@
 # Comprendre l'humour simple | Understand simple humour
 ## Raconter une blague | Telling a joke
 hacer gracia | faire rire, amuser
-Ese humorista no me *hace gracia*. | Cet humoriste ne me *fait* pas *rire*.
+Ese humorista no me *hace gracia~hace reír*. | Cet humoriste ne me *fait* pas *rire*.
 la carcajada | l'éclat de rire
-Soltó una *carcajada* en plena reunión. | Elle a lâché un *éclat de rire* en pleine réunion.
+Soltó una *carcajada~risotada* en plena reunión. | Elle a lâché un *éclat de rire* en pleine réunion.
 hacer cosquillas | chatouiller
 No me *hagas cosquillas*, no lo soporto. | Ne me *chatouille* pas, je ne supporte pas ça.
 el humorista | l'humoriste
-El *humorista* imitó al presidente. | L'*humoriste* a imité le président.
+El *humorista~cómico~comediante* imitó al presidente. | L'*humoriste* a imité le président.
 imitar | imiter
 *Imita* muy bien la voz de su abuela. | Il *imite* très bien la voix de sa grand-mère.
 la gracia | ce qu'il y a de drôle, l'humour
 No le veo la *gracia*. | Je ne vois pas *ce qu'il y a de drôle*.
 morirse de risa | mourir de rire
-Nos *morimos de risa* con esa película. | Nous sommes *morts de rire* devant ce film.
+Nos *morimos de risa~morimos de la risa~partimos de risa* con esa película. | Nous sommes *morts de rire* devant ce film.
 el público | le public
 El *público* no entendió el chiste. | Le *public* n'a pas compris la blague.
 absurdo | absurde
@@ -28,13 +28,13 @@ No consigo decir ese *trabalenguas* sin equivocarme. | Je n'arrive pas à dire c
 la adivinanza | la devinette
 Mi abuelo me enseñó esta *adivinanza*. | Mon grand-père m'a appris cette *devinette*.
 el significado | la signification, le sens
-Esa palabra tiene dos *significados*. | Ce mot a deux *sens*.
+Esa palabra tiene dos *significados~sentidos*. | Ce mot a deux *sens*.
 la rima | la rime
 La *rima* funciona mejor en español. | La *rime* fonctionne mieux en espagnol.
 la sílaba | la syllabe
 Esta palabra tiene cinco *sílabas*. | Ce mot a cinq *syllabes*.
 el refrán | le proverbe
-Mi abuela tiene un *refrán* para cada ocasión. | Ma grand-mère a un *proverbe* pour chaque occasion.
+Mi abuela tiene un *refrán~proverbio~dicho* para cada ocasión. | Ma grand-mère a un *proverbe* pour chaque occasion.
 el sinónimo | le synonyme
 Busca un *sinónimo* para no repetirte. | Cherche un *synonyme* pour ne pas te répéter.
 pronunciar | prononcer
@@ -43,28 +43,28 @@ la ambigüedad | l'ambiguïté
 La gracia está en la *ambigüedad*. | Le comique vient de l'*ambiguïté*.
 ## L'ironie | Irony
 irónico | ironique
-No te enfades, estaba siendo *irónico*. | Ne te fâche pas, j'étais *ironique*.
+No te enfades, estaba siendo *irónico~irónica*. | Ne te fâche pas, j'étais *ironique*.
 el sarcasmo | le sarcasme
 Su *sarcasmo* a veces hace daño. | Son *sarcasme* fait parfois mal.
 burlarse de | se moquer de
-No *te burles de* mi acento. | Ne *te moque* pas *de* mon accent.
+No *te burles de~te rías de* mi acento. | Ne *te moque* pas *de* mon accent.
 tomar el pelo | faire marcher (quelqu'un)
-¿Me estás *tomando el pelo*? | Tu me *fais marcher* ?
+¿Me estás *tomando el pelo~vacilando*? | Tu me *fais marcher* ?
 evidente | évident
-Era *evidente* que mentía. | Il était *évident* qu'il mentait.
+Era *evidente~obvio~claro* que mentía. | Il était *évident* qu'il mentait.
 ofenderse | se vexer
-*Se ofendió* por una broma tonta. | Il *s'est vexé* pour une blague idiote.
+*Se ofendió~Se enfadó~Se molestó~Se picó* por una broma tonta. | Il *s'est vexé* pour une blague idiote.
 la broma | la plaisanterie, la blague
 Solo era una *broma*, tranquila. | Ce n'était qu'une *plaisanterie*, du calme.
 tener gracia | être drôle
-Lo que has dicho no *tiene gracia*. | Ce que tu as dit n'*est* pas *drôle*.
+Lo que has dicho no *tiene gracia~es gracioso~es divertido*. | Ce que tu as dit n'*est* pas *drôle*.
 picarse | prendre la mouche
-No *te piques*, era un cumplido. | Ne *prends* pas *la mouche*, c'était un compliment.
+No *te piques~te enfades~te ofendas~te molestes*, era un cumplido. | Ne *prends* pas *la mouche*, c'était un compliment.
 el cumplido | le compliment
-Gracias por el *cumplido*, si lo era. | Merci pour le *compliment*, si c'en était un.
+Gracias por el *cumplido~piropo~halago*, si lo era. | Merci pour le *compliment*, si c'en était un.
 ## Situations comiques | Comic situations
 tropezar | trébucher
-*Tropezó* con la alfombra y tiró el pastel. | Il a *trébuché* sur le tapis et fait tomber le gâteau.
+*Tropezó~Se tropezó* con la alfombra y tiró el pastel. | Il a *trébuché* sur le tapis et fait tomber le gâteau.
 el ridículo | le ridicule
 Hice el *ridículo* delante de su familia. | Je me suis couvert de *ridicule* devant sa famille.
 torpe | maladroit
@@ -74,9 +74,9 @@ Por un *despiste* salió en zapatillas. | Par *étourderie*, il est sorti en pan
 disimular | faire semblant de rien, cacher
 *Disimula*, nos están mirando. | *Fais comme si de rien n'était*, on nous regarde.
 ponerse rojo | rougir
-Me *puse rojo* cuando dijo mi nombre. | J'ai *rougi* quand elle a dit mon nom.
+Me *puse rojo~puse roja~puse colorado~puse colorada~sonrojé~ruboricé* cuando dijo mi nombre. | J'ai *rougi* quand elle a dit mon nom.
 echarse a reír | éclater de rire
-Al verme así, *se echó a reír*. | En me voyant ainsi, elle *a éclaté de rire*.
+Al verme así, *se echó a reír~se puso a reír~rompió a reír~empezó a reír*. | En me voyant ainsi, elle *a éclaté de rire*.
 al revés | à l'envers
 Llevas el jersey *al revés*. | Tu portes ton pull *à l'envers*.
 el lío | le pétrin, la pagaille
@@ -87,19 +87,19 @@ encogerse de hombros | hausser les épaules
 la expresión | l'expression
 Esa *expresión* solo se usa en Andalucía. | Cette *expression* ne s'utilise qu'en Andalousie.
 costar un ojo de la cara | coûter les yeux de la tête
-La reparación me *costó un ojo de la cara*. | La réparation m'a *coûté les yeux de la tête*.
+La reparación me *costó un ojo de la cara~costó un riñón~costó una fortuna*. | La réparation m'a *coûté les yeux de la tête*.
 ser pan comido | être du gâteau
-El examen *fue pan comido*. | L'examen *a été du gâteau*.
+El examen *fue pan comido~fue muy fácil~estuvo chupado*. | L'examen *a été du gâteau*.
 estar en las nubes | être dans la lune
-Mi hijo siempre *está en las nubes*. | Mon fils *est* toujours *dans la lune*.
+Mi hijo siempre *está en las nubes~está en la luna*. | Mon fils *est* toujours *dans la lune*.
 no tener pelos en la lengua | ne pas mâcher ses mots
 Mi tía *no tiene pelos en la lengua*. | Ma tante *ne mâche pas ses mots*.
 quedarse de piedra | rester bouche bée
-Al oírlo me *quedé de piedra*. | En l'entendant, je suis *restée bouche bée*.
+Al oírlo me *quedé de piedra~quedé con la boca abierta~quedé boquiabierta~quedé helada*. | En l'entendant, je suis *restée bouche bée*.
 meterse en la boca del lobo | se jeter dans la gueule du loup
 Ir allí es *meterse en la boca del lobo*. | Y aller, c'est *se jeter dans la gueule du loup*.
 buscar tres pies al gato | chercher midi à quatorze heures
-No le *busques tres pies al gato*, es sencillo. | Ne *cherche* pas *midi à quatorze heures*, c'est simple.
+No le *busques tres pies al gato~busques cinco pies al gato*, es sencillo. | Ne *cherche* pas *midi à quatorze heures*, c'est simple.
 de tal palo, tal astilla | tel père, tel fils
 Canta como su padre: *de tal palo, tal astilla*. | Il chante comme son père : *tel père, tel fils*.
 ahogarse en un vaso de agua | se noyer dans un verre d'eau

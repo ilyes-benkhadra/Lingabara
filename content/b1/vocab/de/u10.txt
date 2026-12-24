@@ -5,13 +5,13 @@ Die Nachricht war für die ganze Familie ein *Schock*. | La nouvelle a été un 
 die Diagnose[die Diagnosen] | le diagnostic
 Die *Diagnose* kam erst nach vielen Untersuchungen. | Le *diagnostic* n'est arrivé qu'après de nombreux examens.
 verschweigen[hat verschwiegen] | cacher, taire
-Warum hast du uns das so lange *verschwiegen*? | Pourquoi nous l'as-tu *caché* si longtemps ?
+Warum hast du uns das so lange *verschwiegen~verheimlicht*? | Pourquoi nous l'as-tu *caché* si longtemps ?
 fassungslos | abasourdi
-Wir standen *fassungslos* vor dem leeren Haus. | Nous étions *abasourdis* devant la maison vide.
+Wir standen *fassungslos~sprachlos* vor dem leeren Haus. | Nous étions *abasourdis* devant la maison vide.
 mitteilen (jemandem)[hat mitgeteilt] | annoncer, communiquer
-Der Arzt hat es uns am Telefon *mitgeteilt*. | Le médecin nous l'a *annoncé* au téléphone.
+Der Arzt hat es uns am Telefon *mitgeteilt~gesagt*. | Le médecin nous l'a *annoncé* au téléphone.
 betroffen | touché, concerné
-Alle Kollegen waren sehr *betroffen* von seinem Tod. | Tous les collègues ont été très *touchés* par sa mort.
+Alle Kollegen waren sehr *betroffen~berührt~erschüttert* von seinem Tod. | Tous les collègues ont été très *touchés* par sa mort.
 der Verlust[die Verluste] | la perte
 Der *Verlust* ihres Hundes hat sie tief getroffen. | La *perte* de son chien l'a profondément affectée.
 rechnen mit | s'attendre à
@@ -30,15 +30,15 @@ Mein herzliches *Beileid* zum Tod Ihrer Mutter. | Toutes mes *condoléances* pou
 die Träne[die Tränen] | la larme
 Beim Abschied hatte sie *Tränen* in den Augen. | Au moment des adieux, elle avait les *larmes* aux yeux.
 beistehen (jemandem)[hat beigestanden] | soutenir, être aux côtés de
-In dieser schweren Zeit müssen wir ihr *beistehen*. | Dans ces moments difficiles, nous devons être *à ses côtés*.
+In dieser schweren Zeit müssen wir ihr *beistehen~zur Seite stehen*. | Dans ces moments difficiles, nous devons être *à ses côtés*.
 das Taschentuch[die Taschentücher] | le mouchoir
 Hast du ein *Taschentuch* für mich? | Tu as un *mouchoir* pour moi ?
 die Hoffnung[die Hoffnungen] | l'espoir
 Solange es *Hoffnung* gibt, kämpfen wir weiter. | Tant qu'il y a de l'*espoir*, nous continuons à nous battre.
 einfühlsam | plein d'empathie
-Der Pfleger war unglaublich *einfühlsam*. | L'infirmier était incroyablement *plein d'empathie*.
+Der Pfleger war unglaublich *einfühlsam~mitfühlend~verständnisvoll*. | L'infirmier était incroyablement *plein d'empathie*.
 vorübergehen[ist vorübergegangen] | passer (s'en aller)
-Glaub mir, auch das wird *vorübergehen*. | Crois-moi, ça aussi, ça *passera*.
+Glaub mir, auch das wird *vorübergehen~vorbeigehen*. | Crois-moi, ça aussi, ça *passera*.
 zuhören (jemandem)[hat zugehört] | écouter (attentivement)
 Manchmal hilft es schon, einfach nur *zuzuhören*. | Parfois, simplement *écouter* aide déjà.
 ## Une maladie dans la famille | Illness in the family
@@ -47,26 +47,26 @@ Diese *Krankheit* ist selten, aber heilbar. | Cette *maladie* est rare, mais gu�
 der Krebs | le cancer
 Sie hat den *Krebs* zum zweiten Mal besiegt. | Elle a vaincu le *cancer* pour la deuxième fois.
 die Behandlung[die Behandlungen] | le traitement
-Die *Behandlung* beginnt in drei Wochen in der Klinik. | Le *traitement* commence dans trois semaines à la clinique.
+Die *Behandlung~Therapie* beginnt in drei Wochen in der Klinik. | Le *traitement* commence dans trois semaines à la clinique.
 operieren | opérer
 Mein Onkel wird morgen am Herzen *operiert*. | Mon oncle se fait *opérer* du cœur demain.
 die Nebenwirkung[die Nebenwirkungen] | l'effet secondaire
 Dieses Medikament hat kaum *Nebenwirkungen*. | Ce médicament n'a presque pas d'*effets secondaires*.
 bewusstlos | inconscient, évanoui
-Als der Krankenwagen kam, war er noch *bewusstlos*. | Quand l'ambulance est arrivée, il était encore *inconscient*.
+Als der Krankenwagen kam, war er noch *bewusstlos~ohnmächtig~ohne Bewusstsein*. | Quand l'ambulance est arrivée, il était encore *inconscient*.
 die Besuchszeit[die Besuchszeiten] | l'heure de visite
 Die *Besuchszeit* endet um acht Uhr abends. | Les *heures de visite* se terminent à huit heures du soir.
 pflegen | soigner, s'occuper de (malade)
-Meine Mutter *pflegt* seit Jahren ihre kranke Schwester. | Ma mère *s'occupe* depuis des années de sa sœur malade.
+Meine Mutter *pflegt~betreut* seit Jahren ihre kranke Schwester. | Ma mère *s'occupe* depuis des années de sa sœur malade.
 leiden (an, unter)[hat gelitten] | souffrir (de)
 Er *leidet* seit seiner Kindheit an Asthma. | Il *souffre* d'asthme depuis son enfance.
 der Blutdruck | la tension artérielle
 Ihr *Blutdruck* ist heute etwas zu hoch. | Votre *tension* est un peu trop élevée aujourd'hui.
 ## Proposer son aide | Offering help
 aufmuntern | remonter le moral à
-Mit ihren Witzen kann sie wirklich jeden *aufmuntern*. | Avec ses blagues, elle sait *remonter le moral à* n'importe qui.
+Mit ihren Witzen kann sie wirklich jeden *aufmuntern~aufheitern*. | Avec ses blagues, elle sait *remonter le moral à* n'importe qui.
 aushelfen (jemandem)[hilft aus, hat ausgeholfen] | dépanner, donner un coup de main
-Könntest du mir am Donnerstag mit den Kindern *aushelfen*? | Pourrais-tu me *donner un coup de main* avec les enfants jeudi ?
+Könntest du mir am Donnerstag mit den Kindern *aushelfen~helfen*? | Pourrais-tu me *donner un coup de main* avec les enfants jeudi ?
 der Einkaufszettel[die Einkaufszettel] | la liste de courses
 Gib mir einfach deinen *Einkaufszettel*, ich gehe sowieso. | Donne-moi juste ta *liste de courses*, j'y vais de toute façon.
 Bescheid geben | tenir au courant
@@ -74,28 +74,28 @@ Gib mir *Bescheid*, wenn du etwas brauchst. | *Préviens*-moi si tu as besoin de
 entlasten | soulager, décharger
 Wir möchten die Mutter im Alltag ein bisschen *entlasten*. | Nous voudrions *soulager* un peu la mère au quotidien.
 vorbeikommen[ist vorbeigekommen] | passer (voir quelqu'un)
-Soll ich nach der Arbeit kurz bei dir *vorbeikommen*? | Veux-tu que je *passe* te voir rapidement après le travail ?
+Soll ich nach der Arbeit kurz bei dir *vorbeikommen~vorbeischauen*? | Veux-tu que je *passe* te voir rapidement après le travail ?
 die Unterstützung | le soutien, l'aide
-Ohne eure *Unterstützung* hätte ich das nie geschafft. | Sans votre *soutien*, je n'y serais jamais arrivé.
+Ohne eure *Unterstützung~Hilfe* hätte ich das nie geschafft. | Sans votre *soutien*, je n'y serais jamais arrivé.
 hinbringen[hat hingebracht] | emmener (quelque part)
 Der Kindergarten ist nicht weit, ich kann ihn *hinbringen*. | La maternelle n'est pas loin, je peux l'y *emmener*.
 jederzeit | à tout moment
-Du kannst mich *jederzeit* anrufen, auch nachts. | Tu peux m'appeler *à tout moment*, même la nuit.
+Du kannst mich *jederzeit~immer* anrufen, auch nachts. | Tu peux m'appeler *à tout moment*, même la nuit.
 die Last[die Lasten] | la charge, le fardeau
 Ich möchte niemandem zur *Last* fallen. | Je ne veux être une *charge* pour personne.
 ## Reprendre espoir | Regaining hope
 sich erholen | se remettre, récupérer
 Nach der Operation hat er sich schnell *erholt*. | Après l'opération, il s'est vite *remis*.
 die Besserung | l'amélioration
-Seit gestern sehen die Ärzte eine deutliche *Besserung*. | Depuis hier, les médecins voient une nette *amélioration*.
+Seit gestern sehen die Ärzte eine deutliche *Besserung~Verbesserung*. | Depuis hier, les médecins voient une nette *amélioration*.
 bergauf gehen | aller mieux, remonter la pente
-Seit der neuen Therapie soll es *bergauf gehen*. | Depuis la nouvelle thérapie, on dit que ça *va mieux*.
+Seit der neuen Therapie soll es *bergauf gehen~aufwärts gehen~aufwärtsgehen*. | Depuis la nouvelle thérapie, on dit que ça *va mieux*.
 überstehen[hat überstanden] | surmonter, traverser (épreuve)
-Das Schlimmste haben wir *überstanden*. | Nous avons *surmonté* le pire.
+Das Schlimmste haben wir *überstanden~hinter uns*. | Nous avons *surmonté* le pire.
 zuversichtlich | confiant
-Die Ärztin ist *zuversichtlich*, dass er bald wieder läuft. | Le médecin est *confiante* : il remarchera bientôt.
+Die Ärztin ist *zuversichtlich~optimistisch*, dass er bald wieder läuft. | Le médecin est *confiante* : il remarchera bientôt.
 allmählich | peu à peu
-Sie findet *allmählich* ihre Freude am Leben wieder. | Elle retrouve *peu à peu* sa joie de vivre.
+Sie findet *allmählich~langsam~nach und nach~Schritt für Schritt~mit der Zeit* ihre Freude am Leben wieder. | Elle retrouve *peu à peu* sa joie de vivre.
 das Wunder[die Wunder] | le miracle
 Es ist ein *Wunder*, dass er noch lebt. | C'est un *miracle* qu'il soit encore en vie.
 genießen[hat genossen] | profiter de, savourer
@@ -103,4 +103,4 @@ Seit der Krankheit *genießt* er jeden einzelnen Tag. | Depuis sa maladie, il *p
 der Lebensmut | la joie de vivre, le goût de vivre
 Die Musik hat ihr neuen *Lebensmut* gegeben. | La musique lui a redonné *goût à la vie*.
 die Reha | la rééducation
-Nach dem Krankenhaus muss er noch drei Wochen zur *Reha*. | Après l'hôpital, il doit encore faire trois semaines de *rééducation*.
+Nach dem Krankenhaus muss er noch drei Wochen zur *Reha~Rehabilitation*. | Après l'hôpital, il doit encore faire trois semaines de *rééducation*.

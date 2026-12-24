@@ -302,7 +302,7 @@ Q Il cliente pretende che voi ___ subito. [venire] = Le client exige que vous ve
 Q Proponiamo che il negozio ___ alle otto. [chiudere] = Nous proposons que le magasin ferme à huit heures. > chiuda / chiude / chiudi
 Q Chiedono ___ i prezzi siano più chiari. = Ils demandent que les prix soient plus clairs. > che / di / a
 Q Il medico ordina che lui ___ a letto. [restare] = Le médecin ordonne qu'il reste au lit. > resti / resta / restino
-Q Posso ___ una domanda? [poser] = Puis-je poser une question ? > fare~farti~farle / chiedere / domandare
+Q Posso ___ una domanda? [poser] = Puis-je poser une question ? > fare~farti~farle~porre~porti~porle~porvi~farvi~porgere / chiedere / domandare
 Q Chiedo a Karim ___ aiutarmi. = Je demande à Karim de m'aider. > di / che / a
 ## Les pronoms de politesse : La, Le, Glielo
 Pour vouvoyer une personne, on emploie les formes de **Lei** : **la** (complément direct) et **le** (complément indirect). Avec un deuxième pronom, **le** devient **glie-**.
@@ -674,7 +674,7 @@ Q Questo negozio è più comodo ___ economico. = Ce magasin est plus pratique qu
 Q Ho aspettato più di quello ___ dicevi. = J'ai attendu plus que ce que tu disais. > che / quanto / di
 Q Mi piace più cucinare ___ mangiare. = J'aime mieux cuisiner que manger. > che / di / a
 Q Il mercato è meno caro ___ supermercato. [de + le] = Le marché est moins cher que le supermarché. > del / che / il
-Q Lavora più di quanto ___. [dire, lui, présent] = Il travaille plus qu'il ne le dit. > dice / dire / dicono
+Q Lavora più di quanto ___. [dire, lui, présent] = Il travaille plus qu'il ne le dit. > dice~dica / dire / dicono
 Q È meglio comprare poco ___ buttare via il cibo. = Il vaut mieux acheter peu que jeter la nourriture. > che / di / da
 ## Dire la matière : di legno, in pelle, a righe
 Pour la matière, on emploie **di** (le plus courant) ou **in**. Pour le motif ou le fonctionnement, on emploie **a**.
@@ -892,10 +892,10 @@ E Lavoriamo *fino a quando* fa buio. = Nous travaillons jusqu'à ce qu'il fasse 
 Q Aspetto qui finché ___ torna mia madre. = J'attends ici jusqu'à ce que ma mère revienne. > non / no / che
 Q Potete restare ___ volete. [tant que] = Vous pouvez rester tant que vous voulez. > finché / fino / fino a
 Q Ho lavorato ___ alle dieci. [jusque] = J'ai travaillé jusqu'à dix heures. > fino / finché / quando
-Q Insisti finché non ___. [rispondere, loro, présent] = Insiste jusqu'à ce qu'ils répondent. > rispondono / risponde / rispondere
+Q Insisti finché non ___. [rispondere, loro, présent] = Insiste jusqu'à ce qu'ils répondent. > rispondono~rispondano / risponde / rispondere
 Q ___ c'è vento, la luce funziona. [tant que] = Tant qu'il y a du vent, la lumière fonctionne. > Finché / Fino a / Appena
 Q Resterò a letto ___ a quando starò meglio. = Je resterai au lit jusqu'à ce que j'aille mieux. > fino / finché / prima
-Q Non ti credo finché non ___ una prova. [vedere, io, présent] = Je ne te croirai pas tant que je ne verrai pas de preuve. > vedo / vede / vedere
+Q Non ti credo finché non ___ una prova. [vedere, io, présent] = Je ne te croirai pas tant que je ne verrai pas de preuve. > vedo~veda / vede / vedere
 Q Abbiamo camminato fino ___ mare. [à + le] = Nous avons marché jusqu'à la mer. > al / il / nel
 ## Risquer de, en voie de : rischiare di, in via di
 **Rischiare di** + infinitif annonce un danger ou une chose possible. **In via di** + nom veut dire « en voie de ». **Stare** + gérondif montre que la chose est en cours.
@@ -1210,7 +1210,7 @@ E Gli operai *lavorarono* per trent'anni. = Les ouvriers travaillèrent pendant 
 E La città *resistette* a lungo. = La ville résista longtemps.
 Q L'architetto ___ la chiesa nel 1580. [terminare] = L'architecte termina l'église en 1580. > terminò / termino / terminava
 Q I cittadini ___ la statua. [salvare] = Les habitants sauvèrent la statue. > salvarono / salvò / salvavano
-Q Il palazzo ___ al principe per secoli. [appartenere] = Le palais appartint au prince pendant des siècles. > appartenne / appartiene / appartennero
+Q Nessuno ___ alle parole del re. [credere] = Personne ne crut aux paroles du roi. > credette~credé / crede / credettero
 Q Nel 1900 mio bisnonno ___ per l'America. [partire] = En 1900, mon arrière-grand-père partit pour l'Amérique. > partì / parti / partirono
 Q I soldati ___ davanti alle mura. [dormire] = Les soldats dormirent devant les remparts. > dormirono / dormì / dormivano
 Q Io ___ tutto il giorno senza trovarla. [camminare] = Je marchai toute la journée sans la trouver. > camminai / cammino / camminò
@@ -1261,11 +1261,11 @@ T| avant, après | avanti Cristo (a.C.), dopo Cristo (d.C.)
 E Leonardo nacque *nel Quattrocento*. = Léonard naquit au XVe siècle.
 E Mio nonno è nato *negli anni Trenta*. = Mon grand-père est né dans les années trente.
 E La guerra finì *nel* maggio *del* 1945. = La guerre finit en mai 1945.
-Q Il ventesimo secolo si chiama anche il ___. = Le XXe siècle s'appelle aussi « il Novecento ». > Novecento / Duecento / Ottocento
-Q La Rivoluzione francese avvenne nel ___. [XVIIIe siècle] = La Révolution française eut lieu au XVIIIe siècle. > Settecento / Ottocento / Seicento
+Q L'uomo arrivò sulla Luna nel ___. = L'homme arriva sur la Lune au XXe siècle. > Novecento / Ottocento / Duecento
+Q La Rivoluzione francese avvenne nel ___. [XVIIIe siècle] = La Révolution française eut lieu au XVIIIe siècle. > Settecento~diciottesimo secolo / Ottocento / Seicento
 Q Roma fu fondata nel 753 ___ Cristo. [avant] = Rome fut fondée en 753 avant Jésus-Christ. > avanti / prima / dopo
 Q ___ anni Sessanta tutti ballavano il twist. [dans les] = Dans les années soixante, tout le monde dansait le twist. > Negli / Nei / Agli
-Q Dante scrisse la sua opera nel ___. [XIVe siècle] = Dante écrivit son œuvre au XIVe siècle. > Trecento / Quattrocento / Duecento
+Q Dante scrisse la sua opera nel ___. [XIVe siècle] = Dante écrivit son œuvre au XIVe siècle. > Trecento~quattordicesimo secolo / Quattrocento / Duecento
 Q La regina morì ___ 1901. [en] = La reine mourut en 1901. > nel / in / al
 Q Il muro cadde nel novembre ___ 1989. [de] = Le mur tomba en novembre 1989. > del / di / nel
 Q L'Ottocento è il ___ secolo. [XIXe] = « L'Ottocento » est le XIXe siècle. > diciannovesimo / diciottesimo / ottavo
@@ -1388,7 +1388,7 @@ Q La nostra squadra ha ___ quella di Torino. [battere] = Notre équipe a battu c
 Q Da piccoli ___ a nascondino. [jouer, noi, imparfait] = Petits, nous jouions à cache-cache. > giocavamo / suonavamo / giocavano
 Q Vuoi giocare ___ carte con noi? = Tu veux jouer aux cartes avec nous ? > a / le / alle
 Q Chi ha ___ la partita? [gagner] = Qui a gagné le match ? > vinto / battuto / vincere
-Q Pratico ___ judo dal 2015. [le] = Je pratique le judo depuis 2015. > lo / il / a
+Q Pratico ___ sci di fondo dal 2015. [le] = Je pratique le ski de fond depuis 2015. > lo / il / a
 ## Migliore ou meglio ? Le meilleur, le mieux
 **Migliore** (meilleur) accompagne un **nom** ; **meglio** (mieux) accompagne un **verbe**. Même chose pour **peggiore** (pire) et **peggio** (plus mal).
 T| nom | È la migliore giocatrice. | C'est la meilleure joueuse.
@@ -1983,7 +1983,7 @@ T| i cui, le cui | una città le cui strade… | une ville dont les rues…
 E È un autore *i cui* libri fanno pensare. = C'est un auteur dont les livres font réfléchir.
 E La città, *il cui* porto è famoso, è antica. = La ville, dont le port est célèbre, est ancienne.
 E Ecco l'articolo *di cui* ti parlavo. = Voici l'article dont je te parlais.
-Q Ho un vicino ___ figlia è attrice. [dont la] = J'ai un voisin dont la fille est actrice. > la / il / le
+Q Ho un vicino ___ figlia è attrice. [dont la] = J'ai un voisin dont la fille est actrice. > la cui / il cui / i cui
 Q È un paese ___ storia mi appassiona. [dont la] = C'est un pays dont l'histoire me passionne. > la cui / il cui / di cui
 Q Il film ___ cui parli è vecchio. = Le film dont tu parles est vieux. > di / il / a
 Q Una donna ___ cui occhi non dimentico. = Une femme dont je n'oublie pas les yeux. > i / gli / le

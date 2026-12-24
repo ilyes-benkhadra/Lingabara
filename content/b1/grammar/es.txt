@@ -26,7 +26,7 @@ Q Mi jefa ___ muy exigente con todo el mundo. [ser/estar] = Ma chef est très ex
 Q ¿Por qué ___ tan callada esta noche? [ser/estar, tú] = Pourquoi es-tu si silencieuse ce soir ? > estás / eres / es
 Q Normalmente Adam ___ puntual. [ser/estar] = Normalement, Adam est ponctuel. > es / está / son
 Q Los niños ___ muy pesados hoy. [ser/estar] = Les enfants sont vraiment pénibles aujourd'hui. > están / son / es
-Q Mis abuelos siempre ___ muy generosos. [ser/estar, passé] = Mes grands-parents ont toujours été très généreux. > han sido / han estado / están
+Q Mis abuelos siempre ___ muy generosos. [ser/estar, passé] = Mes grands-parents ont toujours été très généreux. > han sido~fueron / han estado / estuvieron
 Q ___ nerviosa porque mañana tengo un examen. [ser/estar, yo] = Je suis nerveuse parce que demain j'ai un examen. > Estoy / Soy / Es
 Q ___ una persona nerviosa: todo le preocupa. [ser/estar] = C'est une personne nerveuse : tout l'inquiète. > Es / Está / Hay
 Q Hoy el profesor ___ de buen humor. [ser/estar] = Aujourd'hui, le professeur est de bonne humeur. > está / es / tiene
@@ -46,7 +46,7 @@ Q Es la mujer ___ la que me enamoré. [de] = C'est la femme dont je suis tombé 
 Q El motivo ___ el que te llamo es sencillo. [pour] = La raison pour laquelle je t'appelle est simple. > por / para / de
 Q El barrio en el que ___ es muy tranquilo. [vivir, nosotros] = Le quartier dans lequel nous vivons est très calme. > vivimos / vive / viven
 Q La amiga a ___ escribo vive en Quito. = L'amie à qui j'écris vit à Quito. > la que / que / el que
-## Dire ses goûts autrement : me da igual, me cuesta, se me hace
+## Dire ses goûts autrement : me da igual, me cuesta, me apetece
 Comme **gustar**, ces verbes s'accordent avec la chose. La personne est indiquée par **me, te, le, nos, os, les**.
 T| me interesa | cela m'intéresse
 T| me cuesta | j'ai du mal à
@@ -90,7 +90,7 @@ Q El verano pasado ___ una semana en Lisboa. [estar, yo] = L'été dernier, j'ai
 Q Entré en la sala: ___ mucha gente. [haber] = Je suis entré dans la salle : il y avait beaucoup de monde. > había / hubo / habían
 Q Ayer ___ todo el día en la cama. [estar, yo] = Hier, je suis restée toute la journée au lit. > estuve / estaba / estoy
 Q La noche ___ oscura y no se veía nada. [ser] = La nuit était noire et on ne voyait rien. > era / fue / estuvo
-Q ¿Dónde ___ ayer de dos a cuatro? [estar, tú] = Où étais-tu hier de deux heures à quatre heures ? > estuviste / estabas / eras
+Q ¿Dónde ___ ayer de dos a cuatro? [estar, tú] = Où étais-tu hier de deux heures à quatre heures ? > estuviste~estabas / eras / fueras
 Q De pronto ___ una explosión. [haber] = Tout à coup, il y a eu une explosion. > hubo / había / estuvo
 Q Mis padres ___ casados cuarenta años. [estar] = Mes parents ont été mariés quarante ans. > estuvieron / estaban / eran
 Q Cuando llamaste, ya ___ en la cama. [estar, yo] = Quand tu as appelé, j'étais déjà au lit. > estaba / estuve / era
@@ -140,7 +140,7 @@ Q Yo no ___ que eras médico. [saber] = Je ne savais pas que tu étais médecin.
 Q Corrimos mucho y ___ coger el tren. [poder] = Nous avons beaucoup couru et nous avons réussi à prendre le train. > pudimos / podíamos / podemos
 Q Se lo pedí, pero no ___ ayudarme. [querer, él] = Je le lui ai demandé, mais il a refusé de m'aider. > quiso / quería / quiere
 Q Antes no ___ a nadie en este barrio. [conocer, yo] = Avant, je ne connaissais personne dans ce quartier. > conocía / conocí / sabía
-Q ¿Cuándo ___ la verdad? [saber, tú] = Quand as-tu appris la vérité ? > supiste / sabías / conocías
+Q ¿Cuándo ___ la verdad? [saber, tú] = Quand as-tu appris la vérité ? > supiste~has sabido / sabías / conocías
 Q De joven ___ correr veinte kilómetros. [poder, yo] = Quand j'étais jeune, je pouvais courir vingt kilomètres. > podía / pude / puedo
 Q Ayer ___ una buena noticia. [tener, nosotros] = Hier, nous avons reçu une bonne nouvelle. > tuvimos / teníamos / tenemos
 ## Recordar, acordarse de, se me olvidó
@@ -152,7 +152,7 @@ E ¿*Te acuerdas* de nuestro primer coche? = Tu te souviens de notre première v
 E *Se me olvidó* su cumpleaños. = J'ai oublié son anniversaire.
 E No *recuerdo* cómo se llamaba el hotel. = Je ne me souviens pas du nom de l'hôtel.
 Q No me acuerdo ___ su cara. = Je ne me souviens pas de son visage. > de / a / en
-Q ¿Se te ___ las entradas? [olvidar, passé] = Tu as oublié les billets ? > olvidaron / olvidó / olvidaste
+Q ¿Se te ___ las entradas? [olvidar, passé] = Tu as oublié les billets ? > olvidaron~han olvidado / olvidó / olvidaste
 Q ___ perfectamente aquel día. [recordar, yo] = Je me souviens parfaitement de ce jour-là. > Recuerdo / Me recuerdo / Acuerdo
 Q Mi abuela no se ___ de nada. [acordar] = Ma grand-mère ne se souvient de rien. > acuerda / recuerda / acorda
 Q A Karim siempre se ___ olvida cerrar la ventana. [à lui] = Karim oublie toujours de fermer la fenêtre. > le / lo / me
@@ -168,7 +168,7 @@ E En mi país *se suele* comer con las manos. = Dans mon pays, on mange en gén�
 E En Nochebuena *se cantan* villancicos. = Le soir de Noël, on chante des chants de Noël.
 E Aquí *la gente se acuesta* muy tarde. = Ici, on se couche très tard.
 Q En verano se ___ mucha fruta. [comer] = En été, on mange beaucoup de fruits. > come / comen / comemos
-Q Se ___ quitarse los zapatos al entrar. [soler] = On enlève en général ses chaussures en entrant. > suele / solía / suelen
+Q En casa ___ quitarnos los zapatos al entrar. [soler, nosotros, présent] = Chez nous, nous enlevons en général nos chaussures en entrant. > solemos / solíamos / suelemos
 Q En esta región se ___ muchos quesos. [producir] = Dans cette région, on produit beaucoup de fromages. > producen / produce / producimos
 Q Aquí no ___ fuma. = Ici, on ne fume pas. > se / uno / la
 Q En mi casa se ___ a las nueve. [cenar] = Chez moi, on dîne à neuf heures. > cena / cenan / cenamos
@@ -248,7 +248,7 @@ T| se le perdieron las llaves | il a perdu ses clés
 E *Se me ha roto* el móvil. = Mon portable s'est cassé.
 E A Lina *se le cayó* el plato. = Lina a laissé tomber l'assiette.
 E *Se nos ha estropeado* la nevera. = Notre réfrigérateur est tombé en panne.
-Q Se me ___ las gafas al suelo. [caer, passé] = Mes lunettes sont tombées par terre. > cayeron / cayó / caí
+Q Se me ___ las gafas al suelo. [caer, passé] = Mes lunettes sont tombées par terre. > cayeron~han caído / cayó / caí
 Q A Karim se ___ ha perdido la cartera. [à lui] = Karim a perdu son portefeuille. > le / lo / me
 Q ¿Se te ___ la leche otra vez? [quemar, passé composé] = Tu as encore fait brûler le lait ? > ha quemado / has quemado / han quemado
 Q Se nos ___ el pan. [acabar, passé composé] = Nous n'avons plus de pain. > ha acabado / hemos acabado / han acabado
@@ -386,7 +386,7 @@ Q Cuando ___ en casa, siempre pongo música. [estar, yo] = Quand je suis à la m
 Q ¿Cuándo ___ tus vacaciones? [empezar, futur] = Quand commenceront tes vacances ? > empezarán / empiecen / empiece
 Q Cuando ustedes ___, pueden empezar. [querer] = Quand vous voudrez, vous pourrez commencer. > quieran / quieren / querrán
 Q Hablaremos cuando ___ de la reunión. [volver, tú] = Nous parlerons quand tu reviendras de la réunion. > vuelvas / volverás / vuelves
-Q Cuando ___ el examen, podremos descansar. [pasar] = Quand l'examen sera passé, nous pourrons nous reposer. > pase / pasará / pasa
+Q Cuando ___ el examen, podremos descansar. [pasar] = Quand l'examen sera passé, nous pourrons nous reposer. > pase~pasemos / pasará / pasa
 Q Cierra la puerta cuando ___. [salir, tú] = Ferme la porte quand tu sortiras. > salgas / saldrás / salieras
 ## Les questions polies : ¿podría decirme si…?
 Pour être plus poli, on introduit la question par **¿podría decirme…?**, **¿le importaría decirme…?** ou **me gustaría saber…**. Le mot interrogatif garde son accent.
@@ -418,7 +418,7 @@ Q Se ___ cien viviendas el año que viene. [construir, futur] = Cent logements s
 Q Se ha ___ una vacuna nueva. [descubrir] = Un nouveau vaccin a été découvert. > descubierto / descubrido / descubierta
 Q En 1969 se ___ a la Luna. [llegar, passé simple] = En 1969, on est arrivé sur la Lune. > llegó / llegaron / llegaba
 Q Todavía no se ___ las causas. [conocer] = On ne connaît pas encore les causes. > conocen / conoce / conocemos
-Q ___ han encontrado los cuadros robados. = Les tableaux volés ont été retrouvés. > Se / Les / Los
+Q ___ han encontrado los cuadros robados. = Les tableaux volés ont été retrouvés. > Se / Lo / Los
 Q Se ___ el partido por la lluvia. [suspender, passé composé] = Le match a été annulé à cause de la pluie. > ha suspendido / han suspendido / ha suspendida
 ## Dijeron, trajeron, condujeron : passés simples en -j-
 Quelques verbes ont un radical en **-j-** au passé simple. La 3e personne du pluriel est alors en **-eron**, sans « i ».
@@ -429,14 +429,14 @@ T| conducir | conduje | condujo | condujeron
 E El accidente *se produjo* en un cruce. = L'accident s'est produit à un croisement.
 E Los testigos *dijeron* que no vieron nada. = Les témoins ont dit qu'ils n'avaient rien vu.
 E Los bomberos *trajeron* mantas para todos. = Les pompiers ont apporté des couvertures pour tout le monde.
-Q La conductora ___ que no vio el semáforo. [decir] = La conductrice a dit qu'elle n'avait pas vu le feu. > dijo / dije / dició
-Q El hombre ___ sin carné durante años. [conducir] = L'homme a conduit sans permis pendant des années. > condujo / condució / conduje
-Q Los vecinos ___ agua para los heridos. [traer] = Les voisins ont apporté de l'eau pour les blessés. > trajeron / trajieron / trayeron
-Q ¿Quién ___ el artículo al español? [traducir] = Qui a traduit l'article en espagnol ? > tradujo / tradució / traduje
-Q Yo se lo ___ a la policía. [decir] = Je l'ai dit à la police. > dije / dijo / decí
-Q El choque ___ un atasco enorme. [producir] = La collision a provoqué un énorme embouteillage. > produjo / produció / produjeron
+Q La conductora ___ que no vio el semáforo. [decir, passé simple] = La conductrice a dit qu'elle n'avait pas vu le feu. > dijo / dije / dició
+Q El hombre ___ sin carné durante años. [conducir, passé simple] = L'homme a conduit sans permis pendant des années. > condujo / condució / conduje
+Q Los vecinos ___ agua para los heridos. [traer, passé simple] = Les voisins ont apporté de l'eau pour les blessés. > trajeron / trajieron / trayeron
+Q ¿Quién ___ el artículo al español? [traducir, passé simple] = Qui a traduit l'article en espagnol ? > tradujo / tradució / traduje
+Q Yo se lo ___ a la policía. [decir, passé simple] = Je l'ai dit à la police. > dije / dijo / decí
+Q El choque ___ un atasco enorme. [producir, passé simple] = La collision a provoqué un énorme embouteillage. > produjo / produció / produjeron
 Q ¿Me ___ el periódico ayer? [traer, tú] = Tu m'as apporté le journal hier ? > trajiste / traíste / trajistes
-Q Mis primos ___ toda la noche. [conducir] = Mes cousins ont conduit toute la nuit. > condujeron / condujieron / conducieron
+Q Mis primos ___ toda la noche. [conducir, passé simple] = Mes cousins ont conduit toute la nuit. > condujeron / condujieron / conducieron
 ## La gente, la mayoría : singulier ou pluriel ?
 **La gente** et **todo el mundo** sont suivis du singulier. Avec **la mayoría de los…, la mitad de los…**, le verbe se met en général au pluriel.
 T| La gente quiere cambios. | Les gens veulent des changements.
@@ -446,7 +446,7 @@ E *La gente* está cansada de promesas. = Les gens sont fatigués des promesses.
 E *La mayoría de* los ciudadanos votaron por la tarde. = La plupart des citoyens ont voté l'après-midi.
 E *Todo el mundo* habla de las elecciones. = Tout le monde parle des élections.
 Q La gente no ___ esperar más. [querer] = Les gens ne veulent plus attendre. > quiere / quieren / queremos
-Q La mitad de los alumnos no ___ votar todavía. [poder] = La moitié des élèves ne peuvent pas encore voter. > pueden / podemos / poder
+Q La mitad de los alumnos no ___ votar todavía. [poder] = La moitié des élèves ne peuvent pas encore voter. > pueden~puede / podemos / poder
 Q Todo el mundo ___ la noticia. [saber] = Tout le monde connaît la nouvelle. > sabe / saben / sabemos
 Q La policía ___ el edificio. [rodear] = La police encercle le bâtiment. > rodea / rodean / rodear
 Q ___ mayoría de los médicos está de acuerdo. = La plupart des médecins sont d'accord. > La / El / Los
@@ -509,14 +509,14 @@ T| Lo multaron por aparcar mal. | Il a eu une amende pour s'être mal garé.
 E *Como* no había quórum, aplazaron la votación. = Comme il n'y avait pas le quorum, ils ont reporté le vote.
 E La critican *por* decir la verdad. = On la critique parce qu'elle dit la vérité.
 E No voy a votar, *ya que* ningún candidato me convence. = Je ne vais pas voter, puisqu'aucun candidat ne me convainc.
-Q ___ estaba enfermo, no participó en el debate. [comme] = Comme il était malade, il n'a pas participé au débat. > Como~Ya que~Puesto que~Dado que / Porque / Por
+Q ___ estaba enfermo, no participó en el debate. [comme] = Comme il était malade, il n'a pas participé au débat. > Como~Ya que~Puesto que~Dado que / Aunque / Por
 Q Lo echaron ___ llegar siempre tarde. [pour] = On l'a renvoyé parce qu'il arrivait toujours en retard. > por / porque / para
-Q No dije nada ___ no quería discutir. [parce que] = Je n'ai rien dit parce que je ne voulais pas me disputer. > porque~ya que~puesto que / por qué / como
+Q No dije nada ___ no quería discutir. [parce que] = Je n'ai rien dit parce que je ne voulais pas me disputer. > porque~ya que~puesto que~pues / por qué / por
 Q No entiendo ___ lo defiendes. [pourquoi] = Je ne comprends pas pourquoi tu le défends. > por qué / porque / por
 Q Ha perdido amigos por ___ demasiado sincera. [ser] = Elle a perdu des amis parce qu'elle est trop sincère. > ser / es / siendo
 Q Gracias ___ escucharme. = Merci de m'avoir écouté. > por / para / de
 Q No salimos por ___ frío. [le] = Nous ne sortons pas à cause du froid. > el / lo / de
-Q ___ que insistes, te lo diré. [puisque] = Puisque tu insistes, je vais te le dire. > Ya / Como / Por
+Q ___ que insistes, te lo diré. [puisque] = Puisque tu insistes, je vais te le dire. > Ya~Puesto~Dado~Visto / Aun / Por
 ## Aunque : indicatif ou subjonctif ?
 **Aunque** + **indicatif** présente un fait nouveau et réel (« bien que »). **Aunque** + **subjonctif** dit que le fait ne change rien, qu'il soit vrai ou non (« même si »).
 T| Aunque llueve, salgo. | Il pleut, mais je sors quand même.
@@ -527,9 +527,9 @@ E Aunque *gana* poco, vive feliz. = Il gagne peu, mais il vit heureux.
 E Iré a votar *aunque* esté enferma. = J'irai voter même si je suis malade.
 Q Aunque ___ mañana, iremos a la playa. [llover] = Même s'il pleut demain, nous irons à la plage. > llueva / lloverá / llover
 Q Aunque me lo ___ de rodillas, no lo haré. [pedir, tú] = Même si tu me le demandes à genoux, je ne le ferai pas. > pidas / pedirás / pedir
-Q ___ es joven, tiene mucha experiencia. [bien que] = Bien qu'il soit jeune, il a beaucoup d'expérience. > Aunque / Porque / A pesar
+Q ___ es joven, tiene mucha experiencia. [bien que, un mot] = Bien qu'il soit jeune, il a beaucoup d'expérience. > Aunque / Porque / A pesar
 Q No cambiaré de opinión aunque ___ todos. [protestar] = Je ne changerai pas d'avis même si tout le monde proteste. > protesten / protestarán / protestar
-Q Aunque ayer ___ frío, salimos a correr. [hacer] = Il faisait froid hier, mais nous sommes sortis courir. > hacía / haga / hará
+Q Aunque ayer ___ frío, salimos a correr. [hacer] = Il faisait froid hier, mais nous sommes sortis courir. > hacía~hizo / haga / hará
 Q Aunque ___ rico algún día, seguiré trabajando. [ser, yo] = Même si je deviens riche un jour, je continuerai à travailler. > sea / seré / ser
 Q A ___ de la lluvia, hubo mucha gente. = Malgré la pluie, il y a eu beaucoup de monde. > pesar / aunque / causa
 Q Te lo diré aunque no te ___. [gustar] = Je te le dirai même si cela ne te plaît pas. > guste / gustará / gustar
@@ -615,7 +615,7 @@ Q El litro de gasolina está ___ un euro con sesenta. = Le litre d'essence est �
 Q ¿Cuánto ___ estos pendientes? [valer] = Combien coûtent ces boucles d'oreilles ? > valen / vale / valemos
 Q Me ha ___ más barato por internet. [salir] = Cela m'est revenu moins cher sur internet. > salido / salida / salir
 Q Las fresas ___ a dos euros el kilo. [estar] = Les fraises sont à deux euros le kilo. > están / son / cuestan
-Q El curso cuesta cien euros ___ mes. [par] = Le cours coûte cent euros par mois. > al / por el / del
+Q El curso cuesta cien euros ___ mes. [par] = Le cours coûte cent euros par mois. > al~por~cada~el / en / del
 ## Deber de, tener que : faire une supposition
 **Deber de** + infinitif exprime une supposition : « il doit être… ». Pour un fait passé, on ajoute l'infinitif composé.
 T| Debe de ser caro. | Ça doit être cher.
@@ -698,7 +698,7 @@ Q Baja el volumen para que Lina ___ dormir. [poder] = Baisse le volume pour que 
 Q Lo escribo para no ___. [olvidar + lo] = Je l'écris pour ne pas l'oublier. > olvidarlo / lo olvide / olvidándolo
 Q Hablo despacio para que me ___. [entender, vosotros] = Je parle lentement pour que vous me compreniez. > entendáis / entendéis / entender
 Q Hace falta una pila para que el reloj ___. [funcionar] = Il faut une pile pour que l'horloge marche. > funcione / funciona / funcionar
-## Faire faire quelque chose : mandar + infinitif, que + subjonctif
+## Faire faire quelque chose : mandar et llevar a + infinitif
 Pour une action qu'on confie à quelqu'un, on dit **mandar** ou **llevar a** + infinitif. Souvent, l'espagnol emploie simplement le verbe : « Me corto el pelo » = « Je me fais couper les cheveux ».
 T| He mandado arreglar el coche. | J'ai fait réparer la voiture.
 T| He llevado el reloj a arreglar. | J'ai donné la montre à réparer.
@@ -748,7 +748,7 @@ Q Lamento que ustedes ___ que esperar tanto. [tener] = Je regrette que vous devi
 Q ¡Qué pena que te ___ tan pronto! [ir] = Quel dommage que tu partes si tôt ! > vayas / vas / ir
 Q Me sorprende que nadie te lo ___. [decir, subj. passé] = Je suis surpris que personne ne te l'ait dit. > haya dicho / ha dicho / diga
 ## Ojalá, espero que, que : souhaiter
-**Ojalá** (de l'arabe « in cha'Allah ») est toujours suivi du **subjonctif**, avec ou sans « que ». **¡Que…!** + subjonctif sert à souhaiter quelque chose à quelqu'un.
+**Ojalá** (de l'arabe hispanique : « si Dieu veut ») est toujours suivi du **subjonctif**, avec ou sans « que ». **¡Que…!** + subjonctif sert à souhaiter quelque chose à quelqu'un.
 T| Ojalá llueva. | Pourvu qu'il pleuve.
 T| Espero que te mejores. | J'espère que tu iras mieux.
 T| ¡Que te mejores! | Bon rétablissement !
@@ -775,12 +775,12 @@ E Mi hijo *está malo* y no va al colegio. = Mon fils est malade et ne va pas à
 E Esta sopa *está buenísima*. = Cette soupe est délicieuse.
 E Es una niña muy *despierta* para su edad. = C'est une petite fille très vive pour son âge.
 Q El paciente ya ___ despierto. [ser/estar] = Le patient est déjà réveillé. > está / es / ha
-Q No comas eso, ___ malo. [ser/estar] = Ne mange pas ça, c'est avarié. > está / es / hay
+Q Esta leche huele mal, ___ mala. [ser/estar] = Ce lait sent mauvais, il est tourné. > está / es / hay
 Q El protagonista ___ malo y cruel. [ser/estar] = Le héros est méchant et cruel. > es / está / hace
 Q El pájaro no se mueve, ___ muerto. [ser/estar] = L'oiseau ne bouge pas, il est mort. > está / es / ha
 Q Su familia ___ muy rica: tiene tres castillos. [ser/estar] = Sa famille est très riche : elle a trois châteaux. > es / está / tiene
 Q ¿Ya ___ listos? Nos vamos. [ser/estar, vosotros] = Vous êtes prêts ? Nous partons. > estáis / sois / están
-Q ¡Qué rica ___ esta tarta! [ser/estar] = Que cette tarte est bonne ! > está / es / hay
+Q ¡Qué rica ___ la sopa hoy! [ser/estar] = Que la soupe est bonne aujourd'hui ! > está / es / hay
 Q Fumar ___ malo para la salud. [ser/estar] = Fumer est mauvais pour la santé. > es / está / son
 ## Proposer : ¿quieres que…?, ¿te ayudo?
 Pour proposer son aide, on emploie **¿quieres que** + **subjonctif** ou simplement le **présent** dans une question. **Si quieres** peut adoucir la proposition.
@@ -845,7 +845,7 @@ Q Todo ___ que hay en esta bolsa es plástico. = Tout ce qu'il y a dans ce sac e
 Q ___ los que tienen jardín pueden hacer compost. [tous] = Tous ceux qui ont un jardin peuvent faire du compost. > Todos / Todo / Todas
 Q Eso es todo lo que ___. [saber, yo] = C'est tout ce que je sais. > sé / sepo / sabe
 Q Gracias por ___ lo que haces. [tout] = Merci pour tout ce que tu fais. > todo / todos / tanto
-Q Todos los que ___ la playa sucia deberían avisar. [ver] = Tous ceux qui voient la plage sale devraient prévenir. > ven / ve / vemos
+Q Todos los que ___ la playa sucia deberían avisar. [ver] = Tous ceux qui voient la plage sale devraient prévenir. > ven~vean / ve / vemos
 Q De ___ las botellas que recogimos, diez eran de vidrio. [tout] = De toutes les bouteilles que nous avons ramassées, dix étaient en verre. > todas / todos / todo
 ## Hasta que, en cuanto, mientras : le temps à venir
 Pour un fait futur, **hasta que, en cuanto, tan pronto como, mientras** (« tant que ») sont suivis du **subjonctif**.
@@ -902,6 +902,7 @@ Q Nadie puede impedir que ___ lo que pienso. [decir, yo] = Personne ne peut m'em
 T| con alguien | No estoy de acuerdo contigo.
 T| en algo | Estamos de acuerdo en el precio.
 T| con que + subjonctif | No estoy de acuerdo con que paguemos todos.
+T| compartir | No comparto tu opinión.
 ! « Conmigo » et « contigo » s'écrivent en un mot. « Con mí » n'existe pas.
 E No estoy de acuerdo *contigo* en este punto. = Je ne suis pas d'accord avec toi sur ce point.
 E No estamos de acuerdo *con que* cierren el parque. = Nous ne sommes pas d'accord pour qu'ils ferment le parc.
@@ -915,7 +916,7 @@ Q No nos ponemos ___ acuerdo. = Nous n'arrivons pas à nous mettre d'accord. > d
 Q ¿Por qué discutes siempre con ___? [él] = Pourquoi te disputes-tu toujours avec lui ? > él / le / lo
 Q Estoy totalmente en ___. [desacuerdo] = Je suis en total désaccord. > desacuerdo / contrario / desacorde
 ## ¿Te importa…? ¿Le molesta que…?
-**¿Te importa** + infinitif demande à l'autre de faire quelque chose. **¿Te importa que** + subjonctif demande la permission pour une autre personne.
+**¿Te importa** + infinitif demande à l'autre de faire quelque chose. **¿Te importa que** + subjonctif demande si cela le dérange qu'une autre personne le fasse : moi (« que cierre », « que me siente »), nous ou quelqu'un d'autre.
 T| ¿Te importa cerrar la puerta? | Ça t'ennuie de fermer la porte ?
 T| ¿Te importa que cierre la puerta? | Ça t'ennuie si je ferme la porte ?
 T| ¿Te importaría…? | Est-ce que ça t'ennuierait… ? (plus poli)
@@ -962,7 +963,7 @@ Q Firmó a pesar de no ___ de acuerdo. [estar] = Il a signé bien qu'il n'ait pa
 Q A pesar de ___ me gritó, no le guardo rencor. = Bien qu'il ait crié contre moi, je ne lui en veux pas. > que / lo / si
 Q ___ a los problemas, el proyecto avanza. [malgré] = Malgré les problèmes, le projet avance. > Pese / Pesar / Aunque
 Q Es caro; ___ así, lo voy a comprar. = C'est cher ; malgré tout, je vais l'acheter. > aun / aunque / a pesar
-Q A pesar de que ___ poco dinero, son felices. [tener] = Bien qu'ils aient peu d'argent, ils sont heureux. > tienen / tener / teniendo
+Q A pesar de que ___ poco dinero, son felices. [tener] = Bien qu'ils aient peu d'argent, ils sont heureux. > tienen~tengan / tener / teniendo
 Q A pesar ___ frío, salieron sin abrigo. [de + el] = Malgré le froid, ils sont sortis sans manteau. > del / de / al
 Q No me pidió perdón. ___ embargo, lo invité. = Il ne m'a pas demandé pardon. Cependant, je l'ai invité. > Sin / Con / Aun
 ## Quedar : convenir, se retrouver
@@ -1042,7 +1043,7 @@ Q «He visto todo»: dijo que ___ todo. [ver] = « J'ai tout vu » : elle a dit 
 Q Confesaron que ___ el coche. [robar] = Ils ont avoué qu'ils avaient volé la voiture. > habían robado / habían robados / hayan robado
 Q Contó que el hombre ___ por la ventana. [huir] = Elle a raconté que l'homme s'était enfui par la fenêtre. > había huido / habían huido / haya huido
 Q Dijiste que nunca ___ en Roma. [estar] = Tu as dit que tu n'étais jamais allé à Rome. > habías estado / habías sido / hayas estado
-Q Le expliqué que me ___. [equivocar] = Je lui ai expliqué que je m'étais trompé. > había equivocado / he equivocado / haya equivocado
+Q Le expliqué que me ___. [equivocar] = Je lui ai expliqué que je m'étais trompé. > había equivocado / haya equivocado / habían equivocado
 Q Aseguraron que no ___ nada. [romper] = Ils ont assuré qu'ils n'avaient rien cassé. > habían roto / habían rompido / hayan roto
 Q El juez preguntó si alguien ___ al acusado. [ver] = Le juge a demandé si quelqu'un avait vu l'accusé. > había visto / había vido / haya visto
 Q Nos contaron que ___ mucho el año anterior. [llover] = On nous a raconté qu'il avait beaucoup plu l'année précédente. > había llovido / haya llovido / hubiera llovido
@@ -1093,9 +1094,9 @@ Q ¿Qué ___ en tu maleta? [poner, tú] = Que mettrais-tu dans ta valise ? > pon
 Q Allí ___ más espacio para los niños. [haber] = Là-bas, il y aurait plus d'espace pour les enfants. > habría / habrían / haría
 Q Mis amigos ___ a verme. [venir] = Mes amis viendraient me voir. > vendrían / venirían / vinieran
 Q Nosotros ___ una casa enorme. [hacer] = Nous construirions une maison immense. > haríamos / haceríamos / hiciéramos
-Q ¿Tú ___ volver a empezar? [poder] = Pourrais-tu tout recommencer ? > podrías / poderías / pudieras
+Q ¿Tú ___ volver a empezar? [poder] = Pourrais-tu tout recommencer ? > podrías~pudieras / puedes / puedas
 Q Yo ___ mañana mismo. [salir] = Je partirais dès demain. > saldría / saliría / saliera
-Q ¿Vosotros ___ vivir en un barco? [querer] = Voudriez-vous vivre sur un bateau ? > querríais / quereríais / quisierais
+Q ¿Vosotros ___ vivir en un barco? [querer] = Voudriez-vous vivre sur un bateau ? > querríais~quisierais~quisieseis / queréis / queríais
 ## Me gustaría que + subjonctif imparfait
 Après un verbe au conditionnel (**me gustaría, preferiría, querría**), **que** est suivi du **subjonctif imparfait**. Même sujet : infinitif.
 T| Me gustaría cambiar de trabajo. | J'aimerais changer de travail.
@@ -1128,15 +1129,15 @@ Q Si volviera al pasado, ___ la historia. [cambiar, yo] = Si je retournais dans 
 Q Ojalá ___ más joven. [ser, yo] = Si seulement j'étais plus jeune. > fuera~fuese / sería / era
 Q Si ___ el futuro, ¿lo contarías? [conocer, tú] = Si tu connaissais l'avenir, le raconterais-tu ? > conocieras~conocieses / conocerías / conocías
 Q Ojalá los libros ___ hablar. [saber] = Si seulement les livres savaient parler. > supieran~supiesen / sabrían / sabían
-## Como si + subjonctif imparfait
-**Como si** (« comme si ») est toujours suivi du **subjonctif imparfait**, même quand le verbe principal est au présent.
+## Como si + subjonctif
+**Como si** (« comme si ») est suivi du **subjonctif imparfait** pour une action du même moment (« como si fuera rico »), et du **plus-que-parfait du subjonctif** pour une action d'avant (« como si hubiera visto un fantasma »), même quand le verbe principal est au présent.
 T| Habla como si lo supiera todo. | Il parle comme s'il savait tout.
 T| Me miró como si fuera un fantasma. | Elle m'a regardé comme si j'étais un fantôme.
 ! « Ni que » + subjonctif imparfait, à l'oral, exprime l'ironie : « ¡Ni que fueras el rey! » (On dirait que tu te prends pour le roi !)
 E Vive *como si* cada día fuera el último. = Elle vit comme si chaque jour était le dernier.
 E Actúan *como si* no pasara nada. = Ils agissent comme s'il ne se passait rien.
 E Me trata como si *fuera* un niño. = Il me traite comme si j'étais un enfant.
-Q Come como si no ___ en tres días. [comer, plus-que-parfait] = Il mange comme s'il n'avait pas mangé depuis trois jours. > hubiera comido / había comido / ha comido
+Q Come como si no ___ en tres días. [comer, plus-que-parfait] = Il mange comme s'il n'avait pas mangé depuis trois jours. > hubiera comido~hubiese comido / había comido / ha comido
 Q Hablas como si ___ mi madre. [ser] = Tu parles comme si tu étais ma mère. > fueras~fueses / eres / eras
 Q Gasta dinero como si ___ millonario. [ser] = Il dépense de l'argent comme s'il était millionnaire. > fuera~fuese / es / sería
 Q Se comportan como si no ___ a nadie. [conocer] = Ils se comportent comme s'ils ne connaissaient personne. > conocieran~conociesen / conocían / conocen
@@ -1221,7 +1222,7 @@ E La catedral se construyó *en el siglo XIII*. = La cathédrale a été constru
 E La guerra terminó *a mediados de* siglo. = La guerre s'est terminée au milieu du siècle.
 E *A finales de* los años setenta volvió la democracia. = À la fin des années soixante-dix, la démocratie est revenue.
 Q La ciudad creció mucho en ___ años sesenta. = La ville a beaucoup grandi dans les années soixante. > los / unos / las
-Q Nació a ___ del siglo XX. [début] = Elle est née au début du vingtième siècle. > principios / finales / mediados
+Q Nació a ___ del siglo XX. [début] = Elle est née au début du vingtième siècle. > principios~comienzos~inicios / finales / mediados
 Q Colón llegó a América ___ 1492. = Colomb est arrivé en Amérique en 1492. > en / a / el
 Q El palacio es ___ siglo XVIII. [de + el] = Le palais est du dix-huitième siècle. > del / de / al
 Q A ___ de mes me voy de vacaciones. [fin] = À la fin du mois, je pars en vacances. > finales~fines / principios / mediados
@@ -1288,10 +1289,10 @@ E *Le* envío el justificante que me pidió. = Je vous envoie le justificatif qu
 E Señora Ruiz, *la* esperamos el martes. = Madame Ruiz, nous vous attendons mardi.
 E *Se lo* explicaré por teléfono. = Je vous l'expliquerai par téléphone.
 Q ___ comunico que hay un error, señor. [a usted] = Je vous informe qu'il y a une erreur, Monsieur. > Le / La / Se
-Q Señoras, ___ acompaño a la salida. [a ustedes] = Mesdames, je vous accompagne à la sortie. > las / la / se
+Q Señoras, ___ acompaño a la salida. [a ustedes] = Mesdames, je vous accompagne à la sortie. > las~les / la / se
 Q ¿El recibo? ___ lo mando hoy. [a usted] = Le reçu ? Je vous l'envoie aujourd'hui. > Se / Le / La
 Q Hemos recibido ___ carta. [de usted] = Nous avons reçu votre lettre. > su / vuestra / tu
-Q Señora, ___ llamaré mañana. [a usted] = Madame, je vous appellerai demain. > la / lo / se
+Q Señora, ___ llamaré mañana. [a usted] = Madame, je vous appellerai demain. > la~le / lo / se
 Q ¿Es ___ este paraguas, señor? [de usted] = Ce parapluie est-il à vous, Monsieur ? > suyo / su / vuestro
 Q ___ recuerdo que el plazo termina hoy. [a ustedes] = Je vous rappelle que le délai se termine aujourd'hui. > Les / Los / Se
 Q Las fotos se ___ devolveremos por correo. [ellas] = Les photos, nous vous les rendrons par la poste. > las / les / la
@@ -1322,7 +1323,7 @@ E *Me voy*, ya es tarde. = Je m'en vais, il est déjà tard.
 E *Se durmió* en el autobús después del entrenamiento. = Il s'est endormi dans le bus après l'entraînement.
 E *Me comí* tres plátanos seguidos. = J'ai mangé trois bananes d'affilée.
 Q ¿Ya ___? Quédate un poco más. [ir + se, tú] = Tu t'en vas déjà ? Reste encore un peu. > te vas / vas / te va
-Q Los martes ___ a la piscina con Lina. [ir, yo] = Le mardi, je vais à la piscine avec Lina. > voy / me voy / vaya
+Q Los martes ___ a la piscina con Lina. [ir, yo] = Le mardi, je vais à la piscine avec Lina. > voy / va / vaya
 Q Anoche ___ viendo la película. [dormir + se, yo, passé simple] = Hier soir, je me suis endormi devant le film. > me dormí / dormí / se durmió
 Q Los bebés ___ quince horas al día. [dormir] = Les bébés dorment quinze heures par jour. > duermen / se duermen / dormen
 Q Está lloviendo, ___ el paraguas. [llevar + se, tú, impératif] = Il pleut, emporte le parapluie. > llévate / lleva / llevarte
@@ -1470,13 +1471,13 @@ T| Quien no juega no gana. | Qui ne joue pas ne gagne pas.
 T| Los que quieran, que levanten la mano. | Que ceux qui veulent lèvent la main.
 ! « Lo que » veut dire « ce que, ce qui » : « Lo que dices es verdad ».
 E *El que* saca un seis empieza. = Celui qui fait un six commence.
-E *Quien* haga trampas, no vuelve a jugar. = Celui qui triche ne rejoue pas.
+E *Quien* haga trampas no vuelve a jugar. = Celui qui triche ne rejoue pas.
 E *La que* tiene menos cartas reparte. = Celle qui a le moins de cartes distribue.
-Q ___ que pierda, friega los platos. [celui] = Celui qui perd fait la vaisselle. > El / Lo / Aquel
+Q ___ que pierda friega los platos. [celui] = Celui qui perd fait la vaisselle. > El~Aquel / Lo / Quien
 Q ___ ríe el último, ríe mejor. = Rira bien qui rira le dernier. > Quien / El / Lo que
 Q ___ que llegan tarde se quedan fuera. [ceux] = Ceux qui arrivent en retard restent dehors. > Los / Ellos / Lo
 Q Esas chicas son ___ que ganaron ayer. [celles] = Ces filles sont celles qui ont gagné hier. > las / ellas / los
-Q ___ que más me gusta es el ajedrez. [ce] = Ce que j'aime le plus, c'est les échecs. > Lo / El / La
+Q ___ que más me gusta es el ajedrez. [ce] = Ce que j'aime le plus, c'est les échecs. > Lo / Ello / La
 Q Gana el que ___ más puntos. [tener] = Celui qui a le plus de points gagne. > tiene~tenga / tienes / tener
 Q ___ no han jugado nunca, que miren. [ceux qui] = Que ceux qui n'ont jamais joué regardent. > Quienes~Los que / Quien / Lo que
 Q Mi hermana es ___ que siempre gana. [celle] = Ma sœur est celle qui gagne toujours. > la / ella / lo
@@ -1489,13 +1490,13 @@ T| Tendríamos que haber salido antes. | Nous aurions dû partir plus tôt.
 E *Debería haber* escuchado a mi madre. = J'aurais dû écouter ma mère.
 E No *deberías haber* venido solo. = Tu n'aurais pas dû venir seul.
 E *Tendríamos que haber* reservado mesa. = Nous aurions dû réserver une table.
-Q ___ haberte avisado, lo siento. [deber, yo, conditionnel] = J'aurais dû te prévenir, je suis désolé. > Debería / Deberías / Debo
+Q ___ haberte avisado, lo siento. [deber, yo, conditionnel] = J'aurais dû te prévenir, je suis désolé. > Debería~Debiera / Deberías / Debo
 Q No debería haber ___ tanto dinero. [gastar] = Je n'aurais pas dû dépenser autant d'argent. > gastado / gastar / gastando
 Q Tendrías que ___ dicho la verdad. [haber] = Tu aurais dû dire la vérité. > haber / habías / has
-Q ___ haber llegado antes. [deber, nosotros, conditionnel] = Nous aurions dû arriver plus tôt. > Deberíamos / Deberían / Debemos
+Q ___ haber llegado antes. [deber, nosotros, conditionnel] = Nous aurions dû arriver plus tôt. > Deberíamos~Debiéramos / Deberían / Debemos
 Q No deberías haber ___ la carta. [abrir] = Tu n'aurais pas dû ouvrir la lettre. > abierto / abrido / abrir
 Q Tendría ___ haber estudiado más. = J'aurais dû étudier davantage. > que / de / a
-Q ¿Qué ___ haber hecho yo? [deber, conditionnel] = Qu'est-ce que j'aurais dû faire ? > debería / deberías / debo
+Q ¿Qué ___ haber hecho yo? [deber, conditionnel] = Qu'est-ce que j'aurais dû faire ? > debería~debiera / deberías / debo
 Q Deberían haberse ___ antes. [ir] = Ils auraient dû s'en aller plus tôt. > ido / yendo / ir
 ## Si hubiera sabido… : l'hypothèse du passé
 Pour imaginer un passé différent : **si** + **hubiera** + participe, puis **habría** (ou **hubiera**) + participe.
@@ -1506,12 +1507,12 @@ E Si *hubiera sabido* la verdad, te la habría dicho. = Si j'avais su la vérit�
 E Si *hubieras venido*, te habrías reído mucho. = Si tu étais venu, tu aurais beaucoup ri.
 E Si no hubiera llovido, *habríamos ido* a la playa. = S'il n'avait pas plu, nous serions allés à la plage.
 Q Si ___ salido antes, no habríamos perdido el tren. [haber, nosotros] = Si nous étions partis plus tôt, nous n'aurions pas raté le train. > hubiéramos~hubiésemos / habríamos / habíamos
-Q Si me lo hubieras pedido, te ___ ayudado. [haber, yo] = Si tu me l'avais demandé, je t'aurais aidé. > habría~hubiera / había / habré
+Q Si me lo hubieras pedido, te ___ ayudado. [haber, yo] = Si tu me l'avais demandé, je t'aurais aidé. > habría~hubiera~hubiese / había / habré
 Q Si no hubiera ___ tan tarde, la habría llamado. [ser] = S'il n'avait pas été si tard, je l'aurais appelée. > sido / estado / ser
 Q Si hubieras dormido, no ___ sueño ahora. [tener] = Si tu avais dormi, tu n'aurais pas sommeil maintenant. > tendrías / tuvieras / tienes
 Q ¿Qué habrías ___ en mi lugar? [hacer] = Qu'aurais-tu fait à ma place ? > hecho / hacido / hacer
 Q Si ___ comprado aquel piso, seríais ricos. [haber, vosotros] = Si vous aviez acheté cet appartement, vous seriez riches. > hubierais~hubieseis / habríais / habíais
-Q Mis padres no se ___ conocido si no hubiera nevado. [haber] = Mes parents ne se seraient pas connus s'il n'avait pas neigé. > habrían~hubieran / habían / han
+Q Mis padres no se ___ conocido si no hubiera nevado. [haber] = Mes parents ne se seraient pas connus s'il n'avait pas neigé. > habrían~hubieran~hubiesen / habían / han
 Q Si lo hubiéramos ___, habríamos entendido todo. [leer] = Si nous l'avions lu, nous aurions tout compris. > leído / leer / leyendo
 ## Podrías haber… : tu aurais pu
 Pour faire un reproche, on emploie **podrías haber** ou **podías haber** + participe. **Haber** + participe, seul, est plus familier et plus sec.
@@ -1656,9 +1657,9 @@ E *Para empezar*, les contaré una anécdota. = Pour commencer, je vous raconter
 E *Por último*, veremos las soluciones. = Enfin, nous verrons les solutions.
 Q ___ primer lugar, quiero darles las gracias. = En premier lieu, je veux vous remercier. > En / Al / Por
 Q ___ empezar, una pregunta. = Pour commencer, une question. > Para / Por / A
-Q ___ último, hablaré del futuro. [enfin] = Enfin, je parlerai de l'avenir. > Por / Al / En
-Q En segundo ___, está el precio. [deuxièmement] = Deuxièmement, il y a le prix. > lugar / sitio / paso
-Q ¡___ fin has llegado! [enfin] = Te voilà enfin ! > Por / Al / En
+Q ___ último, hablaré del futuro. [enfin] = Enfin, je parlerai de l'avenir. > Por / A / En
+Q En segundo ___, está el precio. [deuxièmement] = Deuxièmement, il y a le prix. > lugar~término / sitio / paso
+Q ¡___ fin has llegado! [enfin] = Te voilà enfin ! > Por~Al / Con / De
 Q Mi exposición se divide ___ tres partes. = Mon exposé se divise en trois parties. > en / a / por
 Q A ___, veremos dos ejemplos. [continuer] = Ensuite, nous verrons deux exemples. > continuación / continuar / continuado
 Q Voy ___ hablarles de un tema difícil. = Je vais vous parler d'un sujet difficile. > a / de / para
@@ -1742,7 +1743,7 @@ Q ¡Qué historia ___ rara! = Quelle histoire étrange ! > tan~más / muy / tant
 Q ¡___ tonterías dices! [combien] = Que de bêtises tu dis ! > Cuántas / Cuántos / Cuánto
 Q ¡___ divertido eres! = Que tu es drôle ! > Qué / Cómo / Cuánto
 Q ¡___ canta esta niña! [manière] = Comme cette petite chante bien ! > Cómo / Qué / Cuál
-Q ¡___ te echo de menos! [combien] = Comme tu me manques ! > Cuánto / Cuánta / Qué
+Q ¡___ te echo de menos! [combien] = Comme tu me manques ! > Cuánto~Cómo / Cuánta / Qué
 Q ¡Qué día ___ largo! = Quelle longue journée ! > más~tan / muy / mucho
 Q ¡___ ruido hacen! [combien] = Quel bruit ils font ! > Cuánto~Qué / Cuántos / Cómo
 Q ¡Qué ___ cocinas! [bien] = Que tu cuisines bien ! > bien / bueno / buen
@@ -1812,7 +1813,7 @@ Q No ___ sentido seguir discutiendo. = Ça n'a pas de sens de continuer à se di
 Q ¿Te ___ falta ayuda? = Tu as besoin d'aide ? > hace / tiene / da
 Q Ese perro me ___ miedo. = Ce chien me fait peur. > da / hace / tiene
 Q Los niños ___ ganas de jugar. [avoir] = Les enfants ont envie de jouer. > tienen / dan / hacen
-Q Me ___ igual lo que piensen. = Ce qu'ils pensent m'est égal. > da / hace / es
+Q Me ___ igual lo que piensen. = Ce qu'ils pensent m'est égal. > da~es / hace / tiene
 Q Me ___ ganas de gritar. [dar] = Ça me donne envie de crier. > dan / tengo / hacen
 Q No le ___ caso, está bromeando. [hacer, tú, impératif négatif] = Ne l'écoute pas, il plaisante. > hagas / haces / haz
 ## Ambos, cada uno, los dos
@@ -1962,7 +1963,7 @@ E Es un libro útil; *además*, es barato. = C'est un livre utile ; en plus, il 
 E No hay pruebas; *por lo tanto*, es inocente. = Il n'y a pas de preuves ; par conséquent, il est innocent.
 Q El norte es verde; el sur, en ___, es seco. [en revanche] = Le nord est vert ; le sud, en revanche, est sec. > cambio / contrario / vez
 Q Está enfermo; por lo ___, no vendrá. = Il est malade ; par conséquent, il ne viendra pas. > tanto / tan / menos
-Q Es tarde y, ___, estoy cansada. [en plus] = Il est tard et, en plus, je suis fatiguée. > además / en cambio / no obstante
+Q Es tarde y, ___, estoy cansada. [en plus] = Il est tard et, en plus, je suis fatiguée. > además~encima / en cambio / no obstante
 Q Llovía; ___ embargo, salimos. = Il pleuvait ; cependant, nous sommes sortis. > sin / con / por
 Q No es tonto; ___ el contrario, es muy listo. = Il n'est pas bête ; au contraire, il est très malin. > por / en / a
 Q Estudió poco; ___ consiguiente, suspendió. = Il a peu étudié ; par conséquent, il a échoué. > por / en / al

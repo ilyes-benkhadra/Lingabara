@@ -3,27 +3,27 @@
 la banlieue[les banlieues] | the suburbs
 Nous habitons en *banlieue*, à vingt minutes du centre. | We live in the *suburbs*, twenty minutes from the centre.
 la ruelle[les ruelles] | the alley, the narrow street
-Cette *ruelle* sent le pain chaud et le café. | This *narrow street* smells of warm bread and coffee.
+Cette *ruelle~petite rue* sent le pain chaud et le café. | This *narrow street* smells of warm bread and coffee.
 le gratte-ciel[les gratte-ciel] | the skyscraper
 Du haut de ce *gratte-ciel*, les voitures ont l'air de jouets. | From the top of this *skyscraper*, the cars look like toys.
 le quartier résidentiel[les quartiers résidentiels] | the residential area
 C'est un *quartier résidentiel* sans aucun bar. | It's a *residential area* without a single bar.
 animé | lively, busy
-La place est très *animée* le samedi soir. | The square is very *lively* on Saturday evenings.
+La place est très *animée~vivante* le samedi soir. | The square is very *lively* on Saturday evenings.
 la fontaine[les fontaines] | the fountain
 Rendez-vous à midi devant la *fontaine* ! | Let's meet at noon in front of the *fountain*!
 le trottoir[les trottoirs] | the pavement
 Le *trottoir* est trop étroit pour deux personnes. | The *pavement* is too narrow for two people.
 la zone piétonne[les zones piétonnes] | the pedestrian area
-Depuis qu'il y a une *zone piétonne*, on entend les oiseaux. | Since there's been a *pedestrian area*, you can hear the birds.
+Depuis qu'il y a une *zone piétonne~zone piétonnière*, on entend les oiseaux. | Since there's been a *pedestrian area*, you can hear the birds.
 le port[les ports] | the harbour, the port
 Du *port*, on voit les bateaux partir vers la Corse. | From the *harbour*, you can see the boats leave for Corsica.
 les alentours | the surrounding area
-Il y a de beaux villages dans les *alentours*. | There are beautiful villages in the *surrounding area*.
+Il y a de beaux villages dans les *alentours~environs*. | There are beautiful villages in the *surrounding area*.
 ## Monuments et bâtiments | Monuments and buildings
 la cathédrale[les cathédrales] | the cathedral
 Il a fallu deux siècles pour construire cette *cathédrale*. | It took two centuries to build this *cathedral*.
-l'architecte (masculin)[les architectes] | the architect
+l'architecte (masculin ou féminin)[les architectes] | the architect
 L'*architecte* avait seulement vingt-six ans. | The *architect* was only twenty-six.
 la statue[les statues] | the statue
 Un pigeon est toujours assis sur la tête de la *statue*. | There's always a pigeon sitting on the *statue*'s head.
@@ -34,7 +34,7 @@ J'aime le *style* simple de cette église. | I like the simple *style* of this c
 la façade[les façades] | the front, the façade
 La *façade* a été repeinte en jaune. | The *façade* has been repainted yellow.
 restaurer | to restore
-On *restaure* le toit depuis cinq ans. | They have been *restoring* the roof for five years.
+On *restaure~rénove~répare* le toit depuis cinq ans. | They have been *restoring* the roof for five years.
 l'emblème (masculin)[les emblèmes] | the emblem, the symbol
 Cette tour est devenue l'*emblème* de la ville. | This tower has become the *symbol* of the city.
 majestueux[majestueuse] | majestic
@@ -43,11 +43,11 @@ la visite guidée[les visites guidées] | the guided tour
 La *visite guidée* commence toutes les heures. | The *guided tour* starts every hour.
 ## La ville autrefois | The city in the past
 le tramway[les tramways] | the tram
-Il y a cent ans, un *tramway* passait devant notre porte. | A hundred years ago, a *tram* went past our door.
+Il y a cent ans, un *tramway~tram* passait devant notre porte. | A hundred years ago, a *tram* went past our door.
 le marchand ambulant[la marchande ambulante] | the street seller
-Un *marchand ambulant* vendait des glaces dans la rue. | A *street seller* used to sell ice cream in the street.
+Un *marchand ambulant~vendeur ambulant~marchand de rue~vendeur de rue* vendait des glaces dans la rue. | A *street seller* used to sell ice cream in the street.
 démolir | to demolish, to pull down
-Ils ont *démoli* le cinéma pour faire un parking. | They *pulled down* the cinema to make a car park.
+Ils ont *démoli~détruit~rasé* le cinéma pour faire un parking. | They *pulled down* the cinema to make a car park.
 le parking[les parkings] | the car park
 Avant ce *parking*, il y avait un jardin. | Before this *car park*, there was a garden.
 méconnaissable | unrecognisable
@@ -61,14 +61,14 @@ L'*éclairage* au gaz donnait une lumière douce. | The gas *lighting* gave a so
 la population[les populations] | the population
 La *population* a doublé en trente ans. | The *population* has doubled in thirty years.
 les remparts | the city walls, the ramparts
-On peut encore se promener sur les *remparts*. | You can still walk along the *city walls*.
+On peut encore se promener sur les *remparts~murailles*. | You can still walk along the *city walls*.
 ## Traverser la ville | Crossing the city
 le carrefour[les carrefours] | the crossroads
-Au *carrefour*, prenez la deuxième rue à droite. | At the *crossroads*, take the second street on the right.
+Au *carrefour~croisement*, prenez la deuxième rue à droite. | At the *crossroads*, take the second street on the right.
 le rond-point[les ronds-points] | the roundabout
 Il a fait trois fois le tour du *rond-point*. | He went round the *roundabout* three times.
 le bouchon[les bouchons] | the traffic jam
-À cause des *bouchons*, j'y vais à vélo. | Because of the *traffic jams*, I go by bike.
+À cause des *bouchons~embouteillages*, j'y vais à vélo. | Because of the *traffic jams*, I go by bike.
 l'itinéraire (masculin)[les itinéraires] | the route
 Cet *itinéraire* est plus long, mais plus joli. | This *route* is longer, but prettier.
 le raccourci[les raccourcis] | the shortcut
@@ -76,11 +76,11 @@ Mon *raccourci* nous a pris une heure de plus. | My *shortcut* took us an extra 
 la piste cyclable[les pistes cyclables] | the cycle lane
 La *piste cyclable* s'arrête au milieu de nulle part. | The *cycle lane* stops in the middle of nowhere.
 longer | to go along
-*Longez* la rivière jusqu'au vieux moulin. | *Go along* the river as far as the old mill.
+*Longez~Suivez* la rivière jusqu'au vieux moulin. | *Go along* the river as far as the old mill.
 le passage piéton[les passages piétons] | the pedestrian crossing
-Le chien attend toujours au *passage piéton*. | The dog always waits at the *pedestrian crossing*.
+Le chien attend toujours au *passage piéton~passage piétons~passage pour piétons~passage clouté*. | The dog always waits at the *pedestrian crossing*.
 à deux pas de | a stone's throw from
-L'hôtel est *à deux pas de* la gare. | The hotel is *a stone's throw from* the station.
+L'hôtel est *à deux pas de~tout près de* la gare. | The hotel is *a stone's throw from* the station.
 le piéton[la piétonne] | the pedestrian
 Ici, les *piétons* ont toujours raison. | Here, *pedestrians* are always right.
 ## Guerres, rois et révolutions | Wars, kings and revolutions

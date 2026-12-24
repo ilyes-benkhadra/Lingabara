@@ -92,7 +92,7 @@ J'ai perdu un gant, comme chaque hiver. = J'ai, comme chaque hiver, perdu un gan
 Râpez un peu de fromage par-dessus. = Râpez par-dessus un peu de fromage.
 Préchauffez le four à cent quatre-vingts degrés. = Préchauffez à cent quatre-vingts degrés le four.
 J'ai bêtement cru à son histoire. = J'ai cru bêtement à son histoire. = J'ai cru à son histoire bêtement.
-J'ai raté le poste à un cheveu. = J'ai raté à un cheveu le poste.
+J'ai raté le poste d'un cheveu. = J'ai raté d'un cheveu le poste.
 Il a amèrement regretté son choix. = Il a regretté amèrement son choix. = Il a regretté son choix amèrement.
 Tu aurais pu au moins téléphoner ! = Tu aurais au moins pu téléphoner ! = Tu aurais pu téléphoner au moins !
 C'était un geste involontaire, je vous assure. = C'était, je vous assure, un geste involontaire.
@@ -115,6 +115,7 @@ Elle s'est retrouvée orpheline à dix ans. = Elle s'est retrouvée à dix ans o
 Étends le linge dehors, il fait beau. = Étends dehors le linge, il fait beau.
 Il balaie la cour tous les matins. = Il balaie tous les matins la cour.
 Il prend des notes même au cinéma. = Il prend même des notes au cinéma. = Il prend même au cinéma des notes.
+Je n'avais pas vu venir ce dénouement. = Je n'avais pas vu ce dénouement venir.
 Respectez la chronologie dans votre récit. = Respectez dans votre récit la chronologie.
 L'auteur situe l'histoire dans un futur proche. = L'auteur situe dans un futur proche l'histoire.
 Commence ton texte par une citation. = Commence par une citation ton texte.

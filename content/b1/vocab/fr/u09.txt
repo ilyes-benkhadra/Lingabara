@@ -7,9 +7,9 @@ Il me faut une table *ronde* pour six personnes. | I need a *round* table for si
 carré | square
 La boîte est *carrée* et à peu près de cette taille. | The box is *square* and about this big.
 plat | flat
-Posez l'appareil sur une surface *plate*. | Place the device on a *flat* surface.
-pointu | pointed, sharp
-Attention, ce couteau est très *pointu* ! | Careful, this knife is very *sharp*!
+Posez l'appareil sur une surface *plate~plane*. | Place the device on a *flat* surface.
+pointu | pointed
+Attention, le bout de ce parapluie est très *pointu~aiguisé* ! | Careful, the tip of this umbrella is very *pointed*!
 en bois | wooden, made of wood
 Mon grand-père fabrique des jouets *en bois*. | My grandfather makes *wooden* toys.
 le métal[les métaux] | the metal
@@ -36,14 +36,14 @@ La *poignée* de la porte m'est restée dans la main. | The door *handle* came o
 la touche[les touches] | the key (of a keyboard)
 La *touche* rouge arrête la machine immédiatement. | The red *key* stops the machine immediately.
 le fil[les fils] | the wire, the thread
-Ne touche jamais un *fil* électrique avec les mains mouillées. | Never touch an electric *wire* with wet hands.
+Ne touche jamais un *fil~câble* électrique avec les mains mouillées. | Never touch an electric *wire* with wet hands.
 la télécommande[les télécommandes] | the remote control
 La *télécommande* est encore entre les coussins du canapé. | The *remote control* is between the sofa cushions again.
 sans fil | wireless, cordless
 Ma souris *sans fil* ne marche plus depuis hier. | My *wireless* mouse hasn't worked since yesterday.
 ## À quoi ça sert | What it is for
 servir à[servi] | to be used for
-Ce petit trou *sert à* faire sortir la vapeur. | This little hole *is used for* letting the steam out.
+Ce petit trou *sert à~permet de* faire sortir la vapeur. | This little hole *is used for* letting the steam out.
 visser | to screw in
 Il faut *visser* les pieds avant de retourner la table. | You have to *screw in* the legs before turning the table over.
 le tournevis[les tournevis] | the screwdriver
@@ -55,26 +55,26 @@ Cette *colle* sèche en moins d'une minute. | This *glue* dries in less than a m
 mesurer | to measure
 As-tu bien *mesuré* avant de couper ? | Did you *measure* properly before cutting?
 la caisse à outils[les caisses à outils] | the toolbox
-Le tournevis est dans la *caisse à outils*, à la cave. | The screwdriver is in the *toolbox*, in the cellar.
+Le tournevis est dans la *caisse à outils~boîte à outils*, à la cave. | The screwdriver is in the *toolbox*, in the cellar.
 l'échelle (féminin)[les échelles] | the ladder
 Tiens bien l'*échelle*, je monte ! | Hold the *ladder* firmly, I'm going up!
 percer | to drill, to pierce
 Mon voisin *perce* des trous tous les dimanches. | My neighbour *drills* holes every Sunday.
 pratique | handy, practical
-Un couteau suisse, c'est toujours *pratique* en voyage. | A Swiss army knife is always *handy* when travelling.
+Un couteau suisse, c'est toujours *pratique~utile~commode* en voyage. | A Swiss army knife is always *handy* when travelling.
 ## Quand ça ne marche plus | When it stops working
 tomber en panne | to break down
 La machine à laver est *tombée en panne* juste avant les vacances. | The washing machine *broke down* just before the holidays.
 réparable | repairable
 Votre montre est vieille, mais *réparable*. | Your watch is old, but *repairable*.
 la pièce de rechange[les pièces de rechange] | the spare part
-On ne fabrique plus de *pièces de rechange* pour ce modèle. | They no longer make *spare parts* for this model.
+On ne fabrique plus de *pièces de rechange~pièces détachées* pour ce modèle. | They no longer make *spare parts* for this model.
 le réparateur[la réparatrice] | the repairer, the repairman
-Le *réparateur* a dit que ça coûterait plus cher qu'un nouveau. | The *repairman* said it would cost more than a new one.
+Le *réparateur~technicien~dépanneur* a dit que ça coûterait plus cher qu'un nouveau. | The *repairman* said it would cost more than a new one.
 faire du bruit | to make a noise
 Le frigo *fait du bruit* depuis trois jours. | The fridge has been *making a noise* for three days.
 redémarrer | to restart
-Avez-vous essayé de *redémarrer* l'ordinateur ? | Have you tried *restarting* the computer?
+Avez-vous essayé de *redémarrer~relancer~rallumer* l'ordinateur ? | Have you tried *restarting* the computer?
 débrancher | to unplug
 *Débranche* toujours le grille-pain avant de le nettoyer. | Always *unplug* the toaster before cleaning it.
 usé | worn out
@@ -85,22 +85,22 @@ rouillé | rusty
 La chaîne du vélo est complètement *rouillée*. | The bike chain is completely *rusty*.
 ## Lire un mode d'emploi | Reading a user manual
 le mode d'emploi[les modes d'emploi] | the instructions, the user manual
-Personne ne lit le *mode d'emploi* jusqu'au bout. | Nobody reads the *instructions* right to the end.
+Personne ne lit le *mode d'emploi~manuel~manuel d'utilisation* jusqu'au bout. | Nobody reads the *instructions* right to the end.
 rechargeable | rechargeable
 Ce modèle fonctionne avec des piles *rechargeables*. | This model works with *rechargeable* batteries.
 insérer | to insert
-*Insérez* la carte dans le bon sens. | *Insert* the card the right way round.
+*Insérez~Introduisez~Mettez* la carte dans le bon sens. | *Insert* the card the right way round.
 déballer | to unpack
 *Déballez* soigneusement toutes les pièces. | *Unpack* all the parts carefully.
 soigneusement | carefully
-Lisez *soigneusement* les consignes avant de commencer. | Read the instructions *carefully* before you begin.
+Lisez *soigneusement~attentivement~avec attention~bien* les consignes avant de commencer. | Read the instructions *carefully* before you begin.
 la consigne[les consignes] | the instruction
-La première *consigne* est de garder son calme. | The first *instruction* is to stay calm.
+La première *consigne~règle~instruction* est de garder son calme. | The first *instruction* is to stay calm.
 démonter | to take apart
 Il a *démonté* le réveil et n'a jamais pu le remonter. | He *took* the alarm clock *apart* and could never put it back together.
 le schéma[les schémas] | the diagram
-Le *schéma* ne ressemble pas du tout à mon armoire. | The *diagram* looks nothing like my wardrobe.
+Le *schéma~diagramme~plan* ne ressemble pas du tout à mon armoire. | The *diagram* looks nothing like my wardrobe.
 hors de portée | out of reach
 Gardez ce produit *hors de portée* des enfants. | Keep this product *out of reach* of children.
 la charge (d'une batterie)[les charges] | the charge
-Une *charge* complète dure environ deux heures. | A full *charge* takes about two hours.
+Une *charge~recharge* complète dure environ deux heures. | A full *charge* takes about two hours.

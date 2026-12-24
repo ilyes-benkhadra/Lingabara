@@ -7,11 +7,11 @@ residenziale | résidentiel
 il centro storico | le centre historique
 Il *centro storico* è chiuso alle macchine. | Le *centre historique* est fermé aux voitures.
 vivace | animé, vivant
-La sera il quartiere diventa molto *vivace*. | Le soir, le quartier devient très *animé*.
+La sera il quartiere diventa molto *vivace~animato~movimentato*. | Le soir, le quartier devient très *animé*.
 la zona industriale | la zone industrielle
 La vecchia *zona industriale* ospita oggi degli artisti. | L'ancienne *zone industrielle* accueille aujourd'hui des artistes.
 la via pedonale~l'isola pedonale | la rue piétonne
-D'estate la gente cena nella *via pedonale*. | L'été, les gens dînent dans la *rue piétonne*.
+D'estate la gente cena nella *via pedonale~strada pedonale~zona pedonale*. | L'été, les gens dînent dans la *rue piétonne*.
 il lampione | le lampadaire
 I *lampioni* si accendono appena fa buio. | Les *lampadaires* s'allument dès qu'il fait nuit.
 la panchina | le banc
@@ -19,7 +19,7 @@ Due anziani giocano a carte su una *panchina*. | Deux personnes âgées jouent a
 il porto | le port
 Il *porto* si sveglia molto prima della città. | Le *port* se réveille bien avant la ville.
 degradato | délabré, dégradé
-Il comune vuole salvare i quartieri *degradati*. | La mairie veut sauver les quartiers *délabrés*.
+Il comune vuole salvare i quartieri *degradati~fatiscenti*. | La mairie veut sauver les quartiers *délabrés*.
 ## Monuments et bâtiments | Monuments and buildings
 l'arco | l'arc (monument)
 Passiamo sotto l'*arco* costruito dai Romani. | Nous passons sous l'*arc* construit par les Romains.
@@ -38,12 +38,12 @@ Si può fare il giro della città sulle *mura*. | On peut faire le tour de la vi
 le rovine | les ruines
 Sotto la piazza ci sono delle *rovine* romane. | Sous la place, il y a des *ruines* romaines.
 restaurare | restaurer
-Il palazzo reale è stato *restaurato* tre anni fa. | Le palais royal a été *restauré* il y a trois ans.
+Il palazzo reale è stato *restaurato~ristrutturato~rinnovato* tre anni fa. | Le palais royal a été *restauré* il y a trois ans.
 il convento | le couvent
-L'antico *convento* è diventato un albergo di lusso. | L'ancien *couvent* est devenu un hôtel de luxe.
+L'antico *convento~monastero* è diventato un albergo di lusso. | L'ancien *couvent* est devenu un hôtel de luxe.
 ## La ville autrefois | The city in the past
 il mercante | le marchand
-I *mercanti* arrivavano qui da tutto il Mediterraneo. | Les *marchands* arrivaient ici de toute la Méditerranée.
+I *mercanti~commercianti* arrivavano qui da tutto il Mediterraneo. | Les *marchands* arrivaient ici de toute la Méditerranée.
 fondare | fonder
 I Fenici *fondarono* la città tremila anni fa. | Les Phéniciens *fondèrent* la ville il y a trois mille ans.
 il popolo | le peuple
@@ -68,11 +68,11 @@ Il *tram* numero cinque passa ogni sei minuti. | Le *tramway* numéro cinq passe
 il marciapiede | le trottoir
 Cammina sul *marciapiede*, non in mezzo alla strada! | Marche sur le *trottoir*, pas au milieu de la rue !
 l'incrocio | le carrefour
-Al prossimo *incrocio* giri a destra. | Au prochain *carrefour*, tournez à droite.
+Al prossimo *incrocio~crocevia* giri a destra. | Au prochain *carrefour*, tournez à droite.
 le strisce pedonali | le passage piéton
 Attraversa sulle *strisce pedonali*, è più sicuro. | Traverse au *passage piéton*, c'est plus sûr.
 parcheggiare | se garer
-In centro è impossibile *parcheggiare* il sabato. | Dans le centre, il est impossible de *se garer* le samedi.
+In centro è impossibile *parcheggiare~trovare parcheggio~trovare posto* il sabato. | Dans le centre, il est impossible de *se garer* le samedi.
 il parcheggio | le parking
 Il *parcheggio* sotterraneo costa due euro all'ora. | Le *parking* souterrain coûte deux euros de l'heure.
 la pista ciclabile | la piste cyclable
@@ -93,7 +93,7 @@ La *battaglia* finì prima del tramonto. | La *bataille* finit avant le coucher 
 conquistare | conquérir
 Alessandro *conquistò* un territorio immenso in pochi anni. | Alexandre *conquit* un territoire immense en quelques années.
 l'esercito | l'armée
-L'*esercito* attraversò le montagne in inverno. | L'*armée* traversa les montagnes en hiver.
+L'*esercito~armata* attraversò le montagne in inverno. | L'*armée* traversa les montagnes en hiver.
 il nemico | l'ennemi
 Il *nemico* entrò in città di notte. | L'*ennemi* entra dans la ville pendant la nuit.
 la dittatura | la dictature

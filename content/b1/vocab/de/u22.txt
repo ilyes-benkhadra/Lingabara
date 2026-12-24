@@ -1,19 +1,19 @@
 # Comprendre l'humour simple | Understand simple humour
 ## Raconter une blague | Telling a joke
-der Witz[die Witze] | la blague
-Mein Onkel erzählt immer denselben *Witz*. | Mon oncle raconte toujours la même *blague*.
+der Komiker[die Komiker] | le comique, l'humoriste
+Der *Komiker~Humorist~Kabarettist* brachte den ganzen Saal zum Lachen. | Le *comique* a fait rire toute la salle.
 die Pointe[die Pointen] | la chute (d'une blague)
 Er hat gelacht und dabei die *Pointe* vergessen. | Il a ri et il en a oublié la *chute*.
 kichern | glousser, ricaner
 Die ganze Klasse fing plötzlich an zu *kichern*. | Toute la classe s'est mise tout à coup à *glousser*.
 komisch | drôle, bizarre
-Das ist überhaupt nicht *komisch*, hör auf damit! | Ce n'est pas *drôle* du tout, arrête ça !
+Das ist überhaupt nicht *komisch~lustig~witzig*, hör auf damit! | Ce n'est pas *drôle* du tout, arrête ça !
 zum Totlachen | à mourir de rire
 Die Szene mit dem Papagei war *zum Totlachen*. | La scène avec le perroquet était *à mourir de rire*.
 der Papagei[die Papageien] | le perroquet
 Der *Papagei* wiederholt alles, was meine Tante sagt. | Le *perroquet* répète tout ce que dit ma tante.
 sich totlachen | mourir de rire
-Wir haben uns über seinen Hut fast *totgelacht*. | Nous avons failli *mourir de rire* en voyant son chapeau.
+Wir haben uns über seinen Hut fast *totgelacht~kaputtgelacht~schlappgelacht*. | Nous avons failli *mourir de rire* en voyant son chapeau.
 ernst nehmen | prendre au sérieux
 Du darfst ihn nicht immer *ernst nehmen*. | Il ne faut pas toujours le *prendre au sérieux*.
 der Humor | l'humour
@@ -24,47 +24,47 @@ Es tut gut, auch mal *über* sich selbst zu lachen. | Ça fait du bien de *rire*
 das Wortspiel[die Wortspiele] | le jeu de mots
 *Wortspiele* lassen sich fast nie übersetzen. | Les *jeux de mots* sont presque toujours intraduisibles.
 doppeldeutig | à double sens
-Der Titel des Films ist *doppeldeutig*. | Le titre du film est *à double sens*.
+Der Titel des Films ist *doppeldeutig~zweideutig*. | Le titre du film est *à double sens*.
 der Reim[die Reime] | la rime
 Für das Lied suche ich noch einen guten *Reim*. | Je cherche encore une bonne *rime* pour la chanson.
-das Gedicht[die Gedichte] | le poème
-Zum Geburtstag hat er ihr ein *Gedicht* geschrieben. | Pour son anniversaire, il lui a écrit un *poème*.
+die Strophe[die Strophen] | la strophe, le couplet
+Von diesem Lied kenne ich nur die erste *Strophe*. | De cette chanson, je ne connais que le premier *couplet*.
 der Zungenbrecher[die Zungenbrecher] | le virelangue
 Diesen *Zungenbrecher* schaffen nicht einmal die Deutschen. | Même les Allemands n'arrivent pas à dire ce *virelangue*.
-das Rätsel[die Rätsel] | l'énigme, la devinette
-Dieses *Rätsel* hat noch niemand gelöst. | Personne n'a encore résolu cette *énigme*.
+das Kreuzworträtsel[die Kreuzworträtsel] | les mots croisés
+Mein Opa löst jeden Morgen ein *Kreuzworträtsel*. | Mon papi fait des *mots croisés* tous les matins.
 der Begriff[die Begriffe] | le terme, la notion
-Für diesen *Begriff* gibt es kein französisches Wort. | Il n'y a pas de mot français pour ce *terme*.
+Für diesen *Begriff~Ausdruck* gibt es kein französisches Wort. | Il n'y a pas de mot français pour ce *terme*.
 der Klang[die Klänge] | la sonorité, le son
 Ich liebe den *Klang* dieser Sprache. | J'aime la *sonorité* de cette langue.
 unübersetzbar | intraduisible
-Dieses Wort ist angeblich *unübersetzbar*. | Ce mot est, paraît-il, *intraduisible*.
+Dieses Wort ist angeblich *unübersetzbar~nicht übersetzbar*. | Ce mot est, paraît-il, *intraduisible*.
 kreativ | créatif
-Kinder sind mit Sprache oft sehr *kreativ*. | Les enfants sont souvent très *créatifs* avec la langue.
+Kinder sind mit Sprache oft sehr *kreativ~einfallsreich~erfinderisch*. | Les enfants sont souvent très *créatifs* avec la langue.
 ## L'ironie | Irony
 die Ironie | l'ironie
 Per E-Mail versteht man *Ironie* oft falsch. | Par courriel, on comprend souvent l'*ironie* de travers.
 ironisch | ironique
 Das war doch nur *ironisch* gemeint! | Mais je l'ai dit de façon *ironique* !
 sich lustig machen über | se moquer de
-Alle haben sich über seine Frisur *lustig gemacht*. | Tout le monde s'est *moqué* de sa coupe de cheveux.
+Alle haben sich über seine Frisur *lustig gemacht~amüsiert*. | Tout le monde s'est *moqué* de sa coupe de cheveux.
 der Spott | la moquerie
 Mit seinem *Spott* hat er viele verletzt. | Il a blessé beaucoup de gens avec ses *moqueries*.
 spöttisch | moqueur
 Sie sah mich mit einem *spöttischen* Lächeln an. | Elle m'a regardé avec un sourire *moqueur*.
-das Lächeln | le sourire
-Ein *Lächeln* kostet nichts und wirkt sofort. | Un *sourire* ne coûte rien et agit tout de suite.
+grinsen | avoir un large sourire
+Warum *grinst* du so? Was hast du gemacht? | Pourquoi as-tu ce *large sourire* ? Qu'est-ce que tu as fait ?
 veräppeln | faire marcher (quelqu'un)
-Drei Euro? Willst du mich *veräppeln*? | Trois euros ? Tu veux me *faire marcher* ?
+Drei Euro? Willst du mich *veräppeln~auf den Arm nehmen*? | Trois euros ? Tu veux me *faire marcher* ?
 von wegen! | tu parles !
 Pünktlich? *Von wegen*! Der Bus kam eine Stunde später. | À l'heure ? *Tu parles* ! Le bus est arrivé une heure plus tard.
 nachahmen | imiter
-Er kann die Stimme unseres Lehrers perfekt *nachahmen*. | Il sait parfaitement *imiter* la voix de notre professeur.
+Er kann die Stimme unseres Lehrers perfekt *nachahmen~imitieren~nachmachen*. | Il sait parfaitement *imiter* la voix de notre professeur.
 die Bemerkung[die Bemerkungen] | la remarque, l'observation
-Auf solche *Bemerkungen* reagiere ich gar nicht mehr. | Je ne réagis même plus à ce genre de *remarques*.
+Auf solche *Bemerkungen~Kommentare~Anmerkungen* reagiere ich gar nicht mehr. | Je ne réagis même plus à ce genre de *remarques*.
 ## Situations comiques | Comic situations
 das Malheur | la petite mésaventure
-Beim Kellnern ist mir ein *Malheur* passiert. | Il m'est arrivé une *petite mésaventure* en servant.
+Beim Kellnern ist mir ein *Malheur~Missgeschick* passiert. | Il m'est arrivé une *petite mésaventure* en servant.
 stolpern[ist gestolpert] | trébucher
 Der Bräutigam ist vor dem Altar *gestolpert*. | Le marié a *trébuché* devant l'autel.
 ausrutschen[ist ausgerutscht] | glisser (et tomber)
@@ -72,24 +72,24 @@ Ich bin auf einer Bananenschale *ausgerutscht*. | J'ai *glissé* sur une peau de
 rot werden | rougir
 Als er ihren Namen hörte, wurde er *rot*. | Quand il a entendu son nom, il a *rougi*.
 sich blamieren | se ridiculiser
-Auf der Bühne habe ich mich total *blamiert*. | Sur scène, je me suis complètement *ridiculisé*.
+Auf der Bühne habe ich mich total *blamiert~lächerlich gemacht*. | Sur scène, je me suis complètement *ridiculisé*.
 verschütten | renverser (un liquide)
-Er hat seinen Kaffee über die Chefin *verschüttet*. | Il a *renversé* son café sur la patronne.
+Er hat seinen Kaffee über die Chefin *verschüttet~gekippt*. | Il a *renversé* son café sur la patronne.
 das Gelächter | les éclats de rire
-Aus dem Klassenzimmer kam lautes *Gelächter*. | De grands *éclats de rire* venaient de la salle de classe.
+Aus dem Klassenzimmer kam lautes *Gelächter~Lachen*. | De grands *éclats de rire* venaient de la salle de classe.
 ungeschickt | maladroit
-Mit einem Hammer bin ich sehr *ungeschickt*. | Avec un marteau, je suis très *maladroit*.
+Mit einem Hammer bin ich sehr *ungeschickt~tollpatschig*. | Avec un marteau, je suis très *maladroit*.
 verkehrt herum | à l'envers
-Dein Pullover ist *verkehrt herum*. | Ton pull est *à l'envers*.
+Dein Pullover ist *verkehrt herum~auf links~falsch herum*. | Ton pull est *à l'envers*.
 sich verkneifen[hat sich verkniffen] | se retenir de
 Das Lachen konnte ich mir nicht *verkneifen*. | Je n'ai pas pu *me retenir de* rire.
 ## Expressions imagées | Colourful expressions
 die Redewendung[die Redewendungen] | l'expression, la locution
-Jede Sprache hat ihre eigenen *Redewendungen*. | Chaque langue a ses propres *expressions*.
+Jede Sprache hat ihre eigenen *Redewendungen~Ausdrücke~Redensarten*. | Chaque langue a ses propres *expressions*.
 bildlich | imagé, figuré
-Das ist natürlich nur *bildlich* gemeint. | Bien sûr, c'est à prendre au sens *figuré*.
+Das ist natürlich nur *bildlich~im übertragenen Sinne~im übertragenen Sinn* gemeint. | Bien sûr, c'est à prendre au sens *figuré*.
 Schwein haben | avoir du bol
-Da hast du aber *Schwein gehabt*! | Là, tu as vraiment *eu du bol* !
+Da hast du aber *Schwein gehabt~Glück gehabt*! | Là, tu as vraiment *eu du bol* !
 die Daumen drücken | croiser les doigts
 Morgen ist die Prüfung, kannst du mir *die Daumen drücken*? | L'examen est demain, tu peux *croiser les doigts* pour moi ?
 ins Fettnäpfchen treten[tritt, ist getreten] | mettre les pieds dans le plat
@@ -103,4 +103,4 @@ Können wir kurz *unter vier Augen* reden? | Pouvons-nous parler un instant *seu
 das Sprichwort[die Sprichwörter] | le proverbe
 Meine Oma hat für alles ein *Sprichwort*. | Ma mamie a un *proverbe* pour tout.
 etwas auf die lange Bank schieben | remettre à plus tard
-Wir haben den Zahnarzttermin immer wieder *auf die lange Bank geschoben*. | Nous avons sans cesse *remis à plus tard* le rendez-vous chez le dentiste.
+Wir haben den Zahnarzttermin immer wieder *auf die lange Bank geschoben~verschoben*. | Nous avons sans cesse *remis à plus tard* le rendez-vous chez le dentiste.

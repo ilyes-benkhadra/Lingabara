@@ -1,13 +1,13 @@
 # Parler d'argent et de budget | Talk about money and budgeting
 ## Gagner et dépenser | Earning and spending
 das Einkommen[die Einkommen] | le revenu
-Ein Drittel unseres *Einkommens* geht für die Miete weg. | Un tiers de notre *revenu* part dans le loyer.
+Ein Drittel unseres *Einkommens~Gehalts* geht für die Miete weg. | Un tiers de notre *revenu* part dans le loyer.
 wohlhabend | aisé
-Sie kommt aus einer *wohlhabenden* Familie, spricht aber nie darüber. | Elle vient d'une famille *aisée*, mais n'en parle jamais.
+Sie kommt aus einer *wohlhabenden~reichen* Familie, spricht aber nie darüber. | Elle vient d'une famille *aisée*, mais n'en parle jamais.
 arm | pauvre
 Meine Großeltern waren *arm*, aber sehr großzügig. | Mes grands-parents étaient *pauvres*, mais très généreux.
 verschwenden | gaspiller
-*Verschwende* dein Geld nicht für solchen Kram! | Ne *gaspille* pas ton argent pour ce genre de bricoles !
+*Verschwende~Verschwend* dein Geld nicht für solchen Kram! | Ne *gaspille* pas ton argent pour ce genre de bricoles !
 sich leisten | s'offrir, se permettre
 Einen Urlaub in Japan kann ich mir nicht *leisten*. | Je ne peux pas *m'offrir* des vacances au Japon.
 das Taschengeld | l'argent de poche
@@ -24,23 +24,23 @@ Mit einer einzigen App hat er ein *Vermögen* verdient. | Il a gagné une *fortu
 das Budget[die Budgets] | le budget
 Unser *Budget* für den Urlaub ist dieses Jahr knapp. | Notre *budget* vacances est serré cette année.
 knapp | juste, serré
-Zwanzig Euro für vier Personen, das wird *knapp*! | Vingt euros pour quatre personnes, ça va être *juste* !
+Zwanzig Euro für vier Personen, das wird *knapp~eng*! | Vingt euros pour quatre personnes, ça va être *juste* !
 die Ausgabe[die Ausgaben] | la dépense
 Schreib einen Monat lang alle *Ausgaben* auf. | Note toutes tes *dépenses* pendant un mois.
 die Einnahme[die Einnahmen] | la recette, la rentrée d'argent
 In diesem Monat waren die *Einnahmen* höher als die Kosten. | Ce mois-ci, les *recettes* ont été plus élevées que les frais.
 berechnen | calculer
-Kannst du *berechnen*, wie viel jeder zahlen muss? | Peux-tu *calculer* combien chacun doit payer ?
+Kannst du *berechnen~ausrechnen*, wie viel jeder zahlen muss? | Peux-tu *calculer* combien chacun doit payer ?
 zurücklegen[hat zurückgelegt] | mettre de côté
-Für Notfälle habe ich ein paar hundert Euro *zurückgelegt*. | J'ai *mis de côté* quelques centaines d'euros pour les urgences.
+Für Notfälle habe ich ein paar hundert Euro *zurückgelegt~gespart~beiseitegelegt~auf die Seite gelegt~zur Seite gelegt*. | J'ai *mis de côté* quelques centaines d'euros pour les urgences.
 das Lebensmittel[die Lebensmittel] | la denrée alimentaire
-Für *Lebensmittel* geben wir zu viel Geld aus. | Nous dépensons trop d'argent en *alimentation*.
+Für *Lebensmittel~Essen* geben wir zu viel Geld aus. | Nous dépensons trop d'argent en *alimentation*.
 durchschnittlich | en moyenne
-Eine Familie zahlt *durchschnittlich* neunzig Euro für Strom. | Une famille paie *en moyenne* quatre-vingt-dix euros d'électricité.
+Eine Familie zahlt *durchschnittlich~im Durchschnitt~im Schnitt* neunzig Euro für Strom. | Une famille paie *en moyenne* quatre-vingt-dix euros d'électricité.
 unnötig | inutile
-Streich zuerst alle *unnötigen* Ausgaben. | Supprime d'abord toutes les dépenses *inutiles*.
+Streich zuerst alle *unnötigen~überflüssigen* Ausgaben. | Supprime d'abord toutes les dépenses *inutiles*.
 auskommen mit[ist ausgekommen] | s'en sortir avec
-Mit tausend Euro kann man hier kaum *auskommen*. | On peut difficilement *s'en sortir* ici avec mille euros.
+Mit tausend Euro kann man hier kaum *auskommen~zurechtkommen~über die Runden kommen*. | On peut difficilement *s'en sortir* ici avec mille euros.
 ## À la banque | At the bank
 der Dauerauftrag[die Daueraufträge] | le virement permanent
 Ich bezahle die Miete per *Dauerauftrag*. | Je paie mon loyer par *virement permanent*.
@@ -55,13 +55,13 @@ Auf dem *Kontoauszug* stehen zwei seltsame Zahlungen. | Il y a deux paiements bi
 die Zahlung[die Zahlungen] | le paiement
 Diese *Zahlung* habe ich nicht gemacht. | Ce *paiement*, ce n'est pas moi qui l'ai fait.
 die Geheimzahl[die Geheimzahlen] | le code secret
-Geben Sie Ihre *Geheimzahl* niemals am Telefon an. | Ne donnez jamais votre *code secret* au téléphone.
+Geben Sie Ihre *Geheimzahl~PIN~Geheimnummer* niemals am Telefon an. | Ne donnez jamais votre *code secret* au téléphone.
 sperren | bloquer
-Bitte *sperren* Sie sofort meine Karte, sie wurde gestohlen! | *Bloquez* tout de suite ma carte, s'il vous plaît, on me l'a volée !
+Bitte *sperren~blockieren* Sie sofort meine Karte, sie wurde gestohlen! | *Bloquez* tout de suite ma carte, s'il vous plaît, on me l'a volée !
 die Gebühr[die Gebühren] | les frais (bancaires, de dossier)
 Für dieses Konto zahlen Studenten keine *Gebühren*. | Les étudiants ne paient pas de *frais* pour ce compte.
 der Bankangestellte[die Bankangestellten] | l'employé de banque
-Der *Bankangestellte* hat uns alles in Ruhe erklärt. | L'*employé de banque* nous a tout expliqué calmement.
+Der *Bankangestellte~Bankmitarbeiter* hat uns alles in Ruhe erklärt. | L'*employé de banque* nous a tout expliqué calmement.
 ## Dettes et emprunts | Debts and loans
 der Kredit[die Kredite] | le crédit, le prêt
 Für das Haus mussten wir einen *Kredit* aufnehmen. | Pour la maison, nous avons dû prendre un *crédit*.
@@ -72,13 +72,13 @@ Wir bezahlen das Sofa in zwölf *Raten*. | Nous payons le canapé en douze *mens
 schulden (jemandem) | devoir (de l'argent)
 Er *schuldet* mir noch dreißig Euro vom letzten Mal. | Il me *doit* encore trente euros de la dernière fois.
 zurückzahlen | rembourser (une dette)
-Ich werde dir alles bis Weihnachten *zurückzahlen*. | Je te *rembourserai* tout d'ici Noël.
+Ich werde dir alles bis Weihnachten *zurückzahlen~zurückgeben*. | Je te *rembourserai* tout d'ici Noël.
 der Eigentümer[die Eigentümer] | le propriétaire
-In fünf Jahren sind wir endlich die *Eigentümer* dieser Wohnung. | Dans cinq ans, nous serons enfin *propriétaires* de cet appartement.
+In fünf Jahren sind wir endlich die *Eigentümer~Besitzer* dieser Wohnung. | Dans cinq ans, nous serons enfin *propriétaires* de cet appartement.
 bankrott~pleite | en faillite, ruiné
-Nach zwei Jahren war das Restaurant *bankrott~pleite*. | Au bout de deux ans, le restaurant était *en faillite*.
+Nach zwei Jahren war das Restaurant *bankrott~pleite~insolvent*. | Au bout de deux ans, le restaurant était *en faillite*.
 das Darlehen[die Darlehen] | le prêt (formel)
-Seine Tante hat ihm ein *Darlehen* ohne Zinsen gegeben. | Sa tante lui a accordé un *prêt* sans intérêts.
+Seine Tante hat ihm ein *Darlehen~Darlehn* ohne Zinsen gegeben. | Sa tante lui a accordé un *prêt* sans intérêts.
 der Geldmangel | le manque d'argent
 Aus *Geldmangel* mussten wir die Reise absagen. | Par *manque d'argent*, nous avons dû annuler le voyage.
 absagen[hat abgesagt] | annuler, décommander
@@ -89,15 +89,15 @@ Dieser Mantel für zwanzig Euro war ein echtes *Schnäppchen*. | Ce manteau à v
 der Flohmarkt[die Flohmärkte] | le marché aux puces
 Auf dem *Flohmarkt* findet man manchmal wahre Schätze. | Au *marché aux puces*, on trouve parfois de vrais trésors.
 feilschen | marchander
-Auf dem Basar gehört es dazu, um den Preis zu *feilschen*. | Au bazar, il est normal de *marchander*.
+Auf dem Basar gehört es dazu, um den Preis zu *feilschen~handeln*. | Au bazar, il est normal de *marchander*.
 der Preisvergleich[die Preisvergleiche] | la comparaison de prix
 Ein *Preisvergleich* im Internet dauert keine fünf Minuten. | Une *comparaison des prix* sur Internet prend moins de cinq minutes.
 vergleichen[hat verglichen] | comparer
 Bevor ich etwas kaufe, *vergleiche* ich immer drei Angebote. | Avant d'acheter quelque chose, je *compare* toujours trois offres.
 der Räumungsverkauf[die Räumungsverkäufe] | la liquidation
-Beim *Räumungsverkauf* kostet alles nur noch die Hälfte. | Pendant la *liquidation*, tout est à moitié prix.
+Beim *Räumungsverkauf~Ausverkauf* kostet alles nur noch die Hälfte. | Pendant la *liquidation*, tout est à moitié prix.
 günstig | avantageux, bon marché
-Wo kann man hier *günstig* essen? | Où peut-on manger à un prix *avantageux* ici ?
+Wo kann man hier *günstig~billig~preiswert~preisgünstig* essen? | Où peut-on manger à un prix *avantageux* ici ?
 der Einkauf[die Einkäufe] | l'achat, les courses
 Den großen *Einkauf* machen wir immer samstags. | Les grandes *courses*, nous les faisons toujours le samedi.
 die Verpackung[die Verpackungen] | l'emballage

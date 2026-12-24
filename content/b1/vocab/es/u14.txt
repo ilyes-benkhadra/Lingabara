@@ -1,7 +1,7 @@
 # Imaginer une autre vie | Imagine a different life
 ## Si j'étais riche | If I were rich
 hacerse rico | devenir riche
-Soñaba con *hacerse rico* antes de los treinta. | Il rêvait de *devenir riche* avant trente ans.
+Soñaba con *hacerse rico~ser rico* antes de los treinta. | Il rêvait de *devenir riche* avant trente ans.
 la lotería | la loterie
 Nunca he ganado nada en la *lotería*. | Je n'ai jamais rien gagné à la *loterie*.
 el millonario | le millionnaire
@@ -22,7 +22,7 @@ rodeado de | entouré de
 Quiero vivir *rodeada de* libros. | Je veux vivre *entourée de* livres.
 ## Vivre ailleurs | Living somewhere else
 mudarse al extranjero | partir vivre à l'étranger
-Me gustaría *mudarme al extranjero* unos años. | J'aimerais *partir vivre à l'étranger* quelques années.
+Me gustaría *mudarme al extranjero~irme a vivir al extranjero~irme al extranjero~vivir en el extranjero* unos años. | J'aimerais *partir vivre à l'étranger* quelques années.
 el continente | le continent
 He vivido en tres *continentes*. | J'ai vécu sur trois *continents*.
 la cabaña | la cabane
@@ -30,22 +30,22 @@ Viviría en una *cabaña* al lado de un lago. | Je vivrais dans une *cabane* au 
 lejano | lointain
 Sueña con países *lejanos* y climas cálidos. | Elle rêve de pays *lointains* et de climats chauds.
 cálido | chaud (climat)
-Prefiero un clima *cálido* todo el año. | Je préfère un climat *chaud* toute l'année.
+Prefiero un clima *cálido~caluroso* todo el año. | Je préfère un climat *chaud* toute l'année.
 acostumbrarse a | s'habituer à
-No sé si me *acostumbraría a* tanto silencio. | Je ne sais pas si je m'*habituerais à* tant de silence.
+No sé si me *acostumbraría a~habituaría a~adaptaría a* tanto silencio. | Je ne sais pas si je m'*habituerais à* tant de silence.
 el ritmo de vida | le rythme de vie
 Allí el *ritmo de vida* es más lento. | Là-bas, le *rythme de vie* est plus lent.
 la añoranza~la morriña | le mal du pays
-Los primeros meses sentí mucha *añoranza~morriña*. | Les premiers mois, j'ai eu beaucoup le *mal du pays*.
+Los primeros meses sentí mucha *añoranza~morriña~nostalgia*. | Les premiers mois, j'ai eu beaucoup le *mal du pays*.
 echar raíces | prendre racine, s'enraciner
 Aquí hemos *echado raíces* y no nos iremos. | Ici, nous avons *pris racine* et nous ne partirons pas.
 el visado | le visa
-Sin *visado* no se puede trabajar allí. | Sans *visa*, on ne peut pas travailler là-bas.
+Sin *visado~visa* no se puede trabajar allí. | Sans *visa*, on ne peut pas travailler là-bas.
 ## Changer de métier | Changing careers
 la vocación | la vocation
 Descubrió su *vocación* a los cuarenta años. | Elle a découvert sa *vocation* à quarante ans.
 reciclarse | se reconvertir (professionnellement)
-Muchos periodistas han tenido que *reciclarse*. | Beaucoup de journalistes ont dû se *reconvertir*.
+Muchos periodistas han tenido que *reciclarse~reconvertirse*. | Beaucoup de journalistes ont dû se *reconvertir*.
 el oficio | le métier (manuel)
 Quiere aprender un *oficio*, quizá carpintero. | Il veut apprendre un *métier*, peut-être menuisier.
 el carpintero | le menuisier
@@ -53,9 +53,9 @@ El *carpintero* hizo la mesa a medida. | Le *menuisier* a fait la table sur mesu
 la rutina | la routine
 La *rutina* me aburre, necesito cambios. | La *routine* m'ennuie, j'ai besoin de changement.
 satisfactorio | satisfaisant
-Es un trabajo duro pero muy *satisfactorio*. | C'est un travail dur mais très *satisfaisant*.
+Es un trabajo duro pero muy *satisfactorio~gratificante*. | C'est un travail dur mais très *satisfaisant*.
 emprender | entreprendre, se lancer
-Hace falta valentía para *emprender* a esa edad. | Il faut du courage pour se *lancer* à cet âge.
+Hace falta valentía para *emprender~lanzarse* a esa edad. | Il faut du courage pour se *lancer* à cet âge.
 el negocio propio | sa propre entreprise
 Mi sueño es tener un *negocio propio*. | Mon rêve est d'avoir *ma propre entreprise*.
 artesanal | artisanal
@@ -82,7 +82,7 @@ En la *Antigüedad* Roma tenía un millón de habitantes. | Dans l'*Antiquité*,
 el pasado | le passé
 No se puede cambiar el *pasado*. | On ne peut pas changer le *passé*.
 el instante | l'instant
-Por un *instante* creí estar en otro siglo. | Pendant un *instant*, j'ai cru être dans un autre siècle.
+Por un *instante~momento* creí estar en otro siglo. | Pendant un *instant*, j'ai cru être dans un autre siècle.
 ## Un monde idéal | An ideal world
 la utopía | l'utopie
 Un mundo sin dinero es una *utopía*. | Un monde sans argent est une *utopie*.

@@ -3,7 +3,7 @@
 las afueras | la périphérie, la banlieue
 Trabajo en el centro, pero vivo en las *afueras*. | Je travaille dans le centre, mais j'habite en *banlieue*.
 el casco antiguo | la vieille ville
-El *casco antiguo* está cerrado a los coches. | La *vieille ville* est fermée aux voitures.
+El *casco antiguo~casco viejo~centro histórico* está cerrado a los coches. | La *vieille ville* est fermée aux voitures.
 la urbanización | le lotissement
 En esta *urbanización* casi todas las casas son iguales. | Dans ce *lotissement*, presque toutes les maisons sont pareilles.
 la zona peatonal | la zone piétonne
@@ -40,7 +40,7 @@ Diez *columnas* de mármol sostienen el techo. | Dix *colonnes* de marbre soutie
 el mármol | le marbre
 La escalera es de *mármol* blanco. | L'escalier est en *marbre* blanc.
 imponente | imposant
-Es una catedral *imponente*, sobre todo de noche. | C'est une cathédrale *imposante*, surtout la nuit.
+Es una catedral *imponente~impresionante*, sobre todo de noche. | C'est une cathédrale *imposante*, surtout la nuit.
 ## La ville autrefois | The city in the past
 el tranvía | le tramway
 El *tranvía* pasaba por delante de casa. | Le *tramway* passait devant chez nous.
@@ -53,9 +53,9 @@ En cada esquina había un *farol* de gas. | À chaque coin de rue, il y avait un
 el lavadero | le lavoir
 Las mujeres charlaban en el *lavadero*. | Les femmes bavardaient au *lavoir*.
 transformar | transformer
-Han *transformado* la cárcel en un hotel. | On a *transformé* la prison en hôtel.
+Han *transformado~convertido* la cárcel en un hotel. | On a *transformé* la prison en hôtel.
 derribar | démolir
-Van a *derribar* el viejo cine del barrio. | On va *démolir* le vieux cinéma du quartier.
+Van a *derribar~demoler~tirar~tirar abajo* el viejo cine del barrio. | On va *démolir* le vieux cinéma du quartier.
 la taberna | la taverne
 En la *taberna* jugaban al dominó hasta tarde. | À la *taverne*, on jouait aux dominos jusque tard.
 desaparecido | disparu
@@ -72,17 +72,17 @@ Nos perdimos en un *callejón* sin salida. | Nous nous sommes perdus dans une *i
 la acera | le trottoir
 Los niños van por la *acera*. | Les enfants marchent sur le *trottoir*.
 el paso de peatones | le passage piéton
-Hay un *paso de peatones* delante del colegio. | Il y a un *passage piéton* devant l'école.
+Hay un *paso de peatones~paso peatonal~paso de cebra* delante del colegio. | Il y a un *passage piéton* devant l'école.
 la rotonda~la glorieta | le rond-point
 En la *rotonda~glorieta*, toma la tercera salida. | Au *rond-point*, prends la troisième sortie.
 el atajo | le raccourci
 Conozco un *atajo* por el parque. | Je connais un *raccourci* par le parc.
 rodear | contourner, entourer
-Tuvimos que *rodear* las obras. | Nous avons dû *contourner* les travaux.
+Tuvimos que *rodear~bordear* las obras. | Nous avons dû *contourner* les travaux.
 el atasco | l'embouteillage
-Llegué tarde por culpa de un *atasco*. | Je suis arrivé en retard à cause d'un *embouteillage*.
+Llegué tarde por culpa de un *atasco~embotellamiento*. | Je suis arrivé en retard à cause d'un *embouteillage*.
 a pocos pasos | à quelques pas
-El hotel está *a pocos pasos* del mar. | L'hôtel est *à quelques pas* de la mer.
+El hotel está *a pocos pasos~a unos pasos* del mar. | L'hôtel est *à quelques pas* de la mer.
 ## Guerres, rois et révolutions | Wars, kings and revolutions
 la revolución | la révolution
 La *revolución* estalló en primavera. | La *révolution* a éclaté au printemps.

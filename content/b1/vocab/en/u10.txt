@@ -1,53 +1,53 @@
 # Réagir à une mauvaise nouvelle | React to bad news
 ## Apprendre la nouvelle | Hearing the news
 the shock[the shocks] | le choc
-It was a terrible *shock* for the whole family. | Ce fut un *choc* terrible pour toute la famille.
+It was a terrible *shock~blow* for the whole family. | Ce fut un *choc* terrible pour toute la famille.
 break the news[broke the news] | annoncer la nouvelle
 I don't know how to *break the news* to my mother. | Je ne sais pas comment *annoncer la nouvelle* à ma mère.
 the diagnosis[the diagnoses] | le diagnostic
 We're waiting for a second *diagnosis*. | Nous attendons un deuxième *diagnostic*.
 devastated | anéanti, effondré
-She was *devastated* when her dog died. | Elle était *effondrée* quand son chien est mort.
+She was *devastated~heartbroken~shattered* when her dog died. | Elle était *effondrée* quand son chien est mort.
 the loss[the losses] | la perte
 The *loss* of a friend leaves a great silence. | La *perte* d'un ami laisse un grand silence.
 speechless | sans voix
-The news left me completely *speechless*. | La nouvelle m'a laissé complètement *sans voix*.
+The news left me completely *speechless~lost for words*. | La nouvelle m'a laissé complètement *sans voix*.
 pass away | décéder
-Her father *passed away* peacefully last night. | Son père est *décédé* paisiblement cette nuit.
+Her father *passed away~died* peacefully last night. | Son père est *décédé* paisiblement cette nuit.
 react | réagir
 Everyone *reacts* differently to bad news. | Chacun *réagit* différemment à une mauvaise nouvelle.
 upset | bouleversé, contrarié
-He's too *upset* to talk about it now. | Il est trop *bouleversé* pour en parler maintenant.
+He's too *upset~distressed* to talk about it now. | Il est trop *bouleversé* pour en parler maintenant.
 the fate | le destin
-I don't believe in *fate*, but this was strange. | Je ne crois pas au *destin*, mais là, c'était étrange.
+I don't believe in *fate~destiny*, but this was strange. | Je ne crois pas au *destin*, mais là, c'était étrange.
 ## Consoler quelqu'un | Comforting someone
 comfort | consoler, réconforter
-Nobody could *comfort* the little boy. | Personne n'arrivait à *consoler* le petit garçon.
+Nobody could *comfort~console* the little boy. | Personne n'arrivait à *consoler* le petit garçon.
 the grief | le chagrin (deuil)
-*Grief* has no timetable. | Le *chagrin* n'a pas d'horaire.
+*Grief~Sorrow* has no timetable. | Le *chagrin* n'a pas d'horaire.
 the tear[the tears] | la larme
 There were *tears* in her eyes, but she was smiling. | Elle avait des *larmes* aux yeux, mais elle souriait.
 the tissue[the tissues] | le mouchoir en papier
-Take a *tissue* and tell me everything. | Prends un *mouchoir* et raconte-moi tout.
+Take a *tissue~handkerchief~hankie* and tell me everything. | Prends un *mouchoir* et raconte-moi tout.
 hug | serrer dans ses bras
-He didn't say anything, he just *hugged* me. | Il n'a rien dit, il m'a juste *serré dans ses bras*.
+He didn't say anything, he just *hugged~embraced* me. | Il n'a rien dit, il m'a juste *serré dans ses bras*.
 caring | attentionné, bienveillant
-The nurses were *caring* and extremely patient. | Les infirmières étaient *bienveillantes* et extrêmement patientes.
+The nurses were *caring~kind* and extremely patient. | Les infirmières étaient *bienveillantes* et extrêmement patientes.
 be there for | être là pour (quelqu'un)
 Real friends *are there for* you when things go wrong. | Les vrais amis *sont là pour* toi quand ça va mal.
 take one's time[took] | prendre son temps
 *Take your time*, there's no hurry at all. | *Prends ton temps*, rien ne presse.
 it's not your fault | ce n'est pas ta faute
-Stop crying, *it's not your fault*! | Arrête de pleurer, *ce n'est pas ta faute* !
+Stop crying, *it's not your fault~it isn't your fault~it wasn't your fault*! | Arrête de pleurer, *ce n'est pas ta faute* !
 get over[got over] | se remettre de, surmonter
-It took him years to *get over* the divorce. | Il lui a fallu des années pour *se remettre du* divorce.
+It took him years to *get over~recover from* the divorce. | Il lui a fallu des années pour *se remettre du* divorce.
 ## Une maladie dans la famille | Illness in the family
 the illness~the disease[the illnesses] | la maladie
 It's a rare *illness~disease*, but doctors can treat it. | C'est une *maladie* rare, mais les médecins savent la soigner.
 the cancer | le cancer
 My aunt has beaten *cancer* twice. | Ma tante a vaincu le *cancer* deux fois.
 the treatment[the treatments] | le traitement
-The *treatment* makes him very tired. | Le *traitement* le fatigue beaucoup.
+The *treatment~therapy* makes him very tired. | Le *traitement* le fatigue beaucoup.
 the surgeon[the surgeons] | le chirurgien
 The *surgeon* explained everything with a little drawing. | Le *chirurgien* a tout expliqué avec un petit dessin.
 the side effect[the side effects] | l'effet secondaire
@@ -61,46 +61,46 @@ Coffee raises my *blood pressure*. | Le café fait monter ma *tension*.
 suffer (from) | souffrir (de)
 She has *suffered* from migraines since childhood. | Elle *souffre* de migraines depuis l'enfance.
 the ward[the wards] | le service (d'hôpital)
-The children's *ward* is on the second floor. | Le *service* des enfants est au deuxième étage.
+The children's *ward~department~unit* is on the second floor. | Le *service* des enfants est au deuxième étage.
 ## Proposer son aide | Offering help
 give a hand | donner un coup de main
-My brothers came over to *give a hand* with the boxes. | Mes frères sont venus *donner un coup de main* pour les cartons.
+My brothers came over to *give a hand~help~lend a hand* with the boxes. | Mes frères sont venus *donner un coup de main* pour les cartons.
 drop by[dropped by] | passer (chez quelqu'un)
-I'll *drop by* after work with some soup. | Je *passerai* après le travail avec de la soupe.
+I'll *drop by~come by~stop by~drop in~come round* after work with some soup. | Je *passerai* après le travail avec de la soupe.
 the errand[the errands] | la course, la commission
 I can run a few *errands* for you in town. | Je peux faire quelques *courses* pour toi en ville.
 look after | s'occuper de, garder
-Who's *looking after* the children tonight? | Qui *garde* les enfants ce soir ?
+Who's *looking after~taking care of~minding* the children tonight? | Qui *garde* les enfants ce soir ?
 the support | le soutien
-Thanks to your *support*, I never felt alone. | Grâce à votre *soutien*, je ne me suis jamais senti seul.
+Thanks to your *support~help*, I never felt alone. | Grâce à votre *soutien*, je ne me suis jamais senti seul.
 anytime | n'importe quand
-You can call me *anytime*, even at night. | Tu peux m'appeler *n'importe quand*, même la nuit.
+You can call me *anytime~any time~whenever you like~whenever you want*, even at night. | Tu peux m'appeler *n'importe quand*, même la nuit.
 the burden[the burdens] | le fardeau
 I don't want to be a *burden* to anyone. | Je ne veux être un *fardeau* pour personne.
 give a lift (to) | prendre en voiture
-I never *give a lift* to strangers at night. | Je ne *prends* jamais d'inconnus *en voiture* la nuit.
+I never *give a lift~give a ride* to strangers at night. | Je ne *prends* jamais d'inconnus *en voiture* la nuit.
 cope (with) | faire face (à), s'en sortir
-How do you *cope* with three jobs? | Comment fais-tu pour *t'en sortir* avec trois emplois ?
+How do you *cope~manage* with three jobs? | Comment fais-tu pour *t'en sortir* avec trois emplois ?
 don't hesitate | n'hésite pas
 If you need anything, *don't hesitate*! | Si tu as besoin de quoi que ce soit, *n'hésite pas* !
 ## Reprendre espoir | Regaining hope
 the recovery | la guérison, le rétablissement
 The doctors were surprised by his quick *recovery*. | Les médecins ont été surpris par sa *guérison* rapide.
 gradually | petit à petit
-*Gradually*, he started to walk again. | *Petit à petit*, il a recommencé à marcher.
+*Gradually~Little by little~Bit by bit~Slowly*, he started to walk again. | *Petit à petit*, il a recommencé à marcher.
 the miracle[the miracles] | le miracle
 It's a *miracle* that nobody was hurt. | C'est un *miracle* que personne n'ait été blessé.
 hopeful | plein d'espoir, confiant
-We're *hopeful* that she'll be home by Christmas. | Nous avons bon *espoir* qu'elle soit rentrée pour Noël.
+We're *hopeful~optimistic~confident* that she'll be home by Christmas. | Nous avons bon *espoir* qu'elle soit rentrée pour Noël.
 look up | s'améliorer, aller mieux
-Things are finally *looking up* for us. | Les choses *s'arrangent* enfin pour nous.
+Things are finally *looking up~improving~getting better* for us. | Les choses *s'arrangent* enfin pour nous.
 enjoy life | profiter de la vie
-Since his illness, he *enjoys life* much more. | Depuis sa maladie, il *profite* bien plus *de la vie*.
+Since his illness, he *enjoys life~makes the most of life* much more. | Depuis sa maladie, il *profite* bien plus *de la vie*.
 the check-up[the check-ups] | le bilan de santé, le contrôle
-I have a *check-up* at the hospital every six months. | J'ai un *contrôle* à l'hôpital tous les six mois.
+I have a *check-up~checkup* at the hospital every six months. | J'ai un *contrôle* à l'hôpital tous les six mois.
 be on the mend | être en voie de guérison
-Don't worry, Dad *is on the mend*. | Ne t'inquiète pas, papa *est en voie de guérison*.
+Don't worry, Dad *is on the mend~is getting better~is recovering*. | Ne t'inquiète pas, papa *est en voie de guérison*.
 encouraging | encourageant
-The first results are very *encouraging*. | Les premiers résultats sont très *encourageants*.
+The first results are very *encouraging~promising*. | Les premiers résultats sont très *encourageants*.
 the wheelchair[the wheelchairs] | le fauteuil roulant
 She won the race in a *wheelchair*. | Elle a gagné la course en *fauteuil roulant*.

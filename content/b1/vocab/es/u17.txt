@@ -30,17 +30,17 @@ El *árbitro* no vio la falta. | L'*arbitre* n'a pas vu la faute.
 el portero | le gardien de but
 El *portero* paró dos penaltis seguidos. | Le *gardien de but* a arrêté deux penaltys de suite.
 la afición | les supporters
-La *afición* cantó durante todo el partido. | Les *supporters* ont chanté pendant tout le match.
+La *afición~hinchada* cantó durante todo el partido. | Les *supporters* ont chanté pendant tout le match.
 el estadio | le stade
 Caben ochenta mil personas en ese *estadio*. | Ce *stade* peut accueillir quatre-vingt mille personnes.
 el rival | l'adversaire, le rival
-Nuestro *rival* era más rápido que nosotros. | Notre *adversaire* était plus rapide que nous.
+Nuestro *rival~adversario~contrincante* era más rápido que nosotros. | Notre *adversaire* était plus rapide que nous.
 la jugada | l'action de jeu
 Fue la mejor *jugada* del partido. | Ce fut la plus belle *action* du match.
 la prórroga | la prolongation
 Se decidió todo en la *prórroga*. | Tout s'est décidé pendant la *prolongation*.
 el marcador | le tableau d'affichage, le score
-El *marcador* sigue a cero. | Le *score* est toujours de zéro à zéro.
+El *marcador~resultado* sigue a cero. | Le *score* est toujours de zéro à zéro.
 ## Gagner et perdre | Winning and losing
 la medalla | la médaille
 Ganó la *medalla* de plata en natación. | Elle a gagné la *médaille* d'argent en natation.
@@ -57,7 +57,7 @@ La *carrera* empieza a las nueve en la playa. | La *course* commence à neuf heu
 la copa | la coupe
 Levantaron la *copa* delante de miles de personas. | Ils ont soulevé la *coupe* devant des milliers de personnes.
 derrotar | battre, vaincre
-Nos *derrotaron* sin hacer ningún esfuerzo. | Ils nous ont *battus* sans faire aucun effort.
+Nos *derrotaron~vencieron~ganaron* sin hacer ningún esfuerzo. | Ils nous ont *battus* sans faire aucun effort.
 rendirse | abandonner, se rendre
 No te *rindas*, queda poco. | N'*abandonne* pas, on y est presque.
 el trofeo | le trophée
@@ -72,11 +72,11 @@ Camina con *muletas* desde el accidente. | Elle marche avec des *béquilles* dep
 la escayola | le plâtre
 Le quitan la *escayola* la semana que viene. | On lui enlève son *plâtre* la semaine prochaine.
 el fisioterapeuta | le kinésithérapeute
-El *fisioterapeuta* me ha puesto unos ejercicios. | Le *kinésithérapeute* m'a donné quelques exercices.
+El *fisioterapeuta~fisio* me ha puesto unos ejercicios. | Le *kinésithérapeute* m'a donné quelques exercices.
 hinchado | enflé
-Tengo la muñeca *hinchada*. | J'ai le poignet *enflé*.
+Tengo la muñeca *hinchada~inflamada*. | J'ai le poignet *enflé*.
 el reposo | le repos
-El médico recomienda *reposo* absoluto. | Le médecin recommande un *repos* complet.
+El médico recomienda *reposo~descanso* absoluto. | Le médecin recommande un *repos* complet.
 la caída | la chute
 Tras la *caída* no podía mover el brazo. | Après la *chute*, je ne pouvais pas bouger le bras.
 la imprudencia | l'imprudence
@@ -87,19 +87,19 @@ La *rehabilitación* durará al menos seis semanas. | La *rééducation* durera 
 proponerse | se fixer pour but
 Me *propuse* correr cada mañana antes del trabajo. | Je me suis *fixé pour but* de courir chaque matin avant le travail.
 la fuerza de voluntad | la volonté
-Dejó de fumar a base de *fuerza de voluntad*. | Il a arrêté de fumer à force de *volonté*.
+Dejó de fumar a base de *fuerza de voluntad~voluntad*. | Il a arrêté de fumer à force de *volonté*.
 el maratón | le marathon
 Mi tía corrió un *maratón* a los sesenta. | Ma tante a couru un *marathon* à soixante ans.
 la cima | le sommet
-Llegaron a la *cima* al salir el sol. | Ils sont arrivés au *sommet* au lever du soleil.
+Llegaron a la *cima~cumbre* al salir el sol. | Ils sont arrivés au *sommet* au lever du soleil.
 el escalador | le grimpeur
-Los *escaladores* durmieron a cinco mil metros. | Les *grimpeurs* ont dormi à cinq mille mètres.
+Los *escaladores~alpinistas* durmieron a cinco mil metros. | Les *grimpeurs* ont dormi à cinq mille mètres.
 sin aliento | à bout de souffle
 Llegó arriba *sin aliento*, pero feliz. | Il est arrivé en haut *à bout de souffle*, mais heureux.
 resistir | tenir bon, résister
-*Resiste* un poco más, ya casi llegamos. | *Tiens bon* encore un peu, nous y sommes presque.
+*Resiste~Aguanta* un poco más, ya casi llegamos. | *Tiens bon* encore un peu, nous y sommes presque.
 la hazaña | l'exploit
-Subir sin oxígeno fue una *hazaña*. | Monter sans oxygène a été un *exploit*.
+Subir sin oxígeno fue una *hazaña~proeza*. | Monter sans oxygène a été un *exploit*.
 la ambición | l'ambition
 Su *ambición* es ganar una medalla olímpica. | Son *ambition* est de gagner une médaille olympique.
 el orgullo | la fierté

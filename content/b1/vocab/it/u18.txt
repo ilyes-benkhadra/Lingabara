@@ -3,23 +3,23 @@
 la procedura | la procédure
 La *procedura* è lunga ma semplice. | La *procédure* est longue mais simple.
 passo dopo passo | pas à pas
-Vi spiego tutto *passo dopo passo*. | Je vous explique tout *pas à pas*.
+Vi spiego tutto *passo dopo passo~passo per passo~passo passo~passo a passo*. | Je vous explique tout *pas à pas*.
 la fase | la phase
-La prima *fase* richiede circa mezz'ora. | La première *phase* demande environ une demi-heure.
+La prima *fase~tappa* richiede circa mezz'ora. | La première *phase* demande environ une demi-heure.
 controllare che | s'assurer que
-*Controlla che* la porta sia ben chiusa. | *Assure-toi que* la porte est bien fermée.
+*Controlla che~Assicurati che~Verifica che* la porta sia ben chiusa. | *Assure-toi que* la porte est bien fermée.
 il risultato | le résultat
 Se il *risultato* non ti piace, ricomincia da capo. | Si le *résultat* ne te plaît pas, recommence depuis le début.
 da capo | depuis le début
-Dobbiamo rifare tutto *da capo*. | Nous devons tout refaire *depuis le début*.
+Dobbiamo rifare tutto *da capo~dall'inizio~daccapo*. | Nous devons tout refaire *depuis le début*.
 saltare (una tappa) | sauter (une étape)
 Hai *saltato* un passaggio, per questo non funziona. | Tu as *sauté* une étape, c'est pour ça que ça ne marche pas.
 l'indicazione | l'indication
-Segui le *indicazioni* scritte sulla scatola. | Suis les *indications* écrites sur la boîte.
+Segui le *indicazioni~istruzioni* scritte sulla scatola. | Suis les *indications* écrites sur la boîte.
 al contrario | à l'envers, au contraire
-Hai messo la batteria *al contrario*. | Tu as mis la batterie *à l'envers*.
+Hai messo la batteria *al contrario~alla rovescia~al rovescio*. | Tu as mis la batterie *à l'envers*.
 infine | enfin, pour finir
-*Infine* si lascia riposare tutto per una notte. | *Pour finir*, on laisse tout reposer une nuit.
+*Infine~Alla fine~Per finire* si lascia riposare tutto per una notte. | *Pour finir*, on laisse tout reposer une nuit.
 ## Bricoler | Do-it-yourself
 il martello | le marteau
 Mi passi il *martello* e due chiodi? | Tu me passes le *marteau* et deux clous ?
@@ -32,18 +32,18 @@ Non usare il *trapano* la domenica mattina! | N'utilise pas la *perceuse* le dim
 la colla | la colle
 La *colla* asciuga in meno di dieci minuti. | La *colle* sèche en moins de dix minutes.
 dipingere | peindre
-Abbiamo *dipinto* la cucina di giallo. | Nous avons *peint* la cuisine en jaune.
+Abbiamo *dipinto~verniciato~tinteggiato~pitturato* la cucina di giallo. | Nous avons *peint* la cuisine en jaune.
 la vernice | la peinture (produit), le vernis
-La *vernice* è ancora fresca, non toccare! | La *peinture* est encore fraîche, ne touche pas !
+La *vernice~pittura* è ancora fresca, non toccare! | La *peinture* est encore fraîche, ne touche pas !
 il pennello | le pinceau
 Lava subito il *pennello* con acqua calda. | Lave tout de suite le *pinceau* à l'eau chaude.
 fissare al muro | fixer au mur
-Bisogna *fissare al muro* lo scaffale. | Il faut *fixer* l'étagère *au mur*.
+Bisogna *fissare al muro~attaccare al muro~fissare alla parete~attaccare alla parete* lo scaffale. | Il faut *fixer* l'étagère *au mur*.
 la sega | la scie
 Con la *sega* ho tagliato i rami secchi. | Avec la *scie*, j'ai coupé les branches sèches.
 ## Consignes de sécurité | Safety instructions
 l'uscita di emergenza | la sortie de secours
-L'*uscita di emergenza* deve restare sempre libera. | La *sortie de secours* doit toujours rester libre.
+L'*uscita di emergenza~uscita d'emergenza~uscita di sicurezza* deve restare sempre libera. | La *sortie de secours* doit toujours rester libre.
 l'estintore | l'extincteur
 C'è un *estintore* a ogni piano. | Il y a un *extincteur* à chaque étage.
 vietato l'ingresso | entrée interdite
@@ -66,7 +66,7 @@ In caso di dubbio, *fermati* e chiedi aiuto. | En cas de doute, *arrête-toi* et
 montare a neve | monter en neige
 *Monta a neve* quattro albumi con un pizzico di sale. | *Monte* quatre blancs d'œufs *en neige* avec une pincée de sel.
 la teglia | la plaque, le plat (à four)
-Metti le verdure in una *teglia* con un filo d'olio. | Mets les légumes dans un *plat* avec un filet d'huile.
+Metti le verdure in una *teglia~pirofila* con un filo d'olio. | Mets les légumes dans un *plat* avec un filet d'huile.
 infornare | enfourner
 *Inforna* a duecento gradi per venti minuti. | *Enfourne* à deux cents degrés pendant vingt minutes.
 il lievito | la levure
@@ -78,7 +78,7 @@ tritare | hacher
 il prezzemolo | le persil
 Il *prezzemolo* si aggiunge all'ultimo momento. | Le *persil* s'ajoute au dernier moment.
 a fuoco lento | à feu doux
-Cuoci la salsa *a fuoco lento* per due ore. | Fais cuire la sauce *à feu doux* pendant deux heures.
+Cuoci la salsa *a fuoco lento~a fuoco basso~a fuoco dolce* per due ore. | Fais cuire la sauce *à feu doux* pendant deux heures.
 la salsa | la sauce
 Questa *salsa* è troppo liquida. | Cette *sauce* est trop liquide.
 condire | assaisonner
@@ -93,14 +93,14 @@ Hai tempo finché la *clessidra* non si svuota. | Tu as jusqu'à ce que le *sabl
 barare | tricher
 Mio zio *bara* a tutti i giochi. | Mon oncle *triche* à tous les jeux.
 mescolare le carte | battre les cartes
-Chi *mescola le carte* non può scegliere per primo. | Celui qui *bat les cartes* ne peut pas choisir en premier.
+Chi *mescola le carte~mischia le carte~fa il mazzo* non può scegliere per primo. | Celui qui *bat les cartes* ne peut pas choisir en premier.
 la carta da gioco | la carte à jouer
 Manca una *carta da gioco*: il re di cuori. | Il manque une *carte à jouer* : le roi de cœur.
 il mazzo | le paquet (de cartes), le jeu
 Prendi due carte dal *mazzo*. | Prends deux cartes dans le *paquet*.
 tocca a | c'est au tour de
-Adesso *tocca a* te, lancia i dadi! | Maintenant, *c'est à* toi, lance les dés !
+Adesso *tocca a~sta a* te, lancia i dadi! | Maintenant, *c'est à* toi, lance les dés !
 l'enigma | l'énigme
-Per vincere bisogna risolvere tre *enigmi*. | Pour gagner, il faut résoudre trois *énigmes*.
+Per vincere bisogna risolvere tre *enigmi~indovinelli~rompicapi*. | Pour gagner, il faut résoudre trois *énigmes*.
 il jolly | le joker (cartes)
 Il *jolly* può sostituire qualsiasi carta. | Le *joker* peut remplacer n'importe quelle carte.

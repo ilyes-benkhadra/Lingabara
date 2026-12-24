@@ -3,26 +3,26 @@
 la forma | la forme
 La lampada ha la *forma* di un grande uovo. | La lampe a la *forme* d'un gros œuf.
 rotondo | rond
-Cerco un tavolo *rotondo* per quattro persone. | Je cherche une table *ronde* pour quatre personnes.
+Cerco un tavolo *rotondo~tondo* per quattro persone. | Je cherche une table *ronde* pour quatre personnes.
 quadrato | carré
 Il cuscino *quadrato* costa meno di quello lungo. | Le coussin *carré* coûte moins cher que le long.
 liscio | lisse
 Questa pietra è *liscia* come il vetro. | Cette pierre est *lisse* comme du verre.
 morbido | doux, moelleux
-Il tappeto è così *morbido* che ci dormirei. | Le tapis est si *moelleux* que j'y dormirais.
+Il tappeto è così *morbido~soffice* che ci dormirei. | Le tapis est si *moelleux* que j'y dormirais.
 il vetro | le verre (matière)
 La porta di *vetro* si è rotta in mille pezzi. | La porte en *verre* s'est brisée en mille morceaux.
 il metallo | le métal
 La scatola è di *metallo*, non di plastica. | La boîte est en *métal*, pas en plastique.
 appuntito | pointu
-Attento, il coltello ha la punta molto *appuntita*. | Attention, le couteau a un bout très *pointu*.
+Attento, il coltello ha la punta molto *appuntita~aguzza~acuta*. | Attention, le couteau a un bout très *pointu*.
 rigido | rigide
 La valigia *rigida* protegge meglio i vestiti. | La valise *rigide* protège mieux les vêtements.
 misurare | mesurer
 Il quadro *misura* un metro per due. | Le tableau *mesure* un mètre sur deux.
 ## Les parties et les boutons | Parts and buttons
 il pulsante | le bouton (à presser)
-Premi il *pulsante* rosso solo in caso di emergenza. | N'appuie sur le *bouton* rouge qu'en cas d'urgence.
+Premi il *pulsante~bottone~tasto* rosso solo in caso di emergenza. | N'appuie sur le *bouton* rouge qu'en cas d'urgence.
 la maniglia | la poignée
 La *maniglia* della porta mi è rimasta in mano. | La *poignée* de la porte m'est restée dans la main.
 la vite | la vis
@@ -45,9 +45,9 @@ Chi ha nascosto il *telecomando* della televisione? | Qui a caché la *télécom
 servire a | servir à
 A che cosa *serve* questo strano oggetto? | À quoi *sert* cet étrange objet ?
 l'arnese~l'utensile | l'ustensile, l'outil
-In cucina uso sempre lo stesso vecchio *arnese~utensile*. | En cuisine, j'utilise toujours le même vieil *ustensile*.
+In cucina uso sempre lo stesso vecchio *arnese~utensile~attrezzo~strumento*. | En cuisine, j'utilise toujours le même vieil *ustensile*.
 l'apribottiglie | le décapsuleur
-Nessuno ha un *apribottiglie* in questa casa? | Personne n'a de *décapsuleur* dans cette maison ?
+Nessuno ha un *apribottiglie~levacapsule* in questa casa? | Personne n'a de *décapsuleur* dans cette maison ?
 la batteria ricaricabile | la batterie rechargeable
 Una *batteria ricaricabile* dura circa tre anni. | Une *batterie rechargeable* dure environ trois ans.
 utile | utile
@@ -55,18 +55,18 @@ utile | utile
 inutile | inutile
 La casa è piena di oggetti *inutili*. | La maison est pleine d'objets *inutiles*.
 la torcia | la lampe torche
-Prendi la *torcia*, la strada è buia. | Prends la *lampe torche*, la route est sombre.
+Prendi la *torcia~pila*, la strada è buia. | Prends la *lampe torche*, la route est sombre.
 la corda | la corde
-Ho legato la barca con una *corda*. | J'ai attaché le bateau avec une *corde*.
+Ho legato la barca con una *corda~fune*. | J'ai attaché le bateau avec une *corde*.
 legare | attacher, lier
 *Lega* bene il cane prima di entrare. | *Attache* bien le chien avant d'entrer.
 appendere | suspendre, accrocher
-Dove posso *appendere* il cappotto bagnato? | Où puis-je *accrocher* mon manteau mouillé ?
+Dove posso *appendere~attaccare* il cappotto bagnato? | Où puis-je *accrocher* mon manteau mouillé ?
 ## Quand ça ne marche plus | When it stops working
 rompersi | se casser, tomber en panne
-La lavatrice *si è rotta* proprio il giorno di Natale. | La machine à laver *est tombée en panne* juste le jour de Noël.
+La lavatrice *si è rotta~si è guastata~ha smesso di funzionare* proprio il giorno di Natale. | La machine à laver *est tombée en panne* juste le jour de Noël.
 bloccarsi | se bloquer
-L'ascensore *si è bloccato* tra due piani. | L'ascenseur *s'est bloqué* entre deux étages.
+L'ascensore *si è bloccato~si è fermato* tra due piani. | L'ascenseur *s'est bloqué* entre deux étages.
 scaricarsi | se décharger
 Il telefono *si scarica* in meno di tre ore. | Le téléphone *se décharge* en moins de trois heures.
 il guasto | la panne
@@ -85,13 +85,13 @@ riaccendere | rallumer
 Prova a spegnerlo e a *riaccenderlo*. | Essaie de l'éteindre et de le *rallumer*.
 ## Lire un mode d'emploi | Reading a user manual
 le istruzioni | le mode d'emploi, les instructions
-Leggi le *istruzioni* prima di montare l'armadio. | Lis le *mode d'emploi* avant de monter l'armoire.
+Leggi le *istruzioni~istruzioni per l'uso~istruzioni d'uso* prima di montare l'armadio. | Lis le *mode d'emploi* avant de monter l'armoire.
 montare | monter, assembler
-Abbiamo *montato* il letto in un'ora. | Nous avons *monté* le lit en une heure.
+Abbiamo *montato~assemblato* il letto in un'ora. | Nous avons *monté* le lit en une heure.
 collegare | brancher, relier
-*Collegate* il cavo alla presa sul retro. | *Branchez* le câble à la prise à l'arrière.
+*Collegate~Attaccate~Connettete~Inserite* il cavo alla presa sul retro. | *Branchez* le câble à la prise à l'arrière.
 premere~schiacciare | appuyer sur
-*Premere~Schiacciare* due volte per spegnere l'apparecchio. | *Appuyer* deux fois pour éteindre l'appareil.
+*Premere~Schiacciare~Pigiare* due volte per spegnere l'apparecchio. | *Appuyer* deux fois pour éteindre l'appareil.
 la freccia | la flèche
 Segua la *freccia* verde fino alla cassa. | Suivez la *flèche* verte jusqu'à la caisse.
 l'avvertenza | l'avertissement, la mise en garde
@@ -103,4 +103,4 @@ Come si *accende* questa macchina? | Comment *allume*-t-on cette machine ?
 svitare | dévisser
 Prima di cambiare la pila bisogna *svitare* il coperchio. | Avant de changer la pile, il faut *dévisser* le couvercle.
 tenere premuto | maintenir appuyé
-*Tenere premuto* il tasto per cinque secondi. | *Maintenir* la touche *enfoncée* pendant cinq secondes.
+*Tenere premuto~Tenere schiacciato~Tenere pigiato* il tasto per cinque secondi. | *Maintenir* la touche *enfoncée* pendant cinq secondes.

@@ -3,34 +3,34 @@
 l'allenamento | l'entraînement
 L'*allenamento* comincia alle sei di mattina. | L'*entraînement* commence à six heures du matin.
 l'allenatore | l'entraîneur
-Il mio *allenatore* non accetta scuse. | Mon *entraîneur* n'accepte pas d'excuses.
+Il mio *allenatore~coach~mister* non accetta scuse. | Mon *entraîneur* n'accepte pas d'excuses.
 fare stretching | faire des étirements
 Dopo la corsa bisogna *fare stretching* per dieci minuti. | Après la course, il faut *faire des étirements* pendant dix minutes.
 il muscolo | le muscle
 Oggi mi fanno male tutti i *muscoli*. | Aujourd'hui, j'ai mal à tous les *muscles*.
 sollevare | soulever
-*Sollevava* pesi tre volte alla settimana. | Il *soulevait* des poids trois fois par semaine.
+*Sollevava~Alzava* pesi tre volte alla settimana. | Il *soulevait* des poids trois fois par semaine.
 sudare | transpirer
 Ho *sudato* così tanto che ho cambiato maglia. | J'ai tellement *transpiré* que j'ai changé de maillot.
 la maglia | le maillot
-La *maglia* della squadra è blu e bianca. | Le *maillot* de l'équipe est bleu et blanc.
+La *maglia~maglietta* della squadra è blu e bianca. | Le *maillot* de l'équipe est bleu et blanc.
 fare progressi | faire des progrès
 In due mesi ha *fatto progressi* incredibili. | En deux mois, elle a *fait des progrès* incroyables.
 la resistenza | l'endurance
-Il ciclismo sviluppa la *resistenza*. | Le cyclisme développe l'*endurance*.
+Il ciclismo sviluppa la *resistenza~resistenza fisica*. | Le cyclisme développe l'*endurance*.
 il ciclismo | le cyclisme
 Il *ciclismo* è molto popolare in questa valle. | Le *cyclisme* est très populaire dans cette vallée.
 ## Le match | The match
 la partita | le match
 La *partita* è stata rimandata per la pioggia. | Le *match* a été reporté à cause de la pluie.
 l'avversario | l'adversaire
-Il nostro *avversario* gioca molto bene in difesa. | Notre *adversaire* joue très bien en défense.
+Il nostro *avversario~rivale* gioca molto bene in difesa. | Notre *adversaire* joue très bien en défense.
 l'arbitro | l'arbitre
 L'*arbitro* non ha visto il fallo. | L'*arbitre* n'a pas vu la faute.
 segnare (un gol) | marquer (un but)
-Ha *segnato* il gol decisivo all'ultimo minuto. | Il a *marqué* le but décisif à la dernière minute.
+Ha *segnato~fatto* il gol decisivo all'ultimo minuto. | Il a *marqué* le but décisif à la dernière minute.
 il tifoso | le supporter
-I *tifosi* cantano fuori dallo stadio da ore. | Les *supporters* chantent devant le stade depuis des heures.
+I *tifosi~sostenitori~fan* cantano fuori dallo stadio da ore. | Les *supporters* chantent devant le stade depuis des heures.
 lo stadio | le stade
 Lo *stadio* può accogliere ottantamila persone. | Le *stade* peut accueillir quatre-vingt mille personnes.
 l'attaccante | l'attaquant
@@ -80,7 +80,7 @@ La caviglia è ancora *gonfia* e mi fa male. | La cheville est encore *enflée* 
 il fisioterapista | le kinésithérapeute
 Il *fisioterapista* mi ha insegnato tre esercizi. | Le *kinésithérapeute* m'a appris trois exercices.
 fare attenzione | faire attention
-*Fate attenzione*, il campo è bagnato! | *Faites attention*, le terrain est mouillé !
+*Fate attenzione~State attenti~Attenzione*, il campo è bagnato! | *Faites attention*, le terrain est mouillé !
 la rete | le filet
 Il pallone ha bucato la *rete*. | Le ballon a troué le *filet*.
 ## Se dépasser | Pushing your limits
@@ -89,9 +89,9 @@ Correrà la sua prima *maratona* a cinquant'anni. | Il courra son premier *marat
 il traguardo | la ligne d'arrivée
 Ha tagliato il *traguardo* in lacrime. | Elle a franchi la *ligne d'arrivée* en larmes.
 la volontà | la volonté
-Con un po' di *volontà* ci arriverai anche tu. | Avec un peu de *volonté*, tu y arriveras, toi aussi.
+Con un po' di *volontà~forza di volontà* ci arriverai anche tu. | Avec un peu de *volonté*, tu y arriveras, toi aussi.
 la fatica | la fatigue, l'effort
-La *fatica* si dimentica appena si vede il mare. | On oublie la *fatigue* dès qu'on voit la mer.
+La *fatica~stanchezza* si dimentica appena si vede il mare. | On oublie la *fatigue* dès qu'on voit la mer.
 il record | le record
 Ha migliorato il suo *record* di due secondi. | Elle a amélioré son *record* de deux secondes.
 la disciplina | la discipline
@@ -99,8 +99,8 @@ Senza *disciplina* il talento non basta. | Sans *discipline*, le talent ne suffi
 mettersi alla prova | se mettre à l'épreuve
 Mi piace *mettermi alla prova* ogni giorno. | J'aime *me mettre à l'épreuve* chaque jour.
 disabile | handicapé
-Gli atleti *disabili* hanno vinto dodici medaglie. | Les athlètes *handicapés* ont remporté douze médailles.
+Gli atleti *disabili~con disabilità~portatori di handicap* hanno vinto dodici medaglie. | Les athlètes *handicapés* ont remporté douze médailles.
 l'atleta | l'athlète
 Un'*atleta* di quindici anni ha stupito tutti. | Une *athlète* de quinze ans a étonné tout le monde.
 mollare | lâcher, abandonner
-Non *mollare* adesso, mancano solo cento metri! | Ne *lâche* pas maintenant, il ne reste que cent mètres !
+Non *mollare~arrenderti~cedere* adesso, mancano solo cento metri! | Ne *lâche* pas maintenant, il ne reste que cent mètres !

@@ -3,7 +3,7 @@
 das Familienmitglied[die Familienmitglieder] | le membre de la famille
 Der Hund ist für uns ein echtes *Familienmitglied*. | Pour nous, le chien est un vrai *membre de la famille*.
 die Patchworkfamilie[die Patchworkfamilien] | la famille recomposée
-In unserer *Patchworkfamilie* leben sechs Kinder unter einem Dach. | Dans notre *famille recomposée*, six enfants vivent sous le même toit.
+In unserer *Patchworkfamilie~Patchwork-Familie* leben sechs Kinder unter einem Dach. | Dans notre *famille recomposée*, six enfants vivent sous le même toit.
 der Stiefvater[die Stiefväter] | le beau-père (mari de la mère)
 Mit meinem *Stiefvater* verstehe ich mich sehr gut. | Je m'entends très bien avec mon *beau-père*.
 die Halbschwester[die Halbschwestern] | la demi-sœur
@@ -25,27 +25,27 @@ die Ehe[die Ehen] | le mariage (la vie mariée)
 Ihre *Ehe* hat über fünfzig Jahre gehalten. | Leur *mariage* a duré plus de cinquante ans.
 der Heiratsantrag[die Heiratsanträge] | la demande en mariage
 Seinen *Heiratsantrag* hat er im Riesenrad gemacht. | Il a fait sa *demande en mariage* sur la grande roue.
-sich verloben | se fiancer
-Die beiden haben sich an Silvester *verlobt*. | Tous les deux se sont *fiancés* à la Saint-Sylvestre.
+der Trauzeuge[die Trauzeugen] | le témoin (de mariage)
+Mein bester Freund war unser *Trauzeuge*. | Mon meilleur ami était notre *témoin*.
 die Scheidung[die Scheidungen] | le divorce
 Nach der *Scheidung* sind sie Freunde geblieben. | Après leur *divorce*, ils sont restés amis.
-sich scheiden lassen[lässt sich scheiden] | divorcer
-Meine Tante will sich nun doch nicht *scheiden lassen*. | Finalement, ma tante ne veut plus *divorcer*.
+das Sorgerecht | la garde (des enfants)
+Beide Eltern haben das *Sorgerecht* für die Kinder. | Les deux parents ont la *garde* des enfants.
 der Ehering[die Eheringe] | l'alliance (bague)
-Er hat seinen *Ehering* beim Schwimmen verloren. | Il a perdu son *alliance* en nageant.
+Er hat seinen *Ehering~Trauring* beim Schwimmen verloren. | Il a perdu son *alliance* en nageant.
 treu | fidèle
 Mein Opa ist ihr ein Leben lang *treu* geblieben. | Mon papi lui est resté *fidèle* toute sa vie.
 die Hochzeitsreise[die Hochzeitsreisen] | le voyage de noces
-Ihre *Hochzeitsreise* machten sie mit dem Fahrrad. | Ils ont fait leur *voyage de noces* à vélo.
+Ihre *Hochzeitsreise~Flitterwochen* machten sie mit dem Fahrrad. | Ils ont fait leur *voyage de noces* à vélo.
 das Zusammenleben | la vie commune
 Das *Zusammenleben* war anfangs nicht einfach. | La *vie commune* n'a pas été facile au début.
-sich trennen | se séparer
-Nach zehn Jahren haben sie sich *getrennt*. | Au bout de dix ans, ils se sont *séparés*.
+die Trauung[die Trauungen] | la cérémonie de mariage
+Bei der *Trauung~Hochzeit* hat sogar mein Vater geweint. | Même mon père a pleuré pendant la *cérémonie de mariage*.
 ## Élever des enfants | Raising children
 die Erziehung | l'éducation (des enfants)
 Bei der *Erziehung* sind sich die Eltern nie einig. | Les parents ne sont jamais d'accord sur l'*éducation*.
 trotzig | têtu, boudeur
-Mit drei Jahren war mein Sohn furchtbar *trotzig*. | À trois ans, mon fils était terriblement *têtu*.
+Mit drei Jahren war mein Sohn furchtbar *trotzig~stur~bockig*. | À trois ans, mon fils était terriblement *têtu*.
 verwöhnen | gâter
 Am Wochenende *verwöhnt* uns Opa mit Pfannkuchen. | Le week-end, papi nous *gâte* avec des crêpes.
 schimpfen (mit) | gronder
@@ -60,8 +60,8 @@ die Windel[die Windeln] | la couche (bébé)
 Mitten in der Nacht gab es keine *Windeln* mehr. | En pleine nuit, il n'y avait plus de *couches*.
 frech | insolent, effronté
 Sei nicht so *frech* zu deiner Tante! | Ne sois pas aussi *insolent* avec ta tante !
-der Babysitter[die Babysitter] | le baby-sitter
-Heute Abend kommt der *Babysitter* schon um sieben. | Ce soir, le *baby-sitter* arrive dès sept heures.
+die Krippe[die Krippen] | la crèche
+Seit September geht unsere Kleine in die *Krippe~Kinderkrippe*. | Depuis septembre, notre petite va à la *crèche*.
 ## Partager les tâches | Sharing the chores
 die Hausarbeit | les tâches ménagères
 Die *Hausarbeit* teilen wir uns gerecht auf. | Nous nous partageons équitablement les *tâches ménagères*.
@@ -71,36 +71,36 @@ staubsaugen~Staub saugen | passer l'aspirateur
 Am Sonntag darf man hier nicht *staubsaugen~Staub saugen*. | Le dimanche, on n'a pas le droit de *passer l'aspirateur* ici.
 der Staub | la poussière
 Auf dem Regal liegt viel *Staub*. | Il y a beaucoup de *poussière* sur l'étagère.
-der Haushalt[die Haushalte] | le ménage, la maison
-Im *Haushalt* macht mein Bruder keinen Finger krumm. | À la *maison*, mon frère ne lève pas le petit doigt.
+die Spülmaschine[die Spülmaschinen] | le lave-vaisselle
+Wer räumt heute die *Spülmaschine~Geschirrspülmaschine* aus? | Qui vide le *lave-vaisselle* aujourd'hui ?
 aufteilen[hat aufgeteilt] | répartir, partager
-Wir sollten die Aufgaben besser *aufteilen*. | Nous devrions mieux *répartir* les tâches.
+Wir sollten die Aufgaben besser *aufteilen~verteilen*. | Nous devrions mieux *répartir* les tâches.
 der Mülleimer[die Mülleimer] | la poubelle
-Der *Mülleimer* ist voll, und keiner merkt es. | La *poubelle* est pleine, et personne ne s'en aperçoit.
+Der *Mülleimer~Abfalleimer* ist voll, und keiner merkt es. | La *poubelle* est pleine, et personne ne s'en aperçoit.
 aufhängen[hat aufgehängt] | étendre, accrocher
-Kannst du bitte die Wäsche *aufhängen*? | Peux-tu *étendre* le linge, s'il te plaît ?
-faul | paresseux
-Er ist nicht *faul*, er ist nur müde. | Il n'est pas *paresseux*, il est juste fatigué.
+Kannst du bitte die Wäsche *aufhängen~auf die Leine hängen*? | Peux-tu *étendre* le linge, s'il te plaît ?
+der Besen[die Besen] | le balai
+Hol bitte den *Besen*, hier liegen überall Krümel. | Va chercher le *balai*, s'il te plaît, il y a des miettes partout.
 wischen | essuyer, passer la serpillière
-Vorsicht, ich habe gerade den Boden *gewischt*! | Attention, je viens de *passer la serpillière* !
+Vorsicht, ich habe gerade den Boden *gewischt~geputzt*! | Attention, je viens de *passer la serpillière* !
 ## Entre générations | Between generations
 die Generation[die Generationen] | la génération
 In diesem Haus wohnen vier *Generationen* zusammen. | Quatre *générations* vivent ensemble dans cette maison.
 die Jugend | la jeunesse
 In meiner *Jugend* gab es noch kein Internet. | Dans ma *jeunesse*, Internet n'existait pas encore.
 die Alten | les personnes âgées
-Die *Alten* spielen jeden Morgen Karten im Park. | Les *personnes âgées* jouent aux cartes au parc tous les matins.
+Die *Alten~Senioren~alten Leute* spielen jeden Morgen Karten im Park. | Les *personnes âgées* jouent aux cartes au parc tous les matins.
 der Rentner[die Rentner] | le retraité
-Als *Rentner* hat er weniger Zeit als vorher. | Depuis qu'il est *retraité*, il a moins de temps qu'avant.
+Als *Rentner~Pensionär* hat er weniger Zeit als vorher. | Depuis qu'il est *retraité*, il a moins de temps qu'avant.
 das Altersheim[die Altersheime] | la maison de retraite
-Meine Oma will auf keinen Fall ins *Altersheim*. | Ma mamie ne veut en aucun cas aller en *maison de retraite*.
+Meine Oma will auf keinen Fall ins *Altersheim~Seniorenheim~Altenheim*. | Ma mamie ne veut en aucun cas aller en *maison de retraite*.
 die Urgroßmutter[die Urgroßmütter] | l'arrière-grand-mère
 Meine *Urgroßmutter* hat noch zwei Kriege erlebt. | Mon *arrière-grand-mère* a encore connu deux guerres.
 die Weisheit | la sagesse
 Mit den Jahren kommt die *Weisheit*, sagt man. | La *sagesse* vient avec les années, dit-on.
 der Generationenkonflikt[die Generationenkonflikte] | le conflit de générations
 Bei uns ist die Musik ein echter *Generationenkonflikt*. | Chez nous, la musique est un vrai *conflit de générations*.
-die Erinnerung[die Erinnerungen] | le souvenir
-Diese alten Fotos wecken schöne *Erinnerungen*. | Ces vieilles photos réveillent de beaux *souvenirs*.
-respektieren | respecter
-Man muss nicht einer Meinung sein, um sich zu *respektieren*. | On n'a pas besoin d'être du même avis pour se *respecter*.
+die Lebenserfahrung | l'expérience de la vie
+Mit achtzig hat man viel *Lebenserfahrung*. | À quatre-vingts ans, on a beaucoup d'*expérience de la vie*.
+der Altersunterschied[die Altersunterschiede] | la différence d'âge
+Bei Freunden spielt der *Altersunterschied* keine Rolle. | Entre amis, la *différence d'âge* n'a pas d'importance.

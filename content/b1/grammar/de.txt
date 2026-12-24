@@ -210,17 +210,17 @@ Q Es ist leichter, eine Einladung ___. [annehmen] = C'est plus facile d'accepter
 T| noms | sowohl Kinder als auch Erwachsene | aussi bien les enfants que les adultes
 T| verbes | Er kann sowohl singen als auch tanzen. | il sait aussi bien chanter que danser
 T| variante | sowohl Kinder wie auch Erwachsene | même sens
-! Avec deux sujets reliés par **sowohl… als auch**, le verbe est en général au **pluriel** : « Sowohl Anna als auch Karim **tanzen** ».
+! Avec deux sujets reliés par **sowohl… als auch**, tous deux au singulier, le verbe se met au **singulier** ou au **pluriel** : « Sowohl Anna als auch Karim **tanzt** » ou « **tanzen** ».
 E *Sowohl* die Braut *als auch* der Bräutigam weinten. = La mariée comme le marié pleuraient.
 E Wir feiern *sowohl* Weihnachten *als auch* Ramadan. = Nous fêtons aussi bien Noël que le ramadan.
 E Das Fest ist *sowohl* laut *als auch* bunt. = La fête est à la fois bruyante et colorée.
 Q Sie spricht ___ Arabisch als auch Türkisch. = Elle parle aussi bien l'arabe que le turc. > sowohl / entweder / weder
 Q Das Fest ist sowohl für Kinder ___ auch für Erwachsene. = La fête est aussi bien pour les enfants que pour les adultes. > als~wie / und / oder
 Q Er mag sowohl Rock als ___ Jazz. = Il aime aussi bien le rock que le jazz. > auch / noch / und
-Q Sowohl mein Bruder als auch meine Schwester ___ dabei. [sein, présent] = Mon frère comme ma sœur sont présents. > sind / ist / seid
+Q Sowohl mein Bruder als auch meine Schwester ___ dabei. [sein, présent] = Mon frère comme ma sœur sont présents. > sind~ist / seid / bin
 Q Das Kleid ist ___ schön als auch bequem. = La robe est à la fois belle et confortable. > sowohl / sondern / weder
 Q Wir essen sowohl Fleisch ___ auch Fisch. = Nous mangeons aussi bien de la viande que du poisson. > als~wie / so / denn
-Q Sowohl die Musik als auch das Essen ___ mir gefallen. [haben, présent] = La musique comme le repas m'ont plu. > haben / hat / habt
+Q Sowohl die Musik als auch das Essen ___ mir gefallen. [haben, présent] = La musique comme le repas m'ont plu. > haben~hat / habt / habe
 Q Sie ist sowohl Ärztin als auch ___. [Mutter] = Elle est à la fois médecin et mère. > Mutter / Mütter / Vater
 ## Les habitants : der Deutsche, ein Deutscher, der Franzose
 **Der Deutsche** se décline comme un **adjectif**. Beaucoup d'autres noms en **-e** ajoutent **-n** partout sauf au nominatif singulier.
@@ -489,7 +489,7 @@ Pour décrire une évolution, on emploie **um** (de combien) et **auf** (jusqu'�
 T| um + acc. | Der Preis ist um 5 Euro gestiegen. | le prix a augmenté de 5 euros
 T| auf + acc. | Er ist auf 20 Euro gestiegen. | il est monté à 20 euros
 T| von… auf | von 15 auf 20 Euro | de 15 à 20 euros
-! Une erreur sur **um** et **auf** change tout : « **um** 10 Prozent » (de 10 points en plus) et « **auf** 10 Prozent » (jusqu'à 10 %).
+! Une erreur sur **um** et **auf** change tout : « **um** 10 Prozent steigen » (augmenter de 10 %) et « **auf** 10 Prozent steigen » (monter jusqu'à 10 %).
 E Die Miete ist *um* fünfzig Euro gestiegen. = Le loyer a augmenté de cinquante euros.
 E Die Temperatur sinkt heute Nacht *auf* null Grad. = La température descend à zéro degré cette nuit.
 E Die Zahl stieg *von* drei *auf* sieben. = Le nombre est passé de trois à sept.
@@ -510,7 +510,7 @@ T| sollen | Er soll sehr reich sein. | il serait très riche, à ce qu'on dit
 E *Laut* Wetterbericht schneit es morgen. = D'après la météo, il neigera demain.
 E Der Sänger *soll* in Paris wohnen. = Le chanteur habiterait à Paris.
 E *Nach Angaben der Polizei* gab es keine Verletzten. = Selon la police, il n'y a pas eu de blessés.
-Q ___ einer Studie schlafen wir zu wenig. [selon] = Selon une étude, nous dormons trop peu. > Laut / Für / Trotz
+Q ___ einer Studie schlafen wir zu wenig. [selon] = Selon une étude, nous dormons trop peu. > Laut~Nach / Für / Trotz
 Q Der Schauspieler ___ krank sein. [on dit que] = L'acteur serait malade. > soll / will / muss
 Q Nach Angaben ___ Regierung sinken die Preise. [die] = Selon le gouvernement, les prix baissent. > der / die / dem
 Q Die beiden ___ heimlich geheiratet haben. [on dit que] = Ils se seraient mariés en secret. > sollen / soll / sollt
@@ -775,7 +775,7 @@ Q Schalten Sie das Licht ___. [allumer] = Allumez la lumière. > ein~an / aus / 
 Q Nicht in die Sonne ___. [legen] = Ne pas poser au soleil. > legen / legt / gelegt
 Q Nehmen ___ das Gerät aus dem Karton. = Sortez l'appareil du carton. > Sie / sich / Ihnen
 Q Kühl und trocken ___. [lagern] = Conserver au frais et au sec. > lagern / lagert / gelagert
-Q Ziehen Sie den Stecker ___. [débrancher] = Débranchez la prise. > heraus~raus / hinein / an
+Q Ziehen Sie den Stecker ___. [débrancher] = Débranchez la prise. > heraus~raus~ab / hinein / an
 Q Vor dem Putzen das Gerät ___. [éteindre] = Éteindre l'appareil avant de le nettoyer. > ausschalten~ausmachen / einschalten / aus
 Q Man ___ zuerst den Deckel ab. [nehmen] = On enlève d'abord le couvercle. > nimmt / nehmt / nehmen
 ## Réagir à une nouvelle : es tut mir leid, dass
@@ -859,7 +859,7 @@ E Alles *wird* wieder *gut*. = Tout va s'arranger.
 Q Mach dir keine Sorgen, es wird ___ klappen! [ton rassurant] = Ne t'inquiète pas, ça va marcher ! > schon / noch / erst
 Q Er ___ wohl im Krankenhaus bleiben müssen. [werden] = Il devra sans doute rester à l'hôpital. > wird / werdet / wurde
 Q Die Schmerzen ___ bestimmt bald nachlassen. [werden] = Les douleurs vont sûrement bientôt diminuer. > werden / wird / werdet
-Q Es ist acht Uhr, sie wird ___ schon wach sein. [sans doute] = Il est huit heures, elle est sans doute déjà réveillée. > wohl / gut / erst
+Q Es ist acht Uhr, sie wird ___ schon wach sein. [sans doute] = Il est huit heures, elle est sans doute déjà réveillée. > wohl~wahrscheinlich~vermutlich / gut / erst
 Q Du ___ schon sehen, alles wird gut. [werden] = Tu verras, tout ira bien. > wirst / wird / werdet
 Q Ihr ___ das schaffen, da bin ich sicher. [werden] = Vous y arriverez, j'en suis sûr. > werdet / werden / wird
 Q Nächste Woche ___ ich wieder laufen können. [werden] = La semaine prochaine, je pourrai de nouveau marcher. > werde / würde / wird
@@ -1284,7 +1284,7 @@ Q Gehen Sie über ___ Brücke und dann rechts. [die] = Traversez le pont, puis �
 Pour situer un événement dans le temps.
 T| siècle | im 18. (achtzehnten) Jahrhundert | au XVIIIe siècle
 T| début, fin | Anfang, Mitte, Ende des Jahrhunderts | au début, au milieu, à la fin du siècle
-T| décennie | in den Sechzigerjahren | dans les années soixante
+T| décennie | in den Zwanzigern, in den Sechzigerjahren | dans les années vingt, soixante
 T| règne | unter König Ludwig | sous le roi Louis
 T| av. J.-C. | vor Christus (v. Chr.) | avant Jésus-Christ
 ! Une année seule s'emploie **sans « in »** : « **1989** fiel die Mauer » ou « **im Jahr** 1989 ».
@@ -1339,6 +1339,7 @@ Q ___ Sie mir bitte das Formular per E-Mail schicken? [können, poli] = Pourriez
 Dans la langue administrative, on remplace « weil » par une **préposition + génitif**.
 T| aufgrund | aufgrund einer Krankheit | en raison d'une maladie
 T| wegen | wegen des Umzugs | à cause du déménagement
+T| infolge | infolge des Streiks | par suite de la grève
 T| dank | dank Ihrer Hilfe | grâce à votre aide
 T| oral | weil ich krank war | parce que j'étais malade
 ! **Dank** se construit au génitif ou au datif, et seulement pour un effet **positif**.
@@ -1346,7 +1347,7 @@ E *Aufgrund eines Unfalls* konnte ich nicht kommen. = En raison d'un accident, j
 E *Dank Ihrer Hilfe* habe ich den Platz bekommen. = Grâce à votre aide, j'ai obtenu la place.
 E Das Amt ist *wegen Umbaus* geschlossen. = Le service est fermé pour cause de travaux.
 Q Aufgrund ___ Krankheit bitte ich um eine neue Frist. [meine] = En raison de ma maladie, je demande un nouveau délai. > meiner / meine / meines
-Q ___ eines Fehlers im Formular wurde der Antrag abgelehnt. [en raison de] = En raison d'une erreur dans le formulaire, la demande a été refusée. > Aufgrund~Wegen / Weil / Dank
+Q ___ eines Fehlers im Formular wurde der Antrag abgelehnt. [en raison de] = En raison d'une erreur dans le formulaire, la demande a été refusée. > Aufgrund~Wegen~Infolge / Weil / Dank
 Q ___ Ihrer Hilfe habe ich alles gefunden. [grâce à] = Grâce à votre aide, j'ai tout trouvé. > Dank / Trotz / Statt
 Q Aufgrund ___ Streiks kam die Post zu spät. [der] = En raison de la grève, le courrier est arrivé en retard. > des / der / dem
 Q Ich konnte nicht schreiben, ___ ich im Krankenhaus war. [parce que] = Je n'ai pas pu écrire parce que j'étais à l'hôpital. > weil~da / aufgrund / wegen
@@ -1385,7 +1386,7 @@ Q Die Wohnung ist ___ dem 1. August frei. [à partir de] = L'appartement est lib
 Q Ich kündige meinen Job ___ Jahresende. = Je démissionne pour la fin de l'année. > zum / im / um
 Q Sie haben bis ___ 5. März Zeit. = Vous avez jusqu'au 5 mars. > zum / am / den
 Q Bezahlen Sie ___ in zwei Wochen. [au plus tard] = Payez au plus tard dans deux semaines. > spätestens / höchstens / später
-Q Ab ___ Montag gilt der neue Preis. [nächst-] = Le nouveau prix s'applique à partir de lundi prochain. > nächstem / nächste / nächstes
+Q Ab ___ Montag gilt der neue Preis. [nächst-] = Le nouveau prix s'applique à partir de lundi prochain. > nächstem~nächsten~kommendem~kommenden / nächste / nächstes
 Q Bis ___ Prüfung sind es noch drei Tage. = Il reste trois jours jusqu'à l'examen. > zur / zum / zu
 Q Das Angebot gilt nur ___ Sonntag. [jusqu'à] = L'offre n'est valable que jusqu'à dimanche. > bis / ab / zum
 Q Der Vertrag endet am ___ Juni. [30.] = Le contrat se termine le trente juin. > dreißigsten / dreißigste / dreißig
@@ -1465,6 +1466,7 @@ Q Beim zweiten ___ ging es besser. = La deuxième fois, ça s'est mieux passé. 
 Pour dire « réussir à, être capable de ».
 T| es schaffen, … zu | Ich habe es geschafft, aufzustehen. | j'ai réussi à me lever
 T| in der Lage sein, … zu | Er ist in der Lage zu laufen. | il est en état de marcher
+T| fähig sein, … zu | Er ist fähig, allein zu leben. | il est capable de vivre seul
 T| gelingen + dat. | Es ist mir gelungen. | j'y suis arrivé
 ! **Gelingen** est impersonnel : « **Es** gelingt **mir** », jamais « ich gelinge ».
 E Sie hat *es geschafft*, den Rekord *zu* brechen. = Elle a réussi à battre le record.
@@ -1652,7 +1654,7 @@ Q ___ mehr weiß, wo der Schlüssel ist. [personne] = Plus personne ne sait où 
 Q Ist noch Brot da? Nein, es ist ___ mehr da. [rien, aucun] = Il reste du pain ? Non, il n'y en a plus. > keins~keines / kein / nicht
 Q Du musst dich nicht ___ entschuldigen. = Tu n'as plus besoin de t'excuser. > mehr / noch / immer
 ## Être en train de : dabei sein, gerade, beim
-L'allemand n'a pas de forme spéciale. On ajoute **gerade**, ou on emploie **dabei sein, … zu** ou **beim** + verbe-nom.
+L'allemand n'a pas de forme spéciale. On ajoute **gerade**, ou on emploie **dabei sein, … zu** ou **beim** (à l'oral aussi **am**) + verbe-nom.
 T| gerade | Ich koche gerade. | je suis en train de cuisiner
 T| dabei sein + zu | Ich bin dabei, zu kochen. | je suis en train de cuisiner
 T| beim | Ich bin beim Kochen. | je suis en train de cuisiner
@@ -1663,7 +1665,7 @@ E Ich bin *dabei*, die Fotos *zu* löschen. = Je suis en train de supprimer les 
 E Stör sie nicht, sie ist *beim* Lernen. = Ne la dérange pas, elle est en train d'étudier.
 Q Ich kann nicht, ich arbeite ___. [en ce moment] = Je ne peux pas, je suis en train de travailler. > gerade~jetzt~momentan~im Moment / bald / nie
 Q Er ist dabei, das Problem zu ___. [lösen] = Il est en train de résoudre le problème. > lösen / gelöst / löst
-Q Wir sind gerade ___ Essen. = Nous sommes en train de manger. > beim / zum / am
+Q Wir sind gerade ___ Essen. = Nous sommes en train de manger. > beim~am / zum / auf
 Q Ich bin ___, das Zimmer zu streichen. [en train] = Je suis en train de peindre la chambre. > dabei / dafür / damit
 Q Was machst du ___? [en ce moment] = Qu'est-ce que tu es en train de faire ? > gerade~jetzt~momentan~im Moment / immer / gestern
 Q Sie ist dabei, ihren Koffer ___. [packen] = Elle est en train de faire sa valise. > zu packen / packen / gepackt
@@ -1710,6 +1712,7 @@ Q Kannst du mich ___ diese Woche anrufen? [un moment ou l'autre] = Peux-tu m'app
 T| warnen vor + dat. | Ich warne dich vor ihm. | je te mets en garde contre lui
 T| davor, … zu | Ich warne dich davor, zu klicken. | je te déconseille de cliquer
 T| sich schützen vor + dat. | sich vor Viren schützen | se protéger des virus
+T| sich hüten vor + dat. | Hüte dich vor ihm! | méfie-toi de lui
 T| Vorsicht vor + dat. | Vorsicht vor dem Hund! | attention au chien !
 ! Après « warnen davor », pas de négation : « Er warnt davor, den Link **zu öffnen** » (il conseille de **ne pas** l'ouvrir).
 E Die Bank *warnt vor* falschen E-Mails. = La banque met en garde contre de faux courriels.
@@ -1762,6 +1765,7 @@ Q Ich spreche über ___ Alltag in Japan. [der] = Je parle du quotidien au Japon.
 Pour parler de ses projets.
 T| vorhaben | Ich habe vor, umzuziehen. | j'ai l'intention de déménager
 T| planen | Wir planen, zu heiraten. | nous prévoyons de nous marier
+T| beabsichtigen | Er beabsichtigt, zu kündigen. | il a l'intention de démissionner
 T| wollen | Wir wollen bauen. | nous voulons construire
 T| question | Was hast du heute vor? | qu'as-tu prévu aujourd'hui ?
 ! **Vorhaben** est séparable : « Ich **habe vor**, … **zu** … ».
@@ -1794,7 +1798,7 @@ Q Ich brauche ein ___ Kilo Mehl. [1/2] = J'ai besoin d'un demi-kilo de farine. >
 Q Nur ein ___ der Leute hat geantwortet. [10] = Seul un dixième des gens a répondu. > Zehntel / Zehnte / Zehner
 Q Fast drei Viertel ___ Bevölkerung leben in Städten. [die] = Presque les trois quarts de la population vivent en ville. > der / die / dem
 Q Wir haben anderthalb ___ gewartet. [Stunde] = Nous avons attendu une heure et demie. > Stunden / Stunde / Stündchen
-## Reformuler : das heißt, also, mit anderen Worten
+## Reformuler : das heißt, und zwar, mit anderen Worten
 Pour préciser ou reformuler.
 T| das heißt (d. h.) | morgen, das heißt am Freitag | demain, c'est-à-dire vendredi
 T| mit anderen Worten | Mit anderen Worten: Nein. | autrement dit, non
@@ -1822,11 +1826,11 @@ T| kurz gesagt | Kurz gesagt: Ja! | en bref
 E Ich hatte recht, *also* habe ich nichts geändert. = J'avais raison, donc je n'ai rien changé.
 E Das Geld fehlt, *folglich* müssen wir warten. = L'argent manque, par conséquent nous devons attendre.
 E *Kurz gesagt*: Das Projekt ist ein Erfolg. = En bref, le projet est un succès.
-Q Der Zug ist weg, ___ nehmen wir ein Taxi. [donc] = Le train est parti, donc nous prenons un taxi. > also~deshalb~daher~deswegen~folglich / auch / weil
+Q Der Zug ist weg, ___ nehmen wir ein Taxi. [donc] = Le train est parti, donc nous prenons un taxi. > also~deshalb~daher~deswegen~folglich~somit~darum / auch / weil
 Q Es war teuer, deshalb ___ wir es nicht gekauft. [haben] = C'était cher, c'est pourquoi nous ne l'avons pas acheté. > haben / hat / habt
 Q ___ gesagt: Wir brauchen mehr Zeit. [bref] = En bref, nous avons besoin de plus de temps. > Kurz / Knapp / Klein
 Q Ich mag Tiere, ich mag ___ Pflanzen. [aussi] = J'aime les animaux, j'aime aussi les plantes. > auch / also / folglich
-Q Er hat nicht gelernt, ___ ist er durchgefallen. [par conséquent] = Il n'a pas révisé, par conséquent il a échoué. > folglich~deshalb~daher~deswegen~also / obwohl / trotzdem
+Q Er hat nicht gelernt, ___ ist er durchgefallen. [par conséquent] = Il n'a pas révisé, par conséquent il a échoué. > folglich~deshalb~daher~deswegen~also~somit~darum / obwohl / trotzdem
 Q Alle sind da, wir können ___ anfangen. [donc] = Tout le monde est là, nous pouvons donc commencer. > also / auch / weil
 Q ___ möchte ich mich bei allen bedanken. [pour conclure] = Pour conclure, je voudrais remercier tout le monde. > Abschließend~Schließlich~Zum Schluss~Zum Abschluss / Anfangs / Zunächst
 Q Wir haben verloren, trotzdem ___ ich stolz. [sein, présent] = Nous avons perdu, pourtant je suis fier. > bin / ist / sind
@@ -2063,7 +2067,7 @@ Q Laut der Polizei ___ es keine Verletzten. [geben, présent] = Selon la police,
 Q Die Forscherin ___, dass Pflanzen auf Musik reagieren. [zeigen, présent] = La chercheuse montre que les plantes réagissent à la musique. > zeigt / zeigen / gezeigt
 Q Meiner Meinung ___ ist das übertrieben. = À mon avis, c'est exagéré. > nach / auf / von
 Q Die Autorin ist der ___, dass Schule Spaß machen soll. [avis] = L'autrice est d'avis que l'école doit être amusante. > Meinung~Ansicht~Auffassung / Idee / Frage
-Q ___ dem Bericht war die Tür offen. [selon] = Selon le rapport, la porte était ouverte. > Laut~Nach / Durch / Ohne
+Q ___ dem Bericht war die Tür offen. [selon] = Selon le rapport, la porte était ouverte. > Laut~Nach~Gemäß / Durch / Ohne
 Q In dem Artikel ___, dass Bienen wichtig sind. [stehen, présent] = Dans l'article, il est écrit que les abeilles sont importantes. > steht / schreibt / liegt
 ## Opposer et ajouter : jedoch, außerdem, dagegen
 Ces adverbes comptent comme une **place** dans la phrase : après eux, le verbe vient tout de suite.

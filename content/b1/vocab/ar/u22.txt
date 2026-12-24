@@ -1,7 +1,7 @@
 # Comprendre l'humour simple | Understand simple humour
 ## Raconter une blague | Telling a joke
 رَوَى | raconter, narrer
-*يَرْوِي* خَالِي الْقِصَّةَ نَفْسَهَا مُنْذُ عِشْرِينَ عَامًا وَمَا زِلْنَا نَضْحَكُ. | Mon oncle *raconte* la même histoire depuis vingt ans et nous rions encore.
+*يَرْوِي~يَحْكِي~يَقُصُّ* خَالِي الْقِصَّةَ نَفْسَهَا مُنْذُ عِشْرِينَ عَامًا وَمَا زِلْنَا نَضْحَكُ. | Mon oncle *raconte* la même histoire depuis vingt ans et nous rions encore.
 أَضْحَكَ | faire rire
 لَا شَيْءَ *يُضْحِكُ* أُخْتِي مِثْلَ رُؤْيَةِ أَبِي وَهُوَ يَرْقُصُ. | Rien ne *fait rire* ma sœur autant que de voir mon père danser.
 قَهْقَهَ | rire aux éclats
@@ -9,26 +9,26 @@
 الْمُهَرِّج[الْمُهَرِّجُونَ] | le clown
 خَافَ الطِّفْلُ مِنَ *الْمُهَرِّجِ* فَاخْتَبَأَ تَحْتَ الطَّاوِلَةِ مَعَ الْكَعْكَةِ. | L'enfant a eu peur du *clown* et s'est caché sous la table avec le gâteau.
 الْفُكَاهَة | l'humour
-يُقَالُ إِنَّ *الْفُكَاهَةَ* لَا تُتَرْجَمُ لَكِنَّ الْمُوزَةَ عَلَى الْأَرْضِ عَالَمِيَّةٌ. | On dit que l'*humour* ne se traduit pas, mais la peau de banane est universelle.
+يُقَالُ إِنَّ *الْفُكَاهَةَ~الدُّعَابَةَ* لَا تُتَرْجَمُ لَكِنَّ الْمَوْزَةَ عَلَى الْأَرْضِ عَالَمِيَّةٌ. | On dit que l'*humour* ne se traduit pas, mais la peau de banane est universelle.
 الْكُومِيدِيّ[الْكُومِيدِيُّونَ] | l'humoriste, le comique
-بَدَأَ *الْكُومِيدِيُّ* عَمَلَهُ فِي مَقْهًى أَمَامَ ثَلَاثَةِ زَبَائِنَ وَقِطَّةٍ. | L'*humoriste* a commencé dans un café, devant trois clients et une chatte.
+بَدَأَ *الْكُومِيدِيُّ~الْفُكَاهِيُّ~الْمُمَثِّلُ الْكُومِيدِيُّ* عَمَلَهُ فِي مَقْهًى أَمَامَ ثَلَاثَةِ زَبَائِنَ وَقِطَّةٍ. | L'*humoriste* a commencé dans un café, devant trois clients et une chatte.
 طَرِيفٌ | amusant, cocasse
-حَدَثَ لِي مَوْقِفٌ *طَرِيفٌ* عِنْدَ طَبِيبِ الْأَسْنَانِ هَذَا الصَّبَاحَ. | Il m'est arrivé une chose *cocasse* chez le dentiste ce matin.
+حَدَثَ لِي مَوْقِفٌ *طَرِيفٌ~مُضْحِكٌ* عِنْدَ طَبِيبِ الْأَسْنَانِ هَذَا الصَّبَاحَ. | Il m'est arrivé une chose *cocasse* chez le dentiste ce matin.
 سَمِجٌ | lourd, pas drôle
-كَانَتْ نُكْتَتُهُ *سَمِجَةً* لَكِنَّنَا ضَحِكْنَا لِأَنَّهُ الْمُدِيرُ. | Sa blague était *lourde*, mais nous avons ri parce que c'est le directeur.
+كَانَتْ نُكْتَتُهُ *سَمِجَةً~ثَقِيلَةً* لَكِنَّنَا ضَحِكْنَا لِأَنَّهُ الْمُدِيرُ. | Sa blague était *lourde*, mais nous avons ri parce que c'est le directeur.
 تَمَالَكَ نَفْسَهُ | se retenir, garder son sérieux
-لَمْ أَسْتَطِعْ أَنْ *أَتَمَالَكَ نَفْسِي* حِينَ رَأَيْتُ قُبَّعَةَ الْقَاضِي. | Je n'ai pas pu *me retenir* quand j'ai vu le chapeau du juge.
+لَمْ أَسْتَطِعْ أَنْ *أَتَمَالَكَ نَفْسِي~أُمْسِكَ نَفْسِي~أَكْتُمَ ضَحْكَتِي~أَكْتُمَ ضَحِكِي* حِينَ رَأَيْتُ قُبَّعَةَ الْقَاضِي. | Je n'ai pas pu *me retenir* quand j'ai vu le chapeau du juge.
 الْقَفْلَة[الْقَفَلَات] | la chute (d'une blague)
 يَضْحَكُ عَمِّي قَبْلَ *الْقَفْلَةِ* فَلَا نَعْرِفُ أَبَدًا نِهَايَةَ النُّكْتَةِ. | Mon oncle rit avant la *chute*, si bien que nous ne connaissons jamais la fin de la blague.
 ## Jeux de mots | Puns
 التَّلَاعُبُ بِالْكَلِمَات | le jeu de mots
-يَفْهَمُ أَصْدِقَائِي *التَّلَاعُبَ بِالْكَلِمَاتِ* بَعْدَ خَمْسِ دَقَائِقَ مِنَ الشَّرْحِ. | Mes amis comprennent les *jeux de mots* après cinq minutes d'explication.
+يَفْهَمُ أَصْدِقَائِي *التَّلَاعُبَ بِالْكَلِمَاتِ~اللَّعِبَ بِالْكَلِمَاتِ~التَّلَاعُبَ بِالْأَلْفَاظِ~اللَّعِبَ بِالْأَلْفَاظِ* بَعْدَ خَمْسِ دَقَائِقَ مِنَ الشَّرْحِ. | Mes amis comprennent les *jeux de mots* après cinq minutes d'explication.
 الْقَافِيَة[الْقَوَافِي] | la rime
 تَبْحَثُ الشَّاعِرَةُ عَنْ *قَافِيَةٍ* لِكَلِمَةِ بَطَاطِسَ مُنْذُ الصَّبَاحِ. | La poétesse cherche une *rime* au mot « pommes de terre » depuis ce matin.
 الْأُحْجِيَّة[الْأَحَاجِي] | la devinette
-طَرَحَ عَلَيَّ ابْنِي *أُحْجِيَّةً* وَلَمْ أَنَمْ طَوَالَ اللَّيْلِ. | Mon fils m'a posé une *devinette* et je n'en ai pas dormi de la nuit.
+طَرَحَ عَلَيَّ ابْنِي *أُحْجِيَّةً~لُغْزًا~فَزُّورَةً* وَلَمْ أَنَمْ طَوَالَ اللَّيْلِ. | Mon fils m'a posé une *devinette* et je n'en ai pas dormi de la nuit.
 الْمُرَادِف[الْمُرَادِفَات] | le synonyme
-لِكَلِمَةِ أَسَدٍ فِي الْعَرَبِيَّةِ مِئَاتُ *الْمُرَادِفَاتِ* وَالْأَسَدُ لَا يَعْرِفُ. | Le mot « lion » a des centaines de *synonymes* en arabe, et le lion n'en sait rien.
+لِكَلِمَةِ أَسَدٍ فِي الْعَرَبِيَّةِ مِئَاتُ *الْمُرَادِفَاتِ~الْمُتَرَادِفَاتِ* وَالْأَسَدُ لَا يَعْرِفُ. | Le mot « lion » a des centaines de *synonymes* en arabe, et le lion n'en sait rien.
 مُزْدَوِجٌ | double
 لِجُمْلَتِهَا مَعْنًى *مُزْدَوِجٌ* فَضَحِكَ نِصْفُ الْقَاعَةِ وَغَضِبَ النِّصْفُ الْآخَرُ. | Sa phrase avait un *double* sens : la moitié de la salle a ri et l'autre s'est fâchée.
 اللِّسَان[الْأَلْسِنَة] | la langue (organe)
@@ -36,68 +36,68 @@
 التَّوْرِيَة | le calembour, le sens caché
 تَعْتَمِدُ *التَّوْرِيَةُ* عَلَى كَلِمَةٍ لَهَا مَعْنَيَانِ وَسَامِعٍ مُنْتَبِهٍ. | Le *calembour* repose sur un mot à deux sens et un auditeur attentif.
 زَلَّةُ اللِّسَان[زَلَّاتُ اللِّسَانِ] | le lapsus
-قَالَ لِحَمَاتِهِ وَدَاعًا بَدَلَ مَرْحَبًا، كَانَتْ *زَلَّةَ لِسَانٍ* طَبْعًا. | Il a dit « adieu » au lieu de « bonjour » à sa belle-mère ; c'était un *lapsus*, bien sûr.
-الْجِذْر[الْجُذُور] | la racine
-يَكْفِي أَنْ تَعْرِفَ *الْجِذْرَ* لِتُخَمِّنَ مَعْنَى عَشْرِ كَلِمَاتٍ. | Il suffit de connaître la *racine* pour deviner le sens de dix mots.
+قَالَ لِحَمَاتِهِ وَدَاعًا بَدَلَ مَرْحَبًا، كَانَتْ *زَلَّةَ لِسَانٍ~هَفْوَةَ لِسَانٍ* طَبْعًا. | Il a dit « adieu » au lieu de « bonjour » à sa belle-mère ; c'était un *lapsus*, bien sûr.
+اللَّفْظ[الْأَلْفَاظ] | le terme
+لِهَذَا *اللَّفْظِ~الْمُصْطَلَحِ~التَّعْبِيرِ* الْقَدِيمِ سَبْعَةُ مَعَانٍ وَلَا أَفْهَمُ مِنْهَا شَيْئًا. | Ce vieux *terme* a sept sens et je n'en comprends aucun.
 الْمُفْرَدَات | le vocabulaire
-تَأْتِي *مُفْرَدَاتُ* ابْنِي الْجَدِيدَةُ مِنْ أَلْعَابِ الْفِيدِيُو. | Le nouveau *vocabulaire* de mon fils vient des jeux vidéo.
+تَأْتِي *مُفْرَدَاتُ~كَلِمَاتُ* ابْنِي الْجَدِيدَةُ مِنْ أَلْعَابِ الْفِيدِيُو. | Le nouveau *vocabulaire* de mon fils vient des jeux vidéo.
 ## L'ironie | Irony
 السُّخْرِيَة | l'ironie, la moquerie
-لَمْ يَفْهَمِ *السُّخْرِيَةَ* فِي كَلَامِي فَشَكَرَنِي بِحَرَارَةٍ. | Il n'a pas compris l'*ironie* de mes paroles et m'a chaleureusement remercié.
+لَمْ يَفْهَمِ *السُّخْرِيَةَ~التَّهَكُّمَ~الِاسْتِهْزَاءَ* فِي كَلَامِي فَشَكَرَنِي بِحَرَارَةٍ. | Il n'a pas compris l'*ironie* de mes paroles et m'a chaleureusement remercié.
 سَخِرَ مِنْ | se moquer de
-*سَخِرُوا* مِنْ فِكْرَتِهَا ثُمَّ اشْتَرَوْهَا بِمِلْيُونٍ. | Ils se sont *moqués* de son idée, puis la lui ont achetée un million.
+*سَخِرُوا~اِسْتَهْزَؤُوا~ضَحِكُوا* مِنْ فِكْرَتِهَا ثُمَّ اشْتَرَوْهَا بِمِلْيُونٍ. | Ils se sont *moqués* de son idée, puis la lui ont achetée un million.
 النَّبْرَة[النَّبَرَات] | le ton, l'intonation
-قَالَ إِنَّهُ سَعِيدٌ لَكِنَّ *نَبْرَتَهُ* كَانَتْ تَقُولُ الْعَكْسَ. | Il a dit qu'il était content, mais son *ton* disait le contraire.
+قَالَ إِنَّهُ سَعِيدٌ لَكِنَّ *نَبْرَتَهُ~نَبْرَةَ صَوْتِهِ~لَهْجَتَهُ* كَانَتْ تَقُولُ الْعَكْسَ. | Il a dit qu'il était content, mais son *ton* disait le contraire.
 غَمَزَ | faire un clin d'œil
 *غَمَزَتْ* لِي الْجَدَّةُ وَهِيَ تَضَعُ الْمِلْحَ فِي قَهْوَتِهِ. | La grand-mère m'a *fait un clin d'œil* en mettant du sel dans son café.
 قَلَّدَ | imiter
-*يُقَلِّدُ* أَخِي صَوْتَ الْمُدِيرِ وَلَا يَعْرِفُ أَنَّهُ خَلْفَهُ. | Mon frère *imite* la voix du directeur sans savoir qu'il est derrière lui.
+*يُقَلِّدُ~يُحَاكِي* أَخِي صَوْتَ الْمُدِيرِ وَلَا يَعْرِفُ أَنَّهُ خَلْفَهُ. | Mon frère *imite* la voix du directeur sans savoir qu'il est derrière lui.
 لَاذِعٌ | mordant, piquant
-يَخَافُ السِّيَاسِيُّونَ مِنْ مَقَالَاتِهَا *اللَّاذِعَةِ* أَكْثَرَ مِنَ الِانْتِخَابَاتِ. | Les politiciens craignent ses articles *mordants* plus que les élections.
+يَخَافُ السِّيَاسِيُّونَ مِنْ مَقَالَاتِهَا *اللَّاذِعَةِ~الْحَادَّةِ~السَّاخِرَةِ* أَكْثَرَ مِنَ الِانْتِخَابَاتِ. | Les politiciens craignent ses articles *mordants* plus que les élections.
 الْكَارِيكَاتِير | la caricature
-أَخَذَ الْوَزِيرُ *الْكَارِيكَاتِيرَ* وَعَلَّقَهُ فِي مَكْتَبِهِ. | Le ministre a pris la *caricature* et l'a accrochée dans son bureau.
+أَخَذَ الْوَزِيرُ *الْكَارِيكَاتِيرَ~الرَّسْمَ الْكَارِيكَاتِيرِيَّ* وَعَلَّقَهُ فِي مَكْتَبِهِ. | Le ministre a pris la *caricature* et l'a accrochée dans son bureau.
 تَظَاهَرَ بِـ | faire semblant de
 *تَظَاهَرْتُ* بِالْفَهْمِ وَهَزَزْتُ رَأْسِي طَوَالَ الْمُحَاضَرَةِ. | J'ai *fait semblant* de comprendre et j'ai hoché la tête pendant toute la conférence.
 الْمُفَارَقَة[الْمُفَارَقَات] | le paradoxe
-*الْمُفَارَقَةُ* أَنَّ مُدَرِّسَ السِّبَاحَةِ يَخَافُ مِنَ الْمَاءِ. | Le *paradoxe*, c'est que le professeur de natation a peur de l'eau.
+*الْمُفَارَقَةُ~التَّنَاقُضُ* أَنَّ مُدَرِّسَ السِّبَاحَةِ يَخَافُ مِنَ الْمَاءِ. | Le *paradoxe*, c'est que le professeur de natation a peur de l'eau.
 الْجِدِّيَّة | le sérieux
-أَعْلَنَ بِكُلِّ *جِدِّيَّةٍ* أَنَّهُ سَيَتَزَوَّجُ دَرَّاجَتَهُ. | Il a annoncé avec le plus grand *sérieux* qu'il allait épouser son vélo.
+أَعْلَنَ بِكُلِّ *جِدِّيَّةٍ~جِدٍّ* أَنَّهُ سَيَتَزَوَّجُ دَرَّاجَتَهُ. | Il a annoncé avec le plus grand *sérieux* qu'il allait épouser son vélo.
 ## Situations comiques | Comic situations
 الِارْتِبَاك | l'embarras, la confusion
-مِنْ شِدَّةِ *الِارْتِبَاكِ* صَافَحَ الْبَابَ وَخَرَجَ مِنَ النَّافِذَةِ. | Tant était grande sa *confusion*, il a serré la main à la porte et est sorti par la fenêtre.
+مِنْ شِدَّةِ *الِارْتِبَاكِ~الِاضْطِرَابِ* صَافَحَ الْبَابَ وَخَرَجَ مِنَ النَّافِذَةِ. | Tant était grande sa *confusion*, il a serré la main à la porte et est sorti par la fenêtre.
 تَعَثَّرَ | trébucher
-*تَعَثَّرَ* النَّادِلُ بِالْكَلْبِ وَطَارَتِ الشُّورْبَةُ نَحْوَ الْعَرِيسِ. | Le serveur a *trébuché* sur le chien et la soupe s'est envolée vers le marié.
+*تَعَثَّرَ~عَثَرَ* النَّادِلُ بِالْكَلْبِ وَطَارَتِ الشُّورْبَةُ نَحْوَ الْعَرِيسِ. | Le serveur a *trébuché* sur le chien et la soupe s'est envolée vers le marié.
 تَنَكَّرَ | se déguiser
 *تَنَكَّرَ* أَبِي فِي زِيِّ دَجَاجَةٍ وَأَخْطَأَ فِي عُنْوَانِ الْحَفْلِ. | Mon père s'est *déguisé* en poule et s'est trompé d'adresse pour la fête.
 الْمَقْلَب[الْمَقَالِب] | la farce, la blague
 وَضَعَ التَّلَامِيذُ ضِفْدَعًا فِي الدُّرْجِ وَكَانَ *الْمَقْلَبُ* نَاجِحًا. | Les élèves ont mis une grenouille dans le tiroir et la *farce* a réussi.
 الصُّرَاخ | les cris
-أَيْقَظَنَا *صُرَاخُ* الْجِيرَانِ وَكَانُوا يُشَاهِدُونَ مُبَارَاةً فَقَطْ. | Les *cris* des voisins nous ont réveillés ; ils regardaient juste un match.
+أَيْقَظَنَا *صُرَاخُ~صِيَاحُ* الْجِيرَانِ وَكَانُوا يُشَاهِدُونَ مُبَارَاةً فَقَطْ. | Les *cris* des voisins nous ont réveillés ; ils regardaient juste un match.
 الْهَفْوَة[الْهَفَوَات] | la petite erreur, la gaffe
-كَانَتْ *هَفْوَةً* صَغِيرَةً: أَرْسَلَ رِسَالَةَ الْحُبِّ إِلَى الْمُحَاسِبِ. | C'était une petite *gaffe* : il a envoyé la lettre d'amour au comptable.
+كَانَتْ *هَفْوَةً~غَلْطَةً~زَلَّةً* صَغِيرَةً: أَرْسَلَ رِسَالَةَ الْحُبِّ إِلَى الْمُحَاسِبِ. | C'était une petite *gaffe* : il a envoyé la lettre d'amour au comptable.
 اِخْتَبَأَ | se cacher
-*اِخْتَبَأَتِ* الْقِطَّةُ دَاخِلَ الْبِيَانُو قَبْلَ بِدَايَةِ الْحَفْلَةِ الْمُوسِيقِيَّةِ. | La chatte s'est *cachée* dans le piano avant le début du concert.
+*اِخْتَبَأَتِ~تَخَبَّأَتِ* الْقِطَّةُ دَاخِلَ الْبِيَانُو قَبْلَ بِدَايَةِ الْحَفْلَةِ الْمُوسِيقِيَّةِ. | La chatte s'est *cachée* dans le piano avant le début du concert.
 تَلَعْثَمَ | bafouiller, bégayer
-*تَلَعْثَمَ* أَخِي أَمَامَهَا وَنَسِيَ حَتَّى اسْمَهُ. | Mon frère a *bafouillé* devant elle et a oublié jusqu'à son nom.
+*تَلَعْثَمَ~تَأْتَأَ* أَخِي أَمَامَهَا وَنَسِيَ حَتَّى اسْمَهُ. | Mon frère a *bafouillé* devant elle et a oublié jusqu'à son nom.
 الْإِحْرَاج | la gêne, l'embarras
-لِكَيْ أُخْفِيَ *الْإِحْرَاجَ* ضَحِكْتُ قَبْلَ الْجَمِيعِ. | Pour cacher ma *gêne*, j'ai ri avant tout le monde.
+لِكَيْ أُخْفِيَ *الْإِحْرَاجَ~الْحَرَجَ~خَجَلِي~الْخَجَلَ* ضَحِكْتُ قَبْلَ الْجَمِيعِ. | Pour cacher ma *gêne*, j'ai ri avant tout le monde.
 رَأْسًا عَلَى عَقِب | sens dessus dessous, à l'envers
-عَلَّقُوا لَوْحَةَ الْفَنَّانِ *رَأْسًا عَلَى عَقِبٍ* وَلَمْ يُلَاحِظْ أَحَدٌ. | Ils ont accroché le tableau de l'artiste *à l'envers* et personne ne l'a remarqué.
+عَلَّقُوا لَوْحَةَ الْفَنَّانِ *رَأْسًا عَلَى عَقِبٍ~بِالْمَقْلُوبِ~مَقْلُوبَةً* وَلَمْ يُلَاحِظْ أَحَدٌ. | Ils ont accroché le tableau de l'artiste *à l'envers* et personne ne l'a remarqué.
 ## Expressions imagées | Colourful expressions
 الْمَثَل[الْأَمْثَال] | le proverbe
 عِنْدَ جَدَّتِي *مَثَلٌ* لِكُلِّ مُشْكِلَةٍ وَدَوَاءٌ لِكُلِّ مَرَضٍ. | Ma grand-mère a un *proverbe* pour chaque problème et un remède pour chaque maladie.
 مَجَازِيٌّ | figuré
 كَلَامِي *مَجَازِيٌّ* فَلَا تَأْكُلْ قُبَّعَتَكَ مِنْ فَضْلِكَ. | Je parle au sens *figuré* : ne mange pas ton chapeau, s'il te plaît.
 الْحِكْمَة[الْحِكَم] | la sagesse, la maxime
-كَتَبَ عَلَى الثَّلَّاجَةِ *حِكْمَةً* صِينِيَّةً لِكَيْ لَا يَفْتَحَهَا لَيْلًا. | Il a écrit une *maxime* chinoise sur le réfrigérateur pour ne pas l'ouvrir la nuit.
+كَتَبَ عَلَى الثَّلَّاجَةِ *حِكْمَةً~مَقُولَةً* صِينِيَّةً لِكَيْ لَا يَفْتَحَهَا لَيْلًا. | Il a écrit une *maxime* chinoise sur le réfrigérateur pour ne pas l'ouvrir la nuit.
 التَّعْبِير[التَّعْبِيرَات] | l'expression
 لَا تُتَرْجِمْ هَذَا *التَّعْبِيرَ* كَلِمَةً كَلِمَةً وَإِلَّا فَسَيَضْحَكُونَ. | Ne traduis pas cette *expression* mot à mot, sinon ils riront.
 بِلَا جَدْوَى | en vain, inutilement
-حَاوَلَ *بِلَا جَدْوَى* أَنْ يَشْرَحَ لِلْقِطِّ مَعْنَى كَلِمَةِ لَا. | Il a essayé *en vain* d'expliquer au chat le sens du mot « non ».
+حَاوَلَ *بِلَا جَدْوَى~بِدُونِ جَدْوَى~دُونَ جَدْوَى~عَبَثًا~بِلَا فَائِدَةٍ~دُونَ فَائِدَةٍ* أَنْ يَشْرَحَ لِلْقِطِّ مَعْنَى كَلِمَةِ لَا. | Il a essayé *en vain* d'expliquer au chat le sens du mot « non ».
 الِاسْتِعَارَة[الِاسْتِعَارَات] | la métaphore
 قَالَ إِنَّ حَبِيبَتَهُ قَمَرٌ فَلَمْ تُعْجِبْهَا *الِاسْتِعَارَةُ*. | Il a dit que sa bien-aimée était une lune et la *métaphore* ne lui a pas plu.
 شَائِعٌ | courant, répandu
-هَذَا الْخَطَأُ *شَائِعٌ* حَتَّى عِنْدَ مَنْ يَتَكَلَّمُونَ الْعَرَبِيَّةَ مُنْذُ الطُّفُولَةِ. | Cette erreur est *courante*, même chez ceux qui parlent arabe depuis l'enfance.
+هَذَا الْخَطَأُ *شَائِعٌ~مُنْتَشِرٌ* حَتَّى عِنْدَ مَنْ يَتَكَلَّمُونَ الْعَرَبِيَّةَ مُنْذُ الطُّفُولَةِ. | Cette erreur est *courante*, même chez ceux qui parlent arabe depuis l'enfance.
 أَثَارَ | susciter, provoquer
 *أَثَارَتْ* تَرْجَمَتُهُ الْحَرْفِيَّةُ ضَحِكَ كُلِّ مَنْ فِي الْقَاعَةِ. | Sa traduction littérale a *provoqué* le rire de tous ceux qui étaient dans la salle.
 قَلْبًا وَقَالَبًا | corps et âme

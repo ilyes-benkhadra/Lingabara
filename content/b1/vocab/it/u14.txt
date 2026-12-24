@@ -19,14 +19,14 @@ Non vorrei un *maggiordomo*, mi sentirei osservata. | Je ne voudrais pas de *maj
 godersi | profiter de, savourer
 *Mi godrei* la vita senza guardare l'orologio. | Je *profiterais de* la vie sans regarder ma montre.
 modesto | modeste
-Vive in una casa *modesta*, ma non le manca niente. | Elle vit dans une maison *modeste*, mais elle ne manque de rien.
+Vive in una casa *modesta~semplice~umile*, ma non le manca niente. | Elle vit dans une maison *modeste*, mais elle ne manque de rien.
 ## Vivre ailleurs | Living somewhere else
 espatriare | s'expatrier
-Molti medici *espatriano* per guadagnare di più. | Beaucoup de médecins *s'expatrient* pour gagner plus.
+Molti medici *espatriano~vanno all'estero~emigrano~si trasferiscono all'estero* per guadagnare di più. | Beaucoup de médecins *s'expatrient* pour gagner plus.
 il visto | le visa
 Per quel paese serve un *visto* di lavoro. | Pour ce pays, il faut un *visa* de travail.
 ambientarsi | s'acclimater, prendre ses marques
-Mi ci vorrebbe un anno per *ambientarmi*. | Il me faudrait un an pour *m'acclimater*.
+Mi ci vorrebbe un anno per *ambientarmi~adattarmi~abituarmi~acclimatarmi*. | Il me faudrait un an pour *m'acclimater*.
 il radicamento | l'enracinement
 Per lui il *radicamento* conta più della carriera. | Pour lui, l'*enracinement* compte plus que la carrière.
 il fuso orario | le décalage horaire
@@ -40,7 +40,7 @@ Dopo tre mesi all'estero divento *nostalgico~nostalgica*. | Après trois mois à
 il ritmo di vita | le rythme de vie
 Al Sud il *ritmo di vita* è più lento. | Dans le Sud, le *rythme de vie* est plus lent.
 lasciare tutto | tout quitter
-A volte vorrei *lasciare tutto* e partire. | Parfois, je voudrais *tout quitter* et partir.
+A volte vorrei *lasciare tutto~mollare tutto~abbandonare tutto* e partire. | Parfois, je voudrais *tout quitter* et partir.
 ## Changer de métier | Changing careers
 la vocazione | la vocation
 Curare gli animali è la sua vera *vocazione*. | Soigner les animaux, c'est sa vraie *vocation*.
@@ -49,11 +49,11 @@ A quarant'anni *si è riqualificata* come falegname. | À quarante ans, elle *s'
 il falegname | le menuisier
 Il *falegname* ha costruito il tavolo su misura. | Le *menuisier* a fabriqué la table sur mesure.
 mettersi in proprio | se mettre à son compte
-Dopo dieci anni in banca *si è messo in proprio*. | Après dix ans à la banque, il *s'est mis à son compte*.
+Dopo dieci anni in banca *si è messo in proprio~ha aperto un'attività in proprio*. | Après dix ans à la banque, il *s'est mis à son compte*.
 la passione | la passion
 Ha trasformato la sua *passione* in un lavoro. | Elle a transformé sa *passion* en métier.
 monotono | monotone
-Lasceresti un lavoro sicuro ma *monotono*? | Quitterais-tu un travail sûr mais *monotone* ?
+Lasceresti un lavoro sicuro ma *monotono~noioso~ripetitivo*? | Quitterais-tu un travail sûr mais *monotone* ?
 rischiare | risquer, prendre un risque
 Chi non *rischia* non ottiene niente. | Qui ne *risque* rien n'a rien.
 il talento | le talent
@@ -61,7 +61,7 @@ Con il suo *talento* potrebbe suonare in un'orchestra. | Avec son *talent*, elle
 realizzarsi | s'épanouir, se réaliser
 Voglio un lavoro in cui *realizzarmi* davvero. | Je veux un travail où *m'épanouir* vraiment.
 il ripensamento | le changement d'avis, le doute
-Ha firmato, ma ora ha dei *ripensamenti*. | Il a signé, mais maintenant il a des *doutes*.
+Ha firmato, ma ora ha dei *ripensamenti~dubbi*. | Il a signé, mais maintenant il a des *doutes*.
 ## Voyager dans le temps | Travelling through time
 la macchina del tempo | la machine à remonter le temps
 Con una *macchina del tempo* tornerei al 1960. | Avec une *machine à remonter le temps*, je retournerais en 1960.
@@ -101,6 +101,6 @@ A chi *appartiene* questo ombrello giallo? | À qui *appartient* ce parapluie ja
 solidale | solidaire
 Dopo il terremoto tutti sono stati *solidali*. | Après le tremblement de terre, tout le monde a été *solidaire*.
 perfino | même, jusqu'à
-*Perfino* i bambini avrebbero il diritto di votare. | *Même* les enfants auraient le droit de voter.
+*Perfino~Persino~Anche~Addirittura* i bambini avrebbero il diritto di votare. | *Même* les enfants auraient le droit de voter.
 l'armonia | l'harmonie
 Uomini e animali vivrebbero in *armonia*. | Les hommes et les animaux vivraient en *harmonie*.

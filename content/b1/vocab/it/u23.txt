@@ -7,7 +7,7 @@ Il mio *patrigno* mi ha insegnato a pescare. | Mon *beau-père* m'a appris à p�
 adottare | adopter
 Hanno *adottato* due bambine in Colombia. | Ils ont *adopté* deux petites filles en Colombie.
 la famiglia allargata | la famille recomposée
-A Natale la nostra *famiglia allargata* occupa tutta la casa. | À Noël, notre *famille recomposée* occupe toute la maison.
+A Natale la nostra *famiglia allargata~famiglia ricomposta* occupa tutta la casa. | À Noël, notre *famille recomposée* occupe toute la maison.
 il figliastro | le beau-fils (enfant du conjoint)
 Tratta il *figliastro* come un figlio. | Il traite son *beau-fils* comme un fils.
 orfano | orphelin
@@ -24,7 +24,7 @@ Mia zia ha disegnato il nostro *albero genealogico*. | Ma tante a dessiné notre
 fidanzarsi | se fiancer
 *Si sono fidanzati* dopo soli tre mesi. | Ils *se sont fiancés* après trois mois seulement.
 convivere | vivre ensemble (en couple)
-Prima di sposarci abbiamo *convissuto* per anni. | Avant de nous marier, nous avons *vécu ensemble* pendant des années.
+Prima di sposarci abbiamo *convissuto~vissuto insieme* per anni. | Avant de nous marier, nous avons *vécu ensemble* pendant des années.
 la convivenza | la vie commune, la cohabitation
 La *convivenza* con i suoceri non è facile. | La *cohabitation* avec les beaux-parents n'est pas facile.
 la damigella d'onore | la demoiselle d'honneur
@@ -32,9 +32,9 @@ Mia sorella farà da *damigella d'onore*. | Ma sœur sera *demoiselle d'honneur*
 le nozze | les noces
 Quest'anno festeggiano le *nozze* d'oro. | Cette année, ils fêtent leurs *noces* d'or.
 la fede (anello) | l'alliance
-Non porta la *fede* quando lavora. | Il ne porte pas son *alliance* quand il travaille.
+Non porta la *fede~fede nuziale~vera* quando lavora. | Il ne porte pas son *alliance* quand il travaille.
 riconciliarsi | se réconcilier
-Hanno litigato e poi *si sono riconciliati*. | Ils se sont disputés, puis ils *se sont réconciliés*.
+Hanno litigato e poi *si sono riconciliati~hanno fatto pace~hanno fatto la pace~si sono rappacificati*. | Ils se sont disputés, puis ils *se sont réconciliés*.
 corteggiare | courtiser, faire la cour à
 L'ha *corteggiata* per un anno intero. | Il lui a *fait la cour* pendant une année entière.
 il tradimento | l'infidélité, la trahison
@@ -47,40 +47,40 @@ Una buona *educazione* comincia dal rispetto. | Une bonne *éducation* commence 
 coccolare | câliner, cajoler
 Mi piaceva farmi *coccolare* dalla nonna. | J'aimais me faire *câliner* par ma grand-mère.
 severo | sévère
-Mio padre era *severo* ma giusto. | Mon père était *sévère* mais juste.
+Mio padre era *severo~rigido* ma giusto. | Mon père était *sévère* mais juste.
 sgridare | gronder
-Non *sgridarlo*, l'ha fatto senza volere. | Ne le *gronde* pas, il l'a fait sans le vouloir.
+Non *sgridarlo~rimproverarlo~lo sgridare~lo rimproverare*, l'ha fatto senza volere. | Ne le *gronde* pas, il l'a fait sans le vouloir.
 la ninna nanna | la berceuse
 Ogni sera gli canto la stessa *ninna nanna*. | Chaque soir, je lui chante la même *berceuse*.
 il capriccio | le caprice
 Quando ha sonno fa sempre i *capricci*. | Quand il a sommeil, il fait toujours des *caprices*.
 la punizione | la punition
-Come *punizione* niente televisione per una settimana. | Comme *punition*, pas de télévision pendant une semaine.
+Come *punizione~castigo* niente televisione per una settimana. | Comme *punition*, pas de télévision pendant une semaine.
 premiare | récompenser
-La maestra *premia* chi si impegna. | La maîtresse *récompense* ceux qui s'appliquent.
+La maestra *premia~ricompensa* chi si impegna. | La maîtresse *récompense* ceux qui s'appliquent.
 la culla | le berceau
 Il bambino dorme già nella *culla*. | Le bébé dort déjà dans son *berceau*.
 il pannolino | la couche (de bébé)
 Di notte tocca a me cambiare il *pannolino*. | La nuit, c'est à moi de changer la *couche*.
 ## Partager les tâches | Sharing the chores
 la faccenda domestica~il lavoro domestico | la tâche ménagère
-Dividiamo le *faccende domestiche* a metà. | Nous partageons les *tâches ménagères* moitié-moitié.
+Dividiamo le *faccende domestiche~faccende di casa~pulizie* a metà. | Nous partageons les *tâches ménagères* moitié-moitié.
 spolverare | faire la poussière
-Tu *spolveri* e io passo l'aspirapolvere. | Toi, tu *fais la poussière* et moi, je passe l'aspirateur.
+Tu *spolveri~togli la polvere~fai la polvere* e io passo l'aspirapolvere. | Toi, tu *fais la poussière* et moi, je passe l'aspirateur.
 stirare | repasser (le linge)
 Non *stiro* mai i jeans né le magliette. | Je ne *repasse* jamais les jeans ni les tee-shirts.
 stendere il bucato | étendre le linge
-Puoi *stendere il bucato* prima che piova? | Tu peux *étendre le linge* avant qu'il pleuve ?
+Puoi *stendere il bucato~stendere i panni~stendere la biancheria* prima che piova? | Tu peux *étendre le linge* avant qu'il pleuve ?
 sparecchiare | débarrasser la table
 Chi non cucina *sparecchia*. | Celui qui ne cuisine pas *débarrasse la table*.
 equo | équitable
-Cerchiamo una divisione più *equa* dei lavori. | Nous cherchons une répartition plus *équitable* des tâches.
+Cerchiamo una divisione più *equa~giusta* dei lavori. | Nous cherchons une répartition plus *équitable* des tâches.
 il compito (da svolgere) | la tâche
-A ognuno il suo *compito*. | À chacun sa *tâche*.
+A ognuno il suo *compito~lavoro*. | À chacun sa *tâche*.
 la spugna | l'éponge
 Usa la *spugna* morbida per i bicchieri. | Utilise l'*éponge* douce pour les verres.
 sbuffare | soupirer d'agacement
-*Sbuffa* ogni volta che gli chiedo un aiuto. | Il *soupire* chaque fois que je lui demande un coup de main.
+*Sbuffa~Sospira* ogni volta che gli chiedo un aiuto. | Il *soupire* chaque fois que je lui demande un coup de main.
 la lista delle cose da fare | la liste des choses à faire
 Ho attaccato la *lista delle cose da fare* al frigo. | J'ai accroché la *liste des choses à faire* au frigo.
 ## Entre générations | Between generations
@@ -93,14 +93,14 @@ Io e mio nonno abbiamo molti *punti in comune*. | Mon grand-père et moi, nous a
 l'adolescenza | l'adolescence
 Durante l'*adolescenza* litigavo spesso con mia madre. | Pendant mon *adolescence*, je me disputais souvent avec ma mère.
 antiquato | vieux jeu, dépassé
-Mio padre ha idee un po' *antiquate*. | Mon père a des idées un peu *dépassées*.
+Mio padre ha idee un po' *antiquate~superate~all'antica~sorpassate*. | Mon père a des idées un peu *dépassées*.
 ribellarsi | se révolter
-A sedici anni *mi ribellavo* a qualsiasi regola. | À seize ans, je *me révoltais* contre n'importe quelle règle.
+A sedici anni *mi ribellavo~mi rivoltavo* a qualsiasi regola. | À seize ans, je *me révoltais* contre n'importe quelle règle.
 la saggezza | la sagesse
 La *saggezza* non arriva sempre con l'età. | La *sagesse* ne vient pas toujours avec l'âge.
-le radici | les racines
-Chi dimentica le proprie *radici* si perde. | Celui qui oublie ses *racines* se perd.
+il coetaneo[i coetanei] | la personne du même âge
+Mia figlia esce solo con i suoi *coetanei*. | Ma fille ne sort qu'avec des *gens de son âge*.
 il ricordo di famiglia | le souvenir de famille
 Quell'orologio è un *ricordo di famiglia*. | Cette montre est un *souvenir de famille*.
 prendersi cura di | prendre soin de
-Adesso siamo noi a *prenderci cura di* loro. | Maintenant, c'est nous qui *prenons soin d'*eux.
+Adesso siamo noi a *prenderci cura di~occuparci di* loro. | Maintenant, c'est nous qui *prenons soin d'*eux.

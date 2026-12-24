@@ -9,7 +9,7 @@ La caja es *cuadrada* y bastante plana. | La boîte est *carrée* et assez plate
 plano | plat
 Pon el paquete en una superficie *plana*. | Pose le paquet sur une surface *plate*.
 hueco | creux
-El tronco está *hueco* por dentro. | Le tronc est *creux* à l'intérieur.
+El tronco está *hueco~vacío* por dentro. | Le tronc est *creux* à l'intérieur.
 el vidrio~el cristal | le verre (matière)
 La mesa es de *vidrio~cristal* y pesa muchísimo. | La table est en *verre* et pèse très lourd.
 el acero | l'acier
@@ -19,7 +19,7 @@ Tiene el *tamaño* de una moneda. | Il a la *taille* d'une pièce de monnaie.
 el peso | le poids
 ¿Cuál es el *peso* del aparato? | Quel est le *poids* de l'appareil ?
 puntiagudo | pointu
-Cuidado, el extremo es muy *puntiagudo*. | Attention, le bout est très *pointu*.
+Cuidado, el extremo es muy *puntiagudo~afilado*. | Attention, le bout est très *pointu*.
 ## Les parties et les boutons | Parts and buttons
 el interruptor | l'interrupteur
 El *interruptor* está detrás de la puerta. | L'*interrupteur* est derrière la porte.
@@ -34,26 +34,26 @@ Falta un *tornillo* en la pata izquierda. | Il manque une *vis* au pied gauche.
 la ranura | la fente
 Mete la moneda en la *ranura* de arriba. | Mets la pièce dans la *fente* du haut.
 pulsar~apretar | appuyer sur (un bouton)
-*Pulse* el botón verde durante tres segundos. | *Appuyez sur* le bouton vert pendant trois secondes.
+*Pulse~Apriete~Presione* el botón verde durante tres segundos. | *Appuyez sur* le bouton vert pendant trois secondes.
 encender | allumer
 Se *enciende* con el botón de atrás. | Ça s'*allume* avec le bouton de derrière.
 apagar | éteindre
 No olvides *apagar* el horno. | N'oublie pas d'*éteindre* le four.
 el volumen | le volume (sonore)
-Baja el *volumen*, el bebé duerme. | Baisse le *volume*, le bébé dort.
+Baja el *volumen~sonido*, el bebé duerme. | Baisse le *volume*, le bébé dort.
 ## À quoi ça sert | What it is for
 servir para | servir à
 ¿Para qué *sirve* esta palanca? | À quoi *sert* ce levier ?
 el uso | l'usage, l'utilisation
 Es un aparato de *uso* diario. | C'est un appareil d'*usage* quotidien.
 práctico | pratique
-Es un invento muy *práctico* para viajar. | C'est une invention très *pratique* pour voyager.
+Es un invento muy *práctico~útil* para viajar. | C'est une invention très *pratique* pour voyager.
 el invento | l'invention
 El mejor *invento* de la historia es la rueda. | La meilleure *invention* de l'histoire, c'est la roue.
 medir | mesurer
 Este aparato *mide* la humedad del aire. | Cet appareil *mesure* l'humidité de l'air.
 sujetar | tenir, maintenir
-Este clip *sujeta* las hojas. | Ce trombone *maintient* les feuilles ensemble.
+Este clip *sujeta~sostiene* las hojas. | Ce trombone *maintient* les feuilles ensemble.
 colgar{suspendre} | accrocher, suspendre
 El gancho sirve para *colgar* las llaves. | Le crochet sert à *accrocher* les clés.
 el gancho | le crochet
@@ -64,7 +64,7 @@ el recipiente | le récipient
 Guarda la sopa en un *recipiente* de cristal. | Garde la soupe dans un *récipient* en verre.
 ## Quand ça ne marche plus | When it stops working
 fundido | grillé (ampoule, fusible)
-La bombilla del pasillo está *fundida*. | L'ampoule du couloir est *grillée*.
+La bombilla del pasillo está *fundida~quemada*. | L'ampoule du couloir est *grillée*.
 el técnico | le technicien, le réparateur
 El *técnico* vendrá entre las diez y las doce. | Le *technicien* viendra entre dix heures et midi.
 el cortocircuito | le court-circuit
@@ -78,9 +78,9 @@ Mi vecina es una *manitas* y lo repara todo ella misma. | Ma voisine est une *br
 el destornillador | le tournevis
 Pásame el *destornillador* pequeño. | Passe-moi le petit *tournevis*.
 recambiable | remplaçable
-La batería de este móvil no es *recambiable*. | La batterie de ce portable n'est pas *remplaçable*.
+La batería de este móvil no es *recambiable~reemplazable~sustituible~intercambiable*. | La batterie de ce portable n'est pas *remplaçable*.
 la pieza de recambio | la pièce de rechange
-Ya no fabrican *piezas de recambio*. | On ne fabrique plus de *pièces de rechange*.
+Ya no fabrican *piezas de recambio~piezas de repuesto~repuestos*. | On ne fabrique plus de *pièces de rechange*.
 oxidado | rouillé
 La cerradura está *oxidada* y no abre. | La serrure est *rouillée* et ne s'ouvre pas.
 ## Lire un mode d'emploi | Reading a user manual
@@ -91,11 +91,11 @@ El *folleto* explica cómo ahorrar energía. | La *brochure* explique comment é
 la advertencia | l'avertissement
 Lee las *advertencias* de la última página. | Lis les *avertissements* de la dernière page.
 el dibujo | le dessin, le schéma
-Sin el *dibujo* no habría entendido nada. | Sans le *schéma*, je n'aurais rien compris.
+Sin el *dibujo~esquema~diagrama* no habría entendido nada. | Sans le *schéma*, je n'aurais rien compris.
 enchufar | brancher
-*Enchufe* el aparato y espere un minuto. | *Branchez* l'appareil et attendez une minute.
+*Enchufe~Conecte* el aparato y espere un minuto. | *Branchez* l'appareil et attendez une minute.
 desenchufar | débrancher
-*Desenchufe* la plancha antes de limpiarla. | *Débranchez* le fer avant de le nettoyer.
+*Desenchufe~Desconecte* la plancha antes de limpiarla. | *Débranchez* le fer avant de le nettoyer.
 el mantenimiento | l'entretien (d'un appareil)
 El *mantenimiento* se hace una vez al año. | L'*entretien* se fait une fois par an.
 húmedo | humide

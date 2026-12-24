@@ -15,37 +15,37 @@ J'*aborderai* d'abord la question du prix. | I will first *touch on* the questio
 l'exposé (masculin)[les exposés] | the talk, the class presentation
 Mon *exposé* porte sur les volcans. | My *talk* is about volcanoes.
 porter sur | to be about, to focus on
-Le débat *porte sur* l'avenir de l'école. | The debate *is about* the future of schools.
+Le débat *porte sur~concerne* l'avenir de l'école. | The debate *is about* the future of schools.
 le micro[les micros] | the microphone
-Le *micro* ne marche pas, je vais parler fort. | The *microphone* isn't working, I'll speak loudly.
+Le *micro~microphone* ne marche pas, je vais parler fort. | The *microphone* isn't working, I'll speak loudly.
 le volcan[les volcans] | the volcano
 Ce *volcan* dort depuis trois cents ans. | This *volcano* has been asleep for three hundred years.
 ## Exposer les étapes | Setting out the stages
 la phase[les phases] | the phase
-La première *phase* a duré plus longtemps que prévu. | The first *phase* lasted longer than planned.
+La première *phase~étape* a duré plus longtemps que prévu. | The first *phase* lasted longer than planned.
 se dérouler | to take place, to unfold
-Tout s'est *déroulé* comme nous l'espérions. | Everything *unfolded* as we had hoped.
+Tout s'est *déroulé~passé* comme nous l'espérions. | Everything *unfolded* as we had hoped.
 passer à (la suite) | to move on to
 *Passons à* la diapositive suivante. | Let's *move on to* the next slide.
 mettre en place | to set up, to put in place
-Nous avons *mis en place* une nouvelle équipe. | We have *set up* a new team.
+Nous avons *mis en place~créé~constitué~formé* une nouvelle équipe. | We have *set up* a new team.
 le lancement[les lancements] | the launch
 Le *lancement* est prévu pour le mois de mai. | The *launch* is planned for May.
 le prototype[les prototypes] | the prototype
 Le premier *prototype* a pris feu. | The first *prototype* caught fire.
 tester | to test
-Cinquante personnes ont *testé* le produit. | Fifty people *tested* the product.
+Cinquante personnes ont *testé~essayé* le produit. | Fifty people *tested* the product.
 le calendrier[les calendriers] | the calendar, the schedule
-Le *calendrier* du projet est très serré. | The project *schedule* is very tight.
+Le *calendrier~planning* du projet est très serré. | The project *schedule* is very tight.
 aboutir (à) | to lead (to), to succeed
-Ces recherches ont *abouti* à une découverte. | This research *led* to a discovery.
+Ces recherches ont *abouti~conduit~mené* à une découverte. | This research *led* to a discovery.
 la recherche (scientifique)[les recherches] | the research
 La *recherche* coûte cher, l'ignorance aussi. | *Research* is expensive, and so is ignorance.
 ## Chiffres et graphiques | Figures and charts
 le chiffre[les chiffres] | the figure, the number
 Ces *chiffres* parlent d'eux-mêmes. | These *figures* speak for themselves.
 le graphique[les graphiques] | the chart, the graph
-Sur ce *graphique*, le rouge représente les ventes. | On this *chart*, red represents sales.
+Sur ce *graphique~diagramme*, le rouge représente les ventes. | On this *chart*, red represents sales.
 la courbe[les courbes] | the curve
 La *courbe* monte depuis trois mois. | The *curve* has been going up for three months.
 doubler | to double, to overtake
@@ -53,7 +53,7 @@ Le nombre de visiteurs a *doublé* en un an. | The number of visitors has *doubl
 le pourcentage[les pourcentages] | the percentage
 Quel *pourcentage* de Français parle anglais ? | What *percentage* of French people speak English?
 représenter | to represent, to show
-Chaque point *représente* une ville. | Each dot *represents* a town.
+Chaque point *représente~correspond à* une ville. | Each dot *represents* a town.
 le tableau (de chiffres)[les tableaux] | the table (of figures)
 Le *tableau* de la page six résume tout. | The *table* on page six sums everything up.
 stable | stable
@@ -76,31 +76,31 @@ Il *répond à côté* pour gagner du temps. | He's *missing the point* to gain 
 revenir sur | to come back to
 Je *reviendrai sur* ce point tout à l'heure. | I'll *come back to* this point later.
 prendre la parole | to speak, to take the floor
-Qui veut *prendre la parole* ? | Who wants to *take the floor*?
+Qui veut *prendre la parole~intervenir* ? | Who wants to *take the floor*?
 prendre au dépourvu | to catch off guard
 Votre question me *prend au dépourvu*. | Your question *catches* me *off guard*.
 préciser | to specify, to make clear
-Je voudrais *préciser* une chose avant de finir. | I'd like to *make* one thing *clear* before I finish.
+Je voudrais *préciser~clarifier* une chose avant de finir. | I'd like to *make* one thing *clear* before I finish.
 à ma connaissance | as far as I know
-*À ma connaissance*, personne ne l'a encore essayé. | *As far as I know*, nobody has tried it yet.
+*À ma connaissance~Que je sache~Autant que je sache~Pour autant que je sache*, personne ne l'a encore essayé. | *As far as I know*, nobody has tried it yet.
 ## Conclure | Concluding
 la conclusion[les conclusions] | the conclusion
 Ma *conclusion* tient en une phrase. | My *conclusion* fits into one sentence.
 récapituler | to recap
-*Récapitulons* les trois idées principales. | Let's *recap* the three main ideas.
+*Récapitulons~Résumons~Rappelons* les trois idées principales. | Let's *recap* the three main ideas.
 le bilan[les bilans] | the assessment, the outcome
 Le *bilan* de cette année est plutôt positif. | The *assessment* of this year is rather positive.
 l'attention (féminin) | the attention
 Merci de votre *attention* ! | Thank you for your *attention*!
 la piste (de réflexion)[les pistes] | the lead, the avenue
-Voici quelques *pistes* pour l'avenir. | Here are some *avenues* for the future.
+Voici quelques *pistes~idées* pour l'avenir. | Here are some *avenues* for the future.
 ouvrir le débat | to open the debate
-Avant de partir, je voudrais *ouvrir le débat*. | Before I go, I'd like to *open the debate*.
+Avant de partir, je voudrais *ouvrir le débat~lancer le débat*. | Before I go, I'd like to *open the debate*.
 convaincant | convincing
-Ton dernier argument était le plus *convaincant*. | Your last argument was the most *convincing*.
+Ton dernier argument était le plus *convaincant~persuasif*. | Your last argument was the most *convincing*.
 la perspective[les perspectives] | the prospect, the perspective
-Cette découverte ouvre de belles *perspectives*. | This discovery opens up exciting *prospects*.
+Cette découverte ouvre de belles *perspectives~possibilités*. | This discovery opens up exciting *prospects*.
 en bref | in short
-*En bref*, il faut agir maintenant. | *In short*, we must act now.
+*En bref~Bref~En résumé*, il faut agir maintenant. | *In short*, we must act now.
 prometteur[prometteuse] | promising
-Les premiers résultats sont *prometteurs*. | The first results are *promising*.
+Les premiers résultats sont *prometteurs~encourageants*. | The first results are *promising*.

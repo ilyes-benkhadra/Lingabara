@@ -9,13 +9,13 @@ La *siccità* ha rovinato il raccolto di quest'anno. | La *sécheresse* a abîm�
 il raccolto | la récolte
 Il *raccolto* delle olive comincia a ottobre. | La *récolte* des olives commence en octobre.
 l'alluvione | l'inondation
-L'*alluvione* ha coperto di fango tutto il paese. | L'*inondation* a couvert de boue tout le village.
+L'*alluvione~inondazione* ha coperto di fango tutto il paese. | L'*inondation* a couvert de boue tout le village.
 sciogliersi | fondre
 I ghiacciai *si sciolgono* sempre più in fretta. | Les glaciers *fondent* de plus en plus vite.
 il ghiacciaio | le glacier
 Da bambina vedevo il *ghiacciaio* dalla mia finestra. | Enfant, je voyais le *glacier* de ma fenêtre.
 l'ondata di caldo | la vague de chaleur
-Durante l'*ondata di caldo* le scuole hanno chiuso. | Pendant la *vague de chaleur*, les écoles ont fermé.
+Durante l'*ondata di caldo~ondata di calore~ondata di afa* le scuole hanno chiuso. | Pendant la *vague de chaleur*, les écoles ont fermé.
 l'aria | l'air
 In montagna l'*aria* è molto più pulita. | À la montagne, l'*air* est beaucoup plus pur.
 prevedere | prévoir
@@ -24,23 +24,23 @@ Gli scienziati *prevedono* estati ancora più calde. | Les scientifiques *prévo
 la discarica | la décharge
 Hanno chiuso la vecchia *discarica* vicino al fiume. | On a fermé la vieille *décharge* près de la rivière.
 la raccolta differenziata | le tri sélectif
-Nel nostro palazzo la *raccolta differenziata* funziona bene. | Dans notre immeuble, le *tri sélectif* fonctionne bien.
+Nel nostro palazzo la *raccolta differenziata~differenziata* funziona bene. | Dans notre immeuble, le *tri sélectif* fonctionne bien.
 il cassonetto | le conteneur à ordures
-Il *cassonetto* del vetro è pieno da giorni. | Le *conteneur* à verre est plein depuis des jours.
+Il *cassonetto~contenitore~bidone* del vetro è pieno da giorni. | Le *conteneur* à verre est plein depuis des jours.
 separare | trier, séparer
-*Separiamo* la carta dalla plastica da vent'anni. | Nous *séparons* le papier du plastique depuis vingt ans.
+*Separiamo~Dividiamo* la carta dalla plastica da vent'anni. | Nous *séparons* le papier du plastique depuis vingt ans.
 il sacchetto | le sac, le sachet
-In questo negozio i *sacchetti* di plastica sono vietati. | Dans ce magasin, les *sacs* en plastique sont interdits.
+In questo negozio i *sacchetti~sacchi* di plastica sono vietati. | Dans ce magasin, les *sacs* en plastique sont interdits.
 monouso~usa e getta | jetable
 Non compro più bicchieri *monouso~usa e getta*. | Je n'achète plus de gobelets *jetables*.
 riutilizzare | réutiliser
-*Riutilizzo* i barattoli di vetro per le spezie. | Je *réutilise* les pots en verre pour les épices.
+*Riutilizzo~Riuso~Riciclo* i barattoli di vetro per le spezie. | Je *réutilise* les pots en verre pour les épices.
 il barattolo | le pot, le bocal
-Ha riempito dieci *barattoli* di marmellata di fichi. | Elle a rempli dix *pots* de confiture de figues.
+Ha riempito dieci *barattoli~vasetti~vasi* di marmellata di fichi. | Elle a rempli dix *pots* de confiture de figues.
 l'organico | les déchets organiques
 Le bucce vanno nell'*organico*, non nel secco. | Les épluchures vont dans les *déchets organiques*, pas dans le non-recyclable.
 buttare via | jeter
-Non *buttare via* il pane vecchio, facciamo una zuppa! | Ne *jette* pas le pain rassis, faisons une soupe !
+Non *buttare via~gettare via~gettare~buttare* il pane vecchio, facciamo una zuppa! | Ne *jette* pas le pain rassis, faisons une soupe !
 ## Les énergies | Sources of energy
 il petrolio | le pétrole
 Il prezzo del *petrolio* cambia ogni giorno. | Le prix du *pétrole* change chaque jour.
@@ -55,18 +55,18 @@ I *pannelli solari* coprono tutto il tetto della scuola. | Les *panneaux solaire
 il tetto | le toit
 Un gatto dorme sempre sul nostro *tetto*. | Un chat dort toujours sur notre *toit*.
 la corrente | le courant (électrique)
-Ieri sera è mancata la *corrente* per due ore. | Hier soir, il y a eu une coupure de *courant* de deux heures.
+Ieri sera è mancata la *corrente~luce* per due ore. | Hier soir, il y a eu une coupure de *courant* de deux heures.
 consumare | consommer
 Il vecchio frigorifero *consuma* troppa elettricità. | Le vieux réfrigérateur *consomme* trop d'électricité.
 la pala eolica | l'éolienne
-Dalla spiaggia si vedono decine di *pale eoliche*. | De la plage, on voit des dizaines d'*éoliennes*.
+Dalla spiaggia si vedono decine di *pale eoliche~turbine eoliche*. | De la plage, on voit des dizaines d'*éoliennes*.
 il nucleare | le nucléaire
 Molti cittadini sono contrari al *nucleare*. | Beaucoup de citoyens sont opposés au *nucléaire*.
 ## Des espèces en danger | Endangered species
 la specie | l'espèce
 Ogni anno scompaiono centinaia di *specie*. | Chaque année, des centaines d'*espèces* disparaissent.
 estinguersi | s'éteindre, disparaître (espèce)
-I dinosauri *si sono estinti* milioni di anni fa. | Les dinosaures *se sont éteints* il y a des millions d'années.
+I dinosauri *si sono estinti~sono scomparsi* milioni di anni fa. | Les dinosaures *se sont éteints* il y a des millions d'années.
 la caccia | la chasse
 La *caccia* alle balene è vietata in molti paesi. | La *chasse* à la baleine est interdite dans de nombreux pays.
 la balena | la baleine
@@ -76,7 +76,7 @@ Le nuove strade hanno distrutto l'*habitat* dell'orso. | Les nouvelles routes on
 minacciare | menacer
 L'uomo *minaccia* molti animali senza saperlo. | L'homme *menace* beaucoup d'animaux sans le savoir.
 la riserva naturale | la réserve naturelle
-Gli orsi vivono liberi nella *riserva naturale*. | Les ours vivent en liberté dans la *réserve naturelle*.
+Gli orsi vivono liberi nella *riserva naturale~riserva*. | Les ours vivent en liberté dans la *réserve naturelle*.
 l'insetto | l'insecte
 Senza gli *insetti* non avremmo più frutta. | Sans les *insectes*, nous n'aurions plus de fruits.
 raro | rare
@@ -87,11 +87,11 @@ Le *tartarughe* marine tornano sulla stessa spiaggia. | Les *tortues* marines re
 nel mio piccolo | à mon petit niveau
 *Nel mio piccolo* cerco di fare la mia parte. | *À mon petit niveau*, j'essaie de faire ma part.
 fare la propria parte | faire sa part
-Se ognuno *facesse la propria parte*, le cose cambierebbero. | Si chacun *faisait sa part*, les choses changeraient.
+Se ognuno *facesse la propria parte~facesse la sua parte*, le cose cambierebbero. | Si chacun *faisait sa part*, les choses changeraient.
 il trasporto pubblico | le transport en commun
-Uso i *trasporti pubblici* anche quando piove. | J'utilise les *transports en commun* même quand il pleut.
+Uso i *trasporti pubblici~mezzi pubblici~mezzi* anche quando piove. | J'utilise les *transports en commun* même quand il pleut.
 a chilometro zero | local (produit du coin)
-Al mercato troviamo verdure *a chilometro zero*. | Au marché, nous trouvons des légumes *locaux*.
+Al mercato troviamo verdure *a chilometro zero~locali~a km zero~a km 0*. | Au marché, nous trouvons des légumes *locaux*.
 la borraccia | la gourde
 Porto sempre la *borraccia* nello zaino. | J'emporte toujours ma *gourde* dans mon sac à dos.
 sensibilizzare | sensibiliser

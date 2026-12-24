@@ -13,13 +13,13 @@ Seit dreißig Jahren spielt er jeden Samstag *Lotto*. | Il joue au *loto* tous l
 der Millionär[die Millionäre] | le millionnaire
 Kein Mensch merkte, dass der Hausmeister *Millionär* war. | Personne ne remarquait que le concierge était *millionnaire*.
 gründen | fonder
-Mit dem Geld würde ich eine Schule *gründen*. | Avec cet argent, je *fonderais* une école.
+Mit dem Geld würde ich eine Schule *gründen~eröffnen*. | Avec cet argent, je *fonderais* une école.
 verreisen[ist verreist] | partir en voyage
-Wir würden dann viel öfter *verreisen*. | Alors, nous *partirions en voyage* bien plus souvent.
+Wir würden dann viel öfter *verreisen~auf Reisen gehen~in Urlaub fahren*. | Alors, nous *partirions en voyage* bien plus souvent.
 sorglos | insouciant
-Als Kinder lebten wir *sorglos* in den Tag hinein. | Enfants, nous vivions au jour le jour, *insouciants*.
+Als Kinder lebten wir *sorglos~unbeschwert~unbekümmert* in den Tag hinein. | Enfants, nous vivions au jour le jour, *insouciants*.
 das Personal | le personnel
-Wer so reich ist, hat *Personal* für alles. | Quand on est aussi riche, on a du *personnel* pour tout.
+Wer so reich ist, hat *Personal~Angestellte* für alles. | Quand on est aussi riche, on a du *personnel* pour tout.
 ## Vivre ailleurs | Living somewhere else
 das Klima | le climat
 Das *Klima* auf der Insel ist das ganze Jahr mild. | Le *climat* de l'île est doux toute l'année.
@@ -38,30 +38,30 @@ Ohne Sprache ist es schwer, sich *zurechtzufinden*. | Sans la langue, il est dif
 vermissen | regretter l'absence de
 Am meisten *vermisse* ich das Brot meiner Mutter. | Ce qui me *manque* le plus, c'est le pain de ma mère.
 die Entfernung[die Entfernungen] | la distance
-Trotz der *Entfernung* telefonieren wir jeden Sonntag. | Malgré la *distance*, nous nous téléphonons tous les dimanches.
+Trotz der *Entfernung~Distanz* telefonieren wir jeden Sonntag. | Malgré la *distance*, nous nous téléphonons tous les dimanches.
 einsam | seul, solitaire
-In der ersten Zeit habe ich mich sehr *einsam* gefühlt. | Les premiers temps, je me suis senti très *seul*.
+In der ersten Zeit habe ich mich sehr *einsam~allein* gefühlt. | Les premiers temps, je me suis senti très *seul*.
 ## Changer de métier | Changing careers
 die Umschulung[die Umschulungen] | la reconversion (formation)
 Mit fünfzig hat sie eine *Umschulung* zur Tischlerin gemacht. | À cinquante ans, elle a suivi une *reconversion* pour devenir menuisière.
 der Tischler~der Schreiner[die Tischler] | le menuisier
 Der *Tischler~Schreiner* baut uns einen Schrank nach Maß. | Le *menuisier* nous fabrique une armoire sur mesure.
 eintönig | monotone
-Die Arbeit am Fließband ist *eintönig*, aber gut bezahlt. | Le travail à la chaîne est *monotone*, mais bien payé.
+Die Arbeit am Fließband ist *eintönig~monoton~langweilig*, aber gut bezahlt. | Le travail à la chaîne est *monotone*, mais bien payé.
 die Berufung | la vocation
 Unterrichten ist für sie kein Beruf, sondern eine *Berufung*. | Enseigner n'est pas un métier pour elle, mais une *vocation*.
 das Handwerk | l'artisanat, le métier manuel
 Das *Handwerk* sucht dringend junge Leute. | L'*artisanat* cherche d'urgence des jeunes.
 der Neuanfang[die Neuanfänge] | le nouveau départ
-Die Kündigung war für mich die Chance auf einen *Neuanfang*. | Le licenciement a été pour moi la chance d'un *nouveau départ*.
+Die Kündigung war für mich die Chance auf einen *Neuanfang~neuen Start~Neustart*. | Le licenciement a été pour moi la chance d'un *nouveau départ*.
 wagen | oser, risquer
-Wer nichts *wagt*, der nichts gewinnt. | Qui ne *risque* rien n'a rien.
+Wer nichts *wagt~riskiert*, der nichts gewinnt. | Qui ne *risque* rien n'a rien.
 erfüllend | épanouissant
 Mein neuer Beruf ist anstrengend, aber *erfüllend*. | Mon nouveau métier est fatigant, mais *épanouissant*.
 der Quereinsteiger[die Quereinsteiger] | la personne en reconversion
 Viele Schulen stellen heute *Quereinsteiger* ein. | Beaucoup d'écoles embauchent aujourd'hui des *personnes en reconversion*.
 der Alltagstrott | le train-train
-Ich musste endlich raus aus dem *Alltagstrott*. | Il fallait enfin que je sorte du *train-train*.
+Ich musste endlich raus aus dem *Alltagstrott~Trott*. | Il fallait enfin que je sorte du *train-train*.
 ## Voyager dans le temps | Travelling through time
 die Zeitmaschine[die Zeitmaschinen] | la machine à voyager dans le temps
 Mit einer *Zeitmaschine* würde ich ins alte Ägypten reisen. | Avec une *machine à voyager dans le temps*, j'irais dans l'Égypte ancienne.
@@ -76,11 +76,11 @@ Als Kind wollte ich unbedingt *Ritter* werden. | Enfant, je voulais absolument d
 unsichtbar | invisible
 Wenn ich *unsichtbar* wäre, würde ich im Kino nie bezahlen. | Si j'étais *invisible*, je ne paierais jamais au cinéma.
 die Epoche[die Epochen] | l'époque
-In welcher *Epoche* hättest du gern gelebt? | À quelle *époque* aurais-tu aimé vivre ?
+In welcher *Epoche~Zeit* hättest du gern gelebt? | À quelle *époque* aurais-tu aimé vivre ?
 der Dinosaurier[die Dinosaurier] | le dinosaure
 Mein Sohn kennt die Namen aller *Dinosaurier*. | Mon fils connaît les noms de tous les *dinosaures*.
 rückgängig machen | annuler (revenir en arrière)
-Diesen einen Satz würde ich gern *rückgängig machen*. | Cette seule phrase, j'aimerais pouvoir l'*annuler*.
+Diesen einen Satz würde ich gern *rückgängig machen~zurücknehmen*. | Cette seule phrase, j'aimerais pouvoir l'*annuler*.
 die Pyramide[die Pyramiden] | la pyramide
 Wie die *Pyramiden* gebaut wurden, bleibt ein Rätsel. | La manière dont les *pyramides* ont été construites reste une énigme.
 ## Un monde idéal | An ideal world
@@ -91,7 +91,7 @@ In einer idealen Welt gäbe es keine *Armut*. | Dans un monde idéal, il n'y aur
 die Freiheit | la liberté
 Ohne *Freiheit* ist alles andere wertlos. | Sans *liberté*, tout le reste est sans valeur.
 die Gleichberechtigung | l'égalité des droits
-Bis zur echten *Gleichberechtigung* ist es noch ein weiter Weg. | Il reste un long chemin jusqu'à une vraie *égalité*.
+Bis zur echten *Gleichberechtigung~Gleichheit~Gleichstellung* ist es noch ein weiter Weg. | Il reste un long chemin jusqu'à une vraie *égalité*.
 abschaffen[hat abgeschafft] | abolir, supprimer
 Als Kind wollte ich die Hausaufgaben *abschaffen*. | Enfant, je voulais *supprimer* les devoirs.
 die Menschheit | l'humanité
@@ -99,7 +99,7 @@ Dieses Medikament könnte die halbe *Menschheit* retten. | Ce médicament pourra
 das Paradies | le paradis
 Für meinen Hund ist dieser Wald das *Paradies*. | Pour mon chien, cette forêt est le *paradis*.
 die Hilfsorganisation[die Hilfsorganisationen] | l'organisation humanitaire
-Nach dem Abitur arbeitete er für eine *Hilfsorganisation*. | Après le bac, il a travaillé pour une *organisation humanitaire*.
+Nach dem Abitur arbeitete er für eine *Hilfsorganisation~humanitäre Organisation*. | Après le bac, il a travaillé pour une *organisation humanitaire*.
 der Obdachlose[die Obdachlosen] | le sans-abri
 Im Winter kochen wir Suppe für *Obdachlose*. | En hiver, nous préparons de la soupe pour les *sans-abri*.
 die Hautfarbe[die Hautfarben] | la couleur de peau

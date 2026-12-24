@@ -3,26 +3,26 @@
 il rimpianto | le regret (de ce qu'on n'a pas fait)
 Il mio più grande *rimpianto* è non avere studiato musica. | Mon plus grand *regret* est de ne pas avoir étudié la musique.
 il senno di poi | la sagesse après coup
-Con il *senno di poi* è facile parlare. | *Après coup*, c'est facile de parler.
+Con il *senno di poi~senno del poi* è facile parlare. | *Après coup*, c'est facile de parler.
 dare retta a | écouter, suivre le conseil de
-Avrei dovuto *dare retta a* mio padre. | J'aurais dû *écouter* mon père.
+Avrei dovuto *dare retta a~ascoltare~dar retta a* mio padre. | J'aurais dû *écouter* mon père.
 sciocco | sot, idiot
-È stato *sciocco* partire senza benzina. | C'était *idiot* de partir sans essence.
+È stato *sciocco~stupido~da stupidi* partire senza benzina. | C'était *idiot* de partir sans essence.
 impulsivo | impulsif
 Sono troppo *impulsivo~impulsiva*: parlo prima di pensare. | Je suis trop *impulsif* : je parle avant de réfléchir.
 riflettere | réfléchir
-Dovevi *riflettere* prima di firmare. | Tu devais *réfléchir* avant de signer.
+Dovevi *riflettere~pensare~pensarci~rifletterci* prima di firmare. | Tu devais *réfléchir* avant de signer.
 la fretta | la hâte, la précipitation
 Nella *fretta* ho lasciato le chiavi in casa. | Dans ma *hâte*, j'ai laissé les clés à la maison.
 trascurare | négliger
-Ho *trascurato* gli amici per colpa del lavoro. | J'ai *négligé* mes amis à cause du travail.
+Ho *trascurato~messo da parte* gli amici per colpa del lavoro. | J'ai *négligé* mes amis à cause du travail.
 sprecare un'occasione | gâcher une occasion
-Ha *sprecato un'occasione* unica per orgoglio. | Il a *gâché une occasion* unique par orgueil.
+Ha *sprecato un'occasione~perso un'occasione~buttato via un'occasione* unica per orgoglio. | Il a *gâché une occasion* unique par orgueil.
 l'orgoglio | l'orgueil, la fierté
 Mise da parte l'*orgoglio* e chiese scusa. | Il mit son *orgueil* de côté et demanda pardon.
 ## Occasions manquées | Missed opportunities
 l'occasione | l'occasion
-Un'*occasione* così non capita due volte. | Une *occasion* pareille ne se présente pas deux fois.
+Un'*occasione~opportunità* così non capita due volte. | Une *occasion* pareille ne se présente pas deux fois.
 lasciarsi sfuggire | laisser échapper
 *Mi sono lasciata sfuggire~Mi sono lasciato sfuggire* il lavoro dei miei sogni. | J'*ai laissé échapper* le travail de mes rêves.
 esitare | hésiter
@@ -30,11 +30,11 @@ Ho *esitato* un secondo di troppo. | J'ai *hésité* une seconde de trop.
 il rimorso | le remords
 Meglio un *rimorso* che un rimpianto, diceva. | Mieux vaut un *remords* qu'un regret, disait-elle.
 altrove | ailleurs
-Se non ci fossimo conosciuti, vivrei *altrove*. | Si nous ne nous étions pas connus, je vivrais *ailleurs*.
+Se non ci fossimo conosciuti, vivrei *altrove~da un'altra parte~in un altro posto*. | Si nous ne nous étions pas connus, je vivrais *ailleurs*.
 la svolta | le tournant
 Quell'anno è stato la *svolta* della sua vita. | Cette année-là a été le *tournant* de sa vie.
 per un pelo | d'un cheveu, de justesse
-Ho perso l'aereo *per un pelo*. | J'ai raté l'avion *de justesse*.
+Ho perso l'aereo *per un pelo~per un soffio~per poco*. | J'ai raté l'avion *de justesse*.
 troppo tardi | trop tard
 Quando ho capito, era ormai *troppo tardi*. | Quand j'ai compris, il était déjà *trop tard*.
 la sorte | le sort
@@ -43,7 +43,7 @@ il bivio | la croisée des chemins, la bifurcation
 A quel *bivio* della mia vita ho scelto la famiglia. | À cette *croisée des chemins* de ma vie, j'ai choisi la famille.
 ## Faire un reproche | Criticising someone
 rimproverare | reprocher, gronder
-Mi *rimprovera* sempre le stesse cose. | Elle me *reproche* toujours les mêmes choses.
+Mi *rimprovera~rinfaccia* sempre le stesse cose. | Elle me *reproche* toujours les mêmes choses.
 la colpa | la faute (responsabilité)
 Non è *colpa* mia se il treno è in ritardo. | Ce n'est pas ma *faute* si le train est en retard.
 deludere | décevoir
@@ -51,9 +51,9 @@ Mi hai *deluso~delusa*, non me lo aspettavo da te. | Tu m'as *déçu*, je ne m'a
 ignorare | ignorer (quelqu'un)
 Mi hai *ignorato~ignorata* per tutta la serata. | Tu m'as *ignoré* toute la soirée.
 approfittarsene | en profiter (abuser)
-È troppo buono e tutti *se ne approfittano*. | Il est trop gentil et tout le monde *en profite*.
+È troppo buono e tutti *se ne approfittano~ne approfittano*. | Il est trop gentil et tout le monde *en profite*.
 una buona volta | une bonne fois pour toutes
-Smettila *una buona volta* di lamentarti! | Arrête *une bonne fois pour toutes* de te plaindre !
+Smettila *una buona volta~una volta per tutte* di lamentarti! | Arrête *une bonne fois pour toutes* de te plaindre !
 ingiusto | injuste
 È *ingiusto* dare la colpa sempre a lei. | C'est *injuste* de toujours la rendre responsable.
 mancare di rispetto a | manquer de respect à
@@ -66,41 +66,41 @@ Il mio coinquilino è un *menefreghista*: non lava mai i piatti. | Mon colocatai
 difendersi | se défendre
 Non ho neanche potuto *difendermi*. | Je n'ai même pas pu me *défendre*.
 non farlo apposta | ne pas le faire exprès
-Scusami, *non l'ho fatto apposta*. | Excuse-moi, je *ne l'ai pas fait exprès*.
+Scusami, *non l'ho fatto apposta~non l'ho fatto di proposito~non volevo~non l'ho fatto intenzionalmente*. | Excuse-moi, je *ne l'ai pas fait exprès*.
 involontario | involontaire
 È stato un gesto *involontario*, mi creda. | C'était un geste *involontaire*, croyez-moi.
 prendersi la colpa | endosser la responsabilité
-Alla fine *si è preso la colpa* il più giovane. | Finalement, c'est le plus jeune qui *a endossé la responsabilité*.
+Alla fine *si è preso la colpa~si è assunto la responsabilità~si è preso la responsabilità* il più giovane. | Finalement, c'est le plus jeune qui *a endossé la responsabilité*.
 fare del proprio meglio | faire de son mieux
-*Ho fatto del mio meglio*, non posso fare miracoli. | J'*ai fait de mon mieux*, je ne peux pas faire de miracles.
+*Ho fatto del mio meglio~Ho fatto il possibile~Ho fatto tutto il possibile~Ho fatto quello che potevo*, non posso fare miracoli. | J'*ai fait de mon mieux*, je ne peux pas faire de miracles.
 la giustificazione | la justification
-La sua *giustificazione* era poco convincente. | Sa *justification* était peu convaincante.
+La sua *giustificazione~scusa* era poco convincente. | Sa *justification* était peu convaincante.
 riconoscere i propri errori | reconnaître ses erreurs
-Ci vuole coraggio per *riconoscere i propri errori*. | Il faut du courage pour *reconnaître ses erreurs*.
+Ci vuole coraggio per *riconoscere i propri errori~ammettere i propri errori~riconoscere i suoi errori*. | Il faut du courage pour *reconnaître ses erreurs*.
 sincerarsi | s'assurer, vérifier
-Volevo solo *sincerarmi* che stessi bene. | Je voulais seulement *m'assurer* que tu allais bien.
+Volevo solo *sincerarmi~assicurarmi~accertarmi* che stessi bene. | Je voulais seulement *m'assurer* que tu allais bien.
 passare per | passer pour
 Non voglio *passare per* bugiardo. | Je ne veux pas *passer pour* un menteur.
 c'entrare | avoir à voir, y être pour quelque chose
 Io non *c'entro* niente con questa storia! | Je n'ai rien *à voir* avec cette histoire !
 ## Tourner la page | Moving on
 perdonarsi | se pardonner
-Ci ha messo anni a *perdonarsi*. | Elle a mis des années à *se pardonner*.
+Ci ha messo anni a *perdonarsi~perdonare se stessa*. | Elle a mis des années à *se pardonner*.
 voltare pagina | tourner la page
-Dopo il divorzio ha deciso di *voltare pagina*. | Après son divorce, elle a décidé de *tourner la page*.
+Dopo il divorzio ha deciso di *voltare pagina~girare pagina~cambiare pagina*. | Après son divorce, elle a décidé de *tourner la page*.
 il divorzio | le divorce
 Il *divorzio* è stato difficile per i figli. | Le *divorce* a été difficile pour les enfants.
 guardare avanti | regarder devant soi
-Quello che è fatto è fatto, *guardiamo avanti*. | Ce qui est fait est fait, *regardons devant nous*.
+Quello che è fatto è fatto, *guardiamo avanti~andiamo avanti*. | Ce qui est fait est fait, *regardons devant nous*.
 la riconciliazione | la réconciliation
 La loro *riconciliazione* ci ha sorpresi tutti. | Leur *réconciliation* nous a tous surpris.
 serbare rancore | garder rancune
-Non ti *serbo rancore* per quello che hai detto. | Je ne te *garde* pas *rancune* de ce que tu as dit.
+Non ti *serbo rancore~porto rancore* per quello che hai detto. | Je ne te *garde* pas *rancune* de ce que tu as dit.
 sereno | serein
-Da quando vive da sola è molto più *serena*. | Depuis qu'elle vit seule, elle est beaucoup plus *sereine*.
+Da quando vive da sola è molto più *serena~tranquilla*. | Depuis qu'elle vit seule, elle est beaucoup plus *sereine*.
 liberarsi di | se libérer de
 *Mi sono liberata di~Mi sono liberato di* un grande peso. | Je *me suis libérée d'*un grand poids.
 il peso | le poids
 Il segreto era un *peso* troppo grande per lui. | Le secret était un *poids* trop lourd pour lui.
 nuovo inizio | nouveau départ
-Questo lavoro è un *nuovo inizio* per tutta la famiglia. | Ce travail est un *nouveau départ* pour toute la famille.
+Questo lavoro è un *nuovo inizio~punto di partenza~nuovo punto di partenza* per tutta la famiglia. | Ce travail est un *nouveau départ* pour toute la famille.

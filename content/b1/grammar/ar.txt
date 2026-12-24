@@ -74,6 +74,7 @@ Q ___ هِوَايَتِي الْمُفَضَّلَةُ. [كَتَبَ, nom] = L
 Q هَلْ تُفَضِّلُ الْمَشْيَ ___ الرَّكْضِ؟ = Préfères-tu la marche à la course ? > عَلَى / عَنِ / فِي
 Q مَمْنُوعٌ ___ الصُّوَرِ هُنَا. [أَخَذَ, nom] = Il est interdit de prendre des photos ici. > أَخْذُ / الْأَخْذُ / تَأْخُذُ
 ## S'habituer, avoir l'habitude : اِعْتَادَ, تَعَوَّدَ عَلَى
+Deux verbes de sens proche disent l'habitude ; ce qui suit est un nom, ou أَنْ + subjonctif.
 T| S'habituer à + nom | اِعْتَدْتُ (عَلَى) الضَّجِيجِ | je me suis habitué au bruit
 T| Avoir l'habitude de + verbe | اِعْتَدْتُ أَنْ أَسْتَيْقِظَ مُبَكِّرًا | j'ai l'habitude de me lever tôt
 T| Même sens | تَعَوَّدْتُ عَلَى, أَنَا مُعْتَادٌ عَلَى
@@ -98,7 +99,7 @@ T| Elle | كَانَتْ **قَدْ وَصَلَتْ** | elle était arrivée
 T| Moi | كُنْتُ **قَدْ وَصَلْتُ** | j'étais arrivé
 T| Avec un nom | كَانَ الْقِطَارُ **قَدْ غَادَرَ** | le train était parti
 T| Négatif | لَمْ يَكُنْ **قَدْ وَصَلَ** بَعْدُ | il n'était pas encore arrivé
-! Le nom sujet se place entre les deux verbes, et les deux verbes s'accordent avec lui : كَانَتِ الشَّمْسُ قَدْ غَابَتْ.
+! Le nom sujet se place entre les deux verbes. Avant lui, كَانَ s'accorde seulement en genre et reste au singulier ; le verbe placé après s'accorde aussi en nombre : كَانَ الْأَوْلَادُ قَدْ نَامُوا، كَانَتِ الشَّمْسُ قَدْ غَابَتْ.
 E عِنْدَمَا وَصَلْنَا إِلَى الْمَحَطَّةِ، *كَانَ* الْقِطَارُ *قَدْ غَادَرَ*. = Quand nous sommes arrivés à la gare, le train était parti.
 E *كَانَتِ* الشَّمْسُ *قَدْ غَابَتْ* حِينَ بَدَأْنَا نَبْحَثُ عَنِ الطَّرِيقِ. = Le soleil s'était couché quand nous avons commencé à chercher le chemin.
 E لَمْ أَجِدْهُ فِي مَكْتَبِهِ لِأَنَّهُ *كَانَ قَدْ خَرَجَ* مُبَكِّرًا. = Je ne l'ai pas trouvé dans son bureau, car il était sorti tôt.
@@ -111,6 +112,7 @@ Q ___ الشَّمْسُ قَدْ أَشْرَقَتْ. [كَانَ] = Le soleil
 Q كُنَّا قَدْ ___ الْبَيْتَ قَبْلَ الْعَاصِفَةِ. [بَاعَ, nous] = Nous avions vendu la maison avant la tempête. > بِعْنَا / بَاعُوا / نَبِيعُ
 Q عِنْدَمَا اتَّصَلْتَ، ___ قَدْ نِمْتُ. [كَانَ, je] = Quand tu as appelé, je m'étais endormi. > كُنْتُ / كَانَ / أَكُونُ
 ## Au moment où, pendant que : حِينَ, بَيْنَمَا
+Le mot de liaison dit si la seconde action est un moment (**حِينَ**) ou une durée (**بَيْنَمَا**).
 T| Quand | عِنْدَمَا, حِينَ, لَمَّا | حِينَ وَصَلْتُ | quand je suis arrivé
 T| Pendant que | بَيْنَمَا كُنْتُ أَقْرَأُ | pendant que je lisais
 T| Alors que je… | وَأَنَا + présent | وَأَنَا أَقْرَأُ | alors que je lisais
@@ -129,6 +131,7 @@ Q كَانَ الْأَوْلَادُ ___ عِنْدَمَا وَصَلْنَا.
 Q ___ انْقَطَعَتِ الْكَهْرَبَاءُ، صَرَخَ أَخِي. = Quand le courant a été coupé, mon frère a crié. > عِنْدَمَا~حِينَ~لَمَّا / قَبْلَ / لِأَنَّ
 Q كُنَّا نُشَاهِدُ التِّلْفَازَ حِينَ ___ صَوْتًا غَرِيبًا. [سَمِعَ, nous] = Nous regardions la télévision quand nous avons entendu un bruit étrange. > سَمِعْنَا / نَسْمَعُ / سَمِعُوا
 ## Rendre triste, faire rire : جَعَلَ
+**جَعَلَ** veut dire « rendre » ou « faire faire ». La personne est complément direct ; elle est suivie d'un adjectif à l'accusatif ou d'un verbe au présent.
 T| Rendre + adjectif | جَعَلَنِي **حَزِينًا** | ça m'a rendu triste
 T| Faire + verbe | جَعَلَنِي **أَضْحَكُ** | ça m'a fait rire
 T| Avec un nom | جَعَلَ أُمِّي **تَبْكِي** | ça a fait pleurer ma mère
@@ -166,6 +169,7 @@ Q حَسِبْتُكَ ___ عِنْدَمَا رَأَيْتُكَ مِنْ بَ
 Q أَعْتَبِرُ هَؤُلَاءِ النَّاسَ ___. [صَادِق] = Je considère ces gens comme honnêtes. > صَادِقِينَ / صَادِقُونَ / صَادِقًا
 Q كُنْتُ ___ أَنَّكَ إِسْبَانِيٌّ. [ظَنَّ, je] = Je croyais que tu étais espagnol. > أَظُنُّ / يَظُنُّ / ظَنَنَّا
 ## Oublier de, oublier que : نَسِيَ أَنْ, نَسِيَ أَنَّ
+Après نَسِيَ, **أَنْ** introduit une action à faire et **أَنَّ** un fait. Une chadda change donc le sens.
 T| Oublier de faire | نَسِيَ أَنْ + subjonctif | نَسِيتُ **أَنْ أُغْلِقَ** الْبَابَ
 T| Oublier que | نَسِيَ أَنَّ + nom ou pronom | نَسِيتُ **أَنَّ الْبَابَ** مَفْتُوحٌ
 T| Même choix | تَذَكَّرَ | تَذَكَّرْ أَنْ تَتَّصِلَ | pense à appeler
@@ -201,8 +205,9 @@ Q ___ إِنَّ الْعَسَلَ مُفِيدٌ لِلْحَلْقِ. [قَا
 Q تُبَاعُ ___ فِي هَذَا السُّوقِ. = Les épices se vendent dans ce marché. > الْبَهَارَاتُ / الْجُبْنُ / الْبَائِعُونَ
 Q هَذَا الْجُبْنُ ___ مِنْ حَلِيبِ الْمَاعِزِ. [صَنَعَ, passif] = Ce fromage est fait avec du lait de chèvre. > يُصْنَعُ / تُصْنَعُ / أَصْنَعُ
 Q لَا ___ لَحْمُ الْخِنْزِيرِ عِنْدَنَا. [أَكَلَ, passif] = On ne mange pas de porc chez nous. > يُؤْكَلُ / يَأْكُلُ / نَأْكُلُ
-Q ___ الْأَرْزُ فِي مَاءٍ مَالِحٍ. [طَبَخَ, passif] = Le riz se cuit dans de l'eau salée. > يُطْبَخُ / تُطْبَخُ / يَطْبُخُونَ
+Q ___ الْأُرْزُ فِي مَاءٍ مَالِحٍ. [طَبَخَ, passif] = Le riz se cuit dans de l'eau salée. > يُطْبَخُ / تُطْبَخُ / يَطْبُخُونَ
 ## C'est la coutume de : مِنَ الْعَادَةِ أَنْ
+Pour parler d'un usage, on commence par مِنَ + nom ou adjectif défini, puis on met **أَنْ** + subjonctif.
 T| Il est d'usage de | **مِنَ الْعَادَةِ أَنْ** نَخْلَعَ أَحْذِيَتَنَا | il est d'usage d'enlever ses chaussures
 T| Avec un nom | جَرَتِ الْعَادَةُ **عَلَى** تَقْدِيمِ الشَّايِ | la coutume est de servir du thé
 T| Il est poli de | **مِنَ الْأَدَبِ أَنْ** تَعْتَذِرَ | il est poli de s'excuser
@@ -259,6 +264,7 @@ Q مَنْ هَذِهِ الْفَتَاةُ ___ كِتَابًا أَحْمَر
 Q النَّاسُ ___ بَعْضَهُمْ هُنَا. [اِحْتَرَمَ, présent] = Les gens se respectent ici. > يَحْتَرِمُونَ / مُحْتَرَمَةٌ / يَحْتَرِمُ
 Q آسِفَةٌ، أَنَا ___ دَائِمًا. [تَأَخَّرَ] = Désolée, je suis toujours en retard. > مُتَأَخِّرَةٌ~أَتَأَخَّرُ / تَأْخِيرٌ / مُتَأَخِّرَاتٌ
 ## Il est permis, il est interdit : يَجُوزُ, لَا يَجُوزُ
+**يَجُوزُ** dit ce qui est permis. Il reste au masculin singulier, et le verbe qui suit أَنْ porte la personne.
 T| On a le droit de | **يَجُوزُ أَنْ** نَأْكُلَ بِالْيَدِ | on peut manger avec la main
 T| On ne doit pas | **لَا يَجُوزُ أَنْ** تُقَاطِعَهُ | tu ne dois pas l'interrompre
 T| Même sens | مَسْمُوحٌ, مُبَاحٌ | يُسْمَحُ بِـ + nom | il est permis de
@@ -278,6 +284,7 @@ Q عَيْبٌ ___ تَصْرُخَ فِي وَجْهِ أُمِّكَ. = C'est 
 Q لَا يَجُوزُ لِلضُّيُوفِ أَنْ ___ مُتَأَخِّرِينَ. [وَصَلَ] = Les invités ne doivent pas arriver en retard. > يَصِلُوا / يَصِلُونَ / وَصَلُوا
 Q هَلْ يَجُوزُ ___ أَنْ أَلْتَقِطَ صُورَةً؟ [je] = Ai-je le droit de prendre une photo ? > لِي / لَكَ / عَنِّي
 ## Il ne marche plus : تَوَقَّفَ عَنِ الْعَمَلِ
+Pour dire qu'une action s'arrête, reprend ou continue, l'arabe place un premier verbe devant l'action.
 T| Cesser de | **تَوَقَّفَ عَنِ** الْعَمَلِ | il a cessé de fonctionner
 T| Même sens | **كَفَّ عَنْ** | كَفَّ عَنِ الْبُكَاءِ | il a cessé de pleurer
 T| Se remettre à | **عَادَ** + présent | عَادَ يَعْمَلُ | il remarche
@@ -296,6 +303,7 @@ Q كُفَّ ___ الصُّرَاخِ! = Cesse de crier ! > عَنِ / مِنَ 
 Q ___ الْمَاءُ يَتَسَرَّبُ مِنَ السَّقْفِ. [بَدَأَ, passé] = L'eau s'est mise à fuir du plafond. > بَدَأَ / بَدَأَتِ / يَبْدَأُ
 Q تَوَقَّفْتُ عَنِ ___ مِنْ هَذَا الْمَوْقِعِ. [اِشْتَرَى, nom] = J'ai arrêté d'acheter sur ce site. > الشِّرَاءِ / أَشْتَرِي / الْمُشْتَرِي
 ## Je veux que tu… : أُرِيدُ مِنْكَ أَنْ
+Quand on demande quelque chose à quelqu'un, la personne vient après **مِنْ**, puis l'action après **أَنْ**.
 T| Je veux que tu m'aides | أُرِيدُ **مِنْكَ أَنْ** تُسَاعِدَنِي
 T| Je te demande de m'aider | أَطْلُبُ **مِنْكَ أَنْ** تُسَاعِدَنِي
 T| J'attends de vous que | أَنْتَظِرُ **مِنْكُمْ أَنْ** تَرُدُّوا
@@ -315,6 +323,7 @@ Q أُرِيدُ مِنْكِ أَنْ ___ لِي الْفَاتُورَةَ. [�
 Q طَلَبَ الزَّبُونُ ___ الْبَائِعِ أَنْ يَفْتَحَ الصُّنْدُوقَ. = Le client a demandé au vendeur d'ouvrir le carton. > مِنَ / إِلَى / عَلَى
 Q لَا أُرِيدُ أَنْ ___ أَكْثَرَ. [اِنْتَظَرَ, je] = Je ne veux pas attendre davantage. > أَنْتَظِرَ / انْتَظَرْتُ / تَنْتَظِرَ
 ## J'ai le droit de : لِي الْحَقُّ فِي
+Le droit s'exprime avec le nom **حَقّ**. La personne est introduite par لِـ ou par un pronom, l'action par فِي.
 T| Droit à + nom | لِي **الْحَقُّ فِي** التَّعْوِيضِ | j'ai droit au dédommagement
 T| Droit de + verbe | لِي **الْحَقُّ فِي أَنْ** أَشْتَكِيَ | j'ai le droit de me plaindre
 T| Même sens | **يَحِقُّ لِي أَنْ** أَشْتَكِيَ
@@ -334,6 +343,7 @@ Q لَكَ ___ فِي أَنْ تُغَيِّرَ رَأْيَكَ. [droit] = Tu
 Q هَلْ مِنْ ___ أَنْ أُلْغِيَ الْعَقْدَ؟ [حَقّ + moi] = Ai-je le droit d'annuler le contrat ? > حَقِّي / حَقِّكَ / حَقِّهِ
 Q كُنْتَ عَلَى ___، الْجِهَازُ مُعَطَّلٌ. [raison] = Tu avais raison, l'appareil est en panne. > حَقٍّ / حَقِيقَةٍ / الْحُقُوقِ
 ## Je vous prie de : أَرْجُو مِنْكُمْ
+Pour une demande polie, أَرْجُو مِنْكُمْ est suivi de أَنْ + subjonctif, ou d'un nom d'action à l'accusatif.
 T| Avec un verbe | **أَرْجُو مِنْكُمْ أَنْ** تُرْسِلُوا الْفَاتُورَةَ | je vous prie d'envoyer la facture
 T| Avec un nom | **أَرْجُو مِنْكُمْ** إِرْسَال**َ** الْفَاتُورَةِ | même sens
 T| Sur une affiche | **الرَّجَاءُ** إِغْلَاق**ُ** الْبَابِ | prière de fermer la porte
@@ -352,6 +362,7 @@ Q أَرْجُو مِنْكُمْ ___ الْمَبْلَغِ إِلَى حِسَ
 Q يَرْجُو الْمُدِيرُ مِنَ الْجَمِيعِ أَنْ ___ مُبَكِّرًا. [حَضَرَ] = Le directeur prie tout le monde de venir tôt. > يَحْضُرُوا / يَحْضُرُونَ / حَضَرُوا
 Q الرَّجَاءُ ___ نُسْخَةٍ مِنَ الْفَاتُورَةِ. [أَرْفَقَ, nom] = Prière de joindre une copie de la facture. > إِرْفَاقُ / مُرْفَقٌ / تُرْفِقُ
 ## Ou bien… ou bien : إِمَّا… أَوْ
+Pour proposer deux possibilités, on place **إِمَّا** devant la première, puis **أَوْ** ou **وَإِمَّا** devant la seconde.
 T| Deux verbes | **إِمَّا أَنْ** تُصْلِحُوهُ **أَوْ** تَرُدُّوا الْمَالَ | soit vous le réparez, soit vous rendez l'argent
 T| Deux noms | **إِمَّا** الْيَوْمَ **وَإِمَّا** غَدًا | soit aujourd'hui, soit demain
 T| Même sens | **إِمَّا… أَوْ** | **إِمَّا… وَإِمَّا**
@@ -388,6 +399,7 @@ Q ___ الشَّرِكَةِ لَيْسَتْ سَهْلَةً. [أَدَارَ,
 Q بَعْدَ ___ الْمُدِيرِ خَرَجْتُ سَعِيدًا. [قَابَلَ, nom] = Après avoir rencontré le directeur, je suis sorti content. > مُقَابَلَةِ / قَابَلْتُ / قَبْلِ
 Q عَمَلِي هُوَ ___ الْأَجْهِزَةِ. [أَصْلَحَ, nom] = Mon travail, c'est la réparation d'appareils. > إِصْلَاحُ / أُصْلِحُ / مُصْلِحٌ
 ## Pendant deux ans, comme vendeur : خِلَالَ, كَـ
+Pour raconter son parcours, on donne la durée, puis le métier exercé.
 T| Pendant | **خِلَالَ** + génitif | خِلَالَ الصَّيْفِ | pendant l'été
 T| Durée simple | accusatif | عَمِلْتُ **سَنَتَيْنِ** | j'ai travaillé deux ans
 T| De… à | **مِنْ**… **إِلَى** | مِنْ مَارِسَ إِلَى يُونْيُو
@@ -398,7 +410,7 @@ E عَمِلْتُ *كَمُرْشِدَةٍ* سِيَاحِيَّةٍ *خِلَ
 E بَدَأَ جَارِي *سَائِقًا* فِي هَذِهِ الشَّرِكَةِ وَهُوَ الْيَوْمَ مُدِيرُهَا. = Mon voisin a commencé comme chauffeur dans cette entreprise et il en est aujourd'hui le directeur.
 E تَعَلَّمْتُ أَشْيَاءَ كَثِيرَةً عَنِ النَّاسِ *خِلَالَ* تِلْكَ الْفَتْرَةِ. = J'ai appris beaucoup de choses sur les gens pendant cette période.
 Q عَمِلْتُ ___ فِي مَطْعَمٍ. [نَادِل, avec كَـ] = J'ai travaillé comme serveur dans un restaurant. > كَنَادِلٍ / لِنَادِلٍ / النَّادِلُ
-Q سَافَرْتُ كَثِيرًا ___ السَّنَةِ الْمَاضِيَةِ. [pendant] = J'ai beaucoup voyagé pendant l'année dernière. > خِلَالَ / بَيْنَمَا / مُنْذُ أَنِ
+Q سَافَرْتُ كَثِيرًا ___ السَّنَةِ الْمَاضِيَةِ. [pendant] = J'ai beaucoup voyagé pendant l'année dernière. > خِلَالَ~أَثْنَاءَ~طَوَالَ / بَيْنَمَا / مُنْذُ أَنِ
 Q اِشْتَغَلَتْ أُخْتِي ___ فِي مُسْتَشْفًى. [مُمَرِّضَة, sans كَـ] = Ma sœur a travaillé comme infirmière dans un hôpital. > مُمَرِّضَةً / مُمَرِّضًا / لِمُمَرِّضَةٍ
 Q دَرَسْتُ فِي مَدْرِيدَ ___. [سَنَتَانِ] = J'ai étudié deux ans à Madrid. > سَنَتَيْنِ / سَنَتَانِ / سِنِينَ
 Q عَمِلْنَا هُنَاكَ مِنْ يَنَايِرَ ___ أَبْرِيلَ. = Nous y avons travaillé de janvier à avril. > إِلَى~حَتَّى / عَلَى / فِي
@@ -425,6 +437,7 @@ Q هِيَ قَادِرَةٌ عَلَى أَنْ ___ الْفَرِيقَ. [أ�
 Q لَسْتُ ___ عَلَى رَفْعِ هَذَا الصُّنْدُوقِ. [قَادِر, homme] = Je ne suis pas capable de soulever ce carton. > قَادِرًا / قَادِرٌ / قَادِرُونَ
 Q أَنَا مُسْتَعِدَّةٌ ___ أَبْدَأَ غَدًا. = Je suis prête à commencer demain. > لِأَنْ~أَنْ / عَلَى / عَنْ
 ## Quand vous aurez signé : بَعْدَ أَنْ, قَبْلَ أَنْ
+Le temps du verbe après **بَعْدَ أَنْ** dépend du moment : passé si c'est fait, subjonctif si c'est à venir.
 T| Avant de | **قَبْلَ أَنْ** + subjonctif | قَبْلَ أَنْ أُوَقِّعَ | avant de signer
 T| Après avoir (fini) | **بَعْدَ أَنْ** + passé | بَعْدَ أَنْ وَقَّعْتُ | après avoir signé
 T| Quand… (avenir) | **عِنْدَمَا, حِينَ** + présent | عِنْدَمَا تُوَقِّعُ | quand tu signeras
@@ -443,6 +456,7 @@ Q سَنَحْتَفِلُ حَالَمَا ___ النَّتِيجَةُ. [وَ�
 Q بَعْدَ أَنْ ___ مِنَ الْجَامِعَةِ، سَافَرْنَا. [تَخَرَّجَ, nous] = Après avoir obtenu notre diplôme universitaire, nous avons voyagé. > تَخَرَّجْنَا / نَتَخَرَّجُ / تَخَرَّجُوا
 Q مَاذَا سَتَفْعَلُ حِينَ ___ إِلَى التَّقَاعُدِ؟ [وَصَلَ, tu, homme] = Que feras-tu quand tu arriveras à la retraite ? > تَصِلُ / سَتَصِلُ / يَصِلُ
 ## Pourriez-vous me dire… : هَلْ بِإِمْكَانِكَ أَنْ
+Une question polie commence par « est-il en ton pouvoir de… » ou par « je voudrais savoir ».
 T| Pourrais-tu | **هَلْ بِإِمْكَانِكَ أَنْ** تَشْرَحَ لِي
 T| Même sens | **هَلْ يُمْكِنُكَ أَنْ** تَشْرَحَ لِي
 T| Question indirecte | أُرِيدُ أَنْ أَعْرِفَ **كَمْ** سَاعَةً نَعْمَلُ
@@ -481,6 +495,7 @@ Q ___ الرَّجُلُ أَمَامَ بَيْتِهِ. [قَتَلَ, passif]
 Q ___ الْمُصَابُونَ إِلَى الْمُسْتَشْفَى. [نَقَلَ, passif] = Les blessés ont été transportés à l'hôpital. > نُقِلَ / نُقِلُوا / يَنْقُلُ
 Q ___ عَنِ الْمَشْرُوعِ أَمْسِ. [أَعْلَنَ, passif] = Le projet a été annoncé hier. > أُعْلِنَ / أَعْلَنُوا / أُعْلِنَتْ
 ## Le verbe et son sujet : وَصَلَ الرِّجَالُ
+En arabe, l'accord du verbe dépend de sa place : avant ou après le sujet.
 T| Verbe **avant** le sujet | toujours au **singulier** | **وَصَلَ** الرِّجَالُ
 T| Verbe **après** le sujet | accord complet | الرِّجَالُ **وَصَلُوا**
 T| Femmes, avant | singulier féminin | **وَصَلَتِ** النِّسَاءُ
@@ -517,6 +532,7 @@ Q ___ النَّاسِ لَا يَعْرِفُونَ اسْمَ الْوَزِي
 Q اِسْتَمَرَّتِ الْحَمْلَةُ ___ أَسَابِيعَ. [ثَمَانِيَة / ثَمَانِي] = La campagne a duré huit semaines. > ثَمَانِيَةَ / ثَمَانِيَ / ثَمَانِينَ
 Q صَوَّتَ ___ وَزِيرَاتٍ ضِدَّ الْمَشْرُوعِ. [ثَلَاثَة / ثَلَاث] = Trois ministres femmes ont voté contre le projet. > ثَلَاثُ / ثَلَاثَةُ / ثُلُثَا
 ## Augmenter de 5 % : بِنِسْبَةِ
+Le verbe dit le sens de l'évolution, et **بِنِسْبَةِ** introduit le pourcentage.
 T| De combien ? | اِرْتَفَعَ **بِنِسْبَةِ** خَمْسَةٍ فِي الْمِئَةِ | a augmenté de 5 %
 T| Pour cent | **فِي الْمِئَةِ** ou **بِالْمِئَةِ**
 T| De… à | اِرْتَفَعَ **مِنْ** اثْنَيْنِ **إِلَى** ثَلَاثَةٍ | est passé de 2 à 3
@@ -527,7 +543,7 @@ E اِرْتَفَعَتْ أَسْعَارُ الْبُيُوتِ *بِنِسْ
 E اِنْخَفَضَتِ الْبِطَالَةُ *مِنْ* تِسْعَةٍ *إِلَى* سَبْعَةٍ *فِي الْمِئَةِ* هَذَا الْعَامَ. = Le chômage est passé de neuf à sept pour cent cette année.
 E سِعْرُ الْبَنْزِينِ الْيَوْمَ هُوَ *ضِعْفُ* سِعْرِهِ قَبْلَ عَشْرِ سَنَوَاتٍ. = Le prix de l'essence aujourd'hui est le double de son prix d'il y a dix ans.
 Q اِرْتَفَعَ السِّعْرُ ___ ثَلَاثَةٍ فِي الْمِئَةِ. [نِسْبَة] = Le prix a augmenté de trois pour cent. > بِنِسْبَةِ / النِّسْبَةُ / لِنِسْبَةِ
-Q اِنْخَفَضَتِ الْأَسْعَارُ بِنِسْبَةِ عَشَرَةٍ ___. [%] = Les prix ont baissé de dix pour cent. > فِي الْمِئَةِ~بِالْمِئَةِ / عَلَى الْمِئَةِ / مِنَ الْمِئَةِ
+Q اِنْخَفَضَتِ الْأَسْعَارُ بِنِسْبَةِ عَشَرَةٍ ___. [%] = Les prix ont baissé de dix pour cent. > فِي الْمِئَةِ~بِالْمِئَةِ~فِي الْمِائَةِ~بِالْمِائَةِ / عَلَى الْمِئَةِ / مِنَ الْمِئَةِ
 Q اِرْتَفَعَ عَدَدُ الْعُمَّالِ ___ مِئَةٍ إِلَى مِئَتَيْنِ. = Le nombre d'ouvriers est passé de cent à deux cents. > مِنْ / عَنْ / فِي
 Q ___ الضَّرَائِبُ مَرَّةً أُخْرَى. [اِرْتَفَعَ] = Les impôts ont encore augmenté. > اِرْتَفَعَتِ / اِرْتَفَعُوا / يَرْتَفِعُ
 Q يَعْمَلُ فِي الْمَصْنَعِ أَلْفُ ___. = Mille ouvriers travaillent à l'usine. > عَامِلٍ / عُمَّالٍ / عَامِلِينَ
@@ -535,6 +551,7 @@ Q سِعْرُ الذَّهَبِ الْآنَ ___ سِعْرِهِ السَّا
 Q اِنْخَفَضَ الْإِنْتَاجُ بِنِسْبَةِ ___ فِي الْمِئَةِ. [أَرْبَعَة / أَرْبَع] = La production a baissé de quatre pour cent. > أَرْبَعَةٍ / أَرْبَعٍ / أَرْبَعُونَ
 Q كَلَّفَ الْجِسْرُ ثَلَاثَةَ ___ يُورُو. [مِلْيَار] = Le pont a coûté trois milliards d'euros. > مِلْيَارَاتِ / مِلْيَارِ / مِلْيَارًا
 ## Selon… : وَفْقًا لِـ, حَسَبَ
+Pour rapporter une information sans la garantir, on cite la source ou on emploie يَبْدُو et يُقَالُ.
 T| Selon + nom | **وَفْقًا لِـ** + génitif | وَفْقًا لِلْوَزِيرِ | selon le ministre
 T| Même sens | **حَسَبَ** + génitif | حَسَبَ الْجَرِيدَةِ | d'après le journal
 T| Il semble que | **يَبْدُو أَنَّ** | يَبْدُو أَنَّ الْخَبَرَ صَحِيحٌ
@@ -553,6 +570,7 @@ Q يَبْدُو أَنَّ الصَّحَفِيِّينَ ___ الْحَقِي�
 Q حَسَبَ ___، نَامَ الْمَلِكُ هُنَا. = D'après l'histoire, le roi a dormi ici. > الْحِكَايَةِ / لِلْحِكَايَةِ / حَكَى
 Q يُقَالُ ___ مَرِيضَةٌ جِدًّا. [إِنَّ + elle] = On dit qu'elle est très malade. > إِنَّهَا / إِنَّهُ / إِنَّنِي
 ## Je crois que : أَعْتَقِدُ أَنَّ
+Les verbes d'opinion sont suivis de **أَنَّ**, puis d'un nom à l'accusatif ou d'un pronom. Le verbe reste à l'indicatif, même après une négation.
 T| Je crois que | **أَعْتَقِدُ أَنَّ** الْفِكْرَةَ جَيِّدَةٌ
 T| Je pense que | **أَظُنُّ أَنَّ**, **أَرَى أَنَّ**
 T| À mon avis | **فِي رَأْيِي** | الْفِكْرَةُ جَيِّدَةٌ فِي رَأْيِي
@@ -572,6 +590,7 @@ Q نَرَى أَنَّ الْحَلَّ ___ مُمْكِنٌ. = Nous pensons qu
 Q تَعْتَقِدُ أُخْتِي أَنَّ الْمَدِينَةَ ___. [جَمِيل] = Ma sœur croit que la ville est belle. > جَمِيلَةٌ / جَمَالًا / جَمِيلٌ
 Q هَلْ ___ أَنَّ هَذَا عَدْلٌ؟ [اِعْتَقَدَ, tu, homme] = Crois-tu que c'est juste ? > تَعْتَقِدُ / تَعْتَقِدِينَ / يَعْتَقِدُ
 ## Car, puisque, donc : لِأَنَّ, إِذْ, لِذَلِكَ
+Le mot qui donne la cause décide de ce qui suit : un nom, un pronom ou un verbe.
 T| Parce que | **لِأَنَّ** + nom | لِأَنَّ الطَّرِيقَ خَطِيرٌ
 T| Car | **إِذْ** + verbe | إِذْ لَا يُوجَدُ ضَوْءٌ
 T| Car, en effet | **فَـ** | لَا تَخْرُجْ، فَالطَّرِيقُ خَطِيرٌ
@@ -583,13 +602,14 @@ E أُؤَيِّدُ الدِّرَاسَةَ فِي الْخَارِجِ *إِ�
 E الْحَيُّ بِلَا حَافِلَاتٍ، *لِذَلِكَ* يَسْتَخْدِمُ كُلُّ السُّكَّانِ سَيَّارَاتِهِمْ. = Le quartier n'a pas de bus, c'est pourquoi tous les habitants utilisent leur voiture.
 Q لَا آكُلُ اللَّحْمَ ___ أُحِبُّ الْحَيَوَانَاتِ. [لِأَنَّ + je] = Je ne mange pas de viande parce que j'aime les animaux. > لِأَنِّي~لِأَنَّنِي / لِأَنَّهُ / لِذَلِكَ
 Q أُلْغِيَتِ الْحَفْلَةُ ___ الْمَطَرِ. [cause] = La fête a été annulée à cause de la pluie. > بِسَبَبِ / لِأَنَّ / لِذَلِكَ
-Q كَانَ الْمَحَلُّ مُغْلَقًا، ___ رَجَعْنَا. [conséquence] = Le magasin était fermé, c'est pourquoi nous sommes rentrés. > لِذَلِكَ~وَلِذَلِكَ~فَلِذَلِكَ~لِهَذَا~وَلِهَذَا / لِأَنَّ / بِسَبَبِ
+Q كَانَ الْمَحَلُّ مُغْلَقًا، ___ رَجَعْنَا. [conséquence] = Le magasin était fermé, c'est pourquoi nous sommes rentrés. > لِذَلِكَ~وَلِذَلِكَ~فَلِذَلِكَ~لِهَذَا~وَلِهَذَا~لِذَا~وَلِذَا / لِأَنَّ / بِسَبَبِ
 Q نَجَحَتْ ___ تَعْمَلُ كَثِيرًا. [لِأَنَّ + elle] = Elle a réussi parce qu'elle travaille beaucoup. > لِأَنَّهَا / لِأَنَّ / لِأَنَّهُ
 Q لَنْ نَخْرُجَ، ___ يَنْزِلُ الْمَطَرُ بِقُوَّةٍ. [car] = Nous ne sortirons pas, car il pleut fort. > إِذْ / لِأَنَّ / بِسَبَبِ
 Q أُحِبُّ هَذِهِ الْمَدِينَةَ لِأَنَّ ___ لُطَفَاءُ. [سُكَّان + elle] = J'aime cette ville parce que ses habitants sont gentils. > سُكَّانَهَا / سُكَّانَهُ / السُّكَّانُ
 Q تَأَخَّرْنَا بِسَبَبِ ___. = Nous sommes en retard à cause de l'accident. > الْحَادِثِ / حَدَثَ / أَنَّ الْحَادِثَ
 Q الْهَوَاءُ مُلَوَّثٌ، ___ السَّبَبِ يَمْرَضُ الْأَطْفَالُ. [لِـ + هَذَا] = L'air est pollué, c'est pour cette raison que les enfants tombent malades. > لِهَذَا~وَلِهَذَا / لِهَذِهِ / هَؤُلَاءِ
 ## Bien que : مَعَ أَنَّ, رَغْمَ أَنَّ
+La concession introduit un obstacle qui n'empêche pas le résultat. Devant une phrase, il faut **أَنَّ** ; devant un nom seul, **رَغْمَ** suffit.
 T| Bien que + phrase | **مَعَ أَنَّ** الْفِكْرَةَ جَيِّدَةٌ | bien que l'idée soit bonne
 T| Même sens | **رَغْمَ أَنَّ**, **عَلَى الرَّغْمِ مِنْ أَنَّ**
 T| Malgré + nom | **رَغْمَ** الصُّعُوبَاتِ | malgré les difficultés
@@ -605,28 +625,30 @@ Q مَعَ ___ مَرِيضٌ، ذَهَبَ إِلَى الْعَمَلِ. [أ�
 Q رَغْمَ ___، كَانَ الْيَوْمُ جَمِيلًا. = Malgré la pluie, la journée a été belle. > الْمَطَرِ / أَنَّ الْمَطَرَ / مُمْطِرٌ
 Q لَنْ أَبِيعَ الْبَيْتَ حَتَّى ___ دَفَعُوا مِلْيُونًا. = Je ne vendrai pas la maison, même s'ils payaient un million. > لَوْ / أَنْ / إِلَى
 Q مَعَ أَنَّ ___ غَنِيٌّ، يَعِيشُ بِبَسَاطَةٍ. [جَار + moi] = Bien que mon voisin soit riche, il vit simplement. > جَارِي / جِيرَانَهُ / الْجَارَةَ
-Q هُوَ ذَكِيٌّ ___ أَنَّهُ كَسُولٌ. [mais] = Il est intelligent, mais il est paresseux. > إِلَّا / لَا / لِذَلِكَ
+Q هُوَ ذَكِيٌّ ___ أَنَّهُ كَسُولٌ. [mais] = Il est intelligent, mais il est paresseux. > إِلَّا~غَيْرَ~بَيْدَ / لَا / لِذَلِكَ
 Q رَغْمَ أَنَّنَا ___ مُبَكِّرًا، فَاتَنَا الْقِطَارُ. [خَرَجَ, passé] = Bien que nous soyons sortis tôt, nous avons raté le train. > خَرَجْنَا / نَخْرُجُ / خَرَجُوا
 Q مَعَ أَنَّ الِامْتِحَانَ ___، نَجَحَ الْجَمِيعُ. = Bien que l'examen soit difficile, tout le monde a réussi. > صَعْبٌ / صَعْبًا / الصُّعُوبَةُ
 ## Non seulement… mais aussi : لَيْسَ فَقَطْ… بَلْ أَيْضًا
-T| Non pas… mais | **لَيْسَ**… **بَلْ** | لَيْسَ صَعْبًا بَلْ سَهْلًا | ce n'est pas difficile, mais facile
+Pour corriger ou renforcer une idée, on nie d'abord, puis on introduit la suite avec **بَلْ**.
+T| Non pas… mais | **لَيْسَ**… **بَلْ** | لَيْسَ صَعْبًا بَلْ سَهْلٌ | ce n'est pas difficile, mais facile
 T| Avec un nom | هُوَ طَبِيبٌ **لَا** مُمَرِّضٌ | il est médecin, pas infirmier
 T| Non seulement… mais aussi | **لَيْسَ فَقَطْ**… **بَلْ**… **أَيْضًا**
 T| Avec un verbe | **لَا** يَنْتَقِدُ **فَقَطْ بَلْ** يُسَاعِدُ **أَيْضًا**
 T| Au passé | **لَمْ** يَعْتَذِرْ **بَلْ** ضَحِكَ | il ne s'est pas excusé, il a ri
-! **بَلْ** corrige ce qu'on vient de nier ; **لَكِنْ** ajoute une autre idée : هُوَ غَنِيٌّ لَكِنَّهُ حَزِينٌ.
-E الْمَشْكِلَةُ *لَيْسَتْ* فِي الْمَالِ *فَقَطْ بَلْ* فِي الْوَقْتِ *أَيْضًا*. = Le problème n'est pas seulement une question d'argent, mais aussi de temps.
+! Après لَيْسَ… بَلْ, le mot se met au nominatif, car on sous-entend « il est » : بَلْ (هُوَ) سَهْلٌ. **بَلْ** corrige ce qu'on vient de nier ; **لَكِنْ** ajoute une autre idée : هُوَ غَنِيٌّ لَكِنَّهُ حَزِينٌ.
+E الْمُشْكِلَةُ *لَيْسَتْ* فِي الْمَالِ *فَقَطْ بَلْ* فِي الْوَقْتِ *أَيْضًا*. = Le problème n'est pas seulement une question d'argent, mais aussi de temps.
 E *لَمْ* أَقُلْ إِنَّكَ مُخْطِئٌ *بَلْ* قُلْتُ إِنَّنِي لَا أَفْهَمُكَ. = Je n'ai pas dit que tu avais tort, j'ai dit que je ne te comprenais pas.
 E هَذِهِ الطَّرِيقَةُ *لَيْسَتْ* أَسْرَعَ *فَقَطْ بَلْ* أَرْخَصُ *أَيْضًا* مِنَ الْأُولَى. = Cette méthode est non seulement plus rapide, mais aussi moins chère que la première.
 Q هَذَا لَيْسَ رَأْيًا ___ حَقِيقَةٌ. = Ce n'est pas une opinion, mais une réalité. > بَلْ / لَكِنَّ / أَوْ
 Q هِيَ لَا تَكْتُبُ فَقَطْ ___ تَرْسُمُ أَيْضًا. = Non seulement elle écrit, mais elle dessine aussi. > بَلْ / لِأَنَّ / إِلَّا
 Q لَمْ يَرْفُضْ ___ وَافَقَ فَوْرًا. = Il n'a pas refusé, au contraire il a accepté tout de suite. > بَلْ / إِذَا / حَتَّى
 Q لَيْسَ الطَّعَامُ لَذِيذًا فَقَطْ بَلْ رَخِيصٌ ___. [aussi] = La nourriture est non seulement délicieuse, mais aussi bon marché. > أَيْضًا / أَبَدًا / أَخِيرًا
-Q الْبَيْتُ صَغِيرٌ ___ جَمِيلٌ. [mais + il] = La maison est petite, mais elle est belle. > لَكِنَّهُ / لَكِنَّهَا / بَلْ أَنَّهُ
+Q الْبَيْتُ صَغِيرٌ ___ جَمِيلٌ. [mais + il] = La maison est petite, mais elle est belle. > لَكِنَّهُ~وَلَكِنَّهُ~إِلَّا أَنَّهُ~غَيْرَ أَنَّهُ / لَكِنَّهَا / بَلْ أَنَّهُ
 Q ___ الْمُشْكِلَةُ بَسِيطَةً بَلْ مُعَقَّدَةٌ. [لَيْسَ] = Le problème n'est pas simple, mais compliqué. > لَيْسَتِ / لَيْسَ / لَمِ
-Q طَلَبْتُ شَايًا ___ قَهْوَةً. [et pas] = J'ai demandé un thé, et pas un café. > لَا / لَمْ / لَنْ
+Q طَلَبْتُ شَايًا ___ قَهْوَةً. [et pas] = J'ai demandé un thé, et pas un café. > لَا~وَلَيْسَ / لَمْ / لَنْ
 Q هُوَ لَيْسَ ___ فَقَطْ بَلْ مُغَنٍّ أَيْضًا. [مُمَثِّل] = Il n'est pas seulement acteur, mais aussi chanteur. > مُمَثِّلًا / مُمَثِّلٌ / تَمْثِيلًا
 ## Il est important que : مِنَ الْمُهِمِّ أَنْ
+« Il est + adjectif + de » se dit مِنَ + adjectif défini + **أَنْ** + subjonctif. S'il s'agit d'un fait, on met **أَنَّ**.
 T| Il est important de | **مِنَ الْمُهِمِّ أَنْ** نَفْهَمَ
 T| Il est nécessaire de | **مِنَ الضَّرُورِيِّ أَنْ** نَفْهَمَ
 T| Il vaut mieux | **مِنَ الْأَفْضَلِ أَنْ** نَنْتَظِرَ
@@ -664,6 +686,7 @@ Q كُلَّمَا ___ جَدَّتِي، أَعْطَتْنِي مَصْرُو�
 Q كُلَّمَا كَانَ الْإِنْسَانُ بَخِيلًا، ___ وَحِيدًا. [بَقِيَ] = Plus on est avare, plus on reste seul. > بَقِيَ / يَبْقَى / الْبَقَاءُ
 Q كُلَّمَا انْتَظَرْتُمْ، ___ السِّعْرُ. [اِرْتَفَعَ] = Plus vous attendez, plus le prix monte. > اِرْتَفَعَ / يَرْتَفِعُ / اِرْتِفَاعُ
 ## Il faut absolument, sûrement : لَا بُدَّ
+**لَا بُدَّ** a deux sens. La particule qui suit dit si c'est une obligation (أَنْ) ou une supposition (أَنَّ).
 T| Il faut absolument | **لَا بُدَّ أَنْ** + subjonctif | لَا بُدَّ أَنْ نَدَّخِرَ
 T| Même sens | **لَا بُدَّ مِنْ** + nom | لَا بُدَّ مِنَ التَّوْفِيرِ
 T| Il doit sûrement (supposition) | **لَا بُدَّ أَنَّ** + nom ou pronom | لَا بُدَّ أَنَّهُ غَنِيٌّ
@@ -682,6 +705,7 @@ Q لَا بُدَّ أَنْ ___ مُبَكِّرًا يَا سَلْمَى. [ن
 Q لَا بُدَّ أَنَّ الْمَحَلَّ ___ الْآنَ. = Le magasin doit être fermé à cette heure. > مُغْلَقٌ / مُغْلَقًا / إِغْلَاقٌ
 Q لَا بُدَّ ___ مِنْ أَنْ أَدَّخِرَ. [je] = Il faut absolument que j'économise. > لِي / مِنِّي / عِنْدِي
 ## Vingt, cent, trois mille euros
+Après un nombre, le cas du nom compté dépend de la fin du nombre.
 T| 11 à 99 | singulier **accusatif** | عِشْرُونَ **دِينَارًا** | vingt dinars
 T| 100, 1000 | singulier **génitif** | مِئَةُ **دِينَارٍ**, أَلْفُ **دِينَارٍ**
 T| 200, 2000 | مِئَتَا دِينَارٍ | أَلْفَا دِينَارٍ
@@ -695,7 +719,7 @@ E يُكَلِّفُ هَذَا الْقَمِيصُ *خَمْسَةً وَعِ�
 Q دَفَعْتُ ثَلَاثِينَ ___. [دِينَار] = J'ai payé trente dinars. > دِينَارًا / دَنَانِيرَ / الدِّينَارِ
 Q سَحَبَ مِئَةَ ___. = Il a retiré cent dinars. > دِينَارٍ / دِينَارًا / دَنَانِيرَ
 Q ثَمَنُهُ خَمْسَةُ ___ دِينَارٍ. [أَلْف] = Il coûte cinq mille dinars. > آلَافِ / أَلْفٍ / أَلْفًا
-Q اِشْتَرَى الدَّرَّاجَةَ ___ دِينَارٍ. [بِـ + 200] = Il a acheté le vélo deux cents dinars. > بِمِئَتَيْ / بِمِئَتَا / بِمِئَاتِ
+Q اِشْتَرَى الدَّرَّاجَةَ ___ دِينَارٍ. [بِـ + 200] = Il a acheté le vélo deux cents dinars. > بِمِئَتَيْ~بِمِائَتَيْ / بِمِئَتَا / بِمِئَاتِ
 Q عِنْدِي خَمْسُونَ ___ دِينَارٍ. = J'ai cinquante mille dinars. > أَلْفَ / آلَافِ / أَلْفَيْ
 Q الْمَبْلَغُ ___ دِينَارٍ. [2000] = La somme est de deux mille dinars. > أَلْفَا / أَلْفَيْ / أَلْفَانِ
 Q ثَمَنُ التَّذْكِرَةِ سَبْعَةُ ___. [دِينَار] = Le billet coûte sept dinars. > دَنَانِيرَ / دِينَارًا / دِينَارٍ
@@ -713,13 +737,14 @@ E هَذَا الْقَرْضُ أَقَلُّ *خَطَرًا* مِنَ الْ�
 E زَادَتْ دُيُونُ الْبَلَدِ *حَجْمًا* وَأَصْبَحَ النَّاسُ أَكْثَرَ *خَوْفًا* مِنَ الْمُسْتَقْبَلِ. = Les dettes du pays ont grossi et les gens ont maintenant plus peur de l'avenir.
 Q أَخِي أَكْثَرُ مِنِّي ___. [صَبْر] = Mon frère a plus de patience que moi. > صَبْرًا / صَبُورًا / الصَّبْرِ
 Q هَذَا الْبَنْكُ أَقَلُّ ___ مِنْ غَيْرِهِ. = Cette banque est moins connue que les autres. > شُهْرَةً / مَشْهُورًا / الشُّهْرَةِ
-Q اِشْتَرَيْتُ كِيلُو ___. [عِنَب] = J'ai acheté un kilo de raisin. > عِنَبًا / الْعِنَبِ / عِنَبَاتٍ
+Q اِشْتَرَيْتُ كِيلُو ___. = J'ai acheté un kilo de raisin. > عِنَبًا~عِنَبٍ / الْعِنَبِ / عِنَبَاتٍ
 Q أَنْتَ ___ مِنِّي خِبْرَةً. [كَثِير, comparatif] = Tu as plus d'expérience que moi. > أَكْثَرُ / كَثِيرٌ / كَثِيرًا
 Q هَذِهِ السَّنَةُ أَكْثَرُ ___ مِنَ الْمَاضِيَةِ. [مَطَر] = Cette année est plus pluvieuse que la précédente. > مَطَرًا / الْمَطَرِ / مُمْطِرَةٌ
 Q نَحْنُ ___ مِنْهُمْ دُيُونًا. [قَلِيل, comparatif] = Nous avons moins de dettes qu'eux. > أَقَلُّ / قَلِيلٌ / قَلِيلُونَ
 Q شَرِبْتُ كُوبًا ___. = J'ai bu un verre d'eau. > مَاءً / الْمَاءَ / الْمِيَاهِ
 Q الْمُدِيرَةُ أَكْثَرُ النَّاسِ ___. [كَرَم] = La directrice est la plus généreuse des personnes. > كَرَمًا / كَرِيمَةً / الْكَرَمِ
 ## Moins cher que, aussi cher que : أَقَلُّ مِنْ, مِثْلَ
+Pour comparer, on emploie l'élatif (modèle أَفْعَلُ) suivi de **مِنْ** ; pour l'égalité, **مِثْلَ**.
 T| Plus… que | أَ + **فْعَلُ مِنْ** | أَرْخَصُ مِنْ | moins cher que
 T| Moins… que | **أَقَلُّ**… **مِنْ** | أَقَلُّ جَوْدَةً مِنْ | de moins bonne qualité que
 T| Aussi… que | **مِثْلَ**, **بِقَدْرِ** | غَالٍ مِثْلَ الْأَوَّلِ | aussi cher que le premier
@@ -738,12 +763,13 @@ Q لَمْ أَدْفَعْ ___ مِنْ عِشْرِينَ دِينَارًا. 
 Q هَذَا الْحِذَاءُ أَقَلُّ ___ مِنَ الْآخَرِ. = Cette chaussure est de moins bonne qualité que l'autre. > جَوْدَةً / جَيِّدًا / الْجَوْدَةِ
 Q لَا شَيْءَ ___ مِنَ الصِّحَّةِ. [مُهِمّ, comparatif] = Rien n'est plus important que la santé. > أَهَمُّ / مُهِمٌّ / هَامٌّ
 ## Fait en bois : مَصْنُوعٌ مِنْ
+Pour décrire un objet, on donne sa matière avec **مِنْ** et sa forme avec **شَكْل**.
 T| Fait en | **مَصْنُوعٌ مِنَ** الْخَشَبِ | en bois
 T| Féminin | **مَصْنُوعَةٌ مِنَ** الْجِلْدِ | en cuir
 T| Plus court | حَقِيبَةٌ **مِنَ** الْجِلْدِ, حَقِيبَةٌ **جِلْدِيَّةٌ**
 T| De forme | **لَهُ شَكْلُ** كُرَةٍ, **عَلَى شَكْلِ** كُرَةٍ | en forme de balle
 T| À trois pieds | **لَهُ** ثَلَاثُ أَرْجُلٍ, **بِـ**ثَلَاثِ أَرْجُلٍ
-! La matière prend l'article : مِنَ **الْـ**خَشَبِ. مَصْنُوعٌ s'accorde avec l'objet : طَاوِلَةٌ مَصْنُوعَ**ةٌ**.
+! La matière prend le plus souvent l'article : مِنَ **الْـ**خَشَبِ. On peut aussi dire مِنْ خَشَبٍ. مَصْنُوعٌ s'accorde avec l'objet : طَاوِلَةٌ مَصْنُوعَ**ةٌ**.
 E هَذِهِ الْعُلْبَةُ *مَصْنُوعَةٌ مِنَ الْخَشَبِ* وَعَلَيْهَا رُسُومٌ صَغِيرَةٌ بِالْأَزْرَقِ. = Cette boîte est en bois, avec de petits dessins bleus dessus.
 E فَقَدْتُ خَاتَمًا *مِنَ الْفِضَّةِ عَلَى شَكْلِ* ثُعْبَانٍ قُرْبَ الْمَسْبَحِ. = J'ai perdu près de la piscine une bague en argent en forme de serpent.
 E أَبْحَثُ عَنْ حَقِيبَةٍ *جِلْدِيَّةٍ* بُنِّيَّةٍ *لَهَا* جَيْبَانِ مِنَ الْخَارِجِ. = Je cherche un sac en cuir marron avec deux poches à l'extérieur.
@@ -751,7 +777,7 @@ Q هَذَا الْكُرْسِيُّ مَصْنُوعٌ ___ الْحَدِيد�
 Q الطَّاوِلَةُ ___ مِنَ الزُّجَاجِ. [صَنَعَ, participe] = La table est en verre. > مَصْنُوعَةٌ / مَصْنُوعٌ / صَانِعَةٌ
 Q هَذِهِ الْأَحْذِيَةُ مَصْنُوعَةٌ مِنَ ___. [جِلْد] = Ces chaussures sont en cuir. > الْجِلْدِ / جِلْدِيٍّ / جِلْدِيَّةٍ
 Q لَدَيَّ سَاعَةٌ ___. [ذَهَب, adjectif] = J'ai une montre en or. > ذَهَبِيَّةٌ / ذَهَبِيٌّ / الذَّهَبُ
-Q الْكَعْكَةُ عَلَى ___ قَلْبٍ. [forme] = Le gâteau est en forme de cœur. > شَكْلِ / حَجْمِ / لَوْنِ
+Q الْكَعْكَةُ عَلَى ___ قَلْبٍ. [forme] = Le gâteau est en forme de cœur. > شَكْلِ~هَيْئَةِ / حَجْمِ / لَوْنِ
 Q لِلْكُرْسِيِّ ___ أَرْجُلٍ. [ثَلَاثَة / ثَلَاث] = La chaise a trois pieds. > ثَلَاثُ / ثَلَاثَةُ / ثَلَاثُونَ
 Q بَيْتُهُمُ الْقَدِيمُ ___ مِنَ الْحَجَرِ. [صَنَعَ ou بَنَى, participe] = Leur vieille maison est en pierre. > مَبْنِيٌّ~مَصْنُوعٌ / مَبْنِيَّةٌ / بِنَاءٌ
 Q هَذَا الْقَلَمُ لَهُ ___ عَصًا صَغِيرَةٍ. = Ce stylo a la forme d'un petit bâton. > شَكْلُ / الشَّكْلُ / أَشْكَالٌ
@@ -775,6 +801,7 @@ Q قَصَّ الشَّعْرَ ___ صَغِيرٍ. [بِـ + قَصَّ, nom d'
 Q نَطْبُخُ فِي ___. [طَبَخَ, nom de lieu] = Nous cuisinons dans la cuisine. > الْمَطْبَخِ / الطَّبَّاخِ / الطَّبْخَةِ
 Q أَسْمَعُ الْمُوسِيقَى بِهَذِهِ ___. [سَمِعَ, nom d'instrument] = J'écoute la musique avec ces écouteurs. > السَّمَّاعَةِ~السَّمَّاعَاتِ / السَّمْعِ / الْمَسْمُوعَةِ
 ## Ça sert à : يُسْتَعْمَلُ لِـ
+La fonction d'un objet se dit avec le passif **يُسْتَعْمَلُ** suivi de **لِـ**.
 T| Ça sert à + nom | **يُسْتَعْمَلُ لِـ**قَطْعِ الْوَرَقِ | ça sert à couper le papier
 T| Je m'en sers pour + verbe | **أَسْتَعْمِلُهُ لِـ**أَقْطَعَ الْوَرَقَ | je l'utilise pour couper le papier
 T| Avec, au moyen de | **بِـ** | أَقْطَعُ الْوَرَقَ بِالْمِقَصِّ
@@ -812,6 +839,7 @@ Q ___ الْبُرْكَانُ قَبْلَ مِئَةِ سَنَةٍ. [اِنْ
 Q ___ كُلُّ الْمَصَابِيحِ مَعًا. [اِنْطَفَأَ] = Toutes les lampes se sont éteintes en même temps. > اِنْطَفَأَتْ / اِنْطَفَؤُوا / أَطْفَأَ
 Q لَا تَجْلِسْ هُنَا، قَدْ ___ الْكُرْسِيُّ. [اِنْكَسَرَ, présent] = Ne t'assieds pas ici, la chaise pourrait se casser. > يَنْكَسِرُ / يَكْسِرُ / تَنْكَسِرُ
 ## Appuyez, ne pas ouvrir : les consignes
+Les consignes emploient l'impératif, l'interdiction avec لَا, ou des tournures plus neutres au passif.
 T| Ordre au lecteur | **اِضْغَطْ** عَلَى الزِّرِّ | appuyez (tu) sur le bouton
 T| Ordre à plusieurs | **اِضْغَطُوا** | appuyez
 T| Interdiction | **لَا تَفْتَحِ** الْغِطَاءَ | n'ouvrez pas le couvercle
@@ -830,6 +858,7 @@ Q لَا ___ الْجِهَازَ عَلَى الْأَرْضِ. [وَضَعَ, 
 Q ___ عَلَى الزِّرِّ مَرَّتَيْنِ. [ضَغَطَ, vous] = Appuyez deux fois sur le bouton. > اِضْغَطُوا~اِضْغَطْ / ضَغَطُوا / تَضْغَطُونَ
 Q يُرْجَى ___ لَمْسِ الزُّجَاجِ. [négation] = Prière de ne pas toucher la vitre. > عَدَمُ / لَا / لَيْسَ
 ## J'ai le regret de… : يُؤْسِفُنِي أَنْ
+En arabe, le sentiment est souvent le verbe, et la personne est complément : « cela m'attriste que… ».
 T| J'ai le regret de | **يُؤْسِفُنِي أَنْ** أُخْبِرَكَ | j'ai le regret de t'annoncer
 T| Je suis triste que (fait) | **يُحْزِنُنِي أَنَّ** جَدَّتَكَ مَرِيضَةٌ
 T| Je suis content de | **يَسُرُّنِي أَنْ** أَرَاكَ | je suis content de te voir
@@ -849,6 +878,7 @@ Q ___ أَنْ أَرَاكِ سَعِيدَةً. [أَسْعَدَ, moi] = Je s
 Q يُؤْسِفُنَا أَنَّ ___ مَاتَ. [كَلْب + toi] = Nous sommes désolés que ton chien soit mort. > كَلْبَكَ / الْكِلَابَ / كَلْبًا لَهُ
 Q هَلْ ___ أَنَّهَا لَا تُجِيبُ؟ [أَقْلَقَ, toi] = Est-ce que ça t'inquiète qu'elle ne réponde pas ? > يُقْلِقُكَ / يُقْلِقُنِي / تَقْلَقُ
 ## J'espère, pourvu que : أَتَمَنَّى, لَعَلَّ
+Les verbes de souhait sont suivis de **أَنْ** + subjonctif ; **لَعَلَّ** est suivi d'un nom ou d'un pronom.
 T| Je souhaite que | **أَتَمَنَّى أَنْ** + subjonctif | أَتَمَنَّى أَنْ تَتَحَسَّنَ
 T| J'espère que | **آمُلُ أَنْ** + subjonctif | آمُلُ أَنْ تَتَحَسَّنَ
 T| Peut-être, pourvu que | **لَعَلَّ** + nom ou pronom | لَعَلَّهُ بِخَيْرٍ
@@ -886,6 +916,7 @@ Q ___ الْأَطْفَالُ يَلْعَبُونَ فِي الْمُسْتَ�
 Q صَارَ ابْنُكِ ___ يَا فَاطِمَةُ. [طَوِيل] = Ton fils est devenu grand, Fatima. > طَوِيلًا / طَوِيلَةً / الطُّولَ
 Q بَقِينَا ___ أَمَامَ الْبَابِ. [وَاقِف] = Nous sommes restés debout devant la porte. > وَاقِفِينَ / وَاقِفُونَ / وَاقِفًا
 ## Veux-tu que je… ? : هَلْ تُرِيدُ أَنْ
+Pour proposer son aide, on pose une question avec أَنْ + subjonctif, ou on emploie **دَعْنِي**.
 T| Veux-tu que je t'aide ? | **هَلْ تُرِيدُ أَنْ** أُسَاعِدَكَ؟
 T| Puis-je t'aider ? | **هَلْ يُمْكِنُنِي أَنْ** أُسَاعِدَكَ؟
 T| Et si je t'aidais ? | **مَا رَأْيُكَ أَنْ** أُسَاعِدَكَ؟
@@ -942,6 +973,7 @@ Q يَجِبُ أَلَّا ___ خَائِفَةً يَا هُدَى. [كَان�
 Q أَطْلُبُ مِنْكُمْ ___ تَتَأَخَّرُوا. [أَنْ + لَا] = Je vous demande de ne pas être en retard. > أَلَّا / إِلَى / لَمْ
 Q طَلَبُوا مِنَّا أَلَّا ___ الْمَاءَ. [شَرِبَ, nous] = Ils nous ont demandé de ne pas boire l'eau. > نَشْرَبَ / شَرِبْنَا / يَشْرَبُوا
 ## Tout ce que : كُلُّ مَا
+**كُلّ** change de sens selon ce qui suit : مَا, مَنْ, un nom avec الـ ou un nom sans الـ.
 T| Tout ce que | **كُلُّ مَا** نَرْمِيهِ | tout ce que nous jetons
 T| Tous ceux qui | **كُلُّ مَنْ** يَفْرِزُ | tous ceux qui trient
 T| Chaque + nom | **كُلُّ** + singulier sans الـ | كُلُّ **يَوْمٍ** | chaque jour
@@ -978,6 +1010,7 @@ Q مَشَيْنَا حَتَّى ___ الْقَرْيَةِ. = Nous avons march
 Q اُدْرُسُوا جَيِّدًا حَتَّى ___. [نَجَحَ, vous] = Étudiez bien pour réussir. > تَنْجَحُوا / تَنْجَحُونَ / نَجَحْتُمْ
 Q لَنْ نَخْرُجَ حَتَّى ___ الْمَطَرُ. [تَوَقَّفَ] = Nous ne sortirons pas avant que la pluie s'arrête. > يَتَوَقَّفَ / تَوَقُّفِ / تَتَوَقَّفَ
 ## Protégé, menacé, connu : le participe passif
+Le participe passif désigne celui qui subit l'action. Pour un verbe simple, il suit le modèle **مَفْعُول** ; pour un verbe augmenté, il commence par **مُـ**.
 T| Verbe simple | **مَفْعُول** | كَتَبَ | **مَكْتُوب** | écrit
 T| Avec و ou ي au milieu | بَاعَ | **مَبِيع** | vendu
 T| Avec ي à la fin | حَمَى | **مَحْمِيّ** | protégé
@@ -996,6 +1029,7 @@ Q وَجَدْتُ مِفْتَاحِي ___. [فَقَدَ, participe passif, av
 Q النَّافِذَةُ ___ مُنْذُ أُسْبُوعٍ. [كَسَرَ, participe passif] = La fenêtre est cassée depuis une semaine. > مَكْسُورَةٌ / كَاسِرَةٌ / مَكْسُورٌ
 Q هَذِهِ حَيَوَانَاتٌ ___. [حَمَى, participe passif] = Ce sont des animaux protégés. > مَحْمِيَّةٌ / مَحْمِيٌّ / حَامِيَةٌ
 ## Empêcher de, éviter que : مَنَعَ مِنْ
+Avec مَنَعَ, la personne est complément direct, et l'action vient après **مِنْ**.
 T| Empêcher quelqu'un de + nom | مَنَعَهُ **مِنَ** الدُّخُولِ
 T| Empêcher de + verbe | مَنَعَهُ **مِنْ أَنْ** يَدْخُلَ | مَنَعَهُ **أَنْ** يَدْخُلَ
 T| Interdire à… de | مَنَعَ **عَلَيْهِ** الدُّخُولَ
@@ -1014,6 +1048,7 @@ Q يَجِبُ أَنْ ___ إِهْدَارَ الْمَاءِ. [تَجَنَّ
 Q مَنَعَتْهَا أُمُّهَا مِنْ أَنْ ___ وَحْدَهَا. [سَافَرَ] = Sa mère l'a empêchée de voyager seule. > تُسَافِرَ / يُسَافِرَ / سَافَرَتْ
 Q لَا أَحَدَ يَمْنَعُكَ مِنَ ___. [تَكَلَّمَ, nom] = Personne ne t'empêche de parler. > الْكَلَامِ~التَّكَلُّمِ / الْكَلِمَةِ / تَتَكَلَّمُ
 ## Je ne suis pas d'accord : لَا أُوَافِقُ
+L'accord et le désaccord se disent avec deux verbes, **وَافَقَ** et **اِتَّفَقَ**, dont la construction diffère.
 T| Être d'accord avec quelqu'un | أُوَافِقُ**كَ** (الرَّأْيَ) | أَتَّفِقُ **مَعَكَ**
 T| Accepter quelque chose | أُوَافِقُ **عَلَى** الْفِكْرَةِ
 T| Désaccord poli | لَا أُوَافِقُكَ الرَّأْيَ | لَسْتُ مُتَّفِقًا مَعَكَ
@@ -1028,10 +1063,11 @@ Q هَلْ تَتَّفِقُ ___ فِي هَذَا؟ [مَعَ + moi] = Es-tu d
 Q لَا ___ الرَّأْيَ يَا سَيِّدِي. [وَافَقَ, je + toi] = Je ne suis pas de votre avis, monsieur. > أُوَافِقُكَ / يُوَافِقُكَ / أُوَافِقُهُ
 Q وَافَقَ الْجَمِيعُ عَلَى ___. = Tout le monde a accepté le rendez-vous. > الْمَوْعِدِ / مَوَاعِيدَ / الْوَعْدِ
 Q لَسْنَا ___ مَعَكُمْ. [مُتَّفِق] = Nous ne sommes pas d'accord avec vous. > مُتَّفِقِينَ / مُتَّفِقُونَ / مُتَّفِقًا
-Q أَنَا لَا أُوَافِقُ ___. [du tout] = Je ne suis pas du tout d'accord. > إِطْلَاقًا~أَبَدًا / جِدًّا / أَيْضًا
+Q أَنَا لَا أُوَافِقُ ___. [du tout] = Je ne suis pas du tout d'accord. > إِطْلَاقًا~أَبَدًا~بَتَاتًا~مُطْلَقًا / جِدًّا / أَيْضًا
 Q لَمْ ___ أُخْتِي عَلَى الْبَيْعِ. [وَافَقَ] = Ma sœur n'a pas accepté la vente. > تُوَافِقْ / وَافَقَتْ / يُوَافِقْ
-Q لَمَاذَا لَا ___ مَعَ أَخِيكِ أَبَدًا؟ [اِتَّفَقَ, tu, femme] = Pourquoi n'es-tu jamais d'accord avec ton frère ? > تَتَّفِقِينَ / تَتَّفِقِي / يَتَّفِقُ
+Q لِمَاذَا لَا ___ مَعَ أَخِيكِ أَبَدًا؟ [اِتَّفَقَ, tu, femme] = Pourquoi n'es-tu jamais d'accord avec ton frère ? > تَتَّفِقِينَ / تَتَّفِقِي / يَتَّفِقُ
 ## Ça vous dérange si… ? : هَلْ تُمَانِعُ
+Pour demander une permission, on demande si l'autre y voit un inconvénient. La réponse favorable est donc négative.
 T| Ça te dérange si j'ouvre ? | **هَلْ تُمَانِعُ أَنْ** أَفْتَحَ النَّافِذَةَ؟
 T| Aussi | **هَلْ تُمَانِعُ إِذَا** فَتَحْتُ النَّافِذَةَ؟
 T| Avec un nom | **هَلْ لَدَيْكَ مَانِعٌ مِنْ** فَتْحِ النَّافِذَةِ؟
@@ -1050,6 +1086,7 @@ Q هَلْ تُمَانِعُونَ أَنْ ___ قَلِيلًا؟ [اِنْت�
 Q هَلْ تُمَانِعُ أَنْ ___ مَعَنَا كَلْبُنَا؟ [دَخَلَ] = Ça te dérange si notre chien entre avec nous ? > يَدْخُلَ / تَدْخُلَ / نَدْخُلَ
 Q هَلْ لَدَيْكِ مَانِعٌ مِنْ ___ الْمَوْعِدِ؟ [أَجَّلَ, nom] = Vois-tu un inconvénient à reporter le rendez-vous ? > تَأْجِيلِ / أَجَّلَ / مُؤَجَّلٍ
 ## À condition que : بِشَرْطِ أَنْ
+Chaque expression de condition impose la forme du verbe qui suit.
 T| À condition que | **بِشَرْطِ أَنْ** + subjonctif | بِشَرْطِ أَنْ تَدْفَعَ
 T| Même sens | **عَلَى أَنْ** + subjonctif | عَلَى أَنْ تَدْفَعَ
 T| À condition de ne pas | **بِشَرْطِ أَلَّا** | بِشَرْطِ أَلَّا تَتَأَخَّرَ
@@ -1068,6 +1105,7 @@ Q سَتَنْجَحُونَ مَا ___ تَعْمَلُونَ مَعًا. [tant
 Q لَنْ يَتَكَلَّمَ إِلَّا إِذَا ___ الْمُحَامِي. [حَضَرَ] = Il ne parlera que si l'avocat est présent. > حَضَرَ / يَحْضُرَ / حُضُورُ
 Q وَافَقَتْ ___ أَنْ نُسَاعِدَهَا. [شَرْط] = Elle a accepté à condition que nous l'aidions. > بِشَرْطِ / الشَّرْطُ / شُرُوطًا
 ## Pourtant, tout de même : وَمَعَ ذَلِكَ
+Pour nuancer, on admet un fait, puis on ajoute la suite avec une expression qui veut dire « malgré cela ».
 T| Et pourtant | **وَمَعَ ذَلِكَ** | السِّعْرُ مُرْتَفِعٌ، وَمَعَ ذَلِكَ سَأَدْفَعُهُ
 T| Même sens | **رَغْمَ ذَلِكَ**, **وَرَغْمَ هَذَا**
 T| Quoi qu'il en soit | **عَلَى كُلِّ حَالٍ**
@@ -1079,13 +1117,14 @@ E لَمْ يَكُنِ الْحَلُّ مِثَالِيًّا، *وَمَعَ 
 E إِنْ لَمْ تَدْفَعُوا كُلَّ الْمَبْلَغِ فَادْفَعُوا نِصْفَهُ *عَلَى الْأَقَلِّ*. = Si vous ne payez pas toute la somme, payez-en au moins la moitié.
 Q كَانَ مَرِيضًا، وَمَعَ ___ جَاءَ. = Il était malade, et pourtant il est venu. > ذَلِكَ~هَذَا / أَنَّ / لِذَلِكَ
 Q صَحِيحٌ ___ الْبَيْتَ قَدِيمٌ، لَكِنَّهُ جَمِيلٌ. = Certes, la maison est vieille, mais elle est belle. > أَنَّ / إِذَا / كَيِ
-Q ___ ذَلِكَ، لَمْ يَغْضَبْ أَحَدٌ. [malgré] = Malgré cela, personne ne s'est fâché. > رَغْمَ~مَعَ / بِسَبَبِ / مِنْ أَجْلِ
+Q ___ ذَلِكَ، لَمْ يَغْضَبْ أَحَدٌ. [malgré] = Malgré cela, personne ne s'est fâché. > رَغْمَ~مَعَ~بِالرَّغْمِ مِنْ~عَلَى الرَّغْمِ مِنْ / بِسَبَبِ / مِنْ أَجْلِ
 Q اِتَّصِلْ بِي عَلَى ___. [au moins] = Appelle-moi au moins. > الْأَقَلِّ / الْقَلِيلِ / الْأَكْثَرِ
-Q صَحِيحٌ أَنَّ السِّعْرَ مُرْتَفِعٌ، ___ الْجَوْدَةَ مُمْتَازَةٌ. [mais] = Certes, le prix est élevé, mais la qualité est excellente. > لَكِنَّ / لِأَنَّ / بَلِ
-Q نَصَحْتُهُ أَلَّا يَذْهَبَ، ___ ذَلِكَ ذَهَبَ. [et pourtant] = Je lui ai conseillé de ne pas y aller, et pourtant il y est allé. > وَمَعَ~وَرَغْمَ / وَبِسَبَبِ / وَمُنْذُ
+Q صَحِيحٌ أَنَّ السِّعْرَ مُرْتَفِعٌ، ___ الْجَوْدَةَ مُمْتَازَةٌ. [mais] = Certes, le prix est élevé, mais la qualité est excellente. > لَكِنَّ~وَلَكِنَّ~إِلَّا أَنَّ~غَيْرَ أَنَّ / لِأَنَّ / بَلِ
+Q نَصَحْتُهُ أَلَّا يَذْهَبَ، ___ ذَلِكَ ذَهَبَ. [et pourtant] = Je lui ai conseillé de ne pas y aller, et pourtant il y est allé. > وَمَعَ~وَرَغْمَ~وَبِالرَّغْمِ مِنْ~وَعَلَى الرَّغْمِ مِنْ / وَبِسَبَبِ / وَمُنْذُ
 Q صَحِيحٌ أَنَّ أَخِي ___، لَكِنَّهُ ذَكِيٌّ. = Certes, mon frère est paresseux, mais il est intelligent. > كَسُولٌ / كَسُولًا / كَسَلًا
 Q لَا أُحِبُّ الْفِكْرَةَ، لَكِنَّنِي سَأَسْمَعُكَ عَلَى كُلِّ ___. = Je n'aime pas l'idée, mais je t'écouterai quand même. > حَالٍ / يَوْمٍ / شَيْءٍ
 ## Se mettre d'accord sur, avec : اِتَّفَقَ عَلَى, مَعَ
+Avec اِتَّفَقَ, la préposition dit de quoi on parle : **عَلَى** pour le sujet de l'accord, **مَعَ** pour la personne.
 T| Se mettre d'accord sur | اِتَّفَقْنَا **عَلَى** السِّعْرِ
 T| Avec quelqu'un | اِتَّفَقْتُ **مَعَ** جَارِي
 T| Pour faire | اِتَّفَقْنَا **عَلَى أَنْ** نَلْتَقِيَ غَدًا
@@ -1104,6 +1143,7 @@ Q ___ الْفَرِيقَانِ لِإِنْهَاءِ الْمَشْرُوعِ
 Q هَلِ اتَّفَقْتُمْ عَلَى ___ الْحَفْلَةِ؟ = Vous êtes-vous mis d'accord sur le lieu de la fête ? > مَكَانِ / الْمَكَانِ / مَكَانًا
 Q لَمْ ___ الْأَخَوَانِ عَلَى الْمِيرَاثِ. [اِتَّفَقَ] = Les deux frères ne se sont pas mis d'accord sur l'héritage. > يَتَّفِقِ / يَتَّفِقَا / اتَّفَقَ
 ## Il a dit que : قَالَ إِنَّ
+Pour rapporter des paroles, on emploie **إِنَّ** après قَالَ et **أَنَّ** après la plupart des autres verbes.
 T| Après قَالَ | **إِنَّ** | قَالَ **إِنَّهُ** مَرِيضٌ | il a dit qu'il était malade
 T| Après les autres verbes | **أَنَّ** | ذَكَرَ **أَنَّهُ** مَرِيضٌ
 T| Paroles directes | **:** « » | قَالَ: «أَنَا مَرِيضٌ»
@@ -1122,6 +1162,7 @@ Q أَخْبَرَتْنِي أَنَّهَا ___ مَشْغُولَةً الْ�
 Q قَالَ الْبَائِعُ إِنَّ ___ مُغْلَقٌ يَوْمَ الْأَحَدِ. = Le vendeur a dit que le magasin était fermé le dimanche. > الْمَحَلَّ / مَحَلٌّ / الْمَحَلَّاتِ
 Q قُلْتِ لِي ___ لَنْ تَتَأَخَّرِي. [إِنَّ + tu, femme] = Tu m'as dit que tu ne serais pas en retard. > إِنَّكِ / إِنَّهَا / إِنِّي
 ## Il a demandé si : سَأَلَ إِنْ, سَأَلَ هَلْ
+Une question rapportée garde son mot interrogatif ; une question en « oui / non » est introduite par **إِنْ**, **إِذَا** ou **هَلْ**.
 T| Si (question) | سَأَلَنِي **إِنْ كُنْتُ** جَائِعًا | il m'a demandé si j'avais faim
 T| Même sens | سَأَلَنِي **هَلْ** أَنَا جَائِعٌ
 T| Même sens | سَأَلَنِي **إِذَا كُنْتُ** جَائِعًا
@@ -1131,7 +1172,7 @@ T| Se demander | **تَسَاءَلَ** مَنْ كَتَبَهَا
 E *سَأَلَنِي* الشُّرْطِيُّ *إِنْ كُنْتُ* قَدْ رَأَيْتُ رَجُلًا بِقُبَّعَةٍ حَمْرَاءَ. = Le policier m'a demandé si j'avais vu un homme avec un chapeau rouge.
 E *سَأَلَتِ* الْمُعَلِّمَةُ التَّلَامِيذَ *لِمَاذَا* لَمْ يَكْتُبُوا وَاجِبَاتِهِمْ هَذَا الْأُسْبُوعَ. = La maîtresse a demandé aux élèves pourquoi ils n'avaient pas fait leurs devoirs cette semaine.
 E *تَسَاءَلَ* الْجَمِيعُ *مَنْ* أَرْسَلَ هَذِهِ الْأَزْهَارَ إِلَى عَمَّتِي الْعَجُوزِ. = Tout le monde s'est demandé qui avait envoyé ces fleurs à ma vieille tante.
-Q سَأَلَنِي ___ كُنْتُ مُتَزَوِّجًا. [si] = Il m'a demandé si j'étais marié. > إِنْ~إِذَا / لِأَنَّ / كَيْ
+Q سَأَلَنِي ___ كُنْتُ مُتَزَوِّجًا. [si] = Il m'a demandé si j'étais marié. > إِنْ~إِذَا~هَلْ / لِأَنَّ / كَيْ
 Q سَأَلُونِي ___ وُلِدْتُ. [où] = Ils m'ont demandé où j'étais né. > أَيْنَ / مَتَى / كَيْفَ
 Q سَأَلْتُهَا إِنْ ___ تُحِبُّ الْبَحْرَ. [كَانَ] = Je lui ai demandé si elle aimait la mer. > كَانَتْ / تَكُونُ / كَانَ
 Q سَأَلَ السَّائِحُ ___ يَفْتَحُ الْمَتْحَفُ. [quand] = Le touriste a demandé quand ouvrait le musée. > مَتَى / هَلْ / لِمَاذَا
@@ -1140,6 +1181,7 @@ Q سَأَلَنَا الْجَارُ إِنْ ___ نَسْمَعُ الضَّج
 Q لَا أَعْرِفُ ___ سَيَأْتِي أَمْ لَا. [si] = Je ne sais pas s'il viendra ou non. > هَلْ / لَنْ / أَنَّ
 Q سَأَلْنَاهُ كَمْ ___ مَعَهُ. [شَخْص] = Nous lui avons demandé combien de personnes étaient avec lui. > شَخْصًا / أَشْخَاصٍ / الشَّخْصِ
 ## Il lui a dit de : طَلَبَ مِنْهُ أَنْ
+Un ordre rapporté devient **أَنْ** + subjonctif, et un ordre négatif **أَلَّا** + subjonctif.
 T| Paroles directes | Paroles rapportées
 T| «اِنْتَظِرْ!» | طَلَبَ مِنِّي **أَنْ أَنْتَظِرَ** | il m'a demandé d'attendre
 T| «لَا تَنْتَظِرْ!» | طَلَبَ مِنِّي **أَلَّا أَنْتَظِرَ** | de ne pas attendre
@@ -1216,6 +1258,7 @@ Q إِذَا ___ غَدًا فَسَنَخْرُجُ مَعًا. [جَاءَ, tu
 Q لَوْ ___ مَعَنَا لَضَحِكْتِ كَثِيرًا. [كَانَ, tu, femme] = Si tu étais avec nous, tu rirais beaucoup. > كُنْتِ / تَكُونِينَ / كَانَ
 Q لَوْ سَافَرَتْ أُخْتِي ___ إِلَى الْهِنْدِ. [لَـ + ذَهَبَ] = Si ma sœur voyageait, elle irait en Inde. > لَذَهَبَتْ / لَذَهَبَ / سَتَذْهَبُ
 ## À ta place : لَوْ كُنْتُ مَكَانَكَ
+Une condition imaginaire commence par **لَوْ** + passé ; la conséquence commence par **لَـ** + passé, ou **لَمَا** si elle est négative.
 T| Si j'étais toi | **لَوْ كُنْتُ مَكَانَكَ** لَسَافَرْتُ | à ta place, je partirais
 T| Je ne ferais pas | لَوْ كُنْتُ مَكَانَكَ **لَمَا** سَافَرْتُ
 T| Où vivrais-tu si… ? | **أَيْنَ كُنْتَ سَتَعِيشُ لَوْ**…؟
@@ -1226,7 +1269,7 @@ E *لَوْ كُنْتُ مَكَانَكِ لَقَبِلْتُ* هَذَا ا�
 E *لَوْلَا* أَوْلَادِي *لَعِشْتُ* فِي كُوخٍ عَلَى جَزِيرَةٍ بِلَا هَاتِفٍ. = Sans mes enfants, je vivrais dans une cabane sur une île, sans téléphone.
 E *أَيْنَ كُنْتَ سَتَسْكُنُ لَوْ* كَانَ بِإِمْكَانِكَ أَنْ تَخْتَارَ أَيَّ بَلَدٍ؟ = Où habiterais-tu si tu pouvais choisir n'importe quel pays ?
 Q لَوْ كُنْتُ ___ لَبَقِيتُ فِي بَيْرُوتَ. [مَكَان + toi] = À ta place, je resterais à Beyrouth. > مَكَانَكَ / مَكَانِي / مَكَانَهُ
-Q ___ الْبَرْدُ لَعِشْنَا فِي السُّوِيدِ. [sans] = Sans le froid, nous vivrions en Suède. > لَوْلَا / لَوِ / بِدُونِ
+Q ___ الْبَرْدُ لَعِشْنَا فِي السُّوَيْدِ. [sans] = Sans le froid, nous vivrions en Suède. > لَوْلَا / لَوِ / بِدُونِ
 Q لَوْ كُنْتُ مَكَانَهُ ___ هَذَا الْبَيْتَ. [لَمَا + بَاعَ, je] = À sa place, je ne vendrais pas cette maison. > لَمَا بِعْتُ / لَنْ أَبِيعَ / لَمَا بَاعَ
 Q مَاذَا ___ سَتَفْعَلُ لَوْ خَسِرْتَ عَمَلَكَ؟ [كَانَ] = Que ferais-tu si tu perdais ton travail ? > كُنْتَ / كَانَ / تَكُونُ
 Q لَوْ كُنَّا مَكَانَكُمْ ___ الطَّبِيبَ. [لَـ + سَأَلَ, nous] = À votre place, nous demanderions au médecin. > لَسَأَلْنَا / لَسَأَلُوا / سَنَسْأَلُ
@@ -1234,6 +1277,7 @@ Q لَوْلَا جَدَّتِي ___ الْعَرَبِيَّةَ. [لَمَا 
 Q أَيْنَ كُنْتُمْ ___ لَوْ تَرَكْتُمُ الْمَدِينَةَ؟ [عَاشَ, futur, vous] = Où vivriez-vous si vous quittiez la ville ? > سَتَعِيشُونَ / عِشْتُمْ / سَيَعِيشُونَ
 Q لَوْ كُنْتِ مَكَانِي ___؟ [هَلْ + وَافَقَ, tu, femme] = À ma place, accepterais-tu ? > هَلْ كُنْتِ سَتُوَافِقِينَ~هَلْ سَتُوَافِقِينَ~هَلْ تُوَافِقِينَ / هَلْ وَافَقَ / هَلْ أُوَافِقُ
 ## Si seulement : لَيْتَ
+**لَيْتَ** exprime un regret ou un vœu difficile à réaliser.
 T| Si seulement j'étais | **لَيْتَنِي** طَيَّارٌ | si seulement j'étais pilote
 T| Si seulement je pouvais | **لَيْتَنِي** أَسْتَطِيعُ الطَّيَرَانَ
 T| Avec un nom | **لَيْتَ** الْمُدِير**َ** يَفْهَمُ | si seulement le directeur comprenait
@@ -1252,6 +1296,7 @@ Q لَيْتَكِ ___ مَعِي أَمْسِ! [كَانَ] = Si seulement tu a
 Q لَيْتَ أُخْتِي ___ أَنْ تَأْتِيَ! [اِسْتَطَاعَ, présent] = Si seulement ma sœur pouvait venir ! > تَسْتَطِيعُ / يَسْتَطِيعُ / تَسْتَطِيعِينَ
 Q لَيْتَ ___ يَفْهَمُنِي! [مُدِير + moi] = Si seulement mon directeur me comprenait ! > مُدِيرِي / مُدِيرَهُ / الْمُدِيرُونَ
 ## J'aimerais que : أَوَدُّ لَوْ
+Après أَوَدُّ, **أَنْ** introduit un souhait réalisable, **لَوْ** un rêve ou un souhait plus doux.
 T| J'aimerais (poli, réel) | **أَوَدُّ أَنْ** أَزُورَ مِصْرَ | j'aimerais visiter l'Égypte
 T| J'aimerais tant (rêve) | **أَوَدُّ لَوْ** أَزُورُ الْمَاضِيَ
 T| J'aurais aimé | **كُنْتُ أَوَدُّ لَوْ** أَزُورُ | **كُنْتُ أَوَدُّ أَنْ** أَزُورَ
@@ -1270,6 +1315,7 @@ Q أَوَدُّ ___ تَأْتِي مَعِي إِلَى الْمَاضِي. = 
 Q كَانَ جَدِّي ___ أَنْ يَرَى أَحْفَادَهُ. [وَدَّ] = Mon grand-père aurait aimé voir ses petits-enfants. > يَوَدُّ / أَوَدُّ / تَوَدُّ
 Q نَوَدُّ أَنْ ___ عَنْ هَذِهِ الْحَضَارَةِ. [قَرَأَ, nous] = Nous aimerions lire sur cette civilisation. > نَقْرَأَ / قَرَأْنَا / يَقْرَأَ
 ## Comme si : كَأَنَّ, كَمَا لَوْ
+Deux tournures comparent à une situation imaginaire : **كَأَنَّ** devant un nom ou un pronom, **كَمَا لَوْ** devant un verbe.
 T| Comme si + nom ou pronom | **كَأَنَّ** | يَعِيشُ **كَأَنَّهُ** مَلِكٌ
 T| Comme si + verbe | **كَمَا لَوْ** + passé | يَعِيشُ **كَمَا لَوْ كَانَ** مَلِكًا
 T| On dirait que | **كَأَنَّ** en début de phrase | كَأَنَّكَ تَعِبٌ | on dirait que tu es fatigué
@@ -1278,7 +1324,7 @@ T| Avec un verbe | **كَأَنَّمَا** | كَأَنَّمَا تَوَقَ�
 E نَعِيشُ عَلَى هَذَا الْكَوْكَبِ *كَأَنَّنَا* نَمْلِكُ كَوْكَبًا آخَرَ. = Nous vivons sur cette planète comme si nous en possédions une autre.
 E تَكَلَّمَ مَعَ الْغَرِيبِ *كَمَا لَوْ كَانَ* يَعْرِفُهُ مُنْذُ الطُّفُولَةِ. = Il a parlé à l'étranger comme s'il le connaissait depuis l'enfance.
 E *كَأَنَّ* النَّاسَ فِي هَذِهِ الْقَرْيَةِ لَا يَعْرِفُونَ الْغَضَبَ أَبَدًا. = On dirait que les gens de ce village ne connaissent jamais la colère.
-Q يَأْكُلُ ___ لَمْ يَأْكُلْ مُنْذُ أُسْبُوعٍ. [كَأَنَّ + il] = Il mange comme s'il n'avait pas mangé depuis une semaine. > كَأَنَّهُ / كَأَنَّهَا / لِأَنَّهُ
+Q يَأْكُلُ ___ لَمْ يَأْكُلْ مُنْذُ أُسْبُوعٍ. [كَأَنَّ + il] = Il mange comme s'il n'avait pas mangé depuis une semaine. > كَأَنَّهُ~وَكَأَنَّهُ / كَأَنَّهَا / لِأَنَّهُ
 Q تَتَكَلَّمُ كَمَا لَوْ ___ الْمُدِيرَةَ. [كَانَ, elle] = Elle parle comme si elle était la directrice. > كَانَتِ / تَكُونُ / كَانَ
 Q ___ تَعْبَانُ يَا جَدِّي. [كَأَنَّ + tu] = On dirait que tu es fatigué, grand-père. > كَأَنَّكَ / كَأَنَّهُ / كَأَنَّنِي
 Q كَأَنَّ ___ تَوَقَّفَ. = On dirait que le temps s'est arrêté. > الْوَقْتَ / الْأَوْقَاتَ / وَقْتًا
@@ -1287,6 +1333,7 @@ Q يَعِيشُ كَمَا لَوْ كَانَ ___. [أَمِير] = Il vit com
 Q نَظَرَتْ إِلَيْنَا كَأَنَّنَا ___ مِنَ الْقَمَرِ. [جَاءَ, passé] = Elle nous a regardés comme si nous venions de la lune. > جِئْنَا / جَاؤُوا / يَجِيءُ
 Q كَأَنَّهُمْ لَا ___ لُغَتَنَا. [فَهِمَ] = On dirait qu'ils ne comprennent pas notre langue. > يَفْهَمُونَ / يَفْهَمُوا / يَفْهَمُ
 ## Se trouver : يَقَعُ, يُوجَدُ
+Pour situer un lieu, on emploie يَقَعُ, puis la direction ou la distance.
 T| Se trouver (lieu fixe) | **يَقَعُ** الْحَيُّ شَمَالَ النَّهْرِ
 T| Il y a | **يُوجَدُ** مَقْهًى, **هُنَاكَ** مَقْهًى
 T| Au nord de | **شَمَالَ**, **جَنُوبَ**, **شَرْقَ**, **غَرْبَ** + génitif | شَمَالَ الْمَدِينَةِ
@@ -1305,6 +1352,7 @@ Q لَا ___ مَحَطَّةُ مِتْرُو قَرِيبَةٌ. [وَجَدَ
 Q ___ الْمَسَاجِدُ الْقَدِيمَةُ وَسَطَ الْمَدِينَةِ. [وَقَعَ, présent] = Les vieilles mosquées se trouvent au centre de la ville. > تَقَعُ / يَقَعُونَ / يَقَعْنَ
 Q الْقَرْيَةُ عَلَى بُعْدِ كِيلُومِتْرَيْنِ ___ الْبَحْرِ. = Le village est à deux kilomètres de la mer. > مِنَ~عَنِ / إِلَى / عَلَى
 ## A été construit par : بُنِيَ
+Pour la plupart des verbes, le passif ne change que les voyelles : au passé, **u** au début et **i** avant la dernière consonne ; au présent, **u** au début et **a** avant la dernière consonne.
 T| Construire | بَنَى, يَبْنِي | **بُنِيَ**, **يُبْنَى** | être construit
 T| Appeler | سَمَّى | **سُمِّيَ** | être nommé
 T| Utiliser | اِسْتَعْمَلَ | **اُسْتُعْمِلَ** | être utilisé
@@ -1323,6 +1371,7 @@ Q هَذَا هُوَ الْبَيْتُ الَّذِي ___ جَدِّي. [بَ�
 Q ___ هَذِهِ الْكَنِيسَةُ مَدْرَسَةً. [اِسْتَعْمَلَ, passif, passé] = Cette église a servi d'école. > اُسْتُعْمِلَتْ / اُسْتُعْمِلَ / تَسْتَعْمِلُ
 Q سَوْفَ ___ مُسْتَشْفًى هُنَا. [بَنَى, passif, présent] = Un hôpital va être construit ici. > يُبْنَى / يَبْنِي / تُبْنَى
 ## Ne… plus : لَمْ يَعُدْ
+« Ne… plus » se dit avec le verbe عَادَ à l'apocopé après **لَمْ**, puis un verbe au présent.
 T| Ne plus (présent) | **لَمْ يَعُدْ** + présent | لَمْ يَعُدْ يَعْمَلُ | il ne marche plus
 T| Elle, eux | **لَمْ تَعُدْ**, **لَمْ يَعُودُوا** | لَمْ يَعُودُوا يَسْكُنُونَ هُنَا
 T| Moi, nous | **لَمْ أَعُدْ**, **لَمْ نَعُدْ** | لَمْ أَعُدْ أَعْرِفُ
@@ -1356,11 +1405,12 @@ Q اُعْبُرِ الْمَدِينَةَ ___ هَذَا النَّفَقِ. [
 Q رَكَضْنَا ___ الْبُحَيْرَةِ. [autour de] = Nous avons couru autour du lac. > حَوْلَ / عَبْرَ / تَحْتَ
 Q الْأَشْجَارُ مَزْرُوعَةٌ عَلَى ___ الشَّارِعِ. [le long de] = Les arbres sont plantés le long de la rue. > طُولِ / طَوِيلِ / حَوْلِ
 Q تَطِيرُ الطَّائِرَةُ ___ السَّحَابِ. [au-dessus de] = L'avion vole au-dessus des nuages. > فَوْقَ / نَحْوَ / تَحْتَ
-Q الصَّيْدَلِيَّةُ ___ الْمَدْرَسَةِ. [en face de] = La pharmacie est en face de l'école. > مُقَابِلَ~أَمَامَ / عَبْرَ / حَوْلَ
-Q اِتَّجَهَ الْجَمِيعُ ___ الْمَخْرَجِ. [vers] = Tout le monde s'est dirigé vers la sortie. > نَحْوَ~إِلَى / مِنَ / فَوْقَ
+Q الصَّيْدَلِيَّةُ ___ الْمَدْرَسَةِ. [en face de] = La pharmacie est en face de l'école. > مُقَابِلَ~أَمَامَ~قُبَالَةَ / عَبْرَ / حَوْلَ
+Q اِتَّجَهَ الْجَمِيعُ ___ الْمَخْرَجِ. [vers] = Tout le monde s'est dirigé vers la sortie. > نَحْوَ~إِلَى~بِاتِّجَاهِ~صَوْبَ / مِنَ / فَوْقَ
 Q جَلَسَ الْأَطْفَالُ ___ جَدِّهِمْ. [autour de] = Les enfants se sont assis autour de leur grand-père. > حَوْلَ / عَبْرَ / نَحْوَ
 Q خَرَجَ الْقِطُّ ___ تَحْتِ السَّيَّارَةِ. = Le chat est sorti de sous la voiture. > مِنْ / إِلَى / عَلَى
 ## Au douzième siècle, en 1956 : dater l'histoire
+Un siècle se dit avec un nombre ordinal. Une année se lit en entier : les milliers, les centaines, puis les unités avant les dizaines.
 T| Au XIIe siècle | فِي **الْقَرْنِ الثَّانِيَ عَشَرَ**
 T| Au XXe siècle | فِي **الْقَرْنِ الْعِشْرِينَ**
 T| En 1956 | **سَنَةَ** أَلْفٍ وَتِسْعِمِئَةٍ وَسِتٍّ وَخَمْسِينَ
@@ -1380,6 +1430,7 @@ Q فِي ___ كَانَ الشَّبَابُ يَرْقُصُونَ الرُّو
 Q نَحْنُ فِي الْقَرْنِ الْحَادِي ___. [vingt et unième] = Nous sommes au vingt et unième siècle. > وَالْعِشْرِينَ / عَشَرَ / وَالْعِشْرُونَ
 Q اِنْتَهَتِ الثَّوْرَةُ فِي عَامِ أَلْفٍ وَثَمَانِمِئَةٍ وَ___. [خَمْسَة / خَمْس] = La révolution s'est terminée en 1805. > خَمْسَةٍ / خَمْسٍ / الْخَامِسِ
 ## Ouvrir et fermer une lettre
+Une lettre officielle suit un ordre fixe : l'adresse, le salut, l'objet, puis la formule finale.
 T| Monsieur le Directeur, | **السَّيِّدُ الْمُدِيرُ الْمُحْتَرَمُ**، | السَّيِّدَةُ الْمُدِيرَةُ الْمُحْتَرَمَةُ
 T| Salutation d'ouverture | **تَحِيَّةً طَيِّبَةً وَبَعْدُ**،
 T| Je vous écris pour… | **أَكْتُبُ إِلَيْكُمْ** + لِـ, بِشَأْنِ
@@ -1399,6 +1450,7 @@ Q السَّيِّدَةُ ___ الْمُحْتَرَمَةُ، [مُدِير] =
 Q أَشْكُرُكُمْ ___ اهْتِمَامِكُمْ بِطَلَبِي. = Je vous remercie de l'intérêt porté à ma demande. > عَلَى / إِلَى / مِنِ
 Q أَكْتُبُ إِلَيْكُمْ ___ عَنْ رَأْيِي. [عَبَّرَ, pour que je] = Je vous écris pour exprimer mon avis. > لِأُعَبِّرَ / لِيُعَبِّرَ / عَبَّرْتُ
 ## Je vous serais reconnaissant : أَكُونُ شَاكِرًا
+Une demande très polie se présente comme une hypothèse : « je serais reconnaissant si… ».
 T| Je vous serais reconnaissant de | **أَكُونُ شَاكِرًا لَكُمْ لَوْ** + passé | …لَوْ أَرْسَلْتُمْ لِي
 T| Une femme dit | أَكُونُ **شَاكِرَةً** لَكُمْ لَوْ…
 T| Je vous prie de | **أَرْجُو مِنْكُمْ أَنْ** + subjonctif | **أَرْجُو مِنْكُمْ إِرْسَالَ**
@@ -1417,6 +1469,7 @@ Q يُرْجَى ___ الْبَابِ. [أَغْلَقَ, nom d'action] = Prièr
 Q نَكُونُ ___ لَكُمْ لَوْ أَجَبْتُمْ بِسُرْعَةٍ. [شَاكِر, nous] = Nous vous serions reconnaissants de répondre vite. > شَاكِرِينَ / شَاكِرُونَ / شَاكِرًا
 Q أَرْجُو ___ أَنْ تَنْتَظِرُوا هُنَا. = Je vous prie d'attendre ici. > مِنْكُمْ / إِلَيْكُمْ / عَلَيْكُمْ
 ## En raison de, compte tenu de : نَظَرًا لِـ
+Ces expressions donnent la cause dans un style écrit. Elles sont suivies d'un nom, ou d'une phrase après **أَنَّ**.
 T| compte tenu de, vu | **نَظَرًا لِـ**, **نَظَرًا إِلَى** | نَظَرًا لِوَضْعِي
 T| à cause de, en raison de | **بِسَبَبِ** | بِسَبَبِ الْمَرَضِ
 T| grâce à | **بِفَضْلِ** | بِفَضْلِ مُسَاعَدَتِكُمْ
@@ -1433,8 +1486,9 @@ Q بِمَا ___ مَرِيضٌ، لَنْ أَحْضُرَ. [أَنَّ + je] =
 Q نَظَرًا ___ الْمَكْتَبَ مُغْلَقٌ، سَنَرْجِعُ غَدًا. = Vu que le bureau est fermé, nous reviendrons demain. > لِأَنَّ / إِلَى / بِسَبَبِ
 Q نَظَرًا إِلَى ___ الطَّرِيقِ، سَنُغَادِرُ بَاكِرًا. = Vu la longueur de la route, nous partirons tôt. > طُولِ / الطَّوِيلَةِ / أَطْوَلُ
 Q بِمَا أَنَّ ___ قَرِيبٌ، سَنَمْشِي. [فُنْدُق] = Puisque l'hôtel est proche, nous irons à pied. > الْفُنْدُقَ / فَنَادِقَ / لِلْفُنْدُقِ
-Q كُنْتُ مَرِيضًا، ___ لَمْ أَحْضُرْ. [par conséquent] = J'étais malade, c'est pourquoi je ne suis pas venu. > لِذَلِكَ~لِهَذَا / لِأَنَّ / بِسَبَبِ
+Q كُنْتُ مَرِيضًا، ___ لَمْ أَحْضُرْ. [par conséquent] = J'étais malade, c'est pourquoi je ne suis pas venu. > لِذَلِكَ~لِهَذَا~لِذَا~وَلِذَلِكَ~وَلِهَذَا~فَلِذَلِكَ~وَلِذَا / لِأَنَّ / بِسَبَبِ
 ## Concernant, suite à : بِخُصُوصِ
+Dans une lettre, une expression fixe annonce de quoi l'on parle ou à quoi l'on répond.
 T| concernant, au sujet de | **بِخُصُوصِ**, **بِشَأْنِ**, **فِيمَا يَخُصُّ**
 T| suite à, en réponse à | **رَدًّا عَلَى** رِسَالَتِكُمْ
 T| suivant, conformément à | **وَفْقًا لِـ**, **حَسَبَ** الْقَانُونِ
@@ -1445,14 +1499,15 @@ E *رَدًّا عَلَى* رِسَالَتِكُمْ، أُرْسِلُ إِل
 E أَكْتُبُ إِلَيْكُمْ *بِخُصُوصِ* فَاتُورَةِ الْمَاءِ الَّتِي وَصَلَتْنِي أَمْسِ. = Je vous écris au sujet de la facture d'eau que j'ai reçue hier.
 E *أَمَّا* شَهَادَةُ الْمِيلَادِ *فَسَأُرْسِلُهَا* عِنْدَمَا تَصِلُنِي مِنَ الْقُنْصُلِيَّةِ. = Quant à l'acte de naissance, je l'enverrai quand le consulat me l'aura fait parvenir.
 Q رَدًّا ___ سُؤَالِكُمْ، الْمَكْتَبُ مُغْلَقٌ. = En réponse à votre question, le bureau est fermé. > عَلَى / إِلَى / مِنْ
-Q أَتَّصِلُ بِكُمْ ___ الْإِعْلَانِ. [concernant] = Je vous appelle au sujet de l'annonce. > بِخُصُوصِ~بِشَأْنِ / بِفَضْلِ / رَغْمَ
+Q أَتَّصِلُ بِكُمْ ___ الْإِعْلَانِ. [concernant] = Je vous appelle au sujet de l'annonce. > بِخُصُوصِ~بِشَأْنِ~حَوْلَ / بِفَضْلِ / رَغْمَ
 Q أَمَّا الشَّقَّةُ ___ صَغِيرَةٌ. [فَـ + elle] = Quant à l'appartement, il est petit. > فَهِيَ / فَهُوَ / وَهِيَ
 Q ___ لِلْقَانُونِ، لِي الْحَقُّ فِي يَوْمِ عُطْلَةٍ. [conformément à] = Conformément à la loi, j'ai droit à un jour de congé. > وَفْقًا~طِبْقًا / أَمَّا / رَدًّا
 Q بِالْإِشَارَةِ ___ مُكَالَمَتِنَا أَمْسِ، أُؤَكِّدُ الْمَوْعِدَ. = En référence à notre conversation d'hier, je confirme le rendez-vous. > إِلَى / عَلَى / عَنْ
 Q ___ أَخِي فَلَا يُحِبُّ السَّمَكَ. [quant à] = Quant à mon frère, il n'aime pas le poisson. > أَمَّا / لَمَّا / بِمَا
 Q فِيمَا ___ الدَّفْعَ، لَا مُشْكِلَةَ. [خَصَّ, présent] = En ce qui concerne le paiement, pas de problème. > يَخُصُّ / تَخُصُّ / خَاصٌّ
-Q ___ الْقَانُونِ، الدُّخُولُ مَجَّانِيٌّ لِلْأَطْفَالِ. [selon] = Selon la loi, l'entrée est gratuite pour les enfants. > حَسَبَ~بِحَسَبِ / نَظَرًا / بِخُصُوصِ
+Q ___ الْقَانُونِ، الدُّخُولُ مَجَّانِيٌّ لِلْأَطْفَالِ. [selon] = Selon la loi, l'entrée est gratuite pour les enfants. > حَسَبَ~بِحَسَبِ~وَفْقَ~بِمُوجِبِ / نَظَرًا / بِخُصُوصِ
 ## À compter de, au plus tard : اِبْتِدَاءً مِنْ
+Pour fixer un délai, on donne le début, la durée ou la limite, chacun avec son expression.
 T| à partir de, à compter de | **اِبْتِدَاءً مِنْ**, **بَدْءًا مِنْ** | اِبْتِدَاءً مِنَ الْأَوَّلِ مِنْ مَايُو
 T| jusqu'à | **حَتَّى**, **إِلَى غَايَةِ**
 T| dans un délai de | **خِلَالَ**, **فِي غُضُونِ** + durée
@@ -1462,7 +1517,7 @@ T| avant la fin de | **قَبْلَ نِهَايَةِ** الشَّهْرِ
 E أُرِيدُ إِنْهَاءَ الِاشْتِرَاكِ *ابْتِدَاءً مِنَ* الْأَوَّلِ مِنْ يُونْيُو الْقَادِمِ. = Je souhaite mettre fin à l'abonnement à compter du premier juin prochain.
 E سَيَصِلُكَ الْجَوَابُ *خِلَالَ* عَشَرَةِ أَيَّامٍ *كَحَدٍّ أَقْصَى*. = La réponse te parviendra dans un délai de dix jours au plus.
 E يَجِبُ أَنْ تُخْلُوا الْغُرْفَةَ *قَبْلَ* الظُّهْرِ *عَلَى أَبْعَدِ تَقْدِيرٍ*. = Vous devez libérer la chambre avant midi au plus tard.
-Q ___ مِنَ الْغَدِ، سَأَسْتَيْقِظُ بَاكِرًا. [à partir de] = À partir de demain, je me lèverai tôt. > اِبْتِدَاءً~بَدْءًا / نَظَرًا / رَدًّا
+Q ___ مِنَ الْغَدِ، سَأَسْتَيْقِظُ بَاكِرًا. [à partir de] = À partir de demain, je me lèverai tôt. > اِبْتِدَاءً~بَدْءًا~اِعْتِبَارًا / نَظَرًا / رَدًّا
 Q سَأَرُدُّ عَلَيْكَ ___ أُسْبُوعٍ. [dans un délai de] = Je te répondrai dans un délai d'une semaine. > خِلَالَ~فِي غُضُونِ / مُنْذُ / حَوْلَ
 Q الْعَرْضُ صَالِحٌ حَتَّى ___ الشَّهْرِ. = L'offre est valable jusqu'à la fin du mois. > نِهَايَةِ / يَنْتَهِي / النِّهَائِيِّ
 Q اِتَّصِلْ بِي غَدًا عَلَى ___ تَقْدِيرٍ. [بَعِيد] = Appelle-moi demain au plus tard. > أَبْعَدِ / بَعْدَ / بَعِيدٍ
@@ -1490,6 +1545,7 @@ Q ___ الشَّوَارِعُ فِي الْمَسَاءِ. [ز ح م, présent]
 Q مَنِ ___ هَذَا الْجِهَازَ؟ [خ ر ع, passé] = Qui a inventé cet appareil ? > اخْتَرَعَ / خَرَجَ / أَخْرَجَ
 Q ___ هُنَا مِنْ فَضْلِكُمْ. [ن ظ ر, ordre] = Attendez ici, s'il vous plaît. > اِنْتَظِرُوا / اُنْظُرُوا / يَنْتَظِرُوا
 ## Battre quelqu'un : فَازَ عَلَى
+Avec فَازَ, la préposition change le sens : **بِـ** pour ce qu'on gagne, **عَلَى** pour l'adversaire.
 T| battre (gagner contre) | **فَازَ عَلَى**, يَفُوزُ | فُزْنَا عَلَى مَدْرِيدَ
 T| gagner (un prix, un match) | **فَازَ بِـ** | فَازَ بِالْكَأْسِ
 T| battre, vaincre | **هَزَمَ**, يَهْزِمُ | هَزَمْنَاهُمْ
@@ -1502,13 +1558,14 @@ E *فَازَ* الْفَرِيقُ الْأَضْعَفُ *بِالْكَأْس
 E *خَسِرْنَا أَمَامَ* فَرِيقٍ مِنَ الْمُتَقَاعِدِينَ وَهَذَا سِرٌّ بَيْنَنَا. = Nous avons perdu contre une équipe de retraités, et que cela reste entre nous.
 Q فَازَ الْمَغْرِبُ ___ الْبُرْتُغَالِ. = Le Maroc a battu le Portugal. > عَلَى / مَعَ / إِلَى
 Q ___ فِي الْمُبَارَاةِ الْأُولَى. [فَازَ, nous, passé] = Nous avons gagné le premier match. > فُزْنَا / فَازُوا / نَفُوزَ
-Q خَسِرَ الْفَرِيقُ ___ إِيطَالِيَا. [contre] = L'équipe a perdu contre l'Italie. > أَمَامَ / بِـ / إِلَى
+Q خَسِرَ الْفَرِيقُ ___ إِيطَالِيَا. [contre] = L'équipe a perdu contre l'Italie. > أَمَامَ~ضِدَّ / بِـ / إِلَى
 Q تَعَادَلْنَا ___ فَرِيقِ الْجَامِعَةِ. = Nous avons fait match nul avec l'équipe de l'université. > مَعَ / بِـ / عَلَى
 Q فَازَتْ أُخْتِي ___ الْأُولَى. [بِـ + جَائِزَة] = Ma sœur a gagné le premier prix. > بِالْجَائِزَةِ / عَلَى الْجَائِزَةِ / الْجَوَائِزَ
 Q ___ الْأَبْطَالَ ثَلَاثَةَ أَهْدَافٍ لِهَدَفٍ! [هَزَمَ, nous, passé] = Nous avons battu les champions trois buts à un ! > هَزَمْنَا / هَزَمَتْنَا / نَنْهَزِمُ
 Q اِنْتَهَتِ الْمُبَارَاةُ هَدَفَيْنِ ___. [à un] = Le match s'est terminé deux buts à un. > لِهَدَفٍ / بِأَهْدَافٍ / هَدَفًا
 Q أُرِيدُ أَنْ ___ غَدًا. [فَازَ, je] = Je veux gagner demain. > أَفُوزَ / فُزْتُ / يَفُوزَ
 ## La meilleure de toutes : le superlatif
+Le superlatif emploie la même forme que le comparatif, mais sans مِنْ : elle est suivie d'un nom au génitif, ou précédée de l'article.
 T| la plus grande équipe | **أَكْبَرُ فَرِيقٍ** | élatif invariable + nom indéfini au génitif
 T| le meilleur des joueurs | **أَفْضَلُ اللَّاعِبِينَ** | + nom pluriel défini
 T| la plus grande équipe (accord) | الْفَرِيقُ **الْأَكْبَرُ**, الْمَدِينَةُ **الْكُبْرَى**
@@ -1521,7 +1578,7 @@ E خَسِرَ *أَفْضَلُ اللَّاعِبِينَ* أَمَامَ فَ
 Q هَذَا ___ مَلْعَبٍ فِي أَفْرِيقِيَا. [كَبِير] = C'est le plus grand stade d'Afrique. > أَكْبَرُ / الْأَكْبَرُ / كَبِيرُ
 Q كَانَ ذَلِكَ أَسْوَأَ ___ فِي حَيَاتِي. = Ce fut le pire jour de ma vie. > يَوْمٍ / أَيَّامًا / الْيَوْمِ
 Q هِيَ أَفْضَلُ ___ فِي الْفَرِيقِ. = C'est la meilleure joueuse de l'équipe. > لَاعِبَةٍ / اللَّاعِبَةُ / لِعْبَةٍ
-Q هُوَ ___ أَشْهَرِ الرِّيَاضِيِّينَ. [l'un des] = C'est l'un des sportifs les plus célèbres. > مِنْ~أَحَدُ / عَلَى / إِلَى
+Q هُوَ ___ أَشْهَرِ الرِّيَاضِيِّينَ. [l'un des] = C'est l'un des sportifs les plus célèbres. > مِنْ~أَحَدُ~وَاحِدٌ مِنْ / عَلَى / إِلَى
 Q مَا ___ رِيَاضَةٍ فِي بَلَدِكَ؟ [شَهِير] = Quel est le sport le plus célèbre de ton pays ? > أَشْهَرُ / شَهِيرَةٌ / الْأَشْهَرُ
 Q هَذِهِ أَصْعَبُ مُسَابَقَةٍ ___ فِيهَا. [شَارَكَ, je, passé] = C'est la compétition la plus difficile à laquelle j'aie participé. > شَارَكْتُ / يُشَارِكُ / أُشَارِكَ
 Q أَنَا ___ لَاعِبٍ سِنًّا فِي النَّادِي. [كَبِير] = Je suis le joueur le plus âgé du club. > أَكْبَرُ / كَبِيرُ / الْأَكْبَرُ
@@ -1546,6 +1603,7 @@ Q نَظَرَتْ إِلَيَّ ___ غَرِيبَةً. [un regard] = Elle m'a
 Q يُحِبُّ جَدَّتَهُ ___ كَبِيرًا. [أَحَبَّ, nom d'action] = Il aime énormément sa grand-mère. > حُبًّا / حَبِيبًا / مَحْبُوبَةً
 Q تَدَرَّبُوا ___ جَيِّدًا. [تَدَرَّبَ, nom d'action] = Ils se sont bien entraînés. > تَدَرُّبًا~تَدْرِيبًا / مُدَرِّبًا / يَتَدَرَّبُ
 ## Réussir à : تَمَكَّنَ مِنْ
+La réussite se dit avec un verbe et sa préposition, suivis d'un nom d'action ou de أَنْ + subjonctif.
 T| réussir à, parvenir à | **تَمَكَّنَ مِنْ** + nom | تَمَكَّنَتْ مِنَ الْفَوْزِ
 T| avec un verbe | **تَمَكَّنَ مِنْ أَنْ** + subjonctif
 T| réussir dans | **نَجَحَ فِي** + nom | نَجَحَ فِي إِقْنَاعِهِمْ
@@ -1564,6 +1622,7 @@ Q اِسْتَطَاعَتْ أَنْ ___ خَوْفَهَا. [هَزَمَ] = E
 Q هَلْ تَمَكَّنْتِ ___ أَنْ تَنَامِي؟ = As-tu réussi à dormir ? > مِنْ / عَلَى / إِلَى
 Q ___ الْمُتَسَلِّقُونَ مِنَ النُّزُولِ لَيْلًا. [تَمَكَّنَ, passé] = Les alpinistes ont réussi à descendre de nuit. > تَمَكَّنَ / تَمَكَّنُوا / يَتَمَكَّنُونَ
 ## D'abord, ensuite, enfin : ordonner des étapes
+Des mots de liaison placés en tête de phrase montrent l'ordre des étapes.
 T| d'abord | **أَوَّلًا**, **فِي الْبِدَايَةِ**
 T| deuxièmement | **ثَانِيًا**, **بَعْدَ ذَلِكَ**
 T| puis (aussitôt) | **فَـ** ; puis (plus tard) | **ثُمَّ**
@@ -1575,7 +1634,7 @@ E *أَوَّلًا* قُصَّ الْوَرَقَةَ، *ثُمَّ* اطْوِ
 E *بَعْدَ أَنْ أَلْصَقْنَا* آخِرَ قِطْعَةٍ، لَاحَظْنَا أَنَّ الْبَابَ مَقْلُوبٌ. = Après avoir collé la dernière pièce, nous avons remarqué que la porte était à l'envers.
 E اِقْرَأِ التَّعْلِيمَاتِ كُلَّهَا *قَبْلَ أَنْ تَبْدَأَ* لَا بَعْدَ الْكَارِثَةِ. = Lis toutes les instructions avant de commencer, pas après la catastrophe.
 Q ___ اغْسِلْ يَدَيْكَ. [أَوَّل] = Tout d'abord, lave-toi les mains. > أَوَّلًا / الْأُولَى / أَوَائِلَ
-Q اِنْتَظِرْ سَاعَةً ___ افْتَحِ الْفُرْنَ. [puis] = Attends une heure, puis ouvre le four. > ثُمَّ / قَبْلَ / مُنْذُ
+Q اِنْتَظِرْ سَاعَةً ___ افْتَحِ الْفُرْنَ. [puis] = Attends une heure, puis ouvre le four. > ثُمَّ~بَعْدَ ذَلِكَ~وَبَعْدَهَا / قَبْلَ / مُنْذُ
 Q بَعْدَ أَنْ ___ الْغِرَاءُ، لَوِّنِ الْبَيْتَ. = Une fois la colle sèche, colorie la maison. > جَفَّ~يَجِفَّ / جَافٌّ / تَجْفِيفِ
 Q نَظِّفِ الطَّاوِلَةَ قَبْلَ أَنْ ___. [بَدَأَ, tu] = Nettoie la table avant de commencer. > تَبْدَأَ / الْبِدَايَةِ / يَبْدَأَ
 Q ___، ضَعِ الشَّرِيطَ حَوْلَ الْعُلْبَةِ. [أَخِير] = Enfin, mets le ruban autour de la boîte. > أَخِيرًا / الْآخَرَ / الْأَخِيرَةَ
@@ -1583,6 +1642,7 @@ Q بَعْدَ أَنْ ___، نَامُوا. [أَكَلَ, ils] = Après avoir
 Q اِقْرَأِ السُّؤَالَ جَيِّدًا ___ أَنْ تُجِيبَ. [avant] = Lis bien la question avant de répondre. > قَبْلَ / ثُمَّ / بَعْدَمَا
 Q ___ ذَلِكَ، أَضِفِ الْمِلْحَ. [après] = Après cela, ajoute le sel. > بَعْدَ / ثُمَّ / قَدْ
 ## Donne-le-lui : deux pronoms
+Quand un verbe a deux pronoms compléments, on attache le premier au verbe et on met le second après **إِيَّا**.
 T| Donne-le-lui | **أَعْطِهِ إِيَّاهُ** | verbe + personne, puis إِيَّا + chose
 T| Il me l'a donné | **أَعْطَانِي إِيَّاهُ**
 T| Donne-la-moi | **أَعْطِنِي إِيَّاهَا**
@@ -1601,6 +1661,7 @@ Q أُرِيدُ الْمِلَفَّ، أَرْسِلْهُ ___. [à moi] = Je 
 Q اِشْتَرَى الْهَدِيَّةَ وَ___ إِيَّاهَا. [أَعْطَى, il, nous] = Il a acheté le cadeau et nous l'a donné. > أَعْطَانَا / أَعْطَيْنَا / أَعْطَاهَا
 Q الْقِصَّةُ جَمِيلَةٌ، ___ لَنَا! [حَكَى, ordre, + la] = L'histoire est belle, raconte-la-nous ! > اِحْكِهَا / اِحْكِهِ / حَكَاهَا
 ## Il est interdit de : مَمْنُوعٌ, يُمْنَعُ
+Une interdiction se dit avec un mot de la racine م ن ع suivi d'un nom, ou avec **لَا** + verbe.
 T| Interdit | **مَمْنُوعٌ** + nom défini | **الْمُرُورُ مَمْنُوعٌ**, **مَمْنُوعٌ** التَّدْخِينُ
 T| Il est interdit de | **يُمْنَعُ** + nom d'action | يُمْنَعُ التَّصْوِيرُ
 T| Ne… pas | **لَا** + apocopé | لَا تَلْمِسْ, لَا تَلْمِسُوا
@@ -1637,6 +1698,7 @@ Q وَصَلْتُ إِلَى الْعَمَلِ ___. [مُتَأَخِّر, hom
 Q أَكَلْنَا السَّمَكَ ___ نَنْظُرُ إِلَى الْبَحْرِ. [وَ + nous] = Nous avons mangé le poisson en regardant la mer. > وَنَحْنُ / وَهُمْ / لِأَنَّ
 Q عَادَ الْجُنُودُ ___ إِلَى بُيُوتِهِمْ. [سَالِم] = Les soldats sont rentrés chez eux sains et saufs. > سَالِمِينَ / سَالِمُونَ / السَّلَامَ
 ## Celui qui : مَنْ, et ce que : مَا
+**مَنْ** désigne une personne et **مَا** une chose, sans nom avant : « celui qui », « ce que ».
 T| celui qui, quiconque | **مَنْ** يَصِلُ أَوَّلًا **يَفُوزُ**
 T| ce que | **مَا** قُلْتَهُ صَحِيحٌ
 T| tous ceux qui | **كُلُّ مَنْ** يَلْعَبُ
@@ -1656,6 +1718,7 @@ Q مَنْ ___ الْجَوَابَ فَلْيَرْفَعْ يَدَهُ. [عَ
 Q أَعْطَيْنَا الْهَدِيَّةَ ___ يَسْتَحِقُّهَا. [لِـ + celui qui] = Nous avons donné le cadeau à celui qui le mérite. > لِمَنْ / لِمَا / لِلَّتِي
 Q ___ يَأْتِي مُتَأَخِّرًا يَجْلِسُ خَلْفَنَا. [celui qui] = Celui qui arrive en retard s'assied derrière nous. > مَنْ / مَا / كُلَّمَا
 ## J'aurais dû : كَانَ يَجِبُ أَنْ, كَانَ عَلَيَّ أَنْ
+Pour le regret, on met l'obligation au passé avec **كَانَ**, puis أَنْ + subjonctif.
 T| J'aurais dû | **كَانَ عَلَيَّ أَنْ** + subjonctif | كَانَ عَلَيَّ أَنْ أَسْأَلَ
 T| Il aurait fallu que je | **كَانَ يَجِبُ أَنْ** أَسْأَلَ
 T| Je n'aurais pas dû | **كَانَ عَلَيَّ أَلَّا** أَذْهَبَ | **مَا كَانَ يَجِبُ أَنْ** أَذْهَبَ
@@ -1674,6 +1737,7 @@ Q كَانَ يَجِبُ أَنْ ___ الْأَطْفَالُ فِي الْب�
 Q مِنَ ___ أَنْ تَعْتَذِرَ لَهُ. [أَفْضَل] = Il vaudrait mieux que tu t'excuses auprès de lui. > الْأَفْضَلِ / فَضْلِكَ / الْفُضْلَى
 Q كَانَ ___ أَنْ نَقُولَ الْحَقِيقَةَ. [عَلَى + nous] = Nous aurions dû dire la vérité. > عَلَيْنَا / عَلَيْهِمْ / عِنْدَنَا
 ## Si j'avais su : لَوْ… لَمَا
+Pour imaginer un autre passé, on emploie لَوْ + passé, et la conséquence avec **لَـ** ou **لَمَا** + passé.
 T| Si j'avais su, je serais venu | **لَوْ عَرَفْتُ لَجِئْتُ** | لَوْ **كُنْتُ** عَرَفْتُ لَجِئْتُ
 T| … je ne serais pas venu | لَوْ عَرَفْتُ **لَمَا** جِئْتُ
 T| Si je n'avais pas | **لَوْ لَمْ** + apocopé | لَوْ لَمْ أَتَأَخَّرْ لَوَجَدْتُكَ
@@ -1692,6 +1756,7 @@ Q لَوِ اتَّصَلَتْ بِي ___ عَلَيْهَا. [لَـ + رَد�
 Q لَوْ لَمْ يَنْزِلِ الْمَطَرُ ___ إِلَى الْبَحْرِ. [لَـ + ذَهَبَ, nous] = S'il n'avait pas plu, nous serions allés à la mer. > لَذَهَبْنَا / لَذَهَبُوا / نَذْهَبُ
 Q ___ كُنْتُ أَعْرِفُ لَأَخْبَرْتُكُمْ. = Si j'avais su, je vous aurais prévenus. > لَوْ / لَمْ / قَدْ
 ## Tu aurais pu : كَانَ بِإِمْكَانِكَ أَنْ
+Un reproche doux dit ce qui était possible : **كَانَ** + « dans ton pouvoir » + أَنْ + subjonctif.
 T| Tu aurais pu | **كَانَ بِإِمْكَانِكَ أَنْ** + subjonctif | **كَانَ يُمْكِنُكَ أَنْ**
 T| Il aurait pu | كَانَ بِإِمْكَانِ**هِ** أَنْ
 T| Tu aurais au moins pu | كَانَ بِإِمْكَانِكَ **عَلَى الْأَقَلِّ** أَنْ
@@ -1710,6 +1775,7 @@ Q كَانَ بِإِمْكَانِكَ عَلَى ___ أَنْ تَشْكُرَ
 Q ___ لَمْ تَنْتَظِرْنِي؟ = Pourquoi ne m'as-tu pas attendu ? > لِمَاذَا~لِمَ / مَاذَا / مَتَى
 Q كَانَ بِإِمْكَانِنَا أَنْ ___ أَفْضَلَ مِنْ ذَلِكَ. [فَعَلَ, nous] = Nous aurions pu faire mieux que cela. > نَفْعَلَ / فَعَلْنَا / تَفْعَلِينَ
 ## Ce n'était pas mon intention : لَمْ أَقْصِدْ
+Pour se défendre, on nie l'intention avec قَصَدَ, ou la responsabilité avec لَيْسَ.
 T| Je ne voulais pas (intention) | **لَمْ أَقْصِدْ أَنْ** + subjonctif | لَمْ أَقْصِدْ أَنْ أُزْعِجَكَ
 T| Ce n'est pas moi qui | **لَسْتُ أَنَا مَنْ** كَسَرَ الْكُوبَ
 T| Ce n'est pas… mais | **لَيْسَ**… **بَلْ** | لَيْسَ كَذِبًا بَلْ مُزَاحٌ
@@ -1728,6 +1794,7 @@ Q ___ فَقَطْ أَمْزَحُ مَعَكَ. [كَانَ, je] = Je ne faisa
 Q ___ أَنْتُمْ مَنْ بَدَأَ الشِّجَارَ. [لَيْسَ, vous] = Ce n'est pas vous qui avez commencé la dispute. > لَسْتُمْ / لَيْسُوا / لَمْ
 Q لَمْ يَقْصِدُوا أَنْ ___ شُعُورَكِ. [جَرَحَ] = Ils ne voulaient pas te blesser. > يَجْرَحُوا / يَجْرَحُونَ / جَرَحُوا
 ## Plus jamais : لَنْ… أَبَدًا
+« Jamais » se dit de deux façons, selon que l'on parle de l'avenir ou du passé.
 T| Ne… jamais (avenir) | **لَنْ** أَنْسَى **أَبَدًا** | je n'oublierai jamais
 T| Ne… jamais (passé) | **لَمْ** أَنْسَ **قَطُّ** | je n'ai jamais oublié
 T| Ne… plus jamais | **لَنْ** أَعُودَ **بَعْدَ الْيَوْمِ** | **مَرَّةً أُخْرَى**
@@ -1746,6 +1813,7 @@ Q لَنْ أَتَأَخَّرَ مَرَّةً ___. [آخَر] = Je ne serai p
 Q لَمْ ___ قَطُّ عَلَى قَرَارِي. [نَدِمَ, je] = Je n'ai jamais regretté ma décision. > أَنْدَمْ / نَدِمْتُ / يَنْدَمْ
 Q لَنْ ___ أُخْتِي مِنْهُ أَبَدًا. [تَزَوَّجَ] = Ma sœur ne l'épousera jamais. > تَتَزَوَّجَ / يَتَزَوَّجَ / تَزَوَّجَتْ
 ## Passer du temps à : قَضَى, اِسْتَغْرَقَ
+Une personne « passe » du temps, une activité en « prend » : l'arabe a un verbe pour chaque cas.
 T| Passer du temps à | **قَضَى** سَاعَةً **فِي** + nom d'action | **وَهُوَ** يَقْرَأُ
 T| Passer sa vie à | يَقْضِي حَيَاتَهُ **فِي** الْعَمَلِ
 T| Prendre du temps (une chose) | **اِسْتَغْرَقَ** | تَسْتَغْرِقُ الرِّحْلَةُ سَاعَةً
@@ -1783,6 +1851,7 @@ Q كَسَرَ الشَّاشَةَ، ___ مَا أَغْضَبَنِي. [et cel
 Q تَأَخَّرَتِ الطَّائِرَةُ، الْأَمْرُ الَّذِي ___ يَوْمَنَا. [أَفْسَدَ, passé] = L'avion a eu du retard, ce qui a gâché notre journée. > أَفْسَدَ / أَفْسَدَتْ / فَسَادُ
 Q ضَحِكَ الْجَمِيعُ، مِمَّا ___ أَخْجَلُ. [جَعَلَ, passé, + moi] = Tout le monde a ri, ce qui m'a fait rougir. > جَعَلَنِي / جَعَلْتُهُ / جَعَلَهَا
 ## N'importe qui, personne : أَحَدٌ, أَيُّ
+**أَحَد** et **أَيّ** servent à parler d'une personne ou d'une chose indéfinie ; la négation change leur sens.
 T| quelqu'un | **أَحَدُهُمْ**, **شَخْصٌ مَا** | طَرَقَ أَحَدُهُمُ الْبَابَ
 T| ne… personne | **لَا أَحَدَ** يَعْرِفُ | لَا يَعْرِفُ **أَحَدٌ**
 T| n'importe qui | **أَيُّ شَخْصٍ**, **أَيٌّ كَانَ**
@@ -1801,6 +1870,7 @@ Q لَا تَفْتَحِ الْبَابَ لِأَيِّ ___. = N'ouvre la port
 Q هَلْ هُنَاكَ ___ فِي الْبَيْتِ؟ [quelqu'un] = Y a-t-il quelqu'un à la maison ? > أَحَدٌ / أَيُّ / لَا شَيْءَ
 Q لَا ___ أَجْمَلُ مِنَ الصَّمْتِ. [rien] = Rien n'est plus beau que le silence. > شَيْءَ / أَحَدَ / أَيَّ
 ## Méfie-toi : اِحْذَرْ, إِيَّاكَ
+Pour mettre en garde, on emploie l'impératif اِحْذَرْ, ou **إِيَّا** + pronom de la personne à qui l'on parle.
 T| Méfie-toi de | **اِحْذَرْ** + nom, **اِحْذَرْ مِنْ** | اِحْذَرِ الْمُحْتَالِينَ
 T| Fais attention à ne pas | **اِحْذَرْ أَنْ** تَفْتَحَهُ
 T| Garde-toi de, surtout pas | **إِيَّاكَ وَ** + nom | إِيَّاكَ وَالْكَذِبَ
@@ -1815,28 +1885,30 @@ Q ___ مِنَ الْكَلْبِ يَا أَوْلَادُ! [حَذِرَ, ordr
 Q إِيَّاكِ أَنْ ___ لَهُ رَقْمَ بِطَاقَتِكِ. [أَعْطَى] = Garde-toi de lui donner ton numéro de carte. > تُعْطِي / تُعْطِينَ / أَعْطِي
 Q إِيَّاكَ ___! [وَ + تَأَخَّرَ, nom d'action] = Surtout, ne sois pas en retard ! > وَالتَّأَخُّرَ / وَالتَّأْخِيرُ / وَالْآخِرَ
 Q ___ يَا سَارَةُ، الْأَرْضُ مُبَلَّلَةٌ! [اِنْتَبَهَ, ordre] = Attention, Sarah, le sol est mouillé ! > اِنْتَبِهِي / اِنْتَبِهْ / تَنْتَبِهِينَ
-Q ___ أَنْ تَصْدُقُوا كُلَّ مَا تَقْرَؤُونَ. [garde-vous de] = Gardez-vous de croire tout ce que vous lisez. > إِيَّاكُمْ / إِيَّاهُمْ / إِيَّانَا
+Q ___ أَنْ تُصَدِّقُوا كُلَّ مَا تَقْرَؤُونَ. [garde-vous de] = Gardez-vous de croire tout ce que vous lisez. > إِيَّاكُمْ / إِيَّاهُمْ / إِيَّانَا
 Q اِحْذَرِي أَنْ ___ فِي الْفَخِّ. [وَقَعَ] = Fais attention à ne pas tomber dans le piège. > تَقَعِي / تَقَعِينَ / قَعِي
 Q اِحْذَرِ ___ مَعَ الْغُرَبَاءِ. [تَكَلَّمَ, nom d'action] = Évite de parler avec les inconnus. > الْكَلَامَ~التَّكَلُّمَ / الْكَلِمَةُ / يَتَكَلَّمُ
 ## Sans que, à moins que : دُونَ أَنْ, إِلَّا إِذَا
+Ces expressions écartent une action ou la remplacent. Celles qui finissent par أَنْ veulent un verbe au subjonctif.
 T| sans + verbe | **دُونَ أَنْ** + subjonctif | خَرَجَ دُونَ أَنْ يَتَكَلَّمَ
 T| sans + nom | **بِدُونِ**, **دُونَ**, **بِلَا** | بِلَا هَاتِفٍ
 T| à moins que, sauf si | **إِلَّا إِذَا** + passé | سَآتِي إِلَّا إِذَا مَرِضْتُ
 T| au lieu de | **بَدَلَ أَنْ** + subjonctif, **بَدَلًا مِنْ** + nom
 T| pourvu que, à condition que | **بِشَرْطِ أَنْ** + subjonctif
 ! دُونَ أَنْ est déjà négatif : pas de لَا après. Toujours le **subjonctif** : دُونَ أَنْ أَنْظُر**َ**.
-E قَضَيْنَا عَطْلَةَ نِهَايَةِ الْأُسْبُوعِ *دُونَ أَنْ نَفْتَحَ* الْحَاسُوبَ. = Nous avons passé le week-end sans ouvrir l'ordinateur.
+E قَضَيْنَا عُطْلَةَ نِهَايَةِ الْأُسْبُوعِ *دُونَ أَنْ نَفْتَحَ* الْحَاسُوبَ. = Nous avons passé le week-end sans ouvrir l'ordinateur.
 E لَا تَتَّصِلْ بِي هَذَا الْأُسْبُوعَ *إِلَّا إِذَا احْتَرَقَ* الْبَيْتُ. = Ne m'appelle pas cette semaine, à moins que la maison ne brûle.
 E اِتَّصِلْ بِصَدِيقِكَ *بَدَلَ أَنْ تَضَعَ* قَلْبًا أَحْمَرَ تَحْتَ صُورَتِهِ. = Appelle ton ami au lieu de mettre un cœur rouge sous sa photo.
 Q خَرَجَتْ دُونَ أَنْ ___ الْبَابَ. [أَغْلَقَ] = Elle est sortie sans fermer la porte. > تُغْلِقَ / تُغْلِقِينَ / أَغْلَقَتِ
-Q عِشْنَا سَنَةً ___ تِلْفَازٍ. [sans] = Nous avons vécu un an sans télévision. > بِلَا~بِدُونِ~دُونَ / إِلَّا / لَيْسَ
+Q عِشْنَا سَنَةً ___ تِلْفَازٍ. [sans] = Nous avons vécu un an sans télévision. > بِلَا~بِدُونِ~دُونَ~مِنْ دُونِ~مِنْ غَيْرِ / إِلَّا / لَيْسَ
 Q سَنَخْرُجُ ___ إِذَا نَزَلَ الْمَطَرُ. [sauf] = Nous sortirons, sauf s'il pleut. > إِلَّا / لَوْلَا / بَدَلَ
-Q اِقْرَأْ كِتَابًا ___ مِنَ الْهَاتِفِ. [au lieu de] = Lis un livre au lieu du téléphone. > بَدَلًا / إِلَّا / شَرْطًا
+Q اِقْرَأْ كِتَابًا ___ مِنَ الْهَاتِفِ. [au lieu de] = Lis un livre au lieu du téléphone. > بَدَلًا~عِوَضًا / إِلَّا / شَرْطًا
 Q نَامَ دُونَ أَنْ ___. [أَكَلَ, il] = Il s'est endormi sans manger. > يَأْكُلَ / أَكَلَ / الْأَكْلِ
 Q سَأَلْعَبُ مَعَكَ بِشَرْطِ أَنْ ___. [اِنْتَظَرَ, tu, homme] = Je jouerai avec toi à condition que tu attendes. > تَنْتَظِرَ / انْتَظَرْتَ / تَنْتَظِرُونَ
 Q بَدَلَ أَنْ ___، سَاعِدُونِي! [ضَحِكَ, vous] = Au lieu de rire, aidez-moi ! > تَضْحَكُوا / تَضْحَكُونَ / يَضْحَكُوا
 Q لَنْ أَذْهَبَ إِلَّا إِذَا ___ مَعِي. [جَاءَ, tu, femme] = Je n'irai pas, à moins que tu ne viennes avec moi. > جِئْتِ / تَجِيئِينَ / جَاؤُوا
 ## Annoncer son plan
+Au début d'un exposé, on annonce le sujet au futur, puis on numérote les parties.
 T| Je vais parler de | **سَأَتَحَدَّثُ عَنْ**, **سَأَتَنَاوَلُ** + accusatif
 T| Mon exposé porte sur | **يَدُورُ عَرْضِي حَوْلَ**
 T| Il se divise en | **يَنْقَسِمُ إِلَى** ثَلَاثَةِ أَقْسَامٍ
@@ -1856,6 +1928,7 @@ Q يَدُورُ هَذَا الْعَرْضُ ___ الْمَاءِ. [autour de]
 Q فِي الْجُزْءِ ___ سَنَرَى بَعْضَ الْأَمْثِلَةِ. [troisième] = Dans la troisième partie, nous verrons quelques exemples. > الثَّالِثِ / الثُّلُثَيْنِ / الثَّلَاثَةِ
 Q سَأَبْدَأُ ___ قَصِيرَةٍ. [بِـ + قِصَّة] = Je commencerai par une courte histoire. > بِقِصَّةٍ / عَنْ قِصَّةٍ / قِصَصًا
 ## Aura fini : سَيَكُونُ قَدْ
+Le futur antérieur montre qu'une action sera finie à un moment de l'avenir : futur de كَانَ + **قَدْ** + passé.
 T| Futur antérieur | **سَيَكُونُ قَدْ** + passé | سَيَكُونُ قَدْ وَصَلَ
 T| Accord | **سَنَكُونُ قَدْ** أَنْهَيْنَا, **سَتَكُونُ قَدْ** أَنْهَتْ
 T| D'ici demain | **بِحُلُولِ** الْغَدِ
@@ -1874,6 +1947,7 @@ Q عِنْدَمَا ___ عَمَلَكَ، اتَّصِلْ بِي. [أَنْه
 Q ___ الدَّرْسُ قَدِ انْتَهَى. [كَانَ, futur] = Le cours sera terminé. > سَيَكُونُ / سَتَكُونُ / كَانَ
 Q هَلْ سَتَكُونُونَ قَدْ ___ الْغُرْفَةَ؟ [نَظَّفَ] = Est-ce que vous aurez nettoyé la chambre ? > نَظَّفْتُمُ / تُنَظِّفُونَ / نَظَّفُوا
 ## Un tiers, 20 % : les fractions
+D'un tiers à un dixième, les fractions suivent le modèle **فُعُل** (ou فُعْل).
 T| la moitié | **النِّصْف** | نِصْفُ السُّكَّانِ
 T| un tiers, un quart, un cinquième | **ثُلُث**, **رُبُع**, **خُمُس** | modèle فُعُل
 T| deux tiers | **ثُلُثَا** النَّاسِ, **ثُلُثَيِ** النَّاسِ
@@ -1886,13 +1960,14 @@ E اِرْتَفَعَ ثَمَنُ الْخُبْزِ *بِنِسْبَةِ ع�
 E *ثَلَاثَةُ أَرْبَاعِ* مَا نَقُولُهُ فِي الِاجْتِمَاعَاتِ لَا يَسْمَعُهُ أَحَدٌ. = Personne n'écoute les trois quarts de ce que nous disons en réunion.
 Q أَكَلَ ___ الْكَعْكَةِ وَحْدَهُ. [1/2] = Il a mangé la moitié du gâteau à lui seul. > نِصْفَ / نَظِيفَ / مُنْتَصَفُ
 Q ___ الْمُوَظَّفِينَ يَعْمَلُونَ مِنَ الْبَيْتِ. [1/4] = Un quart des employés travaillent à la maison. > رُبُعُ / أَرْبَعَةُ / الرَّابِعُ
-Q نَجَحَ ثَمَانُونَ ___ مِنَ الطُّلَّابِ. [%] = Quatre-vingts pour cent des étudiants ont réussi. > بِالْمِئَةِ~فِي الْمِئَةِ / مِئَةٍ / مِئَاتٌ
+Q نَجَحَ ثَمَانُونَ ___ مِنَ الطُّلَّابِ. [%] = Quatre-vingts pour cent des étudiants ont réussi. > بِالْمِئَةِ~فِي الْمِئَةِ~بِالْمِائَةِ~فِي الْمِائَةِ / مِئَةٍ / مِئَاتٌ
 Q اِنْخَفَضَ الْعَدَدُ ___ خَمْسِينَ بِالْمِئَةِ. [بِـ + نِسْبَة] = Le nombre a baissé de cinquante pour cent. > بِنِسْبَةِ / مُنَاسَبَةِ / بِالنِّسَبِ
 Q قَرَأْتُ ___ الْكِتَابِ. [1/3] = J'ai lu un tiers du livre. > ثُلُثَ / ثَلَاثَةَ / الثَّالِثَ
 Q ثَلَاثَةُ ___ الْأَرْضِ مَاءٌ. [quarts] = Les trois quarts de la Terre sont de l'eau. > أَرْبَاعِ / أَرْبَعَةِ / رُبُعٍ
 Q نِصْفُ ___ فِي عُطْلَةٍ. [الزَّمِيل, pluriel] = La moitié des collègues sont en congé. > الزُّمَلَاءِ / زَمِيلٍ / لِلزُّمَلَاءِ
 Q اِشْتَرَيْنَا ___ كِيلُو مِنَ الزَّيْتُونِ. [1/4] = Nous avons acheté un quart de kilo d'olives. > رُبُعَ / أَرْبَعَةَ / الرَّابِعَ
 ## C'est-à-dire, autrement dit : أَيْ
+Pour reformuler, on introduit la seconde version par une expression qui prévient l'auditeur.
 T| c'est-à-dire | **أَيْ** | يَوْمَ الْأَحَدِ، أَيْ غَدًا
 T| autrement dit | **بِعِبَارَةٍ أُخْرَى**, **بِمَعْنًى آخَرَ**
 T| je veux dire | **أَقْصِدُ**, **أَعْنِي**
@@ -1902,7 +1977,7 @@ T| bonne question | **سُؤَالٌ جَيِّدٌ** ; je n'en ai pas idée : *
 E يَنَامُ الْإِنْسَانُ ثُلُثَ حَيَاتِهِ، *أَيْ* حَوَالَيْ سِتٍّ وَعِشْرِينَ سَنَةً. = L'être humain dort un tiers de sa vie, c'est-à-dire environ vingt-six ans.
 E *بِعِبَارَةٍ أُخْرَى*، لَمْ يَنْجَحِ الْمَشْرُوعُ لَكِنَّنَا تَعَلَّمْنَا كَثِيرًا. = Autrement dit, le projet n'a pas réussi, mais nous avons beaucoup appris.
 E *إِذَا فَهِمْتُ جَيِّدًا*، تُرِيدُونَ أَنْ نَبْدَأَ كُلَّ شَيْءٍ مِنَ الصِّفْرِ؟ = Si j'ai bien compris, vous voulez que nous recommencions tout à zéro ?
-Q سَأَصِلُ بَعْدَ غَدٍ، ___ يَوْمَ الْخَمِيسِ. [c'est-à-dire] = J'arriverai après-demain, c'est-à-dire jeudi. > أَيْ / أَوْ / إِلَى
+Q سَأَصِلُ بَعْدَ غَدٍ، ___ يَوْمَ الْخَمِيسِ. [c'est-à-dire] = J'arriverai après-demain, c'est-à-dire jeudi. > أَيْ~يَعْنِي / أَوْ / إِلَى
 Q بِعِبَارَةٍ ___، لَا. [آخَر] = Autrement dit, non. > أُخْرَى / أَخِيرَةٍ / آخَرَ
 Q مَاذَا ___ بِهَذِهِ الْكَلِمَةِ؟ [قَصَدَ, tu, homme] = Que veux-tu dire par ce mot ? > تَقْصِدُ / يَقْصِدُ / أَقْصِدُ
 Q إِذَا ___ جَيِّدًا، أَنْتَ لَا تُوَافِقُ. [فَهِمَ, je] = Si j'ai bien compris, tu n'es pas d'accord. > فَهِمْتُ / أَفْهَمُ / فَهِمُوا
@@ -1911,6 +1986,7 @@ Q بِمَعْنًى ___، سَنَنْتَظِرُ. = En d'autres termes, nous 
 Q لَيْسَ ___ جَوَابٌ عَلَى سُؤَالِكُمْ. [لَدَى + je] = Je n'ai pas de réponse à votre question. > لَدَيَّ~عِنْدِي~لِي / لَدَيْهِ / إِلَيَّ
 Q هَلْ يُمْكِنُكَ أَنْ ___ سُؤَالَكَ؟ [أَعَادَ] = Pourrais-tu répéter ta question ? > تُعِيدَ / تَعُودَ / أَعَدْتَ
 ## Par conséquent, en somme : وَبِالتَّالِي
+Ces expressions tirent la conséquence ou résument ce qui vient d'être dit.
 T| par conséquent | **وَبِالتَّالِي**, **لِذَلِكَ**, **إِذَنْ**
 T| c'est pourquoi | **وَلِهَذَا السَّبَبِ**, **مِنْ هُنَا**
 T| en résumé | **بِاخْتِصَارٍ**, **خُلَاصَةُ الْقَوْلِ**
@@ -1920,15 +1996,16 @@ T| on en conclut que | **نَسْتَنْتِجُ مِنْ ذَلِكَ أَنَ
 E الْمَاءُ يَقِلُّ كُلَّ سَنَةٍ، *وَبِالتَّالِي* يَجِبُ أَنْ نُغَيِّرَ عَادَاتِنَا. = L'eau diminue chaque année ; par conséquent, nous devons changer nos habitudes.
 E *يُمْكِنُ الْقَوْلُ إِنَّ* التَّجْرِبَةَ نَجَحَتْ رَغْمَ احْتِرَاقِ الطَّاوِلَةِ. = On peut dire que l'expérience a réussi, bien que la table ait brûlé.
 E *نَسْتَنْتِجُ مِنْ ذَلِكَ أَنَّ* الضَّحِكَ أَرْخَصُ دَوَاءٍ فِي الْعَالَمِ. = On en conclut que le rire est le médicament le moins cher du monde.
-Q الطَّرِيقُ مُغْلَقٌ، ___ سَنَتَأَخَّرُ. [par conséquent] = La route est fermée, par conséquent nous serons en retard. > وَبِالتَّالِي~لِذَلِكَ~إِذَنْ / لِأَنَّ / رَغْمَ ذَلِكَ
+Q الطَّرِيقُ مُغْلَقٌ، ___ سَنَتَأَخَّرُ. [par conséquent] = La route est fermée, par conséquent nous serons en retard. > وَبِالتَّالِي~لِذَلِكَ~إِذَنْ~لِذَا~وَلِذَلِكَ~وَلِذَا~إِذًا / لِأَنَّ / رَغْمَ ذَلِكَ
 Q يُمْكِنُ ___ إِنَّ الْحَيَاةَ جَمِيلَةٌ. [قَالَ, nom d'action] = On peut dire que la vie est belle. > الْقَوْلُ / يَقُولُ / الْأَقْوَالَ
 Q نَسْتَنْتِجُ أَنَّ ___ خَاطِئَةٌ. [فَرْضِيَّة] = Nous en concluons que l'hypothèse est fausse. > الْفَرْضِيَّةَ / لِلْفَرْضِيَّةِ / الْفَرْضِيَّاتُ
 Q هُوَ مَرِيضٌ، وَ___ السَّبَبِ غَابَ. [لِـ + هَذَا] = Il est malade, c'est pourquoi il était absent. > لِهَذَا / بِهَذِهِ / هَؤُلَاءِ
 Q خُلَاصَةُ ___: لَا نَعْرِفُ. [قَالَ, nom d'action] = En somme, nous ne savons pas. > الْقَوْلِ / يَقُولُ / الْقَائِلُونَ
 Q ___ مِنَ الْأَرْقَامِ أَنَّنَا نَرْبَحُ. [اِسْتَنْتَجَ, nous] = Nous déduisons des chiffres que nous gagnons. > نَسْتَنْتِجُ / يَسْتَنْتِجُ / اسْتَنْتَجُوا
-Q لَا يُوجَدُ خُبْزٌ، ___ سَنَأْكُلُ الْأُرْزَ. [donc] = Il n'y a pas de pain, nous mangerons donc du riz. > إِذَنْ~لِذَلِكَ~وَبِالتَّالِي / لَكِنَّ / كَأَنَّ
+Q لَا يُوجَدُ خُبْزٌ، ___ سَنَأْكُلُ الْأُرْزَ. [donc] = Il n'y a pas de pain, nous mangerons donc du riz. > إِذَنْ~لِذَلِكَ~وَبِالتَّالِي~لِذَا~وَلِذَلِكَ~وَلِذَا~إِذًا / لَكِنَّ / كَأَنَّ
 Q ___ عَامٍّ، كَانَ الْعَرْضُ نَاجِحًا. [en général : بِـ + شَكْل] = En général, l'exposé a été réussi. > بِشَكْلٍ / شَكْلًا / أَشْكَالٌ
 ## Quelle histoire ! يَا لَهُ مِنْ
+Pour s'exclamer, l'arabe a deux grands modèles : يَا لَهُ مِنْ + nom, et **مَا** + أَفْعَلَ + nom à l'accusatif.
 T| Quel + nom ! | **يَا لَهُ مِنْ** رَجُلٍ! | **يَا لَهَا مِنْ** قِصَّةٍ!
 T| Que c'est beau ! | **مَا أَجْمَلَ** هَذَا الْبَيْتَ!
 T| Que tu es drôle ! | **مَا أَظْرَفَكَ!**
@@ -2006,6 +2083,7 @@ Q كُنْتُ نَائِمًا، فَإِذَا ___ يَرِنُّ. [بِـ + �
 Q أَخَذَتْ أُخْتِي ___ الْبَابَ بِقُوَّةٍ. [طَرَقَ, présent] = Ma sœur s'est mise à frapper fort à la porte. > تَطْرُقُ / يَطْرُقُ / طَرِيقَ
 Q يَجْلِسُ الرَّجُلُ وَ___ قَهْوَةً. [طَلَبَ, présent] = L'homme s'assied et commande un café. > يَطْلُبُ / تَطْلُبُ / طَالِبٌ
 ## Des expressions à connaître
+Une expression figée ne se traduit pas mot à mot ; on l'apprend avec son image.
 T| faire d'une pierre deux coups | **ضَرَبَ عُصْفُورَيْنِ بِحَجَرٍ** | frapper deux oiseaux avec une pierre
 T| être sur des charbons ardents | **عَلَى أَحَرَّ مِنَ الْجَمْرِ** | sur plus chaud que la braise
 T| être entre le marteau et l'enclume | **بَيْنَ نَارَيْنِ** | entre deux feux
@@ -2025,6 +2103,7 @@ Q أَنْتَ دَائِمًا تَصْنَعُ مِنَ ___ قُبَّةً. [g
 Q ___ مِنَ الْفَرَحِ عِنْدَمَا رَأَيْنَا الْبَحْرَ. [طَارَ, nous, passé] = Nous avons sauté de joie quand nous avons vu la mer. > طِرْنَا / طَارُوا / نَطِيرَ
 Q هُوَ مَعَنَا ___ وَقَالَبًا. [قَلْب] = Il est avec nous corps et âme. > قَلْبًا / قُلُوبٌ / الْقَلْبِ
 ## Tous les deux : كِلَا, كِلْتَا
+**كِلَا** et **كِلْتَا** insistent sur les deux éléments d'une paire. Le nom qui suit est au duel avec l'article, au génitif.
 T| les deux (masculin) | **كِلَا** الْأَخَوَيْنِ | les deux frères
 T| les deux (féminin) | **كِلْتَا** الْأُخْتَيْنِ | les deux sœurs
 T| eux deux | **كِلَاهُمَا**, **كِلْتَاهُمَا**
@@ -2043,6 +2122,7 @@ Q أَمْسَكَ الْكَأْسَ بِكِلْتَا ___. [يَد + lui, deu
 Q فِي ___ الْحَالَتَيْنِ، سَنَرْبَحُ. [les deux] = Dans les deux cas, nous gagnerons. > كِلْتَا / كِلَا / كُلٍّ
 Q سَأَلْتُ أَبِي وَأُمِّي، ___ وَافَقَ. [les deux + eux] = J'ai demandé à mon père et à ma mère : tous deux ont accepté. > كِلَاهُمَا / كِلَيْهِمَا / كُلُّهُ
 ## L'un l'autre : بَعْضُهُمْ بَعْضًا
+La réciprocité se dit avec **بَعْض** répété, ou avec la forme VI du verbe (تَفَاعَلَ).
 T| ils s'aiment (l'un l'autre) | **يُحِبُّ بَعْضُهُمْ بَعْضًا**
 T| elles s'aident | تُسَاعِدُ **بَعْضُهُنَّ بَعْضًا**
 T| nous nous comprenons | يَفْهَمُ **بَعْضُنَا بَعْضًا**
@@ -2061,6 +2141,7 @@ Q أَيْنَ ___؟ [ع ر ف, forme VI, vous deux, passé] = Où vous êtes-vo
 Q لَا يَسْمَعُ أَحَدُهُمَا ___. [آخَر] = Ils ne s'entendent pas l'un l'autre. > الْآخَرَ / أُخْرَى / الْأَخِيرَ
 Q كَتَبَ بَعْضُنَا ___ بَعْضٍ رَسَائِلَ طَوِيلَةً. = Nous nous sommes écrit de longues lettres. > إِلَى / فِي / مِنْ
 ## Laisser faire, empêcher : سَمَحَ لِـ, مَنَعَ مِنْ
+Ces verbes disent qui permet, empêche ou oblige ; la construction de la personne et de l'action change avec chacun.
 T| permettre à… de | **سَمَحَ لِـ**… **بِـ** + nom, **أَنْ** + subj. | سَمَحْتُ لَهُ بِالْخُرُوجِ
 T| laisser faire | **تَرَكَ** + accusatif + présent | تَرَكْتُهُ يَلْعَبُ
 T| empêcher de | **مَنَعَ**… **مِنْ** + nom | مَنَعَهُ مِنَ الْخُرُوجِ
@@ -2079,6 +2160,7 @@ Q ___ النُّكْتَةُ نَضْحَكُ. [جَعَلَ, passé, + nous] = 
 Q عَلَّمَتْنِي جَدَّتِي أَنْ ___. [صَبَرَ, je] = Ma grand-mère m'a appris à être patient. > أَصْبِرَ / صَبُورٌ / تَصْبِرَ
 Q أَجْبَرُوهُ ___ الِاعْتِذَارِ. = Ils l'ont obligé à s'excuser. > عَلَى / مِنَ / عَنِ
 ## C'est ton tour : دَوْرُكَ
+Pour répartir les tâches, on emploie le nom **دَوْر** suivi d'un pronom.
 T| C'est mon, ton tour | **إِنَّهُ دَوْرِي**, **إِنَّهُ دَوْرُكَ** | جَاءَ دَوْرُكِ
 T| C'est à toi de | **عَلَيْكَ أَنْ** تَغْسِلَ | **دَوْرُكَ فِي** الْغَسْلِ
 T| Chacun | **كُلُّ وَاحِدٍ مِنَّا**, **كُلٌّ مِنَّا**
@@ -2097,6 +2179,7 @@ Q لَيْسَ هَذَا ___! [دَوْر + moi] = Ce n'est pas mon tour ! > د
 Q كُلُّ ___ مِنَ الْأَوْلَادِ لَهُ مَهَمَّةٌ. [chacun] = Chacun des enfants a une tâche. > وَاحِدٍ / أَحَدِهِمْ / وَحْدَهُ
 Q ___ أَنْ نُنَظِّفَ الْمَطْبَخَ مَعًا. [عَلَى + nous] = C'est à nous de nettoyer la cuisine ensemble. > عَلَيْنَا / لَدَيْنَا / عَنَّا
 ## Ni… ni, soit… soit : لَا… وَلَا, سَوَاءٌ
+Ces paires de mots relient deux éléments que l'on nie, que l'on oppose ou que l'on met à égalité.
 T| ni… ni | **لَا**… **وَلَا** | لَا يُدَخِّنُ وَلَا يَشْرَبُ
 T| ne… ni… ni | لَيْسَ شَابًّا **وَلَا** عَجُوزًا
 T| soit… soit | **إِمَّا**… **أَوْ**, **إِمَّا**… **وَإِمَّا**
@@ -2115,6 +2198,7 @@ Q ___ أَكَانَ غَنِيًّا أَمْ فَقِيرًا، هُوَ صَ�
 Q لَا أَبِي ___ أُمِّي يَعْرِفَانِ. [ni] = Ni mon père ni ma mère ne savent. > وَلَا / أَوْ / إِمَّا
 Q سَآتِي سَوَاءٌ ___ أَمْ رَفَضْتُمْ. [وَافَقَ, vous] = Je viendrai, que vous acceptiez ou que vous refusiez. > أَوَافَقْتُمْ~وَافَقْتُمْ / تُوَافِقُونَ / الْمُوَافَقَةُ
 ## De quoi parle le texte ? يَتَنَاوَلُ, يَدُورُ حَوْلَ
+Pour présenter un texte, on choisit un verbe et la construction qui va avec.
 T| Le texte traite de | **يَتَنَاوَلُ** النَّصُّ مَوْضُوعَ… (accusatif)
 T| Il porte sur, tourne autour de | **يَدُورُ حَوْلَ**, **يَتَحَدَّثُ عَنْ**
 T| L'auteur veut montrer que | **يُرِيدُ الْكَاتِبُ أَنْ يُبَيِّنَ أَنَّ**
@@ -2152,6 +2236,7 @@ Q الشَّارِعُ ___ أَسْكُنُ فِيهِ هَادِئٌ. = La rue 
 Q الْفَتَاةُ الَّتِي سَأَلْتَ ___ أُخْتِي. [عَنْ + elle] = La jeune fille au sujet de qui tu as posé des questions est ma sœur. > عَنْهَا / عَنْهُ / مِنْهُ
 Q الْمُوَظَّفُونَ الَّذِينَ تَأَخَّرَ ___ غَاضِبُونَ. [رَاتِب + eux] = Les employés dont le salaire a du retard sont en colère. > رَاتِبُهُمْ / رَاتِبُهُ / رَوَاتِبُ
 ## Selon l'auteur : أَكَّدَ أَنَّ, حَسَبَ
+Le verbe choisi montre la force de l'affirmation : dire, affirmer, ajouter, signaler.
 T| affirmer que | **أَكَّدَ أَنَّ**, **يَرَى أَنَّ**
 T| dire que | **قَالَ إِنَّ** | toujours إِنَّ après قَالَ
 T| ajouter, signaler que | **أَضَافَ أَنَّ**, **أَشَارَ إِلَى أَنَّ**
@@ -2171,6 +2256,7 @@ Q ___ الْعُلَمَاءُ أَنَّ النَّوْمَ ضَرُورِيٌ�
 Q وَفْقًا ___، نَحْنُ سُعَدَاءُ. [لِـ + التَّقْرِير] = D'après le rapport, nous sommes heureux. > لِلتَّقْرِيرِ / بِالتَّقْرِيرِ / التَّقَارِيرَ
 Q زَعَمَ أَخِي أَنَّ ___ أَكَلَ الْوَاجِبَ. = Mon frère a prétendu que le chien avait mangé le devoir. > الْكَلْبَ / لِلْكَلْبِ / الْكِلَابُ
 ## Tandis que, or : فِي حِينِ أَنَّ
+Ces expressions mettent deux faits face à face dans une même phrase ou dans deux phrases de suite.
 T| tandis que, alors que | **فِي حِينِ أَنَّ**, **بَيْنَمَا**
 T| contrairement à | **عَلَى عَكْسِ**, **خِلَافًا لِـ**
 T| d'une part… d'autre part | **مِنْ جِهَةٍ**… **وَمِنْ جِهَةٍ أُخْرَى**
@@ -2189,6 +2275,7 @@ Q فِي حِينِ أَنَّ ___ نَائِمُونَ. [الْجَار, plurie
 Q الْفُنْدُقُ نَظِيفٌ، كَمَا ___ قَرِيبٌ. [أَنَّ + lui] = L'hôtel est propre, et de plus il est proche. > أَنَّهُ / أَنَّهَا / لَهُ
 Q خِلَافًا ___، لَمْ يَنْزِلِ الْمَطَرُ. [لِـ + التَّوَقُّعَات] = Contrairement aux prévisions, il n'a pas plu. > لِلتَّوَقُّعَاتِ / بِالتَّوَقُّعَاتِ / التَّوَقُّعُ
 ## Bilan : les liens d'un bon texte
+Dans un texte, chaque mot de liaison a un rôle. En voici les familles.
 T| Annoncer | **فِي الْبِدَايَةِ**, **أَوَّلًا**
 T| Ajouter | **كَمَا أَنَّ**, **بِالْإِضَافَةِ إِلَى ذَلِكَ**
 T| Opposer | **لَكِنْ**, **وَمَعَ ذَلِكَ**, **فِي حِينِ أَنَّ**
@@ -2205,5 +2292,5 @@ Q أَرَى ___ عَلَى حَقٍّ. [أَنَّ + tu, homme] = Je trouve que
 Q فِي ___، أَشْكُرُكُمْ جَمِيعًا. [clôture] = Pour finir, je vous remercie tous. > الْخِتَامِ~النِّهَايَةِ / الْخَاتَمِ / الْخَتْمِ
 Q يَبْدُو ___ أَنَّ الْمَطَرَ سَيَنْزِلُ. [لِـ + moi] = Il me semble qu'il va pleuvoir. > لِي / مِنِّي / بِي
 Q لَمْ نَخْرُجْ ___ الْعَاصِفَةِ. [cause] = Nous ne sommes pas sortis à cause de la tempête. > بِسَبَبِ / بِفَضْلِ / لِأَنَّ
-Q أَنْهَيْنَا الْعَمَلَ، ___ نَسْتَطِيعُ أَنْ نَرْتَاحَ. [par conséquent] = Nous avons fini le travail, nous pouvons donc nous reposer. > وَبِالتَّالِي~لِذَلِكَ~إِذَنْ / وَمَعَ ذَلِكَ / كَأَنَّ
+Q أَنْهَيْنَا الْعَمَلَ، ___ نَسْتَطِيعُ أَنْ نَرْتَاحَ. [par conséquent] = Nous avons fini le travail, nous pouvons donc nous reposer. > وَبِالتَّالِي~لِذَلِكَ~إِذَنْ~لِذَا~وَلِذَلِكَ~وَلِذَا~إِذًا / وَمَعَ ذَلِكَ / كَأَنَّ
 Q ___ رَأْيِي، هَذَا أَجْمَلُ دَرْسٍ. = À mon avis, c'est la plus belle leçon. > فِي~حَسَبَ / عَلَى / مِنْ

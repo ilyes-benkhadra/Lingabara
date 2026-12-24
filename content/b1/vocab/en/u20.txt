@@ -7,26 +7,26 @@ You can *download* the map and use it offline. | Tu peux *télécharger* la cart
 the notification[the notifications] | la notification
 I get a *notification* every two minutes. | Je reçois une *notification* toutes les deux minutes.
 online | en ligne
-My grandmother does all her shopping *online*. | Ma grand-mère fait toutes ses courses *en ligne*.
+My grandmother does all her shopping *online~on the internet*. | Ma grand-mère fait toutes ses courses *en ligne*.
 addicted (to) | accro (à)
 I think I'm *addicted* to my phone. | Je crois que je suis *accro* à mon téléphone.
 type | taper (au clavier)
 She *types* faster than I can speak. | Elle *tape* plus vite que je ne parle.
 the headphones | le casque audio, les écouteurs
-With *headphones* on, he can't hear you. | Avec son *casque*, il ne t'entend pas.
+With *headphones~earphones* on, he can't hear you. | Avec son *casque*, il ne t'entend pas.
 the coverage | la couverture réseau
-There's no phone *coverage* in this valley. | Il n'y a pas de *réseau* dans cette vallée.
+There's no phone *coverage~signal~reception~network* in this valley. | Il n'y a pas de *réseau* dans cette vallée.
 non-stop | sans arrêt
-My phone has been ringing *non-stop* since breakfast. | Mon téléphone sonne *sans arrêt* depuis le petit-déjeuner.
+My phone has been ringing *non-stop~nonstop~constantly~continuously* since breakfast. | Mon téléphone sonne *sans arrêt* depuis le petit-déjeuner.
 the update[the updates] | la mise à jour
 The *update* deleted all my photos. | La *mise à jour* a effacé toutes mes photos.
 ## Publier et partager | Posting and sharing
 the profile[the profiles] | le profil
 Her *profile* only shows sunsets and cats. | Son *profil* ne montre que des couchers de soleil et des chats.
 upload | mettre en ligne
-It took an hour to *upload* the video. | Il a fallu une heure pour *mettre en ligne* la vidéo.
+It took an hour to *upload~post* the video. | Il a fallu une heure pour *mettre en ligne* la vidéo.
 the follower[the followers] | l'abonné (réseaux sociaux)
-At fifteen, he already had thousands of *followers*. | À quinze ans, il avait déjà des milliers d'*abonnés*.
+At fifteen, he already had thousands of *followers~subscribers*. | À quinze ans, il avait déjà des milliers d'*abonnés*.
 the content | le contenu
 Who decides what *content* children see? | Qui décide quel *contenu* les enfants voient ?
 the hatred~the hate | la haine
@@ -43,32 +43,32 @@ the bullying~the cyberbullying | le harcèlement
 The school takes *bullying* very seriously. | L'école prend le *harcèlement* très au sérieux.
 ## Vie privée et mots de passe | Privacy and passwords
 the privacy | la vie privée
-My *privacy* matters more to me than money. | Ma *vie privée* compte plus pour moi que l'argent.
+My *privacy~private life* matters more to me than money. | Ma *vie privée* compte plus pour moi que l'argent.
 the data | les données
 What happens to our *data* when we die? | Que deviennent nos *données* quand nous mourons ?
 log in | se connecter (à un compte)
-I can't *log in* without my password. | Je ne peux pas *me connecter* sans mon mot de passe.
+I can't *log in~sign in~log on* without my password. | Je ne peux pas *me connecter* sans mon mot de passe.
 the access | l'accès
 Only two people have *access* to this room. | Seules deux personnes ont *accès* à cette pièce.
 the hacker[the hackers] | le pirate informatique
 A *hacker* sent messages in my name. | Un *pirate informatique* a envoyé des messages en mon nom.
 secure | sûr, sécurisé
-Is this website really *secure*? | Ce site est-il vraiment *sécurisé* ?
+Is this website really *secure~safe*? | Ce site est-il vraiment *sécurisé* ?
 private | privé
 These messages are *private*, close the window! | Ces messages sont *privés*, ferme la fenêtre !
 spy (on) | espionner
 Is my phone *spying* on me? | Est-ce que mon téléphone m'*espionne* ?
 track | suivre à la trace
-This app *tracks* everything you do. | Cette application *suit à la trace* tout ce que tu fais.
+This app *tracks~follows* everything you do. | Cette application *suit à la trace* tout ce que tu fais.
 the fingerprint[the fingerprints] | l'empreinte digitale
 I unlock my phone with my *fingerprint*. | Je déverrouille mon téléphone avec mon *empreinte digitale*.
 ## Arnaques en ligne | Online scams
 the scam[the scams] | l'arnaque
-This email is obviously a *scam*. | Ce courriel est manifestement une *arnaque*.
+This email is obviously a *scam~fraud~con*. | Ce courriel est manifestement une *arnaque*.
 trick (someone) | piéger, rouler
-They *tricked* my uncle into paying twice. | Ils ont *roulé* mon oncle en le faisant payer deux fois.
+They *tricked~fooled~conned~deceived* my uncle into paying twice. | Ils ont *roulé* mon oncle en le faisant payer deux fois.
 pretend | faire semblant, se faire passer pour
-The caller *pretended* to be from the bank. | La personne au téléphone s'est *fait passer pour* un employé de la banque.
+The caller *pretended~claimed* to be from the bank. | La personne au téléphone s'est *fait passer pour* un employé de la banque.
 the trap[the traps] | le piège
 Luckily, I noticed the *trap* in time. | Heureusement, j'ai remarqué le *piège* à temps.
 steal[stole, stolen] | voler
@@ -80,7 +80,7 @@ You should *report* this to the police. | Tu devrais *signaler* ça à la police
 the virus[the viruses] | le virus
 A *virus* deleted everything on my computer. | Un *virus* a tout effacé sur mon ordinateur.
 fall for[fell for] | se laisser prendre à, tomber dans le panneau
-I can't believe you *fell for* that old trick! | Je n'arrive pas à croire que tu te sois *laissé prendre à* cette vieille ruse !
+I can't believe you *fell for~were taken in by~got taken in by* that old trick! | Je n'arrive pas à croire que tu te sois *laissé prendre à* cette vieille ruse !
 the identity theft | l'usurpation d'identité
 *Identity theft* can happen to anyone. | L'*usurpation d'identité* peut arriver à n'importe qui.
 ## Se déconnecter | Switching off
@@ -89,18 +89,18 @@ On Sundays, the whole family stays *offline*. | Le dimanche, toute la famille re
 the boredom | l'ennui
 *Boredom* is good for children's imagination. | L'*ennui* est bon pour l'imagination des enfants.
 get bored | s'ennuyer
-He *gets bored* after five minutes without a screen. | Il *s'ennuie* au bout de cinq minutes sans écran.
+He *gets bored~is bored* after five minutes without a screen. | Il *s'ennuie* au bout de cinq minutes sans écran.
 unwind | se détendre, décompresser
-A walk helps me to *unwind* after work. | Une promenade m'aide à *décompresser* après le travail.
+A walk helps me to *unwind~relax~wind down~de-stress* after work. | Une promenade m'aide à *décompresser* après le travail.
 aware (of) | conscient (de)
-Are you *aware* of how often you check your phone? | Es-tu *conscient* du nombre de fois où tu regardes ton téléphone ?
+Are you *aware~conscious* of how often you check your phone? | Es-tu *conscient* du nombre de fois où tu regardes ton téléphone ?
 the peace and quiet | le calme, la tranquillité
-All I want is some *peace and quiet*. | Tout ce que je veux, c'est un peu de *tranquillité*.
+All I want is some *peace and quiet~quiet~calm~peace*. | Tout ce que je veux, c'est un peu de *tranquillité*.
 reachable | joignable
-I'm not *reachable* between noon and two. | Je ne suis pas *joignable* entre midi et deux.
+I'm not *reachable~available~contactable* between noon and two. | Je ne suis pas *joignable* entre midi et deux.
 the walk[the walks] | la promenade
-A *walk* without a phone feels strange at first. | Une *promenade* sans téléphone, c'est bizarre au début.
+A *walk~stroll* without a phone feels strange at first. | Une *promenade* sans téléphone, c'est bizarre au début.
 face to face | face à face, en personne
-We should talk about this *face to face*. | Nous devrions en parler *en personne*.
+We should talk about this *face to face~in person*. | Nous devrions en parler *en personne*.
 the breath of fresh air | la bouffée d'air frais
 That weekend was a real *breath of fresh air*. | Ce week-end a été une vraie *bouffée d'air frais*.

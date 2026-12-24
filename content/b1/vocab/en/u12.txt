@@ -1,17 +1,17 @@
 # Négocier et trouver un compromis | Negotiate and find a compromise
 ## Exprimer un désaccord | Expressing disagreement
 the conflict[the conflicts] | le conflit
-The *conflict* started with a parking space. | Le *conflit* a commencé à cause d'une place de parking.
+The *conflict~dispute~argument~quarrel* started with a parking space. | Le *conflit* a commencé à cause d'une place de parking.
 disagree | ne pas être d'accord
-My parents *disagree* about almost everything. | Mes parents *ne sont d'accord* sur presque rien.
+My parents *disagree~don't agree* about almost everything. | Mes parents *ne sont d'accord* sur presque rien.
 criticise | critiquer
-It's easy to *criticise* when you do nothing. | C'est facile de *critiquer* quand on ne fait rien.
+It's easy to *criticise~criticize* when you do nothing. | C'est facile de *critiquer* quand on ne fait rien.
 the attitude[the attitudes] | l'attitude, le comportement
 I don't like your *attitude* today. | Je n'aime pas ton *attitude* aujourd'hui.
 insult | insulter
 He *insulted* the referee and had to leave. | Il a *insulté* l'arbitre et a dû sortir.
 raise one's voice | élever la voix, hausser le ton
-There's no need to *raise your voice*. | Pas besoin de *hausser le ton*.
+There's no need to *raise your voice~shout*. | Pas besoin de *hausser le ton*.
 ignore | ignorer
 She *ignored* me for a whole week. | Elle m'a *ignoré* pendant une semaine entière.
 the tension[the tensions] | la tension
@@ -19,28 +19,28 @@ You could feel the *tension* in the room. | On sentait la *tension* dans la piè
 fair | juste, équitable
 It's not *fair*, I always do the dishes! | Ce n'est pas *juste*, c'est toujours moi qui fais la vaisselle !
 calm down | se calmer
-*Calm down* and tell me what happened. | *Calme-toi* et raconte-moi ce qui s'est passé.
+*Calm down~Relax~Take it easy* and tell me what happened. | *Calme-toi* et raconte-moi ce qui s'est passé.
 ## Demander une faveur | Asking a favour
 keep an eye on[kept] | surveiller, garder un œil sur
-Can you *keep an eye on* my bag for a minute? | Tu peux *garder un œil sur* mon sac une minute ?
+Can you *keep an eye on~watch~look after~mind* my bag for a minute? | Tu peux *garder un œil sur* mon sac une minute ?
 bother | déranger, embêter
-I'm sorry to *bother* you again. | Désolé de t'*embêter* encore.
+I'm sorry to *bother~disturb~trouble* you again. | Désolé de t'*embêter* encore.
 return the favour | rendre la pareille
-One day I'll *return the favour*, I promise. | Un jour, je te *rendrai la pareille*, promis.
+One day I'll *return the favour~return the favor*, I promise. | Un jour, je te *rendrai la pareille*, promis.
 swap | échanger
-Would you *swap* seats with me, please? | Accepteriez-vous d'*échanger* votre place avec la mienne ?
+Would you *swap~switch~change~exchange* seats with me, please? | Accepteriez-vous d'*échanger* votre place avec la mienne ?
 at short notice | au dernier moment
-It's not easy to find a babysitter *at short notice*. | Ce n'est pas facile de trouver une baby-sitter *au dernier moment*.
+It's not easy to find a babysitter *at short notice~at the last minute*. | Ce n'est pas facile de trouver une baby-sitter *au dernier moment*.
 the ladder[the ladders] | l'échelle
 Could I borrow your *ladder* this afternoon? | Je pourrais emprunter ton *échelle* cet après-midi ?
 the spare key[the spare keys] | le double des clés
 Our neighbour has a *spare key* to our flat. | Notre voisin a un *double des clés* de notre appartement.
 be in a hurry | être pressé
-Never cut your own hair if you *are in a hurry*. | Ne te coupe jamais les cheveux toi-même si tu *es pressé*.
+Never cut your own hair if you *are in a hurry~are in a rush*. | Ne te coupe jamais les cheveux toi-même si tu *es pressé*.
 much appreciated | très apprécié
-Any help would be *much appreciated*. | Toute aide serait *très appréciée*.
+Any help would be *much appreciated~greatly appreciated~really appreciated~very much appreciated*. | Toute aide serait *très appréciée*.
 the trouble | la peine, les ennuis
-I hope I haven't caused you any *trouble*. | J'espère que je ne vous ai pas causé d'*ennuis*.
+I hope I haven't caused you any *trouble~problems~bother*. | J'espère que je ne vous ai pas causé d'*ennuis*.
 ## Poser ses conditions | Setting your conditions
 the condition (terms)[the conditions] | la condition
 I'll accept, but on one *condition*. | J'accepte, mais à une *condition*.
@@ -51,56 +51,56 @@ A good *compromise* makes nobody perfectly happy. | Un bon *compromis* ne rend p
 the demand[the demands] | l'exigence, la revendication
 The workers' *demands* are quite reasonable. | Les *revendications* des ouvriers sont tout à fait raisonnables.
 reasonable | raisonnable
-That seems like a *reasonable* price to me. | Ça me paraît un prix *raisonnable*.
+That seems like a *reasonable~fair* price to me. | Ça me paraît un prix *raisonnable*.
 in return | en échange
-What do you want *in return*? | Que veux-tu *en échange* ?
+What do you want *in return~in exchange*? | Que veux-tu *en échange* ?
 non-negotiable | non négociable
-My free Sundays are *non-negotiable*. | Mes dimanches libres sont *non négociables*.
+My free Sundays are *non-negotiable~not negotiable*. | Mes dimanches libres sont *non négociables*.
 the limit[the limits] | la limite
 My patience has its *limits*. | Ma patience a des *limites*.
 break a promise[broke] | ne pas tenir une promesse
 Never *break a promise* to a child. | Il ne faut jamais *manquer à une promesse* faite à un enfant.
 in advance | à l'avance
-You have to pay half of the rent *in advance*. | Il faut payer la moitié du loyer *à l'avance*.
+You have to pay half of the rent *in advance~beforehand~up front*. | Il faut payer la moitié du loyer *à l'avance*.
 ## Faire une concession | Making a concession
 admit | admettre, avouer
-I *admit* that I was a bit rude. | J'*admets* que j'ai été un peu impoli.
+I *admit~acknowledge* that I was a bit rude. | J'*admets* que j'ai été un peu impoli.
 fair enough | d'accord, ça se comprend
-You're tired? *Fair enough*, we'll talk tomorrow. | Tu es fatigué ? *D'accord*, on en parlera demain.
+You're tired? *Fair enough~OK~All right~Alright~No problem*, we'll talk tomorrow. | Tu es fatigué ? *D'accord*, on en parlera demain.
 meet halfway[met] | faire un pas (vers l'autre)
-If you clean and I cook, we *meet halfway*. | Si tu nettoies et que je cuisine, on *fait* chacun *un pas*.
+If you clean and I cook, we *meet halfway~compromise*. | Si tu nettoies et que je cuisine, on *fait* chacun *un pas*.
 the concession[the concessions] | la concession
 Both sides had to make *concessions*. | Les deux camps ont dû faire des *concessions*.
 nevertheless~nonetheless | néanmoins
-It was raining. *Nevertheless~Nonetheless*, the match went on. | Il pleuvait. *Néanmoins*, le match a continué.
+It was raining. *Nevertheless~Nonetheless~However~Still~Even so~All the same*, the match went on. | Il pleuvait. *Néanmoins*, le match a continué.
 justified | justifié
-Your anger is completely *justified*. | Ta colère est tout à fait *justifiée*.
+Your anger is completely *justified~legitimate*. | Ta colère est tout à fait *justifiée*.
 to be honest | pour être honnête
-*To be honest*, I haven't read your message. | *Pour être honnête*, je n'ai pas lu ton message.
+*To be honest~Honestly~Frankly~To be frank~To tell the truth*, I haven't read your message. | *Pour être honnête*, je n'ai pas lu ton message.
 the criticism[the criticisms] | la critique
 She doesn't take *criticism* very well. | Elle n'accepte pas très bien la *critique*.
 change one's mind | changer d'avis
 He *changes his mind* every five minutes. | Il *change d'avis* toutes les cinq minutes.
 up to you | à toi de décider
-Red or blue? It's *up to you*. | Rouge ou bleu ? C'est *à toi de décider*.
+Red or blue? It's *up to you~your choice~your decision*. | Rouge ou bleu ? C'est *à toi de décider*.
 ## Se mettre d'accord | Reaching an agreement
 the agreement[the agreements] | l'accord
 We finally reached an *agreement* at midnight. | Nous sommes enfin parvenus à un *accord* à minuit.
 agree on | se mettre d'accord sur
-They can't *agree on* a name for the baby. | Ils n'arrivent pas à *se mettre d'accord sur* un prénom pour le bébé.
+They can't *agree on~decide on* a name for the baby. | Ils n'arrivent pas à *se mettre d'accord sur* un prénom pour le bébé.
 the side[the sides] | le côté, le camp
 Whose *side* are you on? | Tu es de quel *côté* ?
 the outcome[the outcomes] | le résultat, l'issue
-Everyone was happy with the *outcome*. | Tout le monde était content du *résultat*.
+Everyone was happy with the *outcome~result*. | Tout le monde était content du *résultat*.
 take turns | faire chacun son tour
-We *take turns* cooking dinner. | Nous préparons le dîner *chacun notre tour*.
+We *take turns~take it in turns* cooking dinner. | Nous préparons le dîner *chacun notre tour*.
 final | définitif, final
-Is that your *final* decision? | C'est ta décision *définitive* ?
+Is that your *final~definitive* decision? | C'est ta décision *définitive* ?
 the peacemaker[the peacemakers] | le médiateur, le conciliateur
 My sister is the *peacemaker* of the family. | Ma sœur est la *conciliatrice* de la famille.
 equal | égal
 Cut the cake into six *equal* pieces. | Coupe le gâteau en six parts *égales*.
 the mutual respect | le respect mutuel
-A good team is built on *mutual respect*. | Une bonne équipe repose sur le *respect mutuel*.
+A good team is built on *mutual respect~respect for each other*. | Une bonne équipe repose sur le *respect mutuel*.
 that's settled | c'est réglé, c'est décidé
-Two weeks in Portugal? *That's settled*, then! | Deux semaines au Portugal ? *C'est décidé*, alors !
+Two weeks in Portugal? *That's settled~It's settled~That's decided~It's decided*, then! | Deux semaines au Portugal ? *C'est décidé*, alors !
