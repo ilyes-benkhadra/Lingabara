@@ -14,7 +14,7 @@ import sherpa_onnx as so
 
 MODELS = os.environ.get('VOIX_MODELES', os.path.expanduser('~/dl/models')) + '/'
 THREADS = int(os.environ.get('VOIX_THREADS', '2'))
-HISS = 25  # millisecondes de sifflement à partir desquelles on entend un « s »
+HISS = 15  # millisecondes de sifflement : à partir de 25 environ, on entend un « s »
 VOICES = {'fr': [30], 'es': [28, 29], 'it': [35, 36], 'en': [3, 16], 'de': [0], 'ar': [0]}
 K = {'fr': 'fr', 'es': 'es', 'it': 'it', 'en': 'en-us'}
 
