@@ -35,6 +35,8 @@ export async function savedPacks(known: HostedPack[]): Promise<HostedPack[]> {
 export async function savePack(p: HostedPack, onBytes: (n: number) => void, signal: AbortSignal): Promise<void> {
   folder(p).create({ intermediates: true, idempotent: true });
   const partial = () => new File(folder(p), `${p.file}.part`);
+  // Aux essais automatiques, le réseau est trop rapide pour annuler ou couper à temps : on laisse passer deux secondes par paquet.
+  if (process.env.EXPO_PUBLIC_ESSAIS) await new Promise((r) => setTimeout(r, 2000));
   try {
     const got = await File.downloadFileAsync(packUrl(p), partial(), { idempotent: true, signal, onProgress: (e) => onBytes(e.bytesWritten) });
     if (signal.aborted) throw new Error('annulé');
