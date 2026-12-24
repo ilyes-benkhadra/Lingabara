@@ -1,0 +1,21 @@
+Running on test
+ > Flow voix-5-supprimer
+Launch app "app.lingabara.mobile"... COMPLETED
+Assert that id: suite is visible... COMPLETED
+Tap on ".*Profil.*"... COMPLETED
+Scrolling DOWN until id: supprimer-voix-es-A2 is visible with speed 40, visibility percentage 100%, timeout 60000 ms, with centering disabled... COMPLETED
+Take screenshot voix-8-profil... COMPLETED
+Tap on id: supprimer-voix-es-A2... COMPLETED
+Wait for animation to end within 2000 ms... COMPLETED
+Take screenshot voix-9-supprimer... COMPLETED
+Tap on id: confirmer... COMPLETED
+Assert that id: supprimer-voix-es-A2 is not visible... COMPLETED
+Take screenshot voix-10-supprime... COMPLETED
+Stop app.lingabara.mobile... COMPLETED
+Launch app "app.lingabara.mobile"... COMPLETED
+Assert that id: suite is visible... COMPLETED
+Tap on id: essai-niveau... COMPLETED
+Assert that id: voix-telecharger is visible... COMPLETED
+Tap on id: voix-telecharger... COMPLETED
+Assert that id: voix-souci is visible... COMPLETED
+Take screenshot voix-11-hors-ligne... COMPLETED

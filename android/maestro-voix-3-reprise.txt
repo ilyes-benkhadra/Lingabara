@@ -1,0 +1,14 @@
+Running on test
+ > Flow voix-3-reprise
+Launch app "app.lingabara.mobile"... COMPLETED
+Assert that id: suite is visible... COMPLETED
+Tap on id: essai-niveau... COMPLETED
+Assert that id: voix-telecharger is visible... COMPLETED
+Take screenshot voix-5-reprise... COMPLETED
+Repeat while id: demarrer is not visible (up to 6 times)...
+  Tap on (Optional) id: voix-telecharger... COMPLETED
+  Assert that id: voix-annuler is not visible... COMPLETED
+Repeat while id: demarrer is not visible (up to 6 times)... COMPLETED
+Assert that id: demarrer is visible... COMPLETED
+Take screenshot voix-6-lecon... COMPLETED
+Stop app.lingabara.mobile... COMPLETED
