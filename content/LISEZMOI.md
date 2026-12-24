@@ -88,10 +88,22 @@ Huit questions par niveau. Une seule réponse doit être possible.
 
 ```
 npm run contenu -- --sans-voix   vérifie tout et écrit src/content/generated/ (les voix absentes sont permises)
+npx tsx scripts/voix.ts reprendre   reprend les voix déjà faites, pour ne pas les refaire sur un autre ordinateur
 npx tsx scripts/clips.ts         liste les textes à lire dans build/clips.json
 python tools/voix.py es it       fabrique les voix qui manquent (modèles à télécharger, voir tools/voix.py)
-npm run contenu                  fabrique tout et range les voix dans assets/audio/
+npm run contenu                  fabrique tout et range les voix : le A1 dans assets/audio/, les autres niveaux dans build/voix/
 npm run verifier                 types et essais automatiques
 ```
 
 Un texte modifié change de voix tout seul : seul ce qui manque est refait. En attendant, l'app utilise la voix du téléphone.
+
+### Voix des niveaux après le A1
+
+Elles ne vont ni dans l'app ni dans le dépôt : l'app les télécharge à l'entrée du niveau, un paquet par unité et par langue. Elles sont rangées gratuitement dans les versions GitHub `voix-a2`, `voix-b1`… Pour les y mettre, une fois `npm run contenu` passé sans son manquant :
+
+```
+npx tsx scripts/voix.ts preparer
+cd build/depot && git init -b voix && git add -A && git commit -m "Voix" && git push -f https://github.com/ilyes-benkhadra/Lingabara.git voix
+```
+
+`.github/workflows/voix.yml` ajoute alors les paquets qui manquent. À faire avant de livrer une app qui en a besoin. Le nom d'un paquet change avec son contenu : une app installée garde les siens, et une nouvelle version ne reprend que les unités corrigées.
