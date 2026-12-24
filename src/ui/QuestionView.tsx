@@ -124,7 +124,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
             <View style={s.prompt}>
               {sayPrompt && <Speak lang={lang} text={q.prompt} />}
               <View style={{ flex: 1 }}>
-                <Target lang={lang} size={isLetter(q) ? 64 : 32} bold center={isLetter(q)}>{q.prompt}</Target>
+                <Target lang={lang} size={isLetter(q) ? 64 : 32} bold center={isLetter(q)} aside={sayPrompt ? 66 : 0}>{q.prompt}</Target>
                 {roman && <T look="small" center={isLetter(q)} style={isLetter(q) ? null : { textAlign: 'right' }}>{romanize(q.prompt)}</T>}
               </View>
             </View>
@@ -157,7 +157,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
                 >
                   <View style={{ flex: 1 }}>
                     {q.optionsAre === 'target'
-                      ? <Target lang={lang} size={21}>{o}</Target>
+                      ? <Target lang={lang} size={21} aside={74}>{o}</Target>
                       : <T look="lead">{o}</T>}
                     {roman && q.optionsAre === 'target' && <T look="small" style={{ textAlign: 'right' }}>{romanize(o)}</T>}
                   </View>
@@ -197,14 +197,14 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
         {q.tiles && (
           <View style={{ gap: 18 }}>
             <View style={[s.line, lang === 'ar' && { flexDirection: 'row-reverse' }]} testID="phrase">
-              <View style={[s.tile, { backgroundColor: 'transparent', borderColor: 'transparent' }]}><Target lang={lang} size={20}>{q.start!}</Target></View>
+              <View style={[s.tile, { backgroundColor: 'transparent', borderColor: 'transparent' }]}><Target lang={lang} size={20} aside={32}>{q.start!}</Target></View>
               {placed.map((i, k) => (
                 <Tile key={i} testID="placee" lang={lang} text={q.tiles![i]} roman={roman} disabled={!!verdict} onPress={() => { play('tap'); setPlaced(placed.filter((_, j) => j !== k)); }} />
               ))}
             </View>
             <View style={[s.pool, lang === 'ar' && { flexDirection: 'row-reverse' }]} testID="etiquettes">
               {q.tiles.map((t, i) => placed.includes(i)
-                ? <View key={i} style={[s.tile, { opacity: 0.25 }]}><Target lang={lang} size={20} color="transparent">{t}</Target></View>
+                ? <View key={i} style={[s.tile, { opacity: 0.25 }]}><Target lang={lang} size={20} aside={32} color="transparent">{t}</Target></View>
                 : <Tile key={i} lang={lang} text={t} roman={roman} disabled={!!verdict} onPress={() => { play('tap'); setPlaced([...placed, i]); }} />)}
             </View>
           </View>
@@ -219,7 +219,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
                 <T look="h2" color={verdict.ok ? C.leafInk : C.coralInk}>
                   {verdict.ok ? L("C'est juste", 'Correct') : L('La bonne réponse', 'The right answer')}
                 </T>
-                <Target lang={lang} size={21} color={C.ink} mark={{ color: verdict.ok ? C.leafInk : C.coralInk }}>{q.solution.t}</Target>
+                <Target lang={lang} size={21} aside={64} color={C.ink} mark={{ color: verdict.ok ? C.leafInk : C.coralInk }}>{q.solution.t}</Target>
                 {roman && <T look="small" color={C.ink} style={{ textAlign: 'right' }}>{romanize(q.solution.t)}</T>}
                 {q.solution.g ? <Rich color={C.ink}>{plain(q.solution.g)}</Rich> : null}
               </View>
@@ -249,7 +249,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
 function Tile({ lang, text, roman, disabled, onPress, testID = 'etiquette' }: { testID?: string; lang: CourseIndex['lang']; text: string; roman: boolean; disabled: boolean; onPress: () => void }): ReactNode {
   return (
     <Pressable testID={testID} accessibilityRole="button" accessibilityLabel={text} disabled={disabled} onPress={onPress} style={({ pressed }) => [s.tile, pressed && { backgroundColor: C.sky }]}>
-      <Target lang={lang} size={20} center>{text}</Target>
+      <Target lang={lang} size={20} center aside={32}>{text}</Target>
       {roman && <T look="small" center>{romanize(text)}</T>}
     </Pressable>
   );

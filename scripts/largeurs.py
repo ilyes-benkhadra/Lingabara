@@ -1,4 +1,4 @@
-"""Mesure les lettres des polices de l'app et écrit src/ui/largeurs.ts, qui sert à ne couper aucun mot dans les tableaux.
+"""Mesure les lettres des polices de l'app et écrit src/ui/largeurs.ts, qui sert à ne couper aucun mot dans les tableaux et les grands titres.
 `pip install fonttools`, puis `python3 scripts/largeurs.py`. À relancer si une police change.
 """
 from pathlib import Path
@@ -7,6 +7,8 @@ from fontTools.ttLib import TTFont
 
 LATIN = Path('node_modules/@expo-google-fonts/atkinson-hyperlegible-next')
 LATIN = [LATIN / '400Regular/AtkinsonHyperlegibleNext_400Regular.ttf', LATIN / '700Bold/AtkinsonHyperlegibleNext_700Bold.ttf']
+TITLE = Path('node_modules/@expo-google-fonts/gabarito')
+TITLE = [TITLE / '600SemiBold/Gabarito_600SemiBold.ttf', TITLE / '700Bold/Gabarito_700Bold.ttf']
 ARABIC = [Path('assets/fonts/LingabaraNaskh_500Medium.ttf'), Path('assets/fonts/LingabaraNaskh_700Bold.ttf')]
 CHARS = [chr(c) for c in (*range(0x21, 0x7F), *range(0xA1, 0x180), *range(0x2010, 0x2027), 0x20AC, 0x2192)]
 LETTERS = [chr(c) for c in range(0x60C, 0x66E) if not 0x64B <= c <= 0x652]
@@ -36,5 +38,9 @@ Path('src/ui/largeurs.ts').write_text(f'''// Fichier généré par scripts/large
 /** Largeur des lettres, en millièmes de la taille du texte : [largeur, lettres]. Les lettres arabes sont mesurées seules, leur forme la plus large. */
 export const WIDTHS: [number, string][] = [
 {by_width({**widest(LATIN, CHARS), **widest(ARABIC, LETTERS)})}
+];
+/** La même chose pour la police des titres. */
+export const TITLE_WIDTHS: [number, string][] = [
+{by_width(widest(TITLE, CHARS))}
 ];
 ''')

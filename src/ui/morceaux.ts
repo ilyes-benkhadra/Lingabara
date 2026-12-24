@@ -26,6 +26,23 @@ function cut(ps: Piece[], from: number, to: number): Piece[] {
   return out;
 }
 
+/** Un texte tout en arabe, ponctuation comprise : il se lit d'un bout à l'autre de droite à gauche. */
+export const allArabic = (s: string) => /[\u0600-\u06FF]/.test(s) && !/[A-Za-z0-9\u00C0-\u024F]/.test(s);
+
+/** « A, B » tout en arabe : ses formes, chacune avec sa virgule, pour n'en couper aucune entre deux lignes. Sinon, le texte tel quel. */
+export function forms(s: string): string[] {
+  if (!allArabic(s)) return [s];
+  const out = [''];
+  for (const { text, look } of pieces(s)) {
+    const star = look === 'bold' ? '**' : look === 'mark' ? '*' : '';
+    text.split(/(?<=[,،]) */).forEach((t, i) => {
+      if (i) out.push('');
+      if (t.trim()) out[out.length - 1] += star + t + star;
+    });
+  }
+  return out.map((f) => f.trim()).filter(Boolean);
+}
+
 const ZWJ = '\u200D';
 const SIGNS = /[\u064B-\u0652\u0670]/g;
 const JOINS_NEXT = /[\u0628\u062A-\u062E\u0633-\u063A\u0640-\u0647\u0649\u064A\u0626]$/;
@@ -42,6 +59,7 @@ export function joined(ps: Piece[]): Piece[] {
 export function runs(s: string): { ar: boolean; pieces: Piece[] }[] {
   const ps = pieces(s);
   const text = ps.map((p) => p.text).join('');
+  if (allArabic(text)) return [{ ar: true, pieces: joined(ps.map((p) => ({ ...p, text: p.text.replace(/,/g, '،') }))) }];
   const out: { ar: boolean; pieces: Piece[] }[] = [];
   let at = 0;
   const add = (to: number, ar: boolean) => {
