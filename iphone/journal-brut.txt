@@ -1,3 +1,0 @@
-Filtering the log data using "subsystem == "com.facebook.react.log""
-Timestamp               Ty Process[PID:TID]
-2026-12-24 01:06:44.129 I  Lingabara[71445:30721] [com.facebook.react.log:javascript] Running "main"
