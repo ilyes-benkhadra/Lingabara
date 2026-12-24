@@ -11,8 +11,9 @@ import { useL } from '../i18n';
 import { touchTime, useApp } from '../state/store';
 import { Bar, Btn, IconBtn, Panel, Screen, Speak } from './kit';
 import { QuestionView } from './QuestionView';
+import { forms } from './morceaux';
 import { BORDER, columns } from './tableau';
-import { LARGEST, Rich, T, Target } from './Text';
+import { LARGEST, Meaning, Rich, T, Target } from './Text';
 import { C, F, GUTTER, MAX, R } from './theme';
 
 const HALF = 5;
@@ -86,7 +87,7 @@ export function VocabStage({ ix, l, from, onSeen, onDone, onQuit }: {
       <View style={{ alignItems: 'center', gap: 6 }}>
         <Target lang={lang} size={w.letter ? 76 : w.t.length > 16 ? 32 : 40} bold center>{w.t}</Target>
         {roman && !w.letter && <T look="lead" color={C.soft}>{romanize(w.t)}</T>}
-        <T look="title" color={C.deep} center style={{ fontFamily: F.titleMid }}>{w.g}</T>
+        <Meaning>{w.g}</Meaning>
         {w.n && <Forms lang={lang} text={w.n} />}
       </View>
       <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'flex-end', gap: 14 }}>
@@ -96,7 +97,7 @@ export function VocabStage({ ix, l, from, onSeen, onDone, onQuit }: {
       <Panel>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
           <View style={{ flex: 1, gap: 4 }}>
-            <Target lang={lang} size={21}>{w.s}</Target>
+            <Target lang={lang} size={21} aside={106}>{w.s}</Target>
             {roman && <T look="small" style={{ textAlign: 'right' }}>{romanize(w.s)}</T>}
             <Rich color={C.soft}>{w.sg}</Rich>
           </View>
@@ -148,12 +149,17 @@ function Table({ rows }: { rows: string[][] }) {
           const title = head && i === 0 && r === 0;
           return (
             <View key={`${i}-${r}`} style={[s.tr, i + r > 0 && { borderTopWidth: 1.5, borderTopColor: C.line }, title && { backgroundColor: C.mist }]}>
-              {row.map((c, k) => (
-                <View key={k} style={[s.td, cells[k]]}>
-                  <Rich look="small" color={title || (k === row.length - 1 && row.length > 1 && !isArabic(c)) ? C.soft : C.ink}
-                    style={[{ fontSize: title ? Math.min(size, 15) : size, lineHeight: Math.round(size * 1.42) }, k === 0 && !title && { fontFamily: F.bodyBold }]}>{c}</Rich>
-                </View>
-              ))}
+              {row.map((c, k) => {
+                const all = forms(c);
+                return (
+                  <View key={k} style={[s.td, cells[k], all.length > 1 && s.forms]}>
+                    {all.map((form, f) => (
+                      <Rich key={f} look="small" color={title || (k === row.length - 1 && row.length > 1 && !isArabic(c)) ? C.soft : C.ink}
+                        style={[{ fontSize: title ? Math.min(size, 15) : size, lineHeight: Math.round(size * 1.42) }, all.length > 1 && { flexShrink: 1 }, k === 0 && !title && { fontFamily: F.bodyBold }]}>{form}</Rich>
+                    ))}
+                  </View>
+                );
+              })}
             </View>
           );
         });
@@ -202,7 +208,7 @@ export function Example({ lang, s: text, g, roman, say }: { lang: Lang; s: strin
     <View style={{ flexDirection: right ? 'row-reverse' : 'row', alignItems: 'center', gap: 14 }}>
       <Speak lang={lang} text={say ?? text} size={48} />
       <View style={{ flex: 1 }}>
-        <Target lang={lang} size={20}>{text}</Target>
+        <Target lang={lang} size={20} aside={62}>{text}</Target>
         {roman && <T look="small" style={right}>{romanize(text)}</T>}
         <T color={C.soft} style={right}>{plain(g)}</T>
       </View>
@@ -214,4 +220,6 @@ const s = StyleSheet.create({
   table: { borderRadius: R.m, borderWidth: BORDER, borderColor: C.line, backgroundColor: C.white, overflow: 'hidden' },
   tr: { flexDirection: 'row', alignItems: 'center' },
   td: { paddingVertical: 10 },
+  // Plusieurs formes arabes dans une case : la première à droite, et chacune entière sur sa ligne.
+  forms: { flexDirection: 'row-reverse', flexWrap: 'wrap', justifyContent: 'flex-end', columnGap: 12 },
 });

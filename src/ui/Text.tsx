@@ -1,8 +1,9 @@
 import { Children } from 'react';
-import { StyleSheet, Text, type StyleProp, type TextProps, type TextStyle } from 'react-native';
+import { StyleSheet, Text, useWindowDimensions, type StyleProp, type TextProps, type TextStyle } from 'react-native';
 import type { Lang } from '../content/types';
+import { fitting, longest } from './mesures';
 import { joined, pieces, runs, tied } from './morceaux';
-import { ARABIC_SIZE, C, F } from './theme';
+import { ARABIC_SIZE, C, F, GUTTER, MAX } from './theme';
 
 type Look = 'hero' | 'title' | 'h2' | 'lead' | 'body' | 'small' | 'button' | 'label';
 
@@ -61,11 +62,24 @@ export function Rich({ children, look = 'body', color, center, style, mark }: {
   );
 }
 
+/** Taille d'un titre, réduite s'il le faut pour garder son plus long mot entier. `aside` : place prise à côté, en plus des marges de la page. */
+function useFit(text: string, size: number, aside: number, most: number, arabic = 1) {
+  const { width, fontScale } = useWindowDimensions();
+  return fitting(size, longest(text, arabic, true) * Math.min(fontScale, most), Math.min(width, MAX) - 2 * GUTTER - aside);
+}
+
+/** Le sens d'un mot, sous le mot ou sur sa carte. */
+export function Meaning({ children, aside = 0 }: { children: string; aside?: number }) {
+  const size = useFit(children, 27, aside, 1.3);
+  return <T look="title" center color={C.deep} style={{ fontFamily: F.titleMid, fontSize: size, lineHeight: Math.round(size * 1.19) }}>{children}</T>;
+}
+
 /** Texte dans la langue étudiée. L'arabe s'écrit de droite à gauche, plus grand, avec sa police. */
-export function Target({ lang, children, size = 24, bold, center, color = C.ink, style, mark }: {
-  lang: Lang; children: string; size?: number; bold?: boolean; center?: boolean; color?: string; style?: StyleProp<TextStyle>; mark?: StyleProp<TextStyle>;
+export function Target({ lang, children, size: wanted = 24, aside = 0, bold, center, color = C.ink, style, mark }: {
+  lang: Lang; children: string; size?: number; aside?: number; bold?: boolean; center?: boolean; color?: string; style?: StyleProp<TextStyle>; mark?: StyleProp<TextStyle>;
 }) {
   const ar = lang === 'ar';
+  const size = useFit(children, wanted, aside, 1.5, 1.25);
   const fs = ar ? size * 1.25 : size;
   const parts = ar ? joined(pieces(children)) : pieces(tied(children));
   return (
