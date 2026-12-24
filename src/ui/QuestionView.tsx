@@ -187,7 +187,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
               accessibilityLabel={L('Ta réponse', 'Your answer')}
               placeholder={lang === 'ar' ? undefined : L('Ta réponse', 'Your answer')}
               placeholderTextColor={C.faint}
-              style={[s.input, lang === 'ar' && { fontFamily: F.ar, fontSize: 28, textAlign: 'right', writingDirection: 'rtl', minHeight: 72 },
+              style={[s.input, lang === 'ar' && { fontFamily: F.arInput, fontSize: 28, textAlign: 'right', writingDirection: 'rtl', minHeight: 72 },
                 verdict && { backgroundColor: verdict.ok ? C.leaf : C.coral, borderColor: verdict.ok ? C.leafEdge : C.coralEdge }]}
             />
             {!verdict && lang === 'ar' && !/[ء-ي]/.test(given) && <ArabicKeyboard />}

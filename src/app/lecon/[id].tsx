@@ -87,7 +87,7 @@ function Lesson({ l, first }: { l: LessonRef; first: View_ }) {
   }
   if (view === 'grammar') {
     return (
-      <GrammarStage ix={ix} l={l} onQuit={() => setView('plan')} doneLabel={st === 'vocab' || st === 'grammar' ? L('Passer aux exercices', 'Go to the exercises') : L("J'ai compris", 'Got it')}
+      <GrammarStage ix={ix} l={l} onQuit={() => (first === 'grammar' ? home() : setView('plan'))} doneLabel={st === 'vocab' || st === 'grammar' ? L('Passer aux exercices', 'Go to the exercises') : L("J'ai compris", 'Got it')}
         onDone={() => { const next = st === 'grammar'; updateCourse((c) => finishGrammar(c, l, now())); play('step'); if (next) startExos(); else setView('plan'); }} />
     );
   }

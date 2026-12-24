@@ -629,7 +629,7 @@ Pour ne pas répéter un nom, on le remplace par un pronom, placé devant le ver
 T| | Masculin | Féminin
 T| Un seul | lo | la
 T| Plusieurs | los | las
-Avec un infinitif, le pronom peut se coller à la fin : « Quiero comprarlo ». Dans un ordre, il se colle toujours : « ¡Cómpralo! ».
+Avec un infinitif, le pronom peut se coller à la fin : « Quiero comprarlo ». Dans un ordre sans « no », il se colle toujours : « ¡Cómpralo! ».
 ! Dans un magasin : « Me lo llevo » (je le prends).
 E ¿El pan? *Lo* compro yo. = Le pain ? C'est moi qui l'achète.
 E ¿Las llaves? No *las* encuentro. = Les clés ? Je ne les trouve pas.

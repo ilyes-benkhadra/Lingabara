@@ -21,6 +21,14 @@ export function T({ look = 'body', color, center, style, children, ...p }: TextP
 
 const LRM = '\u200E';
 const RLM = '\u200F';
+/**
+ * Un téléphone coupe ce qui dépasse du cadre d'un texte : la voyelle au-dessus de la hamza (أُ) et celles sous la dernière
+ * ligne (عٍ) disparaissaient. Android ne coupe plus avec « visible » ; pour iPhone, le cadre s'agrandit de `room` en haut et
+ * en bas, et d'un rien sur les côtés, sans rien déplacer autour.
+ */
+const airy = (room: number) => ({
+  overflow: 'visible' as const, paddingVertical: Math.round(room), marginVertical: -Math.round(room), paddingHorizontal: 3, marginHorizontal: -3,
+});
 /** Isole un passage de droite à gauche au milieu d'une phrase française. */
 const ISOLATE = ['\u2067', '\u2069'];
 
@@ -36,7 +44,7 @@ export function Rich({ children, look = 'body', color, center, style, mark }: {
   const ar = parts.some((r) => r.ar);
   // l'arabe demande de la place pour ses signes ; la marque du début garde la ligne de gauche à droite s'il vient en premier
   return (
-    <T look={look} color={color} center={center} style={[style, ar && { lineHeight: Math.round(size * 1.85) }]}>
+    <T look={look} color={color} center={center} style={[style, ar && { lineHeight: Math.round(size * 1.85), ...airy(size * 0.6) }]}>
       {ar ? LRM : ''}
       {parts.map((r, k) => (
         <Text key={k} style={r.ar && { fontFamily: F.ar, fontSize: size * 1.38 }}>
@@ -62,7 +70,7 @@ export function Target({ lang, children, size = 24, bold, center, color = C.ink,
       maxFontSizeMultiplier={1.5}
       style={[
         { fontFamily: ar ? (bold ? F.arBold : F.ar) : bold ? F.title : F.titleMid, fontSize: fs, lineHeight: Math.round(fs * (ar ? 1.75 : 1.3)), color },
-        ar ? { writingDirection: 'rtl', textAlign: center ? 'center' : 'right' } : { textAlign: center ? 'center' : 'left' },
+        ar ? { writingDirection: 'rtl', textAlign: center ? 'center' : 'right', ...airy(fs * 0.2) } : { textAlign: center ? 'center' : 'left' },
         style,
       ]}
       accessibilityLanguage={lang}

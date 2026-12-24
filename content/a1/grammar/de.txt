@@ -390,7 +390,7 @@ Q ___ Stühle sind schmutzig. [ce] = Ces chaises sont sales. > Diese / Dieser / 
 Q ___ Haus ist das? [quel] = Quelle maison est-ce ? > Welches / Welche / Welcher
 Q Ich nehme ___ Stuhl. [ce] = Je prends cette chaise. > diesen / dieser / dieses
 ## Les verbes qui changent de voyelle
-Dans certains verbes, la voyelle change à **du** et à **er, sie, es**, et seulement là.
+Au présent de certains verbes, la voyelle change à **du** et à **er, sie, es**, mais pas aux autres personnes.
 T| Personne | essen | sprechen | schlafen
 T| ich | esse | spreche | schlafe
 T| du | isst | sprichst | schläfst
@@ -591,7 +591,7 @@ T| Was kosten die Äpfel? | Combien coûtent les pommes ?
 T| Wie viel Geld? | Combien d'argent ?
 T| Wie viele Äpfel? | Combien de pommes ?
 **Wie viel** avec ce qui ne se compte pas, **wie viele** avec ce qui se compte.
-! On écrit « 2,50 € » et on dit « zwei Euro fünfzig ». Le mot « Euro » ne prend pas de pluriel.
+! On écrit « 2,50 € » et on dit « zwei Euro fünfzig ». Après un nombre, « Euro » reste au singulier.
 E Was *kostet* das Brot? = Combien coûte le pain ?
 E *Wie viele* Eier brauchst du? = De combien d'œufs as-tu besoin ?
 E Das *macht* zehn *Euro*. = Ça fait dix euros.
@@ -1151,7 +1151,7 @@ Q Ich habe meine Oma ___. [besuchen] = J'ai rendu visite à ma grand-mère. > be
 Q Habt ihr Tee ___? [trinken] = Vous avez bu du thé ? > getrunken / getrinkt / trinken
 Q Ich habe eine Karte ___. [schreiben] = J'ai écrit une carte. > geschrieben / geschreibt / schreiben
 ## Le passé avec sein : ich bin gefahren, ich war
-Les verbes de **déplacement** ou de **changement** prennent **sein**, ainsi que **bleiben** (rester) et **sein** (être) lui-même.
+Les verbes de **déplacement** ou de **changement** sans complément direct prennent **sein**, ainsi que **bleiben** (rester) et **sein** (être) lui-même.
 T| gehen | ich bin gegangen
 T| fahren | ich bin gefahren
 T| kommen | ich bin gekommen

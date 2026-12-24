@@ -146,7 +146,7 @@ Q مَا ___؟ [à un homme] = Comment t'appelles-tu ? > اسْمُكَ / اسْ
 Q ___ سَارَة. [elle] = Elle s'appelle Sara. > اِسْمُهَا / اِسْمُهُ / اِسْمِي
 Q ___ آدَم. [il] = Il s'appelle Adam. > اِسْمُهُ / اِسْمُهَا / اِسْمُكَ
 Q ___ اسْمُكَ؟ = Quel est ton nom ? > مَا / مَنْ / هَلْ
-Q كَيْفَ ___؟ [à une femme] = Comment vas-tu ? > حَالُكِ / حَالُكَ / حَالِي
+Q كَيْفَ ___؟ [حَال, à une femme] = Comment vas-tu ? > حَالُكِ / حَالُكَ / حَالِي
 Q ___ حَالُكَ؟ = Comment vas-tu ? > كَيْفَ / مَا / أَيْنَ
 Q مَا ___؟ [il] = Comment s'appelle-t-il ? > اسْمُهُ / اسْمُهَا / اسْمُكَ
 ## Dire d'où on vient : مِنْ et فِي
@@ -648,7 +648,7 @@ Q ___ تُرِيدُونَ؟ = Que voulez-vous ? > مَاذَا / أَيْنَ /
 Q ___ الطَّعَامُ حَارٌّ؟ = Est-ce que la nourriture est épicée ? > هَلِ / مَاذَا / مَنْ
 Q ___ اسْمُ هَذَا الْمَطْعَمِ؟ = Quel est le nom de ce restaurant ? > مَا / مَاذَا / هَلْ
 ## Avec moi, pour toi : مَعِي, لَكَ
-Les prépositions prennent les mêmes terminaisons que les noms.
+Les prépositions prennent les mêmes terminaisons que les noms. **لِـ** se lit **لَـ** devant elles, sauf dans لِي.
 T| | مَعَ (avec) | لِـ (pour, à) | مِنْ (de)
 T| moi | مَعِي | لِي | مِنِّي
 T| toi (homme) | مَعَكَ | لَكَ | مِنْكَ
@@ -730,7 +730,7 @@ Q الْقَمِيصُ أَرْخَصُ ___ الْمِعْطَفِ. = La chemise
 Q سَارَة ___ مِنْ لِينَا. [صَغِيرٌ] = Sara est plus jeune que Lina. > أَصْغَرُ / صَغِيرَةٌ / أَصْغَرَةُ
 Q هَذِهِ الْحَقِيبَةُ ___ مِنْ تِلْكَ. [جَمِيلٌ] = Ce sac est plus beau que celui-là. > أَجْمَلُ / جَمِيلَةٌ / الْأَجْمَلُ
 Q أَخِي أَكْبَرُ ___. [je] = Mon frère est plus âgé que moi. > مِنِّي / مَعِي / لِي
-Q هَذَا الْمَحَلُّ ___ مِنْ ذَلِكَ. [mieux] = Ce magasin est meilleur que celui-là. > أَفْضَلُ~أَحْسَنُ / جَيِّدٌ / أَكْثَرُ
+Q هَذَا الْمَحَلُّ ___ مِنْ ذَلِكَ. [mieux] = Ce magasin est meilleur que celui-là. > أَفْضَلُ~أَحْسَنُ~خَيْرٌ / جَيِّدٌ / أَكْثَرُ
 Q أُرِيدُ ___ مِنْ هَذَا. [plus] = J'en veux plus que ça. > أَكْثَرَ / كَثِيرًا / أَقَلَّ
 ## Je le veux : les pronoms compléments
 « Me, te, le, la, nous, vous, les » se collent à la **fin** du verbe.
@@ -852,9 +852,9 @@ Q أَذْهَبُ ___. [قِطَار] = J'y vais en train. > بِالْقِطَ
 Q تَذْهَبُ سَارَة ___. [سَيَّارَة] = Sara y va en voiture. > بِالسَّيَّارَةِ / السَّيَّارَةُ / مِنَ السَّيَّارَةِ
 Q نَذْهَبُ سَيْرًا عَلَى ___. = Nous y allons à pied. > الْأَقْدَامِ / الْأَقْدَامُ / الْيَمِينِ
 Q ___ الْقِطَارُ الْآنَ. [وَصَلَ] = Le train arrive maintenant. > يَصِلُ / تَصِلُ / أَصِلُ
-Q ___ الطَّائِرَةُ غَدًا. [غَادَرَ] = L'avion part demain. > تُغَادِرُ~يُغَادِرُ~سَتُغَادِرُ / نُغَادِرُ / أُغَادِرُ
+Q ___ الطَّائِرَةُ غَدًا. [غَادَرَ] = L'avion part demain. > تُغَادِرُ~يُغَادِرُ~سَتُغَادِرُ~سَوْفَ تُغَادِرُ / نُغَادِرُ / أُغَادِرُ
 Q أَذْهَبُ إِلَى الْمَدْرَسَةِ ___. [دَرَّاجَة] = Je vais à l'école à vélo. > بِالدَّرَّاجَةِ / فِي الدَّرَّاجَةُ / الدَّرَّاجَةَ
-Q مَتَى ___ الْحَافِلَةُ؟ [وَصَلَ] = Quand arrive le bus ? > تَصِلُ~يَصِلُ~سَتَصِلُ / أَصِلُ / يَصِلُونَ
+Q مَتَى ___ الْحَافِلَةُ؟ [وَصَلَ] = Quand arrive le bus ? > تَصِلُ~يَصِلُ~سَتَصِلُ~سَوْفَ تَصِلُ / أَصِلُ / يَصِلُونَ
 Q نُسَافِرُ ___. [طَائِرَة] = Nous voyageons en avion. > بِالطَّائِرَةِ / عَلَى الطَّائِرَةُ / الطَّائِرَةُ
 ## Premier, deuxième, dernier
 L'ordinal suit le nom et s'accorde comme un adjectif.
@@ -936,7 +936,7 @@ Q سَارَة ___. [مُهَنْدِسٌ] = Sara est ingénieure. > مُهَن�
 Q أَبِي ___. [طَبِيبٌ] = Mon père est médecin. > طَبِيبٌ / طَبِيبَةٌ / الطَّبِيبَةُ
 Q هُمْ ___. [مُمَرِّضٌ] = Ils sont infirmiers. > مُمَرِّضُونَ / مُمَرِّضٌ / مُمَرِّضَةٌ
 Q أُخْتِي ___. [طَالِبٌ] = Ma sœur est étudiante. > طَالِبَةٌ / طَالِبٌ / طُلَّابٌ
-Q مَا ___؟ [à un homme] = Quel est ton travail ? > عَمَلُكَ~مِهْنَتُكَ~وَظِيفَتُكَ / اسْمُكَ / عُمْرُكَ
+Q مَا ___؟ [à un homme] = Quel est ton travail ? > عَمَلُكَ~مِهْنَتُكَ~وَظِيفَتُكَ~شُغْلُكَ / اسْمُكَ / عُمْرُكَ
 Q هُنَّ ___. [مُعَلِّمَةٌ] = Elles sont professeures. > مُعَلِّمَاتٌ / مُعَلِّمُونَ / مُعَلِّمٌ
 Q أَعْمَلُ ___. [مُهَنْدِسٌ] = Je travaille comme ingénieur. > مُهَنْدِسًا / الْمُهَنْدِسُ / مُهَنْدِسٍ
 Q لِينَا ___. [مُمَرِّضٌ] = Lina est infirmière. > مُمَرِّضَةٌ / مُمَرِّضٌ / مُمَرِّضُونَ
@@ -980,7 +980,7 @@ Q هُوَ ___ مُتَأَخِّرٌ. [toujours] = Il est toujours en retard. >
 Q ___ أُسْبُوعٍ عِنْدِي دَرْسٌ. = Chaque semaine, j'ai un cours. > كُلَّ / مَرَّةً / دَائِمًا
 Q أَسْبَحُ ___ فِي الْأُسْبُوعِ. [1 x] = Je nage une fois par semaine. > مَرَّةً~مَرَّةً وَاحِدَةً / كُلَّ / وَاحِدٌ
 Q أَسْبَحُ ___ فِي الْأُسْبُوعِ. [2 x] = Je nage deux fois par semaine. > مَرَّتَيْنِ / مَرَّةً / اِثْنَانِ
-Q ___ أَعْمَلُ فِي الْمَسَاءِ. [parfois] = Parfois, je travaille le soir. > أَحْيَانًا / أَبَدًا / كُلَّ يَوْمٍ
+Q ___ أَعْمَلُ فِي الْمَسَاءِ. [parfois] = Parfois, je travaille le soir. > أَحْيَانًا~فِي بَعْضِ الْأَحْيَانِ / أَبَدًا / كُلَّ يَوْمٍ
 Q ___ يَشْرَبُ الْقَهْوَةَ أَبَدًا. = Il ne boit jamais de café. > لَا / لَيْسَ / كُلَّ
 ## Maintenant, encore, déjà fini
 L'arabe n'a pas de forme « en train de ». Le présent suffit, avec **الْآنَ**.
@@ -1157,7 +1157,7 @@ Q لَا أَنَامُ ___. = Je ne dors pas bien. > جَيِّدًا / جَي�
 Q تَنَفَّسْ ___. [lent] = Respire lentement. > بِبُطْءٍ~بِهُدُوءٍ~عَلَى مَهْلٍ / بِسُرْعَةٍ / جِدًّا
 Q هَذَا طَبِيبٌ ___. = C'est un bon médecin. > جَيِّدٌ / جَيِّدًا / الْجَيِّدُ
 Q ___ بِالتَّعَبِ. [شَعَرَ, je] = Je me sens fatigué. > أَشْعُرُ / يَشْعُرُ / تَشْعُرُ
-Q هُوَ يَمْشِي ___. [vite] = Il marche vite. > بِسُرْعَةٍ~سَرِيعًا / بِبُطْءٍ / سَرِيعٌ
+Q هُوَ يَمْشِي ___. [vite] = Il marche vite. > بِسُرْعَةٍ~سَرِيعًا~مُسْرِعًا / بِبُطْءٍ / سَرِيعٌ
 Q أَشْعُرُ ___. = J'ai froid. (je sens le froid) > بِالْبَرْدِ / فِي الْبَرْدِ / الْبَرْدِ
 Q هِيَ تَتَكَلَّمُ ___. = Elle parle bien. > جَيِّدًا / جَيِّدَةٌ / الْجَيِّدَةُ
 Q هَذِهِ نَصِيحَةٌ ___. [جَيِّدٌ] = C'est un bon conseil. > جَيِّدَةٌ / جَيِّدًا / جَيِّدٌ
@@ -1173,13 +1173,13 @@ E *سَاعِدْنِي*، مِنْ فَضْلِكَ! = Aide-moi, s'il te plaît
 E هَلْ *يُمْكِنُكَ* أَنْ تَنْتَظِرَ؟ = Peux-tu attendre ?
 E *أَحْتَاجُ إِلَى* طَبِيبٍ. = J'ai besoin d'un médecin.
 Q ___، مِنْ فَضْلِكَ! = Aide-moi, s'il te plaît ! > سَاعِدْنِي / سَاعِدْهُ / أُسَاعِدُكَ
-Q هَلْ ___ أَنْ تُسَاعِدَنِي؟ [à un homme] = Peux-tu m'aider ? > يُمْكِنُكَ~تَسْتَطِيعُ / يُمْكِنُنِي / يُمْكِنُهُ
+Q هَلْ ___ أَنْ تُسَاعِدَنِي؟ [à un homme] = Peux-tu m'aider ? > يُمْكِنُكَ~تَسْتَطِيعُ~بِإِمْكَانِكَ / يُمْكِنُنِي / يُمْكِنُهُ
 Q أَحْتَاجُ ___ مُسَاعَدَةٍ. = J'ai besoin d'aide. > إِلَى / مِنْ / عَلَى
 Q اِتَّصِلْ ___! = Appelle l'ambulance ! > بِالْإِسْعَافِ / الْإِسْعَافُ / لِلْإِسْعَافِ
-Q هَلْ ___ أَنْ أَدْخُلَ؟ [moi] = Est-ce que je peux entrer ? > يُمْكِنُنِي~أَسْتَطِيعُ / يُمْكِنُكَ / يُمْكِنُهُ
+Q هَلْ ___ أَنْ أَدْخُلَ؟ [moi] = Est-ce que je peux entrer ? > يُمْكِنُنِي~أَسْتَطِيعُ~بِإِمْكَانِي / يُمْكِنُكَ / يُمْكِنُهُ
 Q يَجِبُ أَنْ ___. [سَاعَدَ, il, je] = Il doit m'aider. > يُسَاعِدَنِي / أُسَاعِدَهُ / يُسَاعِدَكَ
 Q ___ سَيِّدِي! = Monsieur ! > يَا / هَلْ / أَنْتَ
-Q هَلْ ___ أَنْ تَنْتَظِرِي؟ [à une femme] = Peux-tu attendre ? > يُمْكِنُكِ~تَسْتَطِيعِينَ / يُمْكِنُكَ / يُمْكِنُهُ
+Q هَلْ ___ أَنْ تَنْتَظِرِي؟ [à une femme] = Peux-tu attendre ? > يُمْكِنُكِ~تَسْتَطِيعِينَ~بِإِمْكَانِكِ / يُمْكِنُكَ / يُمْكِنُهُ
 ## Depuis, il y a, pendant
 T| مُنْذُ يَوْمَيْنِ | depuis deux jours
 T| مُنْذُ يَوْمِ الِاثْنَيْنِ | depuis lundi
@@ -1219,7 +1219,7 @@ Q ___ بَارِدٌ. = Il fait froid. > الْجَوُّ / السَّمَاءُ
 Q السَّمَاءُ ___. [bleu] = Le ciel est bleu. > زَرْقَاءُ / أَزْرَقُ / أَزْرَقَةٌ
 Q يَنْزِلُ ___ فِي الشِّتَاءِ. = Il neige en hiver. > الثَّلْجُ / الشَّمْسُ / الْجَوُّ
 Q دَرَجَةُ الْحَرَارَةِ ___. [20] = Il fait vingt degrés. > عِشْرُونَ / عَشَرَةٌ / الثَّانِيَةُ
-Q الْجَوُّ ___ الْيَوْمَ. [beau] = Il fait beau aujourd'hui. > جَمِيلٌ~جَيِّدٌ~لَطِيفٌ / جَمِيلَةٌ / الْجَمِيلُ
+Q الْجَوُّ ___ الْيَوْمَ. [beau] = Il fait beau aujourd'hui. > جَمِيلٌ~جَيِّدٌ~لَطِيفٌ~صَحْوٌ / جَمِيلَةٌ / الْجَمِيلُ
 ## Le plus beau pays : أَجْمَلُ بَلَدٍ
 On prend la même forme que pour comparer, et on met le nom juste après, **au singulier et en -in**.
 T| أَجْمَلُ بَلَدٍ | le plus beau pays

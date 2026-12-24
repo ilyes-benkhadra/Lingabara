@@ -29,8 +29,10 @@ export const F = {
   titleMid: 'Gabarito_600SemiBold',
   body: 'AtkinsonHyperlegibleNext_400Regular',
   bodyBold: 'AtkinsonHyperlegibleNext_700Bold',
-  ar: 'NotoNaskhArabic_500Medium',
-  arBold: 'NotoNaskhArabic_700Bold',
+  ar: 'LingabaraNaskh_500Medium',
+  arBold: 'LingabaraNaskh_700Bold',
+  /** Dans le champ de saisie, qui n'a pas de hauteur de ligne réglée, la police d'origine et toute sa place. */
+  arInput: 'NotoNaskhArabic_500Medium',
 } as const;
 
 /** Largeur maximale du contenu, pour les tablettes et le web. */

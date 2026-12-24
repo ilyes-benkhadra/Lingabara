@@ -59,9 +59,9 @@ export function Link({ label, onPress, color = C.deep, center }: { label: string
   );
 }
 
-export function IconBtn({ icon, label, onPress, color = C.ink, bg, size = 48 }: { icon: IconName; label: string; onPress: () => void; color?: string; bg?: string; size?: number }) {
+export function IconBtn({ icon, label, onPress, color = C.ink, bg, size = 48, testID }: { icon: IconName; label: string; onPress: () => void; color?: string; bg?: string; size?: number; testID?: string }) {
   return (
-    <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={onPress} hitSlop={4}
+    <Pressable testID={testID} accessibilityRole="button" accessibilityLabel={label} onPress={onPress} hitSlop={4}
       style={({ pressed }) => [{ width: size, height: size, borderRadius: size / 2, alignItems: 'center', justifyContent: 'center', backgroundColor: bg }, pressed && { opacity: 0.6 }]}>
       <Icon name={icon} color={color} size={size * 0.55} />
     </Pressable>

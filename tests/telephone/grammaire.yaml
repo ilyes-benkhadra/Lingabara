@@ -1,46 +1,54 @@
-# Pages de grammaire arabe où des mots en gras se mêlent au texte : l'ordre des mots se vérifie sur les captures.
-# L'app d'essai ouvre ces pages par un lien ; l'app livrée ne le permet pas.
+# Pages de grammaire arabe où des mots en gras se mêlent au texte : l'ordre des mots et les voyelles se vérifient sur les captures.
+# L'app d'essai ouvre ces pages par des raccourcis invisibles (src/ui/Essais.tsx) ; l'app livrée ne les a pas.
 appId: app.lingabara.mobile
 ---
 - launchApp: { clearState: false }
 - extendedWaitUntil: { visible: { id: "suite" }, timeout: 60000 }
-- openLink: lingabara://lecon/A1.u01l3?grammaire=1
-- tapOn: { text: "Open", optional: true } # iPhone demande s'il faut ouvrir l'app
+- tapOn: { id: "essai-u01l3" }
 - extendedWaitUntil: { visible: { id: "grammaire-A1.u01l3" }, timeout: 60000 }
 - waitForAnimationToEnd: { timeout: 2000 }
 - takeScreenshot: ar-grammaire-u01l3
-- openLink: lingabara://lecon/A1.u05l3?grammaire=1
-- tapOn: { text: "Open", optional: true } # iPhone demande s'il faut ouvrir l'app
+- tapOn: { id: "quitter-grammaire" }
+- extendedWaitUntil: { visible: { id: "suite" }, timeout: 60000 }
+- tapOn: { id: "essai-u05l3" }
 - extendedWaitUntil: { visible: { id: "grammaire-A1.u05l3" }, timeout: 60000 }
 - waitForAnimationToEnd: { timeout: 2000 }
 - takeScreenshot: ar-grammaire-u05l3
-- openLink: lingabara://lecon/A1.u07l1?grammaire=1
-- tapOn: { text: "Open", optional: true } # iPhone demande s'il faut ouvrir l'app
+- tapOn: { id: "quitter-grammaire" }
+- extendedWaitUntil: { visible: { id: "suite" }, timeout: 60000 }
+- tapOn: { id: "essai-u07l1" }
 - extendedWaitUntil: { visible: { id: "grammaire-A1.u07l1" }, timeout: 60000 }
 - waitForAnimationToEnd: { timeout: 2000 }
 - takeScreenshot: ar-grammaire-u07l1
-- openLink: lingabara://lecon/A1.u07l3?grammaire=1
-- tapOn: { text: "Open", optional: true } # iPhone demande s'il faut ouvrir l'app
+- tapOn: { id: "quitter-grammaire" }
+- extendedWaitUntil: { visible: { id: "suite" }, timeout: 60000 }
+- tapOn: { id: "essai-u07l3" }
 - extendedWaitUntil: { visible: { id: "grammaire-A1.u07l3" }, timeout: 60000 }
 - waitForAnimationToEnd: { timeout: 2000 }
 - takeScreenshot: ar-grammaire-u07l3
-- openLink: lingabara://lecon/A1.u09l2?grammaire=1
-- tapOn: { text: "Open", optional: true } # iPhone demande s'il faut ouvrir l'app
+- tapOn: { id: "quitter-grammaire" }
+- extendedWaitUntil: { visible: { id: "suite" }, timeout: 60000 }
+- tapOn: { id: "essai-u09l2" }
 - extendedWaitUntil: { visible: { id: "grammaire-A1.u09l2" }, timeout: 60000 }
 - waitForAnimationToEnd: { timeout: 2000 }
 - takeScreenshot: ar-grammaire-u09l2
-- openLink: lingabara://lecon/A1.u09l4?grammaire=1
-- tapOn: { text: "Open", optional: true } # iPhone demande s'il faut ouvrir l'app
+- tapOn: { id: "quitter-grammaire" }
+- extendedWaitUntil: { visible: { id: "suite" }, timeout: 60000 }
+- tapOn: { id: "essai-u09l4" }
 - extendedWaitUntil: { visible: { id: "grammaire-A1.u09l4" }, timeout: 60000 }
 - waitForAnimationToEnd: { timeout: 2000 }
 - takeScreenshot: ar-grammaire-u09l4
-- openLink: lingabara://lecon/A1.u10l2?grammaire=1
-- tapOn: { text: "Open", optional: true } # iPhone demande s'il faut ouvrir l'app
+- tapOn: { id: "quitter-grammaire" }
+- extendedWaitUntil: { visible: { id: "suite" }, timeout: 60000 }
+- tapOn: { id: "essai-u10l2" }
 - extendedWaitUntil: { visible: { id: "grammaire-A1.u10l2" }, timeout: 60000 }
 - waitForAnimationToEnd: { timeout: 2000 }
 - takeScreenshot: ar-grammaire-u10l2
-- openLink: lingabara://lecon/A1.u12l4?grammaire=1
-- tapOn: { text: "Open", optional: true } # iPhone demande s'il faut ouvrir l'app
+- tapOn: { id: "quitter-grammaire" }
+- extendedWaitUntil: { visible: { id: "suite" }, timeout: 60000 }
+- tapOn: { id: "essai-u12l4" }
 - extendedWaitUntil: { visible: { id: "grammaire-A1.u12l4" }, timeout: 60000 }
 - waitForAnimationToEnd: { timeout: 2000 }
 - takeScreenshot: ar-grammaire-u12l4
+- tapOn: { id: "quitter-grammaire" }
+- extendedWaitUntil: { visible: { id: "suite" }, timeout: 60000 }

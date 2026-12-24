@@ -186,7 +186,7 @@ export function GrammarStage({ ix, l, onDone, onQuit, doneLabel }: { ix: CourseI
     <Screen
       header={(
         <>
-          <IconBtn icon="close" label={L('Quitter', 'Quit')} color={C.soft} onPress={onQuit} />
+          <IconBtn testID="quitter-grammaire" icon="close" label={L('Quitter', 'Quit')} color={C.soft} onPress={onQuit} />
           <T look="label" testID={`grammaire-${l.id}`} style={{ flex: 1 }}>{L('Grammaire', 'Grammar')}</T>
         </>
       )}

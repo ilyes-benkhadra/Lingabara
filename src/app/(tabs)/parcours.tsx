@@ -16,6 +16,7 @@ import { now, useApp, useCourse } from '../../state/store';
 import { Icon } from '../../ui/Icon';
 import { Bar, Btn } from '../../ui/kit';
 import { Rich, T } from '../../ui/Text';
+import { TrialPages } from '../../ui/Essais';
 import { C, MAX, R } from '../../ui/theme';
 import { Water } from '../../ui/Water';
 
@@ -62,6 +63,7 @@ export default function Path() {
             </View>
             <Water pose="bain" height={168} />
           </View>
+          <TrialPages lang={lang} />
         </View>
         <View style={{ backgroundColor: C.sky2 }}>
           <View style={[s.col, { gap: 14, paddingBottom: 22, paddingTop: 4 }]}>
