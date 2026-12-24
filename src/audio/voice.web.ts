@@ -1,21 +1,23 @@
 import { Asset } from 'expo-asset';
-import type { Lang } from '../content/types';
+import { isHosted, type Lang, type VoicePack } from '../content/types';
 import { findClip, SLOW, VOICE_LOCALE } from './clips';
+import { packBytes } from './packs.web';
 
 const packs = new Map<string, Promise<ArrayBuffer>>();
 const urls = new Map<string, string>();
 let audio: HTMLAudioElement | null = null;
 let turn = 0;
 
-function loadPack(id: string, module: number) {
-  let p = packs.get(id);
+function loadPack(pack: VoicePack) {
+  if (isHosted(pack)) return packBytes(pack);
+  let p = packs.get(pack.id);
   if (!p) {
-    p = fetch(Asset.fromModule(module).uri).then((r) => {
-      if (!r.ok) throw new Error(`voix ${id} : ${r.status}`);
+    p = fetch(Asset.fromModule(pack.module).uri).then((r) => {
+      if (!r.ok) throw new Error(`voix ${pack.id} : ${r.status}`);
       return r.arrayBuffer();
     });
-    p.catch(() => packs.delete(id));
-    packs.set(id, p);
+    p.catch(() => packs.delete(pack.id));
+    packs.set(pack.id, p);
   }
   return p;
 }
@@ -33,7 +35,7 @@ export async function speak(lang: Lang, text: string, slow = false): Promise<voi
   let url = clip && urls.get(clip.key);
   if (clip && !url) {
     try {
-      const data = await loadPack(clip.pack.id, clip.pack.module);
+      const data = await loadPack(clip.pack);
       url = URL.createObjectURL(new Blob([data.slice(clip.start, clip.start + clip.length)], { type: 'audio/mpeg' }));
       urls.set(clip.key, url);
     } catch {

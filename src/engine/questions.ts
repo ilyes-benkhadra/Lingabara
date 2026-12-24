@@ -1,5 +1,5 @@
 // Fabrique les questions à partir du contenu : exercices d'une leçon, révisions, tests d'unité, examens.
-import { baseOf, type Word } from '../content/types';
+import { baseOf, type LevelId, type Word } from '../content/types';
 import { sameSound, type CourseIndex, type LessonRef, type UnitRef } from './course';
 import { pick, shuffle, type Rng } from './random';
 import { withSubject } from './sujet';
@@ -202,10 +202,19 @@ const OLD_SLOTS: Slot[] = [
 ];
 const slotsFor = (slots: Slot[], count: number) => Array.from({ length: count }, (_, i) => slots[i % slots.length]);
 
-function pickWords(ix: CourseIndex, words: Word[], slots: Slot[], used: string[], missed: Set<string>, rng: Rng): Question[] {
+/** Les niveaux d'où viennent des cartes. */
+export const levelsOf = (ix: CourseIndex, keys: string[]): LevelId[] =>
+  [...new Set(keys.flatMap((k) => (k.startsWith('g:') ? ix.lessonById.get(k.slice(2)) : ix.words.get(k.slice(2))?.lesson)?.level ?? []))];
+
+/** Niveaux dont les voix ne sont pas sur le téléphone : leurs mots et leurs phrases ne sont pas demandés à l'écoute. */
+export type Muted = ReadonlySet<LevelId>;
+const HEARD: Muted = new Set();
+
+function pickWords(ix: CourseIndex, words: Word[], slots: Slot[], used: string[], missed: Set<string>, rng: Rng, muted = HEARD): Question[] {
   const times = new Map<string, number>();
   const out: Question[] = [];
-  const all = words.flatMap((w) => wordKinds(w).map((kind) => ({ id: `${kind}:${w.id}`, w, kind })));
+  const silent = (w: Word) => muted.has(ix.words.get(w.id)!.lesson.level);
+  const all = words.flatMap((w) => wordKinds(w).filter((k) => !isListening(k) || !silent(w)).map((kind) => ({ id: `${kind}:${w.id}`, w, kind })));
   const last = used.slice(-LESSON_QUESTIONS);
   for (const slot of slots) {
     const least = Math.min(...words.map((w) => times.get(w.id) ?? 0));
@@ -223,8 +232,8 @@ function pickWords(ix: CourseIndex, words: Word[], slots: Slot[], used: string[]
   return out;
 }
 
-function pickGrammar(ix: CourseIndex, l: LessonRef, count: number, used: string[], rng: Rng): Question[] {
-  const all = grammarQuestions(l);
+function pickGrammar(ix: CourseIndex, l: LessonRef, count: number, used: string[], rng: Rng, muted = HEARD): Question[] {
+  const all = grammarQuestions(l).filter((q) => !isListening(q.kind) || !muted.has(l.level));
   const asked = used.map((id) => id.slice(3)); // même phrase sous une autre forme : on préfère une phrase neuve
   const chosen: typeof all = [];
   const take = (kinds: GrammarKind[], onlyNew = false) => {
@@ -263,14 +272,14 @@ export const PASS = 0.9;
 export const passed = (good: number, total: number) => total > 0 && good / total >= PASS - 1e-9;
 
 /** `older` : cartes des mots d'avant à reprendre, les ratés en premier. `used` : questions déjà posées, la plus récente à la fin. */
-export function lessonExercises(ix: CourseIndex, l: LessonRef, used: string[], missed: Set<string>, rng: Rng, older: string[] = []): Question[] {
+export function lessonExercises(ix: CourseIndex, l: LessonRef, used: string[], missed: Set<string>, rng: Rng, older: string[] = [], muted = HEARD): Question[] {
   const mine = l.lesson.words;
   const before = older.flatMap((k) => ix.words.get(k.slice(2))?.word ?? []).slice(0, Math.max(0, LESSON_WORDS - mine.length));
   const words = [
-    ...pickWords(ix, mine, slotsFor(NEW_SLOTS, LESSON_WORDS - before.length), used, missed, rng),
-    ...pickWords(ix, before, slotsFor(OLD_SLOTS, before.length), used, missed, rng),
+    ...pickWords(ix, mine, slotsFor(NEW_SLOTS, LESSON_WORDS - before.length), used, missed, rng, muted),
+    ...pickWords(ix, before, slotsFor(OLD_SLOTS, before.length), used, missed, rng, muted),
   ];
-  return byEffort([...words, ...pickGrammar(ix, l, LESSON_GRAMMAR, used, rng)], rng);
+  return byEffort([...words, ...pickGrammar(ix, l, LESSON_GRAMMAR, used, rng, muted)], rng);
 }
 
 export function unitTest(ix: CourseIndex, u: UnitRef, used: string[], rng: Rng): Question[] {
@@ -314,18 +323,19 @@ const isPhrase = (l: LessonRef, q: { kind: GrammarKind; i: number }) => {
 };
 
 /** Une question de révision pour une carte. Plus la carte est solide, plus on demande de produire. */
-export function reviewQuestion(ix: CourseIndex, key: string, strength: number, last: string | undefined, rng: Rng): Question | null {
+export function reviewQuestion(ix: CourseIndex, key: string, strength: number, last: string | undefined, rng: Rng, muted = HEARD): Question | null {
   if (key.startsWith('g:')) {
     const l = ix.lessonById.get(key.slice(2));
     if (!l) return null;
-    const all = grammarQuestions(l).filter((q) => q.id !== last);
+    const all = grammarQuestions(l).filter((q) => q.id !== last && !(isListening(q.kind) && muted.has(l.level)));
     return grammarQuestion(ix, l, pick(all, rng), rng);
   }
-  const w = ix.words.get(key.slice(2))?.word;
-  if (!w) return null;
+  const ref = ix.words.get(key.slice(2));
+  if (!ref) return null;
+  const w = ref.word;
   const easy: WordKind[] = ['choose_meaning', 'listen_choose', 'choose_target'];
   const hard: WordKind[] = ['listen_write', 'cloze_write', 'order', 'listen_sentence', 'choose_target'];
-  const can = wordKinds(w).filter((k) => `${k}:${w.id}` !== last);
+  const can = wordKinds(w).filter((k) => `${k}:${w.id}` !== last && !(isListening(k) && muted.has(ref.lesson.level)));
   const want = can.filter((k) => (strength < 3 ? easy : hard).includes(k));
   return wordQuestion(ix, w, pick(want.length ? want : can, rng), rng);
 }

@@ -4,7 +4,7 @@ import { EXAM_PHRASES, EXAM_WORDS, LESSON_QUESTIONS, LESSON_WORDS, grammarQuesti
 import { romanize } from '../../src/engine/romanize';
 import { seeded } from '../../src/engine/random';
 import { checkTyped, norm } from '../../src/engine/text';
-import type { Lang } from '../../src/content/types';
+import type { Lang, LevelId } from '../../src/content/types';
 
 function valid(lang: Lang, q: Question) {
   const at = `${lang} ${q.id}`;
@@ -66,6 +66,20 @@ describe('questions', () => {
           used = [...used.filter((u) => !qs.some((q) => q.id === u)), ...qs.map((q) => q.id)];
         }
       }
+    });
+
+    it(`${lang} : sans les voix d'un niveau, des exercices et des révisions complets, mais sans écoute`, () => {
+      const muted = new Set<LevelId>(['A1']);
+      const rng = seeded(5);
+      for (const l of ix.lessons) {
+        const before = ix.lessons.slice(0, l.index).flatMap((x) => x.lesson.words.map((w) => `w:${w.id}`)).slice(-15);
+        const qs = lessonExercises(ix, l, [], new Set(), rng, before, muted);
+        expect(qs.length, l.id).toBe(LESSON_QUESTIONS);
+        expect(new Set(qs.map((q) => q.id)).size, l.id).toBe(LESSON_QUESTIONS);
+        expect(qs.filter((q) => isListening(q.kind)), l.id).toEqual([]);
+        for (const k of [`g:${l.id}`, ...l.lesson.words.map((w) => `w:${w.id}`)]) expect(isListening(reviewQuestion(ix, k, 1, undefined, rng, muted)!.kind), k).toBe(false);
+      }
+      expect(lessonExercises(ix, ix.lessons[9], [], new Set(), rng, [], new Set<LevelId>(['A2'])).some((q) => isListening(q.kind))).toBe(true);
     });
 
     it(`${lang} : tests d'unité de 20 questions, examen de 50 mots et 10 phrases`, () => {

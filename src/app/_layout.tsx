@@ -7,9 +7,10 @@ import { useFonts } from 'expo-font';
 import { Stack } from 'expo-router';
 import * as SplashScreen from 'expo-splash-screen';
 import { StatusBar } from 'expo-status-bar';
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { AppState } from 'react-native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { loadVoices } from '../audio/download';
 import { flush, load, useReady } from '../state/store';
 import { startSync } from '../sync/sync';
 import { C } from '../ui/theme';
@@ -26,9 +27,10 @@ export default function Layout() {
     LingabaraNaskh_500Medium: require('../../assets/fonts/LingabaraNaskh_500Medium.ttf'),
     LingabaraNaskh_700Bold: require('../../assets/fonts/LingabaraNaskh_700Bold.ttf'),
   });
-  const ready = useReady() && (fonts || !!fontError);
+  const [voices, setVoices] = useState(false);
+  const ready = useReady() && voices && (fonts || !!fontError);
 
-  useEffect(() => { load().then(startSync); }, []);
+  useEffect(() => { load().then(startSync); loadVoices().then(() => setVoices(true)); }, []);
   useEffect(() => { if (ready) SplashScreen.hideAsync().catch(() => {}); }, [ready]);
   useEffect(() => {
     const sub = AppState.addEventListener('change', (st) => { if (st !== 'active') flush().catch(() => {}); });

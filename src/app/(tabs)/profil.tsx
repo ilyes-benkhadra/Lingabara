@@ -1,10 +1,11 @@
 import { useRouter } from 'expo-router';
 import { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
+import { removeVoices, useAllVoices, type LevelVoices } from '../../audio/download';
 import { play } from '../../audio/sounds';
 import { emptyState, isDone, lastWeek, shownLevel, streak } from '../../engine/progress';
 import { isSolid } from '../../engine/srs';
-import { LANG_NAMES, levelName, minutes, useL } from '../../i18n';
+import { LANG_NAMES, levelName, megabytes, minutes, useL } from '../../i18n';
 import { flush, now, replaceAll, setSettings, useApp, useCourse } from '../../state/store';
 import { message } from '../../sync/messages';
 import { removeAccount, signOut, syncNow, useAccount } from '../../sync/sync';
@@ -23,6 +24,9 @@ export default function Profile() {
   const { lang, base, ix, cs } = useCourse();
   const [ask, setAsk] = useState<Ask>(null);
   const [error, setError] = useState<string | null>(null);
+  const voices = useAllVoices();
+  const here = voices.filter((v) => v.got > 0);
+  const [drop, setDrop] = useState<LevelVoices | null>(null);
   const t = now();
   const week = lastWeek(app, t);
   const most = Math.max(app.settings.minutes * 60, ...week.map((d) => d.seconds));
@@ -99,6 +103,23 @@ export default function Profile() {
         <Choice options={[...new Set([...DAILY, set.minutes])].sort((a, b) => a - b).map((v) => ({ v, label: `${v} min` }))} value={set.minutes} onChange={(v) => setSettings({ minutes: v })} />
       </View>
 
+      {voices.length > 0 && (
+        <View style={{ gap: 6 }}>
+          <T look="h2">{L('Voix téléchargées', 'Downloaded voices')}</T>
+          <T look="small">{L("Le A1 est dans l'app et marche toujours sans internet. Les autres niveaux se téléchargent quand tu les ouvres.", 'A1 is part of the app and always works offline. Other levels download when you open them.')}</T>
+          {here.map((v) => (
+            <View key={v.lang + v.level} testID={`voix-${v.lang}-${v.level}`} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 48 }}>
+              <View style={{ flex: 1 }}>
+                <T>{`${LANG_NAMES[v.lang][base]} ${v.level}`}</T>
+                <T look="small">{v.got < v.size ? L(`${megabytes(v.got, base)} sur ${megabytes(v.size, base)}, à reprendre`, `${megabytes(v.got, base)} of ${megabytes(v.size, base)}, not finished`) : megabytes(v.size, base)}</T>
+              </View>
+              <Link label={L('Supprimer', 'Delete')} color={C.coralInk} onPress={() => setDrop(v)} />
+            </View>
+          ))}
+          {!here.length && <T>{L('Aucun pour le moment.', 'None yet.')}</T>}
+        </View>
+      )}
+
       <View>
         <Link label={L('Changer ou ajouter une langue', 'Change or add a language')} onPress={() => router.push('/langue')} />
         <Link label={L('Repasser le test de niveau', 'Retake the level test')} onPress={() => router.push('/placement')} />
@@ -106,6 +127,9 @@ export default function Profile() {
         {!account.pseudo && <Link label={L('Effacer la progression de ce téléphone', "Erase this phone's progress")} color={C.coralInk} onPress={() => setAsk('effacer')} />}
       </View>
 
+      <Confirm open={!!drop} title={drop ? L(`Supprimer les voix : ${LANG_NAMES[drop.lang].fr} ${drop.level} ?`, `Delete the voices: ${LANG_NAMES[drop.lang].en} ${drop.level}?`) : ''}
+        text={L("Ta progression est gardée. Tu pourras retélécharger ces voix en ouvrant une leçon de ce niveau.", 'Your progress is kept. You can download these voices again by opening a lesson of this level.')}
+        yes={L('Supprimer', 'Delete')} no={L('Garder', 'Keep')} onNo={() => setDrop(null)} onYes={() => { if (drop) removeVoices(drop.lang, drop.level); setDrop(null); }} />
       <Confirm open={ask === 'sortir'} title={L('Te déconnecter ?', 'Sign out?')} text={L('Ta progression reste sur ton compte et disparaît de ce téléphone.', 'Your progress stays on your account and is removed from this phone.')}
         yes={L('Me déconnecter', 'Sign out')} no={L('Rester', 'Stay')} onNo={() => setAsk(null)} onYes={confirm} />
       <Confirm open={ask === 'supprimer'} danger title={L('Supprimer ton compte ?', 'Delete your account?')} text={L("Le compte, la progression en ligne et tes amis sont effacés pour toujours. La progression de ce téléphone reste ici.", 'The account, your online progress and your friends are erased for good. The progress on this phone stays here.')}
