@@ -1,11 +1,11 @@
 // La langue vue par un professeur : une réponse juste passe partout, une réponse fausse nulle part, et l'arabe s'écrit sans faute.
 import { describe, expect, it } from 'vitest';
 import { LANGS, bank, index } from './load';
-import { grammarQuestion, grammarQuestions, isRight, wordQuestion } from '../../src/engine/questions';
+import { grammarQuestion, grammarQuestions, judge, wordQuestion } from '../../src/engine/questions';
 import { seeded } from '../../src/engine/random';
 import { withSubject } from '../../src/engine/sujet';
 import { checkTyped, fill, plain, soundsLike, spelled } from '../../src/engine/text';
-import { runs, tied } from '../../src/ui/morceaux';
+import { allArabic, runs, tied } from '../../src/ui/morceaux';
 import type { Lang } from '../../src/content/types';
 
 const words = (lang: Lang) => [...index(lang).words.values()].map((x) => x.word);
@@ -69,7 +69,7 @@ describe('dictée : ce qui s\'entend pareil compte pareil', () => {
     const ix = index('en');
     const w = words('en').find((x) => plain(x.s) === 'Can I try on this dress?')!;
     const q = wordQuestion(ix, w, 'order', seeded(1));
-    expect(isRight(ix, q, 'can I try this dress on')).toBe(true);
+    expect(judge(ix, q, 'can I try this dress on').ok).toBe(true);
   });
 });
 
@@ -150,7 +150,9 @@ describe('phrases complétées et arabe écrit', () => {
     expect(runs(tied('لَا … *أَبَدًا*, jamais')).map((r) => r.ar)).toEqual([true, false]);
     for (const { at, text } of lines('ar')) {
       const parts = runs(tied(text));
-      expect(parts.flatMap((r) => r.pieces).map((p) => p.text).join('').replace(/\u200D/g, ''), at).toBe(tied(text).replace(/\*+/g, ''));
+      // Un texte tout en arabe reçoit la virgule arabe : c'est la seule différence permise.
+      const same = (x: string) => (allArabic(x) ? x.replace(/,/g, '،') : x);
+      expect(parts.flatMap((r) => r.pieces).map((p) => p.text).join('').replace(/\u200D/g, ''), at).toBe(same(tied(text).replace(/\*+/g, '')));
       parts.forEach((r, i) => {
         if (r.ar) expect(parts[i + 1]?.ar ?? false, `${at} : ${text}`).toBe(false);
         else expect(r.pieces.map((p) => p.text).join(''), at).not.toMatch(/[\u0600-\u06FF]/);

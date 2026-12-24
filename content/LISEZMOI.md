@@ -31,6 +31,7 @@ Dix mots par leçon, deux lignes par mot. Dans une case :
 | `hola~buenos días` | autre réponse acceptée |
 | `tarde{tard}` | traduction propre à cette langue |
 | `el libro[los libros]` | forme utile affichée sous le mot (pluriel, féminin…) |
+| `il nipote[i nipoti (aussi : le neveu)]` | indication ou traduction entre parenthèses dans la forme utile : affichée, jamais lue par la voix |
 | `ب<بَاءْ>` | ce que dit la voix, si ce n'est pas le texte |
 | `!mot` | ne pas enseigner ce mot dans cette langue (doublon) |
 | `@` en début de ligne | la ligne présente une lettre |
@@ -54,11 +55,14 @@ L'arabe s'écrit avec toutes ses voyelles : la voix et la transcription en dépe
 ```
 ## Titre du point
 Une ou deux phrases d'explication, avec du **gras**.
+H| titres | des | colonnes
 T| tableau | sur | plusieurs colonnes
 ! Un piège à éviter.
 E Exemple avec le *point* entre étoiles. = Traduction.
 Q Phrase avec ___ . = Traduction. > bonne réponse / fausse / fausse
 ```
+
+La ligne `H|` est facultative : elle s'affiche en titre, au-dessus des lignes `T|`.
 
 Trois exemples et au moins huit questions par point, pour que « refaire avec de nouvelles questions » soit possible. Un indice entre crochets rend la question posable à l'écrit : `Q Yo ___ pan. [comer] = … > como / come / comen`. Plusieurs réponses justes à l'écrit se séparent par `~` : `> cooking~to cook / cook / cooks`.
 

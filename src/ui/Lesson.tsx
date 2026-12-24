@@ -1,18 +1,20 @@
 import { useEffect, useRef, useState } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { StyleSheet, useWindowDimensions, View } from 'react-native';
 import { speak, stopVoice } from '../audio/voice';
 import type { Lang, Word } from '../content/types';
 import type { CourseIndex, LessonRef } from '../engine/course';
 import { wordQuestion, wordKinds, type Question, type WordKind } from '../engine/questions';
 import { shuffle } from '../engine/random';
 import { romanize } from '../engine/romanize';
-import { isArabic, plain, spokenForm, stripHarakat } from '../engine/text';
+import { isArabic, plain, spokenForm } from '../engine/text';
 import { useL } from '../i18n';
 import { touchTime, useApp } from '../state/store';
 import { Bar, Btn, IconBtn, Panel, Screen, Speak } from './kit';
 import { QuestionView } from './QuestionView';
-import { Rich, T, Target } from './Text';
-import { C, F, R } from './theme';
+import { forms } from './morceaux';
+import { BORDER, columns } from './tableau';
+import { LARGEST, Meaning, Rich, T, Target } from './Text';
+import { C, F, GUTTER, MAX, R } from './theme';
 
 const HALF = 5;
 type Card = { type: 'word'; word: Word; n: number } | { type: 'check'; q: Question; n: number };
@@ -85,7 +87,7 @@ export function VocabStage({ ix, l, from, onSeen, onDone, onQuit }: {
       <View style={{ alignItems: 'center', gap: 6 }}>
         <Target lang={lang} size={w.letter ? 76 : w.t.length > 16 ? 32 : 40} bold center>{w.t}</Target>
         {roman && !w.letter && <T look="lead" color={C.soft}>{romanize(w.t)}</T>}
-        <T look="title" color={C.deep} center style={{ fontFamily: F.titleMid }}>{w.g}</T>
+        <Meaning>{w.g}</Meaning>
         {w.n && <Forms lang={lang} text={w.n} />}
       </View>
       <View style={{ flexDirection: 'row', justifyContent: 'center', alignItems: 'flex-end', gap: 14 }}>
@@ -95,7 +97,7 @@ export function VocabStage({ ix, l, from, onSeen, onDone, onQuit }: {
       <Panel>
         <View style={{ flexDirection: 'row', alignItems: 'center', gap: 14 }}>
           <View style={{ flex: 1, gap: 4 }}>
-            <Target lang={lang} size={21}>{w.s}</Target>
+            <Target lang={lang} size={21} aside={106}>{w.s}</Target>
             {roman && <T look="small" style={{ textAlign: 'right' }}>{romanize(w.s)}</T>}
             <Rich color={C.soft}>{w.sg}</Rich>
           </View>
@@ -106,67 +108,48 @@ export function VocabStage({ ix, l, from, onSeen, onDone, onQuit }: {
   );
 }
 
-/** Forme utile d'un mot : son pluriel, son féminin… avec la voix. */
+/** Forme utile d'un mot : son pluriel, son féminin… avec la voix. Une simple indication (« sans pluriel ») n'a pas de bouton. */
 export function Forms({ lang, text }: { lang: Lang; text: string }) {
+  const spoken = spokenForm(text);
   return (
-    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 38 }}>
       <Rich color={C.soft} center style={{ flexShrink: 1 }}>{text}</Rich>
-      <Speak lang={lang} text={spokenForm(text)} size={38} tone="white" />
+      {!!spoken && <Speak lang={lang} text={spoken} size={38} tone="white" />}
     </View>
   );
 }
 
-/** Première ligne d'un tableau : des titres de colonnes, ou déjà des exemples ? */
-const HEADS = /^(You see|Person|One|Masculine only|Man|On écrit|Personne|Pronom|À qui \?|Une fois|Question|Un|Oui|On dit|Fin du mot|Verbe|Modèle|Français|Signe|Courte|Homme|Destination|Adjectif|Forme pleine|1|hay|ser|\w+ \+ adjectif)$/;
-const LABELS = /^(Masculin|Féminin|Femme|Woman|Several|Complément|Verbe|Non|Adverbe|Plusieurs|Participe|Allemand|Réponse|Une)$/;
-export const hasHead = (rows: string[][]) => {
-  const [a, b] = rows[0];
-  if (/ \+ adjectif$/.test(a)) return !!b && / \+ nom$/.test(b);
-  return rows[0].includes('') || HEADS.test(a) || (LABELS.test(a) && LABELS.test(b));
-};
-
-/** Largeur approchée d'un mot en taille normale. */
-const wordWidth = (w: string) => [...stripHarakat(w)].reduce((x, c) => x + (/[mwMW]/.test(c) ? 15 : /[iljtfrI.,:;!?'’()]/.test(c) ? 6.4 : /[A-Z]/.test(c) ? 11.8 : 9.8), 0);
-/** Largeur d'un tableau sur un téléphone étroit. */
-const TABLE = 312;
-
-/** Largeur de chaque colonne : selon son texte, sans couper son mot le plus long. Le texte rapetisse si tout ne tient pas. */
-function columns(rows: string[][]) {
-  const n = rows[0].length;
-  const cols = rows[0].map((_, k) => {
-    const cells = rows.map((r) => plain(r[k]));
-    return { flex: 1 + Math.min(1.5, Math.max(...cells.map((c) => c.length)) / 20), word: Math.max(...cells.flatMap((c) => c.split(/[ -]/).map(wordWidth))) };
-  });
-  const width = (small: boolean, pad: number) => cols.map((c) => c.word * (small ? 0.89 : 1) + 2 * pad + 2);
-  const sum = (w: number[]) => w.reduce((x, y) => x + y, 0);
-  const small = n > 3 || sum(width(false, 10)) > TABLE;
-  const pad = small && sum(width(true, 10)) > TABLE ? 5 : 10;
-  const min = width(small, pad), fit = Math.min(1, TABLE / sum(min));
-  return { small, cells: cols.map((c, k) => ({ paddingHorizontal: pad, paddingVertical: 10, flex: c.flex, minWidth: n > 4 ? 0 : min[k] * fit })) };
-}
-
 /** Un tableau de grammaire. Quand le nombre de colonnes change en route, la suite a ses propres largeurs. */
-function Table({ rows }: { rows: string[][] }) {
+function Table({ rows, head }: { rows: string[][]; head?: boolean }) {
   const groups: string[][][] = [];
   for (const r of rows) {
     const last = groups[groups.length - 1];
     if (last && last[0].length === r.length) last.push(r); else groups.push([r]);
   }
-  const head = hasHead(rows);
+  const screen = useWindowDimensions();
+  const width = Math.min(screen.width, MAX) - 2 * (GUTTER + BORDER);
+  const scale = Math.min(screen.fontScale, LARGEST);
+  // Une seule taille de texte pour tout le tableau : la plus petite dont une de ses parties a besoin.
+  const size = Math.min(...groups.map((g) => columns(g, width, scale).size));
   return (
-    <View style={s.table}>
+    <View testID="tableau" style={s.table}>
       {groups.map((g, i) => {
-        const { small, cells } = columns(g);
+        const { cells } = columns(g, width, scale, size);
         return g.map((row, r) => {
           const title = head && i === 0 && r === 0;
           return (
             <View key={`${i}-${r}`} style={[s.tr, i + r > 0 && { borderTopWidth: 1.5, borderTopColor: C.line }, title && { backgroundColor: C.mist }]}>
-              {row.map((c, k) => (
-                <View key={k} style={cells[k]}>
-                  <Rich look={title || small ? 'small' : 'body'} color={title || (k === row.length - 1 && row.length > 1 && !isArabic(c)) ? C.soft : C.ink}
-                    style={k === 0 && !title ? { fontFamily: F.bodyBold } : undefined}>{c}</Rich>
-                </View>
-              ))}
+              {row.map((c, k) => {
+                const all = forms(c);
+                return (
+                  <View key={k} style={[s.td, cells[k], all.length > 1 && s.forms]}>
+                    {all.map((form, f) => (
+                      <Rich key={f} look="small" color={title || (k === row.length - 1 && row.length > 1 && !isArabic(c)) ? C.soft : C.ink}
+                        style={[{ fontSize: title ? Math.min(size, 15) : size, lineHeight: Math.round(size * 1.42) }, all.length > 1 && { flexShrink: 1 }, k === 0 && !title && { fontFamily: F.bodyBold }]}>{form}</Rich>
+                    ))}
+                  </View>
+                );
+              })}
             </View>
           );
         });
@@ -194,7 +177,7 @@ export function GrammarStage({ ix, l, onDone, onQuit, doneLabel }: { ix: CourseI
     >
       <Rich look="title">{g.title}</Rich>
       {g.text.map((t, i) => <Rich key={i} look="lead">{t}</Rich>)}
-      {g.table && <Table rows={g.table} />}
+      {g.table && <Table rows={g.table} head={g.head} />}
       <View style={{ gap: 14 }}>
         {g.ex.map((e, i) => <Example key={i} lang={lang} s={e.s} g={e.g} roman={roman} />)}
       </View>
@@ -215,7 +198,7 @@ export function Example({ lang, s: text, g, roman, say }: { lang: Lang; s: strin
     <View style={{ flexDirection: right ? 'row-reverse' : 'row', alignItems: 'center', gap: 14 }}>
       <Speak lang={lang} text={say ?? text} size={48} />
       <View style={{ flex: 1 }}>
-        <Target lang={lang} size={20}>{text}</Target>
+        <Target lang={lang} size={20} aside={62}>{text}</Target>
         {roman && <T look="small" style={right}>{romanize(text)}</T>}
         <T color={C.soft} style={right}>{plain(g)}</T>
       </View>
@@ -224,6 +207,9 @@ export function Example({ lang, s: text, g, roman, say }: { lang: Lang; s: strin
 }
 
 const s = StyleSheet.create({
-  table: { borderRadius: R.m, borderWidth: 2, borderColor: C.line, backgroundColor: C.white, overflow: 'hidden' },
+  table: { borderRadius: R.m, borderWidth: BORDER, borderColor: C.line, backgroundColor: C.white, overflow: 'hidden' },
   tr: { flexDirection: 'row', alignItems: 'center' },
+  td: { paddingVertical: 10 },
+  // Plusieurs formes arabes dans une case : la première à droite, et chacune entière sur sa ligne.
+  forms: { flexDirection: 'row-reverse', flexWrap: 'wrap', justifyContent: 'flex-end', columnGap: 12 },
 });

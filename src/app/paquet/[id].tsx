@@ -1,5 +1,5 @@
 import { Redirect, useLocalSearchParams, useRouter } from 'expo-router';
-import { useEffect, useState } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import { Platform, Pressable, StyleSheet, View } from 'react-native';
 import { play } from '../../audio/sounds';
 import { speak, stopVoice } from '../../audio/voice';
@@ -11,7 +11,7 @@ import { deckSession } from '../../ui/decks';
 import { Bar, Btn, IconBtn, Link, Screen, Speak } from '../../ui/kit';
 import { Forms } from '../../ui/Lesson';
 import { Moka } from '../../ui/Moka';
-import { Rich, T, Target } from '../../ui/Text';
+import { Meaning, Rich, T, Target } from '../../ui/Text';
 import { C, F, R } from '../../ui/theme';
 
 /** Nombre de cartes avant qu'un mot raté ne revienne dans la même séance. */
@@ -98,11 +98,11 @@ export default function Deck() {
   const front = !reverse;
   const target = (
     <View style={{ alignItems: 'center', gap: 6 }}>
-      <Target lang={lang} size={word.letter ? 76 : word.t.length > 16 ? 32 : 42} bold center>{word.t}</Target>
+      <Target lang={lang} size={word.letter ? 76 : word.t.length > 16 ? 32 : 42} bold center aside={48}>{word.t}</Target>
       {roman && !word.letter && <T look="lead" color={C.soft}>{romanize(word.t)}</T>}
     </View>
   );
-  const meaning = <T look="title" center color={C.deep} style={{ fontFamily: F.titleMid }}>{word.g}</T>;
+  const meaning = <Meaning aside={48}>{word.g}</Meaning>;
 
   return (
     <Screen
@@ -127,7 +127,7 @@ export default function Deck() {
         </View>
       ) : <Btn testID="retourner" sound={false} label={L('Retourner la carte', 'Flip the card')} onPress={flip} />}
     >
-      <Pressable accessibilityRole="button" accessibilityLabel={flipped ? undefined : L('Retourner la carte', 'Flip the card')} onPress={flip} disabled={flipped} style={s.card}>
+      <Card onFlip={flipped ? undefined : flip} label={L('Retourner la carte', 'Flip the card')}>
         {front ? target : meaning}
         {(front || flipped) && (
           <View style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-end' }}>
@@ -141,7 +141,7 @@ export default function Deck() {
             {word.n && <Forms lang={lang} text={word.n} />}
             <View style={s.example}>
               <View style={{ flex: 1, gap: 2 }}>
-                <Target lang={lang} size={20}>{word.s}</Target>
+                <Target lang={lang} size={20} aside={108}>{word.s}</Target>
                 {roman && <T look="small" style={{ textAlign: 'right' }}>{romanize(word.s)}</T>}
                 <Rich color={C.soft}>{word.sg}</Rich>
               </View>
@@ -149,10 +149,16 @@ export default function Deck() {
             </View>
           </>
         )}
-      </Pressable>
+      </Card>
       <Link center label={reverse ? L('Voir le mot étranger en premier', 'Show the foreign word first') : L('Voir le sens en premier', 'Show the meaning first')} onPress={() => { setReverse(!reverse); setFlipped(false); }} />
     </Screen>
   );
+}
+
+/** La carte se retourne au toucher. Une fois retournée, ce n'est plus un bouton : un bouton inactif rendait muets ceux du dos. */
+function Card({ onFlip, label, children }: { onFlip?: () => void; label: string; children: ReactNode }) {
+  if (!onFlip) return <View style={s.card}>{children}</View>;
+  return <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={onFlip} style={s.card}>{children}</Pressable>;
 }
 
 /** Quand la carte reviendra si on la sait. */

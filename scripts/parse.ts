@@ -98,7 +98,11 @@ function readGrammar(file: string): Grammar[] {
     if (l.startsWith('## ')) { out.push({ title: l.slice(3).trim(), text: [], ex: [], q: [] }); continue; }
     const g = out[out.length - 1];
     if (!g) { fail(`${name}: ligne avant le premier titre`); continue; }
-    if (l.startsWith('T|')) (g.table ??= []).push(l.slice(2).split('|').map((x) => x.trim()));
+    if (l.startsWith('H|')) {
+      if (g.table) fail(`${name}: les titres du tableau viennent avant ses lignes « ${l} »`);
+      g.table = [l.slice(2).split('|').map((x) => x.trim())];
+      g.head = true;
+    } else if (l.startsWith('T|')) (g.table ??= []).push(l.slice(2).split('|').map((x) => x.trim()));
     else if (l.startsWith('! ')) g.warn = l.slice(2);
     else if (l.startsWith('E ')) {
       const [s, t] = l.slice(2).split(' = ').map((x) => x.trim());
@@ -217,7 +221,7 @@ export function clipsOf(lang: Lang, l: Lesson): { key: string; text: string; kin
     const key = clipKey(lang, t);
     if (!seen.has(key)) seen.set(key, { key, text: t, kind });
   };
-  for (const w of l.words) { add(w.say ?? w.t, 'word'); if (w.n) add(spokenForm(w.n), 'note'); add(w.s, 'sentence'); }
+  for (const w of l.words) { add(w.say ?? w.t, 'word'); if (w.n && spokenForm(w.n)) add(spokenForm(w.n), 'note'); add(w.s, 'sentence'); }
   for (const e of l.grammar?.ex ?? []) add(e.s, 'sentence');
   for (const q of l.grammar?.q ?? []) { const [a, b = ''] = q.q.split('___'); add(fill([a, b], q.o[0]), 'sentence'); } // lue à la correction
   return [...seen.values()];

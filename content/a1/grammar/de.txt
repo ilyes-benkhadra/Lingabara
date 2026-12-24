@@ -1,6 +1,6 @@
 ## Lire et prononcer l'allemand
 L'allemand s'écrit presque comme il se prononce. Voici les sons à connaître tout de suite.
-T| On écrit | On dit | Exemple
+H| On écrit | On dit | Exemple
 T| ei | « aï » | nein
 T| ie | « i » long | auf Wiedersehen
 T| eu, äu | « oï » | Freund
@@ -23,7 +23,7 @@ Q Ich hei___e Lina. = Je m'appelle Lina. > ß / z / b
 Q Ent___uldigung! = Pardon ! > sch / ch / s
 Q Bis ___! = À demain ! > morgen / Morgen / morgens
 ## Le verbe sein : être
-T| Pronom | sein |
+H| Pronom | sein |
 T| ich | bin | je suis
 T| du | bist | tu es
 T| er, sie, es | ist | il, elle est
@@ -82,7 +82,7 @@ Q Lina wohnt ___ Deutschland. = Lina habite en Allemagne. > in / aus / nach
 Q ___ sind Sie? = Où êtes-vous ? > Wo / Woher / Wie
 ## Le présent des verbes réguliers
 On enlève **-en** et on ajoute la terminaison.
-T| Personne | Terminaison | lernen
+H| Personne | Terminaison | lernen
 T| ich | -e | lerne
 T| du | -st | lernst
 T| er, sie, es | -t | lernt
@@ -122,7 +122,7 @@ Q Wie alt ___ du? = Quel âge as-tu ? > bist / hast / ist
 Q ___ ihr eine Frage? [haben] = Vous avez une question ? > Habt / Haben / Hast
 ## Les possessifs : mein, dein, sein, ihr
 Le possessif prend un **-e** devant un nom féminin ou pluriel, et **-en** devant un masculin complément direct : « Sara liebt ihr**en** Mann ».
-T| À qui ? | Masculin, neutre | Féminin, pluriel
+H| À qui ? | Masculin, neutre | Féminin, pluriel
 T| à moi | mein | meine
 T| à toi | dein | deine
 T| à lui | sein | seine
@@ -144,7 +144,7 @@ Q Ist das ___ Kind? [Sie] = C'est votre enfant ? > Ihr / Ihre / ihre
 Q ___ Kinder sind klein. [ich] = Mes enfants sont petits. > Meine / Mein / Meinen
 ## Der, die, das : trois genres
 Un nom allemand est masculin (**der**), féminin (**die**) ou neutre (**das**). Il faut apprendre l'article avec le mot.
-T| | le, la | un, une
+H| | le, la | un, une
 T| Masculin | der Hund | ein Hund
 T| Féminin | die Katze | eine Katze
 T| Neutre | das Tier | ein Tier
@@ -181,7 +181,7 @@ Q Mein Opa ist nicht ___. [jung] = Mon grand-père n'est pas jeune. > jung / jun
 Q Deine Haare sind ___. [lang] = Tes cheveux sont longs. > lang / lange / langen
 ## Dire comment on se sent : sein et haben
 Avec un adjectif, on utilise **sein** : « Ich bin müde ». Avec la faim, la soif, la peur, on utilise **haben** et un nom : « Ich habe Hunger ».
-T| sein + adjectif | haben + nom
+H| sein + adjectif | haben + nom
 T| ich bin froh | ich habe Hunger (faim)
 T| ich bin traurig | ich habe Durst (soif)
 T| ich bin müde | ich habe Angst (peur)
@@ -199,7 +199,7 @@ Q ___ du Durst? = Tu as soif ? > Hast / Bist / Hat
 Q Die Kinder ___ froh. = Les enfants sont contents. > sind / haben / seid
 ## Le pluriel des noms
 Au pluriel, l'article est toujours **die**. La fin du mot change selon plusieurs modèles, donc on apprend le pluriel avec le mot.
-T| Modèle | Un | Plusieurs
+H| Modèle | Un | Plusieurs
 T| -e | der Hund | die Hunde
 T| -n, -en | die Katze | die Katzen
 T| -er (souvent avec tréma) | das Buch | die Bücher
@@ -237,7 +237,7 @@ Q 17: ___. = dix-sept > siebzehn / siebzig / siebenzehn
 Q 30: ___. = trente > dreißig / dreizig / dreizehn
 ## Les jours : am Montag, montags
 **Am** + jour veut dire « lundi, ce lundi ». **montags** (minuscule, avec -s) veut dire « tous les lundis ».
-T| Une fois | Chaque semaine
+H| Une fois | Chaque semaine
 T| am Montag | montags
 T| am Samstag | samstags
 T| am Wochenende | jedes Wochenende
@@ -312,7 +312,7 @@ Q Gibt ___ eine Bank? = Y a-t-il une banque ? > es / er / sie
 Q Es gibt ___ Tisch. = Il n'y a pas de table. > keinen / kein / nicht
 ## L'accusatif : den, einen
 Le complément direct se met à l'accusatif. Seul le **masculin** change.
-T| | Sujet | Complément direct
+H| | Sujet | Complément direct
 T| Masculin | der, ein Tisch | den, einen Tisch
 T| Féminin | die, eine Lampe | die, eine Lampe
 T| Neutre | das, ein Bett | das, ein Bett
@@ -332,7 +332,7 @@ Q Ich finde ___ Kühlschrank schön. = Je trouve le réfrigérateur beau. > den 
 Q Sie sucht ___ Hund. [mein] = Elle cherche mon chien. > meinen / mein / meine
 ## Où ? in, auf, unter + datif
 Pour dire **où se trouve** une chose, ces prépositions demandent le **datif** : l'article change.
-T| | Sujet | Datif
+H| | Sujet | Datif
 T| Masculin | der Tisch | auf dem Tisch
 T| Neutre | das Bett | in dem Bett
 T| Féminin | die Küche | in der Küche
@@ -371,7 +371,7 @@ Q Wir haben ___ Garten. = Nous n'avons pas de jardin. > keinen / nicht / kein
 Q Die Farbe ist ___ schön. = La couleur n'est pas belle. > nicht / keine / kein
 ## Ce, quel : dieser, welcher
 **Dieser** (ce) et **welcher** (quel) prennent les terminaisons de **der, die, das**.
-T| | ce, cette | quel, quelle
+H| | ce, cette | quel, quelle
 T| Masculin | dieser Tisch | welcher Tisch
 T| Masculin, complément | diesen Tisch | welchen Tisch
 T| Féminin | diese Lampe | welche Lampe
@@ -391,7 +391,7 @@ Q ___ Haus ist das? [quel] = Quelle maison est-ce ? > Welches / Welche / Welcher
 Q Ich nehme ___ Stuhl. [ce] = Je prends cette chaise. > diesen / dieser / dieses
 ## Les verbes qui changent de voyelle
 Au présent de certains verbes, la voyelle change à **du** et à **er, sie, es**, mais pas aux autres personnes.
-T| Personne | essen | sprechen | schlafen
+H| Personne | essen | sprechen | schlafen
 T| ich | esse | spreche | schlafe
 T| du | isst | sprichst | schläfst
 T| er, sie | isst | spricht | schläft
@@ -431,7 +431,7 @@ Q Was isst du am ___? = Qu'est-ce que tu préfères manger ? > liebsten / lieber
 Q Spielst du ___ Fußball? = Tu aimes jouer au football ? > gern / mag / liebe
 ## L'article zéro : Ich trinke Wasser
 Pour « du, de la, des » avec une quantité non précisée, l'allemand ne met **rien**.
-T| Français | Allemand
+H| Français | Allemand
 T| Je bois de l'eau. | Ich trinke Wasser.
 T| Je mange du pain. | Ich esse Brot.
 T| J'achète des œufs. | Ich kaufe Eier.
@@ -508,7 +508,7 @@ Q Ich möchte Wasser ___. [trinken] = Je voudrais boire de l'eau. > trinken / tr
 Q Sara ___ den Fisch. [möchten] = Sara voudrait le poisson. > möchte / möchtet / möchten
 ## Pouvoir, vouloir, devoir : le verbe à la fin
 Avec un verbe de modalité, le deuxième verbe reste à l'infinitif et va **à la fin**.
-T| Personne | können | wollen | müssen
+H| Personne | können | wollen | müssen
 T| ich, er, sie | kann | will | muss
 T| du | kannst | willst | musst
 T| wir, sie, Sie | können | wollen | müssen
@@ -527,7 +527,7 @@ Q Er kann nicht ___. [kommen] = Il ne peut pas venir. > kommen / kommt / zu komm
 Q ___ du Kaffee trinken? [wollen] = Tu veux boire un café ? > Willst / Will / Wollst
 ## La place du verbe : en deuxième position
 Dans une phrase simple qui affirme ou qui nie, le verbe conjugué est toujours en **deuxième position**. Si on commence par autre chose que le sujet, le sujet passe derrière le verbe.
-T| 1 | 2 | 3
+H| 1 | 2 | 3
 T| Ich | esse | heute Fisch.
 T| Heute | esse | ich Fisch.
 T| Hier | ist | ein Platz frei.
@@ -689,7 +689,7 @@ Q Ich ___ zwei Kilo Mehl. [brauchen] = J'ai besoin de deux kilos de farine. > br
 ## Aller : gehen, fahren et l'accusatif
 **Gehen** : aller à pied, ou aller quelque part en général. **Fahren** : aller en véhicule (du fährst, er fährt).
 Pour dire **où l'on va**, « in » demande l'accusatif. Pour dire **où l'on est**, il demande le datif.
-T| | On y va (accusatif) | On y est (datif)
+H| | On y va (accusatif) | On y est (datif)
 T| Masculin | in den Park | im Park
 T| Neutre | ins Museum | im Museum
 T| Féminin | in die Schule | in der Schule
@@ -708,7 +708,7 @@ Q Er ___ mit dem Auto. [fahren] = Il y va en voiture. > fährt / fahrt / geht
 Q Ich gehe jetzt nach ___. = Je rentre à la maison maintenant. > Hause / Haus / dem Haus
 Q Wir gehen ___ Bahnhof. = Nous allons à la gare. > zum / zur / nach
 ## Donner une indication : l'impératif
-T| À qui ? | Forme | Exemple
+H| À qui ? | Forme | Exemple
 T| du | la racine, sans « du » (+ **e** après t ou d : « Warte! ») | Geh geradeaus!
 T| ihr | comme au présent, sans « ihr » | Geht geradeaus!
 T| Sie | infinitif + Sie | Gehen Sie geradeaus!
@@ -805,7 +805,7 @@ Q Wäschst du ___ jetzt? = Tu te laves maintenant ? > dich / du / sich
 Q Sie fühlt ___ gut. = Elle se sent bien. > sich / sie / ihr
 ## Dire son métier, au masculin et au féminin
 On ne met **pas d'article** devant un métier seul : « Ich bin Lehrer ». Au féminin, on ajoute **-in**, parfois avec un tréma : Arzt, **Ärztin**.
-T| Homme | Femme
+H| Homme | Femme
 T| der Lehrer | die Lehrerin
 T| der Student | die Studentin
 T| der Arzt | die Ärztin
@@ -1089,7 +1089,7 @@ Q Im Winter ___ oft. [schneien] = En hiver, il neige souvent. > schneit es / es 
 Q Heute ist es ___. [Wind] = Aujourd'hui, il y a du vent. > windig / Wind / windige
 Q Morgen ___ es. [regnen] = Demain, il pleuvra. > regnet / regnen / regnt
 ## Le plus : am schönsten, der schönste
-T| | Plus | Le plus
+H| | Plus | Le plus
 T| schön | schöner | am schönsten
 T| groß | größer | am größten
 T| kalt | kälter | am kältesten
@@ -1109,7 +1109,7 @@ Q Ich mag ___ liebsten den Frühling. = Je préfère le printemps. > am / die / 
 Q Das ist die ___ Stadt. [klein] = C'est la plus petite ville. > kleinste / kleiner / kleinsten
 Q Mein Bruder isst am ___. [viel] = C'est mon frère qui mange le plus. > meisten / mehr / vielsten
 ## Où partir ? ans Meer, in die Berge, nach
-T| Destination | On y va | On y est
+H| Destination | On y va | On y est
 T| la mer | ans Meer | am Meer
 T| la plage | an den Strand | am Strand
 T| la montagne | in die Berge | in den Bergen
@@ -1131,7 +1131,7 @@ Q Er wohnt auf ___ Insel. = Il habite sur une île. > einer / eine / einem
 Q Ich fahre in ___ Schweiz. = Je vais en Suisse. > die / der / nach
 ## Le passé avec haben : ich habe gemacht
 Le passé courant se forme le plus souvent avec **haben** au présent et un participe **à la fin**. Verbes réguliers : **ge-** + racine + **-t**.
-T| Verbe | Participe
+H| Verbe | Participe
 T| machen | gemacht
 T| kaufen | gekauft
 T| arbeiten | gearbeitet

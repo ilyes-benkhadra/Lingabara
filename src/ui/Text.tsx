@@ -1,16 +1,20 @@
 import { Children } from 'react';
-import { StyleSheet, Text, type StyleProp, type TextProps, type TextStyle } from 'react-native';
+import { StyleSheet, Text, useWindowDimensions, type StyleProp, type TextProps, type TextStyle } from 'react-native';
 import type { Lang } from '../content/types';
+import { fitting, longest } from './mesures';
 import { joined, pieces, runs, tied } from './morceaux';
-import { C, F } from './theme';
+import { ARABIC_SIZE, C, F, GUTTER, MAX } from './theme';
 
 type Look = 'hero' | 'title' | 'h2' | 'lead' | 'body' | 'small' | 'button' | 'label';
+
+/** Le plus fort agrandissement suivi, quand la personne agrandit les textes dans les réglages du téléphone. */
+export const LARGEST = 1.6;
 
 /** Texte de l'interface. Suit la taille de police réglée dans le téléphone, avec une limite pour les gros titres. */
 export function T({ look = 'body', color, center, style, children, ...p }: TextProps & { look?: Look; color?: string; center?: boolean }) {
   return (
     <Text
-      maxFontSizeMultiplier={look === 'hero' || look === 'title' ? 1.3 : 1.6}
+      maxFontSizeMultiplier={look === 'hero' || look === 'title' ? 1.3 : LARGEST}
       {...p}
       style={[looks[look], color ? { color } : null, center ? { textAlign: 'center' } : null, style]}
     >
@@ -47,7 +51,7 @@ export function Rich({ children, look = 'body', color, center, style, mark }: {
     <T look={look} color={color} center={center} style={[style, ar && { lineHeight: Math.round(size * 1.85), ...airy(size * 0.6) }]}>
       {ar ? LRM : ''}
       {parts.map((r, k) => (
-        <Text key={k} style={r.ar && { fontFamily: F.ar, fontSize: size * 1.38 }}>
+        <Text key={k} style={r.ar && { fontFamily: F.ar, fontSize: size * ARABIC_SIZE }}>
           {r.ar ? ISOLATE[0] : ''}
           {r.pieces.map((p, i) => (p.look === 'plain' ? p.text
             : <Text key={i} style={[{ fontFamily: r.ar ? F.arBold : F.bodyBold }, p.look === 'mark' && mark]}>{p.text}</Text>))}
@@ -58,11 +62,24 @@ export function Rich({ children, look = 'body', color, center, style, mark }: {
   );
 }
 
+/** Taille d'un titre, réduite s'il le faut pour garder son plus long mot entier. `aside` : place prise à côté, en plus des marges de la page. */
+function useFit(text: string, size: number, aside: number, most: number, arabic = 1) {
+  const { width, fontScale } = useWindowDimensions();
+  return fitting(size, longest(text, arabic, true) * Math.min(fontScale, most), Math.min(width, MAX) - 2 * GUTTER - aside);
+}
+
+/** Le sens d'un mot, sous le mot ou sur sa carte. */
+export function Meaning({ children, aside = 0 }: { children: string; aside?: number }) {
+  const size = useFit(children, 27, aside, 1.3);
+  return <T look="title" center color={C.deep} style={{ fontFamily: F.titleMid, fontSize: size, lineHeight: Math.round(size * 1.19) }}>{children}</T>;
+}
+
 /** Texte dans la langue étudiée. L'arabe s'écrit de droite à gauche, plus grand, avec sa police. */
-export function Target({ lang, children, size = 24, bold, center, color = C.ink, style, mark }: {
-  lang: Lang; children: string; size?: number; bold?: boolean; center?: boolean; color?: string; style?: StyleProp<TextStyle>; mark?: StyleProp<TextStyle>;
+export function Target({ lang, children, size: wanted = 24, aside = 0, bold, center, color = C.ink, style, mark }: {
+  lang: Lang; children: string; size?: number; aside?: number; bold?: boolean; center?: boolean; color?: string; style?: StyleProp<TextStyle>; mark?: StyleProp<TextStyle>;
 }) {
   const ar = lang === 'ar';
+  const size = useFit(children, wanted, aside, 1.5, 1.25);
   const fs = ar ? size * 1.25 : size;
   const parts = ar ? joined(pieces(children)) : pieces(tied(children));
   return (

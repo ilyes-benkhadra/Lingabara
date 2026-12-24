@@ -1,6 +1,6 @@
 ## Lire et prononcer l'italien
 En italien, on prononce presque toutes les lettres, sauf le **h**. Attention surtout à **c** et **g**, qui changent selon la lettre qui suit.
-T| On écrit | On dit | Exemple
+H| On écrit | On dit | Exemple
 T| ce, ci | « tch » | ciao
 T| che, chi | « k » | chi
 T| ge, gi | « dj » | giorno
@@ -19,7 +19,7 @@ Q Gra___ mille! = Merci beaucoup ! > zie / cie / sie
 Q La mia fami___a. = Ma famille. > gli / li / gl
 Q Grazie, si___ora. = Merci madame. > gn / n / ni
 ## Le verbe essere : être
-T| Pronom | essere |
+H| Pronom | essere |
 T| io | sono | je suis
 T| tu | sei | tu es
 T| lui, lei, Lei | è | il, elle est ; vous êtes (poli)
@@ -79,7 +79,7 @@ Q Lina è ___ Londra adesso. = Lina est à Londres maintenant. > a / in / dal
 Q ___ sei? = Où es-tu ? > Dove / Come / Chi
 ## Le présent des verbes en -are
 On enlève **-are** et on ajoute la terminaison.
-T| Personne | Terminaison | parlare
+H| Personne | Terminaison | parlare
 T| io | -o | parlo
 T| tu | -i | parli
 T| lui, lei, Lei | -a | parla
@@ -120,7 +120,7 @@ Q ___ vent'anni. [avere, io] = J'ai vingt ans. > Ho / Sono / Ha
 Q Voi ___ una famiglia grande. [avere] = Vous avez une grande famille. > avete / abbiamo / hanno
 ## Les possessifs : il mio, la mia
 Le possessif s'accorde avec ce qu'on possède, et on garde l'article devant.
-T| | Masculin | Féminin
+H| | Masculin | Féminin
 T| mon, ma | il mio | la mia
 T| ton, ta | il tuo | la tua
 T| son, sa | il suo | la sua
@@ -141,7 +141,7 @@ Q ___ amico è gentile. = Ton ami est gentil. > Il tuo / Tuo / La tua
 Q ___ casa è a Roma. = Notre maison est à Rome. > La nostra / Il nostro / Nostra
 ## Le et un : l'article suit le son
 Un nom en **-o** est presque toujours masculin, en **-a** presque toujours féminin. En **-e**, il faut l'apprendre. L'article se choisit ensuite avec le début du mot.
-T| | Cas général | s + consonne, z | Voyelle
+H| | Cas général | s + consonne, z | Voyelle
 T| Masculin | il gatto, un gatto | lo zio, uno zio | l'amico, un amico
 T| Féminin | la donna, una donna | la zia, una zia | l'amica, un'amica
 ! L'apostrophe après **un** est réservée au féminin : « un'amica », mais « un amico ». À retenir : « la mano » (la main) est féminin, « il problema » (le problème) est masculin.
@@ -158,7 +158,7 @@ Q ___ gente è gentile. = Les gens sont gentils. > La / Il / Le
 Q Sara è ___ amica. = Sara est une amie. > un' / un / uno
 ## L'accord des adjectifs
 Un adjectif en **-o** a quatre formes. Un adjectif en **-e** n'en a que deux.
-T| | Masculin | Féminin
+H| | Masculin | Féminin
 T| Un seul (-o) | alto | alta
 T| Plusieurs (-o) | alti | alte
 T| Un seul (-e) | gentile | gentile
@@ -177,7 +177,7 @@ Q Il cane è ___. [piccolo] = Le chien est petit. > piccolo / piccola / piccoli
 Q Ha i capelli ___. [nero] = Il a les cheveux noirs. > neri / nero / nere
 ## Dire comment on se sent : essere et avere
 Avec un adjectif, on utilise **essere** : « sono stanco ». Avec la faim, la soif, la peur, le froid, le sommeil, on utilise **avere** : « ho fame ».
-T| essere + adjectif | avere + nom
+H| essere + adjectif | avere + nom
 T| sono contento | ho fame (faim)
 T| sono triste | ho sete (soif)
 T| sono stanco | ho paura (peur)
@@ -196,7 +196,7 @@ Q Sara è ___. [stanco] = Sara est fatiguée. > stanca / stanco / stanche
 Q Tu ___ sonno? = Tu as sommeil ? > hai / sei / ha
 ## Le pluriel des noms
 En italien, le pluriel change la dernière voyelle. On n'ajoute pas de **s**.
-T| Fin du mot | Un | Plusieurs
+H| Fin du mot | Un | Plusieurs
 T| -o | gatto | gatti
 T| -a | casa | case
 T| -e | fiore, notte | fiori, notti
@@ -233,7 +233,7 @@ Q 17: ___. = dix-sept > diciassette / settedici / settanta
 Q 80: ___. = quatre-vingts > ottanta / otto / novanta
 ## Les jours : lunedì ou il lunedì
 **Lunedì** seul veut dire « lundi, ce lundi ». **Il lunedì** veut dire « le lundi, tous les lundis ».
-T| Une fois | Chaque semaine
+H| Une fois | Chaque semaine
 T| lunedì | il lunedì
 T| sabato | il sabato
 T| domenica | la domenica
@@ -271,7 +271,7 @@ Q Sono le otto ___ un quarto. [7 h 45] = Il est huit heures moins le quart. > me
 Q ___ mezzogiorno. = Il est midi. > È / Sono / Sono le
 ## Donner une date
 On dit **il**, le nombre et le mois, sans « de » : « il 3 maggio ». Pour le premier du mois, on dit **il primo**. Devant 8 et 11, **il** devient **l'** : « l'8 marzo ».
-T| Question | Réponse
+H| Question | Réponse
 T| Che giorno è oggi? | È il 5 aprile.
 T| Quando è il tuo compleanno? | È il 12 giugno.
 T| In quale mese? | A luglio.
@@ -306,7 +306,7 @@ Q ___ una chiave sulla porta? = Il y a une clé sur la porte ? > C'è / Ci sono 
 Q Le chiavi ___ sul tavolo. = Les clés sont sur la table. > sono / ci sono / è
 Q Dov'___ il bagno? = Où est la salle de bains ? > è / ha / sono
 ## Les articles au pluriel : i, gli, le
-T| | Un seul | Plusieurs
+H| | Un seul | Plusieurs
 T| Masculin | il libro | i libri
 T| Masculin, s + consonne, z, voyelle | lo zio, l'armadio | gli zii, gli armadi
 T| Féminin | la sedia, l'ora | le sedie, le ore
@@ -325,7 +325,7 @@ Q ___ tavoli sono vecchi. = Les tables sont vieilles. > I / Gli / Le
 Q Cerco ___ libri. = Je cherche des livres. > dei / degli / delle
 ## Les prépositions collées : nel, sul, della
 Les prépositions **a, di, da, in, su** se collent à l'article. Au pluriel aussi : **dei** bambini, **negli** armadi, **sulle** sedie.
-T| | il | la | l' | lo
+H| | il | la | l' | lo
 T| in (dans) | nel | nella | nell' | nello
 T| su (sur) | sul | sulla | sull' | sullo
 T| a (à) | al | alla | all' | allo
@@ -345,7 +345,7 @@ Q È la chiave ___ porta. [di] = C'est la clé de la porte. > della / di la / de
 Q La banca è accanto ___ hotel. [a] = La banque est à côté de l'hôtel. > all' / al / a l'
 ## Les couleurs s'accordent
 Les couleurs en **-o** ont quatre formes, celles en **-e** en ont deux. **Blu**, **rosa** et **viola** ne changent jamais.
-T| Un | Une | Des (m.) | Des (f.)
+H| Un | Une | Des (m.) | Des (f.)
 T| rosso | rossa | rossi | rosse
 T| verde | verde | verdi | verdi
 T| blu | blu | blu | blu
@@ -363,7 +363,7 @@ Q Le mele sono ___. [rosso] = Les pommes sont rouges. > rosse / rossi / rossa
 Q Gli armadi sono ___. [marrone] = Les armoires sont marron. > marroni~marrone / marrona / marronni
 ## Ce, cette : questo, quello
 **Questo** désigne ce qui est près, **quello** ce qui est plus loin.
-T| | Masculin | Féminin
+H| | Masculin | Féminin
 T| près | questo tavolo | questa casa
 T| près, pluriel | questi tavoli | queste case
 T| loin | quel tavolo | quella casa
@@ -381,7 +381,7 @@ Q ___ cane là è mio. [loin] = Ce chien là-bas est à moi. > Quel / Quella / Q
 Q Che cos'è ___? [près] = Qu'est-ce que c'est ? > questo / questi / queste
 Q ___ ragazzi là sono italiani. [loin] = Ces garçons là-bas sont italiens. > Quei / Quel / Quelle
 ## Le présent des verbes en -ere et -ire
-T| Personne | prendere | dormire
+H| Personne | prendere | dormire
 T| io | prendo | dormo
 T| tu | prendi | dormi
 T| lui, lei | prende | dorme
@@ -403,7 +403,7 @@ Q Voi ___ il treno. [prendere] = Vous prenez le train. > prendete / prendate / p
 Q Io ___ la porta. [aprire] = J'ouvre la porte. > apro / apre / apri
 ## Dire ce qu'on aime : piacere
 **Piacere** fonctionne comme « plaire ». On dit « me plaît le fromage ».
-T| À qui ? | Une chose, un verbe | Plusieurs choses
+H| À qui ? | Une chose, un verbe | Plusieurs choses
 T| à moi | mi piace | mi piacciono
 T| à toi | ti piace | ti piacciono
 T| à lui | gli piace | gli piacciono
@@ -425,7 +425,7 @@ Q Karim ha fame: ___ piace la pasta. = Karim a faim : il aime les pâtes. > gli 
 Q Ti ___ i pomodori? [piacere] = Tu aimes les tomates ? > piacciono / piace / piaci
 ## Du, de la, des : il partitivo
 Pour une quantité non précisée, on colle **di** et l'article.
-T| | Un seul | Plusieurs
+H| | Un seul | Plusieurs
 T| Masculin | del pane, dello zucchero | dei biscotti, degli spaghetti
 T| Féminin | della carne, dell'acqua | delle mele
 À la forme négative, **del, della, dei** disparaissent : « Non mangio carne ». **Il** et **la** restent pour une chose en général : « Non bevo il caffè ».
@@ -443,7 +443,7 @@ Q Compro ___ pomodori. = J'achète des tomates. > dei / degli / delle
 Q C'è ___ carne in frigo. = Il y a de la viande au frigo. > della / del / delle
 ## Les verbes en -isco : capire, preferire, finire
 Certains verbes en **-ire** ajoutent **-isc-** devant la terminaison, sauf à « noi » et « voi ».
-T| Personne | preferire | capire
+H| Personne | preferire | capire
 T| io | preferisco | capisco
 T| tu | preferisci | capisci
 T| lui, lei | preferisce | capisce
@@ -482,7 +482,7 @@ Q Karim lavora ___. [troppo] = Karim travaille trop. > troppo / troppa / troppi
 Q Ho ___ sete. [molto] = J'ai très soif. > molta / molto / molte
 Q C'è ___ sale. [troppo] = Il y a trop de sel. > troppo / troppa / troppi
 ## Vouloir : volere et vorrei
-T| Personne | volere
+H| Personne | volere
 T| io | voglio | je veux
 T| tu | vuoi | tu veux
 T| lui, lei, Lei | vuole | il, elle veut
@@ -504,7 +504,7 @@ Q Voi ___ del vino? [volere] = Vous voulez du vin ? > volete / vogliate / vuoi
 Q Io non ___ carne. [volere] = Je ne veux pas de viande. > voglio / volio / vuoi
 ## Pouvoir et devoir : potere, dovere
 Après ces verbes, on met l'infinitif, sans rien entre les deux.
-T| Personne | potere | dovere
+H| Personne | potere | dovere
 T| io | posso | devo
 T| tu | puoi | devi
 T| lui, lei, Lei | può | deve
@@ -524,7 +524,7 @@ Q Tu ___ scegliere. [potere] = Tu peux choisir. > puoi / può / poti
 Q Devo ___ il menù. [leggere] = Je dois lire le menu. > leggere / leggo / di leggere
 Q Voi ___ ordinare adesso. [dovere] = Vous devez commander maintenant. > dovete / devete / dobbiamo
 ## Choisir et venir : scegliere, venire
-T| Personne | scegliere | venire
+H| Personne | scegliere | venire
 T| io | scelgo | vengo
 T| tu | scegli | vieni
 T| lui, lei, Lei | sceglie | viene
@@ -563,7 +563,7 @@ Q ___ parla francese qui. = Personne ne parle français ici. > Nessuno / Niente 
 Q Non c'è ___ nel piatto. = Il n'y a rien dans l'assiette. > niente / nessuno / mai
 Q Il cliente non dice ___. = Le client ne dit rien. > niente / mai niente non / qualcuno
 ## Moi aussi, moi non plus : anch'io, neanch'io
-T| On dit | D'accord | Pas d'accord
+H| On dit | D'accord | Pas d'accord
 T| Mangio carne. | Anch'io. | Io no.
 T| Non mangio carne. | Neanch'io. | Io sì.
 T| Mi piace. | Anche a me. | A me no.
@@ -637,7 +637,7 @@ Q Mio fratello ___ ha vent'anni. [plus âgé] = Mon frère aîné a vingt ans. >
 Q La gonna è più corta ___ vestito. = La jupe est plus courte que la robe. > del / di il / che
 ## Le, la, les devant le verbe : lo, la, li, le
 Pour ne pas répéter un nom, on le remplace par un pronom, placé devant le verbe conjugué.
-T| | Masculin | Féminin
+H| | Masculin | Féminin
 T| Un seul | lo | la
 T| Plusieurs | li | le
 Avec un infinitif ou un ordre à un ami, il se colle à la fin : « Voglio comprar**lo** », « Compra**lo**! ».
@@ -696,7 +696,7 @@ Q Vado ___ casa. = Je rentre chez moi. > a / in / alla
 Q Andiamo ___ cinema? = On va au cinéma ? > al / in / a
 Q I bambini vanno ___ scuola. = Les enfants vont à l'école. > a / alla / nella
 ## Donner une indication : l'impératif
-T| Verbe | tu (ami) | Lei (poli)
+H| Verbe | tu (ami) | Lei (poli)
 T| girare | gira | giri
 T| prendere | prendi | prenda
 T| andare | va', vai | vada
@@ -811,7 +811,7 @@ Q Loro ___ i medici. [fare] = Ils sont médecins. > fanno / fate / facciono
 Q Lavoro ___ ospedale. = Je travaille dans un hôpital. > in / al / a
 ## Savoir et connaître : sapere, conoscere
 **Sapere** : savoir une information, savoir faire. **Conoscere** : connaître une personne, un lieu.
-T| Personne | sapere | conoscere
+H| Personne | sapere | conoscere
 T| io | so | conosco
 T| tu | sai | conosci
 T| lui, lei | sa | conosce
@@ -986,7 +986,7 @@ Q A Karim ___ male la testa. [fare] = Karim a mal à la tête. > fa / fanno / ha
 Q Ho ___ di pancia. = J'ai mal au ventre. > mal / male a / malato
 ## Donner un conseil poli : l'impératif avec Lei
 Pour parler poliment, les verbes en **-are** prennent **-i**, les verbes en **-ere, -ire** prennent **-a**.
-T| Verbe | tu | Lei
+H| Verbe | tu | Lei
 T| respirare | respira | respiri
 T| prendere | prendi | prenda
 T| aprire | apri | apra
@@ -1006,7 +1006,7 @@ Q ___ molta acqua. [bere, Lei] = Buvez beaucoup d'eau. > Beva / Bevi / Beve
 Q ___ meno sale. [mangiare, Lei] = Mangez moins de sel. > Mangi / Mangia / Mangiare
 ## Bien ou bon : bene, buono, meglio
 **Buono** décrit un nom et s'accorde. **Bene** décrit un verbe et ne change pas.
-T| | adjectif | adverbe
+H| | adjectif | adverbe
 T| bon, bien | buono | bene
 T| mauvais, mal | cattivo | male
 T| meilleur, mieux | migliore | meglio
