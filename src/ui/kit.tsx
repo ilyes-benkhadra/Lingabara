@@ -51,9 +51,9 @@ export function Btn({ label, onPress, kind = 'main', icon, disabled, sound = tru
 }
 
 /** Petit lien d'action, avec une zone de toucher assez grande. */
-export function Link({ label, onPress, color = C.deep, center }: { label: string; onPress: () => void; color?: string; center?: boolean }) {
+export function Link({ label, onPress, color = C.deep, center, testID }: { label: string; onPress: () => void; color?: string; center?: boolean; testID?: string }) {
   return (
-    <Pressable accessibilityRole="button" onPress={onPress} hitSlop={6} style={({ pressed }) => [s.link, center && { alignSelf: 'center' }, pressed && { opacity: 0.6 }]}>
+    <Pressable testID={testID} accessibilityRole="button" onPress={onPress} hitSlop={6} style={({ pressed }) => [s.link, center && { alignSelf: 'center' }, pressed && { opacity: 0.6 }]}>
       <T look="label" color={color} center={center} style={{ textDecorationLine: 'underline' }}>{label}</T>
     </Pressable>
   );
@@ -178,7 +178,7 @@ export function Confirm({ open, title, text, yes, no, danger, onYes, onNo }: {
           {text && <T>{text}</T>}
           <View style={{ gap: 10, marginTop: 6 }}>
             <Btn label={no} kind={danger ? 'main' : 'plain'} onPress={onNo} />
-            <Btn label={yes} kind={danger ? 'bad' : 'main'} onPress={onYes} />
+            <Btn testID="confirmer" label={yes} kind={danger ? 'bad' : 'main'} onPress={onYes} />
           </View>
         </View>
       </View>

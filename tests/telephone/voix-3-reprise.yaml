@@ -1,0 +1,17 @@
+# 3. Internet est revenu, l'app a été fermée puis rouverte : on reprend, et la leçon s'ouvre toute seule.
+appId: app.lingabara.mobile
+---
+- launchApp: { clearState: false }
+- extendedWaitUntil: { visible: { id: "suite" }, timeout: 60000 }
+- tapOn: { id: "essai-niveau" }
+- extendedWaitUntil: { visible: { id: "voix-telecharger" }, timeout: 60000 }
+- takeScreenshot: voix-5-reprise
+- repeat: # le réseau d'un émulateur met quelques secondes à revenir
+    while: { notVisible: { id: "demarrer" } }
+    times: 6
+    commands:
+      - tapOn: { id: "voix-telecharger", optional: true }
+      - extendedWaitUntil: { notVisible: { id: "voix-annuler" }, timeout: 120000 }
+- assertVisible: { id: "demarrer" }
+- takeScreenshot: voix-6-lecon
+- stopApp

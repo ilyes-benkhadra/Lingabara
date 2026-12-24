@@ -1,0 +1,15 @@
+# Les voix du niveau après le A1. Les cinq parties sont jouées dans l'ordre par lancer.sh, qui coupe et remet internet entre elles.
+# 1. L'écran annonce la taille, on lance, on annule, puis on relance : lancer.sh coupe alors le réseau.
+appId: app.lingabara.mobile
+---
+- launchApp: { clearState: false }
+- extendedWaitUntil: { visible: { id: "suite" }, timeout: 60000 }
+- tapOn: { id: "essai-niveau" }
+- extendedWaitUntil: { visible: { id: "voix-telecharger" }, timeout: 60000 }
+- waitForAnimationToEnd: { timeout: 2000 }
+- takeScreenshot: voix-1-taille
+- tapOn: { id: "voix-telecharger" }
+- takeScreenshot: voix-2-avance
+- tapOn: { id: "voix-annuler", optional: true } # sur une connexion très rapide, le niveau est déjà là
+- takeScreenshot: voix-3-annule
+- tapOn: { id: "voix-telecharger", optional: true }

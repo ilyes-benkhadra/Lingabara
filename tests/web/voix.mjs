@@ -121,7 +121,7 @@ await p.shot(`${lang}-45-profil`);
 await p.id(`voix-${lang}-A2`).getByRole('button').click();
 await p.page.waitForTimeout(400);
 await p.shot(`${lang}-46-supprimer`);
-await p.text(lang === 'fr' ? 'Delete' : 'Supprimer').click();
+await p.id('confirmer').click();
 await p.id(`voix-${lang}-A2`).waitFor({ state: 'hidden' });
 const kept = (await p.state()).courses[lang];
 check(JSON.stringify(kept.lessons) === JSON.stringify(before.lessons) && JSON.stringify(kept.cards) === JSON.stringify(before.cards) && JSON.stringify(kept.tests) === JSON.stringify(before.tests), 'supprimer les voix garde la progression');

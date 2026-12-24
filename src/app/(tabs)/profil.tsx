@@ -113,7 +113,7 @@ export default function Profile() {
                 <T>{`${LANG_NAMES[v.lang][base]} ${v.level}`}</T>
                 <T look="small">{v.got < v.size ? L(`${megabytes(v.got, base)} sur ${megabytes(v.size, base)}, à reprendre`, `${megabytes(v.got, base)} of ${megabytes(v.size, base)}, not finished`) : megabytes(v.size, base)}</T>
               </View>
-              <Link label={L('Supprimer', 'Delete')} color={C.coralInk} onPress={() => setDrop(v)} />
+              <Link testID={`supprimer-voix-${v.lang}-${v.level}`} label={L('Supprimer', 'Delete')} color={C.coralInk} onPress={() => setDrop(v)} />
             </View>
           ))}
           {!here.length && <T>{L('Aucun pour le moment.', 'None yet.')}</T>}
