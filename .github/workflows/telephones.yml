@@ -63,7 +63,7 @@ jobs:
           target: google_apis
           profile: pixel_6
           disable-animations: false
-          script: bash tests/telephone/lancer.sh android
+          script: bash tests/telephone/lancer.sh android voix
       - name: Ranger les captures
         if: always()
         env: { GITHUB_TOKEN: "${{ github.token }}" }
@@ -95,7 +95,7 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
       - name: Essai sur iPhone
-        run: bash tests/telephone/lancer.sh iphone
+        run: bash tests/telephone/lancer.sh iphone voix
       - name: Ranger les captures
         if: always()
         env: { GITHUB_TOKEN: "${{ github.token }}" }
