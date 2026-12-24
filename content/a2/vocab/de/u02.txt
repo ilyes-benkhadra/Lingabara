@@ -18,7 +18,7 @@ der Quadratmeter[(m²)] | le mètre carré
 Die Wohnung hat sechzig *Quadratmeter*. | L'appartement fait soixante *mètres carrés*.
 der Makler[die Makler] | l'agent immobilier
 Der *Makler~Immobilienmakler* hat uns drei Wohnungen gezeigt. | L'*agent immobilier* nous a montré trois appartements.
-die Wohngemeinschaft[la WG] | la colocation
+die Wohngemeinschaft[die WG] | la colocation
 Nora wohnt in einer *Wohngemeinschaft~WG* mit drei Studenten. | Nora vit en *colocation* avec trois étudiants.
 ## Les parties du logement | Parts of the home
 die Treppe[die Treppen] | l'escalier
