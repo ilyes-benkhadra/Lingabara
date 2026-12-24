@@ -8,7 +8,7 @@ E Estudio chino *desde hace* seis meses. = J'étudie le chinois depuis six mois.
 E Nos conocemos *desde* la escuela primaria. = Nous nous connaissons depuis l'école primaire.
 Q ___ un mes que no fumo. [faire] = Cela fait un mois que je ne fume pas. > Hace / Desde / Hay
 Q Trabaja en esta empresa ___ 2019. [depuis] = Elle travaille dans cette entreprise depuis 2019. > desde / hace / desde hace
-Q No veo a mi primo ___ tres años. [depuis] = Je n'ai pas vu mon cousin depuis trois ans. > desde hace / desde / hasta
+Q No veo a mi primo ___ tres años. [depuis] = Je n'ai pas vu mon cousin depuis trois ans. > desde hace~hace / desde / hasta
 Q Hace mucho ___ te esperamos. = Cela fait longtemps que nous t'attendons. > que / desde / de
 Q Se mudaron ___ dos semanas. [il y a] = Ils ont déménagé il y a deux semaines. > hace / desde / desde hace
 Q ¿___ cuándo vives en Bilbao? [depuis] = Depuis quand vis-tu à Bilbao ? > Desde / Hace / Hasta
@@ -39,9 +39,9 @@ E Es el pueblo *en el que* nació mi madre. = C'est le village dans lequel est n
 E Los vecinos *con los que* me crié eran italianos. = Les voisins avec qui j'ai grandi étaient italiens.
 E La razón *por la que* emigraron fue la guerra. = La raison pour laquelle ils ont émigré, c'est la guerre.
 Q La empresa para ___ trabajo es francesa. [laquelle] = L'entreprise pour laquelle je travaille est française. > la que~la cual / el que / que
-Q El tren en ___ viajamos era muy lento. [lequel] = Le train dans lequel nous avons voyagé était très lent. > el que~el cual / la que / quien
+Q El tren en ___ viajamos era muy lento. [lequel] = Le train dans lequel nous avons voyagé était très lent. > el que~el cual~que / la que / quien
 Q Son los primos con ___ pasaba las vacaciones. [lesquels] = Ce sont les cousins avec lesquels je passais mes vacances. > los que~los cuales~quienes / las que / el que
-Q Las fotos de ___ te hablé son de 1920. [lesquelles] = Les photos dont je t'ai parlé datent de 1920. > las que~las cuales / los que / quienes
+Q Las fotos de ___ te hablé son de 1920. [lesquelles] = Les photos dont je t'ai parlé datent de 1920. > las que~las cuales~que / los que / quienes
 Q Es la mujer ___ la que me enamoré. [de] = C'est la femme dont je suis tombé amoureux. > de / con / en
 Q El motivo ___ el que te llamo es sencillo. [pour] = La raison pour laquelle je t'appelle est simple. > por / para / de
 Q El barrio en el que ___ es muy tranquilo. [vivir, nosotros] = Le quartier dans lequel nous vivons est très calme. > vivimos / vive / viven
@@ -92,7 +92,7 @@ Q Ayer ___ todo el día en la cama. [estar, yo] = Hier, je suis restée toute la
 Q La noche ___ oscura y no se veía nada. [ser] = La nuit était noire et on ne voyait rien. > era / fue / estuvo
 Q ¿Dónde ___ ayer de dos a cuatro? [estar, tú] = Où étais-tu hier de deux heures à quatre heures ? > estuviste~estabas / eras / fueras
 Q De pronto ___ una explosión. [haber] = Tout à coup, il y a eu une explosion. > hubo / había / estuvo
-Q Mis padres ___ casados cuarenta años. [estar] = Mes parents ont été mariés quarante ans. > estuvieron / estaban / eran
+Q Mis padres ___ casados cuarenta años. [estar] = Mes parents ont été mariés quarante ans. > estuvieron~han estado / estaban / eran
 Q Cuando llamaste, ya ___ en la cama. [estar, yo] = Quand tu as appelé, j'étais déjà au lit. > estaba / estuve / era
 ## Iba a, estaba a punto de : ce qui allait arriver
 **Iba a** + infinitif et **estaba a punto de** + infinitif disent qu'une action allait se produire quand autre chose l'a interrompue.
@@ -117,13 +117,13 @@ T| volverse | Se ha vuelto muy raro. | Il est devenu très bizarre.
 E *Me quedé* sin palabras. = Je suis resté sans voix.
 E Con los años *se ha vuelto* más generoso. = Avec les années, il est devenu plus généreux.
 E Nora *se puso* muy nerviosa antes del examen. = Nora est devenue très nerveuse avant l'examen.
-Q Al oír la noticia, ___ pálida. [ponerse, ella] = En entendant la nouvelle, elle a pâli. > se puso / se volvió / se hizo
-Q Mi abuelo ___ ciego a los ochenta años. [quedarse] = Mon grand-père est devenu aveugle à quatre-vingts ans. > se quedó / se puso / se hizo
+Q Al oír la noticia, ___ pálida. [ponerse, ella] = En entendant la nouvelle, elle a pâli. > se puso~se ha puesto / se volvió / se hizo
+Q Mi abuelo ___ ciego a los ochenta años. [quedarse] = Mon grand-père est devenu aveugle à quatre-vingts ans. > se quedó~quedó / se puso / se hizo
 Q Desde que es famoso, se ha ___ insoportable. [volverse] = Depuis qu'il est célèbre, il est devenu insupportable. > vuelto / puesto / quedado
 Q ¡No te ___ así, solo era una broma! [ponerse] = Ne te mets pas dans cet état, c'était juste une blague ! > pongas / vuelvas / quedes
-Q La sala ___ en silencio. [quedarse] = La salle est restée silencieuse. > se quedó / se puso / se volvió
-Q Después del accidente ___ muy desconfiado. [volverse, él] = Après l'accident, il est devenu très méfiant. > se volvió / se quedó / se puso
-Q Los niños ___ contentos con los regalos. [ponerse, passé] = Les enfants ont été tout contents des cadeaux. > se pusieron / se volvieron / se hicieron
+Q La sala ___ en silencio. [quedarse] = La salle est restée silencieuse. > se quedó~quedó / se puso / se volvió
+Q Después del accidente ___ muy desconfiado. [volverse, él] = Après l'accident, il est devenu très méfiant. > se volvió~se ha vuelto / se quedó / se puso
+Q Los niños ___ contentos con los regalos. [ponerse, passé] = Les enfants ont été tout contents des cadeaux. > se pusieron~se han puesto / se volvieron / se hicieron
 Q Me ___ dormida en el sofá. [quedarse] = Je me suis endormie sur le canapé. > quedé / puse / volví
 ## Conocía ou conocí ? Des verbes qui changent de sens
 Au passé simple, quelques verbes disent le **début** ou le **résultat** d'une situation. À l'imparfait, ils décrivent la situation elle-même.
@@ -135,10 +135,10 @@ T| querer | no quería : je ne voulais pas | no quise : j'ai refusé
 E *Conocí* a mi marido en un tren. = J'ai rencontré mon mari dans un train.
 E Ya *conocía* a sus padres. = Je connaissais déjà ses parents.
 E Ayer *supe* que se casaban. = Hier, j'ai appris qu'ils se mariaient.
-Q ¿Dónde ___ a tu mujer? [conocer, tú] = Où as-tu rencontré ta femme ? > conociste / conocías / sabías
+Q ¿Dónde ___ a tu mujer? [conocer, tú] = Où as-tu rencontré ta femme ? > conociste~has conocido / conocías / sabías
 Q Yo no ___ que eras médico. [saber] = Je ne savais pas que tu étais médecin. > sabía / supe / conocía
 Q Corrimos mucho y ___ coger el tren. [poder] = Nous avons beaucoup couru et nous avons réussi à prendre le train. > pudimos / podíamos / podemos
-Q Se lo pedí, pero no ___ ayudarme. [querer, él] = Je le lui ai demandé, mais il a refusé de m'aider. > quiso / quería / quiere
+Q Se lo pedí, pero no ___ ayudarme. [querer, él] = Je le lui ai demandé, mais il a refusé de m'aider. > quiso~ha querido / quería / quiere
 Q Antes no ___ a nadie en este barrio. [conocer, yo] = Avant, je ne connaissais personne dans ce quartier. > conocía / conocí / sabía
 Q ¿Cuándo ___ la verdad? [saber, tú] = Quand as-tu appris la vérité ? > supiste~has sabido / sabías / conocías
 Q De joven ___ correr veinte kilómetros. [poder, yo] = Quand j'étais jeune, je pouvais courir vingt kilomètres. > podía / pude / puedo
@@ -158,7 +158,7 @@ Q Mi abuela no se ___ de nada. [acordar] = Ma grand-mère ne se souvient de rien
 Q A Karim siempre se ___ olvida cerrar la ventana. [à lui] = Karim oublie toujours de fermer la fenêtre. > le / lo / me
 Q ¿Os ___ de aquel camping? [acordar] = Vous vous souvenez de ce camping ? > acordáis / recordáis / acuerdan
 Q Perdón, se me ha ___ tu nombre. [olvidar] = Pardon, j'ai oublié ton nom. > olvidado / olvidada / olvidó
-Q ___ que mañana es fiesta. [recordar, tú] = Rappelle-toi que demain est férié. > Recuerda / Acuérdate / Recuérdate
+Q ___ que mañana es fiesta. [recordar, tú] = Rappelle-toi que demain est férié. > Recuerda / Recuerdas / Recuérdate
 ## Se suele, se come : parler d'une habitude générale
 **Se** + verbe à la 3e personne correspond à « on ». Avec un objet au pluriel, le verbe se met au pluriel. **Se suele** + infinitif dit ce qui se fait d'habitude.
 T| Aquí se cena tarde. | Ici, on dîne tard.
@@ -300,8 +300,8 @@ E Les pido que *respeten* la ley. = Je vous demande de respecter la loi.
 Q Le ruego que ___ mi carta con atención. [leer, usted] = Je vous prie de lire ma lettre avec attention. > lea / lee / leer
 Q Le pido que me ___ una solución. [proponer, usted] = Je vous demande de me proposer une solution. > proponga / propone / proponer
 Q Exigimos que ___ el contrato. [cumplir, ustedes] = Nous exigeons que vous respectiez le contrat. > cumplan / cumplen / cumplir
-Q Voy a ___ un reembolso. [demander quelque chose] = Je vais demander un remboursement. > pedir / preguntar / rogar que
-Q Quiero ___ si hay una garantía. [poser une question] = Je veux demander s'il y a une garantie. > preguntar / pedir / exigir
+Q Voy a ___ un reembolso. [pedir/preguntar] = Je vais demander un remboursement. > pedir / preguntar / rogar que
+Q Quiero ___ si hay una garantía. [pedir/preguntar] = Je veux demander s'il y a une garantie. > preguntar / pedir / exigir
 Q Le ruego que me ___ cuanto antes. [llamar, usted] = Je vous prie de m'appeler au plus vite. > llame / llama / llames
 Q Les pido que ___ el error. [corregir, ustedes] = Je vous demande de corriger l'erreur. > corrijan / corrigen / corrigan
 Q Exijo que alguien me ___ el motivo. [explicar] = J'exige que quelqu'un m'explique la raison. > explique / explica / explicar
@@ -386,7 +386,7 @@ Q Cuando ___ en casa, siempre pongo música. [estar, yo] = Quand je suis à la m
 Q ¿Cuándo ___ tus vacaciones? [empezar, futur] = Quand commenceront tes vacances ? > empezarán / empiecen / empiece
 Q Cuando ustedes ___, pueden empezar. [querer] = Quand vous voudrez, vous pourrez commencer. > quieran / quieren / querrán
 Q Hablaremos cuando ___ de la reunión. [volver, tú] = Nous parlerons quand tu reviendras de la réunion. > vuelvas / volverás / vuelves
-Q Cuando ___ el examen, podremos descansar. [pasar] = Quand l'examen sera passé, nous pourrons nous reposer. > pase~pasemos / pasará / pasa
+Q Cuando ___ el examen, podremos descansar. [pasar] = Quand l'examen sera passé, nous pourrons nous reposer. > pase~pasemos~haya pasado~hayamos pasado / pasará / pasa
 Q Cierra la puerta cuando ___. [salir, tú] = Ferme la porte quand tu sortiras. > salgas / saldrás / salieras
 ## Les questions polies : ¿podría decirme si…?
 Pour être plus poli, on introduit la question par **¿podría decirme…?**, **¿le importaría decirme…?** ou **me gustaría saber…**. Le mot interrogatif garde son accent.
@@ -466,7 +466,7 @@ Q Las ventas han bajado ___ diez por ciento. = Les ventes ont baissé de dix pou
 Q ___ sesenta por ciento de la población vive en ciudades. = Soixante pour cent de la population vit en ville. > El / De / Los
 Q El precio pasó ___ dos a tres euros. [de] = Le prix est passé de deux à trois euros. > de / desde / por
 Q La inflación es del dos coma cinco ___ ciento. = L'inflation est de deux virgule cinq pour cent. > por / para / al
-Q Los sueldos no han ___ este año. [augmenter] = Les salaires n'ont pas augmenté cette année. > subido~aumentado / subidos / suben
+Q Los sueldos no han ___ este año. [augmenter] = Les salaires n'ont pas augmenté cette année. > subido~aumentado~crecido / subidos / suben
 Q Uno ___ cada tres hogares ahorra. [sur] = Un foyer sur trois épargne. > de / sobre / por
 Q El déficit ___ un cuatro por ciento. [ser] = Le déficit est de quatre pour cent. > es de / está / es por
 Q Hay más ___ un millón de parados. = Il y a plus d'un million de chômeurs. > de / que / a
@@ -608,13 +608,13 @@ T| Sale a diez euros por persona. | Cela revient à dix euros par personne.
 E Hoy el dólar *está a* noventa céntimos. = Aujourd'hui, le dollar est à quatre-vingt-dix centimes.
 E La cena *salió a* veinte euros por persona. = Le dîner est revenu à vingt euros par personne.
 E ¿Cuánto *vale* mandar dinero a Marruecos? = Combien ça coûte d'envoyer de l'argent au Maroc ?
-Q ¿A cuánto ___ las naranjas hoy? [estar] = Les oranges sont à combien aujourd'hui ? > están / está / son
+Q ¿A cuánto ___ las naranjas hoy? [estar] = Les oranges sont à combien aujourd'hui ? > están / está / hay
 Q La reparación me ___ ochenta euros. [costar, passé simple] = La réparation m'a coûté quatre-vingts euros. > costó / costé / costaron
 Q El viaje ___ a cien euros cada uno. [salir, présent] = Le voyage revient à cent euros chacun. > sale / salen / es
 Q El litro de gasolina está ___ un euro con sesenta. = Le litre d'essence est à un euro soixante. > a / de / por
 Q ¿Cuánto ___ estos pendientes? [valer] = Combien coûtent ces boucles d'oreilles ? > valen / vale / valemos
 Q Me ha ___ más barato por internet. [salir] = Cela m'est revenu moins cher sur internet. > salido / salida / salir
-Q Las fresas ___ a dos euros el kilo. [estar] = Les fraises sont à deux euros le kilo. > están / son / cuestan
+Q Las fresas ___ a dos euros el kilo. [estar] = Les fraises sont à deux euros le kilo. > están / hay / cuestan
 Q El curso cuesta cien euros ___ mes. [par] = Le cours coûte cent euros par mois. > al~por~cada~el / en / del
 ## Deber de, tener que : faire une supposition
 **Deber de** + infinitif exprime une supposition : « il doit être… ». Pour un fait passé, on ajoute l'infinitif composé.
@@ -630,7 +630,7 @@ Q Debe de ___ un error, yo no debo nada. [haber] = Il doit y avoir une erreur, j
 Q Mis llaves ___ de estar en el coche. [devoir] = Mes clés doivent être dans la voiture. > deben / debe / tienen
 Q No está en casa, debe de haber ___. [salir] = Elle n'est pas chez elle, elle a dû sortir. > salido / salir / salida
 Q ___ de ser las tres. [devoir] = Il doit être trois heures. > Deben / Debe / Debemos
-Q Debes ___ muy orgulloso de tu hija. [de + estar] = Tu dois être très fier de ta fille. > de estar / que estar / estando
+Q Debes ___ muy orgulloso de tu hija. [de + estar] = Tu dois être très fier de ta fille. > de estar~estar / que estar / estando
 Q El préstamo ___ de ser muy alto. [devoir] = Le prêt doit être très élevé. > debe / deben / hay
 ## Más de, más que, más de lo que
 **Más de** précède un nombre. **Más que** compare deux éléments. Quand la deuxième partie contient un verbe, on dit **más de lo que**.
@@ -710,7 +710,7 @@ Q He ___ limpiar la alfombra en la tintorería. [mandar] = J'ai fait nettoyer le
 Q Tus historias siempre me hacen ___. [reír] = Tes histoires me font toujours rire. > reír / ríe / riendo
 Q Vamos a llevar la tele ___ arreglar. = Nous allons donner la télé à réparer. > a / de / en
 Q El ruido nos ___ salir a la calle. [hacer, passé simple] = Le bruit nous a fait sortir dans la rue. > hizo / hice / hicieron
-Q Mañana me ___ el pelo en una peluquería nueva. [cortar] = Demain, je me fais couper les cheveux dans un nouveau salon. > corto / corté / cortaba
+Q Mañana me ___ el pelo en una peluquería nueva. [cortar, yo, présent] = Demain, je me fais couper les cheveux dans un nouveau salon. > corto / corté / cortaba
 Q Mandaron ___ el sofá viejo. [tapizar] = Ils ont fait retapisser le vieux canapé. > tapizar / tapizado / tapizando
 Q El polvo me ___ toser. [hacer, présent] = La poussière me fait tousser. > hace / hago / hacen
 Q Los truenos ___ temblar las ventanas. [hacer, présent] = Le tonnerre fait trembler les fenêtres. > hacen / hace / haciendo
@@ -810,7 +810,7 @@ E *A lo mejor* mañana estás mejor. = Tu iras peut-être mieux demain.
 Q Puede que ___ razón. [tener, tú] = Il se peut que tu aies raison. > tengas / tienes / tener
 Q Seguro que ___ un trabajo pronto. [encontrar, tú, présent] = Tu vas sûrement trouver un travail bientôt. > encuentras / encuentres / encontrar
 Q A lo ___ nos vemos el jueves. = On se verra peut-être jeudi. > mejor / posible / quizás
-Q Es posible que le ___ de alta mañana. [dar] = Il est possible qu'on le laisse sortir demain. > den / dan / dar
+Q Es posible que le ___ de alta mañana. [dar, ellos] = Il est possible qu'on le laisse sortir demain. > den / dan / dar
 Q Puede que no ___ nada. [ser] = Il se peut que ce ne soit rien. > sea / es / será
 Q Seguro que no ___ grave. [ser] = Ce n'est sûrement pas grave. > es / sea / esté
 Q Puede que ___ tarde, no me esperéis. [llegar, yo] = Il se peut que j'arrive tard, ne m'attendez pas. > llegue / llego / llegaré
@@ -829,7 +829,7 @@ Q Es necesario que tú también ___ algo. [hacer] = Il est nécessaire que toi a
 Q No hace falta que ___ la luz. [encender, tú] = Ce n'est pas la peine que tu allumes la lumière. > enciendas / enciendes / encender
 Q Conviene que ___ agua para el verano. [guardar, nosotros] = Il convient que nous gardions de l'eau pour l'été. > guardemos / guardamos / guardar
 Q Es importante ___ informado. [estar] = Il est important d'être informé. > estar / esté / estado
-Q Hace falta que ___ más a menudo. [llover] = Il faudrait qu'il pleuve plus souvent. > llueva / llueve / llover
+Q Hace falta que ___ más a menudo. [llover] = Il faut qu'il pleuve plus souvent. > llueva / llueve / llover
 Q Es mejor que ___ en tren. [viajar, vosotros] = Il vaut mieux que vous voyagiez en train. > viajéis / viajáis / viajar
 ## Todo lo que, todos los que : tout ce qui, tous ceux qui
 **Todo lo que** veut dire « tout ce qui, tout ce que ». Pour des personnes ou des choses précises : **todos los que, todas las que**.
@@ -856,7 +856,7 @@ T| mientras haya petróleo | tant qu'il y aura du pétrole
 E Seguirán protestando *hasta que* cierren la central. = Ils continueront à protester jusqu'à ce que la centrale ferme.
 E *En cuanto* podamos, instalaremos paneles. = Dès que nous pourrons, nous installerons des panneaux.
 E *Mientras* haga sol, no usaremos la secadora. = Tant qu'il fera beau, nous n'utiliserons pas le sèche-linge.
-Q No saldré hasta que ___ de llover. [dejar] = Je ne sortirai pas avant qu'il cesse de pleuvoir. > deje / dejará / deja
+Q No saldré hasta que ___ de llover. [dejar] = Je ne sortirai pas avant qu'il cesse de pleuvoir. > deje~haya dejado / dejará / deja
 Q En cuanto ___ dinero, cambiaremos la caldera. [tener, nosotros] = Dès que nous aurons de l'argent, nous changerons la chaudière. > tengamos / tendremos / tenemos
 Q Ayer esperé hasta que ___ el técnico. [llegar] = Hier, j'ai attendu jusqu'à l'arrivée du technicien. > llegó / llegue / llegará
 Q Mientras ___ carbón, habrá contaminación. [quemar, nosotros] = Tant que nous brûlerons du charbon, il y aura de la pollution. > quememos / quemaremos / quemar
@@ -910,7 +910,7 @@ E Por fin nos hemos puesto de acuerdo *en* la fecha. = Nous nous sommes enfin mi
 Q ¿Estás de acuerdo ___ Sara? [avec] = Tu es d'accord avec Sara ? > con / en / de
 Q Mi padre nunca está de acuerdo ___. [con + yo] = Mon père n'est jamais d'accord avec moi. > conmigo / con mí / con yo
 Q No estoy de acuerdo con que ___ tan tarde. [empezar, nosotros] = Je ne suis pas d'accord pour que nous commencions si tard. > empecemos / empezamos / empezar
-Q Todos están de acuerdo ___ cambiar el horario. [sur] = Tout le monde est d'accord pour changer l'horaire. > en / a / por
+Q Todos están de acuerdo ___ cambiar el horario. [sur] = Tout le monde est d'accord pour changer l'horaire. > en~con / a / por
 Q No ___ tu opinión, pero la respeto. [compartir, yo] = Je ne partage pas ton opinion, mais je la respecte. > comparto / comparte / parto
 Q No nos ponemos ___ acuerdo. = Nous n'arrivons pas à nous mettre d'accord. > de / en / al
 Q ¿Por qué discutes siempre con ___? [él] = Pourquoi te disputes-tu toujours avec lui ? > él / le / lo
@@ -959,7 +959,7 @@ E *A pesar del* retraso, llegamos a tiempo. = Malgré le retard, nous sommes arr
 E Aceptó *a pesar de* tener dudas. = Elle a accepté bien qu'elle ait eu des doutes.
 E Está nevando; *aun así*, voy a salir. = Il neige ; malgré tout, je vais sortir.
 Q A pesar ___ nuestras diferencias, trabajamos bien juntos. = Malgré nos différences, nous travaillons bien ensemble. > de / a / que
-Q Firmó a pesar de no ___ de acuerdo. [estar] = Il a signé bien qu'il n'ait pas été d'accord. > estar / estaba / estando
+Q Firmó a pesar de no ___ de acuerdo. [estar] = Il a signé bien qu'il n'ait pas été d'accord. > estar~haber estado / estaba / estando
 Q A pesar de ___ me gritó, no le guardo rencor. = Bien qu'il ait crié contre moi, je ne lui en veux pas. > que / lo / si
 Q ___ a los problemas, el proyecto avanza. [malgré] = Malgré les problèmes, le projet avance. > Pese / Pesar / Aunque
 Q Es caro; ___ así, lo voy a comprar. = C'est cher ; malgré tout, je vais l'acheter. > aun / aunque / a pesar
@@ -995,7 +995,7 @@ Q «Tengo prisa»: dijo que ___ prisa. [tener] = « Je suis pressée » : elle a
 Q «Te llamaré»: prometió que me ___. [llamar] = « Je t'appellerai » : il a promis qu'il m'appellerait. > llamaría / llamara / llame
 Q Dijiste que no te ___ el pescado. [gustar] = Tu as dit que tu n'aimais pas le poisson. > gustaba / guste / gustará
 Q Nos dijeron que no ___ entradas. [haber] = On nous a dit qu'il n'y avait pas de billets. > había / haya / hubiera
-Q Pensé que ___ más caro. [ser] = Je pensais que c'était plus cher. > era / sea / fuera
+Q Pensé que ___ más caro. [ser, imparfait] = Je pensais que c'était plus cher. > era / sea / fuera
 Q Dijo ___ quería cambiar de vida. = Il a dit qu'il voulait changer de vie. > que / si / de
 Q «No podemos ir»: dijeron que no ___ ir. [poder] = « Nous ne pouvons pas venir » : ils ont dit qu'ils ne pouvaient pas venir. > podían / puedan / podamos
 Q Adam me contó que ___ a estudiar japonés. [ir] = Adam m'a raconté qu'il allait étudier le japonais. > iba / vaya / fuera
@@ -1058,7 +1058,7 @@ E Me contó que *el día anterior* había visto a Nora. = Il m'a raconté qu'il 
 E Prometió que me esperaría *allí*. = Il a promis qu'il m'attendrait là-bas.
 Q «Llegué ayer»: dijo que había llegado el día ___. = « Je suis arrivé hier » : il a dit qu'il était arrivé la veille. > anterior~antes / siguiente / próximo
 Q «Mañana descanso»: dijo que descansaba al día ___. = « Demain, je me repose » : il a dit qu'il se reposait le lendemain. > siguiente / anterior / próxima
-Q «Me gusta estar aquí»: dijo que le gustaba estar ___. [aquí → ?] = « J'aime être ici » : il a dit qu'il aimait être là-bas. > allí / aquel / ayer
+Q «Me gusta estar aquí»: dijo que le gustaba estar ___. [aquí → ?] = « J'aime être ici » : il a dit qu'il aimait être là-bas. > allí~ahí~allá / aquel / ayer
 Q «Es mi casa»: dijo que era ___ casa. [à elle] = « C'est ma maison » : elle a dit que c'était sa maison. > su / mi / tu
 Q «No te entiendo»: me dijo que no ___ entendía. [moi] = « Je ne te comprends pas » : elle m'a dit qu'elle ne me comprenait pas. > me / te / le
 Q «Me voy la semana que viene»: dijo que se iba la semana ___. = « Je pars la semaine prochaine » : il a dit qu'il partait la semaine suivante. > siguiente / pasada / última
@@ -1161,7 +1161,7 @@ Q ¿Dónde ___ los museos? = Où sont les musées ? > están / hay / son
 Q El hospital se ___ en las afueras. [encontrar] = L'hôpital se trouve en périphérie. > encuentra / encuentran / encontrar
 Q Mi oficina ___ muy cerca de aquí. [quedar] = Mon bureau est tout près d'ici. > queda / hay / quedan
 Q No ___ ningún rascacielos en mi ciudad. = Il n'y a aucun gratte-ciel dans ma ville. > hay / está / es
-Q El puerto queda ___ sur de la ciudad. [à + le] = Le port est au sud de la ville. > al / del / en el
+Q El puerto queda ___ sur de la ciudad. [à + le] = Le port est au sud de la ville. > al / del / a
 ## La voix passive : fue construido por
 La voix passive se forme avec **ser** + **participe**, qui s'accorde avec le sujet. **Por** introduit celui qui fait l'action.
 T| El puente fue construido en 1890. | Le pont a été construit en 1890.
@@ -1239,8 +1239,8 @@ E *Me dirijo a* usted para solicitar información. = Je m'adresse à vous pour d
 E *Estimados* señores: Les escribo por un error. = Messieurs, je vous écris au sujet d'une erreur.
 E Quedo *a la espera de* su respuesta. = Je reste dans l'attente de votre réponse.
 Q Me ___ a ustedes para pedir un certificado. [dirigir, yo] = Je m'adresse à vous pour demander un certificat. > dirijo / dirigo / dirige
-Q ___ señor López: gracias por su carta. [estimado] = Cher Monsieur López, merci pour votre lettre. > Estimado / Estimada / Estimados
-Q ___ señoras: les mando los documentos. [estimado] = Mesdames, je vous envoie les documents. > Estimadas / Estimada / Estimados
+Q ___ señor López: Gracias por su carta. [estimado] = Cher Monsieur López, merci pour votre lettre. > Estimado / Estimada / Estimados
+Q ___ señoras: Les mando los documentos. [estimado] = Mesdames, je vous envoie les documents. > Estimadas / Estimada / Estimados
 Q A la espera ___ sus noticias, le saludo atentamente. = Dans l'attente de vos nouvelles, je vous salue. > de / en / por
 Q Le saluda ___, Nora Benali. [atento] = Veuillez agréer mes salutations, Nora Benali. > atentamente / atento / atención
 Q Reciba un ___ saludo. [cordialidad] = Recevez mes cordiales salutations. > cordial / cordialmente / corazón
@@ -1272,11 +1272,11 @@ E El vuelo se canceló *debido a* la tormenta. = Le vol a été annulé en raiso
 E *Dado que* no contestan, iré en persona. = Étant donné qu'ils ne répondent pas, j'irai en personne.
 E Le pusieron una multa *por* aparcar mal. = On lui a mis une amende pour s'être mal garé.
 Q Cerramos antes debido ___ las obras. = Nous fermons plus tôt en raison des travaux. > a / de / por
-Q Solicito un plazo ___ que estoy enfermo. [étant donné] = Je demande un délai étant donné que je suis malade. > dado / debido / causa
+Q Solicito un plazo ___ que estoy enfermo. [étant donné] = Je demande un délai étant donné que je suis malade. > dado~puesto~ya~visto / debido / causa
 Q A ___ de la nieve, el tren va con retraso. [cause] = À cause de la neige, le train a du retard. > causa / razón / gracias
 Q Me despidieron ___ decir la verdad. = On m'a licencié pour avoir dit la vérité. > por / para / a
 Q ___ a su ayuda, encontré piso. [merci] = Grâce à son aide, j'ai trouvé un appartement. > Gracias / Debido / Causa
-Q Perdimos el avión por ___ del atasco. [faute] = Nous avons raté l'avion à cause de l'embouteillage. > culpa / gracias / dado
+Q Perdimos el avión por ___ del atasco. [faute] = Nous avons raté l'avion à cause de l'embouteillage. > culpa~causa / gracias / dado
 Q Puesto ___ ha pagado, puede entrar. = Puisque vous avez payé, vous pouvez entrer. > que / de / a
 Q Debido ___ mal tiempo, no hay ferri. [a + el] = En raison du mauvais temps, il n'y a pas de ferry. > al / el / del
 ## Vouvoyer à l'écrit : lo, la, le et usted
@@ -1326,10 +1326,10 @@ Q ¿Ya ___? Quédate un poco más. [ir + se, tú] = Tu t'en vas déjà ? Reste e
 Q Los martes ___ a la piscina con Lina. [ir, yo] = Le mardi, je vais à la piscine avec Lina. > voy / va / vaya
 Q Anoche ___ viendo la película. [dormir + se, yo, passé simple] = Hier soir, je me suis endormi devant le film. > me dormí / dormí / se durmió
 Q Los bebés ___ quince horas al día. [dormir] = Les bébés dorment quinze heures par jour. > duermen / se duermen / dormen
-Q Está lloviendo, ___ el paraguas. [llevar + se, tú, impératif] = Il pleut, emporte le parapluie. > llévate / lleva / llevarte
-Q Mi hermano ___ toda la tarta él solo. [comer + se, passé simple] = Mon frère a mangé tout le gâteau à lui seul. > se comió / comió / se comí
-Q ¡Qué tonta! ___ las zapatillas en casa. [dejar + se, yo, passé composé] = Que je suis bête ! J'ai oublié mes baskets à la maison. > Me he dejado / He dejado / Se ha dejado
-Q Mis padres ___ de vacaciones mañana. [ir + se] = Mes parents partent en vacances demain. > se van / van / se va
+Q Está lloviendo, ___ el paraguas. [llevar + se, tú, impératif] = Il pleut, emporte le parapluie. > llévate / te lleva / llevarte
+Q Mi hermano ___ toda la tarta él solo. [comer + se, passé simple] = Mon frère a mangé tout le gâteau à lui seul. > se comió / se comieron / se comí
+Q ¡Qué tonta! ___ las zapatillas en casa. [dejar + se, yo, passé composé] = Que je suis bête ! J'ai oublié mes baskets à la maison. > Me he dejado / Te has dejado / Se ha dejado
+Q Mis padres ___ de vacaciones mañana. [ir + se] = Mes parents partent en vacances demain. > se van / se vayan / se va
 ## Jugar a, ganar a, ganar por
 **Jugar a** + article + sport : **jugar al tenis**. **Ganar a** + adversaire : « battre ». **Ganar por** + écart. **Perder contra** + adversaire.
 T| Jugamos al baloncesto. | Nous jouons au basket.
@@ -1368,13 +1368,13 @@ Q Es bastante ___ difícil de lo que parece. = C'est nettement plus difficile qu
 **Antes de** + infinitif s'emploie avec le même sujet. **Antes de que** + **subjonctif** s'emploie quand le sujet change.
 T| Estira antes de correr. | Étire-toi avant de courir.
 T| Vámonos antes de que llueva. | Partons avant qu'il pleuve.
-! « Antes de que » prend toujours le subjonctif. « Después de que », pour un fait passé, prend l'indicatif.
+! « Antes de que » prend toujours le subjonctif. « Después de que », pour un fait passé, prend le plus souvent l'indicatif.
 E Para *antes de* hacerte daño. = Arrête-toi avant de te faire mal.
 E Llegamos *antes de que* empezara el partido. = Nous sommes arrivés avant que le match commence.
 E Ponte hielo *antes de que* se hinche. = Mets-toi de la glace avant que ça enfle.
 Q Llama al médico antes de que ___ tarde. [ser] = Appelle le médecin avant qu'il soit trop tard. > sea / es / ser
 Q Calienta los músculos antes de ___. [correr] = Échauffe tes muscles avant de courir. > correr / corras / corriendo
-Q Vámonos antes de que ___ la tienda. [cerrar] = Partons avant que le magasin ferme. > cierre / cierra / cerrar
+Q Vámonos antes de que ___ la tienda. [cerrar] = Partons avant que le magasin ferme. > cierre~cierren / cierra / cerrar
 Q Antes ___ que te vayas, dame tu número. = Avant que tu partes, donne-moi ton numéro. > de / a / en
 Q Se fue antes de que yo ___ hablarle. [poder, imparfait] = Elle est partie avant que je puisse lui parler. > pudiera~pudiese / pude / podía
 Q Recoge todo antes de que ___ los invitados. [llegar] = Range tout avant que les invités arrivent. > lleguen / llegan / llegar
@@ -1407,12 +1407,12 @@ E *Una vez leídas* las instrucciones, empezamos. = Une fois les instructions lu
 E Una vez que *termines*, avísame. = Une fois que tu auras fini, préviens-moi.
 Q Una vez ___ las piezas, monta la base. [contar] = Une fois les pièces comptées, monte la base. > contadas / contados / contar
 Q Una vez ___ el problema, seguimos. [resolver] = Une fois le problème résolu, nous avons continué. > resuelto / resolvido / resuelta
-Q Una vez que ___ el agua, echa la pasta. [hervir] = Une fois que l'eau bout, mets les pâtes. > hierva / hierve / hervir
+Q Una vez que ___ el agua, echa la pasta. [hervir] = Une fois que l'eau bout, mets les pâtes. > hierva~haya hervido / hierve / hervir
 Q Una vez ___ la carta, métela en el sobre. [firmar] = Une fois la lettre signée, mets-la dans l'enveloppe. > firmada / firmado / firmando
 Q ___ vez cerrada la caja, ponle cinta. = Une fois la boîte fermée, mets-y du ruban adhésif. > Una / Alguna / La
 Q Una vez ___ el trabajo, lo celebramos. [hacer] = Une fois le travail fait, nous avons fêté ça. > hecho / hacido / hecha
-Q Después de ___ la rueda, aprieta bien. [cambiar] = Après avoir changé la roue, serre bien. > cambiar / cambiada / cambiando
-Q Una vez que lo ___, no se olvida. [aprender, tú] = Une fois qu'on l'a appris, on ne l'oublie pas. > aprendes / aprendas / aprender
+Q Después de ___ la rueda, aprieta bien. [cambiar] = Après avoir changé la roue, serre bien. > cambiar~haber cambiado / cambies / cambiando
+Q Una vez que lo ___, no se olvida. [aprender, tú] = Une fois qu'on l'a appris, on ne l'oublie pas. > aprendes~has aprendido / aprendiendo / aprender
 ## Impératif et pronoms : póntelo, dáselo
 À l'impératif affirmatif, les pronoms se collent au verbe : d'abord la personne, puis **lo, la, los, las**. À la forme négative, ils passent devant.
 T| Pon + te + lo → Póntelo | Mets-le (sur toi).
@@ -1445,7 +1445,7 @@ Q Prohibido ___ a los animales. [alimentar] = Interdit de nourrir les animaux. >
 Q ___ obligatorio enseñar el carné. = Il est obligatoire de montrer sa carte. > Es / Está / Hay
 Q No ___ que tocar los cables. = Il ne faut pas toucher aux câbles. > hay / es / está
 Q Se ___ la entrada a menores. [prohibir] = Entrée interdite aux mineurs. > prohíbe / prohibido / prohíben
-Q ¿Se ___ hacer fotos aquí? [poder] = Peut-on prendre des photos ici ? > puede / pueden / poder
+Q ¿Se ___ hacer fotos aquí? [poder] = Peut-on prendre des photos ici ? > puede~pueden / podemos / poder
 Q Hay ___ llevar guantes. = Il faut porter des gants. > que / de / a
 ## La manière : removiendo, sin dejar de, con cuidado
 Le **gérondif** dit comment on fait l'action. **Sin** + infinitif dit ce qu'on ne fait pas. **Con** + nom remplace souvent un adverbe.
@@ -1461,7 +1461,7 @@ Q Echa la leche poco a poco, ___ dejar de batir. = Verse le lait peu à peu, san
 Q Saca la bandeja ___ cuidado, quema. = Sors le plateau avec précaution, il brûle. > con / en / de
 Q Se quemó ___ aceite caliente. [servir] = Il s'est brûlé en servant de l'huile chaude. > sirviendo / serviendo / servido
 Q Pela los tomates ___ en agua caliente. [meter + los, gérondif] = Pèle les tomates en les plongeant dans l'eau chaude. > metiéndolos / meterlos / los metiendo
-Q No pelé las patatas, las cocí sin ___. [pelar] = Je n'ai pas épluché les pommes de terre, je les ai cuites sans les éplucher. > pelar / pelando / peladas
+Q No pelé las patatas, las cocí sin ___. [pelar] = Je n'ai pas épluché les pommes de terre, je les ai cuites sans les éplucher. > pelar~pelarlas / pelando / peladas
 Q Adorna el plato ___ hojas de menta. [poner] = Décore l'assiette en mettant des feuilles de menthe. > poniendo / pusiendo / puesto
 Q Hazlo ___ prisa, sin ponerte nervioso. = Fais-le sans te presser, sans t'énerver. > sin / no / de
 ## Celui qui : quien, el que
@@ -1475,12 +1475,12 @@ E *Quien* haga trampas no vuelve a jugar. = Celui qui triche ne rejoue pas.
 E *La que* tiene menos cartas reparte. = Celle qui a le moins de cartes distribue.
 Q ___ que pierda friega los platos. [celui] = Celui qui perd fait la vaisselle. > El~Aquel / Lo / Quien
 Q ___ ríe el último, ríe mejor. = Rira bien qui rira le dernier. > Quien / El / Lo que
-Q ___ que llegan tarde se quedan fuera. [ceux] = Ceux qui arrivent en retard restent dehors. > Los / Ellos / Lo
-Q Esas chicas son ___ que ganaron ayer. [celles] = Ces filles sont celles qui ont gagné hier. > las / ellas / los
+Q ___ que llegan tarde se quedan fuera. [ceux] = Ceux qui arrivent en retard restent dehors. > Los~Aquellos / Ellos / Lo
+Q Esas chicas son ___ que ganaron ayer. [celles] = Ces filles sont celles qui ont gagné hier. > las~aquellas / ellas / los
 Q ___ que más me gusta es el ajedrez. [ce] = Ce que j'aime le plus, c'est les échecs. > Lo / Ello / La
 Q Gana el que ___ más puntos. [tener] = Celui qui a le plus de points gagne. > tiene~tenga / tienes / tener
 Q ___ no han jugado nunca, que miren. [ceux qui] = Que ceux qui n'ont jamais joué regardent. > Quienes~Los que / Quien / Lo que
-Q Mi hermana es ___ que siempre gana. [celle] = Ma sœur est celle qui gagne toujours. > la / ella / lo
+Q Mi hermana es ___ que siempre gana. [celle] = Ma sœur est celle qui gagne toujours. > la~aquella / ella / lo
 ## Debería haber : j'aurais dû
 **Debería haber** ou **tendría que haber** + **participe** exprime le regret : « j'aurais dû ». On dit aussi **debí** + infinitif au même sens.
 T| Debería haber llamado. | J'aurais dû appeler.
@@ -1574,9 +1574,9 @@ E Se pasa el día *mirando* el móvil. = Il passe sa journée à regarder son t�
 E *Me pasé* la tarde contestando correos. = J'ai passé l'après-midi à répondre à des mails.
 E ¿Cuántas horas pasas *navegando* por internet? = Combien d'heures passes-tu à naviguer sur Internet ?
 Q Se pasa la vida ___. [quejarse] = Il passe sa vie à se plaindre. > quejándose / quejarse / quejado
-Q Mis hijos ___ el domingo jugando en línea. [pasarse] = Mes enfants passent leur dimanche à jouer en ligne. > se pasan / se pasa / se pasen
+Q Mis hijos ___ el domingo jugando en línea. [pasarse] = Mes enfants passent leur dimanche à jouer en ligne. > se pasan~pasan / se pasa / se pasen
 Q Nos pasamos horas ___ vídeos. [ver] = Nous passons des heures à regarder des vidéos. > viendo / ver / vistos
-Q Ayer ___ la mañana buscando la contraseña. [pasarse, yo] = Hier, j'ai passé la matinée à chercher le mot de passe. > me pasé / me paso / se pasó
+Q Ayer ___ la mañana buscando la contraseña. [pasarse, yo] = Hier, j'ai passé la matinée à chercher le mot de passe. > me pasé~pasé / me paso / se pasó
 Q Está todo el día ___ mensajes. [escribir] = Elle écrit des messages toute la journée. > escribiendo / escribir / escrito
 Q ¿Te has ___ la noche trabajando? [pasar] = Tu as passé la nuit à travailler ? > pasado / pasando / pasar
 Q Pasamos el viaje ___ música. [oír] = Nous avons passé le voyage à écouter de la musique. > oyendo / oiendo / oír
@@ -1595,7 +1595,7 @@ Q El vídeo se hizo viral, por lo ___ ganó mucho dinero. = La vidéo est devenu
 Q Todos comentaban la foto, lo cual le ___. [encantar, imparfait] = Tout le monde commentait la photo, ce qui lui plaisait beaucoup. > encantaba / encantaban / encantar
 Q Nunca pide perdón, lo que me ___. [molestar] = Il ne demande jamais pardon, ce qui me dérange. > molesta / molestan / molesto
 Q La red falló, ___ lo que volvimos a llamar. [c'est pourquoi] = Le réseau est tombé, c'est pourquoi nous avons rappelé. > por / para / con
-Q Ese es el foro ___ te hablé. [de + el + que] = C'est le forum dont je t'ai parlé. > del que / de lo que / el que
+Q Ese es el foro ___ te hablé. [de + el + que] = C'est le forum dont je t'ai parlé. > del que~del cual~de que / de lo que / el que
 Q Me siguen mil personas, lo ___ me da vergüenza. = Mille personnes me suivent, ce qui me gêne. > cual~que / quien / cuales
 ## Quelqu'un qui sache : busco a alguien que sepa
 Dans une relative, le **subjonctif** décrit quelque chose que l'on cherche, qui n'existe peut-être pas. L'**indicatif** décrit quelque chose que l'on connaît.
@@ -1740,7 +1740,7 @@ E ¡Qué película *tan* divertida! = Quel film amusant !
 E ¡*Cuánto* me alegro de verte! = Comme je suis content de te voir !
 E ¡*Cómo* se ríe tu abuelo! = Qu'est-ce qu'il rit, ton grand-père !
 Q ¡Qué historia ___ rara! = Quelle histoire étrange ! > tan~más / muy / tanto
-Q ¡___ tonterías dices! [combien] = Que de bêtises tu dis ! > Cuántas / Cuántos / Cuánto
+Q ¡___ tonterías dices! [combien] = Que de bêtises tu dis ! > Cuántas~Qué / Cuántos / Cuánto
 Q ¡___ divertido eres! = Que tu es drôle ! > Qué / Cómo / Cuánto
 Q ¡___ canta esta niña! [manière] = Comme cette petite chante bien ! > Cómo / Qué / Cuál
 Q ¡___ te echo de menos! [combien] = Comme tu me manques ! > Cuánto~Cómo / Cuánta / Qué

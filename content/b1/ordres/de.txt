@@ -2,23 +2,29 @@
 Ich lerne seit einem Jahr Deutsch. = Ich lerne Deutsch seit einem Jahr.
 Er hat große Geduld mit den Schülern. = Er hat mit den Schülern große Geduld.
 Verstehst du dich gut mit deinen Mitbewohnern? = Verstehst du dich mit deinen Mitbewohnern gut?
+Am Abend bekamen wir ganz unerwartet Besuch. = Am Abend bekamen wir Besuch ganz unerwartet.
 Ich hatte den Schlüssel im Auto vergessen. = Ich hatte im Auto den Schlüssel vergessen.
 Er wurde vor Wut ganz rot. = Er wurde ganz rot vor Wut.
 Sie sprang vor Freude in die Luft. = Sie sprang in die Luft vor Freude.
 Ich habe lange über deine Worte nachgedacht. = Ich habe über deine Worte lange nachgedacht.
+Nein danke, ich bin wirklich satt. = Nein ich bin wirklich satt danke.
 Möchte noch jemand einen Nachschlag? = Möchte jemand noch einen Nachschlag?
 Alle warfen Reis auf das Brautpaar. = Alle warfen auf das Brautpaar Reis.
 Wir feiern sowohl Weihnachten als auch Ramadan. = Wir feiern sowohl Ramadan als auch Weihnachten.
-Nennen Sie mir bitte zuerst Ihre Kundennummer. = Nennen Sie mir zuerst bitte Ihre Kundennummer. = Nennen Sie mir bitte Ihre Kundennummer zuerst.
+Nennen Sie mir bitte zuerst Ihre Kundennummer. = Nennen Sie mir zuerst bitte Ihre Kundennummer. = Nennen Sie mir bitte Ihre Kundennummer zuerst. = Nennen Sie mir zuerst Ihre Kundennummer bitte. = Nennen Sie mir Ihre Kundennummer bitte zuerst. = Nennen Sie mir Ihre Kundennummer zuerst bitte.
 Kündigen Sie den Vertrag lieber schriftlich. = Kündigen Sie lieber den Vertrag schriftlich. = Kündigen Sie lieber schriftlich den Vertrag.
 Ich hätte gern eine Antwort bis Freitag. = Ich hätte gern bis Freitag eine Antwort. = Ich hätte bis Freitag gern eine Antwort. = Ich hätte eine Antwort gern bis Freitag.
+Die Versicherung übernimmt leider nur die Hälfte. = Die Versicherung übernimmt nur die Hälfte leider.
+Der volle Kaufpreis wird Ihnen selbstverständlich erstattet. = Der volle Kaufpreis wird selbstverständlich Ihnen erstattet.
+Sie legte auf, ohne sich zu verabschieden. = Sie legte ohne sich zu verabschieden auf.
 Welche Fremdsprachen beherrschen Sie außer Deutsch? = Welche Fremdsprachen außer Deutsch beherrschen Sie?
 Sie arbeitet als Ingenieurin bei einer Bank. = Sie arbeitet bei einer Bank als Ingenieurin.
 Der einzige Nachteil ist der lange Weg. = Der lange Weg ist der einzige Nachteil.
+Sie hat ein natürliches Talent für Sprachen. = Sie hat für Sprachen ein natürliches Talent.
 Ich bin stolz auf meine Arbeit. = Ich bin auf meine Arbeit stolz.
 Sie ist sehr gut im Organisieren. = Sie ist im Organisieren sehr gut.
 Sind Sie an der Stelle interessiert? = Sind Sie interessiert an der Stelle?
-Sie bekommen dreitausend Euro brutto im Monat. = Sie bekommen im Monat dreitausend Euro brutto. = Sie bekommen brutto dreitausend Euro im Monat. = Sie bekommen im Monat brutto dreitausend Euro.
+Sie bekommen dreitausend Euro brutto im Monat. = Sie bekommen im Monat dreitausend Euro brutto. = Sie bekommen brutto dreitausend Euro im Monat. = Sie bekommen im Monat brutto dreitausend Euro. = Sie bekommen dreitausend Euro im Monat brutto. = Sie bekommen brutto im Monat dreitausend Euro.
 Was bleibt am Ende netto übrig? = Was bleibt netto am Ende übrig?
 Wie viele Urlaubstage habe ich im Jahr? = Wie viele Urlaubstage im Jahr habe ich?
 Wie würden Sie das Betriebsklima hier beschreiben? = Wie würden Sie hier das Betriebsklima beschreiben?
@@ -61,12 +67,15 @@ Dieses Gerät erfüllt seinen Zweck perfekt. = Dieses Gerät erfüllt perfekt se
 Das Wasser in der Leitung ist gefroren. = Das Wasser ist in der Leitung gefroren.
 Der Wasserhahn tropft seit gestern ununterbrochen. = Der Wasserhahn tropft ununterbrochen seit gestern.
 Niemand liest freiwillig eine Gebrauchsanweisung. = Niemand liest eine Gebrauchsanweisung freiwillig.
+Der letzte Schritt ist der schwierigste. = Der schwierigste Schritt ist der letzte.
 Siehe Abbildung drei auf der nächsten Seite. = Siehe auf der nächsten Seite Abbildung drei.
 Drehen Sie den Deckel nach links. = Drehen Sie nach links den Deckel.
+Wir standen fassungslos vor dem leeren Haus. = Wir standen vor dem leeren Haus fassungslos.
 Jeder Mensch geht anders mit Trauer um. = Jeder Mensch geht mit Trauer anders um.
 Hast du ein Taschentuch für mich? = Hast du für mich ein Taschentuch?
 Glaub mir, auch das wird vorübergehen. = Glaub mir, das wird auch vorübergehen.
 Manchmal hilft es schon, einfach nur zuzuhören. = Manchmal hilft es schon, nur einfach zuzuhören.
+Es ist hoffentlich nichts Schlimmes. = Es ist nichts Schlimmes hoffentlich.
 Diese Krankheit ist selten, aber heilbar. = Diese Krankheit ist heilbar, aber selten.
 Die Besuchszeit endet um acht Uhr abends. = Die Besuchszeit endet abends um acht Uhr.
 Er leidet seit seiner Kindheit an Asthma. = Er leidet an Asthma seit seiner Kindheit.
@@ -74,6 +83,7 @@ Ihr Blutdruck ist heute etwas zu hoch. = Ihr Blutdruck ist etwas zu hoch heute.
 Du kannst mich jederzeit anrufen, auch nachts. = Du kannst mich jederzeit, auch nachts, anrufen. = Du kannst mich auch nachts jederzeit anrufen.
 Sie wird wohl bald wieder arbeiten. = Sie wird bald wohl wieder arbeiten.
 Alte Batterien darf man nicht einfach wegwerfen. = Alte Batterien darf man einfach nicht wegwerfen.
+Diese Verpackung ist leider nicht sehr umweltfreundlich. = Diese Verpackung ist nicht sehr umweltfreundlich leider.
 Nichts, was er sagt, ist neu. = Nichts ist neu, was er sagt.
 Der Eisbär ist vom Klimawandel besonders bedroht. = Der Eisbär ist besonders vom Klimawandel bedroht. = Der Eisbär ist besonders bedroht vom Klimawandel.
 Vergiss nicht, abends den Computer auszuschalten. = Vergiss nicht, den Computer abends auszuschalten. = Vergiss abends nicht, den Computer auszuschalten.
@@ -82,18 +92,22 @@ Ich bin mit dem Plan nicht einverstanden. = Ich bin nicht einverstanden mit dem 
 Mein Nachbar borgt mir immer seine Bohrmaschine. = Mein Nachbar borgt mir seine Bohrmaschine immer.
 Kannst du kurz auf meinen Koffer aufpassen? = Kannst du auf meinen Koffer kurz aufpassen?
 Mach dir wegen mir bitte keine Umstände. = Mach dir bitte wegen mir keine Umstände. = Mach dir bitte keine Umstände wegen mir. = Mach dir keine Umstände wegen mir, bitte. = Mach dir wegen mir keine Umstände, bitte. = Mach dir keine Umstände, bitte, wegen mir.
+Könntest du mich ausnahmsweise zum Bahnhof fahren? = Könntest du mich zum Bahnhof fahren ausnahmsweise?
 Könnten Sie bitte kurz warten? = Könnten Sie kurz bitte warten? = Könnten Sie kurz warten, bitte?
 Mein Verhandlungspartner blieb ruhig und höflich. = Mein Verhandlungspartner blieb höflich und ruhig.
+Laut unserer Vereinbarung putzt du diese Woche. = Laut unserer Vereinbarung putzt diese Woche du.
 Beide Seiten sind mit dem Ergebnis zufrieden. = Beide Seiten sind zufrieden mit dem Ergebnis.
 Das hat er wörtlich so gesagt. = Das hat er so wörtlich gesagt.
 Ich habe versehentlich die falsche Nummer gewählt. = Ich habe die falsche Nummer versehentlich gewählt.
 Der Minister ist jeder Frage geschickt ausgewichen. = Der Minister ist geschickt jeder Frage ausgewichen.
+Erinnere mich bitte daran, den Müll rauszubringen. = Erinnere mich daran den Müll rauszubringen bitte. = Erinnere mich daran bitte den Müll rauszubringen.
 Mein Vater hat immer sein Wort gehalten. = Mein Vater hat sein Wort immer gehalten.
 Folgen Sie bitte den Anweisungen des Personals. = Folgen Sie den Anweisungen des Personals, bitte.
 Vom Täter fehlt bis heute jede Spur. = Vom Täter fehlt jede Spur bis heute.
 Ich habe aus Versehen deinen Koffer mitgenommen. = Ich habe deinen Koffer aus Versehen mitgenommen.
 Sprechen Sie bitte lauter und deutlicher. = Sprechen Sie bitte deutlicher und lauter.
 Ich würde sofort ein Haus kaufen. = Ich würde ein Haus sofort kaufen.
+Mein neuer Beruf ist anstrengend, aber erfüllend. = Mein neuer Beruf ist erfüllend aber anstrengend.
 Viele Schulen stellen heute Quereinsteiger ein. = Viele Schulen stellen Quereinsteiger heute ein.
 Ich musste endlich raus aus dem Alltagstrott. = Ich musste endlich aus dem Alltagstrott raus.
 Man kann die Vergangenheit nicht ändern. = Man kann nicht die Vergangenheit ändern.
@@ -106,10 +120,14 @@ Früher fuhr hier eine Straßenbahn. = Früher fuhr eine Straßenbahn hier.
 Den Markt gibt es immer noch. = Den Markt gibt es noch immer.
 Die Fußgänger haben hier immer Vorfahrt. = Die Fußgänger haben immer hier Vorfahrt.
 Nehmen Sie im Kreisverkehr die zweite Ausfahrt. = Nehmen Sie die zweite Ausfahrt im Kreisverkehr.
+Ich kenne eine Abkürzung durch den Park. = Ich kenne durch den Park eine Abkürzung.
+Napoleon eroberte halb Europa, aber nicht Russland. = Napoleon eroberte halb Europa aber Russland nicht.
 Marokko erlangte 1956 seine Unabhängigkeit. = Marokko erlangte seine Unabhängigkeit 1956.
 Historiker streiten bis heute über die Gründe. = Historiker streiten über die Gründe bis heute.
 Oben links steht die Adresse des Absenders. = Oben steht links die Adresse des Absenders.
+Hochachtungsvoll klingt heute etwas altmodisch. = Hochachtungsvoll klingt etwas altmodisch heute.
 Haben Sie alle Unterlagen schon eingereicht? = Haben Sie schon alle Unterlagen eingereicht?
+Aus beruflichen Gründen muss ich leider umziehen. = Aus beruflichen Gründen muss ich umziehen leider.
 Das Amt ist wegen Umbaus geschlossen. = Das Amt ist geschlossen wegen Umbaus.
 Sie können innerhalb eines Monats Widerspruch einlegen. = Sie können Widerspruch innerhalb eines Monats einlegen.
 Bitte melden Sie sich unverzüglich bei uns. = Bitte melden Sie sich bei uns unverzüglich.
@@ -129,11 +147,12 @@ Er hat seinem Bruder die Säge geliehen. = Er hat die Säge seinem Bruder gelieh
 Die Notausgänge befinden sich links und rechts. = Die Notausgänge befinden sich rechts und links.
 Bitte die Bilder nicht berühren. = Bitte nicht die Bilder berühren.
 Dieses Mittel ist ätzend, trag bitte Handschuhe. = Dieses Mittel ist ätzend, trag Handschuhe, bitte.
+Ohne Handschuhe frieren mir die Finger ab. = Ohne Handschuhe frieren die Finger mir ab.
 Die Kekse sind schon alle weg. = Die Kekse sind alle schon weg.
 Weck das schlafende Kind nicht. = Weck nicht das schlafende Kind.
 Jeder Spieler bekommt am Anfang sieben Karten. = Jeder Spieler bekommt sieben Karten am Anfang.
 Stell deine Spielfigur auf das erste Feld. = Stell auf das erste Feld deine Spielfigur.
-Lies uns bitte zuerst die Spielregeln vor. = Lies uns zuerst bitte die Spielregeln vor.
+Lies uns bitte zuerst die Spielregeln vor. = Lies uns zuerst bitte die Spielregeln vor. = Lies uns bitte die Spielregeln zuerst vor. = Lies uns zuerst die Spielregeln vor bitte. = Lies uns die Spielregeln bitte zuerst vor. = Lies uns die Spielregeln zuerst vor bitte.
 Wie kann ich das bloß wiedergutmachen? = Wie kann ich bloß das wiedergutmachen?
 Du hättest mir das sagen sollen. = Du hättest das mir sagen sollen.
 Wir hätten nicht so viel essen sollen. = Wir hätten so viel nicht essen sollen.
@@ -158,17 +177,21 @@ Unser Zeitplan ist eng, aber realistisch. = Unser Zeitplan ist realistisch, aber
 Das größte Hindernis war das fehlende Geld. = Das fehlende Geld war das größte Hindernis.
 Wer ist für die Finanzen verantwortlich? = Wer ist verantwortlich für die Finanzen?
 Ich habe vor, im Herbst zu kündigen. = Ich habe im Herbst vor, zu kündigen.
+Diese Frage kann ich leider nicht beantworten. = Diese Frage kann ich nicht beantworten leider.
 Gibt es dazu noch Rückfragen? = Gibt es noch Rückfragen dazu? = Gibt es noch dazu Rückfragen?
 Worauf bezieht sich Ihre Frage genau? = Worauf bezieht sich genau Ihre Frage?
 Ich komme nun langsam zum Schluss. = Ich komme langsam nun zum Schluss.
 Insgesamt haben wir mehr geschafft als erwartet. = Insgesamt haben wir mehr als erwartet geschafft.
+Was für einen Film willst du sehen? = Was willst du für einen Film sehen?
 Mein Opa löst jeden Morgen ein Kreuzworträtsel. = Mein Opa löst ein Kreuzworträtsel jeden Morgen.
 Kinder sind mit Sprache oft sehr kreativ. = Kinder sind oft sehr kreativ mit Sprache. = Kinder sind oft mit Sprache sehr kreativ.
 Per E-Mail versteht man Ironie oft falsch. = Per E-Mail versteht man oft Ironie falsch.
 Hast du mal einen Stift für mich? = Hast du für mich mal einen Stift? = Hast du mal für mich einen Stift?
+Das ist natürlich nur bildlich gemeint. = Das ist nur bildlich gemeint natürlich.
 Können wir kurz unter vier Augen reden? = Können wir unter vier Augen kurz reden?
 Meine Oma hat für alles ein Sprichwort. = Meine Oma hat ein Sprichwort für alles.
 Meine Eltern leben seit drei Jahren getrennt. = Meine Eltern leben getrennt seit drei Jahren.
+Käse oder Schinken? Beides, bitte! = Käse oder Schinken bitte Beides!
 Er hat seinen Ehering beim Schwimmen verloren. = Er hat beim Schwimmen seinen Ehering verloren.
 Sie reden nicht mehr miteinander. = Sie reden miteinander nicht mehr.
 Am Wochenende verwöhnt uns Opa mit Pfannkuchen. = Am Wochenende verwöhnt Opa uns mit Pfannkuchen.
@@ -184,7 +207,10 @@ Opa hat weder Handy noch Computer. = Opa hat weder Computer noch Handy.
 Die Hauptidee steht meistens im ersten Absatz. = Die Hauptidee steht im ersten Absatz meistens.
 Wichtige Wörter sind im Text gelb hervorgehoben. = Wichtige Wörter sind gelb im Text hervorgehoben.
 Notiert beim Lesen nur die wichtigsten Stichwörter. = Notiert nur die wichtigsten Stichwörter beim Lesen.
+Die Angaben im Prospekt sind leider falsch. = Die Angaben im Prospekt sind falsch leider.
 Ein Augenzeuge hat der Polizei alles beschrieben. = Ein Augenzeuge hat alles der Polizei beschrieben.
 Erzählen Sie die Ereignisse bitte chronologisch. = Erzählen Sie bitte die Ereignisse chronologisch. = Erzählen Sie die Ereignisse chronologisch, bitte.
+Kinder, deren Eltern arbeiten, essen hier. = Kinder essen hier deren Eltern arbeiten.
 Mein Lehrer zitiert bei jeder Gelegenheit Goethe. = Mein Lehrer zitiert Goethe bei jeder Gelegenheit.
-Ich brauche zusätzlich noch zwei Fotos. = Ich brauche noch zwei Fotos zusätzlich.
+Ich brauche zusätzlich noch zwei Fotos. = Ich brauche noch zwei Fotos zusätzlich. = Ich brauche noch zusätzlich zwei Fotos.
+Ihre Argumentation ist leider nicht schlüssig. = Ihre Argumentation ist nicht schlüssig leider.

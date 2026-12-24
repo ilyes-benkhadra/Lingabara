@@ -61,7 +61,7 @@ Q الْآنَ ___ أَنَّهُ مَرِيضٌ. [ظَنَّ, je] = Maintenant,
 Q هُوَ ___ عَلَى سُؤَالِي. [رَدَّ] = Il a répondu à ma question. > رَدَّ / رَدَدَ / رَدَّتْ
 ## Les verbes à finale faible au passé : مَشَيْتُ, دَعَوْتُ
 Quand le verbe finit par **ى**, **ا** ou **ي**, la fin change ainsi :
-T| | مَشَى (marcher) | دَعَا (inviter) | بَقِيَ (rester)
+H| | مَشَى (marcher) | دَعَا (inviter) | بَقِيَ (rester)
 T| أَنَا | مَشَيْتُ | دَعَوْتُ | بَقِيتُ
 T| هُوَ | مَشَى | دَعَا | بَقِيَ
 T| هِيَ | مَشَتْ | دَعَتْ | بَقِيَتْ
@@ -533,7 +533,7 @@ Q الْمَحَلُّ مَا زَالَ ___. [مَفْتُوح] = Le magasin es
 Q لَمْ ___ أَخَافُ مِنَ الْكِلَابِ. [ne… plus, je] = Je n'ai plus peur des chiens. > أَعُدْ / يَعُدْ / نَعُدْ
 Q هُمْ مَا ___ يَنْتَظِرُونَ. [زَالَ] = Ils attendent encore. > زَالُوا / زَالَ / زِلْنَا
 ## Celui-là, ceux-ci : ذَلِكَ, تِلْكَ, هَؤُلَاءِ
-T| | Près | Loin
+H| | Près | Loin
 T| Masculin | هَذَا | ذَلِكَ
 T| Féminin | هَذِهِ | تِلْكَ
 T| Personnes au pluriel | هَؤُلَاءِ | أُولَئِكَ
@@ -671,7 +671,7 @@ Q هُمْ لَا ___ الْحَاسُوبَ كَثِيرًا. [اِسْتَخْ
 Q مَنِ ___ هَذَا اللَّوْنَ؟ [اِخْتَارَ, passé] = Qui a choisi cette couleur ? > اخْتَارَ / يَخْتَارُونَ / اخْتَرْتُ
 ## كَاتِبٌ et مَكْتُوبٌ : celui qui fait, ce qui est fait
 À partir d'un verbe simple, on forme deux mots très utiles.
-T| | celui qui fait : â… i | ce qui est fait : ma… û
+H| | celui qui fait : â… i | ce qui est fait : ma… û
 T| كَتَبَ | كَاتِبٌ (écrivant, écrivain) | مَكْتُوبٌ (écrit)
 T| فَتَحَ | فَاتِحٌ (ouvrant) | مَفْتُوحٌ (ouvert)
 T| عَرَفَ | عَارِفٌ (qui sait) | مَعْرُوفٌ (connu)
@@ -784,7 +784,7 @@ Q مَتَى ___ صَدِيقَيْنِ؟ [أَصْبَحَ, passé, vous deux] 
 Q الْجَوُّ ___ بَارِدًا فِي اللَّيْلِ. [أَصْبَحَ, présent] = Le temps devient froid la nuit. > يُصْبِحُ / تُصْبِحُ / يُصْبِحُونَ
 ## Blond, brun, chauve : أَشْقَرُ, شَقْرَاءُ
 Les couleurs et beaucoup de traits physiques suivent un modèle spécial.
-T| | Masculin | Féminin | Pluriel
+H| | Masculin | Féminin | Pluriel
 T| blond | أَشْقَرُ | شَقْرَاءُ | شُقْرٌ
 T| brun de peau | أَسْمَرُ | سَمْرَاءُ | سُمْرٌ
 T| noir | أَسْوَدُ | سَوْدَاءُ | سُودٌ
@@ -863,7 +863,7 @@ Q طِفْلٌ أَزْرَقُ ___. [les yeux] = un enfant aux yeux bleus > ا�
 Q جَارَتِي ___ الْقَامَةِ. [قَصِير] = Ma voisine est de petite taille. > قَصِيرَةُ / قَصِيرُ / الْقَصِيرَةُ
 Q هَذِهِ امْرَأَةٌ ___ الْقَلْبِ. [طَيِّب] = C'est une femme de bon cœur. > طَيِّبَةُ / طَيِّبُ / الطَّيِّبَةُ
 ## Le pluriel des personnes : ـُونَ, ـِينَ, ـَاتٌ
-T| | Masculin | Féminin
+H| | Masculin | Féminin
 T| Singulier | مُهَنْدِسٌ | مُهَنْدِسَةٌ
 T| Pluriel, sujet | مُهَنْدِس**ُونَ** | مُهَنْدِس**َاتٌ**
 T| Pluriel, autres cas | مُهَنْدِس**ِينَ** | مُهَنْدِس**َاتٍ**
@@ -1490,7 +1490,7 @@ Q تَحِيَّةً طَيِّبَةً ___، أَكْتُبُ إِلَيْكُ�
 Q السَّيِّدُ ___، أَوَدُّ أَنْ أَعْتَذِرَ. [directeur] = Monsieur le directeur, je voudrais m'excuser. > الْمُدِيرُ / مُدِيرَةٌ / الْإِدَارَةُ
 ## À moi, sur toi, chez nous : إِلَيَّ, عَلَيْكَ, لَدَيْنَا
 Trois prépositions finissant par ى changent devant un pronom : ى devient **يْ**.
-T| | إِلَى (à, vers) | عَلَى (sur) | لَدَى (chez)
+H| | إِلَى (à, vers) | عَلَى (sur) | لَدَى (chez)
 T| moi | إِلَيَّ | عَلَيَّ | لَدَيَّ
 T| toi (homme) | إِلَيْكَ | عَلَيْكَ | لَدَيْكَ
 T| lui | إِلَيْهِ | عَلَيْهِ | لَدَيْهِ

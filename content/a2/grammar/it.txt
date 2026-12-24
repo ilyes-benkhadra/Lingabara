@@ -40,7 +40,7 @@ Q Io non ___ andare a letto presto. [volere] = Je ne voulais pas me coucher tôt
 Q Sara ___ lettere a sua nonna. [scrivere] = Sara écrivait des lettres à sa grand-mère. > scriveva / scriviva / scrivevano
 ## Imparfaits irréguliers : ero, facevo, dicevo
 Quatre verbes courants ont une forme particulière à l'imparfait.
-T| essere | fare | dire | bere
+H| essere | fare | dire | bere
 T| ero | facevo | dicevo | bevevo
 T| eri | facevi | dicevi | bevevi
 T| era | faceva | diceva | beveva
@@ -1326,7 +1326,7 @@ Q Secondo Karim il finale ___ sorprendente. [essere] = Selon Karim, la fin est s
 Q Mi dispiace, ma hai ___. [tort] = Désolé, mais tu as tort. > torto / sbagliato / ragione
 ## Le futur simple : parlerò, prenderò
 On enlève le **-e** final de l'infinitif et on ajoute **-ò, -ai, -à, -emo, -ete, -anno**. Les verbes en -are changent le **a** en **e**, sauf dare, fare et stare.
-T| parlare | prendere | partire
+H| parlare | prendere | partire
 T| parlerò | prenderò | partirò
 T| parlerai | prenderai | partirai
 T| parlerà | prenderà | partirà

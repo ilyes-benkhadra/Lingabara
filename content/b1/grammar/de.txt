@@ -11,7 +11,7 @@ Q Ich arbeite ___ drei Jahren in dieser Firma. = Je travaille depuis trois ans d
 Q Seit ___ Monat ist sie arbeitslos. [ein] = Elle est au chômage depuis un mois. > einem / einen / einer
 Q Wir ___ uns seit der Schule. [kennen] = Nous nous connaissons depuis l'école. > kennen / kannten / gekannt
 Q Seit er ein Kind ___, geht er nie mehr aus. [haben] = Depuis qu'il a un enfant, il ne sort plus jamais. > hat / haben / hast
-Q Sie ist 2010 gekommen. ___ lebt sie in Köln. [depuis] = Elle est arrivée en 2010. Depuis, elle vit à Cologne. > Seitdem / Damals / Bevor
+Q Sie ist 2010 gekommen. ___ lebt sie in Köln. [depuis] = Elle est arrivée en 2010. Depuis, elle vit à Cologne. > Seitdem~Seither / Damals / Bevor
 Q ___ ich Sport mache, bin ich seltener krank. [depuis que] = Depuis que je fais du sport, je suis moins souvent malade. > Seit~Seitdem / Bevor / Damit
 Q Seit ___ warten Sie schon? = Depuis quand attendez-vous ? > wann / wenn / wo
 Q Seit dem Unfall ___ er nicht mehr Auto. [fahren] = Depuis l'accident, il ne conduit plus. > fährt / fahren / gefahren
@@ -148,10 +148,10 @@ E Ich *kenne* ihn, aber ich *weiß* seinen Namen nicht. = Je le connais, mais je
 E Möchtest du meine Schwester *kennenlernen*? = Voudrais-tu faire la connaissance de ma sœur ?
 Q Ich ___ nicht, wie sie heißt. = Je ne sais pas comment elle s'appelle. > weiß / kenne / kann
 Q ___ du diesen Sänger? = Est-ce que tu connais ce chanteur ? > Kennst / Weißt / Lernst
-Q Wir haben uns im Urlaub ___. [rencontrer pour la 1re fois] = Nous avons fait connaissance pendant les vacances. > kennengelernt / gekannt / gewusst
+Q Wir haben uns im Urlaub ___. [rencontrer pour la 1re fois] = Nous avons fait connaissance pendant les vacances. > kennengelernt~kennen gelernt / gekannt / gewusst
 Q Er ___ Berlin sehr gut. [connaître, présent] = Il connaît très bien Berlin. > kennt / weiß / kann
 Q Sie ___ alles über Pferde. [savoir, présent] = Elle sait tout sur les chevaux. > weiß / kennt / wisst
-Q Es freut mich, Sie ___. [faire la connaissance] = Je suis ravi de faire votre connaissance. > kennenzulernen / kennen / zu wissen
+Q Es freut mich, Sie ___. [faire la connaissance] = Je suis ravi de faire votre connaissance. > kennenzulernen~kennen zu lernen / kennen / zu wissen
 Q Das habe ich leider nicht ___. [savoir] = Malheureusement, je ne le savais pas. > gewusst / gekannt / gekonnt
 Q Seit wann ___ ihr euch? [connaître] = Depuis quand vous connaissez-vous ? > kennt / wisst / könnt
 ## Penser au fait que : daran, dass
@@ -232,10 +232,10 @@ T| féminin | die Deutsche, die Französin, die Italienerin
 E Mein Nachbar ist *Deutscher*, seine Frau ist *Französin*. = Mon voisin est allemand, sa femme est française.
 E Viele *Deutsche* lieben Brot. = Beaucoup d'Allemands adorent le pain.
 E Ich kenne einen *Franzosen*, der kein Brot isst. = Je connais un Français qui ne mange pas de pain.
-Q Er ist ___ und kommt aus Bonn. [allemand] = Il est allemand et vient de Bonn. > Deutscher / Deutsche / Deutschen
+Q Er ist ___ und kommt aus Bonn. [allemand] = Il est allemand et vient de Bonn. > Deutscher~deutsch / Deutsche / Deutschen
 Q Die meisten ___ trinken gern Kaffee. [allemand] = La plupart des Allemands aiment boire du café. > Deutschen / Deutsche / Deutscher
 Q Ich habe einen ___ geheiratet. [Franzose] = J'ai épousé un Français. > Franzosen / Franzose / Französisch
-Q Meine Kollegin ist ___. [italienne] = Ma collègue est italienne. > Italienerin / Italiener / Italienisch
+Q Meine Kollegin ist ___. [italienne] = Ma collègue est italienne. > Italienerin~italienisch / Italiener / Italien
 Q Ich mag ___ Filme. [allemand] = J'aime les films allemands. > deutsche / deutschen / deutscher
 Q Der ___ da drüben ist mein Chef. [allemand] = L'Allemand là-bas est mon patron. > Deutsche / Deutscher / Deutschen
 Q Sie arbeitet mit vielen ___ zusammen. [Spanier] = Elle travaille avec beaucoup d'Espagnols. > Spaniern / Spanier / Spanisch
@@ -269,7 +269,7 @@ E Der Karton *wurde durch* Wasser *beschädigt*. = Le carton a été endommagé 
 Q Das Auto ___ letzte Woche repariert. [werden, prétérit] = La voiture a été réparée la semaine dernière. > wurde / würde / wurden
 Q Die Möbel ___ nie geliefert. [werden, prétérit] = Les meubles n'ont jamais été livrés. > wurden / wurde / würden
 Q Der Schaden wurde sofort ___. [melden] = Le dégât a été signalé tout de suite. > gemeldet / melden / meldete
-Q Ich wurde ___ Verkäufer schlecht beraten. [par + le] = J'ai été mal conseillé par le vendeur. > vom / durch / beim
+Q Ich wurde ___ Verkäufer schlecht beraten. [par + le] = J'ai été mal conseillé par le vendeur. > vom~von dem / durch / beim
 Q Die Uhr wurde ___ den Fall beschädigt. [par] = La montre a été abîmée par la chute. > durch / von / mit
 Q ___ dir das Geld zurückgegeben? [werden, prétérit] = Est-ce qu'on t'a rendu l'argent ? > Wurde / Wurdest / Würde
 Q Alle Teile wurden vorher ___. [prüfen] = Toutes les pièces ont été contrôlées avant. > geprüft / prüfen / prüfte
@@ -305,7 +305,7 @@ Q Wegen ___ Streiks fährt kein Zug. [der] = À cause de la grève, aucun train 
 Q Während ___ Pause habe ich telefoniert. [die] = Pendant la pause, j'ai téléphoné. > der / die / des
 Q Innerhalb ___ Jahres bekommen Sie Ihr Geld zurück. [ein] = Vous serez remboursé dans un délai d'un an. > eines / einer / einem
 Q Trotz ___ Garantie musste ich zahlen. [die] = Malgré la garantie, j'ai dû payer. > der / die / das
-Q ___ des schlechten Wetters blieben wir zu Hause. [à cause] = À cause du mauvais temps, nous sommes restés à la maison. > Wegen / Weil / Während
+Q ___ des schlechten Wetters blieben wir zu Hause. [à cause] = À cause du mauvais temps, nous sommes restés à la maison. > Wegen~Aufgrund~Auf Grund~Infolge / Weil / Während
 Q Innerhalb ___ drei Tagen kam die Antwort. = La réponse est arrivée en trois jours. > von / der / mit
 Q ___ des Gesprächs klingelte zweimal das Telefon. [pendant] = Pendant la conversation, le téléphone a sonné deux fois. > Während / Wegen / Trotz
 Q Wegen ___ Problems rufe ich noch einmal an. [dieses] = À cause de ce problème, je rappelle encore une fois. > dieses / diesem / diese
@@ -395,7 +395,7 @@ Q Sie ist gut ___ Chemie. = Elle est bonne en chimie. > in / an / auf
 Q Ich bin ___ einem Praktikum interessiert. = Je suis intéressé par un stage. > an / für / in
 Q Er ist verliebt in ___ Kollegin. [seine] = Il est amoureux de sa collègue. > seine / seiner / seinen
 Q Sei nicht böse ___ mich! = Ne sois pas fâché contre moi ! > auf / gegen / mit
-Q Wir sind stolz auf ___ Sohn. [unser] = Nous sommes fiers de notre fils. > unseren / unserem / unser
+Q Wir sind stolz auf ___ Sohn. [unser] = Nous sommes fiers de notre fils. > unseren~unsern / unserem / unser
 Q Rauchen ist schlecht ___ die Gesundheit. = Fumer est mauvais pour la santé. > für / an / zu
 ## Au cas où : falls, für den Fall, dass
 **Falls** (« si jamais, au cas où ») exprime une condition moins certaine que **wenn**. Le verbe va à la fin.
@@ -406,14 +406,14 @@ T| sinon | sonst, andernfalls | sinon
 E *Falls* ich krank *bin*, rufe ich sofort an. = Si je suis malade, j'appelle tout de suite.
 E Hier ist meine Nummer, *falls* du mich *brauchst*. = Voici mon numéro, au cas où tu aurais besoin de moi.
 E Unterschreib heute, *sonst* ist die Stelle weg! = Signe aujourd'hui, sinon le poste sera pris !
-Q ___ Sie Zeit haben, kommen Sie vorbei. [au cas où] = Si jamais vous avez le temps, passez nous voir. > Falls / Ob / Sonst
+Q ___ Sie Zeit haben, kommen Sie vorbei. [au cas où] = Si jamais vous avez le temps, passez nous voir. > Falls~Wenn~Sofern / Ob / Sonst
 Q Falls der Bus nicht ___, nehme ich ein Taxi. [kommen] = Si jamais le bus ne vient pas, je prends un taxi. > kommt / kommen / kommst
-Q Beeil dich, ___ kommst du zu spät! [sinon] = Dépêche-toi, sinon tu vas être en retard ! > sonst~andernfalls / falls / also
+Q Beeil dich, ___ kommst du zu spät! [sinon] = Dépêche-toi, sinon tu vas être en retard ! > sonst~andernfalls~ansonsten / falls / also
 Q Nimm einen Schirm mit, für den Fall, ___ es regnet. = Prends un parapluie, au cas où il pleuvrait. > dass / ob / wenn
 Q Falls Sie Interesse ___, schreiben Sie uns. [haben] = Si vous êtes intéressé, écrivez-nous. > haben / hat / habt
 Q Falls es schneit, ___ wir zu Hause. [bleiben] = S'il neige, nous restons à la maison. > bleiben / bleibt / geblieben
 Q Ich lasse das Licht an, ___ du später kommst. [au cas où] = Je laisse la lumière allumée, au cas où tu rentrerais plus tard. > falls / ob / sonst
-Q Wir müssen sparen, ___ reicht das Geld nicht. [sinon] = Nous devons économiser, sinon l'argent ne suffira pas. > sonst~andernfalls / falls / obwohl
+Q Wir müssen sparen, ___ reicht das Geld nicht. [sinon] = Nous devons économiser, sinon l'argent ne suffira pas. > sonst~andernfalls~ansonsten / falls / obwohl
 ## Questions indirectes polies : könnten Sie mir sagen, ob…
 Une question indirecte est plus polie. Le verbe conjugué va **à la fin**.
 T| oui / non | Könnten Sie mir sagen, ob… | pourriez-vous me dire si…
@@ -496,11 +496,11 @@ E Die Zahl stieg *von* drei *auf* sieben. = Le nombre est passé de trois à sep
 Q Die Preise sind ___ zehn Prozent gestiegen. [de] = Les prix ont augmenté de dix pour cent. > um / auf / an
 Q Der Preis fiel von acht ___ fünf Euro. = Le prix est tombé de huit à cinq euros. > auf / um / in
 Q Mein Gehalt steigt ___ 200 Euro. [de] = Mon salaire augmente de 200 euros. > um / auf / von
-Q Die Preise ___ seit Monaten. [baisser, présent] = Les prix baissent depuis des mois. > sinken / sinkt / gesunken
+Q Die Preise ___ seit Monaten. [baisser, présent] = Les prix baissent depuis des mois. > sinken~fallen / sinkt / gesunken
 Q Die Miete ist wieder ___. [steigen] = Le loyer a encore augmenté. > gestiegen / gesteigt / steigen
 Q Das Thermometer ist ___ dreißig Grad gestiegen. [jusqu'à] = Le thermomètre est monté à trente degrés. > auf / um / bei
 Q ___ zwölf auf fünfzehn Prozent ist viel. [de] = De douze à quinze pour cent, c'est beaucoup. > Von / Um / Ab
-Q Die Zahl der Touristen ___ jedes Jahr. [augmenter, présent] = Le nombre de touristes augmente chaque année. > steigt / steigen / gestiegen
+Q Die Zahl der Touristen ___ jedes Jahr. [augmenter, présent] = Le nombre de touristes augmente chaque année. > steigt~wächst / steigen / gestiegen
 ## Selon : laut, nach Angaben, soll
 Pour rapporter une information sans la garantir, on emploie **laut** + datif, **nach Angaben** + génitif ou le verbe **sollen**.
 T| laut + dat. | laut einem Bericht | selon un rapport
@@ -510,7 +510,7 @@ T| sollen | Er soll sehr reich sein. | il serait très riche, à ce qu'on dit
 E *Laut* Wetterbericht schneit es morgen. = D'après la météo, il neigera demain.
 E Der Sänger *soll* in Paris wohnen. = Le chanteur habiterait à Paris.
 E *Nach Angaben der Polizei* gab es keine Verletzten. = Selon la police, il n'y a pas eu de blessés.
-Q ___ einer Studie schlafen wir zu wenig. [selon] = Selon une étude, nous dormons trop peu. > Laut~Nach / Für / Trotz
+Q ___ einer Studie schlafen wir zu wenig. [selon] = Selon une étude, nous dormons trop peu. > Laut~Nach~Gemäß / Für / Trotz
 Q Der Schauspieler ___ krank sein. [on dit que] = L'acteur serait malade. > soll / will / muss
 Q Nach Angaben ___ Regierung sinken die Preise. [die] = Selon le gouvernement, les prix baissent. > der / die / dem
 Q Die beiden ___ heimlich geheiratet haben. [on dit que] = Ils se seraient mariés en secret. > sollen / soll / sollt
@@ -562,14 +562,14 @@ T| zwar… aber | Es regnet zwar, aber ich gehe aus. | certes… mais
 E *Obwohl* er reich ist, lebt er sehr einfach. = Bien qu'il soit riche, il vit très simplement.
 E Ich war müde. *Trotzdem* habe ich gearbeitet. = J'étais fatigué. J'ai quand même travaillé.
 E Die Idee ist *zwar* gut, *aber* zu teuer. = L'idée est bonne, certes, mais trop chère.
-Q ___ es kalt ist, trägt er keine Jacke. [bien que] = Bien qu'il fasse froid, il ne porte pas de veste. > Obwohl / Trotzdem / Trotz
-Q Es ist kalt. ___ trägt er keine Jacke. [malgré cela] = Il fait froid. Il ne porte quand même pas de veste. > Trotzdem / Obwohl / Deshalb
+Q ___ es kalt ist, trägt er keine Jacke. [bien que] = Bien qu'il fasse froid, il ne porte pas de veste. > Obwohl~Obgleich~Obschon / Trotzdem / Trotz
+Q Es ist kalt. ___ trägt er keine Jacke. [malgré cela] = Il fait froid. Il ne porte quand même pas de veste. > Trotzdem~Dennoch / Obwohl / Deshalb
 Q Das Auto ist ___ alt, aber es fährt noch. [certes] = La voiture est vieille, certes, mais elle roule encore. > zwar / obwohl / trotzdem
 Q Obwohl ich dich ___, sage ich Nein. [verstehen] = Bien que je te comprenne, je dis non. > verstehe / verstehst / verstehen
 Q Er hat viel gelernt. Trotzdem ___ er die Prüfung nicht bestanden. [haben] = Il a beaucoup révisé. Il n'a pourtant pas réussi l'examen. > hat / ist / habe
 Q Zwar habe ich Hunger, ___ ich warte auf euch. = J'ai faim, certes, mais je vous attends. > aber / denn / sondern
-Q Sie geht joggen, ___ sie krank ist. [bien que] = Elle va courir bien qu'elle soit malade. > obwohl / trotzdem / deshalb
-Q Das Zimmer ist klein, ___ ist es gemütlich. [malgré cela] = La chambre est petite, mais elle est quand même confortable. > trotzdem / obwohl / zwar
+Q Sie geht joggen, ___ sie krank ist. [bien que] = Elle va courir bien qu'elle soit malade. > obwohl~obgleich~obschon / trotzdem / deshalb
+Q Das Zimmer ist klein, ___ ist es gemütlich. [malgré cela] = La chambre est petite, mais elle est quand même confortable. > trotzdem~dennoch / obwohl / zwar
 ## Non seulement… mais aussi : nicht nur… sondern auch
 **Sondern** corrige une idée **niée** ; **aber** ajoute une réserve. Avec **nicht nur**, on ajoute **auch**.
 T| correction | nicht heute, sondern morgen | pas aujourd'hui mais demain
@@ -581,7 +581,7 @@ E Ich kritisiere nicht dich, *sondern* deine Idee. = Je ne te critique pas toi, 
 E Der Plan ist gut, *aber* riskant. = Le plan est bon, mais risqué.
 Q Das ist kein Argument, ___ eine Meinung. = Ce n'est pas un argument, mais une opinion. > sondern / aber / denn
 Q Sie spricht nicht nur Englisch, sondern ___ Russisch. = Elle parle non seulement anglais, mais aussi russe. > auch / noch / nur
-Q Er ist jung, ___ sehr erfahren. [mais] = Il est jeune, mais très expérimenté. > aber / sondern / nicht nur
+Q Er ist jung, ___ sehr erfahren. [mais] = Il est jeune, mais très expérimenté. > aber~doch~jedoch / sondern / nicht nur
 Q Wir fahren nicht nach Rom, ___ nach Florenz. = Nous n'allons pas à Rome, mais à Florence. > sondern / aber / oder
 Q Es war ___ nur kalt, sondern auch nass. = Il faisait non seulement froid, mais aussi humide. > nicht / kein / nie
 Q Ich mag ihn, ___ er redet zu viel. = Je l'aime bien, mais il parle trop. > aber / sondern / weil
@@ -633,13 +633,13 @@ E Hundert Euro *dürften* genügen. = Cent euros devraient suffire.
 E Du *musst* dich verrechnet haben. = Tu as dû te tromper dans tes calculs.
 E Das *kann* nicht so teuer sein! = Ça ne peut pas être si cher !
 Q Er antwortet nicht, er ___ schon schlafen. [quasi certain] = Il ne répond pas, il doit déjà dormir. > muss / darf / will
-Q Das Essen ___ für alle reichen. [probable] = Le repas devrait suffire pour tout le monde. > dürfte / darf / durfte
-Q Das ___ nicht wahr sein! [impossible] = Ce n'est pas possible ! > kann / muss / dürfte
+Q Das Essen ___ für alle reichen. [probable] = Le repas devrait suffire pour tout le monde. > dürfte~sollte / darf / durfte
+Q Das ___ nicht wahr sein! [impossible] = Ce n'est pas possible ! > kann~darf / muss / dürfte
 Q Sie muss den Zug verpasst ___. [haben ou sein] = Elle a dû rater le train. > haben / sein / hat
-Q Es ___ morgen regnen, nimm einen Schirm mit. [possible] = Il pourrait pleuvoir demain, prends un parapluie. > könnte / konnte / musste
+Q Es ___ morgen regnen, nimm einen Schirm mit. [possible] = Il pourrait pleuvoir demain, prends un parapluie. > könnte~kann / konnte / musste
 Q Er muss schon nach Hause gegangen ___. [haben ou sein] = Il a dû déjà rentrer chez lui. > sein / haben / ist
 Q Hier ___ ein Fehler sein, die Summe ist falsch. [quasi certain] = Il y a forcément une erreur ici, le total est faux. > muss / darf / soll
-Q Das ___ ungefähr vierzig Euro kosten. [probable] = Ça devrait coûter environ quarante euros. > dürfte / darf / durfte
+Q Das ___ ungefähr vierzig Euro kosten. [probable] = Ça devrait coûter environ quarante euros. > dürfte~sollte / darf / durfte
 ## Ne pas avoir besoin de : nicht brauchen zu
 **Brauchen** + **nicht / kein / nur** + **zu** + infinitif = « ne pas avoir besoin de ». C'est l'équivalent de **nicht müssen**.
 T| nicht | Du brauchst nicht zu kommen. | tu n'as pas besoin de venir
@@ -776,7 +776,7 @@ Q Nicht in die Sonne ___. [legen] = Ne pas poser au soleil. > legen / legt / gel
 Q Nehmen ___ das Gerät aus dem Karton. = Sortez l'appareil du carton. > Sie / sich / Ihnen
 Q Kühl und trocken ___. [lagern] = Conserver au frais et au sec. > lagern / lagert / gelagert
 Q Ziehen Sie den Stecker ___. [débrancher] = Débranchez la prise. > heraus~raus~ab / hinein / an
-Q Vor dem Putzen das Gerät ___. [éteindre] = Éteindre l'appareil avant de le nettoyer. > ausschalten~ausmachen / einschalten / aus
+Q Vor dem Putzen das Gerät ___. [éteindre] = Éteindre l'appareil avant de le nettoyer. > ausschalten~ausmachen~abschalten / einschalten / aus
 Q Man ___ zuerst den Deckel ab. [nehmen] = On enlève d'abord le couvercle. > nimmt / nehmt / nehmen
 ## Réagir à une nouvelle : es tut mir leid, dass
 Pour exprimer un sentiment sur un fait : **es tut mir leid, dass** ; **es freut mich, dass** ; **schade, dass**. Le verbe reste à l'**indicatif**, à la fin.
@@ -794,7 +794,7 @@ Q Schade, dass du morgen keine Zeit ___. [haben] = Dommage que tu n'aies pas le 
 Q Es tut ___ leid, aber wir haben geschlossen. [wir] = Nous sommes désolés, mais nous sommes fermés. > uns / wir / unser
 Q Es ist schlimm, dass sie ihre Arbeit verloren ___. [haben] = C'est terrible qu'elle ait perdu son travail. > hat / haben / ist
 Q Es wundert mich, dass er noch ___. [leben] = Ça m'étonne qu'il soit encore en vie. > lebt / leben / gelebt
-Q ___ gut, dass nichts passiert ist! [heureusement] = Heureusement qu'il n'est rien arrivé ! > Wie / Was / Wo
+Q ___ gut, dass nichts passiert ist! [heureusement] = Heureusement qu'il n'est rien arrivé ! > Wie~Nur / Was / Wo
 ## Espérer : hoffentlich, ich hoffe, dass
 **Hoffentlich** (« j'espère que ») est un adverbe : il suffit de le placer dans la phrase. **Ich hoffe, dass** introduit une subordonnée.
 T| hoffentlich | Hoffentlich kommt sie. | j'espère qu'elle viendra
@@ -859,7 +859,7 @@ E Alles *wird* wieder *gut*. = Tout va s'arranger.
 Q Mach dir keine Sorgen, es wird ___ klappen! [ton rassurant] = Ne t'inquiète pas, ça va marcher ! > schon / noch / erst
 Q Er ___ wohl im Krankenhaus bleiben müssen. [werden] = Il devra sans doute rester à l'hôpital. > wird / werdet / wurde
 Q Die Schmerzen ___ bestimmt bald nachlassen. [werden] = Les douleurs vont sûrement bientôt diminuer. > werden / wird / werdet
-Q Es ist acht Uhr, sie wird ___ schon wach sein. [sans doute] = Il est huit heures, elle est sans doute déjà réveillée. > wohl~wahrscheinlich~vermutlich / gut / erst
+Q Es ist acht Uhr, sie wird ___ schon wach sein. [sans doute] = Il est huit heures, elle est sans doute déjà réveillée. > wohl~wahrscheinlich~vermutlich~sicher~bestimmt / gut / erst
 Q Du ___ schon sehen, alles wird gut. [werden] = Tu verras, tout ira bien. > wirst / wird / werdet
 Q Ihr ___ das schaffen, da bin ich sicher. [werden] = Vous y arriverez, j'en suis sûr. > werdet / werden / wird
 Q Nächste Woche ___ ich wieder laufen können. [werden] = La semaine prochaine, je pourrai de nouveau marcher. > werde / würde / wird
@@ -873,13 +873,13 @@ T| nom | durch das Recycling | grâce au recyclage
 E Wir helfen, *indem* wir weniger fliegen. = Nous aidons en prenant moins l'avion.
 E Er lernt Deutsch, *indem* er Filme schaut. = Il apprend l'allemand en regardant des films.
 E *Beim Duschen* singe ich immer. = En prenant ma douche, je chante toujours.
-Q Man schützt das Klima, ___ man weniger Auto fährt. [en + verbe] = On protège le climat en roulant moins en voiture. > indem / damit / obwohl
-Q Sie wurde krank, ___ sie Medizin studierte. [pendant que] = Elle est tombée malade pendant ses études de médecine. > während / indem / damit
+Q Man schützt das Klima, ___ man weniger Auto fährt. [en + verbe] = On protège le climat en roulant moins en voiture. > indem~wenn / damit / obwohl
+Q Sie wurde krank, ___ sie Medizin studierte. [pendant que] = Elle est tombée malade pendant ses études de médecine. > während~als / indem / damit
 Q Du sparst Wasser, indem du kurz ___. [duschen] = Tu économises l'eau en prenant des douches courtes. > duschst / duschen / duscht
 Q Dadurch, ___ alle mitmachen, geht es schneller. = Du fait que tout le monde participe, ça va plus vite. > dass / das / ob
 Q ___ Kochen verbrauchen wir viel Energie. [en cuisinant] = En cuisinant, nous consommons beaucoup d'énergie. > Beim / Indem / Zum
 Q Er weckte mich, indem er laut ___. [singen, prétérit] = Il m'a réveillé en chantant fort. > sang / gesungen / singen
-Q Man kann Geld sparen, ___ man zu Hause isst. [en + verbe] = On peut économiser de l'argent en mangeant à la maison. > indem / ob / damit
+Q Man kann Geld sparen, ___ man zu Hause isst. [en + verbe] = On peut économiser de l'argent en mangeant à la maison. > indem~wenn / ob / damit
 Q Die Lage hat sich ___ den Regen verbessert. [grâce à, moyen] = La situation s'est améliorée grâce à la pluie. > durch / indem / aus
 ## Tout ce que : alles, was
 Après **alles, etwas, nichts, vieles, das**, le pronom relatif est **was**.
@@ -914,7 +914,7 @@ Q ___ du krank bist, bleibst du im Bett. [tant que] = Tant que tu es malade, tu 
 Q Es dauert noch lange, ___ das Öl zu Ende ist. [jusqu'à ce que] = Il faudra encore longtemps avant que le pétrole soit épuisé. > bis / sobald / solange
 Q Sobald die Sonne ___, wird es warm. [scheinen] = Dès que le soleil brille, il fait chaud. > scheint / scheinen / geschienen
 Q Ich bleibe, solange du mich ___. [brauchen] = Je reste tant que tu as besoin de moi. > brauchst / braucht / brauche
-Q Bleib sitzen, bis der Bus ___. [halten] = Reste assis jusqu'à ce que le bus s'arrête. > hält / halten / haltet
+Q Bleib sitzen, bis der Bus ___. [halten] = Reste assis jusqu'à ce que le bus s'arrête. > hält~anhält / halten / haltet
 Q Warum hast du ___ gewartet? [si longtemps] = Pourquoi as-tu attendu si longtemps ? > so lange / so viel / so weit
 ## Le participe passé comme adjectif : eine bedrohte Art
 Le **participe passé** placé devant un nom prend les **terminaisons de l'adjectif**.
@@ -1011,7 +1011,7 @@ T| egal, was | Egal, was du sagst, … | quoi que tu dises
 E *Auch wenn* ich müde bin, höre ich dir zu. = Même si je suis fatigué, je t'écoute.
 E *Egal, wie* spät es ist, ruf mich an. = Peu importe l'heure, appelle-moi.
 E *Trotz* aller Probleme lieben sie sich. = Malgré tous les problèmes, ils s'aiment.
-Q ___ wenn es schwer ist, musst du es sagen. [même] = Même si c'est difficile, tu dois le dire. > Auch~Selbst / Nur / Als
+Q ___ wenn es schwer ist, musst du es sagen. [même] = Même si c'est difficile, tu dois le dire. > Auch~Selbst~Sogar / Nur / Als
 Q Egal, ___ du tust, er ist nie zufrieden. [quoi que] = Quoi que tu fasses, il n'est jamais content. > was / dass / das
 Q Trotz ___ schlechten Wetters sind wir gewandert. [das] = Malgré le mauvais temps, nous avons fait une randonnée. > des / dem / der
 Q Egal, ___ anruft, ich bin nicht da! [qui que] = Qui que ce soit qui appelle, je ne suis pas là ! > wer / wen / was
@@ -1049,10 +1049,10 @@ E Du hast mir gesagt, dass du *mich* liebst. = Tu m'as dit que tu m'aimais.
 Q Er sagt, ___ er krank ist. [que] = Il dit qu'il est malade. > dass / das / ob
 Q Lina sagt: «Ich bin müde.» Lina sagt, dass ___ müde ist. = Lina dit : « Je suis fatiguée. » Lina dit qu'elle est fatiguée. > sie / ich / er
 Q Papa hat gesagt, dass wir um acht essen ___. [werden, présent] = Papa a dit que nous mangerions à huit heures. > werden / wird / werdet
-Q Er sagt, er ___ kein Geld. [haben] = Il dit qu'il n'a pas d'argent. > hat / habt / haben
+Q Er sagt, er ___ kein Geld. [haben] = Il dit qu'il n'a pas d'argent. > hat~habe~hätte / habt / haben
 Q Karim sagt: «Mein Auto ist kaputt.» Karim sagt, dass ___ Auto kaputt ist. = Karim dit : « Ma voiture est en panne. » Karim dit que sa voiture est en panne. > sein / mein / ihr
 Q Sie sagt, dass sie ___ morgen anruft. [du] = Elle dit qu'elle t'appellera demain. > dich / dir / du
-Q Ich habe ihm gesagt, dass er gehen ___. [können, présent] = Je lui ai dit qu'il pouvait partir. > kann / können / könnt
+Q Ich habe ihm gesagt, dass er gehen ___. [können, présent] = Je lui ai dit qu'il pouvait partir. > kann~könne / können / könnt
 Q Du hast gesagt, du ___ mir! [helfen] = Tu as dit que tu m'aiderais ! > hilfst / helfe / hilft
 ## Il a demandé si : er hat gefragt, ob
 Une question rapportée s'introduit par **ob** (si) ou par le **mot interrogatif**. Le verbe va à la fin.
@@ -1080,7 +1080,7 @@ E Der Arzt sagt, ich *soll* mehr Wasser trinken. = Le médecin me dit de boire p
 E Mama hat gesagt, dass wir leise sein *sollen*. = Maman nous a dit de ne pas faire de bruit.
 E Er hat mir *versprochen*, nicht mehr *zu* rauchen. = Il m'a promis de ne plus fumer.
 Q Der Chef sagt, du ___ ihn anrufen. [sollen] = Le chef te dit de l'appeler. > sollst / soll / willst
-Q Sie hat gesagt, dass ich warten ___. [sollen] = Elle m'a dit d'attendre. > soll / sollst / sollen
+Q Sie hat gesagt, dass ich warten ___. [sollen] = Elle m'a dit d'attendre. > soll~solle~sollte / sollst / sollen
 Q Oma sagt, ihr ___ eine Jacke mitnehmen. [sollen] = Mamie vous dit de prendre une veste. > sollt / sollen / soll
 Q Er hat versprochen, pünktlich ___. [kommen] = Il a promis d'être à l'heure. > zu kommen / kommen / gekommen
 Q Sag ihm, ___ er aufhören soll! = Dis-lui d'arrêter ! > dass / ob / was
@@ -1116,14 +1116,14 @@ T| in einer Woche | eine Woche später | une semaine plus tard
 E *Am nächsten Tag* rief er wieder an. = Le lendemain, il a rappelé.
 E Sie war *zwei Wochen vorher* umgezogen. = Elle avait déménagé deux semaines plus tôt.
 E *An diesem Tag* habe ich alles verstanden. = Ce jour-là, j'ai tout compris.
-Q Am Tag ___ hatte es geschneit. [la veille] = La veille, il avait neigé. > davor~zuvor / später / danach
+Q Am Tag ___ hatte es geschneit. [la veille] = La veille, il avait neigé. > davor~zuvor~vorher / später / danach
 Q ___ nächsten Morgen war sie weg. = Le lendemain matin, elle était partie. > Am / Im / Um
-Q Drei Tage ___ kam der Brief an. [plus tard] = Trois jours plus tard, la lettre est arrivée. > später~danach / vorher / vor
+Q Drei Tage ___ kam der Brief an. [plus tard] = Trois jours plus tard, la lettre est arrivée. > später~danach~darauf / vorher / vor
 Q Ich habe ihn vor drei ___ gesehen. [Tag] = Je l'ai vu il y a trois jours. > Tagen / Tage / Tag
-Q Eine Woche ___ hatte er mir noch geschrieben. [plus tôt] = Une semaine plus tôt, il m'avait encore écrit. > vorher~zuvor~davor / später / vor
+Q Eine Woche ___ hatte er mir noch geschrieben. [plus tôt] = Une semaine plus tôt, il m'avait encore écrit. > vorher~zuvor~davor~früher / später / vor
 Q An ___ Abend regnete es stark. [ce … -là] = Ce soir-là, il pleuvait fort. > diesem~jenem / dieser / diesen
-Q Er kam ein Jahr ___ zurück. [plus tard] = Il est revenu un an plus tard. > später~danach / nach / spät
-Q Zwei Stunden ___ wussten es alle. [plus tard] = Deux heures plus tard, tout le monde était au courant. > später~danach / vorher / seit
+Q Er kam ein Jahr ___ zurück. [plus tard] = Il est revenu un an plus tard. > später~danach~darauf / nach / spät
+Q Zwei Stunden ___ wussten es alle. [plus tard] = Deux heures plus tard, tout le monde était au courant. > später~danach~darauf / vorher / seit
 ## Les formes courantes du Konjunktiv II : wäre, hätte, könnte
 Pour parler de l'**irréel**, quelques verbes ont une forme courte très employée ; les autres prennent **würde** + infinitif.
 T| sein | ich wäre | je serais, si j'étais
@@ -1154,7 +1154,7 @@ Q Wenn ich ___ könnte, würde ich nach Peru gehen. [wählen] = Si je pouvais ch
 Q Wenn wir mehr Geld ___, würden wir auswandern. [haben] = Si nous avions plus d'argent, nous émigrerions. > hätten / hatten / haben
 Q Wo würdest du leben, wenn du frei ___? [sein] = Où vivrais-tu si tu étais libre ? > wärst~wärest / warst / bist
 Q Wenn er Japanisch könnte, ___ er in Tokio arbeiten. [werden] = S'il savait le japonais, il travaillerait à Tokyo. > würde / wurde / wird
-Q Ich würde dich besuchen, wenn du nicht so weit weg ___. [wohnen, + würde] = Je te rendrais visite si tu n'habitais pas si loin. > wohnen würdest / würdest wohnen / wohnst
+Q Ich würde dich besuchen, wenn du nicht so weit weg ___. [wohnen, + würde] = Je te rendrais visite si tu n'habitais pas si loin. > wohnen würdest~wohntest / würdest wohnen / wohnst
 Q Wenn das Klima besser ___, würden viele bleiben. [sein] = Si le climat était meilleur, beaucoup resteraient. > wäre / war / ist
 Q Was ___ ihr tun, wenn ihr kein Visum hättet? [werden, Konjunktiv II] = Que feriez-vous si vous n'aviez pas de visa ? > würdet / werdet / wurdet
 Q Wenn ich du ___, würde ich gehen. [sein] = Si j'étais toi, je partirais. > wäre / war / bin
@@ -1170,7 +1170,7 @@ E *Sollten* Sie Interesse haben, rufen Sie uns an. = Si jamais vous êtes intér
 Q ___ ich mehr Talent, würde ich Musiker werden. [haben] = Si j'avais plus de talent, je deviendrais musicien. > Hätte / Hatte / Würde
 Q ___ die Ausbildung kürzer, würde ich sie machen. [sein] = Si la formation était plus courte, je la ferais. > Wäre / War / Wenn
 Q Könnte ich gut kochen, ___ ich ein Café eröffnen. [werden] = Si je savais bien cuisiner, j'ouvrirais un café. > würde / wurde / wäre
-Q ___ Sie Fragen haben, schreiben Sie mir. [sollen, si jamais] = Si jamais vous avez des questions, écrivez-moi. > Sollten / Sollen / Falls
+Q ___ Sie Fragen haben, schreiben Sie mir. [sollen, si jamais] = Si jamais vous avez des questions, écrivez-moi. > Sollten~Falls~Wenn / Sollen / Müssten
 Q Hätten wir Kinder, ___ wir nicht so viel reisen. [können] = Si nous avions des enfants, nous ne pourrions pas voyager autant. > könnten / konnten / können
 Q ___ er nicht so faul, hätte er längst Arbeit. [sein] = S'il n'était pas si paresseux, il aurait du travail depuis longtemps. > Wäre / War / Ist
 Q Hättest du Lust, ___ wir zusammen arbeiten. [können] = Si tu en avais envie, nous pourrions travailler ensemble. > könnten / könntest / konnten
@@ -1202,20 +1202,20 @@ E Er redet, *als ob* er alles *wüsste*. = Il parle comme s'il savait tout.
 E Es sieht aus, *als würde* es bald regnen. = On dirait qu'il va bientôt pleuvoir.
 E Sie *tut so, als ob* sie mich nicht *kennen würde*. = Elle fait semblant de ne pas me connaître.
 Q Er tut so, ___ ob er arbeiten würde. = Il fait semblant de travailler. > als / wie / so
-Q Du siehst aus, als ob du müde ___. [sein] = On dirait que tu es fatigué. > wärst~wärest / warst / wäre
-Q Sie lebt, als ob sie reich ___. [sein] = Elle vit comme si elle était riche. > wäre / war / würde
-Q Er isst, als ob er seit Tagen nichts gegessen ___. [haben] = Il mange comme s'il n'avait rien mangé depuis des jours. > hätte / hatte / wäre
+Q Du siehst aus, als ob du müde ___. [sein] = On dirait que tu es fatigué. > wärst~wärest~seist~seiest / warst / wäre
+Q Sie lebt, als ob sie reich ___. [sein] = Elle vit comme si elle était riche. > wäre~sei / war / würde
+Q Er isst, als ob er seit Tagen nichts gegessen ___. [haben] = Il mange comme s'il n'avait rien mangé depuis des jours. > hätte~habe / hatte / wäre
 Q Es klingt, als ___ jemand weinen. [werden] = On dirait que quelqu'un pleure. > würde / wurde / ob
 Q Tu nicht so, als ___ du es nicht wüsstest! = Ne fais pas semblant de ne pas le savoir ! > ob / wie / dass
-Q Sie behandelt mich, als ob ich ein Kind ___. [sein] = Elle me traite comme si j'étais un enfant. > wäre / bin / würde
-Q Er schrie, als ob er Schmerzen ___. [haben] = Il criait comme s'il avait mal. > hätte / hatte / würde
+Q Sie behandelt mich, als ob ich ein Kind ___. [sein] = Elle me traite comme si j'étais un enfant. > wäre~sei / hätte / würde
+Q Er schrie, als ob er Schmerzen ___. [haben] = Il criait comme s'il avait mal. > hätte~habe / hatte / würde
 ## Où : wo, in dem, wohin
 Pour relier un lieu à une phrase : **wo** convient presque toujours ; à l'écrit, on préfère **préposition + relatif**.
 T| wo | das Viertel, wo ich wohne | le quartier où j'habite
 T| in dem | das Viertel, in dem ich wohne | même sens, plus soigné
 T| mouvement | die Stadt, in die ich ziehe | la ville où j'emménage
 T| nom de ville | Köln, wo ich geboren bin | Cologne, où je suis né
-! Après un **nom de ville ou de pays**, on emploie toujours **wo** : « Berlin, **wo** sie lebt », et non « in dem ».
+! Après un **nom de ville ou de pays** sans article, on emploie **wo** : « Berlin, **wo** sie lebt », et non « in dem ».
 E Das ist das Café, *in dem* wir uns kennengelernt haben. = C'est le café où nous nous sommes connus.
 E Die Straße, *in der* sie wohnt, ist sehr ruhig. = La rue où elle habite est très calme.
 E Wien, *wo* er studiert hat, ist seine Lieblingsstadt. = Vienne, où il a fait ses études, est sa ville préférée.
@@ -1243,7 +1243,7 @@ Q Von ___ wurde das Bild gemalt? [wer] = Par qui le tableau a-t-il été peint ?
 Q Die Mauern wurden im 12. Jahrhundert ___. [errichten] = Les murs ont été érigés au XIIe siècle. > errichtet / errichten / errichteten
 Q Das Schloss wurde von ___ König gebaut. [ein] = Le château a été construit par un roi. > einem / einen / ein
 Q Wann ___ diese Statuen gefunden? [werden, prétérit] = Quand ces statues ont-elles été trouvées ? > wurden / wurde / würden
-Q Der Turm wurde nie ___ gebaut. [fini, complètement] = La tour n'a jamais été achevée. > fertig / Ende / voll
+Q Der Turm wurde nie ___ gebaut. [fini, complètement] = La tour n'a jamais été achevée. > fertig~zu Ende / Ende / voll
 ## Autrefois et aujourd'hui : früher, damals, heute
 **Früher** compare avec aujourd'hui (« avant, autrefois »), **damals** renvoie à une époque **précise** déjà mentionnée (« à l'époque »).
 T| früher | Früher gab es hier Felder. | avant, il y avait des champs ici
@@ -1254,13 +1254,13 @@ T| immer noch | Das Café gibt es immer noch. | le café existe toujours
 E *Früher* fuhr hier eine Straßenbahn. = Avant, un tramway passait ici.
 E *Damals* kannte jeder jeden. = À cette époque-là, tout le monde se connaissait.
 E Den Markt gibt es *immer noch*. = Le marché existe toujours.
-Q ___ war alles billiger als heute, sagt Opa. [avant] = Avant, tout était moins cher qu'aujourd'hui, dit papi. > Früher / Seitdem / Bald
-Q 1989 fiel die Mauer. ___ war ich sechs Jahre alt. [à l'époque] = Le mur est tombé en 1989. À l'époque, j'avais six ans. > Damals / Dann / Seitdem
+Q ___ war alles billiger als heute, sagt Opa. [avant] = Avant, tout était moins cher qu'aujourd'hui, dit papi. > Früher~Damals / Seitdem / Bald
+Q 1989 fiel die Mauer. ___ war ich sechs Jahre alt. [à l'époque] = Le mur est tombé en 1989. À l'époque, j'avais six ans. > Damals~Da / Dann / Seitdem
 Q Heute gibt es hier keine Fabrik ___. = Aujourd'hui, il n'y a plus d'usine ici. > mehr / noch / schon
 Q Der alte Baum steht immer ___ da. = Le vieil arbre est toujours là. > noch / mehr / schon
 Q Früher ___ die Kinder auf der Straße. [spielen, prétérit] = Autrefois, les enfants jouaient dans la rue. > spielten / spielen / spielte
 Q Hier ___ es früher ein Schwimmbad. [geben, prétérit] = Avant, il y avait une piscine ici. > gab / gibt / gäbe
-Q Kannst du morgen etwas ___ kommen? [plus tôt] = Peux-tu venir un peu plus tôt demain ? > früher / damals / vor
+Q Kannst du morgen etwas ___ kommen? [plus tôt] = Peux-tu venir un peu plus tôt demain ? > früher~eher / damals / vor
 Q Diese Straße hieß früher ___. [autrement] = Cette rue s'appelait autrement avant. > anders / andere / anderes
 ## Le long de, à travers, autour de : entlang, durch, um
 Ces mots décrivent un trajet.
@@ -1457,8 +1457,8 @@ E Hast du dir *schon einmal* etwas gebrochen? = T'es-tu déjà cassé quelque ch
 Q Heute laufe ich ___ ersten Mal einen Marathon. = Aujourd'hui, je cours un marathon pour la première fois. > zum / am / im
 Q Ich habe noch ___ einen Gips gehabt. [jamais] = Je n'ai encore jamais eu de plâtre. > nie~niemals / immer / kein
 Q Das war das ___ Mal, versprochen! [letzt-] = C'était la dernière fois, promis ! > letzte / letzten / letztes
-Q Warst du schon ___ in einem Stadion? [une fois] = Es-tu déjà allé dans un stade ? > einmal~mal / nie / ein
-Q Ich gehe ___ pro Woche schwimmen. [3 fois] = Je vais nager trois fois par semaine. > dreimal / drittes / dritte
+Q Warst du schon ___ in einem Stadion? [une fois] = Es-tu déjà allé dans un stade ? > einmal~mal~jemals~je / nie / ein
+Q Ich gehe ___ pro Woche schwimmen. [3 fois] = Je vais nager trois fois par semaine. > dreimal~drei Mal / drittes / dritte
 Q ___ Mal, wenn ich renne, tut mein Knie weh. [chaque] = Chaque fois que je cours, j'ai mal au genou. > Jedes / Jede / Jeden
 Q Nächstes ___ passe ich besser auf. = La prochaine fois, je ferai plus attention. > Mal / Zeit / Stunde
 Q Beim zweiten ___ ging es besser. = La deuxième fois, ça s'est mieux passé. > Mal / Zeit / Stunde
@@ -1468,7 +1468,7 @@ T| es schaffen, … zu | Ich habe es geschafft, aufzustehen. | j'ai réussi à m
 T| in der Lage sein, … zu | Er ist in der Lage zu laufen. | il est en état de marcher
 T| fähig sein, … zu | Er ist fähig, allein zu leben. | il est capable de vivre seul
 T| gelingen + dat. | Es ist mir gelungen. | j'y suis arrivé
-! **Gelingen** est impersonnel : « **Es** gelingt **mir** », jamais « ich gelinge ».
+! **Gelingen** n'a pas la personne pour sujet : « **Es** gelingt **mir** », jamais « ich gelinge ».
 E Sie hat *es geschafft*, den Rekord *zu* brechen. = Elle a réussi à battre le record.
 E Er ist noch nicht *in der Lage* zu spielen. = Il n'est pas encore en état de jouer.
 E Endlich *ist es mir gelungen*! = J'y suis enfin arrivé !
@@ -1526,7 +1526,7 @@ E *Parken verboten*! = Défense de stationner !
 E Dieses Schild *ist* schwer *zu* lesen. = Ce panneau est difficile à lire.
 Q Die Fenster ___ abends zu schließen. [sein] = Les fenêtres doivent être fermées le soir. > sind / ist / werden
 Q Die Maschine ist täglich ___. [reinigen] = La machine doit être nettoyée tous les jours. > zu reinigen / reinigen / gereinigt
-Q Hier ist ___ verboten. [rauchen] = Ici, il est interdit de fumer. > Rauchen / Geraucht / Raucher
+Q Hier ist ___ verboten. [rauchen] = Ici, il est interdit de fumer. > Rauchen~das Rauchen / Geraucht / Raucher
 Q Seine Schrift ist kaum zu ___. [lesen] = Son écriture est à peine lisible. > lesen / gelesen / liest
 Q Der Unfall ist sofort ___ melden. = L'accident doit être signalé immédiatement. > zu / um / für
 Q Eintritt ___! Privat. = Entrée interdite ! Privé. > verboten / verbietet / Verbot
@@ -1560,7 +1560,7 @@ E *Wem* es zu laut ist, *der* kann gehen. = Celui qui trouve ça trop bruyant pe
 E *Wer* wagt, gewinnt. = Qui ne risque rien n'a rien.
 Q ___ eine Sechs würfelt, darf noch einmal. [celui qui] = Celui qui fait un six rejoue. > Wer / Wen / Was
 Q Wer keine Karten mehr ___, gewinnt. [haben] = Celui qui n'a plus de cartes gagne. > hat / haben / habt
-Q ___ mitspielen will, setzt sich an den Tisch. [celui qui] = Que celui qui veut jouer s'asseye à table. > Wer / Der / Wem
+Q ___ mitspielen will, setzt sich an den Tisch. [celui qui] = Que celui qui veut jouer s'asseye à table. > Wer / Was / Wem
 Q Wer zu spät ___, muss warten. [kommen] = Celui qui arrive en retard doit attendre. > kommt / kommen / kommst
 Q ___ das nicht schmeckt, der bekommt Brot. [à qui] = Celui à qui ça ne plaît pas aura du pain. > Wem / Wer / Wen
 Q Wer die meisten Punkte hat, ___ hat gewonnen. = Celui qui a le plus de points a gagné. > der / wer / dem
@@ -1634,7 +1634,7 @@ Q «Kommst du mit?» «___, gern!» = « Tu viens ? – Oui, volontiers ! » > J
 Q «Hast du kein Geld?» «___, aber nur wenig.» [si] = « Tu n'as pas d'argent ? – Si, mais très peu. » > Doch / Ja / Nein
 Q Was machst du ___ hier? [au fait] = Au fait, qu'est-ce que tu fais ici ? > eigentlich / endlich / meistens
 Q Du kennst ihn ___, er kommt immer zu spät. [tu sais bien] = Tu le connais, il arrive toujours en retard. > ja~doch / aber / nein
-Q Setz dich ___, du siehst müde aus! [ton : donc] = Assieds-toi donc, tu as l'air fatigué ! > doch / nein / sehr
+Q Setz dich ___, du siehst müde aus! [ton : donc] = Assieds-toi donc, tu as l'air fatigué ! > doch~mal / nein / sehr
 ## Ne… plus : kein … mehr, nicht mehr, nie wieder
 Pour dire qu'une chose a cessé.
 T| nicht mehr | Ich rauche nicht mehr. | je ne fume plus
@@ -1650,7 +1650,7 @@ Q Wir haben ___ Milch mehr. = Nous n'avons plus de lait. > keine / nicht / kein
 Q Sie spricht nie ___ mit ihm. [plus jamais] = Elle ne lui parlera plus jamais. > wieder~mehr / noch / schon
 Q Er hat ___ Freunde mehr. = Il n'a plus d'amis. > keine / nicht / keinen
 Q Ich habe keinen Hunger ___. = Je n'ai plus faim. > mehr / noch / schon
-Q ___ mehr weiß, wo der Schlüssel ist. [personne] = Plus personne ne sait où est la clé. > Niemand / Nichts / Jemand
+Q ___ mehr weiß, wo der Schlüssel ist. [personne] = Plus personne ne sait où est la clé. > Niemand~Keiner / Nichts / Jemand
 Q Ist noch Brot da? Nein, es ist ___ mehr da. [rien, aucun] = Il reste du pain ? Non, il n'y en a plus. > keins~keines / kein / nicht
 Q Du musst dich nicht ___ entschuldigen. = Tu n'as plus besoin de t'excuser. > mehr / noch / immer
 ## Être en train de : dabei sein, gerade, beim
@@ -1663,11 +1663,11 @@ T| sur le point de | Ich wollte gerade gehen. | j'allais partir
 E Er ist *gerade* am Telefon. = Il est au téléphone en ce moment.
 E Ich bin *dabei*, die Fotos *zu* löschen. = Je suis en train de supprimer les photos.
 E Stör sie nicht, sie ist *beim* Lernen. = Ne la dérange pas, elle est en train d'étudier.
-Q Ich kann nicht, ich arbeite ___. [en ce moment] = Je ne peux pas, je suis en train de travailler. > gerade~jetzt~momentan~im Moment / bald / nie
+Q Ich kann nicht, ich arbeite ___. [en ce moment] = Je ne peux pas, je suis en train de travailler. > gerade~jetzt~momentan~im Moment~zurzeit~im Augenblick / bald / nie
 Q Er ist dabei, das Problem zu ___. [lösen] = Il est en train de résoudre le problème. > lösen / gelöst / löst
 Q Wir sind gerade ___ Essen. = Nous sommes en train de manger. > beim~am / zum / auf
 Q Ich bin ___, das Zimmer zu streichen. [en train] = Je suis en train de peindre la chambre. > dabei / dafür / damit
-Q Was machst du ___? [en ce moment] = Qu'est-ce que tu es en train de faire ? > gerade~jetzt~momentan~im Moment / immer / gestern
+Q Was machst du ___? [en ce moment] = Qu'est-ce que tu es en train de faire ? > gerade~jetzt~momentan~im Moment~zurzeit~im Augenblick / immer / gestern
 Q Sie ist dabei, ihren Koffer ___. [packen] = Elle est en train de faire sa valise. > zu packen / packen / gepackt
 Q Ich ___ dich gerade anrufen! [wollen, prétérit] = J'allais justement t'appeler ! > wollte / will / wollen
 Q Papa ist beim ___. [einkaufen] = Papa est en train de faire les courses. > Einkaufen / Eingekauft / Einkaufe
@@ -1700,8 +1700,8 @@ E *Irgendjemand* hat mein Passwort geändert. = Quelqu'un a changé mon mot de p
 E Ich habe das *irgendwo* schon gelesen. = J'ai déjà lu ça quelque part.
 E Wir schaffen das *irgendwie*. = On y arrivera d'une manière ou d'une autre.
 Q Mein Schlüssel muss ___ hier sein. [quelque part] = Ma clé doit être quelque part par ici. > irgendwo / irgendwann / irgendwer
-Q ___ hat angerufen, aber ich kenne den Namen nicht. [quelqu'un] = Quelqu'un a appelé, mais je ne connais pas le nom. > Irgendjemand~Irgendwer / Irgendwo / Irgendwie
-Q ___ werde ich nach Japan reisen. [un jour] = Un jour, j'irai au Japon. > Irgendwann / Irgendwie / Irgendwas
+Q ___ hat angerufen, aber ich kenne den Namen nicht. [quelqu'un] = Quelqu'un a appelé, mais je ne connais pas le nom. > Irgendjemand~Irgendwer~Jemand / Irgendwo / Irgendwie
+Q ___ werde ich nach Japan reisen. [un jour] = Un jour, j'irai au Japon. > Irgendwann~Eines Tages / Irgendwie / Irgendwas
 Q Gib mir ___ Stift, die Farbe ist egal. [n'importe quel] = Donne-moi n'importe quel stylo, peu importe la couleur. > irgendeinen / irgendein / irgendeine
 Q Er sieht heute ___ müde aus. [en quelque sorte] = Il a l'air fatigué aujourd'hui, je ne sais pas. > irgendwie / irgendwo / irgendwer
 Q Hast du ___ Fragen? [irgend-, pluriel] = As-tu des questions quelconques ? > irgendwelche / irgendein / irgendwann
@@ -1735,7 +1735,7 @@ T| statt | statt dass du dich beschwerst | au lieu que tu te plaignes
 E Eine Woche verging, *ohne dass* das Telefon klingelte. = Une semaine est passée sans que le téléphone sonne.
 E Sie liest stundenlang, *ohne* aufs Handy *zu* schauen. = Elle lit pendant des heures sans regarder son portable.
 E Er half uns, *ohne dass* wir ihn baten. = Il nous a aidés sans que nous le lui demandions.
-Q Sie ging, ohne ___ zu sagen. [rien] = Elle est partie sans rien dire. > etwas / nichts / niemand
+Q Sie ging, ohne ___ zu sagen. [rien] = Elle est partie sans rien dire. > etwas~was~irgendetwas / nichts / niemand
 Q Der Dieb kam herein, ohne ___ der Hund bellte. = Le voleur est entré sans que le chien aboie. > dass / ob / zu
 Q Ich kann nicht einschlafen, ohne ___ lesen. = Je n'arrive pas à m'endormir sans lire. > zu / dass / um
 Q Er nahm mein Auto, ohne dass ich es ___. [wissen, prétérit] = Il a pris ma voiture sans que je le sache. > wusste / wissen / gewusst
@@ -1831,7 +1831,7 @@ Q Es war teuer, deshalb ___ wir es nicht gekauft. [haben] = C'était cher, c'est
 Q ___ gesagt: Wir brauchen mehr Zeit. [bref] = En bref, nous avons besoin de plus de temps. > Kurz / Knapp / Klein
 Q Ich mag Tiere, ich mag ___ Pflanzen. [aussi] = J'aime les animaux, j'aime aussi les plantes. > auch / also / folglich
 Q Er hat nicht gelernt, ___ ist er durchgefallen. [par conséquent] = Il n'a pas révisé, par conséquent il a échoué. > folglich~deshalb~daher~deswegen~also~somit~darum / obwohl / trotzdem
-Q Alle sind da, wir können ___ anfangen. [donc] = Tout le monde est là, nous pouvons donc commencer. > also / auch / weil
+Q Alle sind da, wir können ___ anfangen. [donc] = Tout le monde est là, nous pouvons donc commencer. > also~somit~folglich~daher~deshalb~deswegen~darum / auch / weil
 Q ___ möchte ich mich bei allen bedanken. [pour conclure] = Pour conclure, je voudrais remercier tout le monde. > Abschließend~Schließlich~Zum Schluss~Zum Abschluss / Anfangs / Zunächst
 Q Wir haben verloren, trotzdem ___ ich stolz. [sein, présent] = Nous avons perdu, pourtant je suis fier. > bin / ist / sind
 ## Quel… ! : was für ein … !, so ein … !
@@ -1881,13 +1881,13 @@ T| denn | Was machst du denn? | mais que fais-tu ? (intérêt)
 E Du hast *ja* eine neue Brille! = Tiens, tu as de nouvelles lunettes !
 E Kinder sind *halt* laut. = Les enfants sont bruyants, c'est comme ça.
 E Hast du *mal* einen Stift für mich? = Tu aurais un stylo pour moi ?
-Q Wie heißt du ___? [ton : question] = Et comment t'appelles-tu ? > denn / halt / mal
-Q Hör ___ zu! [ton : un peu] = Écoute un peu ! > mal / denn / ob
-Q Da kann man nichts machen, das Leben ist ___ so. [résignation] = On n'y peut rien, la vie est comme ça. > halt~eben~nun mal / denn / mal
+Q Wie heißt du ___? [ton : question] = Et comment t'appelles-tu ? > denn~eigentlich / halt / mal
+Q Hör ___ zu! [ton : un peu] = Écoute un peu ! > mal~doch mal~einmal / denn / ob
+Q Da kann man nichts machen, das Leben ist ___ so. [résignation] = On n'y peut rien, la vie est comme ça. > halt~eben~nun mal~einfach / denn / mal
 Q Es schneit ___! [surprise] = Mais il neige ! > ja / denn / halt
-Q Wo warst du ___ so lange? [ton : question] = Mais où étais-tu si longtemps ? > denn / halt / ja
-Q Kannst du mir ___ helfen? [ton : demande] = Tu peux m'aider un peu ? > mal~bitte / ja / halt
-Q Dann nehmen wir ___ den nächsten Zug. [résignation] = Bon, on prendra le train suivant, tant pis. > halt~eben / denn / als
+Q Wo warst du ___ so lange? [ton : question] = Mais où étais-tu si longtemps ? > denn~bloß~nur~eigentlich / halt / ja
+Q Kannst du mir ___ helfen? [ton : demande] = Tu peux m'aider un peu ? > mal~bitte~vielleicht / ja / halt
+Q Dann nehmen wir ___ den nächsten Zug. [résignation] = Bon, on prendra le train suivant, tant pis. > halt~eben~einfach / denn / als
 Q Du bist ___ ganz nass! [surprise] = Mais tu es tout mouillé ! > ja / denn / mal
 ## Raconter au présent : le présent narratif
 Pour rendre une anecdote vivante, on passe au **présent**, même pour le passé.
@@ -1959,7 +1959,7 @@ Q Habt ihr ___ im Urlaub kennengelernt? [pronom] = Vous vous êtes rencontrés e
 Q Sie sorgen ___, wenn einer krank ist. [für + einander] = Ils prennent soin l'un de l'autre quand l'un est malade. > füreinander / voneinander / einander
 Q Meine Eltern haben ___ in Wien verliebt. [pronom] = Mes parents sont tombés amoureux à Vienne. > sich / euch / einander
 Q Wir denken oft ___. [an + einander] = Nous pensons souvent l'un à l'autre. > aneinander / miteinander / voneinander
-Q Ihr müsst ___ zuhören! [soutenu : l'un l'autre] = Vous devez vous écouter les uns les autres ! > einander / miteinander / sich
+Q Ihr müsst ___ zuhören! [soutenu : l'un l'autre] = Vous devez vous écouter les uns les autres ! > einander~euch / miteinander / sich
 Q Die Kinder saßen ___ auf dem Sofa. [neben + einander] = Les enfants étaient assis côte à côte sur le canapé. > nebeneinander / einander / miteinander
 ## Permettre et laisser : erlauben, lassen
 **Erlauben** + datif + **zu** ; **lassen** + accusatif + infinitif **sans zu**.
@@ -2079,14 +2079,14 @@ T| conjonction | aber | mais (ordre inchangé)
 E Das Hotel ist schön, *allerdings* ist es teuer. = L'hôtel est beau, il est toutefois cher.
 E *Außerdem* fehlt uns das Geld. = De plus, l'argent nous manque.
 E Sie liebt Partys, ihr Mann *dagegen* bleibt lieber zu Hause. = Elle adore les fêtes, son mari en revanche préfère rester à la maison.
-Q Ich habe keine Lust, und ___ bin ich müde. [en plus] = Je n'ai pas envie, et en plus je suis fatigué. > außerdem~zudem / dagegen / jedoch
+Q Ich habe keine Lust, und ___ bin ich müde. [en plus] = Je n'ai pas envie, et en plus je suis fatigué. > außerdem~zudem~obendrein~darüber hinaus~dazu / dagegen / jedoch
 Q Außerdem ___ das Essen kalt. [sein, prétérit] = De plus, le repas était froid. > war / waren / wäre
-Q Die Wohnung ist hell, ___ ist sie sehr klein. [cependant] = L'appartement est lumineux, cependant il est très petit. > jedoch~allerdings / außerdem / also
-Q Er ist nett, ___ er redet zu viel. [mais] = Il est gentil, mais il parle trop. > aber / dagegen / trotzdem
+Q Die Wohnung ist hell, ___ ist sie sehr klein. [cependant] = L'appartement est lumineux, cependant il est très petit. > jedoch~allerdings~dennoch / außerdem / also
+Q Er ist nett, ___ er redet zu viel. [mais] = Il est gentil, mais il parle trop. > aber~doch / dagegen / trotzdem
 Q Im Süden ist es warm, im Norden ___ schneit es. [en revanche] = Au sud il fait chaud, au nord en revanche il neige. > dagegen~hingegen~jedoch~aber / außerdem / deshalb
-Q Sie spricht Russisch, ___ lernt sie Chinesisch. [de plus] = Elle parle russe, de plus elle apprend le chinois. > außerdem~zudem / obwohl / denn
+Q Sie spricht Russisch, ___ lernt sie Chinesisch. [de plus] = Elle parle russe, de plus elle apprend le chinois. > außerdem~zudem~darüber hinaus / obwohl / denn
 Q Der Plan ist gut, allerdings ___ er viel Geld. [kosten, présent] = Le plan est bon, toutefois il coûte cher. > kostet / kosten / gekostet
-Q Ich verstehe dich, ___ ich bin anderer Meinung. [mais] = Je te comprends, mais je suis d'un autre avis. > aber / außerdem / allerdings
+Q Ich verstehe dich, ___ ich bin anderer Meinung. [mais] = Je te comprends, mais je suis d'un autre avis. > aber~doch / außerdem / allerdings
 ## Bilan B1 : les outils pour argumenter
 Les structures du B1, réunies dans un texte d'opinion.
 T| sujet | Es geht um … | il s'agit de…
@@ -2098,7 +2098,7 @@ T| conclusion | Deshalb bin ich dafür, … zu … | c'est pourquoi je suis pour
 E *Obwohl* es Nachteile gibt, bin ich dafür. = Bien qu'il y ait des inconvénients, je suis pour.
 E *Je* mehr wir lesen, *desto* besser schreiben wir. = Plus nous lisons, mieux nous écrivons.
 E Das Problem *muss* bald *gelöst werden*. = Le problème doit être résolu bientôt.
-Q ___ es teuer ist, kaufen viele das Produkt. [bien que] = Bien que ce soit cher, beaucoup achètent le produit. > Obwohl / Trotz / Trotzdem
+Q ___ es teuer ist, kaufen viele das Produkt. [bien que] = Bien que ce soit cher, beaucoup achètent le produit. > Obwohl~Obgleich~Obschon / Trotz / Trotzdem
 Q Wenn alle Rad fahren ___, wäre die Luft sauberer. [werden, Konjunktiv II] = Si tout le monde faisait du vélo, l'air serait plus propre. > würden / werden / wurden
 Q Je länger ich nachdenke, ___ sicherer bin ich. = Plus je réfléchis, plus je suis sûr. > desto~umso / als / wie
 Q Trotz ___ Kritik bleibt er bei seiner Meinung. [die] = Malgré la critique, il garde son opinion. > der / die / das

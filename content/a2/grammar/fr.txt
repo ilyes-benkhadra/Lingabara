@@ -149,7 +149,7 @@ Q Je connais un café ___ on mange bien. [where] = I know a café where the food
 Q Au moment ___ il est entré, le téléphone a sonné. = At the moment he came in, the phone rang. > où / qui / quand
 ## Bel, nouvel, vieil: before a vowel
 Three adjectives have a special masculine form before a vowel or silent h.
-T| masculine | before a vowel | feminine | plural
+H| masculine | before a vowel | feminine | plural
 T| beau | bel | belle | beaux, belles
 T| nouveau | nouvel | nouvelle | nouveaux, nouvelles
 T| vieux | vieil | vieille | vieux, vieilles
@@ -521,7 +521,7 @@ Q ___ ne marche dans cette maison ! [nothing] = Nothing works in this house! > R
 Q Nous n'avons rencontré ___. [nobody] = We didn't meet anyone. > personne / rien / quelqu'un
 ## Le mien, la mienne: mine, yours
 The possessive pronoun agrees with the **thing owned**, not with the owner.
-T| masculine | feminine | plural | English
+H| masculine | feminine | plural | English
 T| le mien | la mienne | les miens, les miennes | mine
 T| le tien | la tienne | les tiens, les tiennes | yours
 T| le sien | la sienne | les siens, les siennes | his, hers

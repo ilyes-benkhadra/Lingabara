@@ -38,7 +38,7 @@ Q Yo no ___ dormir solo. [querer] = Je ne voulais pas dormir seul. > quería / q
 Q Sara ___ cartas a su abuelo. [escribir] = Sara écrivait des lettres à son grand-père. > escribía / escribiba / escribían
 ## Trois verbes irréguliers : era, iba, veía
 À l'imparfait, seuls trois verbes sont irréguliers : **ser**, **ir** et **ver**.
-T| Personne | ser | ir | ver
+H| Personne | ser | ir | ver
 T| yo | era | iba | veía
 T| tú | eras | ibas | veías
 T| él, ella | era | iba | veía
@@ -325,7 +325,7 @@ Q Mi madre ___ una tortilla para el viaje. [hacer, passé simple] = Ma mère a f
 Q Yo ___ la maleta en el coche. [poner, passé simple] = J'ai mis la valise dans la voiture. > puse / puso / poní
 Q Los niños no ___ subir al barco. [querer, passé simple] = Les enfants n'ont pas voulu monter dans le bateau. > quisieron / querieron / quiso
 ## Le passé simple irrégulier (2) : dije, traje, di, vi
-T| Personne | decir | dar | ver
+H| Personne | decir | dar | ver
 T| yo | dije | di | vi
 T| tú | dijiste | diste | viste
 T| él, ella | dijo | dio | vio
@@ -756,7 +756,7 @@ Q Quiero ___ médico. [hacerse] = Je veux devenir médecin. > hacerme / ponerme 
 Q Me ___ enfermo el lunes. [poner] = Je suis tombé malade lundi. > puse / hice / volví
 ## Ser ou estar : quand le sens change
 Avec certains adjectifs, **ser** et **estar** ne veulent pas dire la même chose.
-T| Adjectif | ser | estar
+H| Adjectif | ser | estar
 T| listo | intelligent | prêt
 T| bueno | bon, gentil | délicieux, guéri
 T| malo | méchant, mauvais | malade
@@ -972,7 +972,7 @@ Q ¿Te ___ el estómago? [doler] = Tu as mal à l'estomac ? > duele / duelen / d
 Q Yo me ___ roto el tobillo dos veces. [haber] = Je me suis cassé la cheville deux fois. > he / soy / ha
 ## Interdire : no fumes, no comas
 Pour dire « ne fais pas », on emploie **no** + subjonctif. La voyelle s'inverse par rapport au présent.
-T| Verbe | tú | usted
+H| Verbe | tú | usted
 T| fumar | no fumes | no fume
 T| comer | no comas | no coma
 T| abrir | no abras | no abra
@@ -992,7 +992,7 @@ Q No ___ deporte hoy. [hacer, tú] = Ne fais pas de sport aujourd'hui. > hagas /
 Q No ___ tarde esta noche. [acostarse, tú] = Ne te couche pas tard ce soir. > te acuestes / te acuestas / acuéstate
 Q No ___ miedo, no duele. [tener, tú] = N'aie pas peur, ça ne fait pas mal. > tengas / tienes / ten
 ## Donner un ordre à plusieurs : comed, coman
-T| Verbe | vosotros | ustedes
+H| Verbe | vosotros | ustedes
 T| tomar | tomad | tomen
 T| comer | comed | coman
 T| dormir | dormid | duerman
@@ -1441,7 +1441,7 @@ Q Estoy enfermo, así ___ no voy a trabajar. = Je suis malade, donc je ne vais p
 Q Trabaja mucho; ___ embargo, gana poco. = Il travaille beaucoup ; cependant, il gagne peu. > sin / con / en
 Q ___ estoy cansada, voy a salir. [bien que] = Bien que je sois fatiguée, je vais sortir. > Aunque / Porque / Entonces
 ## Commencer et finir un message : Estimado, un saludo
-T| Situation | Début | Fin
+H| Situation | Début | Fin
 T| Formel | Estimado señor Ruiz: | Atentamente,
 T| Formel | Estimada señora López: | Un cordial saludo,
 T| Assez formel | Buenos días, Marta: | Un saludo,

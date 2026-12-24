@@ -7,11 +7,11 @@ T| da quando | da quando sono piccolo | depuis que je suis petit
 E Studio il cinese *da* sei mesi. = J'étudie le chinois depuis six mois.
 E *Sono* dieci anni *che* suono il pianoforte. = Cela fait dix ans que je joue du piano.
 E Ci conosciamo *da* sempre. = Nous nous connaissons depuis toujours.
-Q ___ un mese che non fumo. [essere] = Cela fait un mois que je ne fume pas. > È / Sono / Fa
-Q ___ tre settimane che ti cerco. [essere] = Cela fait trois semaines que je te cherche. > Sono / È / Fanno
+Q ___ un mese che non fumo. [essere] = Cela fait un mois que je ne fume pas. > È / Sono / Ha
+Q ___ tre settimane che ti cerco. [essere] = Cela fait trois semaines que je te cherche. > Sono / È / Hanno
 Q Lavora in questa ditta ___ 2019. [depuis] = Elle travaille dans cette entreprise depuis 2019. > dal / da / nel
 Q Non vedo mio cugino ___ tre anni. [depuis] = Je n'ai pas vu mon cousin depuis trois ans. > da / fa / per
-Q Si sono trasferiti due settimane ___. [il y a] = Ils ont déménagé il y a deux semaines. > fa / da / prima
+Q Si sono trasferiti due settimane ___. [il y a] = Ils ont déménagé il y a deux semaines. > fa~or sono / da / prima
 Q ___ quando vivi a Bologna? [depuis] = Depuis quand vis-tu à Bologne ? > Da / Di / Fino a
 Q È molto tempo ___ ti aspettiamo. = Cela fait longtemps que nous t'attendons. > che / da / di
 Q È un anno che ___ lezioni di canto. [prendere, io] = Cela fait un an que je prends des cours de chant. > prendo / ho preso / prenderò
@@ -59,12 +59,12 @@ T| dedicarsi a | Mi dedico alla pittura. | Je me consacre à la peinture.
 E Mio zio *si intende di* motori. = Mon oncle s'y connaît en moteurs.
 E Nora *si dedica alla* fotografia. = Nora se consacre à la photographie.
 E *Mi interessano* molto le lingue. = Les langues m'intéressent beaucoup.
-Q Adam è appassionato ___ astronomia. [de] = Adam est passionné d'astronomie. > di / a / per
+Q Adam è appassionato ___ astronomia. [de] = Adam est passionné d'astronomie. > di~d' / a / per
 Q Non mi intendo ___ politica. [de] = Je ne m'y connais pas en politique. > di / a / in
 Q A Karim ___ i libri di storia. [interessare] = Les livres d'histoire intéressent Karim. > interessano / interessa / si interessa
 Q Il sabato mi dedico ___ giardino. [à + le] = Le samedi, je me consacre au jardin. > al / del / nel
 Q Le mie amiche ___ interessano di moda. = Mes amies s'intéressent à la mode. > si / ci / gli
-Q ___ interessa la musica classica? [toi] = La musique classique t'intéresse ? > Ti / Si / Tu
+Q ___ interessa la musica classica? [toi] = La musique classique t'intéresse ? > Ti~A te / Si / Tu
 Q Mia zia si ___ di erbe e di piante. [intendersi] = Ma tante s'y connaît en herbes et en plantes. > intende / intendo / intendono
 Q Noi ci ___ di cinema muto. [interessarsi] = Nous nous intéressons au cinéma muet. > interessiamo / interessano / interessa
 ## Les relations : trovarsi bene, andare d'accordo
@@ -92,12 +92,12 @@ T| imparfait | Stavo per uscire. | J'allais sortir.
 E *Stavo per* chiamarti quando sei arrivato. = J'allais t'appeler quand tu es arrivé.
 E Il treno *sta per* partire. = Le train est sur le point de partir.
 E Lina *stava per* piangere, ma ha sorriso. = Lina allait pleurer, mais elle a souri.
-Q ___ per addormentarmi quando è squillato il telefono. [stare] = J'allais m'endormir quand le téléphone a sonné. > Stavo / Ero / Stava
+Q ___ per addormentarmi quando è squillato il telefono. [stare] = J'allais m'endormir quand le téléphone a sonné. > Stavo / Avevo / Stava
 Q Sbrigati, il film sta ___ cominciare! = Dépêche-toi, le film va commencer ! > per / a / di
 Q Stavamo per ___ quando ha iniziato a piovere. [uscire] = Nous allions sortir quand il a commencé à pleuvoir. > uscire / uscendo / usciti
-Q I bambini ___ per cadere, ma li ho presi. [stare] = Les enfants allaient tomber, mais je les ai rattrapés. > stavano / stava / erano
-Q Che cosa ___ per dire? [stare, tu] = Qu'est-ce que tu allais dire ? > stavi / stai / eri
-Q Guarda quelle nuvole, ___ per piovere. [stare] = Regarde ces nuages, il va pleuvoir. > sta / stava / è
+Q I bambini ___ per cadere, ma li ho presi. [stare] = Les enfants allaient tomber, mais je les ai rattrapés. > stavano / stava / stanno
+Q Che cosa ___ per dire? [stare, tu] = Qu'est-ce que tu allais dire ? > stavi / stai / stava
+Q Guarda quelle nuvole, ___ per piovere. [stare] = Regarde ces nuages, il va pleuvoir. > sta / stava / sto
 Q Non disturbarlo, sta ___. [lavorare, en train de] = Ne le dérange pas, il est en train de travailler. > lavorando / per lavorare / lavorare
 Q Stavo ___ quando ho sentito un rumore. [leggere, en train de] = J'étais en train de lire quand j'ai entendu un bruit. > leggendo / per leggere / letto
 ## Enchaîner un récit : finché, a un certo punto, nel frattempo
@@ -112,10 +112,10 @@ E Io cucinavo; *nel frattempo* Karim apparecchiava la tavola. = Je cuisinais ; p
 E *Non appena* mi ha visto, è scappato. = Dès qu'il m'a vu, il s'est enfui.
 Q Camminavamo tranquilli; a un certo ___ abbiamo visto un lupo. = Nous marchions tranquillement ; à un moment donné, nous avons vu un loup. > punto / momenti / tempo
 Q ___ ha smesso di piovere, siamo usciti. [dès que] = Dès qu'il a cessé de pleuvoir, nous sommes sortis. > Appena~Non appena / Finché / Mentre
-Q ___ pioveva, siamo rimasti in macchina. [tant que] = Tant qu'il pleuvait, nous sommes restés dans la voiture. > Finché / Appena / Prima
+Q ___ pioveva, siamo rimasti in macchina. [tant que] = Tant qu'il pleuvait, nous sommes restés dans la voiture. > Finché~Fintantoché~Fintanto che / Appena / Prima
 Q Lei faceva la doccia; nel ___ io preparavo il caffè. = Elle prenait sa douche ; pendant ce temps, je préparais le café. > frattempo / mentre / durante
-Q ___ dormivo, qualcuno è entrato in casa. [pendant que] = Pendant que je dormais, quelqu'un est entré dans la maison. > Mentre / Durante / Appena
-Q Ho aspettato ___ all'alba. [jusque] = J'ai attendu jusqu'à l'aube. > fino / finché / mentre
+Q ___ dormivo, qualcuno è entrato in casa. [pendant que] = Pendant que je dormais, quelqu'un est entré dans la maison. > Mentre~Intanto che / Durante / Appena
+Q Ho aspettato ___ all'alba. [jusque] = J'ai attendu jusqu'à l'aube. > fino~sino / finché / mentre
 Q Appena ___ la notizia, ti ho telefonato. [sapere, passé] = Dès que j'ai su la nouvelle, je t'ai téléphoné. > ho saputo / sapevo / so
 Q ___ la cena nessuno ha parlato. [pendant] = Pendant le dîner, personne n'a parlé. > Durante / Mentre / Finché
 ## Faire rire, faire pleurer : fare + infinitif
@@ -143,13 +143,13 @@ T| avevo | j'avais | ho avuto | j'ai eu (tout à coup)
 E Non *sapevo* che eri sposato. = Je ne savais pas que tu étais marié.
 E *Ho saputo* della festa solo ieri. = Je n'ai appris l'existence de la fête qu'hier.
 E *Ho conosciuto* mia moglie in treno. = J'ai rencontré ma femme dans le train.
-Q Dove ___ tua moglie? [conoscere, tu] = Où as-tu rencontré ta femme ? > hai conosciuto / conoscevi / conosci
+Q Dove ___ tua moglie? [conoscere, tu] = Où as-tu rencontré ta femme ? > hai conosciuto~conoscesti / conoscevi / conosci
 Q ___ già Karim prima della festa? [conoscere, tu] = Tu connaissais déjà Karim avant la fête ? > Conoscevi / Hai conosciuto / Conosci
 Q Nessuno ___ dov'era la chiave. [sapere] = Personne ne savait où était la clé. > sapeva / ha saputo / sapevano
 Q ___ da Lina che ti sposi. Auguri! [sapere, io] = J'ai appris par Lina que tu te maries. Félicitations ! > Ho saputo / Sapevo / So
-Q Quando mi ha guardato, ___ paura. [avere, io, tout à coup] = Quand il m'a regardé, j'ai eu peur. > ho avuto / avevo / ho
+Q Quando mi ha guardato, ___ paura. [avere, io, tout à coup] = Quand il m'a regardé, j'ai eu peur. > ho avuto~ebbi / avevo / ho
 Q Da piccola Nora ___ paura del buio. [avere] = Petite, Nora avait peur du noir. > aveva / ha avuto / avevo
-Q Alla fine ___ parlare con il direttore. [potere, noi] = Finalement, nous avons pu parler au directeur. > abbiamo potuto / potevamo / possiamo
+Q Alla fine ___ parlare con il direttore. [potere, noi] = Finalement, nous avons pu parler au directeur. > abbiamo potuto~potemmo / potevamo / possiamo
 Q All'epoca non ___ nessuno in città. [conoscere, io] = À l'époque, je ne connaissais personne en ville. > conoscevo / ho conosciuto / conosco
 ## Se souvenir de : ricordarsi di, ricordare
 **Ricordarsi di** (se souvenir de) et **ricordare** + nom (se rappeler) ont le même sens. **Ricordare a qualcuno** veut dire « rappeler à quelqu'un ».
@@ -161,14 +161,14 @@ T| à quelqu'un | Mi ricorda mio padre. | Il me rappelle mon père.
 E *Ti ricordi di* quella vacanza in Sicilia? = Tu te souviens de ces vacances en Sicile ?
 E *Ricordati di* comprare il pane. = Souviens-toi d'acheter le pain.
 E Questa casa *mi ricorda* la mia infanzia. = Cette maison me rappelle mon enfance.
-Q Non mi ricordo ___ suo nome. [de + le] = Je ne me souviens pas de son nom. > del / il / al
-Q ___ di chiamare la nonna! [ricordarsi, tu] = Souviens-toi d'appeler ta grand-mère ! > Ricordati / Ricorda / Ricordarti
+Q Non mi ricordo ___ suo nome. [de + le] = Je ne me souviens pas de son nom. > del / di / al
+Q ___ di chiamare la nonna! [ricordarsi, tu] = Souviens-toi d'appeler ta grand-mère ! > Ricordati / Ricordato / Ricordarti
 Q Quell'attore ___ ricorda mio zio. [à moi] = Cet acteur me rappelle mon oncle. > mi / si / io
 Q Vi ___ del nostro vecchio maestro? [ricordarsi, voi] = Vous vous souvenez de notre vieux maître ? > ricordate / ricordano / ricordi
 Q Lina non si ricorda mai ___ spegnere la luce. = Lina ne se souvient jamais d'éteindre la lumière. > di / a / per
 Q Mi sono ___ di dirti una cosa. [dimenticare] = J'ai oublié de te dire une chose. > dimenticato~dimenticata / dimenticare / dimentico
 Q ___ ricordi di me? [toi] = Tu te souviens de moi ? > Ti / Mi / Si
-Q Non dimenticarti ___ appuntamento. [de + l'] = N'oublie pas le rendez-vous. > dell' / l' / all'
+Q Non dimenticarti ___ appuntamento. [de + l'] = N'oublie pas le rendez-vous. > dell' / di / all'
 ## On se, on s'y : ci si, si + pluriel
 **Si** + verbe correspond à « on ». Le verbe se met au **pluriel** si le nom est pluriel. Avec un verbe réfléchi, « si si » devient **ci si**.
 T| singulier | Qui si beve il tè. | Ici, on boit du thé.
@@ -216,7 +216,7 @@ E Ci vediamo al *solito* posto. = On se voit à l'endroit habituel.
 Q Mia madre è ___ alzarsi alle cinque. [solito] = Ma mère a l'habitude de se lever à cinq heures. > solita / solito / solite
 Q Sei abituato ___ traffico di Roma? [à + le] = Es-tu habitué à la circulation de Rome ? > al / del / il
 Q Ho l'abitudine ___ bere il caffè senza zucchero. = J'ai l'habitude de boire le café sans sucre. > di / a / per
-Q Di ___ la domenica pranziamo dai nonni. [d'habitude] = D'habitude, le dimanche, nous déjeunons chez les grands-parents. > solito / abitudine / sempre
+Q Di ___ la domenica pranziamo dai nonni. [d'habitude] = D'habitude, le dimanche, nous déjeunons chez les grands-parents. > solito~norma~abitudine / abituato / sempre
 Q I turisti non sono ___ a questo caldo. [abituare] = Les touristes ne sont pas habitués à cette chaleur. > abituati / abituato / abituate
 Q Prendo il ___ panino, grazie. [habituel] = Je prends le sandwich habituel, merci. > solito / abituato / soliti
 Q In quel paese ___ soliti festeggiare per tre giorni. [essere, loro, présent] = Dans ce pays, ils ont l'habitude de faire la fête pendant trois jours. > sono / hanno / è
@@ -236,7 +236,7 @@ Q Crede che noi ___ male. [giudicare] = Il croit que nous jugeons mal. > giudich
 Q Penso che tu ___ troppo. [fumare] = Je pense que tu fumes trop. > fumi / fuma / fumino
 Q Credo che gli stranieri ___ questa città. [amare] = Je crois que les étrangers aiment cette ville. > amino / amano / ami
 Q Pensi che lui ci ___? [aiutare] = Tu penses qu'il nous aide ? > aiuti / aiuta / aiutino
-Q Non penso che il film ___ prima delle nove. [cominciare] = Je ne pense pas que le film commence avant neuf heures. > cominci / comincia / comincino
+Q Non penso che il film ___ prima delle nove. [cominciare, présent] = Je ne pense pas que le film commence avant neuf heures. > cominci / comincia / comincino
 ## Le subjonctif présent en -ere et -ire
 Pour les verbes en **-ere** et **-ire**, le singulier finit par **-a** et « loro » par **-ano**. Les verbes comme « capire » gardent **-isc-**.
 T| prendere | prenda | prendiamo, prendiate | prendano
@@ -253,7 +253,7 @@ Q Credo che il negozio ___ alle nove. [aprire] = Je crois que le magasin ouvre �
 Q Penso che loro ___ molti libri. [leggere] = Je pense qu'ils lisent beaucoup de livres. > leggano / leggono / leggino
 Q Credi che lui ___ la verità? [scrivere] = Tu crois qu'il écrit la vérité ? > scriva / scrive / scrivi
 Q Penso che voi ___ troppo poco. [dormire] = Je pense que vous dormez trop peu. > dormiate / dormite / dormano
-Q Non penso che lo spettacolo ___ prima di mezzanotte. [finire] = Je ne pense pas que le spectacle finisse avant minuit. > finisca / finisce / finisci
+Q Non penso che lo spettacolo ___ prima di mezzanotte. [finire, présent] = Je ne pense pas que le spectacle finisse avant minuit. > finisca / finisce / finisci
 ## Les subjonctifs irréguliers : sia, abbia, vada, faccia
 Les verbes les plus courants ont un subjonctif irrégulier. Il se forme souvent sur la première personne du présent : vado, **vada** ; faccio, **faccia** ; vengo, **venga**.
 T| essere | sia, siamo, siate, siano
@@ -266,7 +266,7 @@ E Penso che *abbiano* ragione loro. = Je pense que ce sont eux qui ont raison.
 E Non credo che la garanzia *vada* bene per questo. = Je ne crois pas que la garantie convienne pour cela.
 Q Credo che il negozio ___ ancora aperto. [essere] = Je crois que le magasin est encore ouvert. > sia / è / siano
 Q Penso che Lina ___ ragione. [avere] = Je pense que Lina a raison. > abbia / ha / abbiano
-Q Non credo che i tecnici ___ oggi. [venire] = Je ne crois pas que les techniciens viennent aujourd'hui. > vengano / vengono / venga
+Q Non credo che i tecnici ___ oggi. [venire, présent] = Je ne crois pas que les techniciens viennent aujourd'hui. > vengano / vengono / venga
 Q Credi che questa tazza ___ andare in forno? [potere] = Tu crois que cette tasse peut aller au four ? > possa / può / possano
 Q Non penso che il cliente ___ un altro modello. [volere] = Je ne pense pas que le client veuille un autre modèle. > voglia / vuole / vogliano
 Q Credo che loro ___ i compiti in cucina. [fare] = Je crois qu'ils font leurs devoirs dans la cuisine. > facciano / fanno / faccia
@@ -350,9 +350,9 @@ E Ascolta sempre la radio *cucinando*. = Il écoute toujours la radio en cuisina
 Q Si impara molto ___. [sbagliare] = On apprend beaucoup en se trompant. > sbagliando / sbagliare / sbagliato
 Q ___ le notizie, ho perso l'autobus. [leggere] = En lisant les nouvelles, j'ai raté le bus. > Leggendo / Leggere / Letto
 Q Non parlare ___! [mangiare] = Ne parle pas en mangeant ! > mangiando / mangiare / mangiato
-Q ___ il cameriere, ho migliorato il mio inglese. [fare] = En travaillant comme serveur, j'ai amélioré mon anglais. > Facendo / Fare / Fatto
+Q ___ il cameriere, ho migliorato il mio inglese. [fare] = En travaillant comme serveur, j'ai amélioré mon anglais. > Facendo / Fare / Fatta
 Q Mi ha salutato ___. [sorridere] = Elle m'a salué en souriant. > sorridendo / sorridere / sorriso
-Q ___ di casa ho incontrato Nora. [uscire] = En sortant de chez moi, j'ai rencontré Nora. > Uscendo / Uscire / Uscito
+Q ___ di casa ho incontrato Nora. [uscire] = En sortant de chez moi, j'ai rencontré Nora. > Uscendo / Uscire / Esco
 Q Non risolvi niente ___ così. [dire] = Tu ne résous rien en disant cela. > dicendo / dire / detto
 Q Guardando___, ho capito tutto. [le, lui] = En le regardant, j'ai tout compris. > lo / gli / li
 ## Da quando, da + verbe : depuis que, à… faire
@@ -367,7 +367,7 @@ E *Da giovane* facevo tre lavori. = Quand j'étais jeune, j'avais trois emplois.
 Q ___ quando sei partito, l'ufficio è triste. = Depuis que tu es parti, le bureau est triste. > Da / Di / Per
 Q Hai qualcosa ___ bere? = Tu as quelque chose à boire ? > da / di / a
 Q ___ bambina volevo fare la pilota. [quand j'étais] = Quand j'étais petite, je voulais être pilote. > Da / Di / A
-Q Lavora ___ meccanico in periferia. [en tant que] = Il travaille comme mécanicien en banlieue. > come / da / per
+Q Lavora ___ meccanico in periferia. [en tant que] = Il travaille comme mécanicien en banlieue. > come~da / di / per
 Q Da quando ___ qui, conosco tutti. [vivere, io] = Depuis que j'habite ici, je connais tout le monde. > vivo / ho vissuto / vivrò
 Q Non c'è niente ___ fare. = Il n'y a rien à faire. > da / di / per
 Q Da ___ lavori in proprio? [quand] = Depuis quand travailles-tu à ton compte ? > quando / quanto / che
@@ -398,14 +398,14 @@ T| emploi | Quando avrò finito, ti chiamerò. | Quand j'aurai fini, je t'appell
 E Dopo che *avrò firmato*, comincerò subito. = Après avoir signé, je commencerai tout de suite.
 E Quando *saremo arrivati*, ti scriveremo. = Quand nous serons arrivés, nous t'écrirons.
 E Lina non risponde: *si sarà addormentata*. = Lina ne répond pas : elle a dû s'endormir.
-Q Quando ___ finito il turno, andrò a casa. [avere, io] = Quand j'aurai fini mon poste, je rentrerai chez moi. > avrò / ho / avevo
-Q Appena ___ arrivata, Nora ci chiamerà. [essere] = Dès qu'elle sera arrivée, Nora nous appellera. > sarà / è / avrà
+Q Quando ___ finito il turno, andrò a casa. [avere, io] = Quand j'aurai fini mon poste, je rentrerai chez moi. > avrò / avrei / avevo
+Q Appena ___ arrivata, Nora ci chiamerà. [essere] = Dès qu'elle sera arrivée, Nora nous appellera. > sarà / fosse / avrà
 Q Dopo che avrai ___ il contratto, sarai dei nostri. [leggere] = Quand tu auras lu le contrat, tu seras des nôtres. > letto / leggere / leggendo
-Q Tra un anno ___ pagato tutto. [avere, noi] = Dans un an, nous aurons tout payé. > avremo / abbiamo / avevamo
+Q Tra un anno ___ pagato tutto. [avere, noi] = Dans un an, nous aurons tout payé. > avremo / avremmo / avevamo
 Q Adam è in ritardo: ___ perso l'autobus. [avere, supposition] = Adam est en retard : il a dû rater le bus. > avrà / avrebbe / avesse
 Q Quando saranno ___, mangeremo. [tornare] = Quand ils seront rentrés, nous mangerons. > tornati / tornato / tornare
 Q A quest'ora i bambini ___ già usciti da scuola. [essere, supposition] = À cette heure-ci, les enfants doivent être déjà sortis de l'école. > saranno / avranno / erano
-Q Appena ___ messo via abbastanza soldi, cambierò macchina. [avere, io] = Dès que j'aurai mis assez d'argent de côté, je changerai de voiture. > avrò / ho / avessi
+Q Appena ___ messo via abbastanza soldi, cambierò macchina. [avere, io] = Dès que j'aurai mis assez d'argent de côté, je changerai de voiture. > avrò / avrei / avessi
 ## Poser une question avec tact : potrebbe dirmi se…
 Le **conditionnel** adoucit une demande : **potrebbe, vorrei, mi piacerebbe, sarebbe possibile**. La question indirecte commence par **se** ou par un mot interrogatif.
 T| potere | Potrebbe dirmi quando comincio? | Pourriez-vous me dire quand je commence ?
@@ -500,13 +500,13 @@ E *Pare che* i due attori *si sposino*. = Il paraît que les deux acteurs se mar
 E *Sembra che* la notizia *sia* falsa. = Il semble que la nouvelle soit fausse.
 E *A quanto pare*, nessuno sapeva niente. = À ce qu'il paraît, personne ne savait rien.
 Q Pare che il ministro ___ in viaggio. [essere] = Il paraît que le ministre est en voyage. > sia / è / siano
-Q Sembra che i prezzi ___ presto. [scendere] = Il semble que les prix baissent bientôt. > scendano / scendono / scenda
+Q Sembra che i prezzi ___ presto. [scendere, présent] = Il semble que les prix baissent bientôt. > scendano / scendono / scenda
 Q Secondo me questa storia ___ vera. [essere] = D'après moi, cette histoire est vraie. > è / sia / siano
 Q A quanto ___, il concerto è annullato. = À ce qu'il paraît, le concert est annulé. > pare / paia / pari
 Q Pare che lei ___ quattro case. [avere] = Il paraît qu'elle a quatre maisons. > abbia / ha / abbiano
-Q ___ la polizia, il ladro conosceva la casa. [selon] = Selon la police, le voleur connaissait la maison. > Secondo / Pare / Durante
+Q ___ la polizia, il ladro conosceva la casa. [selon] = Selon la police, le voleur connaissait la maison. > Secondo~Per / Pare / Durante
 Q Sembra che nessuno ___ la verità. [sapere] = Il semble que personne ne sache la vérité. > sappia / sa / sanno
-Q Pare che domani ___ a nevicare. [cominciare] = Il paraît que demain il commencera à neiger. > cominci / comincia / comincino
+Q Pare che domani ___ a nevicare. [cominciare, présent] = Il paraît que demain il commencera à neiger. > cominci / comincia / comincino
 ## Donner son opinion : penso che, trovo che + subjonctif
 Après **penso che, credo che, trovo che, mi sembra che, sono convinto che**, on emploie le **subjonctif**. Si le sujet est le même, on met **di** + infinitif.
 T| autre sujet | Penso che lui abbia torto. | Je pense qu'il a tort.
@@ -532,14 +532,14 @@ T| avec un nom | A causa della pioggia resto a casa. | À cause de la pluie, je 
 E *Siccome* è tardi, prendiamo un taxi. = Comme il est tard, prenons un taxi.
 E *Visto che* sei qui, aiutami. = Puisque tu es là, aide-moi.
 E Non è venuta *perché* era malata. = Elle n'est pas venue parce qu'elle était malade.
-Q ___ non avevo fame, non ho cenato. [comme] = Comme je n'avais pas faim, je n'ai pas dîné. > Siccome~Poiché~Visto che~Dato che / Come / A causa
-Q Il volo è in ritardo ___ della nebbia. [à cause] = Le vol est en retard à cause du brouillard. > a causa / perché / siccome
-Q ___ che lo conosci bene, parlagli tu. [vu] = Puisque tu le connais bien, parle-lui, toi. > Visto~Dato / Come / Perché
-Q Non ti ho chiamato ___ dormivi. [parce que] = Je ne t'ai pas appelé parce que tu dormais. > perché / a causa / per
+Q ___ non avevo fame, non ho cenato. [comme] = Comme je n'avais pas faim, je n'ai pas dîné. > Siccome~Poiché~Visto che~Dato che~Giacché~Dal momento che~Considerato che / Come / A causa
+Q Il volo è in ritardo ___ della nebbia. [à cause] = Le vol est en retard à cause du brouillard. > a causa~per via~per colpa / perché / siccome
+Q ___ che lo conosci bene, parlagli tu. [vu] = Puisque tu le connais bien, parle-lui, toi. > Visto~Dato~Considerato~Dal momento / Come / Perché
+Q Non ti ho chiamato ___ dormivi. [parce que] = Je ne t'ai pas appelé parce que tu dormais. > perché~poiché~dato che~visto che / a causa / per
 Q Sono contrario ___ quanto costa troppo. = Je suis contre dans la mesure où cela coûte trop cher. > in / a / per
 Q ___ al tuo aiuto ho trovato casa. [grâce] = Grâce à ton aide, j'ai trouvé un logement. > Grazie / A causa / Perché
 Q Dato ___ è domenica, le banche sono chiuse. = Étant donné que c'est dimanche, les banques sont fermées. > che / di / a
-Q Non esco ___ sono stanco. [parce que] = Je ne sors pas parce que je suis fatigué. > perché / a causa / siccome di
+Q Non esco ___ sono stanco. [parce que] = Je ne sors pas parce que je suis fatigué. > perché~poiché~dato che~visto che / a causa / siccome di
 ## Bien que : benché, sebbene, anche se
 **Benché** et **sebbene** sont suivis du **subjonctif**. **Anche se** a le même sens, mais il est suivi de l'**indicatif** pour un fait réel.
 T| benché | Benché sia tardi, resto. | Bien qu'il soit tard, je reste.
@@ -552,9 +552,9 @@ E *Sebbene abbia* pochi soldi, è generosa. = Bien qu'elle ait peu d'argent, ell
 Q Benché ___ stanco, continua a lavorare. [essere] = Bien qu'il soit fatigué, il continue à travailler. > sia / è / siano
 Q Anche se ___ freddo, dormo con la finestra aperta. [fare] = Même s'il fait froid, je dors la fenêtre ouverte. > fa / faccia / facciano
 Q Sebbene loro ___ in ritardo, li aspettiamo. [essere] = Bien qu'ils soient en retard, nous les attendons. > siano / sono / sia
-Q ___ lo conosca da anni, non mi fido di lui. [bien que] = Bien que je le connaisse depuis des années, je ne lui fais pas confiance. > Benché~Sebbene / Anche se / Eppure
+Q ___ lo conosca da anni, non mi fido di lui. [bien que] = Bien que je le connaisse depuis des années, je ne lui fais pas confiance. > Benché~Sebbene~Nonostante~Malgrado~Quantunque / Anche se / Eppure
 Q ___ è difficile, ci provo. [même si] = Même si c'est difficile, j'essaie. > Anche se / Benché / Sebbene
-Q Costa poco, ___ è di ottima qualità. [et pourtant] = Cela coûte peu, et pourtant c'est d'excellente qualité. > eppure / benché / sebbene
+Q Costa poco, ___ è di ottima qualità. [et pourtant] = Cela coûte peu, et pourtant c'est d'excellente qualité. > eppure~tuttavia / benché / sebbene
 Q Benché Karim ___ poco, parla bene. [studiare] = Bien que Karim étudie peu, il parle bien. > studi / studia / studino
 Q Anche se non ti ___, assaggialo! [piacere] = Même si tu n'aimes pas, goûte-le ! > piace / piaccia / piacciono
 ## Corriger une idée : non… ma, bensì
@@ -618,7 +618,7 @@ E Quell'orologio *deve costare* una fortuna. = Cette montre doit coûter une for
 E Non risponde: *starà* dormendo. = Il ne répond pas : il doit être en train de dormir.
 E *Devono avere vinto* alla lotteria. = Ils ont dû gagner à la loterie.
 Q Chi bussa? ___ il vicino. [essere, supposition] = Qui frappe ? Ce doit être le voisin. > Sarà~Deve essere~Dev'essere / Era / Fosse
-Q Karim ___ avere circa trent'anni. [dovere, supposition] = Karim doit avoir environ trente ans. > deve / devono / dovere
+Q Karim ___ avere circa trent'anni. [dovere, supposition] = Karim doit avoir environ trente ans. > deve~dovrebbe / devono / dovere
 Q Quanto costa? ___ sui cento euro. [costare, supposition] = Combien ça coûte ? Ça doit coûter dans les cent euros. > Costerà~Deve costare / Costava / Costerebbe
 Q I ragazzi ___ stanchi dopo il viaggio. [essere, futur de supposition] = Les garçons doivent être fatigués après le voyage. > saranno / sarà / erano
 Q Devi ___ perso le chiavi per strada. [avere] = Tu as dû perdre les clés dans la rue. > avere~aver / avuto / essere
@@ -688,7 +688,7 @@ E Mi serve una scatola *di* cartone. = J'ai besoin d'une boîte en carton.
 Q È una casa ___ pietra. [en] = C'est une maison en pierre. > di~in / a / da
 Q Ha comprato una cravatta ___ righe. [à] = Il a acheté une cravate à rayures. > a / di / da
 Q Servono otto bicchieri ___ acqua, uno per ospite. [à, usage] = Il faut huit verres à eau, un par invité. > da / a / in
-Q Vorrei un bicchiere ___ acqua, ho sete. [de, contenu] = Je voudrais un verre d'eau, j'ai soif. > d' / da / a
+Q Vorrei un bicchiere ___ acqua, ho sete. [de, contenu] = Je voudrais un verre d'eau, j'ai soif. > d'~di / da / a
 Q Usiamo ancora il forno ___ legna. [à] = Nous utilisons encore le four à bois. > a / da / per
 Q Mi serve un paio di scarpe ___ tennis. [de, usage] = J'ai besoin d'une paire de chaussures de tennis. > da / di / a
 Q Il ponte è tutto ___ metallo. [en] = Le pont est tout en métal. > di~in / a / da
@@ -723,7 +723,7 @@ Q Chiudo la porta affinché il gatto non ___. [uscire] = Je ferme la porte pour 
 Q Ho comprato una corda ___ legare la bici. [même sujet] = J'ai acheté une corde pour attacher le vélo. > per / perché / affinché
 Q Ti presto la chiave perché tu ___ entrare. [potere] = Je te prête la clé pour que tu puisses entrer. > possa / puoi / potere
 Q Parla piano affinché tutti ___. [capire] = Il parle lentement pour que tout le monde comprenne. > capiscano / capiscono / capire
-Q Lascio la luce accesa ___ i bambini non abbiano paura. [pour que] = Je laisse la lumière allumée pour que les enfants n'aient pas peur. > perché~affinché / per / così
+Q Lascio la luce accesa ___ i bambini non abbiano paura. [pour que] = Je laisse la lumière allumée pour que les enfants n'aient pas peur. > perché~affinché~in modo che / per / così
 Q Scrivo tutto ___ non dimenticare niente. [pour] = J'écris tout pour ne rien oublier. > per / affinché / perché
 Q Ti telefono perché tu ___ la verità. [sapere] = Je te téléphone pour que tu saches la vérité. > sappia / sai / sapere
 Q Aggiungi acqua affinché la zuppa non ___ troppo densa. [essere] = Ajoute de l'eau pour que la soupe ne soit pas trop épaisse. > sia / è / essere
@@ -838,7 +838,7 @@ T| magari | Magari domani ti chiamo. | Je t'appelle peut-être demain.
 E *Può darsi che* tu *abbia* ragione. = Il se peut que tu aies raison.
 E *Forse* domani starà meglio. = Peut-être qu'il ira mieux demain.
 E «Vieni in vacanza?» «*Magari*!» = « Tu viens en vacances ? – Si seulement ! »
-Q Può darsi che ___ più tardi. [piovere] = Il se peut qu'il pleuve plus tard. > piova / piove / piovano
+Q Può darsi che ___ più tardi. [piovere, présent] = Il se peut qu'il pleuve plus tard. > piova / piove / piovano
 Q Forse Lina non ___ niente. [sapere, présent] = Peut-être que Lina ne sait rien. > sa / sappia / sanno
 Q Può ___ che il treno sia in ritardo. = Il se peut que le train soit en retard. > darsi / dare / essersi
 Q Può darsi che loro ___ già partiti. [essere] = Il se peut qu'ils soient déjà partis. > siano / sono / sia
@@ -877,7 +877,7 @@ Q Non è ___ che volevo dire. = Ce n'est pas ce que je voulais dire. > quello~ci
 Q È proprio quello di ___ ho bisogno. = C'est exactement ce dont j'ai besoin. > cui / che / quale
 Q Tutto quello che ___ in casa è suo. [essere, présent] = Tout ce qui est dans la maison est à lui. > è / sono / sia
 Q Fai come vuoi, ma ricorda ___ che ti ho detto. = Fais comme tu veux, mais rappelle-toi ce que je t'ai dit. > quello~ciò / quelli / cui
-Q ___ che mi piace di te è la calma. [ce] = Ce que j'aime chez toi, c'est ton calme. > Quello~Ciò / Cui / Quella
+Q ___ che mi piace di te è la calma. [ce] = Ce que j'aime chez toi, c'est ton calme. > Quello~Ciò~Quel / Cui / Quella
 Q Ho comprato tutto ciò ___ mi hai chiesto. = J'ai acheté tout ce que tu m'as demandé. > che / cui / di
 Q Mangia solo quello che le ___. [piacere, présent] = Elle ne mange que ce qui lui plaît. > piace / piacciono / piaci
 ## Jusqu'à ce que : finché non, fino a quando
@@ -890,10 +890,10 @@ E Non esco *finché non* smette di piovere. = Je ne sors pas avant qu'il cesse d
 E *Finché* vivrò, non lo dimenticherò. = Tant que je vivrai, je ne l'oublierai pas.
 E Lavoriamo *fino a quando* fa buio. = Nous travaillons jusqu'à ce qu'il fasse nuit.
 Q Aspetto qui finché ___ torna mia madre. = J'attends ici jusqu'à ce que ma mère revienne. > non / no / che
-Q Potete restare ___ volete. [tant que] = Vous pouvez rester tant que vous voulez. > finché / fino / fino a
-Q Ho lavorato ___ alle dieci. [jusque] = J'ai travaillé jusqu'à dix heures. > fino / finché / quando
+Q Potete restare ___ volete. [tant que] = Vous pouvez rester tant que vous voulez. > finché~fino a quando~quanto / fino / fino a
+Q Ho lavorato ___ alle dieci. [jusque] = J'ai travaillé jusqu'à dix heures. > fino~sino / finché / quando
 Q Insisti finché non ___. [rispondere, loro, présent] = Insiste jusqu'à ce qu'ils répondent. > rispondono~rispondano / risponde / rispondere
-Q ___ c'è vento, la luce funziona. [tant que] = Tant qu'il y a du vent, la lumière fonctionne. > Finché / Fino a / Appena
+Q ___ c'è vento, la luce funziona. [tant que] = Tant qu'il y a du vent, la lumière fonctionne. > Finché~Fintantoché~Fintanto che~Fino a quando / Fino a / Appena
 Q Resterò a letto ___ a quando starò meglio. = Je resterai au lit jusqu'à ce que j'aille mieux. > fino / finché / prima
 Q Non ti credo finché non ___ una prova. [vedere, io, présent] = Je ne te croirai pas tant que je ne verrai pas de preuve. > vedo~veda / vede / vedere
 Q Abbiamo camminato fino ___ mare. [à + le] = Nous avons marché jusqu'à la mer. > al / il / nel
@@ -940,8 +940,8 @@ T| négation | Non dico che sia falso. | Je ne dis pas que c'est faux.
 E *Dubito che* il capo *accetti*. = Je doute que le chef accepte.
 E *Non sono sicura che* lui *abbia capito*. = Je ne suis pas sûre qu'il ait compris.
 E *So che* tu *hai* ragione. = Je sais que tu as raison.
-Q Dubito che loro ___ in tempo. [arrivare] = Je doute qu'ils arrivent à temps. > arrivino / arrivano / arrivi
-Q Non credo che questa idea ___. [funzionare] = Je ne crois pas que cette idée fonctionne. > funzioni / funziona / funzionino
+Q Dubito che loro ___ in tempo. [arrivare, présent] = Je doute qu'ils arrivent à temps. > arrivino / arrivano / arrivi
+Q Non credo che questa idea ___. [funzionare, présent] = Je ne crois pas que cette idée fonctionne. > funzioni / funziona / funzionino
 Q So che Lina ___ occupata. [essere] = Je sais que Lina est occupée. > è / sia / siano
 Q Non sono certo che il negozio ___ aperto. [essere] = Je ne suis pas certain que le magasin soit ouvert. > sia / è / siano
 Q Dubita che noi ___ la verità. [dire] = Il doute que nous disions la vérité. > diciamo / dicono / dicano
@@ -961,7 +961,7 @@ Q Ti dispiace ___ telefono a casa? = Ça te dérange si je téléphone chez moi 
 Q Ti ___ portarmi un bicchiere d'acqua? [dispiacere, conditionnel] = Ça te dérangerait de m'apporter un verre d'eau ? > dispiacerebbe / dispiaceresti / dispiacere
 Q Signore, ___ dispiace se prendo questa sedia? [à vous] = Monsieur, cela vous dérange si je prends cette chaise ? > Le / La / Lo
 Q Ti dà ___ il rumore? = Le bruit te gêne ? > fastidio / dispiace / peccato
-Q «Posso entrare?» «Certo, ___!» [tutoiement, je t'en prie] = « Je peux entrer ? – Bien sûr, je t'en prie ! » > figurati / si figuri / figurarsi
+Q «Posso entrare?» «Certo, ___!» [tutoiement, je t'en prie] = « Je peux entrer ? – Bien sûr, je t'en prie ! » > figurati~prego / si figuri / figurarsi
 Q Vi dispiacerebbe ___ un attimo? [aspettare] = Cela vous dérangerait d'attendre un instant ? > aspettare / aspettate / aspettando
 Q Ti dispiace se ___ un'amica? [portare, io] = Ça te dérange si j'amène une amie ? > porto / porti / portare
 Q «Disturbo?» «No, ___ niente.» = « Je dérange ? – Non, pas du tout. » > per / di / da
@@ -970,7 +970,7 @@ Q «Disturbo?» «No, ___ niente.» = « Je dérange ? – Non, pas du tout. » 
 T| a patto che | Vengo a patto che venga anche tu. | Je viens à condition que tu viennes aussi.
 T| purché | Purché non piova! | Pourvu qu'il ne pleuve pas !
 T| même sujet | Accetto a patto di partire domani. | J'accepte à condition de partir demain.
-! « A meno che **non** » (à moins que) prend toujours un « non » : « Esco a meno che **non** piova ».
+! « A meno che **non** » (à moins que) prend presque toujours un « non » : « Esco a meno che **non** piova ».
 E Ti presto la macchina *a patto che* tu *guidi* piano. = Je te prête la voiture à condition que tu conduises lentement.
 E Va bene tutto, *purché* *costi* poco. = Tout me va, pourvu que ça coûte peu.
 E Veniamo, *a meno che* non *nevichi*. = Nous venons, à moins qu'il ne neige.
@@ -981,7 +981,7 @@ Q Partiamo domani a meno che ___ ci sia sciopero. = Nous partons demain, à moin
 Q Accetto a patto ___ non lavorare la domenica. [même sujet] = J'accepte à condition de ne pas travailler le dimanche. > di / che / a
 Q Ti aiuto purché tu ___ serio. [essere] = Je t'aide pourvu que tu sois sérieux. > sia / sei / siano
 Q Resto a condizione che loro ___ scusa. [chiedere] = Je reste à condition qu'ils demandent pardon. > chiedano / chiedono / chieda
-Q Va bene, ___ mi rispondiate entro domani. [pourvu que] = D'accord, pourvu que vous me répondiez d'ici demain. > purché~a patto che~a condizione che / perché / anche se
+Q Va bene, ___ mi rispondiate entro domani. [pourvu que] = D'accord, pourvu que vous me répondiez d'ici demain. > purché~a patto che~a condizione che~sempre che / perché / anche se
 ## Malgré, bien que : nonostante
 **Nonostante** se construit avec un **nom**, ou avec un verbe au **subjonctif**. Il équivaut à « malgré » et à « bien que ».
 T| avec un nom | nonostante la pioggia | malgré la pluie
@@ -992,13 +992,13 @@ E *Nonostante* il freddo, giocano fuori. = Malgré le froid, ils jouent dehors.
 E *Nonostante abbia* ragione, tace. = Bien qu'il ait raison, il se tait.
 E È rimasto calmo *nonostante tutto*. = Il est resté calme malgré tout.
 Q Nonostante ___ rumore, ho dormito bene. [le] = Malgré le bruit, j'ai bien dormi. > il / del / al
-Q Nonostante ___ stanca, è venuta alla festa. [essere] = Bien qu'elle soit fatiguée, elle est venue à la fête. > sia / è / siano
+Q Nonostante ___ stanca, è venuta alla festa. [essere] = Bien qu'elle soit fatiguée, elle est venue à la fête. > sia~fosse / è / siano
 Q Nonostante i miei ___, non cede. [sforzo] = Malgré mes efforts, il ne cède pas. > sforzi / sforzo / sforza
 Q Nonostante loro ___ poco, sono generosi. [guadagnare] = Bien qu'ils gagnent peu, ils sont généreux. > guadagnino / guadagnano / guadagni
 Q ___ se non sono d'accordo, rispetto la tua idea. [même] = Même si je ne suis pas d'accord, je respecte ton idée. > Anche / Nonostante / Malgrado
-Q Nonostante ___, siamo rimasti amici. [malgré tout] = Malgré tout, nous sommes restés amis. > tutto / tutti / che
+Q Nonostante ___, siamo rimasti amici. [malgré tout] = Malgré tout, nous sommes restés amis. > tutto~ciò / tutti / che
 Q Nonostante Adam ___ torto, nessuno glielo dice. [avere] = Bien qu'Adam ait tort, personne ne le lui dit. > abbia / ha / abbiano
-Q Ha ceduto, ___ non fosse convinto. [bien que] = Il a cédé, bien qu'il ne fût pas convaincu. > nonostante~benché~sebbene / anche se / siccome
+Q Ha ceduto, ___ non fosse convinto. [bien que] = Il a cédé, bien qu'il ne fût pas convaincu. > nonostante~benché~sebbene~malgrado~quantunque~per quanto / anche se / siccome
 ## Il suffit que, se mettre d'accord : basta che, mettersi d'accordo
 **Basta** + nom ou infinitif veut dire « il suffit de » ; **basta che** + **subjonctif**, « il suffit que ». **Mettersi d'accordo** se conjugue comme un verbe réfléchi.
 T| basta + nom | Basta una firma. | Il suffit d'une signature.
@@ -1024,13 +1024,13 @@ T| « Ho mangiato. » | Ha detto che aveva mangiato. | Il a dit qu'il avait mang
 E Lina ha detto che *aveva* fame. = Lina a dit qu'elle avait faim.
 E Mi ha detto che *era già partito*. = Il m'a dit qu'il était déjà parti.
 E Hanno detto che *non sapevano* niente. = Ils ont dit qu'ils ne savaient rien.
-Q «Sono malata.» Nora ha detto che ___ malata. [essere] = « Je suis malade. » Nora a dit qu'elle était malade. > era / è / sarà
-Q «Ho perso il treno.» Ha detto che ___ perso il treno. [avere] = « J'ai raté le train. » Il a dit qu'il avait raté le train. > aveva / ha / avrà
+Q «Sono malata.» Nora ha detto che ___ malata. [essere] = « Je suis malade. » Nora a dit qu'elle était malade. > era / ero / sarà
+Q «Ho perso il treno.» Ha detto che ___ perso il treno. [avere] = « J'ai raté le train. » Il a dit qu'il avait raté le train. > aveva / avevo / avrà
 Q «Lavoro troppo.» Mi ha detto che ___ troppo. [lavorare] = « Je travaille trop. » Il m'a dit qu'il travaillait trop. > lavorava / lavoro / lavorerà
-Q «Siamo tornati ieri.» Hanno detto che ___ tornati il giorno prima. [essere] = « Nous sommes rentrés hier. » Ils ont dit qu'ils étaient rentrés la veille. > erano / sono / avevano
+Q «Siamo tornati ieri.» Hanno detto che ___ tornati il giorno prima. [essere] = « Nous sommes rentrés hier. » Ils ont dit qu'ils étaient rentrés la veille. > erano / era / avevano
 Q «Mia sorella vive a Roma.» Karim ha detto che ___ sorella viveva a Roma. = « Ma sœur vit à Rome. » Karim a dit que sa sœur vivait à Rome. > sua / mia / tua
-Q «Non capiamo.» Hanno detto che non ___. [capire] = « Nous ne comprenons pas. » Ils ont dit qu'ils ne comprenaient pas. > capivano / capiscono / capivamo
-Q «Voglio dormire.» Il bambino ha detto che ___ dormire. [volere] = « Je veux dormir. » L'enfant a dit qu'il voulait dormir. > voleva / vuole / volevo
+Q «Non capiamo.» Hanno detto che non ___. [capire] = « Nous ne comprenons pas. » Ils ont dit qu'ils ne comprenaient pas. > capivano / capivate / capivamo
+Q «Voglio dormire.» Il bambino ha detto che ___ dormire. [volere] = « Je veux dormir. » L'enfant a dit qu'il voulait dormir. > voleva / voglio / volevo
 Q «Ho già pagato.» Il cliente ha detto che aveva già ___. [pagare] = « J'ai déjà payé. » Le client a dit qu'il avait déjà payé. > pagato / pagare / pagava
 ## Rapporter une question : ha chiesto se, ha chiesto dove
 Une question sans mot interrogatif se rapporte avec **se**. Avec un mot interrogatif (**dove, quando, perché, che cosa**), on garde ce mot. L'ordre reste simple et les temps changent comme avec « ha detto che ».
@@ -1042,11 +1042,11 @@ E Mi ha chiesto *se* ero sposata. = Il m'a demandé si j'étais mariée.
 E Le ho chiesto *perché* piangeva. = Je lui ai demandé pourquoi elle pleurait.
 E Volevano sapere *quando* tornavamo. = Ils voulaient savoir quand nous rentrions.
 Q «Parli arabo?» Mi ha chiesto ___ parlavo arabo. = « Tu parles arabe ? » Il m'a demandé si je parlais arabe. > se / che / di
-Q «Dove abiti?» Mi ha chiesto dove ___. [abitare] = « Où habites-tu ? » Elle m'a demandé où j'habitais. > abitavo~abitassi / abiti / abito
-Q «Hai visto Lina?» Mi ha chiesto se ___ visto Lina. [avere] = « As-tu vu Lina ? » Il m'a demandé si j'avais vu Lina. > avevo~avessi / ho / hai
+Q «Dove abiti?» Mi ha chiesto dove ___. [abitare] = « Où habites-tu ? » Elle m'a demandé où j'habitais. > abitavo~abitassi / abiti / abitava
+Q «Hai visto Lina?» Mi ha chiesto se ___ visto Lina. [avere] = « As-tu vu Lina ? » Il m'a demandé si j'avais vu Lina. > avevo~avessi / avevi / hai
 Q «Che ora è?» Mi ha chiesto ___ ora era. = « Quelle heure est-il ? » Il m'a demandé quelle heure il était. > che / se / quanto
 Q «Perché ridete?» Ci ha chiesto perché ___. [ridere] = « Pourquoi riez-vous ? » Il nous a demandé pourquoi nous riions. > ridevamo~ridessimo / ridete / ridevano
-Q «Quanto costa?» Ha chiesto quanto ___. [costare] = « Combien ça coûte ? » Il a demandé combien cela coûtait. > costava~costasse / costa / costerà
+Q «Quanto costa?» Ha chiesto quanto ___. [costare] = « Combien ça coûte ? » Il a demandé combien cela coûtait. > costava~costasse / costavano / costerà
 Q «Chi è quell'uomo?» Ha chiesto ___ era quell'uomo. = « Qui est cet homme ? » Elle a demandé qui était cet homme. > chi / che / se
 Q «Siete stanchi?» Ci ha chiesto se ___ stanchi. [essere] = « Vous êtes fatigués ? » Elle nous a demandé si nous étions fatigués. > eravamo~fossimo / siete / erano
 ## Rapporter un ordre : dire a qualcuno di fare
@@ -1091,8 +1091,8 @@ T| qui, questo | lì, quello | là, celui-là
 E Ha detto che era arrivata *il giorno prima*. = Elle a dit qu'elle était arrivée la veille.
 E Mi disse che partiva *il giorno dopo*. = Il me dit qu'il partait le lendemain.
 E *Quella sera* nessuno aveva sonno. = Ce soir-là, personne n'avait sommeil.
-Q «Sono arrivato ieri.» Ha detto che era arrivato il giorno ___. [ieri] = « Je suis arrivé hier. » Il a dit qu'il était arrivé la veille. > prima / dopo / fa
-Q «Parto domani.» Ha detto che partiva il giorno ___. [domani] = « Je pars demain. » Elle a dit qu'elle partait le lendemain. > dopo / prima / domani
+Q «Sono arrivato ieri.» Ha detto che era arrivato il giorno ___. [ieri] = « Je suis arrivé hier. » Il a dit qu'il était arrivé la veille. > prima~precedente / dopo / fa
+Q «Parto domani.» Ha detto che partiva il giorno ___. [domani] = « Je pars demain. » Elle a dit qu'elle partait le lendemain. > dopo~seguente~successivo / prima / domani
 Q «Mi sono sposato due anni fa.» Ha detto che si era sposato due anni ___. [due anni fa] = « Je me suis marié il y a deux ans. » Il a dit qu'il s'était marié deux ans auparavant. > prima / fa / dopo
 Q «Oggi sono stanca.» Ha detto che ___ giorno era stanca. [oggi] = « Aujourd'hui, je suis fatiguée. » Elle a dit que ce jour-là elle était fatiguée. > quel / questo / quello
 Q «Abito qui.» Ha detto che abitava ___. = « J'habite ici. » Il a dit qu'il habitait là. > lì~là / qui / dove
@@ -1208,14 +1208,14 @@ T| -ire | dormii, dormisti, dormì, dormimmo, dormiste, dormirono
 E Il re *ordinò* di costruire un ponte. = Le roi ordonna de construire un pont.
 E Gli operai *lavorarono* per trent'anni. = Les ouvriers travaillèrent pendant trente ans.
 E La città *resistette* a lungo. = La ville résista longtemps.
-Q L'architetto ___ la chiesa nel 1580. [terminare] = L'architecte termina l'église en 1580. > terminò / termino / terminava
-Q I cittadini ___ la statua. [salvare] = Les habitants sauvèrent la statue. > salvarono / salvò / salvavano
-Q Nessuno ___ alle parole del re. [credere] = Personne ne crut aux paroles du roi. > credette~credé / crede / credettero
-Q Nel 1900 mio bisnonno ___ per l'America. [partire] = En 1900, mon arrière-grand-père partit pour l'Amérique. > partì / parti / partirono
-Q I soldati ___ davanti alle mura. [dormire] = Les soldats dormirent devant les remparts. > dormirono / dormì / dormivano
-Q Io ___ tutto il giorno senza trovarla. [camminare] = Je marchai toute la journée sans la trouver. > camminai / cammino / camminò
-Q Noi ___ a Napoli all'alba. [arrivare] = Nous arrivâmes à Naples à l'aube. > arrivammo / arriviamo / arrivarono
-Q La principessa ___ il castello a un mercante. [vendere] = La princesse vendit le château à un marchand. > vendette~vendé / vende / vendettero
+Q L'architetto ___ la chiesa nel 1580. [terminare, passé simple] = L'architecte termina l'église en 1580. > terminò / termino / terminava
+Q I cittadini ___ la statua. [salvare, passé simple] = Les habitants sauvèrent la statue. > salvarono / salvò / salvavano
+Q Nessuno ___ alle parole del re. [credere, passé simple] = Personne ne crut aux paroles du roi. > credette~credé / crede / credettero
+Q Nel 1900 mio bisnonno ___ per l'America. [partire, passé simple] = En 1900, mon arrière-grand-père partit pour l'Amérique. > partì / parti / partirono
+Q I soldati ___ davanti alle mura. [dormire, passé simple] = Les soldats dormirent devant les remparts. > dormirono / dormì / dormivano
+Q Io ___ tutto il giorno senza trovarla. [camminare, passé simple] = Je marchai toute la journée sans la trouver. > camminai / cammino / camminò
+Q Noi ___ a Napoli all'alba. [arrivare, passé simple] = Nous arrivâmes à Naples à l'aube. > arrivammo / arriviamo / arrivarono
+Q La principessa ___ il castello a un mercante. [vendere, passé simple] = La princesse vendit le château à un marchand. > vendette~vendé / vende / vendettero
 ## Les passés simples irréguliers : fu, ebbe, nacque, fece
 Beaucoup de verbes en **-ere** sont irréguliers à trois personnes : **io, lui, loro**. Les autres personnes restent régulières.
 T| nascere | nacqui, nascesti, nacque, nascemmo, nasceste, nacquero
@@ -1226,14 +1226,14 @@ T| fare, dire, venire, vedere | fece, disse, venne, vide
 E Dante *nacque* a Firenze nel 1265. = Dante naquit à Florence en 1265.
 E I Romani *fecero* costruire molte strade. = Les Romains firent construire beaucoup de routes.
 E Il re *disse* di no. = Le roi dit non.
-Q Colombo ___ in America nel 1492. [arrivare] = Colomb arriva en Amérique en 1492. > arrivò / arrivi / arrivarono
-Q Giulio Cesare ___ molti nemici. [avere] = Jules César eut beaucoup d'ennemis. > ebbe / ha / ebbero
-Q Il principe non ___ mai il mare. [vedere] = Le prince ne vit jamais la mer. > vide / vede / videro
-Q I due poeti ___ grandi amici. [essere] = Les deux poètes furent de grands amis. > furono / fu / fummo
-Q I miei bisnonni ___ dalla Sicilia. [venire] = Mes arrière-grands-parents vinrent de Sicile. > vennero / venne / vengono
-Q L'artista ___ una lettera al re. [scrivere] = L'artiste écrivit une lettre au roi. > scrisse / scrive / scrissero
-Q Io ___ una voce nel buio. [sentire] = J'entendis une voix dans le noir. > sentii / sento / sentì
-Q La regina ___ un anello nella cassa. [mettere] = La reine mit une bague dans le coffre. > mise / mette / misero
+Q Colombo ___ in America nel 1492. [arrivare, passé simple] = Colomb arriva en Amérique en 1492. > arrivò / arrivi / arrivarono
+Q Giulio Cesare ___ molti nemici. [avere, passé simple] = Jules César eut beaucoup d'ennemis. > ebbe / ha / ebbero
+Q Il principe non ___ mai il mare. [vedere, passé simple] = Le prince ne vit jamais la mer. > vide / vede / videro
+Q I due poeti ___ grandi amici. [essere, passé simple] = Les deux poètes furent de grands amis. > furono / fu / fummo
+Q I miei bisnonni ___ dalla Sicilia. [venire, passé simple] = Mes arrière-grands-parents vinrent de Sicile. > vennero / venne / vengono
+Q L'artista ___ una lettera al re. [scrivere, passé simple] = L'artiste écrivit une lettre au roi. > scrisse / scrive / scrissero
+Q Io ___ una voce nel buio. [sentire, passé simple] = J'entendis une voix dans le noir. > sentii / sento / sentì
+Q La regina ___ un anello nella cassa. [mettere, passé simple] = La reine mit une bague dans le coffre. > mise / mette / misero
 ## Ho corso ou sono corso ? Le choix de l'auxiliaire
 Quelques verbes de mouvement ont deux auxiliaires. **Essere** quand on indique le **but** ou le point de départ ; **avere** quand on parle seulement de l'activité ou quand il y a un complément direct.
 T| activité | Ho corso per un'ora. | J'ai couru une heure.
@@ -1283,7 +1283,7 @@ Q ___ scrivo in merito all'annuncio, dottore. [vous] = Je vous écris au sujet d
 Q In attesa ___ una Sua risposta, La saluto. = Dans l'attente de votre réponse, je vous salue. > di / a / per
 Q ___ ringrazio per l'attenzione, signora. [vous] = Je vous remercie de votre attention, madame. > La / Le / Lei
 Q Resto a Sua ___ per ogni informazione. = Je reste à votre disposition pour toute information. > disposizione / disponibile / posizione
-Q Vi scrivo in ___ al vostro ordine. [au sujet de] = Je vous écris au sujet de votre commande. > merito~riferimento / medio / posto
+Q Vi scrivo in ___ al vostro ordine. [au sujet de] = Je vous écris au sujet de votre commande. > merito~riferimento~relazione / medio / posto
 Q Distinti ___, Anna Neri = Salutations distinguées, Anna Neri > saluti / saluto / salute
 Q Ho letto con interesse la ___ lettera, signore. [votre] = J'ai lu votre lettre avec intérêt, monsieur. > Sua / tua / Loro
 ## Demander très poliment : Le sarei grato se…
@@ -1313,9 +1313,9 @@ E *A causa della* neve il treno non parte. = À cause de la neige, le train ne p
 E *Data* la situazione, chiediamo una proroga. = Vu la situation, nous demandons un délai supplémentaire.
 E È assente *per motivi* familiari. = Il est absent pour raisons familiales.
 Q Il volo è annullato a causa ___ nebbia. [de + la] = Le vol est annulé à cause du brouillard. > della / di / la
-Q ___ le difficoltà, non possiamo accettare. [vu] = Vu les difficultés, nous ne pouvons pas accepter. > Date~Viste / Dato / Data
+Q ___ le difficoltà, non possiamo accettare. [vu] = Vu les difficultés, nous ne pouvons pas accepter. > Date~Viste~Considerate / Dato / Data
 Q In seguito ___ sciopero l'ufficio resterà chiuso. [à + le] = À la suite de la grève, le bureau restera fermé. > allo / lo / dello
-Q ___ la pioggia, la festa si terrà al chiuso. [vu] = Vu la pluie, la fête aura lieu à l'intérieur. > Data~Vista / Date / Dato
+Q ___ la pioggia, la festa si terrà al chiuso. [vu] = Vu la pluie, la fête aura lieu à l'intérieur. > Data~Vista~Considerata / Date / Dato
 Q È partita per ___ di lavoro. = Elle est partie pour des raisons professionnelles. > motivi~ragioni / cause / colpe
 Q Grazie ___ sua testimonianza è stato liberato. [à + la] = Grâce à son témoignage, il a été libéré. > alla / della / la
 Q Il danno è ___ al maltempo. [dovere] = Les dégâts sont dus au mauvais temps. > dovuto / dovuta / dovere
@@ -1347,12 +1347,12 @@ T| oltre | oltre la scadenza | au-delà de l'échéance
 E Deve pagare *entro* venerdì. = Vous devez payer d'ici vendredi.
 E *A partire da* domani il numero cambia. = À partir de demain, le numéro change.
 E Il treno parte *tra* dieci minuti. = Le train part dans dix minutes.
-Q Risponda ___ la fine del mese, per favore. [au plus tard] = Répondez avant la fin du mois, s'il vous plaît. > entro / tra / da
+Q Risponda ___ la fine del mese, per favore. [au plus tard] = Répondez avant la fin du mois, s'il vous plaît. > entro~per / tra / da
 Q Il corso comincia ___ due settimane. [dans] = Le cours commence dans deux semaines. > tra~fra / entro / da
 Q A partire ___ lunedì l'ufficio è chiuso. = À partir de lundi, le bureau est fermé. > da / di / entro
 Q Non accettiamo domande ___ la scadenza. [au-delà de] = Nous n'acceptons pas de demandes au-delà de l'échéance. > oltre~dopo / entro / tra
 Q Il contratto è valido ___ due anni. [pendant] = Le contrat est valable deux ans. > per / da / tra
-Q Finirò il lavoro ___ stasera, promesso. [au plus tard] = Je finirai le travail d'ici ce soir, promis. > entro / fino / da
+Q Finirò il lavoro ___ stasera, promesso. [au plus tard] = Je finirai le travail d'ici ce soir, promis. > entro~per / fino / da
 Q Il nuovo prezzo vale ___ primo gennaio. [depuis, à partir de + le] = Le nouveau prix s'applique à partir du premier janvier. > dal / entro / tra il
 Q Sono abbonato ___ tre anni. [depuis] = Je suis abonné depuis trois ans. > da / tra / entro
 ## Y arriver, n'en plus pouvoir : farcela, non poterne più
@@ -1466,9 +1466,9 @@ T| négation | Non metterteli! / Non te li mettere! | Ne les mets pas !
 E I guanti? *Mettiteli* subito! = Les gants ? Mets-les tout de suite !
 E Le scarpe *toglietevele* all'ingresso. = Vos chaussures, enlevez-les à l'entrée.
 E Signora, *si metta* gli occhiali. = Madame, mettez vos lunettes.
-Q Hai freddo? ___ il cappotto! [mettersi, tu] = Tu as froid ? Mets ton manteau ! > Mettiti / Metti / Mettersi
+Q Hai freddo? ___ il cappotto! [mettersi, tu] = Tu as froid ? Mets ton manteau ! > Mettiti / Mettetevi / Mettersi
 Q Le scarpe sono sporche, ___! [togliersi, tu + les] = Tes chaussures sont sales, enlève-les ! > toglitele / togliti / toglile
-Q Ragazzi, ___ le mani! [lavarsi, voi] = Les garçons, lavez-vous les mains ! > lavatevi / lavate / lavarsi
+Q Ragazzi, ___ le mani! [lavarsi, voi] = Les garçons, lavez-vous les mains ! > lavatevi / lavati / lavarsi
 Q Il numero? ___ sul quaderno! [scriversi, tu + le] = Le numéro ? Note-le dans ton cahier ! > Scrivitelo / Scriviti / Scriversi
 Q Signore, ___ sieda qui, per favore. [sedersi, Lei] = Monsieur, asseyez-vous ici, s'il vous plaît. > si / la / ti
 Q Non ___ preoccupare, è solo un graffio! [tu] = Ne t'inquiète pas, ce n'est qu'une égratignure ! > ti / si / tu
@@ -1505,7 +1505,7 @@ Q Aggiungi la farina ___ smettere di girare. = Ajoute la farine sans cesser de t
 Q Pela le patate ___ cura. [avec] = Épluche les pommes de terre avec soin. > con / a / senza
 Q Servi la torta ___ a fette. [tagliare] = Sers le gâteau coupé en tranches. > tagliata / tagliando / tagliare
 Q Batti le uova ___ lo zucchero poco a poco. [aggiungere] = Bats les œufs en ajoutant le sucre petit à petit. > aggiungendo / aggiunto / aggiungere
-Q Mescola ___ per non rompere le uova. [doucement] = Mélange doucement pour ne pas casser les œufs. > delicatamente~dolcemente~piano / dolce / delicata
+Q Mescola ___ per non rompere le uova. [doucement] = Mélange doucement pour ne pas casser les œufs. > delicatamente~dolcemente~piano~lentamente~adagio / dolce / delicata
 Q Lascia raffreddare senza ___ il forno. [aprire] = Laisse refroidir sans ouvrir le four. > aprire / aprendo / aperto
 Q ___ i consigli di mia nonna, non sbaglio mai. [seguire] = En suivant les conseils de ma grand-mère, je ne me trompe jamais. > Seguendo / Seguito / Seguire
 ## Celui qui, ceux qui : chi
@@ -1517,13 +1517,13 @@ T| avec préposition | Lo do a chi vuole. | Je le donne à qui veut.
 E *Chi* finisce le carte vince. = Celui qui n'a plus de cartes gagne.
 E Non gioco con *chi* bara. = Je ne joue pas avec ceux qui trichent.
 E *Quelli che* arrivano ultimi pagano il caffè. = Ceux qui arrivent les derniers paient le café.
-Q ___ arriva primo vince la partita. [celui qui] = Celui qui arrive le premier gagne la partie. > Chi / Che / Cui
+Q ___ arriva primo vince la partita. [celui qui] = Celui qui arrive le premier gagne la partie. > Chi~Quello che~Colui che / Che / Cui
 Q Chi ___ giocare si siede qui. [volere, présent] = Ceux qui veulent jouer s'assoient ici. > vuole / vogliono / volere
 Q Quelli ___ hanno il rosso cominciano. = Ceux qui ont le rouge commencent. > che / chi / cui
-Q Dai una carta a ___ è alla tua sinistra. [celui qui] = Donne une carte à celui qui est à ta gauche. > chi / che / cui
+Q Dai una carta a ___ è alla tua sinistra. [celui qui] = Donne une carte à celui qui est à ta gauche. > chi~quello che~colui che / che / cui
 Q Chi non ___ le regole può leggerle qui. [conoscere, présent] = Ceux qui ne connaissent pas les règles peuvent les lire ici. > conosce / conoscono / conosco
-Q ___ che perde fa un giro della casa. [celui] = Celui qui perd fait le tour de la maison. > Quello / Chi / Quelli
-Q C'è ___ gioca per soldi. [des gens qui] = Il y a des gens qui jouent pour de l'argent. > chi / che / quelli
+Q ___ che perde fa un giro della casa. [celui] = Celui qui perd fait le tour de la maison. > Quello~Colui / Chi / Quelli
+Q C'è ___ gioca per soldi. [des gens qui] = Il y a des gens qui jouent pour de l'argent. > chi~gente che / che / quelli
 Q Chi dorme non ___ pesci. [pigliare, présent] = L'avenir appartient à ceux qui se lèvent tôt. > piglia / pigliano / pigliare
 ## J'aurais dû : avrei dovuto, avrei potuto
 Pour regretter une action passée, on emploie le **conditionnel passé** de **dovere, potere, volere** + infinitif.
@@ -1585,13 +1585,13 @@ T| affatto | Non sono affatto d'accordo. | Je ne suis pas du tout d'accord.
 E Non l'ho *mica* rotto io! = Ce n'est pas moi qui l'ai cassé !
 E Non sono *per niente* stanco. = Je ne suis pas du tout fatigué.
 E L'hai fatto *apposta*, ammettilo! = Tu l'as fait exprès, avoue-le !
-Q Non è ___ colpa mia! [langue courante] = Ce n'est quand même pas ma faute ! > mica / niente / nessuno
+Q Non è ___ colpa mia! [langue courante] = Ce n'est quand même pas ma faute ! > mica~certo / niente / nessuno
 Q Il film non mi è piaciuto per ___. [du tout] = Le film ne m'a pas plu du tout. > niente~nulla / mica / affatto
 Q ___ male questa torta! = Pas mal, ce gâteau ! > Mica / Non / Affatto
-Q Non sono ___ d'accordo con te. [pas du tout] = Je ne suis pas du tout d'accord avec toi. > affatto~per niente / nessuno / mai
-Q Ti giuro che non l'ho fatto ___. [exprès] = Je te jure que je ne l'ai pas fait exprès. > apposta~di proposito / mica / per caso
+Q Non sono ___ d'accordo con te. [pas du tout] = Je ne suis pas du tout d'accord avec toi. > affatto~per niente~per nulla~assolutamente~proprio / nessuno / mai
+Q Ti giuro che non l'ho fatto ___. [exprès] = Je te jure que je ne l'ai pas fait exprès. > apposta~di proposito~intenzionalmente~volontariamente~volutamente / mica / per caso
 Q Non ho visto ___ in giardino. [personne] = Je n'ai vu personne dans le jardin. > nessuno / niente / mica
-Q ___ hai sempre ragione tu! [non, mica] = Tu n'as pas toujours raison, tu sais ! > Mica / Non / Niente
+Q ___ hai sempre ragione tu! [non, mica] = Tu n'as pas toujours raison, tu sais ! > Mica~Non / Affatto / Niente
 Q Non ho capito ___ di quello che ha detto. [rien] = Je n'ai rien compris à ce qu'il a dit. > niente~nulla / nessuno / mica
 ## Désormais, encore, ne… plus : ormai, ancora, non… più
 **Ormai** montre qu'il est trop tard ou que la situation est installée : « désormais, maintenant, à présent ».
@@ -1603,14 +1603,14 @@ T| da allora | Da allora non lo vedo. | Depuis, je ne le vois pas.
 E *Ormai* non serve più scusarsi. = Il ne sert plus à rien de s'excuser maintenant.
 E *D'ora in poi* ti dirò tutto. = À partir de maintenant, je te dirai tout.
 E Non gli parlo *più* da mesi. = Je ne lui parle plus depuis des mois.
-Q ___ è fatta, non possiamo tornare indietro. [désormais] = C'est fait maintenant, nous ne pouvons pas revenir en arrière. > Ormai / Ancora / Mai
+Q ___ è fatta, non possiamo tornare indietro. [désormais] = C'est fait maintenant, nous ne pouvons pas revenir en arrière. > Ormai~Oramai / Ancora / Mai
 Q Non fumo ___ da due anni. = Je ne fume plus depuis deux ans. > più / ancora / ormai
 Q D'ora in ___ decido io! = À partir de maintenant, c'est moi qui décide ! > poi / più / dopo
-Q È ___ arrabbiata con te? [encore] = Elle est encore fâchée contre toi ? > ancora / ormai / più
-Q Vive qui da vent'anni, ___ è uno di noi. [désormais] = Il vit ici depuis vingt ans, c'est l'un des nôtres à présent. > ormai / ancora / mai
+Q È ___ arrabbiata con te? [encore] = Elle est encore fâchée contre toi ? > ancora~sempre / ormai / più
+Q Vive qui da vent'anni, ___ è uno di noi. [désormais] = Il vit ici depuis vingt ans, c'est l'un des nôtres à présent. > ormai~oramai / ancora / mai
 Q Da ___ non ci siamo più visti. [lors] = Depuis, nous ne nous sommes plus revus. > allora / ormai / ancora
 Q Non è ___ pronto, aspetta un attimo. [encore] = Ce n'est pas encore prêt, attends un instant. > ancora / ormai / più
-Q Abbiamo litigato, ma ___ è acqua passata. [désormais] = Nous nous sommes disputés, mais c'est du passé maintenant. > ormai / ancora / mai
+Q Abbiamo litigato, ma ___ è acqua passata. [désormais] = Nous nous sommes disputés, mais c'est du passé maintenant. > ormai~oramai / ancora / mai
 ## Passer du temps à : passare il tempo a + infinitif
 **Passare** (ou **trascorrere**) **il tempo a** + infinitif veut dire « passer son temps à ». Beaucoup de verbes de commencement et de fin suivent le même modèle : **mettersi a, continuare a, smettere di**.
 T| passer son temps à | Passa il tempo a chattare. | Il passe son temps à tchatter.
@@ -1624,7 +1624,7 @@ Q Passano ore ___ giocare online. = Ils passent des heures à jouer en ligne. > 
 Q Ho smesso ___ usare i social. = J'ai arrêté d'utiliser les réseaux sociaux. > di / a / da
 Q Quando l'ho visto, mi sono ___ a ridere. [mettere, une femme parle] = Quand je l'ai vu, je me suis mise à rire. > messa / messo / mettere
 Q Continua ___ mandarmi messaggi. = Il continue à m'envoyer des messages. > a / di / da
-Q ___ di parlare e ascolta! [smettere, tu] = Arrête de parler et écoute ! > Smetti / Smette / Smettere
+Q ___ di parlare e ascolta! [smettere, tu] = Arrête de parler et écoute ! > Smetti~Smettila / Smette / Smettere
 Q Abbiamo ___ la notte a chiacchierare. [passer] = Nous avons passé la nuit à bavarder. > passato~trascorso / passare / messo
 Q Il telefono ha cominciato ___ squillare. = Le téléphone a commencé à sonner. > a / di / per
 Q Nora non finisce mai ___ stupirmi. = Nora ne finit jamais de m'étonner. > di / a / da
@@ -1709,7 +1709,7 @@ E *Comincerò con* qualche numero. = Je commencerai par quelques chiffres.
 Q Grazie a tutti ___ essere venuti. = Merci à tous d'être venus. > di~per / da / che
 Q Vorrei parlarvi ___ mio progetto. [de + le] = Je voudrais vous parler de mon projet. > del / il / al
 Q Comincerò ___ una breve storia. [par] = Je commencerai par une courte histoire. > con~da / per / di
-Q ___ vorrei presentarmi. [tout d'abord] = Tout d'abord, je voudrais me présenter. > Innanzitutto~Prima di tutto / Infine / Insomma
+Q ___ vorrei presentarmi. [tout d'abord] = Tout d'abord, je voudrais me présenter. > Innanzitutto~Prima di tutto~Anzitutto~Innanzi tutto~Per prima cosa~Per cominciare / Infine / Insomma
 Q Poi passerò ___ seconda parte. [à + la] = Ensuite, je passerai à la deuxième partie. > alla / nella / la
 Q Il mio intervento è diviso ___ tre parti. = Mon intervention est divisée en trois parties. > in / a / di
 Q Buongiorno ___ tutti! = Bonjour à tous ! > a / per / di
@@ -1725,10 +1725,10 @@ E I documenti *vanno consegnati* entro lunedì. = Les documents doivent être re
 E La sala *andrà prenotata* presto. = La salle devra être réservée tôt.
 Q Le spese ___ calcolate bene. [andare, présent] = Les dépenses doivent être bien calculées. > vanno / va / andare
 Q Il progetto va ___ prima di Natale. [finire] = Le projet doit être fini avant Noël. > finito / finita / finire
-Q Questa parte ___ riscritta. [obligation, présent] = Cette partie doit être réécrite. > va / viene / ha
+Q Questa parte ___ riscritta. [obligation, présent] = Cette partie doit être réécrite. > va~deve essere~dev'essere / viene / ha
 Q La fattura ___ pagata entro giovedì. [andare, futur] = La facture devra être payée d'ici jeudi. > andrà / andranno / andrò
 Q I risultati vanno ___ con attenzione. [leggere] = Les résultats doivent être lus avec attention. > letti / letto / leggere
-Q Il pesce ___ mangiato fresco. [obligation, présent] = Le poisson doit être mangé frais. > va / vanno / viene
+Q Il pesce ___ mangiato fresco. [obligation, présent] = Le poisson doit être mangé frais. > va~deve essere~dev'essere / vanno / viene
 Q Le decisioni vanno ___ insieme. [prendere] = Les décisions doivent être prises ensemble. > prese / presi / prendere
 Q Il tetto ___ rifatto due anni fa. [andare, imparfait] = Le toit aurait dû être refait il y a deux ans. > andava / andavano / va
 ## Les fractions : un terzo, due quinti, la metà
@@ -1758,13 +1758,13 @@ T| voglio dire | Voglio dire che… | Je veux dire que…
 E Costa il doppio, *cioè* quaranta euro. = Cela coûte le double, c'est-à-dire quarante euros.
 E *In altre parole*, non abbiamo scelta. = Autrement dit, nous n'avons pas le choix.
 E Che cosa *intende* con «presto»? = Qu'entendez-vous par « bientôt » ?
-Q Finiremo tra un mese, ___ a maggio. [c'est-à-dire] = Nous finirons dans un mois, c'est-à-dire en mai. > cioè~ossia~vale a dire / anzi / invece
+Q Finiremo tra un mese, ___ a maggio. [c'est-à-dire] = Nous finirons dans un mois, c'est-à-dire en mai. > cioè~ossia~ovvero~vale a dire~ovverosia / anzi / invece
 Q In altre ___, il progetto è fermo. = Autrement dit, le projet est à l'arrêt. > parole / cose / domande
 Q Vale a ___ che lei è contrario? = C'est-à-dire que vous êtes contre ? > dire / fare / parlare
 Q Scusi, che cosa ___ con questa parola? [intendere, Lei] = Excusez-moi, qu'entendez-vous par ce mot ? > intende / intendi / intendono
 Q ___ dire che non è possibile. [volere, io] = Je veux dire que ce n'est pas possible. > Voglio / Vuole / Volere
 Q Che cosa ___ «sostenibile»? [significare, présent] = Que signifie « durable » ? > significa / significano / intende
-Q «Non è facile.» «___? Si spieghi meglio.» [c'est-à-dire] = « Ce n'est pas facile. – C'est-à-dire ? Expliquez-vous mieux. » > Cioè / Anzi / Infine
+Q «Non è facile.» «___? Si spieghi meglio.» [c'est-à-dire] = « Ce n'est pas facile. – C'est-à-dire ? Expliquez-vous mieux. » > Cioè~Vale a dire / Anzi / Infine
 Q Mi ___ meglio: servono altri soldi. [spiegare, présent] = Je m'explique : il faut plus d'argent. > spiego / spiega / spieghi
 ## Conclure : insomma, dunque, quindi, in breve
 Pour tirer une conclusion, on emploie **quindi** ou **dunque** (donc). Pour résumer, **insomma, in breve, in poche parole**.
@@ -1775,14 +1775,14 @@ T| fin | per concludere, infine | pour conclure, enfin
 E Costa troppo, *quindi* rinunciamo. = Cela coûte trop cher, donc nous renonçons.
 E *In breve*, abbiamo bisogno di voi. = Bref, nous avons besoin de vous.
 E «Ti è piaciuto?» «*Insomma*…» = « Ça t'a plu ? – Bof… »
-Q Ho finito, ___ possiamo andare. [donc] = J'ai fini, donc nous pouvons y aller. > quindi~dunque~perciò~allora / però / anzi
+Q Ho finito, ___ possiamo andare. [donc] = J'ai fini, donc nous pouvons y aller. > quindi~dunque~perciò~allora~pertanto / però / anzi
 Q In ___ parole, il progetto funziona. = En quelques mots, le projet fonctionne. > poche / piccole / corte
 Q ___ concludere, vi ringrazio dell'attenzione. = Pour conclure, je vous remercie de votre attention. > Per / Di / A
-Q Era tardi, faceva freddo, eravamo stanchi: ___, un disastro. [bref] = Il était tard, il faisait froid, nous étions fatigués : bref, un désastre. > insomma~in breve / quindi / infatti
-Q Non c'erano treni, ___ sono rimasto. [c'est pourquoi] = Il n'y avait pas de trains, c'est pourquoi je suis resté. > perciò~quindi~dunque / però / insomma
-Q In ___, i risultati sono buoni. [bref] = En bref, les résultats sont bons. > breve / corto / piccolo
+Q Era tardi, faceva freddo, eravamo stanchi: ___, un disastro. [bref] = Il était tard, il faisait froid, nous étions fatigués : bref, un désastre. > insomma~in breve~in poche parole~per farla breve~in sintesi~in conclusione / quindi / infatti
+Q Non c'erano treni, ___ sono rimasto. [c'est pourquoi] = Il n'y avait pas de trains, c'est pourquoi je suis resté. > perciò~quindi~dunque~per questo~così~ecco perché / però / insomma
+Q In ___, i risultati sono buoni. [bref] = En bref, les résultats sont bons. > breve~sintesi~sostanza~poche parole / corto / piccolo
 Q Grazie ___ la vostra attenzione. = Merci de votre attention. > per / da / a
-Q «Come va?» «___, sono un po' stanco.» [bof] = « Comment ça va ? – Bof, je suis un peu fatigué. » > Insomma / Quindi / Infine
+Q «Come va?» «___, sono un po' stanco.» [bof] = « Comment ça va ? – Bof, je suis un peu fatigué. » > Insomma~Mah / Quindi / Infine
 ## S'exclamer : che…!, quanto…!, come…!
 **Che** + nom ou adjectif, **quanto** ou **come** + verbe. Contrairement au français, on n'emploie pas « que c'est » : on dit directement « che bello! ».
 T| che + nom | Che sorpresa! | Quelle surprise !
@@ -1792,11 +1792,11 @@ T| quanto, come + verbe | Quanto sei buffo! | Comme tu es drôle !
 E *Che* storia assurda! = Quelle histoire absurde !
 E *Quanto* mi fai ridere! = Qu'est-ce que tu me fais rire !
 E *Come* canta bene! = Comme elle chante bien !
-Q ___ figuraccia ho fatto! [quelle] = Comme je me suis ridiculisé ! > Che / Quanto / Come
+Q ___ figuraccia ho fatto! [quelle] = Comme je me suis ridiculisé ! > Che~Quale / Quanto / Come
 Q ___ mi sono divertito ieri sera! [combien] = Qu'est-ce que je me suis amusé hier soir ! > Quanto~Come / Che / Quale
 Q Che ___! Non posso venire. [peccato] = Quel dommage ! Je ne peux pas venir. > peccato / peccati / pecca
 Q ___ sei spiritosa oggi! [comme] = Comme tu es drôle aujourd'hui ! > Come~Quanto / Cosa / Che cosa
-Q ___ noia questa conferenza! [quel] = Quel ennui, cette conférence ! > Che / Come / Quanto
+Q ___ noia questa conferenza! [quel] = Quel ennui, cette conférence ! > Che~Quale / Come / Quanto
 Q Che ___ idee hai! [buono] = Quelles bonnes idées tu as ! > buone / buona / bene
 Q ___ è grande questo cane! [comme] = Comme il est grand, ce chien ! > Come~Quanto / Che / Quale
 Q Quante ___ dici! [bugia] = Que de mensonges tu racontes ! > bugie / bugia / bugiardo
@@ -1828,7 +1828,7 @@ T| sai che novità! | la belle nouvelle !
 E «Ha pulito lui?» «*Figurati*!» = « C'est lui qui a nettoyé ? – Tu parles ! »
 E *Altro che* vacanze, ho lavorato tutto agosto! = Tu parles de vacances, j'ai travaillé tout le mois d'août !
 E *Ci mancava solo* la pioggia! = Il ne manquait plus que la pluie !
-Q «Grazie mille!» «Ma ___!» [tutoiement] = « Merci beaucoup ! – Mais je t'en prie ! » > figurati / figura / figurarsi
+Q «Grazie mille!» «Ma ___!» [tutoiement] = « Merci beaucoup ! – Mais je t'en prie ! » > figurati~ti pare~di niente~prego / figura / figurarsi
 Q ___ che stanco, sono distrutto! = Fatigué ? Tu parles, je suis mort de fatigue ! > Altro / Altra / Altri
 Q Ci mancava ___ questa! = Il ne manquait plus que ça ! > solo~soltanto / mai / più
 Q «Piove di nuovo.» «Sai che ___!» = « Il pleut encore. – La belle nouvelle ! » > novità / nuovo / notizie
@@ -1850,7 +1850,7 @@ Q A un ___ si spegne la luce. = Tout à coup, la lumière s'éteint. > tratto / 
 Q Lui entra, si siede e ___ a cantare. [cominciare, présent] = Il entre, s'assoit et commence à chanter. > comincia / cominciò / cominciava
 Q ___ che il gatto salta sul tavolo! = Et voilà que le chat saute sur la table ! > Ecco / Qui / Allora
 Q Io parlo e nessuno mi ___. [ascoltare, présent] = Je parle et personne ne m'écoute. > ascolta / ascoltava / ascoltano
-Q E ___? Com'è finita? [alors] = Et alors ? Comment ça s'est terminé ? > allora~poi / ora / quando
+Q E ___? Com'è finita? [alors] = Et alors ? Comment ça s'est terminé ? > allora~poi~quindi~dunque / ora / quando
 Q Il cameriere arriva e mi ___ la zuppa addosso. [rovesciare, présent] = Le serveur arrive et me renverse la soupe dessus. > rovescia / rovesciò / rovesciano
 Q Tutti ridono e io non ___ niente. [capire, présent] = Tout le monde rit et moi, je ne comprends rien. > capisco / capivo / capii
 ## Fare et avere dans les expressions : fare finta, avercela con
@@ -1881,12 +1881,12 @@ T| tous les trois | tutti e tre | tous les trois
 E *Entrambi* i miei genitori insegnano. = Mes deux parents enseignent.
 E Le mie sorelle vivono *tutte e due* a Lione. = Mes sœurs vivent toutes les deux à Lyon.
 E Siamo venuti *tutti e tre* in treno. = Nous sommes venus tous les trois en train.
-Q ___ le nonne sono ancora vive. [les deux] = Les deux grand-mères sont encore en vie. > Entrambe~Tutte e due / Entrambi / Tutti e due
+Q ___ le nonne sono ancora vive. [les deux] = Les deux grand-mères sont encore en vie. > Entrambe~Tutte e due~Ambedue / Entrambi / Tutti e due
 Q Entrambi ___ gemelli suonano il violino. [les] = Les deux jumeaux jouent du violon. > i / gli / le
 Q I miei zii sono medici tutti ___ due. = Mes oncles sont médecins tous les deux. > e / a / i
-Q Ho due figlie e ___ studiano all'estero. [toutes les deux] = J'ai deux filles et toutes les deux étudient à l'étranger. > entrambe~tutte e due / entrambi / tutti e due
+Q Ho due figlie e ___ studiano all'estero. [toutes les deux] = J'ai deux filles et toutes les deux étudient à l'étranger. > entrambe~tutte e due~ambedue / entrambi / tutti e due
 Q Ho chiuso ___ e due le finestre. [tout] = J'ai fermé les deux fenêtres. > tutte / tutti / tutta
-Q In ___ i casi devi firmare. [les deux] = Dans les deux cas, tu dois signer. > entrambi~tutti e due / entrambe / tutte e due
+Q In ___ i casi devi firmare. [les deux] = Dans les deux cas, tu dois signer. > entrambi~tutti e due~ambedue / entrambe / tutte e due
 Q Siamo partiti tutti e ___, io, Nora e Karim. [3] = Nous sommes partis tous les trois, Nora, Karim et moi. > tre / terzo / terzi
 Q Mi piacciono ___ e due, non so scegliere. [tout, deux vestiti] = J'aime les deux, je ne sais pas choisir. > tutti / tutte / tutto
 ## L'un l'autre : si, a vicenda, l'un l'altro
@@ -2006,7 +2006,7 @@ Q La nave ___ partita ieri notte. [essere, conditionnel] = Le bateau serait part
 Q Secondo voci non confermate, i due ___ sposati. [essersi, conditionnel] = Selon des rumeurs non confirmées, les deux se seraient mariés. > si sarebbero / si sarebbe / si avrebbero
 Q Il quadro ___ due milioni. [valere, conditionnel] = Le tableau vaudrait deux millions. > varrebbe / vale / varrebbero
 Q Gli operai avrebbero ___ un tesoro. [trovare] = Les ouvriers auraient trouvé un trésor. > trovato / trovati / trovare
-Q ___ un giornale, il sito chiuderà. [selon] = Selon un journal, le site va fermer. > Secondo / Seconda / Con
+Q ___ un giornale, il sito chiuderà. [selon] = Selon un journal, le site va fermer. > Secondo~Stando a / Seconda / Con
 Q L'attrice sarebbe ___ dall'ospedale. [uscire] = L'actrice serait sortie de l'hôpital. > uscita / uscito / uscire
 ## Opposer, corriger, confirmer : invece, anzi, infatti
 Trois petits mots à ne pas confondre.
@@ -2017,14 +2017,14 @@ T| infatti | confirmation | Ha studiato: infatti sa tutto. | Il a étudié : de 
 E Io bevo tè, mia moglie *invece* caffè. = Moi, je bois du thé ; ma femme, elle, du café.
 E Non disturbi, *anzi*, mi fa piacere! = Tu ne me déranges pas, au contraire, ça me fait plaisir !
 E Sembra timido, ma *in realtà* è allegro. = Il a l'air timide, mais en fait, il est joyeux.
-Q Non sono arrabbiato, ___, sono contento! [au contraire] = Je ne suis pas en colère, au contraire, je suis content ! > anzi / infatti / inoltre
-Q Marta è alta, sua sorella ___ è bassa. [par contre] = Marta est grande, sa sœur, par contre, est petite. > invece / anzi / infatti
-Q Aveva la febbre: ___ non è venuto. [de fait] = Il avait de la fièvre : de fait, il n'est pas venu. > infatti / invece / anzi
+Q Non sono arrabbiato, ___, sono contento! [au contraire] = Je ne suis pas en colère, au contraire, je suis content ! > anzi~al contrario / infatti / inoltre
+Q Marta è alta, sua sorella ___ è bassa. [par contre] = Marta est grande, sa sœur, par contre, est petite. > invece~al contrario~però / anzi / infatti
+Q Aveva la febbre: ___ non è venuto. [de fait] = Il avait de la fièvre : de fait, il n'est pas venu. > infatti~in effetti~difatti / invece / anzi
 Q Sembra ricco, ma in ___ è al verde. [en fait] = Il a l'air riche, mais en fait il est fauché. > realtà / vero / fatto
-Q ___ di lamentarti, aiutami! [au lieu] = Au lieu de te plaindre, aide-moi ! > Invece / Anzi / Infatti
-Q Vengo domani, ___, vengo stasera! [ou plutôt] = Je viens demain, ou plutôt non, je viens ce soir ! > anzi / infatti / quindi
-Q Diceva che avrebbe piovuto e ___ piove. [de fait] = Il disait qu'il pleuvrait, et effectivement il pleut. > infatti / invece / anzi
-Q Pensavo fosse francese, ___ è belga. [alors que] = Je pensais qu'il était français, alors qu'il est belge. > invece / infatti / anzi
+Q ___ di lamentarti, aiutami! [au lieu] = Au lieu de te plaindre, aide-moi ! > Invece~Al posto / Anzi / Infatti
+Q Vengo domani, ___, vengo stasera! [ou plutôt] = Je viens demain, ou plutôt non, je viens ce soir ! > anzi~o meglio / infatti / quindi
+Q Diceva che avrebbe piovuto e ___ piove. [de fait] = Il disait qu'il pleuvrait, et effectivement il pleut. > infatti~in effetti~difatti~effettivamente / invece / anzi
+Q Pensavo fosse francese, ___ è belga. [alors que] = Je pensais qu'il était français, alors qu'il est belge. > invece~mentre~e invece / infatti / anzi
 ## Bilan du B1 : choisir le bon temps et le bon mode
 Le B1 t'a appris à passer d'un mode à l'autre. Voici les quatre réflexes à garder.
 T| fait réel | indicatif | So che viene.

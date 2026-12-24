@@ -1,33 +1,39 @@
 // Phrase du cours = autre ordre correct = autre ordre correct. Le premier mot est déjà posé dans l'exercice : il ne change pas.
 Cuéntanos tu trayectoria en dos minutos. = Cuéntanos en dos minutos tu trayectoria.
-Me gradué en Historia el verano pasado. = Me gradué el verano pasado en Historia.
+Me gradué en Historia el verano pasado. = Me gradué el verano pasado en Historia. = Me gradué el pasado verano en Historia. = Me gradué en Historia el pasado verano.
 Actualmente trabajo en una editorial pequeña. = Actualmente trabajo en una pequeña editorial.
 Estudio chino desde hace seis meses. = Estudio desde hace seis meses chino.
 Hay que tener paciencia con los niños pequeños. = Hay que tener con los niños pequeños paciencia.
 Lina está rara desde ayer. = Lina desde ayer está rara.
 Mis antepasados llegaron a Argentina en barco. = Mis antepasados llegaron en barco a Argentina.
 Mi bisabuelo era un emigrante gallego. = Mi bisabuelo era un gallego emigrante.
-Tengo parientes en tres países distintos. = Tengo en tres países distintos parientes.
+Tengo parientes en tres países distintos. = Tengo en tres países distintos parientes. = Tengo parientes en tres distintos países.
+La jardinería me relaja después del trabajo. = La jardinería después del trabajo me relaja.
 A Sara le da igual el color. = A Sara el color le da igual.
 Me interesan mucho los idiomas. = Me interesan los idiomas mucho.
 Los miembros del club se reúnen los jueves. = Los miembros del club los jueves se reúnen.
+Todos participan en las decisiones importantes. = Todos participan en las importantes decisiones.
 Los recién llegados reciben un pequeño mapa. = Los recién llegados reciben un mapa pequeño.
 Me siento muy a gusto con vosotros. = Me siento con vosotros muy a gusto.
 Me llevo bien con mi suegra. = Me llevo con mi suegra bien.
+Salimos al amanecer, cuando todavía hacía frío. = Salimos al amanecer cuando hacía frío todavía. = Salimos al amanecer cuando hacía todavía frío.
 Al atardecer la playa se quedó vacía. = Al atardecer se quedó vacía la playa.
 Había una multitud delante del estadio. = Había delante del estadio una multitud.
 Estábamos sentados alrededor del fuego. = Estábamos alrededor del fuego sentados.
 Estuvimos tres horas en el atasco. = Estuvimos en el atasco tres horas.
 Cuando llegué, la puerta estaba abierta. = Cuando llegué, estaba abierta la puerta.
-Recibimos una visita inesperada en plena noche. = Recibimos en plena noche una visita inesperada.
+Hubo un ruido enorme y luego nada. = Hubo un enorme ruido y luego nada.
+Recibimos una visita inesperada en plena noche. = Recibimos en plena noche una visita inesperada. = Recibimos una inesperada visita en plena noche. = Recibimos en plena noche una inesperada visita.
 De golpe se apagaron todas las luces. = De golpe todas las luces se apagaron.
 La pantalla se encendió sola a medianoche. = La pantalla se encendió a medianoche sola. = La pantalla a medianoche se encendió sola.
+Al ver el humo, todos salieron corriendo. = Al ver el humo salieron todos corriendo. = Al ver el humo salieron corriendo todos. = Al ver todos el humo salieron corriendo.
 Iba a salir cuando sonó el teléfono. = Iba a salir cuando el teléfono sonó.
 Se le notaba la emoción en la voz. = Se le notaba en la voz la emoción.
 El perro estaba asustado por los truenos. = El perro por los truenos estaba asustado.
 Me temblaban las manos de frío. = Me temblaban de frío las manos.
 Tenía los ojos llenos de lágrimas. = Tenía llenos de lágrimas los ojos.
 Se sentía avergonzado por su error. = Se sentía por su error avergonzado.
+Pasé horas de angustia sin noticias suyas. = Pasé sin noticias suyas horas de angustia.
 Nuestras miradas se cruzaron en el andén. = Nuestras miradas en el andén se cruzaron.
 Charlamos hasta que cerró el café. = Charlamos hasta que el café cerró.
 Quizá fue el destino, quizá la casualidad. = Quizá fue la casualidad, quizá el destino.
@@ -36,25 +42,31 @@ Conocí a mi marido en un tren. = Conocí en un tren a mi marido.
 Todavía conservo sus cartas en un cajón. = Todavía conservo en un cajón sus cartas.
 Escribía en mi diario todas las noches. = Escribía todas las noches en mi diario.
 Mi tío siempre cuenta la misma anécdota. = Mi tío cuenta siempre la misma anécdota. = Mi tío cuenta la misma anécdota siempre.
+Tengo muy buena memoria para las caras. = Tengo para las caras muy buena memoria.
 En España la sobremesa puede durar horas. = En España puede durar horas la sobremesa.
 Pedimos unas tapas para compartir. = Pedimos para compartir unas tapas.
 Los niños meriendan a las seis de la tarde. = Los niños a las seis de la tarde meriendan.
 Soy alérgica a los mariscos. = Soy a los mariscos alérgica.
+Aquí la gente se acuesta muy tarde. = Aquí se acuesta la gente muy tarde. = Aquí se acuesta muy tarde la gente.
 El anfitrión sirve primero a los invitados. = El anfitrión primero sirve a los invitados. = El anfitrión sirve a los invitados primero.
 En Japón se saluda con una reverencia. = En Japón con una reverencia se saluda.
 Mis tíos nos acogieron con mucho cariño. = Mis tíos con mucho cariño nos acogieron.
 Las despedidas siempre me ponen triste. = Las despedidas me ponen siempre triste. = Las despedidas me ponen triste siempre.
 Los abuelos transmiten las tradiciones a los nietos. = Los abuelos transmiten a los nietos las tradiciones.
 En abril hay una gran feria en Sevilla. = En abril hay en Sevilla una gran feria.
+Quieren que los niños aprendan las canciones. = Quieren que aprendan los niños las canciones. = Quieren que aprendan las canciones los niños.
 Una señora intentó colarse en el supermercado. = Una señora en el supermercado intentó colarse.
 Una respuesta cortés siempre se agradece. = Una respuesta cortés se agradece siempre.
+Es normal que la gente hable alto. = Es normal que hable la gente alto. = Es normal que hable alto la gente.
 Tuvimos una avería en plena autopista. = Tuvimos en plena autopista una avería.
 La pantalla ya venía rayada de fábrica. = La pantalla venía ya rayada de fábrica. = La pantalla ya venía de fábrica rayada.
 La botella estalló dentro del congelador. = La botella dentro del congelador estalló.
+Falta una pieza para montar la estantería. = Falta para montar la estantería una pieza.
 La cafetera nueva gotea por debajo. = La cafetera nueva por debajo gotea. = La nueva cafetera gotea por debajo.
 A Lina se le cayó el plato. = A Lina el plato se le cayó.
 Mi pedido todavía no ha llegado. = Mi pedido no ha llegado todavía.
 Prefiero que me llamen por la tarde. = Prefiero que por la tarde me llamen.
+Nos engañaron con una publicidad falsa. = Nos engañaron con una falsa publicidad.
 La publicidad prometía resultados en una semana. = La publicidad prometía en una semana resultados.
 Guarde siempre el comprobante de compra. = Guarde el comprobante de compra siempre.
 La garantía es válida en toda Europa. = La garantía en toda Europa es válida.
@@ -75,6 +87,7 @@ Voy a enviárselas mañana. = Voy mañana a enviárselas.
 Quiero devolvértelo hoy mismo. = Quiero hoy mismo devolvértelo.
 Estudié contabilidad por las tardes. = Estudié por las tardes contabilidad.
 Necesito un certificado de mi antiguo jefe. = Necesito de mi antiguo jefe un certificado.
+Hay que destacar los logros más recientes. = Hay que destacar los más recientes logros.
 Destaca tus cualidades en pocas líneas. = Destaca en pocas líneas tus cualidades.
 Aprendí inglés viendo series. = Aprendí viendo series inglés.
 Encontró el puesto mirando anuncios. = Encontró mirando anuncios el puesto.
@@ -89,9 +102,16 @@ Soy más eficaz por la mañana. = Soy por la mañana más eficaz.
 Reacciono bien bajo presión. = Reacciono bajo presión bien.
 Buscamos una persona fiable y puntual. = Buscamos una persona puntual y fiable.
 Se me dan bien los idiomas. = Se me dan los idiomas bien.
+Se me da fatal cocinar. = Se me da cocinar fatal.
 Le pedí un aumento a mi jefa. = Le pedí a mi jefa un aumento.
+El entrevistador me hizo preguntas difíciles. = El entrevistador me hizo difíciles preguntas.
+¿Cuándo podría usted incorporarse? = Cuándo podría incorporarse usted?
+¿Cómo sería para ustedes el candidato ideal? = Cómo sería el candidato ideal para ustedes?
+¿Podría decirme cuándo empieza el trabajo? = Podría decirme cuándo el trabajo empieza?
+Quisiera saber si es posible teletrabajar. = Quisiera saber si teletrabajar es posible.
 Solo leo los titulares por la mañana. = Solo leo por la mañana los titulares. = Solo por la mañana leo los titulares.
-Fue el acontecimiento más importante del año. = Fue el acontecimiento del año más importante.
+Fue el acontecimiento más importante del año. = Fue el acontecimiento del año más importante. = Fue el más importante acontecimiento del año.
+La situación actual preocupa a los vecinos. = La actual situación preocupa a los vecinos.
 El puente se construyó en 1932. = El puente en 1932 se construyó.
 El humo se veía desde el puerto. = El humo desde el puerto se veía.
 Los bomberos trajeron mantas para todos. = Los bomberos trajeron para todos mantas.
@@ -105,18 +125,20 @@ El precio de la luz ha aumentado otra vez. = El precio de la luz otra vez ha aum
 El número de turistas disminuye en otoño. = El número de turistas en otoño disminuye.
 Las exportaciones de aceite crecen cada año. = Las exportaciones de aceite cada año crecen.
 Las cifras oficiales se publican cada mes. = Las cifras oficiales cada mes se publican.
-Comparten noticias falsas sin comprobar nada. = Comparten sin comprobar nada noticias falsas.
+Comparten noticias falsas sin comprobar nada. = Comparten sin comprobar nada noticias falsas. = Comparten falsas noticias sin comprobar nada.
+La foto viene de una página dudosa. = La foto viene de una dudosa página.
 El vídeo se difundió en pocas horas. = El vídeo en pocas horas se difundió.
 Al parecer, el actor vive en Suiza. = Al parecer, en Suiza vive el actor. = Al parecer, vive en Suiza el actor.
 Mis amigos siempre me apoyan. = Mis amigos me apoyan siempre.
 Quieren prohibir fumar en las terrazas. = Quieren prohibir en las terrazas fumar.
+Es una medida necesaria, aunque sea impopular. = Es aunque sea impopular una medida necesaria.
 La principal ventaja es el precio. = La ventaja principal es el precio.
 Vivir en el campo también tiene inconvenientes. = Vivir en el campo tiene también inconvenientes. = Vivir en el campo tiene inconvenientes también.
 Es un tema muy polémico en nuestra familia. = Es en nuestra familia un tema muy polémico.
 Me parece mal que suban los impuestos. = Me parece mal que los impuestos suban.
 Me parece injusto que ella cobre menos. = Me parece injusto que cobre menos ella. = Me parece injusto que cobre ella menos.
 En general, la gente prefiere el tren. = En general, prefiere el tren la gente.
-Falta un matiz importante en tu explicación. = Falta en tu explicación un matiz importante.
+Falta un matiz importante en tu explicación. = Falta en tu explicación un matiz importante. = Falta un importante matiz en tu explicación. = Falta en tu explicación un importante matiz.
 No es tímido, es más bien reservado. = No es tímido, más bien es reservado.
 Iré a votar aunque esté enferma. = Iré, aunque esté enferma, a votar.
 ¿Te molesta? No, en absoluto. = ¿Te molesta? En absoluto, no.
@@ -126,6 +148,7 @@ Apunto todos mis gastos en una libreta. = Apunto en una libreta todos mis gastos
 Para mí, dormir hasta tarde es un lujo. = Para mí es un lujo dormir hasta tarde.
 La verdadera riqueza es tener tiempo. = La riqueza verdadera es tener tiempo.
 Cuanto más trabajo, menos tiempo tengo. = Cuanto más trabajo, tengo menos tiempo.
+Cuantas más cosas compramos, más queremos. = Cuantas más cosas compramos queremos más.
 Cuanto menos gastas, más ahorras. = Cuanto menos gastas, ahorras más.
 Gastó sus ahorros en un viaje a la India. = Gastó en un viaje a la India sus ahorros.
 Repartimos los gastos entre los tres. = Repartimos entre los tres los gastos.
@@ -141,6 +164,7 @@ El tipo de interés ha subido desde enero. = El tipo de interés desde enero ha 
 Hoy el dólar está a noventa céntimos. = Hoy está el dólar a noventa céntimos.
 ¿Cuánto vale mandar dinero a Marruecos? = ¿Cuánto vale mandar a Marruecos dinero?
 Terminaré de pagar la hipoteca en 2045. = Terminaré en 2045 de pagar la hipoteca.
+Se endeudó para abrir su propio negocio. = Se endeudó para abrir su negocio propio.
 Compró el coche a plazos. = Compró a plazos el coche.
 Un negocio pequeño también puede ser rentable. = Un pequeño negocio también puede ser rentable. = Un negocio pequeño puede ser también rentable. = Un negocio pequeño puede también ser rentable.
 El banco debe de estar cerrado ya. = El banco ya debe de estar cerrado. = El banco debe de estar ya cerrado.
@@ -190,6 +214,7 @@ Tuvo una recaída en primavera. = Tuvo en primavera una recaída.
 Su estado ha empeorado durante la noche. = Su estado durante la noche ha empeorado.
 ¿Me echas una mano con las bolsas? = ¿Me echas con las bolsas una mano?
 Mi hija le hace compañía a su abuelo. = Mi hija a su abuelo le hace compañía.
+Una enfermera a domicilio pasa cada mañana. = Una enfermera pasa cada mañana a domicilio. = Una enfermera pasa a domicilio cada mañana.
 ¿Quieres que te traiga algo del súper? = ¿Quieres que te traiga del súper algo? = ¿Quieres que del súper te traiga algo?
 ¿Te llevo al hospital en coche? = ¿Te llevo en coche al hospital?
 Si quieres, me quedo contigo esta noche. = Si quieres, esta noche me quedo contigo. = Si quieres, me quedo esta noche contigo.
@@ -210,12 +235,12 @@ Todos los que quieran pueden participar. = Todos los que quieran participar pued
 No es basura todo lo que tiramos. = No todo lo que tiramos es basura.
 El petróleo se acabará algún día. = El petróleo algún día se acabará.
 La última mina de carbón cerró en 2018. = La última mina de carbón en 2018 cerró.
-Producimos nuestra propia electricidad en el tejado. = Producimos en el tejado nuestra propia electricidad.
+Producimos nuestra propia electricidad en el tejado. = Producimos en el tejado nuestra propia electricidad. = Producimos nuestra electricidad propia en el tejado.
 Los aerogeneradores giran día y noche. = Los aerogeneradores giran noche y día.
 Hemos reducido nuestro consumo a la mitad. = Hemos reducido a la mitad nuestro consumo.
 Esta especie solo vive en dos islas. = Esta especie vive solo en dos islas.
-Muchos insectos podrían extinguirse en pocos años. = Muchos insectos en pocos años podrían extinguirse.
-La caza de ballenas está prohibida aquí. = La caza de ballenas aquí está prohibida.
+Muchos insectos podrían extinguirse en pocos años. = Muchos insectos en pocos años podrían extinguirse. = Muchos insectos podrían en pocos años extinguirse.
+La caza de ballenas está prohibida aquí. = La caza de ballenas aquí está prohibida. = La caza de ballenas está aquí prohibida.
 Cada minuto desaparece un trozo de selva. = Cada minuto un trozo de selva desaparece.
 Vimos una ballena con su cría. = Vimos con su cría una ballena.
 Es una especie protegida por la ley. = Es por la ley una especie protegida.
@@ -226,10 +251,11 @@ Hay que concienciar a los niños desde pequeños. = Hay que concienciar desde pe
 Prefiero evitar los conflictos en el trabajo. = Prefiero en el trabajo evitar los conflictos.
 Estoy harta de repetir siempre lo mismo. = Estoy harta de repetir lo mismo siempre.
 No quiero elegir bando en esta historia. = No quiero en esta historia elegir bando.
+Se notaba la tensión entre los dos. = Se notaba entre los dos la tensión.
 ¿Dispones de una hora esta tarde? = ¿Dispones esta tarde de una hora?
 No corre prisa, no me urge nada. = No me urge nada, no corre prisa.
 ¡Trato hecho! Empiezo el lunes. = ¡Trato hecho! El lunes empiezo.
-Necesito como mínimo dos días para pensarlo. = Necesito dos días como mínimo para pensarlo.
+Necesito como mínimo dos días para pensarlo. = Necesito dos días como mínimo para pensarlo. = Necesito dos días para pensarlo como mínimo. = Necesito para pensarlo dos días como mínimo.
 Salimos a las ocho, a menos que llueva. = Salimos, a menos que llueva, a las ocho.
 Pagamos la cena a medias. = Pagamos a medias la cena.
 Está nevando; aun así, voy a salir. = Está nevando; voy a salir aun así.
@@ -240,16 +266,24 @@ Los hermanos hicieron las paces antes de Navidad. = Los hermanos antes de Navida
 Hace falta confianza mutua para trabajar juntos. = Hace falta, para trabajar juntos, confianza mutua.
 Los partidos firmaron un pacto por la educación. = Los partidos firmaron por la educación un pacto.
 ¿Quedamos mañana para firmar? = ¿Quedamos para firmar mañana?
+Quedamos en que tú traerías los papeles. = Quedamos en que traerías tú los papeles. = Quedamos en que traerías los papeles tú.
 No mencionó tu nombre en ningún momento. = No mencionó en ningún momento tu nombre.
 Me dijo textualmente: «No vuelvas». = Me dijo: «No vuelvas», textualmente.
 Dímelo sin rodeos, por favor. = Dímelo, por favor, sin rodeos.
 Me susurró algo al oído. = Me susurró al oído algo.
+No recuerdo sus palabras exactas. = No recuerdo sus exactas palabras.
 La policía interrogó al conductor durante horas. = La policía interrogó durante horas al conductor.
+Un señor desorientado me preguntó dónde estaba. = Un señor me preguntó desorientado dónde estaba.
 Dejó una nota encima de la mesa. = Dejó encima de la mesa una nota.
 Mi perro solo obedece a mi madre. = Mi perro obedece solo a mi madre.
+Mi madre quería que yo fuera médica. = Mi madre quería que fuera yo médica.
 El testigo declaró ante el juez. = El testigo ante el juez declaró.
 Hay muchas contradicciones en su relato. = Hay en su relato muchas contradicciones.
+Tiene una coartada perfecta: estaba en directo. = Tiene una perfecta coartada estaba en directo.
+Me explicaron que ya habían pagado. = Me explicaron que habían pagado ya.
+Ha habido una confusión con las maletas. = Ha habido con las maletas una confusión.
 Siempre me confunden con mi hermana. = Siempre con mi hermana me confunden.
+Su frase tenía un doble sentido. = Su frase tenía un sentido doble.
 No capté la ironía hasta más tarde. = No capté hasta más tarde la ironía.
 Dijo que vendría al día siguiente. = Dijo que al día siguiente vendría.
 Prometió que me esperaría allí. = Prometió que allí me esperaría.
@@ -267,6 +301,7 @@ Yo no sabría vivir sin mar. = Yo sin mar no sabría vivir.
 ¿Vendrías conmigo a Canadá? = ¿Vendrías a Canadá conmigo?
 Descubrió su vocación a los cuarenta años. = Descubrió a los cuarenta años su vocación.
 El carpintero hizo la mesa a medida. = El carpintero hizo a medida la mesa.
+Es un trabajo duro pero muy satisfactorio. = Es un trabajo muy satisfactorio pero duro.
 Fabrican jabones artesanales con aceite de oliva. = Fabrican con aceite de oliva jabones artesanales.
 Se tomó un año sabático para escribir. = Se tomó para escribir un año sabático.
 En la Edad Media poca gente sabía leer. = En la Edad Media sabía leer poca gente.
@@ -274,14 +309,23 @@ Los dinosaurios desaparecieron hace millones de años. = Los dinosaurios hace mi
 Ojalá tuviera veinte años otra vez. = Ojalá otra vez tuviera veinte años.
 Si pudiera elegir, viviría en 1920. = Si pudiera elegir, en 1920 viviría.
 Luchamos por la igualdad entre hombres y mujeres. = Luchamos por la igualdad entre mujeres y hombres.
+La lengua ya no sería una barrera. = La lengua no sería ya una barrera. = La lengua no sería una barrera ya.
+Es la calle más animada del barrio. = Es la más animada calle del barrio. = Es la calle del barrio más animada.
 El palacio abre al público los domingos. = El palacio abre los domingos al público.
+La cúpula se ve desde muy lejos. = La cúpula desde muy lejos se ve.
+La campana suena cada media hora. = La campana cada media hora suena.
+Las estatuas fueron robadas en 1936. = Las estatuas en 1936 fueron robadas.
 Han transformado la cárcel en un hotel. = Han transformado en un hotel la cárcel.
+Ese cine ya no existe. = Ese cine no existe ya.
 La panadería todavía sigue abierta. = La panadería sigue todavía abierta.
 Los peatones tienen prioridad en esta calle. = Los peatones en esta calle tienen prioridad.
+La avenida principal lleva hasta la playa. = La principal avenida lleva hasta la playa.
 Conozco un atajo por el parque. = Conozco por el parque un atajo.
 Dimos una vuelta por el casco antiguo. = Dimos por el casco antiguo una vuelta.
+Sigue esta calle hasta la rotonda. = Sigue hasta la rotonda esta calle.
 Hay árboles a lo largo del río. = Hay a lo largo del río árboles.
 Se proclamó la república en 1931. = Se proclamó en 1931 la república.
+La dictadura duró casi cuarenta años. = La dictadura duró cuarenta años casi.
 Colgaron una bandera en el balcón. = Colgaron en el balcón una bandera.
 Mande la solicitud por carta certificada. = Mande por carta certificada la solicitud.
 He echado la carta en el buzón. = He echado en el buzón la carta.
@@ -297,12 +341,18 @@ Le debe dinero a la hacienda pública. = Le debe a la hacienda pública dinero.
 La funcionaria fue muy amable conmigo. = La funcionaria fue conmigo muy amable.
 Puede abonar la multa por internet. = Puede abonar por internet la multa.
 Señora Ruiz, la esperamos el martes. = Señora Ruiz, el martes la esperamos.
+He cambiado de operador para pagar menos. = He cambiado para pagar menos de operador.
 Me han cobrado dos veces la misma factura. = Me han cobrado la misma factura dos veces.
 Cambiaron la tarifa sin mi consentimiento. = Cambiaron sin mi consentimiento la tarifa.
+El contrato termina dentro de tres meses. = El contrato dentro de tres meses termina.
+No puedo hacer ni cinco flexiones. = No puedo ni hacer cinco flexiones.
 Levanta pesas tres veces por semana. = Levanta tres veces por semana pesas.
+Sube a pie para mantenerse en forma. = Sube para mantenerse en forma a pie.
 Me dejé las llaves en el vestuario. = Me dejé en el vestuario las llaves.
+Me voy, ya es tarde. = Me voy es tarde ya.
 Marcó un gol en el último minuto. = Marcó en el último minuto un gol.
 Caben ochenta mil personas en ese estadio. = Caben en ese estadio ochenta mil personas.
+Fue la mejor jugada del partido. = Fue la jugada mejor del partido.
 Se decidió todo en la prórroga. = Se decidió en la prórroga todo.
 Ganó la medalla de plata en natación. = Ganó en natación la medalla de plata.
 Dedicó la victoria a su entrenadora. = Dedicó a su entrenadora la victoria.
@@ -315,14 +365,18 @@ Llegamos antes de que empezara el partido. = Llegamos antes de que el partido em
 Mi tía corrió un maratón a los sesenta. = Mi tía a los sesenta corrió un maratón.
 Llegaron a la cima al salir el sol. = Llegaron al salir el sol a la cima.
 Llegó arriba sin aliento, pero feliz. = Llegó arriba feliz, pero sin aliento.
+Resiste un poco más, ya casi llegamos. = Resiste un poco más casi llegamos ya.
 Se lo cuenta con orgullo a sus nietos. = Se lo cuenta a sus nietos con orgullo.
 Atornilla primero las cuatro patas. = Atornilla las cuatro patas primero.
+Sobra una tabla, algo hemos hecho mal. = Sobra una tabla hemos hecho algo mal. = Sobra una tabla hemos hecho mal algo.
 No aprietes demasiado el tornillo. = No aprietes el tornillo demasiado.
 Cuelga el cuadro de ese clavo. = Cuelga de ese clavo el cuadro.
 Se dio con el martillo en el dedo. = Se dio en el dedo con el martillo.
 Mi vecino usa el taladro los domingos. = Mi vecino los domingos usa el taladro.
+El pegamento tarda una hora en secar. = El pegamento tarda en secar una hora.
 Cierra la caja con cinta adhesiva. = Cierra con cinta adhesiva la caja.
 El casco, póntelo ahora mismo. = El casco, ahora mismo póntelo.
+Usa guantes para coger el cristal. = Usa para coger el cristal guantes.
 Hay un extintor en cada planta. = Hay en cada planta un extintor.
 La salida de emergencia debe estar siempre libre. = La salida de emergencia siempre debe estar libre.
 Ponte una mascarilla para lijar la puerta. = Ponte para lijar la puerta una mascarilla.
@@ -339,6 +393,7 @@ Mi primo siempre hace trampas. = Mi primo hace siempre trampas. = Mi primo hace 
 Tomé la decisión demasiado rápido. = Tomé demasiado rápido la decisión.
 Si llamas ahora, todavía estás a tiempo. = Si llamas ahora, estás todavía a tiempo. = Si llamas ahora, estás a tiempo todavía. = Si ahora llamas, todavía estás a tiempo.
 Metí la pata hablando de su ex. = Metí hablando de su ex la pata.
+Fue un concierto irrepetible. = Fue un irrepetible concierto.
 Fue muy desconsiderado por su parte. = Fue por su parte muy desconsiderado.
 Me dejó plantada en la estación. = Me dejó en la estación plantada.
 La culpa no es solo mía. = La culpa no solo es mía.
@@ -359,11 +414,13 @@ No olvides cerrar sesión antes de irte. = No olvides, antes de irte, cerrar ses
 No des tus datos personales a desconocidos. = No des a desconocidos tus datos personales.
 Haz una copia de seguridad cada mes. = Haz cada mes una copia de seguridad.
 El estafador siempre llamaba por la noche. = El estafador llamaba siempre por la noche.
+¿Cómo sé si el correo es auténtico? = Cómo sé si es auténtico el correo?
 Denuncié el robo en la comisaría. = Denuncié en la comisaría el robo.
 La comisaría está abierta toda la noche. = La comisaría toda la noche está abierta.
 No deis nunca vuestra contraseña. = No deis vuestra contraseña nunca.
 Las redes no siempre evitan el aislamiento. = Las redes no evitan siempre el aislamiento.
 Dejo el móvil apagado durante la cena. = Dejo apagado el móvil durante la cena. = Dejo el móvil durante la cena apagado.
+Trabajo mejor sin distracciones. = Trabajo sin distracciones mejor.
 Los médicos ya hablan de adicción. = Los médicos hablan ya de adicción.
 Hay que usar las pantallas con moderación. = Hay que usar con moderación las pantallas.
 Pon menos texto en cada diapositiva. = Pon en cada diapositiva menos texto.
@@ -373,10 +430,13 @@ El calendario cambia cada año. = El calendario cada año cambia.
 Dos equipos trabajan al mismo tiempo. = Dos equipos al mismo tiempo trabajan.
 Pusimos en marcha el proyecto en enero. = Pusimos en marcha en enero el proyecto.
 Cuando llegues, ya me habré ido. = Cuando llegues, me habré ido ya.
+El gráfico muestra una subida clara. = El gráfico muestra una clara subida.
 La curva baja a partir de octubre. = La curva a partir de octubre baja.
 En la tabla aparecen todos los países. = En la tabla todos los países aparecen.
 Vuelve pasado mañana, es decir, el jueves. = Vuelve el jueves, es decir, pasado mañana.
 O sea, que no vienes a la boda. = O sea, que a la boda no vienes.
+El público respondió con un largo aplauso. = El público respondió con un aplauso largo.
+Esta es la idea principal del libro. = Esta es la principal idea del libro.
 Todavía queda por resolver un problema. = Todavía queda un problema por resolver.
 Ahora le cedo la palabra a mi compañera. = Ahora le cedo a mi compañera la palabra.
 Este es, a grandes rasgos, nuestro plan. = Este es nuestro plan, a grandes rasgos.
@@ -387,8 +447,10 @@ Imita muy bien la voz de su abuela. = Imita la voz de su abuela muy bien.
 Cuanto más absurdo, más me río. = Cuanto más absurdo, me río más.
 No consigo decir ese trabalenguas sin equivocarme. = No consigo decir sin equivocarme ese trabalenguas.
 La rima funciona mejor en español. = La rima en español funciona mejor.
+Busca un sinónimo para no repetirte. = Busca para no repetirte un sinónimo.
 Tengo una cicatriz en la frente. = Tengo en la frente una cicatriz.
-Su sarcasmo a veces hace daño. = Su sarcasmo hace daño a veces.
+Su sarcasmo a veces hace daño. = Su sarcasmo hace daño a veces. = Su sarcasmo hace a veces daño.
+Se ofendió por una broma tonta. = Se ofendió por una tonta broma.
 Hice el ridículo delante de su familia. = Hice delante de su familia el ridículo.
 Llevas el jersey al revés. = Llevas al revés el jersey.
 Resulta que la puerta estaba abierta. = Resulta que estaba abierta la puerta.
@@ -397,6 +459,7 @@ Mi hijo siempre está en las nubes. = Mi hijo está siempre en las nubes.
 Hacen falta dos personas para esto. = Hacen falta para esto dos personas.
 Adoptaron a dos hermanas en 2015. = Adoptaron en 2015 a dos hermanas.
 En este hogar viven tres generaciones. = En este hogar tres generaciones viven.
+Vengo de una familia numerosa. = Vengo de una numerosa familia.
 Mi ahijado cumple tres años en mayo. = Mi ahijado cumple en mayo tres años.
 Ambos trabajan y comparten los gastos. = Ambos comparten los gastos y trabajan.
 Quiero igual a las dos abuelas. = Quiero a las dos abuelas igual.
@@ -406,24 +469,34 @@ Pasaron la luna de miel en un camping. = Pasaron en un camping la luna de miel.
 Se escriben cartas el uno al otro. = Se escriben el uno al otro cartas.
 Los abuelos miman demasiado a los nietos. = Los abuelos miman a los nietos demasiado.
 Le dio una rabieta en el supermercado. = Le dio en el supermercado una rabieta.
+Deja que tu hermano elija. = Deja que elija tu hermano.
+Tiende la ropa antes de que llueva. = Tiende antes de que llueva la ropa.
 Apunta los huevos en la lista de la compra. = Apunta en la lista de la compra los huevos.
 El martes nos tocó limpiar el baño. = El martes limpiar el baño nos tocó.
+Dice que la vejez es una aventura. = Dice que es una aventura la vejez.
 Ya tiene cuatro nietos y un bisnieto. = Ya tiene un bisnieto y cuatro nietos.
 Hay una brecha entre jóvenes y mayores. = Hay entre jóvenes y mayores una brecha.
 La rebeldía es normal a los quince años. = La rebeldía a los quince años es normal.
 Tanto los jóvenes como los mayores votaron. = Tanto los mayores como los jóvenes votaron.
 No llama ni escribe. = No escribe ni llama.
 Lee bien el enunciado antes de contestar. = Lee bien, antes de contestar, el enunciado.
+Subraya la idea clave de cada párrafo. = Subraya de cada párrafo la idea clave.
 Subraya en rojo lo esencial. = Subraya lo esencial en rojo.
 Deja fuera los detalles secundarios. = Deja los detalles secundarios fuera.
 Leímos un fragmento de su diario. = Leímos de su diario un fragmento.
+Se trata de una noticia importante. = Se trata de una importante noticia.
 Cita siempre al autor original. = Cita al autor original siempre.
 Pon la cita entre comillas. = Pon entre comillas la cita.
+El informe señala varios errores graves. = El informe señala varios graves errores.
 Escribió un ensayo sobre la soledad. = Escribió sobre la soledad un ensayo.
 La autora sostiene que todo ha cambiado. = La autora sostiene que ha cambiado todo.
+El acusado niega que estuviera allí. = El acusado niega que allí estuviera.
 Relaciona cada causa con su efecto. = Relaciona con su efecto cada causa.
 Asimismo, conviene leer las notas. = Asimismo, leer las notas conviene.
+Usa conectores para unir tus frases. = Usa para unir tus frases conectores.
 Es un libro útil; además, es barato. = Es un libro barato; además, es útil.
 Haz una síntesis de los dos textos. = Haz de los dos textos una síntesis.
+La autora defiende una tesis original. = La autora defiende una original tesis.
 En pocas palabras, el texto defiende la paz. = En pocas palabras, defiende la paz el texto.
+Espero que este curso te haya gustado. = Espero que te haya gustado este curso.
 Creo que ya hablas bien español. = Creo que hablas ya bien español. = Creo que ya hablas español bien.

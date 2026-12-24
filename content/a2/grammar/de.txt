@@ -1433,7 +1433,7 @@ Q Viele ___ aus Wien! [Gruß] = Bien des choses de Vienne ! > Grüße / Grüßen
 Q Liebe Sara, ___ freue mich auf dich! [ich] = Chère Sara, je me réjouis de te voir ! > ich / mich / mir
 ## Temps, manière, lieu : l'ordre au milieu de la phrase
 Au milieu de la phrase, l'ordre habituel est : **quand** – **comment** – **où**.
-T| quand | comment | où
+H| quand | comment | où
 T| Ich fahre morgen | mit dem Bus | nach Köln.
 T| Er arbeitet heute | allein | im Büro.
 T| en tête | Morgen fahre ich mit dem Bus nach Köln.

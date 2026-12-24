@@ -30,11 +30,11 @@ E Elle a enfin sa *propre* voiture. = She finally has her own car.
 E La *pauvre* femme a tout perdu. = The poor woman has lost everything.
 Q Je l'ai vu de mes ___ yeux ! [own] = I saw it with my own eyes! > propres / propre / anciens
 Q Napoléon était un ___, mais pas très haut de taille. [great man] = Napoleon was a great man, but not very tall. > grand homme / homme grand / homme gros
-Q J'ai croisé mon ___ dans le bus. [former neighbour] = I bumped into my former neighbour on the bus. > ancien voisin~ex-voisin / voisin ancien / vieux voisine
+Q J'ai croisé mon ___ dans le bus. [former neighbour] = I bumped into my former neighbour on the bus. > ancien voisin~ex-voisin~ancienne voisine~ex-voisine / voisin ancien / vieux voisine
 Q Nous cherchons une ___ pour nos invités. [clean room] = We're looking for a clean room for our guests. > chambre propre / propre chambre / chambre chère
 Q Mes ___ amis, merci d'être venus ! [dear] = My dear friends, thank you for coming! > chers / cher / chères
 Q J'aime les ___, ils ont une histoire. [old furniture] = I like old furniture, it has a history. > meubles anciens~vieux meubles / anciens meubles / meubles ancien
-Q Ils ont déménagé la ___. [last week] = They moved house last week. > semaine dernière / dernière semaine / semaine dernier
+Q Ils ont déménagé la ___. [last week] = They moved house last week. > semaine dernière~semaine passée / dernière semaine / semaine dernier
 Q C'est le ___ du mois, je n'ai plus d'argent. [final day] = It's the last day of the month, I have no money left. > dernier jour / jour dernier / dernière jour
 ## Dont: about whom, of which
 **Dont** replaces **de** + person or thing.
@@ -47,7 +47,7 @@ E Voici la cousine *dont* je t'ai parlé. = Here's the cousin I told you about.
 E C'est un nom *dont* il est fier. = It's a name he's proud of.
 E J'ai trouvé les papiers *dont* tu avais besoin. = I found the papers you needed.
 Q C'est l'oncle ___ tout le monde parle. = He's the uncle everybody talks about. > dont / que / qui
-Q Le pays ___ je viens est très petit. [from which] = The country I come from is very small. > d'où / dont / où
+Q Le pays ___ je viens est très petit. [from which] = The country I come from is very small. > d'où / que / où
 Q Voilà le livre ___ j'ai besoin. [de + livre] = That's the book I need. > dont / que / où
 Q C'est une photo ___ j'aime beaucoup. = It's a photo I like a lot. > que / dont / qui
 Q L'homme ___ elle est amoureuse vit à Rome. = The man she's in love with lives in Rome. > dont / que / avec qui
@@ -221,7 +221,7 @@ Q Il ne faut pas que nous ___ le train. [rater] = We mustn't miss the train. > r
 Q Il faut qu'ils ___ leurs manteaux ici. [laisser] = They have to leave their coats here. > laissent / laisse / laisser
 Q Il faut que je te ___ quelque chose. [dire] = I have to tell you something. > dise / dis / dire
 Q Il faut que vous ___ à la porte. [frapper] = You have to knock at the door. > frappiez / frappez / frapper
-Q Il faut ___ tôt demain. [se lever] = We have to get up early tomorrow. > se lever / se lève / se levant
+Q Il faut ___ tôt demain. [se lever] = We have to get up early tomorrow. > se lever~nous lever / se lève / se levant
 ## The subjunctive (2): être, avoir, aller, faire
 Nine verbs are irregular. The most useful:
 T| être | que je sois, que nous soyons, qu'ils soient
@@ -271,7 +271,7 @@ E *C'est normal que* tu *aies* faim. = It's normal that you're hungry.
 E *C'est dommage qu'*il *fasse* si froid. = It's a pity it's so cold.
 E *C'est bien que* vous *soyez* venus. = It's good that you came.
 Q C'est bizarre que personne ne ___. [répondre] = It's strange that nobody's answering. > réponde / répond / répondent
-Q C'est sûr qu'il ___ en retard. [être, future] = He'll definitely be late. > sera / soit / serait
+Q C'est sûr qu'il ___ en retard. [être, future] = He'll definitely be late. > sera~va être / soit / serait
 Q C'est dommage que tu ne ___ pas rester. [pouvoir] = It's a pity you can't stay. > puisses / peux / pourras
 Q C'est normal qu'elle ___ en colère. [être] = It's normal that she's angry. > soit / est / sois
 Q C'est évident que vous ___ raison. [avoir] = It's obvious that you're right. > avez / ayez / avoir
@@ -364,7 +364,7 @@ E Vous voulez un échange, *ou bien* un remboursement ? = Do you want an exchang
 E Je prends l'échange *plutôt que* l'avoir. = I'll take the exchange rather than the store credit.
 Q Vous pouvez payer soit par carte, ___ en espèces. [or] = You can pay either by card or in cash. > soit~ou~ou bien / ni / où
 Q ___ vous m'aidez, soit j'appelle le directeur. [either] = Either you help me, or I'll call the manager. > Soit / Sinon / Si
-Q Rendez-moi mon argent, ___ je porte plainte. [otherwise] = Give me my money back, otherwise I'll press charges. > sinon~autrement / soit / si
+Q Rendez-moi mon argent, ___ je porte plainte. [otherwise] = Give me my money back, otherwise I'll press charges. > sinon~autrement~sans quoi~sans ça~ou / soit / si
 Q Il a choisi un avoir plutôt ___ un échange. = He chose a store credit rather than an exchange. > qu' / de / d'
 Q On se voit ce soir ___ bien demain ? = Shall we meet tonight or tomorrow? > ou / où / et
 Q Ou tu te tais, ___ tu sors ! [or] = Either you keep quiet or you get out! > ou~ou bien / soit / où
@@ -438,7 +438,7 @@ E Je vous écrirai *dès que* j'*aurai* une réponse. = I'll write to you as soo
 E *Tant que* je *travaillerai* ici, j'aurai une prime. = As long as I work here, I'll have a bonus.
 E Appelle-moi *quand* tu *arriveras*. = Call me when you arrive.
 Q Dès qu'il ___, nous mangerons. [rentrer] = As soon as he gets home, we'll eat. > rentrera~sera rentré / rentrait / rentrer
-Q Je démissionnerai quand je ___ autre chose. [trouver] = I'll quit when I find something else. > trouverai / trouvais / trouver
+Q Je démissionnerai quand je ___ autre chose. [trouver] = I'll quit when I find something else. > trouverai~aurai trouvé / trouvais / trouver
 Q Tant que tu n'___ pas, tu ne sauras pas. [essayer] = As long as you don't try, you won't know. > essaieras~essayeras / essayais / essayer
 Q Dès que nous ___ le contrat, nous vous l'enverrons. [avoir] = As soon as we have the contract, we'll send it to you. > aurons / avions / aurions
 Q Une ___ que tu connaîtras tout le monde, ce sera plus facile. = Once you know everybody, it'll be easier. > fois / foi / heure
@@ -455,14 +455,14 @@ T| noun subject | Le poste est-il libre ? | noun + verb + pronoun
 E Quel *est* le salaire, et quand *puis-je* commencer ? = What is the salary, and when can I start?
 E L'entreprise *offre-t-elle* une formation ? = Does the company offer training?
 E Pourquoi *avez-vous quitté* votre dernier emploi ? = Why did you leave your last job?
-Q ___ le samedi ? [vous, travailler] = Do you work on Saturdays? > Travaillez-vous / Travaille-vous / Travaillez-tu
+Q ___ le samedi ? [vous, travailler] = Do you work on Saturdays? > Travaillez-vous~Vous travaillez~Est-ce que vous travaillez / Travaille-vous / Travaillez-tu
 Q Où ___-elle ? [habiter, present] = Where does she live? > habite-t / habite / habites
-Q ___ déjà mangé ? [vous, avoir] = Have you already eaten? > Avez-vous / Êtes-vous / Avons-vous
-Q Le directeur ___ au téléphone ? [il, être] = Is the manager on the phone? > est-il / est-elle / es-tu
+Q ___ déjà mangé ? [vous, avoir] = Have you already eaten? > Avez-vous~Vous avez~Est-ce que vous avez / Êtes-vous / Avons-vous
+Q Le directeur ___ au téléphone ? [il, être] = Is the manager on the phone? > est-il~est / est-elle / es-tu
 Q Quand ___-ils arrivés ? [être] = When did they arrive? > sont / ont / sommes
-Q Comment ___ votre nom ? [vous, écrire] = How do you spell your name? > écrivez-vous / écris-tu / écrivons-nous
+Q Comment ___ votre nom ? [vous, écrire] = How do you spell your name? > écrivez-vous~vous écrivez~est-ce que vous écrivez / écris-tu / écrivons-nous
 Q Votre fille parle-t-___ allemand ? = Does your daughter speak German? > elle / il / ce
-Q ___ une question ? [je, pouvoir poser] = May I ask a question? > Puis-je poser / Puis-je posé / Peut-il poser
+Q ___ une question ? [je, pouvoir poser] = May I ask a question? > Puis-je poser~Je peux poser~Est-ce que je peux poser~Pourrais-je poser~Je pourrais poser~Est-ce que je pourrais poser / Puis-je posé / Peut-il poser
 ## The passive: être + past participle
 The news often says **what was done** without saying who did it.
 T| present | Le pont est fermé. | the bridge is closed
@@ -476,7 +476,7 @@ E Les résultats *sont publiés par* le journal. = The results are published by 
 Q Le tableau a été ___ en 1911. [voler] = The painting was stolen in 1911. > volé / volée / voler
 Q Les routes ont ___ fermées à cause de la neige. [être] = The roads were closed because of the snow. > été / étaient / être
 Q La lettre a été ___ par le maire. [écrire] = The letter was written by the mayor. > écrite / écrit / écrire
-Q Le nouveau stade ___ inauguré demain. [être, future] = The new stadium will be opened tomorrow. > sera / serait / était
+Q Le nouveau stade ___ inauguré demain. [être, future] = The new stadium will be opened tomorrow. > sera~va être / serait / était
 Q Trois personnes ont été ___. [blesser] = Three people were injured. > blessées / blessé / blesser
 Q Le chien a été sauvé ___ les pompiers. = The dog was saved by the firefighters. > par / de / pour
 Q Toutes les places ___ été vendues. [avoir, present] = All the seats have been sold. > ont / sont / a
@@ -583,13 +583,13 @@ T| + noun | à cause de, grâce à | because of, thanks to
 E *Puisque* c'est gratuit, allons-y ! = Since it's free, let's go!
 E Il est absent, *car* sa fille est malade. = He's away because his daughter is ill.
 E *Comme* personne ne répondait, je suis parti. = As nobody was answering, I left.
-Q ___ il n'y avait plus de bus, nous avons marché. [as, first] = As there were no more buses, we walked. > Comme~Puisqu' / Car / À cause
+Q ___ il n'y avait plus de bus, nous avons marché. [as, first] = As there were no more buses, we walked. > Comme~Puisqu'~Vu qu'~Étant donné qu' / Car / À cause
 Q Je ne viens pas, ___ je suis fatiguée. [because] = I'm not coming, because I'm tired. > car~parce que / à cause de / pour
-Q ___ tu ne me crois pas, demande-lui ! [since, known] = Since you don't believe me, ask her! > Puisque~Comme / Car / Pourquoi
+Q ___ tu ne me crois pas, demande-lui ! [since, known] = Since you don't believe me, ask her! > Puisque~Comme~Vu que~Étant donné que / Car / Pourquoi
 Q Le match est annulé ___ de la neige. = The match is cancelled because of the snow. > à cause / parce que / car
 Q ___ à toi, j'ai trouvé un travail. [thanks] = Thanks to you, I found a job. > Grâce / Cause / Merci
 Q Il crie parce ___ tu n'écoutes pas. = He's shouting because you're not listening. > que / qui / de
-Q ___ il faisait beau, on a mangé dehors. [as, first] = As the weather was nice, we ate outside. > Comme~Puisqu' / Car / Grâce
+Q ___ il faisait beau, on a mangé dehors. [as, first] = As the weather was nice, we ate outside. > Comme~Puisqu'~Vu qu'~Étant donné qu' / Car / Grâce
 Q Puisqu'___ faut choisir, je prends le rouge. = Since we have to choose, I'll take the red one. > il / on / elle
 ## Même si, bien que, malgré: concession
 These words introduce an obstacle that doesn't change the result. Each one asks for a different form after it.
@@ -749,11 +749,11 @@ E C'est une boîte *en* métal. = It's a metal box.
 E Elle a acheté un pull *à* capuche. = She bought a jumper with a hood.
 E La planche est longue *de* deux mètres. = The board is two metres long.
 Q J'aimerais une cuillère ___ soupe, pas une petite. [purpose] = I'd like a soup spoon, not a small one. > à / de / en
-Q Il porte une montre ___ or. [material] = He wears a gold watch. > en / à / pour
+Q Il porte une montre ___ or. [material] = He wears a gold watch. > en~d' / à / pour
 Q Je voudrais une tasse ___ thé bien chaud. [contents] = I'd like a cup of nice hot tea. > de / à / en
 Q Cette tour est haute ___ cent mètres. = This tower is a hundred metres high. > de / à / en
 Q Ils ont une maison ___ volets bleus. = They have a house with blue shutters. > aux / des / en
-Q Où sont mes bottes ___ cuir ? [material] = Where are my leather boots? > en / à / par
+Q Où sont mes bottes ___ cuir ? [material] = Where are my leather boots? > en~de / à / par
 Q J'ai cassé trois verres ___ vin. [purpose] = I broke three wine glasses. > à / en / dans
 Q C'est un appareil ___ trois boutons. = It's a device with three buttons. > à / en / par
 ## Avec lequel, sur laquelle: relative pronouns after a preposition
@@ -799,7 +799,7 @@ T| I do it | Je répare la voiture. | I repair the car
 T| someone else does | Je fais réparer la voiture. | I have the car repaired
 T| perfect | J'ai fait réparer la voiture. | fait never agrees
 T| to oneself | Je me fais couper les cheveux. | I have my hair cut
-! Nothing goes between **faire** and the infinitive except a pronoun after an order: "Je fais **réparer la montre**", not "je fais la montre réparer".
+! The object never goes between **faire** and the infinitive, except a pronoun after an order: "Je fais **réparer la montre**", not "je fais la montre réparer".
 E Nous avons *fait repeindre* le salon. = We had the living room repainted.
 E Ce film m'a *fait pleurer*. = That film made me cry.
 E Elle *se fait livrer* les courses. = She has the shopping delivered.
@@ -807,7 +807,7 @@ Q Je vais faire ___ mon vélo. [réparer] = I'm going to have my bike repaired. 
 Q Il s'est fait ___ les cheveux hier. [couper] = He had his hair cut yesterday. > couper / coupé / coupés
 Q Tes blagues me ___ toujours rire. [faire, present] = Your jokes always make me laugh. > font / fait / faites
 Q Elle a ___ installer une nouvelle douche. [faire] = She had a new shower installed. > fait / faite / faire
-Q On ___ laver la voiture demain. [faire, future] = We'll have the car washed tomorrow. > fera / fait / ferait
+Q On ___ laver la voiture demain. [faire, future] = We'll have the car washed tomorrow. > fera~va faire / fait / ferait
 Q Ne me ___ pas attendre ! [faire, tu] = Don't make me wait! > fais / fait / faire
 Q Il fait ___ ses chemises par un tailleur italien. [faire] = He has his shirts made by an Italian tailor. > faire / fait / font
 Q La montre ? Je ___ ai fait réparer. [la] = The watch? I had it repaired. > l' / lui / la
@@ -853,18 +853,18 @@ T| espérer que + indicative | J'espère que tu iras mieux. | I hope you'll feel
 T| souhaiter que + subjunctive | Je souhaite que tu ailles mieux. | I wish you to feel better
 T| souhaiter + noun | Je te souhaite bon courage. | I wish you courage
 T| pourvu que + subjunctive | Pourvu qu'il guérisse ! | let's hope he recovers!
-! **Espérer que** is the exception among wishes: usually a **future**, never the subjunctive.
+! **Espérer que** is the exception among wishes: usually a **future**, not the subjunctive.
 E J'*espère que* ça *ira* mieux demain. = I hope things will be better tomorrow.
 E Je *souhaite que* vous *trouviez* la paix. = I wish that you may find peace.
 E *Pourvu qu'*il ne *pleuve* pas ! = Let's hope it doesn't rain!
-Q J'espère que tu ___ bientôt. [guérir, future] = I hope you'll get well soon. > guériras / guérisses / guérir
+Q J'espère que tu ___ bientôt. [guérir, future] = I hope you'll get well soon. > guériras~vas guérir / guérisses / guérir
 Q Nous souhaitons que vous ___ heureux. [être] = We wish you to be happy. > soyez / êtes / serez
 Q J'espère qu'il ___ pas trop triste. [ne + être, present] = I hope he isn't too sad. > n'est / ne soit / n'es
 Q Pourvu que le train ___ à l'heure ! [être] = Let's hope the train is on time! > soit / est / sera
 Q Je te ___ une bonne nuit. [souhaiter, present] = I wish you a good night. > souhaite / souhaites / espère
 Q Elle espère ___ vite du travail. [trouver] = She hopes to find work quickly. > trouver / trouve / trouvera
 Q Il souhaite que personne ne ___. [pleurer] = He wishes nobody to cry. > pleure / pleurera / pleurer
-Q On espère que vous ___ nous voir. [venir, future] = We hope you'll come and see us. > viendrez / veniez / venir
+Q On espère que vous ___ nous voir. [venir, future] = We hope you'll come and see us. > viendrez~allez venir / veniez / venir
 ## The past subjunctive: que tu aies fait, qu'il soit venu
 Use it for something that is **already done** when you express the feeling or doubt.
 T| avoir verbs | que j'aie fini | aie, aies, ait, ayons, ayez, aient
@@ -1102,7 +1102,7 @@ Q Mes filles sont ___ les deux d'accord. [tout] = My daughters both agree. > tou
 Q Je n'aime ni l'un ___ l'autre. = I don't like either of them. > ni / ou / et
 Q ___ personne a reçu une copie. [each] = Each person received a copy. > Chaque / Chacune / Tout
 Q Ils ont besoin l'un ___ l'autre. = They need each other. > de / à / pour
-Q Donnez une chaise à ___ d'entre vous. [each one] = Give a chair to each one of you. > chacun / chaque / tout
+Q Donnez une chaise à ___ d'entre vous. [each one] = Give a chair to each one of you. > chacun~chacune / chaque / tout
 ## Reported speech: il a dit que…
 With a past introducing verb, the tense moves back.
 T| present → imperfect | « J'ai faim. » | Il a dit qu'il avait faim.
@@ -1186,8 +1186,8 @@ T| ici, maintenant | là, à ce moment-là | there, then
 E Il a dit qu'il était arrivé *la veille*. = He said he had arrived the day before.
 E Elle a promis de rappeler *le lendemain*. = She promised to call back the next day.
 E *Ce jour-là*, personne n'a compris. = That day, nobody understood.
-Q « Je pars demain. » Il y a dix ans, il m'a dit qu'il partait ___. [the next day] = He told me he was leaving the next day. > le lendemain / la veille / demain
-Q « Je l'ai vu hier. » Au procès, elle a dit qu'elle l'avait vu ___. [the day before] = At the trial, she said she had seen him the day before. > la veille / le lendemain / hier
+Q « Je pars demain. » Il y a dix ans, il m'a dit qu'il partait ___. [the next day] = He told me he was leaving the next day. > le lendemain~le jour suivant~le jour d'après / la veille / demain
+Q « Je l'ai vu hier. » Au procès, elle a dit qu'elle l'avait vu ___. [the day before] = At the trial, she said she had seen him the day before. > la veille~le jour d'avant~le jour précédent / le lendemain / hier
 Q ___ jour-là, il neigeait. [that] = That day, it was snowing. > Ce / Cet / Le
 Q Ils devaient se marier la semaine ___. [following] = They were to get married the following week. > suivante~d'après / prochaine / précédente
 Q À ce moment-___, le téléphone a sonné. = At that moment, the phone rang. > là / ci / la
@@ -1218,7 +1218,7 @@ T| unreal now | Si j'avais le temps, je viendrais. | if I had time, I would come
 T| real | Si j'ai le temps, je viendrai. | if I have time, I'll come
 T| order is free | Je viendrais si j'avais le temps. | same meaning
 T| si + il | s'il, s'ils | but: si elle, si on
-! Never a conditional **after si**: "si j'**avais**", not "si j'aurais". French children learn: "les *si* n'aiment pas les *-rais*".
+! Never a conditional **after si** in a condition: "si j'**avais**", not "si j'aurais". French children learn: "les *si* n'aiment pas les *-rais*".
 E *Si* j'*habitais* à la mer, je *nagerais* tous les jours. = If I lived by the sea, I would swim every day.
 E Où *vivrais*-tu *si* tu *pouvais* choisir ? = Where would you live if you could choose?
 E *S'il parlait* anglais, il *trouverait* du travail. = If he spoke English, he would find work.
@@ -1392,7 +1392,7 @@ E *Dans l'attente de* votre réponse, je reste à votre disposition. = I look fo
 Q ___ trouver ci-joint mon CV. [vouloir, formal order] = Please find attached my CV. > Veuillez / Voulez / Vouloir
 Q Je vous écris ___ sujet de ma facture. = I am writing about my bill. > au / à / du
 Q Dans l'___ de votre réponse, je vous remercie. = Awaiting your reply, I thank you. > attente / attend / attendre
-Q Veuillez ___, Monsieur, mes salutations distinguées. [accept] = Yours faithfully, > agréer~accepter / agréez / acceptez
+Q Veuillez ___, Monsieur, mes salutations distinguées. [accept] = Yours faithfully, > agréer~accepter~recevoir / agréez / acceptez
 Q Je vous remercie ___ avance. = Thank you in advance. > d' / en / l'
 Q Je vous ___ d'avance de votre aide. [remercier, present] = Thank you in advance for your help. > remercie / remercies / remercier
 Q Je me permets ___ vous écrire. = I am taking the liberty of writing to you. > de / à / pour
@@ -1558,7 +1558,7 @@ E Tu *arrives à* courir une heure ? = Can you manage to run for an hour?
 Q Il a réussi ___ battre son record. = He managed to beat his record. > à / de / par
 Q À force d'essayer, j'ai fini ___ y arriver. [in the end] = By trying again and again, I managed it in the end. > par / de / à
 Q Tu as fini ___ lire ce livre ? [completed] = Have you finished reading this book? > de / par / à
-Q Nous sommes ___ à le convaincre. [parvenir] = We managed to convince him. > parvenus / parvenu / parvenir
+Q Nous sommes ___ à le convaincre. [parvenir] = We managed to convince him. > parvenus~parvenues / parvenu / parvenir
 Q Je n'___ pas à dormir avant une course. [arriver, present] = I can't manage to sleep before a race. > arrive / arrives / arriver
 Q Elle est parvenue ___ traverser la Manche à la nage. = She succeeded in swimming across the Channel. > à / de / par
 Q Si tu continues, tu vas finir ___ te blesser. = If you go on, you'll end up hurting yourself. > par / de / à
@@ -1738,7 +1738,7 @@ T| nobody any more | ne … plus personne | Il ne voit plus personne.
 E *Désormais*, je dirai ce que je pense. = From now on, I'll say what I think.
 E Je *ne* recommencerai *plus jamais*. = I'll never do it again.
 E Il *ne* reste *plus personne*. = There's nobody left.
-Q ___, je me lèverai à six heures. [from now on] = From now on, I'll get up at six. > Désormais~Dorénavant / Autrefois / Jusqu'ici
+Q ___, je me lèverai à six heures. [from now on] = From now on, I'll get up at six. > Désormais~Dorénavant~À partir de maintenant / Autrefois / Jusqu'ici
 Q Nous n'en parlerons plus ___. [never again] = We'll never talk about it again. > jamais / toujours / pas
 Q Il ne se souvient plus de ___. [nothing] = He no longer remembers anything. > rien / quelque chose / personne
 Q Je ne veux ___ jamais te perdre. [again] = I never want to lose you again. > plus / pas / encore
@@ -1854,7 +1854,7 @@ Q Bonjour à ___ et à toutes ! [tout] = Hello everyone! > tous / tout / toute
 Q Je vais vous parler ___ réchauffement climatique. = I'm going to talk to you about global warming. > du / au / de
 Q Merci ___ être venus si nombreux. = Thank you all for coming. > d' / à / en
 Q Mon exposé se ___ en trois parties. [diviser, present] = My talk is divided into three parts. > divise / divisent / diviser
-Q ___, je répondrai à vos questions. [last point] = Finally, I'll answer your questions. > Enfin~Finalement~Pour finir~Pour terminer / Enfant / Depuis
+Q ___, je répondrai à vos questions. [last point] = Finally, I'll answer your questions. > Enfin~Pour finir~Pour terminer~En dernier lieu / Finalement / Depuis
 Q Dans un premier ___, parlons du problème. = First, let's talk about the problem. > temps / fois / tant
 Q Le film porte ___ la vie d'un marin. = The film is about a sailor's life. > sur / de / à
 ## The future perfect: j'aurai fini
@@ -1929,7 +1929,7 @@ Q Il était malade, c'est ___ il n'est pas venu. [why] = He was ill, that's why 
 Q La salle était ___ petite que nous sommes restés debout. [so] = The room was so small that we stood. > si~tellement / très / trop
 Q Pour ___, je vous propose une dernière image. [conclure] = To conclude, I'll show you one last picture. > conclure / conclue / conclut
 Q Il y avait tellement ___ monde qu'on ne voyait rien. = There were so many people that you couldn't see anything. > de / des / du
-Q Tu as menti, ___ je ne te crois plus. [so] = You lied, so I don't believe you any more. > donc~alors / car / puisque
+Q Tu as menti, ___ je ne te crois plus. [so] = You lied, so I don't believe you any more. > donc~alors~du coup~par conséquent / car / puisque
 Q C'est pour ça ___ je suis ici. = That's why I'm here. > que / qui / quoi
 Q J'ai tant travaillé ___ je me suis endormi. = I worked so much that I fell asleep. > que / de / pour
 ## Qu'est-ce que… !, quel… !, comme… !: exclamations
@@ -1943,13 +1943,13 @@ E *Quelle* bonne blague ! = What a good joke!
 E *Qu'est-ce que* j'ai ri ! = How I laughed!
 E *Comme* c'est gentil ! = How kind!
 Q ___ surprise de te voir ici ! [quel] = What a surprise to see you here! > Quelle / Quel / Quels
-Q ___ tu es drôle ! [comme / que] = How funny you are! > Comme~Que~Qu'est-ce que / Quel / Quoi
+Q ___ tu es drôle ! [comme / que] = How funny you are! > Comme~Que~Qu'est-ce que~Ce que / Quel / Quoi
 Q Qu'est-ce ___ il fait chaud ! = It's so hot! > qu' / qui / quoi
 Q ___ beaux yeux il a ! [quel] = What beautiful eyes he has! > Quels / Quelles / Quel
 Q Quelle ___ idée ! [bon] = What a good idea! > bonne / bon / bien
 Q ___ dommage ! [quel] = What a pity! > Quel / Quelle / Quels
 Q Qu'est-ce que ___ m'énerve ! [ça] = How that annoys me! > ça / se / sa
-Q ___ il fait froid ce matin ! [how] = How cold it is this morning! > Comme~Qu'est-ce qu'~Qu' / Quel / Combien
+Q ___ il fait froid ce matin ! [how] = How cold it is this morning! > Comme~Qu'est-ce qu'~Qu'~Ce qu' / Quel / Combien
 ## Homophones: same sound, different spelling
 Homophones sound the same, but each spelling has its own meaning. To choose, look at the job of the word in the sentence.
 T| ces / ses / c'est / s'est | these / his, her / it is / reflexive + être
@@ -1972,7 +1972,7 @@ Q Elle ___ oublié son parapluie. = She has forgotten her umbrella. > a / à / a
 Q Il est parti ___ son manteau. = He left without his coat. > sans / s'en / sang
 ## Spoken French: t'as, j'sais pas, y a
 In everyday speech many sounds disappear. Understand them, but write the full form.
-T| spoken | written | meaning
+H| spoken | written | meaning
 T| t'as vu ? | tu as vu ? | did you see?
 T| j'sais pas | je ne sais pas | I don't know
 T| y a | il y a | there is, there are
@@ -2063,7 +2063,7 @@ Q Nous nous ___ écrit pendant des années. [être, present] = We wrote to each 
 Q Ils se connaissent ___ longtemps. = They have known each other for a long time. > depuis / pendant / dès
 Q On ___ voit tous les dimanches. = We see each other every Sunday. > se / nous / s'
 Q Vous vous ___ quand vous étiez petits ? [disputer, imperfect] = Did you use to argue when you were little? > disputiez / disputez / disputerez
-Q Elles se sont embrassées ___ sur la joue. [each other] = They kissed each other on the cheek. > l'une l'autre / l'un l'autre / chacune
+Q Elles se sont embrassées ___ sur la joue. [each other] = They kissed each other on the cheek. > l'une l'autre~les unes les autres / l'un l'autre / chacune
 ## Laisser, permettre, interdire: who lets whom?
 These three verbs say who allows what. Look at the preposition: it also decides which pronoun you need.
 T| laisser + person + inf. | Je laisse mon fils sortir. | I let my son go out
@@ -2077,7 +2077,7 @@ E *Laisse-la* parler ! = Let her speak!
 Q Ma mère me ___ regarder la télé le soir. [laisser, present] = My mother lets me watch TV in the evening. > laisse / permet / laisses
 Q Le médecin lui a permis ___ se lever. = The doctor allowed him to get up. > de / à / que
 Q Nous ___ interdisons de jouer ici. [à eux] = We forbid them to play here. > leur / les / eux
-Q Je ___ laisse choisir ses vêtements. [ma fille] = I let her choose her clothes. > la / lui / elle
+Q Je ___ laisse choisir ses vêtements. [ma fille] = I let her choose her clothes. > la~lui / leur / elle
 Q Il ne permet pas ___ sa fille de conduire. = He doesn't allow his daughter to drive. > à / de / pour
 Q Tu devrais le ___ essayer. [laisser] = You should let him try. > laisser / laissé / laisse
 Q Il est interdit ___ élèves de courir. = Pupils are forbidden to run. > aux / les / des
