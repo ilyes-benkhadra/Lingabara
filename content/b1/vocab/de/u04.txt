@@ -1,0 +1,106 @@
+# Demander un remboursement | Ask for a refund
+## Un produit défectueux | A faulty product
+defekt | défectueux
+Der neue Drucker war schon beim Auspacken *defekt*. | La nouvelle imprimante était déjà *défectueuse* au déballage.
+der Drucker[die Drucker] | l'imprimante
+Der *Drucker* zieht kein Papier mehr ein. | L'*imprimante* ne prend plus le papier.
+der Kratzer[die Kratzer] | la rayure
+Auf dem Bildschirm sind mehrere tiefe *Kratzer*. | Il y a plusieurs *rayures* profondes sur l'écran.
+der Reißverschluss[die Reißverschlüsse] | la fermeture éclair
+Schon nach einer Woche ging der *Reißverschluss* kaputt. | Au bout d'une semaine déjà, la *fermeture éclair* s'est cassée.
+undicht | qui fuit, pas étanche
+Die Kaffeemaschine ist *undicht* und macht alles nass. | La machine à café *fuit* et mouille tout.
+sich ausschalten | s'éteindre (appareil)
+Das Tablet hat sich plötzlich von selbst *ausgeschaltet*. | La tablette *s'est éteinte* soudain toute seule.
+ständig | constamment
+Der Motor macht *ständig* seltsame Geräusche. | Le moteur fait *constamment* des bruits bizarres.
+das Geräusch[die Geräusche] | le bruit
+Woher kommt dieses komische *Geräusch*? | D'où vient ce drôle de *bruit* ?
+beschädigt | endommagé
+Das Paket kam völlig *beschädigt* bei mir an. | Le colis m'est arrivé complètement *endommagé*.
+der Hersteller[die Hersteller] | le fabricant
+Der *Hersteller* hat sich für den Fehler entschuldigt. | Le *fabricant* s'est excusé pour l'erreur.
+## Au service client | At customer service
+der Kundendienst | le service client
+Beim *Kundendienst* hing ich vierzig Minuten in der Warteschleife. | Au *service client*, je suis resté quarante minutes en attente.
+der Mitarbeiter[die Mitarbeiter] | l'employé
+Ein freundlicher *Mitarbeiter* hat mir alles genau erklärt. | Un *employé* aimable m'a tout expliqué précisément.
+die Reparatur[die Reparaturen] | la réparation
+Die *Reparatur* kostet mehr als ein neues Gerät. | La *réparation* coûte plus cher qu'un appareil neuf.
+die Kundennummer[die Kundennummern] | le numéro de client
+Nennen Sie mir bitte zuerst Ihre *Kundennummer*. | Donnez-moi d'abord votre *numéro de client*, s'il vous plaît.
+überprüfen | vérifier, contrôler
+Der Techniker *überprüft* gerade die Leitung in Ihrer Straße. | Le technicien *vérifie* en ce moment la ligne dans votre rue.
+verbinden (mit)[hat verbunden] | mettre en relation (au téléphone)
+Einen Moment, ich *verbinde* Sie mit der Technik. | Un instant, je vous *mets en relation* avec le service technique.
+die Geduld | la patience
+Vielen Dank für Ihre *Geduld*! | Merci beaucoup de votre *patience* !
+zuständig (für) | responsable (de), compétent (service)
+Für solche Fälle bin ich leider nicht *zuständig*. | Je ne suis malheureusement pas *responsable* de ce genre de cas.
+abholen[hat abgeholt] | venir chercher
+Sie können das Gerät ab Freitag bei uns *abholen*. | Vous pouvez *venir chercher* l'appareil chez nous à partir de vendredi.
+die Warteschleife | la file d'attente téléphonique
+Diese Musik in der *Warteschleife* macht mich wahnsinnig. | Cette musique d'*attente téléphonique* me rend dingue.
+## Mes droits de client | My rights as a customer
+das Recht[die Rechte] | le droit
+Sie haben vierzehn Tage lang das *Recht* auf Umtausch. | Vous avez le *droit* d'échanger l'article pendant quatorze jours.
+gesetzlich | légal
+Die *gesetzliche* Garantie dauert zwei Jahre. | La garantie *légale* dure deux ans.
+der Anspruch[die Ansprüche] | le droit à, la prétention
+Bei Verspätung haben Sie *Anspruch* auf eine Entschädigung. | En cas de retard, vous avez *droit* à une indemnisation.
+die Entschädigung[die Entschädigungen] | l'indemnisation
+Die Fluggesellschaft zahlte mir eine kleine *Entschädigung*. | La compagnie aérienne m'a versé une petite *indemnisation*.
+gültig | valable
+Der Gutschein ist noch bis Ende März *gültig*. | Le bon est encore *valable* jusqu'à fin mars.
+der Gutschein[die Gutscheine] | le bon d'achat
+Ich möchte keinen *Gutschein*, sondern mein Geld zurück. | Je ne veux pas de *bon d'achat*, je veux être remboursé.
+der Verbraucher[die Verbraucher] | le consommateur
+Dieses Gesetz schützt vor allem die *Verbraucher*. | Cette loi protège avant tout les *consommateurs*.
+widerrufen[hat widerrufen] | se rétracter
+Sie können den Kauf innerhalb von zwei Wochen *widerrufen*. | Vous pouvez *vous rétracter* dans les deux semaines suivant l'achat.
+das Gesetz[die Gesetze] | la loi
+Das neue *Gesetz* gilt ab dem ersten Januar. | La nouvelle *loi* s'applique à partir du premier janvier.
+gelten[gilt, hat gegolten] | s'appliquer, être valable
+Diese Regel *gilt* auch für Bestellungen im Internet. | Cette règle *s'applique* aussi aux commandes sur Internet.
+## Une réclamation écrite | A written complaint
+die Beschwerde[die Beschwerden] | la réclamation
+Auf meine erste *Beschwerde* habe ich nie eine Antwort bekommen. | Je n'ai jamais reçu de réponse à ma première *réclamation*.
+fordern | exiger
+Ich *fordere* die Rückzahlung des vollen Betrags. | J'*exige* le remboursement de la totalité du montant.
+der Betrag[die Beträge] | le montant
+Bitte überweisen Sie den *Betrag* auf mein Konto. | Veuillez virer le *montant* sur mon compte.
+die Rückzahlung[die Rückzahlungen] | le remboursement
+Die *Rückzahlung* dauert leider bis zu zehn Tage. | Le *remboursement* prend malheureusement jusqu'à dix jours.
+unzufrieden | mécontent
+Mit dem Service bin ich äußerst *unzufrieden*. | Je suis extrêmement *mécontent* du service.
+beiliegend | ci-joint (courrier)
+*Beiliegend* finden Sie eine Kopie der Rechnung. | Vous trouverez *ci-joint* une copie de la facture.
+umgehend | immédiatement (soutenu)
+Ich erwarte *umgehend* eine schriftliche Antwort von Ihnen. | J'attends *immédiatement* une réponse écrite de votre part.
+schriftlich | par écrit
+Kündigen Sie den Vertrag lieber *schriftlich*. | Résiliez plutôt le contrat *par écrit*.
+die Lieferzeit[die Lieferzeiten] | le délai de livraison
+Die *Lieferzeit* war doppelt so lang wie versprochen. | Le *délai de livraison* a été deux fois plus long que promis.
+versichern | assurer, garantir (dire)
+Man hatte mir am Telefon das Gegenteil *versichert*. | On m'avait *assuré* le contraire au téléphone.
+## Trouver une solution | Finding a solution
+die Lösung[die Lösungen] | la solution
+Wir suchen eine *Lösung*, die für beide Seiten fair ist. | Nous cherchons une *solution* juste pour les deux parties.
+der Kompromiss[die Kompromisse] | le compromis
+Am Ende haben wir einen *Kompromiss* gefunden. | Finalement, nous avons trouvé un *compromis*.
+entgegenkommen (jemandem) | faire un geste (envers quelqu'un)
+Könnten Sie mir beim Preis ein wenig *entgegenkommen*? | Pourriez-vous *faire un petit geste* sur le prix ?
+ersetzen | remplacer
+Das Geschäft hat den kaputten Bildschirm sofort *ersetzt*. | Le magasin a tout de suite *remplacé* l'écran cassé.
+der Ersatz | le remplacement
+Als *Ersatz* bekam ich ein viel besseres Modell. | En *remplacement*, j'ai reçu un modèle bien meilleur.
+das Modell[die Modelle] | le modèle
+Dieses *Modell* wird seit letztem Jahr nicht mehr produziert. | Ce *modèle* n'est plus produit depuis l'année dernière.
+der Kostenvoranschlag[die Kostenvoranschläge] | le devis
+Lassen Sie sich vor der Reparatur einen *Kostenvoranschlag* geben. | Faites-vous établir un *devis* avant la réparation.
+übernehmen[übernimmt, hat übernommen] | prendre en charge
+Die Versicherung *übernimmt* leider nur die Hälfte. | L'assurance ne *prend en charge* que la moitié, malheureusement.
+der Versand | l'envoi, l'expédition
+Ab fünfzig Euro ist der *Versand* kostenlos. | À partir de cinquante euros, l'*expédition* est gratuite.
+erstatten | rembourser
+Der volle Kaufpreis wird Ihnen selbstverständlich *erstattet*. | Le prix d'achat total vous sera bien sûr *remboursé*.

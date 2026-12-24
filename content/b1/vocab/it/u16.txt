@@ -1,0 +1,106 @@
+# Écrire une lettre officielle | Write a formal letter
+## La forme d'une lettre | The layout of a letter
+il mittente | l'expéditeur
+L'indirizzo del *mittente* va in alto a sinistra. | L'adresse de l'*expéditeur* se met en haut à gauche.
+l'intestazione | l'en-tête
+Il nome dell'azienda compare nell'*intestazione*. | Le nom de l'entreprise figure dans l'*en-tête*.
+egregio | cher (formule officielle)
+*Egregio* dottor Bianchi, Le scrivo per una richiesta. | *Cher* docteur Bianchi, je vous écris pour une demande.
+in oggetto | en objet (d'un courrier)
+Scriva il numero della pratica *in oggetto*. | Écrivez le numéro du dossier *en objet*.
+il timbro | le tampon, le cachet
+Senza *timbro* il documento non vale niente. | Sans *tampon*, le document ne vaut rien.
+porgere | présenter, adresser (des salutations)
+Le *porgo* i miei più cordiali saluti. | Je vous *adresse* mes plus cordiales salutations.
+in calce | au bas (d'un document)
+La firma va messa *in calce* alla lettera. | La signature se met *au bas* de la lettre.
+la raccomandata | la lettre recommandée
+Ho mandato la disdetta con una *raccomandata*. | J'ai envoyé la résiliation par *lettre recommandée*.
+la formula di saluto | la formule de politesse
+Scegli una *formula di saluto* adatta al destinatario. | Choisis une *formule de politesse* adaptée au destinataire.
+adatto a | adapté à
+Questo tono non è *adatto a* una lettera ufficiale. | Ce ton n'est pas *adapté à* une lettre officielle.
+## Demander un document | Requesting a document
+il certificato | le certificat, l'acte
+Mi serve un *certificato* di nascita recente. | J'ai besoin d'un *acte* de naissance récent.
+il permesso di soggiorno | le permis de séjour
+Rinnovo il *permesso di soggiorno* ogni due anni. | Je renouvelle mon *permis de séjour* tous les deux ans.
+rinnovare | renouveler
+Ho dimenticato di *rinnovare* il passaporto. | J'ai oublié de *renouveler* mon passeport.
+il duplicato | le duplicata
+Per avere un *duplicato* bisogna pagare dieci euro. | Pour avoir un *duplicata*, il faut payer dix euros.
+l'anagrafe | l'état civil
+L'ufficio *anagrafe* apre solo la mattina. | Le bureau de l'*état civil* n'ouvre que le matin.
+rilasciare | délivrer (un document)
+Chi *rilascia* questo tipo di documento? | Qui *délivre* ce type de document ?
+il codice fiscale | le numéro fiscal
+Senza *codice fiscale* non puoi aprire un conto. | Sans *numéro fiscal*, tu ne peux pas ouvrir de compte.
+la marca da bollo | le timbre fiscal
+Serve una *marca da bollo* da sedici euro. | Il faut un *timbre fiscal* de seize euros.
+ritirare | retirer (un document)
+Può *ritirare* il documento tra una settimana. | Vous pouvez *retirer* le document dans une semaine.
+tramite | par l'intermédiaire de, via
+Può fare la domanda *tramite* il nostro sito. | Vous pouvez faire la demande *via* notre site.
+## Justifier une demande | Justifying a request
+dovuto a | dû à
+Il ritardo è *dovuto a* problemi tecnici. | Le retard est *dû à* des problèmes techniques.
+per motivi di salute | pour raisons de santé
+Ha lasciato l'incarico *per motivi di salute*. | Il a quitté son poste *pour raisons de santé*.
+la proroga | la prolongation, le délai supplémentaire
+Ho chiesto una *proroga* di due settimane. | J'ai demandé un *délai supplémentaire* de deux semaines.
+il giustificativo | le justificatif
+Allego i *giustificativi* delle spese di viaggio. | Je joins les *justificatifs* des frais de voyage.
+in seguito a | à la suite de
+*In seguito a* un incidente non posso lavorare. | *À la suite d'*un accident, je ne peux pas travailler.
+inevitabile | inévitable
+Il ritardo era purtroppo *inevitabile*. | Le retard était malheureusement *inévitable*.
+la circostanza | la circonstance
+Date le *circostanze*, vi chiedo di essere comprensivi. | Vu les *circonstances*, je vous demande d'être compréhensifs.
+comprensivo | compréhensif
+Il mio professore è stato molto *comprensivo*. | Mon professeur a été très *compréhensif*.
+il trasferimento | la mutation
+Ha chiesto il *trasferimento* per stare vicino ai genitori. | Elle a demandé sa *mutation* pour être près de ses parents.
+la pratica urgente | le dossier urgent
+La mia è una *pratica urgente*, parto tra dieci giorni. | Le mien est un *dossier urgent*, je pars dans dix jours.
+## Répondre à l'administration | Replying to the authorities
+la pubblica amministrazione | l'administration publique
+La *pubblica amministrazione* deve rispondere entro trenta giorni. | L'*administration publique* doit répondre sous trente jours.
+la multa | l'amende
+Ho ricevuto una *multa* per una macchina che non è mia. | J'ai reçu une *amende* pour une voiture qui n'est pas à moi.
+il ricorso | le recours
+Presenterò *ricorso* contro questa decisione. | Je ferai un *recours* contre cette décision.
+la decisione | la décision
+Quando verrà comunicata la *decisione* finale? | Quand la *décision* finale sera-t-elle communiquée ?
+il contribuente | le contribuable
+Ogni *contribuente* riceve una lettera a maggio. | Chaque *contribuable* reçoit une lettre en mai.
+la residenza | le domicile, la résidence
+Ho cambiato *residenza* il mese scorso. | J'ai changé de *domicile* le mois dernier.
+la dichiarazione | la déclaration
+La *dichiarazione* va firmata su ogni pagina. | La *déclaration* doit être signée sur chaque page.
+in conformità con | conformément à
+*In conformità con* la legge, chiedo una copia. | *Conformément à* la loi, je demande une copie.
+la casella | la case (à cocher)
+Metta una croce nella *casella* giusta. | Mettez une croix dans la bonne *case*.
+sollecitare | relancer, réclamer
+Vi scrivo per *sollecitare* una vostra risposta. | Je vous écris pour *réclamer* une réponse de votre part.
+## Résilier un contrat | Cancelling a contract
+disdire | résilier, annuler
+Vorrei *disdire* l'abbonamento alla palestra. | Je voudrais *résilier* mon abonnement à la salle de sport.
+l'abbonamento | l'abonnement
+L'*abbonamento* si rinnova ogni anno in automatico. | L'*abonnement* se renouvelle chaque année automatiquement.
+la disdetta | la résiliation
+La *disdetta* deve arrivare entro il trenta giugno. | La *résiliation* doit arriver avant le trente juin.
+il preavviso | le préavis
+Il contratto prevede tre mesi di *preavviso*. | Le contrat prévoit trois mois de *préavis*.
+il fornitore | le fournisseur
+Ho cambiato *fornitore* di gas e risparmio molto. | J'ai changé de *fournisseur* de gaz et j'économise beaucoup.
+il gas | le gaz
+Il contatore del *gas* è fuori dalla casa. | Le compteur de *gaz* est à l'extérieur de la maison.
+il contatore | le compteur
+Una volta all'anno qualcuno viene a leggere il *contatore*. | Une fois par an, quelqu'un vient relever le *compteur*.
+la decorrenza | la prise d'effet
+La disdetta ha *decorrenza* dal primo marzo. | La résiliation *prend effet* le premier mars.
+interrompersi | s'interrompre
+Il servizio *si interromperà* alla fine del mese. | Le service *s'interrompra* à la fin du mois.
+scritto a mano | écrit à la main
+Una lettera *scritta a mano* va bene lo stesso. | Une lettre *écrite à la main* convient aussi.

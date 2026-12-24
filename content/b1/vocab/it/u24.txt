@@ -1,0 +1,106 @@
+# Résumer un article | Summarise an article
+## Trouver l'idée principale | Finding the main idea
+il brano | l'extrait, le passage
+Leggi il *brano* due volte prima di rispondere. | Lis l'*extrait* deux fois avant de répondre.
+il capoverso | l'alinéa
+Vai a capo e comincia un nuovo *capoverso*. | Va à la ligne et commence un nouvel *alinéa*.
+il sottotitolo | le sous-titre
+Il *sottotitolo* spiega meglio l'argomento. | Le *sous-titre* explique mieux le sujet.
+l'idea principale | l'idée principale
+Sottolinea l'*idea principale* di ogni parte. | Souligne l'*idée principale* de chaque partie.
+evidenziare | surligner
+Ho *evidenziato* in giallo le parole difficili. | J'ai *surligné* en jaune les mots difficiles.
+la frase chiave | la phrase clé
+La *frase chiave* è spesso la prima. | La *phrase clé* est souvent la première.
+dedurre | déduire
+Dal contesto si può *dedurre* il significato. | D'après le contexte, on peut *déduire* le sens.
+il contesto | le contexte
+Senza *contesto* questa frase è incomprensibile. | Sans *contexte*, cette phrase est incompréhensible.
+in fondo alla pagina | en bas de la page
+La traduzione è *in fondo alla pagina*. | La traduction est *en bas de la page*.
+sfogliare | feuilleter
+*Sfoglia* il libro prima di comprarlo. | *Feuillette* le livre avant de l'acheter.
+## Qui, quoi, où, quand | Who, what, where, when
+il luogo | le lieu
+Il *luogo* dell'incontro è rimasto segreto. | Le *lieu* de la rencontre est resté secret.
+la vicenda | l'histoire, les faits
+La *vicenda* si svolge a Palermo nel 1943. | L'*histoire* se déroule à Palerme en 1943.
+attendibile | digne de foi (source)
+Un giornalista cerca solo fonti *attendibili*. | Un journaliste ne cherche que des sources *dignes de foi*.
+essere ambientato | se dérouler (histoire)
+Il romanzo *è ambientato* in un carcere. | Le roman *se déroule* dans une prison.
+in seguito | par la suite
+*In seguito* i due amici si persero di vista. | *Par la suite*, les deux amis se perdirent de vue.
+risalire a | remonter à, dater de
+Questa lettera *risale al* 1915. | Cette lettre *date de* 1915.
+la cronaca | les faits divers
+Ha letto la notizia nelle pagine di *cronaca*. | Elle a lu la nouvelle dans les pages des *faits divers*.
+presunto | présumé
+Il *presunto* colpevole nega tutto. | Le coupable *présumé* nie tout.
+la riga | la ligne (d'un texte)
+Alla terza *riga* c'è un errore. | À la troisième *ligne*, il y a une erreur.
+smascherare | démasquer
+Un vicino ha *smascherato* il falso medico. | Un voisin a *démasqué* le faux médecin.
+## Citer et reformuler | Quoting and rephrasing
+citare | citer
+L'articolo *cita* tre esperti diversi. | L'article *cite* trois experts différents.
+riformulare | reformuler
+Prova a *riformulare* la frase con parole tue. | Essaie de *reformuler* la phrase avec tes propres mots.
+parafrasare | paraphraser
+Non copiare la frase, prova a *parafrasarla*. | Ne copie pas la phrase, essaie de la *paraphraser*.
+le virgolette | les guillemets
+Metti tra *virgolette* le parole dell'autore. | Mets entre *guillemets* les mots de l'auteur.
+rettificare | rectifier
+Il giornale ha *rettificato* la notizia. | Le journal a *rectifié* l'information.
+mettere in dubbio | mettre en doute
+Nessuno *mette in dubbio* le sue parole. | Personne ne *met en doute* ses paroles.
+testualmente | mot pour mot
+Ha detto *testualmente*: «Non mi dimetto». | Il a dit *mot pour mot* : « Je ne démissionne pas ».
+il portavoce | le porte-parole
+Il *portavoce* del governo parlerà alle otto. | Le *porte-parole* du gouvernement parlera à huit heures.
+con parole proprie | avec ses propres mots
+Bisogna spiegare il testo *con parole proprie*. | Il faut expliquer le texte *avec ses propres mots*.
+il ministero | le ministère
+Il *ministero* non ha ancora dato una risposta. | Le *ministère* n'a pas encore donné de réponse.
+## Relier les idées | Linking ideas
+il connettivo~il connettore | le connecteur (logique)
+I *connettivi~connettori* aiutano a seguire il ragionamento. | Les *connecteurs* aident à suivre le raisonnement.
+il ragionamento | le raisonnement
+Il tuo *ragionamento* ha un punto debole. | Ton *raisonnement* a un point faible.
+la premessa | le préalable, la remarque préliminaire
+Faccio una breve *premessa* e poi comincio. | Je fais une courte *remarque préliminaire*, puis je commence.
+la coerenza | la cohérence
+Ammiro la *coerenza* delle tue idee. | J'admire la *cohérence* de tes idées.
+per giunta | qui plus est
+Il film è lungo e, *per giunta*, noioso. | Le film est long et, *qui plus est*, ennuyeux.
+eppure | et pourtant
+Ha ottant'anni, *eppure* corre ogni mattina. | Il a quatre-vingts ans, *et pourtant* il court chaque matin.
+dall'altro (lato) | de l'autre (côté)
+Da un lato la casa mi piace, *dall'altro* costa troppo. | D'un côté la maison me plaît, *de l'autre* elle coûte trop cher.
+il legame | le lien
+C'è un *legame* tra sonno e memoria. | Il y a un *lien* entre le sommeil et la mémoire.
+addirittura | carrément, même
+Ha *addirittura* pianto durante la riunione. | Elle a *même* pleuré pendant la réunion.
+pertanto | dès lors, c'est pourquoi (soutenu)
+Il volo è cancellato, *pertanto* resteremo qui. | Le vol est annulé, *c'est pourquoi* nous resterons ici.
+## Donner une conclusion | Drawing a conclusion
+la sintesi | la synthèse, le résumé
+Scrivi una *sintesi* di cento parole. | Écris un *résumé* de cent mots.
+in definitiva | en définitive
+*In definitiva*, la scelta spetta a voi. | *En définitive*, le choix vous appartient.
+prendere posizione | prendre position
+Il giornale non *prende posizione* sul referendum. | Le journal ne *prend* pas *position* sur le référendum.
+il giudizio | le jugement
+Non dare *giudizi* prima di aver letto tutto. | Ne porte pas de *jugement* avant d'avoir tout lu.
+nel complesso | dans l'ensemble
+*Nel complesso* il testo è ben scritto. | *Dans l'ensemble*, le texte est bien écrit.
+personalmente | personnellement
+*Personalmente* non condivido questa conclusione. | *Personnellement*, je ne partage pas cette conclusion.
+a mio avviso | à mon avis (soutenu)
+Il finale, *a mio avviso*, è poco credibile. | La fin, *à mon avis*, est peu crédible.
+la riflessione | la réflexion
+Il testo invita alla *riflessione*. | Le texte invite à la *réflexion*.
+tirare le somme | faire le bilan
+È il momento di *tirare le somme*. | C'est le moment de *faire le bilan*.
+esauriente | exhaustif, complet
+La tua risposta è chiara ed *esauriente*. | Ta réponse est claire et *complète*.

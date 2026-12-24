@@ -1,0 +1,124 @@
+// Phrase du cours = autre ordre correct = autre ordre correct. Le premier mot est déjà posé dans l'exercice : il ne change pas.
+J'apprends le français depuis six mois. = J'apprends depuis six mois le français.
+Les pêcheurs partent en mer avant l'aube. = Les pêcheurs partent avant l'aube en mer.
+Son regard m'a tout de suite intimidé. = Son regard m'a intimidé tout de suite.
+J'ai connu ma femme à Lyon. = J'ai connu à Lyon ma femme.
+Ces années en Afrique m'ont profondément marqué. = Ces années en Afrique m'ont marqué profondément.
+J'ai dû prendre cette décision tout seul. = J'ai dû prendre tout seul cette décision. = J'ai dû tout seul prendre cette décision.
+Les croyants se réunissent ici chaque vendredi. = Les croyants se réunissent chaque vendredi ici.
+Les mentalités changent lentement à la campagne. = Les mentalités changent à la campagne lentement.
+Je n'ai utilisé cette machine qu'une fois. = Je n'ai utilisé qu'une fois cette machine.
+Merci de votre patience, madame. = Merci, madame, de votre patience.
+Ce bon n'est plus valable depuis hier. = Ce bon n'est depuis hier plus valable. = Ce bon depuis hier n'est plus valable.
+Préférez-vous un remboursement ou un bon d'achat ? = Préférez-vous un bon d'achat ou un remboursement ?
+Nous pouvons remplacer gratuitement la pièce cassée. = Nous pouvons remplacer la pièce cassée gratuitement. = Nous pouvons gratuitement remplacer la pièce cassée.
+Essayons de régler cette affaire sans crier. = Essayons sans crier de régler cette affaire.
+Elle est très connue dans son domaine. = Elle est dans son domaine très connue.
+Il cherche une vendeuse pour l'été. = Il cherche pour l'été une vendeuse.
+J'ai travaillé trois étés sur un chantier. = J'ai travaillé sur un chantier trois étés.
+J'ai acquis beaucoup d'assurance dans ce travail. = J'ai acquis dans ce travail beaucoup d'assurance.
+J'ai enfin osé demander une augmentation. = J'ai osé enfin demander une augmentation. = J'ai osé demander enfin une augmentation.
+Envoyez ce formulaire aux ressources humaines. = Envoyez aux ressources humaines ce formulaire.
+Trois passagers ont été gravement blessés. = Trois passagers ont été blessés gravement.
+Un témoin a vu le conducteur s'enfuir. = Un témoin a vu s'enfuir le conducteur.
+Arrestation d'un suspect à Lyon. = Arrestation à Lyon d'un suspect.
+Le maire va au bureau à vélo. = Le maire va à vélo au bureau.
+La ministre visitera notre école jeudi prochain. = La ministre visitera jeudi prochain notre école.
+Faut-il interdire le téléphone à l'école ? = Faut-il interdire à l'école le téléphone ?
+L'accident était en partie de ma faute. = L'accident était de ma faute en partie.
+Note chaque dépense dans ce petit carnet. = Note dans ce petit carnet chaque dépense.
+Évitez les achats superflus avant les vacances. = Évitez avant les vacances les achats superflus.
+Je paie mon électricité par prélèvement automatique. = Je paie par prélèvement automatique mon électricité.
+Les frais bancaires ont encore augmenté. = Les frais bancaires ont augmenté encore.
+Un crédit ? Nous en avons déjà un. = Un crédit ? Nous en avons un déjà.
+Posez l'appareil sur une surface plate. = Posez sur une surface plate l'appareil.
+La touche rouge arrête la machine immédiatement. = La touche rouge arrête immédiatement la machine.
+Insérez la carte dans le bon sens. = Insérez dans le bon sens la carte.
+Déballez soigneusement toutes les pièces. = Déballez toutes les pièces soigneusement.
+Lisez soigneusement les consignes avant de commencer. = Lisez les consignes soigneusement avant de commencer. = Lisez les consignes avant de commencer soigneusement.
+Une charge complète dure environ deux heures. = Une charge complète dure deux heures environ.
+Chargez la batterie avant la première utilisation. = Chargez avant la première utilisation la batterie.
+Mon oncle est mort subitement l'hiver dernier. = Mon oncle est mort l'hiver dernier subitement. = Mon oncle est subitement mort l'hiver dernier.
+J'espère que ça ira mieux demain. = J'espère que demain ça ira mieux.
+Cette maladie n'est plus incurable aujourd'hui. = Cette maladie n'est aujourd'hui plus incurable. = Cette maladie n'est plus aujourd'hui incurable.
+Le chirurgien nous a tout expliqué calmement. = Le chirurgien nous a calmement tout expliqué. = Le chirurgien nous a tout calmement expliqué.
+Je peux garder tes enfants jusqu'à vendredi. = Je peux jusqu'à vendredi garder tes enfants. = Je peux garder jusqu'à vendredi tes enfants.
+Essaie de rester positif, même aujourd'hui. = Essaie, même aujourd'hui, de rester positif.
+On voit enfin le bout du tunnel. = On voit le bout du tunnel enfin.
+Il se remet lentement de son opération. = Il se remet de son opération lentement.
+Elle est sans doute fatiguée. = Elle est fatiguée sans doute.
+Le réchauffement climatique est déjà visible ici. = Le réchauffement climatique est ici déjà visible.
+Ces sacs sont biodégradables, contrairement aux autres. = Ces sacs, contrairement aux autres, sont biodégradables.
+Chaque jour, des espèces disparaissent. = Chaque jour disparaissent des espèces.
+J'achète mes pâtes en vrac, sans emballage. = J'achète mes pâtes sans emballage, en vrac. = J'achète en vrac mes pâtes sans emballage. = J'achète en vrac, sans emballage, mes pâtes.
+Je fais moi-même mes produits d'entretien. = Je fais mes produits d'entretien moi-même.
+Tu m'en veux encore pour hier ? = Tu m'en veux pour hier encore ?
+Pourriez-vous baisser le son après vingt-deux heures ? = Pourriez-vous après vingt-deux heures baisser le son ?
+Pourrais-tu me prêter ta voiture demain ? = Pourrais-tu demain me prêter ta voiture ? = Pourrais-tu me prêter demain ta voiture ?
+Cherchons un terrain d'entente avant ce soir. = Cherchons avant ce soir un terrain d'entente.
+Nous avons réglé cette histoire à l'amiable. = Nous avons réglé à l'amiable cette histoire.
+Ils se sont séparés d'un commun accord. = Ils se sont d'un commun accord séparés.
+Qu'est-ce que ce mot veut dire exactement ? = Qu'est-ce que veut dire exactement ce mot ? = Qu'est-ce que veut dire ce mot exactement ? = Qu'est-ce que ce mot veut exactement dire ?
+Il a confondu mardi et mercredi. = Il a confondu mercredi et mardi.
+Je n'ai peut-être pas été assez clair. = Je n'ai pas été assez clair peut-être.
+Mon fils veut devenir chevalier ou pompier. = Mon fils veut devenir pompier ou chevalier.
+Rendez-vous à midi devant la fontaine ! = Rendez-vous devant la fontaine à midi !
+L'architecte avait seulement vingt-six ans. = L'architecte avait vingt-six ans seulement.
+On restaure le toit depuis cinq ans. = On restaure depuis cinq ans le toit.
+Le quartier est méconnaissable aujourd'hui. = Le quartier est aujourd'hui méconnaissable.
+Mon arrière-grand-père livrait le lait en charrette. = Mon arrière-grand-père livrait en charrette le lait.
+L'armée a campé ici pendant trois mois. = L'armée a campé pendant trois mois ici.
+Cette île était autrefois une colonie française. = Cette île était une colonie française autrefois.
+Le pays fête son indépendance en juillet. = Le pays fête en juillet son indépendance.
+Écrivez la date en haut, à droite. = Écrivez la date à droite, en haut. = Écrivez en haut, à droite, la date. = Écrivez en haut la date à droite.
+Envoyez cette lettre en courrier recommandé. = Envoyez en courrier recommandé cette lettre.
+Veuillez agréer, Madame, mes salutations distinguées. = Veuillez, Madame, agréer mes salutations distinguées. = Veuillez agréer mes salutations distinguées, Madame.
+Je dois renouveler mon passeport avant l'été. = Je dois avant l'été renouveler mon passeport. = Je dois renouveler avant l'été mon passeport.
+Les démarches se font maintenant en ligne. = Les démarches se font en ligne maintenant.
+Il manque une signature dans votre dossier. = Il manque dans votre dossier une signature.
+Joignez un certificat médical à votre courrier. = Joignez à votre courrier un certificat médical.
+Le contrat est reconduit automatiquement chaque année. = Le contrat est automatiquement reconduit chaque année. = Le contrat est reconduit chaque année automatiquement. = Le contrat est chaque année reconduit automatiquement. = Le contrat est chaque année automatiquement reconduit.
+J'ai rempli le dossier en une heure. = J'ai rempli en une heure le dossier.
+L'entraîneur ne crie jamais, il attend. = L'entraîneur attend, il ne crie jamais.
+Notre meilleure joueuse a seulement seize ans. = Notre meilleure joueuse a seize ans seulement.
+Je dois garder cette attelle trois semaines. = Je dois garder trois semaines cette attelle.
+Appuyez sur les deux touches simultanément. = Appuyez simultanément sur les deux touches.
+Tu as mis ton pull à l'envers. = Tu as mis à l'envers ton pull.
+L'astuce, c'est de mouiller d'abord le papier. = L'astuce, c'est de mouiller le papier d'abord. = L'astuce, c'est d'abord de mouiller le papier.
+Attache le paquet avec de la ficelle. = Attache avec de la ficelle le paquet.
+Soulevez délicatement le bord du papier. = Soulevez le bord du papier délicatement.
+Mon grand-père scie son bois lui-même. = Mon grand-père scie lui-même son bois.
+J'ai perdu un gant, comme chaque hiver. = J'ai, comme chaque hiver, perdu un gant.
+Râpez un peu de fromage par-dessus. = Râpez par-dessus un peu de fromage.
+Préchauffez le four à cent quatre-vingts degrés. = Préchauffez à cent quatre-vingts degrés le four.
+J'ai bêtement cru à son histoire. = J'ai cru bêtement à son histoire. = J'ai cru à son histoire bêtement.
+J'ai raté le poste à un cheveu. = J'ai raté à un cheveu le poste.
+Il a amèrement regretté son choix. = Il a regretté amèrement son choix. = Il a regretté son choix amèrement.
+Tu aurais pu au moins téléphoner ! = Tu aurais au moins pu téléphoner ! = Tu aurais pu téléphoner au moins !
+C'était un geste involontaire, je vous assure. = C'était, je vous assure, un geste involontaire.
+Je me sens enfin apaisé. = Je me sens apaisé enfin.
+Elle a rencontré son mari en ligne. = Elle a rencontré en ligne son mari.
+On n'efface jamais vraiment ce qu'on publie. = On n'efface vraiment jamais ce qu'on publie.
+Demande l'avis d'un expert avant de payer. = Demande avant de payer l'avis d'un expert.
+Je reçois cinquante pourriels par jour. = Je reçois par jour cinquante pourriels.
+Le chalet n'a ni internet ni télévision. = Le chalet n'a ni télévision ni internet.
+Peux-tu vivre une journée sans écran ? = Peux-tu vivre sans écran une journée ?
+J'aborderai d'abord la question du prix. = J'aborderai la question du prix d'abord.
+Voici quelques pistes pour l'avenir. = Voici pour l'avenir quelques pistes.
+En bref, il faut agir maintenant. = En bref, il faut maintenant agir.
+Cet humoriste se moque surtout de lui-même. = Cet humoriste se moque de lui-même surtout.
+Papi fait les mots croisés au stylo. = Papi fait au stylo les mots croisés.
+Où vas-tu, à gauche ou à droite ? = Où vas-tu, à droite ou à gauche ?
+J'avais l'air ridicule avec ce chapeau. = J'avais avec ce chapeau l'air ridicule.
+Je partage ma chambre avec ma demi-sœur. = Je partage avec ma demi-sœur ma chambre.
+Elle s'est retrouvée orpheline à dix ans. = Elle s'est retrouvée à dix ans orpheline.
+Étends le linge dehors, il fait beau. = Étends dehors le linge, il fait beau.
+Il balaie la cour tous les matins. = Il balaie tous les matins la cour.
+Il prend des notes même au cinéma. = Il prend même des notes au cinéma. = Il prend même au cinéma des notes.
+Respectez la chronologie dans votre récit. = Respectez dans votre récit la chronologie.
+L'auteur situe l'histoire dans un futur proche. = L'auteur situe dans un futur proche l'histoire.
+Commence ton texte par une citation. = Commence par une citation ton texte.
+Résumez fidèlement la pensée de l'auteur. = Résumez la pensée de l'auteur fidèlement.
+J'ai raccourci mon texte de moitié. = J'ai raccourci de moitié mon texte.
+Elle évoque rarement son passé. = Elle évoque son passé rarement.
+Le livre met en parallèle deux époques. = Le livre met deux époques en parallèle.
