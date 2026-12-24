@@ -8,12 +8,6 @@ Wait for animation to end within 2000 ms... COMPLETED
 Take screenshot voix-1-taille... COMPLETED
 Tap on id: voix-telecharger... COMPLETED
 Take screenshot voix-2-avance... COMPLETED
-Tap on (Optional) id: voix-annuler... WARNED
-
-
- Warning: Element not found: Id matching regex: voix-annuler
+Tap on (Optional) id: voix-annuler... COMPLETED
 Take screenshot voix-3-annule... COMPLETED
-Tap on (Optional) id: voix-telecharger... WARNED
-
-
- Warning: Element not found: Id matching regex: voix-telecharger
+Tap on (Optional) id: voix-telecharger... COMPLETED

@@ -13,4 +13,4 @@ Possible causes:
 
 ==== Debug output (logs & screenshots) ====
 
-/home/runner/.maestro/tests/2026-12-24_012026
+/home/runner/.maestro/tests/2026-12-24_055044
