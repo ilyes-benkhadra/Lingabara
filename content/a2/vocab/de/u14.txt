@@ -5,17 +5,17 @@ Dieser *Roman* hat achthundert Seiten. | Ce *roman* fait huit cents pages.
 die Komödie[die Komödien] | la comédie
 Heute Abend schauen wir eine *Komödie*. | Ce soir, nous regardons une *comédie*.
 der Krimi[die Krimis] | le film policier
-Am Sonntag läuft immer ein *Krimi*. | Le dimanche, il y a toujours un *film policier*.
+Am Sonntag läuft immer ein *Krimi~Kriminalfilm*. | Le dimanche, il y a toujours un *film policier*.
 die Science-Fiction | la science-fiction
-Mein Bruder liest nur *Science-Fiction*. | Mon frère ne lit que de la *science-fiction*.
+Mein Bruder liest nur *Science-Fiction~Sciencefiction*. | Mon frère ne lit que de la *science-fiction*.
 der Zeichentrickfilm[die Zeichentrickfilme] | le dessin animé
-Die Kleinen sehen einen *Zeichentrickfilm*. | Les petits regardent un *dessin animé*.
+Die Kleinen sehen einen *Zeichentrickfilm~Trickfilm~Animationsfilm*. | Les petits regardent un *dessin animé*.
 der Dokumentarfilm[die Dokumentarfilme] | le documentaire
 Der *Dokumentarfilm* über Wale war interessant. | Le *documentaire* sur les baleines était intéressant.
 die Serie[die Serien] | la série
 Diese *Serie* hat schon sechs Staffeln. | Cette *série* compte déjà six saisons.
 die Folge{l'épisode}[die Folgen] | l'épisode
-Nur noch eine *Folge*, dann schlafen wir! | Encore un *épisode* seulement, et on dort !
+Nur noch eine *Folge~Episode*, dann schlafen wir! | Encore un *épisode* seulement, et on dort !
 das Märchen[die Märchen] | le conte
 Opa kennt viele alte *Märchen*. | Papi connaît beaucoup de vieux *contes*.
 das Gedicht[die Gedichte] | le poème
@@ -30,31 +30,31 @@ Der *Schauspieler* spielt den König sehr gut. | L'*acteur* joue très bien le r
 der Regisseur[die Regisseure] | le réalisateur
 Der *Regisseur* hat zwei Preise gewonnen. | Le *réalisateur* a gagné deux prix.
 der Autor[die Autoren] | l'auteur
-Von diesem *Autor* habe ich alles gelesen. | J'ai tout lu de cet *auteur*.
+Von diesem *Autor~Schriftsteller* habe ich alles gelesen. | J'ai tout lu de cet *auteur*.
 der König[die Könige] | le roi
 Der *König* lebt allein im Schloss. | Le *roi* vit seul dans le château.
 die Königin[die Königinnen] | la reine
 Die *Königin* trägt ein goldenes Kleid. | La *reine* porte une robe dorée.
 der Dieb[die Diebe] | le voleur
-Der *Dieb* ist durch das Fenster gekommen. | Le *voleur* est entré par la fenêtre.
+Der *Dieb~Einbrecher* ist durch das Fenster gekommen. | Le *voleur* est entré par la fenêtre.
 der Soldat[die Soldaten] | le soldat
 Die *Soldaten* kehren endlich nach Hause zurück. | Les *soldats* rentrent enfin chez eux.
 das Monster[die Monster] | le monstre
-Unter meinem Bett wohnt ein *Monster*. | Un *monstre* habite sous mon lit.
+Unter meinem Bett wohnt ein *Monster~Ungeheuer*. | Un *monstre* habite sous mon lit.
 ## L'intrigue | The plot
 das Rätsel[die Rätsel] | l'énigme, le mystère
-Niemand kann das *Rätsel* der alten Burg lösen. | Personne n'arrive à résoudre l'*énigme* du vieux château fort.
+Niemand kann das *Rätsel~Geheimnis* der alten Burg lösen. | Personne n'arrive à résoudre l'*énigme* du vieux château fort.
 töten | tuer
-Wer hat den Grafen *getötet*? | Qui a *tué* le comte ?
+Wer hat den Grafen *getötet~umgebracht~ermordet*? | Qui a *tué* le comte ?
 fliehen[ist geflohen] | s'échapper
-Der Gefangene ist in der Nacht *geflohen*. | Le prisonnier s'est *échappé* pendant la nuit.
+Der Gefangene ist in der Nacht *geflohen~entkommen~entflohen~ausgebrochen*. | Le prisonnier s'est *échappé* pendant la nuit.
 retten | sauver
 Der Hund hat das Kind *gerettet*. | Le chien a *sauvé* l'enfant.
 kämpfen | se battre
 Sie *kämpfen* für ihre Freiheit. | Ils se *battent* pour leur liberté.
 der Feind[die Feinde] | l'ennemi
-Am Ende wird der *Feind* ein Freund. | À la fin, l'*ennemi* devient un ami.
-der Frieden~der Friede | la paix
+Am Ende wird der *Feind~Gegner* ein Freund. | À la fin, l'*ennemi* devient un ami.
+der Frieden | la paix
 Alle Menschen wünschen sich *Frieden*. | Tous les hommes souhaitent la *paix*.
 der Schatz{le trésor}[die Schätze] | le trésor
 Die Piraten suchen einen *Schatz*. | Les pirates cherchent un *trésor*.
@@ -64,13 +64,13 @@ verschwinden[ist verschwunden] | disparaître
 Gestern ist ein Bild *verschwunden*. | Hier, un tableau a *disparu*.
 ## Donner son avis | Giving my opinion
 spannend | passionnant
-Das Buch ist von Anfang an *spannend*. | Le livre est *passionnant* dès le début.
+Das Buch ist von Anfang an *spannend~fesselnd*. | Le livre est *passionnant* dès le début.
 bewegend~rührend | émouvant
-Das Ende ist sehr *bewegend~rührend*. | La fin est très *émouvante*.
+Das Ende ist sehr *bewegend~rührend~ergreifend~berührend*. | La fin est très *émouvante*.
 Angst machen | faire peur
-Dieser Film kann Kindern *Angst machen*. | Ce film peut *faire peur* aux enfants.
+Dieser Film kann Kindern *Angst machen~Angst einjagen*. | Ce film peut *faire peur* aux enfants.
 überraschend | surprenant
-Das Ergebnis ist wirklich *überraschend*. | Le résultat est vraiment *surprenant*.
+Das Ergebnis ist wirklich *überraschend~erstaunlich*. | Le résultat est vraiment *surprenant*.
 die Ansicht~die Meinung[die Ansichten] | l'opinion
 Wir haben die gleiche *Ansicht~Meinung*. | Nous avons la même *opinion*.
 der Kritiker[die Kritiker] | le critique
@@ -82,17 +82,17 @@ Die Geschichte hat mich nicht *überzeugt*. | L'histoire ne m'a pas *convaincu*.
 der Zuschauer[die Zuschauer] | le spectateur
 Tausend *Zuschauer* waren im Theater. | Il y avait mille *spectateurs* au théâtre.
 wunderbar | merveilleux
-Was für ein *wunderbarer* Abend! | Quelle *merveilleuse* soirée !
+Was für ein *wunderbarer~wundervoller~herrlicher* Abend! | Quelle *merveilleuse* soirée !
 ## Raconter une histoire | Telling a story
 der Buchtitel[die Buchtitel] | le titre du livre
-Ich habe den *Buchtitel* vergessen. | J'ai oublié le *titre du livre*.
+Ich habe den *Buchtitel~Titel des Buches~Titel des Buchs~Titel vom Buch* vergessen. | J'ai oublié le *titre du livre*.
 die Zusammenfassung[die Zusammenfassungen] | le résumé
 Schreibt eine kurze *Zusammenfassung*! | Écrivez un court *résumé* !
 die Szene[die Szenen] | la scène
 Die letzte *Szene* habe ich nicht verstanden. | Je n'ai pas compris la dernière *scène*.
 handeln von | parler de (raconter)
-Der Roman *handelt von* zwei Schwestern. | Le roman *parle de* deux sœurs.
-stattfinden{se passer}[hat stattgefunden] | avoir lieu
+Der Roman *handelt von~erzählt von* zwei Schwestern. | Le roman *parle de* deux sœurs.
+stattfinden[hat stattgefunden] | avoir lieu
 Das Konzert wird im Park *stattfinden*. | Le concert va *avoir lieu* au parc.
 der Erzähler[die Erzähler] | le narrateur
 Der *Erzähler* ist ein alter Mann. | Le *narrateur* est un vieil homme.

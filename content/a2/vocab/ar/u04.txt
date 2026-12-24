@@ -3,11 +3,11 @@
 الْحَجْز | la réservation
 عِنْدِي *حَجْزٌ* بِاسْمِ كَرِيمٍ. | J'ai une *réservation* au nom de Karim.
 الْأَمْتِعَة | les bagages
-أَيْنَ أَضَعُ *أَمْتِعَتِي*؟ | Où puis-je mettre mes *bagages* ?
+أَيْنَ أَضَعُ *أَمْتِعَتِي~حقائبي~متاعي*؟ | Où puis-je mettre mes *bagages* ?
 حَقِيبَةُ الظَّهْر | le sac à dos
 *حَقِيبَةُ ظَهْرِي* خَفِيفَةٌ جِدًّا. | Mon *sac à dos* est très léger.
 بِطَاقَةُ الْهُوِيَّة | la carte d'identité
-لَا تَنْسَ *بِطَاقَةَ هُوِيَّتِكَ*! | N'oublie pas ta *carte d'identité* !
+لَا تَنْسَ *بِطَاقَةَ هُوِيَّتِكَ~هويتك~بطاقتك الشخصية~بطاقة الهوية*! | N'oublie pas ta *carte d'identité* !
 الْحُدُود | la frontière
 وَقَفَتِ الْحَافِلَةُ عِنْدَ *الْحُدُودِ*. | Le bus s'est arrêté à la *frontière*.
 الْجُمْرُك[الْجَمَارِك] | la douane
@@ -17,51 +17,51 @@
 أَلْغَى | annuler
 *أَلْغَتْ* أُمِّي رِحْلَتَهَا إِلَى رُومَا. | Ma mère a *annulé* son voyage à Rome.
 الرِّحْلَةُ الْجَوِّيَّة | le vol (en avion)
-*رِحْلَتُنَا الْجَوِّيَّةُ* فِي السَّاعَةِ التَّاسِعَةِ. | Notre *vol* est à neuf heures.
+*رِحْلَتُنَا الْجَوِّيَّةُ~رحلتنا~طائرتنا* فِي السَّاعَةِ التَّاسِعَةِ. | Notre *vol* est à neuf heures.
 حَزَمَ | faire (ses valises)
-هَلْ *حَزَمْتِ* حَقَائِبَكِ يَا سَلْمَى؟ | As-tu *fait* tes valises, Salma ?
+هَلْ *حَزَمْتِ~جهزت~حضرت~أعددت* حَقَائِبَكِ يَا سَلْمَى؟ | As-tu *fait* tes valises, Salma ?
 ## En route | On the road
 الْمَسَافَة | la distance
 *الْمَسَافَةُ* بَيْنَ الْمَدِينَتَيْنِ مِئَةُ كِيلُومِتْرٍ. | La *distance* entre les deux villes est de cent kilomètres.
 الرَّاكِب[الرُّكَّاب] | le passager
-صَعِدَ *الرُّكَّابُ* إِلَى الطَّائِرَةِ. | Les *passagers* sont montés dans l'avion.
+صَعِدَ *الرُّكَّابُ~المسافرون* إِلَى الطَّائِرَةِ. | Les *passagers* sont montés dans l'avion.
 الْمَقْعَد[الْمَقَاعِد] | le siège
-أُرِيدُ *مَقْعَدًا* بِجَانِبِ النَّافِذَةِ. | Je voudrais un *siège* côté fenêtre.
+أُرِيدُ *مَقْعَدًا~كرسيا~مكانا* بِجَانِبِ النَّافِذَةِ. | Je voudrais un *siège* côté fenêtre.
 مُبَاشِرٌ | direct
 هَلْ هَذَا الْقِطَارُ *مُبَاشِرٌ*؟ | Ce train est-il *direct* ?
 فَاتَ | rater (« il m'a échappé »)
 *فَاتَنِي* الْقِطَارُ هَذَا الصَّبَاحَ. | J'ai *raté* le train ce matin.
 هَبَطَ | atterrir
-*هَبَطَتِ* الطَّائِرَةُ فِي الْقَاهِرَةِ. | L'avion a *atterri* au Caire.
+*هَبَطَتِ~نزلت~حطت* الطَّائِرَةُ فِي الْقَاهِرَةِ. | L'avion a *atterri* au Caire.
 أَقْلَعَ | décoller
 مَتَى *تُقْلِعُ* الطَّائِرَةُ إِلَى تُونِسَ؟ | Quand *décolle* l'avion pour Tunis ?
 الطَّرِيق[الطُّرُق] | la route
 *الطَّرِيقُ* إِلَى الْجَبَلِ خَطِيرٌ فِي الشِّتَاءِ. | La *route* vers la montagne est dangereuse en hiver.
 الطَّرِيقُ السَّرِيع | l'autoroute
-هُنَاكَ حَادِثٌ عَلَى *الطَّرِيقِ السَّرِيعِ*. | Il y a un accident sur l'*autoroute*.
+هُنَاكَ حَادِثٌ عَلَى *الطَّرِيقِ السَّرِيعِ~الطريق السريعة~الطريق السيار*. | Il y a un accident sur l'*autoroute*.
 الْبَنْزِين | l'essence
-نَحْتَاجُ إِلَى *الْبَنْزِينِ* قَبْلَ السَّفَرِ. | Nous avons besoin d'*essence* avant de partir.
+نَحْتَاجُ إِلَى *الْبَنْزِينِ~الوقود* قَبْلَ السَّفَرِ. | Nous avons besoin d'*essence* avant de partir.
 ## À l'hôtel | At the hotel
 الِاسْتِقْبَال | la réception
-اُتْرُكِ الْمِفْتَاحَ فِي *الِاسْتِقْبَالِ*. | Laisse la clé à la *réception*.
+اُتْرُكِ الْمِفْتَاحَ فِي *الِاسْتِقْبَالِ~مكتب الاستقبال*. | Laisse la clé à la *réception*.
 غُرْفَةٌ مُزْدَوِجَة | une chambre double
-نُرِيدُ *غُرْفَةً مُزْدَوِجَةً* مَعَ حَمَّامٍ. | Nous voulons une *chambre double* avec salle de bains.
-شَامِلٌ | compris, inclus
-السِّعْرُ *شَامِلُ* الْفَطُورِ. | Le prix *comprend* le petit déjeuner.
+نُرِيدُ *غُرْفَةً مُزْدَوِجَةً~غرفة لشخصين~غرفة ثنائية* مَعَ حَمَّامٍ. | Nous voulons une *chambre double* avec salle de bains.
+مَشْمُولٌ | compris, inclus
+الْفَطُورُ *مَشْمُولٌ~مُتَضَمَّنٌ* فِي السِّعْرِ. | Le petit déjeuner est *compris* dans le prix.
 الْإِقَامَة | le séjour
 كَانَتْ *إِقَامَتُنَا* فِي الْفُنْدُقِ مُمْتَازَةً. | Notre *séjour* à l'hôtel a été excellent.
 الْوِسَادَة | l'oreiller
-هَذِهِ *الْوِسَادَةُ* نَاعِمَةٌ جِدًّا. | Cet *oreiller* est très doux.
+هَذِهِ *الْوِسَادَةُ~المخدة* نَاعِمَةٌ جِدًّا. | Cet *oreiller* est très doux.
 الْبَطَّانِيَّة | la couverture
-أَنَا بَرْدَانُ، أَعْطِنِي *بَطَّانِيَّةً*. | J'ai froid, donne-moi une *couverture*.
+أَنَا بَرْدَانُ، أَعْطِنِي *بَطَّانِيَّةً~غطاء~لحافا*. | J'ai froid, donne-moi une *couverture*.
 الْمِنْشَفَة[الْمَنَاشِف] | la serviette (de bain)
-*الْمَنَاشِفُ* النَّظِيفَةُ فِي الْحَمَّامِ. | Les *serviettes* propres sont dans la salle de bains.
+*الْمَنَاشِفُ~الفوط* النَّظِيفَةُ فِي الْحَمَّامِ. | Les *serviettes* propres sont dans la salle de bains.
 الشَّرْشَف[الشَّرَاشِف] | le drap
-يُغَيِّرُونَ *الشَّرَاشِفَ* كُلَّ يَوْمٍ. | Ils changent les *draps* tous les jours.
+يُغَيِّرُونَ *الشَّرَاشِفَ~الملاءات~أغطية السرير* كُلَّ يَوْمٍ. | Ils changent les *draps* tous les jours.
 الْمَسْبَح | la piscine
-فِي فُنْدُقِنَا *مَسْبَحٌ* كَبِيرٌ. | Il y a une grande *piscine* dans notre hôtel.
+فِي فُنْدُقِنَا *مَسْبَحٌ~حوض سباحة* كَبِيرٌ. | Il y a une grande *piscine* dans notre hôtel.
 أَقَامَ | séjourner, loger
-*أَقَمْنَا* فِي فُنْدُقٍ صَغِيرٍ. | Nous avons *logé* dans un petit hôtel.
+*أَقَمْنَا~نزلنا~سكنا~مكثنا* فِي فُنْدُقٍ صَغِيرٍ. | Nous avons *logé* dans un petit hôtel.
 ## Visiter une région | Visiting a region
 الْقَلْعَة[الْقِلَاع] | la citadelle, le château fort
 بَنَى الْمَلِكُ هَذِهِ *الْقَلْعَةَ*. | Le roi a construit cette *citadelle*.
@@ -72,15 +72,15 @@
 الْمَيْدَان[الْمَيَادِين] | la place (d'une ville)
 سَنَلْتَقِي فِي *الْمَيْدَانِ* الْكَبِيرِ. | Nous nous retrouverons sur la grande *place*.
 الْمُرْشِد | le guide
-*الْمُرْشِدُ* يَعْرِفُ تَارِيخَ الْمَدِينَةِ جَيِّدًا. | Le *guide* connaît bien l'histoire de la ville.
+*الْمُرْشِدُ~المرشد السياحي~الدليل* يَعْرِفُ تَارِيخَ الْمَدِينَةِ جَيِّدًا. | Le *guide* connaît bien l'histoire de la ville.
 الْآثَار | les ruines, les vestiges
-فِي هَذِهِ الْمِنْطَقَةِ *آثَارٌ* رُومَانِيَّةٌ. | Il y a des *vestiges* romains dans cette région.
+فِي هَذِهِ الْمِنْطَقَةِ *آثَارٌ~أطلال* رُومَانِيَّةٌ. | Il y a des *vestiges* romains dans cette région.
 الْبُحَيْرَة | le lac
 سَبَحْنَا فِي *الْبُحَيْرَةِ* أَمْسِ. | Nous avons nagé dans le *lac* hier.
 الْبُرْج[الْأَبْرَاج] | la tour
 نَرَى الْمَدِينَةَ كُلَّهَا مِنَ *الْبُرْجِ*. | On voit toute la ville depuis la *tour*.
 مَشْهُورٌ بِـ | célèbre pour
-مَرَّاكُشُ *مَشْهُورَةٌ* بِأَسْوَاقِهَا. | Marrakech est *célèbre* pour ses marchés.
+مَرَّاكُشُ *مَشْهُورَةٌ~معروفة* بِأَسْوَاقِهَا. | Marrakech est *célèbre* pour ses marchés.
 الطَّبِيعَة | la nature
 *الطَّبِيعَةُ* هُنَا جَمِيلَةٌ جِدًّا. | La *nature* est très belle ici.
 ## L'aventure du voyage | A travel adventure
@@ -93,13 +93,13 @@
 الْحَظّ | la chance
 أَتَمَنَّى لَكَ *حَظًّا* سَعِيدًا. | Je te souhaite bonne *chance*.
 لِحُسْنِ الْحَظّ | heureusement
-*لِحُسْنِ الْحَظِّ*، كَانَ عِنْدَنَا مَاءٌ. | *Heureusement*, nous avions de l'eau.
+*لِحُسْنِ الْحَظِّ~من حسن الحظ~لحسن حظنا~من حسن حظنا*، كَانَ عِنْدَنَا مَاءٌ. | *Heureusement*, nous avions de l'eau.
 لِلْأَسَفِ~مَعَ الْأَسَفِ | malheureusement
-*لِلْأَسَفِ~مَعَ الْأَسَفِ*، نَسِيتُ آلَةَ التَّصْوِيرِ. | *Malheureusement*, j'ai oublié l'appareil photo.
+*لِلْأَسَفِ~مَعَ الْأَسَفِ~لسوء الحظ~يا للأسف*، نَسِيتُ آلَةَ التَّصْوِيرِ. | *Malheureusement*, j'ai oublié l'appareil photo.
 اِسْتَغْرَقَ | durer, prendre (du temps)
-*اِسْتَغْرَقَتِ* الرِّحْلَةُ سِتَّ سَاعَاتٍ. | Le voyage a *duré* six heures.
+*اِسْتَغْرَقَتِ~دامت~استمرت~أخذت* الرِّحْلَةُ سِتَّ سَاعَاتٍ. | Le voyage a *duré* six heures.
 النُّزْهَة | la balade
-هَيَّا نَخْرُجْ فِي *نُزْهَةٍ*! | Partons en *balade* !
+هَيَّا نَخْرُجْ فِي *نُزْهَةٍ~جولة*! | Partons en *balade* !
 اِكْتَشَفَ | découvrir
 *اِكْتَشَفْنَا* شَاطِئًا صَغِيرًا بَيْنَ الْجِبَالِ. | Nous avons *découvert* une petite plage entre les montagnes.
 لَا يُنْسَى | inoubliable

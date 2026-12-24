@@ -1,7 +1,7 @@
 # Raconter un voyage du début à la fin | Tell the story of a trip from start to finish
 ## Préparer le départ | Getting ready to go
 die Reservierung[die Reservierungen] | la réservation
-Ich habe eine *Reservierung* auf den Namen Weber. | J'ai une *réservation* au nom de Weber.
+Ich habe eine *Reservierung~Buchung* auf den Namen Weber. | J'ai une *réservation* au nom de Weber.
 das Gepäck | les bagages
 Sie können Ihr *Gepäck* hier lassen. | Vous pouvez laisser vos *bagages* ici.
 der Rucksack[die Rucksäcke] | le sac à dos
@@ -15,18 +15,18 @@ Beim *Zoll* musste ich meinen Koffer öffnen. | À la *douane*, j'ai dû ouvrir 
 die Versicherung[die Versicherungen] | l'assurance
 Eine *Versicherung* für die Reise kostet zwanzig Euro. | Une *assurance* pour le voyage coûte vingt euros.
 stornieren~absagen | annuler
-Ich möchte meine Reservierung *stornieren*. | Je voudrais *annuler* ma réservation.
+Ich möchte meine Reservierung *stornieren~rückgängig machen*. | Je voudrais *annuler* ma réservation.
 der Flug[die Flüge] | le vol
 Unser *Flug* nach Wien hat Verspätung. | Notre *vol* pour Vienne a du retard.
 packen{faire (sa valise)} | faire (sa valise)
 Ich *packe* meinen Koffer immer am Abend vorher. | Je *fais* toujours ma valise la veille au soir.
 ## En route | On the road
 die Fahrt[die Fahrten] | le trajet
-Die *Fahrt* dauert ungefähr zwei Stunden. | Le *trajet* dure environ deux heures.
+Die *Fahrt~Reise* dauert ungefähr zwei Stunden. | Le *trajet* dure environ deux heures.
 der Passagier~der Fahrgast[die Passagiere] | le passager
-Die *Passagiere~Fahrgäste* warten schon am Gleis. | Les *passagers* attendent déjà sur le quai.
+Die *Passagiere~Fahrgäste~Reisenden* warten schon am Gleis. | Les *passagers* attendent déjà sur le quai.
 der Sitzplatz~der Sitz[die Sitzplätze] | la place assise
-Ich möchte einen *Sitzplatz* am Fenster. | Je voudrais une *place assise* côté fenêtre.
+Ich möchte einen *Sitzplatz~Platz* am Fenster. | Je voudrais une *place assise* côté fenêtre.
 umsteigen[ist umgestiegen] | changer (de train)
 In Köln müssen wir *umsteigen*. | À Cologne, nous devons *changer* de train.
 verpassen | rater (un train)
@@ -34,7 +34,7 @@ Beeil dich, sonst *verpassen* wir den Zug! | Dépêche-toi, sinon nous allons *r
 landen | atterrir
 Wir *landen* in zehn Minuten. | Nous *atterrissons* dans dix minutes.
 starten~abfliegen | décoller
-Das Flugzeug kann bei Nebel nicht *starten~abfliegen*. | L'avion ne peut pas *décoller* par temps de brouillard.
+Das Flugzeug kann bei Nebel nicht *starten~abfliegen~abheben*. | L'avion ne peut pas *décoller* par temps de brouillard.
 die Autobahn[die Autobahnen] | l'autoroute
 Auf der *Autobahn* war viel Verkehr. | Il y avait beaucoup de circulation sur l'*autoroute*.
 das Benzin | l'essence
@@ -47,21 +47,21 @@ Die *Rezeption* ist rund um die Uhr geöffnet. | La *réception* est ouverte vin
 das Doppelzimmer[die Doppelzimmer] | la chambre double
 Ein *Doppelzimmer* für drei Nächte, bitte. | Une *chambre double* pour trois nuits, s'il vous plaît.
 inklusive | compris (dans le prix)
-Das Zimmer kostet neunzig Euro, Frühstück *inklusive*. | La chambre coûte quatre-vingt-dix euros, petit déjeuner *compris*.
+Das Zimmer kostet neunzig Euro, Frühstück *inklusive~inbegriffen~eingeschlossen*. | La chambre coûte quatre-vingt-dix euros, petit déjeuner *compris*.
 der Aufenthalt[die Aufenthalte] | le séjour (à l'hôtel)
 Ich wünsche Ihnen einen schönen *Aufenthalt*. | Je vous souhaite un bon *séjour*.
 das Kissen~das Kopfkissen[die Kissen] | l'oreiller
 Könnte ich noch ein *Kissen* haben? | Pourrais-je avoir un *oreiller* de plus ?
 die Decke{la couverture}[die Decken] | la couverture
-Mir ist kalt, ich brauche eine *Decke*. | J'ai froid, j'ai besoin d'une *couverture*.
+Mir ist kalt, ich brauche eine *Decke~Bettdecke~Wolldecke*. | J'ai froid, j'ai besoin d'une *couverture*.
 das Handtuch[die Handtücher] | la serviette (de toilette)
 Im Bad fehlen *Handtücher*. | Il manque des *serviettes* dans la salle de bains.
 das Bettlaken~das Laken[die Bettlaken] | le drap
-Die *Bettlaken* sind weiß und sauber. | Les *draps* sont blancs et propres.
+Die *Bettlaken~Betttücher~Leintücher* sind weiß und sauber. | Les *draps* sont blancs et propres.
 das Schwimmbad[die Schwimmbäder] | la piscine
-Das *Schwimmbad* schließt um zwanzig Uhr. | La *piscine* ferme à vingt heures.
+Das *Schwimmbad~Schwimmbecken* schließt um zwanzig Uhr. | La *piscine* ferme à vingt heures.
 übernachten | passer la nuit
-Wo habt ihr in Wien *übernachtet*? | Où avez-vous *passé la nuit* à Vienne ?
+Wo habt ihr in Wien *übernachtet~die Nacht verbracht~geschlafen*? | Où avez-vous *passé la nuit* à Vienne ?
 ## Visiter une région | Visiting a region
 das Schloss[die Schlösser] | le château
 Das *Schloss* kann man nur im Sommer besichtigen. | On ne peut visiter le *château* qu'en été.
@@ -70,9 +70,9 @@ Die älteste *Kirche* der Stadt ist klein. | La plus vieille *église* de la vil
 der Marktplatz[die Marktplätze] | la place du marché
 Wir treffen uns auf dem *Marktplatz*. | On se retrouve sur la *place du marché*.
 der Stadtführer[die Stadtführer] | le guide (personne)
-Unser *Stadtführer* spricht vier Sprachen. | Notre *guide* parle quatre langues.
+Unser *Stadtführer~Fremdenführer~Reiseführer~Reiseleiter* spricht vier Sprachen. | Notre *guide* parle quatre langues.
 das Denkmal[die Denkmäler] | le monument
-Dieses *Denkmal* erinnert an den Krieg. | Ce *monument* rappelle la guerre.
+Dieses *Denkmal~Monument* erinnert an den Krieg. | Ce *monument* rappelle la guerre.
 der See[die Seen] | le lac
 Wir sind um den ganzen *See* gewandert. | Nous avons fait le tour du *lac* à pied.
 der Turm[die Türme] | la tour
@@ -80,7 +80,7 @@ Vom *Turm* sieht man die Berge. | De la *tour*, on voit les montagnes.
 die Moschee[die Moscheen] | la mosquée
 Die *Moschee* ist auch für Besucher offen. | La *mosquée* est aussi ouverte aux visiteurs.
 berühmt | célèbre
-Das ist das *berühmteste* Bild im Museum. | C'est le tableau le plus *célèbre* du musée.
+Das ist das *berühmteste~bekannteste* Bild im Museum. | C'est le tableau le plus *célèbre* du musée.
 die Landschaft[die Landschaften] | le paysage
 Die *Landschaft* am Rhein ist wunderbar. | Le *paysage* au bord du Rhin est magnifique.
 ## L'aventure du voyage | A travel adventure
@@ -95,7 +95,7 @@ Ihr *habt Glück*, es gibt noch Plätze. | Vous *avez de la chance*, il y a enco
 zum Glück~glücklicherweise | heureusement
 *Zum Glück~Glücklicherweise* haben wir nichts verloren. | *Heureusement*, nous n'avons rien perdu.
 leider | malheureusement
-*Leider* war das Museum geschlossen. | *Malheureusement*, le musée était fermé.
+*Leider~Unglücklicherweise~Bedauerlicherweise* war das Museum geschlossen. | *Malheureusement*, le musée était fermé.
 dauern | durer
 Die Fahrt hat den ganzen Tag *gedauert*. | Le trajet a *duré* toute la journée.
 der Ausflug[die Ausflüge] | l'excursion

@@ -43,7 +43,7 @@ il sintomo | le symptôme
 Quali sono i *sintomi*? | Quels sont les *symptômes* ?
 ## Se soigner | Getting treatment
 la compressa~la pastiglia | le comprimé
-Prenda una *compressa* dopo i pasti. | Prenez un *comprimé* après les repas.
+Prenda una *compressa~pillola* dopo i pasti. | Prenez un *comprimé* après les repas.
 lo sciroppo | le sirop
 Questo *sciroppo* per la tosse è dolce. | Ce *sirop* contre la toux est sucré.
 l'iniezione~la puntura | la piqûre
@@ -61,22 +61,22 @@ Il *vaccino* contro l'influenza è gratuito. | Le *vaccin* contre la grippe est 
 il termometro | le thermomètre
 Il *termometro* segna trentanove gradi. | Le *thermomètre* indique trente-neuf degrés.
 la crema | la crème (pour la peau)
-Metti questa *crema* due volte al giorno. | Mets cette *crème* deux fois par jour.
+Metti questa *crema~pomata* due volte al giorno. | Mets cette *crème* deux fois par jour.
 ## En pleine forme | In great shape
 la dieta | le régime
 Il medico mi ha messo a *dieta*. | Le médecin m'a mis au *régime*.
 dimagrire | maigrir
-Sono *dimagrita* di cinque chili. | J'ai *maigri* de cinq kilos.
+Sono *dimagrita~dimagrito~calata~calato* di cinque chili. | J'ai *maigri* de cinq kilos.
 ingrassare | grossir
 D'inverno *ingrasso* sempre un po'. | En hiver, je *grossis* toujours un peu.
 rilassarsi | se détendre
-Per *rilassarmi* faccio un bagno caldo. | Pour me *détendre*, je prends un bain chaud.
+Per *rilassarmi~distendermi* faccio un bagno caldo. | Pour me *détendre*, je prends un bain chaud.
 lo stress | le stress
 Lo *stress* mi toglie il sonno. | Le *stress* m'empêche de dormir.
 la vitamina | la vitamine
 Le arance sono piene di *vitamine*. | Les oranges sont pleines de *vitamines*.
 l'energia | l'énergie
-La mattina sono pieno di *energia*. | Le matin, je suis plein d'*énergie*.
+La mattina sono pieno di *energia~energie*. | Le matin, je suis plein d'*énergie*.
 allenarsi | s'entraîner
 Mi *alleno* tre volte alla settimana. | Je m'*entraîne* trois fois par semaine.
 evitare | éviter
@@ -85,15 +85,15 @@ la palestra | la salle de sport
 Vado in *palestra* dopo il lavoro. | Je vais à la *salle de sport* après le travail.
 ## Suivre un conseil | Following advice
 il suggerimento | la suggestion
-Grazie del *suggerimento*, ci provo subito. | Merci de la *suggestion*, j'essaie tout de suite.
+Grazie del *suggerimento~consiglio*, ci provo subito. | Merci de la *suggestion*, j'essaie tout de suite.
 cercare di | essayer de
-*Cerco di* dormire almeno sette ore. | J'*essaie de* dormir au moins sept heures.
+*Cerco di~Provo a~Tento di* dormire almeno sette ore. | J'*essaie de* dormir au moins sept heures.
 lo sforzo | l'effort
 Ancora un piccolo *sforzo*! | Encore un petit *effort* !
 seguire | suivre
 Ho *seguito* i consigli del medico. | J'ai *suivi* les conseils du médecin.
 prudente | prudent
-Sii *prudente* in macchina. | Sois *prudent* en voiture.
+Sii *prudente~cauto* in macchina. | Sois *prudent* en voiture.
 proteggere[protetto] | protéger
 Questa crema *protegge* la pelle dal sole. | Cette crème *protège* la peau du soleil.
 la regola | la règle

@@ -7,9 +7,9 @@ Mio padre è *nato* a Napoli nel 1975. | Mon père est *né* à Naples en 1975.
 crescere[cresciuto] | grandir
 I bambini *crescono* molto in fretta. | Les enfants *grandissent* très vite.
 il villaggio~il paesino | le village
-Il *villaggio~paesino* dei miei nonni è in montagna. | Le *village* de mes grands-parents est à la montagne.
+Il *villaggio~paesino~paese~borgo* dei miei nonni è in montagna. | Le *village* de mes grands-parents est à la montagne.
 il giocattolo | le jouet
-Mia sorella metteva i suoi *giocattoli* in una grande scatola. | Ma sœur mettait ses *jouets* dans une grande boîte.
+Mia sorella metteva i suoi *giocattoli~giochi* in una grande scatola. | Ma sœur mettait ses *jouets* dans une grande boîte.
 la bambola | la poupée
 Mia cugina portava la sua *bambola* dappertutto. | Ma cousine emmenait sa *poupée* partout.
 la palla~il pallone | le ballon
@@ -18,11 +18,11 @@ ridere | rire
 Mio nonno mi faceva *ridere* tanto. | Mon grand-père me faisait beaucoup *rire*.
 piangere | pleurer
 Il neonato *piangeva* tutta la notte. | Le nouveau-né *pleurait* toute la nuit.
-il nipote[i nipoti ; aussi : le neveu] | le petit-fils
-Mia nonna giocava a carte con suo *nipote*. | Ma grand-mère jouait aux cartes avec son *petit-fils*.
+il nipote[i nipoti (aussi : le neveu)] | le petit-fils
+Mia nonna giocava a carte con suo *nipote~nipotino*. | Ma grand-mère jouait aux cartes avec son *petit-fils*.
 ## Jeux et bêtises | Games and mischief
 saltare | sauter
-I bambini *saltano* sul letto. | Les enfants *sautent* sur le lit.
+I bambini *saltano~stanno saltando* sul letto. | Les enfants *sautent* sur le lit.
 nascondere[nascosto] | cacher
 Mio fratello *nascondeva* le caramelle sotto il letto. | Mon frère *cachait* les bonbons sous le lit.
 rompere[rotto] | casser
@@ -34,9 +34,9 @@ Mia nonna aveva sempre delle *caramelle* nella borsa. | Ma grand-mère avait tou
 il cortile | la cour
 Durante la ricreazione correvamo in *cortile*. | Pendant la récréation, nous courions dans la *cour*.
 la marachella~la birichinata | la bêtise
-Mio cugino faceva tante *marachelle~birichinate* a scuola. | Mon cousin faisait beaucoup de *bêtises* à l'école.
+Mio cugino faceva tante *marachelle~birichinate~sciocchezze~monellerie* a scuola. | Mon cousin faisait beaucoup de *bêtises* à l'école.
 punire | punir
-Il maestro ci *puniva* senza ricreazione. | Le maître nous *punissait* en nous privant de récréation.
+Il maestro ci *puniva~castigava* senza ricreazione. | Le maître nous *punissait* en nous privant de récréation.
 il videogioco[i videogiochi] | le jeu vidéo
 I *videogiochi* di oggi costano molto. | Les *jeux vidéo* d'aujourd'hui coûtent cher.
 divertirsi | s'amuser
@@ -48,20 +48,20 @@ il gemello | le jumeau
 Io e il mio *gemello* avevamo gli stessi vestiti. | Mon *jumeau* et moi avions les mêmes vêtements.
 la nascita | la naissance
 Abbiamo festeggiato la *nascita* di mia nipote con tutta la famiglia. | Nous avons fêté la *naissance* de ma nièce avec toute la famille.
-la nipote[aussi : la petite-fille] | la nièce
+la nipote[(aussi : la petite-fille)] | la nièce
 Mia *nipote* ha tre anni e parla già bene. | Ma *nièce* a trois ans et parle déjà bien.
 il matrimonio | le mariage
 Il *matrimonio* dei miei genitori è stato semplice. | Le *mariage* de mes parents a été simple.
 sposarsi | se marier
 I miei nonni si sono *sposati* molto giovani. | Mes grands-parents se sont *mariés* très jeunes.
 educare | éduquer
-Non è facile *educare* tre figli. | Ce n'est pas facile d'*éduquer* trois enfants.
+Non è facile *educare~crescere~allevare* tre figli. | Ce n'est pas facile d'*éduquer* trois enfants.
 trasferirsi~cambiare casa | déménager
 Ci siamo *trasferiti* in un'altra città quando avevo dieci anni. | Nous avons *déménagé* dans une autre ville quand j'avais dix ans.
 il soprannome | le surnom
-A scuola il mio *soprannome* era «Topo». | À l'école, mon *surnom* était « Souris ».
+A scuola il mio *soprannome~nomignolo* era «Topo». | À l'école, mon *surnom* était « Souris ».
 maggiore[più grande] | aîné
-Mio fratello *maggiore* mi aiutava con i compiti. | Mon frère *aîné* m'aidait à faire mes devoirs.
+Mio fratello *maggiore~più grande* mi aiutava con i compiti. | Mon frère *aîné* m'aidait à faire mes devoirs.
 ## Autrefois et maintenant | Then and now
 il secolo | le siècle
 Questa casa ha più di un *secolo*. | Cette maison a plus d'un *siècle*.
@@ -72,13 +72,13 @@ quasi | presque
 durante | pendant
 *Durante* la guerra la vita era difficile. | *Pendant* la guerre, la vie était difficile.
 fino a | jusqu'à
-D'estate giocavamo fuori *fino a* mezzanotte. | L'été, nous jouions dehors *jusqu'à* minuit.
+D'estate giocavamo fuori *fino a~sino a* mezzanotte. | L'été, nous jouions dehors *jusqu'à* minuit.
 una volta{autrefois}~un tempo | autrefois
-*Una volta~Un tempo* la gente scriveva più lettere. | *Autrefois*, les gens écrivaient plus de lettres.
+*Una volta~Un tempo~In passato~Anticamente* la gente scriveva più lettere. | *Autrefois*, les gens écrivaient plus de lettres.
 il quartiere | le quartier
-Il nostro *quartiere* era pieno di negozi. | Notre *quartier* était plein de magasins.
+Il nostro *quartiere~rione* era pieno di negozi. | Notre *quartier* était plein de magasins.
 poco fa | il y a peu de temps
-Ho visto tuo fratello *poco fa* davanti alla scuola. | J'ai vu ton frère *il y a peu de temps* devant l'école.
+Ho visto tuo fratello *poco fa~poco tempo fa~di recente~recentemente* davanti alla scuola. | J'ai vu ton frère *il y a peu de temps* devant l'école.
 il momento | le moment
 Era il *momento* più bello della giornata. | C'était le plus beau *moment* de la journée.
 l'epoca{l'époque} | l'époque
@@ -95,11 +95,11 @@ Mi *vergognavo* di parlare davanti alla classe. | J'*avais honte* de parler deva
 sognare | rêver
 *Sognavo* di diventare un cantante famoso. | Je *rêvais* de devenir un chanteur célèbre.
 la gioia | la joie
-Mia nonna ha pianto di *gioia* al mio matrimonio. | Ma grand-mère a pleuré de *joie* à mon mariage.
+Mia nonna ha pianto di *gioia~felicità* al mio matrimonio. | Ma grand-mère a pleuré de *joie* à mon mariage.
 il fantasma[i fantasmi] | le fantôme
-Avevo paura del *fantasma* della soffitta. | J'avais peur du *fantôme* du grenier.
+Avevo paura del *fantasma~spettro* della soffitta. | J'avais peur du *fantôme* du grenier.
 immaginare | imaginer
-Da piccoli *immaginavamo* mondi incredibili. | Quand nous étions petits, nous *imaginions* des mondes incroyables.
+Da piccoli *immaginavamo~ci immaginavamo* mondi incredibili. | Quand nous étions petits, nous *imaginions* des mondes incroyables.
 curioso | curieux
 Ero un bambino *curioso* e facevo mille domande. | J'étais un enfant *curieux* et je posais mille questions.
 mancare (a qualcuno) | manquer (à quelqu'un)

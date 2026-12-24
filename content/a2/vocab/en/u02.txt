@@ -5,13 +5,13 @@ The *rent* is too high for us. | Le *loyer* est trop élevé pour nous.
 rent | louer
 We want to *rent* a flat near the park. | Nous voulons *louer* un appartement près du parc.
 the owner~the landlord | le propriétaire
-The *owner~landlord* lives on the ground floor. | Le *propriétaire* habite au rez-de-chaussée.
+The *owner~landlord~landlady* lives on the ground floor. | Le *propriétaire* habite au rez-de-chaussée.
 the tenant | le locataire
 The new *tenant* is very quiet. | Le nouveau *locataire* est très calme.
 the building | l'immeuble
-There are ten flats in our *building*. | Il y a dix appartements dans notre *immeuble*.
+There are ten flats in our *building~apartment building~block of flats*. | Il y a dix appartements dans notre *immeuble*.
 the neighbourhood~the neighborhood~the area | le quartier
-This *neighbourhood~neighborhood~area* is safe at night. | Ce *quartier* est sûr la nuit.
+This *neighbourhood~neighborhood~area~district* is safe at night. | Ce *quartier* est sûr la nuit.
 furnished | meublé
 I'm looking for a *furnished* room. | Je cherche une chambre *meublée*.
 the square metre~the square meter | le mètre carré
@@ -19,16 +19,16 @@ The living room is twenty *square metres~square meters*. | Le salon fait vingt *
 the agency | l'agence
 The *agency* is closed on Saturdays. | L'*agence* est fermée le samedi.
 share a flat | vivre en colocation
-Many students *share a flat*. | Beaucoup d'étudiants *vivent en colocation*.
+Many students *share a flat~share an apartment*. | Beaucoup d'étudiants *vivent en colocation*.
 ## Les parties du logement | Parts of the home
 the stairs[au pluriel] | l'escalier
-The children ran down the *stairs*. | Les enfants ont descendu l'*escalier* en courant.
+The children ran down the *stairs~staircase*. | Les enfants ont descendu l'*escalier* en courant.
 the lift~the elevator | l'ascenseur
 The *lift~elevator* stops at every floor. | L'*ascenseur* s'arrête à tous les étages.
 the balcony | le balcon
 We have breakfast on the *balcony*. | Nous prenons le petit déjeuner sur le *balcon*.
 the terrace | la terrasse
-There is a table on the *terrace*. | Il y a une table sur la *terrasse*.
+There is a table on the *terrace~patio*. | Il y a une table sur la *terrasse*.
 the ceiling | le plafond
 The *ceiling* is very low here. | Le *plafond* est très bas ici.
 the wall | le mur
@@ -36,14 +36,14 @@ I want to paint this *wall* green. | Je veux peindre ce *mur* en vert.
 the ground~the floor{le sol} | le sol
 The keys fell on the *ground~floor*. | Les clés sont tombées sur le *sol*.
 the corridor~the hallway | le couloir
-The bathroom is at the end of the *corridor~hallway*. | La salle de bains est au bout du *couloir*.
+The bathroom is at the end of the *corridor~hallway~hall*. | La salle de bains est au bout du *couloir*.
 the cellar~the basement | la cave
 We keep our bikes in the *cellar~basement*. | Nous gardons nos vélos à la *cave*.
 the garage | le garage
 The car is not in the *garage*. | La voiture n'est pas dans le *garage*.
 ## Bien équipé | Well equipped
 the washing machine | le lave-linge
-Our *washing machine* is very noisy. | Notre *lave-linge* est très bruyant.
+Our *washing machine~washer* is very noisy. | Notre *lave-linge* est très bruyant.
 the oven | le four
 The chicken is still in the *oven*. | Le poulet est encore au *four*.
 the sink | l'évier, le lavabo
@@ -59,14 +59,14 @@ Can you open the *curtains*, please? | Tu peux ouvrir les *rideaux*, s'il te pla
 the heating | le chauffage
 Turn on the *heating*, I'm cold! | Allume le *chauffage*, j'ai froid !
 the tap | le robinet
-Don't forget to turn off the *tap*. | N'oublie pas de fermer le *robinet*.
+Don't forget to turn off the *tap~faucet*. | N'oublie pas de fermer le *robinet*.
 the socket~the power socket | la prise (électrique)
-There's a *socket* behind the sofa. | Il y a une *prise* derrière le canapé.
+There's a *socket~power outlet~plug socket* behind the sofa. | Il y a une *prise* derrière le canapé.
 ## Décrire un logement | Describing a home
 noisy | bruyant
-The people upstairs are very *noisy*. | Les gens du dessus sont très *bruyants*.
+The people upstairs are very *noisy~loud*. | Les gens du dessus sont très *bruyants*.
 bright | lumineux
-I like this flat because it's *bright*. | J'aime cet appartement parce qu'il est *lumineux*.
+I like this flat because it's *bright~light*. | J'aime cet appartement parce qu'il est *lumineux*.
 dark | sombre
 The corridor is long and *dark*. | Le couloir est long et *sombre*.
 modern | moderne
@@ -78,28 +78,28 @@ The street is too *narrow* for a bus. | La rue est trop *étroite* pour un bus.
 wide | large
 The bed is two metres *wide*. | Le lit fait deux mètres de *large*.
 the noise | le bruit
-Did you hear that *noise*? | Tu as entendu ce *bruit* ?
+Did you hear that *noise~sound*? | Tu as entendu ce *bruit* ?
 the view | la vue
 The *view* of the sea is wonderful. | La *vue* sur la mer est magnifique.
 ancient~old{ancien} | ancien, très vieux
 We visited an *ancient~old* temple in Greece. | Nous avons visité un temple *ancien* en Grèce.
 ## Signer et déménager | Signing and moving in
 the contract | le contrat
-Read the *contract* before you sign it. | Lis le *contrat* avant de le signer.
+Read the *contract~lease* before you sign it. | Lis le *contrat* avant de le signer.
 sign | signer
 Please *sign* at the bottom of the page. | Merci de *signer* au bas de la page.
 the deposit | la caution
 The *deposit* is two months' rent. | La *caution* est de deux mois de loyer.
 available~free{disponible} | disponible
-The flat is *available~free* from the first of May. | L'appartement est *disponible* à partir du premier mai.
+The flat is *available~free~vacant* from the first of May. | L'appartement est *disponible* à partir du premier mai.
 the move | le déménagement
 My friends helped me with the *move*. | Mes amis m'ont aidé pour le *déménagement*.
 the box~the cardboard box | le carton
-There are books in this *box*. | Il y a des livres dans ce *carton*.
+There are books in this *box~carton*. | Il y a des livres dans ce *carton*.
 move in | emménager
 We are going to *move in* next week. | Nous allons *emménager* la semaine prochaine.
 repair~fix | réparer
-Can you *repair~fix* the washing machine? | Tu peux *réparer* le lave-linge ?
+Can you *repair~fix~mend* the washing machine? | Tu peux *réparer* le lave-linge ?
 the furniture[sans pluriel] | les meubles
 All this *furniture* is second-hand. | Tous ces *meubles* sont d'occasion.
 the bills | les factures (de la maison)

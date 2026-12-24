@@ -1,9 +1,9 @@
 # Prendre un rendez-vous par téléphone | Make an appointment over the phone
 ## Au téléphone | On the phone
 رَدَّ عَلَى الْهَاتِف | répondre au téléphone
-لِمَاذَا لَا *تَرُدُّ عَلَى الْهَاتِفِ*؟ | Pourquoi ne *réponds*-tu pas au téléphone ?
+لِمَاذَا لَا *تَرُدُّ عَلَى الْهَاتِفِ~تجيب على الهاتف~تردين على الهاتف~تجيبين على الهاتف*؟ | Pourquoi ne *réponds*-tu pas au téléphone ?
 أَنْهَى الْمُكَالَمَة | raccrocher
-*أَنْهَتِ الْمُكَالَمَةَ* بِسُرْعَةٍ. | Elle a vite *raccroché*.
+*أَنْهَتِ الْمُكَالَمَةَ~أغلقت الهاتف~أقفلت الهاتف~أغلقت الخط~أقفلت الخط~أنهت الاتصال* بِسُرْعَةٍ. | Elle a vite *raccroché*.
 رَنَّ | sonner
 *رَنَّ* الْهَاتِفُ فِي مُنْتَصَفِ اللَّيْلِ. | Le téléphone a *sonné* au milieu de la nuit.
 الْبَرِيدُ الصَّوْتِيّ | la messagerie vocale
@@ -11,96 +11,96 @@
 الْمُكَالَمَة | l'appel
 هَذِهِ *مُكَالَمَةٌ* مُهِمَّةٌ جِدًّا. | C'est un *appel* très important.
 عَاوَدَ الِاتِّصَال | rappeler (au téléphone)
-*عَاوِدِ الِاتِّصَالَ* بِي بَعْدَ سَاعَةٍ. | *Rappelle*-moi dans une heure.
+*عَاوِدِ الِاتِّصَالَ~عاودي الاتصال~أعد الاتصال~أعيدي الاتصال~اتصل~اتصلي* بِي بَعْدَ سَاعَةٍ. | *Rappelle*-moi dans une heure.
 الشَّبَكَة | le réseau
-لَا تُوجَدُ *شَبَكَةٌ* فِي هَذَا الْمَكَانِ. | Il n'y a pas de *réseau* à cet endroit.
+لَا تُوجَدُ *شَبَكَةٌ~تغطية~إشارة* فِي هَذَا الْمَكَانِ. | Il n'y a pas de *réseau* à cet endroit.
 الْبَطَّارِيَّة | la batterie
 *بَطَّارِيَّةُ* هَاتِفِي فَارِغَةٌ. | La *batterie* de mon téléphone est vide.
 تَرَكَ | laisser
 هَلْ تُرِيدُ أَنْ *تَتْرُكَ* رِسَالَةً؟ | Veux-tu *laisser* un message ?
 أَخْطَأَ | se tromper
-آسِفٌ، *أَخْطَأْتُ* فِي الرَّقْمِ. | Désolé, je me suis *trompé* de numéro.
+آسِفٌ، *أَخْطَأْتُ~غلطت* فِي الرَّقْمِ. | Désolé, je me suis *trompé* de numéro.
 ## Fixer une date | Setting a date
 حَدَّدَ | fixer
 هَيَّا *نُحَدِّدْ* مَوْعِدًا لِلِاجْتِمَاعِ. | *Fixons* un rendez-vous pour la réunion.
 أَكَّدَ | confirmer
 أُرِيدُ أَنْ *أُؤَكِّدَ* حُضُورِي غَدًا. | Je veux *confirmer* ma présence demain.
 أَجَّلَ | reporter
-هَلْ يُمْكِنُ أَنْ *نُؤَجِّلَ* الْمَوْعِدَ؟ | Pouvons-nous *reporter* le rendez-vous ?
+هَلْ يُمْكِنُ أَنْ *نُؤَجِّلَ~نؤخر* الْمَوْعِدَ؟ | Pouvons-nous *reporter* le rendez-vous ?
 الْمُفَكِّرَة | l'agenda
-كَتَبْتُ عِيدَ مِيلَادِكَ فِي *مُفَكِّرَتِي*. | J'ai noté ton anniversaire dans mon *agenda*.
+كَتَبْتُ عِيدَ مِيلَادِكَ فِي *مُفَكِّرَتِي~أجندتي*. | J'ai noté ton anniversaire dans mon *agenda*.
 بَعْدَ غَدٍ | après-demain
 سَأُسَافِرُ *بَعْدَ غَدٍ* إِلَى بَيْرُوتَ. | Je pars *après-demain* pour Beyrouth.
 أَوَّلَ أَمْسِ | avant-hier
-رَأَيْتُ أَخَاكَ *أَوَّلَ أَمْسِ* فِي السُّوقِ. | J'ai vu ton frère *avant-hier* au marché.
+رَأَيْتُ أَخَاكَ *أَوَّلَ أَمْسِ~أول من أمس~قبل أمس~أمس الأول* فِي السُّوقِ. | J'ai vu ton frère *avant-hier* au marché.
 سَاعَاتُ الْعَمَل~أَوْقَاتُ الْعَمَل | les horaires d'ouverture
-مَا *سَاعَاتُ الْعَمَلِ~أَوْقَاتُ الْعَمَلِ* فِي الْبَنْكِ؟ | Quels sont les *horaires d'ouverture* de la banque ?
+مَا *سَاعَاتُ الْعَمَلِ~أَوْقَاتُ الْعَمَلِ~مواعيد العمل~ساعات الدوام~أوقات الدوام* فِي الْبَنْكِ؟ | Quels sont les *horaires d'ouverture* de la banque ?
 فِي الْمَوْعِد | à l'heure
-هُوَ يَصِلُ دَائِمًا *فِي الْمَوْعِدِ*. | Il arrive toujours *à l'heure*.
+هُوَ يَصِلُ دَائِمًا *فِي الْمَوْعِدِ~في الوقت المحدد~في موعده~في الموعد المحدد*. | Il arrive toujours *à l'heure*.
 نَاسَبَ | convenir à
-هَلْ *يُنَاسِبُكَ* يَوْمُ الثُّلَاثَاءِ؟ | Est-ce que mardi te *convient* ?
+هَلْ *يُنَاسِبُكَ~يلائمك* يَوْمُ الثُّلَاثَاءِ؟ | Est-ce que mardi te *convient* ?
 فِي الْيَوْمِ التَّالِي | le lendemain
-*فِي الْيَوْمِ التَّالِي* وَصَلَ الطَّبِيبُ. | *Le lendemain*, le médecin est arrivé.
+*فِي الْيَوْمِ التَّالِي~في اليوم الموالي* وَصَلَ الطَّبِيبُ. | *Le lendemain*, le médecin est arrivé.
 ## Chez le dentiste, chez le coiffeur | At the dentist's, at the hairdresser's
 طَبِيبُ الْأَسْنَان | le dentiste
 أَخَافُ مِنْ *طَبِيبِ الْأَسْنَانِ*. | J'ai peur du *dentiste*.
 الْحَلَّاق | le coiffeur
-يَفْتَحُ *الْحَلَّاقُ* فِي السَّاعَةِ الْعَاشِرَةِ. | Le *coiffeur* ouvre à dix heures.
+يَفْتَحُ *الْحَلَّاقُ~مصفف الشعر* فِي السَّاعَةِ الْعَاشِرَةِ. | Le *coiffeur* ouvre à dix heures.
 السِّكْرِتِيرَة | la secrétaire
 سَأَلْتُ *السِّكْرِتِيرَةَ* عَنِ الْمَوْعِدِ. | J'ai interrogé la *secrétaire* sur le rendez-vous.
 الْعِيَادَة | le cabinet médical
 *الْعِيَادَةُ* مُغْلَقَةٌ يَوْمَ السَّبْتِ. | Le *cabinet* est fermé le samedi.
 اِسْمُ الْعَائِلَة | le nom de famille
-مَا *اسْمُ عَائِلَتِكَ*؟ | Quel est ton *nom de famille* ?
+مَا *اسْمُ عَائِلَتِكَ~اسمك العائلي~لقبك*؟ | Quel est ton *nom de famille* ?
 تَهَجَّى | épeler
 هَلْ يُمْكِنُكَ أَنْ *تَتَهَجَّى* اسْمَكَ؟ | Peux-tu *épeler* ton nom ?
 تَارِيخُ الْمِيلَاد | la date de naissance
-اُكْتُبْ هُنَا *تَارِيخَ مِيلَادِكَ*. | Écris ici ta *date de naissance*.
+اُكْتُبْ هُنَا *تَارِيخَ مِيلَادِكَ~تاريخ ولادتك~تاريخ الميلاد~تاريخ الولادة*. | Écris ici ta *date de naissance*.
 غُرْفَةُ الِانْتِظَار | la salle d'attente
-هُنَاكَ خَمْسَةُ مَرْضَى فِي *غُرْفَةِ الِانْتِظَارِ*. | Il y a cinq patients dans la *salle d'attente*.
+هُنَاكَ خَمْسَةُ مَرْضَى فِي *غُرْفَةِ الِانْتِظَارِ~قاعة الانتظار~صالة الانتظار*. | Il y a cinq patients dans la *salle d'attente*.
 قَصَّ | couper (cheveux, papier)
 *قَصَّ* لِي الْحَلَّاقُ شَعْرِي. | Le coiffeur m'a *coupé* les cheveux.
 الدَّوْر | le tour (dans une file)
 مَنْ عَلَيْهِ *الدَّوْرُ*؟ | À qui le *tour* ?
 ## À la mairie | At the town hall
 الْبَلَدِيَّة | la mairie
-*الْبَلَدِيَّةُ* قَرِيبَةٌ مِنَ الْمَيْدَانِ. | La *mairie* est près de la place.
+*الْبَلَدِيَّةُ~دار البلدية* قَرِيبَةٌ مِنَ الْمَيْدَانِ. | La *mairie* est près de la place.
 الِاسْتِمَارَة | le formulaire
 أَحْتَاجُ إِلَى *اسْتِمَارَةٍ* جَدِيدَةٍ. | J'ai besoin d'un nouveau *formulaire*.
 مَلَأَ | remplir
-*اِمْلَأْ* هَذِهِ الْوَرَقَةَ مِنْ فَضْلِكَ. | *Remplis* cette feuille, s'il te plaît.
+*اِمْلَأْ~املئي~عبئ~عبئي* هَذِهِ الْوَرَقَةَ مِنْ فَضْلِكَ. | *Remplis* cette feuille, s'il te plaît.
 التَّوْقِيع | la signature
-لَا أَسْتَطِيعُ قِرَاءَةَ هَذَا *التَّوْقِيعِ*. | Je n'arrive pas à lire cette *signature*.
+لَا أَسْتَطِيعُ قِرَاءَةَ هَذَا *التَّوْقِيعِ~الإمضاء*. | Je n'arrive pas à lire cette *signature*.
 النُّسْخَة[النُّسَخ] | la copie
 أُرِيدُ *نُسْخَتَيْنِ* مِنْ هَذِهِ الصَّفْحَةِ. | Je voudrais deux *copies* de cette page.
 الشُّبَّاك[الشَّبَابِيك] | le guichet
-اِذْهَبْ إِلَى *الشُّبَّاكِ* رَقْمِ ثَلَاثَةٍ. | Va au *guichet* numéro trois.
+اِذْهَبْ إِلَى *الشُّبَّاكِ~النافذة* رَقْمِ ثَلَاثَةٍ. | Va au *guichet* numéro trois.
 الطَّابُور[الطَّوَابِير] | la file d'attente
-وَقَفْنَا سَاعَةً فِي *الطَّابُورِ*. | Nous sommes restés une heure debout dans la *file d'attente*.
+وَقَفْنَا سَاعَةً فِي *الطَّابُورِ~الصف*. | Nous sommes restés une heure debout dans la *file d'attente*.
 إِلْزَامِيٌّ | obligatoire
-هَلْ هَذَا التَّأْمِينُ *إِلْزَامِيٌّ*؟ | Cette assurance est-elle *obligatoire* ?
+هَلْ هَذَا التَّأْمِينُ *إِلْزَامِيٌّ~إجباري*؟ | Cette assurance est-elle *obligatoire* ?
 الْوَثِيقَة[الْوَثَائِق] | le document
-أَحْضِرْ كُلَّ *الْوَثَائِقِ* الْمَطْلُوبَةِ. | Apporte tous les *documents* demandés.
+أَحْضِرْ كُلَّ *الْوَثَائِقِ~الأوراق~المستندات* الْمَطْلُوبَةِ. | Apporte tous les *documents* demandés.
 طَبَعَ | imprimer
 هَلْ *طَبَعْتَ* الرِّسَالَةَ؟ | As-tu *imprimé* la lettre ?
 ## S'excuser et s'arranger | Apologising and sorting things out
 اِعْتَذَرَ | s'excuser
 *أَعْتَذِرُ* عَنِ التَّأَخُّرِ. | Je m'*excuse* pour le retard.
 أَخْبَرَ | prévenir, informer
-لِمَاذَا لَمْ *تُخْبِرْنِي*؟ | Pourquoi ne m'as-tu pas *prévenu* ?
+لِمَاذَا لَمْ *تُخْبِرْنِي~تخبريني~تبلغني~تنبهني~تحذرني~تعلمني*؟ | Pourquoi ne m'as-tu pas *prévenu* ?
 أَسْرَعَ | se dépêcher
-*أَسْرِعْ*، الْقِطَارُ سَيُغَادِرُ! | *Dépêche-toi*, le train va partir !
+*أَسْرِعْ~أسرعي~عجل~عجلي~استعجل~استعجلي*، الْقِطَارُ سَيُغَادِرُ! | *Dépêche-toi*, le train va partir !
 اِعْتَمَدَ عَلَى | compter sur
-يُمْكِنُكَ أَنْ *تَعْتَمِدَ عَلَيَّ*. | Tu peux *compter sur* moi.
+يُمْكِنُكَ أَنْ *تَعْتَمِدَ عَلَيَّ~تتكل علي~تعول علي*. | Tu peux *compter sur* moi.
 الْعُذْر[الْأَعْذَار] | l'excuse
 هَذَا لَيْسَ *عُذْرًا* جَيِّدًا. | Ce n'est pas une bonne *excuse*.
 مُسْتَحِيلٌ | impossible
-هَذَا *مُسْتَحِيلٌ* قَبْلَ يَوْمِ الْجُمُعَةِ. | C'est *impossible* avant vendredi.
+هَذَا *مُسْتَحِيلٌ~غير ممكن* قَبْلَ يَوْمِ الْجُمُعَةِ. | C'est *impossible* avant vendredi.
 أَزْعَجَ | déranger
-آسِفَةٌ، لَا أُرِيدُ أَنْ *أُزْعِجَكَ*. | Désolée, je ne veux pas te *déranger*.
+آسِفَةٌ، لَا أُرِيدُ أَنْ *أُزْعِجَكَ~أضايقك*. | Désolée, je ne veux pas te *déranger*.
 عَاجِلٌ | urgent
-اِتَّصِلْ بِهَا، الْأَمْرُ *عَاجِلٌ*. | Appelle-la, c'est *urgent*.
+اِتَّصِلْ بِهَا، الْأَمْرُ *عَاجِلٌ~مستعجل~ملح~طارئ*. | Appelle-la, c'est *urgent*.
 التَّأَخُّر | le retard
-مَا سَبَبُ هَذَا *التَّأَخُّرِ*؟ | Quelle est la raison de ce *retard* ?
+مَا سَبَبُ هَذَا *التَّأَخُّرِ~التأخير*؟ | Quelle est la raison de ce *retard* ?
 آسِفٌ | désolé
-أَنَا *آسِفٌ* جِدًّا يَا مَرْيَمُ. | Je suis vraiment *désolé*, Mariam.
+أَنَا *آسِفٌ~آسفة* جِدًّا يَا مَرْيَمُ. | Je suis vraiment *désolé*, Mariam.

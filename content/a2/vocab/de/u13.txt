@@ -1,7 +1,7 @@
 # Parler de la nature et des animaux | Talk about nature and animals
 ## À la ferme | On the farm
 der Bauernhof[die Bauernhöfe] | la ferme
-Meine Großeltern leben auf einem *Bauernhof*. | Mes grands-parents vivent dans une *ferme*.
+Meine Großeltern leben auf einem *Bauernhof~Hof*. | Mes grands-parents vivent dans une *ferme*.
 die Kuh[die Kühe] | la vache
 Die *Kühe* geben jeden Tag Milch. | Les *vaches* donnent du lait tous les jours.
 das Pferd[die Pferde] | le cheval
@@ -9,7 +9,7 @@ Das braune *Pferd* läuft sehr schnell. | Le *cheval* marron court très vite.
 das Schaf[die Schafe] | le mouton
 Auf dem Hügel stehen hundert *Schafe*. | Il y a cent *moutons* sur la colline.
 das Huhn[die Hühner] | la poule
-Unsere *Hühner* legen viele Eier. | Nos *poules* pondent beaucoup d'œufs.
+Unsere *Hühner~Hennen* legen viele Eier. | Nos *poules* pondent beaucoup d'œufs.
 das Schwein[die Schweine] | le cochon
 Dieses *Schwein* frisst wirklich alles. | Ce *cochon* mange vraiment tout.
 die Ziege[die Ziegen] | la chèvre
@@ -43,7 +43,7 @@ wild | sauvage
 *Wilde* Tiere soll man nicht füttern. | Il ne faut pas nourrir les animaux *sauvages*.
 ## Les paysages | Landscapes
 der Fluss[die Flüsse] | la rivière, le fleuve
-Dieser *Fluss* fließt ins Meer. | Ce *fleuve* se jette dans la mer.
+Dieser *Fluss~Strom* fließt ins Meer. | Ce *fleuve* se jette dans la mer.
 der Hügel[die Hügel] | la colline
 Vom *Hügel* sieht man das ganze Dorf. | De la *colline*, on voit tout le village.
 die Blume[die Blumen] | la fleur
@@ -74,9 +74,9 @@ Die *Umweltverschmutzung* ist ein großes Problem. | La *pollution* est un grand
 die Umwelt | l'environnement
 Wir müssen die *Umwelt* besser schützen. | Nous devons mieux protéger l'*environnement*.
 der Müll | les ordures
-Heute muss ich den *Müll* runterbringen. | Aujourd'hui, je dois descendre les *ordures*.
+Heute muss ich den *Müll~Abfall* runterbringen. | Aujourd'hui, je dois descendre les *ordures*.
 recyceln | recycler
-Papier und Glas kann man *recyceln*. | On peut *recycler* le papier et le verre.
+Papier und Glas kann man *recyceln~wiederverwerten*. | On peut *recycler* le papier et le verre.
 der Stern[die Sterne] | l'étoile
 Heute Nacht sieht man viele *Sterne*. | Cette nuit, on voit beaucoup d'*étoiles*.
 der Mond | la lune
@@ -87,7 +87,7 @@ Unser *Planet* wird immer wärmer. | Notre *planète* devient de plus en plus ch
 füttern | nourrir, donner à manger à
 Vergiss nicht, die Katze zu *füttern*! | N'oublie pas de *donner à manger* au chat !
 der Tierarzt[die Tierärzte] | le vétérinaire
-Der *Tierarzt* hat unserem Hund geholfen. | Le *vétérinaire* a aidé notre chien.
+Der *Tierarzt~Veterinär* hat unserem Hund geholfen. | Le *vétérinaire* a aidé notre chien.
 das Haustier[die Haustiere] | l'animal de compagnie
 Im Hotel sind *Haustiere* verboten. | À l'hôtel, les *animaux de compagnie* sont interdits.
 pflanzen | planter

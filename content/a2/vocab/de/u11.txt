@@ -5,7 +5,7 @@ Beim Laufen tut mir das *Knie* weh. | J'ai mal au *genou* quand je cours.
 die Schulter[die Schultern] | l'épaule
 Sie trägt die Tasche über der *Schulter*. | Elle porte son sac sur l'*épaule*.
 der Nacken | la nuque
-Mein *Nacken* ist ganz steif. | J'ai la *nuque* toute raide.
+Mein *Nacken~Genick* ist ganz steif. | J'ai la *nuque* toute raide.
 der Finger[die Finger] | le doigt
 Ich habe mir in den *Finger* geschnitten. | Je me suis coupé le *doigt*.
 die Stirn | le front
@@ -13,7 +13,7 @@ Deine *Stirn* ist sehr heiß. | Tu as le *front* très chaud.
 der Ellbogen~der Ellenbogen[die Ellbogen] | le coude
 Leg die *Ellbogen~Ellenbogen* nicht auf den Tisch. | Ne mets pas les *coudes* sur la table.
 der Knöchel[die Knöchel] | la cheville
-Mein *Knöchel* ist dick und blau. | Ma *cheville* est enflée et bleue.
+Mein *Knöchel~Fußknöchel~Fußgelenk* ist dick und blau. | Ma *cheville* est enflée et bleue.
 der Knochen[die Knochen] | l'os
 Milch ist gut für die *Knochen*. | Le lait est bon pour les *os*.
 die Haut | la peau
@@ -30,9 +30,9 @@ Die halbe Klasse hat *Grippe*. | La moitié de la classe a la *grippe*.
 der Schmerz[die Schmerzen] | la douleur
 Nachts sind die *Schmerzen* stärker. | La nuit, les *douleurs* sont plus fortes.
 die Wunde[die Wunden] | la blessure
-Die *Wunde* ist nicht tief. | La *blessure* n'est pas profonde.
+Die *Wunde~Verletzung* ist nicht tief. | La *blessure* n'est pas profonde.
 sich übergeben[hat sich übergeben] | vomir
-Er musste sich zweimal *übergeben*. | Il a dû *vomir* deux fois.
+Er musste sich zweimal *übergeben~erbrechen*. | Il a dû *vomir* deux fois.
 niesen | éternuer
 Im Frühling muss ich ständig *niesen*. | Au printemps, je dois sans cesse *éternuer*.
 schwindlig~schwindelig[mir ist schwindlig] | la tête qui tourne
@@ -43,9 +43,9 @@ das Symptom[die Symptome] | le symptôme
 Seit wann haben Sie diese *Symptome*? | Depuis quand avez-vous ces *symptômes* ?
 ## Se soigner | Getting treatment
 die Tablette[die Tabletten] | le comprimé
-Nehmen Sie eine *Tablette* nach dem Essen. | Prenez un *comprimé* après le repas.
+Nehmen Sie eine *Tablette~Pille* nach dem Essen. | Prenez un *comprimé* après le repas.
 der Hustensaft | le sirop (contre la toux)
-Dieser *Hustensaft* schmeckt nach Honig. | Ce *sirop* a un goût de miel.
+Dieser *Hustensaft~Saft~Sirup* schmeckt nach Honig. | Ce *sirop* a un goût de miel.
 die Spritze[die Spritzen] | la piqûre
 Die Krankenschwester gibt mir eine *Spritze*. | L'infirmière me fait une *piqûre*.
 das Pflaster[die Pflaster] | le pansement
@@ -59,9 +59,9 @@ Die *Operation* hat drei Stunden gedauert. | L'*opération* a duré trois heures
 die Impfung[die Impfungen] | le vaccin
 Die *Impfung* gegen Grippe ist kostenlos. | Le *vaccin* contre la grippe est gratuit.
 das Thermometer[die Thermometer] | le thermomètre
-Das *Thermometer* zeigt neununddreißig Grad. | Le *thermomètre* indique trente-neuf degrés.
+Das *Thermometer~Fieberthermometer* zeigt neununddreißig Grad. | Le *thermomètre* indique trente-neuf degrés.
 die Salbe[die Salben] | la pommade
-Diese *Salbe* hilft gegen die Schmerzen. | Cette *pommade* aide contre la douleur.
+Diese *Salbe~Creme* hilft gegen die Schmerzen. | Cette *pommade* aide contre la douleur.
 ## En pleine forme | In great shape
 die Diät[die Diäten] | le régime
 Der Arzt hat mir eine *Diät* empfohlen. | Le médecin m'a recommandé un *régime*.
@@ -70,7 +70,7 @@ Ich habe fünf Kilo *abgenommen*. | J'ai *maigri* de cinq kilos.
 zunehmen[nimmt zu, hat zugenommen] | grossir
 Im Winter werde ich sicher *zunehmen*. | En hiver, je vais sûrement *grossir*.
 sich entspannen | se détendre
-Beim Baden kann ich mich gut *entspannen*. | J'arrive bien à me *détendre* dans un bain.
+Beim Baden kann ich mich gut *entspannen~erholen*. | J'arrive bien à me *détendre* dans un bain.
 der Stress | le stress
 Wegen der Arbeit habe ich viel *Stress*. | J'ai beaucoup de *stress* à cause du travail.
 das Vitamin[die Vitamine] | la vitamine
@@ -82,10 +82,10 @@ Ich *trainiere* dreimal in der Woche. | Je m'*entraîne* trois fois par semaine.
 vermeiden[hat vermieden] | éviter
 Man sollte zu viel Zucker *vermeiden*. | On devrait *éviter* trop de sucre.
 das Fitnessstudio[die Fitnessstudios] | la salle de sport
-Nach der Arbeit gehe ich ins *Fitnessstudio*. | Après le travail, je vais à la *salle de sport*.
+Nach der Arbeit gehe ich ins *Fitnessstudio~Fitnesscenter~Gym*. | Après le travail, je vais à la *salle de sport*.
 ## Suivre un conseil | Following advice
 raten{conseiller}[rät, hat geraten] | conseiller
-Was *raten* Sie mir, Herr Doktor? | Que me *conseillez*-vous, docteur ?
+Was *raten~empfehlen* Sie mir, Herr Doktor? | Que me *conseillez*-vous, docteur ?
 versuchen | essayer
 Ich *versuche*, acht Stunden zu schlafen. | J'*essaie* de dormir huit heures.
 sich bemühen | s'efforcer

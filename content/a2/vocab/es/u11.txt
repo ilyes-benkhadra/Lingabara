@@ -36,14 +36,14 @@ Mi hija ha *vomitado* dos veces esta noche. | Ma fille a *vomi* deux fois cette 
 estornudar | éternuer
 En primavera *estornudo* todo el día. | Au printemps, j'*éternue* toute la journée.
 estar mareado | avoir la tête qui tourne
-*Estoy mareada*, necesito sentarme. | J'*ai la tête qui tourne*, j'ai besoin de m'asseoir.
+*Estoy mareada~Estoy mareado~Me siento mareada~Me siento mareado~Tengo mareos~Me da vueltas la cabeza*, necesito sentarme. | J'*ai la tête qui tourne*, j'ai besoin de m'asseoir.
 la alergia | l'allergie
 Tengo *alergia* a los gatos. | J'ai une *allergie* aux chats.
 el síntoma | le symptôme
 ¿Desde cuándo tiene estos *síntomas*? | Depuis quand avez-vous ces *symptômes* ?
 ## Se soigner | Getting treatment
 la pastilla | le comprimé
-Tome una *pastilla* después de cada comida. | Prenez un *comprimé* après chaque repas.
+Tome una *pastilla~píldora~tableta* después de cada comida. | Prenez un *comprimé* après chaque repas.
 el jarabe | le sirop
 Este *jarabe* sabe muy mal. | Ce *sirop* a très mauvais goût.
 la inyección | la piqûre
@@ -51,11 +51,11 @@ Los niños tienen miedo de las *inyecciones*. | Les enfants ont peur des *piqûr
 la tirita~la curita | le pansement
 Ponte una *tirita~curita* en el dedo. | Mets-toi un *pansement* au doigt.
 curarse | guérir
-Se *curó* en una semana. | Il a *guéri* en une semaine.
+Se *curó~ha curado~recuperó~ha recuperado* en una semana. | Il a *guéri* en une semaine.
 cuidar | s'occuper de (quelqu'un)
-Lina *cuida* a su abuela enferma. | Lina *s'occupe* de sa grand-mère malade.
+Lina *cuida~atiende* a su abuela enferma. | Lina *s'occupe* de sa grand-mère malade.
 la operación | l'opération
-La *operación* duró tres horas. | L'*opération* a duré trois heures.
+La *operación~intervención* duró tres horas. | L'*opération* a duré trois heures.
 la vacuna | le vaccin
 La *vacuna* contra la gripe es gratis para los mayores. | Le *vaccin* contre la grippe est gratuit pour les personnes âgées.
 el termómetro | le thermomètre
@@ -66,9 +66,9 @@ Ponte *crema* antes de ir a la playa. | Mets de la *crème* avant d'aller à la 
 la dieta | le régime
 El médico me ha dado una *dieta* sin sal. | Le médecin m'a donné un *régime* sans sel.
 adelgazar | maigrir
-Karim quiere *adelgazar* cinco kilos. | Karim veut *maigrir* de cinq kilos.
+Karim quiere *adelgazar~perder~bajar* cinco kilos. | Karim veut *maigrir* de cinq kilos.
 engordar | grossir
-He *engordado* durante las vacaciones. | J'ai *grossi* pendant les vacances.
+He *engordado~subido de peso~ganado peso~aumentado de peso* durante las vacaciones. | J'ai *grossi* pendant les vacances.
 relajarse | se détendre
 Me *relajo* escuchando música. | Je me *détends* en écoutant de la musique.
 el estrés | le stress
@@ -78,7 +78,7 @@ Las naranjas tienen mucha *vitamina* C. | Les oranges ont beaucoup de *vitamine*
 la energía | l'énergie
 Después de nadar tengo más *energía*. | Après avoir nagé, j'ai plus d'*énergie*.
 entrenar | s'entraîner
-Lina *entrena* tres veces por semana. | Lina *s'entraîne* trois fois par semaine.
+Lina *entrena~se entrena* tres veces por semana. | Lina *s'entraîne* trois fois par semaine.
 evitar | éviter
 Hay que *evitar* las comidas muy grasas. | Il faut *éviter* les repas très gras.
 el gimnasio | la salle de sport
@@ -87,20 +87,20 @@ Voy al *gimnasio* antes del trabajo. | Je vais à la *salle de sport* avant le t
 aconsejar | conseiller
 El médico me *aconseja~recomienda* andar más. | Le médecin me *conseille* de marcher plus.
 intentar | essayer
-*Intenta* dormir sin el móvil al lado. | *Essaie* de dormir sans ton portable à côté.
+*Intenta~Trata de~Procura* dormir sin el móvil al lado. | *Essaie* de dormir sans ton portable à côté.
 el esfuerzo | l'effort
 Con un poco de *esfuerzo* lo vas a conseguir. | Avec un peu d'*effort*, tu vas y arriver.
 seguir{suivre, continuer}[sigue] | suivre
 Tienes que *seguir* los consejos del médico. | Tu dois *suivre* les conseils du médecin.
 prudente | prudent
-Sé *prudente* con el sol en verano. | Sois *prudent* avec le soleil en été.
+Sé *prudente~cuidadoso~cuidadosa* con el sol en verano. | Sois *prudent* avec le soleil en été.
 proteger[protege] | protéger
 Esta crema *protege* la piel del sol. | Cette crème *protège* la peau du soleil.
 la regla | la règle
-La primera *regla* es dormir bien. | La première *règle* est de bien dormir.
+La primera *regla~norma* es dormir bien. | La première *règle* est de bien dormir.
 necesario | nécessaire
-No es *necesario* tomar antibióticos. | Il n'est pas *nécessaire* de prendre des antibiotiques.
+No es *necesario~preciso* tomar antibióticos. | Il n'est pas *nécessaire* de prendre des antibiotiques.
 conseguir[consigue] | réussir à, obtenir
-Por fin he *conseguido* dejar de fumar. | J'ai enfin *réussi* à arrêter de fumer.
+Por fin he *conseguido~logrado* dejar de fumar. | J'ai enfin *réussi* à arrêter de fumer.
 el bienestar | le bien-être
 Caminar cada día es bueno para el *bienestar*. | Marcher chaque jour est bon pour le *bien-être*.

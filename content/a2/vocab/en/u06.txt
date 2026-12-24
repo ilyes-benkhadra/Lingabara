@@ -1,30 +1,30 @@
 # Régler un problème dans un magasin | Sort out a problem in a shop
 ## Dans les rayons | In the aisles
 the department | le rayon
-The toy *department* is on the second floor. | Le *rayon* des jouets est au deuxième étage.
+The toy *department~section* is on the second floor. | Le *rayon* des jouets est au deuxième étage.
 the brand | la marque
 Which *brand* do you prefer? | Quelle *marque* préfères-tu ?
 the shop window | la vitrine
-I like that coat in the *shop window*. | J'aime ce manteau dans la *vitrine*.
+I like that coat in the *shop window~window*. | J'aime ce manteau dans la *vitrine*.
 the fitting room~the changing room | la cabine d'essayage
-The *fitting rooms~changing rooms* are at the back. | Les *cabines d'essayage* sont au fond.
+The *fitting rooms~changing rooms~dressing rooms* are at the back. | Les *cabines d'essayage* sont au fond.
 the sales[au pluriel] | les soldes
 I always buy my coats in the *sales*. | J'achète toujours mes manteaux pendant les *soldes*.
 the discount~the reduction | la réduction
 Students get a ten per cent *discount~reduction*. | Les étudiants ont une *réduction* de dix pour cent.
 the special offer | la promotion
-There's a *special offer* on fish today. | Il y a une *promotion* sur le poisson aujourd'hui.
+There's a *special offer~promotion* on fish today. | Il y a une *promotion* sur le poisson aujourd'hui.
 the coin | la pièce (de monnaie)
 Have you got a one-pound *coin*? | Tu as une *pièce* d'une livre ?
 the wallet | le portefeuille
 My *wallet* was in my coat. | Mon *portefeuille* était dans mon manteau.
 the shopping centre~the shopping center~the shopping mall | le centre commercial
-The new *shopping centre~shopping center~shopping mall* is huge. | Le nouveau *centre commercial* est immense.
+The new *shopping centre~shopping center~shopping mall~mall* is huge. | Le nouveau *centre commercial* est immense.
 ## Ça ne marche pas | It doesn't work
 work{fonctionner} | marcher, fonctionner
-My new phone doesn't *work*. | Mon nouveau téléphone ne *marche* pas.
+My new phone doesn't *work~function*. | Mon nouveau téléphone ne *marche* pas.
 the stain | la tache
-There's a *stain* on your shirt. | Il y a une *tache* sur ta chemise.
+There's a *stain~spot~mark* on your shirt. | Il y a une *tache* sur ta chemise.
 the hole | le trou
 These socks have a *hole*. | Ces chaussettes ont un *trou*.
 the screen | l'écran
@@ -34,16 +34,16 @@ Press the red *button* to start. | Appuyez sur le *bouton* rouge pour démarrer.
 the battery{la pile} | la pile
 This toy needs two *batteries*. | Ce jouet a besoin de deux *piles*.
 out of order~broken down | en panne
-The coffee machine is *out of order~broken down* again. | La machine à café est encore *en panne*.
+The coffee machine is *out of order~broken down~broken~not working* again. | La machine à café est encore *en panne*.
 the fault~the defect | le défaut
 There's a *fault~defect* in this machine. | Il y a un *défaut* dans cette machine.
 the charger | le chargeur
 Can I borrow your *charger*? | Je peux t'emprunter ton *chargeur* ?
 the cable | le câble
-The *cable* is too short. | Le *câble* est trop court.
+The *cable~cord~wire* is too short. | Le *câble* est trop court.
 ## Échanger ou rendre | Exchanging or returning
 take back~return | rapporter, rendre
-I want to *take back~return* these shoes. | Je veux *rendre* ces chaussures.
+I want to *take back~return~bring back* these shoes. | Je veux *rendre* ces chaussures.
 the guarantee~the warranty | la garantie
 The *guarantee~warranty* lasts two years. | La *garantie* dure deux ans.
 the refund | le remboursement
@@ -53,13 +53,13 @@ Several customers have *complained*. | Plusieurs clients se sont *plaints*.
 the complaint | la réclamation
 I'd like to make a *complaint*. | Je voudrais faire une *réclamation*.
 the person in charge | le responsable
-Can I speak to the *person in charge*? | Je peux parler au *responsable* ?
+Can I speak to the *person in charge~manager*? | Je peux parler au *responsable* ?
 deliver | livrer
 They *deliver* on Saturdays too. | Ils *livrent* aussi le samedi.
 the delivery[the deliveries] | la livraison
-*Delivery* is free over fifty pounds. | La *livraison* est gratuite à partir de cinquante livres.
+*Delivery~Shipping* is free over fifty pounds. | La *livraison* est gratuite à partir de cinquante livres.
 wrong{mauvais} | mauvais (pas le bon)
-They sent me the *wrong* size. | Ils m'ont envoyé la *mauvaise* taille.
+They sent me the *wrong~incorrect* size. | Ils m'ont envoyé la *mauvaise* taille.
 the exchange | l'échange
 You need the receipt for an *exchange*. | Il faut le ticket de caisse pour un *échange*.
 ## Matières et détails | Materials and details
@@ -68,7 +68,7 @@ This shirt is made of *cotton*. | Cette chemise est en *coton*.
 the leather | le cuir
 I bought a *leather* jacket. | J'ai acheté une veste en *cuir*.
 the wool | la laine
-This *wool* jumper is very warm. | Ce pull en *laine* est très chaud.
+This *wool~woollen~woolen* jumper is very warm. | Ce pull en *laine* est très chaud.
 the wood | le bois
 The table is made of *wood*. | La table est en *bois*.
 the plastic | le plastique
@@ -87,7 +87,7 @@ Her ring is made of *gold*. | Sa bague est en *or*.
 the bank account | le compte bancaire
 I opened a *bank account* when I was eighteen. | J'ai ouvert un *compte bancaire* à dix-huit ans.
 lend[lent, lent] | prêter
-Can you *lend* me ten pounds? | Tu peux me *prêter* dix livres ?
+Can you *lend~loan* me ten pounds? | Tu peux me *prêter* dix livres ?
 borrow | emprunter
 She often *borrows* my clothes. | Elle *emprunte* souvent mes vêtements.
 spend{dépenser}[spent, spent] | dépenser
@@ -95,12 +95,12 @@ I *spent* too much money last month. | J'ai *dépensé* trop d'argent le mois de
 save~save up | économiser
 We are *saving~saving up* for a new car. | Nous *économisons* pour une nouvelle voiture.
 the cash machine~the ATM | le distributeur (de billets)
-Is there a *cash machine* near here? | Y a-t-il un *distributeur* près d'ici ?
+Is there a *cash machine~cashpoint~cash dispenser* near here? | Y a-t-il un *distributeur* près d'ici ?
 withdraw~take out[withdrew, withdrawn] | retirer (de l'argent)
-I need to *withdraw~take out* some money. | J'ai besoin de *retirer* de l'argent.
+I need to *withdraw~take out~get out* some money. | J'ai besoin de *retirer* de l'argent.
 the invoice | la facture
-Please send the *invoice* to my office. | Veuillez envoyer la *facture* à mon bureau.
+Please send the *invoice~bill* to my office. | Veuillez envoyer la *facture* à mon bureau.
 the debt | la dette
 He has paid all his *debts*. | Il a payé toutes ses *dettes*.
 in cash | en espèces
-Can I pay *in cash*? | Je peux payer *en espèces* ?
+Can I pay *in cash~cash~with cash*? | Je peux payer *en espèces* ?

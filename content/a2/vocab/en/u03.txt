@@ -24,15 +24,15 @@ These *strawberries* are really sweet. | Ces *fraises* sont vraiment sucrées.
 the saucepan~the pot | la casserole
 Put some water in the *saucepan~pot~pan*. | Mets de l'eau dans la *casserole*.
 the frying pan | la poêle
-Heat the oil in a *frying pan*. | Fais chauffer l'huile dans une *poêle*.
+Heat the oil in a *frying pan~pan~skillet*. | Fais chauffer l'huile dans une *poêle*.
 the bowl | le bol
 Mix everything in a big *bowl*. | Mélange tout dans un grand *bol*.
 the lid | le couvercle
 Where is the *lid* of this pan? | Où est le *couvercle* de cette casserole ?
 the kitchen scales[au pluriel] | la balance (de cuisine)
-I never use *kitchen scales* for my recipes. | Je n'utilise jamais de *balance de cuisine* pour mes recettes.
+I never use *kitchen scales~scales* for my recipes. | Je n'utilise jamais de *balance de cuisine* pour mes recettes.
 the blender | le mixeur
-The *blender* makes a lot of noise. | Le *mixeur* fait beaucoup de bruit.
+The *blender~mixer* makes a lot of noise. | Le *mixeur* fait beaucoup de bruit.
 the apron | le tablier
 Dad always wears an *apron* in the kitchen. | Papa porte toujours un *tablier* dans la cuisine.
 the tray | le plateau
@@ -45,7 +45,7 @@ Cook the onions on a low *heat~flame*. | Fais cuire les oignons à *feu* doux.
 cut[cut, cut] | couper
 *Cut* the bread into thin slices. | *Coupe* le pain en tranches fines.
 mix | mélanger
-*Mix* the eggs and the sugar. | *Mélange* les œufs et le sucre.
+*Mix~Combine* the eggs and the sugar. | *Mélange* les œufs et le sucre.
 add | ajouter
 Now you can *add* the milk. | Maintenant, tu peux *ajouter* le lait.
 peel | éplucher
@@ -55,7 +55,7 @@ boil | faire bouillir
 fry | faire frire
 *Fry* the fish in a little oil. | *Fais frire* le poisson dans un peu d'huile.
 heat up~warm up | faire chauffer
-Can you *heat up~warm up* the soup? | Tu peux *faire chauffer* la soupe ?
+Can you *heat up~warm up~heat~warm~reheat* the soup? | Tu peux *faire chauffer* la soupe ?
 stir | remuer
 Don't forget to *stir* the sauce. | N'oublie pas de *remuer* la sauce.
 pour | verser
@@ -68,13 +68,13 @@ I need two hundred *grams~grammes* of butter. | Il me faut deux cents *grammes* 
 the litre~the liter | le litre
 Drink one *litre~liter* of water a day. | Bois un *litre* d'eau par jour.
 the spoonful | la cuillerée
-Add three *spoonfuls* of sugar. | Ajoute trois *cuillerées* de sucre.
+Add three *spoonfuls~spoons* of sugar. | Ajoute trois *cuillerées* de sucre.
 the slice | la tranche
 Would you like another *slice* of bread? | Tu veux une autre *tranche* de pain ?
 the pinch | la pincée
 Add a *pinch* of salt to the water. | Ajoute une *pincée* de sel à l'eau.
 about~around{environ} | environ
-It takes *about~around* twenty minutes. | Ça prend *environ* vingt minutes.
+It takes *about~around~approximately~roughly* twenty minutes. | Ça prend *environ* vingt minutes.
 weigh | peser
 How much does this melon *weigh*? | Combien *pèse* ce melon ?
 the portion~the serving | la portion
@@ -82,25 +82,25 @@ This recipe makes four *portions~servings*. | Cette recette donne quatre *portio
 the dozen | la douzaine
 Buy a *dozen* eggs, please. | Achète une *douzaine* d'œufs, s'il te plaît.
 a quarter of an hour | un quart d'heure
-Leave it in the oven for *a quarter of an hour*. | Laisse-le au four pendant *un quart d'heure*.
+Leave it in the oven for *a quarter of an hour~fifteen minutes*. | Laisse-le au four pendant *un quart d'heure*.
 ## Goûts et cuisson | Tastes and cooking
 bitter | amer
 This coffee is too *bitter* for me. | Ce café est trop *amer* pour moi.
 sour | acide
-These lemons are very *sour*. | Ces citrons sont très *acides*.
+These lemons are very *sour~acidic~tart*. | Ces citrons sont très *acides*.
 raw | cru
-I can't eat *raw* fish. | Je ne peux pas manger de poisson *cru*.
+I can't eat *raw~uncooked* fish. | Je ne peux pas manger de poisson *cru*.
 cooked | cuit
-The potatoes are not *cooked* yet. | Les pommes de terre ne sont pas encore *cuites*.
+The potatoes are not *cooked~done* yet. | Les pommes de terre ne sont pas encore *cuites*.
 burn[burnt~burned] | brûler
 Be careful, don't *burn* the rice! | Attention, ne *brûle* pas le riz !
 the fat | la graisse, le gras
 There's a lot of *fat* in this cheese. | Il y a beaucoup de *gras* dans ce fromage.
 the smell | l'odeur
-I love the *smell* of fresh bread. | J'adore l'*odeur* du pain frais.
+I love the *smell~scent~aroma* of fresh bread. | J'adore l'*odeur* du pain frais.
 the taste~the flavour~the flavor | le goût
 This tomato has no *taste~flavour~flavor*. | Cette tomate n'a aucun *goût*.
 serve | servir
 *Serve* the soup with a little cream. | *Sers* la soupe avec un peu de crème.
 cool down | refroidir
-Let the cake *cool down* first. | Laisse d'abord *refroidir* le gâteau.
+Let the cake *cool down~cool~cool off* first. | Laisse d'abord *refroidir* le gâteau.

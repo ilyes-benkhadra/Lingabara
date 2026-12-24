@@ -5,15 +5,15 @@
 اِسْتَأْجَرَ | louer (prendre en location)
 نُرِيدُ أَنْ *نَسْتَأْجِرَ* شَقَّةً. | Nous voulons *louer* un appartement.
 صَاحِبُ الْبَيْت~الْمَالِك | le propriétaire
-*صَاحِبُ الْبَيْتِ~الْمَالِكُ* يَسْكُنُ فِي الطَّابِقِ الْأَوَّلِ. | Le *propriétaire* habite au premier étage.
+*صَاحِبُ الْبَيْتِ~الْمَالِكُ~صاحب الشقة~صاحب المنزل~صاحب العمارة* يَسْكُنُ فِي الطَّابِقِ الْأَوَّلِ. | Le *propriétaire* habite au premier étage.
 الْمُسْتَأْجِر | le locataire
 يَدْفَعُ *الْمُسْتَأْجِرُ* كُلَّ شَهْرٍ. | Le *locataire* paie chaque mois.
 الْعِمَارَة~الْمَبْنَى | l'immeuble
-فِي *الْعِمَارَةِ~الْمَبْنَى* عِشْرُونَ شَقَّةً. | Il y a vingt appartements dans l'*immeuble*.
+فِي *الْعِمَارَةِ~الْمَبْنَى~البناية~البناء* عِشْرُونَ شَقَّةً. | Il y a vingt appartements dans l'*immeuble*.
 الْحَيّ[الْأَحْيَاء] | le quartier
 أَسْكُنُ فِي *حَيٍّ* هَادِئٍ. | J'habite dans un *quartier* calme.
 مَفْرُوشٌ | meublé
-هَلِ الشَّقَّةُ *مَفْرُوشَةٌ* أَمْ لَا؟ | L'appartement est-il *meublé* ou non ?
+هَلِ الشَّقَّةُ *مَفْرُوشَةٌ~مؤثثة* أَمْ لَا؟ | L'appartement est-il *meublé* ou non ?
 الْمِتْرُ الْمُرَبَّع | le mètre carré
 مِسَاحَةُ الْغُرْفَةِ عِشْرُونَ *مِتْرًا مُرَبَّعًا*. | La chambre fait vingt *mètres carrés*.
 الْوَكَالَة | l'agence
@@ -22,11 +22,11 @@
 *السَّكَنُ الْمُشْتَرَكُ* أَرْخَصُ لِلطُّلَّابِ. | La *colocation* est moins chère pour les étudiants.
 ## Les parties du logement | Parts of the home
 الدَّرَج~السُّلَّم | l'escalier
-صَعِدْنَا *الدَّرَجَ~السُّلَّمَ* بِسُرْعَةٍ. | Nous avons monté l'*escalier* rapidement.
+صَعِدْنَا *الدَّرَجَ~السُّلَّمَ~السلالم* بِسُرْعَةٍ. | Nous avons monté l'*escalier* rapidement.
 الْمِصْعَد[الْمَصَاعِد] | l'ascenseur
 *الْمِصْعَدُ* لَا يَعْمَلُ الْيَوْمَ. | L'*ascenseur* ne marche pas aujourd'hui.
 الشُّرْفَة[الشُّرُفَات] | le balcon
-نَتَنَاوَلُ الْفَطُورَ عَلَى *الشُّرْفَةِ*. | Nous prenons le petit déjeuner sur le *balcon*.
+نَتَنَاوَلُ الْفَطُورَ عَلَى *الشُّرْفَةِ~البلكونة~البلكون*. | Nous prenons le petit déjeuner sur le *balcon*.
 السَّطْح[السُّطُوح] | le toit
 نَنَامُ عَلَى *السَّطْحِ* فِي الصَّيْفِ. | En été, nous dormons sur le *toit*.
 السَّقْف | le plafond
@@ -36,39 +36,39 @@
 الْأَرْض | le sol
 جَلَسَ الطِّفْلُ عَلَى *الْأَرْضِ*. | L'enfant s'est assis par *terre*.
 الْمَمَرّ | le couloir
-الْحَمَّامُ فِي آخِرِ *الْمَمَرِّ*. | La salle de bains est au bout du *couloir*.
+الْحَمَّامُ فِي آخِرِ *الْمَمَرِّ~الرواق~الدهليز*. | La salle de bains est au bout du *couloir*.
 الْقَبْو | la cave
-نَضَعُ الدَّرَّاجَاتِ فِي *الْقَبْوِ*. | Nous mettons les vélos à la *cave*.
+نَضَعُ الدَّرَّاجَاتِ فِي *الْقَبْوِ~السرداب*. | Nous mettons les vélos à la *cave*.
 الْمِرْآب~الْكَرَاج | le garage
-هَلْ لِلْعِمَارَةِ *مِرْآبٌ~كَرَاجٌ*؟ | L'immeuble a-t-il un *garage* ?
+هَلْ لِلْعِمَارَةِ *مِرْآبٌ~كَرَاجٌ~مرأب~جراج*؟ | L'immeuble a-t-il un *garage* ?
 ## Bien équipé | Well equipped
 الْغَسَّالَة | le lave-linge
 ضَعِ الْمَلَابِسَ فِي *الْغَسَّالَةِ*. | Mets les vêtements dans le *lave-linge*.
 الْفُرْن[الْأَفْرَان] | le four
 الْكَعْكَةُ مَا زَالَتْ فِي *الْفُرْنِ*. | Le gâteau est encore au *four*.
 الْمَغْسَلَة | le lavabo
-اِغْسِلْ يَدَيْكَ فِي *الْمَغْسَلَةِ*. | Lave-toi les mains au *lavabo*.
+اِغْسِلْ يَدَيْكَ فِي *الْمَغْسَلَةِ~الحوض*. | Lave-toi les mains au *lavabo*.
 الْمِرْآة | le miroir
 تَنْظُرُ سَلْمَى فِي *الْمِرْآةِ*. | Salma se regarde dans le *miroir*.
 الرَّفّ[الرُّفُوف] | l'étagère
 كُتُبِي عَلَى هَذَا *الرَّفِّ*. | Mes livres sont sur cette *étagère*.
 السَّجَّادَة[السَّجَّاد] | le tapis
-يَنَامُ الْقِطُّ عَلَى *السَّجَّادَةِ*. | Le chat dort sur le *tapis*.
+يَنَامُ الْقِطُّ عَلَى *السَّجَّادَةِ~البساط*. | Le chat dort sur le *tapis*.
 السِّتَارَة[السَّتَائِر] | le rideau
-هَلْ يُمْكِنُكَ أَنْ تُغْلِقَ *السِّتَارَةَ*؟ | Peux-tu fermer le *rideau* ?
+هَلْ يُمْكِنُكَ أَنْ تُغْلِقَ *السِّتَارَةَ~الستار~الستائر*؟ | Peux-tu fermer le *rideau* ?
 التَّدْفِئَة | le chauffage
 *التَّدْفِئَةُ* لَا تَعْمَلُ وَالْجَوُّ بَارِدٌ. | Le *chauffage* ne marche pas et il fait froid.
 الصُّنْبُور~الْحَنَفِيَّة | le robinet
 أَغْلِقِ *الصُّنْبُورَ~الْحَنَفِيَّةَ* مِنْ فَضْلِكَ. | Ferme le *robinet*, s'il te plaît.
 الْمَقْبِس[الْمَقَابِس] | la prise (électrique)
-لَا يُوجَدُ *مَقْبِسٌ* فِي الْحَمَّامِ. | Il n'y a pas de *prise* dans la salle de bains.
+لَا يُوجَدُ *مَقْبِسٌ~مأخذ~مقبس كهربائي~مأخذ كهربائي* فِي الْحَمَّامِ. | Il n'y a pas de *prise* dans la salle de bains.
 ## Décrire un logement | Describing a home
 صَاخِبٌ | bruyant
-هَذَا الشَّارِعُ *صَاخِبٌ* فِي اللَّيْلِ. | Cette rue est *bruyante* la nuit.
+هَذَا الشَّارِعُ *صَاخِبٌ~مزعج* فِي اللَّيْلِ. | Cette rue est *bruyante* la nuit.
 مُضِيءٌ | lumineux
-غُرْفَةُ الْجُلُوسِ *مُضِيئَةٌ* جِدًّا. | Le salon est très *lumineux*.
+غُرْفَةُ الْجُلُوسِ *مُضِيئَةٌ~منيرة~مشرقة~مضاءة* جِدًّا. | Le salon est très *lumineux*.
 مُظْلِمٌ | sombre
-لَا أُحِبُّ الْمَمَرَّاتِ *الْمُظْلِمَةَ*. | Je n'aime pas les couloirs *sombres*.
+لَا أُحِبُّ الْمَمَرَّاتِ *الْمُظْلِمَةَ~المعتمة*. | Je n'aime pas les couloirs *sombres*.
 حَدِيثٌ~عَصْرِيٌّ | moderne
 يَسْكُنُ صَدِيقِي فِي بَيْتٍ *حَدِيثٍ~عَصْرِيٍّ*. | Mon ami habite dans une maison *moderne*.
 مُرِيحٌ | confortable
@@ -76,26 +76,26 @@
 ضَيِّقٌ | étroit
 الْمَطْبَخُ *ضَيِّقٌ* لِعَائِلَةٍ كَبِيرَةٍ. | La cuisine est *étroite* pour une grande famille.
 وَاسِعٌ | large, spacieux
-نَبْحَثُ عَنْ شَقَّةٍ *وَاسِعَةٍ*. | Nous cherchons un appartement *spacieux*.
+نَبْحَثُ عَنْ شَقَّةٍ *وَاسِعَةٍ~فسيحة~رحبة*. | Nous cherchons un appartement *spacieux*.
 الضَّجِيج~الضَّوْضَاء | le bruit
-لَا أَسْتَطِيعُ النَّوْمَ بِسَبَبِ *الضَّجِيجِ~الضَّوْضَاءِ*. | Je n'arrive pas à dormir à cause du *bruit*.
+لَا أَسْتَطِيعُ النَّوْمَ بِسَبَبِ *الضَّجِيجِ~الضَّوْضَاءِ~الضجة~الصخب*. | Je n'arrive pas à dormir à cause du *bruit*.
 الْمَنْظَر[الْمَنَاظِر] | la vue
-*الْمَنْظَرُ* مِنَ الشُّرْفَةِ رَائِعٌ. | La *vue* depuis le balcon est magnifique.
+*الْمَنْظَرُ~المشهد* مِنَ الشُّرْفَةِ رَائِعٌ. | La *vue* depuis le balcon est magnifique.
 قَدِيمٌ | ancien, vieux (chose)
-هَذَا بَيْتٌ *قَدِيمٌ* لَكِنَّهُ جَمِيلٌ. | C'est une *vieille* maison, mais elle est belle.
+هَذَا بَيْتٌ *قَدِيمٌ~عتيق* لَكِنَّهُ جَمِيلٌ. | C'est une *vieille* maison, mais elle est belle.
 ## Signer et déménager | Signing and moving in
 الْعَقْد[الْعُقُود] | le contrat
 قَرَأْتُ *الْعَقْدَ* مَرَّتَيْنِ. | J'ai lu le *contrat* deux fois.
 وَقَّعَ | signer
-أَيْنَ يَجِبُ أَنْ *أُوَقِّعَ*؟ | Où dois-je *signer* ?
+أَيْنَ يَجِبُ أَنْ *أُوَقِّعَ~أمضي*؟ | Où dois-je *signer* ?
 مَبْلَغُ الضَّمَان | la caution
-*مَبْلَغُ الضَّمَانِ* إِيجَارُ شَهْرَيْنِ. | La *caution* est de deux mois de loyer.
+*مَبْلَغُ الضَّمَانِ~الضمان~التأمين~مبلغ التأمين* إِيجَارُ شَهْرَيْنِ. | La *caution* est de deux mois de loyer.
 مُتَاحٌ~مُتَوَفِّرٌ | disponible
-هَلِ الشَّقَّةُ *مُتَاحَةٌ~مُتَوَفِّرَةٌ* الْآنَ؟ | L'appartement est-il *disponible* maintenant ?
+هَلِ الشَّقَّةُ *مُتَاحَةٌ~مُتَوَفِّرَةٌ~شاغرة~فارغة* الْآنَ؟ | L'appartement est-il *disponible* maintenant ?
 نَقَلَ | transporter, déplacer
-سَاعَدَنَا الْجِيرَانُ فِي *نَقْلِ* الْأَثَاثِ. | Les voisins nous ont aidés à *transporter* les meubles.
+سَاعَدَنَا الْجِيرَانُ فِي *نَقْلِ~حمل* الْأَثَاثِ. | Les voisins nous ont aidés à *transporter* les meubles.
 الصُّنْدُوق[الصَّنَادِيق] | le carton, la boîte
-هَذَا *الصُّنْدُوقُ* ثَقِيلٌ جِدًّا. | Ce *carton* est très lourd.
+هَذَا *الصُّنْدُوقُ~الكرتون* ثَقِيلٌ جِدًّا. | Ce *carton* est très lourd.
 اِسْتَقَرَّ | s'installer
 *اِسْتَقَرَّتْ* عَائِلَتِي فِي بَارِيسَ. | Ma famille s'est *installée* à Paris.
 أَصْلَحَ | réparer

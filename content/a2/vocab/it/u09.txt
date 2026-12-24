@@ -3,7 +3,7 @@
 timido | timide
 Da piccola ero molto *timida*. | Quand j'étais petite, j'étais très *timide*.
 simpatico[simpatici, simpatica, simpatiche] | sympathique
-I tuoi colleghi sono *simpatici*. | Tes collègues sont *sympathiques*.
+I tuoi colleghi sono *simpatici~gentili*. | Tes collègues sont *sympathiques*.
 generoso | généreux
 Mio nonno era un uomo *generoso*. | Mon grand-père était un homme *généreux*.
 onesto | honnête
@@ -19,14 +19,14 @@ Resto *ottimista* anche nei momenti difficili. | Je reste *optimiste* même dans
 affettuoso | affectueux
 Il nostro gatto è molto *affettuoso*. | Notre chat est très *affectueux*.
 laborioso~che lavora molto | travailleur
-Mia madre è una donna *laboriosa*. | Ma mère est une femme *travailleuse*.
+Mia madre è una donna *laboriosa~lavoratrice*. | Ma mère est une femme *travailleuse*.
 ## De petits défauts | Small faults
 pigro | paresseux
 Mio fratello è *pigro* solo la domenica. | Mon frère est *paresseux* seulement le dimanche.
 egoista | égoïste
 Non essere *egoista*, dividi i biscotti! | Ne sois pas *égoïste*, partage les biscuits !
 testardo~cocciuto | têtu
-È *testarda~cocciuta* come un mulo. | Elle est *têtue* comme une mule.
+È *testarda~cocciuta~ostinata* come un mulo. | Elle est *têtue* comme une mule.
 impaziente | impatient
 I bambini sono *impazienti* di partire. | Les enfants sont *impatients* de partir.
 chiacchierone | bavard
@@ -43,7 +43,7 @@ maleducato | mal élevé
 È *maleducato* parlare con la bocca piena. | C'est *mal élevé* de parler la bouche pleine.
 ## L'apparence | Appearance
 magro | mince
-È alto e *magro* come suo padre. | Il est grand et *mince* comme son père.
+È alto e *magro~snello* come suo padre. | Il est grand et *mince* comme son père.
 grasso | gros
 Il gatto del vicino è troppo *grasso*. | Le chat du voisin est trop *gros*.
 la barba | la barbe
@@ -57,7 +57,7 @@ Quando era piccola, aveva i capelli *biondi*. | Quand elle était petite, elle a
 castano | châtain
 Karim ha i capelli *castani* e gli occhi verdi. | Karim a les cheveux *châtains* et les yeux verts.
 calvo | chauve
-Il mio professore di chimica è *calvo*. | Mon professeur de chimie est *chauve*.
+Il mio professore di chimica è *calvo~pelato*. | Mon professeur de chimie est *chauve*.
 riccio[ricci, riccia, ricce] | frisé
 Ho i capelli *ricci* come mia nonna. | J'ai les cheveux *frisés* comme ma grand-mère.
 il viso~la faccia~il volto | le visage
@@ -72,13 +72,13 @@ Bisogna *rispettare* le opinioni degli altri. | Il faut *respecter* les opinions
 ammirare | admirer
 *Ammiro* molto il tuo coraggio. | J'*admire* beaucoup ton courage.
 la lite~il litigio | la dispute
-Dopo la *lite* non si parlano più. | Après la *dispute*, ils ne se parlent plus.
+Dopo la *lite~litigata~discussione~disputa* non si parlano più. | Après la *dispute*, ils ne se parlent plus.
 il carattere | le caractère
 Sara ha un *carattere* forte. | Sara a un fort *caractère*.
 l'umore | l'humeur
 Stamattina sono di buon *umore*. | Ce matin, je suis de bonne *humeur*.
 sopportare | supporter
-Non *sopporto* le persone bugiarde. | Je ne *supporte* pas les gens menteurs.
+Non *sopporto~tollero* le persone bugiarde. | Je ne *supporte* pas les gens menteurs.
 perdonare | pardonner
 Mi ha chiesto scusa e l'ho *perdonata*. | Elle m'a demandé pardon et je lui ai *pardonné*.
 il pregio | la qualité (d'une personne)
@@ -89,13 +89,13 @@ Il suo *comportamento* mi ha sorpreso. | Son *comportement* m'a surpris.
 serio[seri, seria, serie] | sérieux
 Sembra *serio*, ma scherza sempre. | Il a l'air *sérieux*, mais il plaisante toujours.
 capace | capable
-Sei *capace* di fare tutto da sola. | Tu es *capable* de tout faire toute seule.
+Sei *capace~in grado* di fare tutto da sola. | Tu es *capable* de tout faire toute seule.
 strano | bizarre
 Ho sentito uno *strano* rumore in cantina. | J'ai entendu un bruit *bizarre* à la cave.
 diverso | différent
-I due gemelli sono molto *diversi*. | Les deux jumeaux sont très *différents*.
+I due gemelli sono molto *diversi~differenti*. | Les deux jumeaux sont très *différents*.
 uguale | pareil
-Le nostre giacche sono *uguali*. | Nos vestes sont *pareilles*.
+Le nostre giacche sono *uguali~identiche*. | Nos vestes sont *pareilles*.
 la differenza | la différence
 Non vedo nessuna *differenza* tra i due. | Je ne vois aucune *différence* entre les deux.
 maturo | mûr

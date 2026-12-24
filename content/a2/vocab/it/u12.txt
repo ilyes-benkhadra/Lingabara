@@ -3,13 +3,13 @@
 l'annuncio[gli annunci] | l'annonce
 Ho letto il Suo *annuncio* su Internet. | J'ai lu votre *annonce* sur Internet.
 il sito (web) | le site (web)
-Su questo *sito* si vende di tutto. | Sur ce *site*, on vend de tout.
+Su questo *sito~sito web~sito Internet* si vende di tutto. | Sur ce *site*, on vend de tout.
 usato~di seconda mano | d'occasion
-Cerco una bici *usata* per mia figlia. | Je cherche un vélo *d'occasion* pour ma fille.
+Cerco una bici *usata~di seconda mano* per mia figlia. | Je cherche un vélo *d'occasion* pour ma fille.
 lo stato{l'état}~la condizione | l'état
 La moto è in ottimo *stato*. | La moto est en excellent *état*.
 trattare | négocier
-Il prezzo non si può *trattare*. | On ne peut pas *négocier* le prix.
+Il prezzo non si può *trattare~negoziare~contrattare~discutere*. | On ne peut pas *négocier* le prix.
 l'acquirente~il compratore | l'acheteur
 Il primo *acquirente~compratore* arriva stasera. | Le premier *acheteur* arrive ce soir.
 contattare | contacter
@@ -22,7 +22,7 @@ l'affare | l'affaire (bon prix)
 A questo prezzo è un vero *affare*! | À ce prix, c'est une vraie *affaire* !
 ## Chercher un emploi | Looking for a job
 l'impiego | l'emploi
-Ha trovato un *impiego* in banca. | Elle a trouvé un *emploi* dans une banque.
+Ha trovato un *impiego~lavoro~posto~posto di lavoro* in banca. | Elle a trouvé un *emploi* dans une banque.
 l'offerta di lavoro | l'offre d'emploi
 Leggo le *offerte di lavoro* ogni mattina. | Je lis les *offres d'emploi* chaque matin.
 candidarsi | postuler
@@ -30,13 +30,13 @@ Vorrei *candidarmi* come commessa. | Je voudrais *postuler* comme vendeuse.
 la posizione | le poste
 La *posizione* è libera da maggio. | Le *poste* est libre à partir de mai.
 il colloquio (di lavoro)[i colloqui] | l'entretien (d'embauche)
-Domani ho un *colloquio* alle dieci. | Demain, j'ai un *entretien* à dix heures.
+Domani ho un *colloquio~colloquio di lavoro* alle dieci. | Demain, j'ai un *entretien* à dix heures.
 a tempo pieno | à temps plein
-Mia moglie lavora *a tempo pieno*. | Ma femme travaille *à temps plein*.
+Mia moglie lavora *a tempo pieno~full-time*. | Ma femme travaille *à temps plein*.
 part-time~a tempo parziale | à temps partiel
 Cerco un lavoro *part-time~a tempo parziale*. | Je cherche un travail *à temps partiel*.
 disoccupato | au chômage
-È *disoccupato* da tre mesi. | Il est *au chômage* depuis trois mois.
+È *disoccupato~senza lavoro* da tre mesi. | Il est *au chômage* depuis trois mois.
 il candidato | le candidat
 Abbiamo ricevuto dodici *candidati*. | Nous avons reçu douze *candidats*.
 gli studi[au pluriel] | les études
@@ -51,7 +51,7 @@ Facciamo le *pulizie* il sabato mattina. | Nous faisons le *ménage* le samedi m
 il giardiniere | le jardinier
 Il *giardiniere* viene una volta al mese. | Le *jardinier* vient une fois par mois.
 il fai da te | le bricolage
-Mio nonno è bravissimo nel *fai da te*. | Mon grand-père est très doué en *bricolage*.
+Mio nonno è bravissimo nel *fai da te~bricolage*. | Mon grand-père est très doué en *bricolage*.
 la lezione privata~la ripetizione | le cours particulier
 Do *lezioni private~ripetizioni* di matematica. | Je donne des *cours particuliers* de mathématiques.
 il volontario | le bénévole
@@ -59,9 +59,9 @@ Cerchiamo *volontari* per la festa del quartiere. | Nous cherchons des *bénévo
 l'associazione | l'association
 L'*associazione* aiuta gli anziani soli. | L'*association* aide les personnes âgées seules.
 portare a spasso il cane~portare fuori il cane | promener le chien
-Chi *porta a spasso il cane* stasera? | Qui *promène le chien* ce soir ?
+Chi *porta a spasso il cane~porta fuori il cane* stasera? | Qui *promène le chien* ce soir ?
 l'aiuto | l'aide
-Se serve *aiuto*, chiamami. | S'il faut de l'*aide*, appelle-moi.
+Se serve *aiuto~una mano*, chiamami. | S'il faut de l'*aide*, appelle-moi.
 ## Demander des précisions | Asking for details
 informarsi | se renseigner
 Mi sono *informata* sui prezzi. | Je me suis *renseignée* sur les prix.
@@ -72,7 +72,7 @@ Sono *interessata* alla stanza. | Je suis *intéressée* par la chambre.
 la clausola | la clause
 C'è una *clausola* strana nel contratto. | Il y a une *clause* étrange dans le contrat.
 esigere~richiedere | exiger
-Il direttore *esige* molta puntualità. | Le directeur *exige* beaucoup de ponctualité.
+Il direttore *esige~richiede~pretende* molta puntualità. | Le directeur *exige* beaucoup de ponctualité.
 il minimo | le minimum
 Il *minimo* è di quattro ore al giorno. | Le *minimum* est de quatre heures par jour.
 il massimo | le maximum
@@ -85,17 +85,17 @@ il requisito | la condition requise
 Quali sono i *requisiti* per questo posto? | Quelles sont les *conditions requises* pour ce poste ?
 ## Objets à vendre | Things for sale
 la macchina fotografica | l'appareil photo
-Vendo una *macchina fotografica* quasi nuova. | Je vends un *appareil photo* presque neuf.
+Vendo una *macchina fotografica~fotocamera* quasi nuova. | Je vends un *appareil photo* presque neuf.
 la tastiera | le clavier
 La *tastiera* non funziona bene. | Le *clavier* ne marche pas bien.
 la macchina da cucire | la machine à coudre
-La *macchina da cucire* era di mia nonna. | La *machine à coudre* était à ma grand-mère.
+La *macchina da cucire~macchina per cucire* era di mia nonna. | La *machine à coudre* était à ma grand-mère.
 l'attrezzo | l'outil
-Gli *attrezzi* da giardino sono in garage. | Les *outils* de jardin sont dans le garage.
+Gli *attrezzi~arnesi~utensili* da giardino sono in garage. | Les *outils* de jardin sont dans le garage.
 le cuffie[au pluriel] | le casque (audio)
-Metti le *cuffie*, sto lavorando. | Mets ton *casque*, je travaille.
+Metti le *cuffie~cuffiette*, sto lavorando. | Mets ton *casque*, je travaille.
 la televisione~il televisore | la télévision
-La *televisione* del salotto è enorme. | La *télévision* du salon est énorme.
+La *televisione~tv~tele* del salotto è enorme. | La *télévision* du salon est énorme.
 la radio[invariable : le radio] | la radio
 Ascolto la *radio* mentre cucino. | J'écoute la *radio* pendant que je cuisine.
 l'orologio[gli orologi] | la montre

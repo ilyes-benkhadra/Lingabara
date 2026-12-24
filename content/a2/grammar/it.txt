@@ -141,7 +141,7 @@ E La casa *che* mi piace ha un giardino. = La maison qui me plaît a un jardin.
 E Ecco il tappeto *che* ho comprato. = Voici le tapis que j'ai acheté.
 E Il quartiere *dove* abito è tranquillo. = Le quartier où j'habite est calme.
 Q L'appartamento ___ cerco deve avere due camere. [que] = L'appartement que je cherche doit avoir deux chambres. > che / dove / chi
-Q Il paese ___ sono nata è piccolo. [où] = Le village où je suis née est petit. > dove / che / chi
+Q Il paese ___ sono nata è piccolo. [où] = Le village où je suis née est petit. > dove~in cui~nel quale / che / chi
 Q Il vicino ___ abita sopra suona il piano. [qui] = Le voisin qui habite au-dessus joue du piano. > che / dove / chi
 Q Questa è la stanza ___ dormono i bambini. = C'est la chambre où dorment les enfants. > dove / che / quale
 Q La lavatrice ___ abbiamo comprato non funziona. = Le lave-linge que nous avons acheté ne marche pas. > che / dove / chi
@@ -485,7 +485,7 @@ Q Le chiavi? Adam ___ ha date ieri. [ci + le] = Les clés ? Adam nous les a donn
 Q Se volete dei biscotti, ___ do due. [vi + ne] = Si vous voulez des biscuits, je vous en donne deux. > ve ne / vi ne / ce ne
 Q Sara vuole i guanti, ___ compro. [le + li] = Sara veut les gants, je les lui achète. > glieli / le li / gliele
 Q Il prezzo? ___ dice il commesso. [ci + lo] = Le prix ? C'est le vendeur qui nous le dit. > Ce lo / Ci lo / Me lo
-Q La borsa di Lina? Suo padre ___ ha regalata. [le + la] = Le sac de Lina ? Son père le lui a offert. > gliel' / le la / glielo
+Q La borsa di Lina? Suo padre ___ ha regalata. [le + la] = Le sac de Lina ? Son père le lui a offert. > gliel'~gliela / le la / glielo
 ## Essere + participe : è rotto, è chiuso
 **Essere** + participe décrit un état. Le participe s'accorde comme un adjectif.
 T| rompere | è rotto, è rotta | cassé
@@ -493,7 +493,7 @@ T| chiudere | è chiuso | fermé
 T| aprire | è aperto | ouvert
 T| accendere, spegnere | è acceso, è spento | allumé, éteint
 T| fare | è fatto di legno | fait en bois
-! « Guasto » se dit d'une machine en panne, « rotto » d'un objet cassé.
+! « Rotto » se dit d'un objet cassé, et aussi d'une machine en panne. « Guasto » ne se dit que d'une machine en panne.
 E Lo schermo *è rotto*. = L'écran est cassé.
 E Il negozio *è chiuso* il lunedì. = Le magasin est fermé le lundi.
 E Le luci *sono accese*. = Les lumières sont allumées.
@@ -723,7 +723,7 @@ T| «Sono stanco.» | Dice che è stanco.
 T| «Vieni?» | Mi chiede se vengo.
 T| «Dove abiti?» | Mi chiede dove abito.
 T| «Chiamami!» | Mi dice di chiamarlo.
-! « Se » veut dire « si » : aucun mot ne s'ajoute devant l'infinitif, sauf « di » pour un ordre.
+! Pour rapporter un ordre, on met « di » + infinitif : « Dice di chiamare la nonna. »
 E Dice *che* arriva domani. = Il dit qu'il arrive demain.
 E Mi chiede *se* ho notizie di Lina. = Il me demande si j'ai des nouvelles de Lina.
 E Mia madre dice *di* chiamare la nonna. = Ma mère dit d'appeler grand-mère.
@@ -802,7 +802,7 @@ E Il signore *con* i baffi è mio zio. = Le monsieur à la moustache est mon onc
 E Ho perso gli occhiali *da* sole. = J'ai perdu mes lunettes de soleil.
 E Lina ha *i* capelli corti. = Lina a les cheveux courts.
 Q Chi è la donna ___ i capelli rossi? [avec] = Qui est la femme aux cheveux roux ? > con / da / a
-Q Cerco delle scarpe ___ uomo. [pour] = Je cherche des chaussures pour homme. > da / con / di
+Q Cerco delle scarpe ___ uomo. [pour] = Je cherche des chaussures pour homme. > da~per / con / di
 Q Nora ha ___ occhi marroni. = Nora a les yeux marron. > gli / degli / i
 Q Ho comprato un costume ___ bagno. = J'ai acheté un maillot de bain. > da / di / con
 Q Il bambino ___ la maglietta blu è mio figlio. [avec] = L'enfant au tee-shirt bleu est mon fils. > con / da / di
@@ -1376,14 +1376,14 @@ T| di sicuro, senz'altro | à coup sûr
 E Chi suona? *Sarà* il postino. = Qui sonne ? Ce doit être le facteur.
 E Non risponde, *starà* dormendo. = Il ne répond pas, il doit être en train de dormir.
 E *Forse* andremo al mare. = Nous irons peut-être à la mer.
-Q Dov'è Adam? ___ in biblioteca. [essere] = Où est Adam ? Il doit être à la bibliothèque. > Sarà / È stato / Sarebbe stato
-Q Quel signore ___ sessant'anni. [avere] = Ce monsieur doit avoir soixante ans. > avrà / avrei / averà
-Q ___ pioverà, prendi l'ombrello. [peut-être] = Il pleuvra peut-être, prends ton parapluie. > Forse / Sicuro / Mai
-Q Che ore sono? ___ le undici. [essere] = Quelle heure est-il ? Il doit être onze heures. > Saranno / Sarà / Sono state
-Q È tardi, i bambini ___ fame. [avere] = Il est tard, les enfants doivent avoir faim. > avranno / avrà / averanno
+Q Dov'è Adam? ___ in biblioteca. [essere] = Où est Adam ? Il doit être à la bibliothèque. > Sarà~Dev'essere~Deve essere / È stato / Sarebbe stato
+Q Quel signore ___ sessant'anni. [avere] = Ce monsieur doit avoir soixante ans. > avrà~deve avere~dovrebbe avere / avrei / averà
+Q ___ pioverà, prendi l'ombrello. [peut-être] = Il pleuvra peut-être, prends ton parapluie. > Forse~Magari / Sicuro / Mai
+Q Che ore sono? ___ le undici. [essere] = Quelle heure est-il ? Il doit être onze heures. > Saranno~Devono essere~Dovrebbero essere / Sarà / Sono state
+Q È tardi, i bambini ___ fame. [avere] = Il est tard, les enfants doivent avoir faim. > avranno~devono avere / avrà / averanno
 Q Verrai alla festa? Può ___. = Tu viendras à la fête ? C'est possible. > darsi / forse / dirsi
 Q Verrò di ___, non preoccuparti. = Je viendrai à coup sûr, ne t'inquiète pas. > sicuro / dubbio / forse
-Q La borsa è bella, ___ molto. [costare] = Le sac est beau, il doit coûter cher. > costerà / costarà / costerei
+Q La borsa è bella, ___ molto. [costare] = Le sac est beau, il doit coûter cher. > costerà~deve costare / costarà / costerei
 ## La condition : se + présent, se + futur
 Pour une condition réelle, on emploie **se** + présent ou **se** + futur, avec le futur, le présent ou l'impératif dans l'autre partie.
 T| Se piove, resto a casa. | S'il pleut, je reste à la maison.
@@ -1418,7 +1418,7 @@ Q ___ dieci anni tutto sarà diverso. [dans] = Dans dix ans, tout sera différen
 Q ___ 2050 ci saranno più robot. [en] = En 2050, il y aura plus de robots. > Nel / In / Fra
 Q Le macchine ___ da sole. [guidare] = Les voitures conduiront toutes seules. > guideranno / guidaranno / guiderà
 Q Quando ___, chiudi la porta. [uscire, tu] = Quand tu sortiras, ferme la porte. > uscirai~esci / uscivi / uscissi
-Q ___ potrò, ti aiuterò. [dès que] = Dès que je pourrai, je t'aiderai. > Appena / Mentre / Durante
+Q ___ potrò, ti aiuterò. [dès que] = Dès que je pourrai, je t'aiderai. > Appena~Non appena / Mentre / Durante
 Q Fra vent'anni noi non ___ più soldi in contanti. [usare] = Dans vingt ans, nous n'utiliserons plus d'argent liquide. > useremo / usaremo / usavamo
 ## Commencer et finir un message
 La formule dépend de la personne. On met une virgule après le nom, puis souvent une minuscule à la ligne.

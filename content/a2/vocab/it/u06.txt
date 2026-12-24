@@ -7,22 +7,22 @@ Non conosco questa *marca* di scarpe. | Je ne connais pas cette *marque* de chau
 la vetrina | la vitrine
 Vorrei provare la gonna in *vetrina*. | Je voudrais essayer la jupe en *vitrine*.
 il camerino | la cabine d'essayage
-Il *camerino* è in fondo a destra. | La *cabine d'essayage* est au fond à droite.
+Il *camerino~spogliatoio* è in fondo a destra. | La *cabine d'essayage* est au fond à droite.
 i saldi[au pluriel] | les soldes
 I *saldi* cominciano a gennaio. | Les *soldes* commencent en janvier.
 lo sconto | la réduction
 C'è uno *sconto* del venti per cento. | Il y a une *réduction* de vingt pour cent.
 l'offerta | la promotion
-Questo prosciutto è in *offerta* questa settimana. | Ce jambon est en *promotion* cette semaine.
+Questo prosciutto è in *offerta~promozione* questa settimana. | Ce jambon est en *promotion* cette semaine.
 la moneta | la pièce (de monnaie)
 Mi serve una *moneta* da un euro. | J'ai besoin d'une *pièce* d'un euro.
 il portafoglio | le portefeuille
-Ho lasciato il *portafoglio* a casa. | J'ai laissé mon *portefeuille* à la maison.
+Ho lasciato il *portafoglio~portafogli* a casa. | J'ai laissé mon *portefeuille* à la maison.
 il centro commerciale | le centre commercial
 Il *centro commerciale* è aperto la domenica. | Le *centre commercial* est ouvert le dimanche.
 ## Ça ne marche pas | It doesn't work
 funzionare | marcher, fonctionner
-Il mio computer non *funziona* più. | Mon ordinateur ne *marche* plus.
+Il mio computer non *funziona~va* più. | Mon ordinateur ne *marche* plus.
 la macchia | la tache
 C'è una *macchia* sulla camicia nuova. | Il y a une *tache* sur la chemise neuve.
 il buco[i buchi] | le trou
@@ -32,15 +32,15 @@ Lo *schermo* del telefono è rotto. | L'*écran* du téléphone est cassé.
 il bottone | le bouton (de vêtement)
 Al cappotto manca un *bottone*. | Il manque un *bouton* au manteau.
 la pila | la pile
-L'orologio si è fermato, serve una *pila*. | L'horloge s'est arrêtée, il faut une *pile*.
+L'orologio si è fermato, serve una *pila~batteria*. | L'horloge s'est arrêtée, il faut une *pile*.
 guasto | en panne
-L'ascensore è *guasto* da ieri. | L'ascenseur est *en panne* depuis hier.
+L'ascensore è *guasto~rotto~fuori servizio* da ieri. | L'ascenseur est *en panne* depuis hier.
 il difetto | le défaut
 Le scarpe costano poco perché hanno un *difetto*. | Les chaussures ne coûtent pas cher parce qu'elles ont un *défaut*.
 il caricabatterie[invariable] | le chargeur
-Nella scatola manca il *caricabatterie*. | Il manque le *chargeur* dans la boîte.
+Nella scatola manca il *caricabatterie~caricabatteria~caricatore*. | Il manque le *chargeur* dans la boîte.
 il cavo | le câble
-Il *cavo* è troppo corto. | Le *câble* est trop court.
+Il *cavo~filo* è troppo corto. | Le *câble* est trop court.
 ## Échanger ou rendre | Exchanging or returning
 restituire~riportare | rendre (un article)
 Vorrei *restituire* questa giacca, è stretta. | Je voudrais *rendre* cette veste, elle est étroite.
@@ -97,7 +97,7 @@ risparmiare | économiser
 la banconota | le billet (de banque)
 Ho solo una *banconota* da cinquanta. | J'ai seulement un *billet* de cinquante.
 prelevare | retirer (de l'argent)
-Devo *prelevare* cento euro. | Je dois *retirer* cent euros.
+Devo *prelevare~ritirare* cento euro. | Je dois *retirer* cent euros.
 la bolletta | la facture (d'électricité, de gaz)
 La *bolletta* della luce è carissima. | La *facture* d'électricité est très chère.
 il debito | la dette

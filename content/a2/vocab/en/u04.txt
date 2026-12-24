@@ -7,9 +7,9 @@ Your *luggage~baggage* is too heavy. | Vos *bagages* sont trop lourds.
 the backpack~the rucksack | le sac à dos
 All my clothes are in this *backpack~rucksack*. | Tous mes vêtements sont dans ce *sac à dos*.
 the identity card~the ID card | la carte d'identité
-Can I see your *identity card~ID card*, please? | Je peux voir votre *carte d'identité*, s'il vous plaît ?
+Can I see your *identity card~ID card~ID*, please? | Je peux voir votre *carte d'identité*, s'il vous plaît ?
 the border | la frontière
-We crossed the *border* at night. | Nous avons passé la *frontière* de nuit.
+We crossed the *border~frontier* at night. | Nous avons passé la *frontière* de nuit.
 the customs[au pluriel] | la douane
 We waited an hour at *customs*. | Nous avons attendu une heure à la *douane*.
 the insurance | l'assurance
@@ -19,14 +19,14 @@ I had to *cancel* my trip. | J'ai dû *annuler* mon voyage.
 the flight | le vol
 Our *flight* leaves at six in the morning. | Notre *vol* part à six heures du matin.
 pack~pack a suitcase | faire sa valise
-I still have to *pack*. | Je dois encore *faire ma valise*.
+I still have to *pack~pack my suitcase~pack my bags~pack my bag~pack my case*. | Je dois encore *faire ma valise*.
 ## En route | On the road
 the ride | le trajet (en bus, en voiture)
-The bus *ride* takes about three hours. | Le *trajet* en bus dure environ trois heures.
+The bus *ride~journey~trip* takes about three hours. | Le *trajet* en bus dure environ trois heures.
 the passenger | le passager
 All the *passengers* have to show their tickets. | Tous les *passagers* doivent montrer leur billet.
 the window seat | la place côté fenêtre
-I'd like a *window seat*, please. | Je voudrais une *place côté fenêtre*, s'il vous plaît.
+I'd like a *window seat~seat by the window*, please. | Je voudrais une *place côté fenêtre*, s'il vous plaît.
 the connection | la correspondance
 We have a *connection* in Frankfurt. | Nous avons une *correspondance* à Francfort.
 miss the train | rater le train
@@ -38,16 +38,16 @@ We couldn't *take off* because of the snow. | Nous n'avons pas pu *décoller* à
 the road | la route
 This *road* goes to the beach. | Cette *route* va à la plage.
 the motorway~the highway | l'autoroute
-There's a lot of traffic on the *motorway~highway*. | Il y a beaucoup de circulation sur l'*autoroute*.
+There's a lot of traffic on the *motorway~highway~freeway*. | Il y a beaucoup de circulation sur l'*autoroute*.
 the petrol~the gas | l'essence
-We need to buy some *petrol~gas*. | Nous devons acheter de l'*essence*.
+We need to buy some *petrol~gas~gasoline~fuel*. | Nous devons acheter de l'*essence*.
 ## À l'hôtel | At the hotel
 the reception | la réception
-Leave your key at *reception*. | Laissez votre clé à la *réception*.
+Leave your key at *reception~the front desk~the reception desk*. | Laissez votre clé à la *réception*.
 the double room | la chambre double
 We'd like a *double room* with a view. | Nous voudrions une *chambre double* avec vue.
 breakfast included | petit déjeuner compris
-It's sixty pounds, *breakfast included*. | C'est soixante livres, *petit déjeuner compris*.
+It's sixty pounds, *breakfast included~including breakfast*. | C'est soixante livres, *petit déjeuner compris*.
 the stay | le séjour
 Did you enjoy your *stay* with us? | Avez-vous apprécié votre *séjour* chez nous ?
 the pillow | l'oreiller
@@ -57,7 +57,7 @@ The *blanket* is in the wardrobe. | La *couverture* est dans l'armoire.
 the towel | la serviette (de bain)
 There are clean *towels* in the bathroom. | Il y a des *serviettes* propres dans la salle de bains.
 the sheet | le drap
-They change the *sheets* every day. | Ils changent les *draps* tous les jours.
+They change the *sheets~bed sheets* every day. | Ils changent les *draps* tous les jours.
 the swimming pool~the pool | la piscine
 The hotel has a big *swimming pool~pool*. | L'hôtel a une grande *piscine*.
 the single room | la chambre simple
@@ -80,7 +80,7 @@ You can see the sea from the *tower*. | On voit la mer depuis la *tour*.
 the mosque | la mosquée
 The *mosque* has a beautiful blue door. | La *mosquée* a une belle porte bleue.
 famous | célèbre
-This is the most *famous* bridge in London. | C'est le pont le plus *célèbre* de Londres.
+This is the most *famous~well-known* bridge in London. | C'est le pont le plus *célèbre* de Londres.
 the landscape~the scenery | le paysage
 The *landscape~scenery* here is wonderful. | Le *paysage* ici est magnifique.
 ## L'aventure du voyage | A travel adventure
@@ -93,14 +93,14 @@ There's no *danger*, the dog is friendly. | Il n'y a aucun *danger*, le chien es
 the luck | la chance
 We had bad *luck* with the weather. | Nous n'avons pas eu de *chance* avec le temps.
 luckily~fortunately | heureusement
-*Luckily~Fortunately*, nobody was hurt. | *Heureusement*, personne n'a été blessé.
+*Luckily~Fortunately~Thankfully*, nobody was hurt. | *Heureusement*, personne n'a été blessé.
 unfortunately~sadly | malheureusement
-*Unfortunately~Sadly*, it rained every day. | *Malheureusement*, il a plu tous les jours.
+*Unfortunately~Sadly~Unluckily*, it rained every day. | *Malheureusement*, il a plu tous les jours.
 last | durer
 The trip *lasted* two months. | Le voyage a *duré* deux mois.
 the excursion~the day trip | l'excursion
 The *excursion~day trip* starts at eight. | L'*excursion* commence à huit heures.
 discover | découvrir
-We *discovered* a wonderful little restaurant. | Nous avons *découvert* un merveilleux petit restaurant.
+We *discovered~found* a wonderful little restaurant. | Nous avons *découvert* un merveilleux petit restaurant.
 unforgettable | inoubliable
 It was an *unforgettable* journey. | Ce fut un voyage *inoubliable*.

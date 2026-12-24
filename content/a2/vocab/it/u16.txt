@@ -11,15 +11,15 @@ Hai dimenticato di *allegare* il documento. | Tu as oublié de *joindre* le docu
 cliccare | cliquer
 *Clicca* due volte sull'immagine. | *Clique* deux fois sur l'image.
 cancellare | supprimer
-Ho *cancellato* il messaggio per errore. | J'ai *supprimé* le message par erreur.
+Ho *cancellato~eliminato* il messaggio per errore. | J'ai *supprimé* le message par erreur.
 salvare{enregistrer (un fichier)} | enregistrer (un fichier)
 Non dimenticare di *salvare* il file. | N'oublie pas d'*enregistrer* le fichier.
 inoltrare | transférer (un message)
-Puoi *inoltrarmi* la sua risposta? | Tu peux me *transférer* sa réponse ?
+Puoi *inoltrarmi~girarmi* la sua risposta? | Tu peux me *transférer* sa réponse ?
 la chiocciola | l'arobase
 Il mio indirizzo è sara *chiocciola* posta punto it. | Mon adresse est sara *arobase* posta point it.
 la casella di posta | la boîte de réception
-La mia *casella di posta* è piena. | Ma *boîte de réception* est pleine.
+La mia *casella di posta~casella di posta elettronica* è piena. | Ma *boîte de réception* est pleine.
 ## Les formules | Opening and closing a message
 ringraziare | remercier
 La *ringrazio* per la Sua risposta. | Je vous *remercie* pour votre réponse.
@@ -43,15 +43,15 @@ dare del tu (a qualcuno) | tutoyer
 Possiamo *darci del tu*? | On peut se *tutoyer* ?
 ## Le contenu du message | What the message says
 informare | informer
-La *informo* che il corso è pieno. | Je vous *informe* que le cours est complet.
+La *informo~avviso~avverto* che il corso è pieno. | Je vous *informe* que le cours est complet.
 l'argomento | le sujet
-L'*argomento* della lettera è chiaro. | Le *sujet* de la lettre est clair.
+L'*argomento~oggetto* della lettera è chiaro. | Le *sujet* de la lettre est clair.
 la richiesta | la demande
-Abbiamo ricevuto la Sua *richiesta*. | Nous avons reçu votre *demande*.
+Abbiamo ricevuto la Sua *richiesta~domanda*. | Nous avons reçu votre *demande*.
 la scadenza | la date limite
-La *scadenza* è il trenta giugno. | La *date limite* est le trente juin.
+La *scadenza~data limite~data di scadenza* è il trenta giugno. | La *date limite* est le trente juin.
 riguardo a | au sujet de
-Le scrivo *riguardo alla* Sua richiesta. | Je vous écris *au sujet de* votre demande.
+Le scrivo *riguardo alla~a proposito della~in merito alla~in relazione alla~circa la* Sua richiesta. | Je vous écris *au sujet de* votre demande.
 in allegato | ci-joint
 *In allegato* trova il mio curriculum. | Vous trouverez *ci-joint* mon CV.
 risolvere[risolto] | résoudre
@@ -59,14 +59,14 @@ Speriamo di *risolvere* presto il problema. | Nous espérons *résoudre* bientô
 il motivo~la ragione | la raison
 Il *motivo* della mia lettera è semplice. | La *raison* de ma lettre est simple.
 appena possibile | dès que possible
-Ci risponda *appena possibile*, per favore. | Répondez-nous *dès que possible*, s'il vous plaît.
+Ci risponda *appena possibile~il prima possibile~al più presto~quanto prima*, per favore. | Répondez-nous *dès que possible*, s'il vous plaît.
 a disposizione | à disposition
 Siamo *a disposizione* per ogni domanda. | Nous sommes *à disposition* pour toute question.
 ## Bien écrire | Writing well
 la frase | la phrase
 Questa *frase* non è chiara. | Cette *phrase* n'est pas claire.
 l'errore di ortografia | la faute d'orthographe
-C'è un *errore di ortografia* nel titolo. | Il y a une *faute d'orthographe* dans le titre.
+C'è un *errore di ortografia~errore ortografico~errore d'ortografia* nel titolo. | Il y a une *faute d'orthographe* dans le titre.
 la grammatica | la grammaire
 La *grammatica* mi sembra più facile adesso. | La *grammaire* me semble plus facile maintenant.
 la virgola | la virgule
@@ -74,9 +74,9 @@ Qui manca una *virgola*. | Ici, il manque une *virgule*.
 la maiuscola | la majuscule
 In italiano i giorni non hanno la *maiuscola*. | En italien, les jours ne prennent pas de *majuscule*.
 il paragrafo | le paragraphe
-Ho riscritto il primo *paragrafo*. | J'ai réécrit le premier *paragraphe*.
+Ho riscritto il primo *paragrafo~capoverso*. | J'ai réécrit le premier *paragraphe*.
 la bozza | le brouillon
-È solo una *bozza*, non inviarla. | C'est seulement un *brouillon*, ne l'envoie pas.
+È solo una *bozza~brutta copia*, non inviarla. | C'est seulement un *brouillon*, ne l'envoie pas.
 rileggere[riletto] | relire
 *Rileggi* il testo prima di inviarlo. | *Relis* le texte avant de l'envoyer.
 l'accento | l'accent
@@ -97,7 +97,7 @@ Abbiamo avuto una lunga *conversazione*. | Nous avons eu une longue *conversatio
 la pronuncia | la prononciation
 La tua *pronuncia* è molto chiara. | Ta *prononciation* est très claire.
 fare pratica | pratiquer, s'exercer
-Per *fare pratica* parlo con i vicini. | Pour *pratiquer*, je parle avec les voisins.
+Per *fare pratica~esercitarmi* parlo con i vicini. | Pour *pratiquer*, je parle avec les voisins.
 la tappa | l'étape
 La prossima *tappa* è il livello B1. | La prochaine *étape* est le niveau B1.
 la sfida | le défi

@@ -120,11 +120,11 @@ E The mirror is *above* the table. = Le miroir est au-dessus de la table.
 E The kitchen is *opposite* the living room. = La cuisine est en face du salon.
 E We live *on* the third floor. = Nous habitons au troisième étage.
 Q There's a lamp ___ the table. [au-dessus de] = Il y a une lampe au-dessus de la table. > above~over / below / opposite
-Q The bank is ___ the station. [en face de] = La banque est en face de la gare. > opposite / opposite of / above
+Q The bank is ___ the station. [en face de] = La banque est en face de la gare. > opposite~across from / opposite of / above
 Q My room is ___ the second floor. = Ma chambre est au deuxième étage. > on / at / to
 Q The toilet is at the ___ of the corridor. = Les toilettes sont au bout du couloir. > end / finish / last
 Q The lamp is ___ the corner. = La lampe est dans le coin. > in / over / to
-Q They live in the flat ___ us. [au-dessous de] = Ils habitent l'appartement en dessous du nôtre. > below / opposite / above
+Q They live in the flat ___ us. [au-dessous de] = Ils habitent l'appartement en dessous du nôtre. > below~under~beneath~underneath / opposite / above
 Q The garden is at the ___ of the house. = Le jardin est à l'arrière de la maison. > back / behind / after
 Q We stood in front ___ the lift. = Nous étions debout devant l'ascenseur. > of / to / at
 ## Too et enough : trop, assez
@@ -139,7 +139,7 @@ E The kitchen is *too small* for a table. = La cuisine est trop petite pour une 
 E Is the bed *big enough*? = Le lit est-il assez grand ?
 E We haven't got *enough shelves*. = Nous n'avons pas assez d'étagères.
 Q This room is ___ dark. [trop] = Cette pièce est trop sombre. > too / enough / too much
-Q The oven isn't ___. [chaud, assez] = Le four n'est pas assez chaud. > hot enough / enough hot / too hot
+Q The oven isn't ___. [chaud, assez] = Le four n'est pas assez chaud. > hot enough~warm enough / enough hot / too hot
 Q There aren't ___ chairs. [assez] = Il n'y a pas assez de chaises. > enough / too / very
 Q The rent is too high ___ us. = Le loyer est trop élevé pour nous. > for / to / of
 Q He's tall ___ to touch the ceiling. [assez] = Il est assez grand pour toucher le plafond. > enough / too / very
@@ -192,13 +192,13 @@ T| négatif | Don't add sugar! | n'ajoute pas de sucre
 E *First*, cut the onions. = D'abord, coupe les oignons.
 E *Then* add the garlic. = Ensuite, ajoute l'ail.
 E *Finally*, put the cake in the oven. = Enfin, mets le gâteau au four.
-Q ___, wash your hands. [d'abord] = D'abord, lave-toi les mains. > First~Firstly / Final / One
+Q ___, wash your hands. [d'abord] = D'abord, lave-toi les mains. > First~Firstly~First of all / Final / One
 Q ___ too much salt! [mettre, négatif] = Ne mets pas trop de sel ! > Don't put~Do not put / Not put / No put
-Q Cook the pasta, ___ add the cheese. [ensuite] = Fais cuire les pâtes, puis ajoute le fromage. > then / first / after
-Q ___ the butter for one minute. [chauffer] = Fais chauffer le beurre une minute. > Heat~Warm / Heating / Heats
+Q Cook the pasta, ___ add the cheese. [ensuite] = Fais cuire les pâtes, puis ajoute le fromage. > then~next~and then / first / after
+Q ___ the butter for one minute. [chauffer] = Fais chauffer le beurre une minute. > Heat~Warm~Heat up / Heating / Heats
 Q After ___, put it in the fridge. = Après cela, mets-le au réfrigérateur. > that / then / next
-Q ___, serve the soup hot. [enfin] = Enfin, sers la soupe chaude. > Finally / Final / End
-Q ___ all the ingredients together. [mélanger] = Mélange tous les ingrédients. > Mix / Mixing / To mix
+Q ___, serve the soup hot. [enfin] = Enfin, sers la soupe chaude. > Finally~Lastly / Final / End
+Q ___ all the ingredients together. [mélanger] = Mélange tous les ingrédients. > Mix~Combine~Blend / Mixing / To mix
 Q Please ___ open the oven! [négatif] = S'il te plaît, n'ouvre pas le four ! > don't~do not / no / not
 ## A few, a little, a lot of : quelques, un peu de
 Le choix dépend du nom : se compte-t-il ou non ?
@@ -339,12 +339,12 @@ T| up, down | en haut, en bas | up the hill
 E We walked *through* the old town. = Nous avons traversé la vieille ville à pied.
 E Go *past* the church and turn left. = Passez devant l'église et tournez à gauche.
 E They swam *across* the lake. = Ils ont traversé le lac à la nage.
-Q She ran ___ the house and closed the door. [entrer dans] = Elle est entrée en courant dans la maison et a fermé la porte. > into / through / across
+Q She ran ___ the house and closed the door. [entrer dans] = Elle est entrée en courant dans la maison et a fermé la porte. > into~inside / through / across
 Q The train goes ___ a tunnel. [à travers] = Le train traverse un tunnel. > through / across / along
 Q We walked ___ the river for an hour. [le long de] = Nous avons marché une heure le long de la rivière. > along / into / through
 Q Walk ___ the hill to the castle. [monter] = Montez la colline jusqu'au château. > up / down / into
 Q The dog jumped ___ of the car. [sortir de] = Le chien a sauté hors de la voiture. > out / off / away
-Q You go ___ a bank, then a church. [passer devant] = Tu passes devant une banque, puis une église. > past / into / through
+Q You go ___ a bank, then a church. [passer devant] = Tu passes devant une banque, puis une église. > past~by / into / through
 Q There's a bridge ___ the river. [au-dessus de, d'un côté à l'autre] = Il y a un pont sur la rivière. > across~over / through / along
 Q He fell ___ the stairs. [descendre] = Il est tombé dans l'escalier. > down / into / under
 ## Get : un verbe, plusieurs sens
@@ -629,13 +629,13 @@ E I'm saving money *to* travel. = J'économise pour voyager.
 E We stayed at home *because of* the snow. = Nous sommes restés à la maison à cause de la neige.
 E He was ill, *so* he didn't go to work. = Il était malade, donc il n'est pas allé au travail.
 Q I went to the shop ___ some bread. [buy, but] = Je suis allé au magasin pour acheter du pain. > to buy / for buy / buying
-Q The match was cancelled ___ the rain. [à cause de] = Le match a été annulé à cause de la pluie. > because of / because / so
+Q The match was cancelled ___ the rain. [à cause de] = Le match a été annulé à cause de la pluie. > because of~due to~owing to / because / so
 Q She was tired, ___ she went to bed. [donc] = Elle était fatiguée, donc elle est allée se coucher. > so / because / for
-Q I like my job ___ I meet a lot of people. [parce que] = J'aime mon travail parce que je rencontre beaucoup de monde. > because / because of / so
-Q We're learning English ___ work in Canada. [pour] = Nous apprenons l'anglais pour travailler au Canada. > to / for / so
+Q I like my job ___ I meet a lot of people. [parce que] = J'aime mon travail parce que je rencontre beaucoup de monde. > because~as~since / because of / so
+Q We're learning English ___ work in Canada. [pour] = Nous apprenons l'anglais pour travailler au Canada. > to~in order to~so as to / for / so
 Q This present is ___ your teacher. [pour] = Ce cadeau est pour ton professeur. > for / to / because
 Q He's a firefighter ___ he wants to help people. [parce que] = Il est pompier parce qu'il veut aider les gens. > because / so / to
-Q We arrived late ___ the traffic. [à cause de] = Nous sommes arrivés en retard à cause de la circulation. > because of / because / for
+Q We arrived late ___ the traffic. [à cause de] = Nous sommes arrivés en retard à cause de la circulation. > because of~due to~owing to / because / for
 ## Just, already, yet, still
 Avec le present perfect, ces petits mots précisent où l'on en est.
 T| just | venir de | She has just left.
@@ -758,7 +758,7 @@ E He isn't *as* lazy *as* his brother. = Il n'est pas aussi paresseux que son fr
 E Anna is *much more* patient than me. = Anna est beaucoup plus patiente que moi.
 Q I'm not as tall ___ my sister. = Je ne suis pas aussi grand que ma sœur. > as / than / like
 Q He's more selfish ___ his brother. = Il est plus égoïste que son frère. > than / as / that
-Q My father is ___ older than my mother. [beaucoup] = Mon père est beaucoup plus âgé que ma mère. > much~a lot / very / more
+Q My father is ___ older than my mother. [beaucoup] = Mon père est beaucoup plus âgé que ma mère. > much~a lot~far / very / more
 Q You're ___ impatient as a child! [aussi] = Tu es aussi impatient qu'un enfant ! > as / so / more
 Q Tom is ___ than Ben. [lazy] = Tom est plus paresseux que Ben. > lazier / more lazy / lazyer
 Q She's a ___ taller than me. [un peu] = Elle est un peu plus grande que moi. > bit~little / few / much
@@ -942,7 +942,7 @@ Q My grandfather ___ speak four languages. [can, passé] = Mon grand-père savai
 Q We were ___ to find a pharmacy. [able, can] = Nous avons réussi à trouver une pharmacie. > able / can / could
 Q He couldn't ___ his arm. [move] = Il ne pouvait pas bouger le bras. > move / to move / moved
 Q When I was little, I ___ run very fast. [can, passé] = Quand j'étais petit, je pouvais courir très vite. > could / can / able
-Q ___ you hear me at the back? [can, passé] = Vous m'entendiez, au fond ? > Could / Did / Were
+Q ___ you hear me at the back? [can, passé] = Vous m'entendiez, au fond ? > Could / Have / Were
 Q She ___ able to walk after the operation. [be, passé] = Elle a pu marcher après l'opération. > was / could / were
 Q I ___ eat for two days. [can, passé négatif] = Je n'ai pas pu manger pendant deux jours. > couldn't~could not / can't / wasn't
 ## Had to, didn't have to : l'obligation au passé
@@ -991,7 +991,7 @@ T| Why don't you…? | pourquoi ne pas… ?
 E You *should* go to bed earlier. = Tu devrais te coucher plus tôt.
 E She *shouldn't* work so much. = Elle ne devrait pas travailler autant.
 E *If I were you, I'd* stay at home. = Si j'étais toi, je resterais à la maison.
-Q You ___ see a dentist. [conseil] = Tu devrais voir un dentiste. > should / shall / would
+Q You ___ see a dentist. [conseil] = Tu devrais voir un dentiste. > should~ought to / shall / would
 Q He should ___ less coffee. [drink] = Il devrait boire moins de café. > drink / to drink / drinks
 Q You ___ eat so fast. [conseil, négatif] = Tu ne devrais pas manger aussi vite. > shouldn't~should not / wouldn't / haven't
 Q If I ___ you, I'd take a holiday. [be] = Si j'étais toi, je prendrais des vacances. > were~was / am / be
@@ -1209,7 +1209,7 @@ E The queen is kind, *but* the king is cruel. = La reine est gentille, mais le r
 E The film is long. *However*, it's never boring. = Le film est long. Cependant, il n'est jamais ennuyeux.
 Q ___ it was late, they kept reading. [bien que] = Bien qu'il fût tard, ils continuèrent à lire. > Although~Though~Even though / However / But
 Q The thief ran fast, ___ the police caught him. [mais] = Le voleur a couru vite, mais la police l'a attrapé. > but / so / because
-Q The book is good. ___, the film is better. [cependant] = Le livre est bien. Cependant, le film est meilleur. > However / Although / Even if
+Q The book is good. ___, the film is better. [cependant] = Le livre est bien. Cependant, le film est meilleur. > However~Nevertheless~Nonetheless / Although / Even if
 Q I'll watch it ___ if it's in Japanese. [même] = Je le regarderai même s'il est en japonais. > even / although / same
 Q He's a hero, ___ he's afraid of dogs. [mais] = C'est un héros, mais il a peur des chiens. > but / so / because
 Q ___ she's a great actor, she isn't famous. [bien que] = Bien qu'elle soit une grande actrice, elle n'est pas célèbre. > Although~Though~Even though / But / However
@@ -1250,7 +1250,7 @@ Q I ___ think it's a good idea. [do, négatif] = Je ne pense pas que ce soit une
 Q "I love this film!" "So ___ I!" [do] = « J'adore ce film ! – Moi aussi ! » > do / am / love
 Q "I don't like the ending." "___ do I." [moi non plus] = « Je n'aime pas la fin. – Moi non plus. » > Neither~Nor / So / Either
 Q What do you think ___ the music? = Que penses-tu de la musique ? > of~about / at / to
-Q I ___ agree with you. [totalement] = Je suis totalement d'accord avec toi. > totally~completely / total / complete
+Q I ___ agree with you. [totalement] = Je suis totalement d'accord avec toi. > totally~completely~entirely~fully~absolutely / total / complete
 Q As far as I ___, it's a true story. [know] = Pour autant que je sache, c'est une histoire vraie. > know / knew / knows
 ## Le passif au passé : was written by
 **Was / were** + participe passé ; **by** introduit l'auteur de l'action.

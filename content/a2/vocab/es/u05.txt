@@ -1,46 +1,46 @@
 # Prendre un rendez-vous par téléphone | Make an appointment over the phone
 ## Au téléphone | On the phone
 descolgar~coger el teléfono | décrocher (le téléphone)
-Nadie *descuelga* en la oficina. | Personne ne *décroche* au bureau.
+Nadie *descuelga~contesta~responde* en la oficina. | Personne ne *décroche* au bureau.
 colgar | raccrocher
 No *cuelgue*, por favor, le paso con el médico. | Ne *raccrochez* pas, s'il vous plaît, je vous passe le médecin.
 sonar | sonner
 Tu teléfono está *sonando* en la cocina. | Ton téléphone est en train de *sonner* dans la cuisine.
 el contestador | le répondeur
-Deje un mensaje en el *contestador*. | Laissez un message sur le *répondeur*.
+Deje un mensaje en el *contestador~contestador automático~buzón de voz*. | Laissez un message sur le *répondeur*.
 la llamada | l'appel
 Tengo tres *llamadas* perdidas de mi madre. | J'ai trois *appels* manqués de ma mère.
 devolver la llamada | rappeler (au téléphone)
-El dentista me va a *devolver la llamada*. | Le dentiste va me *rappeler*.
+El dentista me va a *devolver la llamada~volver a llamar~llamar de vuelta*. | Le dentiste va me *rappeler*.
 la cobertura | le réseau (téléphonique)
 En el sótano no hay *cobertura~señal*. | À la cave, il n'y a pas de *réseau*.
 la batería | la batterie
 La *batería* dura todo el día. | La *batterie* dure toute la journée.
 dejar un mensaje | laisser un message
-¿Quiere *dejar un mensaje* para la directora? | Voulez-vous *laisser un message* pour la directrice ?
+¿Quiere *dejar un mensaje~dejar un recado* para la directora? | Voulez-vous *laisser un message* pour la directrice ?
 equivocarse de número | se tromper de numéro
-Perdone, me he *equivocado de número*. | Excusez-moi, je me suis *trompé de numéro*.
+Perdone, me he *equivocado de número~confundido de número*. | Excusez-moi, je me suis *trompé de numéro*.
 ## Fixer une date | Setting a date
 fijar | fixer
-Vamos a *fijar* una fecha para la reunión. | Nous allons *fixer* une date pour la réunion.
+Vamos a *fijar~poner~acordar~concertar* una fecha para la reunión. | Nous allons *fixer* une date pour la réunion.
 confirmar | confirmer
 Llamo para *confirmar* mi cita del martes. | J'appelle pour *confirmer* mon rendez-vous de mardi.
 aplazar~posponer | reporter
-Tenemos que *aplazar~posponer* la cita hasta el lunes. | Nous devons *reporter* le rendez-vous à lundi.
+Tenemos que *aplazar~posponer~retrasar~postergar* la cita hasta el lunes. | Nous devons *reporter* le rendez-vous à lundi.
 la agenda | l'agenda
 Lo apunto ahora mismo en mi *agenda*. | Je le note tout de suite dans mon *agenda*.
 pasado mañana | après-demain
 La doctora está libre *pasado mañana*. | La docteure est libre *après-demain*.
 anteayer | avant-hier
-Llamé *anteayer*, pero nadie contestó. | J'ai appelé *avant-hier*, mais personne n'a répondu.
+Llamé *anteayer~antes de ayer~antier*, pero nadie contestó. | J'ai appelé *avant-hier*, mais personne n'a répondu.
 el horario | les horaires
 El *horario* de la clínica está en la puerta. | Les *horaires* de la clinique sont sur la porte.
 puntual | ponctuel
 Mi jefa siempre es muy *puntual*. | Ma cheffe est toujours très *ponctuelle*.
 venir bien{convenir, arranger} | convenir (à quelqu'un)
-¿Le *viene bien* el jueves a las cinco? | Jeudi à cinq heures vous *convient*-il ?
+¿Le *viene bien~va bien~conviene~queda bien* el jueves a las cinco? | Jeudi à cinq heures vous *convient*-il ?
 al día siguiente | le lendemain
-Me llamaron *al día siguiente*. | On m'a appelé *le lendemain*.
+Me llamaron *al día siguiente~el día siguiente~al otro día*. | On m'a appelé *le lendemain*.
 ## Chez le dentiste, chez le coiffeur | At the dentist's, at the hairdresser's
 el dentista | le dentiste
 El *dentista* me ha mirado las muelas. | Le *dentiste* m'a examiné les molaires.
@@ -59,20 +59,20 @@ Necesito su *fecha de nacimiento*. | J'ai besoin de votre *date de naissance*.
 la sala de espera | la salle d'attente
 Hay diez personas en la *sala de espera*. | Il y a dix personnes dans la *salle d'attente*.
 el corte de pelo | la coupe de cheveux
-¿Cuánto cuesta un *corte de pelo*? | Combien coûte une *coupe de cheveux* ?
+¿Cuánto cuesta un *corte de pelo~corte*? | Combien coûte une *coupe de cheveux* ?
 el consultorio~la consulta | le cabinet (médical)
 El *consultorio* está en la segunda planta. | Le *cabinet* est au deuxième étage.
 ## À la mairie | At the town hall
 el ayuntamiento | la mairie
 El *ayuntamiento* cierra los viernes por la tarde. | La *mairie* ferme le vendredi après-midi.
 el formulario | le formulaire
-Tiene que rellenar este *formulario* con letras mayúsculas. | Vous devez remplir ce *formulaire* en majuscules.
+Tiene que rellenar este *formulario~impreso* con letras mayúsculas. | Vous devez remplir ce *formulaire* en majuscules.
 rellenar | remplir
-¿Me ayudas a *rellenar* estos papeles? | Tu m'aides à *remplir* ces papiers ?
+¿Me ayudas a *rellenar~completar~llenar~cumplimentar* estos papeles? | Tu m'aides à *remplir* ces papiers ?
 la firma | la signature
 Falta su *firma* al final de la página. | Il manque votre *signature* à la fin de la page.
 la fotocopia | la photocopie
-Traiga una *fotocopia* de su pasaporte. | Apportez une *photocopie* de votre passeport.
+Traiga una *fotocopia~copia* de su pasaporte. | Apportez une *photocopie* de votre passeport.
 la ventanilla | le guichet
 La *ventanilla* número tres está cerrada. | Le *guichet* numéro trois est fermé.
 la cola~la fila | la file d'attente
@@ -80,20 +80,20 @@ Hay una *cola~fila* muy larga delante del ayuntamiento. | Il y a une très longu
 obligatorio | obligatoire
 El documento de identidad es *obligatorio*. | Le document d'identité est *obligatoire*.
 el documento | le document
-¿Qué *documentos* necesito para la inscripción? | De quels *documents* ai-je besoin pour l'inscription ?
+¿Qué *documentos~papeles* necesito para la inscripción? | De quels *documents* ai-je besoin pour l'inscription ?
 imprimir[impreso] | imprimer
 ¿Puede *imprimir* este documento, por favor? | Pouvez-vous *imprimer* ce document, s'il vous plaît ?
 ## S'excuser et s'arranger | Apologising and sorting things out
 disculparse | s'excuser
-Quiero *disculparme* por el retraso. | Je veux m'*excuser* pour le retard.
+Quiero *disculparme~pedir perdón~pedir disculpas~excusarme* por el retraso. | Je veux m'*excuser* pour le retard.
 avisar | prévenir
-*Avisa* a tu hermano: la cita es a las cuatro. | *Préviens* ton frère : le rendez-vous est à quatre heures.
+*Avisa~Avísale~Informa* a tu hermano: la cita es a las cuatro. | *Préviens* ton frère : le rendez-vous est à quatre heures.
 darse prisa | se dépêcher
-Tenemos que *darnos prisa*, el autobús sale ya. | Nous devons nous *dépêcher*, le bus part tout de suite.
+Tenemos que *darnos prisa~apresurarnos~apurarnos*, el autobús sale ya. | Nous devons nous *dépêcher*, le bus part tout de suite.
 contar con | compter sur
 Puedes *contar con* mi ayuda. | Tu peux *compter sur* mon aide.
 la excusa | l'excuse
-Siempre tiene una buena *excusa*. | Il a toujours une bonne *excuse*.
+Siempre tiene una buena *excusa~disculpa*. | Il a toujours une bonne *excuse*.
 imposible | impossible
 Es *imposible* llegar antes de las nueve. | C'est *impossible* d'arriver avant neuf heures.
 molestar | déranger
@@ -101,6 +101,6 @@ Perdone, no quiero *molestar*. | Excusez-moi, je ne veux pas *déranger*.
 urgente | urgent
 Es un mensaje *urgente* para el doctor Ruiz. | C'est un message *urgent* pour le docteur Ruiz.
 el retraso | le retard
-El tren llega con una hora de *retraso*. | Le train arrive avec une heure de *retard*.
+El tren llega con una hora de *retraso~demora~atraso*. | Le train arrive avec une heure de *retard*.
 sentirlo{être désolé} | être désolé
-Lo *siento* mucho, no puedo ir. | Je suis vraiment *désolé*, je ne peux pas y aller.
+Lo *siento~lamento* mucho, no puedo ir. | Je suis vraiment *désolé*, je ne peux pas y aller.

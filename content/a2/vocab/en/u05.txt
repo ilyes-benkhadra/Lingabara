@@ -7,13 +7,13 @@ Don't *hang up*, I'm still here! | Ne *raccroche* pas, je suis encore là !
 ring[rang, rung] | sonner
 Your phone is *ringing* in the kitchen. | Ton téléphone *sonne* dans la cuisine.
 the answering machine | le répondeur
-I left a message on your *answering machine*. | J'ai laissé un message sur ton *répondeur*.
+I left a message on your *answering machine~answerphone~voicemail*. | J'ai laissé un message sur ton *répondeur*.
 the phone call~the call | l'appel
 I'm waiting for an important *call~phone call*. | J'attends un *appel* important.
 call back | rappeler
-Can you *call back* tomorrow? | Vous pouvez *rappeler* demain ?
+Can you *call back~ring back~phone back* tomorrow? | Vous pouvez *rappeler* demain ?
 the signal | le réseau (téléphonique)
-There's no *signal* in the mountains. | Il n'y a pas de *réseau* à la montagne.
+There's no *signal~reception~coverage* in the mountains. | Il n'y a pas de *réseau* à la montagne.
 the battery[the batteries] | la batterie
 My phone *battery* is almost empty. | La *batterie* de mon téléphone est presque vide.
 leave a message | laisser un message
@@ -22,30 +22,30 @@ the wrong number | le mauvais numéro
 Sorry, you have the *wrong number*. | Désolé, vous avez fait un *mauvais numéro*.
 ## Fixer une date | Setting a date
 arrange | fixer, organiser
-Let's *arrange* a meeting for next week. | *Fixons* une réunion pour la semaine prochaine.
+Let's *arrange~fix~set up~schedule* a meeting for next week. | *Fixons* une réunion pour la semaine prochaine.
 confirm | confirmer
 Please call to *confirm* your appointment. | Merci d'appeler pour *confirmer* votre rendez-vous.
 postpone~put off | reporter
-We have to *postpone~put off* the meeting. | Nous devons *reporter* la réunion.
+We have to *postpone~put off~delay* the meeting. | Nous devons *reporter* la réunion.
 the diary | l'agenda
-I'll write it in my *diary*. | Je vais le noter dans mon *agenda*.
+I'll write it in my *diary~calendar~planner*. | Je vais le noter dans mon *agenda*.
 the day after tomorrow | après-demain
 The doctor is free *the day after tomorrow*. | Le médecin est libre *après-demain*.
 the day before yesterday | avant-hier
 I saw her *the day before yesterday*. | Je l'ai vue *avant-hier*.
 the opening hours[au pluriel] | les horaires d'ouverture
-The *opening hours* are on the door. | Les *horaires d'ouverture* sont sur la porte.
+The *opening hours~opening times* are on the door. | Les *horaires d'ouverture* sont sur la porte.
 punctual~on time | ponctuel
 Please be *punctual~on time* tomorrow. | Sois *ponctuel* demain, s'il te plaît.
 suit | convenir (à quelqu'un)
-Does Thursday morning *suit* you? | Est-ce que jeudi matin te *convient* ?
+Does Thursday morning *suit~work for* you? | Est-ce que jeudi matin te *convient* ?
 the next day | le lendemain
-She called again *the next day*. | Elle a rappelé *le lendemain*.
+She called again *the next day~the following day~the day after*. | Elle a rappelé *le lendemain*.
 ## Chez le dentiste, chez le coiffeur | At the dentist's, at the hairdresser's
 the dentist | le dentiste
 I'm afraid of the *dentist*. | J'ai peur du *dentiste*.
 the hairdresser | le coiffeur
-My *hairdresser* is on holiday this week. | Mon *coiffeur* est en vacances cette semaine.
+My *hairdresser~barber~hairstylist* is on holiday this week. | Mon *coiffeur* est en vacances cette semaine.
 the secretary[the secretaries] | le secrétaire
 The *secretary* answers the phone. | Le *secrétaire* répond au téléphone.
 the patient | le patient
@@ -55,20 +55,20 @@ Can you write your *surname~last name~family name* here? | Vous pouvez écrire v
 spell | épeler
 How do you *spell* your name? | Comment *épelez*-vous votre nom ?
 the date of birth | la date de naissance
-What's your *date of birth*? | Quelle est votre *date de naissance* ?
+What's your *date of birth~birth date~birthdate*? | Quelle est votre *date de naissance* ?
 the waiting room | la salle d'attente
 There are six people in the *waiting room*. | Il y a six personnes dans la *salle d'attente*.
 the haircut | la coupe de cheveux
 I really like your new *haircut*. | J'aime beaucoup ta nouvelle *coupe de cheveux*.
 the surgery{le cabinet}~the practice | le cabinet (médical)
-The *surgery~practice* opens at half past eight. | Le *cabinet* ouvre à huit heures et demie.
+The *surgery~practice~clinic* opens at half past eight. | Le *cabinet* ouvre à huit heures et demie.
 ## À la mairie | At the town hall
 the town hall | la mairie
-The *town hall* is next to the church. | La *mairie* est à côté de l'église.
+The *town hall~city hall* is next to the church. | La *mairie* est à côté de l'église.
 the form | le formulaire
 I don't understand this *form*. | Je ne comprends pas ce *formulaire*.
 fill in~fill out | remplir (un formulaire)
-Please *fill in~fill out* this form. | Veuillez *remplir* ce formulaire.
+Please *fill in~fill out~complete* this form. | Veuillez *remplir* ce formulaire.
 the signature | la signature
 Your *signature* is missing here. | Il manque votre *signature* ici.
 the photocopy~the copy | la photocopie
@@ -78,20 +78,20 @@ Please go to *counter~desk* number four. | Allez au *guichet* numéro quatre, s'
 the queue~the line | la file d'attente
 There's always a long *queue~line* here. | Il y a toujours une longue *file d'attente* ici.
 compulsory~mandatory~obligatory | obligatoire
-The photo is *compulsory~mandatory~obligatory*. | La photo est *obligatoire*.
+The photo is *compulsory~mandatory~obligatory~required*. | La photo est *obligatoire*.
 the document | le document
-Have you got all your *documents*? | Avez-vous tous vos *documents* ?
+Have you got all your *documents~papers*? | Avez-vous tous vos *documents* ?
 print~print out | imprimer
 Can you *print~print out* this page for me? | Peux-tu m'*imprimer* cette page ?
 ## S'excuser et s'arranger | Apologising and sorting things out
 apologise~apologize | s'excuser
-You have to *apologise~apologize* to your sister. | Tu dois t'*excuser* auprès de ta sœur.
+You have to *apologise~apologize~say sorry* to your sister. | Tu dois t'*excuser* auprès de ta sœur.
 let someone know[let, let] | prévenir
-Please *let us know* if you can't come. | *Prévenez-nous* si vous ne pouvez pas venir.
+Please *let us know~tell us* if you can't come. | *Prévenez-nous* si vous ne pouvez pas venir.
 hurry up~hurry | se dépêcher
-*Hurry up~Hurry*, the film is starting! | *Dépêche-toi*, le film commence !
+*Hurry up~Hurry~Be quick*, the film is starting! | *Dépêche-toi*, le film commence !
 count on~rely on | compter sur
-You can always *count on~rely on* me. | Tu peux toujours *compter sur* moi.
+You can always *count on~rely on~depend on* me. | Tu peux toujours *compter sur* moi.
 the excuse | l'excuse
 He always has a good *excuse*. | Il a toujours une bonne *excuse*.
 impossible | impossible
@@ -103,4 +103,4 @@ Can I call you? It's *urgent*. | Je peux t'appeler ? C'est *urgent*.
 the delay | le retard
 The *delay* is about one hour. | Le *retard* est d'environ une heure.
 sorry to hear that | désolé de l'apprendre
-You're ill? I'm *sorry to hear that*. | Tu es malade ? Je suis *désolé de l'apprendre*.
+You're ill? I'm *sorry to hear that~sorry to hear it*. | Tu es malade ? Je suis *désolé de l'apprendre*.

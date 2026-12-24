@@ -3,26 +3,26 @@
 la noticia | la nouvelle
 Tengo una buena *noticia* para ti. | J'ai une bonne *nouvelle* pour toi.
 ¿qué hay de nuevo?~¿qué cuentas? | quoi de neuf ?
-Hola, Karim, ¿*qué hay de nuevo~qué cuentas*? | Salut Karim, *quoi de neuf* ?
+Hola, Karim, ¿*qué hay de nuevo~qué cuentas~qué novedades hay*? | Salut Karim, *quoi de neuf* ?
 todo va bien | tout va bien
-Tranquila, mamá, *todo va bien~todo está bien*. | Ne t'inquiète pas, maman, *tout va bien*.
+Tranquila, mamá, *todo va bien~todo está bien~todo bien*. | Ne t'inquiète pas, maman, *tout va bien*.
 verse | se voir
 Hace meses que no nos *vemos*. | Ça fait des mois que nous ne nous sommes pas *vus*.
 el familiar | le proche (de la famille)
-Muchos *familiares* vinieron desde Argentina para verla. | Beaucoup de *proches* sont venus d'Argentine pour la voir.
+Muchos *familiares~parientes~allegados* vinieron desde Argentina para verla. | Beaucoup de *proches* sont venus d'Argentine pour la voir.
 saludar | saluer
 *Saluda* a tus padres de mi parte. | *Salue* tes parents de ma part.
 últimamente | dernièrement
 *Últimamente~Recientemente* trabajo demasiado. | *Dernièrement*, je travaille trop.
 el cambio de vida | le changement de vie
-Mudarse al campo fue un gran *cambio de vida*. | Partir vivre à la campagne a été un grand *changement de vie*.
+Mudarse al campo fue un gran *cambio de vida~cambio*. | Partir vivre à la campagne a été un grand *changement de vie*.
 el conocido | la connaissance (une personne)
 No es un amigo, es solo un *conocido*. | Ce n'est pas un ami, c'est juste une *connaissance*.
 jubilarse | prendre sa retraite
-Mi padre se *jubila* el mes que viene. | Mon père *prend sa retraite* le mois prochain.
+Mi padre se *jubila~retira* el mes que viene. | Mon père *prend sa retraite* le mois prochain.
 ## Les grands événements | Big events
 embarazada{enceinte (attention, pas « embarrassée »)} | enceinte
-Mi hermana está *embarazada* de cinco meses. | Ma sœur est *enceinte* de cinq mois.
+Mi hermana está *embarazada~encinta* de cinco meses. | Ma sœur est *enceinte* de cinq mois.
 divorciarse | divorcer
 Mis tíos se *divorciaron* hace dos años. | Mon oncle et ma tante ont *divorcé* il y a deux ans.
 separarse | se séparer
@@ -38,51 +38,51 @@ Es una *pareja* muy feliz. | C'est un *couple* très heureux.
 el novio[la novia (la petite amie)] | le petit ami
 Nora nos presentó a su *novio*. | Nora nous a présenté son *petit ami*.
 el ascenso | la promotion (au travail)
-Celebramos su *ascenso* en un restaurante. | Nous avons fêté sa *promotion* au restaurant.
+Celebramos su *ascenso~promoción* en un restaurante. | Nous avons fêté sa *promotion* au restaurant.
 la viuda[el viudo (le veuf)] | la veuve
 Mi vecina es *viuda* desde hace diez años. | Ma voisine est *veuve* depuis dix ans.
 ## Réagir à une nouvelle | Reacting to news
 ¡enhorabuena!~¡felicidades! | félicitations !
 ¡*Enhorabuena~Felicidades~Felicitaciones* por tu nuevo trabajo! | *Félicitations* pour ton nouveau travail !
 preocuparse | s'inquiéter
-No te *preocupes*, no es grave. | Ne t'*inquiète* pas, ce n'est pas grave.
+No te *preocupes~inquietes*, no es grave. | Ne t'*inquiète* pas, ce n'est pas grave.
 aliviado | soulagé
 Estoy *aliviado~aliviada*: el accidente no fue grave. | Je suis *soulagé* : l'accident n'était pas grave.
 sorprendido | étonné
-Todos estamos muy *sorprendidos*. | Nous sommes tous très *étonnés*.
+Todos estamos muy *sorprendidos~asombrados*. | Nous sommes tous très *étonnés*.
 alegrarse | se réjouir
 Me *alegro* mucho de verte. | Je me *réjouis* beaucoup de te voir.
 desear | souhaiter
 Te *deseo* mucha suerte con el examen. | Je te *souhaite* bonne chance pour l'examen.
 decepcionado | déçu
-El equipo perdió y estamos *decepcionados*. | L'équipe a perdu et nous sommes *déçus*.
+El equipo perdió y estamos *decepcionados~desilusionados*. | L'équipe a perdu et nous sommes *déçus*.
 la pena{la peine, le chagrin} | la peine
-Sentí mucha *pena* cuando me lo contaste. | J'ai eu beaucoup de *peine* quand tu me l'as raconté.
+Sentí mucha *pena~tristeza* cuando me lo contaste. | J'ai eu beaucoup de *peine* quand tu me l'as raconté.
 ¡no me digas! | sans blague !
 ¿Lina se casa? ¡*No me digas~No me lo digas*! | Lina se marie ? *Sans blague* !
 tranquilizar | rassurer
-El médico nos *tranquilizó* enseguida. | Le médecin nous a tout de suite *rassurés*.
+El médico nos *tranquilizó~ha tranquilizado~calmó* enseguida. | Le médecin nous a tout de suite *rassurés*.
 ## Garder le contact | Keeping in touch
 la tarjeta de Navidad | la carte de Noël
-Cada año envío una *tarjeta de Navidad~postal de Navidad* a mis tíos. | Chaque année, j'envoie une *carte de Noël* à mon oncle et ma tante.
+Cada año envío una *tarjeta de Navidad~postal de Navidad~tarjeta navideña~postal navideña* a mis tíos. | Chaque année, j'envoie une *carte de Noël* à mon oncle et ma tante.
 el sobre | l'enveloppe
 Escribe la dirección en el *sobre*. | Écris l'adresse sur l'*enveloppe*.
 el sello | le timbre
-Necesito un *sello* para esta postal. | J'ai besoin d'un *timbre* pour cette carte postale.
+Necesito un *sello~timbre* para esta postal. | J'ai besoin d'un *timbre* pour cette carte postale.
 la postal | la carte postale
-Me envió una *postal* desde Cuba. | Il m'a envoyé une *carte postale* de Cuba.
+Me envió una *postal~tarjeta postal* desde Cuba. | Il m'a envoyé une *carte postale* de Cuba.
 la red social | le réseau social
 Paso demasiado tiempo en las *redes sociales*. | Je passe trop de temps sur les *réseaux sociaux*.
 publicar | publier
-Sara *publica* fotos de sus viajes. | Sara *publie* des photos de ses voyages.
+Sara *publica~sube~cuelga* fotos de sus viajes. | Sara *publie* des photos de ses voyages.
 el comentario | le commentaire
 Leí todos los *comentarios* de tu foto. | J'ai lu tous les *commentaires* de ta photo.
 la conexión | la connexion
 La *conexión* a internet es muy lenta en el pueblo. | La *connexion* à Internet est très lente au village.
 el enlace | le lien
-Haz clic en este *enlace* para ver el vídeo. | Clique sur ce *lien* pour voir la vidéo.
+Haz clic en este *enlace~vínculo~link* para ver el vídeo. | Clique sur ce *lien* pour voir la vidéo.
 mantener el contacto | garder le contact
-Queremos *mantener el contacto* con nuestros vecinos. | Nous voulons *garder le contact* avec nos voisins.
+Queremos *mantener el contacto~mantener contacto~seguir en contacto~estar en contacto* con nuestros vecinos. | Nous voulons *garder le contact* avec nos voisins.
 ## Secrets et vérités | Secrets and truths
 el secreto | le secret
 ¿Puedes guardar un *secreto*? | Tu peux garder un *secret* ?
@@ -99,8 +99,8 @@ Mis hijos se *pelean* por el mando de la tele. | Mes enfants se *disputent* pour
 reconciliarse | se réconcilier
 Los dos hermanos por fin se han *reconciliado*. | Les deux frères se sont enfin *réconciliés*.
 enamorarse | tomber amoureux
-Se *enamoró* de una compañera de clase. | Il est *tombé amoureux* d'une camarade de classe.
+Se *enamoró~ha enamorado* de una compañera de clase. | Il est *tombé amoureux* d'une camarade de classe.
 cotillear~chismear | faire des commérages
-En la oficina *cotillean~chismean* todo el día. | Au bureau, ils *font des commérages* toute la journée.
+En la oficina *cotillean~chismean~chismorrean* todo el día. | Au bureau, ils *font des commérages* toute la journée.
 confiar en | faire confiance à
-*Confío en* mis amigos de siempre. | Je *fais confiance à* mes amis de toujours.
+*Confío en~Tengo confianza en* mis amigos de siempre. | Je *fais confiance à* mes amis de toujours.

@@ -3,17 +3,17 @@
 la notizia | la nouvelle
 Ho una bella *notizia* per voi! | J'ai une bonne *nouvelle* pour vous !
 che c'è di nuovo? | quoi de neuf ?
-Ciao Karim, *che c'è di nuovo*? | Salut Karim, *quoi de neuf* ?
+Ciao Karim, *che c'è di nuovo~cosa c'è di nuovo~che cosa c'è di nuovo*? | Salut Karim, *quoi de neuf* ?
 va tutto bene~tutto bene | tout va bien
 A casa *va tutto bene*, grazie. | À la maison, *tout va bien*, merci.
 vedersi | se voir
 Non ci *vediamo* da sei mesi. | Nous ne nous sommes pas *vus* depuis six mois.
 i parenti[au singulier : il parente] | les membres de la famille
-I miei *parenti* vivono tutti in Calabria. | Tous les *membres de ma famille* vivent en Calabre.
+I miei *parenti~familiari* vivono tutti in Calabria. | Tous les *membres de ma famille* vivent en Calabre.
 salutare | saluer
 *Saluta* i tuoi genitori da parte mia. | *Salue* tes parents de ma part.
 ultimamente | dernièrement
-*Ultimamente* lavoro troppo e dormo poco. | *Dernièrement*, je travaille trop et je dors peu.
+*Ultimamente~Recentemente~Di recente~Negli ultimi tempi* lavoro troppo e dormo poco. | *Dernièrement*, je travaille trop et je dors peu.
 il cambiamento | le changement
 Un bebè è un grande *cambiamento*. | Un bébé est un grand *changement*.
 il conoscente | la connaissance (une personne)
@@ -30,24 +30,24 @@ Sara e Karim si sono *lasciati~separati*. | Sara et Karim se sont *séparés*.
 morire[morto] | mourir
 Il loro cane è *morto* la settimana scorsa. | Leur chien est *mort* la semaine dernière.
 la morte | la mort
-La *morte* di suo nonno l'ha cambiata. | La *mort* de son grand-père l'a changée.
+La *morte~scomparsa* di suo nonno l'ha cambiata. | La *mort* de son grand-père l'a changée.
 il funerale | l'enterrement
 Tutto il paese è venuto al *funerale*. | Tout le village est venu à l'*enterrement*.
 la coppia | le couple
 Sono una *coppia* molto unita. | Ils forment un *couple* très uni.
 il fidanzato~il ragazzo | le petit ami
-Nora ci ha presentato il suo *fidanzato~ragazzo*. | Nora nous a présenté son *petit ami*.
+Nora ci ha presentato il suo *fidanzato~ragazzo~compagno*. | Nora nous a présenté son *petit ami*.
 la promozione | la promotion (au travail)
 Ho avuto una *promozione* in ufficio. | J'ai eu une *promotion* au bureau.
 la vedova | la veuve
 La signora del terzo piano è *vedova*. | La dame du troisième étage est *veuve*.
 ## Réagir à une nouvelle | Reacting to news
 congratulazioni! | félicitations !
-*Congratulazioni!* Ho saputo che ti sposi. | *Félicitations !* J'ai appris que tu te maries.
+*Congratulazioni!~Complimenti!* Ho saputo che ti sposi. | *Félicitations !* J'ai appris que tu te maries.
 preoccuparsi | s'inquiéter
 Non ti *preoccupare*, non è grave. | Ne t'*inquiète* pas, ce n'est pas grave.
 sollevato | soulagé
-Sono *sollevato*, l'operazione è andata bene. | Je suis *soulagé*, l'opération s'est bien passée.
+Sono *sollevato~sollevata*, l'operazione è andata bene. | Je suis *soulagé*, l'opération s'est bien passée.
 sorpreso~stupito | étonné
 Eravamo tutti *sorpresi~stupiti* dalla notizia. | Nous étions tous *étonnés* par la nouvelle.
 rallegrarsi | se réjouir
@@ -59,12 +59,12 @@ Adam è *deluso*: non l'hanno assunto. | Adam est *déçu* : ils ne l'ont pas em
 la tristezza | la tristesse
 La *tristezza* passerà con il tempo. | La *tristesse* passera avec le temps.
 davvero | vraiment
-*Davvero?* Non ci posso credere! | *Vraiment ?* Je n'arrive pas à y croire !
+*Davvero?~Veramente?~Sul serio?* Non ci posso credere! | *Vraiment ?* Je n'arrive pas à y croire !
 tranquillizzare~rassicurare | rassurer
 Il medico ci ha *tranquillizzati~rassicurati*. | Le médecin nous a *rassurés*.
 ## Garder le contact | Keeping in touch
 il biglietto di auguri | la carte de vœux
-Ho scritto un *biglietto di auguri* a tutti. | J'ai écrit une *carte de vœux* à tout le monde.
+Ho scritto un *biglietto di auguri~biglietto d'auguri* a tutti. | J'ai écrit une *carte de vœux* à tout le monde.
 la busta | l'enveloppe
 Scrivi l'indirizzo sulla *busta*. | Écris l'adresse sur l'*enveloppe*.
 il francobollo | le timbre
@@ -72,9 +72,9 @@ Mi servono due *francobolli* per la Francia. | J'ai besoin de deux *timbres* pou
 la cartolina | la carte postale
 Mandaci una *cartolina* da Capri! | Envoie-nous une *carte postale* de Capri !
 il social (network)[i social] | le réseau social
-Passa troppo tempo sui *social*. | Il passe trop de temps sur les *réseaux sociaux*.
+Passa troppo tempo sui *social~social network*. | Il passe trop de temps sur les *réseaux sociaux*.
 pubblicare | publier
-Ha *pubblicato* le foto del matrimonio. | Elle a *publié* les photos du mariage.
+Ha *pubblicato~postato* le foto del matrimonio. | Elle a *publié* les photos du mariage.
 il commento | le commentaire
 Il tuo *commento* mi ha fatto ridere. | Ton *commentaire* m'a fait rire.
 la connessione | la connexion
@@ -87,7 +87,7 @@ Dobbiamo *restare in contatto~rimanere in contatto*! | Nous devons *garder le co
 il segreto | le secret
 Ti dico un *segreto*, ma non parlarne. | Je te dis un *secret*, mais n'en parle pas.
 la voce{la rumeur}~il pettegolezzo | la rumeur
-Non è vero, è solo una *voce*. | Ce n'est pas vrai, c'est seulement une *rumeur*.
+Non è vero, è solo una *voce~diceria*. | Ce n'est pas vrai, c'est seulement une *rumeur*.
 mentire~dire bugie | mentir
 Non sa *mentire*, diventa subito rosso. | Il ne sait pas *mentir*, il devient tout de suite rouge.
 la bugia | le mensonge
@@ -97,7 +97,7 @@ Voglio sapere tutta la *verità*. | Je veux savoir toute la *vérité*.
 litigare | se disputer
 Abbiamo *litigato* per una sciocchezza. | Nous nous sommes *disputés* pour une bêtise.
 fare pace | se réconcilier
-I due fratelli hanno *fatto pace*. | Les deux frères se sont *réconciliés*.
+I due fratelli hanno *fatto pace~fatto la pace*. | Les deux frères se sont *réconciliés*.
 innamorarsi | tomber amoureux
 Si è *innamorato* della sua vicina. | Il est *tombé amoureux* de sa voisine.
 tradire | trahir

@@ -1,28 +1,28 @@
 # Organiser une fête avec des amis | Organise a party with friends
 ## Tout préparer | Getting everything ready
 organisieren | organiser
-Wer *organisiert* dieses Jahr das Fest? | Qui *organise* la fête cette année ?
+Wer *organisiert~veranstaltet* dieses Jahr das Fest? | Qui *organise* la fête cette année ?
 die Einladung[die Einladungen] | l'invitation
 Ich habe die *Einladung* zur Hochzeit bekommen. | J'ai reçu l'*invitation* au mariage.
 der Gast[die Gäste] | l'invité
 Es kommen ungefähr vierzig *Gäste*. | Environ quarante *invités* viennent.
 vorbereiten | préparer
-Wir müssen noch das Essen *vorbereiten*. | Nous devons encore *préparer* le repas.
+Wir müssen noch das Essen *vorbereiten~zubereiten~machen*. | Nous devons encore *préparer* le repas.
 die Dekoration[die Dekorationen] | la décoration
-Die *Dekoration* ist in dieser Kiste. | La *décoration* est dans ce carton.
+Die *Dekoration~Deko* ist in dieser Kiste. | La *décoration* est dans ce carton.
 die Kerze[die Kerzen] | la bougie
 Puste die *Kerzen* aus und wünsch dir etwas! | Souffle les *bougies* et fais un vœu !
 der Luftballon[die Luftballons] | le ballon (de baudruche)
-Die roten *Luftballons* hängen am Eingang. | Les *ballons* rouges sont accrochés à l'entrée.
+Die roten *Luftballons~Ballons* hängen am Eingang. | Les *ballons* rouges sont accrochés à l'entrée.
 der Saal[die Säle] | la salle
-Wir haben einen *Saal* am Fluss gemietet. | Nous avons loué une *salle* au bord de la rivière.
+Wir haben einen *Saal~Raum* am Fluss gemietet. | Nous avons loué une *salle* au bord de la rivière.
 sich kümmern um | s'occuper de
 Ich *kümmere mich um* die Musik. | Je m'*occupe de* la musique.
 die Musikanlage[die Musikanlagen] | la chaîne hi-fi
-Die *Musikanlage* vom Nachbarn ist sehr laut. | La *chaîne hi-fi* du voisin est très forte.
+Die *Musikanlage~Stereoanlage~Anlage* vom Nachbarn ist sehr laut. | La *chaîne hi-fi* du voisin est très forte.
 ## Le buffet | The buffet
 das Buffet[die Buffets] | le buffet
-Das *Buffet* ist im Garten. | Le *buffet* est dans le jardin.
+Das *Buffet~Büfett~Büffet* ist im Garten. | Le *buffet* est dans le jardin.
 anstoßen[stößt an, hat angestoßen] | trinquer
 Wir möchten mit euch *anstoßen*. | Nous voudrions *trinquer* avec vous.
 die Pommes~die Pommes frites[au pluriel] | les frites
@@ -38,22 +38,22 @@ Wir nehmen *Becher* aus Papier. | Nous prenons des *gobelets* en papier.
 den Tisch decken | mettre la table
 Wer kann bitte *den Tisch decken*? | Qui peut *mettre la table*, s'il vous plaît ?
 das belegte Brot~das Sandwich[belegte Brote] | le sandwich
-Ich habe *belegte Brote* mit Käse gemacht. | J'ai fait des *sandwichs* au fromage.
+Ich habe *belegte Brote~Sandwiches~Sandwichs~Butterbrote~Brote* mit Käse gemacht. | J'ai fait des *sandwichs* au fromage.
 die Olive[die Oliven] | l'olive
 Diese *Oliven* kommen aus Griechenland. | Ces *olives* viennent de Grèce.
 ## L'ambiance | The atmosphere
 die Stimmung | l'ambiance
-Auf der Party war tolle *Stimmung*. | À la fête, il y avait une super *ambiance*.
+Auf der Party war tolle *Stimmung~Atmosphäre*. | À la fête, il y avait une super *ambiance*.
 das Kostüm[die Kostüme] | le déguisement
 Im Karneval trage ich ein *Kostüm*. | Au carnaval, je porte un *déguisement*.
 das Lied[die Lieder] | la chanson
 Dieses *Lied* kennen alle. | Tout le monde connaît cette *chanson*.
 klatschen | applaudir
-Das Publikum hat lange *geklatscht*. | Le public a longtemps *applaudi*.
+Das Publikum hat lange *geklatscht~applaudiert*. | Le public a longtemps *applaudi*.
 der Witz[die Witze] | la blague
 Mein Onkel erzählt immer denselben *Witz*. | Mon oncle raconte toujours la même *blague*.
 Spaß machen{plaisanter} | plaisanter
-Keine Angst, er will nur *Spaß machen*! | N'aie pas peur, il veut seulement *plaisanter* !
+Keine Angst, er will nur *Spaß machen~scherzen~Witze machen~einen Witz machen*! | N'aie pas peur, il veut seulement *plaisanter* !
 der Musiker[die Musiker] | le musicien
 Die *Musiker* spielen bis Mitternacht. | Les *musiciens* jouent jusqu'à minuit.
 das Klavier[die Klaviere] | le piano
@@ -64,13 +64,13 @@ gemütlich | agréable, chaleureux
 Bei euch ist es immer so *gemütlich*. | Chez vous, c'est toujours si *chaleureux*.
 ## Accepter ou refuser | Saying yes or no
 annehmen{accepter}[nimmt an, hat angenommen] | accepter
-Karim hat unsere Einladung *angenommen*. | Karim a *accepté* notre invitation.
+Karim hat unsere Einladung *angenommen~akzeptiert*. | Karim a *accepté* notre invitation.
 ablehnen | refuser
-Leider musste sie die Einladung *ablehnen*. | Malheureusement, elle a dû *refuser* l'invitation.
+Leider musste sie die Einladung *ablehnen~ausschlagen*. | Malheureusement, elle a dû *refuser* l'invitation.
 vorschlagen[schlägt vor, hat vorgeschlagen] | proposer
 Darf ich etwas anderes *vorschlagen*? | Puis-je *proposer* autre chose ?
 gern~gerne | volontiers, avec plaisir
-Ich komme *gern~gerne* zu deiner Party. | Je viens *avec plaisir* à ta fête.
+Ich komme *gern~gerne~mit Vergnügen~mit Freude* zu deiner Party. | Je viens *avec plaisir* à ta fête.
 Lust haben | avoir envie
 Vielleicht wirst du morgen *Lust haben*. | Tu auras peut-être *envie* demain.
 entscheiden[hat entschieden] | décider
@@ -80,16 +80,16 @@ Alle Freunde haben *zugesagt*. | Tous les amis ont *confirmé leur venue*.
 der Vorschlag[die Vorschläge] | la proposition
 Dein *Vorschlag* gefällt mir sehr. | Ta *proposition* me plaît beaucoup.
 ein anderes Mal | une autre fois
-Schade, dann *ein anderes Mal*! | Dommage, ce sera pour *une autre fois* !
+Schade, dann *ein anderes Mal~ein andermal*! | Dommage, ce sera pour *une autre fois* !
 begleiten | accompagner
-Soll ich dich zur Haltestelle *begleiten*? | Tu veux que je t'*accompagne* à l'arrêt ?
+Soll ich dich zur Haltestelle *begleiten~bringen*? | Tu veux que je t'*accompagne* à l'arrêt ?
 ## Fêtes et traditions | Festivals and traditions
 die Tradition[die Traditionen] | la tradition
 Das ist eine alte *Tradition* in meiner Familie. | C'est une vieille *tradition* dans ma famille.
 Weihnachten[sans article] | Noël
 An *Weihnachten* sind wir bei Oma. | À *Noël*, nous sommes chez mamie.
 der Heiligabend | la veille de Noël
-Am *Heiligabend* gibt es bei uns Fisch. | La *veille de Noël*, chez nous, on mange du poisson.
+Am *Heiligabend~Heiligen Abend* gibt es bei uns Fisch. | La *veille de Noël*, chez nous, on mange du poisson.
 das Neujahr~der Neujahrstag | le Nouvel An
 An *Neujahr* schlafen alle lange. | Au *Nouvel An*, tout le monde dort tard.
 der Ramadan | le ramadan
@@ -99,7 +99,7 @@ Wie *feiert* man bei euch Geburtstage? | Comment *fête*-t-on les anniversaires 
 das Feuerwerk[die Feuerwerke] | le feu d'artifice
 Das *Feuerwerk* beginnt um Mitternacht. | Le *feu d'artifice* commence à minuit.
 der Umzug{le défilé}[die Umzüge] | le défilé
-Der *Umzug* geht durch das Zentrum. | Le *défilé* traverse le centre.
+Der *Umzug~Festzug* geht durch das Zentrum. | Le *défilé* traverse le centre.
 der Feiertag[die Feiertage] | le jour férié
 Morgen ist *Feiertag*, alles ist zu. | Demain, c'est un *jour férié*, tout est fermé.
 schenken | offrir

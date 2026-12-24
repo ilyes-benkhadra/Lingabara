@@ -11,7 +11,7 @@ Falta un poco de *pimienta* en la salsa. | Il manque un peu de *poivre* dans la 
 la nata~la crema | la crème
 El postre lleva fresas con *nata*. | Le dessert est fait de fraises à la *crème*.
 la seta~el champiñón | le champignon
-En otoño buscamos *setas~champiñones* en el bosque. | En automne, nous cherchons des *champignons* dans la forêt.
+En otoño buscamos *setas~champiñones~hongos* en el bosque. | En automne, nous cherchons des *champignons* dans la forêt.
 la pasta | les pâtes
 Los niños quieren *pasta* con tomate. | Les enfants veulent des *pâtes* à la tomate.
 la miel | le miel
@@ -19,35 +19,35 @@ Tomo el té con *miel* y limón. | Je prends le thé avec du *miel* et du citron
 el ingrediente | l'ingrédient
 La lista de *ingredientes* es muy corta. | La liste des *ingrédients* est très courte.
 la fresa | la fraise
-Las *fresas* de este mercado son muy dulces. | Les *fraises* de ce marché sont très sucrées.
+Las *fresas~frutillas* de este mercado son muy dulces. | Les *fraises* de ce marché sont très sucrées.
 ## Les ustensiles | Kitchen tools
 la olla | la marmite
-Pon la *olla* grande en el fuego. | Mets la grande *marmite* sur le feu.
+Pon la *olla~cacerola~marmita* grande en el fuego. | Mets la grande *marmite* sur le feu.
 la sartén | la poêle
 La *sartén* está muy caliente, ten cuidado. | La *poêle* est très chaude, fais attention.
 el bol | le bol
-Mezcla la harina y los huevos en un *bol*. | Mélange la farine et les œufs dans un *bol*.
+Mezcla la harina y los huevos en un *bol~cuenco~tazón*. | Mélange la farine et les œufs dans un *bol*.
 la tapa | le couvercle
-Pon la *tapa* y espera diez minutos. | Mets le *couvercle* et attends dix minutes.
+Pon la *tapa~tapadera* y espera diez minutos. | Mets le *couvercle* et attends dix minutes.
 la balanza | la balance
-Necesito una *balanza* para pesar el azúcar. | J'ai besoin d'une *balance* pour peser le sucre.
+Necesito una *balanza~báscula* para pesar el azúcar. | J'ai besoin d'une *balance* pour peser le sucre.
 la batidora | le mixeur
-Haz la sopa con la *batidora*. | Fais la soupe avec le *mixeur*.
+Haz la sopa con la *batidora~licuadora*. | Fais la soupe avec le *mixeur*.
 el delantal | le tablier
-Ponte el *delantal* antes de cocinar. | Mets ton *tablier* avant de cuisiner.
+Ponte el *delantal~mandil* antes de cocinar. | Mets ton *tablier* avant de cuisiner.
 la bandeja | le plateau
 Lleva los vasos en una *bandeja*. | Porte les verres sur un *plateau*.
 la cuchara de madera | la cuillère en bois
-Usa una *cuchara de madera* para la salsa. | Utilise une *cuillère en bois* pour la sauce.
+Usa una *cuchara de madera~cuchara de palo* para la salsa. | Utilise une *cuillère en bois* pour la sauce.
 el fuego | le feu
 Deja la sopa a *fuego* lento. | Laisse la soupe à *feu* doux.
 ## Les gestes du cuisinier | What the cook does
 cortar | couper
 *Corta* el pan con este cuchillo. | *Coupe* le pain avec ce couteau.
 mezclar | mélanger
-Hay que *mezclar* bien todos los ingredientes. | Il faut bien *mélanger* tous les ingrédients.
+Hay que *mezclar~revolver* bien todos los ingredientes. | Il faut bien *mélanger* tous les ingrédients.
 añadir~agregar | ajouter
-Luego *añade~agrega* la leche poco a poco. | Ensuite, *ajoute* le lait petit à petit.
+Luego *añade~agrega~echa~pon* la leche poco a poco. | Ensuite, *ajoute* le lait petit à petit.
 pelar | éplucher
 Primero se *pelan* las patatas. | D'abord, on *épluche* les pommes de terre.
 hervir | bouillir
@@ -55,13 +55,13 @@ El agua ya está *hirviendo*. | L'eau est déjà en train de *bouillir*.
 freír[frito] | frire
 Mi madre va a *freír* el pescado en aceite de oliva. | Ma mère va faire *frire* le poisson dans l'huile d'olive.
 calentar | faire chauffer
-Voy a *calentar* la sopa de ayer. | Je vais *faire chauffer* la soupe d'hier.
+Voy a *calentar~recalentar* la sopa de ayer. | Je vais *faire chauffer* la soupe d'hier.
 remover | remuer
-Tienes que *remover* la salsa todo el tiempo. | Tu dois *remuer* la sauce tout le temps.
+Tienes que *remover~revolver~mover* la salsa todo el tiempo. | Tu dois *remuer* la sauce tout le temps.
 echar | verser
-*Echa* un poco de aceite en la sartén. | *Verse* un peu d'huile dans la poêle.
+*Echa~Vierte~Pon* un poco de aceite en la sartén. | *Verse* un peu d'huile dans la poêle.
 decorar | décorer
-Vamos a *decorar* la tarta con frutas. | Nous allons *décorer* la tarte avec des fruits.
+Vamos a *decorar~adornar* la tarta con frutas. | Nous allons *décorer* la tarte avec des fruits.
 ## Quantités et durées | Quantities and timing
 el gramo | le gramme
 Compra cien *gramos* de queso. | Achète cent *grammes* de fromage.
@@ -74,7 +74,7 @@ Quiero dos *rebanadas* de pan con mantequilla. | Je veux deux *tranches* de pain
 la pizca | la pincée
 Solo necesita una *pizca* de sal. | Il ne faut qu'une *pincée* de sel.
 aproximadamente~más o menos | environ
-El arroz tarda *aproximadamente~más o menos* veinte minutos. | Le riz met *environ* vingt minutes.
+El arroz tarda *aproximadamente~más o menos~unos~cerca de~alrededor de* veinte minutos. | Le riz met *environ* vingt minutes.
 pesar | peser
 ¿Puedes *pesar* las manzanas? | Tu peux *peser* les pommes ?
 la porción~la ración | la portion
@@ -91,15 +91,15 @@ Este limón está muy *ácido~agrio*. | Ce citron est très *acide*.
 crudo | cru
 En Japón se come mucho pescado *crudo*. | Au Japon, on mange beaucoup de poisson *cru*.
 hecho{cuit, à point} | cuit
-La carne no está bien *hecha*. | La viande n'est pas bien *cuite*.
+La carne no está bien *hecha~cocida~cocinada*. | La viande n'est pas bien *cuite*.
 quemar | brûler
-¡Cuidado, se *quema* el pastel! | Attention, le gâteau *brûle* !
+¡Cuidado, se *quema~está quemando* el pastel! | Attention, le gâteau *brûle* !
 la grasa | la graisse
 Esta carne tiene demasiada *grasa*. | Cette viande a trop de *graisse*.
 el olor | l'odeur
-Me encanta el *olor* del pan caliente. | J'adore l'*odeur* du pain chaud.
+Me encanta el *olor~aroma* del pan caliente. | J'adore l'*odeur* du pain chaud.
 el sabor | le goût
-El *sabor* de esta sopa es un poco raro. | Le *goût* de cette soupe est un peu bizarre.
+El *sabor~gusto* de esta sopa es un poco raro. | Le *goût* de cette soupe est un peu bizarre.
 servir | servir
 El camarero *sirve* el pescado con limón. | Le serveur *sert* le poisson avec du citron.
 enfriar | refroidir

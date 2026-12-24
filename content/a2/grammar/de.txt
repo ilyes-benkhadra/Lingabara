@@ -216,7 +216,7 @@ T| Zuerst schneide ich die Zwiebeln. | verbe en deuxième place
 E *Zuerst* wasche ich das Gemüse. = D'abord, je lave les légumes.
 E *Danach* kommt das Fleisch in die Pfanne. = Ensuite, la viande va dans la poêle.
 E *Zum Schluss* gebe ich Salz dazu. = À la fin, j'ajoute du sel.
-Q ___ schneide ich das Brot, dann esse ich. [d'abord] = D'abord je coupe le pain, puis je mange. > Zuerst~Erst / Danach / Zum Schluss
+Q ___ schneide ich das Brot, dann esse ich. [d'abord] = D'abord je coupe le pain, puis je mange. > Zuerst~Erst~Zunächst~Als Erstes / Danach / Zum Schluss
 Q Dann ___ wir die Eier in die Schüssel. [geben] = Ensuite, nous mettons les œufs dans le saladier. > geben / gibt / gebt
 Q Zum ___ gibt es Kuchen. = Pour finir, il y a du gâteau. > Schluss / Ende / Schließlich
 Q Zuerst ___ man die Kartoffeln waschen. [müssen] = D'abord, il faut laver les pommes de terre. > muss / müssen / musst
@@ -540,12 +540,12 @@ E Ist das dein Mantel? Ja, das ist *meiner*. = C'est ton manteau ? Oui, c'est le
 E Mein Hemd ist weiß, *deins* ist blau. = Ma chemise est blanche, la tienne est bleue.
 E Ich suche einen Gürtel, aber ich finde *keinen*. = Je cherche une ceinture, mais je n'en trouve aucune.
 Q Ist das deine Tasche? Nein, das ist nicht ___. [mein] = C'est ton sac ? Non, ce n'est pas le mien. > meine / meiner / mein
-Q Wessen Buch ist das? Das ist ___. [mein] = À qui est ce livre ? C'est le mien. > meins / mein / meiner
+Q Wessen Buch ist das? Das ist ___. [mein] = À qui est ce livre ? C'est le mien. > meins~meines / mein / meiner
 Q Sein Pullover ist rot, ___ ist grün. [ihr] = Son pull (à lui) est rouge, le sien (à elle) est vert. > ihrer / ihre / ihr
 Q Hast du einen Stift? Ja, hier ist ___. [ein] = Tu as un crayon ? Oui, en voici un. > einer / ein / eins
 Q ___ von uns hat genug Geld. [kein] = Aucun de nous n'a assez d'argent. > Keiner / Kein / Keinen
 Q Meine Schuhe sind alt, ___ sind neu. [dein] = Mes chaussures sont vieilles, les tiennes sont neuves. > deine / deiner / deinen
-Q Du hast ein Auto, wir haben ___. [kein] = Tu as une voiture, nous n'en avons pas. > keins / kein / keinen
+Q Du hast ein Auto, wir haben ___. [kein] = Tu as une voiture, nous n'en avons pas. > keins~keines / kein / keinen
 Q Ich brauche einen Koffer. Leihst du mir ___? [dein] = J'ai besoin d'une valise. Tu me prêtes la tienne ? > deinen / deiner / deins
 ## Zu + infinitif
 Après beaucoup de verbes et d'expressions, l'infinitif est précédé de **zu** et se place à la fin.
@@ -578,7 +578,7 @@ E Ich bin *1998* geboren. = Je suis né en 1998.
 E *Mit sechzehn* hat er die Schule verlassen. = À seize ans, il a quitté l'école.
 E *Vor zwei Jahren* war ich noch Schülerin. = Il y a deux ans, j'étais encore élève.
 Q ___ sechs Jahren konnte ich schon lesen. [à l'âge de] = À six ans, je savais déjà lire. > Mit / In / Zu
-Q Im ___ 2010 ist sie nach Bonn gezogen. = En 2010, elle a déménagé à Bonn. > Jahr / Jahre / Jahren
+Q Im ___ 2010 ist sie nach Bonn gezogen. = En 2010, elle a déménagé à Bonn. > Jahr / Jahres / Jahren
 Q ___ fünf Jahren habe ich Abitur gemacht. [il y a] = Il y a cinq ans, j'ai passé le bac. > Vor / Seit / Mit
 Q Das Studium beginnt ___ Oktober. = Les études commencent en octobre. > im / am / um
 Q Mein Vater ist 1970 ___. [né] = Mon père est né en 1970. > geboren / geborn / gebären
@@ -637,13 +637,13 @@ T| Ich bleibe zu Hause, weil ich krank bin. | la cause avec weil
 E Er hat Erfahrung, *deshalb* bekommt er die Stelle. = Il a de l'expérience, c'est pourquoi il obtient le poste.
 E Der Lohn ist niedrig, *trotzdem* mag ich die Arbeit. = Le salaire est bas, mais j'aime quand même ce travail.
 E Ich war müde, *deshalb bin ich* früh gegangen. = J'étais fatigué, donc je suis parti tôt.
-Q Sie hat viel gelernt, ___ hat sie bestanden. [donc] = Elle a beaucoup travaillé, c'est pourquoi elle a réussi. > deshalb~deswegen~darum / trotzdem / weil
-Q Es ist kalt, ___ geht er ohne Jacke raus. [quand même] = Il fait froid, il sort quand même sans veste. > trotzdem / deshalb / weil
+Q Sie hat viel gelernt, ___ hat sie bestanden. [donc] = Elle a beaucoup travaillé, c'est pourquoi elle a réussi. > deshalb~deswegen~darum~daher~also~folglich / trotzdem / weil
+Q Es ist kalt, ___ geht er ohne Jacke raus. [quand même] = Il fait froid, il sort quand même sans veste. > trotzdem~dennoch / deshalb / weil
 Q Ich habe kein Geld, deshalb ___ ich nichts. [kaufen] = Je n'ai pas d'argent, donc je n'achète rien. > kaufe / kaufen / kauft
 Q Er kommt nicht, ___ er krank ist. [parce que] = Il ne vient pas parce qu'il est malade. > weil~da / deshalb / trotzdem
 Q Der Kurs ist schwer, trotzdem ___ er Spaß. [machen] = Le cours est difficile, mais il est quand même amusant. > macht / machen / mache
-Q Der Bus war weg, ___ bin ich gelaufen. [donc] = Le bus était parti, donc j'y suis allé à pied. > deshalb~deswegen~darum / weil / trotzdem
-Q Sie ist reich, ___ arbeitet sie jeden Tag. [quand même] = Elle est riche, elle travaille quand même tous les jours. > trotzdem / deshalb / denn
+Q Der Bus war weg, ___ bin ich gelaufen. [donc] = Le bus était parti, donc j'y suis allé à pied. > deshalb~deswegen~darum~also~daher~folglich / weil / trotzdem
+Q Sie ist reich, ___ arbeitet sie jeden Tag. [quand même] = Elle est riche, elle travaille quand même tous les jours. > trotzdem~dennoch / deshalb / denn
 Q Ich lerne Deutsch, ___ ich in Berlin leben möchte. [parce que] = J'apprends l'allemand parce que je voudrais vivre à Berlin. > weil~da / darum / denn
 ## Worauf, darauf : à quoi, à cela
 Pour une chose, on combine **wo-** ou **da-** avec la préposition. Pour une personne, on garde préposition + pronom.
@@ -806,14 +806,14 @@ T| pluriel | die Leute, die warten | les gens qui attendent
 E Das ist die Frau, *die* mir geholfen hat. = C'est la femme qui m'a aidé.
 E Ich habe einen Freund, *der* in Rom lebt. = J'ai un ami qui vit à Rome.
 E Das Mädchen, *das* dort steht, ist Lina. = La fille qui est là-bas, c'est Lina.
-Q Wer ist der Mann, ___ dort sitzt? [qui] = Qui est l'homme qui est assis là-bas ? > der / den / er
-Q Ich suche eine Person, ___ Deutsch spricht. [qui] = Je cherche une personne qui parle allemand. > die / der / sie
-Q Das Kind, ___ weint, ist mein Sohn. [qui] = L'enfant qui pleure est mon fils. > das / der / es
-Q Das sind die Nachbarn, ___ immer so laut sind. [qui] = Ce sont les voisins qui sont toujours si bruyants. > die / der / sie
+Q Wer ist der Mann, ___ dort sitzt? [qui] = Qui est l'homme qui est assis là-bas ? > der~welcher / den / er
+Q Ich suche eine Person, ___ Deutsch spricht. [qui] = Je cherche une personne qui parle allemand. > die~welche / der / sie
+Q Das Kind, ___ weint, ist mein Sohn. [qui] = L'enfant qui pleure est mon fils. > das~welches / der / es
+Q Das sind die Nachbarn, ___ immer so laut sind. [qui] = Ce sont les voisins qui sont toujours si bruyants. > die~welche / der / sie
 Q Er ist ein Mensch, der gern ___. [lachen] = C'est quelqu'un qui aime rire. > lacht / lachen / lache
 Q Ich mag Leute, die ehrlich ___. [sein] = J'aime les gens qui sont honnêtes. > sind / ist / sein
-Q Der Hund, ___ bellt, gehört uns. [qui] = Le chien qui aboie est à nous. > der / den / das
-Q Das ist ein Buch, ___ mir gefällt. [qui] = C'est un livre qui me plaît. > das / der / die
+Q Der Hund, ___ bellt, gehört uns. [qui] = Le chien qui aboie est à nous. > der~welcher / den / das
+Q Das ist ein Buch, ___ mir gefällt. [qui] = C'est un livre qui me plaît. > das~welches / der / die
 ## Den, die, das : le relatif complément
 Si le relatif est complément d'objet direct, il est à l'**accusatif** : seul le masculin change (**den**).
 T| masculin | der Freund, den ich besuche | l'ami que je vais voir
@@ -825,14 +825,14 @@ T| avec préposition | der Freund, mit dem ich lerne | l'ami avec qui j'étudie
 E Das ist der Film, *den* ich gesehen habe. = C'est le film que j'ai vu.
 E Die Frau, *die* du suchst, ist nicht da. = La femme que tu cherches n'est pas là.
 E Hier ist das Foto, *das* er gemacht hat. = Voici la photo qu'il a prise.
-Q Der Kollege, ___ ich meine, ist sehr nett. [que] = Le collègue dont je parle est très gentil. > den / der / dem
-Q Das ist die Freundin, ___ ich bewundere. [que] = C'est l'amie que j'admire. > die / den / der
-Q Wie heißt das Buch, ___ du liest? [que] = Comment s'appelle le livre que tu lis ? > das / den / was
-Q Der Mann, ___ uns begrüßt, ist mein Chef. [qui] = L'homme qui nous salue est mon chef. > der / den / dem
-Q Die Gäste, ___ wir eingeladen haben, kommen um acht. [que] = Les invités que nous avons conviés arrivent à huit heures. > die / den / denen
-Q Ist das der Mantel, ___ du gekauft hast? [que] = C'est le manteau que tu as acheté ? > den / der / dem
+Q Der Kollege, ___ ich meine, ist sehr nett. [que] = Le collègue dont je parle est très gentil. > den~welchen / der / dem
+Q Das ist die Freundin, ___ ich bewundere. [que] = C'est l'amie que j'admire. > die~welche / den / der
+Q Wie heißt das Buch, ___ du liest? [que] = Comment s'appelle le livre que tu lis ? > das~welches / den / was
+Q Der Mann, ___ uns begrüßt, ist mein Chef. [qui] = L'homme qui nous salue est mon chef. > der~welcher / den / dem
+Q Die Gäste, ___ wir eingeladen haben, kommen um acht. [que] = Les invités que nous avons conviés arrivent à huit heures. > die~welche / den / denen
+Q Ist das der Mantel, ___ du gekauft hast? [que] = C'est le manteau que tu as acheté ? > den~welchen / der / dem
 Q Das ist der Freund, mit ___ ich verreise. = C'est l'ami avec qui je pars en voyage. > dem / den / der
-Q Das Mädchen, ___ ich helfe, heißt Lina. [à qui] = La fille que j'aide s'appelle Lina. > dem / das / die
+Q Das Mädchen, ___ ich helfe, heißt Lina. [à qui] = La fille que j'aide s'appelle Lina. > dem~welchem / das / die
 ## Der Student, den Studenten : la déclinaison en -n
 Quelques noms masculins prennent **-(e)n** partout, sauf au nominatif singulier.
 T| nominatif | der Student | der Junge, der Herr
@@ -1012,13 +1012,13 @@ T| wenn nicht, sonst | sinon
 E *Wenn* du Zeit *hast*, trainieren wir zusammen. = Si tu as le temps, nous nous entraînerons ensemble.
 E Ruf mich an, *wenn* es dir schlechter geht. = Appelle-moi si tu vas plus mal.
 E Wenn ich viel schlafe, *habe* ich mehr Energie. = Si je dors beaucoup, j'ai plus d'énergie.
-Q ___ du abnehmen willst, iss weniger Zucker. [si] = Si tu veux maigrir, mange moins de sucre. > Wenn / Ob / Dass
+Q ___ du abnehmen willst, iss weniger Zucker. [si] = Si tu veux maigrir, mange moins de sucre. > Wenn~Falls / Ob / Dass
 Q Wenn es schön ___, gehen wir laufen. [sein] = S'il fait beau, nous irons courir. > ist / sein / bist
 Q Wenn du müde bist, ___ du schlafen. [sollen, conseil] = Si tu es fatigué, tu devrais dormir. > solltest / solltet / sollten
 Q Ich weiß nicht, ___ er Sport macht. [si] = Je ne sais pas s'il fait du sport. > ob / wenn / als
 Q Wenn ihr Hunger habt, ___ ich etwas. [kochen] = Si vous avez faim, je cuisine quelque chose. > koche / kocht / kochen
 Q Wir kommen später, wenn der Bus Verspätung ___. [haben] = Nous arriverons plus tard si le bus a du retard. > hat / habt / haben
-Q Beeil dich, ___ kommen wir zu spät! [sinon] = Dépêche-toi, sinon nous serons en retard ! > sonst / wenn / ob
+Q Beeil dich, ___ kommen wir zu spät! [sinon] = Dépêche-toi, sinon nous serons en retard ! > sonst~ansonsten~andernfalls / wenn / ob
 Q Wenn du nicht ___, wirst du krank. [aufpassen] = Si tu ne fais pas attention, tu vas tomber malade. > aufpasst / passt auf / aufpassen
 ## Impératif des verbes réfléchis et à particule
 À l'impératif, la particule va à la fin et le pronom réfléchi suit le verbe.
@@ -1216,7 +1216,7 @@ T| hinten, vorne | derrière, devant | nach hinten, nach vorne
 E Der Hund schläft *draußen*. = Le chien dort dehors.
 E Komm schnell *rein*, es regnet! = Entre vite, il pleut !
 E Die Vögel sind ganz *oben* im Baum. = Les oiseaux sont tout en haut de l'arbre.
-Q Die Katze will ___. [sortir] = Le chat veut sortir. > raus / draußen / drinnen
+Q Die Katze will ___. [sortir] = Le chat veut sortir. > raus~hinaus~nach draußen / draußen / drinnen
 Q Wir essen heute ___ im Garten. [dehors] = Aujourd'hui, nous mangeons dehors, dans le jardin. > draußen / raus / rein
 Q Geh bitte nach ___ in dein Zimmer. [en haut] = Monte dans ta chambre, s'il te plaît. > oben / unten / draußen
 Q Bei Regen bleiben die Hühner ___. [à l'intérieur] = Quand il pleut, les poules restent à l'intérieur. > drinnen / rein / hinein
@@ -1353,7 +1353,7 @@ Q Er ___ wohl im Stau stehen. [werden] = Il doit être dans les embouteillages. 
 Q Vielleicht ___ sie morgen. [kommen] = Elle viendra peut-être demain. > kommt / kommst / komme
 Q Du ___ sehr müde sein! [müssen] = Tu dois être très fatigué ! > musst / müsst / muss
 Q Wo ist Adam? – Er wird wohl in der Küche ___. [sein] = Où est Adam ? – Il doit être dans la cuisine. > sein / ist / gewesen
-Q Sie ist ___ schon weg. [probablement] = Elle est probablement déjà partie. > wahrscheinlich~vermutlich / wahrscheinliche / unwahrscheinlich
+Q Sie ist ___ schon weg. [probablement] = Elle est probablement déjà partie. > wahrscheinlich~vermutlich~wohl / wahrscheinliche / unwahrscheinlich
 Q Das ___ nicht wahr sein! [können] = Ce n'est pas possible ! > kann / kannst / können
 Q Das Paket ___ bestimmt morgen an. [ankommen] = Le colis arrivera sûrement demain. > kommt / ankommt / kommen
 Q Vielleicht ___ ihr recht. [haben] = Vous avez peut-être raison. > habt / haben / hat

@@ -141,12 +141,12 @@ E El vecino *que* vive arriba toca el piano. = Le voisin qui habite en haut joue
 E El sofá *que* compramos es rojo. = Le canapé que nous avons acheté est rouge.
 E Esta es la calle *donde* vivo. = C'est la rue où j'habite.
 Q El vecino ___ vive abajo es médico. = Le voisin qui habite en bas est médecin. > que / quien / donde
-Q La casa ___ crecí ya no existe. [lieu] = La maison où j'ai grandi n'existe plus. > donde~en la que~en que / que / dónde
+Q La casa ___ crecí ya no existe. [lieu] = La maison où j'ai grandi n'existe plus. > donde~en la que~en que~en la cual / que / dónde
 Q El espejo ___ compré es muy bonito. [chose] = Le miroir que j'ai acheté est très beau. > que / donde / cual
 Q ¿Cómo se llama el barrio ___ trabajas? = Comment s'appelle le quartier où tu travailles ? > donde~en el que~en que / que / quien
 Q Las chicas ___ viven aquí son estudiantes. = Les filles qui vivent ici sont étudiantes. > que / quienes / donde
 Q Es un horno ___ funciona muy bien. = C'est un four qui marche très bien. > que / donde / quien
-Q Esta es la habitación ___ dormimos. [lieu] = C'est la chambre où nous dormons. > donde~en la que~en que / que / cual
+Q Esta es la habitación ___ dormimos. [lieu] = C'est la chambre où nous dormons. > donde~en la que~en que~en la cual / que / cual
 Q Los muebles ___ están en el salón son nuevos. = Les meubles qui sont dans le salon sont neufs. > que / donde / quienes
 ## L'adjectif avant le nom : buen, gran, primer
 Quelques adjectifs perdent leur fin devant un nom **masculin singulier**.
@@ -179,11 +179,11 @@ E No hay *ningún* problema. = Il n'y a aucun problème.
 E Compramos *algunos* muebles nuevos. = Nous avons acheté quelques meubles neufs.
 Q No tengo ___ mueble. [aucun] = Je n'ai aucun meuble. > ningún / ninguno / algún
 Q ¿Hay ___ habitación libre? = Y a-t-il une chambre libre ? > alguna / algún / ninguno
-Q Visitamos ___ pisos ayer. [quelques] = Nous avons visité quelques appartements hier. > algunos / algún / ningunos
+Q Visitamos ___ pisos ayer. [quelques] = Nous avons visité quelques appartements hier. > algunos~unos / algún / ningunos
 Q No conozco a ___ vecina. [aucune] = Je ne connais aucune voisine. > ninguna / ningún / alguna
 Q —¿Quedan llaves? —No, no queda ___. [aucune] = — Il reste des clés ? — Non, il n'en reste aucune. > ninguna / ningún / alguna
 Q ¿Tienes ___ pregunta sobre el contrato? = As-tu une question sur le contrat ? > alguna / algún / algunos
-Q ___ inquilinos no pagan a tiempo. [certains] = Certains locataires ne paient pas à temps. > Algunos / Algún / Ningunos
+Q ___ inquilinos no pagan a tiempo. [certains] = Certains locataires ne paient pas à temps. > Algunos~Ciertos / Algún / Ningunos
 Q Este piso no tiene ___ balcón. [aucun] = Cet appartement n'a aucun balcon. > ningún / ninguno / nada
 ## L'impératif irrégulier : pon, haz, ven
 Pour donner un ordre avec **tú**, on prend la forme « il » du présent : « corta », « come ». Huit verbes sont irréguliers et très courts.
@@ -316,14 +316,14 @@ T| tuvimos | tuvisteis | tuvieron
 E Ayer *estuvimos* en Córdoba. = Hier, nous étions à Cordoue.
 E Karim *hizo* muchas fotos. = Karim a fait beaucoup de photos.
 E No *pude* dormir en el avión. = Je n'ai pas pu dormir dans l'avion.
-Q Ayer yo ___ que esperar dos horas. [tener] = Hier, j'ai dû attendre deux heures. > tuve / tuvo / tení
-Q ¿Qué ___ tú el verano pasado? [hacer] = Qu'as-tu fait l'été dernier ? > hiciste / hizo / haciste
-Q Sara ___ tres días en Lima. [estar] = Sara a passé trois jours à Lima. > estuvo / estuve / estó
-Q Mis amigos ___ en coche. [venir] = Mes amis sont venus en voiture. > vinieron / venieron / vino
-Q Nosotros no ___ salir por la lluvia. [poder] = Nous n'avons pas pu sortir à cause de la pluie. > pudimos / podimos / pudieron
-Q Mi madre ___ una tortilla para el viaje. [hacer] = Ma mère a fait une omelette pour le voyage. > hizo / hico / hice
-Q Yo ___ la maleta en el coche. [poner] = J'ai mis la valise dans la voiture. > puse / puso / poní
-Q Los niños no ___ subir al barco. [querer] = Les enfants n'ont pas voulu monter dans le bateau. > quisieron / querieron / quiso
+Q Ayer yo ___ que esperar dos horas. [tener, passé simple] = Hier, j'ai dû attendre deux heures. > tuve / tuvo / tení
+Q ¿Qué ___ tú el verano pasado? [hacer, passé simple] = Qu'as-tu fait l'été dernier ? > hiciste / hizo / haciste
+Q Sara ___ tres días en Lima. [estar, passé simple] = Sara a passé trois jours à Lima. > estuvo / estuve / estó
+Q Mis amigos ___ en coche. [venir, passé simple] = Mes amis sont venus en voiture. > vinieron / venieron / vino
+Q Nosotros no ___ salir por la lluvia. [poder, passé simple] = Nous n'avons pas pu sortir à cause de la pluie. > pudimos / podimos / pudieron
+Q Mi madre ___ una tortilla para el viaje. [hacer, passé simple] = Ma mère a fait une omelette pour le voyage. > hizo / hico / hice
+Q Yo ___ la maleta en el coche. [poner, passé simple] = J'ai mis la valise dans la voiture. > puse / puso / poní
+Q Los niños no ___ subir al barco. [querer, passé simple] = Les enfants n'ont pas voulu monter dans le bateau. > quisieron / querieron / quiso
 ## Le passé simple irrégulier (2) : dije, traje, di, vi
 T| Personne | decir | dar | ver
 T| yo | dije | di | vi
@@ -336,14 +336,14 @@ T| ellos | dijeron | dieron | vieron
 E El guía nos *dijo* la hora. = Le guide nous a dit l'heure.
 E *Vimos* un museo muy bonito. = Nous avons vu un très beau musée.
 E Me *dieron* una habitación con vistas al mar. = On m'a donné une chambre avec vue sur la mer.
-Q Yo no ___ nada. [decir] = Je n'ai rien dit. > dije / decí / dijo
-Q La recepcionista me ___ la llave. [dar] = La réceptionniste m'a donné la clé. > dio / di / dó
-Q ¿___ el castillo, tú? [ver] = Tu as vu le château ? > Viste / Veíste / Vio
-Q Ellos ___ que el hotel era caro. [decir] = Ils ont dit que l'hôtel était cher. > dijeron / dijieron / decieron
-Q El camarero nos ___ el desayuno. [traer] = Le serveur nous a apporté le petit déjeuner. > trajo / trayó / traje
-Q Nosotros ___ un paseo por la playa. [dar] = Nous avons fait une promenade sur la plage. > dimos / damos / dieron
-Q Mis padres ___ las maletas. [traer] = Mes parents ont apporté les valises. > trajeron / trajieron / trayeron
-Q Ayer ___ a tu hermano en la recepción. [ver, yo] = Hier, j'ai vu ton frère à la réception. > vi / veí / vio
+Q Yo no ___ nada. [decir, passé simple] = Je n'ai rien dit. > dije / decí / dijo
+Q La recepcionista me ___ la llave. [dar, passé simple] = La réceptionniste m'a donné la clé. > dio / di / dó
+Q ¿___ el castillo, tú? [ver, passé simple] = Tu as vu le château ? > Viste / Veíste / Vio
+Q Ellos ___ que el hotel era caro. [decir, passé simple] = Ils ont dit que l'hôtel était cher. > dijeron / dijieron / decieron
+Q El camarero nos ___ el desayuno. [traer, passé simple] = Le serveur nous a apporté le petit déjeuner. > trajo / trayó / traje
+Q Nosotros ___ un paseo por la playa. [dar, passé simple] = Nous avons fait une promenade sur la plage. > dimos / damos / dieron
+Q Mis padres ___ las maletas. [traer, passé simple] = Mes parents ont apporté les valises. > trajeron / trajieron / trayeron
+Q Ayer ___ a tu hermano en la recepción. [ver, yo, passé simple] = Hier, j'ai vu ton frère à la réception. > vi / veí / vio
 ## Le passé simple qui change : pidió, durmió, leyó
 Certains verbes en **-ir** changent de voyelle, mais seulement à « él » et « ellos ».
 T| pedir | pedí | pidió, pidieron
@@ -355,14 +355,14 @@ Avec **leer**, **oír** et **caer**, le i devient **y** : « leyó, leyeron », 
 E Sara *pidió* un mapa en la recepción. = Sara a demandé un plan à la réception.
 E Los niños *durmieron* en el tren. = Les enfants ont dormi dans le train.
 E Karim *leyó* la guía antes de salir. = Karim a lu le guide avant de partir.
-Q Lina ___ un taxi. [pedir] = Lina a demandé un taxi. > pidió / pedió / pedí
-Q Anoche yo ___ muy mal. [dormir] = La nuit dernière, j'ai très mal dormi. > dormí / durmí / durmió
-Q Ellos ___ un ruido en la calle. [oír] = Ils ont entendu un bruit dans la rue. > oyeron / oieron / oyó
-Q El pintor ___ en 1904. [morir] = Le peintre est mort en 1904. > murió / morió / muró
-Q Mis padres ___ dos cafés. [pedir] = Mes parents ont commandé deux cafés. > pidieron / pedieron / pidió
-Q El niño se ___ de la bicicleta. [caer] = L'enfant est tombé du vélo. > cayó / caió / cayeron
-Q Nosotros ___ en un hotel pequeño. [dormir] = Nous avons dormi dans un petit hôtel. > dormimos / durmimos / durmieron
-Q Nora ___ el periódico en el avión. [leer] = Nora a lu le journal dans l'avion. > leyó / leió / leyeron
+Q Lina ___ un taxi. [pedir, passé simple] = Lina a demandé un taxi. > pidió / pedió / pedí
+Q Anoche yo ___ muy mal. [dormir, passé simple] = La nuit dernière, j'ai très mal dormi. > dormí / durmí / durmió
+Q Ellos ___ un ruido en la calle. [oír, passé simple] = Ils ont entendu un bruit dans la rue. > oyeron / oieron / oyó
+Q El pintor ___ en 1904. [morir, passé simple] = Le peintre est mort en 1904. > murió / morió / muró
+Q Mis padres ___ dos cafés. [pedir, passé simple] = Mes parents ont commandé deux cafés. > pidieron / pedieron / pidió
+Q El niño se ___ de la bicicleta. [caer, passé simple] = L'enfant est tombé du vélo. > cayó / caió / cayeron
+Q Nosotros ___ en un hotel pequeño. [dormir, passé simple] = Nous avons dormi dans un petit hôtel. > dormimos / durmimos / durmieron
+Q Nora ___ el periódico en el avión. [leer, passé simple] = Nora a lu le journal dans l'avion. > leyó / leió / leyeron
 ## Hoy he ido, ayer fui : choisir son passé
 Le passé composé va avec une période qui **dure encore** : hoy, esta semana, este año, nunca. Le passé simple va avec une période **finie** : ayer, el lunes pasado, en 2020.
 T| Hoy he comido paella. | Ayer comí paella.
@@ -621,7 +621,7 @@ Q No me acuerdo ___ su nombre. = Je ne me souviens pas de son nom. > de / en / a
 Q ¿___ qué piensas? = À quoi penses-tu ? > En / A / De
 Q La nota depende ___ los deberes. [de] = La note dépend des devoirs. > de / en / con
 Q Mi prima se casa ___ un inglés. = Ma cousine se marie avec un Anglais. > con / a / de
-Q Me ___ de hacer el ejercicio. [olvidar] = J'ai oublié de faire l'exercice. > olvidé / olvido a / olvidó
+Q Me ___ de hacer el ejercicio. [olvidar] = J'ai oublié de faire l'exercice. > olvidé~he olvidado / olvido a / olvidó
 Q Los alumnos hablan ___ las vacaciones. = Les élèves parlent des vacances. > de / en / con las
 ## Dire pourquoi : como, por eso, gracias a
 T| porque | parce que | No vine **porque** estaba enfermo.
@@ -635,10 +635,10 @@ E *Como* no tenía dinero, trabajaba los sábados. = Comme je n'avais pas d'arge
 E Hablo inglés, *por eso* me contrataron. = Je parle anglais, c'est pour ça qu'on m'a embauché.
 E Encontré trabajo *gracias a* mi tío. = J'ai trouvé du travail grâce à mon oncle.
 Q ___ era joven, no tenía experiencia. = Comme il était jeune, il n'avait pas d'expérience. > Como / Por eso / Porque de
-Q Estudió mucho, ___ aprobó. [c'est pour ça que] = Il a beaucoup étudié, c'est pour ça qu'il a réussi. > por eso / porque / como
+Q Estudió mucho, ___ aprobó. [c'est pour ça que] = Il a beaucoup étudié, c'est pour ça qu'il a réussi. > por eso~por ello / porque / como
 Q ___ a mi profesora, hablo bien español. = Grâce à ma professeure, je parle bien espagnol. > Gracias / Por / Como
-Q No salí ___ tenía que estudiar. [parce que] = Je ne suis pas sorti parce que je devais étudier. > porque / por eso / como que
-Q El tren llegó tarde ___ la nieve. [cause] = Le train est arrivé en retard à cause de la neige. > por / para / porque
+Q No salí ___ tenía que estudiar. [parce que] = Je ne suis pas sorti parce que je devais étudier. > porque~ya que / por eso / como que
+Q El tren llegó tarde ___ la nieve. [cause] = Le train est arrivé en retard à cause de la neige. > por~a causa de~debido a~por culpa de / para / porque
 Q ___ no funciona el ordenador, escribo a mano. = Comme l'ordinateur ne marche pas, j'écris à la main. > Como / Gracias a / Por eso
 Q Encontré el piso gracias ___ anuncio. [à + l'] = J'ai trouvé l'appartement grâce à l'annonce. > al / a / del
 Q Quería viajar, por ___ aprendí idiomas. = Je voulais voyager, c'est pour ça que j'ai appris des langues. > eso / esto que / que
@@ -747,11 +747,11 @@ E Karim *se puso* rojo. = Karim est devenu tout rouge.
 E Mi prima *se hizo* famosa. = Ma cousine est devenue célèbre.
 E Con la noticia, *me puse* muy contento. = Avec la nouvelle, je suis devenu très content.
 Q Cuando la vio, él ___ nervioso. [ponerse] = Quand il l'a vue, il est devenu nerveux. > se puso / puso / me puse
-Q Mi hermano ___ abogado. [hacerse] = Mon frère est devenu avocat. > se hizo / se puso / hizo
-Q Después del divorcio se ___ solo. [quedar] = Après le divorce, il s'est retrouvé seul. > quedó / puso / quedé
+Q Mi hermano ___ abogado. [hacerse] = Mon frère est devenu avocat. > se hizo~se ha hecho / se puso / hizo
+Q Después del divorcio se ___ solo. [quedar] = Après le divorce, il s'est retrouvé seul. > quedó~ha quedado / puso / quedé
 Q Lina se ___ muy triste ayer. [poner] = Lina est devenue très triste hier. > puso / hizo / ponió
 Q El abuelo se ha ___ muy tranquilo. [volver] = Grand-père est devenu très calme. > vuelto / volvido / puesto a
-Q Mis padres se ___ contentos con la noticia. [poner] = Mes parents ont été contents de la nouvelle. > pusieron / ponieron / hicieron
+Q Mis padres se ___ contentos con la noticia. [poner] = Mes parents ont été contents de la nouvelle. > pusieron~han puesto / ponieron / hicieron
 Q Quiero ___ médico. [hacerse] = Je veux devenir médecin. > hacerme / ponerme / hacerse
 Q Me ___ enfermo el lunes. [poner] = Je suis tombé malade lundi. > puse / hice / volví
 ## Ser ou estar : quand le sens change
@@ -844,7 +844,7 @@ E No entiendo *lo que* dices. = Je ne comprends pas ce que tu dis.
 E La silla *en la que* te sientas está rota. = La chaise sur laquelle tu t'assieds est cassée.
 Q El hombre con ___ hablo es mi tío. = L'homme avec qui je parle est mon oncle. > quien~el que / que él / donde
 Q ___ que me gusta de ella es su sonrisa. [ce qui] = Ce qui me plaît chez elle, c'est son sourire. > Lo / El / La
-Q Los amigos con ___ viajo son muy divertidos. [personnes] = Les amis avec qui je voyage sont très drôles. > quienes~los que / quien es / cuales
+Q Los amigos con ___ viajo son muy divertidos. [personnes] = Les amis avec qui je voyage sont très drôles. > quienes~los que~los cuales / quien es / cuales
 Q Haz lo ___ te digo. = Fais ce que je te dis. > que / qué / quien
 Q La empresa en ___ que trabajo es pequeña. = L'entreprise dans laquelle je travaille est petite. > la / el / lo
 Q Esa es la vecina a ___ vimos ayer. [personne] = C'est la voisine que nous avons vue hier. > quien~la que / donde / cual
@@ -1255,8 +1255,8 @@ Q Era de noche y ___ mucho. [llover] = Il faisait nuit et il pleuvait beaucoup. 
 Q El héroe abrió la puerta y ___ al monstruo. [ver] = Le héros a ouvert la porte et a vu le monstre. > vio / veía / ve
 Q Mientras yo ___ la novela, sonó el teléfono. [leer] = Pendant que je lisais le roman, le téléphone a sonné. > leía / leí / leyó
 Q El viejo ___ solo en una isla y nadie lo visitaba. [vivir] = Le vieil homme vivait seul sur une île et personne ne lui rendait visite. > vivía / vivió / vive
-Q De repente, la luz se ___. [apagar] = Soudain, la lumière s'est éteinte. > apagó / apagaba / apagué
-Q ¿Dónde ___ a tu mujer? [conocer] = Où as-tu rencontré ta femme ? > conociste / conocías / conoces
+Q De repente, la luz se ___. [apagar] = Soudain, la lumière s'est éteinte. > apagó~ha apagado / apagaba / apagué
+Q ¿Dónde ___ a tu mujer? [conocer] = Où as-tu rencontré ta femme ? > conociste~has conocido / conocías / conoces
 Q La casa ___ pequeña y oscura. [ser] = La maison était petite et sombre. > era / fue / estuvo
 Q Él se levantó, se ___ y salió. [vestir] = Il s'est levé, s'est habillé et est sorti. > vistió / vestía / vestió
 ## Ce qui s'était passé avant : había visto
@@ -1352,7 +1352,7 @@ T| ellos | viajarán | ils voyageront
 ! Toutes les formes ont un accent, sauf « nosotros » : « viajaremos ».
 E El año que viene *viajaré* a Colombia. = L'année prochaine, je voyagerai en Colombie.
 E Un día *viviremos* cerca del mar. = Un jour, nous vivrons près de la mer.
-E ¿Dónde *estarás* en diez años? = Où seras-tu dans dix ans ?
+E ¿Dónde *estarás* dentro de diez años? = Où seras-tu dans dix ans ?
 Q Mañana yo ___ a mis padres. [llamar] = Demain, j'appellerai mes parents. > llamaré / llamará / llamé
 Q En 2030, ellos ___ una casa. [comprar] = En 2030, ils achèteront une maison. > comprarán / compraron / comprará
 Q ¿Tú ___ a mi boda? [ir] = Tu iras à mon mariage ? > irás / ibas / irá
@@ -1450,12 +1450,12 @@ T| Très proche | Querido Karim: | Besos,
 « Estimado » et « querido » s'accordent : **Estimada** señora, **Queridos** amigos.
 ! Après la formule de début, on met **deux points** en espagnol, pas une virgule.
 E *Estimado* señor García: = Cher monsieur García,
-E *Querida* abuela: ¿cómo estás? = Chère grand-mère, comment vas-tu ?
+E *Querida* abuela: = Chère grand-mère,
 E *Atentamente*, Nora Sánchez = Cordialement, Nora Sánchez
 Q ___ señora Ruiz: [estimado] = Chère madame Ruiz, > Estimada / Estimado / Estimadas
 Q ___ amigos: [querido] = Chers amis, > Queridos / Querido / Querida
-Q Un ___, Pedro [à un ami] = Je t'embrasse, Pedro > abrazo / atento / señor
-Q ___ señor director: [formel] = Monsieur le directeur, > Estimado / Hola / Estimada
+Q Un ___, Pedro [à un ami] = Je t'embrasse, Pedro > abrazo~beso / atento / señor
+Q ___ señor director: [formel] = Monsieur le directeur, > Estimado~Distinguido / Hola / Estimada
 Q ___ Lina: [une amie] = Chère Lina, > Querida / Querido / Estimado
 Q Un cordial ___, Ana Gil [formel] = Cordialement, Ana Gil > saludo / beso / abrazos
 Q ___ padres: [querido] = Chers parents, > Queridos / Querido / Queridas

@@ -9,7 +9,7 @@ This *horse* runs very fast. | Ce *cheval* court très vite.
 the sheep[the sheep] | le mouton
 There are a hundred *sheep* on the hill. | Il y a cent *moutons* sur la colline.
 the hen | la poule
-Our *hens* lay lots of eggs. | Nos *poules* pondent beaucoup d'œufs.
+Our *hens~chickens* lay lots of eggs. | Nos *poules* pondent beaucoup d'œufs.
 the pig | le cochon
 The *pig* eats everything. | Le *cochon* mange tout.
 the goat | la chèvre
@@ -53,20 +53,20 @@ Let's sit on the *grass*. | Asseyons-nous dans l'*herbe*.
 the leaf[the leaves] | la feuille
 The *leaves* are turning red. | Les *feuilles* deviennent rouges.
 the stone | la pierre
-He threw a *stone* into the water. | Il a jeté une *pierre* dans l'eau.
+He threw a *stone~rock~pebble* into the water. | Il a jeté une *pierre* dans l'eau.
 the valley | la vallée
 The village is in a green *valley*. | Le village est dans une *vallée* verte.
 the sand | le sable
 There's *sand* in my shoes! | J'ai du *sable* dans mes chaussures !
 the earth~the soil | la terre
-The *soil~earth* here is good for tomatoes. | La *terre* est bonne ici pour les tomates.
+The *soil~earth~ground~land* here is good for tomatoes. | La *terre* est bonne ici pour les tomates.
 the waterfall | la cascade
 You can swim under the *waterfall*. | On peut se baigner sous la *cascade*.
 ## Le temps et la planète | Weather and the planet
 the storm~the thunderstorm | l'orage
 The dog is afraid of *storms~thunderstorms*. | Le chien a peur des *orages*.
 the fog | le brouillard
-I can't see anything in this *fog*. | Je ne vois rien dans ce *brouillard*.
+I can't see anything in this *fog~mist*. | Je ne vois rien dans ce *brouillard*.
 the temperature | la température
 The *temperature* is below zero. | La *température* est au-dessous de zéro.
 the pollution | la pollution
@@ -87,7 +87,7 @@ Our *planet* is getting warmer. | Notre *planète* se réchauffe.
 feed[fed, fed] | nourrir, donner à manger à
 Don't forget to *feed* the cat! | N'oublie pas de *donner à manger au* chat !
 the vet | le vétérinaire
-The *vet* saved our dog. | Le *vétérinaire* a sauvé notre chien.
+The *vet~veterinarian* saved our dog. | Le *vétérinaire* a sauvé notre chien.
 the pet | l'animal de compagnie
 *Pets* are not allowed in the hotel. | Les *animaux de compagnie* sont interdits dans l'hôtel.
 plant | planter
@@ -103,4 +103,4 @@ These birds *fly* to Africa in autumn. | Ces oiseaux *volent* vers l'Afrique en 
 the bee | l'abeille
 *Bees* make honey. | Les *abeilles* font du miel.
 the insect | l'insecte
-There are lots of *insects* under this stone. | Il y a beaucoup d'*insectes* sous cette pierre.
+There are lots of *insects~bugs* under this stone. | Il y a beaucoup d'*insectes* sous cette pierre.

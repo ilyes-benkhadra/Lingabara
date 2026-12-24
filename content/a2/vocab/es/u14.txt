@@ -5,11 +5,11 @@ Estoy leyendo una *novela* muy larga. | Je lis un très long *roman*.
 la comedia | la comédie
 Esta noche quiero ver una *comedia*. | Ce soir, je veux voir une *comédie*.
 la película policíaca | le film policier
-Mi padre solo ve *películas policíacas*. | Mon père ne regarde que des *films policiers*.
+Mi padre solo ve *películas policíacas~películas policiacas~películas de policías*. | Mon père ne regarde que des *films policiers*.
 la ciencia ficción | la science-fiction
 La *ciencia ficción* me interesa mucho. | La *science-fiction* m'intéresse beaucoup.
 los dibujos animados | le dessin animé
-Los niños ven *dibujos animados* por la mañana. | Les enfants regardent des *dessins animés* le matin.
+Los niños ven *dibujos animados~dibujos~caricaturas* por la mañana. | Les enfants regardent des *dessins animés* le matin.
 el documental | le documentaire
 Vimos un *documental* sobre los osos. | Nous avons vu un *documentaire* sur les ours.
 la serie | la série
@@ -24,13 +24,13 @@ Aprendimos este *poema* en la escuela. | Nous avons appris ce *poème* à l'éco
 el personaje | le personnage
 Mi *personaje* favorito es la abuela. | Mon *personnage* préféré est la grand-mère.
 el héroe[la heroína] | le héros
-El *héroe* de la novela es un niño pobre. | Le *héros* du roman est un enfant pauvre.
+El *héroe~protagonista* de la novela es un niño pobre. | Le *héros* du roman est un enfant pauvre.
 el actor[la actriz] | l'acteur
 Este *actor* ya no hace cine. | Cet *acteur* ne fait plus de cinéma.
 el director de cine | le réalisateur
-El *director de cine* es mexicano. | Le *réalisateur* est mexicain.
+El *director de cine~director~cineasta~realizador* es mexicano. | Le *réalisateur* est mexicain.
 el autor | l'auteur
-¿Quién es el *autor* de este libro? | Qui est l'*auteur* de ce livre ?
+¿Quién es el *autor~escritor* de este libro? | Qui est l'*auteur* de ce livre ?
 el rey | le roi
 El *rey* vivía en un castillo de cristal. | Le *roi* vivait dans un château de verre.
 la reina | la reine
@@ -38,20 +38,20 @@ La *reina* no quería casarse con nadie. | La *reine* ne voulait se marier avec 
 el ladrón | le voleur
 El *ladrón* escondió el dinero en el jardín. | Le *voleur* a caché l'argent dans le jardin.
 el soldado | le soldat
-Los *soldados* vuelven a casa después de la guerra. | Les *soldats* rentrent chez eux après la guerre.
+Los *soldados~militares* vuelven a casa después de la guerra. | Les *soldats* rentrent chez eux après la guerre.
 el monstruo | le monstre
 Debajo de la cama no hay ningún *monstruo*. | Sous le lit, il n'y a aucun *monstre*.
 ## L'intrigue | The plot
 el misterio | le mystère
-Nadie comprende el *misterio* de la casa vacía. | Personne ne comprend le *mystère* de la maison vide.
+Nadie comprende el *misterio~enigma* de la casa vacía. | Personne ne comprend le *mystère* de la maison vide.
 matar | tuer
-En el primer capítulo alguien *mata* al rey. | Au premier chapitre, quelqu'un *tue* le roi.
+En el primer capítulo alguien *mata~asesina* al rey. | Au premier chapitre, quelqu'un *tue* le roi.
 escaparse | s'échapper
-El león se *escapó* del zoo por la noche. | Le lion s'est *échappé* du zoo pendant la nuit.
+El león se *escapó~ha escapado~fugó* del zoo por la noche. | Le lion s'est *échappé* du zoo pendant la nuit.
 salvar | sauver
-El bombero *salvó* a los dos niños. | Le pompier a *sauvé* les deux enfants.
+El bombero *salvó~ha salvado~rescató* a los dos niños. | Le pompier a *sauvé* les deux enfants.
 luchar | se battre, lutter
-El héroe *lucha* contra un monstruo de tres cabezas. | Le héros *se bat* contre un monstre à trois têtes.
+El héroe *lucha~pelea~combate* contra un monstruo de tres cabezas. | Le héros *se bat* contre un monstre à trois têtes.
 la guerra | la guerre
 La historia pasa durante la *guerra*. | L'histoire se passe pendant la *guerre*.
 la paz | la paix
@@ -64,11 +64,11 @@ desaparecer | disparaître
 La protagonista *desaparece* en la primera página. | L'héroïne *disparaît* à la première page.
 ## Donner son avis | Giving my opinion
 apasionante | passionnant
-Es un libro *apasionante*, lo leí en un día. | C'est un livre *passionnant*, je l'ai lu en un jour.
+Es un libro *apasionante~fascinante~cautivador*, lo leí en un día. | C'est un livre *passionnant*, je l'ai lu en un jour.
 emocionante | émouvant
-La última escena es muy *emocionante*. | La dernière scène est très *émouvante*.
+La última escena es muy *emocionante~conmovedora*. | La dernière scène est très *émouvante*.
 dar miedo{faire peur} | faire peur
-Esta película *da miedo* de verdad. | Ce film *fait* vraiment *peur*.
+Esta película *da miedo~asusta~mete miedo* de verdad. | Ce film *fait* vraiment *peur*.
 sorprendente | surprenant
 El final de la novela es *sorprendente*. | La fin du roman est *surprenante*.
 la opinión | l'opinion
@@ -82,7 +82,7 @@ El final no me *convence*. | La fin ne me *convainc* pas.
 el espectador | le spectateur
 Los *espectadores* salieron antes del final. | Les *spectateurs* sont sortis avant la fin.
 maravilloso | merveilleux
-La música de la película es *maravillosa*. | La musique du film est *merveilleuse*.
+La música de la película es *maravillosa~magnífica~estupenda*. | La musique du film est *merveilleuse*.
 ## Raconter une histoire | Telling a story
 el título del libro | le titre du livre
 No me acuerdo del *título del libro*. | Je ne me souviens pas du *titre du livre*.
@@ -91,7 +91,7 @@ Escribe un *resumen* de diez líneas. | Écris un *résumé* de dix lignes.
 la escena | la scène
 La primera *escena* pasa en un tren. | La première *scène* se passe dans un train.
 tratar de{parler de, traiter de} | parler de (un livre, un film)
-El libro *trata de~habla de~trata sobre* una familia de Cuba. | Le livre *parle d'*une famille de Cuba.
+El libro *trata de~habla de~trata sobre~cuenta la historia de* una familia de Cuba. | Le livre *parle d'*une famille de Cuba.
 pasar{se passer} | se passer
 ¿Qué *pasa~ocurre~sucede* al final de la historia? | Qu'est-ce qui *se passe* à la fin de l'histoire ?
 el narrador | le narrateur

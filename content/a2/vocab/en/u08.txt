@@ -3,17 +3,17 @@
 the news[au singulier] | la nouvelle, les nouvelles
 I've got some good *news* for you! | J'ai une bonne *nouvelle* pour toi !
 what's new? | quoi de neuf ?
-Hi Kate, *what's new~what is new*? | Salut Kate, *quoi de neuf* ?
+Hi Kate, *what's new~what is new~what's up~any news*? | Salut Kate, *quoi de neuf* ?
 everything's fine~all is well | tout va bien
-Don't worry, *everything's fine~everything is fine~all is well*. | Ne t'inquiète pas, *tout va bien*.
+Don't worry, *everything's fine~everything is fine~all is well~everything's all right~everything's OK~everything's okay~everything's good~all is fine*. | Ne t'inquiète pas, *tout va bien*.
 see each other | se voir
-We don't *see each other* very often. | Nous ne nous *voyons* pas très souvent.
+We don't *see each other~see one another* very often. | Nous ne nous *voyons* pas très souvent.
 the relative | le proche, le parent
-Most of my *relatives* live in Algeria. | La plupart de mes *proches* vivent en Algérie.
+Most of my *relatives~relations~family* live in Algeria. | La plupart de mes *proches* vivent en Algérie.
 greet~say hello to | saluer
-She always *greets* me with a smile. | Elle me *salue* toujours avec un sourire.
+She always *greets~says hello to* me with a smile. | Elle me *salue* toujours avec un sourire.
 lately | dernièrement
-I haven't seen him *lately*. | Je ne l'ai pas vu *dernièrement*.
+I haven't seen him *lately~recently*. | Je ne l'ai pas vu *dernièrement*.
 the change | le changement
 A new job is a big *change*. | Un nouvel emploi est un grand *changement*.
 the acquaintance | la connaissance (une personne)
@@ -24,15 +24,15 @@ My parents want to *retire* next year. | Mes parents veulent *prendre leur retra
 pregnant | enceinte
 My sister is *pregnant* with twins. | Ma sœur est *enceinte* de jumeaux.
 get divorced~divorce | divorcer
-They want to *get divorced~divorce*. | Ils veulent *divorcer*.
+They want to *get divorced~divorce~get a divorce*. | Ils veulent *divorcer*.
 split up~break up~separate | se séparer
-Anna and Paul *split up~broke up~separated* last month. | Anna et Paul se sont *séparés* le mois dernier.
+Anna and Paul *split up~broke up~separated~!* last month. | Anna et Paul se sont *séparés* le mois dernier.
 die[died] | mourir
-Our old dog *died* last night. | Notre vieux chien est *mort* cette nuit.
+Our old dog *died~passed away* last night. | Notre vieux chien est *mort* cette nuit.
 the death | la mort
 The *death* of his father changed everything. | La *mort* de son père a tout changé.
 the funeral | l'enterrement
-The *funeral* is on Thursday morning. | L'*enterrement* a lieu jeudi matin.
+The *funeral~burial* is on Thursday morning. | L'*enterrement* a lieu jeudi matin.
 the couple | le couple
 They're a very happy *couple*. | C'est un *couple* très heureux.
 the boyfriend | le petit ami
@@ -49,9 +49,9 @@ My mother *worries* too much. | Ma mère s'*inquiète* trop.
 relieved | soulagé
 We were *relieved* to hear your voice. | Nous étions *soulagés* d'entendre ta voix.
 surprised | étonné
-I was *surprised* to see her there. | J'étais *étonné* de la voir là-bas.
+I was *surprised~astonished~amazed* to see her there. | J'étais *étonné* de la voir là-bas.
 be delighted | être ravi
-I'm *delighted* that you can come! | Je suis *ravi* que tu puisses venir !
+I'm *delighted~thrilled~overjoyed* that you can come! | Je suis *ravi* que tu puisses venir !
 wish{souhaiter} | souhaiter
 We *wish* you a happy birthday! | Nous te *souhaitons* un bon anniversaire !
 disappointed | déçu
@@ -59,7 +59,7 @@ The children were very *disappointed*. | Les enfants étaient très *déçus*.
 the sadness | la tristesse
 There was *sadness* in his eyes. | Il y avait de la *tristesse* dans ses yeux.
 no kidding!~you're joking! | sans blague !
-You won? *No kidding~You're joking~You are joking~You're kidding~You are kidding*! | Tu as gagné ? *Sans blague* !
+You won? *No kidding~You're joking~You are joking~You're kidding~You are kidding~Seriously~Really*! | Tu as gagné ? *Sans blague* !
 cheer up | remonter le moral à
 Let's sing a song to *cheer up* Grandma. | Chantons une chanson pour *remonter le moral à* mamie.
 ## Garder le contact | Keeping in touch
@@ -72,9 +72,9 @@ I need two *stamps* for Canada. | Il me faut deux *timbres* pour le Canada.
 the postcard | la carte postale
 She sent us a *postcard* from Egypt. | Elle nous a envoyé une *carte postale* d'Égypte.
 the social network | le réseau social
-Which *social networks* do you use? | Quels *réseaux sociaux* utilises-tu ?
+Which *social networks~social media* do you use? | Quels *réseaux sociaux* utilises-tu ?
 post{publier} | publier (en ligne)
-He *posts* photos of his food every day. | Il *publie* tous les jours des photos de ses repas.
+He *posts~publishes~shares* photos of his food every day. | Il *publie* tous les jours des photos de ses repas.
 the comment | le commentaire
 I read your *comment* this morning. | J'ai lu ton *commentaire* ce matin.
 the connection{la connexion} | la connexion
@@ -82,7 +82,7 @@ The internet *connection* is slow tonight. | La *connexion* internet est lente c
 the link | le lien
 Click on the *link* in my message. | Clique sur le *lien* dans mon message.
 keep in touch~stay in touch | garder le contact
-Let's *keep in touch~stay in touch*! | *Gardons le contact* !
+Let's *keep in touch~stay in touch~stay in contact~keep in contact*! | *Gardons le contact* !
 ## Secrets et vérités | Secrets and truths
 the secret | le secret
 Can I tell you a *secret*? | Je peux te dire un *secret* ?
@@ -95,9 +95,9 @@ That's the biggest *lie* in the world! | C'est le plus gros *mensonge* du monde 
 the truth | la vérité
 I promise I'm telling the *truth*. | Je te promets que je dis la *vérité*.
 argue | se disputer
-They always *argue* about money. | Ils se *disputent* toujours pour l'argent.
+They always *argue~quarrel~fight* about money. | Ils se *disputent* toujours pour l'argent.
 make up{se réconcilier}[made up] | se réconcilier
-They argued, but then they *made up*. | Ils se sont disputés, mais ensuite ils se sont *réconciliés*.
+They argued, but then they *made up~reconciled~made peace*. | Ils se sont disputés, mais ensuite ils se sont *réconciliés*.
 fall in love[fell in love] | tomber amoureux
 I *fell in love* with her at once. | Je suis *tombé amoureux* d'elle tout de suite.
 gossip | faire des commérages

@@ -1,6 +1,6 @@
 # Raconter mon enfance | Talk about my childhood
 ## Quand j'étais petit | When I was little
-l'enfance[féminin] | childhood
+l'enfance[feminine] | childhood
 J'ai passé mon *enfance* à la campagne. | I spent my *childhood* in the country.
 naître[il est né] | to be born
 Mon père est *né* en Tunisie. | My father was *born* in Tunisia.
@@ -15,26 +15,26 @@ Sa *poupée* a de longs cheveux roux. | Her *doll* has long red hair.
 le ballon | the ball (large)
 Le chien court après le *ballon*. | The dog is running after the *ball*.
 rire[il a ri] | to laugh
-Cette histoire me fait toujours *rire*. | That story always makes me *laugh*.
+Cette histoire me fait toujours *rire~rigoler*. | That story always makes me *laugh*.
 pleurer | to cry
 Le bébé a *pleuré* toute la nuit. | The baby *cried* all night.
 le petit-fils[les petits-fils] | the grandson
 Leur *petit-fils* s'appelle Adam. | Their *grandson* is called Adam.
 ## Jeux et bêtises | Games and mischief
 sauter | to jump
-Les enfants *sautent* sur le lit. | The children are *jumping* on the bed.
+Les enfants *sautent~bondissent* sur le lit. | The children are *jumping* on the bed.
 cacher | to hide
-J'ai *caché* les bonbons sous mon oreiller. | I *hid* the sweets under my pillow.
+J'ai *caché~dissimulé* les bonbons sous mon oreiller. | I *hid* the sweets under my pillow.
 casser | to break
-Qui a *cassé* la fenêtre ? | Who *broke* the window?
-l'arbre[masculin] | the tree
+Qui a *cassé~brisé* la fenêtre ? | Who *broke* the window?
+l'arbre[masculine] | the tree
 Il y avait un grand *arbre* dans la cour. | There was a big *tree* in the yard.
 le bonbon | the sweet
-Ne mange pas trop de *bonbons* ! | Don't eat too many *sweets*!
+Ne mange pas trop de *bonbons~sucreries~friandises~confiseries* ! | Don't eat too many *sweets*!
 la cour | the playground, the yard
-Nous jouons dans la *cour* de l'école. | We play in the school *playground*.
+Nous jouons dans la *cour~cour de récréation* de l'école. | We play in the school *playground*.
 la bêtise | the silly thing
-Mon frère faisait toujours des *bêtises*. | My brother was always doing *silly things*.
+Mon frère faisait toujours des *bêtises~sottises~âneries*. | My brother was always doing *silly things*.
 punir | to punish
 Mes parents ne m'ont jamais *puni~punie*. | My parents never *punished* me.
 le jeu vidéo[les jeux vidéo] | the video game
@@ -55,51 +55,51 @@ Deux cents personnes sont venues au *mariage*. | Two hundred people came to the 
 se marier | to get married
 Ils vont *se marier* en juin. | They are going to *get married* in June.
 élever | to bring up
-Ma tante a *élevé* seule trois enfants. | My aunt *brought up* three children on her own.
+Ma tante a *élevé~éduqué* seule trois enfants. | My aunt *brought up* three children on her own.
 déménager | to move house
-Nous avons *déménagé* deux fois l'an dernier. | We *moved house* twice last year.
+Nous avons *déménagé~changé de maison* deux fois l'an dernier. | We *moved house* twice last year.
 le surnom | the nickname
-À l'école, mon *surnom* était « Souris ». | At school, my *nickname* was "Mouse".
+À l'école, mon *surnom~sobriquet~petit nom* était « Souris ». | At school, my *nickname* was "Mouse".
 aîné[aînée] | older (brother, sister)
-Ma sœur *aînée* est médecin. | My *older* sister is a doctor.
+Ma sœur *aînée~plus âgée* est médecin. | My *older* sister is a doctor.
 ## Autrefois et maintenant | Then and now
 le siècle | the century
 Cette maison a deux *siècles*. | This house is two *centuries* old.
 chaque | each, every
-*Chaque* enfant avait une petite boîte. | *Every* child had a little box.
+*Chaque~Tout* enfant avait une petite boîte. | *Every* child had a little box.
 soudain~tout à coup | suddenly
-*Soudain~Tout à coup*, la lumière s'est éteinte. | *Suddenly*, the light went out.
+*Soudain~Tout à coup~Tout d'un coup~Soudainement~Subitement~Brusquement~D'un coup*, la lumière s'est éteinte. | *Suddenly*, the light went out.
 pendant | during
-Personne ne parlait *pendant* le repas. | Nobody talked *during* the meal.
+Personne ne parlait *pendant~durant* le repas. | Nobody talked *during* the meal.
 jusqu'à | until
 Nous avons dansé *jusqu'à* minuit. | We danced *until* midnight.
 autrefois | in the past
-*Autrefois*, on écrivait de longues lettres. | *In the past*, people wrote long letters.
+*Autrefois~Avant~Dans le passé~Par le passé~Jadis~Dans le temps~Auparavant*, on écrivait de longues lettres. | *In the past*, people wrote long letters.
 le souvenir d'enfance | the childhood memory
 C'est mon plus beau *souvenir d'enfance*. | It's my best *childhood memory*.
 récemment | recently
-J'ai trouvé cette photo *récemment*. | I found this photo *recently*.
+J'ai trouvé cette photo *récemment~dernièrement~il y a peu~il y a peu de temps~il n'y a pas longtemps*. | I found this photo *recently*.
 le moment | the moment
-C'était un *moment* très important. | It was a very important *moment*.
-l'époque[féminin] | the time, the period
-À cette *époque*, il n'y avait pas de métro. | At that *time*, there was no underground.
+C'était un *moment~instant* très important. | It was a very important *moment*.
+l'époque[feminine] | the time, the period
+À cette *époque~période*, il n'y avait pas de métro. | At that *time*, there was no underground.
 ## Mes émotions d'enfant | My feelings as a child
 fier[fière] | proud
 Mon grand-père est *fier* de nous. | My grandfather is *proud* of us.
 jaloux[jalouse] | jealous
-J'étais un peu *jaloux~jalouse* de mon frère. | I was a bit *jealous* of my brother.
+J'étais un peu *jaloux~jalouse~envieux~envieuse* de mon frère. | I was a bit *jealous* of my brother.
 se fâcher | to get angry
-Ma mère *se fâche* rarement. | My mother rarely *gets angry*.
+Ma mère *se fâche~s'énerve~se met en colère~s'emporte* rarement. | My mother rarely *gets angry*.
 avoir honte | to be ashamed
-J'ai dit pardon parce que j'*avais honte*. | I said sorry because I *was ashamed*.
+J'ai dit pardon parce que j'*avais honte~étais honteux~étais honteuse*. | I said sorry because I *was ashamed*.
 rêver | to dream
 Hier soir, j'ai *rêvé* de mon ancienne école. | Last night I *dreamt* of my old school.
 la joie | joy
-Elle a pleuré de *joie*. | She cried with *joy*.
+Elle a pleuré de *joie~bonheur*. | She cried with *joy*.
 le fantôme | the ghost
-Mon frère croyait aux *fantômes*. | My brother believed in *ghosts*.
+Mon frère croyait aux *fantômes~revenants~esprits*. | My brother believed in *ghosts*.
 imaginer | to imagine
-Peux-tu *imaginer* la vie sans téléphone ? | Can you *imagine* life without a phone?
+Peux-tu *imaginer~t'imaginer~concevoir* la vie sans téléphone ? | Can you *imagine* life without a phone?
 curieux[curieuse] | curious
 Le chat est très *curieux*. | The cat is very *curious*.
 manquer à | to be missed by

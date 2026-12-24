@@ -3,7 +3,7 @@
 la fattoria | la ferme
 I miei zii hanno una *fattoria* in Toscana. | Mon oncle et ma tante ont une *ferme* en Toscane.
 la mucca[le mucche] | la vache
-Le *mucche* mangiano l'erba del prato. | Les *vaches* mangent l'herbe du pré.
+Le *mucche~vacche* mangiano l'erba del prato. | Les *vaches* mangent l'herbe du pré.
 il cavallo | le cheval
 Nora va a *cavallo* ogni domenica. | Nora fait du *cheval* chaque dimanche.
 la pecora | le mouton
@@ -11,7 +11,7 @@ Il pastore ha duecento *pecore*. | Le berger a deux cents *moutons*.
 la gallina | la poule
 Le nostre *galline* fanno un uovo al giorno. | Nos *poules* pondent un œuf par jour.
 il maiale | le cochon
-I *maiali* dormono al sole. | Les *cochons* dorment au soleil.
+I *maiali~porci* dormono al sole. | Les *cochons* dorment au soleil.
 la capra | la chèvre
 Questo formaggio è di *capra*. | Ce fromage est au lait de *chèvre*.
 l'asino | l'âne
@@ -55,7 +55,7 @@ In autunno cadono le *foglie*. | En automne, les *feuilles* tombent.
 la pietra~il sasso | la pierre
 Attento alle *pietre* sul sentiero. | Attention aux *pierres* sur le sentier.
 la valle | la vallée
-Dalla cima si vede tutta la *valle*. | Du sommet, on voit toute la *vallée*.
+Dalla cima si vede tutta la *valle~vallata*. | Du sommet, on voit toute la *vallée*.
 la sabbia | le sable
 La *sabbia* scotta sotto i piedi. | Le *sable* brûle sous les pieds.
 la terra | la terre
@@ -74,7 +74,7 @@ L'*inquinamento* fa male anche agli alberi. | La *pollution* est mauvaise aussi 
 l'ambiente | l'environnement
 Dobbiamo proteggere l'*ambiente*. | Nous devons protéger l'*environnement*.
 la spazzatura~i rifiuti | les ordures
-Chi porta fuori la *spazzatura*? | Qui sort les *ordures* ?
+Chi porta fuori la *spazzatura~immondizia*? | Qui sort les *ordures* ?
 riciclare | recycler
 *Ricicliamo* la carta, il vetro e la plastica. | Nous *recyclons* le papier, le verre et le plastique.
 la stella | l'étoile
@@ -87,17 +87,17 @@ Abbiamo un solo *pianeta*. | Nous n'avons qu'une seule *planète*.
 dare da mangiare a | nourrir, donner à manger
 *Do da mangiare alle* galline ogni mattina. | Je *donne à manger aux* poules chaque matin.
 il cibo | la nourriture
-Il *cibo* per cani è finito. | Il n'y a plus de *nourriture* pour chien.
+Il *cibo~mangime* per cani è finito. | Il n'y a plus de *nourriture* pour chien.
 il veterinario | le vétérinaire
 Il *veterinario* ha guarito il nostro gatto. | Le *vétérinaire* a guéri notre chat.
 l'animale domestico | l'animal de compagnie
-Avete un *animale domestico*? | Avez-vous un *animal de compagnie* ?
+Avete un *animale domestico~animale da compagnia~animale di compagnia*? | Avez-vous un *animal de compagnie* ?
 piantare | planter
 Abbiamo *piantato* dieci pomodori. | Nous avons *planté* dix pieds de tomates.
 annaffiare~innaffiare | arroser
-*Annaffia~Innaffia* i fiori la sera. | *Arrose* les fleurs le soir.
+*Annaffia~Innaffia~Bagna* i fiori la sera. | *Arrose* les fleurs le soir.
 mordere[morso] | mordre
-Un cane ha *morso* il postino. | Un chien a *mordu* le facteur.
+Un cane ha *morso~morsicato* il postino. | Un chien a *mordu* le facteur.
 accarezzare | caresser
 Posso *accarezzare* il tuo gatto? | Je peux *caresser* ton chat ?
 volare | voler (dans l'air)

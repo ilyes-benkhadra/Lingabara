@@ -15,18 +15,18 @@ Alla *dogana* hanno aperto la mia valigia. | À la *douane*, ils ont ouvert ma v
 l'assicurazione | l'assurance
 L'*assicurazione* di viaggio costa venti euro. | L'*assurance* voyage coûte vingt euros.
 annullare~cancellare | annuler
-Vorrei *annullare~cancellare* la mia prenotazione. | Je voudrais *annuler* ma réservation.
+Vorrei *annullare~cancellare~disdire* la mia prenotazione. | Je voudrais *annuler* ma réservation.
 il volo | le vol
-Il *volo* per Palermo parte alle nove. | Le *vol* pour Palerme part à neuf heures.
+Il *volo~aereo* per Palermo parte alle nove. | Le *vol* pour Palerme part à neuf heures.
 fare la valigia | faire sa valise
-Devo ancora *fare la valigia*. | Je dois encore *faire ma valise*.
+Devo ancora *fare la valigia~fare le valigie~fare i bagagli~preparare la valigia~preparare le valigie*. | Je dois encore *faire ma valise*.
 ## En route | On the road
 il tragitto | le trajet
-Il *tragitto* dura circa due ore. | Le *trajet* dure environ deux heures.
+Il *tragitto~viaggio~percorso* dura circa due ore. | Le *trajet* dure environ deux heures.
 il passeggero | le passager
-I *passeggeri* aspettano davanti alla porta. | Les *passagers* attendent devant la porte.
+I *passeggeri~viaggiatori* aspettano davanti alla porta. | Les *passagers* attendent devant la porte.
 il sedile | le siège (d'un véhicule)
-Il mio *sedile* è accanto al finestrino. | Mon *siège* est à côté de la fenêtre.
+Il mio *sedile~posto* è accanto al finestrino. | Mon *siège* est à côté de la fenêtre.
 la coincidenza | la correspondance
 Abbiamo solo dieci minuti per la *coincidenza*. | Nous avons seulement dix minutes pour la *correspondance*.
 perdere il treno | rater le train
@@ -38,20 +38,20 @@ L'aereo *decolla* tra pochi minuti. | L'avion *décolle* dans quelques minutes.
 l'autostrada | l'autoroute
 C'era molto traffico in *autostrada*. | Il y avait beaucoup de circulation sur l'*autoroute*.
 la benzina | l'essence
-Dobbiamo fare *benzina* prima di partire. | Nous devons prendre de l'*essence* avant de partir.
+Dobbiamo fare *benzina~rifornimento* prima di partire. | Nous devons prendre de l'*essence* avant de partir.
 il traffico | la circulation
 Il *traffico* a quest'ora è terribile. | La *circulation* à cette heure-ci est terrible.
 ## À l'hôtel | At the hotel
 la reception | la réception
 La *reception* è aperta ventiquattr'ore su ventiquattro. | La *réception* est ouverte vingt-quatre heures sur vingt-quatre.
 la camera doppia | la chambre double
-Una *camera doppia* per tre notti, per favore. | Une *chambre double* pour trois nuits, s'il vous plaît.
+Una *camera doppia~camera matrimoniale* per tre notti, per favore. | Une *chambre double* pour trois nuits, s'il vous plaît.
 colazione inclusa~colazione compresa | petit déjeuner compris
 Il prezzo è di cento euro, *colazione inclusa~colazione compresa*. | Le prix est de cent euros, *petit déjeuner compris*.
 la mezza pensione | la demi-pension
 Con la *mezza pensione* ceniamo in albergo. | Avec la *demi-pension*, nous dînons à l'hôtel.
 il cuscino | l'oreiller
-Può portarmi un altro *cuscino*? | Pouvez-vous m'apporter un autre *oreiller* ?
+Può portarmi un altro *cuscino~guanciale*? | Pouvez-vous m'apporter un autre *oreiller* ?
 la coperta | la couverture
 Ho freddo, mi serve una *coperta*. | J'ai froid, il me faut une *couverture*.
 l'asciugamano[gli asciugamani] | la serviette (de bain)
@@ -61,7 +61,7 @@ Le *lenzuola* sono bianche e pulite. | Les *draps* sont blancs et propres.
 la piscina | la piscine
 La *piscina* chiude alle otto di sera. | La *piscine* ferme à huit heures du soir.
 alloggiare | loger
-Dove *alloggiate~alloggia* durante le vacanze? | Où *logez*-vous pendant les vacances ?
+Dove *alloggiate~alloggia~state~pernottate* durante le vacanze? | Où *logez*-vous pendant les vacances ?
 ## Visiter une région | Visiting a region
 il castello | le château
 Il *castello* si visita solo d'estate. | Le *château* se visite seulement l'été.
@@ -80,9 +80,9 @@ Dalla *torre* si vedono i tetti rossi. | De la *tour*, on voit les toits rouges.
 la moschea | la mosquée
 La *moschea* di Roma è molto grande. | La *mosquée* de Rome est très grande.
 famoso | célèbre
-È il quadro più *famoso* del museo. | C'est le tableau le plus *célèbre* du musée.
+È il quadro più *famoso~celebre~noto~conosciuto* del museo. | C'est le tableau le plus *célèbre* du musée.
 il paesaggio | le paysage
-Dal treno il *paesaggio* è splendido. | Depuis le train, le *paysage* est splendide.
+Dal treno il *paesaggio~panorama* è splendido. | Depuis le train, le *paysage* est splendide.
 ## L'aventure du voyage | A travel adventure
 l'avventura | l'aventure
 Quel viaggio è stato una vera *avventura*. | Ce voyage a été une vraie *aventure*.

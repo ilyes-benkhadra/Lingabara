@@ -9,6 +9,8 @@ from difflib import SequenceMatcher
 import numpy as np
 import sherpa_onnx as so
 
+from nombres import spoken
+
 MODELS = os.environ.get('VOIX_MODELES', os.path.expanduser('~/dl/models')) + '/'
 THREADS = int(os.environ.get('VOIX_THREADS', '2'))
 VOICES = {'fr': [30], 'es': [28, 29], 'it': [35, 36], 'en': [3, 16], 'de': [0], 'ar': [0]}
@@ -118,7 +120,8 @@ def save(x, sr, path):
 
 def main(lang, check):
     """check=False : une prise par texte, vite. check=True : relit les mots pas encore vérifiés et refait les moins clairs."""
-    clips = [c for c in json.load(open('build/clips.json')) if c['lang'] == lang]
+    level = os.environ.get('VOIX_NIVEAU')  # « a2 » : seulement les sons de ce niveau
+    clips = [c for c in json.load(open('build/clips.json')) if c['lang'] == lang and level in (None, c['level'])]
     done = {}
     todo = []
     os.makedirs(f'build/audio/{lang}', exist_ok=True)
@@ -162,7 +165,7 @@ def main(lang, check):
         return SequenceMatcher(None, a, b).ratio()
 
     for n, c in enumerate(todo):
-        text = c['text']
+        text = spoken(lang, c['text'])
         v = VOICES[lang]
         short = c['kind'] != 'sentence'
         sid = v[0] if short else v[zlib.crc32(c['key'].encode()) % len(v)]
@@ -204,7 +207,7 @@ def main(lang, check):
             if s >= ok:
                 break
         save(best[1], best[2], f"build/audio/{lang}/{c['key']}.mp3")
-        done[c['key']] = {'t': text, 'k': c['kind'], 's': None if best[0] is None else round(best[0], 2), 'h': best[3]}
+        done[c['key']] = {'t': c['text'], 'k': c['kind'], 's': None if best[0] is None else round(best[0], 2), 'h': best[3]}
         if n % 50 == 49:
             json.dump(done, open(rep, 'w'), ensure_ascii=False); print(lang, n + 1, '/', len(todo), flush=True)
     json.dump(done, open(rep, 'w'), ensure_ascii=False)

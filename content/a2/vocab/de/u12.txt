@@ -1,9 +1,9 @@
 # Comprendre une annonce et y répondre | Understand an advert and reply to it
 ## Lire une annonce | Reading an advert
 die Anzeige[die Anzeigen] | l'annonce
-Ich habe deine *Anzeige* im Internet gesehen. | J'ai vu ton *annonce* sur Internet.
+Ich habe deine *Anzeige~Annonce* im Internet gesehen. | J'ai vu ton *annonce* sur Internet.
 die Website~die Webseite[die Websites] | le site web
-Auf dieser *Website~Webseite* findet man alles. | Sur ce *site web*, on trouve tout.
+Auf dieser *Website~Webseite~Seite~Internetseite* findet man alles. | Sur ce *site web*, on trouve tout.
 gebraucht | d'occasion
 Wir haben ein *gebrauchtes* Sofa gekauft. | Nous avons acheté un canapé d'*occasion*.
 der Zustand[die Zustände] | l'état
@@ -19,26 +19,26 @@ Lies zuerst die *Beschreibung*! | Lis d'abord la *description* !
 das Bild[die Bilder] | l'image
 Das *Bild* ist ein bisschen dunkel. | L'*image* est un peu sombre.
 die Gelegenheit[die Gelegenheiten] | l'occasion
-Diese *Gelegenheit* kommt nicht zweimal. | Cette *occasion* ne se présentera pas deux fois.
+Diese *Gelegenheit~Chance* kommt nicht zweimal. | Cette *occasion* ne se présentera pas deux fois.
 ## Chercher un emploi | Looking for a job
 die Stelle{l'emploi}~der Job[die Stellen] | l'emploi
-Meine Tochter sucht eine *Stelle* in Hamburg. | Ma fille cherche un *emploi* à Hambourg.
+Meine Tochter sucht eine *Stelle~Arbeit~Arbeitsstelle~Anstellung* in Hamburg. | Ma fille cherche un *emploi* à Hambourg.
 das Stellenangebot[die Stellenangebote] | l'offre d'emploi
-Dieses *Stellenangebot* ist genau richtig für dich. | Cette *offre d'emploi* est exactement ce qu'il te faut.
+Dieses *Stellenangebot~Jobangebot* ist genau richtig für dich. | Cette *offre d'emploi* est exactement ce qu'il te faut.
 sich bewerben um[bewirbt sich, hat sich beworben] | postuler à
 Sie *bewirbt sich um* eine neue Stelle. | Elle *postule à* un nouvel emploi.
 der Posten[die Posten] | le poste
 Der *Posten* des Direktors ist noch frei. | Le *poste* de directeur est encore libre.
 das Vorstellungsgespräch[die Vorstellungsgespräche] | l'entretien d'embauche
-Am Montag habe ich ein *Vorstellungsgespräch*. | Lundi, j'ai un *entretien d'embauche*.
+Am Montag habe ich ein *Vorstellungsgespräch~Bewerbungsgespräch*. | Lundi, j'ai un *entretien d'embauche*.
 Vollzeit~in Vollzeit | à temps plein
 Seit Mai arbeitet er *Vollzeit~in Vollzeit*. | Il travaille *à temps plein* depuis mai.
 Teilzeit~in Teilzeit | à temps partiel
 Viele Eltern arbeiten *Teilzeit~in Teilzeit*. | Beaucoup de parents travaillent *à temps partiel*.
 arbeitslos | au chômage
-Mein Cousin ist seit sechs Monaten *arbeitslos*. | Mon cousin est *au chômage* depuis six mois.
+Mein Cousin ist seit sechs Monaten *arbeitslos~ohne Arbeit*. | Mon cousin est *au chômage* depuis six mois.
 der Bewerber[die Bewerber] | le candidat
-Es gibt mehr als fünfzig *Bewerber*. | Il y a plus de cinquante *candidats*.
+Es gibt mehr als fünfzig *Bewerber~Kandidaten*. | Il y a plus de cinquante *candidats*.
 das Studium | les études
 Nach dem *Studium* möchte sie ins Ausland. | Après ses *études*, elle veut partir à l'étranger.
 ## Rendre service | Helping out
@@ -47,45 +47,45 @@ Kannst du mir einen *Gefallen* tun? | Tu peux me rendre un *service* ?
 der Babysitter[die Babysitter] | le baby-sitter
 Unser *Babysitter* kommt um sieben. | Notre *baby-sitter* arrive à sept heures.
 der Haushalt | le ménage (de la maison)
-Wir machen den *Haushalt* zusammen. | Nous faisons le *ménage* ensemble.
+Wir machen den *Haushalt~Hausputz* zusammen. | Nous faisons le *ménage* ensemble.
 der Gärtner[die Gärtner] | le jardinier
 Der *Gärtner* schneidet die Bäume. | Le *jardinier* taille les arbres.
 basteln | bricoler
-Am Wochenende *bastelt* mein Vater im Keller. | Le week-end, mon père *bricole* à la cave.
+Am Wochenende *bastelt~werkelt* mein Vater im Keller. | Le week-end, mon père *bricole* à la cave.
 die Nachhilfe | les cours particuliers
-Ich gebe zwei Schülern *Nachhilfe* in Mathe. | Je donne des *cours particuliers* de maths à deux élèves.
+Ich gebe zwei Schülern *Nachhilfe~Nachhilfeunterricht~Privatunterricht* in Mathe. | Je donne des *cours particuliers* de maths à deux élèves.
 der Freiwillige[die Freiwilligen] | le bénévole
-Am Samstag helfen viele *Freiwillige*. | Samedi, beaucoup de *bénévoles* viennent aider.
+Am Samstag helfen viele *Freiwillige~Ehrenamtliche*. | Samedi, beaucoup de *bénévoles* viennent aider.
 der Verein[die Vereine] | l'association
 Unser *Verein* hilft alten Menschen. | Notre *association* aide les personnes âgées.
 den Hund ausführen | promener le chien
-Wer kann heute *den Hund ausführen*? | Qui peut *promener le chien* aujourd'hui ?
+Wer kann heute *den Hund ausführen~mit dem Hund rausgehen~mit dem Hund spazieren gehen~mit dem Hund Gassi gehen~den Hund spazieren führen*? | Qui peut *promener le chien* aujourd'hui ?
 die Hilfe | l'aide
-Ohne deine *Hilfe* schaffe ich das nicht. | Sans ton *aide*, je n'y arriverai pas.
+Ohne deine *Hilfe~Unterstützung* schaffe ich das nicht. | Sans ton *aide*, je n'y arriverai pas.
 ## Demander des précisions | Asking for details
 sich informieren | se renseigner
 Ich möchte mich über die Preise *informieren*. | Je voudrais me *renseigner* sur les prix.
 die Auskunft[die Auskünfte] | le renseignement
-Können Sie mir eine *Auskunft* geben? | Pouvez-vous me donner un *renseignement* ?
+Können Sie mir eine *Auskunft~Information* geben? | Pouvez-vous me donner un *renseignement* ?
 interessiert | intéressé
 Ich bin an der Wohnung sehr *interessiert*. | Je suis très *intéressé* par l'appartement.
 die Bedingung[die Bedingungen] | la condition
-Die *Bedingungen* stehen im Vertrag. | Les *conditions* figurent dans le contrat.
+Die *Bedingungen~Konditionen* stehen im Vertrag. | Les *conditions* figurent dans le contrat.
 verlangen | exiger
-Der Besitzer *verlangt* drei Monatsmieten Kaution. | Le propriétaire *exige* trois mois de loyer comme caution.
+Der Besitzer *verlangt~fordert* drei Monatsmieten Kaution. | Le propriétaire *exige* trois mois de loyer comme caution.
 mindestens | au minimum
-Man braucht *mindestens* zwei Jahre Erfahrung. | Il faut *au minimum* deux ans d'expérience.
+Man braucht *mindestens~wenigstens* zwei Jahre Erfahrung. | Il faut *au minimum* deux ans d'expérience.
 höchstens~maximal | au maximum
 In den Aufzug passen *höchstens~maximal* vier Personen. | Dans l'ascenseur, on tient à quatre *au maximum*.
 die Einzelheit~das Detail[die Einzelheiten] | le détail
 Die *Einzelheiten~Details* besprechen wir morgen. | Nous parlerons des *détails* demain.
 enthalten[enthält, hat enthalten] | inclure
-Der Preis *enthält* auch das Frühstück. | Le prix *inclut* aussi le petit déjeuner.
+Der Preis *enthält~beinhaltet~umfasst* auch das Frühstück. | Le prix *inclut* aussi le petit déjeuner.
 die Voraussetzung[die Voraussetzungen] | la condition requise
-Gute Englischkenntnisse sind *Voraussetzung*. | De bonnes connaissances d'anglais sont *requises*.
+Gute Englischkenntnisse sind *Voraussetzung~erforderlich~notwendig~nötig*. | De bonnes connaissances d'anglais sont *requises*.
 ## Objets à vendre | Things for sale
 die Kamera[die Kameras] | l'appareil photo
-Diese *Kamera* macht sehr gute Fotos. | Cet *appareil photo* prend de très bonnes photos.
+Diese *Kamera~Fotokamera* macht sehr gute Fotos. | Cet *appareil photo* prend de très bonnes photos.
 die Tastatur[die Tastaturen] | le clavier
 Auf meiner *Tastatur* fehlt ein Buchstabe. | Il manque une lettre sur mon *clavier*.
 die Nähmaschine[die Nähmaschinen] | la machine à coudre
@@ -93,9 +93,9 @@ Omas *Nähmaschine* funktioniert immer noch. | La *machine à coudre* de mamie m
 das Werkzeug[die Werkzeuge] | l'outil
 Das *Werkzeug* liegt in der Garage. | Les *outils* sont dans le garage.
 der Helm[die Helme] | le casque (de protection)
-Beim Radfahren trage ich immer einen *Helm*. | À vélo, je porte toujours un *casque*.
+Beim Radfahren trage ich immer einen *Helm~Fahrradhelm*. | À vélo, je porte toujours un *casque*.
 der Fernseher[die Fernseher] | le téléviseur
-Der alte *Fernseher* ist zu schwer. | Le vieux *téléviseur* est trop lourd.
+Der alte *Fernseher~Fernsehapparat* ist zu schwer. | Le vieux *téléviseur* est trop lourd.
 das Radio[die Radios] | la radio
 Beim Kochen höre ich *Radio*. | J'écoute la *radio* en cuisinant.
 die Uhr{la montre}~die Armbanduhr[die Uhren] | la montre

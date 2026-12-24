@@ -5,11 +5,11 @@ Ho letto questo *romanzo* in due giorni. | J'ai lu ce *roman* en deux jours.
 la commedia | la comédie
 Preferisco le *commedie* ai film tristi. | Je préfère les *comédies* aux films tristes.
 il giallo{le roman ou film policier} | le policier (roman, film)
-Mio padre legge un *giallo* a settimana. | Mon père lit un *policier* par semaine.
+Mio padre legge un *giallo~romanzo giallo~poliziesco* a settimana. | Mon père lit un *policier* par semaine.
 la fantascienza | la science-fiction
 La *fantascienza* parla spesso del presente. | La *science-fiction* parle souvent du présent.
 il cartone animato | le dessin animé
-Questo *cartone animato* piace anche ai grandi. | Ce *dessin animé* plaît aussi aux grands.
+Questo *cartone animato~cartone~film d'animazione* piace anche ai grandi. | Ce *dessin animé* plaît aussi aux grands.
 il documentario | le documentaire
 Ho visto un *documentario* sui lupi. | J'ai vu un *documentaire* sur les loups.
 la serie[invariable] | la série
@@ -17,7 +17,7 @@ Guardiamo una nuova *serie* coreana. | Nous regardons une nouvelle *série* cor�
 l'episodio~la puntata | l'épisode
 L'ultimo *episodio* mi ha deluso. | Le dernier *épisode* m'a déçu.
 la favola~la fiaba | le conte
-Ogni sera leggo una *favola~fiaba* a mia figlia. | Chaque soir, je lis un *conte* à ma fille.
+Ogni sera leggo una *favola~fiaba~storia* a mia figlia. | Chaque soir, je lis un *conte* à ma fille.
 la poesia | la poésie, le poème
 Lina ha imparato la *poesia* a memoria. | Lina a appris le *poème* par cœur.
 ## Les personnages | Characters
@@ -51,7 +51,7 @@ Il leone è *scappato~fuggito* dallo zoo. | Le lion s'est *échappé* du zoo.
 salvare | sauver
 Il cane ha *salvato* il bambino. | Le chien a *sauvé* l'enfant.
 combattere~lottare | se battre
-I due eserciti *combattono* all'alba. | Les deux armées se *battent* à l'aube.
+I due eserciti *combattono~lottano~si battono* all'alba. | Les deux armées se *battent* à l'aube.
 la guerra | la guerre
 Il romanzo racconta la vita durante la *guerra*. | Le roman raconte la vie pendant la *guerre*.
 la pace | la paix
@@ -66,9 +66,9 @@ Il gioiello è *scomparso~sparito* nella notte. | Le bijou a *disparu* dans la n
 avvincente~appassionante | passionnant
 È una storia *avvincente~appassionante* dall'inizio alla fine. | C'est une histoire *passionnante* du début à la fin.
 commovente | émouvant
-La scena finale è molto *commovente*. | La scène finale est très *émouvante*.
+La scena finale è molto *commovente~toccante~emozionante*. | La scène finale est très *émouvante*.
 fare paura | faire peur
-I film di fantasmi mi *fanno paura*. | Les films de fantômes me *font peur*.
+I film di fantasmi mi *fanno paura~spaventano*. | Les films de fantômes me *font peur*.
 sorprendente | surprenant
 Il finale è davvero *sorprendente*. | La fin est vraiment *surprenante*.
 l'opinione~il parere | l'opinion
@@ -82,16 +82,16 @@ La storia non mi ha *convinto*. | L'histoire ne m'a pas *convaincu*.
 lo spettatore | le spectateur
 Gli *spettatori* ridevano tutti insieme. | Les *spectateurs* riaient tous ensemble.
 meraviglioso | merveilleux
-La musica del film è *meravigliosa*. | La musique du film est *merveilleuse*.
+La musica del film è *meravigliosa~stupenda*. | La musique du film est *merveilleuse*.
 ## Raconter une histoire | Telling a story
 il titolo | le titre
 Ho dimenticato il *titolo* del libro. | J'ai oublié le *titre* du livre.
 il riassunto | le résumé
-Fammi un breve *riassunto* della storia. | Fais-moi un bref *résumé* de l'histoire.
+Fammi un breve *riassunto~sunto* della storia. | Fais-moi un bref *résumé* de l'histoire.
 la scena | la scène
 La prima *scena* è girata di notte. | La première *scène* est tournée de nuit.
 parlare di | parler de (un livre, un film)
-Di che cosa *parla* questo romanzo? | De quoi *parle* ce roman ?
+Di che cosa *parla~tratta* questo romanzo? | De quoi *parle* ce roman ?
 svolgersi[svolto]~succedere | se passer (action)
 La storia si *svolge* a Palermo. | L'histoire se *passe* à Palerme.
 il narratore | le narrateur

@@ -26,11 +26,11 @@ He *coughed* all night. | Il a *toussé* toute la nuit.
 the cough | la toux
 I've had this *cough* for a week. | J'ai cette *toux* depuis une semaine.
 the flu | la grippe
-Half the class has got the *flu*. | La moitié de la classe a la *grippe*.
+Half the class has got the *flu~influenza*. | La moitié de la classe a la *grippe*.
 the pain | la douleur
 The *pain* is worse at night. | La *douleur* est plus forte la nuit.
 the wound~the injury | la blessure
-The *wound~injury* isn't deep. | La *blessure* n'est pas profonde.
+The *wound~injury~cut* isn't deep. | La *blessure* n'est pas profonde.
 be sick~vomit~throw up | vomir
 She's going to *be sick~vomit~throw up*! | Elle va *vomir* !
 sneeze | éternuer
@@ -38,24 +38,24 @@ Cats make me *sneeze*. | Les chats me font *éternuer*.
 dizzy[feel dizzy : avoir la tête qui tourne] | pris de vertige
 I feel *dizzy* when I stand up. | J'ai *la tête qui tourne* quand je me lève.
 the allergy[the allergies] | l'allergie
-Nuts can cause serious *allergies*. | Les noix peuvent provoquer de graves *allergies*.
+Nuts can cause serious *allergies~allergic reactions*. | Les noix peuvent provoquer de graves *allergies*.
 the symptom | le symptôme
 When did the *symptoms* start? | Quand les *symptômes* ont-ils commencé ?
 ## Se soigner | Getting treatment
 the pill~the tablet | le comprimé
 Take one *pill~tablet* after each meal. | Prenez un *comprimé* après chaque repas.
 the cough syrup | le sirop (contre la toux)
-This *cough syrup* tastes of honey. | Ce *sirop* a un goût de miel.
+This *cough syrup~cough mixture~cough medicine~syrup* tastes of honey. | Ce *sirop* a un goût de miel.
 the injection | la piqûre
 The nurse gave me an *injection*. | L'infirmier m'a fait une *piqûre*.
 the plaster~the band-aid | le pansement
-Have you got a *plaster* for my finger? | Tu as un *pansement* pour mon doigt ?
+Have you got a *plaster~bandage* for my finger? | Tu as un *pansement* pour mon doigt ?
 get better~recover | guérir, aller mieux
-I hope you *get better~recover* soon. | J'espère que tu vas vite *guérir*.
+I hope you *get better~recover~get well* soon. | J'espère que tu vas vite *guérir*.
 treat | soigner
-Dr Brown *treats* all my family. | Le docteur Brown *soigne* toute ma famille.
+Dr Brown *treats~looks after~takes care of* all my family. | Le docteur Brown *soigne* toute ma famille.
 the operation | l'opération
-The *operation* lasted three hours. | L'*opération* a duré trois heures.
+The *operation~surgery* lasted three hours. | L'*opération* a duré trois heures.
 the vaccine | le vaccin
 This *vaccine* protects against the flu. | Ce *vaccin* protège contre la grippe.
 the thermometer | le thermomètre
@@ -66,11 +66,11 @@ Put this *cream~ointment* on your skin twice a day. | Mettez cette *pommade* sur
 the diet | le régime
 My doctor told me to go on a *diet*. | Mon médecin m'a dit de faire un *régime*.
 lose weight[lost weight] | maigrir
-I'd like to *lose weight* before summer. | J'aimerais *maigrir* avant l'été.
+I'd like to *lose weight~slim down* before summer. | J'aimerais *maigrir* avant l'été.
 put on weight~gain weight | grossir
 I always *put on weight~gain weight* in winter. | Je *grossis* toujours en hiver.
 relax | se détendre
-A hot bath helps me *relax*. | Un bain chaud m'aide à me *détendre*.
+A hot bath helps me *relax~unwind*. | Un bain chaud m'aide à me *détendre*.
 the stress | le stress
 There's too much *stress* at work. | Il y a trop de *stress* au travail.
 the vitamin | la vitamine
@@ -78,20 +78,20 @@ Oranges are full of *vitamins*. | Les oranges sont pleines de *vitamines*.
 the energy | l'énergie
 Children have so much *energy*! | Les enfants ont tellement d'*énergie* !
 train~work out | s'entraîner
-I *train~work out* three times a week. | Je m'*entraîne* trois fois par semaine.
+I *train~work out~exercise* three times a week. | Je m'*entraîne* trois fois par semaine.
 avoid | éviter
 You should *avoid* sugar. | Tu devrais *éviter* le sucre.
 the gym | la salle de sport
 I go to the *gym* after work. | Je vais à la *salle de sport* après le travail.
 ## Suivre un conseil | Following advice
 advise | conseiller
-What do you *advise* me to do? | Que me *conseilles*-tu de faire ?
+What do you *advise~recommend* me to do? | Que me *conseilles*-tu de faire ?
 try{essayer} | essayer
 I'm *trying* to sleep more. | J'*essaie* de dormir plus.
 make an effort[made an effort] | faire un effort
 You have to *make an effort*. | Tu dois *faire un effort*.
 follow | suivre
-I always *follow* my doctor's advice. | Je *suis* toujours les conseils de mon médecin.
+I always *follow~take* my doctor's advice. | Je *suis* toujours les conseils de mon médecin.
 careful | prudent
 Be *careful* on the stairs! | Sois *prudent* dans l'escalier !
 protect | protéger
@@ -101,6 +101,6 @@ The first *rule* is to eat slowly. | La première *règle*, c'est de manger lent
 get used to | s'habituer à
 You'll *get used to* it. | Tu vas t'y *habituer*.
 achieve~reach | atteindre
-She wants to *achieve~reach* her goal. | Elle veut *atteindre* son objectif.
+She wants to *achieve~reach~attain* her goal. | Elle veut *atteindre* son objectif.
 get well soon! | bon rétablissement !
 *Get well soon* and rest! | *Bon rétablissement* et repose-toi !

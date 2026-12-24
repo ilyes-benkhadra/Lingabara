@@ -118,6 +118,7 @@ Le mele sono buone, ne prendo tre. = Le mele sono buone, tre ne prendo.
 Ne vorrei mezzo chilo, grazie. = Ne vorrei, grazie, mezzo chilo.
 Ho una prenotazione a nome Rossi. = Ho a nome Rossi una prenotazione.
 Può lasciare i bagagli alla reception. = Può lasciare alla reception i bagagli.
+Viaggia sempre solo con uno zaino. = Viaggia sempre con solo uno zaino. = Viaggia sempre con uno zaino solo. = Viaggia solo con uno zaino sempre.
 Ha la carta d'identità, signora? = Ha, signora, la carta d'identità?
 Il treno si ferma al confine svizzero. = Il treno al confine svizzero si ferma.
 Alla dogana hanno aperto la mia valigia. = Alla dogana la mia valigia hanno aperto.
@@ -214,7 +215,7 @@ Questi pantaloni cadono senza cintura. = Questi pantaloni senza cintura cadono.
 È un anello d'oro o d'argento? = È un anello d'argento o d'oro?
 Esco con un mio amico. = Esco con un amico mio.
 Ho aperto un conto in questa banca. = Ho aperto in questa banca un conto.
-Ho finalmente pagato tutti i miei debiti. = Ho pagato finalmente tutti i miei debiti.
+Ho finalmente pagato tutti i miei debiti. = Ho pagato finalmente tutti i miei debiti. = Ho pagato tutti i miei debiti finalmente.
 C'è poca gente oggi. = C'è oggi poca gente.
 Ci sono ventitré alunni nella mia classe. = Ci sono nella mia classe ventitré alunni.
 Ho frequentato la scuola elementare nel mio paese. = Ho frequentato nel mio paese la scuola elementare.
@@ -278,9 +279,11 @@ Clicca sul link per vedere il video. = Clicca, per vedere il video, sul link.
 Dice che arriva domani. = Dice che domani arriva.
 Non sa mentire, diventa subito rosso. = Non sa mentire, subito diventa rosso.
 Una piccola bugia può fare molto male. = Una bugia piccola può fare molto male.
+Voglio sapere tutta la verità. = Voglio sapere la verità tutta.
 Abbiamo litigato per una sciocchezza. = Abbiamo per una sciocchezza litigato.
 Mi fido di te al cento per cento. = Mi fido al cento per cento di te.
 Un commerciante onesto dice il prezzo giusto. = Un onesto commerciante dice il prezzo giusto. = Un commerciante onesto dice il giusto prezzo. = Un onesto commerciante dice il giusto prezzo.
+Nora è socievole e ha tanti amici. = Nora ha tanti amici e è socievole.
 Resto ottimista anche nei momenti difficili. = Resto anche nei momenti difficili ottimista.
 Karim è più calmo di suo fratello. = Karim è di suo fratello più calmo.
 Lina è meno paziente della madre. = Lina è della madre meno paziente.

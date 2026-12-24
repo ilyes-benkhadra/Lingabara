@@ -22,19 +22,19 @@ el nieto[los nietos (les petits-enfants)] | le petit-fils
 Mi abuela jugaba a las cartas con su *nieto*. | Ma grand-mère jouait aux cartes avec son *petit-fils*.
 ## Jeux et bêtises | Games and mischief
 saltar | sauter
-Los niños *saltan* en la cama. | Les enfants *sautent* sur le lit.
+Los niños *saltan~brincan~están saltando* en la cama. | Les enfants *sautent* sur le lit.
 esconder | cacher
-Mi hermano *escondía* los caramelos debajo de la cama. | Mon frère *cachait* les bonbons sous le lit.
+Mi hermano *escondía~ocultaba* los caramelos debajo de la cama. | Mon frère *cachait* les bonbons sous le lit.
 romper[roto] | casser
-Un día *rompí* la ventana del vecino. | Un jour, j'ai *cassé* la fenêtre du voisin.
+Un día *rompí~quebré* la ventana del vecino. | Un jour, j'ai *cassé* la fenêtre du voisin.
 el árbol | l'arbre
 Había un *árbol* muy viejo detrás de la escuela. | Il y avait un très vieil *arbre* derrière l'école.
 el caramelo | le bonbon
-Mi abuela siempre tenía *caramelos* en el bolso. | Ma grand-mère avait toujours des *bonbons* dans son sac.
+Mi abuela siempre tenía *caramelos~dulces~golosinas~chuches* en el bolso. | Ma grand-mère avait toujours des *bonbons* dans son sac.
 el patio | la cour
 En el recreo corríamos por el *patio*. | À la récréation, nous courions dans la *cour*.
 la travesura | la bêtise
-Mi primo hacía muchas *travesuras* en clase. | Mon cousin faisait beaucoup de *bêtises* en classe.
+Mi primo hacía muchas *travesuras~tonterías~trastadas~diabluras* en clase. | Mon cousin faisait beaucoup de *bêtises* en classe.
 castigar | punir
 El profesor nos *castigaba* sin recreo. | Le professeur nous *punissait* en nous privant de récréation.
 el videojuego | le jeu vidéo
@@ -45,7 +45,7 @@ Nos *divertíamos* mucho en casa de mi tía. | Nous nous *amusions* beaucoup che
 parecerse a | ressembler à
 Lina *se parece a* su madre. | Lina *ressemble à* sa mère.
 el gemelo | le jumeau
-Mi *gemelo* y yo teníamos la misma ropa. | Mon *jumeau* et moi avions les mêmes vêtements.
+Mi *gemelo~mellizo* y yo teníamos la misma ropa. | Mon *jumeau* et moi avions les mêmes vêtements.
 el nacimiento | la naissance
 Celebramos el *nacimiento* de mi sobrina con toda la familia. | Nous avons fêté la *naissance* de ma nièce avec toute la famille.
 la sobrina[el sobrino (le neveu)] | la nièce
@@ -55,11 +55,11 @@ La *boda* de mis padres fue en mayo. | Le *mariage* de mes parents a eu lieu en 
 casarse | se marier
 Mis abuelos se *casaron* muy jóvenes. | Mes grands-parents se sont *mariés* très jeunes.
 educar | éduquer
-No es fácil *educar* a tres hijos. | Ce n'est pas facile d'*éduquer* trois enfants.
+No es fácil *educar~criar* a tres hijos. | Ce n'est pas facile d'*éduquer* trois enfants.
 mudarse | déménager
-Nos *mudamos* a otra ciudad cuando yo tenía diez años. | Nous avons *déménagé* dans une autre ville quand j'avais dix ans.
+Nos *mudamos~trasladamos* a otra ciudad cuando yo tenía diez años. | Nous avons *déménagé* dans une autre ville quand j'avais dix ans.
 el apodo | le surnom
-En la escuela, mi *apodo* era «Ratón». | À l'école, mon *surnom* était « Souris ».
+En la escuela, mi *apodo~mote~sobrenombre* era «Ratón». | À l'école, mon *surnom* était « Souris ».
 mayor{aîné, plus âgé} | aîné
 Mi hermana *mayor* me ayudaba con todo. | Ma sœur *aînée* m'aidait pour tout.
 ## Autrefois et maintenant | Then and now
@@ -68,19 +68,19 @@ Mi bisabuelo nació a principios del *siglo* pasado. | Mon arrière-grand-père 
 cada | chaque
 *Cada* verano volvíamos al mismo pueblo. | *Chaque* été, nous retournions dans le même village.
 de repente~de pronto | soudain
-Estábamos en el parque y *de repente* empezó a llover. | Nous étions au parc et *soudain* il s'est mis à pleuvoir.
+Estábamos en el parque y *de repente~súbitamente~repentinamente* empezó a llover. | Nous étions au parc et *soudain* il s'est mis à pleuvoir.
 durante | pendant
-Trabajó en Francia *durante* veinte años. | Il a travaillé en France *pendant* vingt ans.
+Trabajó en Francia *durante~por* veinte años. | Il a travaillé en France *pendant* vingt ans.
 hasta | jusqu'à
 Vivimos en esa casa *hasta* 2010. | Nous avons vécu dans cette maison *jusqu'en* 2010.
 antiguamente | autrefois
-*Antiguamente~Antes* la gente lavaba la ropa en el río. | *Autrefois*, les gens lavaient le linge dans la rivière.
+*Antiguamente~Antes~En el pasado~Antaño~En otros tiempos* la gente lavaba la ropa en el río. | *Autrefois*, les gens lavaient le linge dans la rivière.
 el recuerdo de infancia | le souvenir d'enfance
-Mi mejor *recuerdo de infancia* es un viaje al mar. | Mon meilleur *souvenir d'enfance* est un voyage à la mer.
+Mi mejor *recuerdo de infancia~recuerdo de la infancia~recuerdo de mi infancia~recuerdo de la niñez* es un viaje al mar. | Mon meilleur *souvenir d'enfance* est un voyage à la mer.
 hace poco | il y a peu de temps
-Encontré esta foto *hace poco~recientemente*. | J'ai trouvé cette photo *il y a peu de temps*.
+Encontré esta foto *hace poco~recientemente~hace poco tiempo~no hace mucho*. | J'ai trouvé cette photo *il y a peu de temps*.
 el momento | le moment
-Fue el *momento* más feliz de mi vida. | Ce fut le *moment* le plus heureux de ma vie.
+Fue el *momento~instante* más feliz de mi vida. | Ce fut le *moment* le plus heureux de ma vie.
 la época | l'époque
 En esa *época* no había internet. | À cette *époque*, il n'y avait pas Internet.
 ## Mes émotions d'enfant | My feelings as a child
@@ -91,15 +91,15 @@ De pequeño, estaba *celoso* de mi hermana. | Petit, j'étais *jaloux* de ma sœ
 enfadarse~enojarse | se fâcher
 Mi madre se *enfadó~enojó* cuando vio mis zapatos sucios. | Ma mère s'est *fâchée* quand elle a vu mes chaussures sales.
 tener vergüenza | avoir honte
-El niño *tenía vergüenza* y no quería hablar. | L'enfant *avait honte* et ne voulait pas parler.
+El niño *tenía vergüenza~sentía vergüenza~estaba avergonzado* y no quería hablar. | L'enfant *avait honte* et ne voulait pas parler.
 soñar | rêver
 Anoche *soñé* con mi vieja escuela. | La nuit dernière, j'ai *rêvé* de mon ancienne école.
 la alegría | la joie
-Su llegada fue una gran *alegría* para todos. | Son arrivée a été une grande *joie* pour tous.
+Su llegada fue una gran *alegría~felicidad* para todos. | Son arrivée a été une grande *joie* pour tous.
 el fantasma | le fantôme
 Los niños tienen miedo de los *fantasmas*. | Les enfants ont peur des *fantômes*.
 imaginar | imaginer
-De niña, Nora *imaginaba* historias increíbles. | Enfant, Nora *imaginait* des histoires incroyables.
+De niña, Nora *imaginaba~se imaginaba* historias increíbles. | Enfant, Nora *imaginait* des histoires incroyables.
 curioso | curieux
 Mi hijo es muy *curioso* y pregunta todo. | Mon fils est très *curieux* et demande tout.
 echar de menos~extrañar | manquer (à quelqu'un)

@@ -1,55 +1,55 @@
 # Écrire un courriel simple | Write a simple email
 ## La boîte mail | The inbox
 الْبَرِيدُ الْإِلِكْتُرُونِيّ~الْإِيمَيْل | le courriel
-قَرَأْتُ *بَرِيدَكَ الْإِلِكْتُرُونِيَّ* هَذَا الصَّبَاحَ. | J'ai lu ton *courriel* ce matin.
+قَرَأْتُ *بَرِيدَكَ الْإِلِكْتُرُونِيَّ~رسالتك الإلكترونية~رسالتك~إيميلك* هَذَا الصَّبَاحَ. | J'ai lu ton *courriel* ce matin.
 الْمَوْضُوع[الْمَوَاضِيع] | l'objet, le sujet
-اُكْتُبْ *مَوْضُوعًا* وَاضِحًا لِرِسَالَتِكَ. | Écris un *objet* clair pour ton message.
+اُكْتُبْ *مَوْضُوعًا~عنوانا* وَاضِحًا لِرِسَالَتِكَ. | Écris un *objet* clair pour ton message.
 الْمِلَفّ[الْمِلَفَّات] | le fichier
-لَا أَسْتَطِيعُ أَنْ أَفْتَحَ هَذَا *الْمِلَفَّ*. | Je n'arrive pas à ouvrir ce *fichier*.
+لَا أَسْتَطِيعُ أَنْ أَفْتَحَ هَذَا *الْمِلَفَّ~المستند*. | Je n'arrive pas à ouvrir ce *fichier*.
 أَرْفَقَ | joindre
-نَسِيتُ أَنْ *أُرْفِقَ* الصُّورَةَ. | J'ai oublié de *joindre* la photo.
+نَسِيتُ أَنْ *أُرْفِقَ~أضيف* الصُّورَةَ. | J'ai oublié de *joindre* la photo.
 نَقَرَ عَلَى | cliquer sur
-*اُنْقُرْ* عَلَى الزِّرِّ الْأَزْرَقِ. | *Clique* sur le bouton bleu.
+*اُنْقُرْ~انقري~اضغط~اضغطي* عَلَى الزِّرِّ الْأَزْرَقِ. | *Clique* sur le bouton bleu.
 حَذَفَ | supprimer
-*حَذَفْتُ* رِسَالَتَكَ بِالْخَطَأِ. | J'ai *supprimé* ton message par erreur.
+*حَذَفْتُ~مسحت* رِسَالَتَكَ بِالْخَطَأِ. | J'ai *supprimé* ton message par erreur.
 حَمَّلَ | télécharger
-هَلْ *حَمَّلْتَ* الْمِلَفَّ؟ | As-tu *téléchargé* le fichier ?
+هَلْ *حَمَّلْتَ~نزلت* الْمِلَفَّ؟ | As-tu *téléchargé* le fichier ?
 أَعَادَ إِرْسَالَ | renvoyer, transférer
-هَلْ يُمْكِنُكَ أَنْ *تُعِيدَ إِرْسَالَ* رَدِّهِ؟ | Peux-tu *transférer* sa réponse ?
+هَلْ يُمْكِنُكَ أَنْ *تُعِيدَ إِرْسَالَ~تعيد توجيه~تحول* رَدِّهِ؟ | Peux-tu *transférer* sa réponse ?
 الرَّمْز[الرُّمُوز] | le symbole, le code
 يَنْقُصُ *رَمْزٌ* فِي هَذَا الْعُنْوَانِ. | Il manque un *symbole* dans cette adresse.
 صُنْدُوقُ الْوَارِد | la boîte de réception
-فِي *صُنْدُوقِ الْوَارِدِ* مِئَةُ رِسَالَةٍ. | Il y a cent messages dans la *boîte de réception*.
+فِي *صُنْدُوقِ الْوَارِدِ~البريد الوارد~علبة الوارد* مِئَةُ رِسَالَةٍ. | Il y a cent messages dans la *boîte de réception*.
 ## Les formules | Opening and closing a message
 شَكَرَ | remercier
 أُرِيدُ أَنْ *أَشْكُرَكُمْ* عَلَى كُلِّ شَيْءٍ. | Je veux vous *remercier* pour tout.
 مَعَ أَطْيَبِ التَّحِيَّاتِ | cordialement
-*مَعَ أَطْيَبِ التَّحِيَّاتِ*، سَلْمَى. | *Cordialement*, Salma.
+*مَعَ أَطْيَبِ التَّحِيَّاتِ~مع خالص التحيات~مع خالص التحية~مع التحية~مع تحياتي~تحياتي*، سَلْمَى. | *Cordialement*, Salma.
 التَّحِيَّة | la salutation, le salut
-أَرْسِلْ *تَحِيَّاتِي* إِلَى عَائِلَتِكَ. | Transmets mes *salutations* à ta famille.
+أَرْسِلْ *تَحِيَّاتِي~سلامي* إِلَى عَائِلَتِكَ. | Transmets mes *salutations* à ta famille.
 الْقُبْلَة[الْقُبُلَات] | le baiser, la bise
 *قُبُلَاتِي* لِلْأَطْفَالِ! | *Bises* aux enfants !
 عَانَقَ | serrer dans ses bras
-*عَانَقَتْنِي* جَدَّتِي طَوِيلًا. | Ma grand-mère m'a longtemps *serré dans ses bras*.
+*عَانَقَتْنِي~حضنتني~احتضنتني~ضمتني* جَدَّتِي طَوِيلًا. | Ma grand-mère m'a longtemps *serré dans ses bras*.
 إِلَى اللِّقَاءِ | au revoir, à bientôt
-*إِلَى اللِّقَاءِ* يَا أَصْدِقَائِي! | *À bientôt*, mes amis !
+*إِلَى اللِّقَاءِ~إلى لقاء قريب~إلى اللقاء قريبا~أراكم قريبا* يَا أَصْدِقَائِي! | *À bientôt*, mes amis !
 فِي انْتِظَارِ | dans l'attente de
-*فِي انْتِظَارِ* رَدِّكُمْ، مَعَ التَّحِيَّةِ. | *Dans l'attente de* votre réponse, salutations.
+*فِي انْتِظَارِ~بانتظار* رَدِّكُمْ، مَعَ التَّحِيَّةِ. | *Dans l'attente de* votre réponse, salutations.
 الْمُرْسَلُ إِلَيْهِ | le destinataire
-عُنْوَانُ *الْمُرْسَلِ إِلَيْهِ* خَاطِئٌ. | L'adresse du *destinataire* est fausse.
+عُنْوَانُ *الْمُرْسَلِ إِلَيْهِ~المستلم~المتلقي* خَاطِئٌ. | L'adresse du *destinataire* est fausse.
 رَسْمِيٌّ | officiel, formel
 هَذِهِ الرِّسَالَةُ *رَسْمِيَّةٌ* جِدًّا. | Cette lettre est très *formelle*.
 عَزِيزٌ | cher
-أَنْتَ صَدِيقٌ *عَزِيزٌ* عَلَيَّ. | Tu es un ami qui m'est *cher*.
+أَنْتَ صَدِيقٌ *عَزِيزٌ~غال* عَلَيَّ. | Tu es un ami qui m'est *cher*.
 ## Le contenu du message | What the message says
 أَعْلَمَ | informer
-يُرْجَى أَنْ *تُعْلِمُوا* بَقِيَّةَ السُّكَّانِ. | Merci d'*informer* les autres habitants.
+يُرْجَى أَنْ *تُعْلِمُوا~تخبروا~تبلغوا* بَقِيَّةَ السُّكَّانِ. | Merci d'*informer* les autres habitants.
 الطَّلَب[الطَّلَبَات] | la demande
 وَصَلَ *طَلَبُكَ* مُتَأَخِّرًا جِدًّا. | Ta *demande* est arrivée très tard.
 الْمُهْلَة | le délai
-*الْمُهْلَةُ* عَشَرَةُ أَيَّامٍ. | Le *délai* est de dix jours.
+*الْمُهْلَةُ~المدة~الأجل* عَشَرَةُ أَيَّامٍ. | Le *délai* est de dix jours.
 بِخُصُوصِ~بِشَأْنِ | au sujet de
-أَكْتُبُ إِلَيْكُمْ *بِخُصُوصِ~بِشَأْنِ* الْفَاتُورَةِ. | Je vous écris *au sujet de* la facture.
+أَكْتُبُ إِلَيْكُمْ *بِخُصُوصِ~بِشَأْنِ~حول~فيما يخص* الْفَاتُورَةِ. | Je vous écris *au sujet de* la facture.
 مُرْفَقٌ | ci-joint
 تَجِدُونَ سِيرَتِي الذَّاتِيَّةَ *مُرْفَقَةً*. | Vous trouverez mon CV *ci-joint*.
 حَلَّ | résoudre
@@ -57,50 +57,50 @@
 السَّبَب[الْأَسْبَاب] | la raison, la cause
 أَعْطِنِي *سَبَبًا* وَاحِدًا! | Donne-moi une seule *raison* !
 فِي أَقْرَبِ وَقْتٍ | dès que possible
-أَجِيبُونِي *فِي أَقْرَبِ وَقْتٍ*. | Répondez-moi *dès que possible*.
+أَجِيبُونِي *فِي أَقْرَبِ وَقْتٍ~في أقرب وقت ممكن~بأقرب وقت~بأسرع وقت~في أسرع وقت~بأسرع وقت ممكن~في أسرع وقت ممكن~بأسرع ما يمكن*. | Répondez-moi *dès que possible*.
 تَحْتَ تَصَرُّفِ | à la disposition de
-أَنَا *تَحْتَ تَصَرُّفِكُمْ*. | Je suis *à votre disposition*.
+أَنَا *تَحْتَ تَصَرُّفِكُمْ~رهن إشارتكم~في خدمتكم*. | Je suis *à votre disposition*.
 تَأَكَّدَ مِنْ | vérifier, s'assurer de
-*تَأَكَّدْ* مِنَ الْعُنْوَانِ قَبْلَ الْإِرْسَالِ. | *Vérifie* l'adresse avant l'envoi.
+*تَأَكَّدْ~تأكدي~تحقق~تحققي* مِنَ الْعُنْوَانِ قَبْلَ الْإِرْسَالِ. | *Vérifie* l'adresse avant l'envoi.
 ## Bien écrire | Writing well
 الْجُمْلَة[الْجُمَل] | la phrase
-هَذِهِ *الْجُمْلَةُ* طَوِيلَةٌ جِدًّا. | Cette *phrase* est très longue.
+هَذِهِ *الْجُمْلَةُ~العبارة* طَوِيلَةٌ جِدًّا. | Cette *phrase* est très longue.
 الْخَطَأُ الْإِمْلَائِيّ[الْأَخْطَاءُ الْإِمْلَائِيَّةُ] | la faute d'orthographe
 فِي نَصِّكَ ثَلَاثَةُ *أَخْطَاءٍ إِمْلَائِيَّةٍ*. | Il y a trois *fautes d'orthographe* dans ton texte.
 النَّحْو | la grammaire
-أَفْهَمُ *النَّحْوَ* أَكْثَرَ مَعَ الْأَمْثِلَةِ. | Je comprends mieux la *grammaire* avec des exemples.
+أَفْهَمُ *النَّحْوَ~القواعد~قواعد اللغة* أَكْثَرَ مَعَ الْأَمْثِلَةِ. | Je comprends mieux la *grammaire* avec des exemples.
 الْفَاصِلَة[الْفَوَاصِل] | la virgule
 ضَعْ *فَاصِلَةً* بَعْدَ هَذِهِ الْكَلِمَةِ. | Mets une *virgule* après ce mot.
 الْحَرْف[الْحُرُوف] | la lettre (de l'alphabet)
 فِي الْعَرَبِيَّةِ ثَمَانِيَةٌ وَعِشْرُونَ *حَرْفًا*. | Il y a vingt-huit *lettres* en arabe.
 الْحَرَكَة[الْحَرَكَات] | la voyelle courte (signe)
-لَا نَكْتُبُ *الْحَرَكَاتِ* فِي الْجَرَائِدِ. | On n'écrit pas les *voyelles courtes* dans les journaux.
+لَا نَكْتُبُ *الْحَرَكَاتِ~التشكيل~علامات التشكيل* فِي الْجَرَائِدِ. | On n'écrit pas les *voyelles courtes* dans les journaux.
 الْفِقْرَة[الْفِقْرَات] | le paragraphe
 اِقْرَأِ *الْفِقْرَةَ* الثَّانِيَةَ بِصَوْتٍ عَالٍ. | Lis le deuxième *paragraphe* à voix haute.
 الْمُسَوَّدَة | le brouillon
 هَذِهِ *مُسَوَّدَةٌ* أُولَى فَقَطْ. | Ce n'est qu'un premier *brouillon*.
 أَعَادَ قِرَاءَةَ | relire
-*أَعِدْ قِرَاءَةَ* رِسَالَتِكَ قَبْلَ إِرْسَالِهَا. | *Relis* ta lettre avant de l'envoyer.
+*أَعِدْ قِرَاءَةَ~أعيدي قراءة* رِسَالَتِكَ قَبْلَ إِرْسَالِهَا. | *Relis* ta lettre avant de l'envoyer.
 اللَّهْجَة[اللَّهَجَات] | l'accent, le dialecte
 أَفْهَمُ *اللَّهْجَةَ* الْمِصْرِيَّةَ جَيِّدًا. | Je comprends bien le *dialecte* égyptien.
 ## Le chemin parcouru | How far I've come
 الْمُسْتَوَى[الْمُسْتَوَيَات] | le niveau
 تَحَسَّنَ *مُسْتَوَايَ* فِي الْعَرَبِيَّةِ. | Mon *niveau* en arabe s'est amélioré.
 وَاصَلَ | continuer
-لَا تَتَوَقَّفْ، *وَاصِلْ*! | Ne t'arrête pas, *continue* !
+لَا تَتَوَقَّفْ، *وَاصِلْ~استمر~أكمل~تابع*! | Ne t'arrête pas, *continue* !
 بِطَلَاقَةٍ | couramment
 تَتَكَلَّمُ أَرْبَعَ لُغَاتٍ *بِطَلَاقَةٍ*. | Elle parle *couramment* quatre langues.
 عَبَّرَ عَنْ | exprimer
 أَسْتَطِيعُ أَنْ *أُعَبِّرَ* عَنْ أَفْكَارِي. | Je peux *exprimer* mes idées.
 الْمُحَادَثَة | la conversation
-كَانَتْ *مُحَادَثَةً* طَوِيلَةً وَمُثِيرَةً لِلِاهْتِمَامِ. | C'était une *conversation* longue et intéressante.
+كَانَتْ *مُحَادَثَةً~مناقشة* طَوِيلَةً وَمُثِيرَةً لِلِاهْتِمَامِ. | C'était une *conversation* longue et intéressante.
 النُّطْق | la prononciation
-*نُطْقُكَ* جَيِّدٌ جِدًّا الْآنَ. | Ta *prononciation* est très bonne maintenant.
+*نُطْقُكَ~لفظك* جَيِّدٌ جِدًّا الْآنَ. | Ta *prononciation* est très bonne maintenant.
 مَارَسَ | pratiquer
-يَجِبُ أَنْ *تُمَارِسَ* اللُّغَةَ كُلَّ يَوْمٍ. | Tu dois *pratiquer* la langue chaque jour.
+يَجِبُ أَنْ *تُمَارِسَ~تمارسي* اللُّغَةَ كُلَّ يَوْمٍ. | Tu dois *pratiquer* la langue chaque jour.
 الْمَرْحَلَة[الْمَرَاحِل] | l'étape
-هَذِهِ أَصْعَبُ *مَرْحَلَةٍ*. | C'est l'*étape* la plus difficile.
+هَذِهِ أَصْعَبُ *مَرْحَلَةٍ~خطوة*. | C'est l'*étape* la plus difficile.
 التَّحَدِّي[التَّحَدِّيَات] | le défi
 تَعَلُّمُ لُغَةٍ جَدِيدَةٍ *تَحَدٍّ* جَمِيلٌ. | Apprendre une nouvelle langue est un beau *défi*.
 تَجَرَّأَ | oser
-فِي الْبِدَايَةِ لَمْ *أَتَجَرَّأْ* عَلَى الْكَلَامِ. | Au début, je n'*osais* pas parler.
+فِي الْبِدَايَةِ لَمْ *أَتَجَرَّأْ~أجرؤ* عَلَى الْكَلَامِ. | Au début, je n'*osais* pas parler.

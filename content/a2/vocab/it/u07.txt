@@ -1,9 +1,9 @@
 # Parler de mes études et de mon parcours | Talk about my studies and background
 ## De l'école à l'université | From school to university
 l'alunno | l'élève
-Ci sono ventitré *alunni* nella mia classe. | Il y a vingt-trois *élèves* dans ma classe.
+Ci sono ventitré *alunni~allievi~studenti~scolari* nella mia classe. | Il y a vingt-trois *élèves* dans ma classe.
 la scuola elementare | l'école primaire
-Ho frequentato la *scuola elementare* nel mio paese. | J'ai fréquenté l'*école primaire* dans mon village.
+Ho frequentato la *scuola elementare~scuola primaria* nel mio paese. | J'ai fréquenté l'*école primaire* dans mon village.
 il liceo | le lycée
 Mia sorella finisce il *liceo* quest'anno. | Ma sœur termine le *lycée* cette année.
 l'università | l'université
@@ -34,7 +34,7 @@ L'esame di *fisica* era difficilissimo. | L'examen de *physique* était très di
 la chimica | la chimie
 Nora studia *chimica* per diventare farmacista. | Nora étudie la *chimie* pour devenir pharmacienne.
 il diritto{le droit (études)} | le droit (études)
-Mio cugino studia *diritto* a Torino. | Mon cousin étudie le *droit* à Turin.
+Mio cugino studia *diritto~legge~giurisprudenza* a Torino. | Mon cousin étudie le *droit* à Turin.
 l'informatica | l'informatique
 L'*informatica* serve in tutti i lavori. | L'*informatique* sert dans tous les métiers.
 l'arte[au féminin] | l'art
@@ -47,7 +47,7 @@ Preferisco *studiare* la mattina presto. | Je préfère *étudier* tôt le matin
 insegnare | enseigner
 Mia zia *insegna* italiano agli stranieri. | Ma tante *enseigne* l'italien aux étrangers.
 ripassare | réviser
-Stasera devo *ripassare* tutta la lezione. | Ce soir, je dois *réviser* toute la leçon.
+Stasera devo *ripassare~rivedere* tutta la lezione. | Ce soir, je dois *réviser* toute la leçon.
 la pagina | la page
 Aprite il libro a *pagina* venti. | Ouvrez le livre à la *page* vingt.
 il dizionario~il vocabolario | le dictionnaire
@@ -61,7 +61,7 @@ La professoressa ha *corretto* i miei errori. | La professeure a *corrigé* mes 
 l'esempio[gli esempi] | l'exemple
 Può farmi un *esempio*? | Pouvez-vous me donner un *exemple* ?
 migliorare | améliorer
-Vorrei *migliorare* la mia pronuncia. | Je voudrais *améliorer* ma prononciation.
+Vorrei *migliorare~perfezionare* la mia pronuncia. | Je voudrais *améliorer* ma prononciation.
 ## Mes premières expériences | My first work experience
 il tirocinio~lo stage | le stage
 Ho fatto un *tirocinio* di sei mesi. | J'ai fait un *stage* de six mois.
@@ -80,7 +80,7 @@ Mio padre ha lavorato trent'anni in *fabbrica*. | Mon père a travaillé trente 
 l'apprendista | l'apprenti
 L'*apprendista* impara il mestiere dal cuoco. | L'*apprenti* apprend le métier auprès du cuisinier.
 il mestiere | le métier
-È un *mestiere* difficile, ma mi piace. | C'est un *métier* difficile, mais il me plaît.
+È un *mestiere~lavoro* difficile, ma mi piace. | C'est un *métier* difficile, mais il me plaît.
 la borsa di studio | la bourse (d'études)
 Nora ha ricevuto una *borsa di studio*. | Nora a reçu une *bourse*.
 ## Quel métier ? | Which job?
@@ -91,7 +91,7 @@ Il *giornalista* fa troppe domande. | Le *journaliste* pose trop de questions.
 il meccanico[i meccanici] | le mécanicien
 Il *meccanico* ha riparato la mia macchina. | Le *mécanicien* a réparé ma voiture.
 il pompiere~il vigile del fuoco | le pompier
-I *pompieri* sono arrivati in cinque minuti. | Les *pompiers* sont arrivés en cinq minutes.
+I *pompieri~vigili del fuoco* sono arrivati in cinque minuti. | Les *pompiers* sont arrivés en cinq minutes.
 l'agricoltore~il contadino | l'agriculteur
 L'*agricoltore* si alza prima del sole. | L'*agriculteur* se lève avant le soleil.
 l'artista | l'artiste
@@ -103,4 +103,4 @@ Questo *scrittore* ha vinto un premio importante. | Cet *écrivain* a gagné un 
 lo scienziato | le scientifique
 Gli *scienziati* studiano il clima. | Les *scientifiques* étudient le climat.
 l'obiettivo | l'objectif
-Il mio *obiettivo* è diventare infermiera. | Mon *objectif* est de devenir infirmière.
+Il mio *obiettivo~obbiettivo~scopo* è diventare infermiera. | Mon *objectif* est de devenir infirmière.
