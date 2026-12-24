@@ -3,65 +3,33 @@ Running on iPhone 17 Pro - iOS 26.2 - CDF303BA-CCBD-4A0B-B61C-30FBBF502EE2
 Launch app "app.lingabara.mobile" with clear state... COMPLETED
 Assert that id: commencer is visible... COMPLETED
 Take screenshot ${LANGUE}-01-accueil... COMPLETED
-Tap on id: commencer... COMPLETED
-Assert that id: langue-${LANGUE} is visible... COMPLETED
-Tap on id: langue-${LANGUE}... COMPLETED
-Tap on id: debutant... COMPLETED
-Tap on id: temps-15... COMPLETED
-Assert that id: suite is visible... COMPLETED
-Take screenshot ${LANGUE}-02-parcours... COMPLETED
-Tap on id: suite... COMPLETED
-Take screenshot ${LANGUE}-03-lecon... COMPLETED
-Tap on id: demarrer... COMPLETED
-Assert that id: mot-suivant is visible... COMPLETED
-Wait for animation to end within 2500 ms... COMPLETED
-Take screenshot ${LANGUE}-04-mot... COMPLETED
-Repeat while id: grammaire-finie is not visible (up to 30 times)...
-  Run flow when id: mot-suivant is visible...
-    Tap on id: mot-suivant... COMPLETED
-  Run flow when id: mot-suivant is visible... COMPLETED
-  Run repondre.yaml when id: valider is visible...
-  Run repondre.yaml when id: valider is visible... SKIPPED
-    Run flow when id: option is visible...
-      Tap on id: option, Index: 0... COMPLETED
-    Run flow when id: option is visible... COMPLETED
-    Run flow when id: saisie is visible...
-    Run flow when id: saisie is visible... SKIPPED
-    Run flow when id: phrase is visible...
-    Run flow when id: phrase is visible... SKIPPED
-    Tap on id: valider... COMPLETED
-    Assert that id: continuer is visible... COMPLETED
-    Take screenshot ${LANGUE}-correction... COMPLETED
-    Tap on id: continuer... COMPLETED
-Repeat while id: grammaire-finie is not visible (up to 30 times)... COMPLETED
-Take screenshot ${LANGUE}-05-grammaire... COMPLETED
-Tap on id: grammaire-finie... COMPLETED
-Assert that id: valider is visible... COMPLETED
-Take screenshot ${LANGUE}-06-exercice... COMPLETED
-Repeat while id: score is not visible (up to 30 times)...
-  Run repondre.yaml when id: valider is visible...
-    Run flow when id: option is visible...
-      Tap on id: option, Index: 0... COMPLETED
-    Run flow when id: option is visible... COMPLETED
-    Run flow when id: saisie is visible...
-    Run flow when id: saisie is visible... SKIPPED
-    Run flow when id: phrase is visible...
-    Run flow when id: phrase is visible... SKIPPED
-    Tap on id: valider... COMPLETED
-    Assert that id: continuer is visible... COMPLETED
-    Take screenshot ${LANGUE}-correction... COMPLETED
-    Tap on id: continuer... COMPLETED
-  Run repondre.yaml when id: valider is visible... COMPLETED
-      Take screenshot ${LANGUE}-ecrire... COMPLETED
-      Tap on id: saisie... COMPLETED
-      Take screenshot ${LANGUE}-ecrire-touche... COMPLETED
-      Input text a... COMPLETED
-      Assert that id: valider, enabled is visible... COMPLETED
-      Take screenshot ${LANGUE}-ecrire-clavier... COMPLETED
-Repeat while id: score is not visible (up to 30 times)... COMPLETED
-Assert that id: score is visible... COMPLETED
-Take screenshot ${LANGUE}-07-score... COMPLETED
-Stop app.lingabara.mobile... COMPLETED
-Launch app "app.lingabara.mobile"... COMPLETED
-Assert that id: suite is visible... COMPLETED
-Take screenshot ${LANGUE}-08-retour... COMPLETED
+Tap on id: commencer...Exception in thread "main" UnknownFailure(errorResponse=Request for touch failed, code: 500, body: )
+	at xcuitest.XCTestDriverClient.handleExceptions(XCTestDriverClient.kt:355)
+	at xcuitest.XCTestDriverClient.processResponse(XCTestDriverClient.kt:300)
+	at xcuitest.XCTestDriverClient.executeJsonRequest$lambda$7(XCTestDriverClient.kt:279)
+	at xcuitest.XCTestDriverClient.transportCall(XCTestDriverClient.kt:67)
+	at xcuitest.XCTestDriverClient.executeJsonRequest(XCTestDriverClient.kt:267)
+	at xcuitest.XCTestDriverClient.executeJsonRequest$default(XCTestDriverClient.kt:266)
+	at xcuitest.XCTestDriverClient.tap(XCTestDriverClient.kt:182)
+	at xcuitest.XCTestDriverClient.tap$default(XCTestDriverClient.kt:177)
+	at ios.xctest.XCTestIOSDevice.tap$lambda$2(XCTestIOSDevice.kt:43)
+	at ios.xctest.XCTestIOSDevice.execute(XCTestIOSDevice.kt:233)
+	at ios.xctest.XCTestIOSDevice.tap(XCTestIOSDevice.kt:42)
+	at ios.LocalIOSDevice.tap(LocalIOSDevice.kt:58)
+	at maestro.drivers.IOSDriver.tap$lambda$14$lambda$13(IOSDriver.kt:157)
+	at maestro.drivers.IOSDriver.runDeviceCall(IOSDriver.kt:655)
+	at maestro.drivers.IOSDriver.tap$lambda$14(IOSDriver.kt:157)
+	at maestro.utils.Metrics.measured(Metrics.kt:48)
+	at maestro.drivers.IOSDriver.tap(IOSDriver.kt:156)
+	at maestro.Maestro.screenshotBasedTap_ogj28Uc$lambda$34$lambda$32(Maestro.kt:473)
+	at kotlinx.coroutines.InterruptibleKt.runInterruptibleInExpectedContext(Interruptible.kt:48)
+	at kotlinx.coroutines.InterruptibleKt.access$runInterruptibleInExpectedContext(Interruptible.kt:1)
+	at kotlinx.coroutines.InterruptibleKt$runInterruptible$2.invokeSuspend(Interruptible.kt:40)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.internal.LimitedDispatcher$Worker.run(LimitedDispatcher.kt:124)
+	at kotlinx.coroutines.scheduling.TaskImpl.run(Tasks.kt:89)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:586)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:820)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:717)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:704)
