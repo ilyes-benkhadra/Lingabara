@@ -1,0 +1,106 @@
+# Écrire un courriel simple | Write a simple email
+## La boîte mail | The inbox
+el correo electrónico | le courriel
+Te envié un *correo electrónico* esta mañana. | Je t'ai envoyé un *courriel* ce matin.
+el asunto | l'objet (d'un message)
+Escribe siempre un *asunto* claro y corto. | Écris toujours un *objet* clair et court.
+el archivo | le fichier
+No puedo abrir el *archivo~fichero*. | Je ne peux pas ouvrir le *fichier*.
+adjuntar | joindre (un fichier)
+No olvides *adjuntar* tu currículum. | N'oublie pas de *joindre* ton CV.
+hacer clic | cliquer
+*Haga clic* en el botón azul. | *Cliquez* sur le bouton bleu.
+borrar~eliminar | supprimer
+He *borrado~eliminado* tu mensaje sin querer. | J'ai *supprimé* ton message sans le vouloir.
+guardar | enregistrer
+*Guarda* el documento antes de cerrar el programa. | *Enregistre* le document avant de fermer le programme.
+reenviar | transférer (un message)
+¿Me puedes *reenviar* el correo de Sara? | Tu peux me *transférer* le mail de Sara ?
+la arroba | l'arobase
+Mi dirección es lina, *arroba*, correo punto es. | Mon adresse est lina, *arobase*, correo point es.
+la bandeja de entrada | la boîte de réception
+Tengo cien mensajes en la *bandeja de entrada*. | J'ai cent messages dans ma *boîte de réception*.
+## Les formules | Opening and closing a message
+agradecer | remercier
+Le *agradezco* su respuesta rápida. | Je vous *remercie* de votre réponse rapide.
+atentamente~cordialmente | cordialement
+Espero su respuesta. *Atentamente~Cordialmente*, Luis Gómez. | J'attends votre réponse. *Cordialement*, Luis Gómez.
+el saludo | la salutation
+Mi jefe termina todos sus correos con «Un *saludo*». | Mon chef termine tous ses mails par « *Salutations* ».
+el beso | la bise
+Un *beso* muy fuerte para todos. | Une grosse *bise* à tous.
+el abrazo | l'accolade, le câlin
+Te mando un *abrazo* desde París. | Je t'envoie un *câlin* de Paris.
+nos vemos pronto | on se voit bientôt
+Bueno, *nos vemos pronto*. | Bon, *on se voit bientôt*.
+a la espera de | dans l'attente de
+Quedo *a la espera de* su respuesta. | Je reste *dans l'attente de* votre réponse.
+el destinatario | le destinataire
+El *destinatario* no ha recibido el paquete. | Le *destinataire* n'a pas reçu le colis.
+formal | formel
+Este mensaje es demasiado *formal* para un amigo. | Ce message est trop *formel* pour un ami.
+tutear | tutoyer
+En España se *tutea* mucho a la gente. | En Espagne, on *tutoie* beaucoup les gens.
+## Le contenu du message | What the message says
+informar | informer
+Les *informo* de que la oficina estará cerrada. | Je vous *informe* que le bureau sera fermé.
+el tema | le sujet
+Hablaremos de este *tema* en la reunión. | Nous parlerons de ce *sujet* à la réunion.
+la solicitud | la demande
+Hemos recibido su *solicitud* de empleo. | Nous avons reçu votre *demande* d'emploi.
+el plazo | le délai
+El *plazo* termina el treinta de junio. | Le *délai* se termine le trente juin.
+acerca de~sobre{au sujet de} | au sujet de
+Tengo una pregunta *acerca de~sobre* la factura. | J'ai une question *au sujet de* la facture.
+adjunto | ci-joint
+*Adjunto* encontrará mi currículum. | Vous trouverez *ci-joint* mon CV.
+solucionar~resolver | résoudre
+Esperamos *solucionar~resolver* el problema pronto. | Nous espérons *résoudre* le problème bientôt.
+el motivo | la raison, le motif
+El *motivo* de mi carta es el siguiente. | Le *motif* de ma lettre est le suivant.
+lo antes posible~cuanto antes | dès que possible
+Contésteme *lo antes posible~cuanto antes*, por favor. | Répondez-moi *dès que possible*, s'il vous plaît.
+estar a su disposición | être à votre disposition
+*Estoy a su disposición* para cualquier pregunta. | Je *suis à votre disposition* pour toute question.
+## Bien écrire | Writing well
+la frase | la phrase
+Esta *frase~oración* es demasiado larga. | Cette *phrase* est trop longue.
+la falta{la faute (d'orthographe)} | la faute (d'orthographe)
+He encontrado tres *faltas~errores* en tu texto. | J'ai trouvé trois *fautes* dans ton texte.
+la ortografía | l'orthographe
+La *ortografía* española es bastante fácil. | L'*orthographe* espagnole est assez facile.
+la gramática | la grammaire
+Estudio *gramática* diez minutos al día. | J'étudie la *grammaire* dix minutes par jour.
+la coma | la virgule
+Falta una *coma* después de «hola». | Il manque une *virgule* après « hola ».
+la mayúscula | la majuscule
+Los meses se escriben sin *mayúscula*. | Les mois s'écrivent sans *majuscule*.
+el párrafo | le paragraphe
+Divide tu texto en tres *párrafos*. | Divise ton texte en trois *paragraphes*.
+el borrador | le brouillon
+Primero escribo un *borrador* a mano. | J'écris d'abord un *brouillon* à la main.
+releer | relire
+*Relee* tu correo antes de enviarlo. | *Relis* ton mail avant de l'envoyer.
+el acento~la tilde | l'accent
+La palabra «café» lleva *acento~tilde*. | Le mot « café » porte un *accent*.
+## Le chemin parcouru | How far I've come
+el nivel | le niveau
+Mi *nivel* de español es mucho mejor que antes. | Mon *niveau* d'espagnol est bien meilleur qu'avant.
+continuar | continuer
+Vamos a *continuar~seguir* con el nivel siguiente. | Nous allons *continuer* avec le niveau suivant.
+con fluidez | couramment
+Karim habla español *con fluidez*. | Karim parle *couramment* espagnol.
+expresarse | s'exprimer
+Ya puedo *expresarme* sin traducir. | Je peux déjà m'*exprimer* sans traduire.
+la conversación | la conversation
+Tuvimos una *conversación~charla* muy interesante. | Nous avons eu une *conversation* très intéressante.
+la pronunciación | la prononciation
+Escuchar canciones ayuda con la *pronunciación*. | Écouter des chansons aide pour la *prononciation*.
+practicar | pratiquer
+*Practico* con mis vecinos colombianos. | Je *pratique* avec mes voisins colombiens.
+la etapa | l'étape
+Esta *etapa* ha terminado, empieza otra. | Cette *étape* est terminée, une autre commence.
+el reto~el desafío | le défi
+Mi próximo *reto~desafío* es leer una novela. | Mon prochain *défi* est de lire un roman.
+atreverse a | oser
+Ya me *atrevo a* hablar por teléfono en español. | J'*ose* maintenant parler au téléphone en espagnol.

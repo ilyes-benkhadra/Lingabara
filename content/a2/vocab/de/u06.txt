@@ -1,0 +1,106 @@
+# Régler un problème dans un magasin | Sort out a problem in a shop
+## Dans les rayons | In the aisles
+die Abteilung[die Abteilungen] | le rayon
+Die *Abteilung* für Spielzeug ist im zweiten Stock. | Le *rayon* des jouets est au deuxième étage.
+die Marke[die Marken] | la marque
+Diese *Marke* kenne ich nicht. | Je ne connais pas cette *marque*.
+das Schaufenster[die Schaufenster] | la vitrine
+Ich möchte den Rock aus dem *Schaufenster* anprobieren. | Je voudrais essayer la jupe de la *vitrine*.
+die Umkleidekabine[die Umkleidekabinen] | la cabine d'essayage
+Die *Umkleidekabinen* sind hinten rechts. | Les *cabines d'essayage* sont au fond à droite.
+der Schlussverkauf | les soldes
+Im *Schlussverkauf* ist alles billiger. | Pendant les *soldes*, tout est moins cher.
+der Rabatt[die Rabatte] | la réduction
+Auf diese Jacke gibt es zwanzig Prozent *Rabatt*. | Il y a vingt pour cent de *réduction* sur cette veste.
+das Angebot[die Angebote] | l'offre, la promotion
+Die Äpfel sind diese Woche im *Angebot*. | Les pommes sont en *promotion* cette semaine.
+die Münze[die Münzen] | la pièce (de monnaie)
+Hast du eine *Münze* für den Einkaufswagen? | Tu as une *pièce* pour le chariot ?
+der Geldbeutel~das Portemonnaie~die Geldbörse | le porte-monnaie
+Ich habe meinen *Geldbeutel* zu Hause vergessen. | J'ai oublié mon *porte-monnaie* à la maison.
+das Einkaufszentrum[die Einkaufszentren] | le centre commercial
+Das *Einkaufszentrum* ist sonntags geschlossen. | Le *centre commercial* est fermé le dimanche.
+## Ça ne marche pas | It doesn't work
+funktionieren | fonctionner
+Mein neues Handy *funktioniert* nicht mehr. | Mon nouveau portable ne *fonctionne* plus.
+der Fleck[die Flecken] | la tache
+Auf dem Hemd ist ein *Fleck*. | Il y a une *tache* sur la chemise.
+das Loch[die Löcher] | le trou
+Diese Socken haben ein *Loch*. | Ces chaussettes ont un *trou*.
+der Bildschirm[die Bildschirme] | l'écran
+Der *Bildschirm* ist gestern kaputtgegangen. | L'*écran* s'est cassé hier.
+der Knopf[die Knöpfe] | le bouton
+An meinem Mantel fehlt ein *Knopf*. | Il manque un *bouton* à mon manteau.
+die Batterie[die Batterien] | la pile
+Die Uhr braucht eine neue *Batterie*. | L'horloge a besoin d'une nouvelle *pile*.
+der Automat[die Automaten] | le distributeur automatique
+Der *Automat* nimmt keine Scheine. | Le *distributeur automatique* n'accepte pas les billets.
+der Mangel[die Mängel] | le défaut (d'un article)
+Der Stuhl hat einen kleinen *Mangel*. | La chaise a un petit *défaut*.
+das Ladegerät[die Ladegeräte] | le chargeur
+In der Schachtel war kein *Ladegerät*. | Il n'y avait pas de *chargeur* dans la boîte.
+das Kabel[die Kabel] | le câble
+Das *Kabel* ist viel zu kurz. | Le *câble* est beaucoup trop court.
+## Échanger ou rendre | Exchanging or returning
+zurückgeben[gibt zurück, hat zurückgegeben] | rendre
+Ich möchte diese Jacke *zurückgeben*. | Je voudrais *rendre* cette veste.
+die Garantie[die Garantien] | la garantie
+Auf das Gerät gibt es zwei Jahre *Garantie*. | L'appareil a deux ans de *garantie*.
+das Gerät[die Geräte] | l'appareil
+Dieses *Gerät* ist ganz leise. | Cet *appareil* est très silencieux.
+sich beschweren | se plaindre
+Ein Kunde hat sich über den Service *beschwert*. | Un client s'est *plaint* du service.
+umtauschen | échanger
+Kann ich das Hemd *umtauschen*? | Je peux *échanger* la chemise ?
+der Filialleiter[die Filialleiter] | le responsable du magasin
+Ich möchte mit dem *Filialleiter* sprechen. | Je voudrais parler au *responsable du magasin*.
+liefern | livrer
+Wir *liefern* das Sofa am Donnerstag. | Nous *livrons* le canapé jeudi.
+die Lieferung[die Lieferungen] | la livraison
+Die *Lieferung* ist ab fünfzig Euro kostenlos. | La *livraison* est gratuite à partir de cinquante euros.
+die Rückgabe | le retour (d'un article)
+Eine *Rückgabe* ist nur mit Kassenzettel möglich. | Un *retour* n'est possible qu'avec le ticket de caisse.
+enttäuscht | déçu
+Ich bin von der Qualität *enttäuscht*. | Je suis *déçu* de la qualité.
+## Matières et détails | Materials and details
+die Baumwolle | le coton
+Das T-Shirt ist aus *Baumwolle*. | Le tee-shirt est en *coton*.
+das Leder | le cuir
+Schuhe aus *Leder* halten länger. | Les chaussures en *cuir* durent plus longtemps.
+die Wolle | la laine
+Dieser Pullover aus *Wolle* ist sehr warm. | Ce pull en *laine* est très chaud.
+das Holz | le bois
+Ich mag Spielzeug aus *Holz*. | J'aime les jouets en *bois*.
+das Plastik~der Kunststoff | le plastique
+Wir kaufen keine Tüten aus *Plastik~Kunststoff* mehr. | Nous n'achetons plus de sacs en *plastique*.
+die Hosentasche[die Hosentaschen] | la poche (de pantalon)
+Der Schlüssel ist in deiner *Hosentasche*. | La clé est dans la *poche* de ton pantalon.
+der Ärmel[die Ärmel] | la manche
+Die *Ärmel* sind mir zu lang. | Les *manches* sont trop longues pour moi.
+der Gürtel[die Gürtel] | la ceinture
+Ohne *Gürtel* rutscht die Hose. | Sans *ceinture*, le pantalon glisse.
+die Krawatte[die Krawatten] | la cravate
+Mein Vater trägt nur auf Hochzeiten eine *Krawatte*. | Mon père ne met une *cravate* qu'aux mariages.
+das Gold | l'or
+Der Ring ist nicht aus *Gold*. | La bague n'est pas en *or*.
+## Mon argent | My money
+das Konto[die Konten] | le compte (en banque)
+Ich habe ein *Konto* bei dieser Bank. | J'ai un *compte* dans cette banque.
+leihen[hat geliehen] | prêter
+Kannst du mir zwanzig Euro *leihen*? | Tu peux me *prêter* vingt euros ?
+sich leihen~ausleihen | emprunter
+Ich habe mir das Auto meines Bruders *geliehen~ausgeliehen*. | J'ai *emprunté* la voiture de mon frère.
+ausgeben[gibt aus, hat ausgegeben] | dépenser
+Diesen Monat haben wir zu viel *ausgegeben*. | Ce mois-ci, nous avons trop *dépensé*.
+sparen | économiser
+Ich *spare* für ein neues Fahrrad. | J'*économise* pour un nouveau vélo.
+der Geldautomat[die Geldautomaten] | le distributeur (de billets)
+Gibt es hier einen *Geldautomaten*? | Y a-t-il un *distributeur* ici ?
+abheben[hat abgehoben] | retirer (de l'argent)
+Ich muss noch Geld *abheben*. | Je dois encore *retirer* de l'argent.
+der Schein~der Geldschein[die Scheine] | le billet (de banque)
+Ich habe nur einen *Schein*, kein Kleingeld. | Je n'ai qu'un *billet*, pas de monnaie.
+die Schulden[au pluriel] | les dettes
+Endlich habe ich keine *Schulden* mehr. | Enfin, je n'ai plus de *dettes*.
+bar | en espèces
+Zahlen Sie *bar* oder mit Karte? | Vous payez *en espèces* ou par carte ?

@@ -1,0 +1,106 @@
+# Écrire un courriel simple | Write a simple email
+## La boîte mail | The inbox
+the email | l'e-mail
+I only read your *email* today. | Je n'ai lu ton *e-mail* qu'aujourd'hui.
+the subject line | l'objet (d'un message)
+Write something short in the *subject line*. | Écris quelque chose de court dans l'*objet*.
+the file | le fichier
+I can't open this *file*. | Je n'arrive pas à ouvrir ce *fichier*.
+attach | joindre (un fichier)
+Don't forget to *attach* the photo. | N'oublie pas de *joindre* la photo.
+click | cliquer
+*Click* on the blue button. | *Cliquez* sur le bouton bleu.
+delete | supprimer
+I *deleted* your message by mistake. | J'ai *supprimé* ton message par erreur.
+save{enregistrer} | enregistrer
+Did you *save* the document? | As-tu *enregistré* le document ?
+forward | transférer (un message)
+Can you *forward* me his answer? | Peux-tu me *transférer* sa réponse ?
+the at sign | l'arobase
+There's no *at sign* in this address. | Il n'y a pas d'*arobase* dans cette adresse.
+the inbox | la boîte de réception
+I have a hundred messages in my *inbox*. | J'ai cent messages dans ma *boîte de réception*.
+## Les formules | Opening and closing a message
+thank | remercier
+I'd like to *thank* you for everything. | Je voudrais vous *remercier* pour tout.
+kind regards | cordialement
+*Kind regards*, Anna Brown | *Cordialement*, Anna Brown
+the greeting[surtout au pluriel] | la salutation
+My parents send you their *greetings*. | Mes parents t'envoient leurs *salutations*.
+the kiss[the kisses] | le baiser, la bise
+Give Grandma a *kiss* from me. | Fais une *bise* à mamie de ma part.
+the hug | l'accolade, le câlin
+The children want a big *hug*. | Les enfants veulent un gros *câlin*.
+see you soon | à bientôt
+Take care and *see you soon*! | Prends soin de toi et *à bientôt* !
+look forward to | attendre avec impatience
+We *look forward to* your visit. | Nous *attendons avec impatience* votre visite.
+the recipient | le destinataire
+Write the *recipient's* name here. | Écrivez ici le nom du *destinataire*.
+formal | formel
+This letter is too *formal* for a friend. | Cette lettre est trop *formelle* pour un ami.
+the reply[the replies] | la réponse
+I'm still waiting for a *reply* from them. | J'attends toujours une *réponse* de leur part.
+## Le contenu du message | What the message says
+inform~notify | informer
+Please *inform~notify* the other tenants. | Merci d'*informer* les autres locataires.
+the topic | le sujet
+The *topic* of the meeting is safety. | Le *sujet* de la réunion est la sécurité.
+the request | la demande
+I have a small *request*. | J'ai une petite *demande*.
+the deadline | la date limite
+The *deadline* is the thirtieth of June. | La *date limite* est le trente juin.
+regarding~concerning | au sujet de
+I have a question *regarding~about~concerning* the invoice. | J'ai une question *au sujet de* la facture.
+attached | ci-joint
+Please find *attached* my CV. | Veuillez trouver *ci-joint* mon CV.
+solve | résoudre
+We *solved* the problem in five minutes. | Nous avons *résolu* le problème en cinq minutes.
+the reason | la raison
+Give me one good *reason*! | Donne-moi une bonne *raison* !
+as soon as possible | dès que possible
+Please answer *as soon as possible*. | Merci de répondre *dès que possible*.
+feel free to | ne pas hésiter à
+*Feel free to* contact me. | *N'hésitez pas à* me contacter.
+## Bien écrire | Writing well
+the sentence | la phrase
+This *sentence* is too long. | Cette *phrase* est trop longue.
+the spelling mistake | la faute d'orthographe
+There are three *spelling mistakes* in your text. | Il y a trois *fautes d'orthographe* dans ton texte.
+the spelling | l'orthographe
+English *spelling* isn't easy. | L'*orthographe* anglaise n'est pas facile.
+the grammar | la grammaire
+I understand *grammar* better with examples. | Je comprends mieux la *grammaire* avec des exemples.
+the comma | la virgule
+You need a *comma* after “however”. | Il faut une *virgule* après « however ».
+the capital letter~the capital | la majuscule
+Days start with a *capital letter~capital*. | Les jours commencent par une *majuscule*.
+the paragraph | le paragraphe
+Please read the second *paragraph* aloud. | Lis le deuxième *paragraphe* à voix haute, s'il te plaît.
+the draft | le brouillon
+This is only a first *draft*. | Ce n'est qu'un premier *brouillon*.
+reread[reread, reread] | relire
+Always *reread* your message before you send it. | *Relis* toujours ton message avant de l'envoyer.
+the accent | l'accent
+She has a lovely Irish *accent*. | Elle a un joli *accent* irlandais.
+## Le chemin parcouru | How far I've come
+the level | le niveau
+My *level* of English is better now. | Mon *niveau* d'anglais est meilleur maintenant.
+carry on~keep going~go on | continuer
+Don't stop now, *carry on~keep going~go on*! | Ne t'arrête pas maintenant, *continue* !
+fluently | couramment
+She speaks four languages *fluently*. | Elle parle *couramment* quatre langues.
+express oneself | s'exprimer
+Children *express themselves* freely here. | Ici, les enfants *s'expriment* librement.
+the conversation | la conversation
+We had a long *conversation* in English. | Nous avons eu une longue *conversation* en anglais.
+the pronunciation | la prononciation
+Your *pronunciation* is already very good. | Ta *prononciation* est déjà très bonne.
+practise~practice | pratiquer, s'entraîner
+You should *practise* a little every day. | Tu devrais *pratiquer* un peu chaque jour.
+the step | l'étape
+The first *step* is the hardest. | La première *étape* est la plus difficile.
+the challenge | le défi
+A new language is a great *challenge*. | Une nouvelle langue est un beau *défi*.
+dare | oser
+I didn't *dare* speak at first. | Je n'*osais* pas parler au début.

@@ -1,0 +1,106 @@
+# Raconter un voyage du début à la fin | Tell the story of a trip from start to finish
+## Préparer le départ | Getting ready to go
+the booking~the reservation | la réservation
+I have a *booking~reservation* for two nights. | J'ai une *réservation* pour deux nuits.
+the luggage~the baggage[sans pluriel] | les bagages
+Your *luggage~baggage* is too heavy. | Vos *bagages* sont trop lourds.
+the backpack~the rucksack | le sac à dos
+All my clothes are in this *backpack~rucksack*. | Tous mes vêtements sont dans ce *sac à dos*.
+the identity card~the ID card | la carte d'identité
+Can I see your *identity card~ID card*, please? | Je peux voir votre *carte d'identité*, s'il vous plaît ?
+the border | la frontière
+We crossed the *border* at night. | Nous avons passé la *frontière* de nuit.
+the customs[au pluriel] | la douane
+We waited an hour at *customs*. | Nous avons attendu une heure à la *douane*.
+the insurance | l'assurance
+You need travel *insurance* for this trip. | Il te faut une *assurance* voyage pour ce séjour.
+cancel | annuler
+I had to *cancel* my trip. | J'ai dû *annuler* mon voyage.
+the flight | le vol
+Our *flight* leaves at six in the morning. | Notre *vol* part à six heures du matin.
+pack~pack a suitcase | faire sa valise
+I still have to *pack*. | Je dois encore *faire ma valise*.
+## En route | On the road
+the ride | le trajet (en bus, en voiture)
+The bus *ride* takes about three hours. | Le *trajet* en bus dure environ trois heures.
+the passenger | le passager
+All the *passengers* have to show their tickets. | Tous les *passagers* doivent montrer leur billet.
+the window seat | la place côté fenêtre
+I'd like a *window seat*, please. | Je voudrais une *place côté fenêtre*, s'il vous plaît.
+the connection | la correspondance
+We have a *connection* in Frankfurt. | Nous avons une *correspondance* à Francfort.
+miss the train | rater le train
+Hurry up, or we'll *miss the train*! | Dépêche-toi, ou nous allons *rater le train* !
+land | atterrir
+The plane *landed* ten minutes early. | L'avion a *atterri* dix minutes en avance.
+take off[took off, taken off] | décoller
+We couldn't *take off* because of the snow. | Nous n'avons pas pu *décoller* à cause de la neige.
+the road | la route
+This *road* goes to the beach. | Cette *route* va à la plage.
+the motorway~the highway | l'autoroute
+There's a lot of traffic on the *motorway~highway*. | Il y a beaucoup de circulation sur l'*autoroute*.
+the petrol~the gas | l'essence
+We need to buy some *petrol~gas*. | Nous devons acheter de l'*essence*.
+## À l'hôtel | At the hotel
+the reception | la réception
+Leave your key at *reception*. | Laissez votre clé à la *réception*.
+the double room | la chambre double
+We'd like a *double room* with a view. | Nous voudrions une *chambre double* avec vue.
+breakfast included | petit déjeuner compris
+It's sixty pounds, *breakfast included*. | C'est soixante livres, *petit déjeuner compris*.
+the stay | le séjour
+Did you enjoy your *stay* with us? | Avez-vous apprécié votre *séjour* chez nous ?
+the pillow | l'oreiller
+Can I have another *pillow*, please? | Je peux avoir un autre *oreiller*, s'il vous plaît ?
+the blanket | la couverture
+The *blanket* is in the wardrobe. | La *couverture* est dans l'armoire.
+the towel | la serviette (de bain)
+There are clean *towels* in the bathroom. | Il y a des *serviettes* propres dans la salle de bains.
+the sheet | le drap
+They change the *sheets* every day. | Ils changent les *draps* tous les jours.
+the swimming pool~the pool | la piscine
+The hotel has a big *swimming pool~pool*. | L'hôtel a une grande *piscine*.
+the single room | la chambre simple
+A *single room* costs forty pounds a night. | Une *chambre simple* coûte quarante livres la nuit.
+## Visiter une région | Visiting a region
+the castle | le château
+The *castle* is on a hill. | Le *château* est sur une colline.
+the church | l'église
+We visited a small *church* by the sea. | Nous avons visité une petite *église* au bord de la mer.
+the square | la place (d'une ville)
+There's a market on the main *square*. | Il y a un marché sur la grande *place*.
+the guide | le guide
+Our *guide* spoke perfect French. | Notre *guide* parlait un français parfait.
+the monument | le monument
+This *monument* is five hundred years old. | Ce *monument* a cinq cents ans.
+the lake | le lac
+We went for a walk around the *lake*. | Nous nous sommes promenés autour du *lac*.
+the tower | la tour
+You can see the sea from the *tower*. | On voit la mer depuis la *tour*.
+the mosque | la mosquée
+The *mosque* has a beautiful blue door. | La *mosquée* a une belle porte bleue.
+famous | célèbre
+This is the most *famous* bridge in London. | C'est le pont le plus *célèbre* de Londres.
+the landscape~the scenery | le paysage
+The *landscape~scenery* here is wonderful. | Le *paysage* ici est magnifique.
+## L'aventure du voyage | A travel adventure
+the adventure | l'aventure
+This trip was a real *adventure*. | Ce voyage a été une vraie *aventure*.
+the desert | le désert
+It's very cold at night in the *desert*. | Il fait très froid la nuit dans le *désert*.
+the danger | le danger
+There's no *danger*, the dog is friendly. | Il n'y a aucun *danger*, le chien est gentil.
+the luck | la chance
+We had bad *luck* with the weather. | Nous n'avons pas eu de *chance* avec le temps.
+luckily~fortunately | heureusement
+*Luckily~Fortunately*, nobody was hurt. | *Heureusement*, personne n'a été blessé.
+unfortunately~sadly | malheureusement
+*Unfortunately~Sadly*, it rained every day. | *Malheureusement*, il a plu tous les jours.
+last | durer
+The trip *lasted* two months. | Le voyage a *duré* deux mois.
+the excursion~the day trip | l'excursion
+The *excursion~day trip* starts at eight. | L'*excursion* commence à huit heures.
+discover | découvrir
+We *discovered* a wonderful little restaurant. | Nous avons *découvert* un merveilleux petit restaurant.
+unforgettable | inoubliable
+It was an *unforgettable* journey. | Ce fut un voyage *inoubliable*.

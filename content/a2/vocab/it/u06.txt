@@ -1,0 +1,106 @@
+# Régler un problème dans un magasin | Sort out a problem in a shop
+## Dans les rayons | In the aisles
+il reparto | le rayon
+Il *reparto* giocattoli è al secondo piano. | Le *rayon* des jouets est au deuxième étage.
+la marca | la marque
+Non conosco questa *marca* di scarpe. | Je ne connais pas cette *marque* de chaussures.
+la vetrina | la vitrine
+Vorrei provare la gonna in *vetrina*. | Je voudrais essayer la jupe en *vitrine*.
+il camerino | la cabine d'essayage
+Il *camerino* è in fondo a destra. | La *cabine d'essayage* est au fond à droite.
+i saldi[au pluriel] | les soldes
+I *saldi* cominciano a gennaio. | Les *soldes* commencent en janvier.
+lo sconto | la réduction
+C'è uno *sconto* del venti per cento. | Il y a une *réduction* de vingt pour cent.
+l'offerta | la promotion
+Questo prosciutto è in *offerta* questa settimana. | Ce jambon est en *promotion* cette semaine.
+la moneta | la pièce (de monnaie)
+Mi serve una *moneta* da un euro. | J'ai besoin d'une *pièce* d'un euro.
+il portafoglio | le portefeuille
+Ho lasciato il *portafoglio* a casa. | J'ai laissé mon *portefeuille* à la maison.
+il centro commerciale | le centre commercial
+Il *centro commerciale* è aperto la domenica. | Le *centre commercial* est ouvert le dimanche.
+## Ça ne marche pas | It doesn't work
+funzionare | marcher, fonctionner
+Il mio computer non *funziona* più. | Mon ordinateur ne *marche* plus.
+la macchia | la tache
+C'è una *macchia* sulla camicia nuova. | Il y a une *tache* sur la chemise neuve.
+il buco[i buchi] | le trou
+Questi calzini hanno un *buco*. | Ces chaussettes ont un *trou*.
+lo schermo | l'écran
+Lo *schermo* del telefono è rotto. | L'*écran* du téléphone est cassé.
+il bottone | le bouton (de vêtement)
+Al cappotto manca un *bottone*. | Il manque un *bouton* au manteau.
+la pila | la pile
+L'orologio si è fermato, serve una *pila*. | L'horloge s'est arrêtée, il faut une *pile*.
+guasto | en panne
+L'ascensore è *guasto* da ieri. | L'ascenseur est *en panne* depuis hier.
+il difetto | le défaut
+Le scarpe costano poco perché hanno un *difetto*. | Les chaussures ne coûtent pas cher parce qu'elles ont un *défaut*.
+il caricabatterie[invariable] | le chargeur
+Nella scatola manca il *caricabatterie*. | Il manque le *chargeur* dans la boîte.
+il cavo | le câble
+Il *cavo* è troppo corto. | Le *câble* est trop court.
+## Échanger ou rendre | Exchanging or returning
+restituire~riportare | rendre (un article)
+Vorrei *restituire* questa giacca, è stretta. | Je voudrais *rendre* cette veste, elle est étroite.
+la garanzia | la garantie
+La *garanzia* vale due anni. | La *garantie* est valable deux ans.
+il rimborso | le remboursement
+Può chiedere il *rimborso* entro trenta giorni. | Vous pouvez demander le *remboursement* sous trente jours.
+lamentarsi | se plaindre
+Un cliente si è *lamentato* del servizio. | Un client s'est *plaint* du service.
+il reclamo | la réclamation
+Dove posso fare un *reclamo*? | Où puis-je faire une *réclamation* ?
+il responsabile | le responsable
+Vorrei parlare con il *responsabile* del negozio. | Je voudrais parler au *responsable* du magasin.
+consegnare | livrer
+*Consegnano* il divano giovedì mattina. | Ils *livrent* le canapé jeudi matin.
+la consegna | la livraison
+La *consegna* è gratuita da cinquanta euro. | La *livraison* est gratuite à partir de cinquante euros.
+sbagliato | mauvais (pas le bon)
+Mi hanno dato la taglia *sbagliata*. | On m'a donné la *mauvaise* taille.
+il cambio | l'échange
+Il *cambio* è possibile solo con lo scontrino. | L'*échange* est possible seulement avec le ticket.
+## Matières et détails | Materials and details
+il cotone | le coton
+Una maglietta di *cotone* costa dieci euro. | Un tee-shirt en *coton* coûte dix euros.
+la pelle{le cuir}~il cuoio | le cuir
+Le scarpe di *pelle~cuoio* durano di più. | Les chaussures en *cuir* durent plus longtemps.
+la lana | la laine
+Mia nonna fa maglioni di *lana*. | Ma grand-mère fait des pulls en *laine*.
+il legno | le bois
+Preferisco i giocattoli di *legno*. | Je préfère les jouets en *bois*.
+la plastica | le plastique
+Non prendo più sacchetti di *plastica*. | Je ne prends plus de sacs en *plastique*.
+la tasca[le tasche] | la poche
+Le chiavi sono nella *tasca* della giacca. | Les clés sont dans la *poche* de la veste.
+la manica[le maniche] | la manche
+Una camicia a *maniche* corte, per favore. | Une chemise à *manches* courtes, s'il vous plaît.
+la cintura | la ceinture
+Questi pantaloni cadono senza *cintura*. | Ce pantalon tombe sans *ceinture*.
+la cravatta | la cravate
+Mio padre mette la *cravatta* solo ai matrimoni. | Mon père met une *cravate* seulement aux mariages.
+l'oro | l'or
+È un anello d'*oro* o d'argento? | C'est une bague en *or* ou en argent ?
+## Mon argent | My money
+il conto (in banca) | le compte (en banque)
+Ho aperto un *conto* in questa banca. | J'ai ouvert un *compte* dans cette banque.
+prestare | prêter
+Mi puoi *prestare* venti euro? | Tu peux me *prêter* vingt euros ?
+prendere in prestito | emprunter
+Ho *preso in prestito* la macchina di mio fratello. | J'ai *emprunté* la voiture de mon frère.
+spendere[speso] | dépenser
+Questo mese abbiamo *speso* troppo. | Ce mois-ci, nous avons trop *dépensé*.
+risparmiare | économiser
+*Risparmio* per comprare una bicicletta elettrica. | J'*économise* pour acheter un vélo électrique.
+la banconota | le billet (de banque)
+Ho solo una *banconota* da cinquanta. | J'ai seulement un *billet* de cinquante.
+prelevare | retirer (de l'argent)
+Devo *prelevare* cento euro. | Je dois *retirer* cent euros.
+la bolletta | la facture (d'électricité, de gaz)
+La *bolletta* della luce è carissima. | La *facture* d'électricité est très chère.
+il debito | la dette
+Ho finalmente pagato tutti i miei *debiti*. | J'ai enfin payé toutes mes *dettes*.
+in contanti | en espèces
+Preferisce pagare *in contanti* o con la carta? | Préférez-vous payer *en espèces* ou par carte ?

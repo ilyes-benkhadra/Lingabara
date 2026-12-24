@@ -5,10 +5,10 @@ name: Téléphones
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: ['essai/**']
 
 permissions:
-  contents: write
+  contents: write # pour ranger les captures
 
 env:
   EXPO_NO_TELEMETRY: 1
@@ -68,21 +68,6 @@ jobs:
         if: always()
         env: { GITHUB_TOKEN: "${{ github.token }}" }
         run: bash tests/telephone/ranger.sh android
-      - name: App à installer
-        working-directory: android
-        run: |
-          ./gradlew assembleRelease -PreactNativeArchitectures=arm64-v8a,armeabi-v7a --no-daemon -q
-          cp app/build/outputs/apk/release/app-release.apk ../sortie/Lingabara.apk
-          ls -la ../sortie
-      - uses: actions/upload-artifact@v4
-        with: { name: Lingabara-android, path: sortie/Lingabara.apk }
-      - name: Publier l'APK
-        if: hashFiles('assets/audio/a1/**') != ''
-        env: { GH_TOKEN: "${{ github.token }}" }
-        run: |
-          version=$(node -p "require('./app.json').expo.version")
-          gh release create "v$version-${{ github.run_number }}" sortie/Lingabara.apk \
-            --title "Lingabara $version (essai ${{ github.run_number }})" --notes "Ouvre cette page sur ton téléphone Android et télécharge Lingabara.apk."
 
   iphone:
     if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[app]') || contains(github.event.head_commit.message, '[iphone]')
