@@ -217,7 +217,7 @@ export function clipsOf(lang: Lang, l: Lesson): { key: string; text: string; kin
     const key = clipKey(lang, t);
     if (!seen.has(key)) seen.set(key, { key, text: t, kind });
   };
-  for (const w of l.words) { add(w.say ?? w.t, 'word'); if (w.n) add(spokenForm(w.n), 'note'); add(w.s, 'sentence'); }
+  for (const w of l.words) { add(w.say ?? w.t, 'word'); if (w.n && spokenForm(w.n)) add(spokenForm(w.n), 'note'); add(w.s, 'sentence'); }
   for (const e of l.grammar?.ex ?? []) add(e.s, 'sentence');
   for (const q of l.grammar?.q ?? []) { const [a, b = ''] = q.q.split('___'); add(fill([a, b], q.o[0]), 'sentence'); } // lue à la correction
   return [...seen.values()];

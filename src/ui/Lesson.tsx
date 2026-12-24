@@ -1,18 +1,19 @@
 import { useEffect, useRef, useState } from 'react';
-import { StyleSheet, View } from 'react-native';
+import { StyleSheet, useWindowDimensions, View } from 'react-native';
 import { speak, stopVoice } from '../audio/voice';
 import type { Lang, Word } from '../content/types';
 import type { CourseIndex, LessonRef } from '../engine/course';
 import { wordQuestion, wordKinds, type Question, type WordKind } from '../engine/questions';
 import { shuffle } from '../engine/random';
 import { romanize } from '../engine/romanize';
-import { isArabic, plain, spokenForm, stripHarakat } from '../engine/text';
+import { isArabic, plain, spokenForm } from '../engine/text';
 import { useL } from '../i18n';
 import { touchTime, useApp } from '../state/store';
 import { Bar, Btn, IconBtn, Panel, Screen, Speak } from './kit';
 import { QuestionView } from './QuestionView';
-import { Rich, T, Target } from './Text';
-import { C, F, R } from './theme';
+import { BORDER, columns } from './tableau';
+import { LARGEST, Rich, T, Target } from './Text';
+import { C, F, GUTTER, MAX, R } from './theme';
 
 const HALF = 5;
 type Card = { type: 'word'; word: Word; n: number } | { type: 'check'; q: Question; n: number };
@@ -106,12 +107,13 @@ export function VocabStage({ ix, l, from, onSeen, onDone, onQuit }: {
   );
 }
 
-/** Forme utile d'un mot : son pluriel, son féminin… avec la voix. */
+/** Forme utile d'un mot : son pluriel, son féminin… avec la voix. Une simple indication (« sans pluriel ») n'a pas de bouton. */
 export function Forms({ lang, text }: { lang: Lang; text: string }) {
+  const spoken = spokenForm(text);
   return (
-    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
+    <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 38 }}>
       <Rich color={C.soft} center style={{ flexShrink: 1 }}>{text}</Rich>
-      <Speak lang={lang} text={spokenForm(text)} size={38} tone="white" />
+      {!!spoken && <Speak lang={lang} text={spoken} size={38} tone="white" />}
     </View>
   );
 }
@@ -125,26 +127,6 @@ export const hasHead = (rows: string[][]) => {
   return rows[0].includes('') || HEADS.test(a) || (LABELS.test(a) && LABELS.test(b));
 };
 
-/** Largeur approchée d'un mot en taille normale. */
-const wordWidth = (w: string) => [...stripHarakat(w)].reduce((x, c) => x + (/[mwMW]/.test(c) ? 15 : /[iljtfrI.,:;!?'’()]/.test(c) ? 6.4 : /[A-Z]/.test(c) ? 11.8 : 9.8), 0);
-/** Largeur d'un tableau sur un téléphone étroit. */
-const TABLE = 312;
-
-/** Largeur de chaque colonne : selon son texte, sans couper son mot le plus long. Le texte rapetisse si tout ne tient pas. */
-function columns(rows: string[][]) {
-  const n = rows[0].length;
-  const cols = rows[0].map((_, k) => {
-    const cells = rows.map((r) => plain(r[k]));
-    return { flex: 1 + Math.min(1.5, Math.max(...cells.map((c) => c.length)) / 20), word: Math.max(...cells.flatMap((c) => c.split(/[ -]/).map(wordWidth))) };
-  });
-  const width = (small: boolean, pad: number) => cols.map((c) => c.word * (small ? 0.89 : 1) + 2 * pad + 2);
-  const sum = (w: number[]) => w.reduce((x, y) => x + y, 0);
-  const small = n > 3 || sum(width(false, 10)) > TABLE;
-  const pad = small && sum(width(true, 10)) > TABLE ? 5 : 10;
-  const min = width(small, pad), fit = Math.min(1, TABLE / sum(min));
-  return { small, cells: cols.map((c, k) => ({ paddingHorizontal: pad, paddingVertical: 10, flex: c.flex, minWidth: n > 4 ? 0 : min[k] * fit })) };
-}
-
 /** Un tableau de grammaire. Quand le nombre de colonnes change en route, la suite a ses propres largeurs. */
 function Table({ rows }: { rows: string[][] }) {
   const groups: string[][][] = [];
@@ -153,18 +135,23 @@ function Table({ rows }: { rows: string[][] }) {
     if (last && last[0].length === r.length) last.push(r); else groups.push([r]);
   }
   const head = hasHead(rows);
+  const screen = useWindowDimensions();
+  const width = Math.min(screen.width, MAX) - 2 * (GUTTER + BORDER);
+  const scale = Math.min(screen.fontScale, LARGEST);
+  // Une seule taille de texte pour tout le tableau : la plus petite dont une de ses parties a besoin.
+  const size = Math.min(...groups.map((g) => columns(g, width, scale).size));
   return (
-    <View style={s.table}>
+    <View testID="tableau" style={s.table}>
       {groups.map((g, i) => {
-        const { small, cells } = columns(g);
+        const { cells } = columns(g, width, scale, size);
         return g.map((row, r) => {
           const title = head && i === 0 && r === 0;
           return (
             <View key={`${i}-${r}`} style={[s.tr, i + r > 0 && { borderTopWidth: 1.5, borderTopColor: C.line }, title && { backgroundColor: C.mist }]}>
               {row.map((c, k) => (
-                <View key={k} style={cells[k]}>
-                  <Rich look={title || small ? 'small' : 'body'} color={title || (k === row.length - 1 && row.length > 1 && !isArabic(c)) ? C.soft : C.ink}
-                    style={k === 0 && !title ? { fontFamily: F.bodyBold } : undefined}>{c}</Rich>
+                <View key={k} style={[s.td, cells[k]]}>
+                  <Rich look="small" color={title || (k === row.length - 1 && row.length > 1 && !isArabic(c)) ? C.soft : C.ink}
+                    style={[{ fontSize: title ? Math.min(size, 15) : size, lineHeight: Math.round(size * 1.42) }, k === 0 && !title && { fontFamily: F.bodyBold }]}>{c}</Rich>
                 </View>
               ))}
             </View>
@@ -224,6 +211,7 @@ export function Example({ lang, s: text, g, roman, say }: { lang: Lang; s: strin
 }
 
 const s = StyleSheet.create({
-  table: { borderRadius: R.m, borderWidth: 2, borderColor: C.line, backgroundColor: C.white, overflow: 'hidden' },
+  table: { borderRadius: R.m, borderWidth: BORDER, borderColor: C.line, backgroundColor: C.white, overflow: 'hidden' },
   tr: { flexDirection: 'row', alignItems: 'center' },
+  td: { paddingVertical: 10 },
 });

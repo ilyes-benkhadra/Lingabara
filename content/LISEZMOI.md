@@ -43,6 +43,7 @@ Dans une case :
 | `hola~buenos días` | autre réponse acceptée |
 | `tarde{tard}` | traduction propre à cette langue |
 | `el libro[los libros]` | forme utile affichée sous le mot (pluriel, féminin…) |
+| `il nipote[i nipoti (aussi : le neveu)]` | indication ou traduction entre parenthèses dans la forme utile : affichée, jamais lue par la voix |
 | `ب<بَاءْ>` | ce que dit la voix, si ce n'est pas le texte |
 | `!mot` | ne pas enseigner ce mot dans cette langue (doublon) |
 | `@` en début de ligne | la ligne présente une lettre |

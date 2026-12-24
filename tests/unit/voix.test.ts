@@ -20,7 +20,7 @@ describe.skipIf(!fs.existsSync(packs))('voix', () => {
     for (const l of ix.lessons) {
       for (const w of l.lesson.words) {
         spoken.add(w.say ?? w.t).add(plain(w.s));
-        if (w.n) spoken.add(spokenForm(w.n));
+        if (w.n && spokenForm(w.n)) spoken.add(spokenForm(w.n));
         for (const k of wordKinds(w)) {
           const q = wordQuestion(ix, w, k, rng);
           if (q.audio) spoken.add(q.audio);

@@ -11,7 +11,7 @@ import { plain } from '../engine/text';
 import { useL } from '../i18n';
 import { Icon, type IconName } from './Icon';
 import { T } from './Text';
-import { C, F, MAX, R } from './theme';
+import { C, F, GUTTER, MAX, R } from './theme';
 
 const KINDS = {
   next: { bg: C.yuzu, edge: C.yuzuEdge, ink: C.ink },
@@ -204,7 +204,7 @@ export function Notice({ open, title, close, onClose, children }: { open: boolea
 const s = StyleSheet.create({
   btn: { minHeight: 60, borderRadius: R.m, paddingHorizontal: 20, paddingVertical: 14, borderBottomWidth: 5, flexDirection: 'row', gap: 10, alignItems: 'center', justifyContent: 'center' },
   link: { minHeight: 44, justifyContent: 'center', alignSelf: 'flex-start' },
-  inner: { width: '100%', maxWidth: MAX, alignSelf: 'center', paddingHorizontal: 20, paddingTop: 12, paddingBottom: 28, gap: 18 },
+  inner: { width: '100%', maxWidth: MAX, alignSelf: 'center', paddingHorizontal: GUTTER, paddingTop: 12, paddingBottom: 28, gap: 18 },
   header: { width: '100%', maxWidth: MAX, alignSelf: 'center', paddingHorizontal: 12, paddingTop: 6, minHeight: 54, flexDirection: 'row', alignItems: 'center', gap: 10 },
   footer: { width: '100%', maxWidth: MAX, alignSelf: 'center', paddingHorizontal: 20, paddingTop: 10, paddingBottom: 14, gap: 10 },
   panel: { borderRadius: R.l, borderWidth: 2, padding: 18, gap: 12 },
