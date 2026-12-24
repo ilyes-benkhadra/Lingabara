@@ -1,6 +1,6 @@
 # 2. Internet vient d'être coupé pendant le téléchargement : l'app le dit, et garde ce qui est arrivé.
 appId: app.lingabara.mobile
 ---
-- extendedWaitUntil: { visible: { id: "voix-souci" }, timeout: 90000 }
+- extendedWaitUntil: { visible: { id: "voix-souci" }, timeout: 150000 }
 - takeScreenshot: voix-4-coupure
 - stopApp

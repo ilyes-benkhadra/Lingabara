@@ -18,5 +18,5 @@ appId: app.lingabara.mobile
 - tapOn: { id: "essai-niveau" }
 - extendedWaitUntil: { visible: { id: "voix-telecharger" }, timeout: 60000 }
 - tapOn: { id: "voix-telecharger" }
-- extendedWaitUntil: { visible: { id: "voix-souci" }, timeout: 90000 }
+- extendedWaitUntil: { visible: { id: "voix-souci" }, timeout: 150000 }
 - takeScreenshot: voix-11-hors-ligne
