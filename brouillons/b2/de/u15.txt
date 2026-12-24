@@ -1,0 +1,200 @@
+##
+die Klassenfahrt[die Klassenfahrten] | le voyage scolaire
+Auf der *Klassenfahrt* schlief nur der Busfahrer. | Pendant le *voyage scolaire*, seul le chauffeur du bus a dormi.
+der Streich[die Streiche] | la farce, le mauvais tour
+Der *Streich* mit dem Huhn im Lehrerzimmer ist legendär. | La *farce* de la poule dans la salle des profs est légendaire.
+die Kreide | la craie
+Der Lehrer hatte mehr *Kreide* im Haar als an der Tafel. | Le professeur avait plus de *craie* dans les cheveux qu'au tableau.
+schwänzen | sécher (les cours)
+Er wollte Sport *schwänzen~blaumachen* und traf im Park den Sportlehrer. | Il voulait *sécher* le sport et a croisé le prof de sport au parc.
+der Spickzettel[die Spickzettel] | l'antisèche
+Der *Spickzettel* war so klein, dass niemand ihn lesen konnte. | L'*antisèche* était si petite que personne ne pouvait la lire.
+nachsitzen[sitzt nach, saß nach, hat nachgesessen] | être en retenue
+Wegen eines Papierfliegers musste die ganze Reihe *nachsitzen*. | À cause d'un avion en papier, toute la rangée a dû *rester en retenue*.
+der Schulranzen[die Schulranzen] | le cartable
+Mein *Schulranzen~Ranzen* wog mehr als mein kleiner Bruder. | Mon *cartable* pesait plus lourd que mon petit frère.
+der Klassenkamerad[die Klassenkameraden] | le camarade de classe
+Ein *Klassenkamerad~Mitschüler* von damals ist heute mein Zahnarzt. | Un *camarade de classe* de l'époque est aujourd'hui mon dentiste.
+verpetzen | dénoncer, cafter
+Wer andere *verpetzt*, sitzt in der Pause allein. | Celui qui *dénonce* les autres reste seul à la récréation.
+die Einschulung[die Einschulungen] | l'entrée à l'école primaire
+Zur *Einschulung* bekam ich eine Tüte voller Bonbons. | Pour mon *entrée à l'école*, j'ai reçu un cornet plein de bonbons.
+### Se souvenir d'avoir fait : sich erinnern, … zu haben
+Avec un souvenir, l'action racontée est **antérieure** : on emploie l'infinitif passé, ou une phrase avec **wie** ou **dass**.
+T| infinitif passé | Ich erinnere mich, ihn **gesehen zu haben**. | je me souviens de l'avoir vu
+T| wie + verbe à la fin | Ich weiß noch, **wie** er **lachte**. | je le revois en train de rire
+T| dass | Ich erinnere mich **daran, dass** es schneite. | je me souviens qu'il neigeait
+T| vergessen (oublier de) | Ich habe **vergessen**, ihn **zu fragen**. | j'ai oublié de lui demander
+! L'infinitif passé suppose le **même sujet** dans les deux parties ; sinon, on prend **dass** ou **wie**.
+E Ich erinnere mich, dort *geweint zu haben*. = Je me souviens d'avoir pleuré là-bas.
+E Weißt du noch, *wie* wir ins Schwimmbad fuhren? = Tu te souviens quand nous allions à la piscine ?
+E Er *erinnert sich daran, dass* sie rote Schuhe trug. = Il se souvient qu'elle portait des chaussures rouges.
+Q Ich erinnere mich, nie nachgesessen zu ___. [auxiliaire] = Je me souviens de n'avoir jamais été en retenue. > haben / sein / werden
+Q Sie erinnert sich, mit ihm in eine Klasse ___ zu sein. [gehen] = Elle se souvient d'être allée dans la même classe que lui. > gegangen / gehen / ging
+Q Weißt du noch, ___ der Direktor sang? [« comment »] = Tu te souviens comment le directeur chantait ? > wie / als / ob
+Q Ich erinnere mich ___, dass die Schule nach Suppe roch. = Je me souviens que l'école sentait la soupe. > daran / darauf / darüber
+Q Er erinnert sich nicht, das Fenster ___ zu haben. [zerbrechen] = Il ne se souvient pas d'avoir cassé la fenêtre. > zerbrochen / zerbrechen / zerbrecht
+Q Ich habe vergessen, die Lehrerin ___ grüßen. = J'ai oublié de saluer la maîtresse. > zu / um / und
+Q Erinnerst du ___ an den ersten Schultag? = Te souviens-tu du premier jour d'école ? > dich / dir / sich
+Q Ich weiß noch, wie wir im Regen ___. [stehen, prétérit] = Je nous revois debout sous la pluie. > standen / stehen / gestanden
+##
+die Eselsbrücke[die Eselsbrücken] | le moyen mnémotechnique
+Ohne *Eselsbrücke* verwechsle ich sogar meine Cousins. | Sans *moyen mnémotechnique*, je confonds même mes cousins.
+O Ohne Eselsbrücke verwechsle ich meine Cousins sogar.
+der Lernstoff | la matière à apprendre
+Der *Lernstoff* passt auf eine Seite, wenn man klein schreibt. | La *matière à apprendre* tient sur une page si on écrit petit.
+spielerisch | par le jeu, ludique
+Die Kinder lernen hier *spielerisch* das Einmaleins. | Ici, les enfants apprennent les tables de multiplication *par le jeu*.
+O Die Kinder lernen hier das Einmaleins spielerisch.
+O Die Kinder lernen das Einmaleins hier spielerisch.
+O Die Kinder hier lernen spielerisch das Einmaleins.
+O Die Kinder hier lernen das Einmaleins spielerisch.
+pauken | bûcher, bosser (ses leçons)
+Am letzten Abend *paukte~büffelte~lernte* sie zweihundert Vokabeln. | Le dernier soir, elle *bûcha* deux cents mots de vocabulaire.
+die Karteikarte[die Karteikarten] | la fiche (à réviser)
+Auf jeder *Karteikarte* ist ein Fettfleck, so finde ich sie wieder. | Sur chaque *fiche*, il y a une tache de gras, c'est ainsi que je les retrouve.
+die Lehrkraft[die Lehrkräfte] | l'enseignant
+Die neue *Lehrkraft* unterrichtet Physik mit einem Skateboard. | Le nouvel *enseignant* fait cours de physique avec un skateboard.
+sich einprägen[prägt sich ein, prägte sich ein, hat sich eingeprägt] | mémoriser, retenir
+Diese Regel muss man sich gut *einprägen~merken*, sie gilt immer. | Il faut bien *mémoriser* cette règle, elle est toujours valable.
+der Lehrplan[die Lehrpläne] | le programme scolaire
+Kochen steht leider nicht im *Lehrplan*. | La cuisine ne figure malheureusement pas au *programme scolaire*.
+anschaulich | concret, parlant
+Er erklärt Brüche ganz *anschaulich* mit einer Pizza. | Il explique les fractions de façon très *concrète* avec une pizza.
+der Fernunterricht | l'enseignement à distance
+Im *Fernunterricht* tragen alle Hemden, aber keiner Hosen. | En *enseignement à distance*, tous portent une chemise, mais personne un pantalon.
+### Le moyen : mithilfe, mittels, indem, dadurch dass
+Pour dire **comment** on arrive à un résultat, on choisit entre un nom et une phrase.
+T| mithilfe + génitif | **mithilfe eines** Spiels | à l'aide d'un jeu
+T| mithilfe von + datif | **mithilfe von** Karten | à l'aide de cartes
+T| indem + verbe à la fin | Man lernt, **indem** man **spielt**. | on apprend en jouant
+T| dadurch, dass | Er lernt **dadurch, dass** er fragt. | il apprend du fait qu'il pose des questions
+! **Indem** exprime le moyen, **während** le temps : « **indem** man übt » = « en s'exerçant (c'est ainsi que) ».
+E *Mithilfe* eines Liedes lernt man schneller. = À l'aide d'une chanson, on apprend plus vite.
+E Sie lernt Chinesisch, *indem* sie Filme schaut. = Elle apprend le chinois en regardant des films.
+E Er verbessert sich *dadurch, dass* er viel liest. = Il s'améliore en lisant beaucoup.
+Q Mithilfe ___ Computers lernen sie Musik. [ein, génitif] = À l'aide d'un ordinateur, ils apprennent la musique. > eines / einem / einen
+Q Man merkt sich Wörter, ___ man sie laut sagt. [« en » + moyen] = On retient les mots en les disant à voix haute. > indem / damit / obwohl
+Q Mithilfe ___ Bildern versteht man alles. = À l'aide d'images, on comprend tout. > von / aus / mit
+Q Er lernt ___, dass er Fehler macht. [« par le fait »] = Il apprend en faisant des erreurs. > dadurch / dafür / davor
+Q Indem man anderen etwas ___, lernt man selbst. [erklären, présent] = En expliquant quelque chose aux autres, on apprend soi-même. > erklärt / erklären / zu erklären
+Q Die Klasse forscht mithilfe ___ Internets. [das, génitif] = La classe fait des recherches à l'aide d'Internet. > des / dem / das
+Q ___ eines Tricks löste sie die Aufgabe. [« au moyen de »] = Elle résolut l'exercice au moyen d'une astuce. > Mittels~Mithilfe / Mitten / Mitsamt
+Q Man wird besser, indem ___ übt. [on] = On s'améliore en s'exerçant. > man / sich / Mann
+##
+sitzen bleiben[bleibt sitzen, blieb sitzen, ist sitzen geblieben] | redoubler (une classe)
+Einstein ist übrigens nie *sitzen geblieben*. | Au fait, Einstein n'a jamais *redoublé*.
+der Schulabbrecher[die Schulabbrecher] | le décrocheur scolaire
+Der reichste Mann im Dorf ist ein *Schulabbrecher*. | L'homme le plus riche du village est un *décrocheur scolaire*.
+überfordert | dépassé, débordé
+Mit den Mathehausaufgaben meiner Tochter bin ich *überfordert*. | Je suis *dépassé* par les devoirs de maths de ma fille.
+der Leistungsdruck | la pression des résultats
+Gegen den *Leistungsdruck* hat die Schule jetzt Hühner. | Contre la *pression des résultats*, l'école a maintenant des poules.
+die Chancengleichheit | l'égalité des chances
+*Chancengleichheit* beginnt mit einem warmen Frühstück. | L'*égalité des chances* commence par un petit-déjeuner chaud.
+der Schulabschluss[die Schulabschlüsse] | le diplôme de fin d'études
+Ihren *Schulabschluss* machte sie mit einundsiebzig Jahren. | Elle a obtenu son *diplôme de fin d'études* à soixante et onze ans.
+entmutigen | décourager
+Eine Fünf in Kunst konnte Paul nicht *entmutigen*. | Un cinq en dessin n'a pas pu *décourager* Paul.
+aufholen[holt auf, holte auf, hat aufgeholt] | rattraper (un retard)
+Sie hat in zwei Monaten ein ganzes Schuljahr *aufgeholt~nachgeholt*. | Elle a *rattrapé* toute une année scolaire en deux mois.
+die Lernschwäche[die Lernschwächen] | la difficulté d'apprentissage
+Seine *Lernschwäche* hieß in Wahrheit: neue Brille nötig. | Sa *difficulté d'apprentissage* voulait dire en réalité : nouvelles lunettes nécessaires.
+die Prüfungsangst | la peur des examens
+Gegen *Prüfungsangst* hilft ihm ein Stein in der Hosentasche. | Contre la *peur des examens*, un caillou dans la poche l'aide.
+### Bien que… : so sehr … auch, trotz allem, zwar … aber
+Pour dire qu'un effort ne suffit pas, l'allemand a plusieurs tournures de **concession**.
+T| so sehr … auch | **So sehr** er **auch** lernt, es klappt nicht. | il a beau apprendre, ça ne marche pas
+T| so + adjectif + auch | **So** klug sie **auch** ist, … | aussi intelligente soit-elle, …
+T| zwar …, aber | Er ist **zwar** faul, **aber** klug. | il est certes paresseux, mais malin
+T| trotz + génitif | **trotz** seiner **Fehler** | malgré ses erreurs
+! Après la partie avec **so … auch**, la phrase suivante commence en général par le **sujet** : « So sehr er auch lernt, **er** besteht nicht. »
+E *So sehr* sie sich *auch* bemüht, die Note bleibt schlecht. = Elle a beau faire des efforts, la note reste mauvaise.
+E Er ist *zwar* durchgefallen, *aber* nicht entmutigt. = Il a certes échoué, mais il n'est pas découragé.
+E *Trotz* der Nachhilfe versteht er nichts. = Malgré les cours particuliers, il ne comprend rien.
+Q So sehr er ___ übt, er macht denselben Fehler. = Il a beau s'exercer, il fait la même erreur. > auch / doch / noch
+Q Die Aufgabe ist zwar kurz, ___ schwer. = L'exercice est certes court, mais difficile. > aber~jedoch~doch / oder / sondern
+Q Trotz ___ Drucks blieb sie ruhig. [article défini] = Malgré la pression, elle resta calme. > des / der / den
+Q So streng der Lehrer auch ___, alle mögen ihn. [sein, présent] = Aussi sévère que soit le professeur, tout le monde l'aime bien. > ist / sein / sind
+Q Sie ist ___ müde, aber sie lernt weiter. [« certes »] = Elle est certes fatiguée, mais elle continue d'apprendre. > zwar / war / sogar
+Q ___ gut die Schule auch ist, sie hilft nicht jedem. = Aussi bonne que soit l'école, elle n'aide pas tout le monde. > So / Sehr / Als
+Q Trotz guter ___ fand er keine Stelle. [Note, pluriel] = Malgré de bonnes notes, il ne trouva pas de poste. > Noten / Note / Notiz
+Q So viel ich auch ___, ich vergesse alles. [lernen, présent] = J'ai beau apprendre, j'oublie tout. > lerne / lernt / gelernt
+##
+die Vorlesung[die Vorlesungen] | le cours magistral
+In der *Vorlesung* über Schlafforschung schliefen alle. | Au *cours magistral* sur la recherche du sommeil, tout le monde dormait.
+das Wohnheim[die Wohnheime] | la résidence universitaire
+Im *Wohnheim* teilen sich dreißig Leute einen Topf. | À la *résidence universitaire*, trente personnes se partagent une casserole.
+die Mensa[die Mensen] | le restaurant universitaire
+Das Essen in der *Mensa* ist billig und meistens orange. | La nourriture du *restaurant universitaire* est bon marché et le plus souvent orange.
+der Studiengang[die Studiengänge] | la filière, le cursus
+Dieser *Studiengang* hat einen langen Namen und fünf Studenten. | Cette *filière* a un long nom et cinq étudiants.
+der Hörsaal[die Hörsäle] | l'amphithéâtre
+Im *Hörsaal* ist die erste Reihe immer leer. | Dans l'*amphithéâtre*, le premier rang est toujours vide.
+der Dozent[die Dozenten] | l'enseignant (à l'université)
+Unser *Dozent* spricht nur mit seiner Topfpflanze. | Notre *enseignant* ne parle qu'à sa plante en pot.
+die Abschlussarbeit[die Abschlussarbeiten] | le mémoire de fin d'études
+Seine *Abschlussarbeit* über Pünktlichkeit gab er zu spät ab. | Il a rendu en retard son *mémoire de fin d'études* sur la ponctualité.
+der Kommilitone[die Kommilitonen] | le camarade d'études
+Ein *Kommilitone~Mitstudent* leiht mir seit drei Jahren denselben Stift. | Un *camarade d'études* me prête le même stylo depuis trois ans.
+das Auslandssemester[die Auslandssemester] | le semestre à l'étranger
+Im *Auslandssemester* lernte sie vor allem Tango. | Pendant son *semestre à l'étranger*, elle a surtout appris le tango.
+die Studiengebühren[au pluriel] | les frais de scolarité
+Für die *Studiengebühren* verkauft er jeden Sonntag Waffeln. | Pour payer ses *frais de scolarité*, il vend des gaufres tous les dimanches.
+### Sans avoir fait, à côté de : ohne … zu haben, neben, nebenbei
+Pour parler de deux choses qui vont ensemble ou non, on emploie **ohne**, **neben** et leurs dérivés.
+T| ohne … zu + infinitif | Er ging, **ohne zu grüßen**. | il partit sans saluer
+T| ohne … zu haben / sein | Er bestand, **ohne gelernt zu haben**. | il a réussi sans avoir appris
+T| neben + datif | **neben dem** Studium arbeiten | travailler à côté des études
+T| nebenbei | Sie jobbt **nebenbei**. | elle travaille à côté
+! Avec deux sujets différents, on prend **ohne dass** : « Er ging, **ohne dass** wir es merkten. »
+E Sie bestand, *ohne* ein Buch *gelesen zu haben*. = Elle a réussi sans avoir lu un seul livre.
+E *Neben* der Uni kellnert er. = À côté de la fac, il est serveur.
+E Er zog aus, *ohne dass* jemand es merkte. = Il déménagea sans que personne ne s'en aperçoive.
+Q Er schrieb die Prüfung, ohne geschlafen zu ___. [auxiliaire] = Il passa l'examen sans avoir dormi. > haben / sein / werden
+Q Neben ___ Studium spielt sie in einer Band. [das, datif] = À côté de ses études, elle joue dans un groupe. > dem / das / den
+Q Sie ging, ohne ein Wort ___ sagen. = Elle partit sans dire un mot. > zu / um / und
+Q Ohne ___ wir es wussten, hatte er gekündigt. = Sans que nous le sachions, il avait démissionné. > dass / zu / ob
+Q Er wurde Professor, ohne je im Ausland ___ zu sein. [sein] = Il devint professeur sans jamais avoir été à l'étranger. > gewesen / gehabt / geworden
+Q Sie studiert und verdient ___ etwas Geld. [« à côté »] = Elle étudie et gagne un peu d'argent à côté. > nebenbei / neben / nebeneinander
+Q Man kann nicht lernen, ohne Fehler ___. [machen] = On ne peut pas apprendre sans faire d'erreurs. > zu machen / machen / gemacht
+Q Neben ___ Vorlesungen gibt es Seminare. [die, datif] = Outre les cours magistraux, il y a des séminaires. > den / die / der
+##
+die Volkshochschule[die Volkshochschulen] | l'université populaire
+An der *Volkshochschule* lernt mein Opa jetzt Programmieren. | À l'*université populaire*, mon papi apprend maintenant à programmer.
+das Zertifikat[die Zertifikate] | le certificat
+Für zehn Stunden Jodeln gibt es sogar ein *Zertifikat*. | Pour dix heures de yodel, on reçoit même un *certificat*.
+auffrischen[frischt auf, frischte auf, hat aufgefrischt] | rafraîchir (ses connaissances)
+Vor der Reise will er sein Italienisch *auffrischen*. | Avant le voyage, il veut *rafraîchir* son italien.
+die Vorkenntnisse[au pluriel] | les connaissances préalables
+Der Tanzkurs verlangt keine *Vorkenntnisse*, nur zwei Füße. | Le cours de danse n'exige aucune *connaissance préalable*, seulement deux pieds.
+nachholen[holt nach, holte nach, hat nachgeholt] | rattraper, faire plus tard
+Mit fünfzig hat sie das Abitur *nachgeholt* und danach die Party. | À cinquante ans, elle a *rattrapé* le bac, et ensuite la fête.
+berufsbegleitend | en cours d'emploi, parallèlement au travail
+Er studiert *berufsbegleitend*, also nachts. | Il étudie *parallèlement à son travail*, donc la nuit.
+sich etwas aneignen[eignet sich an, eignete sich an, hat sich angeeignet] | acquérir (un savoir)
+Das Klavierspielen hat sie sich ganz allein *angeeignet~beigebracht*. | Elle a *acquis* le piano toute seule.
+der Autodidakt[die Autodidakten] | l'autodidacte
+Als *Autodidakt* hat er nur mit sich selbst gestritten. | En tant qu'*autodidacte*, il ne s'est disputé qu'avec lui-même.
+Schritt halten mit | suivre le rythme de
+Mit meiner Enkelin kann ich am Computer nicht *Schritt halten~mithalten*. | À l'ordinateur, je n'arrive pas à *suivre le rythme* de ma petite-fille.
+eingerostet | rouillé (au figuré)
+Mein Russisch ist ziemlich *eingerostet*, ich kann nur noch «Suppe». | Mon russe est plutôt *rouillé*, je ne sais plus dire que « soupe ».
+### Trop… pour : zu …, um zu ; zu …, als dass
+Quand un excès empêche quelque chose, on relie les deux idées avec **um … zu** ou **als dass**.
+T| même sujet : um … zu | Er ist **zu** müde, **um zu** lernen. | il est trop fatigué pour apprendre
+T| deux sujets : als dass + subj. II | Es ist **zu** spät, **als dass** er **käme**. | il est trop tard pour qu'il vienne
+T| assez : genug, um zu | Sie ist alt **genug**, **um zu** wählen. | elle est assez âgée pour voter
+T| jamais trop : nie zu … | Man ist **nie zu** alt zum Lernen. | on n'est jamais trop vieux pour apprendre
+! **Genug** se place **après** l'adjectif : « klug **genug** », et non « genug klug ».
+E Man ist nie *zu alt, um* Neues *zu* lernen. = On n'est jamais trop vieux pour apprendre du nouveau.
+E Der Kurs ist *zu* teuer, *als dass* ich ihn bezahlen könnte. = Le cours est trop cher pour que je puisse le payer.
+E Er ist mutig *genug, um* neu anzufangen. = Il est assez courageux pour recommencer à zéro.
+Q Sie ist zu neugierig, ___ aufzuhören. = Elle est trop curieuse pour s'arrêter. > um / für / damit
+Q Es ist zu laut, als ___ man lernen könnte. = Il y a trop de bruit pour qu'on puisse apprendre. > dass / ob / wenn
+Q Ich bin nicht alt ___, um in Rente zu gehen. [« assez »] = Je ne suis pas assez vieux pour prendre ma retraite. > genug / genügt / viel
+Q Der Text ist ___ schwer, um ihn schnell zu lesen. = Le texte est trop difficile pour être lu rapidement. > zu / so / sehr
+Q Er war zu stolz, um nach Hilfe zu ___. [fragen] = Il était trop fier pour demander de l'aide. > fragen / gefragt / fragte
+Q Das ist zu schön, als dass es wahr sein ___. [können, subjonctif II] = C'est trop beau pour que ce soit vrai. > könnte / konnte / können
+Q Sie hat genug Zeit, um einen Kurs ___. [machen] = Elle a assez de temps pour suivre un cours. > zu machen / machen / gemacht
+Q Man ist nie zu alt ___ Lernen. [zu + das] = On n'est jamais trop vieux pour apprendre. > zum / zur / zu

@@ -1,8 +1,10 @@
 ##
 il ritornello | le refrain
 Il *ritornello* mi perseguita sotto la doccia. | Le *refrain* me poursuit sous la douche.
+O Il ritornello sotto la doccia mi perseguita.
 la strofa | le couplet
 Nella seconda *strofa* muore il cavallo. | Au deuxième *couplet*, le cheval meurt.
+O Nella seconda strofa il cavallo muore.
 la melodia | la mélodie
 La *melodia* è allegra, le parole no. | La *mélodie* est gaie, les paroles non.
 canticchiare | fredonner
@@ -54,10 +56,12 @@ allegorico | allégorique
 Il lupo del testo è una figura *allegorica~simbolica*. | Le loup du texte est une figure *allégorique*.
 il naufragio | le naufrage
 Paragona il suo divorzio a un *naufragio*. | Il compare son divorce à un *naufrage*.
+O Paragona a un naufragio il suo divorzio.
 la rugiada | la rosée
 La *rugiada* bagna le scarpe del poeta. | La *rosée* mouille les chaussures du poète.
 svanire | s'évanouir, disparaître
 Il profumo *svanisce~scompare* all'alba. | Le parfum *s'évanouit* à l'aube.
+O Il profumo all'alba svanisce.
 ### Les images : a mo' di, quasi fosse
 Pour créer une image, on compare avec **come**, **simile a**, **a mo' di** (« en guise de ») ou **quasi** + **subjonctif imparfait**.
 T| come + nom | dolce **come** il miele | doux comme le miel
@@ -67,6 +71,7 @@ T| simile a | un cielo **simile al** piombo | un ciel semblable au plomb
 ! **Simile** s'accorde : « occhi simil**i** a stelle ».
 E Correva *quasi* avesse le ali. = Il courait comme s'il avait des ailes.
 E Usa la scopa *a mo' di* microfono. = Il se sert du balai en guise de micro.
+O Usa a mo' di microfono la scopa.
 E Le nuvole erano *simili a* cuscini. = Les nuages étaient semblables à des coussins.
 Q Le sue mani sono ___ a uccelli. [« semblables »] = Ses mains sont semblables à des oiseaux. > simili / simile / similmente
 Q Parlava quasi ___ un re. [essere, subjonctif imparfait] = Il parlait comme s'il était un roi. > fosse / sia / sarebbe
@@ -169,6 +174,7 @@ l'oppressione | l'oppression
 Cantavano contro l'*oppressione*. | Ils chantaient contre l'*oppression*.
 sfidare | défier, braver
 Ha *sfidato* il divieto con un violino. | Il a *bravé* l'interdiction avec un violon.
+O Ha sfidato con un violino il divieto.
 il corteo | le cortège, la manifestation
 Il *corteo* si ferma davanti al fornaio. | Le *cortège* s'arrête devant la boulangerie.
 la strage | le massacre

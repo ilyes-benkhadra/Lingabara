@@ -56,6 +56,7 @@ la didattica a distanza | l'enseignement à distance
 Con la *didattica a distanza* il gatto ha seguito tutto il corso. | Avec l'*enseignement à distance*, le chat a suivi tout le cours.
 mettere in pratica | mettre en pratique
 Prova a *mettere in pratica~applicare* la regola. | Essaie de *mettre* la règle *en pratique*.
+O Prova a mettere la regola in pratica.
 la curiosità innata | la curiosité innée
 La *curiosità innata~curiosità naturale* dei bambini stanca i genitori. | La *curiosité innée* des enfants fatigue les parents.
 ### Le moyen : tramite, mediante, attraverso
@@ -66,8 +67,10 @@ T| attraverso + nom | attraverso **il gioco** | à travers le jeu
 T| gérondif | Si impara **sbagliando**. | on apprend en se trompant
 ! **Tramite** et **mediante** ne sont pas suivis d'un infinitif : pour un verbe, on emploie le gérondif.
 E Imparano la storia *attraverso* il teatro. = Ils apprennent l'histoire à travers le théâtre.
+O Imparano attraverso il teatro la storia.
 E Si iscrive *tramite* il sito. = On s'inscrit par le site.
 E *Giocando* si ricorda meglio. = En jouant, on retient mieux.
+O Giocando meglio si ricorda.
 Q Si impara molto ___ gli altri. [ascoltare] = On apprend beaucoup en écoutant les autres. > ascoltando / tramite ascoltare / ascoltato
 Q Il voto si calcola ___ una formula misteriosa. [« au moyen de », soutenu] = La note se calcule au moyen d'une formule mystérieuse. > mediante~tramite~con / durante / malgrado
 Q Ha trovato lavoro ___ un amico. [« par »] = Il a trouvé du travail par un ami. > tramite~grazie a~attraverso / durante / verso
@@ -89,12 +92,14 @@ la lacuna | la lacune
 Ho una *lacuna* in geografia: dov'è il nord? | J'ai une *lacune* en géographie : où est le nord ?
 recuperare | rattraper
 Studia d'estate per *recuperare* matematica. | Il étudie l'été pour *rattraper* les maths.
+O Studia per recuperare matematica d'estate.
 l'insufficienza | la note en dessous de la moyenne
 Ha preso un'*insufficienza* in ginnastica: dormiva. | Il a eu une *note en dessous de la moyenne* en gymnastique : il dormait.
 l'abbandono scolastico | le décrochage scolaire
 L'*abbandono scolastico* è più alto dove manca il lavoro. | Le *décrochage scolaire* est plus élevé là où le travail manque.
 il sostegno scolastico | le soutien scolaire
 Una pensionata offre *sostegno scolastico* gratis. | Une retraitée offre du *soutien scolaire* gratuit.
+O Una pensionata offre gratis sostegno scolastico.
 scoraggiarsi | se décourager
 Non *scoraggiarti~abbatterti~demoralizzarti* per un quattro. | Ne *te décourage* pas pour un quatre sur dix.
 ### « Tout… qu'il soit » : per quanto, benché
@@ -132,6 +137,7 @@ la sessione d'esami | la session d'examens
 Durante la *sessione d'esami* la casa è pulitissima. | Pendant la *session d'examens*, la maison est très propre.
 la mensa | la cantine, le restaurant universitaire
 In *mensa* il pesce ha forma quadrata. | À la *cantine*, le poisson est de forme carrée.
+O In mensa ha forma quadrata il pesce.
 la tesi di laurea | le mémoire de fin d'études
 Scrive la *tesi di laurea~tesi* sui piccioni. | Il écrit son *mémoire* sur les pigeons.
 laurearsi con lode | obtenir son diplôme avec les félicitations
@@ -163,6 +169,7 @@ rimettersi in gioco | se remettre en question, se lancer à nouveau
 A settant'anni *si è rimessa in gioco* con il judo. | À soixante-dix ans, elle *s'est lancée à nouveau*, dans le judo.
 il corso serale | le cours du soir
 Al *corso serale* metà classe sbadiglia. | Au *cours du soir*, la moitié de la classe bâille.
+O Al corso serale sbadiglia metà classe.
 la terza età | le troisième âge
 L'università della *terza età* organizza anche balli. | L'université du *troisième âge* organise aussi des bals.
 affinare | affiner, perfectionner

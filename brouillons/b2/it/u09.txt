@@ -40,8 +40,11 @@ Q È stata ___ una nuova area del cervello. [scoprire] = Une nouvelle zone du ce
 ##
 l'astronauta | l'astronaute
 L'*astronauta* sogna una pizza da sei mesi. | L'*astronaute* rêve d'une pizza depuis six mois.
+O L'astronauta da sei mesi sogna una pizza.
+O L'astronauta sogna da sei mesi una pizza.
 la gravità | la gravité
 Senza *gravità* la zuppa vola. | Sans *gravité*, la soupe vole.
+O Senza gravità vola la zuppa.
 in orbita | en orbite
 Il satellite resterà *in orbita* per dieci anni. | Le satellite restera *en orbite* pendant dix ans.
 il razzo | la fusée
@@ -134,6 +137,8 @@ il predatore | le prédateur
 Il peggior *predatore* del frigorifero è mio fratello. | Le pire *prédateur* du réfrigérateur, c'est mon frère.
 la tana | la tanière, le terrier
 La volpe esce dalla *tana* al tramonto. | Le renard sort de son *terrier* au coucher du soleil.
+O La volpe al tramonto esce dalla tana.
+O La volpe esce al tramonto dalla tana.
 mimetizzarsi | se camoufler
 Il polpo *si mimetizza~si confonde* con la roccia. | Le poulpe *se camoufle* avec le rocher.
 ### Chaque fois que : ogni volta che, ogniqualvolta
@@ -145,6 +150,7 @@ T| ogni + durée | ogni **due ore**, ogni **tre giorni** | toutes les deux heure
 ! Avec un chiffre, on dit **ogni due giorni**, sans article ; « tutti **i** giorni » veut dire « tous les jours ».
 E *Ogni volta che* apro una scatoletta, arriva il gatto. = Chaque fois que j'ouvre une boîte, le chat arrive.
 E La balena respira *ogni venti minuti*. = La baleine respire toutes les vingt minutes.
+O La balena ogni venti minuti respira.
 E *Tutte le volte che* passa il postino, il cane abbaia. = Toutes les fois que le facteur passe, le chien aboie.
 Q Ogni ___ che la vedo, dorme. = Chaque fois que je la vois, elle dort. > volta / volte / tempo
 Q ___ le volte che piove, le lumache escono. = Toutes les fois qu'il pleut, les escargots sortent. > Tutte / Ogni / Tutti

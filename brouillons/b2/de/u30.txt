@@ -1,0 +1,205 @@
+##
+die Gemeinsamkeit[die Gemeinsamkeiten] | le point commun
+Unsere einzige *Gemeinsamkeit* ist die Liebe zu Käse. | Notre seul *point commun* est l'amour du fromage.
+gegensätzlich | opposé, contraire
+Die Zwillinge haben *gegensätzliche~entgegengesetzte* Meinungen über Spinat. | Les jumeaux ont des avis *opposés* sur les épinards.
+O Die Zwillinge haben über Spinat gegensätzliche Meinungen.
+die Diskrepanz[die Diskrepanzen] | le décalage, l'écart
+Zwischen Foto und Pizza besteht eine *Diskrepanz~Kluft*. | Il y a un *décalage* entre la photo et la pizza.
+O Zwischen Pizza und Foto besteht eine Diskrepanz.
+abweichen von[weicht ab, wich ab, ist abgewichen] | s'écarter de, différer de
+Seine Version ist von der Wahrheit leicht *abgewichen*. | Sa version *s'est* légèrement *écartée* de la vérité.
+die Kernaussage[die Kernaussagen] | l'idée essentielle
+Die *Kernaussage* seines Vortrags war: Mittagspause. | L'*idée essentielle* de son exposé était : pause déjeuner.
+übereinstimmend | concordant, de manière concordante
+Drei Zeugen berichten *übereinstimmend* von einem fliegenden Schuh. | Trois témoins parlent *de manière concordante* d'une chaussure volante.
+die Gegenüberstellung[die Gegenüberstellungen] | la mise en parallèle, la confrontation
+Bei der *Gegenüberstellung* gewann der Schokopudding klar. | Lors de la *mise en parallèle*, la crème au chocolat l'emporta nettement.
+O Bei der Gegenüberstellung gewann klar der Schokopudding.
+tendenziös | tendancieux
+Der Artikel der Katze über Hunde war *tendenziös*. | L'article du chat sur les chiens était *tendancieux*.
+der Leitartikel[die Leitartikel] | l'éditorial
+Im *Leitartikel* geht es heute um verschwundene Socken. | Aujourd'hui, l'*éditorial* parle de chaussettes disparues.
+identisch | identique
+Beide Aufsätze sind *identisch*, sogar die Kaffeeflecken. | Les deux dissertations sont *identiques*, même les taches de café.
+### Opposer deux sources : im Gegensatz zu, hingegen, während
+Pour **comparer**, on oppose avec une préposition, un adverbe ou une conjonction.
+H| type | mot | exemple
+T| préposition + datif | im Gegensatz zu, anders als | **Im Gegensatz zu** ihm mag ich Tee.
+T| adverbe | hingegen, dagegen | Er liebt Kaffee, ich **hingegen** Tee.
+T| conjonction (verbe à la fin) | während | **Während** A lobt, kritisiert B.
+T| ressemblance | ebenso wie, genau wie | **Ebenso wie** A warnt auch B.
+! **Hingegen** et **dagegen** sont des adverbes : le verbe reste en deuxième position. **Anders als** est suivi du cas demandé par la phrase.
+E *Im Gegensatz zu* Text A nennt Text B Zahlen. = Contrairement au texte A, le texte B donne des chiffres.
+E Der erste Autor ist optimistisch, der zweite *hingegen* skeptisch. = Le premier auteur est optimiste, le second en revanche sceptique.
+E *Während* der eine warnt, macht der andere Witze. = Tandis que l'un met en garde, l'autre fait des plaisanteries.
+Q Im Gegensatz ___ seinem Bruder ist er pünktlich. = Contrairement à son frère, il est ponctuel. > zu / mit / von
+Q Text A lobt das Projekt, Text B ___ kritisiert es. [« en revanche »] = Le texte A loue le projet, le texte B en revanche le critique. > hingegen~dagegen / während / entgegen
+Q ___ Berlin wächst, schrumpft das Dorf. [« tandis que »] = Tandis que Berlin grandit, le village rétrécit. > Während / Dagegen / Trotzdem
+Q Anders ___ der Autor behauptet, sinken die Kosten. = Contrairement à ce qu'affirme l'auteur, les coûts baissent. > als / wie / dass
+Q Im Gegensatz zu ___ Artikel ist der Film lustig. [article défini, singulier] = Contrairement à l'article, le film est drôle. > dem / der / den
+Q Beide Texte stimmen darin ___, dass etwas geschehen muss. [« concorder »] = Les deux textes concordent sur le fait qu'il faut agir. > überein / zusammen / ab
+Q Während Text A Zahlen nennt, ___ Text B nur Gefühle. [beschreiben, présent] = Tandis que le texte A donne des chiffres, le texte B ne décrit que des sentiments. > beschreibt / beschrieb / beschreiben
+Q Ebenso ___ ihre Kollegin rät die Ärztin zum Laufen. = Tout comme sa collègue, la médecin conseille de courir. > wie / als / so
+##
+die Informationsflut | le flot d'informations
+In der *Informationsflut* ist meine Einkaufsliste ertrunken. | Dans le *flot d'informations*, ma liste de courses s'est noyée.
+das Wesentliche | l'essentiel
+Er kam sofort zum *Wesentlichen~Wichtigsten*: dem Dessert. | Il en vint tout de suite à l'*essentiel* : le dessert.
+nebensächlich | secondaire, accessoire
+Ob der Hai Hunger hat, ist nicht *nebensächlich~unwichtig*. | Savoir si le requin a faim n'est pas *secondaire*.
+herausfiltern | extraire, filtrer
+Aus zwei Stunden Rede konnte ich einen Satz *herausfiltern*. | De deux heures de discours, j'ai pu *extraire* une phrase.
+unterstreichen[unterstrich, hat unterstrichen] | souligner
+Er hat das ganze Buch *unterstrichen*, auch die Seitenzahlen. | Il a *souligné* tout le livre, même les numéros de page.
+die Spreu vom Weizen trennen | séparer le bon grain de l'ivraie
+Beim Müsli will mein Sohn *die Spreu vom Weizen trennen*. | Dans le muesli, mon fils veut *séparer le bon grain de l'ivraie*.
+sich verzetteln | s'éparpiller, se disperser
+Mit zwölf Hobbys kann man sich leicht *verzetteln*. | Avec douze passe-temps, on peut facilement *s'éparpiller*.
+einordnen[ordnet ein, ordnete ein, hat eingeordnet] | classer, situer
+Den Pinguin hat er unter «Kellner» *eingeordnet*. | Il a *classé* le pingouin dans « serveurs ».
+zusammentragen[trägt zusammen, trug zusammen, hat zusammengetragen] | rassembler, réunir
+Die Schüler haben Fakten und viele Krümel *zusammengetragen*. | Les élèves ont *rassemblé* des faits et beaucoup de miettes.
+verwerfen[verwirft, verwarf, hat verworfen] | écarter, rejeter (une idée)
+Die Idee mit dem Tiger im Büro wurde *verworfen*. | L'idée du tigre au bureau a été *écartée*.
+### Renvoyer sans répéter : Ersterer, Letzterer, dieser … jener
+Pour reprendre **deux** éléments déjà cités, on dit **le premier** et **le second** sans répéter les noms.
+H| mot | renvoie à | exemple
+T| Ersterer | le premier cité | A und B: **Ersterer** ist alt.
+T| Letzterer | le dernier cité | …, **Letzterer** ist neu.
+T| dieser | le plus proche | …, **dieser** ist neu.
+T| jener | le plus éloigné (soutenu) | …, **jener** ist alt.
+! Ils prennent les terminaisons de **dieser** : ersterer, erster**e**, erster**es**, letzter**em**, letzter**en**.
+E Hund und Katze schlafen; *Letztere* schnarcht. = Le chien et le chat dorment ; ce dernier ronfle.
+E Tee oder Kaffee? *Ersterer* beruhigt mich. = Thé ou café ? Le premier m'apaise.
+E Lob und Kritik sind nützlich, vor allem *Letztere*. = Les éloges et la critique sont utiles, surtout cette dernière.
+Q Der Wolf und der Fuchs jagen; ___ ist der Kleinere. [« ce dernier », le renard] = Le loup et le renard chassent ; ce dernier est le plus petit. > Letzterer~Dieser / Ersterer / Letzteres
+Q Der Bus und der Zug fahren; ___ ist billiger. [« le premier », le bus] = Le bus et le train circulent ; le premier est moins cher. > Ersterer~Jener / Letzterer / Ersteres
+Q Rosen und Tulpen: ___ haben Dornen. [« les premières », les roses] = Roses et tulipes : les premières ont des épines. > Erstere~Jene / Letztere / Ersterer
+Q Ein Auto und ein Rad: Mit ___ bleibe ich fit. [« ce dernier », le vélo] = Une voiture et un vélo : avec ce dernier, je reste en forme. > Letzterem~diesem / Ersterem / Letzterer
+Q Es gibt zwei Wege, ___ kürzer ist als der andere. [« dont l'un »] = Il y a deux chemins, dont l'un est plus court que l'autre. > von denen einer / von dem einer / von denen eins
+Q Die Quelle A nennt Zahlen, die Quelle B ___. [« aucun », pluriel] = La source A donne des chiffres, la source B aucun. > keine / keinen / kein
+Q Es gibt zwei Theorien: Die ___ ist alt, die andere neu. [« l'une »] = Il y a deux théories : l'une est ancienne, l'autre nouvelle. > eine / einer / ein
+Q Beide Texte sind gut, aber ___ zweite ist klarer. [article défini] = Les deux textes sont bons, mais le second est plus clair. > der / den / dem
+##
+die Überleitung[die Überleitungen] | la transition
+Seine *Überleitung* von Krieg zu Kuchen war mutig. | Sa *transition* de la guerre aux gâteaux était audacieuse.
+der Hauptteil[die Hauptteile] | le développement, la partie principale
+Der *Hauptteil* des Aufsatzes bestand aus Zeichnungen. | Le *développement* de la dissertation se composait de dessins.
+nummerieren | numéroter
+Er hat sogar seine Erbsen *nummeriert*. | Il a même *numéroté* ses petits pois.
+O Er hat seine Erbsen sogar nummeriert.
+stimmig | cohérent, harmonieux
+Das Konzept ist *stimmig~schlüssig*, nur das Restaurant fehlt. | Le concept est *cohérent*, il ne manque que le restaurant.
+die Rohfassung[die Rohfassungen] | le premier jet
+Die *Rohfassung* meines Romans hat auf einem Bierdeckel Platz. | Le *premier jet* de mon roman tient sur un sous-bock.
+der Gedankengang[die Gedankengänge] | le raisonnement, le fil de la pensée
+Mitten im *Gedankengang* kam der Pizzabote. | Au milieu du *raisonnement* arriva le livreur de pizza.
+umstellen[stellt um, stellte um, hat umgestellt] | déplacer, changer l'ordre de
+Sie hat zwei Absätze und das Sofa *umgestellt*. | Elle a *changé de place* deux paragraphes et le canapé.
+die Stichpunkte | les notes, les points clés
+Seine *Stichpunkte* bestanden nur aus Fragezeichen. | Ses *notes* n'étaient faites que de points d'interrogation.
+auflisten | énumérer, dresser la liste de
+Zuerst muss man alle Argumente und Kekse *auflisten~aufzählen*. | Il faut d'abord *énumérer* tous les arguments et les biscuits.
+untergliedern in | subdiviser en
+Den Vortrag habe ich in drei Pausen *untergliedert*. | J'ai *subdivisé* l'exposé en trois pauses.
+### Organiser le texte : zunächst, ferner, schließlich
+Des **connecteurs** placés en tête guident le lecteur ; le verbe reste en **deuxième** position.
+H| fonction | mots | exemple
+T| ouvrir | zunächst, als Erstes | **Zunächst stellt** sich eine Frage.
+T| ajouter | ferner, darüber hinaus, zudem | **Ferner fehlen** Daten.
+T| situer | im Folgenden, an dieser Stelle | **Im Folgenden geht** es um Geld.
+T| clore | schließlich, abschließend | **Schließlich bleibt** ein Zweifel.
+! **Endlich** ne clôt pas une liste : il exprime l'impatience (« enfin ! »). Pour « enfin » dans un plan, on dit **schließlich**.
+E *Zunächst* möchte ich das Thema vorstellen. = Je voudrais d'abord présenter le sujet.
+E *Darüber hinaus* fehlt dem Autor ein Beweis. = De plus, il manque à l'auteur une preuve.
+E *Im Folgenden* vergleiche ich beide Texte. = Dans ce qui suit, je compare les deux textes.
+Q ___ stellt sich die Frage nach dem Geld. [« tout d'abord »] = Tout d'abord se pose la question de l'argent. > Zunächst~Zuerst / Zuletzt / Seitdem
+Q Darüber ___ kostet die Methode viel Zeit. = De plus, la méthode prend beaucoup de temps. > hinaus / hinauf / hinein
+Q Im ___ werden drei Beispiele gezeigt. [« dans ce qui suit »] = Dans ce qui suit, trois exemples sont montrés. > Folgenden / Folgen / Folge
+Q Zunächst ___ ich die Quellen vorstellen. [möchten] = Je voudrais d'abord présenter les sources. > möchte / möchtest / möchten
+Q ___ sei auf ein Risiko hingewiesen. [« en outre », soutenu] = En outre, signalons un risque. > Ferner~Zudem~Außerdem / Fern / Folglich
+Q Erstens ist es teuer, ___ dauert es zu lange. [« deuxièmement »] = Premièrement c'est cher, deuxièmement cela dure trop longtemps. > zweitens / zweite / zu zweit
+Q ___ bleibt noch eine Frage offen. [« enfin », dernier point] = Enfin, une question reste encore ouverte. > Schließlich~Zuletzt~Abschließend / Endlos / Zunächst
+Q An dieser ___ möchte ich kurz zusammenfassen. = À cet endroit, je voudrais résumer brièvement. > Stelle / Stellung / Stille
+##
+wertfrei | sans jugement de valeur
+Bitte berichte *wertfrei* über meinen Tanz! | Parle de ma danse *sans jugement de valeur*, s'il te plaît !
+O Bitte berichte über meinen Tanz wertfrei!
+voreingenommen | plein de préjugés, de parti pris
+Ich bin nicht *voreingenommen~parteiisch*, mein Kind singt eben am besten. | Je ne suis pas *de parti pris*, c'est juste que mon enfant chante le mieux.
+die Wertung[die Wertungen] | le jugement, l'appréciation
+Ein guter Bericht kommt ohne *Wertung* und ohne Smileys aus. | Un bon compte rendu se passe de *jugement* et de smileys.
+subjektiv | subjectif
+Rein *subjektiv* betrachtet bin ich ein Genie. | D'un point de vue purement *subjectif*, je suis un génie.
+Partei ergreifen für | prendre parti pour
+Im Streit um den Balkon wollte sie für keinen *Partei ergreifen*. | Dans la dispute au sujet du balcon, elle ne voulait *prendre parti* pour personne.
+sich zurücknehmen[nimmt sich zurück, nahm sich zurück, hat sich zurückgenommen] | se mettre en retrait
+Beim Buffet kann er sich leider nicht *zurücknehmen*. | Devant le buffet, il ne sait malheureusement pas *se mettre en retrait*.
+einfließen lassen | glisser, intégrer (discrètement)
+Sie wollte ihre Meinung nicht in den Text *einfließen lassen*. | Elle ne voulait pas *glisser* son opinion dans le texte.
+die Sachlichkeit | l'objectivité, le ton factuel
+Mit großer *Sachlichkeit~Nüchternheit* beschrieb er den Brand seiner Hose. | Avec une grande *objectivité*, il décrivit l'incendie de son pantalon.
+das Zünglein an der Waage | celui qui fait pencher la balance
+Bei zwei gegen zwei ist der Hund *das Zünglein an der Waage*. | À deux contre deux, le chien est *celui qui fait pencher la balance*.
+gleichermaßen | de la même façon, également
+Beide Suppen schmecken *gleichermaßen* nach Wasser. | Les deux soupes ont *de la même façon* un goût d'eau.
+### Rester impersonnel : es lässt sich feststellen, man könnte meinen
+Une synthèse évite **ich** : on préfère des tournures **impersonnelles**.
+H| tournure | exemple | sens
+T| es lässt sich + infinitif | **Es lässt sich feststellen**, dass … | on peut constater que …
+T| es ist festzustellen / festzuhalten | **Es ist festzuhalten**, dass … | il faut retenir que …
+T| passif | **Es wird behauptet**, dass … | on affirme que …
+T| laut + datif, dem Autor zufolge | **Laut** Text B steigt die Zahl. | selon le texte B, le nombre augmente
+! Avec **sich lassen**, l'infinitif est **sans zu** : « Das lässt sich **erklären** ». Avec **ist … zu**, il faut **zu**.
+E *Es lässt sich feststellen*, dass beide Autoren zweifeln. = On peut constater que les deux auteurs doutent.
+E *Es wird angenommen*, dass die Kosten steigen. = On suppose que les coûts augmenteront.
+E *Dem Verfasser zufolge* ist die Lage ernst. = D'après l'auteur, la situation est sérieuse.
+Q Es ___ sich feststellen, dass die Zahl sinkt. [lassen, présent] = On peut constater que le nombre baisse. > lässt / lasst / lassen
+Q Das lässt sich leicht ___. [« prouver »] = Cela se prouve facilement. > beweisen / zu beweisen / bewiesen
+Q Es ist ___, dass beide Seiten recht haben. [festhalten, avec « zu »] = Il faut retenir que les deux camps ont raison. > festzuhalten / zu festhalten / festhalten
+Q Es ___ oft behauptet, dass Katzen egoistisch sind. [werden, présent] = On affirme souvent que les chats sont égoïstes. > wird / werden / wurden
+Q Dem Bericht ___ ist die Luft sauberer geworden. [« selon »] = Selon le rapport, l'air est devenu plus propre. > zufolge~nach / infolge / folgend
+Q ___ dem Autor ist das Problem gelöst. [« selon »] = Selon l'auteur, le problème est résolu. > Laut~Nach / Durch / Leise
+Q Man ___ meinen, alles sei klar. [können, subjonctif II] = On pourrait croire que tout est clair. > könnte / konnte / können
+Q Aus den Zahlen ___ sich, dass viele umziehen. [ergeben, présent] = Il ressort des chiffres que beaucoup déménagent. > ergibt / ergebt / ergeben
+##
+die Endfassung[die Endfassungen] | la version finale
+Die *Endfassung* heißt jetzt «endgültig, neu, wirklich fertig». | La *version finale* s'appelle maintenant « définitif, nouveau, vraiment fini ».
+überarbeiten[überarbeitete, hat überarbeitet] | retravailler, remanier
+Er hat den Text so oft *überarbeitet*, dass nur der Titel blieb. | Il a tellement *retravaillé* le texte qu'il n'est resté que le titre.
+verdichten | condenser
+Sie kann drei Romane zu einem Satz *verdichten~komprimieren*. | Elle sait *condenser* trois romans en une phrase.
+der Umfang | le volume, l'ampleur
+Der *Umfang* der Arbeit hat den Drucker erschreckt. | Le *volume* du travail a effrayé l'imprimante.
+Korrektur lesen | relire (pour corriger)
+Mein Papagei kann nicht *Korrektur lesen*, aber laut lachen. | Mon perroquet ne sait pas *relire*, mais il sait rire aux éclats.
+der Tippfehler[die Tippfehler] | la faute de frappe
+Durch einen *Tippfehler* wurde aus dem Chef ein Schaf. | À cause d'une *faute de frappe*, le chef est devenu un mouton.
+die Schlussbemerkung[die Schlussbemerkungen] | la remarque finale
+Seine *Schlussbemerkung* dauerte länger als der Vortrag. | Sa *remarque finale* dura plus longtemps que l'exposé.
+der Gesamteindruck | l'impression d'ensemble
+Der *Gesamteindruck* war gut, nur das Dach fehlte. | L'*impression d'ensemble* était bonne, il ne manquait que le toit.
+die Erkenntnis[die Erkenntnisse] | l'enseignement, la prise de conscience
+Die wichtigste *Erkenntnis~Einsicht*: Nudeln brauchen Wasser. | Le principal *enseignement* : les pâtes ont besoin d'eau.
+der Endspurt | la dernière ligne droite, le sprint final
+Im *Endspurt* tranken alle nur noch kalten Kaffee. | Dans la *dernière ligne droite*, tous ne buvaient plus que du café froid.
+### Bilan : relier, nuancer, conclure
+Une bonne synthèse **relie** les sources, **nuance** les affirmations et **conclut** sans opinion.
+H| étape | tournure | exemple
+T| relier | sowohl … als auch, beide | **Sowohl** A **als auch** B warnen davor.
+T| nuancer | zwar … aber, allerdings | Das ist **zwar** neu, **aber** teuer.
+T| rapporter | subjonctif I | Der Autor sagt, es **sei** zu spät.
+T| conclure | zusammenfassend, insgesamt | **Zusammenfassend lässt sich sagen**, dass …
+! Dans la conclusion, on ne donne **aucune information nouvelle**, seulement le résultat de la comparaison.
+E *Zusammenfassend lässt sich sagen*, dass beide Texte Mut machen. = En résumé, on peut dire que les deux textes donnent du courage.
+E Die Autorin betont, der Weg *sei* noch lang. = L'autrice souligne que le chemin est encore long.
+E Der Plan ist *zwar* gut, *aber* niemand kennt ihn. = Le plan est certes bon, mais personne ne le connaît.
+Q ___ lässt sich sagen, dass die Lage besser ist. [« en résumé »] = En résumé, on peut dire que la situation est meilleure. > Zusammenfassend / Zusammengefasste / Zusammen
+Q Sowohl Text A als ___ Text B nennen Zahlen. = Le texte A comme le texte B donnent des chiffres. > auch / noch / nur
+Q Der Autor schreibt, die Zeit ___ knapp. [sein, subjonctif I] = L'auteur écrit que le temps est compté. > sei / sein / sind
+Q Die Idee ist zwar alt, ___ gut. = L'idée est certes ancienne, mais bonne. > aber~doch~jedoch / sondern / denn
+Q Je mehr man liest, ___ besser schreibt man. = Plus on lit, mieux on écrit. > desto~umso / je / als
+Q Die Zahl der Leser ist ___ gestiegen, was alle freut. [« nettement »] = Le nombre de lecteurs a nettement augmenté, ce qui réjouit tout le monde. > deutlich~klar~merklich~spürbar / Deutsch / deuten
+Q Beide Texte handeln ___ der Zukunft der Arbeit. = Les deux textes traitent de l'avenir du travail. > von / über / für
+Q Trotz ___ Fehler ist der Text gelungen. [« quelques »] = Malgré quelques fautes, le texte est réussi. > einiger / einige / einigen

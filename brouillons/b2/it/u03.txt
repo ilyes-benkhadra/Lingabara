@@ -51,7 +51,7 @@ La *folla* applaudiva, ma nessuno sapeva perché. | La *foule* applaudissait, ma
 di prima mano | de première main
 Sono informazioni *di prima mano*: me le ha date il ladro. | Ce sont des informations *de première main* : c'est le voleur qui me les a données.
 fare il nome di | donner le nom de
-La testimone non ha voluto *fare il nome del* colpevole. | La témoin n'a pas voulu *donner le nom du* coupable.
+La testimone non ha voluto *fare il nome del* colpevole. | Le témoin n'a pas voulu *donner le nom du* coupable.
 accaduto | ce qui s'est passé
 Racconti l'*accaduto* con parole sue, signora. | Racontez *ce qui s'est passé* avec vos mots, madame.
 la voce tremante | la voix tremblante
@@ -71,7 +71,7 @@ E «E il cane?», *chiesero* i giornalisti. = « Et le chien ? », demandèrent 
 E «Dormiva», *rispose* la vicina. = « Il dormait », répondit la voisine.
 Q «Torno domani», ___ il postino. [dire, passé simple] = « Je reviens demain », dit le facteur. > disse / dice / diceva
 Q «Non è colpa nostra», ___ i due fratelli. [rispondere, passé simple] = « Ce n'est pas notre faute », répondirent les deux frères. > risposero / rispose / rispondono
-Q «E poi pioveva», ___ la testimone. [aggiungere, passé simple] = « Et puis il pleuvait », ajouta la témoin. > aggiunse / aggiunge / aggiunsi
+Q «E poi pioveva», ___ la testimone. [aggiungere, passé simple] = « Et puis il pleuvait », ajouta le témoin. > aggiunse / aggiunge / aggiunsi
 Q «Che ora è?», ___ una voce nel buio. [chiedere, passé simple] = « Quelle heure est-il ? », demanda une voix dans le noir. > chiese / chiede / chiesero
 Q «Che disastro!», ___ tutti. [esclamare, passé simple] = « Quel désastre ! », s'écrièrent-ils tous. > esclamarono / esclamò / esclamano
 Q «Nessuno», ___ io, «e tu?». [rispondere, passé simple] = « Personne », répondis-je, « et toi ? » > risposi / rispose / rispondo
@@ -107,6 +107,9 @@ T| place du sujet | Ho sentito **abbaiare il cane**. | j'ai entendu le chien abo
 ! Avec un pronom complément placé devant, le participe s'accorde : « **Li** ho visti ballare ».
 E *L'ho vista salire* sul treno. = Je l'ai vue monter dans le train.
 E *Ho sentito cantare* il vicino alle tre. = J'ai entendu le voisin chanter à trois heures.
+O Ho sentito il vicino cantare alle tre.
+O Ho sentito alle tre cantare il vicino.
+O Ho sentito alle tre il vicino cantare.
 E *Li ho visti che* parlavano sottovoce. = Je les ai vus qui parlaient à voix basse.
 Q Ho visto la vicina ___ dalla finestra. [uscire] = J'ai vu la voisine sortir par la fenêtre. > uscire / uscendo / uscita
 Q Avete sentito ___ il tuono? [arrivare] = Avez-vous entendu arriver le tonnerre ? > arrivare / arrivando / arrivato
@@ -164,6 +167,7 @@ insabbiare | étouffer (une affaire)
 Hanno cercato di *insabbiare~nascondere~coprire* lo scandalo. | Ils ont essayé d'*étouffer* le scandale.
 lo scandalo | le scandale
 Lo *scandalo* è scoppiato durante il dolce. | Le *scandale* a éclaté pendant le dessert.
+O Lo scandalo durante il dolce è scoppiato.
 il tabù | le tabou
 In quella famiglia il denaro è un *tabù*. | Dans cette famille, l'argent est un *tabou*.
 la tangente | le pot-de-vin

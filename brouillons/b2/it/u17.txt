@@ -85,6 +85,8 @@ il cantiere | le chantier
 Il *cantiere* apre alle sette, sotto la mia finestra. | Le *chantier* ouvre à sept heures, sous ma fenêtre.
 il muratore | le maçon
 Il *muratore* canta arie d'opera sul tetto. | Le *maçon* chante des airs d'opéra sur le toit.
+O Il muratore sul tetto canta arie d'opera.
+O Il muratore canta sul tetto arie d'opera.
 il cemento | le béton, le ciment
 Meno *cemento~calcestruzzo* e più alberi, chiedono. | Moins de *béton* et plus d'arbres, demandent-ils.
 le fondamenta | les fondations
@@ -97,6 +99,7 @@ modulare | modulable, modulaire
 Una casa *modulare* si monta in tre giorni. | Une maison *modulaire* se monte en trois jours.
 demolire un edificio | démolir un bâtiment
 Hanno *demolito l'edificio~abbattuto l'edificio* con un solo colpo. | On a *démoli le bâtiment* d'un seul coup.
+O Hanno demolito con un solo colpo l'edificio.
 ### De façon à : in modo da, in modo che
 **In modo da** + infinitif garde le même sujet ; **in modo che** + subjonctif introduit un autre sujet et exprime un but.
 T| in modo da + infinitif | Lo spostano **in modo da** passare. | ils le déplacent de façon à passer
@@ -165,6 +168,7 @@ il comitato di quartiere | le comité de quartier
 Il *comitato di quartiere* difende un albero. | Le *comité de quartier* défend un arbre.
 lo spazio verde | l'espace vert
 Vogliono trasformare lo *spazio verde* in parcheggio. | Ils veulent transformer l'*espace vert* en parking.
+O Vogliono trasformare in parcheggio lo spazio verde.
 edificabile | constructible
 Il terreno è *edificabile*, dicono i costruttori. | Le terrain est *constructible*, disent les promoteurs.
 il piano regolatore | le plan d'urbanisme
@@ -175,6 +179,7 @@ il degrado | la dégradation, le délabrement
 Contro il *degrado* piantano rose. | Contre la *dégradation*, ils plantent des roses.
 la vivibilità | la qualité de vie (d'un lieu)
 Per la *vivibilità~qualità della vita* il paese è primo. | Pour la *qualité de vie*, le village est premier.
+O Per la vivibilità è primo il paese.
 ### Conseiller à la collectivité : converrebbe, sarebbe opportuno
 Pour recommander avec tact, on emploie une tournure impersonnelle au conditionnel, suivie d'un infinitif sans préposition ou de **che** + subjonctif imparfait.
 T| converrebbe + infinitif | Converrebbe **aspettare**. | il vaudrait mieux attendre

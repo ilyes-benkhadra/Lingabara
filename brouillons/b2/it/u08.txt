@@ -91,6 +91,7 @@ autorevole | qui fait autorité
 Cita una fonte *autorevole*: sua madre. | Il cite une source *qui fait autorité* : sa mère.
 per esteso | en entier, en toutes lettres
 Scrivi il numero *per esteso~per intero*. | Écris le nombre *en toutes lettres*.
+O Scrivi per esteso il numero.
 la premessa indispensabile | le préalable indispensable
 Una *premessa indispensabile*: io odio il caffè. | Un *préalable indispensable* : je déteste le café.
 inoppugnabile | irréfutable
@@ -118,8 +119,11 @@ Q ___ se non bastasse, il gatto ha mangiato il testo. = Comme si cela ne suffisa
 ##
 interpellare | interpeller
 L'autore *interpella* il lettore già nel titolo. | L'auteur *interpelle* le lecteur dès le titre.
+O L'autore già nel titolo interpella il lettore.
+O L'autore interpella già nel titolo il lettore.
 chiamare in causa | mettre en cause, impliquer
 L'articolo *chiama in causa* ognuno di noi. | L'article *met en cause* chacun de nous.
+O L'articolo chiama ognuno di noi in causa.
 scuotere le coscienze | secouer les consciences
 Vuole *scuotere le coscienze*, ma pubblica ad agosto. | Il veut *secouer les consciences*, mais il publie en août.
 la schiettezza | la franchise
@@ -132,6 +136,7 @@ l'indifferenza | l'indifférence
 Il contrario dell'amore è l'*indifferenza*. | Le contraire de l'amour, c'est l'*indifférence*.
 ad effetto | percutant, qui fait de l'effet
 Cerca una frase *ad effetto* da un'ora. | Il cherche une phrase *percutante* depuis une heure.
+O Cerca da un'ora una frase ad effetto.
 fare appello a | faire appel à
 *Fa appello al* buon senso degli automobilisti. | Il *fait appel au* bon sens des automobilistes.
 la domanda retorica | la question rhétorique

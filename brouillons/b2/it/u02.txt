@@ -125,6 +125,8 @@ distinguere | distinguer
 Il nonno non *distingue* più il sale dallo zucchero. | Le grand-père ne *distingue* plus le sel du sucre.
 sistematicamente | systématiquement
 Mio fratello dimentica *sistematicamente* le chiavi. | Mon frère oublie *systématiquement* ses clés.
+O Mio fratello dimentica le chiavi sistematicamente.
+O Mio fratello sistematicamente dimentica le chiavi.
 la minoranza | la minorité
 Una rumorosa *minoranza* voleva il karaoke. | Une bruyante *minorité* voulait le karaoké.
 di rado | rarement

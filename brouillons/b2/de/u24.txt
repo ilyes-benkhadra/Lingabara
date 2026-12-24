@@ -1,0 +1,201 @@
+##
+die Spalte[die Spalten] | la colonne
+In der letzten *Spalte* steht, wie oft jemand Kaffee verschüttet hat. | Dans la dernière *colonne*, on voit combien de fois quelqu'un a renversé du café.
+der Prozentsatz[die Prozentsätze] | le pourcentage
+Ein hoher *Prozentsatz~Anteil* der Männer findet die Butter nicht. | Un *pourcentage* élevé d'hommes ne trouve pas le beurre.
+der Befragte[die Befragten] | la personne interrogée
+Jeder dritte *Befragte* wollte nur nach Hause. | Une *personne interrogée* sur trois voulait seulement rentrer chez elle.
+das Balkendiagramm[die Balkendiagramme] | le diagramme en barres
+Im *Balkendiagramm~Säulendiagramm* ist Schokolade der höchste Turm. | Dans le *diagramme en barres*, le chocolat est la tour la plus haute.
+O Im Balkendiagramm ist der höchste Turm Schokolade.
+die Achse[die Achsen] | l'axe
+Auf der waagerechten *Achse* stehen die Jahre, auf der senkrechten die Kilos. | Sur l'*axe* horizontal, il y a les années, sur l'axe vertical, les kilos.
+ablesen[liest ab, las ab, hat abgelesen] | lire (une valeur), relever
+An der Kurve kann man meine Laune *ablesen~erkennen*. | On peut *lire* mon humeur sur la courbe.
+die Erhebung[die Erhebungen] | l'enquête, la collecte de données
+Die *Erhebung~Umfrage* fand vor einer Eisdiele statt. | L'*enquête* a eu lieu devant un glacier.
+im Schnitt | en moyenne
+*Im Schnitt~Durchschnittlich~Im Durchschnitt* sucht man zehn Minuten am Tag etwas. | *En moyenne*, on cherche quelque chose dix minutes par jour.
+aufschlüsseln[schlüsselt auf, schlüsselte auf, hat aufgeschlüsselt] | ventiler, détailler (des chiffres)
+Die Kosten sind nach Monaten *aufgeschlüsselt*, der Dezember erschreckt. | Les dépenses sont *détaillées* par mois, décembre fait peur.
+repräsentativ | représentatif
+Drei Onkel sind keine *repräsentative* Gruppe. | Trois oncles ne forment pas un groupe *représentatif*.
+### Un sur dix : jeder Zehnte, jeder dritte Haushalt, die Hälfte
+Pour rendre un pourcentage parlant, l'allemand emploie **jeder** + nombre ordinal.
+T| nom seul : majuscule | **jeder Zehnte** | une personne sur dix
+T| avec un nom | **jeder dritte** Haushalt | un ménage sur trois
+T| fractions | **ein Drittel**, **zwei Drittel**, **ein Viertel** | un tiers, deux tiers, un quart
+T| la moitié | **die Hälfte** der Leute | la moitié des gens
+! Au féminin et au neutre : **jede Zweite**, **jedes vierte Kind** ; après « ein Drittel der Deutschen », le verbe est au **singulier**.
+E *Jeder Fünfte* schläft schlecht. = Une personne sur cinq dort mal.
+E *Jedes dritte* Kind hat ein Haustier. = Un enfant sur trois a un animal de compagnie.
+E *Zwei Drittel* der Befragten sagten Nein. = Les deux tiers des personnes interrogées ont dit non.
+Q Jeder ___ trinkt morgens Tee. [« une personne sur quatre »] = Une personne sur quatre boit du thé le matin. > Vierte / Viertel / vier
+Q Ein ___ der Schüler kommt zu Fuß. [« tiers »] = Un tiers des élèves vient à pied. > Drittel / Dritte / drei
+Q Jede ___ Familie hat ein Auto. [« une sur deux »] = Une famille sur deux a une voiture. > zweite / zwei / Hälfte
+Q ___ Hälfte der Gäste ging früh. [article défini] = La moitié des invités partit tôt. > Die / Der / Das
+Q ___ zehnte Paket kommt kaputt an. [jeder] = Un colis sur dix arrive abîmé. > Jedes / Jeder / Jede
+Q Drei ___ aller Bäume sind krank. [« quarts »] = Les trois quarts de tous les arbres sont malades. > Viertel / Vierte / Vierten
+Q Ein Viertel der Stadt ___ leer. [stehen, présent] = Un quart de la ville est vide. > steht / stehen / gestanden
+Q Nur einer von ___ antwortete ehrlich. [« cent »] = Un seul sur cent répondit honnêtement. > hundert / hundertste / Hundertstel
+##
+der Rückgang[die Rückgänge] | la baisse, le recul
+Der *Rückgang* der Keksvorräte beginnt immer gegen elf Uhr. | La *baisse* des réserves de biscuits commence toujours vers onze heures.
+der Anstieg[die Anstiege] | la hausse, l'augmentation
+Der *Anstieg* der Temperaturen freut nur den Eisverkäufer. | La *hausse* des températures ne réjouit que le marchand de glaces.
+schwanken | fluctuer, hésiter
+Die Preise *schwanken* wie mein Onkel nach dem Oktoberfest. | Les prix *fluctuent* comme mon oncle après la fête de la bière.
+der Höchststand[die Höchststände] | le niveau record
+Die Wäsche hat einen historischen *Höchststand* erreicht. | Le linge sale a atteint un *niveau record* historique.
+stetig | constant, régulier
+Die Zahl der Tauben wächst *stetig~kontinuierlich~ständig*. | Le nombre de pigeons augmente de façon *constante*.
+halbieren | réduire de moitié
+Er wollte seinen Zucker *halbieren* und isst jetzt halbe Torten. | Il voulait *réduire* son sucre *de moitié* et mange maintenant des moitiés de gâteaux.
+rapide | très rapide, fulgurant
+Mein Interesse an Statistik sinkt *rapide~rasant*. | Mon intérêt pour les statistiques baisse *très vite*.
+stagnieren | stagner
+Mein Klavierspiel *stagniert* seit der zweiten Stunde. | Mon niveau au piano *stagne* depuis la deuxième leçon.
+in die Höhe schnellen | monter en flèche
+Vor Weihnachten lässt der Kerzenverkauf die Umsätze *in die Höhe schnellen*. | Avant Noël, la vente de bougies fait *monter* le chiffre d'affaires *en flèche*.
+das Wachstum | la croissance
+Das *Wachstum* der Firma und des Chefbauchs verlief parallel. | La *croissance* de l'entreprise et celle du ventre du patron furent parallèles.
+### Donner une valeur : betragen, liegen bei, um … auf
+Le verbe dépend de ce qu'on indique : une valeur, un écart ou le résultat.
+T| betragen + accusatif | Die Miete **beträgt** 900 Euro. | le loyer s'élève à 900 euros
+T| liegen bei + datif | Die Quote **liegt bei** zehn Prozent. | le taux est de dix pour cent
+T| um + écart | Der Preis stieg **um** fünf Euro. | le prix a augmenté de cinq euros
+T| auf + résultat | Der Preis stieg **auf** fünf Euro. | le prix est monté à cinq euros
+! **Um** donne la **différence**, **auf** le **nouveau niveau** : « von 10 **auf** 15, also **um** 5 ».
+E Der Anteil *liegt bei* zwölf Prozent. = La part est de douze pour cent.
+E Die Zahl stieg *um* tausend *auf* fünftausend. = Le nombre augmenta de mille pour atteindre cinq mille.
+E Die Entfernung *beträgt* drei Kilometer. = La distance est de trois kilomètres.
+Q Die Temperatur sank ___ zwei Grad, von zehn auf acht. = La température baissa de deux degrés, de dix à huit. > um / auf / an
+Q Der Preis fiel von zwanzig ___ zwölf Euro. = Le prix passa de vingt à douze euros. > auf / um / bei
+Q Die Arbeitslosigkeit liegt ___ sechs Prozent. = Le chômage est de six pour cent. > bei / um / in
+Q Das Gewicht ___ genau ein Kilo. [betragen, présent] = Le poids est d'exactement un kilo. > beträgt / betragt / betragen
+Q Die Mieten sind ___ zehn Prozent gestiegen. [écart] = Les loyers ont augmenté de dix pour cent. > um / auf / bei
+Q Vor zehn Jahren ___ der Anteil bei drei Prozent. [liegen, prétérit] = Il y a dix ans, la part était de trois pour cent. > lag / lagen / legte
+Q Der Umsatz stieg von einer ___ zwei Millionen. = Le chiffre d'affaires passa d'un à deux millions. > auf / um / zu
+Q Der Unterschied ___ damals nur ein Jahr. [betragen, prétérit] = L'écart n'était à l'époque que d'un an. > betrug / betrugen / beträgt
+##
+gegenüberstellen[stellt gegenüber, stellte gegenüber, hat gegenübergestellt] | comparer, mettre en regard
+Man kann Äpfel und Birnen durchaus *gegenüberstellen~vergleichen*. | On peut tout à fait *comparer* des pommes et des poires.
+O Man kann Birnen und Äpfel durchaus gegenüberstellen.
+O Man kann durchaus Äpfel und Birnen gegenüberstellen.
+O Man kann durchaus Birnen und Äpfel gegenüberstellen.
+überdurchschnittlich | supérieur à la moyenne
+Unser Dorf hat *überdurchschnittlich* viele Hühner pro Einwohner. | Notre village a un nombre de poules par habitant *supérieur à la moyenne*.
+das Schlusslicht[die Schlusslichter] | la lanterne rouge, le dernier du classement
+Beim Wandern bin ich gern das *Schlusslicht*, dort ist es still. | En randonnée, j'aime être la *lanterne rouge*, c'est calme là-bas.
+der Spitzenreiter[die Spitzenreiter] | le leader, le numéro un
+*Spitzenreiter* beim Zuspätkommen ist seit Jahren der Chef. | Le *numéro un* des retards est depuis des années le chef.
+das Verhältnis[die Verhältnisse] | la proportion, le rapport
+Das *Verhältnis* von Nudeln zu Soße muss stimmen. | La *proportion* entre les pâtes et la sauce doit être juste.
+abweichen[weicht ab, wich ab, ist abgewichen] | s'écarter, différer
+Vom Rezept sollte man nur mit gutem Grund *abweichen*. | On ne devrait *s'écarter* de la recette qu'avec une bonne raison.
+das Gefälle | l'écart, la disparité
+Zwischen Stadt und Land gibt es ein *Gefälle* beim Internet und beim Brot. | Entre la ville et la campagne, il y a un *écart* pour Internet et pour le pain.
+pro Kopf | par habitant, par personne
+Die Deutschen essen *pro Kopf* etwa zehn Kilo Schokolade im Jahr. | Les Allemands mangent environ dix kilos de chocolat par an et *par personne*.
+übertreffen[übertrifft, übertraf, hat übertroffen] | dépasser, surpasser
+Der Kuchen hat alle Erwartungen *übertroffen*, er war sogar gar. | Le gâteau a *dépassé* toutes les attentes, il était même cuit.
+hinterherhinken[hinkt hinterher, hinkte hinterher, ist hinterhergehinkt] | être à la traîne
+Beim Ausbau der Radwege darf die Stadt nicht *hinterherhinken*. | Pour les pistes cyclables, la ville ne doit pas *être à la traîne*.
+### Deux fois plus : doppelt so viel wie, dreimal so hoch wie, ein Vielfaches
+Pour dire « deux fois plus », l'allemand dit littéralement « deux fois **aussi** … **que** ».
+T| doppelt so … wie | **doppelt so** groß **wie** | deux fois plus grand que
+T| dreimal so … wie | **dreimal so** viele **wie** früher | trois fois plus qu'avant
+T| halb so … wie | **halb so** teuer **wie** | deux fois moins cher que
+T| das Doppelte, ein Vielfaches | **das Doppelte** von zehn | le double de dix
+! On emploie **so … wie** avec l'adjectif simple ; avec le comparatif, on dit **als** : « teur**er als** ».
+E Berlin hat *doppelt so* viele Einwohner *wie* Hamburg. = Berlin a deux fois plus d'habitants que Hambourg.
+E Heute verdient er *halb so* viel *wie* früher. = Aujourd'hui, il gagne deux fois moins qu'avant.
+E Die Reparatur kostet *das Doppelte*. = La réparation coûte le double.
+Q Der Fluss ist dreimal so lang ___ der Rhein. = Le fleuve est trois fois plus long que le Rhin. > wie / als / so
+Q Sie arbeitet ___ so viel wie ich. [« deux fois plus »] = Elle travaille deux fois plus que moi. > doppelt~zweimal / Doppelte / zweite
+Q Das Zimmer ist ___ so groß wie die Küche. [« deux fois moins »] = La chambre est deux fois moins grande que la cuisine. > halb / Hälfte / halbe
+Q Heute gibt es viermal so ___ Touristen wie damals. [viel] = Aujourd'hui, il y a quatre fois plus de touristes qu'à l'époque. > viele / mehr / vielen
+Q Er zahlte das ___ des normalen Preises. [« triple »] = Il paya le triple du prix normal. > Dreifache / dreifach / Dritte
+Q Die Stadt ist zehnmal ___ alt wie das Land. = La ville est dix fois plus vieille que le pays. > so / als / zu
+Q Das neue Modell ist teurer ___ das alte. = Le nouveau modèle est plus cher que l'ancien. > als / wie / so
+Q Zwanzig ist das ___ von zehn. [« double »] = Vingt est le double de dix. > Doppelte / doppelt / Zweite
+##
+sich abzeichnen[zeichnet sich ab, zeichnete sich ab, hat sich abgezeichnet] | se dessiner, s'annoncer
+Beim Wort «Erbe» begann sich ein Streit *abzuzeichnen*. | Au mot « héritage », une dispute commença à *se dessiner*.
+die Prognose[die Prognosen] | la prévision, le pronostic
+Die *Prognose~Vorhersage* war perfekt, nur das Jahr stimmte nicht. | La *prévision* était parfaite, seule l'année était fausse.
+tendenziell | plutôt, à tendance
+Montags sind die Leute *tendenziell* unfreundlicher. | Le lundi, les gens sont *plutôt* moins aimables.
+die Geburtenrate[die Geburtenraten] | le taux de natalité
+Die *Geburtenrate* steigt neun Monate nach jedem Stromausfall. | Le *taux de natalité* augmente neuf mois après chaque coupure de courant.
+der demografische Wandel | l'évolution démographique
+Wegen des *demografischen Wandels* verkauft der Spielzeugladen Rollatoren. | En raison de l'*évolution démographique*, le magasin de jouets vend des déambulateurs.
+begünstigen | favoriser
+Schlechtes Wetter *begünstigt~fördert* den Verkauf von Suppe. | Le mauvais temps *favorise* la vente de soupe.
+anhaltend | persistant, durable
+Der *anhaltende~andauernde* Regen freute nur die Schnecken. | La pluie *persistante* ne réjouissait que les escargots.
+maßgeblich | de façon déterminante, décisif
+Sein Hund hat *maßgeblich~entscheidend* zum Erfolg beigetragen. | Son chien a contribué *de façon déterminante* au succès.
+O Sein Hund hat zum Erfolg maßgeblich beigetragen.
+nachlassen[lässt nach, ließ nach, hat nachgelassen] | diminuer, faiblir
+Nach dem dritten Kaffee hat die Wirkung *nachgelassen*. | Après le troisième café, l'effet a *diminué*.
+die Verlagerung[die Verlagerungen] | le déplacement, le transfert
+Die *Verlagerung* der Produktion begann mit einem leeren Parkplatz. | Le *transfert* de la production commença par un parking vide.
+### Commenter une évolution : zunehmen, abnehmen, zurückgehen
+On nomme le **sens** de l'évolution avec un verbe séparable, et sa **force** avec un adverbe.
+T| zunehmen, ansteigen | Die Zahl **nimmt** stark **zu**. | le nombre augmente fortement
+T| abnehmen, zurückgehen | Sie **geht** leicht **zurück**. | elle recule légèrement
+T| gleich bleiben | Der Preis **bleibt gleich**. | le prix reste stable
+T| seit + présent | **Seit** 2010 **sinkt** die Quote. | depuis 2010, le taux baisse
+! Au parfait : hat **zugenommen**, hat **abgenommen**, mais **ist** zurückgegangen, **ist** angestiegen.
+E Die Zahl der Radfahrer *nimmt zu*. = Le nombre de cyclistes augmente.
+E Der Verkauf *ist* deutlich *zurückgegangen*. = Les ventes ont nettement reculé.
+E Die Miete *bleibt* dieses Jahr *gleich*. = Le loyer reste stable cette année.
+Q Die Zahl der Unfälle hat ___. [abnehmen] = Le nombre d'accidents a diminué. > abgenommen / abnehmen / abzunehmen
+Q Der Fleischkonsum ___ seit Jahren zurück. [gehen, présent] = La consommation de viande recule depuis des années. > geht / ging / gegangen
+Q Die Temperaturen ___ stark angestiegen. [auxiliaire] = Les températures ont fortement augmenté. > sind / haben / werden
+Q Das Interesse nimmt immer mehr ___. [« augmenter »] = L'intérêt augmente de plus en plus. > zu / an / vor
+Q Der Preis ist ___ geblieben. [« stable »] = Le prix est resté stable. > gleich~stabil~konstant / gleiche / Gleichheit
+Q Die Zahl ___ letztes Jahr leicht zu. [nehmen, prétérit] = Le nombre augmenta légèrement l'an dernier. > nahm / nahmen / genommen
+Q Die Verkäufe sind um die Hälfte ___. [zurückgehen] = Les ventes ont reculé de moitié. > zurückgegangen / zurückgehen / zurückzugehen
+Q Seit zehn Jahren ___ die Bevölkerung langsam. [wachsen, présent] = Depuis dix ans, la population croît lentement. > wächst / wachst / wachsen
+##
+verzerren | déformer, fausser
+Die Grafik *verzerrt~verfälscht* die Wahrheit, genau wie der Spiegel im Zirkus. | Le graphique *déforme* la vérité, exactement comme le miroir du cirque.
+aus dem Zusammenhang gerissen | sorti de son contexte
+Das Zitat ist *aus dem Zusammenhang gerissen*, er sprach von seinem Hund. | La citation est *sortie de son contexte*, il parlait de son chien.
+der Ausreißer[die Ausreißer] | la valeur aberrante, l'exception
+Der Tag mit elf Kaffees ist ein *Ausreißer*, hoffe ich. | Le jour aux onze cafés est une *exception*, j'espère.
+die Milchmädchenrechnung[die Milchmädchenrechnungen] | le calcul naïf, simpliste
+Gratis essen und dann abnehmen, das ist eine *Milchmädchenrechnung*. | Manger gratis puis maigrir, c'est un *calcul simpliste*.
+schönreden[redet schön, redete schön, hat schöngeredet] | enjoliver, présenter sous un beau jour
+Er wollte die Niederlage *schönreden~beschönigen*: «Wir sind Zweite!» | Il voulait *enjoliver* la défaite : « Nous sommes deuxièmes ! »
+die Skala[die Skalen] | l'échelle (de mesure)
+Auf einer *Skala* von eins bis zehn bin ich müde. | Sur une *échelle* de un à dix, je suis fatigué.
+die Schätzung[die Schätzungen] | l'estimation
+Seine *Schätzung* lag nur um eine Million daneben. | Son *estimation* n'était fausse que d'un million.
+aussagekräftig | parlant, significatif
+Eine Umfrage unter Katzen ist wenig *aussagekräftig*. | Un sondage auprès des chats n'est guère *significatif*.
+O Eine Umfrage ist unter Katzen wenig aussagekräftig.
+willkürlich | arbitraire
+Die Auswahl war *willkürlich*: Er nahm alle mit Hut. | Le choix était *arbitraire* : il prit tous ceux qui avaient un chapeau.
+nachrechnen[rechnet nach, rechnete nach, hat nachgerechnet] | recalculer, vérifier un calcul
+Ich habe dreimal *nachgerechnet*, wir haben wirklich kein Geld. | J'ai *refait le calcul* trois fois, nous n'avons vraiment pas d'argent.
+### Nuancer un chiffre : knapp, rund, gut, über
+Un petit mot avant le nombre dit s'il est un peu **au-dessous**, **autour** ou **au-dessus**.
+T| knapp, fast : un peu moins | **knapp** hundert | un peu moins de cent
+T| rund, etwa, ungefähr | **rund** hundert | environ cent
+T| gut, über : un peu plus | **gut** hundert | un peu plus de cent
+T| mindestens, höchstens | **höchstens** hundert | au maximum cent
+! **Gut** et **knapp** sont invariables ici : « **gut** drei Stunden » = un peu plus de trois heures.
+E Es dauerte *knapp* eine Stunde. = Cela a duré un peu moins d'une heure.
+E *Rund* die Hälfte war dagegen. = Environ la moitié était contre.
+E Wir warten seit *gut* zwei Wochen. = Nous attendons depuis un peu plus de deux semaines.
+Q Es sind achtundneunzig Leute, also ___ hundert. [« un peu moins de »] = Il y a 98 personnes, donc un peu moins de cent. > knapp~fast~beinahe / gut / über
+Q Es kostet tausendfünfzig Euro, also ___ tausend. [« un peu plus de »] = Cela coûte 1050 euros, donc un peu plus de mille. > gut~über / knapp / höchstens
+Q In den Aufzug passen ___ acht Personen, mehr nicht. [« au maximum »] = L'ascenseur contient au maximum huit personnes, pas plus. > höchstens~maximal / mindestens / wenigstens
+Q Von hier bis zum Meer sind es ___ zehn Kilometer, genau zehneinhalb. [« un peu plus de »] = D'ici à la mer, il y a un peu plus de dix kilomètres, dix et demi exactement. > gut~über / knapp / fast
+Q Es waren ___ zweitausend Zuschauer. [« environ »] = Il y avait environ deux mille spectateurs. > rund~etwa~ungefähr~circa / genau / kaum
+Q Man braucht ___ drei Zeugen, zwei sind zu wenig. [« au minimum »] = Il faut au moins trois témoins, deux ne suffisent pas. > mindestens~wenigstens / höchstens / meistens
+Q Sie blieb ___ ein Jahr, genau elf Monate. [« un peu moins d' »] = Elle resta un peu moins d'un an, onze mois exactement. > knapp~fast~beinahe / gut / über
+Q Das ist weit ___ das Doppelte. [« plus que »] = C'est bien plus que le double. > über / knapp / rund

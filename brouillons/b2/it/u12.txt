@@ -19,6 +19,7 @@ prestare giuramento | prêter serment
 Il testimone ha *prestato giuramento* con la mano sbagliata. | Le témoin a *prêté serment* avec la mauvaise main.
 comparire | comparaître
 Deve *comparire* davanti al giudice lunedì. | Il doit *comparaître* devant le juge lundi.
+O Deve comparire lunedì davanti al giudice.
 ### Accusé d'avoir… : accusato di aver rubato
 Après **accusare, pentirsi, vergognarsi, negare**, l'infinitif suit **di** ; pour un fait déjà terminé, on emploie l'**infinitif passé**.
 T| accusare qualcuno di + inf. passé | È accusato **di aver rubato**. | il est accusé d'avoir volé
@@ -81,8 +82,10 @@ la pena | la peine
 La *pena~condanna* è di tre anni. | La *peine* est de trois ans.
 l'ergastolo | la perpétuité
 Per lui il matrimonio è un *ergastolo~carcere a vita*. | Pour lui, le mariage est une *condamnation à perpétuité*.
+O Per lui è un ergastolo il matrimonio.
 i lavori socialmente utili | le travail d'intérêt général
 Fa *lavori socialmente utili* allo zoo. | Il fait un *travail d'intérêt général* au zoo.
+O Fa allo zoo lavori socialmente utili.
 la libertà vigilata | la liberté surveillée
 È in *libertà vigilata* e saluta sempre la telecamera. | Il est en *liberté surveillée* et salue toujours la caméra.
 gli arresti domiciliari | l'assignation à résidence
@@ -132,6 +135,7 @@ il notaio | le notaire
 Il *notaio* ha letto il testamento sbadigliando. | Le *notaire* a lu le testament en bâillant.
 patrocinare | défendre, représenter en justice
 Ha *patrocinato~difeso* gratis cento famiglie. | Il a *défendu* gratuitement cent familles.
+O Ha patrocinato cento famiglie gratis.
 i precedenti | les antécédents
 Ha dei *precedenti*: due multe e un divorzio. | Il a des *antécédents* : deux amendes et un divorce.
 il teste a sorpresa | le témoin surprise
@@ -145,7 +149,7 @@ T| ove, soutenu | ove **necessario** | si nécessaire
 ! **Se** reste le mot de tous les jours ; **qualora** se rencontre dans les lettres et les règlements.
 E *Qualora* il cliente non *paghi*, decide il giudice. = Au cas où le client ne paierait pas, c'est le juge qui décide.
 E *In caso di* incendio, non usate l'ascensore. = En cas d'incendie, n'utilisez pas l'ascenseur.
-E *Qualora fosse* necessario, La richiameremo. = Si c'était nécessaire, nous vous rappellerons.
+E *Qualora fosse* necessario, La richiameremo. = Au cas où ce serait nécessaire, nous vous rappellerons.
 Q Qualora Lei non ___ d'accordo, può fare ricorso. [essere, subjonctif présent] = Au cas où vous ne seriez pas d'accord, vous pouvez faire appel. > sia / è / sarà
 Q In ___ di dubbio, chiami il notaio. = En cas de doute, appelez le notaire. > caso / modo / fatto
 Q Qualora i documenti ___, scriveteci. [mancare, subjonctif imparfait] = Au cas où les documents manqueraient, écrivez-nous. > mancassero / mancherebbero / mancavano
@@ -153,12 +157,13 @@ Q In caso ___ pioggia, l'udienza è al coperto. = En cas de pluie, l'audience a 
 Q ___ il teste non parli italiano, serve un interprete. = Au cas où le témoin ne parlerait pas italien, il faut un interprète. > Qualora~Nel caso / Siccome / In caso di
 Q Qualora voi ___ altre prove, avvisateci. [trovare, subjonctif imparfait] = Au cas où vous trouveriez d'autres preuves, prévenez-nous. > trovaste / trovereste / trovavate
 Q In caso di ___, la pena raddoppia. [« récidive »] = En cas de récidive, la peine double. > recidiva / recidivo / recidere
-Q Qualora ___ necessario, torneremo. [essere, subjonctif imparfait] = Si c'était nécessaire, nous reviendrons. > fosse / sarebbe / era
+Q Qualora ___ necessario, torneremo. [essere, subjonctif imparfait] = Au cas où ce serait nécessaire, nous reviendrons. > fosse / sarebbe / era
 ##
 abrogare | abroger
 Hanno *abrogato~abolito* una legge del 1890 sui cappelli. | On a *abrogé* une loi de 1890 sur les chapeaux.
 entrare in vigore | entrer en vigueur
 Il divieto *entra in vigore* a mezzanotte. | L'interdiction *entre en vigueur* à minuit.
+O Il divieto a mezzanotte entra in vigore.
 il decreto | le décret
 Il *decreto* conta trecento pagine e un errore. | Le *décret* compte trois cents pages et une erreur.
 il disegno di legge | le projet de loi

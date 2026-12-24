@@ -19,6 +19,7 @@ sinistro | sinistre, inquiétant
 Il castello ha un'aria *sinistra~inquietante*. | Le château a un air *sinistre*.
 il passo | le pas
 Si sentono dei *passi* sul tetto. | On entend des *pas* sur le toit.
+O Si sentono sul tetto dei passi.
 ### Dès que : appena, non appena
 **Appena** et **non appena** introduisent une action suivie aussitôt d'une autre ; après eux, on emploie l'indicatif.
 T| au présent ou futur | Appena **arriva**, spegni la luce. | dès qu'il arrive, éteins
@@ -42,6 +43,7 @@ la traccia di sangue | la trace de sang
 La *traccia di sangue* era salsa di pomodoro. | La *trace de sang* était de la sauce tomate.
 disseminare | semer, disséminer
 L'autore *dissemina* indizi nel primo capitolo. | L'auteur *sème* des indices dans le premier chapitre.
+O L'autore nel primo capitolo dissemina indizi.
 apparentemente | apparemment, en apparence
 Un oggetto *apparentemente~all'apparenza* innocuo: un cucchiaio. | Un objet *en apparence* inoffensif : une cuillère.
 innocuo | inoffensif
@@ -157,6 +159,7 @@ Q Cercate indizi? Ecco___ uno. = Vous cherchez des indices ? En voilà un. > ne 
 ##
 l'epilogo | l'épilogue
 Nell'*epilogo* il cane ritrova l'osso. | Dans l'*épilogue*, le chien retrouve son os.
+O Nell'epilogo ritrova l'osso il cane.
 il lieto fine | la fin heureuse
 Esige un *lieto fine*, anche nei film horror. | Il exige une *fin heureuse*, même dans les films d'horreur.
 sciogliere il mistero | élucider le mystère
@@ -175,6 +178,7 @@ la vendetta | la vengeance
 La *vendetta* è un piatto che va servito freddo. | La *vengeance* est un plat qui se mange froid.
 tornare a galla | refaire surface
 Dopo vent'anni la verità *torna a galla~viene a galla*. | Après vingt ans, la vérité *refait surface*.
+O Dopo vent'anni torna a galla la verità.
 ### Ce qui n'a pas eu lieu : sarebbe successo
 Le **conditionnel passé** (sarei / avrei + participe) parle d'un fait qui ne s'est pas produit ou d'un futur vu depuis le passé.
 T| fait non réalisé | **Avrei gridato** anch'io. | j'aurais crié, moi aussi

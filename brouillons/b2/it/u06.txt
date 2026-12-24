@@ -7,6 +7,7 @@ la campagna pubblicitaria | la campagne publicitaire
 La *campagna pubblicitaria~campagna* è costata più del prodotto. | La *campagne publicitaire* a coûté plus cher que le produit.
 il cartellone | l'affiche, le panneau publicitaire
 Sul *cartellone~manifesto* sorride un tonno. | Sur l'*affiche*, un thon sourit.
+O Sul cartellone un tonno sorride.
 lanciare un prodotto | lancer un produit
 Vogliono *lanciare un prodotto* contro la noia. | Ils veulent *lancer un produit* contre l'ennui.
 memorabile | mémorable
@@ -67,6 +68,7 @@ T| quelli che, langue courante | quelli che **viaggiano** | ceux qui voyagent
 ! **Rivolto** s'accorde : « una campagna rivolt**a** ai giovani ».
 E Lo spot è *rivolto a coloro che* dormono poco. = Le spot s'adresse à ceux qui dorment peu.
 E *Chi* compra oggi paga la metà. = Celui qui achète aujourd'hui paie la moitié.
+O Chi compra paga la metà oggi.
 E È una rivista *rivolta agli* insegnanti. = C'est une revue destinée aux enseignants.
 Q La campagna è ___ ai giovani. [rivolgere] = La campagne s'adresse aux jeunes. > rivolta / rivolto / rivolgendo
 Q Coloro ___ hanno un cane capiranno. = Ceux qui ont un chien comprendront. > che / chi / i quali
@@ -134,6 +136,7 @@ illusorio | illusoire
 Il risparmio è *illusorio*: la spedizione costa il doppio. | L'économie est *illusoire* : l'envoi coûte le double.
 abboccare | mordre à l'hameçon, se faire avoir
 Mio zio *abbocca~ci casca* ogni volta. | Mon oncle *mord à l'hameçon* à chaque fois.
+O Mio zio ogni volta abbocca.
 il garante | le garant, l'autorité de contrôle
 Il *garante* ha multato la marca. | L'*autorité de contrôle* a infligé une amende à la marque.
 ### Adjectifs en -bile et -evole
@@ -167,6 +170,7 @@ il prestigio | le prestige
 Paghi il *prestigio*, non la borsa. | Tu paies le *prestige*, pas le sac.
 boicottare | boycotter
 Hanno *boicottato* la marca per un mese. | Ils ont *boycotté* la marque pendant un mois.
+O Hanno boicottato per un mese la marca.
 il consumismo | la société de consommation, la surconsommation
 Critica il *consumismo* dal suo telefono nuovo. | Il critique la *surconsommation* depuis son nouveau téléphone.
 la sottomarca | la sous-marque
@@ -175,6 +179,7 @@ essere schiavo di | être esclave de
 *Siamo schiavi delle* notifiche. | Nous *sommes esclaves des* notifications.
 griffato | griffé
 Il neonato aveva già una tuta *griffata~firmata*. | Le nouveau-né avait déjà un survêtement *griffé*.
+O Il neonato già aveva una tuta griffata.
 ### N'importe qui, quel que soit : chiunque, qualunque
 **Chiunque** remplace une personne ; **qualunque** et **qualsiasi** accompagnent un nom. Suivis d'un verbe, ils demandent le **subjonctif**.
 T| chiunque + subjonctif | chiunque lo **compri** | quiconque l'achète

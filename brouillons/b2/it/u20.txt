@@ -28,7 +28,9 @@ T| uscire da / di casa | Esce **dalla** stanza, esce **di** casa. | il sort de l
 ! **Andarsene** a deux pronoms : me ne vado, te ne vai, se ne va, ce ne andiamo, ve ne andate, se ne vanno.
 E A vent'anni *se ne andò* di casa. = À vingt ans, il s'en alla de chez lui.
 E *Lasciarono* il villaggio all'alba. = Ils quittèrent le village à l'aube.
+O Lasciarono all'alba il villaggio.
 E *Partiamo per* il Belgio con tre valigie. = Nous partons pour la Belgique avec trois valises.
+O Partiamo con tre valigie per il Belgio.
 Q Se ne sono ___ tutti i giovani. [andare] = Tous les jeunes s'en sont allés. > andati / andato / andare
 Q Parto ___ Marsiglia domani mattina. = Je pars pour Marseille demain matin. > per / di / da
 Q Non voglio ___ la mia città. [« quitter »] = Je ne veux pas quitter ma ville. > lasciare~abbandonare / partire / andarmene
@@ -44,6 +46,7 @@ spaesato | dépaysé, perdu
 Nel supermercato mi sento *spaesato~disorientato*. | Au supermarché, je me sens *perdu*.
 la barriera linguistica | la barrière de la langue
 Con un pallone la *barriera linguistica* sparisce. | Avec un ballon, la *barrière de la langue* disparaît.
+O Con un pallone sparisce la barriera linguistica.
 i primi tempi | les premiers temps
 I *primi tempi* dormivamo in quattro in una stanza. | Les *premiers temps*, nous dormions à quatre dans une chambre.
 sistemarsi | s'installer, trouver sa place
@@ -66,6 +69,9 @@ T| participe + adjectif | **Arrivata giovane**, è rimasta. | arrivée jeune, el
 T| a + âge | **A dieci anni** cambiò paese. | à dix ans, il changea de pays
 ! « **Da** piccolo » veut dire « quand j'étais petit » ; « **come** un piccolo » serait une comparaison.
 E *Da ragazza* mia nonna viveva a Tunisi. = Jeune fille, ma grand-mère vivait à Tunis.
+O Da ragazza a Tunisi viveva mia nonna.
+O Da ragazza viveva mia nonna a Tunisi.
+O Da ragazza viveva a Tunisi mia nonna.
 E *Essendo cresciuti* insieme, si capiscono subito. = Ayant grandi ensemble, ils se comprennent tout de suite.
 E *Arrivato* senza niente, ha aperto tre negozi. = Arrivé sans rien, il a ouvert trois magasins.
 Q ___ piccola parlavo solo turco. = Petite, je ne parlais que turc. > Da / Di / In
@@ -95,8 +101,10 @@ padroneggiare | maîtriser
 *Padroneggia* cinque lingue, ma non il forno. | Il *maîtrise* cinq langues, mais pas le four.
 mantenere viva | garder vivant
 Vogliono *mantenere viva~conservare* la lingua dei nonni. | Ils veulent *garder vivante* la langue des grands-parents.
+O Vogliono mantenere la lingua dei nonni viva.
 smarrire | égarer, perdre
 Tra due lingue *smarrisco~perdo* sempre un aggettivo. | Entre deux langues, j'*égare* toujours un adjectif.
+O Tra due lingue sempre smarrisco un aggettivo.
 ### Aussi bien… que : sia… sia, metà… metà
 Pour unir deux éléments, on emploie **sia… sia** (ou **sia… che**), **tanto… quanto** ou **un po'… un po'**.
 T| sia… sia, sia… che | **sia** l'arabo **sia** l'italiano | aussi bien l'arabe que l'italien
@@ -122,6 +130,7 @@ le impronte digitali | les empreintes digitales
 Gli hanno preso le *impronte digitali* due volte. | On lui a pris ses *empreintes digitales* deux fois.
 varcare il confine | franchir la frontière
 *Varcarono il confine~Passarono il confine~Attraversarono il confine* di notte. | Ils *franchirent la frontière* de nuit.
+O Varcarono di notte il confine.
 clandestino | clandestin
 Un passeggero *clandestino*: una gallina. | Un passager *clandestin* : une poule.
 respingere | refouler, repousser
@@ -169,12 +178,15 @@ avere nostalgia di casa | avoir le mal du pays
 Quando piove *ho nostalgia di casa*. | Quand il pleut, j'*ai le mal du pays*.
 l'esule | l'exilé
 L'*esule~esiliato* scrive ogni sera allo stesso albero. | L'*exilé* écrit chaque soir au même arbre.
+O L'esule scrive allo stesso albero ogni sera.
+O L'esule ogni sera scrive allo stesso albero.
 sentirsi estraneo | se sentir étranger
 A volte *mi sento estranea* in tutti e due i paesi. | Parfois, je *me sens étrangère* dans les deux pays.
 il focolare | le foyer
 Ha portato con sé il *focolare*: una pentola. | Elle a emporté son *foyer* avec elle : une marmite.
 fare ritorno | retourner, revenir
 Dopo quarant'anni *fece ritorno~tornò~ritornò* al villaggio. | Au bout de quarante ans, il *retourna* au village.
+O Dopo quarant'anni al villaggio fece ritorno.
 ### Le manque : mi manca, mi mancano
 Avec **mancare**, la personne ou la chose absente est le **sujet** ; celui qui ressent le manque est le complément.
 T| chose au singulier | **Mi manca** il mare. | la mer me manque

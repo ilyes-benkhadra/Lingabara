@@ -9,6 +9,7 @@ l'inadempienza | le manquement (à un contrat)
 La vostra *inadempienza* mi è costata una vacanza. | Votre *manquement* m'a coûté des vacances.
 invano | en vain
 Ho telefonato *invano~inutilmente* per due settimane. | J'ai téléphoné *en vain* pendant deux semaines.
+O Ho telefonato per due settimane invano.
 il disservizio | le dysfonctionnement (d'un service)
 Il *disservizio* è durato tutto agosto. | Le *dysfonctionnement* a duré tout le mois d'août.
 pattuire | convenir de
@@ -17,6 +18,7 @@ a tutt'oggi | à ce jour
 *A tutt'oggi~A oggi* non ho ricevuto risposta. | *À ce jour*, je n'ai pas reçu de réponse.
 il sottoscritto | le soussigné
 Il *sottoscritto* aspetta ancora la sedia. | Le *soussigné* attend toujours la chaise.
+O Il sottoscritto ancora aspetta la sedia.
 dettagliato | détaillé
 Il racconto è *dettagliato*: c'è anche il colore dei calzini. | Le récit est *détaillé* : il y a même la couleur des chaussettes.
 ### Situer après : dopo che, una volta che, dopo aver
@@ -91,8 +93,10 @@ il buono sconto | le bon de réduction
 Un *buono sconto* di un euro non mi consola. | Un *bon de réduction* d'un euro ne me console pas.
 accreditare | créditer, verser
 I soldi saranno *accreditati~versati* sul mio conto. | L'argent sera *versé* sur mon compte.
+O I soldi sul mio conto saranno accreditati.
 con effetto immediato | avec effet immédiat
 Disdico il contratto *con effetto immediato*. | Je résilie le contrat *avec effet immédiat*.
+O Disdico con effetto immediato il contratto.
 la rimostranza | la doléance, la protestation
 Le mie *rimostranze* occupano quattro pagine. | Mes *doléances* occupent quatre pages.
 adempiere a | remplir, s'acquitter de
@@ -126,6 +130,7 @@ tassativo | impératif, strict
 Il termine è *tassativo~inderogabile*: mezzogiorno. | Le délai est *impératif* : midi.
 prorogare | prolonger, proroger
 Hanno *prorogato* la scadenza per lo sciopero. | Ils ont *prolongé* le délai à cause de la grève.
+O Hanno prorogato per lo sciopero la scadenza.
 il lasso di tempo | le laps de temps
 In quel *lasso di tempo~periodo* ho finito un puzzle. | Pendant ce *laps de temps*, j'ai fini un puzzle.
 tempestivo | rapide, en temps utile
@@ -163,10 +168,12 @@ l'organo competente | l'organisme compétent
 L'*organo competente* apre il martedì, dalle dieci alle undici. | L'*organisme compétent* ouvre le mardi, de dix heures à onze heures.
 in ultima istanza | en dernier recours
 *In ultima istanza~Come ultima risorsa* scriverò al papa. | *En dernier recours*, j'écrirai au pape.
+O In ultima istanza al papa scriverò.
 fare causa a | faire un procès à, poursuivre
 Ha *fatto causa alla* compagnia aerea. | Il a *fait un procès à* la compagnie aérienne.
 la perizia | l'expertise
 Secondo la *perizia* la torre pende. | Selon l'*expertise*, la tour penche.
+O Secondo la perizia pende la torre.
 il giudice di pace | le juge de proximité
 Il *giudice di pace* ha ascoltato anche il cane. | Le *juge de proximité* a écouté même le chien.
 le spese legali | les frais de justice

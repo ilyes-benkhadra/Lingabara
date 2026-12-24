@@ -46,6 +46,7 @@ ruvido | rugueux
 La superficie è *ruvida*, come la barba di mio padre. | La surface est *rugueuse*, comme la barbe de mon père.
 l'argilla | l'argile
 Modella l'*argilla~creta* a occhi chiusi. | Elle modèle l'*argile* les yeux fermés.
+O Modella a occhi chiusi l'argilla.
 scolpire | sculpter
 Ha *scolpito* una mela gigante. | Il a *sculpté* une pomme géante.
 opaco | mat, opaque
@@ -85,6 +86,7 @@ sviluppare una foto | développer une photo
 *Sviluppa ancora le foto* in bagno, al buio. | Il *développe encore ses photos* dans la salle de bains, dans le noir.
 l'inquadratura | le cadrage
 L'*inquadratura* taglia la testa allo sposo. | Le *cadrage* coupe la tête du marié.
+O L'inquadratura taglia allo sposo la testa.
 la messa a fuoco | la mise au point
 La *messa a fuoco* è sul cane, non sulla sposa. | La *mise au point* est sur le chien, pas sur la mariée.
 in bianco e nero | en noir et blanc
@@ -157,12 +159,14 @@ Q Sei ___ tu a scegliere i colori, Luisa? [essere] = C'est toi qui as choisi les
 ##
 commuovere | émouvoir
 Quel piccolo quadro mi *commuove~emoziona* ogni volta. | Ce petit tableau m'*émeut* à chaque fois.
+O Quel piccolo quadro ogni volta mi commuove.
 la malinconia | la mélancolie
 C'è *malinconia* anche nel cane. | Il y a de la *mélancolie* même chez le chien.
 lasciare indifferente | laisser indifférent
 Quel cubo grigio mi *lascia indifferente*. | Ce cube gris me *laisse indifférent*.
 suggestivo | évocateur, envoûtant
 Di notte il cortile è *suggestivo*. | La nuit, la cour est *envoûtante*.
+O Di notte è suggestivo il cortile.
 l'inquietudine | l'inquiétude, le trouble
 Il suo sguardo comunica *inquietudine*. | Son regard communique de l'*inquiétude*.
 evocare | évoquer

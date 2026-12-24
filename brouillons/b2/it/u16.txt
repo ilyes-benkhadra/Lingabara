@@ -15,6 +15,7 @@ latente | latent
 Tra i due cugini c'era una rivalità *latente*. | Entre les deux cousins, il y avait une rivalité *latente*.
 attribuire | attribuer
 *Attribuisce* tutti i suoi mali al vento. | Il *attribue* tous ses maux au vent.
+O Attribuisce al vento tutti i suoi mali.
 sottovalutare | sous-estimer
 Abbiamo *sottovalutato* la fame dei bambini. | Nous avons *sous-estimé* la faim des enfants.
 innescare | amorcer, déclencher
@@ -54,6 +55,7 @@ irreversibile | irréversible
 Il taglio di capelli è *irreversibile~definitivo*, per ora. | La coupe de cheveux est *irréversible*, pour l'instant.
 generare | générer, engendrer
 La nebbia *genera~crea~causa* confusione all'aeroporto. | Le brouillard *génère* de la confusion à l'aéroport.
+O La nebbia all'aeroporto genera confusione.
 l'onda lunga | le contrecoup, l'effet à long terme
 Sentiamo ancora l'*onda lunga* della crisi. | Nous sentons encore le *contrecoup* de la crise.
 precipitare | se dégrader brutalement
@@ -81,8 +83,10 @@ il capro espiatorio | le bouc émissaire
 Il cane è il *capro espiatorio* della famiglia. | Le chien est le *bouc émissaire* de la famille.
 scaricare la colpa su | rejeter la faute sur
 *Scarica la colpa sul~Dà la colpa al* fratellino. | Il *rejette la faute sur* son petit frère.
+O Scarica sul fratellino la colpa.
 la negligenza | la négligence
 Per *negligenza* ha lasciato acceso il forno. | Par *négligence*, il a laissé le four allumé.
+O Per negligenza ha lasciato il forno acceso.
 essere imputabile a | être imputable à
 Il ritardo *è imputabile al* corriere. | Le retard *est imputable au* transporteur.
 incolpare | accuser, rendre responsable
@@ -120,6 +124,7 @@ l'imprevedibilità | l'imprévisibilité
 L'*imprevedibilità* del tempo rovina i matrimoni. | L'*imprévisibilité* du temps gâche les mariages.
 a sua insaputa | à son insu
 L'hanno iscritto al concorso *a sua insaputa*. | On l'a inscrit au concours *à son insu*.
+O L'hanno iscritto a sua insaputa al concorso.
 sfuggire di mano | échapper à tout contrôle
 La festa ci è *sfuggita di mano*. | La fête nous a *échappé*.
 paradossale | paradoxal
@@ -161,12 +166,14 @@ sbagliando s'impara | c'est en se trompant qu'on apprend
 *Sbagliando s'impara*, ma la torta non si mangia. | *C'est en se trompant qu'on apprend*, mais le gâteau est immangeable.
 trarre una lezione da | tirer une leçon de
 Ha *tratto una lezione dal~imparato una lezione dal* fallimento. | Il a *tiré une leçon de* son échec.
+O Ha tratto dal fallimento una lezione.
 il fallimento | l'échec, la faillite
 Il *fallimento* del soufflé ha unito la famiglia. | L'*échec* du soufflé a uni la famille.
 a posteriori | a posteriori
 *A posteriori~Con il senno di poi*, il cavallo era una cattiva idea. | *A posteriori*, le cheval était une mauvaise idée.
 correre ai ripari | réagir pour limiter les dégâts
 Il comune *corre ai ripari* dopo l'alluvione. | La mairie *réagit pour limiter les dégâts* après l'inondation.
+O Il comune dopo l'alluvione corre ai ripari.
 recidivo | récidiviste
 È *recidivo*: ha di nuovo dimenticato l'anniversario. | Il est *récidiviste* : il a encore oublié l'anniversaire.
 la prevenzione | la prévention

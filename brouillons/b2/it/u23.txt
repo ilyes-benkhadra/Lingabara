@@ -19,6 +19,7 @@ la tutela della salute | la protection de la santé
 La *tutela della salute* comincia a scuola. | La *protection de la santé* commence à l'école.
 ereditario | héréditaire
 La calvizie è spesso *ereditaria*. | La calvitie est souvent *héréditaire*.
+O La calvizie spesso è ereditaria.
 ### Conseiller, recommander : raccomandare di, raccomandare che
 Avec **consigliare, raccomandare, suggerire**, l'infinitif suit **di** ; avec **che**, on emploie le subjonctif, à l'imparfait si le verbe principal est au passé.
 T| a qualcuno di + inf. | **Mi** ha consigliato **di** dormire. | il m'a conseillé de dormir
@@ -28,6 +29,7 @@ T| négation | Mi ha consigliato di **non** uscire. | il m'a conseillé de ne pa
 ! La personne est un complément avec **a** : « **le** hanno consigliato », « ha consigliato **ai** pazienti ».
 E Il medico *le ha consigliato di* camminare. = Le médecin lui a conseillé de marcher.
 E *Raccomandano che* i bambini *giochino* all'aperto. = On recommande que les enfants jouent dehors.
+O Raccomandano che i bambini all'aperto giochino.
 E *Ci hanno suggerito di* ridere di più. = On nous a suggéré de rire davantage.
 Q Il dentista mi ha consigliato ___ masticare piano. = Le dentiste m'a conseillé de mâcher lentement. > di / a / che
 Q Raccomandarono che tutti ___ le mani. [lavarsi, subjonctif imparfait] = On recommanda que tout le monde se lave les mains. > si lavassero / si lavino / si laverebbero
@@ -52,14 +54,13 @@ isolarsi | s'isoler
 Chi ha la febbre deve *isolarsi* per qualche giorno. | Celui qui a de la fièvre doit *s'isoler* quelques jours.
 il focolaio | le foyer (d'épidémie)
 Hanno scoperto un *focolaio* in un coro. | On a découvert un *foyer* dans une chorale.
+O Hanno scoperto in un coro un focolaio.
 la quarantena | la quarantaine
 In *quarantena* ha imparato a fare il pane. | En *quarantaine*, il a appris à faire du pain.
 debellare | éradiquer
 Il vaiolo è stato *debellato~sradicato* nel secolo scorso. | La variole a été *éradiquée* au siècle dernier.
 il portatore sano | le porteur sain
 Mio cugino è un *portatore sano* di confusione. | Mon cousin est un *porteur sain* de désordre.
-l'incubazione | l'incubation
-L'*incubazione* dura circa una settimana. | L'*incubation* dure environ une semaine.
 ### Tant que, pourvu que : finché, purché
 **Finché** + indicatif donne une durée ; **finché non** marque la fin de l'attente ; **purché** pose une condition et demande le subjonctif.
 T| finché + indicatif | Resta **finché** ha la febbre. | tant qu'il a de la fièvre
@@ -76,6 +77,7 @@ Q Aspettiamo finché ___ arriva il medico. = Attendons jusqu'à ce que le médec
 Q Va bene, purché voi ___ tutti d'accordo. [essere, subjonctif présent] = C'est bon, pourvu que vous soyez tous d'accord. > siate / siete / essere
 Q ___ ho vissuto lì, non mi sono mai ammalato. [« tant que »] = Tant que j'ai vécu là-bas, je ne suis jamais tombé malade. > Finché / Purché / Appena
 Q Fino a ___ dura il contagio? = Jusqu'à quand dure la contagion ? > quando / quanto / che
+Q Finché ___ in quarantena, mi scrivevano tutti. [essere, io, imparfait] = Tant que j'étais en quarantaine, tout le monde m'écrivait. > ero / fossi / sarò
 Q Accetto il vaccino, purché l'ago ___ piccolo. [essere, subjonctif présent] = J'accepte le vaccin, pourvu que l'aiguille soit petite. > sia / è / essere
 ##
 le liste d'attesa | les listes d'attente
@@ -84,10 +86,12 @@ il pronto soccorso | les urgences
 Al *pronto soccorso* ha incontrato tutta la squadra. | Aux *urgences*, il a croisé toute l'équipe.
 la barella | le brancard
 Ha dormito su una *barella* in corridoio. | Il a dormi sur un *brancard* dans le couloir.
+O Ha dormito in corridoio su una barella.
 il posto letto | le lit (d'hôpital)
 Mancano cento *posti letto*. | Il manque cent *lits*.
 sovraffollato | surpeuplé, bondé
 Il reparto è *sovraffollato~strapieno* da lunedì. | Le service est *bondé* depuis lundi.
+O Il reparto da lunedì è sovraffollato.
 la terapia intensiva | les soins intensifs
 In *terapia intensiva* il silenzio è pieno di macchine. | En *soins intensifs*, le silence est plein de machines.
 dimettere | laisser sortir (un patient)
@@ -107,6 +111,7 @@ T| essere a corto di | Siamo **a corto di** guanti. | nous sommes à court de ga
 ! « **Mancare** » s'accorde avec ce qui manque : « manc**ano** infermieri ».
 E Il reparto ha chiuso *per mancanza di* medici. = Le service a fermé par manque de médecins.
 E In agosto *scarseggia* anche il sangue. = En août, même le sang se fait rare.
+O In agosto anche il sangue scarseggia.
 E Siamo *a corto di* caffè e di pazienza. = Nous sommes à court de café et de patience.
 Q C'è una carenza ___ medicinali. = Il y a une pénurie de médicaments. > di / a / da
 Q I letti ___ in tutta la regione. [scarseggiare, présent] = Les lits se font rares dans toute la région. > scarseggiano / scarseggia / scarseggiare
@@ -125,3 +130,74 @@ lo psicologo | le psychologue
 Lo *psicologo* ascolta e annaffia le piante. | Le *psychologue* écoute et arrose ses plantes.
 la depressione | la dépression
 La *depressione* non è una semplice tristezza. | La *dépression* n'est pas une simple tristesse.
+l'attacco di panico | la crise de panique
+In ascensore ha avuto un *attacco di panico*. | Dans l'ascenseur, il a eu une *crise de panique*.
+lo stato d'animo | l'état d'esprit, l'humeur
+Il suo *stato d'animo* cambia con il vento. | Son *état d'esprit* change avec le vent.
+chiudersi in sé stesso | se replier sur soi-même
+Dopo il trasloco *si è chiuso in sé stesso~si è chiuso in se stesso*. | Après le déménagement, il *s'est replié sur lui-même*.
+l'autostima | l'estime de soi
+Il coro ha rafforzato la sua *autostima~fiducia in sé*. | La chorale a renforcé son *estime de soi*.
+chiedere aiuto | demander de l'aide
+*Chiedere aiuto* è un segno di forza. | *Demander de l'aide* est un signe de force.
+lo stigma | la stigmatisation, le préjugé
+Lo *stigma* impedisce a molti di curarsi. | La *stigmatisation* empêche beaucoup de gens de se soigner.
+### Avoir peur : temere che, avere paura di
+Les verbes et les noms de crainte sont suivis de **che** + **subjonctif**, ou de **di** + infinitif si le sujet est le même.
+T| temere che + subj. | Temo che **stia** male. | je crains qu'il n'aille mal
+T| avere paura di + inf. | Ho paura **di** sbagliare. | j'ai peur de me tromper
+T| mi spaventa che + subj. | Mi spaventa che **taccia**. | cela m'effraie qu'il se taise
+T| au passé | Temevo che **stesse** male. | je craignais qu'il n'aille mal
+! Le « ne » français de « je crains qu'il **ne** vienne » ne se traduit pas : un **non** italien serait une vraie négation.
+E *Temo che* Paolo non *dorma* più. = Je crains que Paolo ne dorme plus.
+E *Ha paura di* restare sola la sera. = Elle a peur de rester seule le soir.
+O Ha paura di restare la sera sola.
+E *Avevamo paura che* il cane *mordesse*. = Nous avions peur que le chien ne morde.
+Q Ho paura ___ dimenticare le parole. = J'ai peur d'oublier les mots. > di / a / che
+Q Temo che lei ___ troppo. [lavorare, subjonctif présent] = Je crains qu'elle ne travaille trop. > lavori / lavora / lavorare
+Q Temevano che io ___. [piangere, subjonctif imparfait] = Ils craignaient que je ne pleure. > piangessi / pianga / piangerei
+Q Mi preoccupa che voi non ___. [mangiare, subjonctif présent] = Cela m'inquiète que vous ne mangiez pas. > mangiate / mangiare / mangerete
+Q Non ___ paura di chiedere. [avere, tu, impératif négatif] = N'aie pas peur de demander. > avere / abbi / hai
+Q Temo ___ non capire bene, dottore. [même sujet] = Je crains de ne pas bien comprendre, docteur. > di / che / a
+Q Ha paura che gli altri ___ di lui. [ridere, subjonctif présent] = Il a peur que les autres ne rient de lui. > ridano / ridono / ridere
+Q Mi spaventa che ___ così poco tempo. [restare, subjonctif présent] = Cela m'effraie qu'il reste si peu de temps. > resti / resta / restare
+##
+invecchiare | vieillir
+Il formaggio *invecchia* meglio di me. | Le fromage *vieillit* mieux que moi.
+la casa di riposo | la maison de retraite
+Alla *casa di riposo* fanno gare di scacchi. | À la *maison de retraite*, on fait des tournois d'échecs.
+la ruga | la ride
+Ogni *ruga* ha la sua storia. | Chaque *ride* a son histoire.
+arzillo | alerte, plein de vitalité
+Un vecchietto *arzillo* balla in cucina. | Un petit vieux *plein de vitalité* danse dans la cuisine.
+la badante | l'aide à domicile (pour une personne âgée)
+La *badante* vince sempre a carte. | L'*aide à domicile* gagne toujours aux cartes.
+la speranza di vita | l'espérance de vie
+La *speranza di vita~aspettativa di vita* è aumentata. | L'*espérance de vie* a augmenté.
+la demenza senile | la démence sénile
+Con la *demenza senile* ricorda solo le canzoni. | Avec la *démence sénile*, il ne se souvient que des chansons.
+l'autosufficienza | l'autonomie (d'une personne âgée)
+A novant'anni difende la sua *autosufficienza~autonomia*. | À quatre-vingt-dix ans, elle défend son *autonomie*.
+tenersi in forma | se maintenir en forme
+*Si tiene in forma~Si mantiene in forma* salendo le scale. | Il *se maintient en forme* en montant l'escalier.
+il centenario | le centenaire
+Il *centenario* beve un bicchiere al giorno. | Le *centenaire* boit un verre par jour.
+### Rester actif : restare, mantenersi, continuare a
+Pour un état qui dure, on emploie **restare / rimanere** ou **mantenersi** + adjectif ; pour une action qui dure, **continuare a** + infinitif.
+T| restare, rimanere + adj. | Resta **curiosa**. | elle reste curieuse
+T| mantenersi + adj. | Si mantiene **attivo**. | il se maintient actif
+T| continuare a + infinitif | Continua **a** cucinare. | elle continue à cuisiner
+T| non smettere di + infinitif | Non smette **di** ridere. | il n'arrête pas de rire
+! L'adjectif s'accorde avec le sujet : « le nonne si mantengono attiv**e** ».
+E Mia zia *si mantiene giovane* ballando. = Ma tante reste jeune en dansant.
+O Mia zia ballando si mantiene giovane.
+E *Continua a* guidare a novant'anni. = Elle continue à conduire à quatre-vingt-dix ans.
+E *È rimasto* lucido fino alla fine. = Il est resté lucide jusqu'à la fin.
+Q Le due sorelle si mantengono ___. [attivo] = Les deux sœurs se maintiennent actives. > attive / attivi / attiva
+Q Continua ___ scrivere lettere a mano. = Il continue à écrire des lettres à la main. > a / di / che
+Q Il nonno ___ rimasto curioso. [auxiliaire, présent] = Mon grand-père est resté curieux. > è / ha / sta
+Q Non smettere ___ camminare! = N'arrête pas de marcher ! > di / a / da
+Q Come si ___ in forma, signora? [mantenere, Lei, présent] = Comment restez-vous en forme, madame ? > mantiene / mantieni / mantenete
+Q Resta ___, disse la vecchia alla nipote. [curioso] = Reste curieuse, dit la vieille dame à sa petite-fille. > curiosa / curioso / curiose
+Q A cent'anni ha ___ a fumare il sigaro. [continuare] = À cent ans, il a continué à fumer le cigare. > continuato / continuando / continuare
+Q I muscoli restano ___ con poco sforzo. [forte] = Les muscles restent forts avec peu d'effort. > forti / forte / fortemente

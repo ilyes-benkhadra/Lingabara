@@ -1,18 +1,22 @@
 ##
 fare cilecca | avoir des ratés, tomber en rade
 Lo scooter *fa cilecca* solo quando piove. | Le scooter ne *tombe en rade* que quand il pleut.
+O Lo scooter solo quando piove fa cilecca.
 surriscaldarsi | surchauffer
 Il portatile *si surriscalda~si scalda troppo* e il gatto ci dorme sopra. | L'ordinateur portable *surchauffe* et le chat dort dessus.
 perdere colpi | avoir des ratés
 Il motore *perde colpi* in salita. | Le moteur *a des ratés* dans les montées.
+O Il motore in salita perde colpi.
 l'odore di bruciato | l'odeur de brûlé
 Senti questo *odore di bruciato*? Viene dal tostapane. | Tu sens cette *odeur de brûlé* ? Ça vient du grille-pain.
 intermittente | intermittent
 La luce *intermittente* del frigo mi ipnotizza. | La lumière *intermittente* du frigo m'hypnotise.
+O La luce del frigo intermittente mi ipnotizza.
 il ronzio | le bourdonnement
 Dal muro viene uno strano *ronzio*. | Du mur vient un étrange *bourdonnement*.
 la spia | le voyant
 La *spia* rossa è accesa da Natale. | Le *voyant* rouge est allumé depuis Noël.
+O La spia rossa da Natale è accesa.
 andare in tilt | se dérégler complètement, disjoncter
 Il semaforo *è andato in tilt~è impazzito*: tutto verde. | Le feu *s'est complètement déréglé* : tout est vert.
 gocciolare | goutter
@@ -95,8 +99,10 @@ il cavo di alimentazione | le câble d'alimentation
 Il coniglio ha mangiato il *cavo di alimentazione*. | Le lapin a mangé le *câble d'alimentation*.
 aggiornato | à jour
 Il programma non è *aggiornato* dal 2015. | Le programme n'est pas *à jour* depuis 2015.
+O Il programma dal 2015 non è aggiornato.
 l'inconveniente | le contretemps, l'inconvénient
 Abbiamo risolto l'*inconveniente~problema* in cinque minuti. | Nous avons résolu le *contretemps* en cinq minutes.
+O Abbiamo risolto in cinque minuti l'inconveniente.
 ### Guider quelqu'un avec Lei : lo spenga, non lo tocchi
 Pour guider poliment une personne, on emploie le **subjonctif présent** ; les pronoms se placent **devant** le verbe.
 T| verbes en -are | spegnere → **spenga**, staccare → **stacchi**, premere → **prema** | éteignez, débranchez, appuyez
@@ -120,6 +126,10 @@ la manutenzione | l'entretien, la maintenance
 Con una buona *manutenzione*, la caldaia vivrà più di me. | Avec un bon *entretien*, la chaudière vivra plus longtemps que moi.
 la caldaia | la chaudière
 La *caldaia* si rompe sempre a gennaio. | La *chaudière* tombe toujours en panne en janvier.
+O La caldaia si rompe a gennaio sempre.
+O La caldaia a gennaio si rompe sempre.
+O La caldaia sempre si rompe a gennaio.
+O La caldaia sempre a gennaio si rompe.
 il collaudo | le test, l'essai (d'une machine)
 Al *collaudo*, il robot ha salutato e poi è caduto. | Au moment des *essais*, le robot a salué puis il est tombé.
 di scorta | de secours, de rechange
@@ -134,8 +144,11 @@ prevenire | prévenir (éviter)
 Meglio *prevenire* che curare, dice il mio idraulico. | Mieux vaut *prévenir* que guérir, dit mon plombier.
 la revisione | le contrôle technique, la révision
 L'auto ha passato la *revisione* per miracolo. | La voiture a passé le *contrôle technique* par miracle.
+O L'auto ha passato per miracolo la revisione.
+O L'auto per miracolo ha passato la revisione.
 il filtro | le filtre
 Il *filtro* andava cambiato tre anni fa. | Le *filtre* aurait dû être changé il y a trois ans.
+O Il filtro tre anni fa andava cambiato.
 ### Prévoir le cas : nel caso in cui, casomai
 **Nel caso in cui** (ou **nel caso che**) est suivi du **subjonctif** ; **se per caso** est suivi de l'indicatif ou du subjonctif imparfait.
 T| nel caso (in cui) + subjonctif | Nel caso in cui **piova**… | au cas où il pleuvrait
@@ -165,10 +178,13 @@ allineare | aligner
 Bisogna *allineare* le due frecce. | Il faut *aligner* les deux flèches.
 capovolto | à l'envers
 Ho montato la mensola *capovolta~al contrario~sottosopra*. | J'ai monté l'étagère *à l'envers*.
+O Ho montato capovolta la mensola.
 il bullone | le boulon
 Alla fine avanza sempre un *bullone*. | À la fin, il reste toujours un *boulon*.
+O Alla fine sempre avanza un bullone.
 la chiave inglese | la clé à molette
 Cerca la *chiave inglese* da quarant'anni. | Il cherche la *clé à molette* depuis quarante ans.
+O Cerca da quarant'anni la chiave inglese.
 stringere | serrer
 Non *stringa~avviti* troppo le viti, signore. | Ne *serrez* pas trop les vis, monsieur.
 scollegare | débrancher

@@ -50,6 +50,7 @@ tendere l'orecchio | tendre l'oreille
 *Tendo l'orecchio*, ma sento solo il frigo. | Je *tends l'oreille*, mais je n'entends que le frigo.
 afferrare al volo | saisir au vol
 Ha *afferrato al volo~colto al volo* il doppio senso. | Il a *saisi* le double sens *au vol*.
+O Ha afferrato il doppio senso al volo.
 abbreviare | abréger
 I giovani *abbreviano~accorciano* tutto, anche i nomi. | Les jeunes *abrègent* tout, même les prénoms.
 l'intonazione | l'intonation
@@ -87,6 +88,7 @@ il prestito linguistico | l'emprunt (mot venu d'une autre langue)
 «Computer» è un *prestito linguistico~prestito~forestierismo*. | « Computer » est un *emprunt*.
 il dialetto | le dialecte
 Mia nonna sogna in *dialetto*. | Ma grand-mère rêve en *dialecte*.
+O Mia nonna in dialetto sogna.
 equivalente | équivalent
 «Magari» non ha un *equivalente~corrispondente* in francese. | « Magari » n'a pas d'*équivalent* en français.
 la focaccia | la fougasse, la focaccia
@@ -108,9 +110,9 @@ E È un *buon* medico, ma un cattivo paziente. = C'est un bon médecin, mais un 
 E Avevo una *gran* voglia di ridere. = J'avais une grande envie de rire.
 E La chiesa di *Santo* Stefano è chiusa. = L'église Saint-Étienne est fermée.
 Q Che ___ giornata! [bello] = Quelle belle journée ! > bella / bel / bello
-Q È un ___ specchio antico. [bello] = C'est un beau miroir ancien. > bello / bel / bell'
+Q È un ___ specchio antico. [« beau »] = C'est un beau miroir ancien. > bello / bel / bell'
 Q Ha un ___ senso dell'umorismo. [buono] = Il a un bon sens de l'humour. > buon / buono / buona
-Q Ti faccio un ___ sconto. [buono] = Je te fais une bonne remise. > buono / buon / buona
+Q Ti faccio un ___ sconto. [« bon »] = Je te fais une bonne remise. > buono / buon / buona
 Q La festa di ___ Giuseppe è a marzo. [santo] = La fête de saint Joseph est en mars. > san / santo / santa
 Q C'era un ___ silenzio. [grande, forme courte] = Il y avait un grand silence. > gran / grandi / granda
 Q È un ___ uomo, ma si vede troppo. [bello] = C'est un bel homme, mais il le sait trop. > bell' / bel / bello
@@ -162,6 +164,7 @@ il giro di parole | le détour, la périphrase
 Senza tanti *giri di parole~preamboli*: sei licenziato. | Sans *détour* : tu es viré.
 a gesti | par gestes
 Ha ordinato la cena *a gesti*. | Il a commandé le dîner *par gestes*.
+O Ha ordinato a gesti la cena.
 il falso amico | le faux ami
 «Salire» è un *falso amico* per i francesi. | « Salire » est un *faux ami* pour les Français.
 articolare | articuler
