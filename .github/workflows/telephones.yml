@@ -63,7 +63,7 @@ jobs:
           target: google_apis
           profile: pixel_6
           disable-animations: false
-          script: bash tests/telephone/lancer.sh android voix
+          script: bash tests/telephone/lancer.sh android
       - name: Ranger les captures
         if: always()
         env: { GITHUB_TOKEN: "${{ github.token }}" }
