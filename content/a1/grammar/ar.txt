@@ -1,6 +1,6 @@
 ## Le sens de lecture et les voyelles courtes
 L'arabe se lit de **droite à gauche**. Les lettres sont surtout des consonnes. Les voyelles courtes sont de petits signes au-dessus ou en dessous.
-T| Signe | Nom | Son | Avec ب
+H| Signe | Nom | Son | Avec ب
 T| ـَ | fatha | a | بَ (ba)
 T| ـِ | kasra | i | بِ (bi)
 T| ـُ | damma | ou | بُ (bou)
@@ -38,7 +38,7 @@ Q ___بٌّ = de l'amour > حُ / خُ / جُ
 Q ___هَبٌ = de l'or > ذَ / دَ / زَ
 ## Les voyelles longues : ا و ي
 Une voyelle peut durer deux fois plus longtemps. On l'écrit alors avec une lettre.
-T| Courte | Longue | Exemple
+H| Courte | Longue | Exemple
 T| بَ (ba) | بَا (bâ) | بَابٌ
 T| بِ (bi) | بِي (bî) | تِينٌ
 T| بُ (bou) | بُو (boû) | نُورٌ
@@ -252,7 +252,7 @@ Q ___ فِي الْبَيْتِ. = Les gens sont à la maison. > النَّاس�
 Q عِنْدَهُ كَلْبٌ ___. = Il a un petit chien. > صَغِيرٌ / الصَّغِيرُ / الصَّغِيرٌ
 ## Masculin et féminin
 Un mot qui finit par **ة** est presque toujours féminin. L'adjectif s'accorde en ajoutant aussi **ة**.
-T| Masculin | Féminin
+H| Masculin | Féminin
 T| الْوَلَدُ صَغِيرٌ | الْبِنْتُ صَغِيرَةٌ
 T| الْجَدُّ لَطِيفٌ | الْجَدَّةُ لَطِيفَةٌ
 T| طَالِبٌ جَدِيدٌ | طَالِبَةٌ جَدِيدَةٌ
@@ -294,7 +294,7 @@ Q ___ خَائِفِينَ. [nous] = Nous n'avons pas peur. > لَسْنَا / �
 Q هَلْ أَنْتِ ___؟ [سَعِيدٌ] = Tu es contente ? > سَعِيدَةٌ / سَعِيدٌ / سَعِيدًا
 ## Un, deux, plusieurs
 L'arabe a une forme spéciale pour **deux** : on ajoute **-âni** (ou **-ayni** après un verbe ou une préposition).
-T| Un | Deux | Plusieurs
+H| Un | Deux | Plusieurs
 T| يَوْمٌ | يَوْمَانِ | أَيَّامٌ
 T| وَلَدٌ | وَلَدَانِ | أَوْلَادٌ
 T| سَاعَةٌ | سَاعَتَانِ | سَاعَاتٌ
@@ -451,7 +451,7 @@ Q لَوْنُ ___ أَبْيَضُ. = La couleur de la porte est blanche. > ا�
 Q ___ كَرِيم جَدِيدٌ. [كِتَاب] = Le livre de Karim est neuf. > كِتَابُ / الْكِتَابُ / كِتَابٌ
 ## Les couleurs : أَبْيَضُ, بَيْضَاءُ
 Les couleurs principales ont une forme spéciale au féminin.
-T| | Masculin | Féminin
+H| | Masculin | Féminin
 T| blanc | أَبْيَضُ | بَيْضَاءُ
 T| noir | أَسْوَدُ | سَوْدَاءُ
 T| rouge | أَحْمَرُ | حَمْرَاءُ
@@ -649,7 +649,7 @@ Q ___ الطَّعَامُ حَارٌّ؟ = Est-ce que la nourriture est épicé
 Q ___ اسْمُ هَذَا الْمَطْعَمِ؟ = Quel est le nom de ce restaurant ? > مَا / مَاذَا / هَلْ
 ## Avec moi, pour toi : مَعِي, لَكَ
 Les prépositions prennent les mêmes terminaisons que les noms. **لِـ** se lit **لَـ** devant elles, sauf dans لِي.
-T| | مَعَ (avec) | لِـ (pour, à) | مِنْ (de)
+H| | مَعَ (avec) | لِـ (pour, à) | مِنْ (de)
 T| moi | مَعِي | لِي | مِنِّي
 T| toi (homme) | مَعَكَ | لَكَ | مِنْكَ
 T| toi (femme) | مَعَكِ | لَكِ | مِنْكِ
@@ -818,7 +818,7 @@ Q هِيَ ___ إِلَى الْبَرِيدِ. [ذَهَبَ] = Elle va à la p
 ## Donner un ordre : اِذْهَبْ
 On part du présent, on enlève le **ta-** et la voyelle finale. Si le mot commence par deux consonnes, on ajoute une petite voyelle devant. « Prends » et « mange » sont plus courts : خُذْ, كُلْ.
 Devant **الـ**, une petite voyelle fait la liaison : خُذْ devient **خُذِ** الْحَافِلَةَ.
-T| Verbe | À un homme | À une femme | À plusieurs
+H| Verbe | À un homme | À une femme | À plusieurs
 T| aller | اِذْهَبْ | اِذْهَبِي | اِذْهَبُوا
 T| tourner | اِنْعَطِفْ | اِنْعَطِفِي | اِنْعَطِفُوا
 T| traverser | اُعْبُرْ | اُعْبُرِي | اُعْبُرُوا
@@ -858,7 +858,7 @@ Q مَتَى ___ الْحَافِلَةُ؟ [وَصَلَ] = Quand arrive le bus
 Q نُسَافِرُ ___. [طَائِرَة] = Nous voyageons en avion. > بِالطَّائِرَةِ / عَلَى الطَّائِرَةُ / الطَّائِرَةُ
 ## Premier, deuxième, dernier
 L'ordinal suit le nom et s'accorde comme un adjectif.
-T| | Masculin | Féminin
+H| | Masculin | Féminin
 T| 1er | الْأَوَّلُ | الْأُولَى
 T| 2e | الثَّانِي | الثَّانِيَةُ
 T| 3e | الثَّالِثُ | الثَّالِثَةُ
@@ -921,7 +921,7 @@ Q هُمْ ___ فِي الْمَسَاءِ. [عَمِلَ] = Ils travaillent le 
 Q كَرِيم يَرْتَدِي ___. = Karim s'habille. > مَلَابِسَهُ / مَلَابِسِي / مَلَابِسَهَا
 ## Dire son métier, au masculin et au féminin
 On ajoute **ة** pour une femme. Au pluriel : **-oûna** pour des hommes ou un groupe mixte, **-ât** pour des femmes. Certains pluriels sont à part : أَطِبَّاءُ, طُلَّابٌ.
-T| Homme | Femme | Pluriel
+H| Homme | Femme | Pluriel
 T| مُعَلِّمٌ | مُعَلِّمَةٌ | مُعَلِّمُونَ, مُعَلِّمَاتٌ
 T| مُهَنْدِسٌ | مُهَنْدِسَةٌ | مُهَنْدِسُونَ
 T| مُمَرِّضٌ | مُمَرِّضَةٌ | مُمَرِّضُونَ

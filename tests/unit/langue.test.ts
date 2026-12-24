@@ -1,7 +1,7 @@
 // La langue vue par un professeur : une réponse juste passe partout, une réponse fausse nulle part, et l'arabe s'écrit sans faute.
 import { describe, expect, it } from 'vitest';
 import { LANGS, bank, index } from './load';
-import { grammarQuestion, grammarQuestions, isRight, wordQuestion } from '../../src/engine/questions';
+import { grammarQuestion, grammarQuestions, judge, wordQuestion } from '../../src/engine/questions';
 import { seeded } from '../../src/engine/random';
 import { withSubject } from '../../src/engine/sujet';
 import { checkTyped, fill, plain, soundsLike, spelled } from '../../src/engine/text';
@@ -69,7 +69,7 @@ describe('dictée : ce qui s\'entend pareil compte pareil', () => {
     const ix = index('en');
     const w = words('en').find((x) => plain(x.s) === 'Can I try on this dress?')!;
     const q = wordQuestion(ix, w, 'order', seeded(1));
-    expect(isRight(ix, q, 'can I try this dress on')).toBe(true);
+    expect(judge(ix, q, 'can I try this dress on').ok).toBe(true);
   });
 });
 

@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
 import { LANGS, bank, index } from './load';
-import { clashes, grammarQuestion, grammarQuestions, isRight, wordKinds, wordQuestion, type Question } from '../../src/engine/questions';
+import { clashes, grammarQuestion, grammarQuestions, judge, wordKinds, wordQuestion, type Question } from '../../src/engine/questions';
 import { seeded } from '../../src/engine/random';
-import { checkTyped, meanings, norm, plain, splitArticle, tokens } from '../../src/engine/text';
+import { checkTyped, firstLetter, meanings, norm, plain, splitArticle, tokens } from '../../src/engine/text';
 import { baseOf, type Lang, type Word } from '../../src/content/types';
 
 const letters = (lang: Lang, s: string) => tokens(s).map((t) => norm(lang, t)).sort().join(' ');
@@ -38,7 +38,7 @@ describe("remettre dans l'ordre : chaque ordre correct est accepté", () => {
       for (const s of right[lang]!) {
         const qs = all.filter((q) => letters(lang, q.answer) === letters(lang, s));
         expect(qs.length, s).toBeGreaterThan(0);
-        for (const q of qs) expect(isRight(index(lang), q, s), s).toBe(true);
+        for (const q of qs) expect(judge(index(lang), q, s).ok, s).toBe(true);
       }
     });
   }
@@ -54,7 +54,7 @@ describe("remettre dans l'ordre : chaque ordre correct est accepté", () => {
           expect(norm(lang, tokens(s)[0]), at).toBe(norm(lang, q.start!));
         }
         const back = [q.start, ...q.answer.split(' ').slice(1).reverse()].join(' ');
-        if (!all.some((s) => norm(lang, s) === norm(lang, back))) expect(isRight(ix, q, back), at).toBe(false);
+        if (!all.some((s) => norm(lang, s) === norm(lang, back))) expect(judge(ix, q, back).ok, at).toBe(false);
       }
     }
   });
@@ -88,6 +88,32 @@ describe("phrase à trou : un synonyme juste est accepté, un autre mot ne l'est
     expect(checkTyped('es', 'lección', q.accepted!).ok).toBe(true);
     expect(checkTyped('es', 'clase', q.accepted!).ok).toBe(false);
   });
+});
+
+describe('phrase à trou écrite : la première lettre est donnée', () => {
+  it.each([
+    ['fr', 'mange', 'm'], ['fr', 'Écoute', 'É'], ['fr', "m'", ''], ['fr', 'à', ''], ['fr', 'à gauche', 'à g'], ['en', 'a lot', 'a l'], ['es', 'o', ''], ['de', 'Äpfel', 'Ä'],
+    ['ar', 'الْمَدِينَةُ', 'الم'], ['ar', 'أَلْمَانِيَا', 'أ'], ['ar', 'وَ', ''], ['ar', 'فِي', 'ف'],
+  ] as const)('%s : « %s » montre « %s »', (lang, word, first) => { expect(firstLetter(lang, word)).toBe(first); });
+  for (const lang of LANGS) {
+    it(`${lang} : le mot entier ou seulement sa suite sont justes, les formes fausses restent fausses`, () => {
+      const ix = index(lang);
+      const qs = [
+        ...words(lang).filter((w) => !w.letter).flatMap((w) => (['cloze_write', 'listen_write'] as const).map((k) => wordQuestion(ix, w, k, seeded(1)))),
+        ...ix.lessons.flatMap((l) => grammarQuestions(l).filter((r) => r.kind === 'grammar_write').map((r) => grammarQuestion(ix, l, r, seeded(1)))),
+      ];
+      for (const q of qs) {
+        expect(judge(ix, q, q.answer).ok, q.id).toBe(true);
+        if (!q.first) { expect(q.answer.replace(/[\u064B-\u0652\u0670]/g, '').match(/\p{L}/gu)!.length, q.id).toBe(1); continue; }
+        const bare = lang === 'ar' ? q.answer.replace(/[\u064B-\u0652\u0670]/g, '') : q.answer;
+        expect(bare.startsWith(q.first) && bare !== q.first, q.id).toBe(true);
+        const rest = bare.slice(q.first.length);
+        if (![q.first, ...(q.wrong ?? [])].some((w) => norm(lang, w) === norm(lang, rest))) expect(judge(ix, q, rest).ok, q.id).toBe(true);
+        for (const w of q.wrong ?? []) if (!q.accepted!.some((a) => norm(lang, a) === norm(lang, w))) expect(judge(ix, q, w).ok, `${q.id} ${w}`).toBe(false);
+        if (!q.accepted!.some((a) => norm(lang, a) === norm(lang, q.first!))) expect(judge(ix, q, q.first).ok, q.id).toBe(false); // « M. » pour « Monsieur »
+      }
+    });
+  }
 });
 
 describe('questions à choix : une seule réponse juste', () => {

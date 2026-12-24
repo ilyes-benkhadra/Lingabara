@@ -126,6 +126,17 @@ export function checkTyped(lang: Lang, typed: string, accepted: string[], wrong:
   return { ok: false, hint };
 }
 
+/**
+ * La première lettre d'un mot à écrire dans une phrase, montrée pour qu'un synonyme juste ne soit pas compté faux.
+ * Un premier mot d'une lettre (« à gauche ») et l'article arabe الـ ne distinguent rien : la lettre qui les suit vient avec.
+ * Vide quand la réponse n'a qu'une lettre, elle la donnerait.
+ */
+export function firstLetter(lang: Lang, word: string): string {
+  const w = lang === 'ar' ? stripHarakat(word) : word;
+  const start = lang === 'ar' && /^ال\p{L}{2}/u.test(w) ? w.slice(0, 3) : w.match(/^(?:\p{L} )?\p{L}/u)?.[0] ?? '';
+  return (w.match(/\p{L}/gu) ?? []).length > 1 ? start : '';
+}
+
 /** Coupe « Je *mange* du pain. » en trois morceaux : avant, mot marqué, après. */
 export function splitMarked(s: string): [string, string, string] {
   const a = s.indexOf('*');
