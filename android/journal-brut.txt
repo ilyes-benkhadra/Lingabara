@@ -1,0 +1,89 @@
+--------- beginning of main
+12-24 20:25:05.499  5026  5052 I ReactNativeJS: Running "main"
+12-24 20:30:27.064  5026  5052 I ReactNativeJS: voix es fournie : hola
+12-24 20:30:27.868  5026  5052 I ReactNativeJS: voix entendue 0.58 s
+12-24 20:30:31.842  5026  5052 I ReactNativeJS: voix es fournie : buenas tardes
+12-24 20:30:33.249  5026  5052 I ReactNativeJS: voix entendue 1.30 s
+12-24 20:30:41.856  5026  5052 I ReactNativeJS: voix es fournie : buenas noches
+12-24 20:30:43.293  5026  5052 I ReactNativeJS: voix entendue 1.30 s
+12-24 20:30:51.756  5026  5052 I ReactNativeJS: voix es fournie : adiós
+12-24 20:30:52.833  5026  5052 I ReactNativeJS: voix entendue 0.91 s
+12-24 20:31:01.907  5026  5052 I ReactNativeJS: voix es fournie : sí
+12-24 20:31:02.617  5026  5052 I ReactNativeJS: voix entendue 0.55 s
+12-24 20:31:11.867  5026  5052 I ReactNativeJS: voix es fournie : buenas noches
+12-24 20:31:13.349  5026  5052 I ReactNativeJS: voix entendue 1.30 s
+12-24 20:31:23.935  5026  5052 I ReactNativeJS: voix es fournie : buenas noches
+12-24 20:31:25.443  5026  5052 I ReactNativeJS: voix entendue 1.30 s
+12-24 20:31:25.868  5026  5052 I ReactNativeJS: voix es fournie : sí
+12-24 20:31:26.553  5026  5052 I ReactNativeJS: voix entendue 0.55 s
+12-24 20:32:06.051  5026  5052 I ReactNativeJS: voix es fournie : buenas tardes
+12-24 20:32:07.530  5026  5052 I ReactNativeJS: voix entendue 1.30 s
+12-24 20:32:08.001  5026  5052 I ReactNativeJS: voix es fournie : adiós
+12-24 20:32:09.050  5026  5052 I ReactNativeJS: voix entendue 0.91 s
+12-24 20:32:27.018  5026  5052 I ReactNativeJS: voix es fournie : adiós
+12-24 20:32:28.106  5026  5052 I ReactNativeJS: voix entendue 0.91 s
+12-24 20:32:28.917  5026  5052 I ReactNativeJS: voix es fournie : hola
+12-24 20:32:29.630  5026  5052 I ReactNativeJS: voix entendue 0.58 s
+12-24 20:32:49.990  5026  5052 I ReactNativeJS: voix es fournie : no
+12-24 20:32:50.809  5026  5052 I ReactNativeJS: voix entendue 0.67 s
+12-24 20:32:52.789  5026  5052 I ReactNativeJS: voix es fournie : gracias
+12-24 20:32:53.863  5026  5052 I ReactNativeJS: voix entendue 0.94 s
+12-24 20:33:03.074  5026  5052 I ReactNativeJS: voix es fournie : por favor
+12-24 20:33:04.243  5026  5052 I ReactNativeJS: voix entendue 1.01 s
+12-24 20:33:12.923  5026  5052 I ReactNativeJS: voix es fournie : perdón
+12-24 20:33:13.872  5026  5052 I ReactNativeJS: voix entendue 0.84 s
+12-24 20:33:22.721  5026  5052 I ReactNativeJS: voix es fournie : hasta mañana
+12-24 20:33:32.551  5026  5052 I ReactNativeJS: voix es fournie : hasta mañana
+12-24 20:33:33.878  5026  5052 I ReactNativeJS: voix entendue 1.20 s
+12-24 20:33:44.502  5026  5052 I ReactNativeJS: voix es fournie : hasta mañana
+12-24 20:33:45.867  5026  5052 I ReactNativeJS: voix entendue 1.20 s
+12-24 20:33:46.334  5026  5052 I ReactNativeJS: voix es fournie : perdón
+12-24 20:33:47.299  5026  5052 I ReactNativeJS: voix entendue 0.84 s
+12-24 20:34:26.118  5026  5052 I ReactNativeJS: voix es fournie : gracias
+12-24 20:34:27.230  5026  5052 I ReactNativeJS: voix entendue 0.94 s
+12-24 20:34:28.017  5026  5052 I ReactNativeJS: voix es fournie : por favor
+12-24 20:34:29.161  5026  5052 I ReactNativeJS: voix entendue 1.01 s
+12-24 20:34:47.044  5026  5052 I ReactNativeJS: voix es fournie : por favor
+12-24 20:34:48.215  5026  5052 I ReactNativeJS: voix entendue 1.01 s
+12-24 20:34:48.884  5026  5052 I ReactNativeJS: voix es fournie : no
+12-24 20:34:49.693  5026  5052 I ReactNativeJS: voix entendue 0.67 s
+12-24 20:35:19.450  5026  5052 I ReactNativeJS: voix es fournie : buenas noches
+12-24 20:35:20.948  5026  5052 I ReactNativeJS: voix entendue 1.30 s
+12-24 20:35:32.103  5026  5052 I ReactNativeJS: voix es fournie : buenas noches
+12-24 20:35:33.579  5026  5052 I ReactNativeJS: voix entendue 1.30 s
+12-24 20:35:34.018  5026  5052 I ReactNativeJS: voix es fournie : hasta mañana
+12-24 20:35:35.362  5026  5052 I ReactNativeJS: voix entendue 1.20 s
+12-24 20:35:46.519  5026  5052 I ReactNativeJS: voix es fournie : hasta mañana
+12-24 20:35:47.881  5026  5052 I ReactNativeJS: voix entendue 1.20 s
+12-24 20:35:48.418  5026  5052 I ReactNativeJS: voix es fournie : buenas tardes
+12-24 20:35:49.929  5026  5052 I ReactNativeJS: voix entendue 1.30 s
+12-24 20:36:01.885  5026  5052 I ReactNativeJS: voix es fournie : buenas tardes
+12-24 20:36:03.341  5026  5052 I ReactNativeJS: voix entendue 1.30 s
+12-24 20:36:03.801  5026  5052 I ReactNativeJS: voix es fournie : sí
+12-24 20:36:04.476  5026  5052 I ReactNativeJS: voix entendue 0.55 s
+12-24 20:36:16.035  5026  5052 I ReactNativeJS: voix es fournie : sí
+12-24 20:36:16.727  5026  5052 I ReactNativeJS: voix entendue 0.55 s
+12-24 20:36:30.983  5026  5052 I ReactNativeJS: voix es fournie : Buenas noches, papá.
+12-24 20:36:32.839  5026  5052 I ReactNativeJS: voix es fournie : Sí, soy yo.
+12-24 20:36:34.073  5026  5052 I ReactNativeJS: voix entendue 1.10 s
+12-24 20:36:59.760  5026  5052 I ReactNativeJS: voix es fournie : Me llamo Lina.
+12-24 20:37:01.044  5026  5052 I ReactNativeJS: voix entendue 1.15 s
+12-24 20:37:01.772  5026  5052 I ReactNativeJS: voix es fournie : ¡Hola, Sara!
+12-24 20:37:03.016  5026  5052 I ReactNativeJS: voix entendue 1.10 s
+12-24 20:37:28.523  5026  5052 I ReactNativeJS: voix es fournie : ¡Hola, Adam!
+12-24 20:37:29.814  5026  5052 I ReactNativeJS: voix entendue 1.10 s
+12-24 20:37:30.334  5026  5052 I ReactNativeJS: voix es fournie : adiós
+12-24 20:37:31.371  5026  5052 I ReactNativeJS: voix entendue 0.91 s
+12-24 20:37:44.839  5026  5052 I ReactNativeJS: voix es fournie : No, gracias.
+12-24 20:37:46.162  5026  5052 I ReactNativeJS: voix entendue 1.18 s
+12-24 20:37:59.190  5026  5052 I ReactNativeJS: voix es fournie : Buenas tardes, Adam.
+12-24 20:38:01.054  5026  5052 I ReactNativeJS: voix entendue 1.73 s
+12-24 20:38:26.772  5026  5052 I ReactNativeJS: voix es fournie : perdón
+12-24 20:38:27.778  5026  5052 I ReactNativeJS: voix entendue 0.84 s
+12-24 20:38:41.768  5026  5052 I ReactNativeJS: voix es fournie : buenas noches
+12-24 20:38:43.226  5026  5052 I ReactNativeJS: voix entendue 1.30 s
+12-24 20:38:43.590  5026  5052 I ReactNativeJS: voix es fournie : Perdón, no entiendo.
+12-24 20:38:45.313  5026  5052 I ReactNativeJS: voix entendue 1.56 s
+12-24 20:38:57.857  5026  5052 I ReactNativeJS: voix es fournie : Buenos días, señora.
+12-24 20:38:59.614  5026  5052 I ReactNativeJS: voix entendue 1.63 s
+12-24 20:39:36.179  5026  5052 I ReactNativeJS: voix es fournie : Un café, por favor.
