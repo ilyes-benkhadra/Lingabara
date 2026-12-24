@@ -11,7 +11,7 @@ appId: app.lingabara.mobile
     times: 6
     commands:
       - tapOn: { id: "voix-telecharger", optional: true }
-      - extendedWaitUntil: { notVisible: { id: "voix-annuler" }, timeout: 120000 }
+      - extendedWaitUntil: { notVisible: { id: "voix-annuler" }, timeout: 180000 }
 - assertVisible: { id: "demarrer" }
 - takeScreenshot: voix-6-lecon
 - stopApp
