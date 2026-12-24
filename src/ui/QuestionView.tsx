@@ -4,9 +4,9 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { play } from '../audio/sounds';
 import { speak, stopVoice } from '../audio/voice';
 import type { CourseIndex } from '../engine/course';
-import { isListening, isRight, isWritten, type Question } from '../engine/questions';
+import { isListening, isWritten, judge, type Question } from '../engine/questions';
 import { romanize } from '../engine/romanize';
-import { checkTyped, plain, type TypedResult } from '../engine/text';
+import { plain, type TypedResult } from '../engine/text';
 import { useL } from '../i18n';
 import { useApp } from '../state/store';
 import { ArabicKeyboard } from './ArabicKeyboard';
@@ -24,11 +24,11 @@ function ask(q: Question, L: LFn): string {
     case 'choose_target': return letter ? L('Quelle lettre fait ce son ?', 'Which letter makes this sound?') : L('Comment dit-on ?', 'How do you say this?');
     case 'listen_choose': return letter ? L('Écoute. Quelle lettre est-ce ?', 'Listen. Which letter is it?') : L('Écoute. Que veut dire ce mot ?', 'Listen. What does this mean?');
     case 'listen_sentence': case 'grammar_listen': return L('Écoute. Que dit la phrase ?', 'Listen. What does the sentence say?');
-    case 'listen_write': return letter ? L('Écris la lettre que tu entends', 'Write the letter you hear') : L('Écoute et écris ce qui manque', 'Listen and write what is missing');
-    case 'cloze_write': return L('Écris ce qui manque', 'Write what is missing');
+    case 'listen_write': return letter ? L('Écris la lettre que tu entends', 'Write the letter you hear') : L('Écoute et écris ce qui manque, en entier', 'Listen and write what is missing, in full');
+    case 'cloze_write': return L('Écris ce qui manque, en entier', 'Write what is missing, in full');
     case 'order': case 'grammar_order': return L("Remets les mots dans l'ordre", 'Put the words in order');
     case 'grammar_choice': return L('Choisis ce qui manque', 'Choose what is missing');
-    case 'grammar_write': return L('Écris la bonne forme', 'Write the correct form');
+    case 'grammar_write': return L('Écris la bonne forme, en entier', 'Write the correct form, in full');
   }
 }
 /** Les questions sur une lettre seule : pas de transcription, elle donnerait la réponse. */
@@ -76,9 +76,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
   const submit = (skip = false) => {
     if (answered.current || (!complete && !skip)) return;
     answered.current = true;
-    const r: TypedResult = skip ? { ok: false }
-      : written ? checkTyped(lang, given, q.accepted ?? [q.answer], q.wrong)
-        : { ok: isRight(ix, q, current) };
+    const r: TypedResult = skip ? { ok: false } : judge(ix, q, current);
     if (silent) { play('tap'); onAnswer(r.ok); onNext(); return; }
     setVerdict(r);
     play(r.ok ? 'right' : 'wrong');
@@ -105,7 +103,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
     return () => window.removeEventListener('keydown', onKey, true);
   });
 
-  const gapText = q.gap ? `${q.gap[0]}*${lang === 'ar' ? 'ـــــــ' : '____'}*${q.gap[1]}` : null;
+  const gapText = q.gap ? `${q.gap[0]}*${q.first ?? ''}${lang === 'ar' ? 'ـــــــ' : '____'}*${q.gap[1]}` : null;
 
   return (
     <KeyboardAvoidingView style={{ flex: 1 }} behavior="padding">
@@ -136,7 +134,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
             <Target lang={lang} size={26} mark={{ color: C.blueEdge }}>{gapText}</Target>
             {roman && <T look="small" style={{ textAlign: 'right' }}>{romanize(`${q.gap![0]}`)}{' … '}{romanize(q.gap![1])}</T>}
             {q.help ? <Rich color={C.soft} mark={{ color: C.deep }}>{q.help}</Rich> : null}
-            {q.cue && (q.kind === 'grammar_write' || !q.options) && <T look="lead">{L('Avec : ', 'Using: ')}<T look="lead" style={{ fontFamily: F.bodyBold }}>{q.cue}</T></T>}
+            {q.cue && <T look="lead">{L('Avec : ', 'Using: ')}<T look="lead" style={{ fontFamily: F.bodyBold }}>{q.cue}</T></T>}
           </View>
         )}
 

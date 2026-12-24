@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { LANGS, bank, course, index, programme } from './load';
 import { LEVEL_IDS } from '../../src/content/types';
@@ -59,5 +61,20 @@ describe('contenu A1', () => {
     for (const { word } of index('ar').words.values()) if (!word.letter) expect(romanize(word.t), word.t).not.toMatch(/[\u0600-\u06FF]/);
     expect(romanize('الشَّمْسُ')).toBe('ach-chamsou');
     expect(romanize('يَوْمُ الِاثْنَيْنِ')).toBe('yawmou al-ithnayni');
+  });
+});
+
+describe('ajouter un niveau ne demande que du contenu', () => {
+  it("aucun écran ne nomme un niveau écrit ou à venir, sauf la page de conseils et l'accueil", () => {
+    const inApp = /après le A1|after A1|Le A1 est dans l'app|A1 is part of the app/g; // les voix du A1 sont livrées avec l'app, quel que soit le nombre de niveaux
+    const files = fs.readdirSync('src', { recursive: true, encoding: 'utf8' }).filter((f) => /\.tsx$/.test(f) && !/conseils|bienvenue|Essais/.test(f));
+    const named = files.filter((f) => /\b[ABC][12]\b/.test(fs.readFileSync(path.join('src', f), 'utf8').replace(/\/\*[\s\S]*?\*\/|\/\/.*/g, '').replace(inApp, '')));
+    expect(named).toEqual([]);
+  });
+  it('les titres des tableaux viennent du contenu', () => {
+    for (const lang of LANGS) {
+      const tables = course(lang).units.flatMap((u) => u.lessons).map((l) => l.grammar).filter((g) => g.table);
+      expect(tables.some((g) => g.head) && tables.some((g) => !g.head), lang).toBe(true);
+    }
   });
 });

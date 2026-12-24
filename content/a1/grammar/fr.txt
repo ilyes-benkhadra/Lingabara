@@ -1,6 +1,6 @@
 ## Reading and saying French
 French spelling looks difficult, but it follows rules. These five help straight away.
-T| You see | You say | Example
+H| You see | You say | Example
 T| ou | "oo" | bonjour
 T| u | "ee" with rounded lips | salut
 T| oi | "wa" | au revoir
@@ -82,7 +82,7 @@ Q Vous habitez ___ ? = Where do you live? > où / quoi / qui
 Q Madrid est ___ Espagne. = Madrid is in Spain. > en / au / à
 ## Regular verbs in -er
 Most French verbs end in **-er**. Take off -er and add these endings.
-T| Person | Ending | parler
+H| Person | Ending | parler
 T| je | -e | parle
 T| tu | -es | parles
 T| il, elle, on | -e | parle
@@ -124,7 +124,7 @@ Q Quel âge ___-vous ? [avoir] = How old are you? > avez / êtes / as
 Q On ___ une grande famille. [avoir] = We have a big family. > a / ont / avons
 ## My, your, his, her: mon, ma, mes
 The word matches the **thing owned**, not the owner.
-T| | Masculine | Feminine | Plural
+H| | Masculine | Feminine | Plural
 T| my | mon frère | ma sœur | mes parents
 T| your (tu) | ton frère | ta sœur | tes parents
 T| his, her | son frère | sa sœur | ses parents
@@ -146,7 +146,7 @@ Q C'est ___ amie. [I] = She is my friend. > mon / ma / mes
 Q C'est ___ maison, madame ? [vous] = Is this your house, madam? > votre / vos / ta
 ## Le, la, un, une
 Every French noun is **masculine** or **feminine**. Learn the article with the word.
-T| | the | a, an
+H| | the | a, an
 T| Masculine | le garçon | un garçon
 T| Feminine | la fille | une fille
 T| Before a vowel | l'homme, l'amie | un homme, une amie
@@ -165,7 +165,7 @@ Q J'ai ___ oncle à Paris. = I have an uncle in Paris. > un / une / l'
 Q ___ homme est vieux. = The man is old. > L' / Le / La
 ## Adjectives agree
 An adjective changes with the noun. Usually, add **-e** for the feminine and **-s** for the plural.
-T| | Singular | Plural
+H| | Singular | Plural
 T| Masculine | petit | petits
 T| Feminine | petite | petites
 If it already ends in -e, the feminine is the same: jeune, jeune.
@@ -205,7 +205,7 @@ Q Les enfants ___ froid. = The children are cold. > ont / sont / avons
 Q J'ai ___ de dormir. = I need to sleep. > besoin / faim / peur
 ## Making nouns plural
 Add **-s**. You don't hear it, so listen to the article: **le** becomes **les**, **un** becomes **des**.
-T| One | Several
+H| One | Several
 T| le chat, la fille | les chats, les filles
 T| un livre, une clé | des livres, des clés
 T| un gâteau | des gâteaux
@@ -385,7 +385,7 @@ Q J'aime ___ lampe. = I like this lamp. > cette / ce / ces
 Q ___ gens sont gentils. = These people are nice. > Ces / Cet / Ce
 ## Verbs in -ir and -re
 After -er verbs, two more regular families. Some common verbs don't follow them: partir, venir, prendre.
-T| | finir | attendre
+H| | finir | attendre
 T| je | finis | attends
 T| tu | finis | attends
 T| il, elle, on | finit | attend
@@ -407,7 +407,7 @@ Q Tu ___ à midi. [finir] = You finish at noon. > finis / finit / finisses
 Q Ils ___ la grande chambre. [choisir] = They choose the big bedroom. > choisissent / choisent / choisit
 ## Boire, prendre, manger
 These verbs are very common and slightly irregular.
-T| | boire | prendre | manger
+H| | boire | prendre | manger
 T| je | bois | prends | mange
 T| tu | bois | prends | manges
 T| il, elle, on | boit | prend | mange
@@ -525,7 +525,7 @@ Q Une table ___ deux, s'il vous plaît. = A table for two, please. > pour / à /
 Q Tu ___ du pain ? [vouloir] = Do you want some bread? > veux / veut / voulez
 ## Can, must: pouvoir, devoir
 The second verb stays in the infinitive.
-T| | pouvoir (can) | devoir (must)
+H| | pouvoir (can) | devoir (must)
 T| je | peux | dois
 T| tu | peux | dois
 T| il, elle, on | peut | doit
@@ -741,7 +741,7 @@ Q ___ tout droit ! [aller, tu] = Go straight ahead! > Va / Vas / Allez
 Q ___ la rue. [traverser, vous] = Cross the street. > Traversez / Traverser / Traverse
 Q ___ le bus ! [prendre, tu] = Take the bus! > Prends / Prend / Prenez
 Q ___ tournez pas ici. = Don't turn here. > Ne / N' / Pas
-Q ___ ! [aller, nous] = Let's go! > Allons-y / Allez-y nous / Nous allons-y
+Q ___ au cinéma ! [aller, nous] = Let's go to the cinema! > Allons / Allez / Aller
 Q ___ le plan. [regarder, tu] = Look at the map. > Regarde / Regardes / Regarder
 Q ___ ici, s'il vous plaît. [attendre, vous] = Wait here, please. > Attendez / Attendre / Attends
 ## By train, on foot: en, à
@@ -828,7 +828,7 @@ Q Je ne ___ lève pas tôt. = I don't get up early. > me / pas / se
 Q Ils ___ réveillent. = They wake up. > se / s' / leur
 ## Saying your job
 No article after **être** + job: "Je suis professeur".
-T| Man | Woman
+H| Man | Woman
 T| un étudiant | une étudiante
 T| un infirmier | une infirmière
 T| un vendeur | une vendeuse
@@ -991,7 +991,7 @@ Q À mon ___, c'est dommage. = In my opinion, it's a pity. > avis / idée / pens
 Q Je ___ ce film ennuyeux. [trouver] = I find this film boring. > trouve / trouves / pense
 Q Je suis fatigué, ___ je reste ici. = I'm tired, so I'm staying here. > donc / parce que / mais
 ## Useful verbs: venir, sortir, voir
-T| | venir | sortir | voir
+H| | venir | sortir | voir
 T| je | viens | sors | vois
 T| tu | viens | sors | vois
 T| il, elle, on | vient | sort | voit

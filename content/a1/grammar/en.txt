@@ -1,6 +1,6 @@
 ## Lire et prononcer l'anglais
 L'anglais ne s'écrit pas comme il se prononce. Ces repères aident tout de suite, mais chacun a des exceptions : « l**i**ve » (habiter) se dit avec un i court, « br**ea**d » avec un « è ».
-T| On écrit | On dit | Exemple
+H| On écrit | On dit | Exemple
 T| th | la langue entre les dents | thank you
 T| h | on souffle, on l'entend presque toujours | hello
 T| ee, ea | « i » long, le plus souvent | see, please
@@ -20,7 +20,7 @@ Q G___dbye! = Au revoir ! > oo / ou / u
 Q S___ you tomorrow! = À demain ! > ee / i / ie
 Q My n___me is Lina. = Mon nom est Lina. > a / e / ei
 ## Le verbe be : être
-T| Forme pleine | Forme courte |
+H| Forme pleine | Forme courte |
 T| I am | I'm | je suis
 T| you are | you're | tu es, vous êtes
 T| he is, she is, it is | he's, she's, it's | il, elle est
@@ -188,7 +188,7 @@ Q The children ___ hot. = Les enfants ont chaud. > are / have / is
 Q You ___ right. = Tu as raison. > are / have / has
 ## Le pluriel des noms
 On ajoute **-s**. Après s, x, ch, sh, on ajoute **-es**, comme dans tomato**es** et potato**es**. Consonne + y devient **-ies**.
-T| Un | Plusieurs
+H| Un | Plusieurs
 T| a book | two books
 T| a watch | two watches
 T| a baby | two babies
@@ -303,7 +303,7 @@ Q ___ is a mirror. = Il y a un miroir. > There / It / Here it
 Q There ___ any chairs. = Il n'y a pas de chaises. > aren't / isn't / haven't
 Q There ___ people in the garden. = Il y a des gens dans le jardin. > are / is / has
 ## This, that, these, those
-T| | Près | Loin
+H| | Près | Loin
 T| Un seul | this chair | that chair
 T| Plusieurs | these chairs | those chairs
 **This is** sert aussi à présenter : « This is my house ».
@@ -527,7 +527,7 @@ Q The bread is good. Try ___. = Le pain est bon. Goûte-le. > it / him / them
 Q Come with ___! [I] = Viens avec moi ! > me / I / mine
 Q I know ___. [they] = Je les connais. > them / they / their
 ## Something, nothing, anyone
-T| | Phrase positive | Négation, question
+H| | Phrase positive | Négation, question
 T| Une chose | something | anything
 T| Une personne | someone | anyone
 T| Un lieu | somewhere | anywhere
@@ -985,7 +985,7 @@ Q She ___ walk more. = Elle devrait marcher plus. > should / must to / shoulds
 Q You shouldn't ___ so late. [eat] = Tu ne devrais pas manger si tard. > eat / eating / eats
 ## Good ou well : les adverbes en -ly
 L'adjectif décrit une chose, l'adverbe décrit une action. On forme souvent l'adverbe avec **-ly**. Après **be** et **feel**, on garde l'adjectif : « I feel **good** ».
-T| Adjectif | Adverbe
+H| Adjectif | Adverbe
 T| slow | slowly
 T| quick | quickly
 T| easy | easily

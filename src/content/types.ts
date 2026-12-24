@@ -46,6 +46,8 @@ export interface Grammar {
   title: string;
   text: string[];
   table?: string[][];
+  /** la première ligne du tableau porte les titres des colonnes */
+  head?: true;
   warn?: string;
   /** `o` : autres ordres corrects de l'exemple */
   ex: { s: string; g: string; o?: string[] }[];

@@ -4,11 +4,11 @@ import { View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { play } from '../audio/sounds';
 import { PLACEMENT, PROGRAMME } from '../content/generated';
+import { LEVEL_IDS } from '../content/types';
 import { answerPlacement, placementResult, startPlacement, type Placement } from '../engine/placement';
 import { applyPlacement } from '../engine/progress';
 import { LANG_NAMES, useL } from '../i18n';
 import { now, touchTime, updateCourse, useCourse } from '../state/store';
-import { ArabicKeyboard } from '../ui/ArabicKeyboard';
 import { Bar, Btn, Confirm, IconBtn, Panel, Screen } from '../ui/kit';
 import { Moka } from '../ui/Moka';
 import { QuestionView } from '../ui/QuestionView';
@@ -39,8 +39,7 @@ export default function PlacementScreen() {
         <T look="lead">{L(
           "Entre 12 et 40 questions courtes, de plus en plus difficiles tant que tu réponds juste. Si tu ne sais pas, dis-le : deviner te placerait trop loin.",
           "Between 12 and 40 short questions, harder and harder as long as you get them right. If you don't know, say so: guessing would place you too far ahead.")}</T>
-        {lang === 'ar' && <T>{L("Le test est écrit en lettres arabes. Si tu ne les lis pas encore, commence par les cinq leçons d'alphabet. Il faut aussi le clavier arabe du téléphone.", '')}</T>}
-        {lang === 'ar' && <ArabicKeyboard />}
+        {lang === 'ar' && <T>{L("Le test est écrit en lettres arabes. Si tu ne les lis pas encore, commence par les cinq leçons d'alphabet.", '')}</T>}
       </Screen>
     );
   }
@@ -49,6 +48,8 @@ export default function PlacementScreen() {
     const r = placementResult(ix, p);
     const goal = PROGRAMME.find((x) => x.id === r.estimate);
     const over = r.allKnown;
+    const last = ix.levels[ix.levels.length - 1].id;
+    const next = LEVEL_IDS[LEVEL_IDS.indexOf(last) + 1];
     return (
       <Screen footer={<Btn testID="placement-fini" kind="next" label={L('Voir mon parcours', 'See my path')} onPress={home} />}>
         <View style={{ alignItems: 'center' }}><Moka pose="bravo" width={200} /></View>
@@ -61,14 +62,15 @@ export default function PlacementScreen() {
           {over ? (
             <>
               <T look="h2">{L('Tout est ouvert', 'Everything is open')}</T>
-              <T>{r.estimate === 'A1'
-                ? L("Tu maîtrises le A1. Toutes ses leçons et son examen restent accessibles, et le A2 arrivera dans une prochaine version.", 'You master A1. All its lessons and its exam stay open, and A2 will come in a future version.')
-                : L(`Les leçons écrites pour le moment couvrent le A1, en dessous de ton niveau. Elles sont toutes ouvertes, avec les cartes. Le niveau ${r.estimate} arrivera dans une prochaine version.`,
-                  `The lessons written so far cover A1, which is below your level. They are all open, cards included. Level ${r.estimate} will come in a future version.`)}</T>
+              <T>{r.estimate === last
+                ? L(`Tu maîtrises le ${last}. Toutes les leçons et les examens restent accessibles${next ? `, et le ${next} arrivera dans une prochaine version` : ''}.`,
+                  `You master ${last}. All the lessons and exams stay open${next ? `, and ${next} will come in a future version` : ''}.`)
+                : L(`Les leçons écrites pour le moment vont jusqu'au ${last}, en dessous de ton niveau. Elles sont toutes ouvertes, avec les cartes. Le niveau ${r.estimate} arrivera dans une prochaine version.`,
+                  `The lessons written so far go up to ${last}, which is below your level. They are all open, cards included. Level ${r.estimate} will come in a future version.`)}</T>
             </>
           ) : (
             <>
-              <T look="h2">{r.unitsKnown.length ? L(`Tu commences à l'unité ${r.start!.n}`, `You start at unit ${r.start!.n}`) : L('Tu commences au début', 'You start at the beginning')}</T>
+              <T look="h2">{r.unitsKnown.length ? L(`Tu commences au ${r.start!.level}, unité ${r.start!.n}`, `You start at ${r.start!.level}, unit ${r.start!.n}`) : L('Tu commences au début', 'You start at the beginning')}</T>
               <T>{r.unitsKnown.length
                 ? L(`${r.start!.unit.goal}. Les unités d'avant sont validées et leurs mots passeront en révision, pour vérifier.`, `${r.start!.unit.goal}. Earlier units are marked as passed, and their words will come up in reviews, just to check.`)
                 : L('Le chemin est tracé, une leçon à la fois.', 'The path is ready, one lesson at a time.')}</T>

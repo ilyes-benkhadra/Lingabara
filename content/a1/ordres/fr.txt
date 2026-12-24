@@ -62,3 +62,4 @@ Un billet pour Paris, s'il vous plaît. = Un billet, s'il vous plaît, pour Pari
 C'est une longue histoire. = C'est une histoire longue.
 C'est une histoire vraie. = C'est une vraie histoire.
 Février est un mois court. = Février est un court mois.
+Quel est votre plat préféré ? = Quel plat est votre préféré ?

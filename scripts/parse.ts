@@ -98,7 +98,11 @@ function readGrammar(file: string): Grammar[] {
     if (l.startsWith('## ')) { out.push({ title: l.slice(3).trim(), text: [], ex: [], q: [] }); continue; }
     const g = out[out.length - 1];
     if (!g) { fail(`${name}: ligne avant le premier titre`); continue; }
-    if (l.startsWith('T|')) (g.table ??= []).push(l.slice(2).split('|').map((x) => x.trim()));
+    if (l.startsWith('H|')) {
+      if (g.table) fail(`${name}: les titres du tableau viennent avant ses lignes « ${l} »`);
+      g.table = [l.slice(2).split('|').map((x) => x.trim())];
+      g.head = true;
+    } else if (l.startsWith('T|')) (g.table ??= []).push(l.slice(2).split('|').map((x) => x.trim()));
     else if (l.startsWith('! ')) g.warn = l.slice(2);
     else if (l.startsWith('E ')) {
       const [s, t] = l.slice(2).split(' = ').map((x) => x.trim());
