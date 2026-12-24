@@ -1,4 +1,5 @@
-// Aucun mot coupé en deux dans les tableaux de grammaire, sur un petit téléphone. Demande un export d'essai (EXPO_PUBLIC_ESSAIS=1).
+// Dans les tableaux de grammaire, sur un petit téléphone : aucun mot coupé en deux, et les cases tout en arabe se lisent de droite à gauche,
+// sans couper une forme d'une liste entre deux lignes quand elle tient sur une seule. Demande un export d'essai (EXPO_PUBLIC_ESSAIS=1).
 // node tests/web/tableaux.mjs [langue …]
 import { existsSync, readFileSync } from 'node:fs';
 import { BASE, launch } from './outils.mjs';
@@ -44,6 +45,34 @@ async function worker() {
             if (rects.some((q) => q.top - rects[0].top > q.height * 0.6)) out.push(m[0]);
           }
         }
+        for (const cell of table.querySelectorAll(':scope > div > div')) {
+          const text = cell.textContent;
+          if (!/[\u0600-\u06FF]/.test(text) || /[A-Za-z0-9\u00C0-\u024F]/.test(text)) continue;
+          // Les mots de la case dans l'ordre du texte, chacun avec sa place à l'écran. Un mot peut être à cheval sur deux morceaux (gras).
+          const spots = [];
+          const w = document.createTreeWalker(cell, NodeFilter.SHOW_TEXT);
+          let open = false;
+          for (let n = w.nextNode(); n; n = w.nextNode()) for (const [i, ch] of [...n.data].entries()) {
+            if (/[\u200E\u200F\u2066-\u2069\u200D]/.test(ch)) continue;
+            if (/\s/.test(ch)) { open = false; continue; }
+            if (/[\u064B-\u0652\u0670]/.test(ch)) continue;
+            const r = document.createRange();
+            r.setStart(n, i); r.setEnd(n, i + 1);
+            const q = r.getBoundingClientRect();
+            if (!open) spots.push({ word: '', left: q.left, right: q.right, line: (q.top + q.bottom) / 2, form: spots.length && !/[,،]$/.test(spots.at(-1).word) ? spots.at(-1).form : spots.length });
+            const spot = spots.at(-1);
+            spot.word += ch; spot.left = Math.min(spot.left, q.left); spot.right = Math.max(spot.right, q.right);
+            open = !/[,،]/.test(ch);
+          }
+          const box = cell.getBoundingClientRect(), room = box.width - 2 * parseFloat(getComputedStyle(cell).paddingLeft);
+          const below = (a, b) => b.line - a.line > 8;
+          if (spots.some((b, k) => k && !below(spots[k - 1], b) && b.left > spots[k - 1].left)) out.push(`(à l'envers : ${text})`);
+          const forms = [...Map.groupBy(spots, (x) => x.form).values()];
+          for (const f of forms.length > 1 ? forms : []) {
+            const wide = f.reduce((x, y) => x + y.right - y.left, 0) + 8 * (f.length - 1);
+            if (below(f[0], f.at(-1)) && wide + 4 < room) out.push(`(forme coupée : ${f.map((x) => x.word).join(' ')})`);
+          }
+        }
         if (table.scrollWidth > table.clientWidth + 1) out.push('(tableau trop large)');
         done(out);
       }))));
@@ -55,5 +84,5 @@ async function worker() {
 }
 await Promise.all(Array.from({ length: 6 }, worker));
 await b.close();
-console.log(`${count} tableaux, ${bad.length} coupures`);
+console.log(`${count} tableaux, ${bad.length} défauts`);
 if (bad.length) { console.log(bad.sort().join('\n')); process.exit(1); }

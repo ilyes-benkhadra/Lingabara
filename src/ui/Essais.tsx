@@ -4,8 +4,8 @@ import type { Lang } from '../content/types';
 import { applyPlacement } from '../engine/progress';
 import { now, updateCourse, useCourse } from '../state/store';
 
-/** Pages de grammaire arabe où des mots en gras se mêlent au texte. */
-const PAGES = ['u01l3', 'u05l3', 'u07l1', 'u07l3', 'u09l2', 'u09l4', 'u10l2', 'u12l4'];
+/** Pages de grammaire arabe où des mots en gras se mêlent au texte, ou dont une case de tableau contient plusieurs formes. */
+const PAGES = ['u01l3', 'u05l3', 'u06l1', 'u07l1', 'u07l3', 'u09l2', 'u09l4', 'u10l2', 'u12l4'];
 
 /**
  * Raccourcis invisibles des essais automatiques vers des pages encore fermées : la grammaire arabe (tests/telephone/grammaire.yaml)

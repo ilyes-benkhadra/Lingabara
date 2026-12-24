@@ -1,6 +1,8 @@
 // Les tableaux de grammaire tiennent sur un petit téléphone, sans couper un mot en deux.
 import { describe, expect, it } from 'vitest';
 import { spokenForm } from '../../src/engine/text';
+import { fitting, longest } from '../../src/ui/mesures';
+import { allArabic, forms, runs } from '../../src/ui/morceaux';
 import { BORDER, columns } from '../../src/ui/tableau';
 import { GUTTER } from '../../src/ui/theme';
 import { LANGS, wholeIndex } from './load';
@@ -26,6 +28,35 @@ describe('tableaux', () => {
       return size < 12 ? [`${at} ${size.toFixed(1)}`] : [];
     });
     expect(small).toEqual([]);
+  });
+});
+
+describe('cases de tableau en arabe', () => {
+  const text = (s: string) => runs(s).map((r) => r.pieces.map((p) => p.text).join(''));
+  it('plusieurs formes : chacune à part, avec sa virgule arabe', () => {
+    expect(forms('لَمْ تَعُدْ, لَمْ يَعُودُوا')).toEqual(['لَمْ تَعُدْ,', 'لَمْ يَعُودُوا']);
+    expect(forms('**أَنَا, نَحْنُ**, هُوَ')).toEqual(['**أَنَا,**', '**نَحْنُ**,', 'هُوَ']);
+    expect(text('لَمْ تَعُدْ,')).toEqual(['لَمْ تَعُدْ،']);
+  });
+  it('une phrase avec sa ponctuation est un seul passage', () => {
+    for (const s of ['قَالَ: «أَنَا مَرِيضٌ»', 'اِعْتَدْتُ (عَلَى) الضَّجِيجِ', 'دِرْهَم : **دُرَيْهِم**', 'أَ + **فْعَلُ مِنْ**']) expect(runs(s)).toHaveLength(1);
+  });
+  it('un texte où il y a du français reste comme il est écrit', () => {
+    for (const s of ['كُلُّ, جَمِيعُ + pluriel', 'die Schüler, die Schülerin', '1, 2']) { expect(allArabic(s)).toBe(false); expect(forms(s)).toEqual([s]); }
+    expect(runs('أَنَا, نَحْنُ + verbe').map((r) => r.ar)).toEqual([true, false, true, false]);
+  });
+  it('aucune case ne perd de lettres', () => {
+    const flat = (s: string) => s.replace(/[*\s]/g, '');
+    for (const { rows } of tables) for (const c of rows.flat()) expect(flat(forms(c).join(''))).toBe(flat(c));
+  });
+});
+
+describe('mots affichés en grand', () => {
+  it('un mot trop long rétrécit, les autres gardent leur taille', () => {
+    const word = longest('die Meinungsverschiedenheit', 1, true);
+    expect(fitting(32, word, 320)).toBeLessThan(28);
+    expect(fitting(32, word, 320) * word).toBeLessThanOrEqual(318);
+    expect(fitting(40, longest('das Haus', 1, true), 320)).toBe(40);
   });
 });
 
