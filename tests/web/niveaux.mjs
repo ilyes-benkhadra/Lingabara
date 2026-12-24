@@ -43,7 +43,7 @@ const { units } = JSON.parse(readFileSync(`src/content/generated/a1.${lang}.json
 const unitOf = new Map(units.flatMap((u) => u.lessons.flatMap((l) => [[`g:A1.${l.id}`, u.id], ...l.words.map((w) => [`w:${w.id}`, u.id])])));
 r = await place(mid, (q) => unitOf.get(q.key) <= 'u05');
 check(r.level === 'A1', `sait les cinq premières unités : ${r.level} en ${r.n} questions`);
-check((await mid.page.locator('body').innerText()).includes("Tu commences à l'unité 6"), "commence à l'unité 6");
+check((await mid.page.locator('body').innerText()).includes("Tu commences au A1, unité 6"), "commence à l'unité 6");
 await mid.shot(`${lang}-22-place`);
 await mid.ctx.close();
 

@@ -119,23 +119,13 @@ export function Forms({ lang, text }: { lang: Lang; text: string }) {
   );
 }
 
-/** Première ligne d'un tableau : des titres de colonnes, ou déjà des exemples ? */
-const HEADS = /^(You see|Person|One|Masculine only|Man|On écrit|Personne|Pronom|À qui \?|Une fois|Question|Un|Oui|On dit|Fin du mot|Verbe|Modèle|Français|Signe|Courte|Homme|Destination|Adjectif|Forme pleine|1|hay|ser|\w+ \+ adjectif)$/;
-const LABELS = /^(Masculin|Féminin|Femme|Woman|Several|Complément|Verbe|Non|Adverbe|Plusieurs|Participe|Allemand|Réponse|Une)$/;
-export const hasHead = (rows: string[][]) => {
-  const [a, b] = rows[0];
-  if (/ \+ adjectif$/.test(a)) return !!b && / \+ nom$/.test(b);
-  return rows[0].includes('') || HEADS.test(a) || (LABELS.test(a) && LABELS.test(b));
-};
-
 /** Un tableau de grammaire. Quand le nombre de colonnes change en route, la suite a ses propres largeurs. */
-function Table({ rows }: { rows: string[][] }) {
+function Table({ rows, head }: { rows: string[][]; head?: boolean }) {
   const groups: string[][][] = [];
   for (const r of rows) {
     const last = groups[groups.length - 1];
     if (last && last[0].length === r.length) last.push(r); else groups.push([r]);
   }
-  const head = hasHead(rows);
   const screen = useWindowDimensions();
   const width = Math.min(screen.width, MAX) - 2 * (GUTTER + BORDER);
   const scale = Math.min(screen.fontScale, LARGEST);
@@ -187,7 +177,7 @@ export function GrammarStage({ ix, l, onDone, onQuit, doneLabel }: { ix: CourseI
     >
       <Rich look="title">{g.title}</Rich>
       {g.text.map((t, i) => <Rich key={i} look="lead">{t}</Rich>)}
-      {g.table && <Table rows={g.table} />}
+      {g.table && <Table rows={g.table} head={g.head} />}
       <View style={{ gap: 14 }}>
         {g.ex.map((e, i) => <Example key={i} lang={lang} s={e.s} g={e.g} roman={roman} />)}
       </View>
