@@ -36,7 +36,7 @@ function afterA1(a2 = []) {
   const tests = Object.fromEntries([...units.map((u) => `A1.${u.id}`), 'A1'].map((id) => [id, { ok: 1, best: 100, at }]));
   const lessons = Object.fromEntries(units.flatMap((u) => u.lessons.map((l) => [`A1.${l.id}`, { st: 'done', best: 100, at }])));
   for (const l of a2) lessons[`A2.${l.id}`] = { st: 'done', best: 100, at };
-  const cards = Object.fromEntries([...units.at(-1).lessons, ...a2].flatMap((l) => l.words.map((w) => [`w:${w.id}`, { d: at + 1000, s: 2, f: 5, r: 2, l: 0, t: 2, p: 0, i: 1, v: at }])));
+  const cards = Object.fromEntries((a2.length ? a2 : units.at(-1).lessons).flatMap((l) => l.words.map((w) => [`w:${w.id}`, { d: at + 1000, s: 2, f: 5, r: 2, l: 0, t: 2, p: 0, i: 1, v: at }])));
   return { v: 1, lang, langAt: at, courses: { [lang]: { started: at, lessons, tests, cards } }, settings: { sounds: true, haptics: true, minutes: 15, roman: true, at }, activity: {} };
 }
 

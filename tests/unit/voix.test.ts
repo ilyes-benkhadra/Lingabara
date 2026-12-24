@@ -35,7 +35,7 @@ describe.skipIf(!fs.existsSync(path.join(root, 'assets/audio/a1')))('voix', () =
       const say = spoken.get(l.level)!;
       for (const w of l.lesson.words) {
         say.add(w.say ?? w.t).add(plain(w.s));
-        if (w.n) say.add(spokenForm(w.n));
+        if (w.n && spokenForm(w.n)) say.add(spokenForm(w.n));
         for (const k of wordKinds(w)) {
           const q = wordQuestion(ix, w, k, rng);
           if (q.audio) say.add(q.audio);

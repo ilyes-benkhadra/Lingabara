@@ -4,8 +4,23 @@ export const HARAKAT = /[\u064B-\u0652\u0670\u0640]/g;
 export const stripHarakat = (s: string) => s.replace(HARAKAT, '');
 /** Retire les étoiles qui marquent le mot étudié. */
 export const plain = (s: string) => s.replace(/\*/g, '');
-/** Ce que la voix lit d'une forme utile : sans la précision entre parenthèses. */
-export const spokenForm = (n: string) => n.replace(/\s*\([^)]*\)/g, '').trim();
+/** Mots des indications, en français ou en anglais : « sans pluriel », « au singulier », « feminine »… */
+const HINT = /^(?:aux?|du|sans|avec|toujours|surtout|souvent|parfois|seulement|aussi|pluriel|singulier|féminin|masculin|neutre|invariable|article|ou|et|no|with|without|always|mostly|often|usually|only|also|plural|singular|feminine|masculine|neuter|or|and|the)$/i;
+const isHint = (s: string) => s.split(/\s+/).every((w) => HINT.test(w));
+/**
+ * Ce que la voix lit d'une forme utile : seulement ce qui est dans la langue étudiée. Rien pour « sans pluriel », « le lenzuola »
+ * pour « pluriel : le lenzuola ». Une traduction se met entre parenthèses, elle n'est jamais lue.
+ */
+export function spokenForm(n: string): string {
+  const all = n.replace(/\s*\([^)]*\)/g, '').trim();
+  const parts = all.split(/\s*[;,،]\s*/).filter(Boolean);
+  const said = parts.flatMap((p) => {
+    const [label, form] = p.split(/\s+:\s+/);
+    const x = form === undefined || !isHint(label) ? label : form;
+    return isHint(x) ? [] : [x];
+  });
+  return said.join() === parts.join() ? all : said.join(', ');
+}
 export const isArabic = (s: string) => /[\u0600-\u06FF]/.test(s);
 
 const ARTICLES: Record<Lang, RegExp> = {

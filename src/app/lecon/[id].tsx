@@ -99,7 +99,7 @@ function Lesson({ l, first }: { l: LessonRef; first: View_ }) {
       <Quiz key={quiz[0].id + results.length} ix={ix} questions={quiz} onQuit={() => setView('plan')}
         quitText={L('Cet essai ne comptera pas. Les mots et la grammaire restent acquis.', "This attempt won't count. Your words and grammar are kept.")}
         note={L("Ce point reviendra dans tes révisions.", 'This will come back in your reviews.')}
-        onAnswer={(r) => updateCourse((c) => recordAnswer(c, r, now()))}
+        onAnswer={(r) => updateCourse((c) => recordAnswer(c, r, now(), l.id))}
         onEnd={(rs) => {
           let passed = false;
           updateCourse((c) => { const f = finishExercises(c, l, rs); passed = f.ok; return f.cs; });
@@ -112,7 +112,7 @@ function Lesson({ l, first }: { l: LessonRef; first: View_ }) {
   }
   if (view === 'review') {
     return (
-      <Quiz key="review" ix={ix} questions={quiz} onQuit={() => setView('plan')} onAnswer={(r) => updateCourse((c) => recordAnswer(c, r, now()))}
+      <Quiz key="review" ix={ix} questions={quiz} onQuit={() => setView('plan')} onAnswer={(r) => updateCourse((c) => recordAnswer(c, r, now(), l.id))}
         quitText={L('Il reste quelques questions de révision pour finir la leçon.', 'A few review questions are left to finish the lesson.')} onEnd={finish} />
     );
   }

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { LANGS, bank, course, index } from './load';
-import { buildIndex, type CourseIndex } from '../../src/engine/course';
+import { buildIndex, type CourseIndex, type LessonRef } from '../../src/engine/course';
 import { answerPlacement, placementResult, startPlacement } from '../../src/engine/placement';
 import {
   addTime, applyPlacement, dayKey, dueKeys, emptyCourse, emptyState, examOpen, exerciseKeys, finishExercises, finishGrammar, finishLesson, finishTest,
@@ -162,6 +162,58 @@ describe('les fautes reviennent dans la révision suivante', () => {
       }
     });
   }
+  it('raté au premier essai puis réussi au second : le mot et la règle reviennent dans la leçon suivante, faite aussitôt', () => {
+    for (const lang of LANGS) {
+      const ix = index(lang);
+      for (const [from, wait] of [[1, 0], [8, 15 * 60_000], [30, 3_600_000]] as const) {
+        const rng = seeded(from);
+        let cs = emptyCourse(T0 - 9 * DAY);
+        let now = T0;
+        const play = (l: LessonRef, bad: (q: Question, i: number) => boolean) => {
+          const older = exerciseKeys(cs, l, now);
+          const qs = lessonExercises(ix, l, cs.lessons[l.id]?.used ?? [], new Set(), rng, older);
+          const rs = qs.map((question, i) => ({ question, ok: !bad(question, i) }));
+          for (const r of rs) { now += 10_000; cs = recordAnswer(cs, r, now, l.id); }
+          const f = finishExercises(cs, l, rs);
+          cs = f.cs;
+          return { ok: f.ok, older, missed: rs.filter((r) => !r.ok).map((r) => r.question.key) };
+        };
+        const review = (l: LessonRef) => {
+          const keys = lessonReviewKeys(cs, l, now);
+          for (const k of keys) { now += 10_000; cs = recordAnswer(cs, { question: reviewQuestion(ix, k, cs.cards[k].s, cs.cards[k].q, rng)!, ok: true }, now, l.id); }
+          cs = finishLesson(cs, l, now);
+          return keys;
+        };
+        const begin = (l: LessonRef) => { cs = finishGrammar(finishVocab(cs, l, now), l, now); };
+        ix.lessons.slice(0, from).forEach((l, i) => { now = T0 - (from - i) * DAY; begin(l); play(l, () => false); review(l); });
+        now = T0;
+        const [a, b] = ix.lessons.slice(from, from + 2);
+        begin(a);
+        const first = play(a, (q, i) => i % 4 === 0 || q.key.startsWith('g:'));
+        expect(first.ok).toBe(false);
+        expect(play(a, () => false).ok).toBe(true);
+        review(a);
+        now += wait;
+        begin(b);
+        const { older } = play(b, () => false);
+        const back = [...older, ...review(b)];
+        for (const k of new Set(first.missed)) expect(back, `${lang} ${a.id} ${k}`).toContain(k);
+        // Revenus une fois et sus : plus rien ne force leur retour, ils suivent le calcul des révisions.
+        expect(Object.values(cs.cards).filter((m) => m.o !== undefined)).toEqual([]);
+      }
+    }
+  });
+  it('raté dans une révision puis corrigé aussitôt : le mot revient aussi dans la leçon suivante', () => {
+    const ix = index('es');
+    const [a, b] = ix.lessons;
+    let cs = finishGrammar(finishVocab(emptyCourse(T0), a, T0), a, T0);
+    for (const q of lessonExercises(ix, a, [], new Set(), seeded(1))) cs = recordAnswer(cs, { question: q, ok: true }, T0, a.id);
+    const k = `w:${a.lesson.words[3].id}`;
+    const ask = (ok: boolean, at: number) => { cs = recordAnswer(cs, { question: reviewQuestion(ix, k, 1, undefined, seeded(2))!, ok }, at); };
+    ask(false, T0 + 60_000);
+    ask(true, T0 + 120_000);
+    expect(exerciseKeys(cs, b, T0 + 180_000)[0]).toBe(k);
+  });
   it('beaucoup de fautes : les plus anciennes passent d’abord, aucune ne se perd', () => {
     const ix = index('de');
     let cs = emptyCourse(T0);

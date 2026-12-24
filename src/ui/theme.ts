@@ -37,3 +37,7 @@ export const F = {
 
 /** Largeur maximale du contenu, pour les tablettes et le web. */
 export const MAX = 560;
+/** Marge de chaque côté d'une page. */
+export const GUTTER = 20;
+/** L'arabe mêlé au français est écrit plus grand, pour se lire aussi bien. */
+export const ARABIC_SIZE = 1.38;
