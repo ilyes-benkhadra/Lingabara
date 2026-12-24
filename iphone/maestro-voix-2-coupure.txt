@@ -1,0 +1,5 @@
+Running on iPhone 17 Pro - iOS 26.2 - CDF303BA-CCBD-4A0B-B61C-30FBBF502EE2
+ > Flow voix-2-coupure
+Assert that id: voix-souci is visible... COMPLETED
+Take screenshot voix-4-coupure... COMPLETED
+Stop app.lingabara.mobile... COMPLETED
