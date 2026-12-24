@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { LANGS, index } from './load';
-import { EXAM_PHRASES, EXAM_WORDS, LESSON_QUESTIONS, LESSON_WORDS, grammarQuestions, isRight, isWritten, isListening, lessonExercises, levelExam, passed, reviewQuestion, unitTest, wordKinds, wordQuestion, grammarQuestion, type Question } from '../../src/engine/questions';
+import { EXAM_PHRASES, EXAM_WORDS, LESSON_QUESTIONS, LESSON_WORDS, grammarQuestions, judge, isWritten, isListening, lessonExercises, levelExam, passed, reviewQuestion, unitTest, wordKinds, wordQuestion, grammarQuestion, type Question } from '../../src/engine/questions';
 import { romanize } from '../../src/engine/romanize';
 import { seeded } from '../../src/engine/random';
 import { checkTyped, norm } from '../../src/engine/text';
@@ -115,8 +115,8 @@ describe('questions', () => {
     const ix = index('fr');
     const w = [...ix.words.values()].find((x) => wordKinds(x.word).includes('order'))!.word;
     const q = wordQuestion(ix, w, 'order', seeded(2));
-    expect(isRight(ix, q, q.answer)).toBe(true);
-    expect(isRight(ix, q, q.answer.split(' ').reverse().join(' '))).toBe(false);
+    expect(judge(ix, q, q.answer).ok).toBe(true);
+    expect(judge(ix, q, q.answer.split(' ').reverse().join(' ')).ok).toBe(false);
   });
 });
 

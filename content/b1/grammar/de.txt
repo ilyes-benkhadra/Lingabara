@@ -66,7 +66,7 @@ Q Er beschäftigt sich ___ seinem Garten. = Il s'occupe de son jardin. > mit / f
 Q Interessiert ihr ___ für Musik? [réfléchi] = Vous intéressez-vous à la musique ? > euch / sich / uns
 Q Hundert Leute nehmen ___ dem Lauf teil. = Cent personnes participent à la course. > an / auf / bei
 Q Sie interessiert sich für ___ Computer. [der, pluriel] = Elle s'intéresse aux ordinateurs. > die / den / der
-Q Mein Bruder begeistert sich ___ das Kochen. = Mon frère se passionne pour la cuisine. > für / an / mit
+Q Mein Bruder begeistert sich ___ das Kochen. = Mon frère se passionne pour la cuisine. > für / um / mit
 Q Wofür ___ du dich? [interessieren] = À quoi t'intéresses-tu ? > interessierst / interessiert / interessieren
 Q Ich nehme morgen an ___ Sitzung teil. [die] = Je participe demain à la réunion. > der / die / dem
 ## Avoir envie de : Lust haben zu, es ist schwer zu
@@ -133,7 +133,7 @@ Q Das Kind weinte ___ Hunger. = L'enfant pleurait de faim. > vor / aus / für
 Q Sie hat ihn ___ Liebe geheiratet. = Elle l'a épousé par amour. > aus / vor / mit
 Q Ich habe Angst vor ___ Dunkelheit. [die] = J'ai peur de l'obscurité. > der / die / dem
 Q Er konnte vor ___ kaum sprechen. [aufgeregt] = Il pouvait à peine parler tant il était excité. > Aufregung / Aufgeregt / Aufregen
-Q Wir haben ___ Lachen geweint. = Nous avons pleuré de rire. > vor / aus / beim
+Q Wir haben ___ Lachen geweint. = Nous avons pleuré de rire. > vor / aus / für
 Q ___ Versehen habe ich deine Tasse genommen. = J'ai pris ta tasse par mégarde. > Aus / Vor / Bei
 Q Viele Leute haben Angst ___ Spinnen. = Beaucoup de gens ont peur des araignées. > vor / von / für
 Q Sie half ihm nur aus ___. [mitleidig] = Elle ne l'a aidé que par pitié. > Mitleid / Mitleidig / Leiden
@@ -221,7 +221,7 @@ Q Sowohl mein Bruder als auch meine Schwester ___ dabei. [sein, présent] = Mon 
 Q Das Kleid ist ___ schön als auch bequem. = La robe est à la fois belle et confortable. > sowohl / sondern / weder
 Q Wir essen sowohl Fleisch ___ auch Fisch. = Nous mangeons aussi bien de la viande que du poisson. > als~wie / so / denn
 Q Sowohl die Musik als auch das Essen ___ mir gefallen. [haben, présent] = La musique comme le repas m'ont plu. > haben~hat / habt / habe
-Q Sie ist sowohl Ärztin als auch ___. [Mutter] = Elle est à la fois médecin et mère. > Mutter / Mütter / Vater
+Q Sie ist sowohl Ärztin als auch ___. [mère] = Elle est à la fois médecin et mère. > Mutter / Mütter / Vater
 ## Les habitants : der Deutsche, ein Deutscher, der Franzose
 **Der Deutsche** se décline comme un **adjectif**. Beaucoup d'autres noms en **-e** ajoutent **-n** partout sauf au nominatif singulier.
 T| comme un adjectif | der Deutsche, ein Deutscher, die Deutschen
@@ -308,7 +308,7 @@ Q Trotz ___ Garantie musste ich zahlen. [die] = Malgré la garantie, j'ai dû pa
 Q ___ des schlechten Wetters blieben wir zu Hause. [à cause] = À cause du mauvais temps, nous sommes restés à la maison. > Wegen~Aufgrund~Auf Grund~Infolge / Weil / Während
 Q Innerhalb ___ drei Tagen kam die Antwort. = La réponse est arrivée en trois jours. > von / der / mit
 Q ___ des Gesprächs klingelte zweimal das Telefon. [pendant] = Pendant la conversation, le téléphone a sonné deux fois. > Während / Wegen / Trotz
-Q Wegen ___ Problems rufe ich noch einmal an. [dieses] = À cause de ce problème, je rappelle encore une fois. > dieses / diesem / diese
+Q Wegen ___ Problems rufe ich noch einmal an. [dieser] = À cause de ce problème, je rappelle encore une fois. > dieses / diesem / diese
 ## Demander poliment : ich hätte gern, würden Sie bitte
 Le **Konjunktiv II** adoucit une demande.
 T| ich hätte gern | Ich hätte gern mein Geld zurück. | j'aimerais être remboursé
@@ -393,7 +393,7 @@ Q Meine Eltern sind stolz ___ mich. = Mes parents sont fiers de moi. > auf / von
 Q Er ist nicht zufrieden ___ seinem Gehalt. = Il n'est pas satisfait de son salaire. > mit / von / auf
 Q Sie ist gut ___ Chemie. = Elle est bonne en chimie. > in / an / auf
 Q Ich bin ___ einem Praktikum interessiert. = Je suis intéressé par un stage. > an / für / in
-Q Er ist verliebt in ___ Kollegin. [seine] = Il est amoureux de sa collègue. > seine / seiner / seinen
+Q Er ist verliebt in ___ Kollegin. [sein] = Il est amoureux de sa collègue. > seine / seiner / seinen
 Q Sei nicht böse ___ mich! = Ne sois pas fâché contre moi ! > auf / gegen / mit
 Q Wir sind stolz auf ___ Sohn. [unser] = Nous sommes fiers de notre fils. > unseren~unsern / unserem / unser
 Q Rauchen ist schlecht ___ die Gesundheit. = Fumer est mauvais pour la santé. > für / an / zu
@@ -534,7 +534,7 @@ Q Ich halte ihn für ___ guten Politiker. [ein] = Je le considère comme un bon 
 Q ___ du das für möglich? [halten, présent] = Crois-tu que c'est possible ? > Hältst / Hält / Haltest
 Q Wir halten Ihre Lösung für ___. [besser] = Nous trouvons votre solution meilleure. > besser / bessere / besten
 Q Wofür ___ Sie mich eigentlich? [halten, présent] = Mais pour qui me prenez-vous ? > halten / hält / haltet
-Q Viele ___ das Gesetz unfair. [finden, présent] = Beaucoup trouvent la loi injuste. > finden / halten / meinen
+Q Viele ___ das Gesetz unfair. [trouver, présent] = Beaucoup trouvent la loi injuste. > finden / halten / meinen
 ## Donner la raison : weil, da, denn, nämlich
 Quatre manières de dire « parce que, car ». Elles se distinguent par la place du verbe.
 T| weil + verbe à la fin | Ich bleibe, weil es regnet. | parce que
@@ -828,7 +828,7 @@ Q Dem Patienten ___ schwindlig. [sein, présent] = Le patient a la tête qui tou
 Q ___ ist langweilig. [die Kinder → pronom] = Ils s'ennuient. > Ihnen / Sie / Ihn
 Q Meiner Oma ist immer ___. [froid] = Ma mamie a toujours froid. > kalt / kalte / Kälte
 Q Mach das Fenster zu, ___ ist kalt! [wir] = Ferme la fenêtre, nous avons froid ! > uns / wir / unser
-Q ___ Suppe ist kalt. [die, une chose] = La soupe est froide. > Die / Der / Den
+Q ___ Suppe ist kalt. [article défini] = La soupe est froide. > Die / Der / Den
 Q Gestern ___ mir den ganzen Tag schlecht. [sein, prétérit] = Hier, j'ai eu mal au cœur toute la journée. > war / hatte / waren
 ## Proposer son aide : soll ich…?, kann ich…?
 **Soll ich…?** veut dire « veux-tu que je… ? ». C'est la façon la plus naturelle de proposer son aide.
@@ -1220,7 +1220,7 @@ E Das ist das Café, *in dem* wir uns kennengelernt haben. = C'est le café où 
 E Die Straße, *in der* sie wohnt, ist sehr ruhig. = La rue où elle habite est très calme.
 E Wien, *wo* er studiert hat, ist seine Lieblingsstadt. = Vienne, où il a fait ses études, est sa ville préférée.
 Q Der Platz, auf ___ der Markt stattfindet, ist alt. = La place où a lieu le marché est ancienne. > dem / den / der
-Q Rom, ___ ich zwei Jahre gelebt habe, fehlt mir. = Rome, où j'ai vécu deux ans, me manque. > wo / in dem / wohin
+Q Rom, ___ ich zwei Jahre gelebt habe, fehlt mir. = Rome, où j'ai vécu deux ans, me manque. > wo / das / wohin
 Q Die Wohnung, in ___ wir ziehen, hat einen Balkon. [mouvement] = L'appartement où nous emménageons a un balcon. > die / der / dem
 Q Das Haus, in ___ er geboren wurde, ist heute ein Museum. = La maison où il est né est aujourd'hui un musée. > dem / das / der
 Q Das ist die Bäckerei, ___ es das beste Brot gibt. [où] = C'est la boulangerie où il y a le meilleur pain. > wo~in der / die / wohin
@@ -1279,7 +1279,7 @@ Q Wir fahren an ___ Museum vorbei. [das] = Nous passons devant le musée. > dem 
 Q Der Weg führt durch ___ Wald. [der] = Le chemin traverse la forêt. > den / dem / der
 Q Laufen Sie um ___ See, das dauert eine Stunde. [der] = Faites le tour du lac à pied, cela prend une heure. > den / dem / der
 Q Sie ging an mir ___, ohne mich zu sehen. = Elle est passée devant moi sans me voir. > vorbei / entlang / durch
-Q Gehen Sie über ___ Brücke und dann rechts. [die] = Traversez le pont, puis à droite. > die / der / den
+Q Gehen Sie über ___ Brücke und dann rechts. [article défini] = Traversez le pont, puis à droite. > die / der / den
 ## Dater : im 18. Jahrhundert, in den Zwanzigern
 Pour situer un événement dans le temps.
 T| siècle | im 18. (achtzehnten) Jahrhundert | au XVIIIe siècle
@@ -1316,7 +1316,7 @@ Q Mit freundlichen ___ aus Hamburg [Gruß, pluriel] = Cordialement, depuis Hambo
 Q Sehr geehrte ___ und Herren, ich interessiere mich für Ihr Angebot. = Mesdames, Messieurs, votre offre m'intéresse. > Damen / Frauen / Dame
 Q ___ Grüße aus Hamburg, dein Onkel Max [lieb] = Bons baisers de Hambourg, ton oncle Max > Liebe / Lieben / Lieber
 Q Ich schreibe ___, weil ich eine Frage habe. [Sie] = Je vous écris parce que j'ai une question. > Ihnen / Sie / Ihr
-Q Sehr geehrte Frau Doktor Klein, ___ danke Ihnen für das Gespräch. [ich] = Madame, je vous remercie pour l'entretien. > ich / Sie / mich
+Q Sehr geehrte Frau Doktor Klein, ___ danke Ihnen für das Gespräch. [je] = Madame, je vous remercie pour l'entretien. > ich / Sie / mich
 Q Ich freue mich ___ Ihre Antwort. = J'attends votre réponse avec plaisir. > auf / für / an
 ## Demander très poliment : ich wäre Ihnen dankbar, wenn…
 Dans une lettre, on adoucit la demande avec le **Konjunktiv II**.
@@ -1384,7 +1384,7 @@ E Bitte antworten Sie *bis zum 10. Mai*. = Veuillez répondre avant le 10 mai.
 E *Ab dem ersten* Juni bin ich im Urlaub. = À partir du premier juin, je suis en vacances.
 Q Die Wohnung ist ___ dem 1. August frei. [à partir de] = L'appartement est libre à partir du 1er août. > ab / bis / um
 Q Ich kündige meinen Job ___ Jahresende. = Je démissionne pour la fin de l'année. > zum / im / um
-Q Sie haben bis ___ 5. März Zeit. = Vous avez jusqu'au 5 mars. > zum / am / den
+Q Sie haben bis ___ 5. März Zeit. = Vous avez jusqu'au 5 mars. > zum / am / im
 Q Bezahlen Sie ___ in zwei Wochen. [au plus tard] = Payez au plus tard dans deux semaines. > spätestens / höchstens / später
 Q Ab ___ Montag gilt der neue Preis. [nächst-] = Le nouveau prix s'applique à partir de lundi prochain. > nächstem~nächsten~kommendem~kommenden / nächste / nächstes
 Q Bis ___ Prüfung sind es noch drei Tage. = Il reste trois jours jusqu'à l'examen. > zur / zum / zu
@@ -1665,7 +1665,7 @@ E Ich bin *dabei*, die Fotos *zu* löschen. = Je suis en train de supprimer les 
 E Stör sie nicht, sie ist *beim* Lernen. = Ne la dérange pas, elle est en train d'étudier.
 Q Ich kann nicht, ich arbeite ___. [en ce moment] = Je ne peux pas, je suis en train de travailler. > gerade~jetzt~momentan~im Moment~zurzeit~im Augenblick / bald / nie
 Q Er ist dabei, das Problem zu ___. [lösen] = Il est en train de résoudre le problème. > lösen / gelöst / löst
-Q Wir sind gerade ___ Essen. = Nous sommes en train de manger. > beim~am / zum / auf
+Q Wir sind gerade ___ Essen. = Nous sommes en train de manger. > beim~am / im / auf
 Q Ich bin ___, das Zimmer zu streichen. [en train] = Je suis en train de peindre la chambre. > dabei / dafür / damit
 Q Was machst du ___? [en ce moment] = Qu'est-ce que tu es en train de faire ? > gerade~jetzt~momentan~im Moment~zurzeit~im Augenblick / immer / gestern
 Q Sie ist dabei, ihren Koffer ___. [packen] = Elle est en train de faire sa valise. > zu packen / packen / gepackt
@@ -1813,7 +1813,7 @@ Q Mit anderen ___, es ist zu teuer. = Autrement dit, c'est trop cher. > Worten /
 Q Wir treffen uns bald, und ___ am Montag. [à savoir] = Nous nous voyons bientôt, à savoir lundi. > zwar / war / aber
 Q Was ___ «nachhaltig»? [bedeuten, présent] = Que signifie « durable » ? > bedeutet / bedeuten / bedeutest
 Q Das heißt, wir ___ noch warten. [müssen, présent] = C'est-à-dire que nous devons encore attendre. > müssen / müsst / muss
-Q Was ___ Sie damit genau? [meinen] = Que voulez-vous dire par là exactement ? > meinen / heißen / bedeuten
+Q Was ___ Sie damit genau? [vouloir dire, présent] = Que voulez-vous dire par là exactement ? > meinen / heißen / bedeuten
 Q In zwei Tagen, das heißt ___ Freitag, ist die Prüfung. = Dans deux jours, c'est-à-dire vendredi, c'est l'examen. > am / im / um
 Q Wenn ich Sie richtig ___, sind Sie dagegen. [verstehen] = Si je vous comprends bien, vous êtes contre. > verstehe / verstehen / verstanden
 ## Tirer une conclusion : also, folglich, deshalb, somit
@@ -1972,7 +1972,7 @@ E Sie *lassen* ihre Kinder lange *aufbleiben*. = Ils laissent leurs enfants veil
 E Mein Vater *erlaubt mir* nicht *auszugehen*. = Mon père ne me permet pas de sortir.
 E *Lass* mich das allein *machen*! = Laisse-moi faire ça tout seul !
 Q Die Eltern erlauben ___, länger zu spielen. [er] = Les parents lui permettent de jouer plus longtemps. > ihm / ihn / er
-Q Ich lasse ___ nicht allein nach Hause gehen. [sie, singulier] = Je ne la laisse pas rentrer seule. > sie / ihr / ihnen
+Q Ich lasse ___ nicht allein nach Hause gehen. [elle] = Je ne la laisse pas rentrer seule. > sie / ihr / ihnen
 Q Lass ihn doch ___! [schlafen] = Laisse-le donc dormir ! > schlafen / zu schlafen / geschlafen
 Q Sie hat uns verboten, hier ___. [spielen] = Elle nous a interdit de jouer ici. > zu spielen / spielen / gespielt
 Q ___ du mich mit deinem Rad fahren? [lassen, présent] = Tu me laisses faire un tour sur ton vélo ? > Lässt / Lasst / Lassen
@@ -2105,4 +2105,4 @@ Q Trotz ___ Kritik bleibt er bei seiner Meinung. [die] = Malgré la critique, il
 Q Die Regeln müssen geändert ___. [passif] = Les règles doivent être modifiées. > werden / worden / geworden
 Q Ich bin dafür, das Rauchen ___ verbieten. = Je suis pour l'interdiction de fumer. > zu / um / dass
 Q Man fragt sich, ___ das wirklich nötig ist. [si] = On se demande si c'est vraiment nécessaire. > ob / wenn / dass
-Q Das ist ein Thema, ___ das viel diskutiert wird. [über] = C'est un sujet dont on discute beaucoup. > über / von / um
+Q Das ist ein Thema, ___ das viel diskutiert wird. [au sujet de] = C'est un sujet dont on discute beaucoup. > über / von / um

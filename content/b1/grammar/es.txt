@@ -42,7 +42,7 @@ Q La empresa para ___ trabajo es francesa. [laquelle] = L'entreprise pour laquel
 Q El tren en ___ viajamos era muy lento. [lequel] = Le train dans lequel nous avons voyagé était très lent. > el que~el cual~que / la que / quien
 Q Son los primos con ___ pasaba las vacaciones. [lesquels] = Ce sont les cousins avec lesquels je passais mes vacances. > los que~los cuales~quienes / las que / el que
 Q Las fotos de ___ te hablé son de 1920. [lesquelles] = Les photos dont je t'ai parlé datent de 1920. > las que~las cuales~que / los que / quienes
-Q Es la mujer ___ la que me enamoré. [de] = C'est la femme dont je suis tombé amoureux. > de / con / en
+Q Es la mujer ___ la que me enamoré. [préposition] = C'est la femme dont je suis tombé amoureux. > de / con / en
 Q El motivo ___ el que te llamo es sencillo. [pour] = La raison pour laquelle je t'appelle est simple. > por / para / de
 Q El barrio en el que ___ es muy tranquilo. [vivir, nosotros] = Le quartier dans lequel nous vivons est très calme. > vivimos / vive / viven
 Q La amiga a ___ escribo vive en Quito. = L'amie à qui j'écris vit à Quito. > la que / que / el que
@@ -172,7 +172,7 @@ Q En casa ___ quitarnos los zapatos al entrar. [soler, nosotros, présent] = Che
 Q En esta región se ___ muchos quesos. [producir] = Dans cette région, on produit beaucoup de fromages. > producen / produce / producimos
 Q Aquí no ___ fuma. = Ici, on ne fume pas. > se / uno / la
 Q En mi casa se ___ a las nueve. [cenar] = Chez moi, on dîne à neuf heures. > cena / cenan / cenamos
-Q ___ gente se saluda con dos besos. [la] = On se salue en se faisant deux bises. > La / Se / Una
+Q ___ gente se saluda con dos besos. [article défini] = On se salue en se faisant deux bises. > La / Se / Una
 Q En las bodas se ___ regalos a los novios. [dar] = Aux mariages, on donne des cadeaux aux mariés. > dan / da / damos
 Q En Galicia se ___ dos lenguas. [hablar] = En Galice, on parle deux langues. > hablan / habla / hablamos
 ## Le subjonctif présent : verbes en -ar
@@ -320,7 +320,7 @@ Q El problema es difícil, estoy ___. [explicar + les + lo] = Le problème est d
 Q Ese vale es mío, ___. [dar, tú + me + lo] = Ce bon d'achat est à moi, donne-le-moi. > dámelo / dámela / darmelo
 Q Las botas, quiero ___ a la tienda. [devolver + las] = Les bottes, je veux les rendre au magasin. > devolverlas / devolverles / devolverlos
 Q ¿Las fotos? Voy a ___ al vendedor. [mostrar + le + las] = Les photos ? Je vais les montrer au vendeur. > mostrárselas / mostrárlelas / mostrárselos
-Q Se ___ quiero decir yo misma. [lo] = Je veux le lui dire moi-même. > lo / le / la
+Q Se ___ quiero decir yo misma. [cela] = Je veux le lui dire moi-même. > lo / le / la
 Q El dinero, tienen que ___. [devolver + nos + lo] = L'argent, ils doivent nous le rendre. > devolvérnoslo / devolvernóslo / devolvérnosla
 ## Le gérondif : viviendo, leyendo
 Le gérondif en **-ando** ou **-iendo** dit comment ou pendant quoi on fait quelque chose. Il correspond souvent à « en » + participe présent.
@@ -366,7 +366,7 @@ E Nora *es buena* resolviendo conflictos. = Nora est douée pour résoudre les c
 E *Se me da* fatal cocinar. = Je suis nul en cuisine.
 Q A Lina se le ___ muy bien los ordenadores. [dar] = Lina est très douée avec les ordinateurs. > dan / da / hacen
 Q ¿Se te da bien ___ en público? [hablar] = Tu es à l'aise pour parler en public ? > hablar / hablando / hablas
-Q Tengo facilidad ___ aprender. = J'apprends facilement. > para / por / de
+Q Tengo facilidad ___ aprender. = J'apprends facilement. > para / por / a
 Q ¿___ usar este programa? [savoir faire, usted] = Savez-vous utiliser ce logiciel ? > Sabe / Conoce / Puede
 Q Mis hermanos son muy ___ en física. [bueno] = Mes frères sont très bons en physique. > buenos / bien / bueno
 Q A mí se ___ da mal dibujar. [à moi] = Je dessine mal. > me / te / mi
@@ -464,7 +464,7 @@ E El paro ha pasado *del doce al diez* por ciento. = Le chômage est passé de d
 E *El* veinte por ciento de los jóvenes no encuentra trabajo. = Vingt pour cent des jeunes ne trouvent pas de travail.
 Q Las ventas han bajado ___ diez por ciento. = Les ventes ont baissé de dix pour cent. > un / de / por
 Q ___ sesenta por ciento de la población vive en ciudades. = Soixante pour cent de la population vit en ville. > El / De / Los
-Q El precio pasó ___ dos a tres euros. [de] = Le prix est passé de deux à trois euros. > de / desde / por
+Q El precio pasó ___ dos a tres euros. [préposition] = Le prix est passé de deux à trois euros. > de / desde / por
 Q La inflación es del dos coma cinco ___ ciento. = L'inflation est de deux virgule cinq pour cent. > por / para / al
 Q Los sueldos no han ___ este año. [augmenter] = Les salaires n'ont pas augmenté cette année. > subido~aumentado~crecido / subidos / suben
 Q Uno ___ cada tres hogares ahorra. [sur] = Un foyer sur trois épargne. > de / sobre / por
@@ -913,8 +913,8 @@ Q No estoy de acuerdo con que ___ tan tarde. [empezar, nosotros] = Je ne suis pa
 Q Todos están de acuerdo ___ cambiar el horario. [sur] = Tout le monde est d'accord pour changer l'horaire. > en~con / a / por
 Q No ___ tu opinión, pero la respeto. [compartir, yo] = Je ne partage pas ton opinion, mais je la respecte. > comparto / comparte / parto
 Q No nos ponemos ___ acuerdo. = Nous n'arrivons pas à nous mettre d'accord. > de / en / al
-Q ¿Por qué discutes siempre con ___? [él] = Pourquoi te disputes-tu toujours avec lui ? > él / le / lo
-Q Estoy totalmente en ___. [desacuerdo] = Je suis en total désaccord. > desacuerdo / contrario / desacorde
+Q ¿Por qué discutes siempre con ___? [lui] = Pourquoi te disputes-tu toujours avec lui ? > él / le / lo
+Q Estoy totalmente en ___. [désaccord] = Je suis en total désaccord. > desacuerdo / contrario / desacorde
 ## ¿Te importa…? ¿Le molesta que…?
 **¿Te importa** + infinitif demande à l'autre de faire quelque chose. **¿Te importa que** + subjonctif demande si cela le dérange qu'une autre personne le fasse : moi (« que cierre », « que me siente »), nous ou quelqu'un d'autre.
 T| ¿Te importa cerrar la puerta? | Ça t'ennuie de fermer la porte ?
@@ -976,7 +976,7 @@ E *Quedamos en* repartir los gastos. = Nous avons convenu de partager les frais.
 E ¿*Quedamos* mañana para firmar? = On se retrouve demain pour signer ?
 E Quedamos *en que* tú traerías los papeles. = Nous avions convenu que tu apporterais les papiers.
 Q Hemos quedado ___ Karim a las ocho. [avec] = Nous avons rendez-vous avec Karim à huit heures. > con / en / a
-Q Quedamos ___ hablar otra vez el lunes. = Nous avons convenu de reparler lundi. > en / de / a
+Q Quedamos ___ hablar otra vez el lunes. = Nous avons convenu de reparler lundi. > en / con / a
 Q Quedamos en ___ nadie levantaría la voz. = Nous avions convenu que personne ne hausserait le ton. > que / si / no
 Q ¿A qué hora ___ hoy? [quedar, nosotros] = À quelle heure se retrouve-t-on aujourd'hui ? > quedamos / nos quedamos / quedan
 Q Llovía y ___ en casa. [quedarse, nosotros, passé simple] = Il pleuvait et nous sommes restés à la maison. > nos quedamos / quedamos / nos quedaron
@@ -1204,7 +1204,7 @@ T| ir hasta el final | aller jusqu'au bout
 E Dimos una vuelta *por* el casco antiguo. = Nous avons fait un tour dans la vieille ville.
 E Sigue esta calle *hasta* la rotonda. = Suis cette rue jusqu'au rond-point.
 E Hay árboles *a lo largo del* río. = Il y a des arbres le long de la rivière.
-Q Me gusta pasear ___ la orilla del río. = J'aime me promener au bord de la rivière. > por / a / hasta
+Q Me gusta pasear ___ la orilla del río. = J'aime me promener au bord de la rivière. > por / de / hasta
 Q El tren pasa ___ mi pueblo sin parar. = Le train traverse mon village sans s'arrêter. > por / a / hacia
 Q Caminamos ___ el puerto, pero no llegamos. [vers] = Nous avons marché vers le port, mais nous n'y sommes pas arrivés. > hacia / hasta / desde
 Q Entramos ___ la iglesia a las diez. = Nous sommes entrés dans l'église à dix heures. > en / hacia / de
@@ -1245,7 +1245,7 @@ Q A la espera ___ sus noticias, le saludo atentamente. = Dans l'attente de vos n
 Q Le saluda ___, Nora Benali. [atento] = Veuillez agréer mes salutations, Nora Benali. > atentamente / atento / atención
 Q Reciba un ___ saludo. [cordialidad] = Recevez mes cordiales salutations. > cordial / cordialmente / corazón
 Q Le escribo ___ informarle de un cambio. = Je vous écris pour vous informer d'un changement. > para / por / de
-Q En relación ___ su carta, le comunico lo siguiente. = Concernant votre lettre, je vous communique ce qui suit. > con / a / en
+Q En relación ___ su carta, le comunico lo siguiente. = Concernant votre lettre, je vous communique ce qui suit. > con / por / en
 ## Demander par écrit : le agradecería que + subjonctif imparfait
 **Le agradecería que** (« je vous serais reconnaissant de ») est suivi du **subjonctif imparfait**. **Le ruego que** et **solicito que**, au présent, sont suivis du subjonctif présent.
 T| Le agradecería que me enviara… | Je vous serais reconnaissant de m'envoyer…
@@ -1746,7 +1746,7 @@ Q ¡___ canta esta niña! [manière] = Comme cette petite chante bien ! > Cómo 
 Q ¡___ te echo de menos! [combien] = Comme tu me manques ! > Cuánto~Cómo / Cuánta / Qué
 Q ¡Qué día ___ largo! = Quelle longue journée ! > más~tan / muy / mucho
 Q ¡___ ruido hacen! [combien] = Quel bruit ils font ! > Cuánto~Qué / Cuántos / Cómo
-Q ¡Qué ___ cocinas! [bien] = Que tu cuisines bien ! > bien / bueno / buen
+Q ¡Qué ___ cocinas! [bueno, adverbe] = Que tu cuisines bien ! > bien / bueno / buen
 ## Un article change tout : el capital, la capital
 Certains noms changent de sens avec leur genre. L'espagnol en a beaucoup, et les jeux de mots s'en servent.
 T| el capital / la capital | le capital / la capitale
@@ -1776,11 +1776,11 @@ E ¡*Vaya* tiempo nos ha tocado! = Quel temps nous avons eu !
 E ¡*Qué gracioso* eres! Me muero de risa. = Que tu es drôle ! Je meurs de rire.
 Q ¡___ amigo tienes! No te ayudó. [menudo] = Tu parles d'un ami ! Il ne t'a pas aidé. > Menudo / Menuda / Mucho
 Q ¡___ sorpresa nos dieron! [menudo] = Quelle surprise ils nous ont faite ! > Menuda / Menudo / Menudas
-Q ¡Vaya ___! [frío] = Quel froid ! > frío / fría / frialdad
-Q ¡Vaya ___ más tonta! [respuesta] = Quelle réponse stupide ! > respuesta / respuestas / responder
+Q ¡Vaya ___! [froid] = Quel froid ! > frío / fría / frialdad
+Q ¡Vaya ___ más tonta! [réponse] = Quelle réponse stupide ! > respuesta / respuestas / responder
 Q ¡___ simpático, tu primo! Ni me ha saludado. = Qu'il est sympathique, ton cousin ! Il ne m'a même pas salué. > Qué / Cuál / Cómo
 Q ¡Menudos ___ sois! [genio] = Quels génies vous faites ! > genios / genio / genias
-Q ¡Qué ___ más mala! [suerte] = Quelle malchance ! > suerte / suertes / suertuda
+Q ¡Qué ___ más mala! [chance] = Quelle malchance ! > suerte / suertes / suertuda
 Q ¡___ lío habéis montado! [vaya / menuda] = Quel bazar vous avez mis ! > Vaya / Menuda / Vayan
 ## Raconter au présent : le présent narratif
 Pour rendre un récit vivant, surtout une anecdote, on raconte au **présent** un fait passé. **Va y** + verbe et **resulta que** sont typiques de l'oral.
@@ -1831,7 +1831,7 @@ Q ___ familias celebran juntas la Navidad. [les deux] = Les deux familles fêten
 Q Cada uno de los niños ___ un regalo. [recibir] = Chacun des enfants reçoit un cadeau. > recibe / reciben / recibo
 Q Los dos ___ mucho a su abuelo. [parecerse] = Tous les deux ressemblent beaucoup à leur grand-père. > se parecen / se parece / parecen
 Q Cada ___ hace lo que quiere en esta casa. [un] = Chacun fait ce qu'il veut dans cette maison. > uno / un / unos
-Q Mis hijas son gemelas y ___ dos tocan el piano. = Mes filles sont jumelles et toutes les deux jouent du piano. > las / los / ambas
+Q Mis hijas son gemelas y ___ dos tocan el piano. = Mes filles sont jumelles et toutes les deux jouent du piano. > las / los / unas
 Q ___ de los primos vive en un país distinto. [chacun] = Chacun des cousins vit dans un pays différent. > Cada uno / Cada / Ambos
 ## L'un l'autre : se… el uno al otro
 Avec **nos, os, se**, l'action peut être réciproque. Pour éviter toute confusion, on ajoute **el uno al otro**, **mutuamente** ou **entre sí**.

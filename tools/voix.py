@@ -3,6 +3,9 @@
 Voix libres, sans coût à l'usage : Kokoro 82M (fr, es, it, en), Nabra 82M (ar) et Piper (de), via sherpa-onnx.
 Avec --verifier, chaque mot isolé est relu par une reconnaissance vocale (Whisper) ; si elle ne le reconnaît pas,
 le script essaie d'autres débits et garde la meilleure prise. Les scores vont dans build/voix-<langue>.json.
+
+La voix ajoute parfois un « s » après une voyelle finale (« el amigo » devient « el amigos »). Chaque prise est mesurée : on en cherche une
+sans sifflement, sinon on coupe juste après la voyelle. Avec --sifflements, seuls les fichiers déjà faits qui ont ce défaut sont refaits.
 """
 import glob, json, os, re, subprocess, sys, unicodedata, zlib
 from difflib import SequenceMatcher
@@ -13,6 +16,7 @@ from nombres import spoken
 
 MODELS = os.environ.get('VOIX_MODELES', os.path.expanduser('~/dl/models')) + '/'
 THREADS = int(os.environ.get('VOIX_THREADS', '2'))
+HISS = 15  # millisecondes de sifflement : à partir de 25 environ, on entend un « s »
 VOICES = {'fr': [30], 'es': [28, 29], 'it': [35, 36], 'en': [3, 16], 'de': [0], 'ar': [0]}
 K = {'fr': 'fr', 'es': 'es', 'it': 'it', 'en': 'en-us'}
 
@@ -112,14 +116,54 @@ def middle_of_three(x, sr):
     return x[max(0, a - 2) * w:(b + 5) * w]
 
 
+# Les textes qui finissent par une voyelle à l'oral. En français et en anglais, l'orthographe ne le dit pas toujours : seulement les fins sûres.
+OPEN = {
+    'es': r'[aeiouáéíóúü]$', 'it': r"[aeiouàèéìòù]'?$", 'de': r'[aeiouäöü]$',
+    'fr': r'([aéèêiouyâîôû]|ais|ait|ez|on|an|in|ien|un|ant|eux|ois|oix|ami|[^aeiou]et)$', 'en': r'([aio]|[^aeiou]y|[aeo]y|ow|ew|aw|ee)$',
+}
+
+
+def ends_open(lang, text):
+    return lang in OPEN and bool(re.search(OPEN[lang], re.sub(r'[^\w\']+$', '', text.lower())))
+
+
+def hiss(x, sr):
+    """Le sifflement après la dernière voyelle : sa durée en millisecondes, et l'endroit où finit la voyelle."""
+    n, h = int(.02 * sr), int(.005 * sr)
+    if len(x) < 5 * n:
+        return 0, len(x)
+    power = np.abs(np.fft.rfft(np.stack([x[i:i + n] * np.hanning(n) for i in range(0, len(x) - n, h)]), axis=1)) ** 2
+    f = np.fft.rfftfreq(n, 1 / sr)
+    low, high = power[:, (f > 100) & (f < 1000)].sum(1), power[:, (f > 3500) & (f < 9500)].sum(1)
+    vowel = np.flatnonzero((low > low.max() * 10 ** -2.2) & (low > high))
+    if not len(vowel):
+        return 0, len(x)
+    e = vowel[-1]
+    noisy = (high[e + 1:] > 3 * low[e + 1:]) & (high[e + 1:] > power.sum(1).max() * 10 ** -3.2)
+    return int(noisy.sum() * 5), e * h + n // 2
+
+
+def cut_hiss(x, sr):
+    """Coupe juste après la voyelle, en baissant le son sur 40 ms."""
+    _, end = hiss(x, sr)
+    x, f = x[:end + int(.01 * sr)].copy(), int(.04 * sr)
+    x[-f:] *= np.linspace(1, 0, f)
+    return np.concatenate([x, np.zeros(int(.08 * sr), np.float32)])
+
+
+def load(path):
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', path, '-f', 's16le', '-ac', '1', '-ar', '24000', '-'], capture_output=True, check=True).stdout
+    return np.frombuffer(raw, '<i2').astype(np.float32) / 32768
+
+
 def save(x, sr, path):
     pcm = (x * 32767).astype('<i2').tobytes()
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(sr), '-ac', '1', '-i', '-', '-ar', '24000',
                     '-codec:a', 'libmp3lame', '-b:a', '32k', '-write_xing', '0', '-id3v2_version', '0', path], input=pcm, check=True)
 
 
-def main(lang, check):
-    """check=False : une prise par texte, vite. check=True : relit les mots pas encore vérifiés et refait les moins clairs."""
+def main(lang, check, redo=False):
+    """check=False : une prise par texte, vite. check=True : relit les mots pas encore vérifiés et refait les moins clairs. redo=True : refait ceux qui sifflent."""
     level = os.environ.get('VOIX_NIVEAU')  # « a2 » : seulement les sons de ce niveau
     clips = [c for c in json.load(open('build/clips.json')) if c['lang'] == lang and level in (None, c['level'])]
     done = {}
@@ -132,12 +176,15 @@ def main(lang, check):
     for c in clips:
         p = f"build/audio/{lang}/{c['key']}.mp3"
         d = done.get(c['key'])
-        if d and os.path.exists(p) and not (check and d['s'] is None and c['kind'] != 'sentence'):
+        if redo:
+            if not (os.path.exists(p) and ends_open(lang, c['text']) and hiss(load(p), 24000)[0] >= HISS):
+                continue
+        elif d and os.path.exists(p) and not (check and d['s'] is None and c['kind'] != 'sentence'):
             continue
         if c['key'] not in {t['key'] for t in todo}:
             todo.append(c)
     todo = todo[part::parts]
-    print(lang, len(todo), 'à vérifier' if check else 'à faire', flush=True)
+    print(lang, len(todo), 'à refaire' if redo else 'à vérifier' if check else 'à faire', flush=True)
     if not todo:
         return
     tts = engine(lang)
@@ -177,7 +224,11 @@ def main(lang, check):
             again = text.rstrip('.!?')
             comma = '،' if lang == 'ar' else ','
             tries += [(f'{again}{comma} {again}{comma} {again}.', .85, True), (f'{again}. {again}. {again}.', .9, True)]
+        elif redo:
+            tries += [(text, 1.0, False), (text, .8, False)]
+        opened = ends_open(lang, text)
         best = (-1, None, 0, '')
+        spare = None  # une prise qui siffle, coupée après la voyelle, pour le cas où toutes siffleraient
         if short and check:  # en dernier recours, la deuxième voix de la langue
             tries = [(*t, sid) for t in tries] + [(*t, x) for x in v if x != sid for t in tries[:3]]
         else:
@@ -191,6 +242,9 @@ def main(lang, check):
                 x = middle_of_three(x, a.sample_rate)
             x = clean(x, a.sample_rate) if len(x) else x
             if not len(x):
+                continue
+            if opened and hiss(x, a.sample_rate)[0] >= HISS:
+                spare = spare or (None, cut_hiss(x, a.sample_rate), a.sample_rate, '')
                 continue
             if not check or not short:
                 best = (None, x, a.sample_rate, ''); break
@@ -206,6 +260,8 @@ def main(lang, check):
                 best = (s, x, a.sample_rate, got)
             if s >= ok:
                 break
+        if best[1] is None or (spare and best[0] is not None and best[0] < .8):
+            best = spare
         save(best[1], best[2], f"build/audio/{lang}/{c['key']}.mp3")
         done[c['key']] = {'t': c['text'], 'k': c['kind'], 's': None if best[0] is None else round(best[0], 2), 'h': best[3]}
         if n % 50 == 49:
@@ -217,4 +273,4 @@ def main(lang, check):
 if __name__ == '__main__':
     langs = [a for a in sys.argv[1:] if not a.startswith('--')] or ['ar', 'de', 'fr', 'es', 'it', 'en']
     for l in langs:
-        main(l, '--verifier' in sys.argv)
+        main(l, '--verifier' in sys.argv, '--sifflements' in sys.argv)

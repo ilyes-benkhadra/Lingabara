@@ -67,11 +67,14 @@ L'arabe s'écrit avec toutes ses voyelles : la voix et la transcription en dépe
 ```
 ## Titre du point
 Une ou deux phrases d'explication, avec du **gras**.
+H| titres | des | colonnes
 T| tableau | sur | plusieurs colonnes
 ! Un piège à éviter.
 E Exemple avec le *point* entre étoiles. = Traduction.
 Q Phrase avec ___ . = Traduction. > bonne réponse / fausse / fausse
 ```
+
+La ligne `H|` est facultative : elle s'affiche en titre, au-dessus des lignes `T|`.
 
 Trois exemples et au moins huit questions par point, pour que « refaire avec de nouvelles questions » soit possible. Un indice entre crochets rend la question posable à l'écrit : `Q Yo ___ pan. [comer] = … > como / come / comen`. Plusieurs réponses justes à l'écrit se séparent par `~` : `> cooking~to cook / cook / cooks`.
 

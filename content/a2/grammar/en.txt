@@ -101,7 +101,7 @@ E The flat *has got* two bathrooms. = L'appartement a deux salles de bains.
 E We *haven't got* a garden. = Nous n'avons pas de jardin.
 E *Have* you *got* a pet? = Avez-vous un animal de compagnie ?
 Q She ___ got a new flat. [have] = Elle a un nouvel appartement. > has~'s / have / is
-Q ___ you got the key? [have] = Tu as la clé ? > Have / Do / Has
+Q ___ you got the key? [avoir] = Tu as la clé ? > Have / Do / Has
 Q We ___ got a balcony. [have, négatif] = Nous n'avons pas de balcon. > haven't~have not / don't / hasn't
 Q ___ the kitchen got a window? [have] = Est-ce que la cuisine a une fenêtre ? > Has / Have / Does
 Q They ___ got much money. [have, négatif] = Ils n'ont pas beaucoup d'argent. > haven't~have not / hasn't / don't
@@ -412,10 +412,10 @@ T| refus | I won't tell anyone. | je ne le dirai à personne
 E Don't worry, *I'll* drive you. = Ne t'inquiète pas, je vais te conduire.
 E *I'll* have the soup, please. = Je prendrai la soupe, s'il vous plaît.
 E It's late, *we'll* come back tomorrow. = Il est tard, nous reviendrons demain.
-Q The phone's ringing. – I ___ answer it. [will] = Le téléphone sonne. – J'y vais. > will~'ll / am / do
+Q The phone's ringing. – I ___ answer it. [futur] = Le téléphone sonne. – J'y vais. > will~'ll / am / do
 Q It's cold. I'll ___ the window. [close] = Il fait froid. Je vais fermer la fenêtre. > close / closing / to close
 Q I ___ forget your birthday, I promise. [will, négatif] = Je n'oublierai pas ton anniversaire, promis. > won't~will not / don't / am not
-Q That bag looks heavy. I ___ carry it. [will] = Ce sac a l'air lourd. Je vais le porter. > will~'ll / am / do
+Q That bag looks heavy. I ___ carry it. [futur] = Ce sac a l'air lourd. Je vais le porter. > will~'ll / am / do
 Q We'll ___ you an email tomorrow. [send] = Nous vous enverrons un e-mail demain. > send / sending / sent
 Q "Tea or coffee?" "I'll ___ tea, please." [have] = « Thé ou café ? – Je prendrai du thé, s'il vous plaît. » > have / having / has
 Q OK, I'll ___ you at eight. [see] = D'accord, on se voit à huit heures. > see / seeing / to see
@@ -487,9 +487,9 @@ T| irréguliers | broken, lost, bought, seen, done
 E I'*ve lost* my wallet! = J'ai perdu mon portefeuille !
 E The screen *has stopped* working. = L'écran a cessé de fonctionner.
 E She *hasn't bought* the charger. = Elle n'a pas acheté le chargeur.
-Q I ___ broken my glasses. [have] = J'ai cassé mes lunettes. > have~'ve / has / did
+Q I ___ broken my glasses. [present perfect] = J'ai cassé mes lunettes. > have~'ve / has / did
 Q The machine has ___. [stop] = La machine s'est arrêtée. > stopped / stop / stopping
-Q ___ you found your keys? [have] = As-tu trouvé tes clés ? > Have / Did / Has
+Q ___ you found your keys? [present perfect] = As-tu trouvé tes clés ? > Have / Did / Has
 Q He ___ lost his phone again. [have] = Il a encore perdu son téléphone. > has~'s / have / did
 Q We haven't ___ the bill. [pay] = Nous n'avons pas payé la facture. > paid / pay / payed
 Q Look! Someone has ___ the window. [break] = Regarde ! Quelqu'un a cassé la fenêtre. > broken / broke / break
@@ -559,8 +559,8 @@ E He's been a teacher *since* 2018. = Il est professeur depuis 2018.
 E *How long have* you *had* this car? = Depuis combien de temps as-tu cette voiture ?
 Q We've been friends ___ primary school. [depuis] = Nous sommes amis depuis l'école primaire. > since / for / from
 Q She has worked here ___ six months. [depuis] = Elle travaille ici depuis six mois. > for / since / during
-Q I ___ known him since 2020. [have] = Je le connais depuis 2020. > have~'ve / am / has
-Q How long ___ you lived in Paris? [have] = Depuis combien de temps habites-tu à Paris ? > have / are / do
+Q I ___ known him since 2020. [present perfect] = Je le connais depuis 2020. > have~'ve / am / has
+Q How long ___ you lived in Paris? [present perfect] = Depuis combien de temps habites-tu à Paris ? > have / are / do
 Q They've ___ married for thirty years. [be] = Ils sont mariés depuis trente ans. > been / be / were
 Q He hasn't eaten ___ yesterday. [depuis] = Il n'a rien mangé depuis hier. > since / for / from
 Q My sister has ___ this bike since May. [have] = Ma sœur a ce vélo depuis mai. > had / have / has
@@ -613,10 +613,10 @@ E *Have* you *finished* your CV? = Tu as fini ton CV ?
 Q I ___ school in 2015. [finish] = J'ai fini l'école en 2015. > finished / have finished / finish
 Q He ___ never had a job. [have] = Il n'a jamais eu d'emploi. > has~'s / did / have
 Q We ___ to London last summer. [go] = Nous sommes allés à Londres l'été dernier. > went / have gone / have been
-Q ___ you ever worked abroad? [have] = As-tu déjà travaillé à l'étranger ? > Have / Did / Were
+Q ___ you ever worked abroad? [present perfect] = As-tu déjà travaillé à l'étranger ? > Have / Did / Were
 Q She got this job three months ___. [il y a] = Elle a obtenu cet emploi il y a trois mois. > ago / since / for
 Q When ___ you start your internship? [do, passé] = Quand as-tu commencé ton stage ? > did / have / were
-Q They ___ just hired a new cook. [have] = Ils viennent d'embaucher un nouveau cuisinier. > have~'ve / did / has
+Q They ___ just hired a new cook. [present perfect] = Ils viennent d'embaucher un nouveau cuisinier. > have~'ve / did / has
 Q My father ___ work at 16. [start] = Mon père a commencé à travailler à 16 ans. > started / has started / starts
 ## To, so, because, because of : but et cause
 T| to + verbe | pour | to learn English
@@ -793,12 +793,12 @@ T| hard → hard | dur, beaucoup
 E She speaks very *quietly*. = Elle parle très doucement.
 E They get on *well*. = Ils s'entendent bien.
 E He works *hard* every day. = Il travaille dur tous les jours.
-Q He drives too ___. [fast] = Il conduit trop vite. > fast / fastly / quick
+Q He drives too ___. [rapidement] = Il conduit trop vite. > fast~quickly / fastly / quick
 Q You speak English very ___! [good] = Tu parles très bien anglais ! > well / good / goodly
 Q The children played ___ in the garden. [happy] = Les enfants jouaient joyeusement dans le jardin. > happily / happy / happyly
 Q She answered ___. [polite] = Elle a répondu poliment. > politely / polite / politly
-Q I studied very ___ for this exam. [hard] = J'ai travaillé très dur pour cet examen. > hard / hardly / harder
-Q He's a very ___ boy. [quiet] = C'est un garçon très calme. > quiet / quietly / quite
+Q I studied very ___ for this exam. [dur, adverbe] = J'ai travaillé très dur pour cet examen. > hard / hardly / harder
+Q He's a very ___ boy. [calme] = C'est un garçon très calme. > quiet~calm / quietly / quite
 Q Please close the door ___. [quiet] = Ferme la porte doucement, s'il te plaît. > quietly / quiet / quite
 Q Are you feeling ___? [good] = Tu te sens bien ? > well~good / goodly / bad
 ## Myself, each other : se, l'un l'autre
@@ -885,12 +885,12 @@ E We'*re going to* have a party in May. = Nous allons faire une fête en mai.
 E "It's cold." – "*I'll* close the window." = « Il fait froid. – Je ferme la fenêtre. »
 E Look at those clouds, it's *going to* rain. = Regarde ces nuages, il va pleuvoir.
 Q We've bought the tickets, we're ___ to see the play. [go] = Nous avons acheté les billets, nous allons voir la pièce. > going / will / go
-Q "The phone's ringing." "I ___ get it!" [will] = « Le téléphone sonne. – J'y vais ! » > will~'ll / am / do
+Q "The phone's ringing." "I ___ get it!" [futur] = « Le téléphone sonne. – J'y vais ! » > will~'ll / am / do
 Q What are you ___ to wear? [go] = Qu'est-ce que tu vas porter ? > going / go / will
 Q Watch out! You're going to ___! [fall] = Attention ! Tu vas tomber ! > fall / falling / fell
-Q I think it ___ be a great party. [will] = Je pense que ce sera une super fête. > will~'ll / is / going to
+Q I think it ___ be a great party. [futur] = Je pense que ce sera une super fête. > will~'ll / is / going to
 Q She's ___ to refuse, I'm sure. [go] = Elle va refuser, j'en suis sûr. > going / will / goes
-Q "We've got no bread." "I ___ buy some." [will] = « On n'a plus de pain. – Je vais en acheter. » > will~'ll / going to / am
+Q "We've got no bread." "I ___ buy some." [futur] = « On n'a plus de pain. – Je vais en acheter. » > will~'ll / going to / am
 Q They ___ going to get married next year. [be] = Ils vont se marier l'année prochaine. > are~'re / will / is
 ## Make ou do ?
 Les deux se traduisent par « faire ». **Make** = créer, produire. **Do** = une activité, une tâche.
@@ -923,11 +923,11 @@ E We *don't have to* pay. = Nous ne sommes pas obligés de payer.
 Q You ___ touch that, it's hot! [interdit] = Il ne faut pas toucher ça, c'est brûlant ! > mustn't~must not~can't~cannot / don't have to / aren't
 Q It's Sunday, I ___ have to get up early. [pas obligé] = C'est dimanche, je ne suis pas obligé de me lever tôt. > don't~do not / mustn't / am not
 Q He ___ to stay in bed for a week. [have] = Il doit rester au lit une semaine. > has / have / must
-Q Do I ___ to take off my shoes? [have] = Est-ce que je dois enlever mes chaussures ? > have / must / has
+Q Do I ___ to take off my shoes? [devoir] = Est-ce que je dois enlever mes chaussures ? > have / must / has
 Q You must ___ more water. [drink] = Tu dois boire plus d'eau. > drink / to drink / drinking
 Q She ___ have to see a doctor, she's fine now. [pas obligé] = Elle n'a pas besoin de voir un médecin, elle va bien maintenant. > doesn't~does not / mustn't / don't
 Q Children ___ play with medicine. [interdit] = Les enfants ne doivent pas jouer avec les médicaments. > mustn't~must not~can't~cannot / don't have to / needn't
-Q ___ you have to work tomorrow? [do] = Tu dois travailler demain ? > Do / Must / Are
+Q ___ you have to work tomorrow? [auxiliaire] = Tu dois travailler demain ? > Do / Must / Are
 ## Could, couldn't, was able to : pouvoir au passé
 T| can → could | capacité générale | I could swim at five.
 T| couldn't | je ne pouvais pas, je n'ai pas pu | I couldn't sleep.
@@ -956,13 +956,13 @@ E I *had to* go to hospital. = J'ai dû aller à l'hôpital.
 E She *didn't have to* pay for the medicine. = Elle n'a pas eu à payer le médicament.
 E *Did* you *have to* wait long? = As-tu dû attendre longtemps ?
 Q He ___ to stay in bed. [have, passé] = Il a dû rester au lit. > had / has / must
-Q We didn't ___ to wait. [have] = Nous n'avons pas eu à attendre. > have / had / must
+Q We didn't ___ to wait. [devoir] = Nous n'avons pas eu à attendre. > have / had / must
 Q ___ you have to have an operation? [do, passé] = Tu as dû te faire opérer ? > Did / Had / Do
 Q I had to ___ two pills a day. [take] = J'ai dû prendre deux comprimés par jour. > take / took / taking
-Q You'll ___ to see a doctor. [have] = Tu devras voir un médecin. > have / must / had
+Q You'll ___ to see a doctor. [devoir] = Tu devras voir un médecin. > have / must / had
 Q They ___ have to pay. [do, passé négatif] = Ils n'ont pas eu à payer. > didn't~did not / hadn't / don't
 Q Yesterday I ___ to get up at five. [have, passé] = Hier, j'ai dû me lever à cinq heures. > had / must / have
-Q Why did she ___ to leave? [have] = Pourquoi a-t-elle dû partir ? > have / had / must
+Q Why did she ___ to leave? [devoir] = Pourquoi a-t-elle dû partir ? > have / had / must
 ## If + présent, will : une condition réelle
 **If** + présent simple, puis **will** + verbe pour la conséquence.
 T| If you run every day, | you'll feel better.
@@ -974,8 +974,8 @@ E If you *eat* less sugar, you'*ll lose* weight. = Si tu manges moins de sucre, 
 E If it's sunny, we'*ll go* for a walk. = S'il fait beau, nous irons nous promener.
 E I *won't go* if you *don't come*. = Je n'irai pas si tu ne viens pas.
 Q If you ___ enough, you'll have more energy. [sleep] = Si tu dors assez, tu auras plus d'énergie. > sleep / will sleep / slept
-Q If she trains hard, she ___ win. [will] = Si elle s'entraîne dur, elle gagnera. > will~'ll / would / is
-Q If you don't hurry, you ___ miss the bus. [will] = Si tu ne te dépêches pas, tu vas rater le bus. > will~'ll / are / won't
+Q If she trains hard, she ___ win. [futur] = Si elle s'entraîne dur, elle gagnera. > will~'ll / would / is
+Q If you don't hurry, you ___ miss the bus. [futur] = Si tu ne te dépêches pas, tu vas rater le bus. > will~'ll / are / won't
 Q We'll stay at home if it ___. [rain] = Nous resterons à la maison s'il pleut. > rains / will rain / rained
 Q If he ___ stop smoking, he'll be ill. [do, négatif] = S'il n'arrête pas de fumer, il tombera malade. > doesn't~does not / won't / don't
 Q I'll help you if I ___ time. [have] = Je t'aiderai si j'ai le temps. > have / will have / had
@@ -1225,12 +1225,12 @@ T| avec préposition | the girl I talked to | la fille à qui j'ai parlé
 E That's the clue *they found*. = C'est l'indice qu'ils ont trouvé.
 E The man *who escaped* is dangerous. = L'homme qui s'est échappé est dangereux.
 E Is this the book *you talked about*? = C'est le livre dont tu as parlé ?
-Q The story ___ told me is true. [she] = L'histoire qu'elle m'a racontée est vraie. > she~that she~which she / who she / what she
+Q The story ___ told me is true. [elle] = L'histoire qu'elle m'a racontée est vraie. > she~that she~which she / who she / what she
 Q The woman ___ found the treasure is a teacher. [qui] = La femme qui a trouvé le trésor est professeur. > who~that / which / what
 Q I liked the film we ___ yesterday. [see] = J'ai aimé le film que nous avons vu hier. > saw / seen / see
 Q This is the castle ___ was built in 1300. [qui] = C'est le château qui a été construit en 1300. > which~that / who / what
 Q The man I was talking ___ is an actor. = L'homme à qui je parlais est un acteur. > to / at / for
-Q Do you remember the song ___ sang at the wedding? [they] = Te souviens-tu de la chanson qu'ils ont chantée au mariage ? > they~that they~which they / who they / what they
+Q Do you remember the song ___ sang at the wedding? [ils] = Te souviens-tu de la chanson qu'ils ont chantée au mariage ? > they~that they~which they / who they / what they
 Q The people ___ live there are very old. [qui] = Les gens qui vivent là-bas sont très âgés. > who~that / which / they
 Q The house they live ___ is a castle! = La maison où ils vivent est un château ! > in / where / at
 ## Donner son avis : I think, in my opinion, I agree
@@ -1247,7 +1247,7 @@ E *I don't think* it's true. = Je ne pense pas que ce soit vrai.
 Q I don't ___ with the critics. [agree] = Je ne suis pas d'accord avec les critiques. > agree / agreed / agreeing
 Q ___ my opinion, he's a great actor. = À mon avis, c'est un grand acteur. > In / At / To
 Q I ___ think it's a good idea. [do, négatif] = Je ne pense pas que ce soit une bonne idée. > don't~do not / am not / not
-Q "I love this film!" "So ___ I!" [do] = « J'adore ce film ! – Moi aussi ! » > do / am / love
+Q "I love this film!" "So ___ I!" [auxiliaire] = « J'adore ce film ! – Moi aussi ! » > do / am / love
 Q "I don't like the ending." "___ do I." [moi non plus] = « Je n'aime pas la fin. – Moi non plus. » > Neither~Nor / So / Either
 Q What do you think ___ the music? = Que penses-tu de la musique ? > of~about / at / to
 Q I ___ agree with you. [totalement] = Je suis totalement d'accord avec toi. > totally~completely~entirely~fully~absolutely / total / complete
@@ -1280,12 +1280,12 @@ T| souvent avec | I think, I'm sure, maybe, one day
 E One day, I'*ll live* by the sea. = Un jour, je vivrai au bord de la mer.
 E It *won't be* easy. = Ce ne sera pas facile.
 E *Will* you *remember* me? = Te souviendras-tu de moi ?
-Q I'm sure you ___ find a good job. [will] = Je suis sûr que tu trouveras un bon emploi. > will~'ll / are / do
+Q I'm sure you ___ find a good job. [futur] = Je suis sûr que tu trouveras un bon emploi. > will~'ll / are / do
 Q She'll ___ a great doctor. [be] = Elle sera un excellent médecin. > be / is / being
-Q ___ it be hot next week? [will] = Est-ce qu'il fera chaud la semaine prochaine ? > Will / Is / Does
+Q ___ it be hot next week? [futur] = Est-ce qu'il fera chaud la semaine prochaine ? > Will / Is / Does
 Q We ___ have enough time. [will, négatif] = Nous n'aurons pas assez de temps. > won't~will not / don't / aren't
 Q One day, people will ___ on the moon. [live] = Un jour, on vivra sur la lune. > live / living / lives
-Q Where ___ you be in ten years? [will] = Où seras-tu dans dix ans ? > will / are / do
+Q Where ___ you be in ten years? [futur] = Où seras-tu dans dix ans ? > will / are / do
 Q I don't think he'll ___ back. [come] = Je ne pense pas qu'il reviendra. > come / comes / coming
 Q "Will they come?" "No, they ___." [will] = « Viendront-ils ? – Non. » > won't~will not / don't / aren't
 ## Hope, plan, promise, expect + to
@@ -1303,7 +1303,7 @@ Q I promise ___ my best. [do] = Je promets de faire de mon mieux. > to do / doin
 Q We hope ___ you again soon. [see] = Nous espérons vous revoir bientôt. > to see / seeing / see
 Q She's planning ___ a business. [start] = Elle prévoit de créer une entreprise. > to start / starting / start
 Q He promised ___ tell anyone. [négatif] = Il a promis de ne le dire à personne. > not to / don't / not
-Q I ___ you'll like it. [hope] = J'espère que ça te plaira. > hope / want / wait
+Q I ___ you'll like it. [espérer] = J'espère que ça te plaira. > hope / want / wait
 Q I hope that he ___ forget. [will, négatif] = J'espère qu'il n'oubliera pas. > won't~doesn't~will not / isn't / not
 Q They've decided ___ their house. [sell] = Ils ont décidé de vendre leur maison. > to sell / selling / sell
 Q We expect ___ at noon. [arrive] = Nous pensons arriver à midi. > to arrive / arriving / arrive
@@ -1341,7 +1341,7 @@ Q I'll tell you as soon as I ___. [know] = Je te le dirai dès que je saurai. > 
 Q You can't go out ___ you finish your homework. [sauf si] = Tu ne peux pas sortir, sauf si tu finis tes devoirs. > unless / if / when
 Q Wait here until she ___ back. [come] = Attends ici jusqu'à ce qu'elle revienne. > comes / will come / come
 Q When they ___ here, we'll start. [get] = Quand ils arriveront, nous commencerons. > get / will get / got
-Q He ___ call us when he lands. [will] = Il nous appellera quand il atterrira. > will~'ll / is / does
+Q He ___ call us when he lands. [futur] = Il nous appellera quand il atterrira. > will~'ll / is / does
 Q Brush your teeth before you ___ to bed. [go] = Brosse-toi les dents avant d'aller au lit. > go / will go / going
 Q We'll be late ___ we hurry. [sauf si] = Nous serons en retard, sauf si nous nous dépêchons. > unless / when / until
 ## Be able to : pouvoir à tous les temps
@@ -1452,6 +1452,6 @@ Q She ___ to London in 2020. [move] = Elle a déménagé à Londres en 2020. > m
 Q Be quiet, the baby ___! [sleep] = Silence, le bébé dort ! > is sleeping~'s sleeping / sleeps / slept
 Q Water ___ at 100 degrees. [boil] = L'eau bout à 100 degrés. > boils / is boiling / boiled
 Q We were eating when he ___. [arrive] = Nous mangions quand il est arrivé. > arrived / was arriving / arrives
-Q ___ you ever been to Ireland? [have] = Es-tu déjà allé en Irlande ? > Have / Did / Were
+Q ___ you ever been to Ireland? [present perfect] = Es-tu déjà allé en Irlande ? > Have / Did / Were
 Q If you practise, you ___ better. [get] = Si tu pratiques, tu progresseras. > will get~'ll get / got / getting
 Q What ___ you doing at eight last night? [be] = Que faisais-tu hier soir à huit heures ? > were / was / did

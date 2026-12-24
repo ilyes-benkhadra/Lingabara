@@ -944,7 +944,7 @@ Q Brosse-___ les dents ! [tu] = Brush your teeth! > toi / te / tes
 Q Mon fils s'___ coupé le doigt. [être, avoir] = My son cut his finger. > est / a / ai
 Q J'ai mal ___ épaule. [à + l'] = My shoulder hurts. > à l' / au / aux
 Q Vous ___ êtes fait mal ? [se] = Did you hurt yourself? > vous / se / t'
-Q Ils se lavent les ___. [cheveux] = They're washing their hair. > cheveux / cheveu / chevaux
+Q Ils se lavent les ___. [hair] = They're washing their hair. > cheveux / cheveu / chevaux
 Q Tu as mal ___ pieds ? [à + les] = Do your feet hurt? > aux / à les / au
 ## Ne te lève pas: reflexive verbs in the imperative
 T| positive | Lève-toi ! | Levez-vous ! | Get up!
@@ -956,12 +956,12 @@ E *Couchez-vous* tôt ce soir. = Go to bed early tonight.
 E Ne *t'inquiète* pas, ce n'est rien. = Don't worry, it's nothing.
 E *Assieds-toi*, tu es tout blanc ! = Sit down, you're white as a sheet!
 Q Repose-___ un peu ! [tu] = Rest a little! > toi / te / tu
-Q Ne ___ levez pas trop vite. [vous] = Don't get up too fast. > vous / se / toi
-Q Allongez-___, s'il vous plaît. [vous] = Lie down, please. > vous / toi / se
+Q Ne ___ levez pas trop vite. [se lever] = Don't get up too fast. > vous / se / toi
+Q Allongez-___, s'il vous plaît. [s'allonger] = Lie down, please. > vous / toi / se
 Q Ne ___ couche pas tard. [tu] = Don't go to bed late. > te / toi / tu
 Q ___-nous, le médecin attend ! [se dépêcher, nous] = Let's hurry, the doctor is waiting! > Dépêchons / Dépêchez / Dépêche
 Q ___-toi les mains ! [se laver, tu] = Wash your hands! > Lave / Lavez / Laves
-Q Ne ___ inquiétez pas. [vous] = Don't worry. > vous / t' / s'
+Q Ne ___ inquiétez pas. [s'inquiéter] = Don't worry. > vous / t' / s'
 Q Soigne-___ bien ! [tu] = Take care of yourself! > toi / te / tes
 ## Devoir in all its forms: je dois, je devrais, j'ai dû
 T| present | je dois, tu dois, il doit | I must, I have to
@@ -1144,7 +1144,7 @@ Q J'ai mal aux ___. [genou] = My knees hurt. > genoux / genous / genou
 Q Les loups ont les ___ jaunes. [œil] = Wolves have yellow eyes. > yeux / œils / œil
 Q Il y a cinq ___ dans la région. [château] = There are five castles in the area. > châteaux / châteaus / château
 Q Ses ___ sont tout blancs. [cheveu] = His hair is completely white. > cheveux / cheveus / chevaux
-Q Deux ___ dorment ici. [ours] = Two bears sleep here. > ours / ourses / ourss
+Q Deux ___ dorment ici. [bears] = Two bears sleep here. > ours / ourse / ourss
 Q Ces ___ sont trop difficiles. [jeu] = These games are too difficult. > jeux / jeus / jeu
 ## De plus en plus, de moins en moins
 T| de plus en plus + adjective | de plus en plus grand | bigger and bigger

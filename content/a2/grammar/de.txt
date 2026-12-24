@@ -331,10 +331,10 @@ E Wir gehen *durch den* Wald. = Nous traversons la forêt à pied.
 E Das Zimmer ist *für meine* Eltern. = La chambre est pour mes parents.
 E Ohne *dich* fahre ich nicht. = Sans toi, je ne pars pas.
 Q Wir sind um ___ See gelaufen. [der] = Nous avons fait le tour du lac en courant. > den / dem / der
-Q Ich habe ein Zimmer für ___ Nacht. [eine] = J'ai une chambre pour une nuit. > eine / einer / einen
+Q Ich habe ein Zimmer für ___ Nacht. [ein] = J'ai une chambre pour une nuit. > eine / einer / einen
 Q Er reist ohne ___ Koffer. [sein] = Il voyage sans sa valise. > seinen / seinem / sein
 Q Das Auto ist gegen ___ Baum gefahren. [ein] = La voiture a percuté un arbre. > einen / einem / ein
-Q Der Bus fährt durch ___ Stadt. [die] = Le bus traverse la ville. > die / der / den
+Q Der Bus fährt durch ___ Stadt. [article défini] = Le bus traverse la ville. > die / der / den
 Q Ist das Geschenk für ___? [ich] = Le cadeau est pour moi ? > mich / mir / ich
 Q Ohne ___ Reisepass geht es nicht. [der] = Sans le passeport, ce n'est pas possible. > den / dem / der
 Q Wir treffen uns ___ acht Uhr. = On se retrouve à huit heures. > um / am / im
@@ -355,7 +355,7 @@ Q Am Samstag gehen wir ___ Museum. [in + das] = Samedi, nous allons au musée. >
 Q Wir machen Urlaub ___ Meer. [an + dem] = Nous passons nos vacances à la mer. > am / ans / im
 Q Ich muss heute ___ Arzt. [zu + dem] = Je dois aller chez le médecin aujourd'hui. > zum / zur / nach
 Q Komm, wir gehen ___ Hause! = Viens, on rentre à la maison ! > nach / zu / in
-Q Sie reisen in ___ USA. [die] = Ils voyagent aux États-Unis. > die / den / der
+Q Sie reisen in ___ USA. [article défini] = Ils voyagent aux États-Unis. > die / den / der
 Q Er wohnt ___ der Schweiz. = Il habite en Suisse. > in / nach / zu
 ## Participes mixtes : gebracht, gedacht, gekannt
 Quelques verbes changent de voyelle comme les verbes forts, mais gardent le **-t** des verbes réguliers.
@@ -733,12 +733,12 @@ E Was wünschst du *dir* zu Weihnachten? = Que veux-tu pour Noël ?
 E Wir schreiben *uns* jede Woche. = Nous nous écrivons chaque semaine.
 Q Ich habe ___ gestern verlobt. [sich] = Je me suis fiancé hier. > mich / mir / sich
 Q Hast du ___ die Zähne geputzt? [sich] = Tu t'es brossé les dents ? > dir / dich / sich
-Q Karim und Lina kennen ___ gut. [sich] = Karim et Lina se connaissent bien. > sich / ihnen / uns
+Q Karim und Lina kennen ___ gut. [se] = Karim et Lina se connaissent bien. > sich / ihnen / uns
 Q Ich möchte ___ ein Buch kaufen. [sich] = Je voudrais m'acheter un livre. > mir / mich / sich
 Q Freust du ___ auf das Fest? [sich] = Tu te réjouis de la fête ? > dich / dir / sich
 Q Trefft ihr ___ oft? [sich] = Vous vous retrouvez souvent ? > euch / sich / uns
 Q Merk ___ bitte die Adresse! [sich] = Retiens l'adresse, s'il te plaît ! > dir / dich / sich
-Q Er hat ___ nicht verändert. [sich] = Il n'a pas changé. > sich / ihn / ihm
+Q Er hat ___ nicht verändert. [se] = Il n'a pas changé. > sich / ihn / ihm
 ## Le possessif avec un nom : Annas Bruder, von Anna
 Avec un prénom, on ajoute **-s** sans apostrophe et on le met devant. On peut aussi dire **von** + datif.
 T| Annas Bruder | le frère d'Anna
@@ -1031,12 +1031,12 @@ E *Ruh dich aus*, du bist krank. = Repose-toi, tu es malade.
 E *Ziehen Sie sich* bitte aus. = Déshabillez-vous, s'il vous plaît.
 E Kinder, *zieht euch* warm *an*! = Les enfants, habillez-vous chaudement !
 Q ___ auf dich auf! [passen, du] = Prends soin de toi ! > Pass / Passt / Passen
-Q Setzen Sie ___ bitte. [sich] = Asseyez-vous, s'il vous plaît. > sich / dich / euch
+Q Setzen Sie ___ bitte. [vous, politesse] = Asseyez-vous, s'il vous plaît. > sich / dich / euch
 Q Beeilt ___, der Arzt wartet! [sich] = Dépêchez-vous, le médecin attend ! > euch / sich / dich
 Q ___ den Mund auf! [machen, du] = Ouvre la bouche ! > Mach / Macht / Machst
 Q Ruhen Sie sich gut ___! [ausruhen] = Reposez-vous bien ! > aus / an / ab
 Q Mach ___ keine Sorgen! [sich] = Ne t'inquiète pas ! > dir / dich / sich
-Q Legen ___ sich hin. [Sie] = Allongez-vous. > Sie / sich / Ihnen
+Q Legen ___ sich hin. [vous, politesse] = Allongez-vous. > Sie / sich / Ihnen
 Q ___ mit dem Rauchen auf! [hören, du] = Arrête de fumer ! > Hör / Hört / Hörst
 ## Zu verkaufen, zu vermieten : le style des annonces
 Dans une annonce, on emploie **zu** + infinitif, on supprime souvent l'article et on met la terminaison sur l'adjectif.
@@ -1183,7 +1183,7 @@ Q Das Dorf liegt zwischen zwei ___. [Berg] = Le village est entre deux montagnes
 Q Ich fahre mit meinen ___ weg. [Freund] = Je pars avec mes amis. > Freunden / Freunde / Freund
 Q Vor drei ___ war ich krank. [Tag] = J'étais malade il y a trois jours. > Tagen / Tage / Tag
 Q Die Vögel sitzen in ___ Bäumen. [die] = Les oiseaux sont dans les arbres. > den / die / dem
-Q Sie hilft ihren ___. [Eltern] = Elle aide ses parents. > Eltern / Elterne / Elter
+Q Sie hilft ihren ___. [parents] = Elle aide ses parents. > Eltern / Elterne / Elter
 Q Mit den ___ ist es gefährlich. [Auto] = C'est dangereux avec les voitures. > Autos / Autosn / Auto
 Q Was machst du mit ___ Steinen? [dieser] = Que fais-tu avec ces pierres ? > diesen / diese / diesem
 Q Wir spielen mit den ___ im Sand. [Kind] = Nous jouons avec les enfants dans le sable. > Kindern / Kinder / Kinden
@@ -1430,7 +1430,7 @@ Q Mit freundlichen ___ [Gruß] = Cordialement > Grüßen / Grüße / Gruß
 Q ___ Adam, ich habe gute Nachrichten! [lieb] = Cher Adam, j'ai de bonnes nouvelles ! > Lieber / Liebe / Lieben
 Q ___ Freunde, wir haben geheiratet! [lieb] = Chers amis, nous nous sommes mariés ! > Liebe / Lieber / Lieben
 Q Viele ___ aus Wien! [Gruß] = Bien des choses de Vienne ! > Grüße / Grüßen / Gruß
-Q Liebe Sara, ___ freue mich auf dich! [ich] = Chère Sara, je me réjouis de te voir ! > ich / mich / mir
+Q Liebe Sara, ___ freue mich auf dich! [je] = Chère Sara, je me réjouis de te voir ! > ich / mich / mir
 ## Temps, manière, lieu : l'ordre au milieu de la phrase
 Au milieu de la phrase, l'ordre habituel est : **quand** – **comment** – **où**.
 H| quand | comment | où
