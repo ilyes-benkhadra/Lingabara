@@ -24,7 +24,7 @@ function ask(q: Question, L: LFn): string {
     case 'choose_target': return letter ? L('Quelle lettre fait ce son ?', 'Which letter makes this sound?') : L('Comment dit-on ?', 'How do you say this?');
     case 'listen_choose': return letter ? L('Écoute. Quelle lettre est-ce ?', 'Listen. Which letter is it?') : L('Écoute. Que veut dire ce mot ?', 'Listen. What does this mean?');
     case 'listen_sentence': case 'grammar_listen': return L('Écoute. Que dit la phrase ?', 'Listen. What does the sentence say?');
-    case 'listen_write': return letter ? L('Écris la lettre que tu entends', 'Write the letter you hear') : L('Écoute et écris ce qui manque, en entier', 'Listen and write what is missing, in full');
+    case 'listen_write': return letter ? L('Écris la lettre que tu entends', 'Write the letter you hear') : L('Écoute, puis écris en entier', 'Listen, then write it in full');
     case 'cloze_write': return L('Écris ce qui manque, en entier', 'Write what is missing, in full');
     case 'order': case 'grammar_order': return L("Remets les mots dans l'ordre", 'Put the words in order');
     case 'grammar_choice': return L('Choisis ce qui manque', 'Choose what is missing');
