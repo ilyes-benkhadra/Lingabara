@@ -11,7 +11,7 @@ import { deckSession } from '../../ui/decks';
 import { Bar, Btn, IconBtn, Link, Screen, Speak } from '../../ui/kit';
 import { Forms } from '../../ui/Lesson';
 import { Moka } from '../../ui/Moka';
-import { Rich, T, Target } from '../../ui/Text';
+import { Meaning, Rich, T, Target } from '../../ui/Text';
 import { C, F, R } from '../../ui/theme';
 
 /** Nombre de cartes avant qu'un mot raté ne revienne dans la même séance. */
@@ -98,11 +98,11 @@ export default function Deck() {
   const front = !reverse;
   const target = (
     <View style={{ alignItems: 'center', gap: 6 }}>
-      <Target lang={lang} size={word.letter ? 76 : word.t.length > 16 ? 32 : 42} bold center>{word.t}</Target>
+      <Target lang={lang} size={word.letter ? 76 : word.t.length > 16 ? 32 : 42} bold center aside={48}>{word.t}</Target>
       {roman && !word.letter && <T look="lead" color={C.soft}>{romanize(word.t)}</T>}
     </View>
   );
-  const meaning = <T look="title" center color={C.deep} style={{ fontFamily: F.titleMid }}>{word.g}</T>;
+  const meaning = <Meaning aside={48}>{word.g}</Meaning>;
 
   return (
     <Screen
@@ -141,7 +141,7 @@ export default function Deck() {
             {word.n && <Forms lang={lang} text={word.n} />}
             <View style={s.example}>
               <View style={{ flex: 1, gap: 2 }}>
-                <Target lang={lang} size={20}>{word.s}</Target>
+                <Target lang={lang} size={20} aside={108}>{word.s}</Target>
                 {roman && <T look="small" style={{ textAlign: 'right' }}>{romanize(word.s)}</T>}
                 <Rich color={C.soft}>{word.sg}</Rich>
               </View>

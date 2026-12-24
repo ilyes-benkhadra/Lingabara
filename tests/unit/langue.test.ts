@@ -5,7 +5,7 @@ import { grammarQuestion, grammarQuestions, isRight, wordQuestion } from '../../
 import { seeded } from '../../src/engine/random';
 import { withSubject } from '../../src/engine/sujet';
 import { checkTyped, fill, plain, soundsLike, spelled } from '../../src/engine/text';
-import { runs, tied } from '../../src/ui/morceaux';
+import { allArabic, runs, tied } from '../../src/ui/morceaux';
 import type { Lang } from '../../src/content/types';
 
 const words = (lang: Lang) => [...index(lang).words.values()].map((x) => x.word);
@@ -150,7 +150,9 @@ describe('phrases complétées et arabe écrit', () => {
     expect(runs(tied('لَا … *أَبَدًا*, jamais')).map((r) => r.ar)).toEqual([true, false]);
     for (const { at, text } of lines('ar')) {
       const parts = runs(tied(text));
-      expect(parts.flatMap((r) => r.pieces).map((p) => p.text).join('').replace(/\u200D/g, ''), at).toBe(tied(text).replace(/\*+/g, ''));
+      // Un texte tout en arabe reçoit la virgule arabe : c'est la seule différence permise.
+      const same = (x: string) => (allArabic(x) ? x.replace(/,/g, '،') : x);
+      expect(parts.flatMap((r) => r.pieces).map((p) => p.text).join('').replace(/\u200D/g, ''), at).toBe(same(tied(text).replace(/\*+/g, '')));
       parts.forEach((r, i) => {
         if (r.ar) expect(parts[i + 1]?.ar ?? false, `${at} : ${text}`).toBe(false);
         else expect(r.pieces.map((p) => p.text).join(''), at).not.toMatch(/[\u0600-\u06FF]/);
