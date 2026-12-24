@@ -1,0 +1,198 @@
+##
+el sensor | le capteur
+Un *sensor* avisa cuando la papelera está llena. | Un *capteur* prévient quand la poubelle est pleine.
+interconectado | interconnecté
+Todo está *interconectado*, hasta los semáforos y los bancos. | Tout est *interconnecté*, même les feux et les bancs.
+en tiempo real | en temps réel
+El plano muestra los atascos *en tiempo real*. | Le plan montre les embouteillages *en temps réel*.
+gestionar | gérer
+Un programa *gestiona~controla~administra* el agua de las fuentes. | Un programme *gère* l'eau des fontaines.
+la vigilancia | la surveillance
+Aceptamos la *vigilancia* a cambio de comodidad. | Nous acceptons la *surveillance* en échange du confort.
+la farola | le réverbère
+Las *farolas* se apagan si nadie pasa. | Les *réverbères* s'éteignent si personne ne passe.
+el contador | le compteur
+El *contador* sabe cuándo me ducho. | Le *compteur* sait quand je me douche.
+la fibra óptica | la fibre optique
+Llegó la *fibra óptica*, pero no el panadero. | La *fibre optique* est arrivée, mais pas le boulanger.
+piloto | pilote (expérimental)
+Es un proyecto *piloto~experimental* en tres calles. | C'est un projet *pilote* dans trois rues.
+urbano | urbain
+El huerto *urbano* da tomates y amistades. | Le potager *urbain* donne des tomates et des amitiés.
+### De aquí a, para entonces : situer dans l'avenir
+Plusieurs expressions fixent une limite dans le futur ; elles s'emploient souvent avec le **futur composé**.
+T| de aquí a + durée ou date | **De aquí a** diez años, todo cambiará. | d'ici dix ans
+T| para + date | **Para 2050**, habrá más árboles. | d'ici 2050, pour 2050
+T| para entonces | **Para entonces** ya **habrán terminado**. | d'ici là, ils auront terminé
+T| dentro de + durée | **Dentro de** un mes abren la línea. | dans un mois
+! « En diez años » dit la durée nécessaire (« en l'espace de dix ans ») ; « dentro de diez años » dit le moment.
+E *De aquí a* cinco años no habrá taquillas. = D'ici cinq ans, il n'y aura plus de guichets.
+E *Para entonces* ya habremos muerto. = D'ici là, nous serons déjà morts.
+E *Dentro de* poco, las paradas hablarán. = Dans peu de temps, les arrêts parleront.
+Q De ___ a un año, el barrio será otro. = D'ici un an, le quartier sera différent. > aquí / ahí / allí
+Q ___ entonces, ya habrán plantado los árboles. = D'ici là, ils auront déjà planté les arbres. > Para / De / En
+Q Para 2040 ya ___ el metro. [terminar, ellos, futur composé] = D'ici 2040, ils auront terminé le métro. > habrán terminado / han terminado / habrían terminado
+Q El tren sale ___ de cinco minutos. = Le train part dans cinq minutes. > dentro / en / después
+Q De aquí ___ diez años, nadie aparcará en el centro. = D'ici dix ans, personne ne se garera au centre. > a / hasta / por
+Q Construyeron el puente ___ seis meses. [durée des travaux] = Ils ont construit le pont en six mois. > en / dentro de / para
+Q Cuando llegues, ya ___ la cena. [preparar, yo, futur composé] = Quand tu arriveras, j'aurai déjà préparé le dîner. > habré preparado / habría preparado / he preparado
+Q La obra estará lista ___ el verano que viene. [échéance] = Les travaux seront finis pour l'été prochain. > para / por / dentro de
+##
+peatonalizar | rendre piéton
+Han *peatonalizado* la avenida y nadie echa de menos el humo. | On a *rendu* l'avenue *piétonne* et la fumée ne manque à personne.
+disuadir | dissuader
+El precio del aparcamiento *disuade~desanima* a los conductores. | Le prix du stationnement *dissuade* les conducteurs.
+la bocina | le klaxon
+Una ciudad sin *bocinas~cláxones* asusta al principio. | Une ville sans *klaxons* fait peur au début.
+O Una ciudad sin bocinas al principio asusta.
+el carril bici | la piste cyclable
+El *carril bici* termina en una pared. | La *piste cyclable* se termine dans un mur.
+la ciudad dormitorio | la cité-dortoir
+Vive en una *ciudad dormitorio* donde nadie duerme. | Il vit dans une *cité-dortoir* où personne ne dort.
+ir a pie | se déplacer à pied, aller à pied
+*Vamos a pie~Vamos andando~Vamos caminando* hasta el puerto. | Nous *allons à pied* jusqu'au port.
+el aparcamiento disuasorio | le parking relais
+El *aparcamiento disuasorio* está siempre vacío. | Le *parking relais* est toujours vide.
+O El aparcamiento disuasorio siempre está vacío.
+el adoquín | le pavé
+Debajo de los *adoquines* crece la hierba. | Sous les *pavés*, l'herbe pousse.
+el comerciante | le commerçant
+Los *comerciantes~tenderos* temían perder clientes. | Les *commerçants* craignaient de perdre des clients.
+respirable | respirable
+El aire volvió a ser *respirable* en un mes. | L'air est redevenu *respirable* en un mois.
+### Cuanto menos, mejor : les comparaisons liées
+**Cuanto** + comparatif dans la première partie, comparatif dans la seconde : les deux quantités varient ensemble.
+T| cuanto más… más | **Cuantos más** coches, **más** ruido. | plus il y a de voitures, plus il y a de bruit
+T| cuanto menos… mejor | **Cuanto menos** corras, **mejor**. | moins tu cours, mieux c'est
+T| cuanto antes | Ven **cuanto antes**. | viens le plus tôt possible
+T| accord | **cuanta más** gente, **cuantas menos** calles | selon le nom
+! Pour l'avenir, on emploie le subjonctif après **cuanto** : « cuanto más **tardes**, peor será ».
+E *Cuantos menos* coches, *mejor* se respira. = Moins il y a de voitures, mieux on respire.
+E *Cuanto antes* empecemos, *antes* acabaremos. = Plus tôt nous commencerons, plus tôt nous finirons.
+E *Cuanto más* espero, *menos* paciencia tengo. = Plus j'attends, moins j'ai de patience.
+Q ___ más árboles haya, más sombra tendremos. = Plus il y aura d'arbres, plus nous aurons d'ombre. > Cuantos / Cuanto / Cuantas
+Q Cuanto más ___, menos dormirás. [trabajar, futur] = Plus tu travailleras, moins tu dormiras. > trabajes / trabajas / trabajarás
+Q Cuanta más gente venga, ___. = Plus il viendra de monde, mieux ce sera. > mejor / bien / bueno
+Q ___ menos ruido hacen, mejor duermo. = Moins ils font de bruit, mieux je dors. > Cuanto / Cuanta / Cuantos
+Q Envíalo ___ antes. = Envoie-le le plus tôt possible. > cuanto~lo / cuando / tanto
+Q ___ menos calles cortadas haya, mejor. = Moins il y aura de rues barrées, mieux ce sera. > Cuantas / Cuanto / Cuantos
+Q Cuanto más lo pienso, ___ me gusta. [moins] = Plus j'y pense, moins ça me plaît. > menos / menor / mínimo
+Q Cuanto mayor es la ciudad, ___ es el alquiler. [plus élevé, « alto »] = Plus la ville est grande, plus le loyer est élevé. > más alto / tan alto / muy alto
+##
+el aislamiento térmico | l'isolation thermique
+El *aislamiento térmico* de mi casa son tres jerséis. | L'*isolation thermique* de ma maison, c'est trois pulls.
+el ladrillo | la brique
+Hacen *ladrillos* con botellas de plástico. | On fait des *briques* avec des bouteilles en plastique.
+el andamio | l'échafaudage
+El *andamio* ya forma parte de la fachada. | L'*échafaudage* fait désormais partie de la façade.
+los cimientos | les fondations
+Al cavar los *cimientos*, encontraron un templo romano. | En creusant les *fondations*, on a trouvé un temple romain.
+la viga | la poutre
+La *viga* de roble tiene cuatro siglos y termitas. | La *poutre* de chêne a quatre siècles et des termites.
+prefabricado | préfabriqué
+Montaron la escuela *prefabricada* en un fin de semana. | On a monté l'école *préfabriquée* en un week-end.
+edificar | bâtir
+*Edificaron~Construyeron* un estadio donde había un huerto. | On a *bâti* un stade là où il y avait un potager.
+el hormigón | le béton
+El *hormigón* envejece peor que mi tía. | Le *béton* vieillit moins bien que ma tante.
+la vivienda | le logement
+Faltan *viviendas~casas*, sobran oficinas. | On manque de *logements*, on a trop de bureaux.
+el aparejador | le conducteur de travaux
+La *aparejadora* descubrió que faltaban las escaleras. | La *conductrice de travaux* a découvert qu'il manquait les escaliers.
+### El cual, la cual : le relatif soutenu
+**El cual, la cual, los cuales, las cuales** remplacent « que » ou « quien » après une préposition ou après une virgule, dans un style soigné.
+T| après une préposition | la torre **desde la cual** se ve el mar | la tour d'où l'on voit la mer
+T| après une virgule | Avisó al juez, **el cual** dimitió. | lequel a démissionné
+T| partie d'un groupe | diez pisos, **la mitad de los cuales**… | dont la moitié
+T| équivalent courant | la torre **desde la que** se ve el mar | même sens
+! Sans virgule ni préposition, « el cual » est impossible : on dit « la torre **que** construyeron ».
+E Hay un muro *detrás del cual* viven tres familias. = Il y a un mur derrière lequel vivent trois familles.
+E Visité ocho pisos, *ninguno de los cuales* tenía ventana. = J'ai visité huit appartements, dont aucun n'avait de fenêtre.
+E Es la razón *por la cual* dimitió. = C'est la raison pour laquelle il a démissionné.
+Q Es el puente sobre ___ se firmó la paz. = C'est le pont sur lequel on a signé la paix. > el cual~el que / la cual / cual
+Q Hay dos torres entre ___ vuela un funámbulo. = Il y a deux tours entre lesquelles vole un funambule. > las cuales~las que / los cuales / cuales
+Q Es una ley según ___ todo edificio debe tener árboles. = C'est une loi selon laquelle tout immeuble doit avoir des arbres. > la cual~la que / el cual / lo cual
+Q La casa que ___ no tiene techo. [comprar, ellos, passé simple] = La maison qu'ils ont achetée n'a pas de toit. > compraron / compró / compraran
+Q Presentó tres planos, dos ___ eran iguales. = Il a présenté trois plans, dont deux étaient identiques. > de los cuales~de ellos~de los que / de cuales / cuyos
+Q Se cayó una grúa, ___ paralizó la obra. [toute la phrase] = Une grue est tombée, ce qui a paralysé le chantier. > lo cual~lo que / la cual / el cual
+Q Es la empresa para ___ trabaja mi hermano. [« cual », avec l'article] = C'est l'entreprise pour laquelle travaille mon frère. > la cual~la que / el cual / quien
+Q El túnel a través del ___ pasa el tren tiene goteras. = Le tunnel que traverse le train a des fuites. > cual~que / quien / cuyo
+##
+el vehículo autónomo | le véhicule autonome
+El *vehículo autónomo~coche autónomo* se perdió en una rotonda. | Le *véhicule autonome* s'est perdu dans un rond-point.
+la terminal | le terminal
+La nueva *terminal* tiene más tiendas que aviones. | Le nouveau *terminal* a plus de boutiques que d'avions.
+la huella de carbono | l'empreinte carbone
+Calcula la *huella de carbono* de su desayuno. | Il calcule l'*empreinte carbone* de son petit déjeuner.
+el teleférico | le téléphérique
+El *teleférico* une el barrio alto con el mercado. | Le *téléphérique* relie le quartier haut au marché.
+la alta velocidad | la grande vitesse
+La *alta velocidad* no para en mi pueblo. | La *grande vitesse* ne s'arrête pas dans mon village.
+agotador | épuisant
+Volar doce horas es *agotador~extenuante*. | Voler douze heures, c'est *épuisant*.
+trasladar | transporter, transférer
+Un dron *traslada~transporta~lleva* medicinas a la isla. | Un drone *transporte* des médicaments sur l'île.
+la escala | l'escale
+Hicimos *escala* en un aeropuerto sin nombre. | Nous avons fait *escale* dans un aéroport sans nom.
+la turbulencia | la turbulence
+Con la primera *turbulencia*, se hizo creyente. | À la première *turbulence*, il est devenu croyant.
+el abono de transporte | l'abonnement de transport
+Mi *abono de transporte* caduca hoy a medianoche. | Mon *abonnement de transport* expire aujourd'hui à minuit.
+### Como llegues tarde… : la menace et le souhait inquiet
+**Como** + subjonctif présente une condition qu'on redoute ou une menace. C'est de la langue parlée.
+T| menace | **Como** no me **pagues**, llamo a la policía. | si jamais tu ne me paies pas
+T| crainte | **Como** se **vaya** la luz, estamos perdidos. | si jamais il y a une coupure de courant
+T| cause (indicatif) | **Como** **llovía**, cogimos el metro. | comme il pleuvait
+T| condition minimale | **Con que** **llegues** a las ocho, basta. | il suffit que tu arrives à huit heures
+! Même mot, deux sens : « como **llegas** tarde » (puisque tu arrives tard), « como **llegues** tarde » (si jamais tu arrives tard).
+E *Como perdamos* este tren, dormimos aquí. = Si jamais nous ratons ce train, nous dormons ici.
+E *Como no contestes*, me voy solo. = Si tu ne réponds pas, je pars seul.
+E *Como* no había asientos, viajó de pie. = Comme il n'y avait pas de sièges, il a voyagé debout.
+Q Como ___ a mentir, no te hablo más. [volver, tú, menace] = Si jamais tu mens encore, je ne te parle plus. > vuelvas / vuelves / volverás
+Q Como no ___ gasolina, volvimos andando. [haber, imparfait, cause] = Comme il n'y avait pas d'essence, nous sommes rentrés à pied. > había / hubiera / haya
+Q Como se ___ el jefe, estamos perdidos. [enterar, crainte] = Si jamais le chef l'apprend, nous sommes perdus. > entere / entera / enterará
+Q Con ___ me avises un día antes, es suficiente. = Il suffit que tu me préviennes un jour avant. > que / como / tal
+Q Como me ___ el móvil, te enteras. [romper, tú, menace] = Si jamais tu casses mon portable, tu vas voir. > rompas / rompes / romperás
+Q Como ___ en el quinto, sube en ascensor. [vivir, ella, cause] = Comme elle habite au cinquième, elle monte en ascenseur. > vive / viva / viviera
+Q ___ no llegue el autobús, vamos a pie. = Si jamais le bus n'arrive pas, nous irons à pied. > Como / Cuanto / Tan
+Q Como no ___ prisa, perderemos el avión. [darse, nous] = Si nous ne nous dépêchons pas, nous raterons l'avion. > nos demos / nos damos / nos daremos
+##
+el urbanismo | l'urbanisme
+El *urbanismo* decide dónde nos enamoramos. | L'*urbanisme* décide où nous tombons amoureux.
+la junta vecinal | le conseil de quartier
+La *junta vecinal* se opuso al centro comercial. | Le *conseil de quartier* s'est opposé au centre commercial.
+la consulta ciudadana | la consultation citoyenne
+A la *consulta ciudadana* fueron siete personas y un perro. | Sept personnes et un chien sont allés à la *consultation citoyenne*.
+el presupuesto participativo | le budget participatif
+Con el *presupuesto participativo* pondrán columpios. | Avec le *budget participatif*, on installera des balançoires.
+el pleno | la séance plénière (du conseil municipal)
+El *pleno* duró hasta las tres de la mañana. | La *séance plénière* a duré jusqu'à trois heures du matin.
+el solar | le terrain vague, le terrain à bâtir
+En el *solar* abandonado ruedan una película. | Sur le *terrain vague* abandonné, on tourne un film.
+la especulación | la spéculation
+La *especulación* vació el casco antiguo. | La *spéculation* a vidé la vieille ville.
+el concejal | le conseiller municipal
+La *concejala* cambió el banco de sitio. | La *conseillère municipale* a changé le banc de place.
+la licencia de obras | le permis de construire
+Construyó la piscina sin *licencia de obras~permiso de obras*. | Il a construit la piscine sans *permis de construire*.
+O Construyó sin licencia de obras la piscina.
+restaurar | restaurer (un bâtiment)
+*Restauraron~Rehabilitaron* el mercado sin tocar su reloj. | On a *restauré* le marché sans toucher à son horloge.
+### Convendría que, sería conveniente que : conseiller poliment
+Au conditionnel, ces expressions impersonnelles demandent le subjonctif **imparfait**.
+T| convendría que | **Convendría que** habl**aran** antes. | il conviendrait qu'ils parlent d'abord
+T| sería deseable que | **Sería deseable que** vota**ran** todos. | il serait souhaitable que tous votent
+T| haría falta que | **Haría falta que** llov**iera**. | il faudrait qu'il pleuve
+T| sans sujet précis | **Convendría preguntar**. | il conviendrait de demander
+! Au présent, on emploie le subjonctif présent : « **conviene** que **hablen** ».
+E *Convendría que* escucharan a los vecinos. = Il conviendrait qu'ils écoutent les habitants.
+E *Haría falta que* alguien tomara la palabra. = Il faudrait que quelqu'un prenne la parole.
+E *Convendría* plantar más árboles. = Il conviendrait de planter plus d'arbres.
+Q Convendría que el alcalde ___ a la reunión. [venir] = Il conviendrait que le maire vienne à la réunion. > viniera~viniese / viene / vendrá
+Q Conviene que ___ las obras de noche. [hacer, ellos] = Il convient qu'ils fassent les travaux la nuit. > hagan / hacen / harán
+Q Haría falta que ___ más bancos. [haber] = Il faudrait qu'il y ait plus de bancs. > hubiera~hubiese / hay / habrá
+Q Sería deseable que el parque ___ de noche. [cerrar] = Il serait souhaitable que le parc ferme la nuit. > cerrara~cerrase / cierra / cerrará
+Q Convendría ___ el proyecto con calma. [estudiar] = Il conviendrait d'étudier le projet calmement. > estudiar / estudiara / estudiado
+Q Hace falta que alguien ___ la verdad. [decir] = Il faut que quelqu'un dise la vérité. > diga / dice / dijera
+Q Sería conveniente que lo ___ por escrito. [pedir, ustedes] = Il serait bon que vous le demandiez par écrit. > pidieran~pidiesen / piden / pedirán
+Q No convendría que los vecinos ___ de esto. [enterarse] = Il ne faudrait pas que les voisins l'apprennent. > se enteraran~se enterasen / se enteran / se enterarán
