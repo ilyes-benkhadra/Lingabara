@@ -1,214 +1,211 @@
 --------- beginning of main
-12-24 06:15:09.064  5174  5217 I ReactNativeJS: Running "main"
-12-24 06:18:40.670  5174  5217 I ReactNativeJS: voix es fournie : hola
-12-24 06:18:41.512  5174  5217 I ReactNativeJS: voix entendue 0.65 s
-12-24 06:18:44.840  5174  5217 I ReactNativeJS: voix es fournie : buenas tardes
-12-24 06:18:46.268  5174  5217 I ReactNativeJS: voix entendue 1.30 s
-12-24 06:18:54.690  5174  5217 I ReactNativeJS: voix es fournie : buenas noches
-12-24 06:18:56.108  5174  5217 I ReactNativeJS: voix entendue 1.30 s
-12-24 06:19:04.523  5174  5217 I ReactNativeJS: voix es fournie : adiós
-12-24 06:19:05.555  5174  5217 I ReactNativeJS: voix entendue 0.91 s
-12-24 06:19:14.339  5174  5217 I ReactNativeJS: voix es fournie : sí
-12-24 06:19:15.017  5174  5217 I ReactNativeJS: voix entendue 0.55 s
-12-24 06:19:24.153  5174  5217 I ReactNativeJS: voix es fournie : hola
-12-24 06:19:24.948  5174  5217 I ReactNativeJS: voix entendue 0.65 s
-12-24 06:19:35.937  5174  5217 I ReactNativeJS: voix es fournie : hola
-12-24 06:19:36.734  5174  5217 I ReactNativeJS: voix entendue 0.65 s
-12-24 06:19:37.953  5174  5217 I ReactNativeJS: voix es fournie : adiós
-12-24 06:19:38.993  5174  5217 I ReactNativeJS: voix entendue 0.91 s
-12-24 06:20:17.554  5174  5217 I ReactNativeJS: voix es fournie : buenas noches
-12-24 06:20:19.014  5174  5217 I ReactNativeJS: voix entendue 1.30 s
-12-24 06:20:19.337  5174  5217 I ReactNativeJS: voix es fournie : buenas tardes
-12-24 06:20:20.783  5174  5217 I ReactNativeJS: voix entendue 1.30 s
-12-24 06:20:38.137  5174  5217 I ReactNativeJS: voix es fournie : buenas tardes
-12-24 06:20:39.580  5174  5217 I ReactNativeJS: voix entendue 1.30 s
-12-24 06:20:39.870  5174  5217 I ReactNativeJS: voix es fournie : sí
-12-24 06:20:40.549  5174  5217 I ReactNativeJS: voix entendue 0.55 s
-12-24 06:21:01.322  5174  5217 I ReactNativeJS: voix es fournie : no
-12-24 06:21:02.118  5174  5217 I ReactNativeJS: voix entendue 0.67 s
-12-24 06:21:04.106  5174  5217 I ReactNativeJS: voix es fournie : gracias
-12-24 06:21:05.167  5174  5217 I ReactNativeJS: voix entendue 0.94 s
-12-24 06:21:13.939  5174  5217 I ReactNativeJS: voix es fournie : por favor
-12-24 06:21:15.067  5174  5217 I ReactNativeJS: voix entendue 1.01 s
-12-24 06:21:23.673  5174  5217 I ReactNativeJS: voix es fournie : perdón
-12-24 06:21:24.637  5174  5217 I ReactNativeJS: voix entendue 0.84 s
-12-24 06:21:33.473  5174  5217 I ReactNativeJS: voix es fournie : hasta mañana
-12-24 06:21:34.800  5174  5217 I ReactNativeJS: voix entendue 1.20 s
-12-24 06:21:43.203  5174  5217 I ReactNativeJS: voix es fournie : gracias
-12-24 06:21:44.261  5174  5217 I ReactNativeJS: voix entendue 0.94 s
-12-24 06:21:55.305  5174  5217 I ReactNativeJS: voix es fournie : gracias
-12-24 06:21:56.422  5174  5217 I ReactNativeJS: voix entendue 0.94 s
-12-24 06:21:57.037  5174  5217 I ReactNativeJS: voix es fournie : no
-12-24 06:21:57.862  5174  5217 I ReactNativeJS: voix entendue 0.67 s
-12-24 06:22:36.704  5174  5217 I ReactNativeJS: voix es fournie : hasta mañana
-12-24 06:22:38.035  5174  5217 I ReactNativeJS: voix entendue 1.20 s
-12-24 06:22:38.503  5174  5217 I ReactNativeJS: voix es fournie : por favor
-12-24 06:22:39.663  5174  5217 I ReactNativeJS: voix entendue 1.01 s
-12-24 06:22:57.255  5174  5217 I ReactNativeJS: voix es fournie : por favor
-12-24 06:22:58.395  5174  5217 I ReactNativeJS: voix entendue 1.01 s
-12-24 06:22:59.036  5174  5217 I ReactNativeJS: voix es fournie : perdón
-12-24 06:23:00.030  5174  5217 I ReactNativeJS: voix entendue 0.84 s
-12-24 06:23:29.120  5174  5217 I ReactNativeJS: voix es fournie : no
-12-24 06:23:29.927  5174  5217 I ReactNativeJS: voix entendue 0.67 s
-12-24 06:23:41.270  5174  5217 I ReactNativeJS: voix es fournie : no
-12-24 06:23:42.079  5174  5217 I ReactNativeJS: voix entendue 0.67 s
-12-24 06:23:43.337  5174  5217 I ReactNativeJS: voix es fournie : perdón
-12-24 06:23:44.294  5174  5217 I ReactNativeJS: voix entendue 0.84 s
-12-24 06:23:57.953  5174  5217 I ReactNativeJS: voix es fournie : por favor
-12-24 06:23:59.073  5174  5217 I ReactNativeJS: voix entendue 1.01 s
-12-24 06:24:12.753  5174  5217 I ReactNativeJS: voix es fournie : hola
-12-24 06:24:13.532  5174  5217 I ReactNativeJS: voix entendue 0.65 s
-12-24 06:24:39.056  5174  5217 I ReactNativeJS: voix es fournie : Hola, soy Karim.
-12-24 06:24:40.520  5174  5217 I ReactNativeJS: voix entendue 1.34 s
-12-24 06:24:41.090  5174  5217 I ReactNativeJS: voix es fournie : Perdón, no entiendo.
-12-24 06:24:42.798  5174  5217 I ReactNativeJS: voix entendue 1.56 s
-12-24 06:25:07.560  5174  5217 I ReactNativeJS: voix es fournie : ¿Cómo estás?
-12-24 06:25:08.857  5174  5217 I ReactNativeJS: voix entendue 1.15 s
-12-24 06:25:09.307  5174  5217 I ReactNativeJS: voix es fournie : No, gracias.
-12-24 06:25:10.607  5174  5217 I ReactNativeJS: voix entendue 1.18 s
-12-24 06:25:23.356  5174  5217 I ReactNativeJS: voix es fournie : ¡Hola, Sara!
-12-24 06:25:24.592  5174  5217 I ReactNativeJS: voix entendue 1.10 s
-12-24 06:25:49.774  5174  5217 I ReactNativeJS: voix es fournie : ¡Hola, Adam!
-12-24 06:25:51.003  5174  5217 I ReactNativeJS: voix entendue 1.10 s
-12-24 06:26:03.636  5174  5217 I ReactNativeJS: voix es fournie : buenas noches
-12-24 06:26:05.082  5174  5217 I ReactNativeJS: voix entendue 1.30 s
-12-24 06:26:18.187  5174  5217 I ReactNativeJS: voix es fournie : adiós
-12-24 06:26:19.236  5174  5217 I ReactNativeJS: voix entendue 0.91 s
-12-24 06:26:31.887  5174  5217 I ReactNativeJS: voix es fournie : hasta mañana
-12-24 06:26:33.206  5174  5217 I ReactNativeJS: voix entendue 1.20 s
-12-24 06:26:46.403  5174  5217 I ReactNativeJS: voix es fournie : gracias
-12-24 06:26:47.475  5174  5217 I ReactNativeJS: voix entendue 0.94 s
-12-24 06:27:00.486  5174  5217 I ReactNativeJS: voix es fournie : sí
-12-24 06:27:01.169  5174  5217 I ReactNativeJS: voix entendue 0.55 s
-12-24 06:27:02.523  5174  5217 I ReactNativeJS: voix es fournie : Un café, por favor.
-12-24 06:27:04.235  5174  5217 I ReactNativeJS: voix entendue 1.56 s
-12-24 06:27:16.536  5174  5217 I ReactNativeJS: voix es fournie : ¡Hola, Sara!
-12-24 06:27:17.763  5174  5217 I ReactNativeJS: voix entendue 1.10 s
-12-24 06:27:42.854  5174  5217 I ReactNativeJS: voix es fournie : buenas tardes
-12-24 06:27:44.296  5174  5217 I ReactNativeJS: voix entendue 1.30 s
-12-24 06:27:44.654  5174  5217 I ReactNativeJS: voix es fournie : Buenas tardes, Adam.
-12-24 06:27:46.635  5174  5217 I ReactNativeJS: voix entendue 1.73 s
-12-24 06:28:07.931  5174  5217 I ReactNativeJS: voix es fournie : Buenas noches, papá.
-12-24 06:28:10.038  5174  5217 I ReactNativeJS: voix entendue 1.85 s
-12-24 06:28:53.839  5174  5217 I ReactNativeJS: voix es fournie : Sí, soy yo.
-12-24 06:28:55.093  5174  5217 I ReactNativeJS: voix entendue 1.10 s
-12-24 06:28:55.758  5174  5217 I ReactNativeJS: voix es fournie : ¡Adiós y gracias!
-12-24 06:28:57.577  5174  5217 I ReactNativeJS: voix entendue 1.54 s
-12-24 06:29:41.372  5174  5217 I ReactNativeJS: voix es fournie : ¡Adiós, hasta mañana!
-12-24 06:29:43.015  5174  5217 I ReactNativeJS: voix entendue 1.51 s
-12-24 06:29:43.309  5174  5217 I ReactNativeJS: voix es fournie : ¡Muchas gracias!
-12-24 06:29:45.054  5174  5217 I ReactNativeJS: voix entendue 1.42 s
-12-24 06:30:29.048  7327  7351 I ReactNativeJS: Running "main"
-12-24 06:31:11.361  7771  7793 I ReactNativeJS: Running "main"
-12-24 06:35:41.064  8740  8763 I ReactNativeJS: Running "main"
-12-24 06:38:08.744  9214  9236 I ReactNativeJS: Running "main"
-12-24 06:39:02.812  9214  9236 I ReactNativeJS: voix es fournie : la infancia
-12-24 06:39:04.181  9214  9236 I ReactNativeJS: voix entendue 1.18 s
-12-24 06:39:06.738  9214  9236 I ReactNativeJS: voix es fournie : nacer
-12-24 06:39:07.740  9214  9236 I ReactNativeJS: voix entendue 0.86 s
-12-24 06:39:09.321  9214  9236 I ReactNativeJS: voix es fournie : crecer
-12-24 06:39:22.460  9659  9682 I ReactNativeJS: Running "main"
-12-24 06:39:59.958  9806  9827 I ReactNativeJS: Running "main"
-12-24 06:43:11.476 10273 10296 I ReactNativeJS: Running "main"
-12-24 06:44:40.804 10273 10296 I ReactNativeJS: voix es fournie : no
-12-24 06:44:42.037 10273 10296 I ReactNativeJS: voix entendue 0.67 s
-12-24 06:44:46.573 10273 10296 I ReactNativeJS: voix es fournie : buenas tardes
-12-24 06:44:48.004 10273 10296 I ReactNativeJS: voix entendue 1.30 s
-12-24 06:44:50.740 10273 10296 I ReactNativeJS: voix es fournie : buenas noches
-12-24 06:44:53.448 10475 10500 I ReactNativeJS: Running "main"
-12-24 06:49:55.257 10952 10976 I ReactNativeJS: Running "main"
-12-24 06:52:35.920 10952 10976 I ReactNativeJS: voix ar fournie : أَلِف
-12-24 06:52:36.650 10952 10976 I ReactNativeJS: voix entendue 0.55 s
-12-24 06:52:40.055 10952 10976 I ReactNativeJS: voix ar fournie : بَاءْ
-12-24 06:52:40.640 10952 10976 I ReactNativeJS: voix entendue 0.48 s
-12-24 06:52:49.922 10952 10976 I ReactNativeJS: voix ar fournie : تَاءْ
-12-24 06:52:50.472 10952 10976 I ReactNativeJS: voix entendue 0.41 s
-12-24 06:52:59.772 10952 10976 I ReactNativeJS: voix ar fournie : ثَاءْ
-12-24 06:53:00.328 10952 10976 I ReactNativeJS: voix entendue 0.41 s
-12-24 06:53:10.072 10952 10976 I ReactNativeJS: voix ar fournie : نُون
-12-24 06:53:10.638 10952 10976 I ReactNativeJS: voix entendue 0.43 s
-12-24 06:53:31.825 10952 10976 I ReactNativeJS: voix ar fournie : أَلِف
-12-24 06:53:32.514 10952 10976 I ReactNativeJS: voix entendue 0.55 s
-12-24 06:53:33.620 10952 10976 I ReactNativeJS: voix ar fournie : تَاءْ
-12-24 06:53:34.177 10952 10976 I ReactNativeJS: voix entendue 0.41 s
-12-24 06:54:13.222 10952 10976 I ReactNativeJS: voix ar fournie : ثَاءْ
-12-24 06:54:13.778 10952 10976 I ReactNativeJS: voix entendue 0.41 s
-12-24 06:54:33.761 10952 10976 I ReactNativeJS: voix ar fournie : بَاءْ
-12-24 06:54:34.401 10952 10976 I ReactNativeJS: voix entendue 0.48 s
-12-24 06:54:35.536 10952 10976 I ReactNativeJS: voix ar fournie : نُون
-12-24 06:54:36.101 10952 10976 I ReactNativeJS: voix entendue 0.43 s
-12-24 06:54:56.255 10952 10976 I ReactNativeJS: voix ar fournie : يَاءْ
-12-24 06:54:56.841 10952 10976 I ReactNativeJS: voix entendue 0.48 s
-12-24 06:54:59.022 10952 10976 I ReactNativeJS: voix ar fournie : بَابٌ
-12-24 06:54:59.745 10952 10976 I ReactNativeJS: voix entendue 0.62 s
-12-24 06:55:08.805 10952 10976 I ReactNativeJS: voix ar fournie : تِينٌ
-12-24 06:55:09.458 10952 10976 I ReactNativeJS: voix entendue 0.53 s
-12-24 06:55:18.555 10952 10976 I ReactNativeJS: voix ar fournie : نَبَاتٌ
-12-24 06:55:19.401 10952 10976 I ReactNativeJS: voix entendue 0.72 s
-12-24 06:55:28.289 10952 10976 I ReactNativeJS: voix ar fournie : بِنْتٌ
-12-24 06:55:29.036 10952 10976 I ReactNativeJS: voix entendue 0.62 s
-12-24 06:55:38.086 10952 10976 I ReactNativeJS: voix ar fournie : بِنْتٌ
-12-24 06:55:38.823 10952 10976 I ReactNativeJS: voix entendue 0.62 s
-12-24 06:55:49.888 10952 10976 I ReactNativeJS: voix ar fournie : بِنْتٌ
-12-24 06:55:50.658 10952 10976 I ReactNativeJS: voix entendue 0.62 s
-12-24 06:55:51.603 10952 10976 I ReactNativeJS: voix ar fournie : نَبَاتٌ
-12-24 06:55:52.481 10952 10976 I ReactNativeJS: voix entendue 0.72 s
-12-24 06:56:31.537 10952 10976 I ReactNativeJS: voix ar fournie : يَاءْ
-12-24 06:56:32.127 10952 10976 I ReactNativeJS: voix entendue 0.48 s
-12-24 06:56:33.220 10952 10976 I ReactNativeJS: voix ar fournie : تِينٌ
-12-24 06:56:33.878 10952 10976 I ReactNativeJS: voix entendue 0.53 s
-12-24 06:56:51.958 10952 10976 I ReactNativeJS: voix ar fournie : تِينٌ
-12-24 06:56:52.660 10952 10976 I ReactNativeJS: voix entendue 0.53 s
-12-24 06:56:53.770 10952 10976 I ReactNativeJS: voix ar fournie : بَابٌ
-12-24 06:56:54.509 10952 10976 I ReactNativeJS: voix entendue 0.62 s
-12-24 06:57:36.239 10952 10976 I ReactNativeJS: voix ar fournie : يَاءْ
-12-24 06:57:36.878 10952 10976 I ReactNativeJS: voix entendue 0.48 s
-12-24 06:57:50.307 10952 10976 I ReactNativeJS: voix ar fournie : أَلِف
-12-24 06:57:50.991 10952 10976 I ReactNativeJS: voix entendue 0.55 s
-12-24 06:57:52.036 10952 10976 I ReactNativeJS: voix ar fournie : بَاءْ
-12-24 06:57:52.646 10952 10976 I ReactNativeJS: voix entendue 0.48 s
-12-24 06:58:18.236 10952 10976 I ReactNativeJS: voix ar fournie : بِنْتٌ
-12-24 06:58:18.972 10952 10976 I ReactNativeJS: voix entendue 0.62 s
-12-24 06:58:32.605 10952 10976 I ReactNativeJS: voix ar fournie : تِينٌ
-12-24 06:58:33.266 10952 10976 I ReactNativeJS: voix entendue 0.53 s
-12-24 06:58:34.287 10952 10976 I ReactNativeJS: voix ar fournie : بَابٌ
-12-24 06:58:35.020 10952 10976 I ReactNativeJS: voix entendue 0.62 s
-12-24 06:58:46.571 10952 10976 I ReactNativeJS: voix ar fournie : بَابٌ
-12-24 06:58:47.330 10952 10976 I ReactNativeJS: voix entendue 0.62 s
-12-24 06:59:00.337 10952 10976 I ReactNativeJS: voix ar fournie : تَاءْ
-12-24 06:59:00.894 10952 10976 I ReactNativeJS: voix entendue 0.41 s
-12-24 06:59:02.520 10952 10976 I ReactNativeJS: voix ar fournie : بِنْتٌ
-12-24 06:59:03.265 10952 10976 I ReactNativeJS: voix entendue 0.62 s
-12-24 06:59:17.303 10952 10976 I ReactNativeJS: voix ar fournie : تِينٌ
-12-24 06:59:17.946 10952 10976 I ReactNativeJS: voix entendue 0.53 s
-12-24 06:59:31.339 10952 10976 I ReactNativeJS: voix ar fournie : هَذَا بَابٌ.
-12-24 06:59:32.411 10952 10976 I ReactNativeJS: voix entendue 0.96 s
-12-24 06:59:57.820 10952 10976 I ReactNativeJS: voix ar fournie : بَابٌ
-12-24 06:59:58.559 10952 10976 I ReactNativeJS: voix entendue 0.62 s
-12-24 07:00:12.020 10952 10976 I ReactNativeJS: voix ar fournie : تِينٌ
-12-24 07:00:12.654 10952 10976 I ReactNativeJS: voix entendue 0.53 s
-12-24 07:00:25.853 10952 10976 I ReactNativeJS: voix ar fournie : نَبَاتٌ
-12-24 07:00:26.686 10952 10976 I ReactNativeJS: voix entendue 0.72 s
-12-24 07:00:40.187 10952 10976 I ReactNativeJS: voix ar fournie : ثَاءْ
-12-24 07:00:40.767 10952 10976 I ReactNativeJS: voix entendue 0.41 s
-12-24 07:00:54.470 10952 10976 I ReactNativeJS: voix ar fournie : نَبَاتٌ
-12-24 07:00:55.328 10952 10976 I ReactNativeJS: voix entendue 0.72 s
-12-24 07:01:08.553 10952 10976 I ReactNativeJS: voix ar fournie : أَلِف
-12-24 07:01:09.233 10952 10976 I ReactNativeJS: voix entendue 0.55 s
-12-24 07:01:22.571 10952 10976 I ReactNativeJS: voix ar fournie : بَاءْ
-12-24 07:01:23.211 10952 10976 I ReactNativeJS: voix entendue 0.48 s
-12-24 07:01:36.387 10952 10976 I ReactNativeJS: voix ar fournie : نُون
-12-24 07:01:36.974 10952 10976 I ReactNativeJS: voix entendue 0.43 s
-12-24 07:01:38.460 10952 10976 I ReactNativeJS: voix ar fournie : نُون
-12-24 07:01:39.169 10952 10976 I ReactNativeJS: voix entendue 0.43 s
-12-24 07:02:24.372 10952 10976 I ReactNativeJS: voix ar fournie : هَذِهِ بِنْتٌ.
-12-24 07:02:25.645 10952 10976 I ReactNativeJS: voix entendue 1.15 s
-12-24 07:02:48.072 10952 10976 I ReactNativeJS: voix ar fournie : هَذَا نَبَاتٌ.
-12-24 07:02:49.920 10952 10976 I ReactNativeJS: voix ar fournie : ثَاءْ
-12-24 07:02:50.545 10952 10976 I ReactNativeJS: voix entendue 0.41 s
-12-24 07:03:14.583 10952 10976 I ReactNativeJS: voix ar fournie : تَاءْ
-12-24 07:03:15.212 10952 10976 I ReactNativeJS: voix entendue 0.41 s
-12-24 07:03:38.435 10952 10976 I ReactNativeJS: voix ar fournie : يَاءْ
-12-24 07:03:39.070 10952 10976 I ReactNativeJS: voix entendue 0.48 s
-12-24 07:04:29.593 11705 11728 I ReactNativeJS: Running "main"
-12-24 07:05:12.792 12066 12087 I ReactNativeJS: Running "main"
+12-25 02:25:58.997  4988  5025 I ReactNativeJS: Running "main"
+12-25 02:30:08.511  4988  5025 I ReactNativeJS: voix es fournie : hola
+12-25 02:30:09.260  4988  5025 I ReactNativeJS: voix entendue 0.58 s
+12-25 02:30:12.370  4988  5025 I ReactNativeJS: voix es fournie : buenas tardes
+12-25 02:30:13.782  4988  5025 I ReactNativeJS: voix entendue 1.30 s
+12-25 02:30:22.235  4988  5025 I ReactNativeJS: voix es fournie : buenas noches
+12-25 02:30:23.660  4988  5025 I ReactNativeJS: voix entendue 1.30 s
+12-25 02:30:32.052  4988  5025 I ReactNativeJS: voix es fournie : adiós
+12-25 02:30:33.078  4988  5025 I ReactNativeJS: voix entendue 0.91 s
+12-25 02:30:41.918  4988  5025 I ReactNativeJS: voix es fournie : sí
+12-25 02:30:42.623  4988  5025 I ReactNativeJS: voix entendue 0.55 s
+12-25 02:30:51.765  4988  5025 I ReactNativeJS: voix es fournie : buenas noches
+12-25 02:30:53.237  4988  5025 I ReactNativeJS: voix entendue 1.30 s
+12-25 02:31:03.633  4988  5025 I ReactNativeJS: voix es fournie : buenas noches
+12-25 02:31:05.113  4988  5025 I ReactNativeJS: voix entendue 1.30 s
+12-25 02:31:05.448  4988  5025 I ReactNativeJS: voix es fournie : buenas tardes
+12-25 02:31:06.883  4988  5025 I ReactNativeJS: voix entendue 1.30 s
+12-25 02:31:45.148  4988  5025 I ReactNativeJS: voix es fournie : sí
+12-25 02:31:45.857  4988  5025 I ReactNativeJS: voix entendue 0.55 s
+12-25 02:31:46.965  4988  5025 I ReactNativeJS: voix es fournie : hola
+12-25 02:31:47.666  4988  5025 I ReactNativeJS: voix entendue 0.58 s
+12-25 02:32:05.766  4988  5025 I ReactNativeJS: voix es fournie : hola
+12-25 02:32:06.473  4988  5025 I ReactNativeJS: voix entendue 0.58 s
+12-25 02:32:07.581  4988  5025 I ReactNativeJS: voix es fournie : adiós
+12-25 02:32:08.621  4988  5025 I ReactNativeJS: voix entendue 0.91 s
+12-25 02:32:28.401  4988  5025 I ReactNativeJS: voix es fournie : no
+12-25 02:32:29.208  4988  5025 I ReactNativeJS: voix entendue 0.67 s
+12-25 02:32:31.101  4988  5025 I ReactNativeJS: voix es fournie : gracias
+12-25 02:32:32.172  4988  5025 I ReactNativeJS: voix entendue 0.94 s
+12-25 02:32:40.918  4988  5025 I ReactNativeJS: voix es fournie : por favor
+12-25 02:32:42.051  4988  5025 I ReactNativeJS: voix entendue 1.01 s
+12-25 02:32:50.652  4988  5025 I ReactNativeJS: voix es fournie : perdón
+12-25 02:32:51.630  4988  5025 I ReactNativeJS: voix entendue 0.84 s
+12-25 02:33:00.468  4988  5025 I ReactNativeJS: voix es fournie : hasta mañana
+12-25 02:33:01.785  4988  5025 I ReactNativeJS: voix entendue 1.20 s
+12-25 02:33:10.215  4988  5025 I ReactNativeJS: voix es fournie : por favor
+12-25 02:33:11.373  4988  5025 I ReactNativeJS: voix entendue 1.01 s
+12-25 02:33:21.765  4988  5025 I ReactNativeJS: voix es fournie : por favor
+12-25 02:33:22.920  4988  5025 I ReactNativeJS: voix entendue 1.01 s
+12-25 02:33:23.831  4988  5025 I ReactNativeJS: voix es fournie : perdón
+12-25 02:33:24.791  4988  5025 I ReactNativeJS: voix entendue 0.84 s
+12-25 02:34:03.451  4988  5025 I ReactNativeJS: voix es fournie : no
+12-25 02:34:04.276  4988  5025 I ReactNativeJS: voix entendue 0.67 s
+12-25 02:34:05.248  4988  5025 I ReactNativeJS: voix es fournie : gracias
+12-25 02:34:06.310  4988  5025 I ReactNativeJS: voix entendue 0.94 s
+12-25 02:34:23.699  4988  5025 I ReactNativeJS: voix es fournie : gracias
+12-25 02:34:24.765  4988  5025 I ReactNativeJS: voix entendue 0.94 s
+12-25 02:34:25.748  4988  5025 I ReactNativeJS: voix es fournie : hasta mañana
+12-25 02:34:27.076  4988  5025 I ReactNativeJS: voix entendue 1.20 s
+12-25 02:34:56.082  4988  5025 I ReactNativeJS: voix es fournie : adiós
+12-25 02:34:57.140  4988  5025 I ReactNativeJS: voix entendue 0.91 s
+12-25 02:35:08.485  4988  5025 I ReactNativeJS: voix es fournie : adiós
+12-25 02:35:09.526  4988  5025 I ReactNativeJS: voix entendue 0.91 s
+12-25 02:35:10.253  4988  5025 I ReactNativeJS: voix es fournie : hasta mañana
+12-25 02:35:11.588  4988  5025 I ReactNativeJS: voix entendue 1.20 s
+12-25 02:35:22.299  4988  5025 I ReactNativeJS: voix es fournie : hasta mañana
+12-25 02:35:23.617  4988  5025 I ReactNativeJS: voix entendue 1.20 s
+12-25 02:35:36.741  4988  5025 I ReactNativeJS: voix es fournie : ¿Cómo estás?
+12-25 02:35:38.024  4988  5025 I ReactNativeJS: voix entendue 1.15 s
+12-25 02:35:50.902  4988  5025 I ReactNativeJS: voix es fournie : Buenas noches, papá.
+12-25 02:35:52.652  4988  5025 I ReactNativeJS: voix es fournie : No, gracias.
+12-25 02:35:53.963  4988  5025 I ReactNativeJS: voix entendue 1.18 s
+12-25 02:36:06.785  4988  5025 I ReactNativeJS: voix es fournie : ¡Hola, Sara!
+12-25 02:36:08.023  4988  5025 I ReactNativeJS: voix entendue 1.10 s
+12-25 02:36:20.999  4988  5025 I ReactNativeJS: voix es fournie : perdón
+12-25 02:36:21.962  4988  5025 I ReactNativeJS: voix entendue 0.84 s
+12-25 02:36:35.282  4988  5025 I ReactNativeJS: voix es fournie : por favor
+12-25 02:36:36.414  4988  5025 I ReactNativeJS: voix entendue 1.01 s
+12-25 02:37:02.103  4988  5025 I ReactNativeJS: voix es fournie : adiós
+12-25 02:37:03.144  4988  5025 I ReactNativeJS: voix entendue 0.91 s
+12-25 02:37:03.902  4988  5025 I ReactNativeJS: voix es fournie : ¿Qué tal?
+12-25 02:37:04.935  4988  5025 I ReactNativeJS: voix entendue 0.91 s
+12-25 02:37:30.336  4988  5025 I ReactNativeJS: voix es fournie : ¡Hola, Adam!
+12-25 02:37:31.604  4988  5025 I ReactNativeJS: voix entendue 1.10 s
+12-25 02:37:44.473  4988  5025 I ReactNativeJS: voix es fournie : hola
+12-25 02:37:45.200  4988  5025 I ReactNativeJS: voix entendue 0.58 s
+12-25 02:37:58.624  4988  5025 I ReactNativeJS: voix es fournie : no
+12-25 02:37:59.443  4988  5025 I ReactNativeJS: voix entendue 0.67 s
+12-25 02:38:00.419  4988  5025 I ReactNativeJS: voix es fournie : ¡Adiós, hasta mañana!
+12-25 02:38:02.098  4988  5025 I ReactNativeJS: voix entendue 1.51 s
+12-25 02:38:26.932  4988  5025 I ReactNativeJS: voix es fournie : por favor
+12-25 02:38:28.083  4988  5025 I ReactNativeJS: voix entendue 1.01 s
+12-25 02:38:41.015  4988  5025 I ReactNativeJS: voix es fournie : buenas tardes
+12-25 02:38:42.442  4988  5025 I ReactNativeJS: voix entendue 1.30 s
+12-25 02:38:54.816  4988  5025 I ReactNativeJS: voix es fournie : sí
+12-25 02:38:55.500  4988  5025 I ReactNativeJS: voix entendue 0.55 s
+12-25 02:39:09.204  4988  5025 I ReactNativeJS: voix es fournie : buenas noches
+12-25 02:39:10.640  4988  5025 I ReactNativeJS: voix entendue 1.30 s
+12-25 02:39:11.006  4988  5025 I ReactNativeJS: voix es fournie : ¡Muchas gracias!
+12-25 02:39:34.535  4988  5025 I ReactNativeJS: voix es fournie : Perdón, no entiendo.
+12-25 02:39:36.382  4988  5025 I ReactNativeJS: voix entendue 1.56 s
+12-25 02:39:59.104  4988  5025 I ReactNativeJS: voix es fournie : Buenas noches, papá.
+12-25 02:40:01.170  4988  5025 I ReactNativeJS: voix entendue 1.85 s
+12-25 02:40:45.682  4988  5025 I ReactNativeJS: voix es fournie : ¡Muchas gracias!
+12-25 02:40:47.223  4988  5025 I ReactNativeJS: voix entendue 1.42 s
+12-25 02:40:47.595  4988  5025 I ReactNativeJS: voix es fournie : Sí, soy yo.
+12-25 02:40:49.013  4988  5025 I ReactNativeJS: voix entendue 1.10 s
+12-25 02:41:33.601  4988  5025 I ReactNativeJS: voix es fournie : Buenas tardes, Adam.
+12-25 02:42:26.226  7153  7189 I ReactNativeJS: Running "main"
+12-25 02:43:07.417  7565  7586 I ReactNativeJS: Running "main"
+12-25 02:46:27.206  8502  8526 I ReactNativeJS: Running "main"
+12-25 02:49:12.724  9041  9064 I ReactNativeJS: Running "main"
+12-25 02:49:35.640  9041  9064 I ReactNativeJS: voix es fournie : la infancia
+12-25 02:49:36.971  9041  9064 I ReactNativeJS: voix entendue 1.18 s
+12-25 02:49:39.118  9041  9064 I ReactNativeJS: voix es fournie : nacer
+12-25 02:49:40.105  9041  9064 I ReactNativeJS: voix entendue 0.86 s
+12-25 02:49:41.666  9041  9064 I ReactNativeJS: voix es fournie : crecer
+12-25 02:49:54.667  9424  9448 I ReactNativeJS: Running "main"
+12-25 02:51:20.032  9580  9604 I ReactNativeJS: Running "main"
+12-25 02:53:35.979 10081 10103 I ReactNativeJS: Running "main"
+12-25 02:54:26.009 10081 10103 I ReactNativeJS: voix es fournie : adiós
+12-25 02:54:27.446 10081 10103 I ReactNativeJS: voix entendue 0.91 s
+12-25 02:54:31.601 10081 10103 I ReactNativeJS: voix es fournie : hola
+12-25 02:54:32.322 10081 10103 I ReactNativeJS: voix entendue 0.58 s
+12-25 02:54:35.785 10081 10103 I ReactNativeJS: voix es fournie : no
+12-25 02:54:36.574 10081 10103 I ReactNativeJS: voix entendue 0.67 s
+12-25 02:54:38.727 10262 10284 I ReactNativeJS: Running "main"
+12-25 02:59:53.437 10736 10759 I ReactNativeJS: Running "main"
+12-25 03:02:56.621 10736 10759 I ReactNativeJS: voix ar fournie : أَلِف
+12-25 03:02:57.355 10736 10759 I ReactNativeJS: voix entendue 0.55 s
+12-25 03:03:01.101 10736 10759 I ReactNativeJS: voix ar fournie : بَاءْ
+12-25 03:03:01.698 10736 10759 I ReactNativeJS: voix entendue 0.48 s
+12-25 03:03:10.900 10736 10759 I ReactNativeJS: voix ar fournie : تَاءْ
+12-25 03:03:11.427 10736 10759 I ReactNativeJS: voix entendue 0.41 s
+12-25 03:03:20.750 10736 10759 I ReactNativeJS: voix ar fournie : ثَاءْ
+12-25 03:03:21.298 10736 10759 I ReactNativeJS: voix entendue 0.41 s
+12-25 03:03:30.617 10736 10759 I ReactNativeJS: voix ar fournie : نُون
+12-25 03:03:31.186 10736 10759 I ReactNativeJS: voix entendue 0.43 s
+12-25 03:03:52.298 10736 10759 I ReactNativeJS: voix ar fournie : ثَاءْ
+12-25 03:03:52.888 10736 10759 I ReactNativeJS: voix entendue 0.41 s
+12-25 03:03:54.131 10736 10759 I ReactNativeJS: voix ar fournie : أَلِف
+12-25 03:03:54.825 10736 10759 I ReactNativeJS: voix entendue 0.55 s
+12-25 03:04:33.714 10736 10759 I ReactNativeJS: voix ar fournie : بَاءْ
+12-25 03:04:34.347 10736 10759 I ReactNativeJS: voix entendue 0.48 s
+12-25 03:04:54.215 10736 10759 I ReactNativeJS: voix ar fournie : تَاءْ
+12-25 03:04:54.782 10736 10759 I ReactNativeJS: voix entendue 0.41 s
+12-25 03:04:56.015 10736 10759 I ReactNativeJS: voix ar fournie : نُون
+12-25 03:04:56.587 10736 10759 I ReactNativeJS: voix entendue 0.43 s
+12-25 03:05:17.200 10736 10759 I ReactNativeJS: voix ar fournie : يَاءْ
+12-25 03:05:17.808 10736 10759 I ReactNativeJS: voix entendue 0.48 s
+12-25 03:05:19.934 10736 10759 I ReactNativeJS: voix ar fournie : بَابٌ
+12-25 03:05:20.679 10736 10759 I ReactNativeJS: voix entendue 0.62 s
+12-25 03:05:29.667 10736 10759 I ReactNativeJS: voix ar fournie : تِينٌ
+12-25 03:05:30.324 10736 10759 I ReactNativeJS: voix entendue 0.53 s
+12-25 03:05:39.467 10736 10759 I ReactNativeJS: voix ar fournie : نَبَاتٌ
+12-25 03:05:40.318 10736 10759 I ReactNativeJS: voix entendue 0.72 s
+12-25 03:05:49.250 10736 10759 I ReactNativeJS: voix ar fournie : بِنْتٌ
+12-25 03:05:50.003 10736 10759 I ReactNativeJS: voix entendue 0.62 s
+12-25 03:05:59.048 10736 10759 I ReactNativeJS: voix ar fournie : بَابٌ
+12-25 03:05:59.799 10736 10759 I ReactNativeJS: voix entendue 0.62 s
+12-25 03:06:10.816 10736 10759 I ReactNativeJS: voix ar fournie : بَابٌ
+12-25 03:06:11.582 10736 10759 I ReactNativeJS: voix entendue 0.62 s
+12-25 03:06:12.848 10736 10759 I ReactNativeJS: voix ar fournie : بِنْتٌ
+12-25 03:06:13.601 10736 10759 I ReactNativeJS: voix entendue 0.62 s
+12-25 03:06:52.288 10736 10759 I ReactNativeJS: voix ar fournie : تِينٌ
+12-25 03:06:52.960 10736 10759 I ReactNativeJS: voix entendue 0.53 s
+12-25 03:07:12.899 10736 10759 I ReactNativeJS: voix ar fournie : يَاءْ
+12-25 03:07:13.529 10736 10759 I ReactNativeJS: voix entendue 0.48 s
+12-25 03:07:14.648 10736 10759 I ReactNativeJS: voix ar fournie : نَبَاتٌ
+12-25 03:07:15.496 10736 10759 I ReactNativeJS: voix entendue 0.72 s
+12-25 03:07:57.332 10736 10759 I ReactNativeJS: voix ar fournie : يَاءْ
+12-25 03:07:57.989 10736 10759 I ReactNativeJS: voix entendue 0.48 s
+12-25 03:08:12.155 10736 10759 I ReactNativeJS: voix ar fournie : بَاءْ
+12-25 03:08:12.789 10736 10759 I ReactNativeJS: voix entendue 0.48 s
+12-25 03:08:13.948 10736 10759 I ReactNativeJS: voix ar fournie : نَبَاتٌ
+12-25 03:08:14.792 10736 10759 I ReactNativeJS: voix entendue 0.72 s
+12-25 03:08:28.248 10736 10759 I ReactNativeJS: voix ar fournie : أَلِف
+12-25 03:08:28.929 10736 10759 I ReactNativeJS: voix entendue 0.55 s
+12-25 03:08:42.398 10736 10759 I ReactNativeJS: voix ar fournie : بَابٌ
+12-25 03:08:43.158 10736 10759 I ReactNativeJS: voix entendue 0.62 s
+12-25 03:09:08.682 10736 10759 I ReactNativeJS: voix ar fournie : نَبَاتٌ
+12-25 03:09:09.523 10736 10759 I ReactNativeJS: voix entendue 0.72 s
+12-25 03:09:23.116 10736 10759 I ReactNativeJS: voix ar fournie : نُون
+12-25 03:09:23.696 10736 10759 I ReactNativeJS: voix entendue 0.43 s
+12-25 03:09:25.651 10736 10759 I ReactNativeJS: voix ar fournie : هَذَا تِينٌ.
+12-25 03:09:26.626 10736 10759 I ReactNativeJS: voix entendue 0.84 s
+12-25 03:09:51.748 10736 10759 I ReactNativeJS: voix ar fournie : بِنْتٌ
+12-25 03:09:52.500 10736 10759 I ReactNativeJS: voix entendue 0.62 s
+12-25 03:10:05.998 10736 10759 I ReactNativeJS: voix ar fournie : تِينٌ
+12-25 03:10:06.664 10736 10759 I ReactNativeJS: voix entendue 0.53 s
+12-25 03:10:20.335 10736 10759 I ReactNativeJS: voix ar fournie : يَاءْ
+12-25 03:10:20.983 10736 10759 I ReactNativeJS: voix entendue 0.48 s
+12-25 03:10:34.148 10736 10759 I ReactNativeJS: voix ar fournie : بَابٌ
+12-25 03:10:34.904 10736 10759 I ReactNativeJS: voix entendue 0.62 s
+12-25 03:10:48.265 10736 10759 I ReactNativeJS: voix ar fournie : تَاءْ
+12-25 03:10:48.833 10736 10759 I ReactNativeJS: voix entendue 0.41 s
+12-25 03:10:50.351 10736 10759 I ReactNativeJS: voix ar fournie : هَذَا بَابٌ.
+12-25 03:10:51.443 10736 10759 I ReactNativeJS: voix entendue 0.96 s
+12-25 03:11:16.884 10736 10759 I ReactNativeJS: voix ar fournie : أَلِف
+12-25 03:11:17.601 10736 10759 I ReactNativeJS: voix entendue 0.55 s
+12-25 03:11:18.615 10736 10759 I ReactNativeJS: voix ar fournie : بِنْتٌ
+12-25 03:11:19.366 10736 10759 I ReactNativeJS: voix entendue 0.62 s
+12-25 03:11:45.319 10736 10759 I ReactNativeJS: voix ar fournie : ثَاءْ
+12-25 03:11:45.892 10736 10759 I ReactNativeJS: voix entendue 0.41 s
+12-25 03:11:47.118 10736 10759 I ReactNativeJS: voix ar fournie : نُون
+12-25 03:11:47.840 10736 10759 I ReactNativeJS: voix entendue 0.43 s
+12-25 03:12:32.984 10736 10759 I ReactNativeJS: voix ar fournie : هَذِهِ بِنْتٌ.
+12-25 03:12:34.290 10736 10759 I ReactNativeJS: voix entendue 1.15 s
+12-25 03:12:34.886 10736 10759 I ReactNativeJS: voix ar fournie : بَاءْ
+12-25 03:12:35.620 10736 10759 I ReactNativeJS: voix entendue 0.48 s
+12-25 03:12:59.105 10736 10759 I ReactNativeJS: voix ar fournie : تَاءْ
+12-25 03:12:59.802 10736 10759 I ReactNativeJS: voix entendue 0.41 s
+12-25 03:13:23.934 10736 10759 I ReactNativeJS: voix ar fournie : ثَاءْ
+12-25 03:13:24.590 10736 10759 I ReactNativeJS: voix entendue 0.41 s
+12-25 03:13:48.292 10736 10759 I ReactNativeJS: voix ar fournie : هَذِهِ بِنْتٌ.
+12-25 03:13:49.822 10736 10759 I ReactNativeJS: voix entendue 1.15 s
+12-25 03:14:35.717 10736 10759 I ReactNativeJS: voix ar fournie : هَذَا نَبَاتٌ.
+12-25 03:14:36.788 10736 10759 I ReactNativeJS: voix entendue 0.96 s
+12-25 03:15:25.184 11481 11504 I ReactNativeJS: Running "main"
+12-25 03:16:01.753 11837 11859 I ReactNativeJS: Running "main"
