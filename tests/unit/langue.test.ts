@@ -128,6 +128,7 @@ describe('phrases complétées et arabe écrit', () => {
   });
 
   it('« : », « ? » et les guillemets ne passent pas seuls à la ligne', () => {
+    expect(tied('-keit, (-**é**) et **-er**, mais au-dessus, vas-**y** et 3 - 2')).toBe('-\uFEFFkeit, (-\uFEFF**é**) et **-\uFEFFer**, mais au-dessus, vas-**y** et 3 - 2');
     expect(tied('On dit « tu » : « ça va ? » à 9 h 30')).toBe('On dit «\u00A0tu\u00A0»\u00A0: «\u00A0ça va\u00A0?\u00A0» à 9\u00A0h 30');
   });
 

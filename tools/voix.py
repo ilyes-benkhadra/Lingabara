@@ -19,6 +19,16 @@ VOICES = {'fr': [30], 'es': [28, 29], 'it': [35, 36], 'en': [3, 16], 'de': [0], 
 K = {'fr': 'fr', 'es': 'es', 'it': 'it', 'en': 'en-us'}
 
 
+# Des mots que le moteur lit mal : comment les lui écrire pour qu'il les dise bien. Le texte affiché ne change pas.
+SPELL = {'fr': [(r'\bpull(s?)\b(?!-)', r'pulle\1'), (r'\bamer(s?)\b', r'amère\1')]}
+
+
+def spell(lang, text):
+    for a, b in SPELL.get(lang, []):
+        text = re.sub(a, b, text)
+    return text
+
+
 def engine(lang):
     if lang == 'ar':
         d = MODELS + 'nabra-82m-arabic-int8/'
@@ -231,7 +241,7 @@ def main(lang, check, redo=False):
         else:
             tries = [(*t, sid) for t in tries]
         for t, sp, middle, who in tries:
-            a = tts.generate(t, sid=who, speed=sp)
+            a = tts.generate(spell(lang, t), sid=who, speed=sp)
             x = np.asarray(a.samples, np.float32)
             if lang == 'ar':
                 x = without_breath(x, a.sample_rate)
