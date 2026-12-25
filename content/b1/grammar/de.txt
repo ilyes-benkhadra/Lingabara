@@ -1232,7 +1232,7 @@ Pour présenter un monument : **wurde** + **von** + auteur + date + participe à
 T| auteur | Das Schloss wurde von einem Italiener gebaut. | par un Italien
 T| date | Es wurde 1750 eröffnet. | il a été inauguré en 1750
 T| lieu | Die Steine wurden aus Ägypten gebracht. | apportées d'Égypte
-! Ordre habituel : **qui, quand, où** puis le participe : « Der Turm wurde **von Eiffel 1889 in Paris** gebaut ».
+! Ordre le plus courant : **qui, quand, où**, puis le participe : « Der Turm wurde **von Eiffel 1889 in Paris** gebaut ».
 E Die Kirche *wurde von* Mönchen *gegründet*. = L'église a été fondée par des moines.
 E Das Theater *wurde* im Krieg *zerstört*. = Le théâtre a été détruit pendant la guerre.
 E *Von wem wurde* diese Brücke *entworfen*? = Par qui ce pont a-t-il été conçu ?

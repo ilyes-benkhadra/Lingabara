@@ -34,7 +34,7 @@ J'aime le *style* simple de cette église. | I like the simple *style* of this c
 la façade[les façades] | the front, the façade
 La *façade* a été repeinte en jaune. | The *façade* has been repainted yellow.
 restaurer | to restore
-On *restaure~rénove~répare* le toit depuis cinq ans. | They have been *restoring* the roof for five years.
+On *restaure~rénove~refait~répare* le toit depuis cinq ans. | They have been *restoring* the roof for five years.
 l'emblème (masculin)[les emblèmes] | the emblem, the symbol
 Cette tour est devenue l'*emblème* de la ville. | This tower has become the *symbol* of the city.
 majestueux[majestueuse] | majestic
@@ -55,7 +55,7 @@ Le quartier est *méconnaissable* aujourd'hui. | The area is *unrecognisable* to
 pavé | cobbled
 Les rues *pavées* étaient dangereuses sous la pluie. | The *cobbled* streets were dangerous in the rain.
 la charrette[les charrettes] | the cart
-Mon arrière-grand-père livrait le lait en *charrette*. | My great-grandfather delivered milk by *cart*.
+Mon arrière-grand-père livrait le lait en *charrette~carriole*. | My great-grandfather delivered milk by *cart*.
 l'éclairage (masculin) | the lighting
 L'*éclairage* au gaz donnait une lumière douce. | The gas *lighting* gave a soft light.
 la population[les populations] | the population
@@ -76,7 +76,7 @@ Mon *raccourci* nous a pris une heure de plus. | My *shortcut* took us an extra 
 la piste cyclable[les pistes cyclables] | the cycle lane
 La *piste cyclable* s'arrête au milieu de nulle part. | The *cycle lane* stops in the middle of nowhere.
 longer | to go along
-*Longez~Suivez* la rivière jusqu'au vieux moulin. | *Go along* the river as far as the old mill.
+*Longez~Suivez~Longe~Suis* la rivière jusqu'au vieux moulin. | *Go along* the river as far as the old mill.
 le passage piéton[les passages piétons] | the pedestrian crossing
 Le chien attend toujours au *passage piéton~passage piétons~passage pour piétons~passage clouté*. | The dog always waits at the *pedestrian crossing*.
 à deux pas de | a stone's throw from

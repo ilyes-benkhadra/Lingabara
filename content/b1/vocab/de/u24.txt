@@ -65,8 +65,8 @@ In der *Fußnote* steht, woher das Zitat stammt. | La *note de bas de page* indi
 ## Relier les idées | Linking ideas
 ergänzen | compléter
 Bitte *ergänzen* Sie die fehlenden Wörter. | Veuillez *compléter* les mots manquants.
-darüber hinaus | de plus, au-delà
-*Darüber hinaus~Außerdem~Zudem~Zusätzlich* bietet die Schule kostenlose Kurse an. | *De plus*, l'école propose des cours gratuits.
+darüber hinaus | de plus, en plus
+*Darüber hinaus~Außerdem~Zudem~Zusätzlich~Des Weiteren* bietet die Schule kostenlose Kurse an. | *De plus*, l'école propose des cours gratuits.
 hingegen | en revanche
 Mein Bruder ist ordentlich, ich *hingegen~dagegen~jedoch~aber* bin chaotisch. | Mon frère est ordonné, moi *en revanche* je suis brouillon.
 ebenfalls | également
@@ -94,9 +94,9 @@ Vor dem Umzug sollten wir alle Vor- und Nachteile *abwägen*. | Avant de démén
 Ihr letztes Argument finde ich besonders *überzeugend~stark*. | Je trouve votre dernier argument particulièrement *convaincant*.
 die Grundlage[die Grundlagen] | la base, le fondement
 Vertrauen ist die *Grundlage~Basis* jeder Freundschaft. | La confiance est la *base* de toute amitié.
-die Perspektive[die Perspektiven] | la perspective
+die Perspektive[die Perspektiven] | la perspective, le point de vue
 Aus dieser *Perspektive~Sicht* habe ich das nie gesehen. | Je n'ai jamais vu les choses sous cette *perspective*.
-die Sichtweise[die Sichtweisen] | la façon de voir
+die Sichtweise[die Sichtweisen] | la façon de voir, le point de vue
 Seine *Sichtweise~Sicht~Perspektive* hat sich mit den Jahren geändert. | Sa *façon de voir* a changé avec les années.
 das Gesamtbild | la vue d'ensemble
 Erst am Ende ergibt sich ein klares *Gesamtbild*. | Ce n'est qu'à la fin que se dégage une *vue d'ensemble* claire.

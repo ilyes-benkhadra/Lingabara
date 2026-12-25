@@ -34,7 +34,7 @@ In unserer Straße gab es letzte Woche drei *Einbrüche*. | Il y a eu trois *cam
 verletzt | blessé
 Bei dem Unfall wurden zwei Kinder leicht *verletzt*. | Deux enfants ont été légèrement *blessés* dans l'accident.
 die Überschwemmung[die Überschwemmungen] | l'inondation
-Nach der *Überschwemmung~Flut* stand das Wasser bis zu den Fenstern. | Après l'*inondation*, l'eau arrivait jusqu'aux fenêtres.
+Nach der *Überschwemmung~Flut~Überflutung* stand das Wasser bis zu den Fenstern. | Après l'*inondation*, l'eau arrivait jusqu'aux fenêtres.
 der Verdächtige[die Verdächtigen] | le suspect
 Der *Verdächtige* wurde am Flughafen gefasst. | Le *suspect* a été arrêté à l'aéroport.
 verhaften | arrêter (police)
@@ -93,9 +93,9 @@ Die Geschichte klingt nicht sehr *glaubwürdig~glaubhaft*. | L'histoire ne para�
 die Tatsache[die Tatsachen] | le fait
 Eine Meinung ist noch lange keine *Tatsache*. | Une opinion est loin d'être un *fait*.
 beweisen[hat bewiesen] | prouver
-Niemand konnte bisher *beweisen*, dass das Foto echt ist. | Personne n'a pu *prouver* jusqu'ici que la photo est authentique.
+Niemand konnte bisher *beweisen~belegen*, dass das Foto echt ist. | Personne n'a pu *prouver* jusqu'ici que la photo est authentique.
 der Beweis[die Beweise] | la preuve
-Ohne *Beweise* glaube ich dir kein Wort. | Sans *preuves*, je ne crois pas un mot de ce que tu dis.
+Ohne *Beweise~Belege* glaube ich dir kein Wort. | Sans *preuves*, je ne crois pas un mot de ce que tu dis.
 echt | authentique, vrai
 Ist dieses Bild *echt~authentisch* oder hat es ein Computer gemacht? | Cette image est-elle *authentique* ou faite par un ordinateur ?
 erfunden | inventé

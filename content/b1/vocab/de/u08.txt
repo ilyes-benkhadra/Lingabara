@@ -7,7 +7,7 @@ Sie kommt aus einer *wohlhabenden~reichen* Familie, spricht aber nie darüber. |
 arm | pauvre
 Meine Großeltern waren *arm*, aber sehr großzügig. | Mes grands-parents étaient *pauvres*, mais très généreux.
 verschwenden | gaspiller
-*Verschwende~Verschwend* dein Geld nicht für solchen Kram! | Ne *gaspille* pas ton argent pour ce genre de bricoles !
+*Verschwende~Verschwend~Vergeude* dein Geld nicht für solchen Kram! | Ne *gaspille* pas ton argent pour ce genre de bricoles !
 sich leisten | s'offrir, se permettre
 Einen Urlaub in Japan kann ich mir nicht *leisten*. | Je ne peux pas *m'offrir* des vacances au Japon.
 das Taschengeld | l'argent de poche
@@ -28,7 +28,7 @@ Zwanzig Euro für vier Personen, das wird *knapp~eng*! | Vingt euros pour quatre
 die Ausgabe[die Ausgaben] | la dépense
 Schreib einen Monat lang alle *Ausgaben* auf. | Note toutes tes *dépenses* pendant un mois.
 die Einnahme[die Einnahmen] | la recette, la rentrée d'argent
-In diesem Monat waren die *Einnahmen* höher als die Kosten. | Ce mois-ci, les *recettes* ont été plus élevées que les frais.
+In diesem Monat waren die *Einnahmen~Einkünfte* höher als die Kosten. | Ce mois-ci, les *recettes* ont été plus élevées que les frais.
 berechnen | calculer
 Kannst du *berechnen~ausrechnen*, wie viel jeder zahlen muss? | Peux-tu *calculer* combien chacun doit payer ?
 zurücklegen[hat zurückgelegt] | mettre de côté
@@ -38,7 +38,7 @@ Für *Lebensmittel~Essen* geben wir zu viel Geld aus. | Nous dépensons trop d'a
 durchschnittlich | en moyenne
 Eine Familie zahlt *durchschnittlich~im Durchschnitt~im Schnitt* neunzig Euro für Strom. | Une famille paie *en moyenne* quatre-vingt-dix euros d'électricité.
 unnötig | inutile
-Streich zuerst alle *unnötigen~überflüssigen* Ausgaben. | Supprime d'abord toutes les dépenses *inutiles*.
+Streich zuerst alle *unnötigen~überflüssigen~unnützen* Ausgaben. | Supprime d'abord toutes les dépenses *inutiles*.
 auskommen mit[ist ausgekommen] | s'en sortir avec
 Mit tausend Euro kann man hier kaum *auskommen~zurechtkommen~über die Runden kommen*. | On peut difficilement *s'en sortir* ici avec mille euros.
 ## À la banque | At the bank

@@ -37,7 +37,7 @@ ablaufen[ist abgelaufen] | expirer
 Die Frist für den Antrag ist gestern *abgelaufen*. | Le délai pour la demande a *expiré* hier.
 beglaubigt | certifié conforme
 Ich brauche eine *beglaubigte* Kopie meines Diploms. | J'ai besoin d'une copie *certifiée conforme* de mon diplôme.
-das Amt[die Ämter] | le service administratif
+das Amt[die Ämter] | le service administratif, l'administration
 Das *Amt* hat nur am Vormittag geöffnet. | Le *service* n'est ouvert que le matin.
 einreichen[hat eingereicht] | déposer (un dossier)
 Haben Sie alle Unterlagen schon *eingereicht~abgegeben*? | Avez-vous déjà *déposé* tous les documents ?

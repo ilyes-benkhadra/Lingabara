@@ -82,7 +82,7 @@ Die Schublade *klemmt*, du musst fest ziehen. | Le tiroir *coince*, il faut tire
 die Glühbirne[die Glühbirnen] | l'ampoule
 Im Flur muss man die *Glühbirne~Birne* wechseln. | Il faut changer l'*ampoule* dans le couloir.
 auseinandernehmen | démonter
-Er hat das Radio *auseinandergenommen~zerlegt* und nie wieder zusammengebaut. | Il a *démonté* la radio et ne l'a jamais remontée.
+Er hat das Radio *auseinandergenommen~zerlegt~auseinandergebaut* und nie wieder zusammengebaut. | Il a *démonté* la radio et ne l'a jamais remontée.
 ## Lire un mode d'emploi | Reading a user manual
 die Gebrauchsanweisung~die Bedienungsanleitung[die Gebrauchsanweisungen] | le mode d'emploi
 Niemand liest freiwillig eine *Gebrauchsanweisung~Bedienungsanleitung*. | Personne ne lit un *mode d'emploi* de son plein gré.

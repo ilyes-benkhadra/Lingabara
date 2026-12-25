@@ -32,9 +32,9 @@ Una de las *ruedas* de la maleta no gira. | Une des *roues* de la valise ne tour
 el tornillo | la vis
 Falta un *tornillo* en la pata izquierda. | Il manque une *vis* au pied gauche.
 la ranura | la fente
-Mete la moneda en la *ranura* de arriba. | Mets la pièce dans la *fente* du haut.
+Mete la moneda en la *ranura~rendija* de arriba. | Mets la pièce dans la *fente* du haut.
 pulsar~apretar | appuyer sur (un bouton)
-*Pulse~Apriete~Presione* el botón verde durante tres segundos. | *Appuyez sur* le bouton vert pendant trois secondes.
+*Pulse~Apriete~Presione~Pulsad~Pulsen~Apretad~Aprieten~Presionad~Presionen* el botón verde durante tres segundos. | *Appuyez sur* le bouton vert pendant trois secondes.
 encender | allumer
 Se *enciende* con el botón de atrás. | Ça s'*allume* avec le bouton de derrière.
 apagar | éteindre

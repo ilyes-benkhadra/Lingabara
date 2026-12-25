@@ -85,7 +85,7 @@
 كَلَّفَ الْمَطَارُ الْجَدِيدُ أَكْثَرَ مِنْ *مِلْيَارِ~بِلْيُونِ* يُورُو وَلَمْ يُفْتَحْ بَعْدُ. | Le nouvel aéroport a coûté plus d'un *milliard* d'euros et n'a pas encore ouvert.
 ## Vrai ou faux ? | True or false?
 الْمَصْدَر[الْمَصَادِر] | la source
-لَمْ يَذْكُرِ الْمَقَالُ أَيَّ *مَصْدَرٍ* وَلِذَلِكَ لَا أُصَدِّقُهُ. | L'article n'a cité aucune *source*, c'est pourquoi je ne le crois pas.
+لَمْ يَذْكُرِ الْمَقَالُ أَيَّ *مَصْدَرٍ~مَرْجِعٍ* وَلِذَلِكَ لَا أُصَدِّقُهُ. | L'article n'a cité aucune *source*, c'est pourquoi je ne le crois pas.
 زَائِفٌ | faux, truqué
 اِكْتَشَفَ الْمَتْحَفُ أَنَّ لَوْحَتَهُ الشَّهِيرَةَ *زَائِفَةٌ~مُزَيَّفَةٌ~مُزَوَّرَةٌ~غَيْرُ أَصْلِيَّةٍ* مُنْذُ الْبِدَايَةِ. | Le musée a découvert que son célèbre tableau était *faux* depuis le début.
 تَحَقَّقَ مِنْ | vérifier

@@ -4,7 +4,7 @@ non essere d'accordo | ne pas être d'accord
 Mi dispiace, ma *non sono d'accordo* con te. | Je suis désolé, mais je *ne suis pas d'accord* avec toi.
 il conflitto | le conflit
 Evita sempre il *conflitto*, anche quando ha ragione. | Il évite toujours le *conflit*, même quand il a raison.
-la disputa | le différend
+la disputa | le différend, le conflit
 La *disputa~lite* tra i due fratelli dura da anni. | Le *différend* entre les deux frères dure depuis des années.
 sbagliarsi | se tromper
 Credo che tu *ti sbagli* di grosso. | Je crois que tu *te trompes* lourdement.
@@ -17,7 +17,7 @@ Non serve *alzare la voce~alzare il tono* per avere ragione. | Il ne sert à rie
 essere fuori discussione | être hors de question
 Pagare il doppio *è fuori discussione~è fuori questione~è escluso*! | Payer le double, *c'est hors de question* !
 esprimere | exprimer
-Ognuno può *esprimere~dire* la propria opinione. | Chacun peut *exprimer* son opinion.
+Ognuno può *esprimere~dire~esporre* la propria opinione. | Chacun peut *exprimer* son opinion.
 in fondo | au fond
 *In fondo~In fin dei conti* vogliamo la stessa cosa. | *Au fond*, nous voulons la même chose.
 ## Demander une faveur | Asking a favour
@@ -36,7 +36,7 @@ L'*innaffiatoio* è sul balcone, dietro le piante. | L'*arrosoir* est sur le bal
 premuroso | attentionné, prévenant
 Sei molto *premuroso~premurosa~gentile~attento~attenta*, grazie per la coperta. | Tu es très *attentionné*, merci pour la couverture.
 abbassare | baisser
-Per favore, *abbassi* il volume, i bambini dormono. | S'il vous plaît, *baissez* le volume, les enfants dorment.
+Per favore, *abbassi~abbassate* il volume, i bambini dormono. | S'il vous plaît, *baissez* le volume, les enfants dorment.
 nel frattempo | en attendant, entre-temps
 Io cucino, tu *nel frattempo~intanto* apparecchia. | Je cuisine ; toi, *en attendant*, mets la table.
 la cortesia | la courtoisie, le service rendu

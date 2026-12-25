@@ -21,7 +21,7 @@ Das *Bild* ist ein bisschen dunkel. | L'*image* est un peu sombre.
 die Gelegenheit[die Gelegenheiten] | l'occasion
 Diese *Gelegenheit~Chance* kommt nicht zweimal. | Cette *occasion* ne se présentera pas deux fois.
 ## Chercher un emploi | Looking for a job
-die Stelle{l'emploi}~der Job[die Stellen] | l'emploi
+die Stelle{l'emploi}~der Job[die Stellen] | l'emploi, le poste
 Meine Tochter sucht eine *Stelle~Arbeit~Arbeitsstelle~Anstellung* in Hamburg. | Ma fille cherche un *emploi* à Hambourg.
 das Stellenangebot[die Stellenangebote] | l'offre d'emploi
 Dieses *Stellenangebot~Jobangebot* ist genau richtig für dich. | Cette *offre d'emploi* est exactement ce qu'il te faut.
@@ -81,7 +81,7 @@ die Einzelheit~das Detail[die Einzelheiten] | le détail
 Die *Einzelheiten~Details* besprechen wir morgen. | Nous parlerons des *détails* demain.
 enthalten[enthält, hat enthalten] | inclure
 Der Preis *enthält~beinhaltet~umfasst* auch das Frühstück. | Le prix *inclut* aussi le petit déjeuner.
-die Voraussetzung[die Voraussetzungen] | la condition requise
+die Voraussetzung[die Voraussetzungen] | la condition (préalable), le prérequis
 Gute Englischkenntnisse sind *Voraussetzung~erforderlich~notwendig~nötig*. | De bonnes connaissances d'anglais sont *requises*.
 ## Objets à vendre | Things for sale
 die Kamera[die Kameras] | l'appareil photo

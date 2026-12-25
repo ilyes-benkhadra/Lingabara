@@ -26,7 +26,7 @@ Mi serve un *certificato~atto* di nascita recente. | J'ai besoin d'un *acte* de 
 il permesso di soggiorno | le permis de séjour
 Rinnovo il *permesso di soggiorno* ogni due anni. | Je renouvelle mon *permis de séjour* tous les deux ans.
 rinnovare | renouveler
-Ho dimenticato di *rinnovare* il passaporto. | J'ai oublié de *renouveler* mon passeport.
+Ho dimenticato di *rinnovare~rifare* il passaporto. | J'ai oublié de *renouveler* mon passeport.
 il duplicato | le duplicata
 Per avere un *duplicato* bisogna pagare dieci euro. | Pour avoir un *duplicata*, il faut payer dix euros.
 l'anagrafe | l'état civil

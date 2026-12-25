@@ -3,7 +3,7 @@
 la specialità | la spécialité (plat)
 La *specialità* della zona è una zuppa di pesce. | La *spécialité* de la région est une soupe de poisson.
 la portata | le plat (d'un repas)
-Al matrimonio hanno servito otto *portate~piatti*! | Au mariage, on a servi huit *plats* !
+Al matrimonio hanno servito otto *portate~piatti~pietanze*! | Au mariage, on a servi huit *plats* !
 il contorno | la garniture, l'accompagnement
 Come *contorno~accompagnamento* prendo le patate al forno. | Comme *accompagnement*, je prends les pommes de terre au four.
 il primo (piatto) | le premier plat (pâtes, riz)
@@ -25,7 +25,7 @@ accogliere | accueillir
 Ci hanno *accolti~ricevuti* con un enorme piatto di frutta. | Ils nous ont *accueillis* avec une énorme assiette de fruits.
 il padrone di casa | le maître de maison
 Il *padrone di casa* serve sempre il tè agli ospiti. | Le *maître de maison* sert toujours le thé aux invités.
-l'ospitalità | l'hospitalité
+l'ospitalità | l'hospitalité, l'accueil
 Grazie mille per la vostra *ospitalità~accoglienza*! | Merci mille fois pour votre *hospitalité* !
 stringere la mano a | serrer la main à
 Ha *stretto la mano a~dato la mano a* tutti i presenti. | Il a *serré la main à* toutes les personnes présentes.
@@ -61,7 +61,7 @@ Durante il *digiuno* non si beve nemmeno acqua. | Pendant le *jeûne*, on ne boi
 il rito | le rite
 Questo *rito~rituale* esiste da più di mille anni. | Ce *rite* existe depuis plus de mille ans.
 tramandare | transmettre (de génération en génération)
-Queste ricette si *tramandano* di madre in figlia. | Ces recettes se *transmettent* de mère en fille.
+Queste ricette si *tramandano~trasmettono~passano* di madre in figlia. | Ces recettes se *transmettent* de mère en fille.
 ## Idées reçues | Common stereotypes
 il pregiudizio | le préjugé
 Viaggiare aiuta a combattere i *pregiudizi*. | Voyager aide à combattre les *préjugés*.

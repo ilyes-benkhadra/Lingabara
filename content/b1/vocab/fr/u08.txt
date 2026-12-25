@@ -5,7 +5,7 @@ La moitié de mes *revenus* part dans le loyer. | Half of my *income* goes on re
 riche | rich
 Elle vient d'une famille *riche~aisée~fortunée*, mais elle le cache. | She comes from a *rich* family, but she hides it.
 gaspiller | to waste
-Arrête de *gaspiller* ton argent en gadgets ! | Stop *wasting* your money on gadgets!
+Arrête de *gaspiller~gâcher~dilapider* ton argent en gadgets ! | Stop *wasting* your money on gadgets!
 l'argent de poche | pocket money
 Je reçois mon *argent de poche* le premier du mois. | I get my *pocket money* on the first of the month.
 se faire plaisir | to treat oneself
@@ -32,7 +32,7 @@ Je *mets de côté~économise~épargne* cinquante euros chaque mois. | I *put as
 les courses | the shopping, the groceries
 Les *courses* coûtent plus cher que l'année dernière. | The *shopping* costs more than last year.
 réduire[réduit] | to reduce, to cut down on
-Il faut *réduire~diminuer~limiter* nos sorties au restaurant. | We need to *cut down on* eating out.
+Il faut *réduire~restreindre~diminuer~limiter* nos sorties au restaurant. | We need to *cut down on* eating out.
 superflu | unnecessary, superfluous
 Évitez les achats *superflus~inutiles* avant les vacances. | Avoid *unnecessary* purchases before the holidays.
 en moyenne | on average
@@ -74,7 +74,7 @@ Les *mensualités* sont trop élevées pour nous. | The *monthly payments* are t
 s'endetter | to get into debt
 C'est facile de *s'endetter* avec une carte de crédit. | It's easy to *get into debt* with a credit card.
 s'accumuler | to pile up
-Les factures *s'accumulent~s'entassent~s'empilent* sur mon bureau. | The bills are *piling up* on my desk.
+Les factures *s'accumulent~s'amoncellent~s'amassent~s'entassent~s'empilent* sur mon bureau. | The bills are *piling up* on my desk.
 le banquier[la banquière] | the banker, the bank manager
 Mon *banquier* m'appelle plus souvent que ma mère. | My *bank manager* calls me more often than my mother.
 l'aide financière[les aides financières] | the financial help
@@ -85,7 +85,7 @@ les moyens | the means (money)
 Nous n'avons pas les *moyens* d'acheter une maison ici. | We don't have the *means* to buy a house here.
 ## Acheter malin | Smart shopping
 comparer | to compare
-*Compare* les prix avant d'aller au magasin. | *Compare* prices before you go to the shop.
+*Compare~Comparez* les prix avant d'aller au magasin. | *Compare* prices before you go to the shop.
 marchander | to haggle
 Je suis trop timide pour *marchander~négocier* au marché. | I'm too shy to *haggle* at the market.
 le marché aux puces[les marchés aux puces] | the flea market

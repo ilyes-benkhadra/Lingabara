@@ -13,7 +13,7 @@ Podemos *negociar~regatear~discutir* el precio si pagas en efectivo. | Nous pouv
 el comprador | l'acheteur
 Ya tengo un *comprador* para el piso. | J'ai déjà un *acheteur* pour l'appartement.
 contactar | contacter
-Para más información, *contacte~póngase en contacto* con la agencia. | Pour plus d'informations, *contactez* l'agence.
+Para más información, *contacte~póngase en contacto~contacten~contactad* con la agencia. | Pour plus d'informations, *contactez* l'agence.
 la descripción | la description
 La *descripción* del piso no es muy clara. | La *description* de l'appartement n'est pas très claire.
 la imagen[las imágenes] | l'image
@@ -27,7 +27,7 @@ la oferta de trabajo | l'offre d'emploi
 Leo las *ofertas de trabajo~ofertas de empleo* todas las mañanas. | Je lis les *offres d'emploi* tous les matins.
 solicitar un puesto | postuler
 He decidido *solicitar un puesto~solicitar un empleo~solicitar un trabajo~solicitar trabajo~solicitar empleo~pedir trabajo~presentar mi candidatura~postularme~postular* en esa escuela. | J'ai décidé de *postuler* dans cette école.
-el puesto | le poste
+el puesto | le poste, l'emploi
 El *puesto~empleo~trabajo* es para una persona con experiencia. | Le *poste* est pour une personne expérimentée.
 la entrevista | l'entretien
 La *entrevista* es el lunes a las diez. | L'*entretien* est lundi à dix heures.
@@ -81,7 +81,7 @@ el detalle | le détail
 ¿Me puede dar más *detalles* sobre el puesto? | Pouvez-vous me donner plus de *détails* sur le poste ?
 incluir[incluye] | inclure
 El precio *incluye* la entrega a domicilio. | Le prix *inclut* la livraison à domicile.
-el requisito | l'exigence, la condition requise
+el requisito | la condition (exigée), l'exigence
 Hablar inglés es el primer *requisito* para este trabajo. | Parler anglais est la première *exigence* pour ce travail.
 ## Objets à vendre | Things for sale
 la cámara de fotos | l'appareil photo

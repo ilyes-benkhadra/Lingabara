@@ -59,7 +59,7 @@ Wer ein Versprechen *bricht*, verliert das Vertrauen der anderen. | Celui qui *r
 streng | sévère, strict
 Unsere Trainerin ist *streng*, aber wir mögen sie. | Notre entraîneuse est *sévère*, mais nous l'aimons bien.
 die Anweisung[die Anweisungen] | la consigne, l'instruction
-Folgen Sie bitte den *Anweisungen~Instruktionen* des Personals. | Veuillez suivre les *consignes* du personnel.
+Folgen Sie bitte den *Anweisungen~Instruktionen~Anordnungen* des Personals. | Veuillez suivre les *consignes* du personnel.
 die Pflicht[die Pflichten] | le devoir, l'obligation
 Es ist unsere *Pflicht*, den Verletzten zu helfen. | C'est notre *devoir* d'aider les blessés.
 ## Témoins et versions | Witnesses and versions

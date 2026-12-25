@@ -32,7 +32,7 @@ L'*interruttore* della luce è dietro la porta. | L'*interrupteur* de la lumièr
 la spina | la prise mâle, la fiche
 Stacca la *spina* prima di pulire il forno. | Débranche la *prise* avant de nettoyer le four.
 la ruota | la roue
-Una *ruota* della valigia non gira più. | Une *roue* de la valise ne tourne plus.
+Una *ruota~rotella* della valigia non gira più. | Une *roue* de la valise ne tourne plus.
 l'altoparlante | le haut-parleur
 L'*altoparlante* del telefono è troppo debole. | Le *haut-parleur* du téléphone est trop faible.
 il fondo | le fond
@@ -82,7 +82,7 @@ Ho visto una *scintilla* uscire dalla presa. | J'ai vu une *étincelle* sortir d
 spegnersi | s'éteindre
 Il computer *si spegne* da solo ogni dieci minuti. | L'ordinateur *s'éteint* tout seul toutes les dix minutes.
 riaccendere | rallumer
-Prova a spegnerlo e a *riaccenderlo*. | Essaie de l'éteindre et de le *rallumer*.
+Prova a spegnerlo e a *riaccenderlo~riavviarlo*. | Essaie de l'éteindre et de le *rallumer*.
 ## Lire un mode d'emploi | Reading a user manual
 le istruzioni | le mode d'emploi, les instructions
 Leggi le *istruzioni~istruzioni per l'uso~istruzioni d'uso* prima di montare l'armadio. | Lis le *mode d'emploi* avant de monter l'armoire.

@@ -53,7 +53,7 @@ Pagar tarde supone un *recargo* del diez por ciento. | Payer en retard entraîne
 la subvención | la subvention
 La asociación recibe una *subvención~ayuda* de la región. | L'association reçoit une *subvention* de la région.
 tener derecho a | avoir droit à
-*Tiene derecho a* una reducción de la tarifa. | Vous *avez droit à* une réduction de tarif.
+*Tiene derecho a~Tienen derecho a~Tenéis derecho a* una reducción de la tarifa. | Vous *avez droit à* une réduction de tarif.
 la tarifa | le tarif
 Los estudiantes pagan una *tarifa* reducida. | Les étudiants paient un *tarif* réduit.
 excepcional | exceptionnel

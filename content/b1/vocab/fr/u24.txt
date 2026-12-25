@@ -34,7 +34,7 @@ Hors *contexte*, cette phrase choque. | Out of *context*, this sentence is shock
 le dénouement[les dénouements] | the ending, the outcome
 Je n'avais pas vu venir ce *dénouement*. | I hadn't seen that *ending* coming.
 entraîner (une conséquence) | to lead to, to bring about
-Son retard a *entraîné~provoqué~causé* une série de catastrophes. | His lateness *led to* a series of disasters.
+Son retard a *entraîné~engendré~provoqué~causé~déclenché* une série de catastrophes. | His lateness *led to* a series of disasters.
 la chronologie | the chronology, the sequence of events
 Respectez la *chronologie* dans votre récit. | Follow the *chronology* in your account.
 le récit[les récits] | the story, the account
@@ -44,7 +44,7 @@ L'auteur *situe~place* l'histoire dans un futur proche. | The author *sets* the 
 ## Citer et reformuler | Quoting and rephrasing
 la citation[les citations] | the quotation
 Commence ton texte par une *citation*. | Begin your text with a *quotation*.
-citer | to quote
+citer | to quote, to mention
 Il *cite* toujours le même philosophe. | He always *quotes* the same philosopher.
 les guillemets | the inverted commas, the quotation marks
 Mets la phrase entre *guillemets*. | Put the sentence in *inverted commas*.

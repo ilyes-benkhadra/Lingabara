@@ -559,13 +559,13 @@ E *Lo importante* es que todos hablen. = L'important, c'est que tout le monde pa
 E *Lo que* quiero decir es que no estamos solos. = Ce que je veux dire, c'est que nous ne sommes pas seuls.
 E *Lo peor* es no hacer nada. = Le pire, c'est de ne rien faire.
 Q ___ difícil es empezar. = Le plus difficile, c'est de commencer. > Lo / El / La
-Q Lo importante es que ___ juntos. [estar, nosotros] = L'important, c'est que nous soyons ensemble. > estemos / estamos / estar
+Q Lo importante es que ___ juntos. [estar, nosotros] = L'important, c'est que nous soyons ensemble. > estemos / están / estar
 Q Lo cierto es que nadie ___ la verdad. [conocer] = Le fait est que personne ne connaît la vérité. > conoce / conozca / conocer
 Q Lo ___ propones es muy caro. = Ce que tu proposes est très cher. > que / cual / quien
 Q Lo ___ es que me escuches. [important] = L'important, c'est que tu m'écoutes. > importante / importancia / importantes
 Q Lo mejor es ___ ahora. [decidir] = Le mieux, c'est de décider maintenant. > decidir / decida / decido
 Q Lo que me ___ es tu actitud. [molestar] = Ce qui me gêne, c'est ton attitude. > molesta / moleste / molestan
-Q Lo principal es que no ___ violencia. [haber] = Le principal, c'est qu'il n'y ait pas de violence. > haya / hay / haber
+Q Lo principal es que no ___ violencia. [haber] = Le principal, c'est qu'il n'y ait pas de violence. > haya / habían / haber
 ## Cuanto más…, más… : plus…, plus…
 Pour dire que deux choses changent ensemble, on emploie **cuanto más / menos** + verbe, puis **más / menos** + verbe.
 T| Cuanto más gano, más gasto. | Plus je gagne, plus je dépense.
@@ -1945,7 +1945,7 @@ E La autora *sostiene que* todo ha cambiado. = L'autrice soutient que tout a cha
 E El acusado niega que *estuviera* allí. = L'accusé nie avoir été là.
 E *Según* este estudio, dormimos poco. = Selon cette étude, nous dormons peu.
 Q El informe señala que ___ menos lobos. [haber] = Le rapport signale qu'il y a moins de loups. > hay / haya / haber
-Q El director niega que ___ problemas. [haber] = Le directeur nie qu'il y ait des problèmes. > haya / hay / haber
+Q El director niega que ___ problemas. [haber] = Le directeur nie qu'il y ait des problèmes. > haya / hayan / haber
 Q ___ mi profesor, el libro es excelente. [selon] = Selon mon professeur, le livre est excellent. > Según / Segundo / Sigue
 Q Los expertos afirman que el agua ___. [faltar, présent] = Les experts affirment que l'eau manque. > falta / falte / faltar
 Q Dudo que el autor ___ razón. [tener] = Je doute que l'auteur ait raison. > tenga / tiene / tener

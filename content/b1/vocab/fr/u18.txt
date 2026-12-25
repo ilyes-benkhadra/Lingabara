@@ -3,7 +3,7 @@
 la méthode[les méthodes] | the method
 Chaque grand-mère a sa *méthode~technique* pour plier les draps. | Every grandmother has her own *method* for folding sheets.
 plier | to fold
-*Pliez* la feuille en deux, puis encore en deux. | *Fold* the sheet in half, then in half again.
+*Pliez~Plie* la feuille en deux, puis encore en deux. | *Fold* the sheet in half, then in half again.
 simultanément~en même temps | at the same time
 Appuyez sur les deux touches *simultanément~en même temps*. | Press both keys *at the same time*.
 au fur et à mesure | as you go along
@@ -43,7 +43,7 @@ la planche[les planches] | the board, the plank
 Avec quatre *planches*, il a fait une étagère. | With four *planks*, he made a shelf.
 ## Consignes de sécurité | Safety instructions
 la sécurité | safety, security
-Pour votre *sécurité*, tenez-vous à la barre. | For your *safety*, hold on to the rail.
+Pour votre *sécurité~sûreté*, tenez-vous à la barre. | For your *safety*, hold on to the rail.
 l'issue de secours (féminin)[les issues de secours] | the emergency exit
 L'*issue de secours* est au fond du couloir. | The *emergency exit* is at the end of the corridor.
 l'extincteur (masculin)[les extincteurs] | the fire extinguisher
@@ -66,17 +66,17 @@ Il a fallu *évacuer* tout l'immeuble. | The whole building had to be *evacuated
 la pâte (à tarte)[les pâtes] | the dough, the pastry
 Laissez reposer la *pâte* une heure au frais. | Let the *dough* rest for an hour in the cool.
 fouetter | to whisk, to whip
-*Fouettez~Battez~Montez* la crème jusqu'à ce qu'elle soit ferme. | *Whip* the cream until it is stiff.
+*Fouettez~Battez~Montez~Fouette~Bats~Monte* la crème jusqu'à ce qu'elle soit ferme. | *Whip* the cream until it is stiff.
 la levure | the yeast
 Sans *levure*, le pain ne monte pas. | Without *yeast*, the bread doesn't rise.
 le fouet[les fouets] | the whisk
 Je n'ai pas de *fouet*, une fourchette suffira. | I don't have a *whisk*, a fork will do.
 râper | to grate
-*Râpez* un peu de fromage par-dessus. | *Grate* a little cheese on top.
+*Râpez~Râpe* un peu de fromage par-dessus. | *Grate* a little cheese on top.
 mijoter | to simmer
 Le plat doit *mijoter~cuire à feu doux~cuire doucement* au moins trois heures. | The dish has to *simmer* for at least three hours.
 préchauffer | to preheat
-*Préchauffez* le four à cent quatre-vingts degrés. | *Preheat* the oven to a hundred and eighty degrees.
+*Préchauffez~Préchauffe* le four à cent quatre-vingts degrés. | *Preheat* the oven to a hundred and eighty degrees.
 le moule[les moules] | the cake tin, the mould
 Beurrez le *moule*, sinon tout va coller. | Butter the *cake tin*, or everything will stick.
 la gousse (d'ail)[les gousses] | the clove (of garlic)
@@ -89,13 +89,13 @@ Lance le *dé*, c'est ton tour. | Throw the *dice*, it's your turn.
 le pion[les pions] | the piece, the counter, the pawn
 Chaque joueur choisit un *pion* de couleur. | Each player chooses a coloured *counter*.
 distribuer (les cartes) | to deal, to hand out
-Qui *distribue* les cartes ? | Who's *dealing* the cards?
+Qui *distribue~donne* les cartes ? | Who's *dealing* the cards?
 tricher | to cheat
 Mon grand-père *triche* toujours, et tout le monde le sait. | My grandfather always *cheats*, and everyone knows it.
 le tour (de jeu)[les tours] | the turn, the go
 Passe ton *tour*, tu n'as plus de cartes. | Miss a *turn*, you have no more cards.
 avancer | to move forward
-*Avancez* de trois cases. | *Move forward* three squares.
+*Avancez~Avance* de trois cases. | *Move forward* three squares.
 reculer | to move back
 Si tu tombes sur le loup, tu *recules* de cinq cases. | If you land on the wolf, you *move back* five squares.
 le jeu de société[les jeux de société] | the board game

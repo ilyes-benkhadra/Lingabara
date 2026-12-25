@@ -11,9 +11,9 @@ Schon nach einer Woche ging der *Reißverschluss* kaputt. | Au bout d'une semain
 undicht | qui fuit, pas étanche
 Die Kaffeemaschine ist *undicht* und macht alles nass. | La machine à café *fuit* et mouille tout.
 sich ausschalten | s'éteindre (appareil)
-Das Tablet hat sich plötzlich von selbst *ausgeschaltet*. | La tablette *s'est éteinte* soudain toute seule.
+Das Tablet hat sich plötzlich von selbst *ausgeschaltet~abgeschaltet*. | La tablette *s'est éteinte* soudain toute seule.
 ständig | constamment
-Der Motor macht *ständig* seltsame Geräusche. | Le moteur fait *constamment* des bruits bizarres.
+Der Motor macht *ständig~stets~dauernd* seltsame Geräusche. | Le moteur fait *constamment* des bruits bizarres.
 das Geräusch[die Geräusche] | le bruit
 Woher kommt dieses komische *Geräusch*? | D'où vient ce drôle de *bruit* ?
 beschädigt | endommagé
@@ -46,7 +46,7 @@ das Recht[die Rechte] | le droit
 Sie haben vierzehn Tage lang das *Recht* auf Umtausch. | Vous avez le *droit* d'échanger l'article pendant quatorze jours.
 gesetzlich | légal
 Die *gesetzliche* Garantie dauert zwei Jahre. | La garantie *légale* dure deux ans.
-der Anspruch[die Ansprüche] | le droit à, la prétention
+der Anspruch[die Ansprüche] | le droit (à), la prétention
 Bei Verspätung haben Sie *Anspruch~ein Recht* auf eine Entschädigung. | En cas de retard, vous avez *droit* à une indemnisation.
 die Entschädigung[die Entschädigungen] | l'indemnisation
 Die Fluggesellschaft zahlte mir eine kleine *Entschädigung*. | La compagnie aérienne m'a versé une petite *indemnisation*.
@@ -74,7 +74,7 @@ Die *Rückzahlung~Erstattung~Rückerstattung* dauert leider bis zu zehn Tage. | 
 unzufrieden | mécontent
 Mit dem Service bin ich äußerst *unzufrieden*. | Je suis extrêmement *mécontent* du service.
 beiliegend | ci-joint (courrier)
-*Beiliegend~Anbei~In der Anlage~Im Anhang* finden Sie eine Kopie der Rechnung. | Vous trouverez *ci-joint* une copie de la facture.
+*Beiliegend~Anbei~In der Anlage~Im Anhang~Beigefügt~Beigelegt* finden Sie eine Kopie der Rechnung. | Vous trouverez *ci-joint* une copie de la facture.
 umgehend | immédiatement (soutenu)
 Ich erwarte *umgehend~sofort~unverzüglich* eine schriftliche Antwort von Ihnen. | J'attends *immédiatement* une réponse écrite de votre part.
 schriftlich | par écrit

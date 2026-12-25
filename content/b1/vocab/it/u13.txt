@@ -1,6 +1,6 @@
 # Raconter ce que quelqu'un a dit | Report what someone said
 ## Il a dit que… | He said that…
-affermare | affirmer
+affermare | affirmer, déclarer
 Ha *affermato~dichiarato~sostenuto* che era tutto a posto. | Il a *affirmé* que tout était en ordre.
 dichiarare | déclarer
 Il ministro ha *dichiarato~affermato* che non avrebbe lasciato l'incarico. | Le ministre a *déclaré* qu'il ne quitterait pas son poste.
@@ -51,7 +51,7 @@ Mi ha *supplicato~implorato~pregato* di non dire niente a nessuno. | Il m'a *sup
 ubbidire | obéir
 Il cane *ubbidisce* solo a mia sorella. | Le chien n'*obéit* qu'à ma sœur.
 disubbidire | désobéir
-Da piccolo *disubbidivo* spesso ai miei genitori. | Petit, je *désobéissais* souvent à mes parents.
+Da piccolo *disubbidivo~disobbedivo* spesso ai miei genitori. | Petit, je *désobéissais* souvent à mes parents.
 autorizzare | autoriser
 Il direttore mi ha *autorizzato~autorizzata* a uscire prima. | Le directeur m'a *autorisé* à sortir plus tôt.
 l'ordine | l'ordre
@@ -84,7 +84,7 @@ Lo *accusano* di avere mentito alla polizia. | On l'*accuse* d'avoir menti à la
 coincidere | coïncider, concorder
 Le due versioni non *coincidono~concordano~corrispondono* affatto. | Les deux versions ne *concordent* pas du tout.
 ## Un malentendu | A misunderstanding
-l'equivoco | le quiproquo
+l'equivoco | le quiproquo, le malentendu
 È stato solo un *equivoco~malinteso~fraintendimento*, nessuno voleva offenderti. | Ce n'était qu'un *quiproquo*, personne ne voulait te vexer.
 fraintendere | mal comprendre
 Forse ho *frainteso~capito male* le tue parole. | J'ai peut-être *mal compris* tes paroles.
@@ -102,5 +102,5 @@ chiarirsi | s'expliquer, mettre les choses au clair
 Ci siamo visti in un bar per *chiarirci~spiegarci*. | Nous nous sommes vus dans un café pour *mettre les choses au clair*.
 letteralmente | littéralement
 Ha preso la mia battuta *letteralmente~alla lettera*. | Il a pris ma plaisanterie *au pied de la lettre*.
-il fraintendimento | la mauvaise interprétation
+il fraintendimento | la mauvaise interprétation, le malentendu
 Per evitare *fraintendimenti~malintesi~equivoci*, ti scrivo due righe. | Pour éviter les *mauvaises interprétations*, je t'écris deux lignes.

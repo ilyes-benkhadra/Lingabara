@@ -78,7 +78,7 @@ Vi chiedo di *sostituire~cambiare* l'apparecchio al più presto. | Je vous deman
 l'apparecchio | l'appareil
 L'*apparecchio* ha smesso di funzionare dopo tre giorni. | L'*appareil* a cessé de fonctionner au bout de trois jours.
 il disagio | la gêne, le désagrément
-Ci scusiamo per il *disagio*. | Nous nous excusons pour la *gêne* occasionnée.
+Ci scusiamo per il *disagio~disturbo*. | Nous nous excusons pour la *gêne* occasionnée.
 al più presto | au plus vite
 Le risponderemo *al più presto~il prima possibile~quanto prima~appena possibile*. | Nous vous répondrons *au plus vite*.
 distinti saluti | salutations distinguées
@@ -87,7 +87,7 @@ Aspetto una vostra risposta. *Distinti saluti~Cordiali saluti*. | J'attends votr
 la soluzione | la solution
 Dobbiamo trovare una *soluzione* che vada bene a tutti. | Nous devons trouver une *solution* qui convienne à tout le monde.
 rimborsare | rembourser
-Mi hanno *rimborsato* solo la metà del prezzo. | On ne m'a *remboursé* que la moitié du prix.
+Mi hanno *rimborsato~restituito~risarcito* solo la metà del prezzo. | On ne m'a *remboursé* que la moitié du prix.
 rimediare a | réparer, remédier à
 Come possiamo *rimediare a~riparare a~porre rimedio a* questo errore? | Comment pouvons-nous *remédier à* cette erreur ?
 soddisfatto | satisfait

@@ -57,7 +57,7 @@ Is this website really *secure~safe*? | Ce site est-il vraiment *sécurisé* ?
 private | privé
 These messages are *private*, close the window! | Ces messages sont *privés*, ferme la fenêtre !
 spy (on) | espionner
-Is my phone *spying* on me? | Est-ce que mon téléphone m'*espionne* ?
+Is my phone *spying~snooping* on me? | Est-ce que mon téléphone m'*espionne* ?
 track | suivre à la trace
 This app *tracks~follows* everything you do. | Cette application *suit à la trace* tout ce que tu fais.
 the fingerprint[the fingerprints] | l'empreinte digitale

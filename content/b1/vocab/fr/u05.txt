@@ -89,7 +89,7 @@ Envoyez ce formulaire aux *ressources humaines~RH*. | Send this form to *human r
 le recruteur[la recruteuse] | the recruiter
 Le *recruteur* m'a demandé quel animal j'aimerais être. | The *recruiter* asked me what animal I'd like to be.
 la rémunération[les rémunérations] | the pay, the remuneration
-La *rémunération~paie~paye* dépend de votre expérience. | The *pay* depends on your experience.
+La *rémunération~rétribution~paie~paye* dépend de votre expérience. | The *pay* depends on your experience.
 l'ambiance de travail | the working atmosphere
 Comment est l'*ambiance de travail~ambiance* dans votre équipe ? | What is the *working atmosphere* like in your team?
 évoluer | to progress, to evolve

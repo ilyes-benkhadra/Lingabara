@@ -7,7 +7,7 @@ Bist du immer noch *sauer~böse~wütend~verärgert* auf mich? | Es-tu encore *f�
 die Meinungsverschiedenheit[die Meinungsverschiedenheiten] | le désaccord, la divergence
 Trotz unserer *Meinungsverschiedenheiten* bleiben wir gute Freunde. | Malgré nos *désaccords*, nous restons bons amis.
 diskutieren | discuter, débattre
-Sie *diskutieren* stundenlang, ohne sich zu einigen. | Ils *discutent* pendant des heures sans se mettre d'accord.
+Sie *diskutieren~debattieren* stundenlang, ohne sich zu einigen. | Ils *discutent* pendant des heures sans se mettre d'accord.
 anderer Meinung | d'un autre avis
 Leider ist mein Chef oft *anderer Meinung~anderer Ansicht*. | Malheureusement, mon chef est souvent *d'un autre avis*.
 kritisieren | critiquer
@@ -63,7 +63,7 @@ Der Streik ist ihr einziges *Druckmittel*. | La grève est leur seul *moyen de p
 die Gegenleistung[die Gegenleistungen] | la contrepartie
 Als *Gegenleistung* bekam er zwei freie Tage. | En *contrepartie*, il a obtenu deux jours de congé.
 ## Faire une concession | Making a concession
-zugeben[gibt zu, hat zugegeben] | admettre, avouer
+zugeben[gibt zu, hat zugegeben] | admettre, avouer, reconnaître
 Ich muss *zugeben~einräumen~gestehen~eingestehen*, dass du recht hattest. | Je dois *admettre* que tu avais raison.
 immerhin | tout de même, au moins
 Es ist nicht perfekt, aber *immerhin~doch~wenigstens~zumindest* ein Anfang. | Ce n'est pas parfait, mais c'est *tout de même* un début.
@@ -74,7 +74,7 @@ Endlich hat er *eingesehen~zugegeben~erkannt*, dass er zu streng war. | Il a enf
 von mir aus | si tu veux, ça m'est égal
 *Von mir aus~Meinetwegen* können wir das Fenster offen lassen. | *Si vous voulez*, nous pouvons laisser la fenêtre ouverte.
 berechtigt | justifié
-Deine Kritik ist vollkommen *berechtigt~gerechtfertigt*. | Ta critique est tout à fait *justifiée*.
+Deine Kritik ist vollkommen *berechtigt~begründet~gerechtfertigt*. | Ta critique est tout à fait *justifiée*.
 die Kritik | la critique
 Mit *Kritik* kann mein Mann nur schwer umgehen. | Mon mari a du mal à accepter la *critique*.
 nachvollziehen[hat nachvollzogen] | comprendre (le raisonnement)
@@ -82,7 +82,7 @@ Deine Reaktion kann ich gut *nachvollziehen~verstehen*. | Je peux bien *comprend
 ehrlich gesagt | honnêtement, à vrai dire
 *Ehrlich gesagt~Um ehrlich zu sein~Offen gesagt* habe ich mich gelangweilt. | *Honnêtement*, je me suis ennuyé.
 dennoch | pourtant, néanmoins
-Es war ein harter Tag und *dennoch~trotzdem* bin ich zufrieden. | C'était une dure journée et *pourtant* je suis satisfait.
+Es war ein harter Tag und *dennoch~doch~trotzdem* bin ich zufrieden. | C'était une dure journée et *pourtant* je suis satisfait.
 ## Se mettre d'accord | Reaching an agreement
 die Einigung[die Einigungen] | l'accord
 Nach neun Stunden kam es endlich zu einer *Einigung*. | Au bout de neuf heures, un *accord* a enfin été trouvé.

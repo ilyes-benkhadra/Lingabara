@@ -76,7 +76,7 @@ Le frigo *fait du bruit* depuis trois jours. | The fridge has been *making a noi
 redémarrer | to restart
 Avez-vous essayé de *redémarrer~relancer~rallumer* l'ordinateur ? | Have you tried *restarting* the computer?
 débrancher | to unplug
-*Débranche* toujours le grille-pain avant de le nettoyer. | Always *unplug* the toaster before cleaning it.
+*Débranche~Débranchez* toujours le grille-pain avant de le nettoyer. | Always *unplug* the toaster before cleaning it.
 usé | worn out
 Mes pneus sont *usés*, il faut les changer avant l'hiver. | My tyres are *worn out*, I need to change them before winter.
 bricoler | to do DIY, to tinker
@@ -89,9 +89,9 @@ Personne ne lit le *mode d'emploi~manuel~manuel d'utilisation* jusqu'au bout. | 
 rechargeable | rechargeable
 Ce modèle fonctionne avec des piles *rechargeables*. | This model works with *rechargeable* batteries.
 insérer | to insert
-*Insérez~Introduisez~Mettez* la carte dans le bon sens. | *Insert* the card the right way round.
+*Insérez~Introduisez~Mettez~Insère~Introduis~Mets* la carte dans le bon sens. | *Insert* the card the right way round.
 déballer | to unpack
-*Déballez* soigneusement toutes les pièces. | *Unpack* all the parts carefully.
+*Déballez~Déballe* soigneusement toutes les pièces. | *Unpack* all the parts carefully.
 soigneusement | carefully
 Lisez *soigneusement~attentivement~avec attention~bien* les consignes avant de commencer. | Read the instructions *carefully* before you begin.
 la consigne[les consignes] | the instruction

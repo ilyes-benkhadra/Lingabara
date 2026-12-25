@@ -1,6 +1,6 @@
 # Donner des instructions précises | Give precise instructions
 ## Étape par étape | Step by step
-der Ablauf[die Abläufe] | le déroulement
+der Ablauf[die Abläufe] | le déroulement, le processus
 Ich erkläre Ihnen kurz den *Ablauf~Verlauf* des Kurses. | Je vous explique rapidement le *déroulement* du cours.
 die Reihenfolge[die Reihenfolgen] | l'ordre (de succession)
 Die *Reihenfolge* der Schritte ist sehr wichtig. | L'*ordre* des étapes est très important.
@@ -40,7 +40,7 @@ Der alte Tisch wird zuerst *abgeschliffen~geschliffen* und dann lackiert. | On *
 gerade (hängen) | droit
 Hängt das Bild jetzt *gerade*? | Est-ce que le tableau est *droit* maintenant ?
 schief | de travers
-Nein, es hängt immer noch *schief*. | Non, il est toujours *de travers*.
+Nein, es hängt immer noch *schief~schräg*. | Non, il est toujours *de travers*.
 ## Consignes de sécurité | Safety instructions
 die Sicherheit | la sécurité
 Aus Gründen der *Sicherheit* bleibt der Turm geschlossen. | Pour des raisons de *sécurité*, la tour reste fermée.

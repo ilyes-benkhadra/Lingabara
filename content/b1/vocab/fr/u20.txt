@@ -53,7 +53,7 @@ J'ai oublié mon *identifiant~nom d'utilisateur* et mon mot de passe. | I've for
 se connecter | to log in, to connect
 Impossible de *me connecter* depuis ce matin. | I haven't been able to *log in* since this morning.
 en sécurité | safe, in safety
-Tes photos ne sont pas *en sécurité~à l'abri* ici. | Your photos aren't *safe* here.
+Tes photos ne sont pas *en sécurité~en sûreté~à l'abri* ici. | Your photos aren't *safe* here.
 espionner | to spy on
 Ma petite sœur *espionne~surveille* tous mes messages. | My little sister *spies on* all my messages.
 la caméra[les caméras] | the camera (video)
@@ -82,7 +82,7 @@ Quelqu'un a *usurpé l'identité de~volé l'identité de* mon frère. | Someone 
 escroquer | to swindle, to con
 Il a *escroqué~arnaqué* des dizaines de personnes âgées. | He *swindled* dozens of elderly people.
 vigilant | vigilant, watchful
-Restez *vigilants~prudents~attentifs~sur vos gardes*, ces messages se ressemblent tous. | Stay *vigilant*, these messages all look alike.
+Restez *vigilants~prudents~attentifs~sur vos gardes~vigilant~vigilante~vigilantes*, ces messages se ressemblent tous. | Stay *vigilant*, these messages all look alike.
 ## Se déconnecter | Switching off
 se déconnecter | to log off, to disconnect
 Il faut savoir *se déconnecter~décrocher* de temps en temps. | You have to know how to *disconnect* from time to time.
@@ -97,10 +97,10 @@ Mon téléphone reste *éteint* pendant les repas. | My phone stays *switched of
 la nuisance[les nuisances] | the nuisance
 Le bruit des touches est une vraie *nuisance* dans le train. | The noise of the keys is a real *nuisance* on the train.
 coupé du monde | cut off from the world
-Dans ce chalet, on est vraiment *coupé du monde~isolé du monde*. | In this chalet, you're really *cut off from the world*.
+Dans ce chalet, on est vraiment *coupé du monde~isolé du monde~coupés du monde~isolés du monde*. | In this chalet, you're really *cut off from the world*.
 le chalet[les chalets] | the chalet
 Le *chalet* n'a ni internet ni télévision. | The *chalet* has neither internet nor television.
 profiter de | to enjoy, to make the most of
-*Profite du* silence, il ne durera pas. | *Make the most of* the silence, it won't last.
+*Profite du~Profitez du* silence, il ne durera pas. | *Make the most of* the silence, it won't last.
 ralentir | to slow down
 Marcher en forêt m'aide à *ralentir*. | Walking in the forest helps me *slow down*.
