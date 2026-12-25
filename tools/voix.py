@@ -1,6 +1,7 @@
 """Génère la voix de chaque mot et de chaque phrase (build/clips.json -> build/audio/<langue>/<clé>.mp3).
 
 Voix libres, sans coût à l'usage : Kokoro 82M (fr, es, it, en), Nabra 82M (ar) et Piper (de), via sherpa-onnx.
+Les mots que la voix lit mal sont récrits dans prononciation.py ; une règle ajoutée là fait refaire les sons concernés.
 Avec --verifier, chaque mot isolé est relu par une reconnaissance vocale (Whisper) ; si elle ne le reconnaît pas,
 le script essaie d'autres débits et garde la meilleure prise. Les scores vont dans build/voix-<langue>.json.
 
@@ -12,21 +13,14 @@ from difflib import SequenceMatcher
 import numpy as np
 import sherpa_onnx as so
 
+from nombres import spoken
+from prononciation import spell
+
 MODELS = os.environ.get('VOIX_MODELES', os.path.expanduser('~/dl/models')) + '/'
 THREADS = int(os.environ.get('VOIX_THREADS', '2'))
 HISS = 15  # millisecondes de sifflement : à partir de 25 environ, on entend un « s »
 VOICES = {'fr': [30], 'es': [28, 29], 'it': [35, 36], 'en': [3, 16], 'de': [0], 'ar': [0]}
 K = {'fr': 'fr', 'es': 'es', 'it': 'it', 'en': 'en-us'}
-
-
-# Des mots que le moteur lit mal : comment les lui écrire pour qu'il les dise bien. Le texte affiché ne change pas.
-SPELL = {'fr': [(r'\bpull(s?)\b(?!-)', r'pulle\1'), (r'\bamer(s?)\b', r'amère\1')]}
-
-
-def spell(lang, text):
-    for a, b in SPELL.get(lang, []):
-        text = re.sub(a, b, text)
-    return text
 
 
 def engine(lang):
@@ -170,9 +164,17 @@ def save(x, sr, path):
                     '-codec:a', 'libmp3lame', '-b:a', '32k', '-write_xing', '0', '-id3v2_version', '0', path], input=pcm, check=True)
 
 
+def respelled(lang, text):
+    """L'écriture donnée à la voix quand elle diffère du texte (voir prononciation.py), sinon None."""
+    base = spoken(lang, text)
+    read = spell(lang, base)
+    return None if read == base else read
+
+
 def main(lang, check, redo=False):
     """check=False : une prise par texte, vite. check=True : relit les mots pas encore vérifiés et refait les moins clairs. redo=True : refait ceux qui sifflent."""
-    clips = [c for c in json.load(open('build/clips.json')) if c['lang'] == lang]
+    level = os.environ.get('VOIX_NIVEAU')  # « a2 » : seulement les sons de ce niveau
+    clips = [c for c in json.load(open('build/clips.json')) if c['lang'] == lang and (level is None or c['level'] == level)]
     done = {}
     todo = []
     os.makedirs(f'build/audio/{lang}', exist_ok=True)
@@ -186,7 +188,7 @@ def main(lang, check, redo=False):
         if redo:
             if not (os.path.exists(p) and ends_open(lang, c['text']) and hiss(load(p), 24000)[0] >= HISS):
                 continue
-        elif d and os.path.exists(p) and not (check and d['s'] is None and c['kind'] != 'sentence'):
+        elif d and os.path.exists(p) and d.get('l') == respelled(lang, c['text']) and not (check and d['s'] is None and c['kind'] != 'sentence'):
             continue
         if c['key'] not in {t['key'] for t in todo}:
             todo.append(c)
@@ -219,20 +221,21 @@ def main(lang, check, redo=False):
         return SequenceMatcher(None, a, b).ratio()
 
     for n, c in enumerate(todo):
-        text = c['text']
+        text = spoken(lang, c['text'])
+        read = respelled(lang, c['text']) or text
         v = VOICES[lang]
         short = c['kind'] != 'sentence'
         sid = v[0] if short else v[zlib.crc32(c['key'].encode()) % len(v)]
         end = '' if re.search(r'[.!?؟…]$', text) else '.'
-        tries = [(text + end, .88, False), (text, .8, False), (text + end, 1.0, False)] if short else [(text, .92, False), (text, .85, False)]
+        tries = [(read + end, .88, False), (read, .8, False), (read + end, 1.0, False)] if short else [(read, .92, False), (read, .85, False)]
         if lang == 'ar' and short:
-            tries = [(text + end, .75, False), (text + end, .9, False), (text, .75, False)]
+            tries = [(read + end, .75, False), (read + end, .9, False), (read, .75, False)]
         if short:  # un mot très court sort mieux au milieu d'une répétition : on garde celui du milieu
-            again = text.rstrip('.!?')
+            again = read.rstrip('.!?')
             comma = '،' if lang == 'ar' else ','
             tries += [(f'{again}{comma} {again}{comma} {again}.', .85, True), (f'{again}. {again}. {again}.', .9, True)]
         elif redo:
-            tries += [(text, 1.0, False), (text, .8, False)]
+            tries += [(read, 1.0, False), (read, .8, False)]
         opened = ends_open(lang, text)
         best = (-1, None, 0, '')
         spare = None  # une prise qui siffle, coupée après la voyelle, pour le cas où toutes siffleraient
@@ -241,7 +244,7 @@ def main(lang, check, redo=False):
         else:
             tries = [(*t, sid) for t in tries]
         for t, sp, middle, who in tries:
-            a = tts.generate(spell(lang, t), sid=who, speed=sp)
+            a = tts.generate(t, sid=who, speed=sp)
             x = np.asarray(a.samples, np.float32)
             if lang == 'ar':
                 x = without_breath(x, a.sample_rate)
@@ -270,7 +273,9 @@ def main(lang, check, redo=False):
         if best[1] is None or (spare and best[0] is not None and best[0] < .8):
             best = spare
         save(best[1], best[2], f"build/audio/{lang}/{c['key']}.mp3")
-        done[c['key']] = {'t': text, 'k': c['kind'], 's': None if best[0] is None else round(best[0], 2), 'h': best[3]}
+        done[c['key']] = {'t': c['text'], 'k': c['kind'], 's': None if best[0] is None else round(best[0], 2), 'h': best[3]}
+        if read != text:
+            done[c['key']]['l'] = read
         if n % 50 == 49:
             json.dump(done, open(rep, 'w'), ensure_ascii=False); print(lang, n + 1, '/', len(todo), flush=True)
     json.dump(done, open(rep, 'w'), ensure_ascii=False)
