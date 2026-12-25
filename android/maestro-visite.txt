@@ -2,4 +2,32 @@ Running on test
  > Flow visite
 Launch app "app.lingabara.mobile"... COMPLETED
 Assert that id: suite is visible... COMPLETED
-Tap on ".*Cartes.*"...
+Tap on ".*Cartes.*"... COMPLETED
+Wait for animation to end within 2000 ms... COMPLETED
+Take screenshot visite-1-cartes... COMPLETED
+Tap on id: paquet-due... COMPLETED
+Assert that id: retourner is visible... COMPLETED
+Take screenshot visite-2-carte... COMPLETED
+Tap on id: retourner... COMPLETED
+Wait for animation to end within 2000 ms... COMPLETED
+Take screenshot visite-3-carte-dos... COMPLETED
+Tap on id: rate... COMPLETED
+Tap on id: retourner... COMPLETED
+Tap on id: su... COMPLETED
+Launch app "app.lingabara.mobile"... COMPLETED
+Assert that id: suite is visible... COMPLETED
+Tap on ".*Conseils.*"... COMPLETED
+Wait for animation to end within 2000 ms... COMPLETED
+Take screenshot visite-4-conseils... COMPLETED
+Tap on ".*Amis.*"... COMPLETED
+Wait for animation to end within 2000 ms... COMPLETED
+Take screenshot visite-5-amis... COMPLETED
+Tap on ".*Profil.*"... COMPLETED
+Wait for animation to end within 2000 ms... COMPLETED
+Take screenshot visite-6-profil... COMPLETED
+Tap on ".*Parcours.*"... COMPLETED
+Tap on id: changer-langue... COMPLETED
+Tap on id: langue-it... COMPLETED
+Tap on id: demarrer... COMPLETED
+Assert that id: option is visible... COMPLETED
+Take screenshot visite-7-test-de-niveau... COMPLETED
