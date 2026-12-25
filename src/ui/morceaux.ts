@@ -3,8 +3,14 @@
 /** Un passage arabe : « لَا … أَبَدًا » en est un seul. Le « ! » ou les points de suspension collés à sa fin en font partie. */
 export const ARABIC_RUN = /[\u0600-\u06FF](?:[\u0600-\u06FF\u200F\u00A0 …]*[\u0600-\u06FF])?(?:[!…])?/g;
 
-/** Typographie française : « : », « ; », « ! », « ? » et les guillemets ne passent jamais seuls à la ligne. */
-export const tied = (s: string) => s.replace(/ (?=[:;!?»…])/g, '\u00A0').replace(/« /g, '«\u00A0').replace(/(\d) (?=h\b|min\b|€|%)/g, '$1\u00A0');
+/** Interdit de passer à la ligne à cet endroit. Invisible, et sans largeur. */
+export const GLUE = '\uFEFF';
+/** Le trait d'une terminaison (« -keit », « (-**é**) »), mais pas celui d'un mot composé (« au-dessus »). */
+const ENDING = /(?<![\p{L}\p{M}\p{N}]\**)-(?=\**\p{L})/gu;
+
+/** « : », « ; », « ! », « ? » et les guillemets ne passent jamais seuls à la ligne, et une terminaison garde son trait. */
+export const tied = (s: string) => s.replace(/ (?=[:;!?»…])/g, '\u00A0').replace(/« /g, '«\u00A0').replace(/(\d) (?=h\b|min\b|€|%)/g, '$1\u00A0')
+  .replace(ENDING, `-${GLUE}`);
 
 export type Piece = { text: string; look: 'plain' | 'bold' | 'mark' };
 
