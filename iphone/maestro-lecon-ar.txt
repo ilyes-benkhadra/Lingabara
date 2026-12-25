@@ -52,7 +52,16 @@ Repeat while id: score is not visible (up to 30 times)...
     Take screenshot ${LANGUE}-correction... COMPLETED
     Tap on id: continuer... COMPLETED
   Run repondre.yaml when id: valider is visible... COMPLETED
-
-==== Debug output (logs & screenshots) ====
-
-/Users/runner/.maestro/tests/2026-12-24_184557
+      Take screenshot ${LANGUE}-ecrire... COMPLETED
+      Tap on id: saisie... COMPLETED
+      Take screenshot ${LANGUE}-ecrire-touche... COMPLETED
+      Input text a... COMPLETED
+      Assert that id: valider, enabled is visible... COMPLETED
+      Take screenshot ${LANGUE}-ecrire-clavier... COMPLETED
+Repeat while id: score is not visible (up to 30 times)... COMPLETED
+Assert that id: score is visible... COMPLETED
+Take screenshot ${LANGUE}-07-score... COMPLETED
+Stop app.lingabara.mobile... COMPLETED
+Launch app "app.lingabara.mobile"... COMPLETED
+Assert that id: suite is visible... COMPLETED
+Take screenshot ${LANGUE}-08-retour... COMPLETED
