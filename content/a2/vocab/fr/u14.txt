@@ -26,7 +26,7 @@ Mon *personnage* préféré est la grand-mère. | My favourite *character* is th
 le héros[l'héroïne] | the hero
 À la fin, le *héros* sauve la ville. | At the end, the *hero* saves the city.
 l'acteur[l'actrice] | the actor
-Cet *acteur~comédien* joue très bien le roi. | This *actor* plays the king very well.
+Cet *acteur~!* joue très bien le roi. | This *actor* plays the king very well.
 le réalisateur[la réalisatrice] | the director (film)
 Le *réalisateur~metteur en scène* a gagné deux prix. | The *director* won two prizes.
 l'auteur[l'autrice] | the author

@@ -95,7 +95,7 @@ I *spent* too much money last month. | J'ai *dépensé* trop d'argent le mois de
 save~save up | économiser
 We are *saving~saving up* for a new car. | Nous *économisons* pour une nouvelle voiture.
 the cash machine~the ATM | le distributeur (de billets)
-Is there a *cash machine~cashpoint~cash dispenser* near here? | Y a-t-il un *distributeur* près d'ici ?
+Is there a *cash machine~cashpoint~cash dispenser~!* near here? | Y a-t-il un *distributeur* près d'ici ?
 withdraw~take out[withdrew, withdrawn] | retirer (de l'argent)
 I need to *withdraw~take out~get out* some money. | J'ai besoin de *retirer* de l'argent.
 the invoice | la facture

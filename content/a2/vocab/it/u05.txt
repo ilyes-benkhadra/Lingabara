@@ -9,7 +9,7 @@ Il telefono *squilla~suona* da un minuto. | Le téléphone *sonne* depuis une mi
 la segreteria (telefonica) | le répondeur
 Ho lasciato un messaggio in *segreteria~segreteria telefonica*. | J'ai laissé un message sur le *répondeur*.
 la chiamata~la telefonata | l'appel
-Hai tre *chiamate* perse. | Tu as trois *appels* manqués.
+Hai tre *chiamate~telefonate* perse. | Tu as trois *appels* manqués.
 richiamare | rappeler (au téléphone)
 Può *richiamare* domani mattina, signore? | Pouvez-vous *rappeler* demain matin, monsieur ?
 il campo{le réseau (téléphonique)} | le réseau (téléphonique)
@@ -89,7 +89,7 @@ Mi *scuso* per il ritardo. | Je m'*excuse* pour le retard.
 avvisare~avvertire | prévenir
 Se non puoi venire, *avvisami~avvertimi* prima. | Si tu ne peux pas venir, *préviens*-moi avant.
 sbrigarsi~fare in fretta | se dépêcher
-*Sbrigati~Fai presto~Muoviti~Affrettati*, il dentista ci aspetta! | *Dépêche-toi*, le dentiste nous attend !
+*Sbrigati~Fai presto~Muoviti~Affrettati~Fai in fretta*, il dentista ci aspetta! | *Dépêche-toi*, le dentiste nous attend !
 contare su | compter sur
 Puoi *contare su* di me. | Tu peux *compter sur* moi.
 la scusa | l'excuse

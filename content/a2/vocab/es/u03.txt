@@ -70,7 +70,7 @@ Hierve dos *litros* de agua con sal. | Fais bouillir deux *litres* d'eau salée.
 la cucharada | la cuillerée
 Añade una *cucharada* de aceite de oliva. | Ajoute une *cuillerée* d'huile d'olive.
 la rebanada~la loncha | la tranche
-Quiero dos *rebanadas* de pan con mantequilla. | Je veux deux *tranches* de pain avec du beurre.
+Quiero dos *rebanadas~lonchas* de pan con mantequilla. | Je veux deux *tranches* de pain avec du beurre.
 la pizca | la pincée
 Solo necesita una *pizca* de sal. | Il ne faut qu'une *pincée* de sel.
 aproximadamente~más o menos | environ

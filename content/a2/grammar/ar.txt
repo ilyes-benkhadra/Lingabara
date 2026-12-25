@@ -1023,7 +1023,7 @@ T| يَجِبُ أَنْ | il faut, on doit (obligation)
 T| يَنْبَغِي أَنْ | il convient de, on devrait
 T| لَا بُدَّ أَنْ, لَا بُدَّ مِنْ | il faut absolument
 T| لَيْسَ مِنَ الضَّرُورِيِّ أَنْ | il n'est pas nécessaire de
-T| لَا يَجِبُ أَنْ, يَجِبُ أَلَّا | il ne faut pas
+T| يَجِبُ أَلَّا | il ne faut pas
 Pour dire qui doit : يَجِبُ **عَلَيْكَ** أَنْ (tu dois), يَجِبُ **عَلَيْنَا** أَنْ (nous devons).
 Le verbe après أَنْ finit en **-a**. Avec un nom, on dit لَا بُدَّ **مِنَ** الْعَمَلِيَّةِ (l'opération est indispensable).
 ! يَجِبُ ne change jamais de personne : c'est le second verbe qui se conjugue.

@@ -847,9 +847,9 @@ Q ___ que me gusta de ella es su sonrisa. [ce qui] = Ce qui me plaît chez elle,
 Q Los amigos con ___ viajo son muy divertidos. [personnes] = Les amis avec qui je voyage sont très drôles. > quienes~los que~los cuales / quien es / cuales
 Q Haz lo ___ te digo. = Fais ce que je te dis. > que / qué / quien
 Q La empresa en ___ que trabajo es pequeña. = L'entreprise dans laquelle je travaille est petite. > la / el / lo
-Q Esa es la vecina a ___ vimos ayer. [personne] = C'est la voisine que nous avons vue hier. > quien~la que / donde / cual
+Q Esa es la vecina a ___ vimos ayer. [personne] = C'est la voisine que nous avons vue hier. > quien~la que~la cual / donde / cuya
 Q ¿Es verdad ___ que dicen de él? = Est-ce vrai, ce qu'on dit de lui ? > lo / el / la
-Q La chica de ___ te hablé se llama Lina. [personne] = La fille dont je t'ai parlé s'appelle Lina. > quien~la que / que ella / cuya
+Q La chica de ___ te hablé se llama Lina. [personne] = La fille dont je t'ai parlé s'appelle Lina. > quien~la que~la cual / que ella / cuya
 ## Proposer : ¿por qué no…?, ¿y si…?
 T| ¿Por qué no vamos? | Pourquoi on n'irait pas ?
 T| ¿Y si llamamos a Lina? | Et si on appelait Lina ?

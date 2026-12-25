@@ -64,7 +64,7 @@ improve | améliorer, s'améliorer
 I want to *improve* my English. | Je veux *améliorer* mon anglais.
 ## Mes premières expériences | My first work experience
 the internship~the work placement | le stage
-I did an *internship~placement* in a bank. | J'ai fait un *stage* dans une banque.
+I did an *internship~!* in a bank. | J'ai fait un *stage* dans une banque.
 the experience | l'expérience
 She doesn't have much *experience*. | Elle n'a pas beaucoup d'*expérience*.
 the training | la formation

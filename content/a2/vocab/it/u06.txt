@@ -7,7 +7,7 @@ Non conosco questa *marca* di scarpe. | Je ne connais pas cette *marque* de chau
 la vetrina | la vitrine
 Vorrei provare la gonna in *vetrina*. | Je voudrais essayer la jupe en *vitrine*.
 il camerino | la cabine d'essayage
-Il *camerino~spogliatoio* è in fondo a destra. | La *cabine d'essayage* est au fond à droite.
+Il *camerino~!* è in fondo a destra. | La *cabine d'essayage* est au fond à droite.
 i saldi[au pluriel] | les soldes
 I *saldi* cominciano a gennaio. | Les *soldes* commencent en janvier.
 lo sconto | la réduction

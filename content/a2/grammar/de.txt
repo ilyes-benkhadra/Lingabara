@@ -788,7 +788,7 @@ T| sans nom | am nettesten, am besten | le plus gentil, le mieux
 E Er ist mein *bester* Freund. = C'est mon meilleur ami.
 E Das ist die *lauteste* Straße der Stadt. = C'est la rue la plus bruyante de la ville.
 E *Die meisten* Leute sind höflich. = La plupart des gens sont polis.
-Q Sie ist die ___ in der Familie. [klein, le plus] = C'est la plus petite de la famille. > kleinste / kleinere / kleinsten
+Q Sie ist die ___ in der Familie. [klein, le plus] = C'est la plus petite de la famille. > Kleinste / Kleinere / Kleinsten
 Q Das ist der ___ Tag meines Lebens. [schön, le plus] = C'est le plus beau jour de ma vie. > schönste / schönere / schönsten
 Q Wer ist der ___ Schüler? [gut, le plus] = Qui est le meilleur élève ? > beste / gutste / bessere
 Q Ich mag die ___ Kollegen. [viel, le plus] = J'aime bien la plupart de mes collègues. > meisten / mehrsten / meiste

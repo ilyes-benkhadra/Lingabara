@@ -17,7 +17,7 @@ L'*assicurazione* di viaggio costa venti euro. | L'*assurance* voyage coûte vin
 annullare~cancellare | annuler
 Vorrei *annullare~cancellare~disdire* la mia prenotazione. | Je voudrais *annuler* ma réservation.
 il volo | le vol
-Il *volo~aereo* per Palermo parte alle nove. | Le *vol* pour Palerme part à neuf heures.
+Il *volo~!* per Palermo parte alle nove. | Le *vol* pour Palerme part à neuf heures.
 fare la valigia | faire sa valise
 Devo ancora *fare la valigia~fare le valigie~fare i bagagli~preparare la valigia~preparare le valigie*. | Je dois encore *faire ma valise*.
 ## En route | On the road
@@ -99,7 +99,7 @@ purtroppo~sfortunatamente | malheureusement
 durare | durer
 Il viaggio è *durato* tutta la giornata. | Le voyage a *duré* toute la journée.
 la gita~l'escursione | l'excursion
-Domani facciamo una *gita~escursione* in montagna. | Demain, nous faisons une *excursion* à la montagne.
+Domani facciamo una *gita~!* in montagna. | Demain, nous faisons une *excursion* à la montagne.
 scoprire[scoperto] | découvrir
 Abbiamo *scoperto* una spiaggia deserta. | Nous avons *découvert* une plage déserte.
 indimenticabile | inoubliable

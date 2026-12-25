@@ -1,7 +1,7 @@
 # Prendre un rendez-vous par téléphone | Make an appointment over the phone
 ## Au téléphone | On the phone
 descolgar~coger el teléfono | décrocher (le téléphone)
-Nadie *descuelga~contesta~responde* en la oficina. | Personne ne *décroche* au bureau.
+Nadie *descuelga~contesta~responde~coge el teléfono* en la oficina. | Personne ne *décroche* au bureau.
 colgar | raccrocher
 No *cuelgue*, por favor, le paso con el médico. | Ne *raccrochez* pas, s'il vous plaît, je vous passe le médecin.
 sonar | sonner

@@ -1,5 +1,6 @@
 // Dans les tableaux de grammaire, sur un petit téléphone : aucun mot coupé en deux, et les cases tout en arabe se lisent de droite à gauche,
-// sans couper une forme d'une liste entre deux lignes quand elle tient sur une seule. Demande un export d'essai (EXPO_PUBLIC_ESSAIS=1).
+// sans couper une forme d'une liste entre deux lignes quand elle tient sur une seule. Dans toute la page, une terminaison (« -keit ») garde son trait.
+// Demande un export d'essai (EXPO_PUBLIC_ESSAIS=1).
 // node tests/web/tableaux.mjs [langue …]
 import { existsSync, readFileSync } from 'node:fs';
 import { BASE, launch } from './outils.mjs';
@@ -74,6 +75,16 @@ async function worker() {
           }
         }
         if (table.scrollWidth > table.clientWidth + 1) out.push('(tableau trop large)');
+        for (const block of document.querySelectorAll('div[dir="auto"]')) {
+          const chars = [];
+          const t = document.createTreeWalker(block, NodeFilter.SHOW_TEXT);
+          for (let n = t.nextNode(); n; n = t.nextNode()) for (const [i, ch] of [...n.data].entries()) if (!/[\uFEFF\u200E\u200F]/.test(ch)) chars.push([ch, n, i]);
+          const top = ([, n, i]) => { const r = document.createRange(); r.setStart(n, i); r.setEnd(n, i + 1); return r.getBoundingClientRect().top; };
+          chars.forEach(([ch], k) => {
+            if (ch !== '-' || !/\p{L}/u.test(chars[k + 1]?.[0] ?? '') || /[\p{L}\p{M}\p{N}]/u.test(chars[k - 1]?.[0] ?? '')) return;
+            if (Math.abs(top(chars[k + 1]) - top(chars[k])) > 8) out.push(`(terminaison coupée : ${chars.slice(k, k + 8).map(([c]) => c).join('')})`);
+          });
+        }
         done(out);
       }))));
       if (cut.length) bad.push(`${x.lang} ${x.id} ${width} px : ${cut.join(', ')}`);

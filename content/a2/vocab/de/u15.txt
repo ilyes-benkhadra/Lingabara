@@ -89,7 +89,7 @@ Diese *Maschine* arbeitet Tag und Nacht. | Cette *machine* travaille jour et nui
 der Roboter[die Roboter] | le robot
 Der *Roboter* putzt den Boden. | Le *robot* nettoie le sol.
 die Technologie~die Technik[die Technologien] | la technologie
-Neue *Technologien* verändern unser Leben. | Les nouvelles *technologies* changent notre vie.
+Neue *Technologien~Techniken* verändern unser Leben. | Les nouvelles *technologies* changent notre vie.
 das Weltall~der Weltraum | l'espace
 Die Astronautin war sechs Monate im *Weltall~Weltraum~All*. | L'astronaute a passé six mois dans l'*espace*.
 erfinden[hat erfunden] | inventer

@@ -807,7 +807,7 @@ Q Nora ha ___ occhi marroni. = Nora a les yeux marron. > gli / degli / i
 Q Ho comprato un costume ___ bagno. = J'ai acheté un maillot de bain. > da / di / con
 Q Il bambino ___ la maglietta blu è mio figlio. [avec] = L'enfant au tee-shirt bleu est mon fils. > con / da / di
 Q Mi dai un bicchiere ___ acqua? = Tu me donnes un verre d'eau ? > d' / da / con
-Q Mio nonno aveva ___ barba bianca. = Mon grand-père avait la barbe blanche. > la / una / con
+Q Mio nonno aveva ___ barba bianca. = Mon grand-père avait la barbe blanche. > la~una / con / di
 Q È una camera ___ letto molto grande. = C'est une très grande chambre à coucher. > da / di / con
 ## Cui : à qui, dont, avec lequel
 Après une préposition, « che » devient **cui**. Il ne change jamais.

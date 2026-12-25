@@ -4,8 +4,10 @@ En el recreo corríamos por el patio. = En el recreo, por el patio corríamos.
 Mi primo hacía muchas travesuras en clase. = Mi primo en clase hacía muchas travesuras.
 De pequeño, vivía en Granada. = De pequeño, en Granada vivía.
 Mi hermana mayor me ayudaba con todo. = Mi hermana mayor con todo me ayudaba.
+Los sábados íbamos al mercado. = Los sábados al mercado íbamos.
 Cada verano volvíamos al mismo pueblo. = Cada verano al mismo pueblo volvíamos.
 Trabajó en Francia durante veinte años. = Trabajó durante veinte años en Francia.
+De pequeños, solíamos jugar en la calle. = De pequeños en la calle solíamos jugar.
 De niña, Nora imaginaba historias increíbles. = De niña, imaginaba Nora historias increíbles. = De niña, Nora imaginaba increíbles historias.
 Busco un piso amueblado para seis meses. = Busco para seis meses un piso amueblado.
 Desde la terraza se ve toda la ciudad. = Desde la terraza toda la ciudad se ve.
@@ -21,6 +23,7 @@ Es un buen barrio para los niños. = Es para los niños un buen barrio.
 Lee bien el contrato antes de firmar. = Lee el contrato bien antes de firmar. = Lee bien, antes de firmar, el contrato.
 Tiene que firmar aquí, por favor. = Tiene que firmar, por favor, aquí.
 Se instalaron en Valencia el año pasado. = Se instalaron el año pasado en Valencia.
+Haz la sopa con la batidora. = Haz con la batidora la sopa.
 Ponte el delantal antes de cocinar. = Ponte antes de cocinar el delantal.
 Lleva los vasos en una bandeja. = Lleva en una bandeja los vasos.
 Usa una cuchara de madera para la salsa. = Usa para la salsa una cuchara de madera.
@@ -39,6 +42,8 @@ El camarero sirve el pescado con limón. = El camarero sirve con limón el pesca
 Hay que dejar enfriar la tarta una hora. = Hay que dejar enfriar una hora la tarta.
 Tengo una reserva a nombre de García. = Tengo a nombre de García una reserva.
 Pasamos una hora en la aduana. = Pasamos en la aduana una hora.
+El trayecto en tren dura tres horas. = El trayecto dura tres horas en tren. = El trayecto dura en tren tres horas.
+Hay que hacer transbordo en Zaragoza. = Hay que hacer en Zaragoza transbordo.
 Por la autopista llegamos en dos horas. = Por la autopista en dos horas llegamos.
 Ayer estuvimos en Córdoba. = Ayer en Córdoba estuvimos.
 Deje la llave en la recepción. = Deje en la recepción la llave.
@@ -57,20 +62,26 @@ Para nosotros fue un viaje inolvidable. = Para nosotros fue un inolvidable viaje
 Nadie descuelga en la oficina. = Nadie en la oficina descuelga.
 Deje un mensaje en el contestador. = Deje en el contestador un mensaje.
 Tengo tres llamadas perdidas de mi madre. = Tengo de mi madre tres llamadas perdidas.
+¿Quiere dejar un mensaje para la directora? = Quiere dejar para la directora un mensaje?
 Lo apunto ahora mismo en mi agenda. = Lo apunto en mi agenda ahora mismo.
 Mi jefa siempre es muy puntual. = Mi jefa es siempre muy puntual.
 ¿Le viene bien el jueves a las cinco? = ¿Le viene bien a las cinco el jueves?
+Me llamaron al día siguiente. = Me llamaron al siguiente día.
 Hay diez personas en la sala de espera. = Hay en la sala de espera diez personas.
 Hoy me quedo en casa. = Hoy en casa me quedo.
 Falta su firma al final de la página. = Falta al final de la página su firma.
 Traiga una fotocopia de su pasaporte. = Traiga de su pasaporte una fotocopia.
+¿Qué documentos necesito para la inscripción? = Qué documentos para la inscripción necesito?
+¿Podría repetir, por favor? = Podría por favor repetir?
 Los probadores están al fondo, a la derecha. = Los probadores están a la derecha, al fondo.
 En enero empiezan las rebajas. = En enero las rebajas empiezan.
 Solo tengo tres monedas de un euro. = Solo tengo de un euro tres monedas.
 He perdido la cartera en el metro. = He perdido en el metro la cartera.
 El centro comercial abre también los domingos. = El centro comercial también abre los domingos. = El centro comercial abre los domingos también.
+¿El recibo? Se lo doy ahora. = El recibo ahora Se lo doy.
 Este móvil no funciona desde ayer. = Este móvil desde ayer no funciona.
 Hay un agujero en mi calcetín. = Hay en mi calcetín un agujero.
+La pantalla del ordenador está completamente negra. = La pantalla del ordenador está negra completamente.
 Falta un botón en el abrigo. = Falta en el abrigo un botón.
 El ascensor está estropeado otra vez. = El ascensor está otra vez estropeado. = El ascensor otra vez está estropeado.
 El precio está escrito aquí. = El precio está aquí escrito. = El precio aquí está escrito.
@@ -89,6 +100,7 @@ Hay veinticinco alumnos en mi clase. = Hay en mi clase veinticinco alumnos.
 Aprendí a leer en la escuela primaria. = Aprendí en la escuela primaria a leer.
 Mi prima estudia medicina en la universidad. = Mi prima estudia en la universidad medicina.
 Primero hago los deberes y después juego. = Primero hago los deberes y juego después.
+El curso escolar empieza en septiembre. = El curso escolar en septiembre empieza.
 Las matemáticas son difíciles para mí. = Las matemáticas para mí son difíciles.
 Leemos una novela en clase de literatura. = Leemos en clase de literatura una novela.
 Lina estudia todas las tardes en la biblioteca. = Lina estudia en la biblioteca todas las tardes.
@@ -129,6 +141,7 @@ Siempre estoy nerviosa antes de un examen. = Siempre antes de un examen estoy ne
 Mi padre lleva barba desde hace años. = Mi padre desde hace años lleva barba.
 Lina tiene el pelo negro y rizado. = Lina tiene el pelo rizado y negro.
 Una buena amistad necesita confianza. = Una amistad buena necesita confianza.
+Nuestra amistad empezó en la escuela. = Nuestra amistad en la escuela empezó.
 Tuvimos una discusión por dinero. = Tuvimos por dinero una discusión.
 Hoy mi jefa está de buen humor. = Hoy está de buen humor mi jefa. = Hoy está mi jefa de buen humor.
 Su comportamiento en clase es excelente. = Su comportamiento es excelente en clase. = Su comportamiento es en clase excelente.
@@ -144,6 +157,7 @@ No tengo ganas de salir esta noche. = No tengo esta noche ganas de salir.
 En Navidad toda la familia cena junta. = En Navidad cena junta toda la familia. = En Navidad cena toda la familia junta.
 En Nochevieja comemos doce uvas a medianoche. = En Nochevieja comemos a medianoche doce uvas. = En Nochevieja a medianoche comemos doce uvas.
 Durante el Ramadán, Karim no come de día. = Durante el Ramadán, Karim de día no come.
+¿Cómo celebráis los cumpleaños en tu país? = Cómo celebráis en tu país los cumpleaños?
 Lleva la mochila en un hombro. = Lleva en un hombro la mochila.
 Ponte una bufanda en el cuello. = Ponte en el cuello una bufanda.
 Tienes la frente muy caliente. = Tienes muy caliente la frente.
@@ -169,15 +183,17 @@ Esta crema protege la piel del sol. = Esta crema protege del sol la piel.
 He visto tu anuncio en internet. = He visto en internet tu anuncio.
 Ya tengo un comprador para el piso. = Ya tengo para el piso un comprador.
 En esta imagen se ve bien el salón. = En esta imagen el salón se ve bien.
+Es una buena ocasión para comprar barato. = Es una ocasión buena para comprar barato.
 Leo las ofertas de trabajo todas las mañanas. = Leo todas las mañanas las ofertas de trabajo.
 Mi vecino está en el paro desde enero. = Mi vecino desde enero está en el paro.
 Hay treinta candidatos para un solo puesto. = Hay para un solo puesto treinta candidatos.
 Terminé mis estudios hace tres años. = Terminé hace tres años mis estudios.
 Hago la limpieza los sábados por la mañana. = Hago los sábados por la mañana la limpieza.
-Doy clases particulares de matemáticas. = Doy clases de matemáticas particulares.
 Trabajo gratis para una asociación del barrio. = Trabajo para una asociación del barrio gratis.
+Son cuarenta horas por semana como máximo. = Son como máximo cuarenta horas por semana.
 Vendo mi cámara de fotos por cien euros. = Vendo por cien euros mi cámara de fotos.
 Guardo las herramientas en el garaje. = Guardo en el garaje las herramientas.
+Cambiamos la televisión vieja por una nueva. = Cambiamos la vieja televisión por una nueva.
 Escucho la radio mientras cocino. = Escucho mientras cocino la radio.
 Las vacas comen hierba en el campo. = Las vacas comen en el campo hierba. = Las vacas en el campo comen hierba.
 El perro cuida las ovejas por la noche. = El perro cuida por la noche las ovejas.
@@ -189,12 +205,15 @@ Los elefantes tienen una memoria increíble. = Los elefantes tienen una increíb
 El zorro entró en la granja anoche. = El zorro entró anoche en la granja.
 Quedan muy pocos tigres en el mundo. = Quedan en el mundo muy pocos tigres.
 Nos bañamos en el río en verano. = Nos bañamos en verano en el río.
+Desde la colina se ve el mar. = Desde la colina el mar se ve.
 Recogimos flores para mi madre. = Recogimos para mi madre flores.
 En otoño las hojas son rojas y amarillas. = En otoño las hojas son amarillas y rojas.
+Tengo un problema con el mapa. = Tengo con el mapa un problema.
 La temperatura baja mucho por la noche. = La temperatura por la noche baja mucho.
 La contaminación del aire es un problema grave. = La contaminación del aire es un grave problema.
 ¿Quién saca la basura hoy? = ¿Quién saca hoy la basura?
 En casa reciclamos el papel y el vidrio. = En casa reciclamos el vidrio y el papel.
+Llevo a mi gata al veterinario. = Llevo al veterinario a mi gata.
 ¿Tienes alguna mascota en casa? = ¿Tienes en casa alguna mascota?
 Riego las plantas dos veces por semana. = Riego dos veces por semana las plantas.
 Estos pájaros vuelan a África en otoño. = Estos pájaros vuelan en otoño a África. = Estos pájaros en otoño vuelan a África.
@@ -205,6 +224,7 @@ Aprendimos este poema en la escuela. = Aprendimos en la escuela este poema.
 Mientras dormía, alguien entró en la casa. = Mientras dormía, entró alguien en la casa. = Mientras dormía, entró en la casa alguien.
 Ayer conocí a un escritor famoso. = Ayer conocí a un famoso escritor.
 El ladrón escondió el dinero en el jardín. = El ladrón escondió en el jardín el dinero.
+Cuando llegué, la película ya había empezado. = Cuando llegué ya había empezado la película.
 Buscan un tesoro en una isla desierta. = Buscan en una isla desierta un tesoro.
 La policía encontró una pista en el coche. = La policía encontró en el coche una pista.
 La protagonista desaparece en la primera página. = La protagonista en la primera página desaparece.
@@ -251,8 +271,10 @@ Los meses se escriben sin mayúscula. = Los meses sin mayúscula se escriben.
 Divide tu texto en tres párrafos. = Divide en tres párrafos tu texto.
 Primero escribo un borrador a mano. = Primero escribo a mano un borrador.
 Relee tu correo antes de enviarlo. = Relee, antes de enviarlo, tu correo.
+Vamos a continuar con el nivel siguiente. = Vamos a continuar con el siguiente nivel.
 Karim habla español con fluidez. = Karim habla con fluidez español.
 Tuvimos una conversación muy interesante. = Tuvimos una muy interesante conversación.
+Esta etapa ha terminado, empieza otra. = Esta etapa ha terminado otra empieza.
 Ya me atrevo a hablar por teléfono en español. = Ya me atrevo a hablar en español por teléfono.
 Encontré esta foto hace poco. = Encontré hace poco esta foto.
 Vivimos en esa casa hasta 2010. = Vivimos hasta 2010 en esa casa.

@@ -12,7 +12,6 @@ Mio cugino faceva tante marachelle a scuola. = Mio cugino a scuola faceva tante 
 Da piccola vivevo a Firenze. = Da piccola a Firenze vivevo.
 Lina assomiglia molto a sua madre. = Lina assomiglia a sua madre molto.
 A scuola il mio soprannome era «Topo». = A scuola era «Topo» il mio soprannome.
-Io ero un bambino tranquillo. = Io ero un tranquillo bambino.
 Che cosa facevate la domenica? = Che cosa la domenica facevate?
 Mio nonno diceva sempre la verità. = Mio nonno sempre diceva la verità. = Mio nonno diceva la verità sempre.
 Ogni estate andavamo al mare. = Ogni estate al mare andavamo.
@@ -66,13 +65,11 @@ Deve firmare qui, in fondo alla pagina. = Deve firmare in fondo alla pagina, qui
 L'appartamento è disponibile dal primo marzo. = L'appartamento dal primo marzo è disponibile.
 Ho riempito venti scatoloni di libri. = Ho riempito di libri venti scatoloni.
 Le spese sono comprese nell'affitto. = Le spese nell'affitto sono comprese.
-Servono duecento grammi di farina. = Servono di farina duecento grammi.
 La cipolla mi fa sempre piangere. = La cipolla mi fa piangere sempre. = La cipolla sempre mi fa piangere.
 Aggiungo un po' d'aglio nella padella. = Aggiungo nella padella un po' d'aglio.
 Vuoi del pepe sulla pasta? = Vuoi sulla pasta del pepe?
 La vera carbonara si fa senza panna. = La vera carbonara senza panna si fa.
 In autunno raccogliamo funghi nel bosco. = In autunno raccogliamo nel bosco funghi. = In autunno nel bosco raccogliamo funghi.
-Domani preparo la pasta al forno. = Domani preparo al forno la pasta.
 Prendo il tè con miele e limone. = Prendo il tè con limone e miele.
 Hai tutti gli ingredienti per la torta? = Hai per la torta tutti gli ingredienti?
 Taglia le cipolle, per favore. = Taglia, per favore, le cipolle.
@@ -96,11 +93,9 @@ Mia nonna friggeva le patate nell'olio d'oliva. = Mia nonna friggeva nell'olio d
 Scalda il latte per due minuti. = Scalda per due minuti il latte.
 Grattugia il parmigiano sulla pasta. = Grattugia sulla pasta il parmigiano.
 Versa l'olio nella padella calda. = Versa nella padella calda l'olio.
-Decidiamo insieme come decorare la torta. = Decidiamo come decorare insieme la torta. = Decidiamo come decorare la torta insieme.
 Prima si lava l'insalata. = Prima l'insalata si lava.
 Poi si aggiungono i pomodori. = Poi i pomodori si aggiungono.
 Come si dice «sel» in italiano? = Come si dice in italiano «sel»?
-Aggiungi cento grammi di burro. = Aggiungi di burro cento grammi.
 La torta cuoce in circa quaranta minuti. = La torta cuoce in quaranta minuti circa.
 Bisogna pesare bene la farina. = Bisogna pesare la farina bene.
 Compra una dozzina di uova al mercato. = Compra al mercato una dozzina di uova.
@@ -118,7 +113,7 @@ Le mele sono buone, ne prendo tre. = Le mele sono buone, tre ne prendo.
 Ne vorrei mezzo chilo, grazie. = Ne vorrei, grazie, mezzo chilo.
 Ho una prenotazione a nome Rossi. = Ho a nome Rossi una prenotazione.
 Può lasciare i bagagli alla reception. = Può lasciare alla reception i bagagli.
-Viaggia sempre solo con uno zaino. = Viaggia sempre con solo uno zaino. = Viaggia sempre con uno zaino solo. = Viaggia solo con uno zaino sempre.
+Viaggia sempre solo con uno zaino. = Viaggia solo con uno zaino sempre.
 Ha la carta d'identità, signora? = Ha, signora, la carta d'identità?
 Il treno si ferma al confine svizzero. = Il treno al confine svizzero si ferma.
 Alla dogana hanno aperto la mia valigia. = Alla dogana la mia valigia hanno aperto.
@@ -199,7 +194,6 @@ Questo prosciutto è in offerta questa settimana. = Questo prosciutto questa set
 Ho lasciato il portafoglio a casa. = Ho lasciato a casa il portafoglio.
 Il centro commerciale è aperto la domenica. = Il centro commerciale la domenica è aperto.
 Lo scontrino? Glielo do subito. = Lo scontrino? Subito glielo do.
-Il mio computer non funziona più. = Il mio computer più non funziona.
 C'è una macchia sulla camicia nuova. = C'è sulla camicia nuova una macchia.
 Al cappotto manca un bottone. = Al cappotto un bottone manca.
 L'orologio si è fermato, serve una pila. = L'orologio si è fermato, una pila serve.
@@ -362,7 +356,6 @@ Grazie del suggerimento, ci provo subito. = Grazie del suggerimento, subito ci p
 Cerco di dormire almeno sette ore. = Cerco di dormire sette ore almeno.
 Sii prudente in macchina. = Sii in macchina prudente.
 Questa crema protegge la pelle dal sole. = Questa crema protegge dal sole la pelle.
-La prima regola è dormire bene. = La prima regola è bene dormire.
 Con la pazienza si ottiene tutto. = Con la pazienza tutto si ottiene.
 Dormire è importante per il benessere. = Dormire per il benessere è importante.
 Non dovrebbe lavorare così tanto. = Non dovrebbe così tanto lavorare.
@@ -371,7 +364,6 @@ Su questo sito si vende di tutto. = Su questo sito di tutto si vende.
 Cerco una bici usata per mia figlia. = Cerco per mia figlia una bici usata.
 Il primo acquirente arriva stasera. = Il primo acquirente stasera arriva.
 Mi può contattare dopo le sei. = Mi può dopo le sei contattare.
-Affittasi camera a studentessa. = Affittasi a studentessa camera.
 Qui si vendono mobili antichi. = Qui mobili antichi si vendono.
 Ha trovato un impiego in banca. = Ha trovato in banca un impiego.
 Leggo le offerte di lavoro ogni mattina. = Leggo ogni mattina le offerte di lavoro.
@@ -394,7 +386,6 @@ Possiamo spendere al massimo cento euro. = Possiamo spendere cento euro al massi
 Quali sono i requisiti per questo posto? = Quali sono per questo posto i requisiti?
 Con chi parlo, per favore? = Con chi, per favore, parlo?
 Da quando è libera la stanza? = Da quando la stanza è libera?
-La tastiera non funziona bene. = La tastiera bene non funziona.
 Ascolto la radio mentre cucino. = Ascolto, mentre cucino, la radio.
 Mi servono delle forbici per aprire il pacco. = Mi servono per aprire il pacco delle forbici.
 I miei zii hanno una fattoria in Toscana. = I miei zii hanno in Toscana una fattoria.
@@ -447,7 +438,7 @@ Guardavo la serie quando hai chiamato. = Guardavo, quando hai chiamato, la serie
 Alla fine l'eroe salva la città. = Alla fine salva la città l'eroe.
 Il regista ha girato il film a Napoli. = Il regista ha girato a Napoli il film.
 L'autore firma i libri nel pomeriggio. = L'autore nel pomeriggio firma i libri. = L'autore firma nel pomeriggio i libri.
-La regina viveva sola nel castello. = La regina viveva nel castello sola. = La regina sola viveva nel castello.
+La regina viveva sola nel castello. = La regina viveva nel castello sola.
 Il ladro è entrato dalla finestra. = Il ladro dalla finestra è entrato.
 Il soldato torna a casa dopo la guerra. = Il soldato dopo la guerra torna a casa.
 Non avevo mai letto questo autore. = Non avevo letto mai questo autore. = Non avevo letto questo autore mai.

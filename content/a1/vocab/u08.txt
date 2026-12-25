@@ -93,7 +93,7 @@ Le taxi va à l'*aéroport*. | El taxi va al *aeropuerto*. | Il taxi va all'*aer
 le bateau | el barco | la barca~la nave | das Schiff~das Boot[die Schiffe] | the boat | السَّفِينَةُ[السُّفُن]
 Le *bateau* est sur l'eau. | El *barco~bote~buque* está en el agua. | La *barca* è sull'acqua. | Das *Schiff* ist auf dem Meer.{Le *bateau* est sur la mer.} | The *boat~ship* is on the water. | *السَّفِينَةُ~الْقَارِبُ~الْمَرْكَبُ* فِي الْبَحْر.{Le *bateau* est en mer.}
 le feu{le feu (de circulation)} | el semáforo | il semaforo | die Ampel[die Ampeln] | the traffic light~the traffic lights | إِشَارَةُ الْمُرُورِ
-Le *feu~feu tricolore~feu de circulation* est rouge. | El *semáforo* está en rojo. | Il *semaforo* è rosso. | Die *Ampel* ist rot. | The *traffic light* is red. | *إِشَارَةُ الْمُرُورِ~الْإِشَارَةُ* حَمْرَاء.
+Le *feu~feu tricolore~feu de circulation* est rouge. | El *semáforo* está en rojo. | Il *semaforo* è rosso. | Die *Ampel* ist rot. | The *traffic light~!* is red. | *إِشَارَةُ الْمُرُورِ~الْإِشَارَةُ* حَمْرَاء.
 perdu | perdido | perso | verloren{perdu (objet)} | lost | ضَائِعٌ
 Pardon, je suis *perdu~perdue*. | Perdón, estoy *perdido~perdida*. | Scusi, mi sono *perso~persa~perduto~perduta*. | Mein Schlüssel ist *verloren~weg*.{Ma clé est *perdue*.} | Sorry, I am *lost*. | عَفْوًا، أَنَا *ضَائِع~ضَائِعَةٌ~تَائِهٌ~تَائِهَةٌ*.
 conduire | conducir~manejar | guidare | fahren{conduire, aller (en véhicule)} | drive | قَادَ[يَقُودُ]

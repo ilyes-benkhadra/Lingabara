@@ -30,7 +30,7 @@ She wants to *apply for* this job. | Elle veut *postuler à* cet emploi.
 the position~the post | le poste
 The *position~post~job* is still open. | Le *poste* est encore à pourvoir.
 the interview~the job interview | l'entretien (d'embauche)
-I have an *interview~job interview* on Monday. | J'ai un *entretien* lundi.
+I have an *interview~!* on Monday. | J'ai un *entretien* lundi.
 full-time~full time | à temps plein
 He's looking for a *full-time* job. | Il cherche un emploi *à temps plein*.
 part-time~part time | à temps partiel

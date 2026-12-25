@@ -26,7 +26,7 @@ The *buffet* is in the garden. | Le *buffet* est dans le jardin.
 make a toast~raise a glass | porter un toast
 I'd like to *make a toast~raise a glass~propose a toast*! | Je voudrais *porter un toast* !
 the chips~the fries | les frites
-Fish and *chips* is a British dish. | Le poisson-*frites* est un plat britannique.
+Fish and *chips~!* is a British dish. | Le poisson-*frites* est un plat britannique.
 the crisps~the potato chips | les chips
 Who ate all the *crisps*? | Qui a mangé toutes les *chips* ?
 the tablecloth | la nappe
