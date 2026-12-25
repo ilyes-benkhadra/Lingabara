@@ -4,7 +4,8 @@ Launch app "app.lingabara.mobile"... COMPLETED
 Assert that id: suite is visible... COMPLETED
 Tap on id: essai-niveau... COMPLETED
 Assert that id: voix-telecharger is visible... COMPLETED
-Wait for animation to end within 2000 ms... COMPLETED
+Wait for animation to end within 2000 ms...WARNING: GL pipe is running in software mode (Renderer ID=0x1020400)
+ COMPLETED
 Take screenshot voix-1-taille... COMPLETED
 Tap on id: voix-telecharger... COMPLETED
 Take screenshot voix-2-avance... COMPLETED
