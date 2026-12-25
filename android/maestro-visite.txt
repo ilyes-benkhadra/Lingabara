@@ -1,0 +1,5 @@
+Running on test
+ > Flow visite
+Launch app "app.lingabara.mobile"... COMPLETED
+Assert that id: suite is visible... COMPLETED
+Tap on ".*Cartes.*"...
