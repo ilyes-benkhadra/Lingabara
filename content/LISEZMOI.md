@@ -108,6 +108,7 @@ npm run contenu -- --sans-voix   vérifie tout et écrit src/content/generated/ 
 npx tsx scripts/ressortir.ts     dans un dossier neuf : ressort les voix déjà livrées, pour ne rien refaire
 npx tsx scripts/clips.ts         liste les textes à lire dans build/clips.json
 python tools/voix.py es it       fabrique les voix qui manquent (modèles à télécharger, voir tools/voix.py)
+python tools/voix.py ar --reprendre   redonne une chance aux sons arabes mal reconnus ou dits trop vite
 python tools/volume.py           met tous les sons au même volume (-16 LUFS), sans toucher à ceux qui y sont
 npm run contenu                  fabrique tout et range les voix dans assets/audio/
 npm run verifier                 types et essais automatiques
