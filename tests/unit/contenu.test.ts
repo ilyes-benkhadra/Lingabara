@@ -42,6 +42,23 @@ describe('contenu A1', () => {
       expect(doubles.filter((d) => !d.startsWith('sie '))).toEqual([]);
     });
 
+    it(`${lang} : le récap de chaque leçon tient en peu de lignes, chaque règle a son exemple traduit`, () => {
+      for (const u of course(lang).units) for (const l of u.lessons) {
+        const { recap, recapTable, table } = l.grammar;
+        const at = `${lang} ${l.id}`;
+        expect(recap.length + (recapTable ? table!.length / 3 : 0), at).toBeGreaterThanOrEqual(2);
+        expect(recap.length, at).toBeLessThanOrEqual(7);
+        expect(recapTable && !table, at).toBeFalsy();
+        expect(new Set(recap.map((r) => r.s)).size, at).toBe(recap.length);
+        for (const r of recap) {
+          expect(r.t.length, `${at} ${r.t}`).toBeLessThanOrEqual(130);
+          expect(r.t.split('**').length % 2, `${at} ${r.t}`).toBe(1);
+          expect(r.s && r.g, `${at} ${r.t}`).toBeTruthy();
+          expect(r.s + r.g, at).not.toMatch(/[{}[\]|~<>*_=]/);
+        }
+      }
+    });
+
     it(`${lang} : test de niveau de A2 à C2`, () => {
       const b = bank(lang);
       for (const l of LEVEL_IDS.slice(1)) {

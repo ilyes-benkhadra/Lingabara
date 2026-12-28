@@ -15,6 +15,7 @@ import sherpa_onnx as so
 
 from nombres import spoken
 from prononciation import spell
+from volume import write
 
 MODELS = os.environ.get('VOIX_MODELES', os.path.expanduser('~/dl/models')) + '/'
 THREADS = int(os.environ.get('VOIX_THREADS', '2'))
@@ -24,6 +25,8 @@ K = {'fr': 'fr', 'es': 'es', 'it': 'it', 'en': 'en-us'}
 
 
 def engine(lang):
+    if int(so.__version__.split('.')[0]) >= 2:  # la version 2 ne sait plus lire un texte pour ces voix : elle saute des mots
+        raise SystemExit('Installer sherpa-onnx 1.12 (pip install "sherpa-onnx<2")')
     if lang == 'ar':
         d = MODELS + 'nabra-82m-arabic-int8/'
         m = so.OfflineTtsModelConfig(num_threads=THREADS, kokoro=so.OfflineTtsKokoroModelConfig(
@@ -63,8 +66,7 @@ def clean(x, sr):
     i = np.flatnonzero(e)
     a, b = max(0, i[0] - int(.05 * sr)), min(len(x), i[-1] + int(.12 * sr))
     x = x[a:b].copy()
-    rms = np.sqrt((x ** 2).mean())
-    x *= min(0.11 / max(rms, 1e-6), 0.89 / max(np.abs(x).max(), 1e-6))
+    x *= .5 / max(np.abs(x).max(), 1e-6)  # le volume final est réglé à l'enregistrement (volume.py)
     f = int(.01 * sr)
     x[:f] *= np.linspace(0, 1, f); x[-3 * f:] *= np.linspace(1, 0, 3 * f)
     return x
@@ -161,7 +163,7 @@ def load(path):
 def save(x, sr, path):
     pcm = (x * 32767).astype('<i2').tobytes()
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(sr), '-ac', '1', '-i', '-', '-ar', '24000',
-                    '-codec:a', 'libmp3lame', '-b:a', '32k', '-write_xing', '0', '-id3v2_version', '0', path], input=pcm, check=True)
+                    '-codec:a', 'libmp3lame', '-b:a', '40k', '-write_xing', '0', '-id3v2_version', '0', path], input=pcm, check=True)
 
 
 def respelled(lang, text):
@@ -185,6 +187,8 @@ def main(lang, check, redo=False):
     for c in clips:
         p = f"build/audio/{lang}/{c['key']}.mp3"
         d = done.get(c['key'])
+        if d is None and os.path.exists(p):  # un son livré, ressorti des paquets : il est bon tant que son texte ne change pas
+            d = done[c['key']] = {'t': c['text'], 'k': c['kind'], 's': 'livré', 'h': '', 'l': respelled(lang, c['text'])}
         if redo:
             if not (os.path.exists(p) and ends_open(lang, c['text']) and hiss(load(p), 24000)[0] >= HISS):
                 continue
@@ -272,7 +276,7 @@ def main(lang, check, redo=False):
                 break
         if best[1] is None or (spare and best[0] is not None and best[0] < .8):
             best = spare
-        save(best[1], best[2], f"build/audio/{lang}/{c['key']}.mp3")
+        write(best[1], best[2], f"build/audio/{lang}/{c['key']}.mp3")
         done[c['key']] = {'t': c['text'], 'k': c['kind'], 's': None if best[0] is None else round(best[0], 2), 'h': best[3]}
         if read != text:
             done[c['key']]['l'] = read

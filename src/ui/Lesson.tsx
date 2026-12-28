@@ -119,8 +119,8 @@ export function Forms({ lang, text }: { lang: Lang; text: string }) {
   );
 }
 
-/** Un tableau de grammaire. Quand le nombre de colonnes change en route, la suite a ses propres largeurs. */
-function Table({ rows, head }: { rows: string[][]; head?: boolean }) {
+/** Un tableau de grammaire. Quand le nombre de colonnes change en route, la suite a ses propres largeurs. `tight` : lignes serrées, pour le récap. */
+export function Table({ rows, head, tight }: { rows: string[][]; head?: boolean; tight?: boolean }) {
   const groups: string[][][] = [];
   for (const r of rows) {
     const last = groups[groups.length - 1];
@@ -142,7 +142,7 @@ function Table({ rows, head }: { rows: string[][]; head?: boolean }) {
               {row.map((c, k) => {
                 const all = forms(c);
                 return (
-                  <View key={k} style={[s.td, cells[k], all.length > 1 && s.forms]}>
+                  <View key={k} style={[s.td, tight && { paddingVertical: 4 }, cells[k], all.length > 1 && s.forms]}>
                     {all.map((form, f) => (
                       <Rich key={f} look="small" color={title || (k === row.length - 1 && row.length > 1 && !isArabic(c)) ? C.soft : C.ink}
                         style={[{ fontSize: title ? Math.min(size, 15) : size, lineHeight: Math.round(size * 1.42) }, all.length > 1 && { flexShrink: 1 }, k === 0 && !title && { fontFamily: F.bodyBold }]}>{form}</Rich>

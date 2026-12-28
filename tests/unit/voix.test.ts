@@ -2,10 +2,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, test } from 'vitest';
-import { clipHash } from '../../src/content/types';
+import { baseOf, clipHash, meaningClip } from '../../src/content/types';
 import { grammarQuestion, grammarQuestions, wordKinds, wordQuestion } from '../../src/engine/questions';
 import { seeded } from '../../src/engine/random';
-import { plain, spokenForm } from '../../src/engine/text';
+import { plain, spokenForm, spokenMeaning } from '../../src/engine/text';
 import { index, LANGS } from './load';
 
 const root = path.resolve(import.meta.dirname, '../..');
@@ -19,7 +19,7 @@ describe.skipIf(!fs.existsSync(packs))('voix', () => {
     const spoken = new Set<string>();
     for (const l of ix.lessons) {
       for (const w of l.lesson.words) {
-        spoken.add(w.say ?? w.t).add(plain(w.s));
+        spoken.add(w.say ?? w.t).add(plain(w.s)).add(meaningClip(baseOf(lang), spokenMeaning(w)));
         if (w.n && spokenForm(w.n)) spoken.add(spokenForm(w.n));
         for (const k of wordKinds(w)) {
           const q = wordQuestion(ix, w, k, rng);
@@ -27,7 +27,7 @@ describe.skipIf(!fs.existsSync(packs))('voix', () => {
           spoken.add(q.solution.say ?? plain(q.solution.t));
         }
       }
-      for (const e of l.lesson.grammar.ex) spoken.add(plain(e.s));
+      for (const e of [...l.lesson.grammar.ex, ...l.lesson.grammar.recap]) spoken.add(plain(e.s));
       for (const r of grammarQuestions(l)) {
         const q = grammarQuestion(ix, l, r, rng);
         if (q.audio) spoken.add(q.audio);

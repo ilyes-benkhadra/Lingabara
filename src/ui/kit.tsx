@@ -69,13 +69,16 @@ export function IconBtn({ icon, label, onPress, color = C.ink, bg, size = 48, te
 }
 
 /** Le bouton qui lit à voix haute. */
-export function Speak({ lang, text, size = 52, slow, tone = 'blue' }: { lang: Lang; text: string; size?: number; slow?: boolean; tone?: 'blue' | 'white' }) {
+export function Speak({ lang, text, size = 52, slow, meaning, tone = 'blue', testID }: {
+  lang: Lang; text: string; size?: number; slow?: boolean; /** lit une traduction */ meaning?: boolean; tone?: 'blue' | 'white'; testID?: string;
+}) {
   const L = useL();
   return (
     <Pressable
+      testID={testID}
       accessibilityRole="button"
-      accessibilityLabel={slow ? L('Écouter lentement', 'Listen slowly') : L('Écouter', 'Listen')}
-      onPress={() => { speak(lang, plain(text), slow); }}
+      accessibilityLabel={meaning ? L('Écouter la traduction', 'Listen to the translation') : slow ? L('Écouter lentement', 'Listen slowly') : L('Écouter', 'Listen')}
+      onPress={() => { speak(lang, plain(text), slow, meaning); }}
       hitSlop={6}
       style={({ pressed }) => [
         { width: size, height: size, borderRadius: size * 0.36, alignItems: 'center', justifyContent: 'center', backgroundColor: tone === 'blue' ? C.blue : C.white },

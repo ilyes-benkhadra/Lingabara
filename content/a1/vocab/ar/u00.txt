@@ -1,16 +1,16 @@
 # Lire et écrire l'alphabet arabe | Read and write the Arabic alphabet
 ## Les lettres en forme de bol | Bowl-shaped letters
-@ا<أَلِف> | â long (alif)
+@ا<أَلِف> | â long (alif)<a long, alif>
 *أَنَا* | *moi*
-@ب<بَاءْ> | b
+@ب<بَاءْ> | b<b, comme dans bateau>
 *بَاب* | *porte*
-@ت<تَاءْ> | t
+@ت<تَاءْ> | t<t, comme dans table>
 *تِين* | *figues*
-@ث<ثَاءْ> | th de « think »
+@ث<ثَاءْ> | th de « think »<le th anglais de think>
 *ثَلَاثَة* | *trois*
-@ن<نُون> | n
+@ن<نُون> | n<n, comme dans nuage>
 *نَعَمْ* | *oui*
-@ي<يَاءْ> | y, ou î long
+@ي<يَاءْ> | y, ou î long<y, ou i long>
 *يَد* | *main*
 بَابٌ | une porte
 هَذَا *بَابٌ*. | C'est *une porte*.
@@ -21,19 +21,19 @@
 بِنْتٌ | une fille
 هَذِهِ *بِنْتٌ*. | C'est *une fille*.
 ## Trois sœurs, puis celles qui n'attachent pas | Three sisters, then letters that do not connect
-@ج<جِيم> | j
+@ج<جِيم> | j<j, comme dans jour>
 *جَمَل* | *chameau*
-@ح<حَاءْ> | h soufflé au fond de la gorge
+@ح<حَاءْ> | h soufflé au fond de la gorge<h, soufflé au fond de la gorge>
 *حُبّ* | *amour*
-@خ<خَاءْ> | kh, comme la jota espagnole
+@خ<خَاءْ> | kh, comme la jota espagnole<la jota espagnole>
 *خُبْز* | *pain*
-@د<دَال> | d
+@د<دَال> | d<d, comme dans dame>
 *دُبّ* | *ours*
-@ذ<ذَال> | dh, le « th » de « this »
+@ذ<ذَال> | dh, le « th » de « this »<le th anglais de this>
 *ذَهَب* | *or*
-@ر<رَاءْ> | r roulé
+@ر<رَاءْ> | r roulé<r roulé>
 *رَجُل* | *homme*
-@ز<زَاي> | z
+@ز<زَاي> | z<z, comme dans zéro>
 *زَيْت* | *huile*
 زُجَاجٌ | du verre (matière)
 هَذَا *زُجَاجٌ*. | C'est *du verre*.
@@ -42,17 +42,17 @@
 خُبْزٌ | du pain
 هَذَا *خُبْزٌ*. | C'est *du pain*.
 ## Les paires avec et sans points | Pairs with and without dots
-@س<سِين> | s
+@س<سِين> | s<s, comme dans soleil>
 *سَمَك* | *poisson*
-@ش<شِين> | ch
+@ش<شِين> | ch<ch, comme dans chat>
 *شَمْس* | *soleil*
-@ص<صَاد> | s appuyé
+@ص<صَاد> | s appuyé<s appuyé>
 *صَدِيق* | *ami*
-@ض<ضَاد> | d appuyé
+@ض<ضَاد> | d appuyé<d appuyé>
 *ضَوْء* | *lumière*
-@ط<طَاءْ> | t appuyé
+@ط<طَاءْ> | t appuyé<t appuyé>
 *طِفْل* | *enfant*
-@ظ<ظَاءْ> | dh appuyé
+@ظ<ظَاءْ> | dh appuyé<le th de this, appuyé>
 *ظِلّ* | *ombre*
 شَجَرٌ | des arbres
 هَذَا *شَجَرٌ*. | Ce sont *des arbres*.
@@ -63,19 +63,19 @@
 بَطٌّ | des canards
 هَذَا *بَطٌّ*. | Ce sont *des canards*.
 ## La gorge et la boucle | Throat letters and loops
-@ع<عَيْن> | 'ayn, la gorge se serre
+@ع<عَيْن> | 'ayn, la gorge se serre<la gorge se serre>
 *عَرَبِيّ* | *arabe*
-@غ<غَيْن> | gh, le r français
+@غ<غَيْن> | gh, le r français<le r français>
 *غُرْفَة* | *pièce*
-@ف<فَاءْ> | f
+@ف<فَاءْ> | f<f, comme dans fleur>
 *فَم* | *bouche*
-@ق<قَاف> | q, un k au fond de la gorge
+@ق<قَاف> | q, un k au fond de la gorge<un k, au fond de la gorge>
 *قَلْب* | *cœur*
-@ك<كَاف> | k
+@ك<كَاف> | k<k, comme dans kilo>
 *كِتَاب* | *livre*
-@ل<لَام> | l
+@ل<لَام> | l<l, comme dans lune>
 *لَيْل* | *nuit*
-@م<مِيم> | m
+@م<مِيم> | m<m, comme dans main>
 *مَاء* | *eau*
 قَمَرٌ | une lune
 هَذَا *قَمَرٌ*. | C'est *une lune*.
@@ -86,15 +86,15 @@
 عِنَبٌ | du raisin
 هَذَا *عِنَبٌ*. | C'est *du raisin*.
 ## Les dernières lettres | The last letters
-@ه<هَاءْ> | h de « hello »
+@ه<هَاءْ> | h de « hello »<le h de hello>
 *هُوَ* | *lui*
-@و<وَاو> | w, ou « ou » long
+@و<وَاو> | w, ou « ou » long<w, comme dans oui, ou bien un ou long>
 *وَلَد* | *garçon*
-@ء<هَمْزَة> | hamza, un petit arrêt de la voix
+@ء<هَمْزَة> | hamza, un petit arrêt de la voix<hamza, un petit arrêt de la voix>
 *سَمَاء* | *ciel*
-@ة<تَاءْ مَرْبُوطَة> | « a » final des mots féminins
+@ة<تَاءْ مَرْبُوطَة> | « a » final des mots féminins<a final, des mots féminins>
 *مَدِينَة* | *ville*
-@ى<أَلِف مَقْصُورَة> | « â » écrit comme un yâ' sans points
+@ى<أَلِف مَقْصُورَة> | « â » écrit comme un yâ' sans points<a long, à la fin du mot>
 *مَتَى* | *quand*
 نَهْرٌ | un fleuve
 هَذَا *نَهْرٌ*. | C'est *un fleuve*.
