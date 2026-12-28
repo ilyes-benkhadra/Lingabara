@@ -176,7 +176,7 @@ def spellings(text):
     last = re.search('([\u064b-\u0650])\u0651?[اى]?[^\\w]*$', text)
     if not last:
         return {a}
-    stem = {a, a[:-1] + 'ت'} if a.endswith('ه') else {a, a.removesuffix('ا')} if last[1] == '\u064b' else {a}
+    stem = {a, a[:-1] + 'ت'} if a.endswith('ه') else {a, re.sub('[اي]$', '', a)} if last[1] == '\u064b' else {a}
     ends = ENDINGS[last[1]]
     return {a} | {x + e for x in stem for e in ([ends, 'ا' + ends + 'ا', 'ا' + ends] if last[1] == '\u064b' else [ends, 'وا'] if last[1] == '\u064f' else ends)}
 
