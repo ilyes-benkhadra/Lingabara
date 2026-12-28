@@ -23,6 +23,23 @@ env:
 - takeScreenshot: ${LANGUE}-02-parcours
 - tapOn: { id: "suite" }
 - takeScreenshot: ${LANGUE}-03-lecon
+- tapOn: { id: "flashcards" }
+- extendedWaitUntil: { visible: { id: "retourner" }, timeout: 15000 }
+- waitForAnimationToEnd: { timeout: 2000 }
+- takeScreenshot: ${LANGUE}-03-flashcard-devant
+- tapOn: { id: "retourner" }
+- extendedWaitUntil: { visible: { id: "lire-traduction" }, timeout: 15000 }
+- tapOn: { id: "lire-traduction" }
+- waitForAnimationToEnd: { timeout: 2000 }
+- takeScreenshot: ${LANGUE}-03-flashcard-dos
+- tapOn: { id: "su" }
+- assertVisible: { id: "retourner" }
+- tapOn: { id: "quitter-flashcards" }
+- tapOn: { id: "recap" }
+- extendedWaitUntil: { visible: { id: "regle" }, timeout: 15000 }
+- waitForAnimationToEnd: { timeout: 2000 }
+- takeScreenshot: ${LANGUE}-03-recap
+- tapOn: { id: "quitter-recap" }
 - tapOn: { id: "demarrer" }
 - assertVisible: { id: "mot-suivant" }
 - waitForAnimationToEnd: { timeout: 2500 }

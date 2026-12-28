@@ -6,7 +6,7 @@ import { BASE, check, launch, phone } from './outils.mjs';
 
 const langs = process.argv.length > 2 ? process.argv.slice(2) : ['fr', 'es', 'it', 'de', 'en', 'ar'];
 const json = (f) => JSON.parse(readFileSync(`src/content/generated/${f}.json`, 'utf8'));
-const clean = (s) => s.replace(/[\u200D-\u200F\u2066-\u2069\uFEFF]/g, '').replace(/[\u00A0\u202F]/g, ' ').replace(/\*/g, '').replace(/\s+/g, ' ').trim();
+const clean = (s) => s.replace(/[\u200D-\u200F\u2066-\u2069\uFEFF]/g, '').replace(/[\u00A0\u202F]/g, ' ').replace(/[*,،]/g, '').replace(/\s+/g, ' ').trim();
 const SCREENS = 1.35; // « un écran ou presque »
 const b = await launch();
 

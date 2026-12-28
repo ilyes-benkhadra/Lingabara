@@ -1,6 +1,6 @@
 """Génère la voix de chaque mot et de chaque phrase (build/clips.json -> build/audio/<langue>/<clé>.mp3).
 
-Voix libres, sans coût à l'usage : Kokoro 82M (fr, es, it, en), Nabra 82M (ar) et Piper (de), via sherpa-onnx.
+Voix libres, sans coût à l'usage : Kokoro 82M (fr, es, it, en), Supertonic 3 (ar) et Piper (de), via sherpa-onnx 1.13.
 Les mots que la voix lit mal sont récrits dans prononciation.py ; une règle ajoutée là fait refaire les sons concernés.
 Avec --verifier, chaque mot isolé est relu par une reconnaissance vocale (Whisper) ; si elle ne le reconnaît pas,
 le script essaie d'autres débits et garde la meilleure prise. Les scores vont dans build/voix-<langue>.json.
@@ -25,12 +25,15 @@ K = {'fr': 'fr', 'es': 'es', 'it': 'it', 'en': 'en-us'}
 
 
 def engine(lang):
-    if int(so.__version__.split('.')[0]) >= 2:  # la version 2 ne sait plus lire un texte pour ces voix : elle saute des mots
-        raise SystemExit('Installer sherpa-onnx 1.12 (pip install "sherpa-onnx<2")')
+    """La fonction qui lit un texte : lire(texte, voix, vitesse) rend le son et sa fréquence."""
+    if tuple(map(int, so.__version__.split('.')[:2])) not in [(1, 13)]:  # avant, pas d'arabe ; la version 2 saute des mots dans les autres langues
+        raise SystemExit('Installer sherpa-onnx 1.13 (pip install "sherpa-onnx~=1.13.8")')
     if lang == 'ar':
-        d = MODELS + 'nabra-82m-arabic-int8/'
-        m = so.OfflineTtsModelConfig(num_threads=THREADS, kokoro=so.OfflineTtsKokoroModelConfig(
-            model=d + 'model.int8.onnx', voices=d + 'voices.bin', tokens=d + 'tokens.txt', data_dir=d + 'espeak-ng-data'))
+        d = MODELS + 'sherpa-onnx-supertonic-3-tts-int8-2026-05-11/'
+        m = so.OfflineTtsModelConfig(num_threads=THREADS, supertonic=so.OfflineTtsSupertonicModelConfig(
+            duration_predictor=d + 'duration_predictor.int8.onnx', text_encoder=d + 'text_encoder.int8.onnx',
+            vector_estimator=d + 'vector_estimator.int8.onnx', vocoder=d + 'vocoder.int8.onnx', tts_json=d + 'tts.json',
+            unicode_indexer=d + 'unicode_indexer.bin', voice_style=d + 'voice.bin'))
     elif lang in K:
         d = MODELS + 'kokoro-multi-lang-v1_0/'
         m = so.OfflineTtsModelConfig(num_threads=THREADS, kokoro=so.OfflineTtsKokoroModelConfig(
@@ -41,7 +44,17 @@ def engine(lang):
         d = MODELS + f'vits-piper-{n}/'
         m = so.OfflineTtsModelConfig(num_threads=THREADS, vits=so.OfflineTtsVitsModelConfig(
             model=d + n + '.onnx', tokens=d + 'tokens.txt', data_dir=d + 'espeak-ng-data'))
-    return so.OfflineTts(so.OfflineTtsConfig(model=m))
+    tts = so.OfflineTts(so.OfflineTtsConfig(model=m))
+
+    def read(text, sid, speed):
+        if lang == 'ar':
+            how = so.GenerationConfig()
+            how.sid, how.speed, how.num_steps, how.extra = sid, speed, 16, {'lang': 'ar'}
+            a = tts.generate(text, how)
+        else:
+            a = tts.generate(text, sid=sid, speed=speed)
+        return np.asarray(a.samples, np.float32), a.sample_rate
+    return read
 
 
 def asr_engine(lang, size):
@@ -69,32 +82,6 @@ def clean(x, sr):
     x *= .5 / max(np.abs(x).max(), 1e-6)  # le volume final est réglé à l'enregistrement (volume.py)
     f = int(.01 * sr)
     x[:f] *= np.linspace(0, 1, f); x[-3 * f:] *= np.linspace(1, 0, 3 * f)
-    return x
-
-
-def without_breath(x, sr):
-    """La voix arabe commence souvent par un souffle bref, puis un silence, puis le mot : on enlève ce souffle."""
-    w = int(sr * .01)
-    e = np.array([np.sqrt(np.mean(x[i:i + w] ** 2)) for i in range(0, len(x) - w, w)])
-    e = np.convolve(e, np.ones(3) / 3, 'same')
-    loud = e > .13 * e.max()
-    i = int(np.argmax(loud))
-    j = i
-    while j < len(loud) and loud[j]:
-        j += 1
-    k = j
-    while k < len(loud) and not loud[k]:
-        k += 1
-    if i < 20 and j - i <= 26 and e[i:j].max(initial=0) < .6 * e.max() and k - j >= 3 and len(loud) - k > 18:
-        return x[max(0, k - 3) * w:]
-    # Même chose pour un murmure très faible, suivi d'un vrai silence.
-    e = np.array([np.sqrt(np.mean(x[i:i + w] ** 2)) for i in range(0, len(x) - w, w)])
-    on = e > .05 * e.max()
-    i = int(np.argmax(on))
-    j = i + int(np.argmin(on[i:]))
-    k = j + int(np.argmax(on[j:]))
-    if 3 <= j - i <= 20 and k - j >= 3 and e[i:j].max() < .35 * e.max() and k < .6 * len(e) and len(e) - k > 18:
-        return x[max(0, k - 3) * w:]
     return x
 
 
@@ -200,7 +187,7 @@ def main(lang, check, redo=False):
     print(lang, len(todo), 'à refaire' if redo else 'à vérifier' if check else 'à faire', flush=True)
     if not todo:
         return
-    tts = engine(lang)
+    say = engine(lang)
     if check:
         quick, careful = asr_engine(lang, 'small'), asr_engine(lang, 'turbo')
 
@@ -218,10 +205,14 @@ def main(lang, check, redo=False):
         a, b = norm(want, lang), norm(got, lang)
         if re.search(r'\d', got) and not re.search(r'\d', want):
             return 1.0
+        if lang == 'ar':  # le mot exact, dit une ou plusieurs fois : « ذهبت » n'est pas « ذهب » ; un tanwin peut s'écrire avec un noun
+            heard = re.split(r'[\s،,.!?؟]+', got)
+            size = len(want.split())
+            said = {b, *(norm(''.join(heard[i:i + size]), lang) for i in range(len(heard) - size + 1))}
+            wants = {a, a + 'ن'} if re.search('[\u064b-\u064d]\u0627?[.!؟]?$', want) else {a}
+            return max(SequenceMatcher(None, x, y).ratio() for x in wants for y in said)
         if a and a in b:
             return 1.0
-        if lang == 'ar' and len(a) and len(b) > 1.5 * len(a):
-            return max(SequenceMatcher(None, a, b[i:i + len(a)]).ratio() for i in range(len(b) - len(a) + 1))
         return SequenceMatcher(None, a, b).ratio()
 
     for n, c in enumerate(todo):
@@ -232,12 +223,12 @@ def main(lang, check, redo=False):
         sid = v[0] if short else v[zlib.crc32(c['key'].encode()) % len(v)]
         end = '' if re.search(r'[.!?؟…]$', text) else '.'
         tries = [(read + end, .88, False), (read, .8, False), (read + end, 1.0, False)] if short else [(read, .92, False), (read, .85, False)]
-        if lang == 'ar' and short:
-            tries = [(read + end, .75, False), (read + end, .9, False), (read, .75, False)]
-        if short:  # un mot très court sort mieux au milieu d'une répétition : on garde celui du milieu
+        if lang == 'ar':  # une diction posée ; la voix ne fait jamais deux fois la même prise ; une consonne finale nue peut prendre un soukoun
+            bare = re.sub('(?<=[\u0621-\u0648])(\u0651?)$', '\\1\u0652', read) if short and not re.search('[اةىوي]$', read) else read
+            tries = [(read + end, .83, False), (bare + end, .83, False), (read + end, .77, False), (bare + end, .77, False)]
+        elif short:  # un mot très court sort mieux au milieu d'une répétition : on garde celui du milieu
             again = read.rstrip('.!?')
-            comma = '،' if lang == 'ar' else ','
-            tries += [(f'{again}{comma} {again}{comma} {again}.', .85, True), (f'{again}. {again}. {again}.', .9, True)]
+            tries += [(f'{again}, {again}, {again}.', .85, True), (f'{again}. {again}. {again}.', .9, True)]
         elif redo:
             tries += [(read, 1.0, False), (read, .8, False)]
         opened = ends_open(lang, text)
@@ -248,30 +239,27 @@ def main(lang, check, redo=False):
         else:
             tries = [(*t, sid) for t in tries]
         for t, sp, middle, who in tries:
-            a = tts.generate(t, sid=who, speed=sp)
-            x = np.asarray(a.samples, np.float32)
-            if lang == 'ar':
-                x = without_breath(x, a.sample_rate)
+            x, sr = say(t, who, sp)
             if middle:
-                x = middle_of_three(x, a.sample_rate)
-            x = clean(x, a.sample_rate) if len(x) else x
+                x = middle_of_three(x, sr)
+            x = clean(x, sr)
             if not len(x):
                 continue
-            if opened and hiss(x, a.sample_rate)[0] >= HISS:
-                spare = spare or (None, cut_hiss(x, a.sample_rate), a.sample_rate, '')
+            if opened and hiss(x, sr)[0] >= HISS:
+                spare = spare or (None, cut_hiss(x, sr), sr, '')
                 continue
-            if not check or not short:
-                best = (None, x, a.sample_rate, ''); break
-            ok = .99 if short else .8
-            got = hear(x, a.sample_rate, quick)
+            if not check or not (short or lang == 'ar'):  # une phrase est claire d'elle-même, sauf en arabe
+                best = (None, x, sr, ''); break
+            ok = .99 if short else .9
+            got = hear(x, sr, quick)
             s = score(text, got)
             if s < ok:  # le petit modèle doute : on demande l'avis du grand
-                got2 = hear(x, a.sample_rate, careful)
+                got2 = hear(x, sr, careful)
                 s2 = score(text, got2)
                 if s2 > s:
                     s, got = s2, got2
             if s > best[0]:
-                best = (s, x, a.sample_rate, got)
+                best = (s, x, sr, got)
             if s >= ok:
                 break
         if best[1] is None or (spare and best[0] is not None and best[0] < .8):

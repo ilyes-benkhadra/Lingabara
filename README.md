@@ -53,6 +53,6 @@ Un pseudo et un mot de passe, sans nom ni e-mail. Avant 15 ans, l'accord d'un pa
 ## Origine des éléments
 
 - Mascotte, icône et sons : créés pour l'app (`src/ui/Moka.tsx`, `tools/sons.py`).
-- Voix : [Kokoro 82M](https://huggingface.co/hexgrad/Kokoro-82M) (fr, es, it, en), [Nabra 82M](https://huggingface.co/oddadmix/Nabra-82M-v0.1) (ar) et [Piper thorsten](https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/thorsten/high) (de), générées une fois pour toutes par `tools/voix.py`.
+- Voix : [Kokoro 82M](https://huggingface.co/hexgrad/Kokoro-82M) (fr, es, it, en), [Supertonic 3](https://huggingface.co/Supertone/supertonic-3) (ar, licence OpenRAIL-M) et [Piper thorsten](https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/thorsten/high) (de), générées une fois pour toutes par `tools/voix.py`.
 - Révision espacée : [FSRS](https://github.com/open-spaced-repetition/ts-fsrs).
 - Polices : Gabarito, Atkinson Hyperlegible Next, Noto Naskh Arabic (licence OFL). `assets/fonts` contient une version de Noto Naskh Arabic aux marges réduites, faite par `scripts/police-arabe.py`.
