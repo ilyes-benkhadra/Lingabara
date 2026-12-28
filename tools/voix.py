@@ -169,6 +169,10 @@ ENDINGS = {'\u064e': 'اه', '\u064f': 'و', '\u0650': 'ي', '\u064b': 'ن', '\u
 def spellings(text):
     """Les écritures justes d'un texte arabe entendu : « امسي » pour أَمْسِ, « كبيرن » pour كَبِيرٌ, « سنتن » pour سَنَةٌ."""
     a = norm(text, 'ar')
+    if text.endswith('ى'):  # « سقا » s'entend comme سَقَى
+        return {a, a[:-1] + 'ا'}
+    if text.endswith('ـ'):  # « نصح بي » s'entend comme نَصَحَ بِـ
+        return {a, a + 'ي'}
     last = re.search('([\u064b-\u0650])\u0651?[اى]?[^\\w]*$', text)
     if not last:
         return {a}
