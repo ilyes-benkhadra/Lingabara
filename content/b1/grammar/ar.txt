@@ -865,7 +865,7 @@ E *يُؤْسِفُنِي أَنْ* أُخْبِرَكُمْ أَنَّ الْع
 E *يُحْزِنُنَا أَنَّ* الْمَكْتَبَةَ الْقَدِيمَةَ فِي حَيِّنَا سَتُغْلِقُ أَبْوَابَهَا نِهَائِيًّا. = Nous sommes tristes que la vieille librairie de notre quartier ferme définitivement ses portes.
 E *يُسْعِدُنِي أَنَّ* الْعَمَلِيَّةَ نَجَحَتْ وَأَنَّكَ سَتَخْرُجُ يَوْمَ الْأَحَدِ. = Je suis heureux que l'opération ait réussi et que tu sortes dimanche.
 Q يُؤْسِفُنِي أَنْ ___ دَعْوَتَكَ. [رَفَضَ, je] = J'ai le regret de refuser ton invitation. > أَرْفُضَ / رَفَضْتُ / يَرْفُضَ
-Q ___ أَنْ نُخْبِرَكُمْ بِهَذَا. [أَسِفَ, nous] = Nous avons le regret de vous en informer. > يُؤْسِفُنَا / يُؤْسِفُنِي / نُؤْسِفُ
+Q ___ أَنْ نُخْبِرَكُمْ بِهَذَا. [يُؤْسِفُ + nous] = Nous avons le regret de vous en informer. > يُؤْسِفُنَا / يُؤْسِفُنِي / نُؤْسِفُ
 Q يُحْزِنُنِي ___ مَرِيضَةٌ. [أَنَّ + elle] = Je suis triste qu'elle soit malade. > أَنَّهَا / أَنْ / أَنَّهُ
 Q يَسُرُّنَا أَنْ ___ بِكَ فِي بَيْتِنَا. [رَحَّبَ, nous] = Nous sommes heureux de t'accueillir chez nous. > نُرَحِّبَ / رَحَّبْنَا / يُرَحِّبَ
 Q يُقْلِقُنِي ___ لَمْ يَتَّصِلْ. [أَنَّ + il] = Ça m'inquiète qu'il n'ait pas appelé. > أَنَّهُ / أَنْ / أَنَّهَا

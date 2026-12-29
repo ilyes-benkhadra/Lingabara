@@ -19,7 +19,7 @@ Tiene el *tamaño* de una moneda. | Il a la *taille* d'une pièce de monnaie.
 el peso | le poids
 ¿Cuál es el *peso* del aparato? | Quel est le *poids* de l'appareil ?
 puntiagudo | pointu
-Cuidado, el extremo es muy *puntiagudo~afilado*. | Attention, le bout est très *pointu*.
+Cuidado, el extremo es muy *puntiagudo~afilado~punzante*. | Attention, le bout est très *pointu*.
 ## Les parties et les boutons | Parts and buttons
 el interruptor | l'interrupteur
 El *interruptor* está detrás de la puerta. | L'*interrupteur* est derrière la porte.

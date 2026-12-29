@@ -55,7 +55,7 @@ Diesen Satz sollten Sie noch einmal *umformulieren~neu formulieren~anders formul
 wiedergeben (Text)[gibt wieder] | restituer, rapporter
 Können Sie den Inhalt mit eigenen Worten *wiedergeben*? | Pouvez-vous *restituer* le contenu avec vos propres mots ?
 das Anführungszeichen[die Anführungszeichen] | le guillemet
-Zitate stehen immer in *Anführungszeichen*. | Les citations sont toujours entre *guillemets*.
+Zitate stehen immer in *Anführungszeichen~Anführungsstrichen*. | Les citations sont toujours entre *guillemets*.
 abschreiben[hat abgeschrieben] | recopier
 Wer einfach aus dem Internet *abschreibt~kopiert*, fällt durch. | Celui qui *recopie* simplement Internet échoue.
 feststellen[hat festgestellt] | constater
@@ -82,7 +82,7 @@ Zwischen den beiden Teilen fehlt ein *Übergang*. | Il manque une *transition* e
 sich ergeben aus[ergibt sich] | résulter de
 Daraus *ergibt* sich eine ganz neue Frage. | Il en *résulte* une toute nouvelle question.
 schlüssig | cohérent, concluant
-Ihre Argumentation ist leider nicht *schlüssig~logisch~überzeugend*. | Votre argumentation n'est malheureusement pas *cohérente*.
+Ihre Argumentation ist leider nicht *schlüssig~logisch~überzeugend~stichhaltig~stringent*. | Votre argumentation n'est malheureusement pas *cohérente*.
 ## Donner une conclusion | Drawing a conclusion
 die Schlussfolgerung[die Schlussfolgerungen] | la conclusion (déduction)
 Aus den Zahlen ziehen wir eine klare *Schlussfolgerung~Konsequenz*. | Nous tirons des chiffres une *conclusion* claire.

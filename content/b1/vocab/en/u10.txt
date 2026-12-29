@@ -85,7 +85,7 @@ don't hesitate | n'hésite pas
 If you need anything, *don't hesitate*! | Si tu as besoin de quoi que ce soit, *n'hésite pas* !
 ## Reprendre espoir | Regaining hope
 the recovery | la guérison, le rétablissement
-The doctors were surprised by his quick *recovery*. | Les médecins ont été surpris par sa *guérison* rapide.
+The doctors were surprised by his quick *recovery~recuperation*. | Les médecins ont été surpris par sa *guérison* rapide.
 gradually | petit à petit
 *Gradually~Little by little~Bit by bit~Slowly*, he started to walk again. | *Petit à petit*, il a recommencé à marcher.
 the miracle[the miracles] | le miracle

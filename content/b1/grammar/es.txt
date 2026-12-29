@@ -1016,7 +1016,7 @@ Q No sabía ___ contestar. [quoi] = Je ne savais pas quoi répondre. > qué / qu
 Q Me preguntaron ___ era el alcalde. [qui] = On m'a demandé qui était le maire. > quién / quien / cuál
 Q «¿Vendrás?»: me preguntó si ___. [venir, yo] = « Tu viendras ? » : elle m'a demandé si je viendrais. > vendría / venga / viniera
 ## Me pidió que + subjonctif imparfait
-Quand le verbe principal est au passé, l'ordre ou la demande se met au **subjonctif imparfait**. On part de la 3e personne du pluriel du passé simple et on remplace **-ron** par **-ra, -ras, -ra, -ramos, -rais, -ran**.
+Quand le verbe principal est au passé, l'ordre ou la demande se met au **subjonctif imparfait**. On part de la 3e personne du pluriel du passé simple et on remplace **-ron** par **-ra, -ras, -ra, -ramos, -rais, -ran**. Avec **nosotros**, la voyelle devant **-ramos** prend un accent : **habláramos, comiéramos**.
 T| hablaron → hablara | comieron → comiera
 T| dijeron → dijera | fueron → fuera | tuvieron → tuviera
 ! Il existe une autre forme en -se (« hablase »), de même sens. La forme en -ra est la plus courante à l'oral.

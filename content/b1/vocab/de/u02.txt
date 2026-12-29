@@ -26,7 +26,7 @@ plötzlich | soudain
 der Zwischenfall[die Zwischenfälle] | l'incident
 Wegen eines *Zwischenfalls~Vorfalls* blieb der Zug zwei Stunden stehen. | À cause d'un *incident*, le train est resté arrêté deux heures.
 der Vorfall[die Vorfälle] | l'incident, l'événement
-Nach diesem *Vorfall~Zwischenfall~Ereignis* rief jemand sofort die Polizei. | Après cet *événement*, quelqu'un a tout de suite appelé la police.
+Nach diesem *Vorfall~Zwischenfall~Ereignis~Vorkommnis* rief jemand sofort die Polizei. | Après cet *événement*, quelqu'un a tout de suite appelé la police.
 die Panne[die Pannen] | la panne
 Mitten im Tunnel hatten wir eine *Panne*. | Au milieu du tunnel, nous avons eu une *panne*.
 steckenbleiben~stecken bleiben[ist steckengeblieben] | rester coincé
@@ -38,7 +38,7 @@ Wir hörten einen lauten *Knall~Schlag* und liefen auf die Straße. | Nous avons
 umkehren[ist umgekehrt] | faire demi-tour
 Wegen des Schnees mussten wir nach einer Stunde *umkehren~umdrehen~wenden*. | À cause de la neige, nous avons dû *faire demi-tour* au bout d'une heure.
 unerwartet | inattendu
-Am Abend bekamen wir ganz *unerwartet~überraschend~unverhofft* Besuch. | Le soir, nous avons eu une visite tout à fait *inattendue*.
+Am Abend bekamen wir ganz *unerwartet~überraschend~unverhofft~unangekündigt~unvermutet* Besuch. | Le soir, nous avons eu une visite tout à fait *inattendue*.
 ausgerechnet | justement (par malchance)
 *Ausgerechnet~Gerade~Genau* an meinem Geburtstag war ich krank. | *Justement* le jour de mon anniversaire, j'étais malade.
 ## Ce que j'ai ressenti | What I felt

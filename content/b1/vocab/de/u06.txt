@@ -3,7 +3,7 @@
 die Schlagzeile[die Schlagzeilen] | le gros titre
 Ihre Hochzeit war wochenlang in den *Schlagzeilen*. | Son mariage a fait les *gros titres* pendant des semaines.
 die Nachrichten | les informations (journal)
-Mein Opa verpasst nie die *Nachrichten* um acht. | Mon papi ne rate jamais les *informations* de vingt heures.
+Mein Opa verpasst nie die *Nachrichten~Nachrichtensendung* um acht. | Mon papi ne rate jamais les *informations* de vingt heures.
 der Bericht[die Berichte] | le reportage, le rapport
 Der *Bericht~Beitrag* über die Pflegeheime hat viele Menschen schockiert. | Le *reportage* sur les maisons de retraite a choqué beaucoup de gens.
 berichten (über) | rapporter, faire un reportage
@@ -85,7 +85,7 @@ das Prozent[die Prozente] | le pour cent
 Fast sechzig *Prozent* der Kunden bezahlen mit dem Handy. | Près de soixante *pour cent* des clients paient avec leur portable.
 ## Vrai ou faux ? | True or false?
 die Falschmeldung[die Falschmeldungen] | la fausse nouvelle
-Diese *Falschmeldung~falsche Nachricht~Fake News~Falschnachricht* wurde millionenfach geteilt. | Cette *fausse nouvelle* a été partagée des millions de fois.
+Diese *Falschmeldung~falsche Nachricht~Fake News~Falschnachricht~Falschinformation~Fehlinformation* wurde millionenfach geteilt. | Cette *fausse nouvelle* a été partagée des millions de fois.
 angeblich | prétendument, soi-disant
 *Angeblich* hat der Star eine geheime Insel gekauft. | La star aurait *soi-disant* acheté une île secrète.
 glaubwürdig | crédible
@@ -99,7 +99,7 @@ Ohne *Beweise~Belege* glaube ich dir kein Wort. | Sans *preuves*, je ne crois pa
 echt | authentique, vrai
 Ist dieses Bild *echt~authentisch* oder hat es ein Computer gemacht? | Cette image est-elle *authentique* ou faite par un ordinateur ?
 erfunden | inventé
-Das ganze Interview war von Anfang bis Ende *erfunden~ausgedacht*. | Toute l'interview était *inventée* du début à la fin.
+Das ganze Interview war von Anfang bis Ende *erfunden~ausgedacht~erlogen*. | Toute l'interview était *inventée* du début à la fin.
 verbreiten | diffuser, propager
 Bitte *verbreite* keine Gerüchte über unsere Kollegen. | S'il te plaît, ne *propage* pas de rumeurs sur nos collègues.
 misstrauisch | méfiant

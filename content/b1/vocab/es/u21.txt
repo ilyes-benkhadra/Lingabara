@@ -32,7 +32,7 @@ Dos equipos trabajan *al mismo tiempo~a la vez~simultáneamente*. | Deux équipe
 previo | préalable
 Hace falta un estudio *previo~preliminar*. | Il faut une étude *préalable*.
 provisional | provisoire
-Estos datos son *provisionales~temporales*. | Ces données sont *provisoires*.
+Estos datos son *provisionales~temporales~provisorios*. | Ces données sont *provisoires*.
 poner en marcha | mettre en route, lancer
 *Pusimos en marcha~Lanzamos* el proyecto en enero. | Nous avons *lancé* le projet en janvier.
 llevar a cabo | mener à bien, réaliser
@@ -76,7 +76,7 @@ tomar la palabra | prendre la parole
 matizar | nuancer
 Me gustaría *matizar* esa afirmación. | J'aimerais *nuancer* cette affirmation.
 la afirmación | l'affirmation
-Su *afirmación* no se basa en nada. | Son *affirmation* ne repose sur rien.
+Su *afirmación~aseveración* no se basa en nada. | Son *affirmation* ne repose sur rien.
 basarse en | se fonder sur
 *Me baso en~Me apoyo en* datos oficiales. | Je *me fonde sur* des données officielles.
 desviarse del tema | s'écarter du sujet

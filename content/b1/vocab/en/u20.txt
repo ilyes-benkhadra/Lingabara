@@ -64,7 +64,7 @@ the fingerprint[the fingerprints] | l'empreinte digitale
 I unlock my phone with my *fingerprint*. | Je déverrouille mon téléphone avec mon *empreinte digitale*.
 ## Arnaques en ligne | Online scams
 the scam[the scams] | l'arnaque
-This email is obviously a *scam~fraud~con*. | Ce courriel est manifestement une *arnaque*.
+This email is obviously a *scam~fraud~con~swindle*. | Ce courriel est manifestement une *arnaque*.
 trick (someone) | piéger, rouler
 They *tricked~fooled~conned~deceived* my uncle into paying twice. | Ils ont *roulé* mon oncle en le faisant payer deux fois.
 pretend | faire semblant, se faire passer pour

@@ -57,7 +57,7 @@ El cable me dio una *descarga*. | Le câble m'a donné une *décharge*.
 al alcance de | à la portée de
 No lo dejes *al alcance de* los niños. | Ne le laisse pas *à la portée des* enfants.
 la mascarilla | le masque
-Ponte una *mascarilla* para lijar la puerta. | Mets un *masque* pour poncer la porte.
+Ponte una *mascarilla~máscara* para lijar la puerta. | Mets un *masque* pour poncer la porte.
 el simulacro | l'exercice (d'évacuation)
 Mañana hay un *simulacro* de incendio en la oficina. | Demain, il y a un *exercice* d'évacuation incendie au bureau.
 la señal | le panneau, le signal

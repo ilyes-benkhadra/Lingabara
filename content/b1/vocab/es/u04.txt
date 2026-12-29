@@ -11,7 +11,7 @@ La pantalla ya venía *rayada* de fábrica. | L'écran était déjà *rayé* en 
 estallar | exploser, éclater
 La botella *estalló~explotó~reventó* dentro del congelador. | La bouteille a *éclaté* dans le congélateur.
 el embalaje | l'emballage
-El *embalaje~envoltorio~empaque* estaba abierto cuando llegó el paquete. | L'*emballage* était ouvert quand le colis est arrivé.
+El *embalaje~envoltorio~empaque~empaquetado* estaba abierto cuando llegó el paquete. | L'*emballage* était ouvert quand le colis est arrivé.
 atascarse | se bloquer, se coincer
 La cremallera *se atasca~se traba~se engancha~se atranca~se atora* cada dos por tres. | La fermeture éclair *se coince* tout le temps.
 la pieza | la pièce (d'un appareil)
@@ -38,7 +38,7 @@ Seguro que ha sido un *malentendido*. | C'était sûrement un *malentendu*.
 la paciencia | la patience
 Gracias por su *paciencia*. | Merci de votre *patience*.
 comprobar | vérifier
-Voy a *comprobar~verificar~revisar~mirar* la fecha de compra. | Je vais *vérifier* la date d'achat.
+Voy a *comprobar~verificar~revisar~mirar~chequear* la fecha de compra. | Je vais *vérifier* la date d'achat.
 pasar con | passer (quelqu'un au téléphone)
 Le *paso con~pongo con~comunico con* mi compañera, no cuelgue. | Je vous *passe* ma collègue, ne quittez pas.
 ## Mes droits de client | My rights as a customer
@@ -49,7 +49,7 @@ La *ley* protege a los consumidores. | La *loi* protège les consommateurs.
 el consumidor | le consommateur
 Una asociación de *consumidores* me ha aconsejado bien. | Une association de *consommateurs* m'a bien conseillée.
 engañar | tromper
-Nos *engañaron* con una publicidad falsa. | Ils nous ont *trompés* avec une publicité mensongère.
+Nos *engañaron~embaucaron~estafaron* con una publicidad falsa. | Ils nous ont *trompés* avec une publicité mensongère.
 la publicidad | la publicité
 La *publicidad* prometía resultados en una semana. | La *publicité* promettait des résultats en une semaine.
 el comprobante | le justificatif

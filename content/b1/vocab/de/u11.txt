@@ -38,7 +38,7 @@ Diese Gläser kann man problemlos *wiederverwenden~wieder verwenden~noch einmal 
 die Tüte[die Tüten] | le sachet, le sac en plastique
 Brauchen Sie eine *Tüte~Tasche*? | Avez-vous besoin d'un *sac* ?
 umweltfreundlich | écologique
-Diese Verpackung ist leider nicht sehr *umweltfreundlich~ökologisch~umweltschonend*. | Cet emballage n'est malheureusement pas très *écologique*.
+Diese Verpackung ist leider nicht sehr *umweltfreundlich~ökologisch~umweltschonend~umweltverträglich*. | Cet emballage n'est malheureusement pas très *écologique*.
 giftig | toxique
 Manche Farben enthalten *giftige~toxische* Stoffe. | Certaines peintures contiennent des substances *toxiques*.
 ## Les énergies | Sources of energy
@@ -49,7 +49,7 @@ Aus *Erdöl~Öl* macht man Benzin, aber auch Plastik. | Avec le *pétrole*, on f
 die Windkraft | l'énergie éolienne
 Im Norden wird viel Strom aus *Windkraft~Windenergie* gewonnen. | Dans le nord, on produit beaucoup d'électricité grâce à l'*énergie éolienne*.
 das Kernkraftwerk~das Atomkraftwerk[die Kernkraftwerke] | la centrale nucléaire
-Das letzte deutsche *Kernkraftwerk~Atomkraftwerk* wurde 2023 abgeschaltet. | La dernière *centrale nucléaire* allemande a été arrêtée en 2023.
+Das letzte deutsche *Kernkraftwerk~Atomkraftwerk~KKW* wurde 2023 abgeschaltet. | La dernière *centrale nucléaire* allemande a été arrêtée en 2023.
 erneuerbar | renouvelable
 Mehr als die Hälfte des Stroms ist schon *erneuerbar*. | Plus de la moitié de l'électricité est déjà *renouvelable*.
 verbrauchen | consommer

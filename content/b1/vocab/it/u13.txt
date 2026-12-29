@@ -1,7 +1,7 @@
 # Raconter ce que quelqu'un a dit | Report what someone said
 ## Il a dit que… | He said that…
 affermare | affirmer, déclarer
-Ha *affermato~dichiarato~sostenuto* che era tutto a posto. | Il a *affirmé* que tout était en ordre.
+Ha *affermato~dichiarato~sostenuto~asserito* che era tutto a posto. | Il a *affirmé* que tout était en ordre.
 dichiarare | déclarer
 Il ministro ha *dichiarato~affermato* che non avrebbe lasciato l'incarico. | Le ministre a *déclaré* qu'il ne quitterait pas son poste.
 insinuare | insinuer
@@ -9,7 +9,7 @@ Che cosa vuoi *insinuare* con questa frase? | Que veux-tu *insinuer* avec cette 
 sussurrare | chuchoter
 Mi ha *sussurrato~bisbigliato~mormorato* qualcosa all'orecchio. | Elle m'a *chuchoté* quelque chose à l'oreille.
 precisare | préciser
-Vorrei *precisare* che non ero presente. | Je voudrais *préciser* que je n'étais pas présent.
+Vorrei *precisare~puntualizzare* che non ero presente. | Je voudrais *préciser* que je n'étais pas présent.
 confessare | avouer
 Mi ha *confessato* che non aveva letto il libro. | Il m'a *avoué* qu'il n'avait pas lu le livre.
 il discorso | le discours, les propos
@@ -28,7 +28,7 @@ La polizia ha *interrogato* il vicino per tre ore. | La police a *interrogé* le
 l'interrogatorio | l'interrogatoire
 Durante l'*interrogatorio* non ha detto una parola. | Pendant l'*interrogatoire*, il n'a pas dit un mot.
 indiscreto | indiscret
-Scusi la domanda *indiscreta~invadente*, ma quanti anni ha? | Excusez cette question *indiscrète*, mais quel âge avez-vous ?
+Scusi la domanda *indiscreta~invadente~indelicata~importuna*, ma quanti anni ha? | Excusez cette question *indiscrète*, mais quel âge avez-vous ?
 domandarsi~chiedersi | se demander
 *Mi domando~Mi chiedo* se ho fatto la cosa giusta. | Je *me demande* si j'ai fait le bon choix.
 la curiosità | la curiosité
@@ -36,7 +36,7 @@ Ti chiedo solo per *curiosità*. | Je te demande juste par *curiosité*.
 insospettirsi | se méfier, avoir des soupçons
 Il poliziotto *si è insospettito~ha avuto dei sospetti~ha avuto sospetti* per la sua risposta. | Le policier *a eu des soupçons* à cause de sa réponse.
 evasivo | évasif
-Le sue risposte erano sempre *evasive~vaghe*. | Ses réponses étaient toujours *évasives*.
+Le sue risposte erano sempre *evasive~vaghe~elusive*. | Ses réponses étaient toujours *évasives*.
 il questionario | le questionnaire
 Compili questo *questionario* prima della visita. | Remplissez ce *questionnaire* avant la visite.
 in dettaglio | en détail
@@ -82,7 +82,7 @@ Nel suo racconto c'è una *contraddizione* evidente. | Dans son récit, il y a u
 accusare | accuser
 Lo *accusano* di avere mentito alla polizia. | On l'*accuse* d'avoir menti à la police.
 coincidere | coïncider, concorder
-Le due versioni non *coincidono~concordano~corrispondono~combaciano* affatto. | Les deux versions ne *concordent* pas du tout.
+Le due versioni non *coincidono~concordano~corrispondono~combaciano~collimano* affatto. | Les deux versions ne *concordent* pas du tout.
 ## Un malentendu | A misunderstanding
 l'equivoco | le quiproquo, le malentendu
 È stato solo un *equivoco~malinteso~fraintendimento*, nessuno voleva offenderti. | Ce n'était qu'un *quiproquo*, personne ne voulait te vexer.

@@ -85,7 +85,7 @@ accuse (of) | accuser (de)
 They *accused* the cook of stealing the ring. | On a *accusé* le cuisinier d'avoir volé la bague.
 ## Un malentendu | A misunderstanding
 misunderstand[misunderstood] | mal comprendre
-I think you've *misunderstood* my message. | Je crois que tu as *mal compris* mon message.
+I think you've *misunderstood~misinterpreted~misconstrued* my message. | Je crois que tu as *mal compris* mon message.
 clarify | clarifier, préciser
 Could you *clarify~clear up~explain* the last point, please? | Pourriez-vous *clarifier* le dernier point, s'il vous plaît ?
 mix up | confondre, mélanger

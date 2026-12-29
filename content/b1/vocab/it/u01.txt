@@ -32,11 +32,11 @@ spontaneo | spontané
 riservato | réservé
 All'inizio sembra *riservato~timido~chiuso*, ma poi parla con tutti. | Au début, il a l'air *réservé*, mais ensuite il parle avec tout le monde.
 perfezionista | perfectionniste
-Sono troppo *perfezionista* e non finisco mai in tempo. | Je suis trop *perfectionniste* et je ne finis jamais à temps.
+Sono troppo *perfezionista~pignolo* e non finisco mai in tempo. | Je suis trop *perfectionniste* et je ne finis jamais à temps.
 la sincerità | la sincérité
 Apprezzo la tua *sincerità~franchezza~onestà~schiettezza*, anche se mi fa un po' male. | J'apprécie ta *sincérité*, même si elle me fait un peu mal.
 distratto~sbadato | distrait, étourdi
-Mio fratello è così *distratto~sbadato* che ha dimenticato il suo matrimonio. | Mon frère est si *distrait* qu'il a oublié son propre mariage.
+Mio fratello è così *distratto~sbadato~disattento* che ha dimenticato il suo matrimonio. | Mon frère est si *distrait* qu'il a oublié son propre mariage.
 avere pazienza | avoir de la patience
 Con i bambini piccoli bisogna *avere pazienza~essere pazienti~aver pazienza~portare pazienza*. | Avec les petits enfants, il faut *avoir de la patience*.
 adattarsi a | s'adapter à
@@ -47,7 +47,7 @@ I miei *antenati~avi* sono arrivati in Argentina in nave. | Mes *ancêtres* sont
 la radice[le radici] | la racine
 È tornata nel suo paese per conoscere le sue *radici*. | Elle est retournée dans son village pour connaître ses *racines*.
 emigrare | émigrer
-Molti italiani sono *emigrati* in Belgio dopo la guerra. | Beaucoup d'Italiens ont *émigré* en Belgique après la guerre.
+Molti italiani sono *emigrati~espatriati* in Belgio dopo la guerra. | Beaucoup d'Italiens ont *émigré* en Belgique après la guerre.
 l'emigrante | l'émigrant
 Il porto era pieno di *emigranti~migranti~emigrati* con poche valigie. | Le port était plein d'*émigrants* avec peu de valises.
 la bisnonna | l'arrière-grand-mère

@@ -60,7 +60,6 @@ Ce menu est d'un excellent rapport qualité-prix. = Ce menu est d'un rapport qua
 Posez l'appareil sur une surface plate. = Posez sur une surface plate l'appareil.
 La touche rouge arrête la machine immédiatement. = La touche rouge arrête immédiatement la machine.
 As-tu bien mesuré avant de couper ? = As-tu avant de couper bien mesuré?
-Mon père passe ses week-ends à bricoler. = Mon père passe à bricoler ses week-ends.
 Insérez la carte dans le bon sens. = Insérez dans le bon sens la carte.
 Déballez soigneusement toutes les pièces. = Déballez toutes les pièces soigneusement.
 Lisez soigneusement les consignes avant de commencer. = Lisez les consignes soigneusement avant de commencer.
@@ -84,7 +83,6 @@ Le soleil est une source d'énergie renouvelable. = Le soleil est une source ren
 Chaque jour, des espèces disparaissent. = Chaque jour disparaissent des espèces.
 J'achète mes pâtes en vrac, sans emballage. = J'achète mes pâtes sans emballage, en vrac. = J'achète en vrac mes pâtes sans emballage. = J'achète en vrac, sans emballage, mes pâtes.
 Je fais moi-même mes produits d'entretien. = Je fais mes produits d'entretien moi-même.
-Tu m'en veux encore pour hier ? = Tu m'en veux pour hier encore ?
 Pourriez-vous baisser le son après vingt-deux heures ? = Pourriez-vous après vingt-deux heures baisser le son ?
 Pourrais-tu me prêter ta voiture demain ? = Pourrais-tu demain me prêter ta voiture ? = Pourrais-tu me prêter demain ta voiture ?
 Je reconnais que j'ai réagi trop vite. = Je reconnais que j'ai trop vite réagi.
@@ -120,7 +118,6 @@ Il est absent pour des raisons personnelles. = Il est pour des raisons personnel
 Joignez un certificat médical à votre courrier. = Joignez à votre courrier un certificat médical.
 Vous avez quarante-cinq jours pour contester. = Vous avez pour contester quarante-cinq jours.
 Le contrat est reconduit automatiquement chaque année. = Le contrat est automatiquement reconduit chaque année. = Le contrat est reconduit chaque année automatiquement. = Le contrat est chaque année reconduit automatiquement. = Le contrat est chaque année automatiquement reconduit.
-Il faut écrire deux mois avant l'échéance. = Il faut deux mois avant l'échéance écrire.
 J'ai rempli le dossier en une heure. = J'ai rempli en une heure le dossier.
 L'entraîneur ne crie jamais, il attend. = L'entraîneur attend, il ne crie jamais.
 N'oublie pas de t'étirer après la course. = N'oublie pas après la course de t'étirer.
@@ -132,7 +129,7 @@ Cette cicatrice raconte une longue histoire. = Cette cicatrice raconte une histo
 Je dois garder cette attelle trois semaines. = Je dois garder trois semaines cette attelle.
 Appuyez sur les deux touches simultanément. = Appuyez simultanément sur les deux touches.
 Tu as mis ton pull à l'envers. = Tu as mis à l'envers ton pull.
-L'astuce, c'est de mouiller d'abord le papier. = L'astuce, c'est de mouiller le papier d'abord. = L'astuce, c'est d'abord de mouiller le papier.
+L'astuce, c'est de mouiller d'abord le papier. = L'astuce, c'est de mouiller le papier d'abord.
 Attache le paquet avec de la ficelle. = Attache avec de la ficelle le paquet.
 Soulevez délicatement le bord du papier. = Soulevez le bord du papier délicatement.
 Mon grand-père scie son bois lui-même. = Mon grand-père scie lui-même son bois.
@@ -159,7 +156,6 @@ Je ne recommencerai plus jamais. = Je ne recommencerai jamais plus.
 Elle a rencontré son mari en ligne. = Elle a rencontré en ligne son mari.
 Change les paramètres avant de publier. = Change avant de publier les paramètres.
 Impossible de me connecter depuis ce matin. = Impossible depuis ce matin de me connecter.
-On n'efface jamais vraiment ce qu'on publie. = On n'efface vraiment jamais ce qu'on publie.
 Demande l'avis d'un expert avant de payer. = Demande avant de payer l'avis d'un expert.
 Je reçois cinquante pourriels par jour. = Je reçois par jour cinquante pourriels.
 Mon téléphone reste éteint pendant les repas. = Mon téléphone reste pendant les repas éteint.
@@ -167,7 +163,6 @@ Le chalet n'a ni internet ni télévision. = Le chalet n'a ni télévision ni in
 Peux-tu vivre une journée sans écran ? = Peux-tu vivre sans écran une journée ?
 Ma présentation dure dix minutes, questions comprises. = Ma présentation questions comprises dure dix minutes.
 J'aborderai d'abord la question du prix. = J'aborderai la question du prix d'abord.
-Demain à midi, elle sera arrivée. = Demain elle sera arrivée à midi.
 Les prix restent stables depuis deux ans. = Les prix restent depuis deux ans stables.
 Récapitulons les trois idées principales. = Récapitulons les trois principales idées.
 Voici quelques pistes pour l'avenir. = Voici pour l'avenir quelques pistes.
@@ -190,8 +185,8 @@ Il balaie la cour tous les matins. = Il balaie tous les matins la cour.
 Mes enfants trouvent mes vêtements démodés. = Mes enfants trouvent démodés mes vêtements.
 Je peux toujours m'appuyer sur ma famille. = Je peux m'appuyer toujours sur ma famille.
 Ni lui ni moi ne cuisinons. = Ni moi ni lui ne cuisinons.
-J'ai juste parcouru l'article pendant la pause. = J'ai juste parcouru pendant la pause l'article. = J'ai juste pendant la pause parcouru l'article.
-Il prend des notes même au cinéma. = Il prend même des notes au cinéma. = Il prend même au cinéma des notes.
+J'ai juste parcouru l'article pendant la pause. = J'ai juste parcouru pendant la pause l'article.
+Il prend des notes même au cinéma. = Il prend même au cinéma des notes.
 Je n'avais pas vu venir ce dénouement. = Je n'avais pas vu ce dénouement venir.
 Respectez la chronologie dans votre récit. = Respectez dans votre récit la chronologie.
 L'auteur situe l'histoire dans un futur proche. = L'auteur situe dans un futur proche l'histoire.

@@ -17,7 +17,7 @@ Hai *saltato* un passaggio, per questo non funziona. | Tu as *sauté* une étape
 l'indicazione | l'indication
 Segui le *indicazioni~istruzioni* scritte sulla scatola. | Suis les *indications* écrites sur la boîte.
 al contrario | à l'envers, au contraire
-Hai messo la batteria *al contrario~alla rovescia~al rovescio~a rovescio*. | Tu as mis la batterie *à l'envers*.
+Hai messo la batteria *al contrario~alla rovescia~al rovescio~a rovescio~all'incontrario*. | Tu as mis la batterie *à l'envers*.
 infine | enfin, pour finir
 *Infine~Alla fine~Per finire* si lascia riposare tutto per una notte. | *Pour finir*, on laisse tout reposer une nuit.
 ## Bricoler | Do-it-yourself
@@ -78,7 +78,7 @@ tritare | hacher
 il prezzemolo | le persil
 Il *prezzemolo* si aggiunge all'ultimo momento. | Le *persil* s'ajoute au dernier moment.
 a fuoco lento | à feu doux
-Cuoci la salsa *a fuoco lento~a fuoco basso~a fuoco dolce* per due ore. | Fais cuire la sauce *à feu doux* pendant deux heures.
+Cuoci la salsa *a fuoco lento~a fuoco basso~a fuoco dolce~a fiamma bassa* per due ore. | Fais cuire la sauce *à feu doux* pendant deux heures.
 la salsa | la sauce
 Questa *salsa* è troppo liquida. | Cette *sauce* est trop liquide.
 condire | assaisonner

@@ -26,7 +26,7 @@
 بَرَّرَ | justifier
 حَاوَلَ الْمُدِيرُ أَنْ *يُبَرِّرَ~يُسَوِّغَ* الْقَرَارَ بِأَرْقَامٍ لَمْ يَفْهَمْهَا أَحَدٌ. | Le directeur a essayé de *justifier* la décision par des chiffres que personne n'a compris.
 أَدَّى إِلَى | conduire à, entraîner
-*أَدَّتْ* قِلَّةُ النَّوْمِ إِلَى أَخْطَاءٍ خَطِيرَةٍ فِي الْمُسْتَشْفَى. | Le manque de sommeil a *entraîné* de graves erreurs à l'hôpital.
+*أَدَّتْ~أَفْضَتْ* قِلَّةُ النَّوْمِ إِلَى أَخْطَاءٍ خَطِيرَةٍ فِي الْمُسْتَشْفَى. | Le manque de sommeil a *entraîné* de graves erreurs à l'hôpital.
 النَّتِيجَة[النَّتَائِج] | la conséquence, le résultat
 كَانَتِ *النَّتِيجَةُ* عَكْسَ مَا كُنَّا نُرِيدُهُ تَمَامًا. | Le *résultat* a été exactement le contraire de ce que nous voulions.
 مَنْطِقِيٌّ | logique
@@ -95,9 +95,9 @@
 مُقْنِعٌ | convaincant
 كَانَ كَلَامُهَا *مُقْنِعًا* إِلَى دَرَجَةِ أَنَّ الْجَمِيعَ غَيَّرُوا رَأْيَهُمْ. | Ses paroles étaient si *convaincantes* que tout le monde a changé d'avis.
 الْمَصْلَحَة[الْمَصَالِح] | l'intérêt
-فَكِّرْ فِي *مَصْلَحَةِ* الْأَوْلَادِ قَبْلَ أَنْ تُقَرِّرَ الِانْتِقَالَ. | Pense à l'*intérêt* des enfants avant de décider de déménager.
+فَكِّرْ فِي *مَصْلَحَةِ~مَنْفَعَةِ* الْأَوْلَادِ قَبْلَ أَنْ تُقَرِّرَ الِانْتِقَالَ. | Pense à l'*intérêt* des enfants avant de décider de déménager.
 تَرَاجَعَ عَنْ | revenir sur, renoncer à
-*تَرَاجَعَ~عَدَلَ~رَجَعَ* الْمُدِيرُ عَنْ قَرَارِهِ بَعْدَ أَنْ تَكَلَّمَ مَعَ الْعُمَّالِ. | Le directeur est *revenu* sur sa décision après avoir parlé avec les ouvriers.
+*تَرَاجَعَ~عَدَلَ~رَجَعَ~تَخَلَّى* الْمُدِيرُ عَنْ قَرَارِهِ بَعْدَ أَنْ تَكَلَّمَ مَعَ الْعُمَّالِ. | Le directeur est *revenu* sur sa décision après avoir parlé avec les ouvriers.
 الشِّعَار[الشِّعَارَات] | le slogan
 كَتَبَ الشَّبَابُ *شِعَارَهُمْ* بِحُرُوفٍ حَمْرَاءَ عَلَى قِطْعَةِ قُمَاشٍ طَوِيلَةٍ. | Les jeunes ont écrit leur *slogan* en lettres rouges sur un long morceau de tissu.
 لَفَتَ الِانْتِبَاه | attirer l'attention

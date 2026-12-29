@@ -15,7 +15,7 @@ Our *letterbox~mailbox* is full of adverts. | Notre *boîte aux lettres* est ple
 the postcode[the postcodes] | le code postal
 You've written the wrong *postcode~zip code~postal code* on the envelope. | Tu as écrit le mauvais *code postal* sur l'enveloppe.
 old-fashioned | démodé, vieux jeu
-Her style is *old-fashioned~outdated~dated~out of date*, but I like it. | Son style est *démodé*, mais il me plaît.
+Her style is *old-fashioned~outdated~dated~out of date~outmoded*, but I like it. | Son style est *démodé*, mais il me plaît.
 the margin[the margins] | la marge
 My teacher writes comments in the *margin*. | Mon professeur écrit des commentaires dans la *marge*.
 registered post~registered mail | en recommandé
@@ -57,7 +57,7 @@ Under the *circumstances*, we can wait another week. | Vu les *circonstances*, n
 grant | accorder
 The bank *granted~gave* us three more months. | La banque nous a *accordé* trois mois de plus.
 the shortage[the shortages] | la pénurie, le manque
-There is a *shortage~lack* of doctors in the countryside. | Il y a une *pénurie* de médecins à la campagne.
+There is a *shortage~lack~shortfall* of doctors in the countryside. | Il y a une *pénurie* de médecins à la campagne.
 urgently | de toute urgence
 We *urgently* need a bigger flat. | Il nous faut *de toute urgence* un appartement plus grand.
 the supporting document[the supporting documents] | la pièce justificative

@@ -22,7 +22,7 @@ le quotidien[les quotidiens] | the daily newspaper
 Ce *quotidien~journal* existe depuis plus d'un siècle. | This *daily newspaper* has existed for more than a century.
 ## Accidents et faits divers | Accidents and local news
 la catastrophe[les catastrophes] | the disaster
-C'est la pire *catastrophe* de notre histoire. | It's the worst *disaster* in our history.
+C'est la pire *catastrophe~calamité* de notre histoire. | It's the worst *disaster* in our history.
 l'inondation (féminin)[les inondations] | the flood
 L'*inondation* a détruit des dizaines de maisons. | The *flood* destroyed dozens of houses.
 la victime[les victimes] | the victim

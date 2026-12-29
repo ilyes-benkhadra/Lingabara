@@ -53,7 +53,7 @@ Mein Onkel wird morgen am Herzen *operiert*. | Mon oncle se fait *opérer* du c�
 die Nebenwirkung[die Nebenwirkungen] | l'effet secondaire
 Dieses Medikament hat kaum *Nebenwirkungen*. | Ce médicament n'a presque pas d'*effets secondaires*.
 bewusstlos | inconscient, évanoui
-Als der Krankenwagen kam, war er noch *bewusstlos~ohnmächtig~ohne Bewusstsein*. | Quand l'ambulance est arrivée, il était encore *inconscient*.
+Als der Krankenwagen kam, war er noch *bewusstlos~ohnmächtig~ohne Bewusstsein~besinnungslos*. | Quand l'ambulance est arrivée, il était encore *inconscient*.
 die Besuchszeit[die Besuchszeiten] | l'heure de visite
 Die *Besuchszeit* endet um acht Uhr abends. | Les *heures de visite* se terminent à huit heures du soir.
 pflegen | soigner, s'occuper de (malade)

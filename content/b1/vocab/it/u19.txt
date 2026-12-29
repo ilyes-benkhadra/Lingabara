@@ -9,7 +9,7 @@ Avrei dovuto *dare retta a~ascoltare~dar retta a* mio padre. | J'aurais dû *éc
 sciocco | sot, idiot
 È stato *sciocco~stupido~da stupidi* partire senza benzina. | C'était *idiot* de partir sans essence.
 impulsivo | impulsif
-Sono troppo *impulsivo~impulsiva*: parlo prima di pensare. | Je suis trop *impulsif* : je parle avant de réfléchir.
+Sono troppo *impulsivo~impulsiva~impetuoso~impetuosa*: parlo prima di pensare. | Je suis trop *impulsif* : je parle avant de réfléchir.
 riflettere | réfléchir
 Dovevi *riflettere~pensare~pensarci~rifletterci* prima di firmare. | Tu devais *réfléchir* avant de signer.
 la fretta | la hâte, la précipitation
@@ -55,11 +55,11 @@ approfittarsene | en profiter (abuser)
 una buona volta | une bonne fois pour toutes
 Smettila *una buona volta~una volta per tutte* di lamentarti! | Arrête *une bonne fois pour toutes* de te plaindre !
 ingiusto | injuste
-È *ingiusto* dare la colpa sempre a lei. | C'est *injuste* de toujours la rendre responsable.
+È *ingiusto~iniquo* dare la colpa sempre a lei. | C'est *injuste* de toujours la rendre responsable.
 mancare di rispetto a | manquer de respect à
 Non *mancare di rispetto a* tua nonna! | Ne *manque* pas *de respect à* ta grand-mère !
 irresponsabile | irresponsable
-Lasciare un bambino solo è da *irresponsabili*. | Laisser un enfant seul, c'est *irresponsable*.
+Lasciare un bambino solo è da *irresponsabili~incoscienti*. | Laisser un enfant seul, c'est *irresponsable*.
 menefreghista | je-m'en-foutiste
 Il mio coinquilino è un *menefreghista*: non lava mai i piatti. | Mon colocataire est un *je-m'en-foutiste* : il ne fait jamais la vaisselle.
 ## Se défendre | Defending yourself
@@ -70,7 +70,7 @@ Scusami, *non l'ho fatto apposta~non l'ho fatto di proposito~non volevo~non l'ho
 involontario | involontaire
 È stato un gesto *involontario*, mi creda. | C'était un geste *involontaire*, croyez-moi.
 prendersi la colpa | endosser la responsabilité
-Alla fine *si è preso la colpa~si è assunto la responsabilità~si è preso la responsabilità~si è assunto la colpa~si è addossato la colpa* il più giovane. | Finalement, c'est le plus jeune qui *a endossé la responsabilité*.
+Alla fine *si è preso la colpa~si è assunto la responsabilità~si è preso la responsabilità~si è assunto la colpa~si è addossato la colpa~si è presa la colpa* il più giovane. | Finalement, c'est le plus jeune qui *a endossé la responsabilité*.
 fare del proprio meglio | faire de son mieux
 *Ho fatto del mio meglio~Ho fatto il possibile~Ho fatto tutto il possibile~Ho fatto quello che potevo*, non posso fare miracoli. | J'*ai fait de mon mieux*, je ne peux pas faire de miracles.
 la giustificazione | la justification

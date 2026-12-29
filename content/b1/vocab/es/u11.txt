@@ -36,7 +36,7 @@ El *vertedero~basurero* está lleno desde hace un año. | La *décharge* est ple
 tirar | jeter
 *Tiramos~Echamos~Botamos* demasiada comida a la basura. | Nous *jetons* trop de nourriture à la poubelle.
 desechable~de usar y tirar | jetable
-Ya no usamos vasos *desechables~de usar y tirar*. | Nous n'utilisons plus de gobelets *jetables*.
+Ya no usamos vasos *desechables~de usar y tirar~descartables*. | Nous n'utilisons plus de gobelets *jetables*.
 el compost | le compost
 Con las cáscaras hacemos *compost~abono* para el huerto. | Avec les épluchures, nous faisons du *compost* pour le potager.
 tóxico | toxique

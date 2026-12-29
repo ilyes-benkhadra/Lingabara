@@ -19,7 +19,7 @@ Cette pierre est *lisse* comme du verre. | This stone is as *smooth* as glass.
 mou[molle] | soft (not firm)
 Ce matelas est bien trop *mou* pour mon dos. | This mattress is much too *soft* for my back.
 transparent | see-through, transparent
-Le sac doit être *transparent* pour passer le contrôle. | The bag must be *transparent* to go through security.
+Le sac doit être *transparent~translucide* pour passer le contrôle. | The bag must be *transparent* to go through security.
 ## Les parties et les boutons | Parts and buttons
 l'interrupteur (masculin)[les interrupteurs] | the light switch
 Où est l'*interrupteur* ? Je ne vois rien ! | Where's the *light switch*? I can't see a thing!

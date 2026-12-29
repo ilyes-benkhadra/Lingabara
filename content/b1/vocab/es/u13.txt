@@ -1,7 +1,7 @@
 # Raconter ce que quelqu'un a dit | Report what someone said
 ## Il a dit que… | He said that…
 afirmar | affirmer
-La actriz *afirma~asegura~sostiene~declara* que nunca ha dicho eso. | L'actrice *affirme* qu'elle n'a jamais dit cela.
+La actriz *afirma~asegura~sostiene~declara~asevera* que nunca ha dicho eso. | L'actrice *affirme* qu'elle n'a jamais dit cela.
 mencionar | mentionner
 No *mencionó~citó* tu nombre en ningún momento. | Il n'a *mentionné* ton nom à aucun moment.
 aclarar | préciser, éclaircir

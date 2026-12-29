@@ -74,7 +74,7 @@ Pagare le *tasse~imposte* non piace a nessuno. | Payer des *impôts* ne plaît �
 aumentare | augmenter
 Il prezzo del pane è *aumentato~salito~cresciuto* di nuovo. | Le prix du pain a de nouveau *augmenté*.
 diminuire | diminuer
-Le vendite sono *diminuite~calate~scese* dopo le feste. | Les ventes ont *diminué* après les fêtes.
+Le vendite sono *diminuite~calate~scese~decresciute* dopo le feste. | Les ventes ont *diminué* après les fêtes.
 esportare | exporter
 Il Marocco *esporta* arance in tutta Europa. | Le Maroc *exporte* des oranges dans toute l'Europe.
 l'inflazione | l'inflation

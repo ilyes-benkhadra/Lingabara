@@ -24,9 +24,9 @@ Mia zia ha disegnato il nostro *albero genealogico*. | Ma tante a dessiné notre
 fidanzarsi | se fiancer
 *Si sono fidanzati* dopo soli tre mesi. | Ils *se sont fiancés* après trois mois seulement.
 convivere | vivre ensemble (en couple)
-Prima di sposarci abbiamo *convissuto~vissuto insieme* per anni. | Avant de nous marier, nous avons *vécu ensemble* pendant des années.
+Prima di sposarci abbiamo *convissuto~vissuto insieme~coabitato* per anni. | Avant de nous marier, nous avons *vécu ensemble* pendant des années.
 la convivenza | la vie commune, la cohabitation
-La *convivenza* con i suoceri non è facile. | La *cohabitation* avec les beaux-parents n'est pas facile.
+La *convivenza~coabitazione* con i suoceri non è facile. | La *cohabitation* avec les beaux-parents n'est pas facile.
 la damigella d'onore | la demoiselle d'honneur
 Mia sorella farà da *damigella d'onore*. | Ma sœur sera *demoiselle d'honneur*.
 le nozze | les noces
@@ -93,7 +93,7 @@ Io e mio nonno abbiamo molti *punti in comune*. | Mon grand-père et moi, nous a
 l'adolescenza | l'adolescence
 Durante l'*adolescenza* litigavo spesso con mia madre. | Pendant mon *adolescence*, je me disputais souvent avec ma mère.
 antiquato | vieux jeu, dépassé
-Mio padre ha idee un po' *antiquate~superate~all'antica~sorpassate*. | Mon père a des idées un peu *dépassées*.
+Mio padre ha idee un po' *antiquate~superate~all'antica~sorpassate~anacronistiche*. | Mon père a des idées un peu *dépassées*.
 ribellarsi | se révolter
 A sedici anni *mi ribellavo~mi rivoltavo* a qualsiasi regola. | À seize ans, je *me révoltais* contre n'importe quelle règle.
 la saggezza | la sagesse

@@ -34,7 +34,7 @@ There have been five *burglaries~break-ins* in our street since May. | Il y a eu
 the suspect[the suspects] | le suspect
 The *suspect* was wearing a green jacket. | Le *suspect* portait une veste verte.
 arrest | arrêter (police)
-The police *arrested* two men at the airport. | La police a *arrêté* deux hommes à l'aéroport.
+The police *arrested~apprehended* two men at the airport. | La police a *arrêté* deux hommes à l'aéroport.
 the witness[the witnesses] | le témoin
 A *witness* saw the driver run away. | Un *témoin* a vu le conducteur s'enfuir.
 rescue | secourir

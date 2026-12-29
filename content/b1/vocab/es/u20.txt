@@ -19,7 +19,7 @@ Trabajo en el tren con el *portátil*. | Je travaille dans le train avec mon *or
 la pestaña | l'onglet
 Tienes demasiadas *pestañas* abiertas. | Tu as trop d'*onglets* ouverts.
 colgarse | planter (ordinateur)
-El ordenador se *cuelga~bloquea* cada dos por tres. | L'ordinateur *plante* sans arrêt.
+El ordenador se *cuelga~bloquea~congela* cada dos por tres. | L'ordinateur *plante* sans arrêt.
 ## Publier et partager | Posting and sharing
 el seguidor | l'abonné (réseau social)
 Perdió mil *seguidores* en un solo día. | Il a perdu mille *abonnés* en un seul jour.

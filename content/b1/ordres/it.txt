@@ -7,7 +7,6 @@ Mio padre ha un carattere difficile. = Mio padre ha un difficile carattere.
 I miei antenati sono arrivati in Argentina in nave. = I miei antenati sono arrivati in nave in Argentina.
 Ho dei parenti in tre paesi diversi. = Ho in tre paesi diversi dei parenti. = Ho dei parenti in tre diversi paesi.
 Lina frequenta un corso serale di fotografia. = Lina frequenta un corso di fotografia serale.
-Mi interessano molto le lingue. = Mi interessano le lingue molto.
 Adesso ci presentiamo uno alla volta. = Adesso uno alla volta ci presentiamo.
 Qui l'ambiente di lavoro è molto rilassato. = Qui è molto rilassato l'ambiente di lavoro.
 I membri del club si riuniscono il giovedì. = I membri del club il giovedì si riuniscono.
@@ -35,9 +34,8 @@ Da allora ci scriviamo tutte le settimane. = Da allora tutte le settimane ci scr
 Ho saputo della festa solo ieri. = Ho saputo solo ieri della festa.
 Ho conosciuto mia moglie in treno. = Ho conosciuto in treno mia moglie.
 Quel viaggio mi ha segnato per sempre. = Quel viaggio per sempre mi ha segnato.
-Conservo ancora la sua prima lettera. = Conservo la sua prima lettera ancora.
 Questa scelta ha avuto conseguenze importanti. = Questa scelta ha avuto importanti conseguenze.
-Scrivevo tutto nel mio diario segreto. = Scrivevo nel mio diario segreto tutto. = Scrivevo tutto nel mio segreto diario.
+Scrivevo tutto nel mio diario segreto. = Scrivevo nel mio diario segreto tutto.
 Le lenticchie sono economiche e molto nutrienti. = Le lenticchie sono molto nutrienti e economiche.
 Alle nove ci si siede a tavola. = Alle nove a tavola ci si siede.
 Prego, si accomodi in salotto, arrivo subito. = Prego arrivo subito si accomodi in salotto.
@@ -62,7 +60,6 @@ Penso che lui si offenda facilmente. = Penso che si offenda facilmente lui. = Pe
 Credo che i bambini dormano già. = Credo che i bambini già dormano. = Credo che già dormano i bambini. = Credo che dormano già i bambini.
 C'è un lungo graffio sullo schermo nuovo. = C'è un graffio lungo sullo schermo nuovo. = C'è sullo schermo nuovo un lungo graffio. = C'è sullo schermo nuovo un graffio lungo.
 Conservi sempre l'imballaggio originale, signora. = Conservi l'imballaggio originale sempre signora. = Conservi sempre signora l'imballaggio originale. = Conservi signora sempre l'imballaggio originale.
-Le scarpe sono arrivate già rovinate. = Le scarpe sono già arrivate rovinate.
 Credo che il motore sia rotto. = Credo che sia rotto il motore.
 Penso che abbiano ragione loro. = Penso che loro abbiano ragione.
 Un attimo, controllo subito i suoi dati. = Un attimo, controllo i suoi dati subito.
@@ -83,10 +80,9 @@ Ci facciamo spiegare tutto dal tecnico. = Ci facciamo spiegare dal tecnico tutto
 Devo aggiornare il curriculum prima di lunedì. = Devo aggiornare prima di lunedì il curriculum. = Devo prima di lunedì aggiornare il curriculum.
 Ha preso il diploma a diciannove anni. = Ha preso a diciannove anni il diploma.
 Ho imparato molto lavorando in un hotel. = Ho molto imparato lavorando in un hotel.
-Ascolta sempre la radio cucinando. = Ascolta la radio sempre cucinando. = Ascolta la radio cucinando sempre.
 Le mie mansioni cambiavano ogni settimana. = Le mie mansioni ogni settimana cambiavano.
 Avevo molte responsabilità e pochissimo aiuto. = Avevo pochissimo aiuto e molte responsabilità.
-Ha una lunga esperienza in ambito medico. = Ha una esperienza lunga in ambito medico. = Ha in ambito medico una lunga esperienza.
+Ha una lunga esperienza in ambito medico. = Ha in ambito medico una lunga esperienza.
 Ho ancora molte cose da imparare. = Ho molte cose ancora da imparare. = Ho molte cose da imparare ancora.
 La sua motivazione ci ha convinti subito. = La sua motivazione subito ci ha convinti. = La sua motivazione ci ha subito convinti.
 Cerchiamo una persona affidabile e precisa. = Cerchiamo una persona precisa e affidabile.
@@ -135,7 +131,7 @@ Questa medicina ha qualche effetto sul sonno. = Questa medicina ha sul sonno qua
 Hai ragione solo in parte. = Hai solo in parte ragione.
 Ammetto di avere sbagliato su questo punto. = Ammetto su questo punto di avere sbagliato. = Ammetto di avere su questo punto sbagliato.
 Il libro è piuttosto noioso all'inizio. = Il libro all'inizio è piuttosto noioso. = Il libro è all'inizio piuttosto noioso.
-Accetto volentieri le critiche, se sono gentili. = Accetto le critiche volentieri se sono gentili. = Accetto volentieri se sono gentili le critiche. = Accetto le critiche se sono gentili volentieri.
+Accetto volentieri le critiche, se sono gentili. = Accetto le critiche volentieri se sono gentili. = Accetto volentieri se sono gentili le critiche.
 Penso che ci sia un malinteso tra di noi. = Penso che tra di noi ci sia un malinteso.
 Non solo è bella, ma anche comoda. = Non è solo bella ma anche comoda.
 Vorrei sottolineare un punto importante. = Vorrei sottolineare un importante punto.
@@ -173,7 +169,6 @@ Porta sempre una gonna a fiori. = Porta una gonna a fiori sempre.
 Manca una vite sotto la sedia. = Manca sotto la sedia una vite.
 C'è un foro sul fondo del vaso. = C'è sul fondo del vaso un foro.
 Mia zia è una famosa scrittrice. = Mia zia è una scrittrice famosa.
-Il venditore mi ha spiegato tutto. = Il venditore mi ha tutto spiegato.
 A che cosa serve questo strano oggetto? = A che cosa serve questo oggetto strano?
 Nessuno ha un apribottiglie in questa casa? = Nessuno in questa casa ha un apribottiglie? = Nessuno ha in questa casa un apribottiglie?
 Una batteria ricaricabile dura circa tre anni. = Una batteria ricaricabile dura tre anni circa.
@@ -205,7 +200,6 @@ Non vergognarti, capita a tutti! = Non vergognarti a tutti capita!
 Fatti coraggio, il peggio è passato. = Fatti coraggio, è passato il peggio.
 Ti siamo vicini in questo momento difficile. = Ti siamo vicini in questo difficile momento.
 Spero che tutto vada bene. = Spero che vada tutto bene.
-Spero di rivederti presto. = Spero presto di rivederti.
 Hanno ricoverato mio zio ieri sera. = Hanno ricoverato ieri sera mio zio.
 La cura durerà almeno sei mesi. = La cura durerà sei mesi almeno.
 La operano domani mattina alle otto. = La operano alle otto domani mattina.
@@ -239,7 +233,6 @@ Porto sempre la borraccia nello zaino. = Porto la borraccia sempre nello zaino.
 Spegnere la luce è un gesto semplice. = Spegnere la luce è un semplice gesto.
 Lava i piatti con un sapone ecologico. = Lava con un sapone ecologico i piatti.
 Cerco di usare meno la macchina. = Cerco di usare la macchina meno.
-La tua proposta è semplicemente assurda. = La tua proposta semplicemente è assurda.
 Una discussione civile finisce al primo insulto. = Una civile discussione finisce al primo insulto.
 In fondo vogliamo la stessa cosa. = In fondo la stessa cosa vogliamo.
 Dubito che il capo accetti. = Dubito che accetti il capo.
@@ -251,7 +244,7 @@ Se sono d'impiccio, vado via subito. = Se sono d'impiccio vado subito via. = Se 
 L'innaffiatoio è sul balcone, dietro le piante. = L'innaffiatoio è dietro le piante sul balcone.
 Io cucino, tu nel frattempo apparecchia. = Io cucino, nel frattempo tu apparecchia. = Io cucino, tu apparecchia nel frattempo.
 Accetto, ma a una sola condizione. = Accetto, ma a una condizione sola.
-Prima di cominciare stabiliamo le regole insieme. = Prima di cominciare stabiliamo insieme le regole. = Prima di cominciare insieme stabiliamo le regole.
+Prima di cominciare stabiliamo le regole insieme. = Prima di cominciare stabiliamo insieme le regole.
 Per noi l'accordo è abbastanza equilibrato. = Per noi è abbastanza equilibrato l'accordo.
 Le trattative continuano anche domani. = Le trattative anche domani continuano.
 Non voglio avere ragione a ogni costo. = Non voglio a ogni costo avere ragione.
@@ -266,11 +259,9 @@ Preferisco avere tutto per iscritto. = Preferisco avere per iscritto tutto.
 Basta che tu firmi qui. = Basta che firmi tu qui. = Basta che tu qui firmi.
 Ha affermato che era tutto a posto. = Ha affermato che tutto era a posto. = Ha affermato che era a posto tutto.
 Mi ha sussurrato qualcosa all'orecchio. = Mi ha sussurrato all'orecchio qualcosa.
-Il suo discorso è durato quasi due ore. = Il suo discorso quasi due ore è durato.
 Mi ha detto che era già partito. = Mi ha detto che già era partito. = Mi ha detto che era partito già.
 Il vicino curiosa sempre dietro la tenda. = Il vicino curiosa dietro la tenda sempre. = Il vicino sempre curiosa dietro la tenda.
 La polizia ha interrogato il vicino per tre ore. = La polizia ha interrogato per tre ore il vicino.
-Ti chiedo solo per curiosità. = Ti chiedo per curiosità solo.
 Le sue risposte erano sempre evasive. = Le sue risposte sempre erano evasive.
 Compili questo questionario prima della visita. = Compili prima della visita questo questionario.
 Il cane ubbidisce solo a mia sorella. = Il cane solo a mia sorella ubbidisce.
@@ -280,7 +271,6 @@ Non accetto ordini da te. = Non accetto da te ordini.
 Questo fatto non è mai stato spiegato. = Questo fatto non è stato mai spiegato. = Questo fatto non è stato spiegato mai.
 Il giudice prenderà una decisione entro giovedì. = Il giudice entro giovedì prenderà una decisione. = Il giudice prenderà entro giovedì una decisione.
 Il processo è cominciato dopo quattro anni. = Il processo dopo quattro anni è cominciato.
-Nel suo racconto c'è una contraddizione evidente. = Nel suo racconto c'è una evidente contraddizione.
 Mi confondono sempre con mio fratello gemello. = Mi confondono con mio fratello gemello sempre.
 Ha preso la mia battuta letteralmente. = Ha preso letteralmente la mia battuta.
 Mi disse che partiva il giorno dopo. = Mi disse che il giorno dopo partiva.
@@ -301,9 +291,8 @@ Se potessi, cancellerei la schiavitù dalla storia. = Se potessi cancellerei dal
 Nessuno sa tutto sulle piramidi. = Nessuno sulle piramidi sa tutto.
 Vorrei che mio nonno vedesse questa città. = Vorrei che vedesse mio nonno questa città.
 Mi piacerebbe che loro venissero. = Mi piacerebbe che venissero loro.
-Nel mio mondo ideale nessuno avrebbe fame. = Nel mio ideale mondo nessuno avrebbe fame.
 Senza giustizia non ci sarebbe vera pace. = Senza giustizia non ci sarebbe pace vera.
-Un mondo senza violenza è davvero possibile? = Un mondo è davvero possibile senza violenza? = Un mondo senza violenza davvero è possibile? = Un mondo senza violenza è possibile davvero?
+Un mondo senza violenza è davvero possibile? = Un mondo senza violenza davvero è possibile? = Un mondo senza violenza è possibile davvero?
 Dopo il terremoto tutti sono stati solidali. = Dopo il terremoto sono stati tutti solidali. = Dopo il terremoto sono stati solidali tutti.
 Fa' come se io non ci fossi. = Fa' come se non ci fossi io.
 La sera il quartiere diventa molto vivace. = La sera diventa molto vivace il quartiere.
@@ -349,7 +338,6 @@ Ho cambiato residenza il mese scorso. = Ho cambiato il mese scorso residenza.
 La dichiarazione va firmata su ogni pagina. = La dichiarazione va su ogni pagina firmata.
 Metta una croce nella casella giusta. = Metta nella casella giusta una croce. = Metta una croce nella giusta casella. = Metta nella giusta casella una croce.
 Vi scrivo per sollecitare una vostra risposta. = Vi scrivo per sollecitare una risposta vostra.
-Vorrei disdire l'abbonamento alla palestra. = Vorrei disdire alla palestra l'abbonamento.
 L'abbonamento si rinnova ogni anno in automatico. = L'abbonamento si rinnova in automatico ogni anno. = L'abbonamento ogni anno si rinnova in automatico.
 Il servizio si interromperà alla fine del mese. = Il servizio alla fine del mese si interromperà.
 Deve pagare entro venerdì. = Deve entro venerdì pagare.
@@ -376,7 +364,6 @@ Ha tagliato il traguardo in lacrime. = Ha tagliato in lacrime il traguardo.
 Ha migliorato il suo record di due secondi. = Ha migliorato di due secondi il suo record.
 Senza disciplina il talento non basta. = Senza disciplina non basta il talento.
 Mi piace mettermi alla prova ogni giorno. = Mi piace ogni giorno mettermi alla prova. = Mi piace mettermi ogni giorno alla prova.
-Non mollare adesso, mancano solo cento metri! = Non mollare adesso mancano cento metri solo!
 Mio figlio sa già sciare. = Mio figlio già sa sciare. = Mio figlio sa sciare già.
 La procedura è lunga ma semplice. = La procedura è semplice ma lunga.
 Vi spiego tutto passo dopo passo. = Vi spiego passo dopo passo tutto.
@@ -398,7 +385,7 @@ Lascia riposare l'impasto sotto un panno. = Lascia riposare sotto un panno l'imp
 Trita finemente il prezzemolo e l'aglio. = Trita il prezzemolo e l'aglio finemente. = Trita finemente l'aglio e il prezzemolo. = Trita l'aglio e il prezzemolo finemente.
 Il prezzemolo si aggiunge all'ultimo momento. = Il prezzemolo all'ultimo momento si aggiunge.
 Condisci l'insalata solo prima di servirla. = Condisci solo prima di servirla l'insalata.
-Versa il latte mescolando sempre. = Versa il latte sempre mescolando. = Versa mescolando sempre il latte. = Versa sempre il latte mescolando.
+Versa il latte mescolando sempre. = Versa il latte sempre mescolando. = Versa mescolando sempre il latte.
 Taglia le cipolle con attenzione. = Taglia con attenzione le cipolle.
 Mio zio bara a tutti i giochi. = Mio zio a tutti i giochi bara.
 Prendi due carte dal mazzo. = Prendi dal mazzo due carte.
@@ -407,7 +394,7 @@ Dovevi riflettere prima di firmare. = Dovevi prima di firmare riflettere.
 Ho trascurato gli amici per colpa del lavoro. = Ho trascurato per colpa del lavoro gli amici.
 Ha sprecato un'occasione unica per orgoglio. = Ha sprecato per orgoglio un'occasione unica.
 Mise da parte l'orgoglio e chiese scusa. = Mise l'orgoglio da parte e chiese scusa.
-Avresti potuto chiamarmi prima. = Avresti potuto prima chiamarmi. = Avresti prima potuto chiamarmi.
+Avresti potuto chiamarmi prima. = Avresti potuto prima chiamarmi.
 Meglio un rimorso che un rimpianto, diceva. = Meglio diceva un rimorso che un rimpianto.
 Ho perso l'aereo per un pelo. = Ho perso per un pelo l'aereo.
 Quando ho capito, era ormai troppo tardi. = Quando ho capito, ormai era troppo tardi. = Quando ho capito, era troppo tardi ormai.
@@ -420,16 +407,14 @@ Potevi chiamare almeno! = Potevi almeno chiamare!
 Dovevate pensarci prima. = Dovevate prima pensarci.
 Non ho neanche potuto difendermi. = Non ho potuto neanche difendermi. = Non ho potuto difendermi neanche.
 È stato un gesto involontario, mi creda. = È stato mi creda un gesto involontario.
-Volevo solo sincerarmi che stessi bene. = Volevo sincerarmi solo che stessi bene.
 Io non c'entro niente con questa storia! = Io con questa storia non c'entro niente!
-Non l'ho mica rotto io! = Non l'ho rotto mica io! = Non l'ho rotto io mica!
+Non l'ho mica rotto io! = Non l'ho rotto mica io!
 Non sono per niente stanco. = Non sono stanco per niente.
 Il divorzio è stato difficile per i figli. = Il divorzio per i figli è stato difficile.
 La loro riconciliazione ci ha sorpresi tutti. = La loro riconciliazione ci ha tutti sorpresi.
 Mi sono liberata di un grande peso. = Mi sono liberata di un peso grande.
-Ormai non serve più scusarsi. = Ormai scusarsi non serve più. = Ormai non serve scusarsi più.
+Ormai non serve più scusarsi. = Ormai scusarsi non serve più.
 D'ora in poi ti dirò tutto. = D'ora in poi tutto ti dirò.
-Non gli parlo più da mesi. = Non gli parlo da mesi più.
 Il gioco può diventare una vera dipendenza. = Il gioco può diventare una dipendenza vera.
 Scorro le notizie senza leggerle davvero. = Scorro le notizie senza davvero leggerle.
 Ho perso l'auricolare sinistro sul treno. = Ho perso sul treno l'auricolare sinistro.
@@ -465,7 +450,6 @@ Il nostro obiettivo principale è già raggiunto. = Il nostro principale obietti
 È un piccolo passo avanti, ma conta. = È un passo avanti piccolo ma conta.
 Ha sempre la battuta pronta. = Ha la battuta sempre pronta. = Ha la battuta pronta sempre. = Ha sempre pronta la battuta.
 Siamo scoppiati a ridere nello stesso momento. = Siamo scoppiati nello stesso momento a ridere. = Siamo nello stesso momento scoppiati a ridere.
-La scena del matrimonio è davvero esilarante. = La scena del matrimonio davvero è esilarante.
 Il comico imita i politici alla perfezione. = Il comico imita alla perfezione i politici.
 Ogni giorno il giornale pubblica una vignetta. = Ogni giorno pubblica una vignetta il giornale.
 Quella frase ha un doppio senso evidente. = Quella frase ha un evidente doppio senso.
@@ -475,7 +459,6 @@ In italiano questa frase non suona bene. = In italiano non suona bene questa fra
 Se cambi una sillaba, cambia tutto. = Se cambi una sillaba, tutto cambia.
 Per me la poesia è spesso intraducibile. = Per me la poesia spesso è intraducibile. = Per me spesso la poesia è intraducibile. = Per me è spesso intraducibile la poesia.
 La sua ironia a volte ferisce. = La sua ironia ferisce a volte.
-Quel commento era davvero offensivo. = Quel commento davvero era offensivo.
 Il giorno del picnic, ovviamente, ha piovuto. = Il giorno del picnic ha ovviamente piovuto. = Il giorno del picnic ha piovuto ovviamente.
 Che pasticcio hai combinato in cucina? = Che pasticcio in cucina hai combinato?
 Ho rovesciato il caffè sulla camicia bianca. = Ho rovesciato sulla camicia bianca il caffè.
@@ -500,7 +483,7 @@ Si criticano sempre a vicenda. = Si criticano a vicenda sempre.
 Mio padre era severo ma giusto. = Mio padre era giusto ma severo.
 Quando ha sonno fa sempre i capricci. = Quando ha sonno sempre fa i capricci. = Quando ha sonno fa i capricci sempre.
 Come punizione niente televisione per una settimana. = Come punizione per una settimana niente televisione.
-Il bambino dorme già nella culla. = Il bambino già dorme nella culla. = Il bambino dorme nella culla già.
+Il bambino dorme già nella culla. = Il bambino già dorme nella culla.
 Dividiamo le faccende domestiche a metà. = Dividiamo a metà le faccende domestiche.
 Puoi stendere il bucato prima che piova? = Puoi stendere prima che piova il bucato? = Puoi prima che piova stendere il bucato?
 Cerchiamo una divisione più equa dei lavori. = Cerchiamo una divisione dei lavori più equa. = Cerchiamo una più equa divisione dei lavori.
@@ -520,8 +503,6 @@ La frase chiave è spesso la prima. = La frase chiave spesso è la prima. = La p
 Dal contesto si può dedurre il significato. = Dal contesto il significato si può dedurre.
 Senza contesto questa frase è incomprensibile. = Senza contesto è incomprensibile questa frase.
 Sfoglia il libro prima di comprarlo. = Sfoglia prima di comprarlo il libro.
-Di che cosa parla questo articolo? = Di che cosa questo articolo parla?
-Un giornalista cerca solo fonti attendibili. = Un giornalista cerca fonti solo attendibili.
 Il presunto colpevole nega tutto. = Il colpevole presunto nega tutto.
 Un vicino ha smascherato il falso medico. = Un vicino ha smascherato il medico falso.
 L'articolo cita tre esperti diversi. = L'articolo cita tre diversi esperti.
@@ -535,7 +516,6 @@ Secondo i testimoni, l'uomo avrebbe sparato. = Secondo i testimoni avrebbe spara
 Faccio una breve premessa e poi comincio. = Faccio una premessa breve e poi comincio. = Faccio una breve premessa e comincio poi.
 Ha ottant'anni, eppure corre ogni mattina. = Ha ottant'anni eppure ogni mattina corre.
 C'è un legame tra sonno e memoria. = C'è un legame tra memoria e sonno.
-Ha addirittura pianto durante la riunione. = Ha pianto addirittura durante la riunione. = Ha pianto durante la riunione addirittura.
 Il volo è cancellato, pertanto resteremo qui. = Il volo è cancellato pertanto qui resteremo. = Il volo è cancellato resteremo pertanto qui.
 Io bevo tè, mia moglie invece caffè. = Io bevo tè, invece mia moglie caffè. = Io bevo tè mia moglie caffè invece.
 Sembra timido, ma in realtà è allegro. = Sembra timido ma è allegro in realtà. = Sembra timido ma è in realtà allegro.

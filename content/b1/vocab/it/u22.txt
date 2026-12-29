@@ -47,7 +47,7 @@ La sua *ironia* a volte ferisce. | Son *ironie* blesse parfois.
 ironico | ironique
 Non capisco mai se sei *ironico~ironica*. | Je ne comprends jamais si tu es *ironique*.
 sul serio | sérieusement, au sérieux
-Non prendermi *sul serio*, scherzo! | Ne me prends pas *au sérieux*, je plaisante !
+Non prendermi *sul serio~seriamente*, scherzo! | Ne me prends pas *au sérieux*, je plaisante !
 il sarcasmo | le sarcasme
 Il *sarcasmo* non aiuta a risolvere i problemi. | Le *sarcasme* n'aide pas à résoudre les problèmes.
 fare finta di | faire semblant de
@@ -59,7 +59,7 @@ Mi ha *strizzato l'occhio~fatto l'occhiolino* e ho capito lo scherzo. | Elle m'a
 lo scherzo | la plaisanterie, la farce
 Era solo uno *scherzo~scherzetto*, non piangere! | C'était juste une *plaisanterie*, ne pleure pas !
 offensivo | blessant, offensant
-Quel commento era davvero *offensivo*. | Ce commentaire était vraiment *blessant*.
+Quel commento era davvero *offensivo~oltraggioso*. | Ce commentaire était vraiment *blessant*.
 ovviamente | évidemment
 Il giorno del picnic, *ovviamente~naturalmente~evidentemente*, ha piovuto. | Le jour du pique-nique, *évidemment*, il a plu.
 ## Situations comiques | Comic situations

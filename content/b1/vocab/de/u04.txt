@@ -64,7 +64,7 @@ gelten[gilt, hat gegolten] | s'appliquer, être valable
 Diese Regel *gilt* auch für Bestellungen im Internet. | Cette règle *s'applique* aussi aux commandes sur Internet.
 ## Une réclamation écrite | A written complaint
 die Beschwerde[die Beschwerden] | la réclamation
-Auf meine erste *Beschwerde~Reklamation* habe ich nie eine Antwort bekommen. | Je n'ai jamais reçu de réponse à ma première *réclamation*.
+Auf meine erste *Beschwerde~Reklamation~Beanstandung* habe ich nie eine Antwort bekommen. | Je n'ai jamais reçu de réponse à ma première *réclamation*.
 fordern | exiger
 Ich *fordere~verlange* die Rückzahlung des vollen Betrags. | J'*exige* le remboursement de la totalité du montant.
 der Betrag[die Beträge] | le montant

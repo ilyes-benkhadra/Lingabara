@@ -76,11 +76,11 @@
 الِاسْتِدْعَاء[الِاسْتِدْعَاءَات] | la convocation
 وَصَلَنِي *اسْتِدْعَاءٌ* مِنَ الْمَحْكَمَةِ وَكَانَ لِجَارِي الَّذِي يَحْمِلُ اسْمِي. | J'ai reçu une *convocation* du tribunal ; elle était pour mon voisin, qui porte le même nom que moi.
 أَغْفَلَ | omettre, négliger
-*أَغْفَلَ~نَسِيَ* الْمُوَظَّفُ اسْمَ ابْنَتِي الثَّانِيَةِ فِي الْوَثِيقَةِ. | L'employé a *omis* le nom de ma deuxième fille dans le document.
+*أَغْفَلَ~نَسِيَ~أَهْمَلَ* الْمُوَظَّفُ اسْمَ ابْنَتِي الثَّانِيَةِ فِي الْوَثِيقَةِ. | L'employé a *omis* le nom de ma deuxième fille dans le document.
 الْمُرَاسَلَة[الْمُرَاسَلَات] | la correspondance
 يُرْجَى ذِكْرُ رَقْمِ الْمِلَفِّ فِي كُلِّ *مُرَاسَلَةٍ*. | Prière de mentionner le numéro de dossier dans toute *correspondance*.
 الْبَلَاغ[الْبَلَاغَات] | l'avis officiel, la notification
-عَلَّقَتِ الْبَلَدِيَّةُ *بَلَاغًا~إِعْلَانًا~إِشْعَارًا* عَنْ قَطْعِ الْمَاءِ بَعْدَ أَنْ قَطَعَتْهُ. | La mairie a affiché un *avis* de coupure d'eau après l'avoir coupée.
+عَلَّقَتِ الْبَلَدِيَّةُ *بَلَاغًا~إِعْلَانًا~إِشْعَارًا~بَيَانًا* عَنْ قَطْعِ الْمَاءِ بَعْدَ أَنْ قَطَعَتْهُ. | La mairie a affiché un *avis* de coupure d'eau après l'avoir coupée.
 السُّلُطَات | les autorités
 أَغْلَقَتِ *السُّلُطَاتُ* الْمَطْعَمَ بَعْدَ أَنْ وَجَدَتْ فَأْرًا فِي الْحَسَاءِ. | Les *autorités* ont fermé le restaurant après avoir trouvé une souris dans la soupe.
 ## Résilier un contrat | Cancelling a contract

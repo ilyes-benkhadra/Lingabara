@@ -57,7 +57,7 @@ Han *transformado~convertido* la cárcel en un hotel. | On a *transformé* la pr
 derribar | démolir
 Van a *derribar~demoler~tirar~tirar abajo~destruir* el viejo cine del barrio. | On va *démolir* le vieux cinéma du quartier.
 la taberna | la taverne
-En la *taberna* jugaban al dominó hasta tarde. | À la *taverne*, on jouait aux dominos jusque tard.
+En la *taberna~tasca* jugaban al dominó hasta tarde. | À la *taverne*, on jouait aux dominos jusque tard.
 desaparecido | disparu
 Es un recuerdo de un mundo *desaparecido*. | C'est un souvenir d'un monde *disparu*.
 la fuente | la fontaine

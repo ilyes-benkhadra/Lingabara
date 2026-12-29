@@ -82,7 +82,7 @@ Senza gli *insetti* non avremmo più frutta. | Sans les *insectes*, nous n'aurio
 raro | rare
 In questo parco vive un uccello molto *raro*. | Dans ce parc vit un oiseau très *rare*.
 la tartaruga | la tortue
-Le *tartarughe* marine tornano sulla stessa spiaggia. | Les *tortues* marines reviennent sur la même plage.
+Le *tartarughe~testuggini* marine tornano sulla stessa spiaggia. | Les *tortues* marines reviennent sur la même plage.
 ## Agir au quotidien | Taking action every day
 nel mio piccolo | à mon petit niveau
 *Nel mio piccolo* cerco di fare la mia parte. | *À mon petit niveau*, j'essaie de faire ma part.

@@ -9,7 +9,7 @@ Il vaso è arrivato con una *crepa~fessura~spaccatura* sul fondo. | Le vase est 
 l'elettrodomestico | l'appareil électroménager
 Vendono *elettrodomestici* a buon prezzo in fondo alla via. | On vend des *appareils électroménagers* à bon prix au bout de la rue.
 la lavastoviglie | le lave-vaisselle
-La *lavastoviglie* perde acqua da tutte le parti. | Le *lave-vaisselle* perd de l'eau de partout.
+La *lavastoviglie~lavapiatti* perde acqua da tutte le parti. | Le *lave-vaisselle* perd de l'eau de partout.
 l'imballaggio | l'emballage
 Conservi sempre l'*imballaggio~imballo* originale, signora. | Gardez toujours l'*emballage* d'origine, madame.
 incompleto | incomplet
@@ -68,7 +68,7 @@ spettabile | (formule de lettre à une entreprise)
 insoddisfatto | mécontent, insatisfait
 Sono molto *insoddisfatto~insoddisfatta~scontento~scontenta* del vostro servizio. | Je suis très *mécontent* de votre service.
 allegato | joint, ci-joint
-Trova la ricevuta *allegata* a questa lettera. | Vous trouverez le reçu *joint* à cette lettre.
+Trova la ricevuta *allegata~acclusa* a questa lettera. | Vous trouverez le reçu *joint* à cette lettre.
 la ricevuta | le reçu
 Conservo ogni *ricevuta* in una scatola di metallo. | Je garde chaque *reçu* dans une boîte en métal.
 la fattura | la facture
@@ -78,7 +78,7 @@ Vi chiedo di *sostituire~cambiare* l'apparecchio al più presto. | Je vous deman
 l'apparecchio | l'appareil
 L'*apparecchio* ha smesso di funzionare dopo tre giorni. | L'*appareil* a cessé de fonctionner au bout de trois jours.
 il disagio | la gêne, le désagrément
-Ci scusiamo per il *disagio~disturbo*. | Nous nous excusons pour la *gêne* occasionnée.
+Ci scusiamo per il *disagio~disturbo~disservizio*. | Nous nous excusons pour la *gêne* occasionnée.
 al più presto | au plus vite
 Le risponderemo *al più presto~il prima possibile~quanto prima~appena possibile*. | Nous vous répondrons *au plus vite*.
 distinti saluti | salutations distinguées
@@ -99,7 +99,7 @@ Il *tecnico* passa domani tra le nove e mezzogiorno. | Le *technicien* passe dem
 di ricambio | de rechange
 Non trovo i pezzi *di ricambio* per questa macchina. | Je ne trouve pas les pièces *de rechange* pour cette voiture.
 gentilmente | aimablement
-Mi hanno spiegato tutto molto *gentilmente~cortesemente*. | On m'a tout expliqué très *aimablement*.
+Mi hanno spiegato tutto molto *gentilmente~cortesemente~garbatamente*. | On m'a tout expliqué très *aimablement*.
 insistere | insister
 Se *insisti*, di solito ottieni qualcosa. | Si tu *insistes*, en général tu obtiens quelque chose.
 rinunciare a | renoncer à

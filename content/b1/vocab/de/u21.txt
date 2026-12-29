@@ -19,7 +19,7 @@ Vor jedem Auftritt habe ich schreckliches *Lampenfieber*. | Avant chaque passage
 der Zuhörer[die Zuhörer] | l'auditeur
 Einige *Zuhörer* in der letzten Reihe schliefen schon. | Quelques *auditeurs* du dernier rang dormaient déjà.
 das Mikrofon[die Mikrofone] | le micro
-Hallo, hallo, funktioniert das *Mikrofon~Mikro*? | Allô, allô, est-ce que le *micro* marche ?
+Hallo, hallo, funktioniert das *Mikrofon~Mikro~Mikrophon*? | Allô, allô, est-ce que le *micro* marche ?
 ## Exposer les étapes | Setting out the stages
 das Vorhaben[die Vorhaben] | le projet, l'intention
 Für dieses *Vorhaben~Projekt* brauchen wir die Hilfe der Stadt. | Pour ce *projet*, nous avons besoin de l'aide de la ville.
@@ -36,7 +36,7 @@ Vielen Dank für die gute *Zusammenarbeit*! | Merci beaucoup pour cette bonne *c
 beteiligt (an) | impliqué (dans)
 An dem Projekt sind über vierzig Freiwillige *beteiligt*. | Plus de quarante bénévoles sont *impliqués* dans le projet.
 das Hindernis[die Hindernisse] | l'obstacle
-Das größte *Hindernis* war das fehlende Geld. | Le plus grand *obstacle* a été le manque d'argent.
+Das größte *Hindernis~Hemmnis* war das fehlende Geld. | Le plus grand *obstacle* a été le manque d'argent.
 verantwortlich (für) | responsable (de)
 Wer ist für die Finanzen *verantwortlich~zuständig*? | Qui est *responsable* des finances ?
 abgeschlossen | terminé, achevé

@@ -7,7 +7,7 @@ Cerco un tavolo *rotondo~tondo* per quattro persone. | Je cherche une table *ron
 quadrato | carré
 Il cuscino *quadrato* costa meno di quello lungo. | Le coussin *carré* coûte moins cher que le long.
 liscio | lisse
-Questa pietra è *liscia* come il vetro. | Cette pierre est *lisse* comme du verre.
+Questa pietra è *liscia~levigata* come il vetro. | Cette pierre est *lisse* comme du verre.
 morbido | doux, moelleux
 Il tappeto è così *morbido~soffice* che ci dormirei. | Le tapis est si *moelleux* que j'y dormirais.
 il vetro | le verre (matière)
@@ -15,7 +15,7 @@ La porta di *vetro* si è rotta in mille pezzi. | La porte en *verre* s'est bris
 il metallo | le métal
 La scatola è di *metallo*, non di plastica. | La boîte est en *métal*, pas en plastique.
 appuntito | pointu
-Attento, il coltello ha la punta molto *appuntita~aguzza~acuta*. | Attention, le couteau a un bout très *pointu*.
+Attento, il coltello ha la punta molto *appuntita~aguzza~acuta~acuminata*. | Attention, le couteau a un bout très *pointu*.
 rigido | rigide
 La valigia *rigida* protegge meglio i vestiti. | La valise *rigide* protège mieux les vêtements.
 misurare | mesurer
@@ -45,7 +45,7 @@ Chi ha nascosto il *telecomando* della televisione? | Qui a caché la *télécom
 servire a | servir à
 A che cosa *serve* questo strano oggetto? | À quoi *sert* cet étrange objet ?
 l'arnese~l'utensile | l'ustensile, l'outil
-In cucina uso sempre lo stesso vecchio *arnese~utensile~attrezzo~strumento*. | En cuisine, j'utilise toujours le même vieil *ustensile*.
+In cucina uso sempre lo stesso vecchio *arnese~utensile~attrezzo~strumento~aggeggio*. | En cuisine, j'utilise toujours le même vieil *ustensile*.
 l'apribottiglie | le décapsuleur
 Nessuno ha un *apribottiglie~levacapsule* in questa casa? | Personne n'a de *décapsuleur* dans cette maison ?
 la batteria ricaricabile | la batterie rechargeable

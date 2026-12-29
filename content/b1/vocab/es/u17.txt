@@ -64,7 +64,7 @@ el trofeo | le trophée
 Guarda todos sus *trofeos* en el salón. | Il garde tous ses *trophées* dans le salon.
 ## Blessures et prudence | Injuries and safety
 lesionarse | se blesser (sport)
-Se *lesionó* la rodilla en el primer partido. | Il s'est *blessé* au genou lors du premier match.
+Se *lesionó~lastimó* la rodilla en el primer partido. | Il s'est *blessé* au genou lors du premier match.
 el esguince | l'entorse
 Un *esguince* de tobillo tarda en curarse. | Une *entorse* de la cheville met du temps à guérir.
 la muleta | la béquille
@@ -80,7 +80,7 @@ El médico recomienda *reposo~descanso* absoluto. | Le médecin recommande un *r
 la caída | la chute
 Tras la *caída* no podía mover el brazo. | Après la *chute*, je ne pouvais pas bouger le bras.
 la imprudencia | l'imprudence
-Bañarse aquí es una *imprudencia*. | Se baigner ici est une *imprudence*.
+Bañarse aquí es una *imprudencia~insensatez*. | Se baigner ici est une *imprudence*.
 la rehabilitación | la rééducation
 La *rehabilitación* durará al menos seis semanas. | La *rééducation* durera au moins six semaines.
 ## Se dépasser | Pushing your limits

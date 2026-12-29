@@ -78,7 +78,7 @@ Usa *conectores* para unir tus frases. | Utilise des *connecteurs* pour relier t
 incoherente | incohérent
 Su respuesta me pareció *incoherente*. | Sa réponse m'a semblé *incohérente*.
 el razonamiento | le raisonnement
-No sigo tu *razonamiento*, explícate. | Je ne suis pas ton *raisonnement*, explique-toi.
+No sigo tu *razonamiento~raciocinio*, explícate. | Je ne suis pas ton *raisonnement*, explique-toi.
 el contraste | le contraste
 Hay un gran *contraste* entre las dos ciudades. | Il y a un grand *contraste* entre les deux villes.
 la coherencia | la cohérence
@@ -101,6 +101,6 @@ Hay que *valorar~evaluar~sopesar* las ventajas y los riesgos. | Il faut *évalue
 el acierto | le bon choix
 Cambiar el final fue un *acierto*. | Changer la fin a été un *bon choix*.
 la reseña | le compte rendu (de livre)
-Escribí una *reseña* de media página. | J'ai écrit un *compte rendu* d'une demi-page.
+Escribí una *reseña~recensión* de media página. | J'ai écrit un *compte rendu* d'une demi-page.
 en pocas palabras | en quelques mots
 *En pocas palabras~En resumen~En dos palabras*, el texto defiende la paz. | *En quelques mots*, le texte défend la paix.

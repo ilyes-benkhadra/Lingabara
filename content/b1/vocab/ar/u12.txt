@@ -24,7 +24,7 @@
 مَانَعَ | voir un inconvénient à
 لَا *أُمَانِعُ* أَنْ تَبْقَى قِطَّتُكَ عِنْدَنَا إِذَا كَانَتْ هَادِئَةً. | Je ne *vois pas d'inconvénient* à ce que ta chatte reste chez nous si elle est calme.
 أَعَارَ | prêter (un objet)
-*أَعَرْتُ* كِتَابِي الْمُفَضَّلَ لِزَمِيلٍ ثُمَّ غَيَّرَ عَمَلَهُ وَمَدِينَتَهُ. | J'ai *prêté* mon livre préféré à un collègue, puis il a changé de travail et de ville.
+*أَعَرْتُ~أَقْرَضْتُ* كِتَابِي الْمُفَضَّلَ لِزَمِيلٍ ثُمَّ غَيَّرَ عَمَلَهُ وَمَدِينَتَهُ. | J'ai *prêté* mon livre préféré à un collègue, puis il a changé de travail et de ville.
 اِسْتَعَارَ | emprunter (un objet)
 هَلْ يُمْكِنُنِي أَنْ *أَسْتَعِيرَ* دَرَّاجَتَكَ لِأَذْهَبَ إِلَى الصَّيْدَلِيَّةِ؟ | Est-ce que je peux *emprunter* ton vélo pour aller à la pharmacie ?
 أَسْدَى خِدْمَةً | rendre un service
@@ -53,7 +53,7 @@
 مُسْبَقًا | à l'avance
 يَجِبُ دَفْعُ نِصْفِ الْمَبْلَغِ *مُسْبَقًا~مُقَدَّمًا~سَلَفًا* وَالنِّصْفِ الْآخَرِ عِنْدَ التَّسْلِيمِ. | Il faut payer la moitié de la somme *à l'avance* et l'autre moitié à la livraison.
 تَفَاوَضَ | négocier
-*تَفَاوَضَ* الْبَلَدَانِ سَنَتَيْنِ قَبْلَ فَتْحِ الْحُدُودِ مِنْ جَدِيدٍ. | Les deux pays ont *négocié* pendant deux ans avant de rouvrir la frontière.
+*تَفَاوَضَ~تَبَاحَثَ* الْبَلَدَانِ سَنَتَيْنِ قَبْلَ فَتْحِ الْحُدُودِ مِنْ جَدِيدٍ. | Les deux pays ont *négocié* pendant deux ans avant de rouvrir la frontière.
 خَطِّيًّا | par écrit
 لَا تَثِقْ بِالْكَلَامِ فَقَطْ وَاطْلُبْ كُلَّ شَيْءٍ *خَطِّيًّا~كِتَابِيًّا~كِتَابَةً*. | Ne te fie pas seulement aux paroles et demande tout *par écrit*.
 الْمَوْعِدُ النِّهَائِيّ | la date limite

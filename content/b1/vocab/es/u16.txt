@@ -95,7 +95,7 @@ He cambiado de *operador~operadora* para pagar menos. | J'ai changé d'*opérate
 el preaviso | le préavis
 El contrato exige un mes de *preaviso*. | Le contrat exige un mois de *préavis*.
 la penalización | la pénalité
-No me cobraron ninguna *penalización*. | On ne m'a fait payer aucune *pénalité*.
+No me cobraron ninguna *penalización~penalidad*. | On ne m'a fait payer aucune *pénalité*.
 cobrar | faire payer, encaisser
 Me han *cobrado* dos veces la misma factura. | On m'a *fait payer* deux fois la même facture.
 a partir de | à partir de

@@ -477,7 +477,7 @@ E "Storm *hits* Scotland": a storm *has hit* Scotland. = Une tempête a frappé 
 E "Queen *to open* new museum": she *is going to open* it. = La reine inaugurera un nouveau musée.
 E "Dog *found* after six years": it *has been found*. = Un chien retrouvé au bout de six ans.
 Q "Bus drivers ___ strike today" [go on, titre] = Les chauffeurs de bus en grève aujourd'hui > go on / gone on / going on
-Q "Prime Minister ___ visit India" [futur, titre] = Le Premier ministre va se rendre en Inde > to / will / for
+Q "Prime Minister ___ visit India" [futur, titre] = Le Premier ministre va se rendre en Inde > to / has / for
 Q "Child ___ in forest after two days" [find, titre] = Un enfant retrouvé en forêt au bout de deux jours > found / finds / finding
 Q "Fire ___ hotel": a fire has destroyed a hotel. [destroy, titre] = Un incendie détruit un hôtel > destroys / destroy / destroying
 Q "Six injured in explosion": six people ___ been injured. [have] = Six blessés dans une explosion > have / has / are
@@ -734,7 +734,7 @@ T| adjectif | a wooden box, a leather bag | une boîte en bois
 E This table *is made of* glass. = Cette table est en verre.
 E Wine *is made from* grapes. = Le vin est fait à partir de raisin.
 E She has a *beautiful old wooden* chair. = Elle a une belle vieille chaise en bois.
-Q These shoes are made ___ leather. [matière visible] = Ces chaussures sont en cuir. > of / with / by
+Q These shoes are made ___ leather. [matière visible] = Ces chaussures sont en cuir. > of / at / by
 Q Cheese is made ___ milk. [transformé] = Le fromage est fait à partir de lait. > from / by / in
 Q My watch was made ___ Switzerland. = Ma montre a été fabriquée en Suisse. > in / of / from
 Q He gave me a ___ spoon. [wood] = Il m'a donné une cuillère en bois. > wooden / woods / woody

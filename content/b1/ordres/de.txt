@@ -2,7 +2,6 @@
 Ich lerne seit einem Jahr Deutsch. = Ich lerne Deutsch seit einem Jahr.
 Er hat große Geduld mit den Schülern. = Er hat mit den Schülern große Geduld.
 Verstehst du dich gut mit deinen Mitbewohnern? = Verstehst du dich mit deinen Mitbewohnern gut?
-Am Abend bekamen wir ganz unerwartet Besuch. = Am Abend bekamen wir Besuch ganz unerwartet.
 Ich hatte den Schlüssel im Auto vergessen. = Ich hatte im Auto den Schlüssel vergessen.
 Er wurde vor Wut ganz rot. = Er wurde ganz rot vor Wut.
 Sie sprang vor Freude in die Luft. = Sie sprang in die Luft vor Freude.
@@ -28,9 +27,8 @@ Sie bekommen dreitausend Euro brutto im Monat. = Sie bekommen im Monat dreitause
 Was bleibt am Ende netto übrig? = Was bleibt netto am Ende übrig?
 Wie viele Urlaubstage habe ich im Jahr? = Wie viele Urlaubstage im Jahr habe ich?
 Wie würden Sie das Betriebsklima hier beschreiben? = Wie würden Sie hier das Betriebsklima beschreiben?
-Alle Sender berichten heute live aus Brüssel. = Alle Sender berichten heute aus Brüssel live. = Alle Sender berichten live heute aus Brüssel. = Alle Sender berichten live aus Brüssel heute.
+Alle Sender berichten heute live aus Brüssel. = Alle Sender berichten heute aus Brüssel live.
 Ein guter Journalist prüft jede Quelle zweimal. = Ein guter Journalist prüft zweimal jede Quelle.
-Die Polizei hat gestern drei Männer verhaftet. = Die Polizei hat drei Männer gestern verhaftet.
 Keine Partei hat allein die Mehrheit bekommen. = Keine Partei hat die Mehrheit allein bekommen.
 Das Unternehmen hat weltweit vierzigtausend Mitarbeiter. = Das Unternehmen hat vierzigtausend Mitarbeiter weltweit.
 Die Zahl stieg von drei auf sieben. = Die Zahl stieg auf sieben von drei.
@@ -41,7 +39,6 @@ Heute machen wir für dich eine Ausnahme. = Heute machen wir eine Ausnahme für 
 Entschuldigung, aber da muss ich Ihnen widersprechen. = Entschuldigung, aber ich muss Ihnen da widersprechen.
 Hat noch jemand einen Einwand? = Hat jemand noch einen Einwand?
 Bleiben wir bitte ruhig und sachlich. = Bleiben wir ruhig und sachlich, bitte. = Bleiben wir bitte sachlich und ruhig.
-Er hat mich überredet, doch noch mitzukommen. = Er hat mich doch noch überredet, mitzukommen.
 Lass dich nicht von anderen beeinflussen! = Lass dich von anderen nicht beeinflussen!
 Seine Freunde haben großen Einfluss auf ihn. = Seine Freunde haben auf ihn großen Einfluss.
 Bist du dafür oder dagegen? = Bist du dagegen oder dafür?
@@ -51,8 +48,7 @@ Streich zuerst alle unnötigen Ausgaben. = Streich alle unnötigen Ausgaben zuer
 Das kann nicht so teuer sein! = Das kann so teuer nicht sein!
 Ich bezahle die Miete per Dauerauftrag. = Ich bezahle per Dauerauftrag die Miete.
 Hast du mir das Geld schon überwiesen? = Hast du mir schon das Geld überwiesen?
-Kann ich hier auch Münzen einzahlen? = Kann ich auch hier Münzen einzahlen? = Kann ich auch Münzen hier einzahlen? = Kann ich hier Münzen auch einzahlen?
-Sie brauchen nur hier zu klicken. = Sie brauchen hier nur zu klicken.
+Kann ich hier auch Münzen einzahlen? = Kann ich auch Münzen hier einzahlen? = Kann ich hier Münzen auch einzahlen?
 Wir bezahlen das Sofa in zwölf Raten. = Wir bezahlen in zwölf Raten das Sofa.
 Ich werde dir alles bis Weihnachten zurückzahlen. = Ich werde dir bis Weihnachten alles zurückzahlen.
 Sie hat das Essen im letzten Moment abgesagt. = Sie hat im letzten Moment das Essen abgesagt.
@@ -69,7 +65,6 @@ Der Wasserhahn tropft seit gestern ununterbrochen. = Der Wasserhahn tropft ununt
 Niemand liest freiwillig eine Gebrauchsanweisung. = Niemand liest eine Gebrauchsanweisung freiwillig.
 Der letzte Schritt ist der schwierigste. = Der schwierigste Schritt ist der letzte.
 Siehe Abbildung drei auf der nächsten Seite. = Siehe auf der nächsten Seite Abbildung drei.
-Drehen Sie den Deckel nach links. = Drehen Sie nach links den Deckel.
 Wir standen fassungslos vor dem leeren Haus. = Wir standen vor dem leeren Haus fassungslos.
 Jeder Mensch geht anders mit Trauer um. = Jeder Mensch geht mit Trauer anders um.
 Hast du ein Taschentuch für mich? = Hast du für mich ein Taschentuch?
@@ -84,14 +79,13 @@ Du kannst mich jederzeit anrufen, auch nachts. = Du kannst mich jederzeit, auch 
 Sie wird wohl bald wieder arbeiten. = Sie wird bald wohl wieder arbeiten.
 Diese Verpackung ist leider nicht sehr umweltfreundlich. = Diese Verpackung ist nicht sehr umweltfreundlich leider.
 Nichts, was er sagt, ist neu. = Nichts ist neu, was er sagt.
-Der Eisbär ist vom Klimawandel besonders bedroht. = Der Eisbär ist besonders vom Klimawandel bedroht. = Der Eisbär ist besonders bedroht vom Klimawandel.
+Der Eisbär ist vom Klimawandel besonders bedroht. = Der Eisbär ist besonders bedroht vom Klimawandel.
 Vergiss nicht, abends den Computer auszuschalten. = Vergiss nicht, den Computer abends auszuschalten. = Vergiss abends nicht, den Computer auszuschalten.
 Bist du immer noch sauer auf mich? = Bist du noch immer sauer auf mich? = Bist du immer noch auf mich sauer? = Bist du noch immer auf mich sauer? = Bist du auf mich immer noch sauer? = Bist du auf mich noch immer sauer?
 Ich bin mit dem Plan nicht einverstanden. = Ich bin nicht einverstanden mit dem Plan. = Ich bin nicht mit dem Plan einverstanden.
 Mein Nachbar borgt mir immer seine Bohrmaschine. = Mein Nachbar borgt mir seine Bohrmaschine immer.
 Kannst du kurz auf meinen Koffer aufpassen? = Kannst du auf meinen Koffer kurz aufpassen?
 Mach dir wegen mir bitte keine Umstände. = Mach dir bitte wegen mir keine Umstände. = Mach dir bitte keine Umstände wegen mir. = Mach dir keine Umstände wegen mir, bitte. = Mach dir wegen mir keine Umstände, bitte. = Mach dir keine Umstände, bitte, wegen mir.
-Könntest du mich ausnahmsweise zum Bahnhof fahren? = Könntest du mich zum Bahnhof fahren ausnahmsweise?
 Könnten Sie bitte kurz warten? = Könnten Sie kurz bitte warten? = Könnten Sie kurz warten, bitte?
 Mein Verhandlungspartner blieb ruhig und höflich. = Mein Verhandlungspartner blieb höflich und ruhig.
 Laut unserer Vereinbarung putzt du diese Woche. = Laut unserer Vereinbarung putzt diese Woche du.
@@ -113,11 +107,10 @@ Man kann die Vergangenheit nicht ändern. = Man kann nicht die Vergangenheit än
 Wenn du doch nur hier wärst! = Wenn doch du nur hier wärst! = Wenn du nur doch hier wärst!
 Im Winter kochen wir Suppe für Obdachlose. = Im Winter kochen wir für Obdachlose Suppe.
 Autos dürfen nicht in die Altstadt fahren. = Autos dürfen in die Altstadt nicht fahren.
-Unser Viertel ist abends besonders lebendig. = Unser Viertel ist besonders lebendig abends. = Unser Viertel ist besonders abends lebendig.
+Unser Viertel ist abends besonders lebendig. = Unser Viertel ist besonders lebendig abends.
 Die Händler verkauften Gewürze, Seide und Salz. = Die Händler verkauften Gewürze, Salz und Seide. = Die Händler verkauften Seide, Gewürze und Salz. = Die Händler verkauften Seide, Salz und Gewürze. = Die Händler verkauften Salz, Gewürze und Seide. = Die Händler verkauften Salz, Seide und Gewürze.
 Früher fuhr hier eine Straßenbahn. = Früher fuhr eine Straßenbahn hier.
 Den Markt gibt es immer noch. = Den Markt gibt es noch immer.
-Die Fußgänger haben hier immer Vorfahrt. = Die Fußgänger haben immer hier Vorfahrt.
 Nehmen Sie im Kreisverkehr die zweite Ausfahrt. = Nehmen Sie die zweite Ausfahrt im Kreisverkehr.
 Ich kenne eine Abkürzung durch den Park. = Ich kenne durch den Park eine Abkürzung.
 Napoleon eroberte halb Europa, aber nicht Russland. = Napoleon eroberte halb Europa aber Russland nicht.
@@ -150,15 +143,12 @@ Ohne Handschuhe frieren mir die Finger ab. = Ohne Handschuhe frieren die Finger 
 Die Kekse sind schon alle weg. = Die Kekse sind alle schon weg.
 Weck das schlafende Kind nicht. = Weck nicht das schlafende Kind.
 Jeder Spieler bekommt am Anfang sieben Karten. = Jeder Spieler bekommt sieben Karten am Anfang.
-Stell deine Spielfigur auf das erste Feld. = Stell auf das erste Feld deine Spielfigur.
 Lies uns bitte zuerst die Spielregeln vor. = Lies uns zuerst bitte die Spielregeln vor. = Lies uns bitte die Spielregeln zuerst vor. = Lies uns zuerst die Spielregeln vor bitte. = Lies uns die Spielregeln bitte zuerst vor. = Lies uns die Spielregeln zuerst vor bitte.
 Wie kann ich das bloß wiedergutmachen? = Wie kann ich bloß das wiedergutmachen?
 Du hättest mir das sagen sollen. = Du hättest das mir sagen sollen.
 Wir hätten nicht so viel essen sollen. = Wir hätten so viel nicht essen sollen.
 Er will deine Gutmütigkeit doch nur ausnutzen. = Er will doch nur deine Gutmütigkeit ausnutzen. = Er will doch deine Gutmütigkeit nur ausnutzen.
 Könntest du endlich mal dein Zimmer aufräumen? = Könntest du mal endlich dein Zimmer aufräumen? = Könntest du dein Zimmer endlich mal aufräumen? = Könntest du dein Zimmer mal endlich aufräumen? = Könntest du endlich dein Zimmer mal aufräumen? = Könntest du mal dein Zimmer endlich aufräumen?
-Du hättest mich ruhig wecken können! = Du hättest ruhig mich wecken können!
-Meine Kinder sind sogar beim Essen online. = Meine Kinder sind beim Essen sogar online.
 Mit Kopfhörern hört man den Verkehr nicht. = Mit Kopfhörern hört man nicht den Verkehr.
 Das Telefon klingelt heute ununterbrochen. = Das Telefon klingelt ununterbrochen heute.
 Gegen Hass im Internet hilft kein Schweigen. = Gegen Hass hilft im Internet kein Schweigen.
@@ -175,9 +165,8 @@ Ich begrüße Sie herzlich zu meinem Vortrag. = Ich begrüße Sie zu meinem Vort
 Unser Zeitplan ist eng, aber realistisch. = Unser Zeitplan ist realistisch, aber eng.
 Das größte Hindernis war das fehlende Geld. = Das fehlende Geld war das größte Hindernis.
 Wer ist für die Finanzen verantwortlich? = Wer ist verantwortlich für die Finanzen?
-Ich habe vor, im Herbst zu kündigen. = Ich habe im Herbst vor, zu kündigen.
 Diese Frage kann ich leider nicht beantworten. = Diese Frage kann ich nicht beantworten leider.
-Gibt es dazu noch Rückfragen? = Gibt es noch Rückfragen dazu? = Gibt es noch dazu Rückfragen?
+Gibt es dazu noch Rückfragen? = Gibt es noch Rückfragen dazu?
 Worauf bezieht sich Ihre Frage genau? = Worauf bezieht sich genau Ihre Frage?
 Ich komme nun langsam zum Schluss. = Ich komme langsam nun zum Schluss.
 Insgesamt haben wir mehr geschafft als erwartet. = Insgesamt haben wir mehr als erwartet geschafft.
@@ -196,7 +185,6 @@ Sie reden nicht mehr miteinander. = Sie reden miteinander nicht mehr.
 Am Wochenende verwöhnt uns Opa mit Pfannkuchen. = Am Wochenende verwöhnt Opa uns mit Pfannkuchen.
 Zur Strafe gibt es heute kein Eis. = Zur Strafe gibt es kein Eis heute.
 Sei nicht so frech zu deiner Tante! = Sei zu deiner Tante nicht so frech!
-Lass mich das allein machen! = Lass mich allein das machen!
 Beim Bügeln höre ich am liebsten Hörbücher. = Beim Bügeln höre ich Hörbücher am liebsten.
 Wer räumt heute die Spülmaschine aus? = Wer räumt die Spülmaschine heute aus?
 Kannst du bitte die Wäsche aufhängen? = Kannst du die Wäsche bitte aufhängen? = Kannst du die Wäsche aufhängen, bitte?
