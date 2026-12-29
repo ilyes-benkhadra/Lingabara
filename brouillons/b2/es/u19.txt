@@ -1,3 +1,4 @@
+
 ##
 el número de referencia | le numéro de référence
 Indique el *número de referencia* y su nivel de enfado. | Indiquez le *numéro de référence* et votre niveau de colère.
@@ -56,7 +57,7 @@ vulnerar | violer, bafouer (un droit)
 invocar | invoquer
 *Invocó* un derecho que nadie conocía. | Elle a *invoqué* un droit que personne ne connaissait.
 la normativa | la réglementation
-La *normativa~reglamentación* cambia cada martes. | La *réglementation* change tous les mardis.
+La *normativa~reglamentación* prohíbe tender ropa en el balcón. | La *réglementation* interdit d'étendre du linge au balcon.
 infringir | enfreindre
 La empresa *infringe~incumple~viola* sus propias reglas. | L'entreprise *enfreint* ses propres règles.
 el plazo legal | le délai légal
@@ -85,7 +86,7 @@ El *perjuicio~daño* se calcula en cucarachas. | Le *préjudice* se calcule en c
 los daños y perjuicios | les dommages et intérêts
 Reclama *daños y perjuicios* por un corte de pelo. | Il réclame des *dommages et intérêts* pour une coupe de cheveux.
 el reembolso íntegro | le remboursement intégral
-Exijo el *reembolso íntegro~reembolso total* del billete. | J'exige le *remboursement intégral* du billet.
+Exijo el *reembolso íntegro~reembolso total~reembolso completo* del billete. | J'exige le *remboursement intégral* du billet.
 subsanar | remédier à, corriger
 Deben *subsanar~corregir* el error antes del viernes. | Vous devez *corriger* l'erreur avant vendredi.
 O Deben subsanar antes del viernes el error.
@@ -101,7 +102,7 @@ El *desembolso~gasto* no incluye mis nervios. | La *dépense* n'inclut pas mes n
 irrisorio | dérisoire
 Nos ofrecen una cantidad *irrisoria~ridícula*. | On nous offre une somme *dérisoire*.
 la nota de crédito | l'avoir
-No quiero una *nota de crédito~un vale*, quiero dinero. | Je ne veux pas un *avoir*, je veux de l'argent.
+No quiero una *nota de crédito*, quiero dinero. | Je ne veux pas un *avoir*, je veux de l'argent.
 ### Exijo que, le ruego que, le agradecería que
 Pour demander par écrit, on règle la fermeté par le verbe. Tous ces verbes demandent le **subjonctif**.
 T| ferme | **Exijo que** me **devuelvan** el dinero. | j'exige que vous me rendiez l'argent

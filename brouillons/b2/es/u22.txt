@@ -1,5 +1,6 @@
+
 ##
-el allanamiento | la perquisition
+el allanamiento | la perquisition (surtout en Amérique)
 El *allanamiento~registro* duró seis horas y no sobró ni un cajón. | La *perquisition* a duré six heures et pas un tiroir n'y a échappé.
 la sangre fría | le sang-froid
 Con mucha *sangre fría*, limpió el cuchillo y cenó. | Avec beaucoup de *sang-froid*, il a nettoyé le couteau et dîné.
@@ -20,7 +21,7 @@ O Hay en el fregadero un indicio.
 registrar | fouiller
 *Registraron* hasta la caseta del perro. | On a *fouillé* jusqu'à la niche du chien.
 ileso | indemne
-El jarrón quedó *ileso~intacto*; el dueño, no. | Le vase est resté *indemne* ; pas son propriétaire.
+El dueño quedó *ileso~indemne*; el jarrón, no. | Le propriétaire est resté *indemne* ; pas le vase.
 ### Debe de haber salido : supposer sur le passé
 Pour une supposition sur un fait passé, on emploie **debe (de) haber** + participe ; c'est l'équivalent du futur composé.
 T| supposition, passé | **Debe de haber salido** por la ventana. | il a dû sortir par la fenêtre
@@ -125,7 +126,7 @@ Q Podrían ___ matado a alguien. = Ils auraient pu tuer quelqu'un. > haber / han
 Q La carta no pudo ___ sola. [llegar] = La lettre n'est pas arrivée toute seule. > llegar~haber llegado / llegado / llegando
 ##
 la prueba concluyente | la preuve concluante
-Falta una *prueba concluyente~prueba definitiva*. | Il manque une *preuve concluante*.
+Falta una *prueba concluyente~prueba definitiva~prueba decisiva*. | Il manque une *preuve concluante*.
 incriminar | incriminer
 Ese recibo lo *incrimina~inculpa~compromete*. | Ce reçu l'*incrimine*.
 el mechero | le briquet
@@ -133,7 +134,7 @@ El *mechero~encendedor* llevaba sus iniciales. | Le *briquet* portait ses initia
 la muestra de ADN | l'échantillon d'ADN
 La *muestra de ADN* era del hámster. | L'*échantillon d'ADN* était celui du hamster.
 pillar in fraganti | prendre en flagrant délit
-Lo *pillaron in fraganti* con la caja fuerte. | On l'a *pris en flagrant délit* avec le coffre-fort.
+Lo *pillaron in fraganti~pillaron con las manos en la masa* con la caja fuerte. | On l'a *pris en flagrant délit* avec le coffre-fort.
 el laboratorio | le laboratoire
 El *laboratorio* tarda; el asesino, no. | Le *laboratoire* prend son temps ; l'assassin, non.
 cotejar | comparer (des données, des versions)

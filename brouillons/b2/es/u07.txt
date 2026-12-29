@@ -1,6 +1,7 @@
+
 ##
 desolado | désolé, désert (lieu)
-Era un paraje *desolado*, con un único buzón. | C'était un lieu *désolé*, avec une seule boîte aux lettres.
+Era un paraje *desolado~desierto*, con un único buzón. | C'était un lieu *désolé*, avec une seule boîte aux lettres.
 el susurro | le murmure, le chuchotement
 Oí un *susurro~murmullo* detrás de la pared. | J'ai entendu un *murmure* derrière le mur.
 O Oí detrás de la pared un susurro.
@@ -11,13 +12,13 @@ En la *penumbra*, el abrigo parecía un hombre. | Dans la *pénombre*, le mantea
 inquietante | inquiétant
 El silencio era más *inquietante~perturbador* que los gritos. | Le silence était plus *inquiétant* que les cris.
 el escalofrío | le frisson
-Un *escalofrío* me recorrió la espalda. | Un *frisson* m'a parcouru le dos.
+Un *escalofrío~estremecimiento* me recorrió la espalda. | Un *frisson* m'a parcouru le dos.
 la silueta | la silhouette
 Una *silueta~figura* cruzó el jardín sin hacer ruido. | Une *silhouette* a traversé le jardin sans bruit.
 desvelado | sans sommeil, tenu éveillé
-Pasó la noche *desvelada~en vela*, mirando la puerta. | Elle a passé la nuit *sans dormir*, à regarder la porte.
+Pasó la noche *desvelada~en vela~despierta*, mirando la puerta. | Elle a passé la nuit *sans dormir*, à regarder la porte.
 escabullirse | s'éclipser, filer en douce
-El gato *se escabulló~se escapó* por la ventana del sótano. | Le chat *a filé* par la fenêtre de la cave.
+El gato *se escabulló~se escapó~se escurrió* por la ventana del sótano. | Le chat *a filé* par la fenêtre de la cave.
 a tientas | à tâtons
 Bajamos la escalera *a tientas~a oscuras*. | Nous avons descendu l'escalier *à tâtons*.
 O Bajamos a tientas la escalera.
@@ -30,6 +31,7 @@ T| no bien (littéraire) | **No bien** entró… | à peine entra-t-elle
 ! Avec **nada más**, le sujet peut être différent ; il se place après l'infinitif : « Nada más **llegar yo**, se fue ».
 E *Nada más cerrar* la puerta, alguien llamó. = À peine avait-elle fermé la porte que quelqu'un frappa.
 E *Apenas* se durmió, sonó el teléfono. = À peine s'était-il endormi que le téléphone sonna.
+O Apenas se durmió, el teléfono sonó.
 E *Nada más llegar* la policía, el hombre desapareció. = Dès l'arrivée de la police, l'homme disparut.
 Q Nada más ___ la luz, vimos la sangre. [encender] = À peine la lumière allumée, nous vîmes le sang. > encender / encendió / encendida
 Q ___ salió de casa, empezó a llover. [à peine] = À peine sorti de chez lui, il se mit à pleuvoir. > Apenas~No bien~En cuanto / Nada más / Casi
@@ -43,13 +45,13 @@ Q No ___ amaneció, salieron a buscarla. = À peine le jour levé, ils partirent
 la nota anónima | le mot anonyme
 La *nota anónima* tenía faltas de ortografía. | Le *mot anonyme* contenait des fautes d'orthographe.
 la huella dactilar | l'empreinte digitale
-Había una sola *huella dactilar* en la copa. | Il n'y avait qu'une seule *empreinte digitale* sur le verre.
+Había una sola *huella dactilar~huella digital* en la copa. | Il n'y avait qu'une seule *empreinte digitale* sur le verre.
 el enigma | l'énigme
 El *enigma~misterio* se resuelve en la última línea. | L'*énigme* se résout à la dernière ligne.
 el falso culpable | le faux coupable
 El *falso culpable* era demasiado simpático. | Le *faux coupable* était trop sympathique.
 despistar | mettre sur une fausse piste
-El autor nos *despista* con un mayordomo muy antipático. | L'auteur nous *met sur une fausse piste* avec un majordome très antipathique.
+El autor nos *despista~desorienta* con un mayordomo muy antipático. | L'auteur nous *met sur une fausse piste* avec un majordome très antipathique.
 atar cabos | faire le lien, recouper les indices
 *Até cabos* cuando vi la misma llave en su casa. | J'ai *fait le lien* quand j'ai vu la même clé chez elle.
 la clave | la clé (d'un mystère)
@@ -69,6 +71,7 @@ T| ya + imparfait | **Ya se iba cuando** la vio. | il partait déjà quand il la
 ! À l'imparfait, **ir a** montre une intention interrompue. Au passé simple (« **fui a** abrir »), l'action a eu lieu.
 E *Iba a* apagar la vela *cuando* oyó su nombre. = Elle allait éteindre la bougie quand elle entendit son nom.
 E *Estábamos cenando cuando* cayó el cuadro. = Nous dînions quand le tableau tomba.
+O Estábamos cenando cuando el cuadro cayó.
 E El detective *ya se marchaba cuando* vio la mancha. = Le détective partait déjà quand il vit la tache.
 Q ___ a gritar cuando vi que era mi padre. [ir, yo] = J'allais crier quand je vis que c'était mon père. > Iba / Fui / Voy
 Q Estaba bajando al sótano cuando se ___ la puerta. [cerrar] = Il descendait à la cave quand la porte se ferma. > cerró / cerraba / cierra
@@ -82,7 +85,7 @@ Q Estaba a punto ___ salir cuando la vi. = J'étais sur le point de sortir quand
 el latido | le battement de cœur
 Solo se oían sus *latidos* y el grifo. | On n'entendait que les *battements de* son *cœur* et le robinet.
 contener la respiración | retenir son souffle
-Todo el cine *contuvo la respiración~aguantó la respiración*. | Toute la salle a *retenu son souffle*.
+Todo el cine *contuvo la respiración~aguantó la respiración~contuvo el aliento*. | Toute la salle a *retenu son souffle*.
 acercarse | s'approcher
 Los pasos *se acercaban~se aproximaban* cada vez más deprisa. | Les pas *s'approchaient* de plus en plus vite.
 el pulso | le pouls
@@ -100,7 +103,6 @@ paralizado | paralysé
 Me quedé *paralizada~petrificada* al ver que la puerta estaba abierta. | Je suis restée *paralysée* en voyant que la porte était ouverte.
 contrarreloj | contre la montre
 Trabajan *contrarreloj~a contrarreloj* para desactivar la bomba. | Ils travaillent *contre la montre* pour désamorcer la bombe.
-O Trabajan para desactivar la bomba contrarreloj.
 ### A medida que, conforme : au fur et à mesure
 Ces mots relient deux actions qui avancent ensemble. Le verbe est à l'indicatif pour un fait, au subjonctif pour l'avenir.
 T| a medida que | A medida que **avanzaba**, tenía más miedo. | au fur et à mesure qu'il avançait
@@ -110,6 +112,7 @@ T| poco a poco | Poco a poco **se fue haciendo** de noche. | la nuit tomba peu �
 ! **Conforme** et **según** s'emploient ici sans « que » : « según **subíamos** », et non « según que ».
 E *A medida que* subía la escalera, oía mejor las voces. = À mesure qu'elle montait l'escalier, elle entendait mieux les voix.
 E *Conforme* pasaban las horas, perdían la esperanza. = À mesure que les heures passaient, ils perdaient espoir.
+O Conforme las horas pasaban, perdían la esperanza.
 E Os lo contaré *a medida que* me acuerde. = Je vous le raconterai au fur et à mesure que je m'en souviendrai.
 Q A ___ que se acercaba, la luz se hacía más débil. = À mesure qu'il s'approchait, la lumière faiblissait. > medida / medidas / mediada
 Q Conforme ___ los minutos, el ruido crecía. [pasar] = À mesure que les minutes passaient, le bruit augmentait. > pasaban / pasen / pasar
@@ -151,6 +154,7 @@ E *Hubo quien* se fue sin pagar. = Il y en eut qui partirent sans payer.
 E *No hubo más remedio que* contarle la verdad. = Il n'y eut pas d'autre solution que de lui dire la vérité.
 E *De golpe*, el muerto abrió un ojo. = D'un coup, le mort ouvrit un œil.
 O De golpe, abrió el muerto un ojo.
+O De golpe, abrió un ojo el muerto.
 Q Hubo ___ pensó que era una broma. = Il y en eut pour penser que c'était une blague. > quien / quienes / que
 Q No hubo más ___ que llamar a los bomberos. = Il ne resta plus qu'à appeler les pompiers. > remedio~solución~opción / remedios / solucionar
 Q ___ que apagar el fuego con sopa. [haber, passé simple] = Il fallut éteindre le feu avec de la soupe. > Hubo / Había / Hubieron
@@ -177,7 +181,7 @@ En el *epílogo* se casan hasta los perros. | Dans l'*épilogue*, même les chie
 caer en la cuenta | se rendre compte, réaliser
 *Cayó en la cuenta~Se dio cuenta* al ver los zapatos mojados. | Elle a *réalisé* en voyant les chaussures mouillées.
 previsible | prévisible
-El final era tan *previsible* que me dormí tranquilo. | La fin était si *prévisible* que je me suis endormi tranquille.
+El final era tan *previsible~predecible* que me dormí tranquilo. | La fin était si *prévisible* que je me suis endormi tranquille.
 cerrar el círculo | boucler la boucle
 La carta del principio vuelve y *cierra el círculo*. | La lettre du début revient et *boucle la boucle*.
 ### Qué habría pasado : le conditionnel composé
@@ -189,14 +193,13 @@ T| fin manquée | **Habría sido** mejor otro final. | une autre fin aurait ét�
 ! Le subjonctif **hubiera** peut remplacer **habría** dans cet emploi : « Yo **hubiera** huido ».
 E Yo no *habría abierto* esa puerta. = Moi, je n'aurais pas ouvert cette porte.
 E Sin la carta, nadie lo *habría descubierto*. = Sans la lettre, personne ne l'aurait découvert.
-O Sin la carta, lo habría descubierto nadie.
 E ¿Tú qué *habrías hecho* en su lugar? = Toi, qu'aurais-tu fait à sa place ?
 O ¿Tú en su lugar qué habrías hecho?
-Q ¿Qué ___ pasado sin el perro? [haber] = Que se serait-il passé sans le chien ? > habría~hubiera / habrá / ha
-Q En su lugar, yo ___ la carta. [quemar] = À sa place, j'aurais brûlé la lettre. > habría quemado~hubiera quemado / habré quemado / he quemado
+Q ¿Qué ___ pasado sin el perro? [haber] = Que se serait-il passé sans le chien ? > habría~hubiera~hubiese / habrá / ha
+Q En su lugar, yo ___ la carta. [quemar] = À sa place, j'aurais brûlé la lettre. > habría quemado~hubiera quemado~hubiese quemado / habré quemado / he quemado
 Q Nosotros nos habríamos ___ de miedo. [morir] = Nous, nous serions morts de peur. > muerto / morido / muriendo
-Q Tú no te ___ dado cuenta. [haber] = Toi, tu ne t'en serais pas rendu compte. > habrías~hubieras / habrás / has
-Q Con otro final, la gente ___ aplaudido. [haber] = Avec une autre fin, les gens auraient applaudi. > habría~hubiera / habrían / había
+Q Tú no te ___ dado cuenta. [haber] = Toi, tu ne t'en serais pas rendu compte. > habrías~hubieras~hubieses / habrás / has
+Q Con otro final, la gente ___ aplaudido. [haber] = Avec une autre fin, les gens auraient applaudi. > habría~hubiera~hubiese / habrían / había
 Q ¿Quién lo habría ___? [decir] = Qui l'aurait dit ? > dicho / diciendo / decido
-Q Sin ti, no ___ encontrado la salida. [haber, nous] = Sans toi, nous n'aurions pas trouvé la sortie. > habríamos~hubiéramos / habremos / habíamos
+Q Sin ti, no ___ encontrado la salida. [haber, nous] = Sans toi, nous n'aurions pas trouvé la sortie. > habríamos~hubiéramos~hubiésemos / habremos / habíamos
 Q Habría ___ mejor no saberlo. [ser] = Il aurait mieux valu ne pas le savoir. > sido / estado / siendo

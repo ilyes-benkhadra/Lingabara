@@ -1,3 +1,4 @@
+
 ##
 el editorial | l'éditorial
 El *editorial* de hoy critica a todos, incluido el periódico. | L'*éditorial* d'aujourd'hui critique tout le monde, y compris le journal.
@@ -16,9 +17,9 @@ O Lee con mirada crítica la prensa.
 la línea editorial | la ligne éditoriale
 El chiste no encajaba en la *línea editorial*. | La blague ne collait pas avec la *ligne éditoriale*.
 tomar partido | prendre parti
-El autor evita *tomar partido* hasta la última línea. | L'auteur évite de *prendre parti* jusqu'à la dernière ligne.
+El autor evita *tomar partido~tomar posición* hasta la última línea. | L'auteur évite de *prendre parti* jusqu'à la dernière ligne.
 la columna | la chronique, la colonne
-Me mandó su *columna* antes de publicarla. | Elle m'a envoyé sa *chronique* avant de la publier.
+Me mandó su *columna~crónica* antes de publicarla. | Elle m'a envoyé sa *chronique* avant de la publier.
 de actualidad | d'actualité
 Busca un ángulo nuevo para un tema *de actualidad*. | Cherche un angle nouveau pour un sujet *d'actualité*.
 ### Lo difícil que es : dire à quel point
@@ -43,20 +44,21 @@ Q Mira lo ___ que vive su hermana. [loin] = Regarde comme sa sœur habite loin. 
 el subtítulo | le sous-titre, l'intertitre
 El *subtítulo* contradice la foto. | Le *sous-titre* contredit la photo.
 atrapar | captiver, attraper
-Un buen comienzo *atrapa~engancha~cautiva* al lector. | Un bon début *captive* le lecteur.
+Un buen comienzo *atrapa~engancha~cautiva~atrae* al lector. | Un bon début *captive* le lecteur.
 ingenioso | ingénieux, spirituel
 Se le ocurrió un título *ingenioso~agudo* en la ducha. | Un titre *spirituel* lui est venu sous la douche.
 la errata | la coquille (faute d'impression)
 Una *errata* convirtió al ministro en monstruo. | Une *coquille* a transformé le ministre en monstre.
 O Una errata convirtió en monstruo al ministro.
 sensacionalista | sensationnaliste, à sensation
-La prensa *sensacionalista~amarilla* inventó un romance. | La presse *à sensation* a inventé une romance.
+La prensa *sensacionalista~amarilla* inventó un romance. | La presse *à sensation* a inventé une idylle.
 la entradilla | le chapeau (d'un article)
 La *entradilla* resume la noticia en dos frases. | Le *chapeau* résume l'information en deux phrases.
 despertar la curiosidad | éveiller la curiosité
 El título debe *despertar la curiosidad*, no saciarla. | Le titre doit *éveiller la curiosité*, pas la satisfaire.
 llamativo | accrocheur, voyant
 Un título *llamativo* esconde un texto vacío. | Un titre *accrocheur* cache un texte vide.
+O Un llamativo título esconde un texto vacío.
 escueto | succinct, sans détails
 El título es *escueto~breve*: «Llueve». | Le titre est *succinct* : « Il pleut ».
 en mayúsculas | en majuscules
@@ -81,13 +83,13 @@ Q La ___ de la casa se firmó ayer. [vender, nom] = La vente de la maison a ét�
 Q El ___ de los precios continúa. [aumentar, nom] = L'augmentation des prix se poursuit. > aumento / aumentado / aumentación
 ##
 respaldar | étayer, soutenir
-Los datos *respaldan~apoyan~confirman* lo que decía mi abuela. | Les données *confirment* ce que disait ma grand-mère.
+Tres estudios *respaldan~apoyan~confirman* su teoría. | Trois études *étayent* sa théorie.
 el argumento de peso | l'argument de poids
 «Tengo hambre» es un *argumento de peso*. | « J'ai faim » est un *argument de poids*.
 ilustrar | illustrer
 Para *ilustrar* su idea, contó la historia de su vecino. | Pour *illustrer* son idée, il a raconté l'histoire de son voisin.
 avalado | cautionné, appuyé
-Es una teoría *avalada~respaldada* por mi peluquero. | C'est une théorie *cautionnée* par mon coiffeur.
+Es una teoría *avalada~respaldada~apoyada* por mi peluquero. | C'est une théorie *cautionnée* par mon coiffeur.
 corroborar | corroborer
 Los datos *corroboran~confirman* lo que decía mi abuela. | Les données *corroborent* ce que disait ma grand-mère.
 la comparación | la comparaison
@@ -95,11 +97,11 @@ La *comparación~analogía* con el fútbol nunca falla. | La *comparaison* avec 
 sólido | solide
 Hace falta una base más *sólida~firme* que un rumor. | Il faut une base plus *solide* qu'une rumeur.
 la incoherencia | l'incohérence
-El corrector encontró una *incoherencia~contradicción* en la página dos. | Le correcteur a trouvé une *incohérence* à la page deux.
+El corrector encontró una *incoherencia~contradicción~inconsistencia* en la página dos. | Le correcteur a trouvé une *incohérence* à la page deux.
 a modo de ejemplo | à titre d'exemple
 *A modo de ejemplo~Como ejemplo~Por ejemplo*, veamos el caso de Finlandia. | *À titre d'exemple*, voyons le cas de la Finlande.
 apoyarse en | s'appuyer sur
-El artículo *se apoya~se basa* en veinte años de estudios. | L'article *s'appuie* sur vingt ans d'études.
+El artículo *se apoya~se basa~se sustenta~se fundamenta* en veinte años de estudios. | L'article *s'appuie* sur vingt ans d'études.
 ### Es más, incluso, dicho esto : faire avancer l'argument
 Ces mots montrent la force de chaque argument : on ajoute, on va plus loin ou on nuance.
 T| es más | Es útil; **es más**, es imprescindible. | je dirais même plus
@@ -130,7 +132,7 @@ Sin *ironía*, su columna duraría dos líneas. | Sans *ironie*, sa chronique fe
 el guiño | le clin d'œil
 El último párrafo es un *guiño* a los lectores de siempre. | Le dernier paragraphe est un *clin d'œil* aux lecteurs de toujours.
 reflexionar | réfléchir
-Nos invita a *reflexionar~pensar* sin darnos la solución. | Il nous invite à *réfléchir* sans nous donner la solution.
+Nos invita a *reflexionar~pensar~recapacitar* sin darnos la solución. | Il nous invite à *réfléchir* sans nous donner la solution.
 la complicidad | la complicité
 Busca la *complicidad* del público desde la primera frase. | Elle cherche la *complicité* du public dès la première phrase.
 interpelar | interpeller
@@ -147,6 +149,7 @@ T| ¿quién no…? | ¿**Quién no** ha mentido alguna vez? | qui n'a jamais men
 T| ¿de qué sirve + inf.? | ¿**De qué sirve** quejarse? | à quoi bon se plaindre ?
 ! Les deux signes « ¿ » et « ? » sont obligatoires, même si la question commence au milieu de la phrase : « Y yo, **¿**qué gano? ».
 E *¿Acaso* alguien lo sabía? = Est-ce que quelqu'un le savait, par hasard ?
+O ¿Acaso lo sabía alguien?
 E *¿De qué sirve* ganar más si no tenemos tiempo? = À quoi bon gagner plus si nous n'avons pas le temps ?
 E *¿Quién no* ha soñado con dejarlo todo? = Qui n'a jamais rêvé de tout quitter ?
 Q ¿___ no tenemos derecho a descansar? = N'aurions-nous pas, par hasard, le droit de nous reposer ? > Acaso / Apenas / Ojalá
@@ -164,14 +167,15 @@ contundente | percutant
 Terminó con una frase *contundente~impactante*. | Il a terminé par une phrase *percutante*.
 rematar | conclure en beauté, achever
 *Remató* el artículo con una pregunta. | Elle a *conclu* l'article par une question.
+O Remató con una pregunta el artículo.
 el llamamiento | l'appel (à agir)
-El artículo acaba con un *llamamiento* a la calma. | L'article se termine par un *appel* au calme.
+El artículo acaba con un *llamamiento~llamado* a la calma. | L'article se termine par un *appel* au calme.
 la reflexión final | la réflexion finale
 La *reflexión final* llega después de la publicidad. | La *réflexion finale* arrive après la publicité.
 invitar a | inviter à
-La última pregunta *invita~anima* a seguir pensando. | La dernière question *invite* à continuer de réfléchir.
+La última pregunta *invita~anima~incita* a seguir pensando. | La dernière question *invite* à continuer de réfléchir.
 retomar | reprendre
-En la conclusión *retoma* la anécdota del principio. | Dans la conclusion, elle *reprend* l'anecdote du début.
+En la conclusión *retoma~recupera* la anécdota del principio. | Dans la conclusion, elle *reprend* l'anecdote du début.
 sobrar | être de trop
 Los tres últimos párrafos *sobran~están de más*. | Les trois derniers paragraphes *sont de trop*.
 memorable | mémorable

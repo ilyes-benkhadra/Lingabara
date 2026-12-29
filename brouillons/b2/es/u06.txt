@@ -1,8 +1,9 @@
+
 ##
 el eslogan~el lema | le slogan
 El *eslogan~lema* era tan malo que se hizo famoso. | Le *slogan* était si mauvais qu'il est devenu célèbre.
 pegadizo | entraînant, qui reste dans la tête
-La canción del anuncio es muy *pegadiza*. | La chanson de la pub *reste* vraiment *dans la tête*.
+La canción del anuncio es muy *pegadiza~pegajosa*. | La chanson de la pub *reste* vraiment *dans la tête*.
 el anunciante | l'annonceur
 El *anunciante* quería un tigre, y le dieron un gato. | L'*annonceur* voulait un tigre, et on lui a donné un chat.
 la valla publicitaria | le panneau publicitaire
@@ -12,11 +13,12 @@ La campaña *impactó~impresionó* a todo el país. | La campagne a *marqué* to
 el cartel publicitario | l'affiche publicitaire
 El *cartel publicitario* tapa la ventana del dentista. | L'*affiche publicitaire* cache la fenêtre du dentiste.
 la frescura | la fraîcheur
-Todo champú promete *frescura*. | Tout shampoing promet de la *fraîcheur*.
+Todo champú promete *frescura~frescor*. | Tout shampoing promet de la *fraîcheur*.
 el juego de luces | le jeu de lumière
 Con un buen *juego de luces*, hasta la coliflor parece un lujo. | Avec un bon *jeu de lumière*, même le chou-fleur a l'air d'un luxe.
 sugerente | évocateur, suggestif
-El anuncio tiene un título *sugerente~evocador*. | L'annonce a un titre *évocateur*.
+El anuncio tiene un título *sugerente~evocador~sugestivo*. | L'annonce a un titre *évocateur*.
+O El anuncio tiene un sugerente título.
 quedarse grabado | rester gravé
 Esa frase *se me quedó grabada* desde niño. | Cette phrase m'est *restée gravée* depuis l'enfance.
 ### De lo más divertido : exagérer pour séduire
@@ -40,7 +42,6 @@ Q Los anuncios eran de lo ___ absurdos. = Les pubs étaient on ne peut plus absu
 ##
 la cuota de mercado | la part de marché
 Ganaron *cuota de mercado* con un pato. | Ils ont gagné des *parts de marché* grâce à un canard.
-O Ganaron con un pato cuota de mercado.
 la franja de edad | la tranche d'âge
 La campaña se dirige a una *franja de edad* muy concreta. | La campagne s'adresse à une *tranche d'âge* bien précise.
 el estudio de mercado | l'étude de marché
@@ -50,7 +51,7 @@ El *gancho* del anuncio es un bebé con gafas. | L'*accroche* de la publicité, 
 el poder adquisitivo | le pouvoir d'achat
 Es una marca para gente con alto *poder adquisitivo*. | C'est une marque pour des gens à fort *pouvoir d'achat*.
 acertar en la diana | faire mouche
-El anuncio *acertó en la diana~dio en la diana*. | La publicité a *fait mouche*.
+El anuncio *acertó en la diana~dio en la diana~acertó de lleno*. | La publicité a *fait mouche*.
 segmentar | segmenter, cibler
 Las redes permiten *segmentar* al público por gustos. | Les réseaux permettent de *segmenter* le public selon ses goûts.
 el internauta | l'internaute
@@ -94,7 +95,7 @@ La *tentación* está al lado de la caja. | La *tentation* est à côté de la c
 insinuar | insinuer, laisser entendre
 El cartel *insinúa~da a entender* que serás más joven. | L'affiche *insinue* que tu seras plus jeune.
 el envoltorio | l'emballage
-Pagas más por el *envoltorio~embalaje* que por el queso. | Tu paies plus pour l'*emballage* que pour le fromage.
+Pagas más por el *envoltorio~embalaje~envase* que por el queso. | Tu paies plus pour l'*emballage* que pour le fromage.
 dejarse llevar | se laisser aller, se laisser emporter
 En las rebajas *me dejo llevar* y luego lo devuelvo todo. | Pendant les soldes, je *me laisse aller*, puis je rends tout.
 a primera vista | à première vue

@@ -1,3 +1,4 @@
+
 ##
 el pupitre | le pupitre
 Grabó sus iniciales en el *pupitre* con un compás. | Il a gravé ses initiales sur le *pupitre* avec un compas.
@@ -10,7 +11,7 @@ Escribió la *chuleta* tan bien que se la aprendió. | Il a si bien écrit son *
 hacer novillos | faire l'école buissonnière
 *Hicimos novillos~Hicimos pellas* para ver el mar. | Nous avons *séché les cours* pour voir la mer.
 la regañina | la réprimande
-La *regañina~bronca* duró más que la clase. | La *réprimande* a duré plus longtemps que le cours.
+La *regañina~bronca~reprimenda* duró más que la clase. | La *réprimande* a duré plus longtemps que le cours.
 travieso | espiègle, turbulent
 Era un niño *travieso~inquieto* con cara de ángel. | C'était un enfant *turbulent* avec un visage d'ange.
 el maestro | le maître, l'instituteur
@@ -81,7 +82,7 @@ Q Se comunican por medio ___ dibujos. = Ils communiquent au moyen de dessins. > 
 el fracaso escolar | l'échec scolaire
 El *fracaso escolar* no es una enfermedad. | L'*échec scolaire* n'est pas une maladie.
 repetir curso | redoubler
-*Repitió curso* y conoció a su mejor amigo. | Il a *redoublé* et il a rencontré son meilleur ami.
+*Repitió curso~Repitió el curso* y conoció a su mejor amigo. | Il a *redoublé* et il a rencontré son meilleur ami.
 el absentismo | l'absentéisme
 El *absentismo* aumenta cuando hace sol. | L'*absentéisme* augmente quand il fait beau.
 abandonar los estudios | abandonner ses études
@@ -97,7 +98,7 @@ Tiene *carencias~lagunas* en matemáticas desde los ocho años. | Il a des *lacu
 la autoexigencia | l'exigence envers soi-même
 La *autoexigencia* lo paraliza ante cada hoja en blanco. | L'*exigence envers lui-même* le paralyse devant chaque feuille blanche.
 quedarse atrás | prendre du retard, être à la traîne
-Nadie debería *quedarse atrás* por falta de gafas. | Personne ne devrait *prendre du retard* faute de lunettes.
+Nadie debería *quedarse atrás~quedarse rezagado* por falta de gafas. | Personne ne devrait *prendre du retard* faute de lunettes.
 ### Por mucho que, por más que : avoir beau
 **Por mucho que** et **por más que** correspondent à « avoir beau ». Le mode dit si l'on parle d'un fait ou d'une supposition.
 T| fait réel → indicatif | **Por mucho que estudia**, no aprueba. | il a beau étudier, il n'est pas reçu
@@ -188,7 +189,7 @@ T| encore temps | **Aún estás a tiempo de** cambiar. | tu as encore le temps d
 E *Nunca es tarde para* aprender a bailar. = Il n'est jamais trop tard pour apprendre à danser.
 E *A mis años*, me he comprado una guitarra. = À mon âge, je me suis acheté une guitare.
 E *Estás a tiempo de* matricularte. = Tu as encore le temps de t'inscrire.
-Q ___ los setenta escribió su primera novela. = À soixante-dix ans, elle a écrit son premier roman. > A~Con / En / Por
+Q ___ los setenta escribió su primera novela. = À soixante-dix ans, elle a écrit son premier roman. > A / En / Por
 Q Nunca es ___ para pedir perdón. = Il n'est jamais trop tard pour demander pardon. > tarde~demasiado tarde / temprano / último
 Q A ___ edad, mi madre ya tenía tres hijos. [à ton âge] = À ton âge, ma mère avait déjà trois enfants. > tu / tú / la
 Q Aún estamos a tiempo ___ cambiar de tema. = Nous avons encore le temps de changer de sujet. > de / por / en

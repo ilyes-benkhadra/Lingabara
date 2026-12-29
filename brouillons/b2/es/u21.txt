@@ -1,3 +1,4 @@
+
 ##
 la barbilla | le menton
 Apoyó la *barbilla* en la mano y se durmió. | Il a posé son *menton* sur sa main et s'est endormi.
@@ -56,7 +57,7 @@ la mosca | la mouche
 el pez gordo | le gros bonnet
 Detuvieron a un *pez gordo* y a su chófer. | On a arrêté un *gros bonnet* et son chauffeur.
 estar como una cabra | être complètement fou, avoir un grain
-Mi vecino *está como una cabra~está loco* y es el más feliz del barrio. | Mon voisin *est complètement fou*, et c'est le plus heureux du quartier.
+Mi vecino *está como una cabra~está loco~está como una regadera~está como un cencerro* y es el más feliz del barrio. | Mon voisin *est complètement fou*, et c'est le plus heureux du quartier.
 matar dos pájaros de un tiro | faire d'une pierre deux coups
 Así *matamos dos pájaros de un tiro*. | Comme ça, nous *faisons d'une pierre deux coups*.
 ### Es un lince, está como una cabra : ser ou estar ?
@@ -83,11 +84,11 @@ Antes del examen *estaba hecho un flan~temblaba como un flan*. | Avant l'examen,
 el pan comido | un jeu d'enfant, du gâteau
 Para ella, el examen fue *pan comido*. | Pour elle, l'examen a été *du gâteau*.
 ser del año de la pera | dater de Mathusalem
-Su abrigo *es del año de la pera*. | Son manteau *date de Mathusalem*.
+Su abrigo *es del año de la pera~es del año de la polca*. | Son manteau *date de Mathusalem*.
 dar calabazas | éconduire, poser un râteau
 Le *dieron calabazas* tres veces en una noche. | On l'a *éconduit* trois fois en une soirée.
 importar un pepino | s'en moquer complètement
-Me *importa un pepino~importa un rábano~importa un comino* su opinión. | Je me *moque complètement* de son avis.
+Me *importa un pepino~importa un rábano~importa un comino~importa un bledo~importa un pimiento* su opinión. | Je me *moque complètement* de son avis.
 O Me importa su opinión un pepino.
 estar en el ajo | être dans le coup
 El portero también *está en el ajo*. | Le gardien aussi *est dans le coup*.
@@ -123,7 +124,7 @@ Q Nos ___ arreglamos con dos sillas. = Nous nous débrouillons avec deux chaises
 Q No me las ___ de sabio. [dar, je, présent] = Je ne joue pas les savants. > doy / da / dé
 ##
 estar sin un duro | être sans le sou
-*Estoy sin un duro~No tengo un duro*, pero invito yo. | Je *suis sans le sou*, mais c'est moi qui invite.
+*Estoy sin un duro~No tengo un duro~Estoy sin blanca*, pero invito yo. | Je *suis sans le sou*, mais c'est moi qui invite.
 ponerse morado | se goinfrer
 Se *puso morado* de gambas en la boda. | Il s'est *goinfré* de crevettes au mariage.
 los números rojos | le découvert (à la banque)

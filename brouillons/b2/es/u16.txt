@@ -1,12 +1,13 @@
+
 ##
 dar origen a | donner naissance à
-Una tostada *dio origen al* incendio. | Une tranche de pain grillé a *donné naissance à* l'incendie.
+Una tostada *dio origen al* incendio. | Une tranche de pain grillé a *été à l'origine de* l'incendie.
 propiciar | favoriser (un événement)
 El silencio *propició~favoreció* los rumores. | Le silence a *favorisé* les rumeurs.
 el factor | le facteur
 El clima es solo un *factor~elemento* entre muchos. | Le climat n'est qu'un *facteur* parmi beaucoup d'autres.
 desencadenar | déclencher
-Una broma *desencadenó~provocó* la huelga. | Une plaisanterie a *déclenché* la grève.
+Una broma *desencadenó~provocó~desató* la huelga. | Une plaisanterie a *déclenché* la grève.
 latente | latent
 Había un conflicto *latente* desde la Navidad de 1998. | Il y avait un conflit *latent* depuis Noël 1998.
 el detonante | l'élément déclencheur
@@ -17,7 +18,6 @@ subyacente | sous-jacent
 La causa *subyacente* es la falta de dinero. | La cause *sous-jacente* est le manque d'argent.
 la negligencia | la négligence
 El accidente se produjo por una *negligencia*. | L'accident s'est produit à cause d'une *négligence*.
-O El accidente por una negligencia se produjo.
 remontarse a | remonter à
 La pelea se *remonta a* una herencia de 1950. | La dispute *remonte à* un héritage de 1950.
 ### Se debe a, radica en : nommer la cause
@@ -83,7 +83,7 @@ El becario *cargó con la culpa*. | Le stagiaire a *porté le chapeau*.
 el chivo expiatorio | le bouc émissaire
 El becario fue el *chivo expiatorio* perfecto. | Le stagiaire a été le *bouc émissaire* parfait.
 imprudente | imprudent
-Fue *imprudente~temerario* salir con esa tormenta. | C'était *imprudent* de sortir par cette tempête.
+Fue *imprudente~temerario~insensato* salir con esa tormenta. | C'était *imprudent* de sortir par cette tempête.
 lavarse las manos | s'en laver les mains
 El alcalde se *lava las manos* desde hace años. | Le maire s'en *lave les mains* depuis des années.
 tener la culpa | être responsable, être fautif
@@ -118,7 +118,7 @@ Q De ___ ser por mi hermana, no habría comido. = Sans ma sœur, je n'aurais pas
 Q Si no hubiera ___ por la lluvia, habríamos ganado. [ser] = Sans la pluie, nous aurions gagné. > sido / ser / siendo
 ##
 insospechado | insoupçonné
-La reforma tuvo un efecto *insospechado~imprevisto*: más gatos. | La réforme a eu un effet *insoupçonné* : plus de chats.
+La reforma tuvo un efecto *insospechado~imprevisto~inesperado*: más gatos. | La réforme a eu un effet *insoupçonné* : plus de chats.
 el efecto secundario | l'effet secondaire
 El *efecto secundario* del teletrabajo son las zapatillas. | L'*effet secondaire* du télétravail, ce sont les pantoufles.
 contraproducente | contre-productif
@@ -133,7 +133,7 @@ a la larga | à la longue, à long terme
 la magnitud | l'ampleur
 No calcularon la *magnitud~dimensión~importancia* del problema. | Ils n'ont pas mesuré l'*ampleur* du problème.
 desembocar en | déboucher sur
-La discusión *desembocó en~acabó en~terminó en* una boda. | La dispute a *débouché sur* un mariage.
+La discusión *desembocó en~acabó en~terminó en~derivó en* una boda. | La dispute a *débouché sur* un mariage.
 la paradoja | le paradoxe
 La *paradoja* es que tenía razón. | Le *paradoxe*, c'est qu'il avait raison.
 paradójicamente | paradoxalement

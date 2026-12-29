@@ -1,3 +1,4 @@
+
 ##
 el sensor | le capteur
 Un *sensor* avisa cuando la papelera está llena. | Un *capteur* prévient quand la poubelle est pleine.
@@ -41,7 +42,7 @@ Q La obra estará lista ___ el verano que viene. [échéance] = Les travaux sero
 peatonalizar | rendre piéton
 Han *peatonalizado* la avenida y nadie echa de menos el humo. | On a *rendu* l'avenue *piétonne* et la fumée ne manque à personne.
 disuadir | dissuader
-El precio del aparcamiento *disuade~desanima* a los conductores. | Le prix du stationnement *dissuade* les conducteurs.
+El precio del aparcamiento *disuade~desanima~desalienta* a los conductores. | Le prix du stationnement *dissuade* les conducteurs.
 la bocina | le klaxon
 Una ciudad sin *bocinas~cláxones* asusta al principio. | Une ville sans *klaxons* fait peur au début.
 O Una ciudad sin bocinas al principio asusta.
@@ -74,7 +75,7 @@ Q ___ más árboles haya, más sombra tendremos. = Plus il y aura d'arbres, plus
 Q Cuanto más ___, menos dormirás. [trabajar, futur] = Plus tu travailleras, moins tu dormiras. > trabajes / trabajas / trabajarás
 Q Cuanta más gente venga, ___. = Plus il viendra de monde, mieux ce sera. > mejor / bien / bueno
 Q ___ menos ruido hacen, mejor duermo. = Moins ils font de bruit, mieux je dors. > Cuanto / Cuanta / Cuantos
-Q Envíalo ___ antes. = Envoie-le le plus tôt possible. > cuanto~lo / cuando / tanto
+Q Envíalo ___ antes. = Envoie-le le plus tôt possible. > cuanto / cuando / tanto
 Q ___ menos calles cortadas haya, mejor. = Moins il y aura de rues barrées, mieux ce sera. > Cuantas / Cuanto / Cuantos
 Q Cuanto más lo pienso, ___ me gusta. [moins] = Plus j'y pense, moins ça me plaît. > menos / menor / mínimo
 Q Cuanto mayor es la ciudad, ___ es el alquiler. [plus élevé, « alto »] = Plus la ville est grande, plus le loyer est élevé. > más alto / tan alto / muy alto
@@ -92,7 +93,7 @@ La *viga* de roble tiene cuatro siglos y termitas. | La *poutre* de chêne a qua
 prefabricado | préfabriqué
 Montaron la escuela *prefabricada* en un fin de semana. | On a monté l'école *préfabriquée* en un week-end.
 edificar | bâtir
-*Edificaron~Construyeron* un estadio donde había un huerto. | On a *bâti* un stade là où il y avait un potager.
+*Edificaron~Construyeron~Erigieron* un estadio donde había un huerto. | On a *bâti* un stade là où il y avait un potager.
 el hormigón | le béton
 El *hormigón* envejece peor que mi tía. | Le *béton* vieillit moins bien que ma tante.
 la vivienda | le logement

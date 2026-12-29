@@ -1,6 +1,7 @@
+
 ##
 el juicio | le procès
-El *juicio* se aplazó porque el juez tenía gripe. | Le *procès* a été reporté parce que le juge avait la grippe.
+El *juicio~proceso* se aplazó porque el juez tenía gripe. | Le *procès* a été reporté parce que le juge avait la grippe.
 el acusado | l'accusé
 El *acusado* se declaró inocente y pidió un vaso de agua. | L'*accusé* s'est déclaré innocent et a demandé un verre d'eau.
 el jurado | le jury

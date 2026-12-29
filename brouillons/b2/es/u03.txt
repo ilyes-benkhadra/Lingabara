@@ -1,3 +1,4 @@
+
 ##
 rodar | tourner (un film)
 *Rodaron~Filmaron~Grabaron* el documental en pleno invierno. | Ils ont *tourné* le documentaire en plein hiver.
@@ -9,7 +10,7 @@ El *equipo de rodaje* durmió dos semanas en tiendas de campaña. | L'*équipe d
 adentrarse en | s'enfoncer dans, pénétrer dans
 Los reporteros *se adentraron~se internaron* en la selva sin mapa. | Les reporters *se sont enfoncés* dans la jungle sans carte.
 remoto | reculé, lointain
-El pastor vive en un valle *remoto~aislado~apartado*, sin luz ni cobertura. | Le berger vit dans une vallée *reculée*, sans électricité ni réseau.
+El pastor vive en un valle *remoto~aislado~apartado~recóndito~retirado*, sin luz ni cobertura. | Le berger vit dans une vallée *reculée*, sans électricité ni réseau.
 el lugareño | l'habitant (du coin)
 Un *lugareño* nos ofreció queso y un consejo: dad la vuelta. | Un *habitant du coin* nous a offert du fromage et un conseil : faites demi-tour.
 desplazarse | se déplacer
@@ -45,6 +46,7 @@ conmovedor | émouvant, bouleversant
 Su carta era tan *conmovedora~emotiva* que lloró hasta el cartero. | Sa lettre était si *émouvante* que même le facteur a pleuré.
 estremecedor | qui donne le frisson, terrible
 Los supervivientes dieron un testimonio *estremecedor~escalofriante*. | Les survivants ont livré un témoignage *qui donne le frisson*.
+O Los supervivientes dieron un estremecedor testimonio.
 sobrevivir a | survivre à
 Mi bisabuelo *sobrevivió* a dos guerras y a siete hijos. | Mon arrière-grand-père a *survécu* à deux guerres et à sept enfants.
 el superviviente | le survivant
@@ -85,7 +87,7 @@ En el primer *plano* se ve una mano que tiembla. | Au premier *plan*, on voit un
 enfocar | faire la mise au point sur, cadrer
 La cámara *enfoca* la puerta, pero nadie entra. | La caméra *cadre* la porte, mais personne n'entre.
 impactante | frappant, choquant
-Las imágenes del incendio son *impactantes*. | Les images de l'incendie sont *frappantes*.
+Las imágenes del incendio son *impactantes~impresionantes*. | Les images de l'incendie sont *frappantes*.
 la secuencia | la séquence
 La *secuencia* final dura doce minutos sin un corte. | La *séquence* finale dure douze minutes sans une coupe.
 borroso | flou
@@ -134,7 +136,7 @@ Nos *entrevistó* una reportera muy joven. | Une reporter très jeune nous a *in
 el reportero | le reporter
 El *reportero* preguntó y el alcalde miró su reloj. | Le *reporter* a posé une question et le maire a regardé sa montre.
 veraz | véridique, fiable
-Queremos información *veraz~fiable*, no rumores. | Nous voulons des informations *fiables*, pas des rumeurs.
+Queremos información *veraz~fiable~verídica~verdadera*, no rumores. | Nous voulons des informations *fiables*, pas des rumeurs.
 el enviado especial | l'envoyé spécial
 El *enviado especial* habla con el casco al revés. | L'*envoyé spécial* parle avec son casque à l'envers.
 la primicia | l'information exclusive, la primeur
@@ -165,7 +167,7 @@ El informe se *silenció~ocultó* durante años. | Le rapport a été *passé so
 destapar | révéler (une affaire)
 Dos becarias *destaparon~revelaron~sacaron a la luz* el fraude. | Deux stagiaires ont *révélé* la fraude.
 encubrir | couvrir (un coupable), dissimuler
-Todo el pueblo *encubrió~protegió* al culpable. | Tout le village a *couvert* le coupable.
+Todo el pueblo *encubrió~protegió~escondió* al culpable. | Tout le village a *couvert* le coupable.
 incómodo | embarrassant, inconfortable
 Hizo una pregunta *incómoda* y se hizo el silencio. | Il a posé une question *embarrassante* et le silence s'est fait.
 el escándalo | le scandale
@@ -190,7 +192,6 @@ T| à l'oral | **Han prohibido** la película. | on a interdit le film
 E El libro *ha sido retirado* de las librerías. = Le livre a été retiré des librairies.
 E Las pruebas *habían sido destruidas* antes del juicio. = Les preuves avaient été détruites avant le procès.
 E Los nombres *serán publicados* mañana. = Les noms seront publiés demain.
-O Los nombres mañana serán publicados.
 Q La carta ha ___ traducida por un experto. [ser] = La lettre a été traduite par un expert. > sido / estado / siendo
 Q Dos ministros han sido ___. [detener] = Deux ministres ont été arrêtés. > detenidos / detenido / detenidas
 Q Las cintas habían sido ___. [borrar] = Les bandes avaient été effacées. > borradas / borrado / borrados

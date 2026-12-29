@@ -1,3 +1,4 @@
+
 ##
 el chispazo | l'étincelle (électrique)
 Hubo un *chispazo* y olor a pelo quemado. | Il y a eu une *étincelle* et une odeur de cheveux brûlés.
@@ -19,7 +20,7 @@ O Hay detrás del televisor un cable suelto.
 quedarse colgado | planter, se bloquer
 El ordenador se *quedó colgado~colgó~bloqueó* en plena reunión. | L'ordinateur a *planté* en pleine réunion.
 a trompicones | par à-coups
-El motor arranca *a trompicones*. | Le moteur démarre *par à-coups*.
+El motor arranca *a trompicones~a tirones*. | Le moteur démarre *par à-coups*.
 ### Viene fallando, anda diciendo : le gérondif et ses verbes
 **Venir** + gérondif : l'action dure depuis un moment et arrive jusqu'à maintenant. **Andar** + gérondif : elle se répète, souvent avec une nuance de reproche.
 T| venir + gérondif | Viene **fallando** desde mayo. | ça tombe en panne depuis mai
@@ -45,11 +46,10 @@ descartar | écarter, exclure
 El técnico *descartó* un fallo eléctrico. | Le technicien a *écarté* une panne électrique.
 la correa | la courroie, la sangle
 La *correa* se rompió en la autopista. | La *courroie* s'est cassée sur l'autoroute.
-O La correa en la autopista se rompió.
 el fusible | le fusible
 Se ha fundido un *fusible*, pero no es grave. | Un *fusible* a grillé, mais ce n'est pas grave.
 la fuga | la fuite
-Encontraron la *fuga* detrás de la bañera. | Ils ont trouvé la *fuite* derrière la baignoire.
+Encontraron la *fuga~filtración* detrás de la bañera. | Ils ont trouvé la *fuite* derrière la baignoire.
 O Encontraron detrás de la bañera la fuga.
 desgastado | usé
 Los neumáticos están *desgastados~gastados* y resbalan. | Les pneus sont *usés* et glissent.
@@ -57,7 +57,7 @@ el polvillo | la fine poussière
 Hay un *polvillo* blanco junto al motor. | Il y a une *fine poussière* blanche près du moteur.
 O Hay junto al motor un polvillo blanco.
 el desajuste | le dérèglement
-Un pequeño *desajuste* basta para parar la máquina. | Un petit *dérèglement* suffit à arrêter la machine.
+Un pequeño *desajuste~desarreglo* basta para parar la máquina. | Un petit *dérèglement* suffit à arrêter la machine.
 la raíz del problema | la racine du problème
 Cambiar la bombilla no resuelve *la raíz del problema~el origen del problema*. | Changer l'ampoule ne règle pas *la racine du problème*.
 a simple vista | à l'œil nu
@@ -88,15 +88,15 @@ Sobra una *arandela*, mala señal. | Il reste une *rondelle*, mauvais signe.
 el asistente | l'assistant (technique)
 El *asistente~técnico* habla despacio, como si yo tuviera cien años. | L'*assistant* parle lentement, comme si j'avais cent ans.
 mantener pulsado | maintenir appuyé
-*Mantenga pulsado~Mantenga presionado* el botón rojo durante diez segundos. | *Maintenez* le bouton rouge *appuyé* pendant dix secondes.
+*Mantenga pulsado~Mantenga presionado~Mantenga apretado* el botón rojo durante diez segundos. | *Maintenez* le bouton rouge *appuyé* pendant dix secondes.
 el soplete | le chalumeau
 No necesitas un *soplete* para cambiar una pila. | Tu n'as pas besoin d'un *chalumeau* pour changer une pile.
 la masilla | le mastic
 Con *masilla* y optimismo, tapó el agujero. | Avec du *mastic* et de l'optimisme, il a bouché le trou.
 desmontable | démontable
-La cama es *desmontable*; volver a montarla, no tanto. | Le lit est *démontable* ; le remonter, c'est autre chose.
+La cama es *desmontable~desarmable*; volver a montarla, no tanto. | Le lit est *démontable* ; le remonter, c'est autre chose.
 atascado | coincé, bouché
-El papel se ha quedado *atascado~atrancado* en la impresora. | Le papier est resté *coincé* dans l'imprimante.
+El papel se ha quedado *atascado~atrancado~atorado* en la impresora. | Le papier est resté *coincé* dans l'imprimante.
 la manivela | la manivelle
 Da tres vueltas a la *manivela* y reza. | Donne trois tours de *manivelle* et prie.
 a distancia | à distance
@@ -108,7 +108,7 @@ T| affirmatif | **Púlselo**. | appuyez dessus
 T| négatif | No **lo pulse**. | n'appuyez pas dessus
 T| deux pronoms | **Mándemelo**. | envoyez-le-moi
 T| négatif, deux pronoms | No **me lo mande**. | ne me l'envoyez pas
-! L'accent écrit garde la place de la voix : « **desen**chufe » devient « desen**chú**felo ».
+! L'accent écrit garde la place de la voix : « desen**chu**fe » devient « desen**chú**felo ».
 E Coja el cable y *enchúfelo* detrás. = Prenez le câble et branchez-le derrière.
 E Este botón *no lo toque* nunca. = Ce bouton, n'y touchez jamais.
 E Si aparece el código, *díctemelo* despacio. = Si le code apparaît, dictez-le-moi lentement.
@@ -132,15 +132,13 @@ el cortafuegos | le pare-feu
 El *cortafuegos* bloquea los virus y a mi abuela. | Le *pare-feu* bloque les virus et ma grand-mère.
 el recambio | la pièce de rechange
 Ya no fabrican *recambios~repuestos* para este modelo. | On ne fabrique plus de *pièces de rechange* pour ce modèle.
-O Ya no fabrican para este modelo recambios.
 la vida útil | la durée de vie
 La *vida útil* de esta batería es de cinco años. | La *durée de vie* de cette batterie est de cinq ans.
 deteriorarse | se détériorer, s'abîmer
-La madera *se deteriora~se estropea* con la humedad. | Le bois *s'abîme* avec l'humidité.
+La madera *se deteriora~se estropea~se daña* con la humedad. | Le bois *s'abîme* avec l'humidité.
 O La madera con la humedad se deteriora.
 el desgaste | l'usure
 El *desgaste* se nota en los frenos. | L'*usure* se remarque sur les freins.
-O El desgaste en los frenos se nota.
 desinstalar | désinstaller
 *Desinstala* ese programa antes de que se reproduzca. | *Désinstalle* ce programme avant qu'il ne se reproduise.
 más vale prevenir que curar | mieux vaut prévenir que guérir
@@ -183,7 +181,7 @@ Pulse tres segundos *consecutivos~seguidos*. | Appuyez pendant trois secondes *c
 numerado | numéroté
 Los pasos están *numerados*, menos el importante. | Les étapes sont *numérotées*, sauf l'importante.
 tirar la toalla | jeter l'éponge
-A la tercera hora *tiré la toalla~me rendí*. | Au bout de la troisième heure, j'ai *jeté l'éponge*.
+A la tercera hora *tiré la toalla~me rendí~tiré la esponja*. | Au bout de la troisième heure, j'ai *jeté l'éponge*.
 ### Asegúrese de que, una vez hecho esto : vérifier et enchaîner
 Un mode d'emploi clair fait vérifier un état avec **asegúrese de que** + subjonctif, puis passe à la suite avec **una vez** + participe.
 T| vérifier un état | Asegúrese de que **esté** seco. | assurez-vous que c'est sec

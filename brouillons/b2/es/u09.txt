@@ -1,3 +1,4 @@
+
 ##
 la neurona | le neurone
 El cerebro tiene unos ochenta y seis mil millones de *neuronas*. | Le cerveau compte environ quatre-vingt-six milliards de *neurones*.
@@ -12,7 +13,7 @@ Soñaba y era *consciente* de que soñaba. | Je rêvais et j'étais *conscient* 
 la corteza cerebral | le cortex cérébral
 La *corteza cerebral* trabaja mientras tú buscas las llaves. | Le *cortex cérébral* travaille pendant que tu cherches tes clés.
 el experimento | l'expérience (scientifique)
-En el *experimento* participaron doce ratones y un ministro. | Douze souris et un ministre ont participé à l'*expérience*.
+En el *experimento~ensayo* participaron doce ratones y un ministro. | Douze souris et un ministre ont participé à l'*expérience*.
 la ilusión óptica | l'illusion d'optique
 Las dos líneas miden lo mismo: es una *ilusión óptica*. | Les deux lignes ont la même longueur : c'est une *illusion d'optique*.
 el investigador | le chercheur
@@ -30,7 +31,6 @@ T| inconnu | **Se desconoce** la causa. | on ignore la cause
 E *Se cree que* los pulpos sueñan. = On pense que les poulpes rêvent.
 E *Se ha demostrado que* dormir mejora la memoria. = Il a été démontré que dormir améliore la mémoire.
 E No *se sabe* todavía por qué bostezamos. = On ne sait pas encore pourquoi nous bâillons.
-O No se sabe por qué bostezamos todavía.
 Q ___ cree que la música ayuda a recordar. = On pense que la musique aide à se souvenir. > Se / Lo / Le
 Q Se ha ___ que el café no quita el sueño a todos. [demostrar] = Il a été démontré que le café n'empêche pas tout le monde de dormir. > demostrado / demostrada / demostrando
 Q Se ___ que usamos todo el cerebro. [saber, présent] = On sait que nous utilisons tout le cerveau. > sabe / saben / sepa
@@ -69,7 +69,7 @@ T| -ista, -nauta (deux genres) | el/la art**ista**, el/la astro**nauta** | perso
 T| -ismo (masculin) | el periodi**smo** | activité, courant
 ! Les noms grecs en **-ma** et **planeta** sont masculins : « **el** siste**ma** solar », « **el** plane**ta** rojo ».
 E El *lanzamiento* se verá en directo. = Le lancement sera visible en direct.
-E La *exploración* del espacio cuesta muy cara. = L'exploration de l'espace coûte très cher.
+E La *exploración* del espacio cuesta mucho dinero. = L'exploration de l'espace coûte beaucoup d'argent.
 E El *aterrizaje* fue tan suave que nadie se despertó. = L'atterrissage a été si doux que personne ne s'est réveillé.
 Q El ___ del cohete será el jueves. [lanzar, nom] = Le lancement de la fusée aura lieu jeudi. > lanzamiento / lanzación / lanzado
 Q ___ sistema solar tiene ocho planetas. = Le système solaire compte huit planètes. > El / La / Lo
@@ -89,7 +89,7 @@ El *inventor* murió pobre y su socio, millonario. | L'*inventeur* est mort pauv
 rudimentario | rudimentaire
 El primer modelo era *rudimentario~primitivo*, con cuerdas. | Le premier modèle était *rudimentaire*, avec des cordes.
 pionero | pionnier
-Fue *pionera* en el estudio de los volcanes submarinos. | Elle a été *pionnière* dans l'étude des volcans sous-marins.
+Fue *pionera~precursora* en el estudio de los volcanes submarinos. | Elle a été *pionnière* dans l'étude des volcans sous-marins.
 el avance | le progrès, l'avancée
 Los *avances~progresos* de este año superan los del siglo pasado. | Les *avancées* de cette année dépassent celles du siècle dernier.
 por ensayo y error | par tâtonnement, par essais et erreurs

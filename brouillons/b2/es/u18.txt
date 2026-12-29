@@ -1,3 +1,4 @@
+
 ##
 el estribillo | le refrain
 El *estribillo* se te queda en la cabeza tres días. | Le *refrain* te reste dans la tête trois jours.
@@ -73,10 +74,10 @@ O Se fue en la noche cual ladrón.
 E Canta *como si* fuera la última vez. = Il chante comme si c'était la dernière fois.
 E Lo escribí *tal y como* lo soñé. = Je l'ai écrit tel que je l'ai rêvé.
 Q Canta como si nadie la ___. [oír] = Elle chante comme si personne ne l'entendait. > oyera~oyese / oye / oirá
-Q Brillaba ___ estrella solitaria. [tel, poétique] = Elle brillait telle une étoile solitaire. > cual / cuál / cuan
+Q Brillaba ___ estrella solitaria. [tel, poétique] = Elle brillait telle une étoile solitaire. > cual~como / cuál / cuan
 Q Déjalo tal ___ está. = Laisse-le tel quel. > como~y como / que / cuando
 Q Me miras como si no me ___. [conocer] = Tu me regardes comme si tu ne me connaissais pas. > conocieras~conocieses / conoces / conocerás
-Q Cayó ___ hoja en otoño. [tel, poétique] = Elle tomba telle une feuille en automne. > cual / cuál / tanto
+Q Cayó ___ hoja en otoño. [tel, poétique] = Elle tomba telle une feuille en automne. > cual~como / cuál / tanto
 Q Tu risa ___ una campana. [parecer, présent] = Ton rire ressemble à une cloche. > parece / parezca / pareces
 Q Cuéntalo tal y como ___. [pasar, passé simple] = Raconte-le tel que cela s'est passé. > pasó / pasara / pasar
 Q Es como si el tiempo se ___ parado. [haber] = C'est comme si le temps s'était arrêté. > hubiera~hubiese / ha / habría
@@ -127,7 +128,7 @@ censurar | censurer
 velado | voilé
 Es una crítica *velada~encubierta* al alcalde. | C'est une critique *voilée* du maire.
 el mensaje oculto | le message caché
-Al revés se oye un *mensaje oculto*: «compra leche». | À l'envers, on entend un *message caché* : « achète du lait ».
+Al revés se oye un *mensaje oculto~mensaje escondido*: «compra leche». | À l'envers, on entend un *message caché* : « achète du lait ».
 autobiográfico | autobiographique
 Jura que no es *autobiográfica*, y su ex también. | Elle jure que ce n'est pas *autobiographique*, et son ex aussi.
 críptico | énigmatique, sibyllin

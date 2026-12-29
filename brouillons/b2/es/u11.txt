@@ -1,6 +1,7 @@
+
 ##
-aspirar la ese | aspirer le s
-En Cádiz *aspiran la ese* y sonríen. | À Cadix, on *aspire le s* et on sourit.
+el ceceo | le « ceceo » (s prononcé comme c)
+Con el *ceceo*, «sopa» suena como «zopa». | Avec le « *ceceo* », « sopa » se prononce comme « zopa ».
 el seseo | le « seseo » (c et z prononcés comme s)
 Con el *seseo*, «casa» y «caza» suenan igual. | Avec le *« seseo »*, « casa » et « caza » se prononcent pareil.
 aspirar | aspirer (un son)
@@ -18,7 +19,7 @@ Tienes buen *oído*: has notado que soy canaria. | Tu as une bonne *oreille* : t
 la erre | le « r » roulé
 De pequeña no podía decir la *erre*, y me llamo Carrasco. | Petite, je ne pouvais pas dire le *« r »*, et je m'appelle Carrasco.
 distinguir | distinguer
-A mí me cuesta *distinguir~diferenciar* el acento chileno del peruano. | J'ai du mal à *distinguer* l'accent chilien de l'accent péruvien.
+A mí me cuesta *distinguir~diferenciar~discernir* el acento chileno del peruano. | J'ai du mal à *distinguer* l'accent chilien de l'accent péruvien.
 ### Vos y ustedes : les pronoms selon les pays
 En Amérique, **ustedes** remplace **vosotros**. En Argentine, en Uruguay et ailleurs, **vos** remplace **tú**, avec sa propre forme de verbe au présent et à l'impératif.
 T| Espagne : vosotros | ¿**Vosotros** venís? | Amérique : ¿**Ustedes** vienen?
@@ -122,7 +123,7 @@ Q Todavía no ha ___ la guagua. [llegar] = Le bus n'est pas encore arrivé. > ll
 el argot~la jerga | l'argot
 El *argot~lenguaje* de los jóvenes cambia cada verano. | L'*argot* des jeunes change chaque été.
 mogollón | plein, vachement
-Había *mogollón~un montón* de gente en la cola. | Il y avait *plein* de monde dans la queue.
+Había *mogollón~un montón~una pila* de gente en la cola. | Il y avait *plein* de monde dans la queue.
 O Había en la cola mogollón de gente.
 molar | être cool, plaire (Espagne, familier)
 Me *molan* tus botas, ¿dónde las compraste? | Tes bottes me *plaisent*, où les as-tu achetées ?
@@ -131,13 +132,12 @@ Mi hermano *curra* en un taller de motos. | Mon frère *bosse* dans un garage de
 la movida | l'histoire, l'embrouille
 Menuda *movida* hubo anoche en el bar. | Quelle *histoire*, hier soir au bar !
 O Menuda movida hubo en el bar anoche.
-O Menuda movida anoche hubo en el bar.
 flipar | halluciner
 *Flipé~Aluciné* cuando la vi bailar encima de la mesa. | J'ai *halluciné* quand je l'ai vue danser sur la table.
 quedarse frito | s'endormir comme une masse
 El abuelo *se quedó frito~se quedó dormido* antes del postre. | Le grand-père *s'est endormi comme une masse* avant le dessert.
 estar sin blanca | être fauché
-No puedo salir, *estoy sin blanca~no tengo un duro*. | Je ne peux pas sortir, je *suis fauché*.
+No puedo salir, *estoy sin blanca~no tengo un duro~estoy sin un duro*. | Je ne peux pas sortir, je *suis fauché*.
 rayarse | se prendre la tête
 No te *rayes*, tía, solo es un mensaje. | Ne te *prends pas la tête*, ma vieille, ce n'est qu'un message.
 la chapuza | le travail bâclé
@@ -166,13 +166,13 @@ Q —Gracias. —___, para eso estamos. [de rien] = —Merci. —De rien, on est
 hacerse entender | se faire comprendre
 Con las manos y tres verbos *se hace entender* en todas partes. | Avec les mains et trois verbes, il *se fait comprendre* partout.
 por señas | par signes
-Nos entendimos *por señas~con gestos* y salió bien. | On s'est compris *par signes* et ça a bien marché.
+Nos entendimos *por señas~con gestos~por gestos* y salió bien. | On s'est compris *par signes* et ça a bien marché.
 silabear | détacher les syllabes
 Para hacerse oír, *silabea* cada palabra. | Pour se faire entendre, il *détache les syllabes* de chaque mot.
 parafrasear | paraphraser, dire autrement
 Cuando no encuentra la palabra, *parafrasea~da un rodeo*. | Quand elle ne trouve pas le mot, elle *le dit autrement*.
 quedarse en blanco | avoir un blanc
-En el examen oral *me quedé en blanco~me quedé en blanco del todo*. | À l'examen oral, j'ai *eu un blanc*.
+En el examen oral *me quedé en blanco*. | À l'examen oral, j'ai *eu un blanc*.
 andar perdido | être perdu (ne pas suivre)
 *Ando perdido~Estoy perdido*, ¿de quién habláis? | Je *suis perdu*, vous parlez de qui ?
 el falso amigo | le faux ami

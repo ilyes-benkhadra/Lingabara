@@ -1,3 +1,4 @@
+
 ##
 la trama | l'intrigue
 La *trama* se complica cuando aparece el tío muerto. | L'*intrigue* se complique quand l'oncle mort apparaît.
@@ -130,8 +131,8 @@ el rodaje | le tournage
 El *rodaje* se detuvo por culpa de una vaca. | Le *tournage* s'est arrêté à cause d'une vache.
 fiel | fidèle
 La película es *fiel* al libro, por desgracia. | Le film est *fidèle* au livre, malheureusement.
-el reparto | la distribution
-El *reparto~elenco* es mejor que la historia. | La *distribution* est meilleure que l'histoire.
+el reparto | le casting, la distribution des rôles
+El *reparto~elenco* es mejor que la historia. | Le *casting* est meilleur que l'histoire.
 el plató | le plateau de tournage
 En el *plató* hacía cuarenta grados y nevaba papel. | Sur le *plateau*, il faisait quarante degrés et il neigeait du papier.
 trasladar a | transposer

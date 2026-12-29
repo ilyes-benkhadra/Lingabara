@@ -1,6 +1,7 @@
+
 ##
-el prefijo de pago | le numéro surtaxé
-Llamé a un *prefijo de pago* sin saberlo. | J'ai appelé un *numéro surtaxé* sans le savoir.
+de tarificación adicional | surtaxé (numéro)
+Llamé a un número *de tarificación adicional* sin saberlo. | J'ai appelé un numéro *surtaxé* sans le savoir.
 abusivo | abusif
 El juez declaró *abusiva* la comisión del banco. | Le juge a déclaré *abusive* la commission de la banque.
 leonino | léonin (contrat)
@@ -70,7 +71,7 @@ E *Tienes derecho a que* te devuelvan el dinero. = Tu as le droit d'être rembou
 E Todo cliente *tiene derecho a* una factura. = Tout client a droit à une facture.
 E No *tienen derecho a* cobrar dos veces. = Ils n'ont pas le droit de faire payer deux fois.
 Q Tengo derecho ___ que me escuchen. = J'ai le droit d'être écouté. > a / de / en
-Q Tiene usted derecho a que le ___ el aparato. [reparar, ellos] = Vous avez le droit à ce qu'on vous répare l'appareil. > reparen / reparan / reparar
+Q Tiene usted derecho a que le ___ el aparato. [reparar, ellos] = Vous avez droit à ce qu'on vous répare l'appareil. > reparen / reparan / reparar
 Q Tenemos derecho a ___ el contrato. [leer, nosotros] = Nous avons le droit de lire le contrat. > leer / que leemos / leamos
 Q ¿Con qué derecho me ___ más? [cobrar, usted] = De quel droit me faites-vous payer plus ? > cobra / cobre / cobrar
 Q Toda persona tiene derecho ___ una vivienda digna. = Toute personne a droit à un logement décent. > a / de / para
@@ -81,13 +82,13 @@ Q El ___ a reclamar caduca al año. = Le droit de réclamer expire au bout d'un 
 la retirada del mercado | le retrait du marché
 Ordenaron la *retirada del mercado* de esos peluches. | On a ordonné le *retrait du marché* de ces peluches.
 cancerígeno | cancérigène
-El barniz contenía un producto *cancerígeno*. | Le vernis contenait un produit *cancérigène*.
+El barniz contenía un producto *cancerígeno~carcinógeno*. | Le vernis contenait un produit *cancérigène*.
 la retirada | le retrait (du marché)
 Anunciaron la *retirada* de diez mil tostadoras. | Ils ont annoncé le *retrait* de dix mille grille-pain.
 el defecto de fábrica | le défaut de fabrication
 Es un *defecto de fábrica~defecto de fabricación*, como mi primo. | C'est un *défaut de fabrication*, comme mon cousin.
 atragantarse | s'étrangler, avaler de travers
-Un niño puede *atragantarse* con una pieza tan pequeña. | Un enfant peut *s'étrangler* avec une pièce aussi petite.
+Un niño puede *atragantarse~ahogarse* con una pieza tan pequeña. | Un enfant peut *s'étrangler* avec une pièce aussi petite.
 la inspección | l'inspection, le contrôle
 La *inspección* llegó el día en que todo estaba limpio. | L'*inspection* est arrivée le jour où tout était propre.
 la quemadura | la brûlure
@@ -108,7 +109,6 @@ T| soltar | he **soltado** | un cable **suelto** (adjectif seulement)
 E Las instrucciones vienen *impresas* en chino. = Le mode d'emploi est imprimé en chinois.
 E Alguien ha *soltado* al perro. = Quelqu'un a lâché le chien.
 E El perro anda *suelto* por el jardín. = Le chien se promène sans laisse dans le jardin.
-O El perro anda por el jardín suelto.
 Q La garantía está ___ en la caja. [imprimir] = La garantie est imprimée sur la boîte. > impresa / impreso / imprimiendo
 Q Ya me he ___ dos veces esta noche. [despertar] = Je me suis déjà réveillé deux fois cette nuit. > despertado / despierto / despierta
 Q ¿Estás ___? [réveillé, à un homme] = Tu es réveillé ? > despierto / despertado / despertando
@@ -121,7 +121,7 @@ Q Hay una pieza ___. [soltar, adjectif] = Il y a une pièce mal fixée. > suelta
 la buena voluntad | la bonne volonté
 Con *buena voluntad* y un café, se arregló todo. | Avec de la *bonne volonté* et un café, tout s'est arrangé.
 la denuncia | la plainte
-Puso una *denuncia* contra la agencia de viajes. | Elle a déposé *plainte* contre l'agence de voyages.
+Puso una *denuncia~demanda* contra la agencia de viajes. | Elle a déposé *plainte* contre l'agence de voyages.
 amistoso | amical, à l'amiable
 Llegaron a un acuerdo *amistoso* sin pasar por el juez. | Ils sont arrivés à un accord *à l'amiable* sans passer par le juge.
 el litigio | le litige
@@ -168,7 +168,6 @@ unir fuerzas | unir ses forces
 Si *unimos fuerzas~unimos nuestras fuerzas*, nos oirán. | Si nous *unissons nos forces*, ils nous entendront.
 el afectado | la personne touchée, la victime
 Los *afectados~perjudicados* se reunieron en un garaje. | Les *personnes touchées* se sont réunies dans un garage.
-O Los afectados en un garaje se reunieron.
 altruista | altruiste
 Es un gesto *altruista~desinteresado*, con foto. | C'est un geste *altruiste*, avec photo.
 la presión social | la pression sociale

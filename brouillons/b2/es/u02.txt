@@ -1,3 +1,4 @@
+
 ##
 ambiguo | ambigu
 Su respuesta fue tan *ambigua* que cada uno entendió lo que quiso. | Sa réponse a été si *ambiguë* que chacun a compris ce qu'il a voulu.
@@ -81,11 +82,11 @@ Q Es, tal vez, la mejor novela que ___ escrito. = C'est peut-être le meilleur r
 pese a | malgré
 *Pese a~A pesar de* la lluvia, la boda fue en el jardín. | *Malgré* la pluie, le mariage a eu lieu dans le jardin.
 indudable | incontestable, indubitable
-Su talento es *indudable*; su puntualidad, no. | Son talent est *incontestable* ; sa ponctualité, non.
+Su talento es *indudable~innegable~indiscutible~incuestionable*; su puntualidad, no. | Son talent est *incontestable* ; sa ponctualité, non.
 innegable | indéniable
-Es *innegable~indiscutible* que el barrio ha mejorado. | Il est *indéniable* que le quartier s'est amélioré.
+Es *innegable~indiscutible~incuestionable~incontestable* que el barrio ha mejorado. | Il est *indéniable* que le quartier s'est amélioré.
 acertado | judicieux, juste
-Fue una decisión *acertada*, aunque nos costó aceptarla. | C'était une décision *judicieuse*, même si nous avons eu du mal à l'accepter.
+Fue una decisión *acertada~atinada*, aunque nos costó aceptarla. | C'était une décision *judicieuse*, même si nous avons eu du mal à l'accepter.
 la pega | l'inconvénient, le hic
 La única *pega* del piso es que no tiene ventanas. | Le seul *hic* de l'appartement, c'est qu'il n'a pas de fenêtres.
 dar en el clavo | mettre le doigt dessus, tomber juste
@@ -124,7 +125,7 @@ La *encasillaron* en papeles de mala y nunca salió de ahí. | On l'a *catalogu�
 simplista | simpliste
 Culpar a los jóvenes de todo es *simplista*. | Tout reprocher aux jeunes est *simpliste*.
 tachar de | taxer de, traiter de
-Lo *tacharon~acusaron* de egoísta por comerse la última croqueta. | On l'a *taxé* d'égoïste parce qu'il a mangé la dernière croquette.
+Lo *tacharon~acusaron~tildaron* de egoísta por comerse la última croqueta. | On l'a *taxé* d'égoïste parce qu'il a mangé la dernière croquette.
 abarcar | englober, couvrir
 El estudio *abarca~cubre~comprende* a personas de todas las edades. | L'étude *couvre* des personnes de tous les âges.
 por regla general | en règle générale
@@ -132,7 +133,7 @@ por regla general | en règle générale
 la minoría | la minorité
 Los que lo entienden todo son una *minoría*. | Ceux qui comprennent tout sont une *minorité*.
 hilar fino | être très précis, couper les cheveux en quatre
-Si *hilamos fino*, el tomate es una fruta. | Si l'on *est très précis*, la tomate est un fruit.
+Si *hilamos fino~hilamos muy fino*, el tomate es una fruta. | Si l'on *est très précis*, la tomate est un fruit.
 puntualizar | préciser, mettre les points sur les i
 Quiero *puntualizar~precisar~aclarar* una cosa: yo no ronco. | Je veux *préciser* une chose : moi, je ne ronfle pas.
 el colectivo | le groupe (social), la catégorie
@@ -159,7 +160,7 @@ Q El hecho de que no me ___ me molesta. [saludar, ellos] = Le fait qu'ils ne me 
 cambiar de opinión | changer d'avis
 Mi padre no ha *cambiado de opinión~cambiado de idea~cambiado de parecer* desde 1982. | Mon père n'a pas *changé d'avis* depuis 1982.
 recapacitar | réfléchir, se raviser
-Le di una noche para *recapacitar~pensarlo~reflexionar*. | Je lui ai donné une nuit pour *réfléchir*.
+Le di una noche para *recapacitar~pensarlo~reflexionar~recapacitarlo*. | Je lui ai donné une nuit pour *réfléchir*.
 reconsiderar | reconsidérer
 ¿Podrían ustedes *reconsiderar~replantearse* su decisión? | Pourriez-vous *reconsidérer* votre décision ?
 O ¿Podrían reconsiderar su decisión ustedes?

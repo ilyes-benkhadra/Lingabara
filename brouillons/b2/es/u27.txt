@@ -1,3 +1,4 @@
+
 ##
 la frase inicial | la phrase d'ouverture
 Una buena *frase inicial* no lleva subordinadas. | Une bonne *phrase d'ouverture* ne contient pas de subordonnées.
@@ -33,7 +34,7 @@ Q ___ que tiene usted razón. [suponer, nous] = Supposons que vous ayez raison. 
 Q Imagina que ___ volar, ¿adónde irías? [poder, tú, irréel] = Imagine que tu puisses voler, où irais-tu ? > pudieras~pudieses / puedes / podrás
 Q Pongamos ___ llegan veinte personas. = Mettons qu'il arrive vingt personnes. > que / de / si
 Q ___ que se va la luz. [imaginarse, ustedes, impératif] = Imaginez qu'il y ait une coupure de courant. > Imagínense / Imaginarse / Imaginaos
-Q Supón que no ___ dinero. [existir, présent] = Suppose que l'argent n'existe pas. > existe~exista / existiría / existir
+Q Supón que el dinero no ___. [existir, présent] = Suppose que l'argent n'existe pas. > existe~exista / existiría / existir
 Q En el supuesto ___ que acepte, firmamos hoy. = Dans l'hypothèse où il accepterait, nous signons aujourd'hui. > de / a / en
 Q Imagina que ___ rico: ¿qué harías? [ser, tú, irréel] = Imagine que tu sois riche : que ferais-tu ? > fueras~fueses / serás / serías
 Q ¿Y si lo ___ de otra manera? [ver, nous, irréel] = Et si nous voyions les choses autrement ? > viéramos~viésemos / veremos / viendo
