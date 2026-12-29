@@ -1,0 +1,230 @@
+##
+il brano | l'extrait, le passage
+Leggi il *brano~testo~passo* due volte prima di rispondere. | Lis l'*extrait* deux fois avant de répondre.
+il capoverso | l'alinéa
+Vai a capo e comincia un nuovo *capoverso~paragrafo*. | Va à la ligne et commence un nouvel *alinéa*.
+il sottotitolo | le sous-titre
+Il *sottotitolo* spiega meglio l'argomento. | Le *sous-titre* explique mieux le sujet.
+O Il sottotitolo spiega l'argomento meglio.
+l'idea principale | l'idée principale
+Sottolinea l'*idea principale~idea centrale* di ogni parte. | Souligne l'*idée principale* de chaque partie.
+O Sottolinea di ogni parte l'idea principale.
+evidenziare | surligner
+Ho *evidenziato* in giallo le parole difficili. | J'ai *surligné* en jaune les mots difficiles.
+O Ho evidenziato le parole difficili in giallo.
+la frase chiave | la phrase clé
+La *frase chiave* è spesso la prima. | La *phrase clé* est souvent la première.
+O La frase chiave spesso è la prima.
+O La prima è spesso la frase chiave.
+dedurre | déduire
+Dal contesto si può *dedurre~capire~ricavare* il significato. | D'après le contexte, on peut *déduire* le sens.
+O Dal contesto il significato si può dedurre.
+il contesto | le contexte
+Senza *contesto* questa frase è incomprensibile. | Sans *contexte*, cette phrase est incompréhensible.
+O Senza contesto è incomprensibile questa frase.
+in fondo alla pagina | en bas de la page
+La traduzione è *in fondo alla pagina~a piè di pagina~a fondo pagina*. | La traduction est *en bas de la page*.
+sfogliare | feuilleter
+*Sfoglia* il libro prima di comprarlo. | *Feuillette* le livre avant de l'acheter.
+O Sfoglia prima di comprarlo il libro.
+### Il s'agit de : si tratta di
+**Si tratta di** + nom ou infinitif veut dire « il s'agit de ». Il est **impersonnel** : toujours au singulier et sans sujet.
+T| présent | Si tratta di un equivoco. | Il s'agit d'un malentendu.
+T| imparfait | Si trattava di soldi. | Il s'agissait d'argent.
+T| avec un infinitif | Si tratta di scegliere. | Il s'agit de choisir.
+! On ne dit pas « il testo si tratta di… ». On dit « **il testo tratta di** migrazione » ou « **il testo parla di** migrazione ».
+E *Di che cosa* parla questo articolo? = De quoi parle cet article ?
+O Di che cosa questo articolo parla?
+E *Si tratta di* una storia vera. = Il s'agit d'une histoire vraie.
+E Il brano *tratta di* un viaggio in Marocco. = L'extrait parle d'un voyage au Maroc.
+Q Si ___ di un problema serio. [trattare, présent] = Il s'agit d'un problème sérieux. > tratta / trattano / tratto
+Q Non si tratta ___ soldi, ma di rispetto. = Il ne s'agit pas d'argent, mais de respect. > di / a / dei
+Q Di che cosa ___ il primo paragrafo? [parlare, présent] = De quoi parle le premier paragraphe ? > parla / parlano / parlare
+Q Si ___ di aspettare solo un'ora. [trattare, imparfait] = Il s'agissait d'attendre seulement une heure. > trattava / trattavano / tratta
+Q L'autore parla ___ sua infanzia. [de + la] = L'auteur parle de son enfance. > della / dalla / la
+Q Si tratta ___ capire l'idea principale. = Il s'agit de comprendre l'idée principale. > di / a / per
+Q Secondo te, di che cosa si ___? [trattare, présent] = À ton avis, de quoi s'agit-il ? > tratta / tratti / trattano
+Q Il libro ___ di due famiglie nemiche. [parlare, présent] = Le livre parle de deux familles ennemies. > parla / parlano / parlo
+##
+il luogo | le lieu
+Il *luogo~posto* dell'incontro è rimasto segreto. | Le *lieu* de la rencontre est resté secret.
+la vicenda | l'histoire, les faits
+La *vicenda~storia* si svolge a Palermo nel 1943. | L'*histoire* se déroule à Palerme en 1943.
+attendibile | digne de foi (source)
+Un giornalista cerca solo fonti *attendibili~affidabili~credibili*. | Un journaliste ne cherche que des sources *dignes de foi*.
+O Un giornalista cerca fonti solo attendibili.
+essere ambientato | se dérouler (histoire)
+Il romanzo *è ambientato~si svolge~si ambienta* in un carcere. | Le roman *se déroule* dans une prison.
+in seguito | par la suite
+*In seguito~Poi~Successivamente~Più tardi* i due amici si persero di vista. | *Par la suite*, les deux amis se perdirent de vue.
+risalire a | remonter à, dater de
+Questa lettera *risale al~è del* 1915. | Cette lettre *date de* 1915.
+la cronaca | les faits divers
+Ha letto la notizia nelle pagine di *cronaca*. | Elle a lu la nouvelle dans les pages des *faits divers*.
+presunto | présumé
+Il *presunto* colpevole nega tutto. | Le coupable *présumé* nie tout.
+O Il colpevole presunto nega tutto.
+la riga | la ligne (d'un texte)
+Alla terza *riga* c'è un errore. | À la troisième *ligne*, il y a une erreur.
+smascherare | démasquer
+Un vicino ha *smascherato* il falso medico. | Un voisin a *démasqué* le faux médecin.
+O Un vicino ha smascherato il medico falso.
+### Dont le, dont la : il cui, la cui
+Pour traduire « dont » + nom, on emploie **cui** entre l'article et le nom. L'article s'accorde avec le **nom qui suit**.
+T| il cui | un uomo il cui nome è noto | un homme dont le nom est connu
+T| la cui | uno scrittore la cui vita… | un écrivain dont la vie…
+T| i cui, le cui | una città le cui strade… | une ville dont les rues…
+! « Dont » avec un verbe se dit **di cui** : « il libro **di cui** ti parlavo » (le livre dont je te parlais).
+E È un autore *i cui* libri fanno pensare. = C'est un auteur dont les livres font réfléchir.
+E La città, *il cui* porto è famoso, è antica. = La ville, dont le port est célèbre, est ancienne.
+E Ecco l'articolo *di cui* ti parlavo. = Voici l'article dont je te parlais.
+Q Ho un vicino ___ figlia è attrice. [dont la] = J'ai un voisin dont la fille est actrice. > la cui / il cui / i cui
+Q È un paese ___ storia mi appassiona. [dont la] = C'est un pays dont l'histoire me passionne. > la cui / il cui / di cui
+Q Il film ___ cui parli è vecchio. = Le film dont tu parles est vieux. > di / il / a
+Q Una donna ___ cui occhi non dimentico. = Une femme dont je n'oublie pas les yeux. > i / gli / le
+Q Cerco un hotel ___ cui camere siano silenziose. = Je cherche un hôtel dont les chambres soient calmes. > le / i / la
+Q Ecco il collega ___ cui ti fidi tanto. = Voici le collègue en qui tu as tant confiance. > di / il / a
+Q È un cantante ___ cui voce è unica. = C'est un chanteur dont la voix est unique. > la / il / le
+Q È un quadro ___ autore è sconosciuto. [dont le] = C'est un tableau dont l'auteur est inconnu. > il cui / la cui / i cui
+##
+citare | citer
+L'articolo *cita~menziona* tre esperti diversi. | L'article *cite* trois experts différents.
+O L'articolo cita tre diversi esperti.
+riformulare | reformuler
+Prova a *riformulare~riscrivere* la frase con parole tue. | Essaie de *reformuler* la phrase avec tes propres mots.
+parafrasare | paraphraser
+Non copiare la frase, prova a *parafrasarla*. | Ne copie pas la phrase, essaie de la *paraphraser*.
+le virgolette | les guillemets
+Metti tra *virgolette* le parole dell'autore. | Mets entre *guillemets* les mots de l'auteur.
+O Metti le parole dell'autore tra virgolette.
+rettificare | rectifier
+Il giornale ha *rettificato~corretto* la notizia. | Le journal a *rectifié* l'information.
+mettere in dubbio | mettre en doute
+Nessuno *mette in dubbio~mette in discussione* le sue parole. | Personne ne *met en doute* ses paroles.
+O Nessuno mette le sue parole in dubbio.
+testualmente | mot pour mot
+Ha detto *testualmente~parola per parola~alla lettera~letteralmente*: «Non mi dimetto». | Il a dit *mot pour mot* : « Je ne démissionne pas ».
+O Ha testualmente detto Non mi dimetto.
+il portavoce | le porte-parole
+Il *portavoce* del governo parlerà alle otto. | Le *porte-parole* du gouvernement parlera à huit heures.
+O Il portavoce del governo alle otto parlerà.
+con parole proprie | avec ses propres mots
+Bisogna spiegare il testo *con parole proprie~con le proprie parole~con parole sue*. | Il faut expliquer le texte *avec ses propres mots*.
+O Bisogna spiegare con parole proprie il testo.
+O Bisogna spiegare il testo con proprie parole.
+il ministero | le ministère
+Il *ministero* non ha ancora dato una risposta. | Le *ministère* n'a pas encore donné de réponse.
+### Rapporter une information non confirmée : sarebbe, avrebbe detto
+Dans la presse, le **conditionnel** indique qu'une information n'est **pas confirmée**.
+T| sûr | Il ladro è scappato. | Le voleur s'est enfui.
+T| pas confirmé | Il ladro sarebbe scappato. | Le voleur se serait enfui.
+T| avec une source | Secondo i giornali, partirebbe domani. | D'après les journaux, il partirait demain.
+! Le français fait exactement pareil. Attention à l'auxiliaire : « **sarebbe** andato », mais « **avrebbe** detto ».
+E L'attore *sarebbe malato* da mesi. = L'acteur serait malade depuis des mois.
+O L'attore da mesi sarebbe malato.
+O L'attore sarebbe da mesi malato.
+E Secondo i testimoni, l'uomo *avrebbe sparato*. = Selon les témoins, l'homme aurait tiré.
+O Secondo i testimoni avrebbe sparato l'uomo.
+E L'incendio *avrebbe causato* dieci feriti. = L'incendie aurait fait dix blessés.
+Q Secondo la polizia, i ladri ___ tre. [essere, conditionnel] = Selon la police, les voleurs seraient trois. > sarebbero / sarebbe / avrebbero
+Q Il presidente ___ detto di no. [avere, conditionnel] = Le président aurait dit non. > avrebbe / sarebbe / avrebbero
+Q La nave ___ partita ieri notte. [essere, conditionnel] = Le bateau serait parti hier dans la nuit. > sarebbe / avrebbe / sarebbero
+Q Secondo voci non confermate, i due ___ sposati. [essersi, conditionnel] = Selon des rumeurs non confirmées, les deux se seraient mariés. > si sarebbero / si sarebbe / si avrebbero
+Q Il quadro ___ due milioni. [valere, conditionnel] = Le tableau vaudrait deux millions. > varrebbe / vale / varrebbero
+Q Gli operai avrebbero ___ un tesoro. [trovare] = Les ouvriers auraient trouvé un trésor. > trovato / trovati / trovare
+Q ___ un giornale, il sito chiuderà. [selon] = Selon un journal, le site va fermer. > Secondo~Stando a / Seconda / Con
+Q L'attrice sarebbe ___ dall'ospedale. [uscire] = L'actrice serait sortie de l'hôpital. > uscita / uscito / uscire
+##
+il connettivo~il connettore | le connecteur (logique)
+I *connettivi~connettori* aiutano a seguire il ragionamento. | Les *connecteurs* aident à suivre le raisonnement.
+il ragionamento | le raisonnement
+Il tuo *ragionamento* ha un punto debole. | Ton *raisonnement* a un point faible.
+la premessa | le préalable, la remarque préliminaire
+Faccio una breve *premessa~introduzione* e poi comincio. | Je fais une courte *remarque préliminaire*, puis je commence.
+O Faccio una premessa breve e poi comincio.
+O Faccio una breve premessa e comincio poi.
+la coerenza | la cohérence
+Ammiro la *coerenza* delle tue idee. | J'admire la *cohérence* de tes idées.
+per giunta | qui plus est
+Il film è lungo e, *per giunta~per di più~inoltre~in più~oltretutto*, noioso. | Le film est long et, *qui plus est*, ennuyeux.
+eppure | et pourtant
+Ha ottant'anni, *eppure~però~ma~tuttavia* corre ogni mattina. | Il a quatre-vingts ans, *et pourtant* il court chaque matin.
+O Ha ottant'anni eppure ogni mattina corre.
+dall'altro (lato) | de l'autre (côté)
+Da un lato la casa mi piace, *dall'altro~dall'altra~dall'altra parte~dall'altro lato* costa troppo. | D'un côté la maison me plaît, *de l'autre* elle coûte trop cher.
+il legame | le lien
+C'è un *legame~rapporto~nesso~collegamento* tra sonno e memoria. | Il y a un *lien* entre le sommeil et la mémoire.
+O C'è un legame tra memoria e sonno.
+addirittura | carrément, même
+Ha *addirittura~perfino~persino~anche* pianto durante la riunione. | Elle a *même* pleuré pendant la réunion.
+O Ha pianto addirittura durante la riunione.
+O Ha pianto durante la riunione addirittura.
+pertanto | dès lors, c'est pourquoi (soutenu)
+Il volo è cancellato, *pertanto~perciò~quindi~per questo~dunque* resteremo qui. | Le vol est annulé, *c'est pourquoi* nous resterons ici.
+O Il volo è cancellato pertanto qui resteremo.
+O Il volo è cancellato resteremo pertanto qui.
+### Opposer, corriger, confirmer : invece, anzi, infatti
+Trois petits mots à ne pas confondre.
+T| invece | opposition | Io lavoro, lui invece dorme. | Moi, je travaille ; lui, au contraire, dort.
+T| anzi | correction, renforcement | Non è brutto, anzi, è bellissimo! | Il n'est pas laid, au contraire, il est magnifique !
+T| infatti | confirmation | Ha studiato: infatti sa tutto. | Il a étudié : de fait, il sait tout.
+! **Infatti** ne veut pas dire « en fait ». « En fait » se dit **in realtà** : « Sembra facile, ma **in realtà** è difficile ».
+E Io bevo tè, mia moglie *invece* caffè. = Moi, je bois du thé ; ma femme, elle, du café.
+O Io bevo tè, invece mia moglie caffè.
+O Io bevo tè mia moglie caffè invece.
+E Non disturbi, *anzi*, mi fa piacere! = Tu ne me déranges pas, au contraire, ça me fait plaisir !
+E Sembra timido, ma *in realtà* è allegro. = Il a l'air timide, mais en fait, il est joyeux.
+O Sembra timido ma è allegro in realtà.
+O Sembra timido ma è in realtà allegro.
+Q Non sono arrabbiato, ___, sono contento! [au contraire] = Je ne suis pas en colère, au contraire, je suis content ! > anzi~al contrario / infatti / inoltre
+Q Marta è alta, sua sorella ___ è bassa. [par contre] = Marta est grande, sa sœur, par contre, est petite. > invece~al contrario~però / anzi / infatti
+Q Aveva la febbre: ___ non è venuto. [de fait] = Il avait de la fièvre : de fait, il n'est pas venu. > infatti~in effetti~difatti / invece / anzi
+Q Sembra ricco, ma in ___ è al verde. [en fait] = Il a l'air riche, mais en fait il est fauché. > realtà / vero / fatto
+Q ___ di lamentarti, aiutami! [au lieu] = Au lieu de te plaindre, aide-moi ! > Invece~Al posto / Anzi / Infatti
+Q Vengo domani, ___, vengo stasera! [ou plutôt] = Je viens demain, ou plutôt non, je viens ce soir ! > anzi~o meglio / infatti / quindi
+Q Diceva che avrebbe piovuto e ___ piove. [de fait] = Il disait qu'il pleuvrait, et effectivement il pleut. > infatti~in effetti~difatti~effettivamente / invece / anzi
+Q Pensavo fosse francese, ___ è belga. [alors que] = Je pensais qu'il était français, alors qu'il est belge. > invece~mentre~e invece / infatti / anzi
+##
+la sintesi | la synthèse, le résumé
+Scrivi una *sintesi* di cento parole. | Écris un *résumé* de cent mots.
+in definitiva | en définitive
+*In definitiva~In fin dei conti~Alla fine*, la scelta spetta a voi. | *En définitive*, le choix vous appartient.
+O In definitiva spetta a voi la scelta.
+O In definitiva la scelta a voi spetta.
+prendere posizione | prendre position
+Il giornale non *prende posizione* sul referendum. | Le journal ne *prend* pas *position* sur le référendum.
+O Il giornale sul referendum non prende posizione.
+il giudizio | le jugement
+Non dare *giudizi* prima di aver letto tutto. | Ne porte pas de *jugement* avant d'avoir tout lu.
+nel complesso | dans l'ensemble
+*Nel complesso~Nell'insieme~In generale~Tutto sommato~Complessivamente* il testo è ben scritto. | *Dans l'ensemble*, le texte est bien écrit.
+O Nel complesso è ben scritto il testo.
+personalmente | personnellement
+*Personalmente~Per quanto mi riguarda~Da parte mia* non condivido questa conclusione. | *Personnellement*, je ne partage pas cette conclusion.
+a mio avviso | à mon avis (soutenu)
+Il finale, *a mio avviso~secondo me~a mio parere*, è poco credibile. | La fin, *à mon avis*, est peu crédible.
+la riflessione | la réflexion
+Il testo invita alla *riflessione*. | Le texte invite à la *réflexion*.
+tirare le somme | faire le bilan
+È il momento di *tirare le somme~fare un bilancio~fare il bilancio~trarre le conclusioni*. | C'est le moment de *faire le bilan*.
+esauriente | exhaustif, complet
+La tua risposta è chiara ed *esauriente~esaustiva*. | Ta réponse est claire et *complète*.
+### Bilan du B1 : choisir le bon temps et le bon mode
+Le B1 t'a appris à passer d'un mode à l'autre. Voici les quatre réflexes à garder.
+T| fait réel | indicatif | So che viene.
+T| avis, doute, souhait | subjonctif | Penso che venga.
+T| hypothèse | subj. imparfait + conditionnel | Se venisse, sarei felice.
+T| futur dans le passé | conditionnel passé | Ha detto che sarebbe venuto.
+! Même sujet = **infinitif** : « Penso di venire » (je pense venir). Sujet différent = **che + subjonctif** : « Penso che lui venga ».
+E *Se avessi* più tempo, *imparerei* anche il greco. = Si j'avais plus de temps, j'apprendrais aussi le grec.
+E *Credo che* tu *abbia* ragione. = Je crois que tu as raison.
+O Credo che abbia ragione tu.
+E Mi aveva promesso che *sarebbe tornata*. = Elle m'avait promis qu'elle reviendrait.
+Q Se ___ in te, accetterei. [essere, io] = Si j'étais toi, j'accepterais. > fossi / ero / sarei
+Q Penso che il testo ___ troppo lungo. [essere] = Je pense que le texte est trop long. > sia / è / siano
+Q Se lo sapessi, te lo ___. [dire, io] = Si je le savais, je te le dirais. > direi / dirò / dicessi
+Q Voglio che voi mi ___ la verità. [dire] = Je veux que vous me disiez la vérité. > diciate / dite / dicano
+Q Penso ___ aver capito tutto. = Je pense avoir tout compris. > di / che / a
+Q Ha detto che ___ venuto, ma non c'è. [essere, conditionnel] = Il a dit qu'il viendrait, mais il n'est pas là. > sarebbe / fosse / sarà
+Q Benché ___ stanco, ha finito il lavoro. [essere] = Bien qu'il soit fatigué, il a fini son travail. > fosse~sia / era / sarebbe
+Q So che Lina ___ a Napoli. [vivere] = Je sais que Lina vit à Naples. > vive / viva / vivono

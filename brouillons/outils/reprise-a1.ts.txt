@@ -1,0 +1,17 @@
+// remet dans build/audio les sons du A1 de la branche principale (/tmp/mainp)
+import fs from 'node:fs';
+const R = '/home/user/lingabara';
+const { clipHash } = require(`${R}/src/content/types`);
+const { clipKey } = require(`${R}/scripts/parse`);
+const C = JSON.parse(fs.readFileSync(`${R}/build/clips.json`, 'utf8'));
+let same = 0, fait = 0, abs = 0;
+for (const lang of ['es', 'it', 'de', 'en', 'fr', 'ar']) {
+  const idx = JSON.parse(fs.readFileSync(`/tmp/mainp/src/content/generated/audio.${lang}.json`, 'utf8'));
+  const dir = `/tmp/mainp/assets/audio/a1/${lang}`; const packs = fs.readdirSync(dir).sort().map((f) => fs.readFileSync(`${dir}/${f}`));
+  for (const c of C.filter((x: any) => x.lang === lang)) {
+    const e = idx[clipHash(c.text)]; if (!e) { if (c.level === 'a1') abs++; continue; }
+    const buf = packs[e[0]].subarray(e[1], e[1] + e[2]); const p = `${R}/build/audio/${lang}/${clipKey(lang, c.text)}.mp3`;
+    if (fs.existsSync(p) && fs.readFileSync(p).equals(buf)) same++; else { fs.writeFileSync(p, buf); fait++; }
+  }
+}
+console.log({ same, fait, abs });

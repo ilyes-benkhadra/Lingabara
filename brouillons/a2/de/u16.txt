@@ -1,0 +1,217 @@
+##
+die E-Mail[die E-Mails] | l'e-mail
+Ich habe deine *E-Mail~Mail* erst heute gelesen. | Je n'ai lu ton *e-mail* qu'aujourd'hui.
+O Ich habe erst heute deine E-Mail gelesen.
+der Betreff | l'objet (d'un message)
+Schreib etwas Kurzes in den *Betreff*. | Écris quelque chose de court dans l'*objet*.
+die Datei[die Dateien] | le fichier
+Diese *Datei* kann ich nicht öffnen. | Je n'arrive pas à ouvrir ce *fichier*.
+anhängen | joindre (un fichier)
+Vergiss nicht, das Foto *anzuhängen~beizufügen*! | N'oublie pas de *joindre* la photo !
+klicken | cliquer
+*Klicken* Sie auf den blauen Knopf. | *Cliquez* sur le bouton bleu.
+löschen | supprimer
+Ich habe die Nachricht aus Versehen *gelöscht*. | J'ai *supprimé* le message par erreur.
+O Ich habe aus Versehen die Nachricht gelöscht.
+speichern | enregistrer
+Hast du den Text *gespeichert~abgespeichert*? | As-tu *enregistré* le texte ?
+weiterleiten | transférer (un message)
+Kannst du mir ihre Antwort *weiterleiten*? | Peux-tu me *transférer* sa réponse ?
+das At-Zeichen | l'arobase
+Das *At-Zeichen* fehlt in der Adresse. | Il manque l'*arobase* dans l'adresse.
+O Das At-Zeichen in der Adresse fehlt.
+der Posteingang[die Posteingänge] | la boîte de réception
+In meinem *Posteingang* sind hundert Nachrichten. | Il y a cent messages dans ma *boîte de réception*.
+### Commencer et finir un message
+La formule dépend du destinataire. Après la virgule de l'appel, on continue avec une **minuscule**.
+T| formel, sans nom | Sehr geehrte Damen und Herren,
+T| formel, avec nom | Sehr geehrte Frau Weber, | Sehr geehrter Herr Weber,
+T| amical | Liebe Lina, | Lieber Adam,
+T| fin formelle | Mit freundlichen Grüßen
+T| fin amicale | Viele Grüße, Liebe Grüße, Bis bald
+! « Lieb » et « geehrt » s'accordent : **Liebe** Lina (femme), **Lieber** Adam (homme), **Liebe** Freunde (pluriel).
+E *Sehr geehrte* Frau Keller, ich schreibe Ihnen wegen der Wohnung. = Madame, je vous écris au sujet de l'appartement.
+E *Lieber* Karim, wie geht es dir? = Cher Karim, comment vas-tu ?
+E Mit *freundlichen Grüßen* Sara Klein = Cordialement, Sara Klein
+Q ___ Oma, danke für dein Geschenk! [lieb] = Chère mamie, merci pour ton cadeau ! > Liebe / Lieber / Liebes
+Q Sehr ___ Herr Doktor Braun, [geehrt] = Cher docteur Braun, > geehrter / geehrte / geehrten
+Q Sehr geehrte Damen und ___, [Herr] = Madame, Monsieur, > Herren / Herrn / Herr
+Q Mit freundlichen ___ [Gruß] = Cordialement > Grüßen / Grüße / Gruß
+Q ___ Adam, ich habe gute Nachrichten! [lieb] = Cher Adam, j'ai de bonnes nouvelles ! > Lieber / Liebe / Lieben
+Q ___ Freunde, wir haben geheiratet! [lieb] = Chers amis, nous nous sommes mariés ! > Liebe / Lieber / Lieben
+Q Viele ___ aus Wien! [Gruß] = Bien des choses de Vienne ! > Grüße / Grüßen / Gruß
+Q Liebe Sara, ___ freue mich auf dich! [je] = Chère Sara, je me réjouis de te voir ! > ich / mich / mir
+##
+sich bedanken | remercier
+Ich möchte mich für alles *bedanken*. | Je voudrais vous *remercier* pour tout.
+mit freundlichen Grüßen | cordialement
+*Mit freundlichen Grüßen* Anna Braun | *Cordialement*, Anna Braun
+der Gruß[die Grüße] | la salutation
+Sag deinen Eltern viele *Grüße* von mir! | Transmets toutes mes *salutations* à tes parents !
+O Sag deinen Eltern von mir viele Grüße!
+das Küsschen[die Küsschen] | la bise
+Zum Abschied gibt sie mir ein *Küsschen*. | Elle me fait une *bise* pour me dire au revoir.
+umarmen | prendre dans ses bras
+Am Bahnhof hat er mich lange *umarmt~in den Arm genommen*. | À la gare, il m'a longuement *pris dans ses bras*.
+wir sehen uns bald | on se voit bientôt
+Mach's gut, *wir sehen uns bald*! | Prends soin de toi, *on se voit bientôt* !
+sich freuen auf | attendre avec impatience
+Wir *freuen uns auf* Ihren Besuch. | Nous *attendons avec impatience* votre visite.
+der Empfänger[die Empfänger] | le destinataire
+Der Name des *Empfängers* ist falsch. | Le nom du *destinataire* est faux.
+förmlich~formell | formel
+Diese E-Mail ist zu *förmlich~formell*. | Cet e-mail est trop *formel*.
+duzen | tutoyer
+Im Büro *duzen* sich alle. | Au bureau, tout le monde se *tutoie*.
+O Im Büro duzen alle sich.
+### Temps, manière, lieu : l'ordre au milieu de la phrase
+Au milieu de la phrase, l'ordre habituel est : **quand** – **comment** – **où**.
+H| quand | comment | où
+T| Ich fahre morgen | mit dem Bus | nach Köln.
+T| Er arbeitet heute | allein | im Büro.
+T| en tête | Morgen fahre ich mit dem Bus nach Köln.
+! Le verbe reste toujours en 2e position. Un seul élément peut passer devant lui.
+E Ich fahre *heute mit dem Zug nach Bern*. = Je vais aujourd'hui à Berne en train.
+E Wir gehen *am Samstag zusammen ins Kino*. = Nous allons ensemble au cinéma samedi.
+O Wir gehen zusammen am Samstag ins Kino.
+E *Morgen* kommt meine Schwester mit dem Flugzeug. = Demain, ma sœur arrive en avion.
+O Morgen kommt mit dem Flugzeug meine Schwester.
+Q Morgen ___ nach Wien. [ich, fliegen] = Demain, je prends l'avion pour Vienne. > fliege ich / ich fliege / ich fliegen
+Q Er fährt ___ zur Arbeit. [mit dem Rad, heute] = Il va au travail à vélo aujourd'hui. > heute mit dem Rad / dem Rad mit heute / mit heute dem Rad
+Q Um acht Uhr ___ der Film. [beginnen] = Le film commence à huit heures. > beginnt / beginnen / begonnen
+Q Am Abend ___ zu Hause. [wir, essen] = Le soir, nous mangeons à la maison. > essen wir / wir essen / esst wir
+Q Nächste Woche ___ sie nach Hause. [kommen, elle] = Elle rentre la semaine prochaine. > kommt / kommen / kommst
+Q Wir fahren jedes Jahr ___ Meer. = Nous allons à la mer chaque année. > ans / am / im
+Q In Köln ___ viele Studenten. [wohnen] = Beaucoup d'étudiants habitent à Cologne. > wohnen / wohnt / wohnst
+Q Heute Abend ___ mit Lina ins Theater. [ich, gehen] = Ce soir, je vais au théâtre avec Lina. > gehe ich / ich gehe / ich gehen
+##
+informieren{mettre au courant} | informer
+Bitte *informieren~benachrichtigen* Sie auch die Nachbarn. | Merci d'*informer* aussi les voisins.
+das Thema[die Themen] | le sujet
+Das *Thema* interessiert mich sehr. | Ce *sujet* m'intéresse beaucoup.
+die Bitte{la demande}[die Bitten] | la demande
+Ich habe eine kleine *Bitte* an Sie. | J'ai une petite *demande* à vous faire.
+O Ich habe an Sie eine kleine Bitte.
+die Frist[die Fristen] | le délai
+Die *Frist* endet am dreißigsten Juni. | Le *délai* se termine le trente juin.
+bezüglich | au sujet de
+Ich habe eine Frage *bezüglich~wegen~hinsichtlich* der Rechnung. | J'ai une question *au sujet de* la facture.
+im Anhang | en pièce jointe
+Mein Lebenslauf ist *im Anhang~in der Anlage~angehängt~beigefügt*. | Mon CV est *en pièce jointe*.
+lösen | résoudre
+Wir haben das Problem schnell *gelöst*. | Nous avons vite *résolu* le problème.
+O Wir haben schnell das Problem gelöst.
+der Grund[die Gründe] | la raison
+Nenn mir einen guten *Grund*! | Donne-moi une bonne *raison* !
+so bald wie möglich | dès que possible
+Antworten Sie mir bitte *so bald wie möglich~so schnell wie möglich~möglichst bald~sobald wie möglich~baldmöglichst~schnellstmöglich~möglichst schnell*. | Répondez-moi *dès que possible*, s'il vous plaît.
+zur Verfügung stehen | être à disposition
+Das Auto wird morgen *zur Verfügung stehen*. | La voiture *sera à disposition* demain.
+### Majuscules et virgules
+Trois règles suffisent pour écrire proprement.
+T| majuscule | tous les noms | das Haus, die Liebe
+T| majuscule | la politesse | Sie, Ihnen, Ihr
+T| majuscule | verbe ou adjectif employé comme nom | das Essen, etwas Neues
+T| virgule | devant weil, dass, wenn, ob… | Ich weiß, dass…
+T| virgule | devant aber, sondern | klein, aber schön
+! Les langues et nationalités : adjectif en minuscule (« ein **deutsches** Buch »), nom en majuscule (« Ich lerne **Deutsch** »).
+E Beim *Essen* sprechen wir nicht. = On ne parle pas en mangeant.
+E Ich danke *Ihnen* für Ihre Hilfe. = Je vous remercie pour votre aide.
+E Sie liest ein *französisches* Buch. = Elle lit un livre français.
+Q Ich habe nichts ___ gehört. [neu] = Je n'ai rien entendu de nouveau. > Neues / Neue / neu
+Q Das ist ein ___ Auto. = C'est une voiture allemande. > deutsches / Deutsches / Deutsch
+Q Kann ich ___ helfen, Frau Klein? = Puis-je vous aider, madame Klein ? > Ihnen / ihnen / sie
+Q Das ___ ist hier verboten. = Il est interdit de fumer ici. > Rauchen / rauchen / raucht
+Q Er lernt seit einem Jahr ___. = Il apprend l'italien depuis un an. > Italienisch / italienisch / Italiener
+Q Ich glaube, ___ du recht hast. = Je crois que tu as raison. > dass / das / Dass
+Q Wie geht es ___ Mutter, Herr Braun? = Comment va votre mère, monsieur Braun ? > Ihrer / ihrer / Ihre
+Q Ich wünsche dir alles ___! [gut] = Je te souhaite bonne chance ! > Gute / Guten / gut
+##
+der Satz[die Sätze] | la phrase
+Dieser *Satz* ist zu lang. | Cette *phrase* est trop longue.
+das Fragezeichen[die Fragezeichen] | le point d'interrogation
+Am Ende der Frage steht ein *Fragezeichen*. | À la fin de la question, on met un *point d'interrogation*.
+die Rechtschreibung | l'orthographe
+Die deutsche *Rechtschreibung~Orthografie~Orthographie* ist logisch. | L'*orthographe* allemande est logique.
+die Grammatik | la grammaire
+Mit Beispielen verstehe ich die *Grammatik* besser. | Je comprends mieux la *grammaire* avec des exemples.
+das Komma[die Kommas] | la virgule
+Vor „dass“ steht ein *Komma*. | On met une *virgule* devant « dass ».
+der Großbuchstabe[die Großbuchstaben] | la majuscule
+Nomen beginnen mit einem *Großbuchstaben*. | Les noms commencent par une *majuscule*.
+der Absatz[die Absätze] | le paragraphe
+Lies bitte den zweiten *Absatz~Abschnitt* vor. | Lis à voix haute le deuxième *paragraphe*, s'il te plaît.
+O Lies den zweiten Absatz bitte vor.
+O Lies den zweiten Absatz vor, bitte.
+der Entwurf[die Entwürfe] | le brouillon
+Das ist nur ein erster *Entwurf*. | Ce n'est qu'un premier *brouillon*.
+durchlesen[liest durch, hat durchgelesen] | relire
+Hast du deinen Brief noch einmal *durchgelesen~gelesen*? | As-tu *relu* ta lettre encore une fois ?
+O Hast du noch einmal deinen Brief durchgelesen?
+der Akzent[die Akzente] | l'accent
+Sie spricht Deutsch ohne *Akzent*. | Elle parle allemand sans *accent*.
+O Sie spricht ohne Akzent Deutsch.
+### Le génitif : das Ende des Films
+Le **génitif** indique la possession. Au masculin et au neutre, l'article est **des** et le nom prend **-(e)s**.
+T| masculin | der Film | das Ende des Films
+T| neutre | das Buch | der Titel des Buches
+T| féminin | die Stadt | das Zentrum der Stadt
+T| pluriel | die Kinder | die Namen der Kinder
+T| ein, mein | eines Freundes, meiner Schwester
+! À l'oral, on emploie souvent **von** + datif : « das Ende vom Film ».
+E Am Ende *des Satzes* steht ein Punkt. = À la fin de la phrase, il y a un point.
+E Das ist das Auto *meiner Schwester*. = C'est la voiture de ma sœur.
+O Das Auto meiner Schwester ist das.
+E Die Farbe *des Hauses* gefällt mir. = La couleur de la maison me plaît.
+Q Der Titel ___ Buches ist seltsam. [das] = Le titre du livre est bizarre. > des / der / dem
+Q Die Fenster ___ Wohnung sind groß. [die] = Les fenêtres de l'appartement sont grandes. > der / des / die
+Q Kennst du den Namen des ___? [Lehrer] = Tu connais le nom du professeur ? > Lehrers / Lehrer / Lehrern
+Q Das ist das Zimmer ___ Kinder. [die] = C'est la chambre des enfants. > der / des / den
+Q Der Chef ___ Vaters ist sehr streng. [mein] = Le chef de mon père est très sévère. > meines / meiner / meinem
+Q Wegen ___ Wetters bleiben wir hier. [das] = À cause du temps, nous restons ici. > des / der / den
+Q Der Anfang ___ Geschichte ist schön. [die] = Le début de l'histoire est beau. > der / die / des
+Q Er ist der Freund ___ Tochter. [unser] = C'est le copain de notre fille. > unserer / unseres / unsere
+##
+das Niveau[die Niveaus] | le niveau
+Mein *Niveau* in Deutsch ist jetzt besser. | Mon *niveau* en allemand est meilleur maintenant.
+O Mein Niveau ist jetzt besser in Deutsch.
+weitermachen | continuer
+Du musst unbedingt *weitermachen~fortfahren*! | Tu dois absolument *continuer* !
+fließend | couramment
+In zwei Jahren will ich *fließend* sprechen. | Dans deux ans, je veux parler *couramment*.
+sich ausdrücken | s'exprimer
+Ich kann mich auf Deutsch gut *ausdrücken*. | J'arrive bien à m'*exprimer* en allemand.
+O Ich kann mich gut auf Deutsch ausdrücken.
+das Gespräch[die Gespräche] | la conversation
+Das *Gespräch* mit ihr war interessant. | La *conversation* avec elle était intéressante.
+die Aussprache | la prononciation
+Deine *Aussprache* ist schon sehr gut. | Ta *prononciation* est déjà très bonne.
+auswendig | par cœur
+Ich habe alle neuen Wörter *auswendig* gelernt. | J'ai appris tous les nouveaux mots *par cœur*.
+die Etappe[die Etappen] | l'étape
+Die erste *Etappe* ist geschafft! | La première *étape* est réussie !
+die Herausforderung[die Herausforderungen] | le défi
+Eine neue Sprache ist eine *Herausforderung*. | Une nouvelle langue est un *défi*.
+O Eine Herausforderung ist eine neue Sprache.
+sich trauen | oser
+Am Anfang habe ich mich nicht *getraut* zu sprechen. | Au début, je n'ai pas *osé* parler.
+### Bilan : l'ordre des mots
+Tu connais maintenant toutes les places du verbe.
+T| 2e position | Heute lerne ich Deutsch.
+T| 1re position | Lernst du Deutsch? Lern Deutsch!
+T| à la fin | …, weil ich Deutsch lerne.
+T| participe à la fin | Ich habe Deutsch gelernt.
+T| infinitif à la fin | Ich will Deutsch lernen.
+T| particule à la fin | Ich höre nie auf.
+! Dans une subordonnée au parfait, l'auxiliaire va tout à la fin : « …, weil ich Deutsch gelernt **habe** ».
+E Ich weiß, dass du viel *gelernt hast*. = Je sais que tu as beaucoup appris.
+E Wenn du *willst*, *können* wir Deutsch sprechen. = Si tu veux, nous pouvons parler allemand.
+E Ich *mache* nächste Woche *weiter*. = Je continuerai la semaine prochaine.
+Q Ich bin froh, weil ich die Prüfung ___. [bestehen, parfait] = Je suis content parce que j'ai réussi l'examen. > bestanden habe / habe bestanden / bestehen habe
+Q Letztes Jahr ___ kein Wort Deutsch. [ich, sprechen, prétérit] = L'année dernière, je ne parlais pas un mot d'allemand. > sprach ich / ich sprach / ich spreche
+Q Ich möchte B1 ___. [anfangen] = Je voudrais commencer le B1. > anfangen / fangen an / angefangen
+Q Weißt du, wann der Kurs ___? [beginnen] = Tu sais quand commence le cours ? > beginnt / beginnen / begonnen
+Q Obwohl es schwer war, ___ weitergemacht. [ich, haben] = Bien que ce fût difficile, j'ai continué. > habe ich / ich habe / ich hatte
+Q Gib niemals ___! [aufgeben] = N'abandonne jamais ! > auf / ab / an
+Q Sie hat mir ___, dass ich gut spreche. [sagen] = Elle m'a dit que je parle bien. > gesagt / sagen / gesagen
+Q Am Ende ___ alles gut. [werden] = Tout finit par s'arranger. > wird / werden / wirst

@@ -1,0 +1,195 @@
+##
+اللَّوْحَة[اللَّوْحَات] | le tableau, la peinture
+وَقَفْتُ أَمَامَ *اللَّوْحَةِ* سَاعَةً ثُمَّ عَرَفْتُ أَنَّهَا نَافِذَةٌ. | Je suis resté une heure devant le *tableau*, puis j'ai su que c'était une fenêtre.
+الرَّسَّام[الرَّسَّامُونَ] | le peintre, le dessinateur
+رَسَمَ *الرَّسَّامُ~الْفَنَّانُ* حَمَاتَهُ مِنَ الذَّاكِرَةِ لِكَيْ لَا تَرَاهُ. | Le *peintre* a peint sa belle-mère de mémoire, pour qu'elle ne le voie pas.
+الطَّبِيعَةُ الصَّامِتَة | la nature morte
+أَكَلَ الْحَارِسُ تُفَّاحَةَ *الطَّبِيعَةِ الصَّامِتَةِ* قَبْلَ أَنْ تَنْتَهِيَ الرَّسَّامَةُ. | Le gardien a mangé la pomme de la *nature morte* avant que la peintre ait fini.
+قَاتِمٌ | sombre, foncé
+كُلُّ أَلْوَانِهِ *قَاتِمَةٌ~دَاكِنَةٌ~غَامِقَةٌ* لِأَنَّهُ يَرْسُمُ وَالضَّوْءُ مُنْطَفِئٌ. | Toutes ses couleurs sont *sombres*, car il peint la lumière éteinte.
+زَاهٍ[زَاهِيَةٌ] | vif, éclatant (couleur)
+اِخْتَارَتْ جَدَّتِي أَلْوَانًا *زَاهِيَةً~سَاطِعَةً* لِغُرْفَتِهَا وَنَظَّارَةً شَمْسِيَّةً لِزُوَّارِهَا. | Ma grand-mère a choisi des couleurs *vives* pour sa chambre et des lunettes de soleil pour ses visiteurs.
+بَاهِتٌ | pâle, terne, délavé
+مَعَ الزَّمَنِ أَصْبَحَ الْفَارِسُ *بَاهِتًا~شَاحِبًا* كَأَنَّهُ غُسِلَ مَعَ الْجَوَارِبِ. | Avec le temps, le chevalier est devenu *pâle*, comme si on l'avait lavé avec les chaussettes.
+الْقُمَاش[الْأَقْمِشَة] | la toile, le tissu
+لَمْ يَجِدْ *قُمَاشًا~نَسِيجًا* جَدِيدًا فَرَسَمَ الْبَحْرَ عَلَى قَمِيصِ أَخِيهِ. | Il n'a pas trouvé de *toile* neuve, alors il a peint la mer sur la chemise de son frère.
+تَوَسَّطَ | être au centre de
+*تَتَوَسَّطُ* اللَّوْحَةَ بَقَرَةٌ تَنْظُرُ إِلَيْنَا كَأَنَّنَا نَحْنُ الْعَمَلُ الْفَنِّيُّ. | Une vache est *au centre* du tableau et nous regarde comme si l'œuvre d'art, c'était nous.
+زَيْتِيٌّ | à l'huile
+اِشْتَرَى لَوْحَةً *زَيْتِيَّةً* وَلَمْ يَجْرُؤْ أَحَدٌ عَلَى أَنْ يَسْأَلَ أَيَّ زَيْتٍ. | Il a acheté une peinture *à l'huile*, et personne n'a osé demander quelle huile.
+الْمُتَفَرِّج[الْمُتَفَرِّجُونَ] | le spectateur
+بَقِيَ *مُتَفَرِّجٌ~مُشَاهِدٌ* وَاحِدٌ أَمَامَ التِّمْثَالِ وَكَانَ يَبْحَثُ عَنِ الْمَخْرَجِ. | Il restait un seul *spectateur* devant la statue, et il cherchait la sortie.
+### L'adjectif après deux noms : أَلْوَانُ اللَّوْحَةِ الزَّاهِيَةُ
+Dans une annexion, l'adjectif se place **après tout le groupe**. Son cas, son genre et son nombre montrent à quel nom il se rapporte.
+T| Les couleurs vives du tableau | أَلْوَ**انُ** اللَّوْحَةِ الزَّاهِيَ**ةُ** | nominatif, comme أَلْوَانُ
+T| Les couleurs du grand tableau | أَلْوَانُ اللَّوْحَ**ةِ** الْكَبِيرَ**ةِ** | génitif, comme اللَّوْحَةِ
+T| La main gauche du peintre | يَ**دُ** الرَّسَّامِ الْيُسْرَى | féminin, comme يَدُ
+T| La main du peintre célèbre | يَدُ الرَّسَّا**مِ** الْمَشْهُو**رِ** | masculin, comme الرَّسَّامِ
+! On ne met **rien** entre les deux noms : jamais « أَلْوَانُ الزَّاهِيَةُ اللَّوْحَةِ ». Pour éviter l'ambiguïté, on peut dire : الْأَلْوَانُ الزَّاهِيَةُ **لِـ**لَّوْحَةِ.
+E ضَاعَتْ *نَظَّارَةُ الرَّسَّامِ الْجَدِيدَةُ* فَرَسَمَ زَوْجَتَهُ بِثَلَاثِ عُيُونٍ. = Les nouvelles lunettes du peintre se sont perdues, et il a peint sa femme avec trois yeux.
+E يَنَامُ *حَارِسُ الْمُتْحَفِ الْقَدِيمِ* تَحْتَ لَوْحَةٍ تُمَثِّلُ سَرِيرًا. = Le gardien de l'ancien musée dort sous un tableau qui représente un lit.
+E أَعْجَبَتْنِي *أَلْوَانُ الشَّاطِئِ الْهَادِئَةُ* قَبْلَ أَنْ أَرَى سَمَكَةَ الْقِرْشِ. = J'ai aimé les couleurs calmes de la plage avant de voir le requin.
+Q أُحِبُّ أَلْوَانَ الْبَيْتِ ___. [زَاهٍ, pour les couleurs] = J'aime les couleurs vives de la maison. > الزَّاهِيَةَ / الزَّاهِيَ / زَاهِيَيْنِ
+Q هَذَا بَابُ الْمَدْرَسَةِ ___. [كَبِير, pour la porte] = Voici la grande porte de l'école. > الْكَبِيرُ / الْكَبِيرَةِ / كَبِيرَةٌ
+Q هَذَا بَابُ الْمَدْرَسَةِ ___. [كَبِير, pour l'école] = Voici la porte de la grande école. > الْكَبِيرَةِ / الْكَبِيرُ / كَبِيرٌ
+Q عُيُونُ الْبِنْتِ ___ جَمِيلَةٌ. [أَزْرَق, pour les yeux] = Les yeux bleus de la fille sont beaux. > الزَّرْقَاءُ~الزُّرْقُ / الْأَزْرَقُ / الزُّرْقَةُ
+Q يَدُ الْوَلَدِ ___ مَكْسُورَةٌ. [يُسْرَى ou أَيْسَر] = La main gauche du garçon est cassée. > الْيُسْرَى / الْأَيْسَرُ / الْيَسِيرُ
+Q سَيَّارَةُ الْمُدِيرِ ___ حَمْرَاءُ. [جَدِيد, pour le directeur] = La voiture du nouveau directeur est rouge. > الْجَدِيدِ / الْجَدِيدَةُ / الْجُدُدِ
+Q سَيَّارَةُ الْمُدِيرِ ___ حَمْرَاءُ. [جَدِيد, pour la voiture] = La nouvelle voiture du directeur est rouge. > الْجَدِيدَةُ / الْجَدِيدِ / جَدِيدٌ
+Q لَوْحَاتُ الْمُتْحَفِ ___ مَسْرُوقَةٌ. [قَدِيم, pour les tableaux] = Les tableaux anciens du musée sont volés. > الْقَدِيمَةُ / الْقَدِيمِ / الْقُدَمَاءُ
+##
+نَحَتَ | sculpter
+*نَحَتَ* الْفَنَّانُ حِصَانًا كَامِلًا ثُمَّ نَسِيَ مِنْ أَيْنَ يَخْرُجُ. | L'artiste a *sculpté* un cheval entier, puis il a oublié par où sortir.
+الرُّخَام | le marbre
+أُنْفِقَتْ أَمْوَالُ الْبَلَدِيَّةِ كُلُّهَا عَلَى مِقْعَدٍ مِنَ *الرُّخَامِ* يَجْلِسُ عَلَيْهِ الْحَمَامُ. | Tout l'argent de la mairie a été dépensé pour un banc en *marbre* où s'assoient les pigeons.
+الْبُرُونْز | le bronze
+أُذُنُ هَذَا الْأَسَدِ مِنَ *الْبُرُونْزِ* لَامِعَةٌ لِأَنَّ السُّيَّاحَ يَلْمِسُونَهَا. | L'oreille de ce lion en *bronze* brille, car les touristes la touchent.
+الْخَزَف | la céramique
+صَنَعَ لِي ابْنِي صَحْنًا مِنَ *الْخَزَفِ~السِّيرَامِيكِ* يَقِفُ فَقَطْ حِينَ لَا نَنْظُرُ إِلَيْهِ. | Mon fils m'a fait une assiette en *céramique* qui ne tient debout que quand on ne la regarde pas.
+أَمْلَسُ[مَلْسَاءُ] | lisse
+رَأْسُ خَالِي *أَمْلَسُ~نَاعِمٌ* مِثْلُ حَجَرٍ فِي قَاعِ النَّهْرِ. | La tête de mon oncle est *lisse* comme une pierre au fond de la rivière.
+مُرَبَّعٌ | carré
+أَحْضَرَ الْخَبَّازُ بِيتْزَا مُسْتَدِيرَةً فِي عُلْبَةٍ *مُرَبَّعَةٍ* وَلَمْ يَشْرَحْ لَنَا السَّبَبَ. | Le boulanger a apporté une pizza ronde dans une boîte *carrée* et ne nous en a pas expliqué la raison.
+مُنْحَنٍ[مُنْحَنِيَةٌ] | courbe, incliné
+بُنِيَ الْجِدَارُ *مُنْحَنِيًا~مَائِلًا* لِأَنَّ الْمُهَنْدِسَ عَطَسَ أَثْنَاءَ الرَّسْمِ. | Le mur a été construit *courbe*, car l'ingénieur a éternué en dessinant.
+أَجْوَفُ[جَوْفَاءُ] | creux
+التِّمْثَالُ *أَجْوَفُ~مُجَوَّفٌ~فَارِغٌ* وَفِي دَاخِلِهِ يُخْفِي الْحَارِسُ غَدَاءَهُ. | La statue est *creuse*, et le gardien cache son déjeuner à l'intérieur.
+الْمَلْمَس | le toucher, la texture
+لِهَذِهِ الْمَنْحُوتَةِ *مَلْمَسُ* الْخُبْزِ وَلِلْأَسَفِ لَهَا رَائِحَتُهُ أَيْضًا. | Cette sculpture a la *texture* du pain, et malheureusement, elle en a aussi l'odeur.
+الزَّخْرَفَة[الزَّخَارِف] | l'ornement, la décoration
+تُغَطِّي *الزَّخَارِفُ~الزَّخْرَفَةُ~النُّقُوشُ* السَّقْفَ كُلَّهُ فَلَا يَرَى أَحَدٌ أَنَّهُ يَقْطُرُ. | Les *ornements* couvrent tout le plafond, si bien que personne ne voit qu'il goutte.
+### Lisse au toucher : أَمْلَسُ الْمَلْمَسِ
+Pour décrire quelqu'un ou quelque chose **par une de ses parties**, on annexe l'adjectif à un nom défini.
+T| Un homme aux larges épaules | رَجُلٌ **عَرِيضُ الْكَتِفَيْنِ** | adjectif + génitif
+T| Une pierre lisse au toucher | حَجَرٌ **أَمْلَسُ الْمَلْمَسِ** | sans article sur l'adjectif
+T| La pièce au plafond haut | الْغُرْفَةُ **الْعَالِيَةُ السَّقْفِ** | avec article si le nom est défini
+T| Une idée de peu de valeur | فِكْرَةٌ **قَلِيلَةُ الْقِيمَةِ** | accord avec فِكْرَةٌ
+! L'adjectif s'accorde avec le nom **décrit**, pas avec celui qui suit : غُرْفَ**ةٌ** عَالِيَ**ةُ** السَّقْفِ, même si سَقْفٌ est masculin.
+E يَعِيشُ النَّحَّاتُ مَعَ تِمْثَالٍ *طَوِيلِ الْأَنْفِ* يُشْبِهُ جَارَهُ. = Le sculpteur vit avec une statue au long nez qui ressemble à son voisin.
+E اِشْتَرَتْ طَاوِلَةً *مُرَبَّعَةَ الشَّكْلِ* لِغُرْفَةٍ مُسْتَدِيرَةٍ تَمَامًا. = Elle a acheté une table de forme carrée pour une pièce parfaitement ronde.
+E هَذَا الْفَنَّانُ *الْوَاسِعُ الْخَيَالِ* يَرَى حِصَانًا فِي كُلِّ بَصَلَةٍ. = Cet artiste à l'imagination débordante voit un cheval dans chaque oignon.
+Q رَأَيْنَا تِمْثَالًا ___ الرَّأْسِ. = Nous avons vu une statue à la grosse tête. > كَبِيرَ / كَبِيرَةَ / الْكِبَرَ
+Q هِيَ فَنَّانَةٌ ___ الْخَيَالِ. [وَاسِع] = C'est une artiste à l'imagination débordante. > وَاسِعَةُ / وَاسِعُ / سَعَةُ
+Q اِشْتَرَى طَاوِلَةً ___ الشَّكْلِ. [غَرِيب] = Il a acheté une table de forme étrange. > غَرِيبَةَ / غَرِيبَ / الْغُرَبَاءَ
+Q الْغُرْفَةُ ___ السَّقْفِ بَارِدَةٌ. [عَالٍ] = La pièce au plafond haut est froide. > الْعَالِيَةُ / الْعَالِي / الْعُلْيَا
+Q هَذَا حَجَرٌ ___ اللَّوْنِ. = C'est une pierre de couleur rouge. > أَحْمَرُ / حَمْرَاءُ / الْحُمْرَةُ
+Q عِنْدَهُ صَوْتٌ عَالِي ___. [نَبْرَة, la] = Il a une voix au ton élevé. > النَّبْرَةِ / نَبْرَةً / النَّبْرَاتُ
+Q جَارَتُنَا ___ الْكَلَامِ. [قَلِيل] = Notre voisine parle peu. > قَلِيلَةُ / قَلِيلُ / تَقْلِيلُ
+Q يَبِيعُ أَطْبَاقًا ___ الثَّمَنِ. [غَالٍ] = Il vend des assiettes d'un prix élevé. > غَالِيَةَ / غَالِيَ / الْغَلَاءَ
+##
+خَلَّدَ | immortaliser
+*خَلَّدَ* الْمُصَوِّرُ لَحْظَةَ سُقُوطِ الْعَرُوسِ فِي الْكَعْكَةِ. | Le photographe a *immortalisé* le moment où la mariée est tombée dans le gâteau.
+الْوَضْعِيَّة[الْوَضْعِيَّات] | la pose, la position
+بَقِيَ جَدِّي فِي *الْوَضْعِيَّةِ* نَفْسِهَا سَاعَةً لِأَنَّ ظَهْرَهُ عَلِقَ. | Mon grand-père est resté une heure dans la même *pose*, car son dos s'était bloqué.
+التَّأْطِير | le cadrage
+كَانَ *التَّأْطِيرُ* سَيِّئًا فَلَمْ يَظْهَرْ مِنَ الْعَائِلَةِ إِلَّا الْأَقْدَامُ. | Le *cadrage* était mauvais : on ne voyait de la famille que les pieds.
+قَرَّبَ | rapprocher, zoomer
+كُلَّمَا *قَرَّبْتُ* الْعَدَسَةَ ابْتَعَدَ الْعُصْفُورُ وَابْتَسَمَ. | Chaque fois que je *rapprochais* l'objectif, le moineau s'éloignait et souriait.
+الْفِلَاش | le flash
+أَيْقَظَ *الْفِلَاشُ~الْوَمِيضُ* دِيكَ الْقَرْيَةِ فَصَاحَ فِي مُنْتَصَفِ اللَّيْلِ. | Le *flash* a réveillé le coq du village, qui a chanté au milieu de la nuit.
+الْحَامِلُ الثُّلَاثِيّ | le trépied
+نَسِيَ الْمُصَوِّرُ *الْحَامِلَ الثُّلَاثِيَّ* فَاسْتَعْمَلَ أَخَاهُ وَعُكَّازَ جَدِّهِ. | Le photographe avait oublié le *trépied*, alors il a utilisé son frère et la canne de son grand-père.
+بِالْأَبْيَضِ وَالْأَسْوَد | en noir et blanc
+تَبْدُو الصُّورَةُ أَعْمَقَ *بِالْأَبْيَضِ وَالْأَسْوَدِ~بِالْأَسْوَدِ وَالْأَبْيَضِ* حَتَّى صُورَةُ شَطِيرَةٍ. | La photo a l'air plus profonde *en noir et blanc*, même celle d'un sandwich.
+اللَّقْطَةُ الْمُقَرَّبَة[اللَّقَطَاتُ الْمُقَرَّبَة] | le gros plan
+فِي *اللَّقْطَةِ الْمُقَرَّبَةِ~لَقْطَةٍ مُقَرَّبَةٍ* نَرَى السَّبَانِخَ بَيْنَ أَسْنَانِ الْبَطَلِ. | Dans le *gros plan*, on voit les épinards entre les dents du héros.
+أَلْبُومُ الصُّوَر[أَلْبُومَاتُ الصُّوَر] | l'album photo
+لَا يَخَافُ خَطِيبِي مِنْ أُمِّي بَلْ مِنْ *أَلْبُومِ الصُّوَرِ~أَلْبُومِ صُوَرِهَا*. | Mon fiancé n'a pas peur de ma mère, mais de l'*album photo*.
+مُتَعَمَّدٌ | intentionnel, voulu
+قَالَ إِنَّ الْإِصْبَعَ أَمَامَ الْعَدَسَةِ *مُتَعَمَّدٌ~مَقْصُودٌ* وَإِنَّهُ فَنٌّ مُعَاصِرٌ. | Il a dit que le doigt devant l'objectif était *voulu* et que c'était de l'art contemporain.
+### Une photo aux belles couleurs : صُورَةٌ جَمِيلَةٌ أَلْوَانُهَا
+Un adjectif peut décrire un nom **à travers ce qui lui appartient**. Le mot suivant en est le sujet et porte un pronom de rappel.
+T| Une photo aux belles couleurs | صُورَةٌ **جَمِيلَةٌ أَلْوَانُهَا** | dont les couleurs sont belles
+T| Un homme dont la voiture est rouge | رَجُلٌ **حَمْرَاءُ سَيَّارَتُهُ** | accord avec سَيَّارَةٌ
+T| Avec un participe | بَيْتٌ **مَكْسُورَةٌ أَبْوَابُهُ** | dont les portes sont cassées
+T| Avec مُـ | طِفْلٌ **مُرْتَفِعَةٌ حَرَارَتُهُ** | qui a de la fièvre
+! Double accord : l'adjectif prend le **cas** du nom d'avant (رَأَيْتُ بَيْ**تًا** مَكْسُورَةً) mais le **genre** du nom d'après (أَبْوَابُهُ). Il reste au singulier.
+E تَزَوَّجَ الْمُصَوِّرُ مِنِ امْرَأَةٍ *مَشْهُورَةٍ ضَحْكَتُهَا* فِي الْحَيِّ كُلِّهِ. = Le photographe a épousé une femme au rire célèbre dans tout le quartier.
+E اِشْتَرَيْنَا بَيْتًا *مَفْتُوحَةً نَوَافِذُهُ* عَلَى مَصْنَعِ شُوكُولَاتَةٍ. = Nous avons acheté une maison aux fenêtres ouvertes sur une usine de chocolat.
+E هَذِهِ صُورَةٌ *مَقْطُوعٌ جُزْؤُهَا الْأَعْلَى* فَلَا أَحَدَ يَعْرِفُ مَنْ يَبْتَسِمُ. = C'est une photo dont la partie supérieure est coupée : personne ne sait qui sourit.
+Q هَذَا قَمِيصٌ جَمِيلٌ ___. [لَوْن + lui] = C'est une chemise d'une belle couleur. > لَوْنُهُ / لَوْنُهَا / اللَّوْنُ
+Q رَأَيْتُ امْرَأَةً ___ شَعْرُهَا. [طَوِيل] = J'ai vu une femme aux longs cheveux. > طَوِيلًا / طَوِيلَةً / طِوَالًا
+Q دَخَلْنَا بَيْتًا ___ أَبْوَابُهُ. [مَفْتُوح] = Nous sommes entrés dans une maison aux portes ouvertes. > مَفْتُوحَةً / مَفْتُوحًا / فَاتِحًا
+Q هَذِهِ قَرْيَةٌ جَمِيلَةٌ ___. [مَنَاظِر + elle] = C'est un village aux beaux paysages. > مَنَاظِرُهَا / مَنَاظِرُهُ / الْمَنْظَرُ
+Q سَمِعْنَا أُغْنِيَةً ___ كَلِمَاتُهَا. [حَزِين] = Nous avons entendu une chanson aux paroles tristes. > حَزِينَةً / حَزِينًا / الْحُزْنَ
+Q هُوَ رَجُلٌ ___ ابْنَتُهُ. [مَشْهُور] = C'est un homme dont la fille est célèbre. > مَشْهُورَةٌ / مَشْهُورٌ / شُهْرَةٌ
+Q زُرْنَا مَدِينَةً ضَيِّقَةً ___. [شَوَارِع + elle] = Nous avons visité une ville aux rues étroites. > شَوَارِعُهَا / شَارِعُهُ / الشَّوَارِعُ
+Q هَذَا كِتَابٌ ___ صَفَحَاتُهُ. [مُمَزَّق] = C'est un livre aux pages déchirées. > مُمَزَّقَةٌ / مُمَزِّقُونَ / تَمْزِيقٌ
+##
+الِانْطِبَاعِيَّة | l'impressionnisme
+نَزَعَ خَالِي نَظَّارَتَهُ وَقَالَ إِنَّهُ يَفْهَمُ *الِانْطِبَاعِيَّةَ* أَخِيرًا. | Mon oncle a enlevé ses lunettes et a dit qu'il comprenait enfin l'*impressionnisme*.
+السُّرْيَالِيَّة | le surréalisme
+بَعْدَ الْعَشَاءِ الْعَائِلِيِّ لَمْ تَعُدِ *السُّرْيَالِيَّةُ* تُدْهِشُنِي. | Après le dîner de famille, le *surréalisme* ne m'étonne plus.
+عَصْرُ النَّهْضَة | la Renaissance
+فِي *عَصْرِ النَّهْضَةِ* كَانَ الرَّسَّامُونَ عَبَاقِرَةً وَكَانَتِ الْكَرَاسِيُّ مُؤْلِمَةً. | À la *Renaissance*, les peintres étaient des génies et les chaises faisaient mal.
+الْوَاقِعِيَّة | le réalisme
+مِنْ شِدَّةِ *وَاقِعِيَّةِ* اللَّوْحَةِ حَاوَلَ الْقِطُّ أَنْ يَصْطَادَ السَّمَكَةَ. | Le *réalisme* du tableau était tel que le chat a essayé d'attraper le poisson.
+تَجْرِيدِيٌّ | abstrait
+هَلْ هَذَا عَمَلٌ *تَجْرِيدِيٌّ* أَمْ سَقَطَ فِنْجَانُ أَحَدِهِمْ؟ | Est-ce une œuvre *abstraite*, ou quelqu'un a-t-il fait tomber sa tasse ?
+مُعَاصِرٌ | contemporain
+فِي مَعْرِضِ الْفَنِّ *الْمُعَاصِرِ~الْحَدِيثِ* صَفَّقَ الزُّوَّارُ لِسَلَّةِ الْمُهْمَلَاتِ. | À l'exposition d'art *contemporain*, les visiteurs ont applaudi la corbeille à papier.
+الْقَطِيعَة | la rupture
+أَعْلَنَ الشَّاعِرُ *الْقَطِيعَةَ* مَعَ الْمَاضِي ثُمَّ اتَّصَلَ بِأُمِّهِ لِيُخْبِرَهَا. | Le poète a annoncé sa *rupture* avec le passé, puis il a appelé sa mère pour le lui dire.
+اِزْدَهَرَ | prospérer, fleurir
+*اِزْدَهَرَ* الْفَنُّ فِي هَذِهِ الْمَدِينَةِ حِينَ أَغْلَقَتِ الْمَقَاهِي مُبَكِّرًا. | L'art a *prospéré* dans cette ville quand les cafés ont fermé tôt.
+الْعَصْرُ الذَّهَبِيّ | l'âge d'or
+كَانَ *الْعَصْرُ الذَّهَبِيُّ* لِعَائِلَتِنَا حِينَ كَانَ عِنْدَنَا خَبَّازٌ وَطَبِيبُ أَسْنَانٍ. | L'*âge d'or* de notre famille, c'était quand nous avions un boulanger et un dentiste.
+تَمَرَّدَ عَلَى | se rebeller contre
+*تَمَرَّدَ~ثَارَ* هَؤُلَاءِ الْفَنَّانُونَ عَلَى الْقَوَاعِدِ وَعَلَى أَوْقَاتِ الْغَدَاءِ. | Ces artistes se sont *rebellés* contre les règles et contre les heures de déjeuner.
+### Situer une époque : مَطْلَعُ, أَوَاخِرُ, عَلَى مَرِّ
+Pour dater un courant sans année exacte, l'arabe dispose de noms suivis du **génitif**.
+T| Au début de | **فِي مَطْلَعِ**, **فِي أَوَائِلِ** | فِي مَطْلَعِ الْقَرْنِ الْعِشْرِينَ
+T| Au milieu de | **فِي مُنْتَصَفِ** | فِي مُنْتَصَفِ الْقَرْنِ الْمَاضِي
+T| À la fin de | **فِي أَوَاخِرِ** | فِي أَوَاخِرِ السِّتِّينِيَّاتِ
+T| Au cours de, au fil de | **عَلَى مَرِّ** | عَلَى مَرِّ السِّنِينَ
+! Les décennies prennent **ـِينِيَّاتٌ** : الْعِشْرِينِيَّاتُ, les années vingt. Le siècle s'exprime avec un ordinal : الْقَرْنُ **التَّاسِعَ عَشَرَ**, qui ne change jamais de voyelles.
+E *فِي أَوَاخِرِ* الْقَرْنِ التَّاسِعَ عَشَرَ كَانَ الْجُمْهُورُ يَضْحَكُ مِنْ لَوْحَاتٍ تُسَاوِي الْيَوْمَ مَلَايِينَ. = À la fin du dix-neuvième siècle, le public riait de tableaux qui valent aujourd'hui des millions.
+E رَسَمَتْ جَدَّتِي هَذِهِ الْبَقَرَةَ *فِي مَطْلَعِ السَّبْعِينِيَّاتِ* وَتَقُولُ إِنَّهَا حِصَانٌ. = Ma grand-mère a peint cette vache au début des années soixante-dix, et elle dit que c'est un cheval.
+E تَغَيَّرَ الذَّوْقُ *عَلَى مَرِّ* الْعُصُورِ وَلَمْ يَتَغَيَّرْ سِعْرُ الشِّجَارِ. = Le goût a changé au fil des époques, mais pas le prix des disputes.
+Q وُلِدَ الرَّسَّامُ فِي ___ الْقَرْنِ. [طَلَعَ, début] = Le peintre est né au début du siècle. > مَطْلَعِ / طُلُوعٍ / طَالِعٍ
+Q سَافَرَتْ فِي ___ الثَّمَانِينِيَّاتِ. [آخِر, pluriel] = Elle a voyagé à la fin des années quatre-vingt. > أَوَاخِرِ / الْآخِرِ / مُؤَخَّرًا
+Q ظَهَرَ هَذَا التَّيَّارُ فِي ___ الْقَرْنِ الْمَاضِي. [نِصْف, milieu] = Ce courant est apparu au milieu du siècle dernier. > مُنْتَصَفِ / نِصْفًا / إِنْصَافِ
+Q عَلَى ___ السِّنِينَ أَصْبَحَ مَشْهُورًا. [au fil de] = Au fil des ans, il est devenu célèbre. > مَرِّ / مَرَّةٍ / الْمُرُورِ
+Q اِشْتَهَرَتْ فِي ___. [عِشْرُونَ, décennie] = Elle est devenue célèbre dans les années vingt. > الْعِشْرِينِيَّاتِ / الْعِشْرِينَ / الْعُشْرِ
+Q نَعِيشُ فِي الْقَرْنِ ___ وَالْعِشْرِينَ. [وَاحِد, ordinal] = Nous vivons au vingt et unième siècle. > الْحَادِي / الْوَحِيدِ / أَحَدَ
+Q فِي ___ الشَّهْرِ يَكُونُ الْمُتْحَفُ مَجَّانِيًّا. [أَوَّل, pluriel] = Au début du mois, le musée est gratuit. > أَوَائِلِ / الْأَوَّلِ / أَوَّلًا
+Q تَغَيَّرَتِ الْمَدِينَةُ فِي أَوَاخِرِ الْقَرْنِ ___ عَشَرَ. [تِسْعَة, ordinal] = La ville a changé à la fin du dix-neuvième siècle. > التَّاسِعَ / تِسْعَةَ / التِّسْعِينَ
+##
+الْكَآبَة | la mélancolie, la tristesse
+تُعْطِينِي هَذِهِ اللَّوْحَةُ شُعُورًا *بِالْكَآبَةِ~بِالْحُزْنِ* وَبِحَاجَةٍ إِلَى الْمُثَلَّجَاتِ. | Ce tableau me donne un sentiment de *mélancolie* et un besoin de glace.
+غَمَرَ | envahir, submerger
+*غَمَرَنِي* فَرَحٌ كَبِيرٌ أَمَامَ الْمَنْظَرِ ثُمَّ غَمَرَتْنِي الْمَوْجَةُ. | Une grande joie m'a *envahi* devant le paysage, puis la vague m'a submergé.
+التَّأْوِيل[التَّأْوِيلَات] | l'interprétation
+لِكُلِّ زَائِرٍ *تَأْوِيلٌ~تَفْسِيرٌ* مُخْتَلِفٌ لِلْبُقْعَةِ وَالرَّسَّامُ يَسْمَعُ وَيَكْتُبُ. | Chaque visiteur a une *interprétation* différente de la tache, et le peintre écoute et prend des notes.
+أَسَرَ | captiver
+*أَسَرَنِي~سَحَرَنِي~فَتَنَنِي* صَوْتُ الْمُرْشِدَةِ فَتَبِعْتُهَا إِلَى مُتْحَفٍ آخَرَ. | La voix de la guide m'a *captivé*, et je l'ai suivie jusqu'à un autre musée.
+السَّكِينَة | la sérénité, la quiétude
+وَجَدْتُ *السَّكِينَةَ~الطُّمَأْنِينَةَ~السَّلَامَ* أَخِيرًا فِي قَاعَةٍ لَا يَصِلُ إِلَيْهَا الْهَاتِفُ. | J'ai enfin trouvé la *sérénité* dans une salle où le téléphone ne passe pas.
+خَلَّابٌ | enchanteur, superbe
+لِلْمُتْحَفِ مَنْظَرٌ *خَلَّابٌ~سَاحِرٌ~رَائِعٌ* عَلَى مَوْقِفِ الْحَافِلَاتِ. | Le musée a une vue *superbe* sur la gare routière.
+فَرِيدٌ | unique, singulier
+لَهُ أُسْلُوبٌ *فَرِيدٌ~مُتَمَيِّزٌ~مُمَيَّزٌ* فَهُوَ يَرْسُمُ بِفُرْشَاةِ أَسْنَانِهِ. | Il a un style *unique* : il peint avec sa brosse à dents.
+بَهَرَ | éblouir
+*بَهَرَنَا~أَبْهَرَنَا* الضَّوْءُ فِي اللَّوْحَةِ حَتَّى طَلَبَتْ خَالَتِي نَظَّارَةً. | La lumière du tableau nous a tant *éblouis* que ma tante a demandé des lunettes.
+الْعُمْق[الْأَعْمَاق] | la profondeur
+لِهَذَا الرَّسْمِ *عُمْقٌ* غَرِيبٌ وَقَدْ وَقَعَ فِيهِ أَنْفُ أَخِي. | Ce dessin a une étrange *profondeur*, et le nez de mon frère est tombé dedans.
+الْمَنْحُوتَة[الْمَنْحُوتَات] | la sculpture (l'œuvre)
+رَأَيْتُ نَفْسِي فِي هَذِهِ *الْمَنْحُوتَةِ* وَخَاصَّةً فِي الْبَطْنِ. | Je me suis reconnu dans cette *sculpture*, surtout dans le ventre.
+### Évoquer, faire penser à : يُوحِي بِـ, يُذَكِّرُ بِـ
+Pour dire l'effet d'une œuvre, on emploie des verbes dont l'**œuvre** est le sujet.
+T| Évoquer, suggérer | **يُوحِي بِـ** + génitif | يُوحِي بِالْهُدُوءِ
+T| Rappeler (qqch à qqn) | **يُذَكِّرُنِي بِـ** | يُذَكِّرُنِي بِطُفُولَتِي
+T| Me donner l'impression que | **يُشْعِرُنِي بِأَنَّ** | يُشْعِرُنِي بِأَنَّنِي صَغِيرٌ
+T| Susciter en moi | **يُثِيرُ فِيَّ** + accusatif | يُثِيرُ فِيَّ الْحَنِينَ
+! La **personne** est complément direct et la **chose** vient avec بِـ : تُذَكِّرُ**نِي** اللَّوْحَةُ **بِ**الْبَحْرِ. C'est l'inverse du français « me rappelle la mer ».
+E *تُذَكِّرُنِي* هَذِهِ الْمَنْحُوتَةُ *بِعَمِّي* بَعْدَ عَشَاءِ الْعِيدِ. = Cette sculpture me rappelle mon oncle après le dîner de fête.
+E *يُوحِي* الْأَزْرَقُ *بِالْهُدُوءِ* إِلَّا إِذَا كَانَ لَوْنَ فَاتُورَةٍ. = Le bleu évoque le calme, sauf si c'est la couleur d'une facture.
+E *تُشْعِرُنِي* هَذِهِ الْعُيُونُ *بِأَنَّ* أَحَدًا يَعْرِفُ مَنْ أَكَلَ الْكَعْكَةَ. = Ces yeux me donnent l'impression que quelqu'un sait qui a mangé le gâteau.
+Q تُذَكِّرُنِي هَذِهِ الرَّائِحَةُ ___ جَدَّتِي. [بِـ + بَيْت] = Cette odeur me rappelle la maison de ma grand-mère. > بِبَيْتِ / لِبَيْتِ / بَيْتًا
+Q يُوحِي هَذَا اللَّوْنُ ___. [بِـ + فَرَح, le] = Cette couleur évoque la joie. > بِالْفَرَحِ / الْفَرَحَ / لِلْفَرَحِ
+Q ___ الْمُوسِيقَى فِيَّ الْحَنِينَ. [أَثَارَ, présent] = La musique suscite en moi la nostalgie. > تُثِيرُ / إِثَارَةُ / أَثَارُوا
+Q يُشْعِرُنِي الْمَكَانُ ___ فِي بَيْتِي. [بِـ + أَنَّ + moi] = L'endroit me donne l'impression d'être chez moi. > بِأَنَّنِي~بِأَنِّي / كَأَنَّهُ / لِأَنَّنَا
+Q ___ هَذَا الْوَجْهُ بِأَبِي. [ذَكَّرَ, présent + moi] = Ce visage me rappelle mon père. > يُذَكِّرُنِي / أَتَذَكَّرُ / تَذْكِرَتِي
+Q بِمَاذَا ___ هَذِهِ الصُّورَةُ؟ [أَوْحَى, présent] = Qu'évoque cette photo ? > تُوحِي / إِيحَاءٌ / أَوْحَوْا
+Q ذَكَّرَتْنَا الْأُغْنِيَةُ ___ الْجَامِعَةِ. [بِـ + أَيَّام] = La chanson nous a rappelé nos années d'université. > بِأَيَّامِ / مِنْ أَيَّامِ / أَيَّامَ
+Q تُثِيرُ اللَّوْحَةُ ___ أَسْئِلَةً كَثِيرَةً. [فِي + nous] = Le tableau suscite en nous beaucoup de questions. > فِينَا / إِلَيْنَا / عَلَيْنَا

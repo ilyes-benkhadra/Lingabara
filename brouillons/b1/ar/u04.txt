@@ -1,0 +1,203 @@
+##
+الْمُنْتَج[الْمُنْتَجَات] | le produit
+قَرَأْتُ كُلَّ التَّعْلِيقَاتِ قَبْلَ أَنْ أَشْتَرِيَ هَذَا *الْمُنْتَجَ* الْغَالِيَ. | J'ai lu tous les commentaires avant d'acheter ce *produit* coûteux.
+تَالِفٌ | abîmé
+وَصَلَتِ الْكُتُبُ *تَالِفَةً~مُتَضَرِّرَةً~مَعْطُوبَةً* بِسَبَبِ الْمَطَرِ الَّذِي دَخَلَ إِلَى الصُّنْدُوقِ. | Les livres sont arrivés *abîmés* à cause de la pluie qui est entrée dans le carton.
+الْخَدْش[الْخُدُوش] | la rayure
+عَلَى شَاشَةِ الْهَاتِفِ *خَدْشٌ* طَوِيلٌ لَمْ أُلَاحِظْهُ فِي الْمَحَلِّ. | Il y a sur l'écran du téléphone une longue *rayure* que je n'ai pas remarquée au magasin.
+نَاقِصٌ | incomplet
+الطَّلَبُ *نَاقِصٌ~غَيْرُ كَامِلٍ~غَيْرُ مُكْتَمِلٍ* لِأَنَّنِي دَفَعْتُ ثَمَنَ سِتَّةِ أَكْوَابٍ وَوَصَلَتْ أَرْبَعَةٌ. | La commande est *incomplète* : j'ai payé six verres et il en est arrivé quatre.
+تَسَرَّبَ | fuir, s'écouler
+مُنْذُ أَمْسِ *يَتَسَرَّبُ~يَسِيلُ* الْمَاءُ مِنَ الْغَسَّالَةِ الْجَدِيدَةِ عَلَى أَرْضِ الْمَطْبَخِ. | Depuis hier, l'eau de la nouvelle machine à laver *fuit* sur le sol de la cuisine.
+الطَّرْد[الطُّرُود] | le colis
+تَرَكَ سَاعِي الْبَرِيدِ *الطَّرْدَ* عِنْدَ الْجِيرَانِ لِأَنَّنِي كُنْتُ غَائِبًا. | Le facteur a laissé le *colis* chez les voisins, car j'étais absent.
+الْعُطْل[الْأَعْطَال] | la panne
+قَالَ الْمِيكَانِيكِيُّ إِنَّ *الْعُطْلَ* بَسِيطٌ لَكِنَّ إِصْلَاحَهُ يَحْتَاجُ إِلَى يَوْمَيْنِ. | Le mécanicien a dit que la *panne* était simple, mais que la réparation demandait deux jours.
+اِنْكَسَرَ | se casser
+*اِنْكَسَرَتْ~كُسِرَتْ* سَاقُ الْكُرْسِيِّ حِينَ جَلَسَ عَلَيْهِ عَمِّي بَعْدَ الْعَشَاءِ. | Le pied de la chaise s'est *cassé* quand mon oncle s'est assis dessus après le dîner.
+فَحَصَ | examiner
+*فَحَصَ~عَايَنَ~تَفَحَّصَ~اِخْتَبَرَ* الْمُهَنْدِسُ الْجِهَازَ سَاعَةً كَامِلَةً وَلَمْ يَجِدْ أَيَّ مُشْكِلَةٍ. | L'ingénieur a *examiné* l'appareil pendant une heure entière et n'a trouvé aucun problème.
+قِطْعَةُ الْغِيَار[قِطَعُ الْغِيَارِ] | la pièce de rechange
+لَمْ تَعُدِ الشَّرِكَةُ تَبِيعُ *قِطَعَ الْغِيَارِ~قِطَعَ التَّبْدِيلِ* لِهَذِهِ السَّيَّارَةِ الْقَدِيمَةِ. | L'entreprise ne vend plus de *pièces de rechange* pour cette vieille voiture.
+### Il ne marche plus : تَوَقَّفَ عَنِ الْعَمَلِ
+Pour dire qu'une action s'arrête, reprend ou continue, l'arabe place un premier verbe devant l'action.
+T| Cesser de | **تَوَقَّفَ عَنِ** الْعَمَلِ | il a cessé de fonctionner
+T| Même sens | **كَفَّ عَنْ** | كَفَّ عَنِ الْبُكَاءِ | il a cessé de pleurer
+T| Se remettre à | **عَادَ** + présent | عَادَ يَعْمَلُ | il remarche
+T| Se mettre à | **بَدَأَ** + présent | بَدَأَ يَسْخَنُ | il a commencé à chauffer
+T| Continuer | **مَا زَالَ** + présent | مَا زَالَ يَعْمَلُ | il marche encore
+! Après **عَنْ**, un nom d'action au génitif ; après عَادَ et بَدَأَ, un verbe au présent, sans أَنْ.
+E *تَوَقَّفَ* الْجِهَازُ *عَنِ الْعَمَلِ* بَعْدَ يَوْمٍ وَاحِدٍ مِنَ الشِّرَاءِ. = L'appareil a cessé de fonctionner un jour après l'achat.
+E أَخْرَجْتُ الْبَطَّارِيَّةَ ثُمَّ أَعَدْتُهَا *فَعَادَ* الْهَاتِفُ *يَعْمَلُ* كَالْجَدِيدِ. = J'ai enlevé la batterie puis je l'ai remise, et le téléphone s'est remis à marcher comme neuf.
+E *بَدَأَتِ* الثَّلَّاجَةُ *تُصْدِرُ* صَوْتًا غَرِيبًا مُنْذُ بِضْعَةِ أَيَّامٍ. = Le réfrigérateur s'est mis à faire un bruit étrange depuis quelques jours.
+Q تَوَقَّفَتِ السَّاعَةُ ___ الْعَمَلِ. = La montre a cessé de fonctionner. > عَنِ / عَلَى / إِلَى
+Q تَوَقَّفَ الْأَطْفَالُ عَنِ ___. [لَعِبَ, nom] = Les enfants ont cessé de jouer. > اللَّعِبِ / لَعِبُوا / اللُّعْبَةِ
+Q بَدَأَ الْحَاسُوبُ ___ بِبُطْءٍ. [عَمِلَ] = L'ordinateur a commencé à fonctionner lentement. > يَعْمَلُ~الْعَمَلَ~بِالْعَمَلِ~فِي الْعَمَلِ / تَعْمَلُ / عَمِلُوا
+Q عَادَتِ الْغَسَّالَةُ ___. [عَمِلَ] = La machine à laver s'est remise à marcher. > تَعْمَلُ~إِلَى الْعَمَلِ / يَعْمَلُ / عَمِلَتْ
+Q مَا ___ الْبَائِعُ يَنْتَظِرُ جَوَابَكَ. [encore] = Le vendeur attend encore ta réponse. > زَالَ~يَزَالُ / كَانَ / عَادَ
+Q كُفَّ ___ الصُّرَاخِ! = Cesse de crier ! > عَنِ / مِنَ / أَنِ
+Q ___ الْمَاءُ يَتَسَرَّبُ مِنَ السَّقْفِ. [بَدَأَ, passé] = L'eau s'est mise à fuir du plafond. > بَدَأَ / بَدَأَتِ / يَبْدَأُ
+Q تَوَقَّفْتُ عَنِ ___ مِنْ هَذَا الْمَوْقِعِ. [اِشْتَرَى, nom] = J'ai arrêté d'acheter sur ce site. > الشِّرَاءِ / أَشْتَرِي / الْمُشْتَرِي
+##
+خِدْمَةُ الزَّبَائِن | le service client
+اِتَّصَلْتُ *بِخِدْمَةِ الزَّبَائِنِ~بِخِدْمَةِ الْعُمَلَاءِ~بِقِسْمِ خِدْمَةِ الزَّبَائِنِ~بِقِسْمِ خِدْمَةِ الْعُمَلَاءِ* ثَلَاثَ مَرَّاتٍ وَلَمْ يُجِبْ أَحَدٌ. | J'ai appelé le *service client* trois fois et personne n'a répondu.
+الْمُوَظَّف[الْمُوَظَّفُونَ] | l'employé
+كَانَ *الْمُوَظَّفُ* يَنْظُرُ إِلَى سَاعَتِهِ طَوَالَ الْوَقْتِ وَأَنَا أَشْرَحُ الْمُشْكِلَةَ. | L'*employé* regardait sa montre tout le temps pendant que j'expliquais le problème.
+رَقْمُ الطَّلَب | le numéro de commande
+تَجِدِينَ *رَقْمَ الطَّلَبِ~رَقْمَ الطَّلَبِيَّةِ* فِي أَعْلَى الرِّسَالَةِ الَّتِي أَرْسَلْنَاهَا إِلَيْكِ أَمْسِ. | Vous trouverez le *numéro de commande* en haut du message que nous vous avons envoyé hier.
+حَوَّلَ | transférer
+*سَأُحَوِّلُ~سَأَنْقُلُ~سَوْفَ أُحَوِّلُ* مُكَالَمَتَكَ إِلَى الْقِسْمِ التِّقْنِيِّ فَلَا تُغْلِقِ الْخَطَّ. | Je vais *transférer* votre appel au service technique, ne raccrochez pas.
+تَجَاهَلَ | ignorer, ne pas tenir compte de
+لَا يُمْكِنُكُمْ أَنْ *تَتَجَاهَلُوا~تُهْمِلُوا* رَسَائِلِي إِلَى آخِرِ السَّنَةِ. | Vous ne pouvez pas *ignorer* mes messages jusqu'à la fin de l'année.
+أَصَرَّ عَلَى | insister pour
+*أَصَرَّ~أَلَحَّ* الزَّبُونُ عَلَى مُقَابَلَةِ الْمُدِيرِ وَلَمْ يَتْرُكِ الْمَحَلَّ. | Le client a *insisté* pour rencontrer le directeur et n'a pas quitté le magasin.
+نَفِدَ | s'épuiser, être épuisé
+*نَفِدَ~اِنْتَهَى~فَرَغَ* صَبْرِي بَعْدَ سَاعَةٍ مِنَ الْمُوسِيقَى الْمُزْعِجَةِ عَلَى الْهَاتِفِ. | Ma patience s'est *épuisée* après une heure de musique pénible au téléphone.
+الْإِجْرَاء[الْإِجْرَاءَات] | la démarche, la procédure
+*الْإِجْرَاءَاتُ~الْمُعَامَلَاتُ* طَوِيلَةٌ وَمُعَقَّدَةٌ لَكِنَّهَا لَا تُكَلِّفُ شَيْئًا. | Les *démarches* sont longues et compliquées, mais elles ne coûtent rien.
+تَعَاوَنَ | coopérer
+لَا يُمْكِنُنَا أَنْ نَجِدَ حَلًّا إِذَا لَمْ *تَتَعَاوَنْ~تَتَعَاوَنِي~تَتَعَاوَنُوا* مَعَنَا. | Nous ne pouvons pas trouver de solution si tu ne *coopères* pas avec nous.
+الرَّدُّ الْآلِيّ | le répondeur automatique
+لَا أُحِبُّ الْكَلَامَ مَعَ *الرَّدِّ الْآلِيِّ~الْمُجِيبِ الْآلِيِّ~آلَةِ الرَّدِّ* وَأُفَضِّلُ إِنْسَانًا حَقِيقِيًّا. | Je n'aime pas parler au *répondeur automatique*, je préfère un vrai être humain.
+### Je veux que tu… : أُرِيدُ مِنْكَ أَنْ
+Quand on demande quelque chose à quelqu'un, la personne vient après **مِنْ**, puis l'action après **أَنْ**.
+T| Je veux que tu m'aides | أُرِيدُ **مِنْكَ أَنْ** تُسَاعِدَنِي
+T| Je te demande de m'aider | أَطْلُبُ **مِنْكَ أَنْ** تُسَاعِدَنِي
+T| J'attends de vous que | أَنْتَظِرُ **مِنْكُمْ أَنْ** تَرُدُّوا
+T| Aussi possible | أُرِيدُ **أَنْ** تُسَاعِدَنِي | أُرِيدُكَ **أَنْ** تُسَاعِدَنِي
+T| Même personne | أُرِيدُ أَنْ أَنْتَظِرَ | je veux attendre
+Le verbe après **أَنْ** suit la personne désignée par مِنْـ : مِنْكُمْ أَنْ تَرُدُّ**وا**.
+! On ne met pas le sens « que » avec أَنَّ : après vouloir et demander, c'est toujours أَنْ + subjonctif.
+E *أُرِيدُ مِنْكُمْ أَنْ* تُرْسِلُوا إِلَيَّ جِهَازًا جَدِيدًا هَذَا الْأُسْبُوعَ. = Je veux que vous m'envoyiez un nouvel appareil cette semaine.
+E *طَلَبْتُ مِنَ* الْمُوَظَّفَةِ *أَنْ* تُعِيدَ إِلَيَّ ثَمَنَ التَّذْكِرَةِ كَامِلًا. = J'ai demandé à l'employée de me rembourser le prix entier du billet.
+E لَا *أُرِيدُ مِنْكَ أَنْ* تَعْتَذِرَ بَلْ أَنْ تَجِدَ حَلًّا. = Je ne veux pas que tu t'excuses, mais que tu trouves une solution.
+Q أُرِيدُ مِنْكَ أَنْ ___ الْمُدِيرَ. [أَخْبَرَ, tu, homme] = Je veux que tu préviennes le directeur. > تُخْبِرَ / أُخْبِرَ / أَخْبَرْتَ
+Q أَطْلُبُ ___ أَنْ تَنْتَظِرُوا قَلِيلًا. [مِنْ + pronom] = Je vous demande d'attendre un peu. > مِنْكُمْ / مِنْهُمْ / مِنْكَ
+Q نُرِيدُ مِنْهُمْ أَنْ ___ بِسُرْعَةٍ. [أَجَابَ] = Nous voulons qu'ils répondent vite. > يُجِيبُوا / يُجِيبُونَ / نُجِيبَ
+Q طَلَبَتْ مِنِّي أَنْ ___ رَقْمَ الطَّلَبِ. [كَتَبَ] = Elle m'a demandé d'écrire le numéro de commande. > أَكْتُبَ / تَكْتُبَ / كَتَبْتُ
+Q مَاذَا تُرِيدِينَ مِنَّا أَنْ ___؟ [فَعَلَ] = Que veux-tu que nous fassions ? > نَفْعَلَ / تَفْعَلِي / فَعَلْنَا
+Q أُرِيدُ مِنْكِ أَنْ ___ لِي الْفَاتُورَةَ. [أَرْسَلَ, tu, femme] = Je veux que tu m'envoies la facture. > تُرْسِلِي / تُرْسِلِينَ / تُرْسِلَ
+Q طَلَبَ الزَّبُونُ ___ الْبَائِعِ أَنْ يَفْتَحَ الصُّنْدُوقَ. = Le client a demandé au vendeur d'ouvrir le carton. > مِنَ / إِلَى / عَلَى
+Q لَا أُرِيدُ أَنْ ___ أَكْثَرَ. [اِنْتَظَرَ, je] = Je ne veux pas attendre davantage. > أَنْتَظِرَ / انْتَظَرْتُ / تَنْتَظِرَ
+##
+الْحَقّ[الْحُقُوق] | le droit
+تُدَافِعُ هَذِهِ الْجَمْعِيَّةُ عَنْ *حُقُوقِ* الْمُسْتَأْجِرِينَ فِي الْمُدُنِ الْكَبِيرَةِ. | Cette association défend les *droits* des locataires dans les grandes villes.
+الْمُسْتَهْلِك[الْمُسْتَهْلِكُونَ] | le consommateur
+يَحْمِي هَذَا الْقَانُونُ *الْمُسْتَهْلِكَ* مِنَ الْإِعْلَانَاتِ الْكَاذِبَةِ عَلَى الْإِنْتَرْنِتِ. | Cette loi protège le *consommateur* contre les publicités mensongères sur Internet.
+خَدَعَ | tromper, duper
+*خَدَعَنَا~غَشَّنَا~ضَلَّلَنَا* الْبَائِعُ وَقَالَ إِنَّ الْقَمِيصَ مِنَ الْقُطْنِ. | Le vendeur nous a *trompés* en disant que la chemise était en coton.
+سَارِي الْمَفْعُول | valable, en vigueur
+هَلْ مَا زَالَ الضَّمَانُ *سَارِيَ الْمَفْعُولِ~سَارِيًا~صَالِحًا* بَعْدَ سَنَتَيْنِ؟ | La garantie est-elle encore *valable* au bout de deux ans ?
+الْبَنْد[الْبُنُود] | la clause
+اِقْرَأِ *الْبَنْدَ* الْعَاشِرَ جَيِّدًا فَهُوَ مَكْتُوبٌ بِحُرُوفٍ صَغِيرَةٍ جِدًّا. | Lis bien la *clause* dix : elle est écrite en très petits caractères.
+الْمَحْكَمَة[الْمَحَاكِم] | le tribunal
+لَا أُرِيدُ أَنْ أَذْهَبَ إِلَى *الْمَحْكَمَةِ~الْقَضَاءِ* مِنْ أَجْلِ خَمْسِينَ يُورُو. | Je ne veux pas aller au *tribunal* pour cinquante euros.
+التَّعْوِيض[التَّعْوِيضَات] | le dédommagement
+حَصَلَ الرُّكَّابُ عَلَى *تَعْوِيضٍ* لِأَنَّ الطَّائِرَةَ تَأَخَّرَتْ سِتَّ سَاعَاتٍ. | Les passagers ont obtenu un *dédommagement* parce que l'avion a eu six heures de retard.
+أَلْزَمَ | obliger
+*يُلْزِمُ* الْقَانُونُ الْمَحَلَّ بِأَنْ يُصْلِحَ الْجِهَازَ خِلَالَ شَهْرٍ. | La loi *oblige* le magasin à réparer l'appareil dans un délai d'un mois.
+مَجَّانًا | gratuitement
+إِذَا اشْتَرَيْتَ كِتَابَيْنِ فَسَوْفَ تَحْصُلُ عَلَى الثَّالِثِ *مَجَّانًا~بِلَا مُقَابِلٍ~بِدُونِ مُقَابِلٍ~دُونَ مُقَابِلٍ~بِالْمَجَّانِ*. | Si tu achètes deux livres, tu recevras le troisième *gratuitement*.
+الْمُخَالَفَة[الْمُخَالَفَات] | l'infraction
+بَيْعُ الْمُنْتَجَاتِ الْقَدِيمَةِ عَلَى أَنَّهَا جَدِيدَةٌ *مُخَالَفَةٌ* خَطِيرَةٌ. | Vendre des produits anciens comme s'ils étaient neufs est une *infraction* grave.
+### J'ai le droit de : لِي الْحَقُّ فِي
+Le droit s'exprime avec le nom **حَقّ**. La personne est introduite par لِـ ou par un pronom, l'action par فِي.
+T| Droit à + nom | لِي **الْحَقُّ فِي** التَّعْوِيضِ | j'ai droit au dédommagement
+T| Droit de + verbe | لِي **الْحَقُّ فِي أَنْ** أَشْتَكِيَ | j'ai le droit de me plaindre
+T| Même sens | **يَحِقُّ لِي أَنْ** أَشْتَكِيَ
+T| Même sens | **مِنْ حَقِّي أَنْ** أَشْتَكِيَ
+T| Tu as raison | أَنْتَ **عَلَى حَقٍّ** | (autre sens)
+Le verbe **يَحِقُّ** ne change pas : c'est le pronom après لِـ qui change.
+! On dit aussi لَدَيَّ الْحَقُّ et عِنْدِي الْحَقُّ ; la préposition qui suit est فِي.
+E *لِلْمُشْتَرِي الْحَقُّ فِي* إِرْجَاعِ الْمُنْتَجِ خِلَالَ أَرْبَعَةَ عَشَرَ يَوْمًا. = L'acheteur a le droit de rendre le produit dans les quatorze jours.
+E *يَحِقُّ لَكُمْ أَنْ* تَطْلُبُوا نُسْخَةً مِنَ الْعَقْدِ قَبْلَ التَّوْقِيعِ. = Vous avez le droit de demander une copie du contrat avant de signer.
+E *مِنْ حَقِّكَ أَنْ* تَعْرِفَ أَيْنَ وَكَيْفَ صُنِعَ هَذَا الْحِذَاءُ. = Tu as le droit de savoir où et comment cette chaussure a été fabriquée.
+Q لِي الْحَقُّ ___ اسْتِرْدَادِ الْمَالِ. = J'ai le droit de récupérer l'argent. > فِي / عَلَى / عَنِ
+Q يَحِقُّ ___ أَنْ نَرْفُضَ. [nous] = Nous avons le droit de refuser. > لَنَا / مِنَّا / عَلَيْنَا
+Q مِنْ حَقِّهَا أَنْ ___. [اِشْتَكَى, elle] = Elle a le droit de se plaindre. > تَشْتَكِيَ / يَشْتَكِيَ / اشْتَكَتْ
+Q لَا ___ لَهُمْ أَنْ يَدْخُلُوا بَيْتَكَ. [avoir le droit] = Ils n'ont pas le droit d'entrer chez toi. > يَحِقُّ / يَحِقُّونَ / تَحِقُّ
+Q مِنْ حَقِّ الزَّبَائِنِ أَنْ ___ السَّبَبَ. [عَرَفَ] = Les clients ont le droit de connaître la raison. > يَعْرِفُوا / يَعْرِفُونَ / عَرَفُوا
+Q لَكَ ___ فِي أَنْ تُغَيِّرَ رَأْيَكَ. [droit] = Tu as le droit de changer d'avis. > الْحَقُّ / الْحَقِيقَةُ / الْحُقُوقِيُّ
+Q هَلْ مِنْ ___ أَنْ أُلْغِيَ الْعَقْدَ؟ [حَقّ + moi] = Ai-je le droit d'annuler le contrat ? > حَقِّي / حَقِّكَ / حَقِّهِ
+Q كُنْتَ عَلَى ___، الْجِهَازُ مُعَطَّلٌ. [raison] = Tu avais raison, l'appareil est en panne. > حَقٍّ / حَقِيقَةٍ / الْحُقُوقِ
+##
+رَجَا | prier (de), demander poliment
+*نَرْجُو~نَطْلُبُ* مِنْكُمُ الِانْتِظَارَ قَلِيلًا فَالْمُدِيرُ فِي اجْتِمَاعٍ مُهِمٍّ. | Nous vous *prions* d'attendre un peu : le directeur est dans une réunion importante.
+طَالَبَ بِـ | réclamer, exiger
+*يُطَالِبُ* الْعُمَّالُ بِزِيَادَةِ رَوَاتِبِهِمْ مُنْذُ بِدَايَةِ السَّنَةِ. | Les ouvriers *réclament* une augmentation de leurs salaires depuis le début de l'année.
+O يُطَالِبُ الْعُمَّالُ مُنْذُ بِدَايَةِ السَّنَةِ بِزِيَادَةِ رَوَاتِبِهِمْ.
+O يُطَالِبُ بِزِيَادَةِ رَوَاتِبِهِمِ الْعُمَّالُ مُنْذُ بِدَايَةِ السَّنَةِ.
+الْأَسَف | le regret
+نُعَبِّرُ لَكُمْ عَنْ *أَسَفِنَا* الشَّدِيدِ لِمَا حَدَثَ فِي فُنْدُقِنَا. | Nous vous exprimons notre vif *regret* pour ce qui s'est passé dans notre hôtel.
+الِاعْتِذَار[الِاعْتِذَارَات] | les excuses
+كَانَ *اعْتِذَارُهُ* قَصِيرًا وَبَارِدًا وَلَمْ يُقْنِعْ أَيَّ شَخْصٍ. | Ses *excuses* étaient courtes et froides et n'ont convaincu personne.
+اِسْتَلَمَ | réceptionner
+*اِسْتَلَمْنَا~تَسَلَّمْنَا* الْأَثَاثَ يَوْمَ الثُّلَاثَاءِ وَوَجَدْنَا فِيهِ عُيُوبًا كَثِيرَةً. | Nous avons *réceptionné* les meubles mardi et y avons trouvé de nombreux défauts.
+الْإِشْعَار[الْإِشْعَارَات] | la notification, l'avis
+وَصَلَنِي *إِشْعَارٌ~تَنْبِيهٌ* عَلَى الْهَاتِفِ يَقُولُ إِنَّ الطَّلَبَ فِي الطَّرِيقِ. | J'ai reçu sur mon téléphone une *notification* disant que la commande était en route.
+الْمَبْلَغ[الْمَبَالِغ] | la somme, le montant
+لَمْ يَرْجِعِ *الْمَبْلَغُ* إِلَى حِسَابِي رَغْمَ مُرُورِ ثَلَاثَةِ أَسَابِيعَ. | La *somme* n'est pas revenue sur mon compte, bien que trois semaines se soient écoulées.
+الْإِزْعَاج | le désagrément, le dérangement
+نَعْتَذِرُ عَنِ *الْإِزْعَاجِ* الَّذِي سَبَّبَتْهُ الْأَشْغَالُ فِي الشَّارِعِ. | Nous nous excusons pour le *désagrément* causé par les travaux dans la rue.
+الرَّدّ[الرُّدُود] | la réponse
+أَنْتَظِرُ *رَدَّكُمْ~جَوَابَكُمْ~إِجَابَتَكُمْ* فِي أَقْرَبِ وَقْتٍ وَأَشْكُرُكُمْ عَلَى اهْتِمَامِكُمْ. | J'attends votre *réponse* au plus tôt et je vous remercie de votre attention.
+فَوْرًا | immédiatement
+يَجِبُ أَنْ تَتَّصِلَ بِالْبَنْكِ *فَوْرًا~حَالًا~فِي الْحَالِ~عَلَى الْفَوْرِ~مُبَاشَرَةً* إِذَا فَقَدْتَ بِطَاقَتَكَ. | Tu dois appeler la banque *immédiatement* si tu perds ta carte.
+### Je vous prie de : أَرْجُو مِنْكُمْ
+Pour une demande polie, أَرْجُو مِنْكُمْ est suivi de أَنْ + subjonctif, ou d'un nom d'action à l'accusatif.
+T| Avec un verbe | **أَرْجُو مِنْكُمْ أَنْ** تُرْسِلُوا الْفَاتُورَةَ | je vous prie d'envoyer la facture
+T| Avec un nom | **أَرْجُو مِنْكُمْ** إِرْسَال**َ** الْفَاتُورَةِ | même sens
+T| Sur une affiche | **الرَّجَاءُ** إِغْلَاق**ُ** الْبَابِ | prière de fermer la porte
+T| Négatif | **الرَّجَاءُ عَدَمُ** التَّدْخِينِ | prière de ne pas fumer
+Conjugaison : أَرْجُو, تَرْجُو, يَرْجُو, نَرْجُو, يَرْجُونَ.
+! أَرْجُو se termine par un و simple : pas de ا final (ce n'est pas le و du pluriel).
+E *أَرْجُو مِنْكُمْ أَنْ* تَدْرُسُوا طَلَبِي وَأَنْ تُجِيبُوا بِسُرْعَةٍ. = Je vous prie d'étudier ma demande et de répondre rapidement.
+E *نَرْجُو مِنَ* الزَّبَائِنِ الْكِرَامِ *إِبْرَازَ* الْإِيصَالِ عِنْدَ كُلِّ شَكْوَى. = Nous prions nos aimables clients de présenter le ticket de caisse pour toute réclamation.
+E *الرَّجَاءُ عَدَمُ* وَضْعِ الصَّنَادِيقِ أَمَامَ بَابِ الْمِصْعَدِ. = Prière de ne pas mettre les cartons devant la porte de l'ascenseur.
+Q أَرْجُو ___ أَنْ تُسَاعِدُونِي. [vous, pluriel] = Je vous prie de m'aider. > مِنْكُمْ / عَلَيْكُمْ / مِنْهُمْ
+Q أَرْجُو مِنْكَ أَنْ ___ الْجَوَابَ. [أَرْسَلَ] = Je te prie d'envoyer la réponse. > تُرْسِلَ / أَرْسَلْتَ / أُرْسِلَ
+Q ___ مِنْكُمُ الِانْتِظَارَ هُنَا. [رَجَا, nous] = Nous vous prions d'attendre ici. > نَرْجُو / يَرْجُو / رَجَوْا
+Q الرَّجَاءُ ___ التَّدْخِينِ فِي الْقَاعَةِ. [négation] = Prière de ne pas fumer dans la salle. > عَدَمُ / لَيْسَ / لَنِ
+Q الرَّجَاءُ ___ الْبَابِ جَيِّدًا. [أَغْلَقَ, nom] = Prière de bien fermer la porte. > إِغْلَاقُ / أَغْلَقَ / يُغْلِقُ
+Q أَرْجُو مِنْكُمْ ___ الْمَبْلَغِ إِلَى حِسَابِي. [أَعَادَ, nom] = Je vous prie de restituer la somme sur mon compte. > إِعَادَةَ / أَعَادَ / تُعِيدُوا
+Q يَرْجُو الْمُدِيرُ مِنَ الْجَمِيعِ أَنْ ___ مُبَكِّرًا. [حَضَرَ] = Le directeur prie tout le monde de venir tôt. > يَحْضُرُوا / يَحْضُرُونَ / حَضَرُوا
+Q الرَّجَاءُ ___ نُسْخَةٍ مِنَ الْفَاتُورَةِ. [أَرْفَقَ, nom] = Prière de joindre une copie de la facture. > إِرْفَاقُ / مُرْفَقٌ / تُرْفِقُ
+##
+الْحَلّ[الْحُلُول] | la solution
+اِقْتَرَحَ عَلَيْنَا الْبَائِعُ *حَلًّا* بَسِيطًا وَلَمْ نَدْفَعْ أَيَّ شَيْءٍ. | Le vendeur nous a proposé une *solution* simple et nous n'avons rien payé.
+الْحَلُّ الْوَسَط[الْحُلُولُ الْوَسَطُ] | le compromis
+وَجَدْنَا *حَلًّا وَسَطًا~تَسْوِيَةً* فَدَفَعَ هُوَ النِّصْفَ وَدَفَعْتُ أَنَا النِّصْفَ. | Nous avons trouvé un *compromis* : il a payé la moitié et moi l'autre moitié.
+الْبَدِيل[الْبَدَائِل] | l'alternative, le remplacement
+لَيْسَ لَدَيْنَا *بَدِيلٌ* لِهَذَا النَّوْعِ قَبْلَ نِهَايَةِ الشَّهْرِ. | Nous n'avons pas de modèle de *remplacement* avant la fin du mois.
+الْقَسِيمَة[الْقَسَائِم] | le bon d'achat
+أَعْطَوْنِي *قَسِيمَةً~قَسِيمَةَ شِرَاءٍ* بِعِشْرِينَ يُورُو بَدَلًا مِنَ الْمَالِ نَقْدًا. | Ils m'ont donné un *bon d'achat* de vingt euros au lieu d'argent liquide.
+عَوَّضَ | dédommager, compenser
+وَعَدَتِ الشَّرِكَةُ أَنْ *تُعَوِّضَ* كُلَّ الْمُسَافِرِينَ عَنِ الْحَقَائِبِ الضَّائِعَةِ. | La compagnie a promis de *dédommager* tous les voyageurs pour les bagages perdus.
+تَفَاهَمَ | s'entendre, se comprendre
+تَكَلَّمْنَا بِهُدُوءٍ وَفِي النِّهَايَةِ *تَفَاهَمْنَا~اِتَّفَقْنَا* عَلَى سِعْرٍ مُنَاسِبٍ لِلِاثْنَيْنِ. | Nous avons parlé calmement et, à la fin, nous nous sommes *entendus* sur un prix qui convient aux deux.
+تَنَازَلَ عَنْ | renoncer à
+*تَنَازَلَ~تَخَلَّى* أَخِي عَنْ حِصَّتِهِ فِي الْبَيْتِ لِيُسَاعِدَ أُخْتَنَا. | Mon frère a *renoncé* à sa part de la maison pour aider notre sœur.
+الْوَسِيط[الْوُسَطَاء] | le médiateur
+كَانَ جَارُنَا الْعَجُوزُ *وَسِيطًا* جَيِّدًا بَيْنَ الْعَائِلَتَيْنِ الْغَاضِبَتَيْنِ. | Notre vieux voisin a été un bon *médiateur* entre les deux familles en colère.
+مُرْضٍ | satisfaisant
+لَمْ نَحْصُلْ حَتَّى الْآنَ عَلَى جَوَابٍ *مُرْضٍ~كَافٍ~مُقْنِعٍ* مِنَ الْبَنْكِ. | Nous n'avons pas obtenu jusqu'à maintenant de réponse *satisfaisante* de la banque.
+الْإِصْلَاح[الْإِصْلَاحَات] | la réparation
+*الْإِصْلَاحُ~التَّصْلِيحُ* أَغْلَى مِنْ شِرَاءِ غَسَّالَةٍ جَدِيدَةٍ يَا لَلْأَسَفِ. | La *réparation* coûte malheureusement plus cher que l'achat d'une machine à laver neuve.
+### Ou bien… ou bien : إِمَّا… أَوْ
+Pour proposer deux possibilités, on place **إِمَّا** devant la première, puis **أَوْ** ou **وَإِمَّا** devant la seconde.
+T| Deux verbes | **إِمَّا أَنْ** تُصْلِحُوهُ **أَوْ** تَرُدُّوا الْمَالَ | soit vous le réparez, soit vous rendez l'argent
+T| Deux noms | **إِمَّا** الْيَوْمَ **وَإِمَّا** غَدًا | soit aujourd'hui, soit demain
+T| Même sens | **إِمَّا… أَوْ** | **إِمَّا… وَإِمَّا**
+Devant un verbe, on ajoute **أَنْ** : إِمَّا أَنْ + subjonctif.
+! Dans une question, « ou bien » se dit أَمْ : هَلْ تُرِيدُ جِهَازًا جَدِيدًا **أَمِ** الْمَالَ؟
+E *إِمَّا أَنْ* تُصْلِحُوا الْجِهَازَ *أَوْ* تُعِيدُوا إِلَيَّ الْمَبْلَغَ كَامِلًا. = Soit vous réparez l'appareil, soit vous me rendez la somme entière.
+E سَيَصِلُ الْبَدِيلُ *إِمَّا* يَوْمَ الْخَمِيسِ *وَإِمَّا* بِدَايَةَ الْأُسْبُوعِ الْقَادِمِ. = Le remplacement arrivera soit jeudi, soit au début de la semaine prochaine.
+E يُمْكِنُكَ أَنْ تَدْفَعَ *إِمَّا* نَقْدًا *أَوْ* بِالْبِطَاقَةِ كَمَا تُرِيدُ. = Tu peux payer soit en espèces, soit par carte, comme tu veux.
+Q ___ أَنْ تَأْتِيَ مَعَنَا أَوْ تَبْقَى هُنَا. = Soit tu viens avec nous, soit tu restes ici. > إِمَّا / لَمَّا / كَمَا
+Q سَنُسَافِرُ إِمَّا إِلَى تُونِسَ ___ إِلَى الْمَغْرِبِ. = Nous partirons soit en Tunisie, soit au Maroc. > أَوْ~وَإِمَّا / لَكِنْ / بَلْ
+Q إِمَّا أَنْ ___ الثَّمَنَ أَوْ نَخْرُجَ. [خَفَضَ, tu, homme] = Soit tu baisses le prix, soit nous partons. > تَخْفِضَ / خَفَضْتَ / نَخْفِضَ
+Q هَلْ تُرِيدُ قَسِيمَةً ___ الْمَالَ؟ = Veux-tu un bon d'achat ou l'argent ? > أَمِ~أَوِ / إِمَّا / لَكِنِ
+Q إِمَّا أَنْ يَعْتَذِرُوا أَوْ ___ إِلَى الْمَحْكَمَةِ. [ذَهَبَ, nous] = Soit ils s'excusent, soit nous allons au tribunal. > نَذْهَبَ / يَذْهَبُوا / ذَهَبْنَا
+Q الْحَلُّ ___ بَسِيطٌ أَوْ مُسْتَحِيلٌ. = La solution est soit simple, soit impossible. > إِمَّا / بَلْ / لَا
+Q إِمَّا أَنْ ___ أَوْ تَسْكُتِي يَا لَيْلَى. [تَكَلَّمَ, tu, femme] = Soit tu parles, soit tu te tais, Leïla. > تَتَكَلَّمِي / تَتَكَلَّمِينَ / تَكَلَّمْتِ
+Q الْمَوْعِدُ إِمَّا صَبَاحًا ___ مَسَاءً. = Le rendez-vous est soit le matin, soit le soir. > أَوْ~وَإِمَّا / لَا / ثُمَّ

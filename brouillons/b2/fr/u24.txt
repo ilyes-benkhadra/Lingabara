@@ -1,0 +1,197 @@
+##
+la colonne[les colonnes] | the column
+La dernière *colonne* compte les siestes par employé. | The last *column* counts the naps per employee.
+l'axe (masculin)[les axes] | the axis
+Sur l'*axe* vertical, le bonheur ; sur l'autre, les crêpes. | On the vertical *axis*, happiness; on the other, pancakes.
+recenser | to list, to count
+On a *recensé~compté~dénombré* trente chats et un seul propriétaire. | Thirty cats and only one owner were *counted*.
+la répartition | the distribution, the breakdown
+La *répartition* des tâches est simple : il salit, je lave. | The *distribution* of chores is simple: he gets things dirty, I wash them.
+ci-dessous | below
+Le tableau *ci-dessous* a été rempli par un enfant de cinq ans. | The table *below* was filled in by a five-year-old.
+respectivement | respectively
+Léo et Zoé mesurent *respectivement* un mètre et un mètre dix. | Léo and Zoé are *respectively* one metre and one metre ten tall.
+la tranche d'âge[les tranches d'âge] | the age group
+Cette *tranche d'âge* préfère le toboggan aux statistiques. | This *age group* prefers slides to statistics.
+le total[les totaux] | the total
+Au *total*, cela fait beaucoup trop de réunions. | In *total*, that makes far too many meetings.
+la moyenne[les moyennes] | the average
+Je suis dans la *moyenne*, sauf pour les fromages. | I'm *average*, except when it comes to cheese.
+l'intitulé (masculin)[les intitulés] | the heading, the title
+Lisez d'abord l'*intitulé* du tableau, puis cherchez vos lunettes. | First read the *heading* of the table, then look for your glasses.
+### Un sur dix, la plupart, la moitié: agreement with quantities
+When the subject is a **quantity**, the verb usually agrees with the **people or things** counted.
+T| la plupart des + plural verb | **La plupart des** gens **lisent**. | most people read
+T| une majorité de + plural verb | **Une majorité de** clients **sont** ravis. | a majority are delighted
+T| un sur dix + singular verb | **Un** adulte **sur** dix **fume**. | one in ten smokes
+T| … % des + plural verb | Vingt **pour cent des** élèves **mangent** ici. | twenty per cent eat here
+! After **la majorité des**, **la moitié des**, both agreements exist; the **plural** is the most common in everyday use. After **plus d'un**, use the **singular**: plus d'un élève **a** ri.
+E *La plupart des* chiens *savent* nager. = Most dogs can swim.
+E *Un* Français *sur* trois *part* en août. = One French person in three goes away in August.
+E *Dix pour cent des* réponses *sont* fausses. = Ten per cent of the answers are wrong.
+Q La plupart des habitants ___ à vélo. [circuler, present] = Most residents get around by bike. > circulent / circule / circuler
+Q Une personne ___ quatre vit seule. = One person in four lives alone. > sur / de / dans
+Q Un jeune sur cinq ___ jamais de petit déjeuner. = One young person in five never has breakfast. > ne prend / ne prends / ne prendre
+Q Trente pour cent des lecteurs ___ sur téléphone. [lire, present] = Thirty per cent of readers read on their phones. > lisent / lit / lire
+Q Plus d'un visiteur s'___ perdu. [être, present] = More than one visitor got lost. > est / sont / a
+Q ___ plupart des tableaux sont clairs. = Most tables are clear. > La / Le / Les
+Q Une majorité de parents ___ d'accord. [être, present] = A majority of parents agree. > sont / est / être
+Q La plupart ___ temps, il se trompe de colonne. = Most of the time, he gets the wrong column. > du / de / des
+##
+chuter | to fall sharply, to plummet
+Les ventes de parapluies ont *chuté~plongé* pendant la canicule. | Umbrella sales *plummeted* during the heatwave.
+grimper | to climb, to soar
+Le prix du beurre *grimpe~monte* plus vite que moi à la montagne. | The price of butter is *climbing* faster than I do in the mountains.
+stagner | to stagnate
+Mon salaire *stagne*, mon appétit progresse. | My salary is *stagnating*, my appetite is growing.
+O Mon appétit progresse mon salaire stagne.
+le pic[les pics] | the peak
+Le *pic~sommet* de la courbe correspond à Noël. | The *peak* of the curve corresponds to Christmas.
+se stabiliser | to stabilise
+Le poids du chat *se stabilise* enfin à neuf kilos. | The cat's weight is finally *stabilising* at nine kilos.
+bondir | to leap, to shoot up
+En juillet, les ventes de glaces *bondissent~explosent*. | In July, ice-cream sales *shoot up*.
+la flambée[les flambées] | the surge, the sharp rise
+La *flambée~hausse* des prix a refroidi les acheteurs. | The *surge* in prices cooled the buyers' enthusiasm.
+fluctuer | to fluctuate
+Son humeur *fluctue~varie* comme la Bourse. | His mood *fluctuates* like the stock market.
+en dents de scie | up and down, jagged
+Une année *en dents de scie*, comme ma motivation. | An *up-and-down* year, like my motivation.
+nettement | clearly, markedly
+Les résultats sont *nettement* meilleurs sans le stagiaire. | The results are *markedly* better without the intern.
+### S'élever à, passer de … à, augmenter de: quoting figures
+The **preposition** changes the meaning: **de** gives the **difference**, **à** gives the **result**.
+T| s'élever à, atteindre | Le total **s'élève à** mille euros. | amounts to
+T| passer de … à | Le prix **passe de** dix **à** douze euros. | goes from … to
+T| augmenter de, baisser de | Il **augmente de** deux euros. | goes up by
+T| une hausse de + figure | **une hausse de** cinq pour cent | a five per cent rise
+! **Atteindre** takes **no preposition**: la hausse atteint **dix** pour cent. Compare: baisser **de** dix (by ten) and baisser **à** dix (to ten).
+E Les dégâts *s'élèvent à* mille euros. = The damage amounts to a thousand euros.
+E Les ventes *ont baissé de* moitié. = Sales have fallen by half.
+E La population *est passée de* cent *à* deux cents habitants. = The population went from one hundred to two hundred inhabitants.
+Q Le loyer a augmenté ___ vingt euros. [« by »] = The rent has gone up by twenty euros. > de / à / en
+Q La facture ___ à trois cents euros. [s'élever, present] = The bill amounts to three hundred euros. > s'élève / élève / s'élèvent
+Q Le nombre de clients est passé de dix ___ quarante. = The number of customers went from ten to forty. > à / de / en
+Q La température a ___ trente degrés. [« reached »] = The temperature reached thirty degrees. > atteint / atteindre / atteinte
+Q On note une baisse ___ dix pour cent. = There has been a ten per cent fall. > de / à / par
+Q Les dépenses ont diminué ___ un tiers. [« by »] = Spending has fallen by a third. > d' / à / par
+Q Le prix ___ passé de deux à trois euros. [perfect] = The price went from two to three euros. > est / a / soit
+Q Les pertes s'___ à un million. [élever, present] = The losses amount to a million. > élèvent / élève / élever
+##
+l'écart (masculin)[les écarts] | the gap
+L'*écart* entre les deux coureurs est d'une moustache. | The *gap* between the two runners is a whisker.
+supérieur à | higher than, greater than
+Mon âge est *supérieur à* celui de mon médecin. | My age is *greater than* my doctor's.
+inférieur à | lower than, less than
+Ce chiffre est *inférieur à* nos espérances et à notre facture. | This figure is *lower than* our hopes and our bill.
+le rang[les rangs] | the rank, the position
+Au premier *rang* des desserts préférés : la mousse au chocolat. | In first *position* among favourite desserts: chocolate mousse.
+à égalité | tied, level
+Les deux équipes sont *à égalité*, l'arbitre aussi. | The two teams are *level*, and so is the referee.
+devancer | to be ahead of, to outstrip
+Le vélo *devance~dépasse* la voiture dans le centre-ville. | The bike *is ahead of* the car in the city centre.
+la disparité[les disparités] | the disparity
+Les *disparités~différences* entre régions concernent aussi les saucisses. | *Disparities* between regions apply to sausages too.
+être à la traîne | to lag behind
+Pour la gymnastique, notre bureau *est à la traîne~est en retard*. | When it comes to exercise, our office *is lagging behind*.
+par rapport à | compared with
+*Par rapport à~Comparé à* l'an dernier, il rit deux fois plus. | *Compared with* last year, he laughs twice as much.
+comparable | comparable
+Deux situations *comparables*, deux cravates différentes. | Two *comparable* situations, two different ties.
+### Le double, deux fois plus, moitié moins: multiplying
+To compare amounts with a **factor**, use **fois** or a multiplying noun.
+T| deux fois plus (de) … que | **deux fois plus de** touristes **qu'**ici | twice as many as
+T| trois fois moins (de) … que | **trois fois moins** cher **que** l'or | a third of the price of
+T| le double, le triple de | Il gagne **le double de** moi. | twice what I earn
+T| moitié moins, la moitié de | Je mange **moitié moins**. | half as much
+! French says « **deux fois plus** grand » where English says "twice **as** big". With **le double**, use **de**: le double **du** prix.
+E Il y a *trois fois plus de* vélos *que* de voitures. = There are three times as many bikes as cars.
+E Ce billet coûte *le double du* prix normal. = This ticket costs twice the normal price.
+E On produit *moitié moins* de déchets. = We produce half as much waste.
+Q Elle travaille deux ___ plus que son chef. = She works twice as much as her boss. > fois / foi / temps
+Q Il y a trois fois plus ___ moutons que d'habitants. = There are three times as many sheep as inhabitants. > de / des / que
+Q Le nouveau loyer représente le ___ de l'ancien. [« twice »] = The new rent is twice the old one. > double / deux / doublé
+Q Ici, le café est deux fois ___ cher qu'à Paris. [« less »] = Here, coffee is half the price it is in Paris. > moins / plus / autant
+Q En hiver, il y a moitié ___ de visiteurs. [« fewer »] = In winter, there are half as many visitors. > moins / plus / demi
+Q Son salaire est le triple ___ mien. = His salary is three times mine. > du / de / que
+Q Ce village a quatre fois plus de chats ___ de chiens. = This village has four times as many cats as dogs. > que / de / comme
+Q Il a payé la ___ du prix. [« half »] = He paid half the price. > moitié / demi / mi
+##
+la tendance[les tendances] | the trend, the tendency
+La *tendance* est claire : les chaussettes reviennent dans les sandales. | The *trend* is clear: socks are back in sandals.
+l'essor (masculin) | the boom, the rapid growth
+Le télétravail a favorisé l'*essor~expansion* du pyjama. | Remote working has favoured the *rapid growth* of pyjamas.
+le déclin | the decline
+Le *déclin* de la cravate réjouit mon cou. | The *decline* of the tie delights my neck.
+s'accentuer | to become more marked
+Le phénomène *s'accentue~s'amplifie* le vendredi après-midi. | The phenomenon *becomes more marked* on Friday afternoons.
+O Le phénomène le vendredi après-midi s'accentue.
+l'engouement (masculin) | the craze, the enthusiasm
+L'*engouement~enthousiasme* pour le pain maison a épuisé ma farine. | The *craze* for home-made bread has used up all my flour.
+gagner du terrain | to gain ground
+Les trottinettes *gagnent du terrain*, surtout sur le trottoir. | Scooters are *gaining ground*, especially on the pavement.
+le phénomène[les phénomènes] | the phenomenon
+Personne n'explique ce *phénomène* : la chaussette unique. | Nobody can explain this *phenomenon*: the single sock.
+émerger | to emerge
+Une nouvelle mode *émerge~apparaît* : le silence. | A new fashion is *emerging*: silence.
+témoigner de | to show, to bear witness to
+Ces files d'attente *témoignent du* succès des crêpes. | These queues *bear witness to* the success of the pancakes.
+refléter | to reflect
+Le menu *reflète* l'humeur du cuisinier. | The menu *reflects* the cook's mood.
+### Tendre à, avoir tendance à, en hausse: describing a trend
+To describe a **gradual movement** without exact figures, use these phrases.
+T| tendre à + inf. | L'écart **tend à** se réduire. | tends to
+T| avoir tendance à + inf. | Il **a tendance à** exagérer. | has a tendency to
+T| être en hausse, en baisse | Le prix **est en baisse**. | is falling
+T| être en voie de + noun | **en voie de** disparition | on the way to, dying out
+! **Avoir tendance à** suits people and habits; **tendre à** sounds more scientific. Neither can be used with **de**.
+E Les distances *tendent à* s'allonger. = Distances are tending to get longer.
+E Les jeunes *ont tendance à* se coucher tard. = Young people tend to go to bed late.
+E Le nombre d'accidents *est en baisse*. = The number of accidents is falling.
+Q Cette mode a ___ à revenir tous les vingt ans. [« tends »] = This fashion tends to come back every twenty years. > tendance / tendu / tendre
+Q L'usage du chèque tend ___ disparaître. = The use of cheques is tending to disappear. > à / de / vers
+Q Les ventes de vélos sont ___ hausse. = Bike sales are rising. > en / à / sur
+Q J'ai tendance ___ oublier les chiffres. = I tend to forget figures. > à / de / pour
+Q Ce métier est en ___ de disparition. [« on the way to »] = This trade is dying out. > voie / voix / vue
+Q Les différences ___ à diminuer. [tendre, present] = The differences are tending to shrink. > tendent / tend / tendre
+Q La consommation de sel est en ___. [« falling »] = Salt consumption is falling. > baisse / bas / basse
+Q On ___ tendance à croire les graphiques. [avoir, present] = People tend to believe graphs. > a / est / ait
+##
+biaisé | biased
+L'enquête est *biaisée* : on n'a interrogé que des boulangers. | The survey is *biased*: only bakers were questioned.
+hors contexte | out of context
+Citée *hors contexte*, sa phrase semblait intelligente. | Quoted *out of context*, his sentence seemed clever.
+gonfler | to inflate
+Il *gonfle* les chiffres comme des ballons d'anniversaire. | He *inflates* figures like birthday balloons.
+la corrélation[les corrélations] | the correlation
+La *corrélation* entre glaces et coups de soleil ne prouve rien. | The *correlation* between ice cream and sunburn proves nothing.
+significatif[significative] | significant
+Une différence de deux cheveux n'est pas *significative*. | A difference of two hairs isn't *significant*.
+arrondir | to round (up or down)
+Il *arrondit* toujours son âge vers le bas. | He always *rounds* his age *down*.
+la marge d'erreur[les marges d'erreur] | the margin of error
+Avec une telle *marge d'erreur*, autant lancer une pièce. | With such a *margin of error*, you might as well toss a coin.
+minimiser | to play down, to minimise
+Le rapport *minimise* le rôle du chat dans l'incident. | The report *plays down* the cat's role in the incident.
+passer sous silence | to leave unmentioned, to keep quiet about
+On a *passé sous silence* le résultat le plus gênant. | The most awkward result was *left unmentioned*.
+l'esprit critique (masculin) | critical thinking
+L'*esprit critique* se perd dès qu'on parle de football. | *Critical thinking* disappears as soon as football comes up.
+### Près de, quelque, une trentaine de: approximate figures
+Watch out for **approximate** figures: they can hide a lot.
+T| environ, à peu près | **environ** mille personnes | about
+T| près de (just under) | **près de** mille euros | nearly
+T| une dizaine, une trentaine de | **une trentaine de** voitures | about thirty
+T| quelque + number (invariable) | **quelque** deux cents élèves | some two hundred
+! **Quelque** meaning "about" never takes **-s**: quelque trois cents. But **quelques** centaines (a few hundred). The suffix **-aine** only works with 8, 10, 12, 15, 20, 30, 40, 50, 60 and 100.
+E *Une centaine de* pigeons occupent la place. = About a hundred pigeons occupy the square.
+E Il a répondu à *près de* vingt questions. = He answered nearly twenty questions.
+E *Quelque* cinq cents clients ont répondu. = Some five hundred customers replied.
+Q Une ___ de témoins ont ri. [« about ten »] = About ten witnesses laughed. > dizaine / dixième / dix
+Q Le sondage a coûté ___ de mille euros. [« nearly »] = The survey cost nearly a thousand euros. > près / prêt / proche
+Q ___ deux mille personnes ont voté. [« some », about] = Some two thousand people voted. > Quelque / Quelques / Quel que
+Q Il y avait une vingtaine ___ chaises. = There were about twenty chairs. > de / des / en
+Q On compte à ___ près cent oies. [« about »] = There are about a hundred geese. > peu / plus / moins
+Q J'ai attendu ___ une heure. [« about »] = I waited for about an hour. > environ / enviée / entouré
+Q Une ___ de villages sont concernés. [« about a hundred »] = About a hundred villages are affected. > centaine / centième / cent
+Q ___ centaines d'électeurs ont changé d'avis. [« a few »] = A few hundred voters changed their minds. > Quelques / Quelque / Quelles

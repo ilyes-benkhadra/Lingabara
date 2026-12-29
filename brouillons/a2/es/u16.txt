@@ -1,0 +1,229 @@
+##
+el correo electrónico | le courriel
+Te envié un *correo electrónico~correo~email~mail* esta mañana. | Je t'ai envoyé un *courriel* ce matin.
+O Te envié esta mañana un correo electrónico.
+el asunto | l'objet (d'un message)
+Escribe siempre un *asunto* claro y corto. | Écris toujours un *objet* clair et court.
+O Escribe siempre un asunto corto y claro.
+el archivo | le fichier
+No puedo abrir el *archivo~fichero*. | Je ne peux pas ouvrir le *fichier*.
+adjuntar | joindre (un fichier)
+No olvides *adjuntar* tu currículum. | N'oublie pas de *joindre* ton CV.
+hacer clic | cliquer
+*Haga clic~Pulse~Pinche~Clique~Hagan clic~Haced clic~Pulsen~Pulsad~Pinchen~Pinchad~Cliquen* en el botón azul. | *Cliquez* sur le bouton bleu.
+borrar~eliminar | supprimer
+He *borrado~eliminado~suprimido* tu mensaje sin querer. | J'ai *supprimé* ton message sans le vouloir.
+O He borrado sin querer tu mensaje.
+guardar | enregistrer
+*Guarda* el documento antes de cerrar el programa. | *Enregistre* le document avant de fermer le programme.
+O Guarda, antes de cerrar el programa, el documento.
+reenviar | transférer (un message)
+¿Me puedes *reenviar* el correo de Sara? | Tu peux me *transférer* le mail de Sara ?
+la arroba | l'arobase
+Mi dirección es lina, *arroba*, correo punto es. | Mon adresse est lina, *arobase*, correo point es.
+la bandeja de entrada | la boîte de réception
+Tengo cien mensajes en la *bandeja de entrada~bandeja*. | J'ai cent messages dans ma *boîte de réception*.
+O Tengo en la bandeja de entrada cien mensajes.
+### Commencer et finir un message : Estimado, un saludo
+H| Situation | Début | Fin
+T| Formel | Estimado señor Ruiz: | Atentamente,
+T| Formel | Estimada señora López: | Un cordial saludo,
+T| Assez formel | Buenos días, Marta: | Un saludo,
+T| Amical | Hola, Lina: | Un abrazo,
+T| Très proche | Querido Karim: | Besos,
+« Estimado » et « querido » s'accordent : **Estimada** señora, **Queridos** amigos.
+! Après la formule de début, on met **deux points** en espagnol, pas une virgule.
+E *Estimado* señor García: = Cher monsieur García,
+E *Querida* abuela: = Chère grand-mère,
+E *Atentamente*, Nora Sánchez = Cordialement, Nora Sánchez
+Q ___ señora Ruiz: [estimado] = Chère madame Ruiz, > Estimada / Estimado / Estimadas
+Q ___ amigos: [querido] = Chers amis, > Queridos / Querido / Querida
+Q Un ___, Pedro [à un ami] = Je t'embrasse, Pedro > abrazo~beso / atento / señor
+Q ___ señor director: [formel] = Monsieur le directeur, > Estimado~Distinguido / Hola / Estimada
+Q ___ Lina: [une amie] = Chère Lina, > Querida / Querido / Estimado
+Q Un cordial ___, Ana Gil [formel] = Cordialement, Ana Gil > saludo / beso / abrazos
+Q ___ padres: [querido] = Chers parents, > Queridos / Querido / Queridas
+Q ___ señoras: [estimado] = Mesdames, > Estimadas / Estimada / Estimados
+##
+agradecer | remercier
+Le *agradezco* su respuesta rápida. | Je vous *remercie* de votre réponse rapide.
+O Le agradezco su rápida respuesta.
+atentamente~cordialmente | cordialement
+Espero su respuesta. *Atentamente~Cordialmente~Saludos cordiales~Un cordial saludo~Un saludo~Saludos*, Luis Gómez. | J'attends votre réponse. *Cordialement*, Luis Gómez.
+el saludo | la salutation
+Mi jefe termina todos sus correos con «Un *saludo*». | Mon chef termine tous ses mails par « *Salutations* ».
+el beso | la bise
+Un *beso* muy fuerte para todos. | Une grosse *bise* à tous.
+el abrazo | l'accolade, le câlin
+Te mando un *abrazo* desde París. | Je t'envoie un *câlin* de Paris.
+O Te mando desde París un abrazo.
+nos vemos pronto | on se voit bientôt
+Bueno, *nos vemos pronto~nos veremos pronto*. | Bon, *on se voit bientôt*.
+a la espera de | dans l'attente de
+Quedo *a la espera de~en espera de* su respuesta. | Je reste *dans l'attente de* votre réponse.
+el destinatario | le destinataire
+El *destinatario* no ha recibido el paquete. | Le *destinataire* n'a pas reçu le colis.
+formal | formel
+Este mensaje es demasiado *formal* para un amigo. | Ce message est trop *formel* pour un ami.
+O Este mensaje para un amigo es demasiado formal.
+tutear | tutoyer
+En España se *tutea* mucho a la gente. | En Espagne, on *tutoie* beaucoup les gens.
+### Écrire avec « usted » : le, la, su
+Avec **usted**, tout se conjugue à la 3e personne : verbe, pronoms et possessifs.
+T| tú | usted
+T| ¿Cómo estás? | ¿Cómo está?
+T| Te escribo porque… | Le escribo porque…
+T| tu carta | su carta
+T| Gracias por tu tiempo. | Gracias por su tiempo.
+T| Llámame. | Llámeme.
+À plusieurs personnes : **ustedes**, « les escribo », « sus preguntas ».
+! Ne mélange pas « tú » et « usted » dans le même message.
+E *Le* escribo para pedir información. = Je vous écris pour demander des renseignements.
+E He recibido *su* mensaje, señora. = J'ai reçu votre message, madame.
+E *Llámeme* cuando quiera. = Appelez-moi quand vous voulez.
+Q Señor Ruiz, ___ escribo por el anuncio. = Monsieur Ruiz, je vous écris au sujet de l'annonce. > le / te / se
+Q Gracias por ___ respuesta, señora. = Merci pour votre réponse, madame. > su / tu / la suya
+Q ¿Cuándo ___ usted venir? [poder] = Quand pouvez-vous venir ? > puede / puedes / pueden
+Q ___ sus datos aquí, por favor. [escribir, usted] = Écrivez vos coordonnées ici, s'il vous plaît. > Escriba / Escribe / Escribes
+Q Señores, ___ esperamos el lunes. = Messieurs, nous vous attendons lundi. > los~les / os / le
+Q Doctora, ¿___ usted este documento? [necesitar] = Docteur, avez-vous besoin de ce document ? > necesita / necesitas / necesite
+Q Le agradezco ___ ayuda. = Je vous remercie de votre aide. > su / tu / le
+Q ___ usted mañana, por favor. [llamar] = Appelez demain, s'il vous plaît. > Llame / Llama / Llamas
+##
+informar | informer
+Les *informo* de que la oficina estará cerrada. | Je vous *informe* que le bureau sera fermé.
+el tema | le sujet
+Hablaremos de este *tema~asunto* en la reunión. | Nous parlerons de ce *sujet* à la réunion.
+O Hablaremos en la reunión de este tema.
+la solicitud | la demande
+Hemos recibido su *solicitud* de empleo. | Nous avons reçu votre *demande* d'emploi.
+el plazo | le délai
+El *plazo* termina el treinta de junio. | Le *délai* se termine le trente juin.
+acerca de~sobre{au sujet de} | au sujet de
+Tengo una pregunta *acerca de~sobre~respecto a~respecto de~a propósito de* la factura. | J'ai une question *au sujet de* la facture.
+O Tengo acerca de la factura una pregunta.
+adjunto | ci-joint
+*Adjunto* encontrará mi currículum. | Vous trouverez *ci-joint* mon CV.
+solucionar~resolver | résoudre
+Esperamos *solucionar~resolver* el problema pronto. | Nous espérons *résoudre* le problème bientôt.
+O Esperamos solucionar pronto el problema.
+el motivo | la raison, le motif
+El *motivo~objeto* de mi carta es el siguiente. | Le *motif* de ma lettre est le suivant.
+lo antes posible~cuanto antes | dès que possible
+Contésteme *lo antes posible~cuanto antes~tan pronto como sea posible~en cuanto sea posible~lo más pronto posible~en cuanto pueda~tan pronto como pueda*, por favor. | Répondez-moi *dès que possible*, s'il vous plaît.
+O Contésteme, por favor, lo antes posible.
+estar a su disposición | être à votre disposition
+*Estoy a su disposición~Quedo a su disposición* para cualquier pregunta. | Je *suis à votre disposition* pour toute question.
+O Estoy para cualquier pregunta a su disposición.
+### Poser une question avec tact : quisiera saber si
+Une question glissée dans une phrase est plus polie. L'ordre des mots ne change pas.
+T| ¿Está libre el piso? | Quisiera saber **si** el piso está libre.
+T| ¿Cuánto cuesta? | ¿Podría decirme **cuánto** cuesta?
+T| ¿Cuándo empieza? | Me gustaría saber **cuándo** empieza.
+T| ¿Qué necesito? | No sé **qué** necesito.
+**Si** pour une réponse par oui ou non ; sinon, le mot de la question avec son **accent**.
+! « Si » (si) sans accent, « sí » (oui) avec accent.
+E Quisiera saber *si* el puesto está libre. = Je voudrais savoir si le poste est libre.
+E ¿Podría decirme *dónde* está la oficina? = Pourriez-vous me dire où est le bureau ?
+E Me gustaría saber *cuánto* cuesta el curso. = J'aimerais savoir combien coûte le cours.
+Q Quisiera saber ___ hay plazas libres. [oui ou non] = Je voudrais savoir s'il y a des places libres. > si / sí / que
+Q ¿Podría decirme ___ empieza el curso? [date] = Pourriez-vous me dire quand commence le cours ? > cuándo / cuando / cuánto
+Q Me gustaría saber ___ cuesta. [prix] = J'aimerais savoir combien ça coûte. > cuánto / cuanto / cuál
+Q No sé ___ documentos necesito. [quels] = Je ne sais pas de quels documents j'ai besoin. > qué / que / cómo
+Q ¿Sabe usted ___ está la estación? [lieu] = Savez-vous où est la gare ? > dónde / donde / adónde
+Q ¿Me puede explicar ___ funciona? [manière] = Pouvez-vous m'expliquer comment ça marche ? > cómo / como / qué
+Q Pregunta ___ el precio incluye el desayuno. [oui ou non] = Il demande si le prix inclut le petit déjeuner. > si / que / sí
+Q Quisiera ___ quién es el responsable. [saber] = Je voudrais savoir qui est le responsable. > saber / sé / sepa
+##
+la frase | la phrase
+Esta *frase~oración* es demasiado larga. | Cette *phrase* est trop longue.
+la falta{la faute (d'orthographe)} | la faute (d'orthographe)
+He encontrado tres *faltas~errores* en tu texto. | J'ai trouvé trois *fautes* dans ton texte.
+O He encontrado en tu texto tres faltas.
+la ortografía | l'orthographe
+La *ortografía* española es bastante fácil. | L'*orthographe* espagnole est assez facile.
+la gramática | la grammaire
+Estudio *gramática* diez minutos al día. | J'étudie la *grammaire* dix minutes par jour.
+O Estudio diez minutos al día gramática.
+la coma | la virgule
+Falta una *coma* después de «hola». | Il manque une *virgule* après « hola ».
+O Falta después de «hola» una coma.
+la mayúscula | la majuscule
+Los meses se escriben sin *mayúscula~mayúsculas*. | Les mois s'écrivent sans *majuscule*.
+O Los meses sin mayúscula se escriben.
+el párrafo | le paragraphe
+Divide tu texto en tres *párrafos*. | Divise ton texte en trois *paragraphes*.
+O Divide en tres párrafos tu texto.
+el borrador | le brouillon
+Primero escribo un *borrador* a mano. | J'écris d'abord un *brouillon* à la main.
+O Primero escribo a mano un borrador.
+releer | relire
+*Relee~Vuelve a leer~Repasa* tu correo antes de enviarlo. | *Relis* ton mail avant de l'envoyer.
+O Relee, antes de enviarlo, tu correo.
+el acento~la tilde | l'accent
+La palabra «café» lleva *acento~tilde*. | Le mot « café » porte un *accent*.
+### Où mettre l'accent écrit
+La voix appuie sur une syllabe. La règle dépend de la **dernière lettre**.
+T| Finit par voyelle, n, s | on appuie sur l'avant-dernière | **ca**sa, **ha**blan, **jo**ven
+T| Finit par une autre consonne | on appuie sur la dernière | ha**blar**, ciu**dad**
+T| Le mot ne suit pas la règle | on écrit un accent | caf**é**, l**á**piz, m**é**dico
+L'accent distingue aussi des mots : **tú** (tu), **tu** (ton) ; **él** (il), **el** (le) ; **sí** (oui), **si** (si) ; **mí** (moi), **mi** (mon).
+! Au pluriel, l'accent peut disparaître : « canción », mais « canciones » ; ou apparaître : « joven », mais « jóvenes ».
+E El *médico* habla *inglés*. = Le médecin parle anglais.
+E *Tú* tienes *tu* libro. = Toi, tu as ton livre.
+E Las *canciones* son para *mí*. = Les chansons sont pour moi.
+Q El ___ está aquí. [médecin] = Le médecin est ici. > médico / medico / medicó
+Q Estas ___ son bonitas. [chansons] = Ces chansons sont belles. > canciones / canciónes / cancionés
+Q ¿Es para ___? [moi] = C'est pour moi ? > mí / mi / me
+Q ___ llega mañana. [il] = Il arrive demain. > Él / El / Lo
+Q ___, quiero café. [oui] = Oui, je veux du café. > Sí / Si / Sé
+Q Ayer yo ___ con Lina. [hablar] = Hier, j'ai parlé avec Lina. > hablé / hable / habló
+Q ¿Dónde está ___ casa? [ta] = Où est ta maison ? > tu / tú / tuya
+Q El autobús va al ___. [aéroport] = Le bus va à l'aéroport. > aeropuerto / aéropuerto / aeropuérto
+##
+el nivel | le niveau
+Mi *nivel* de español es mucho mejor que antes. | Mon *niveau* d'espagnol est bien meilleur qu'avant.
+continuar | continuer
+Vamos a *continuar~seguir* con el nivel siguiente. | Nous allons *continuer* avec le niveau suivant.
+O Vamos a continuar con el siguiente nivel.
+con fluidez | couramment
+Karim habla español *con fluidez~fluidamente~con soltura*. | Karim parle *couramment* espagnol.
+O Karim habla con fluidez español.
+expresarse | s'exprimer
+Ya puedo *expresarme* sin traducir. | Je peux déjà m'*exprimer* sans traduire.
+la conversación | la conversation
+Tuvimos una *conversación~charla* muy interesante. | Nous avons eu une *conversation* très intéressante.
+O Tuvimos una muy interesante conversación.
+la pronunciación | la prononciation
+Escuchar canciones ayuda con la *pronunciación*. | Écouter des chansons aide pour la *prononciation*.
+practicar | pratiquer
+*Practico* con mis vecinos colombianos. | Je *pratique* avec mes voisins colombiens.
+la etapa | l'étape
+Esta *etapa~fase* ha terminado, empieza otra. | Cette *étape* est terminée, une autre commence.
+O Esta etapa ha terminado otra empieza.
+el reto~el desafío | le défi
+Mi próximo *reto~desafío* es leer una novela. | Mon prochain *défi* est de lire un roman.
+atreverse a | oser
+Ya me *atrevo a* hablar por teléfono en español. | J'*ose* maintenant parler au téléphone en espagnol.
+O Ya me atrevo a hablar en español por teléfono.
+### Bilan : choisir le bon temps
+T| Habitude aujourd'hui | présent | **Estudio** cada día.
+T| Action en cours | estar + gérondif | **Estoy estudiando**.
+T| Passé lié à aujourd'hui | passé composé | Hoy **he estudiado**.
+T| Passé fini | passé simple | Ayer **estudié**.
+T| Décor, habitude passée | imparfait | Antes **estudiaba** solo.
+T| Avant un autre passé | plus-que-parfait | Ya **había estudiado**.
+T| Projet proche | ir a + infinitif | **Voy a estudiar**.
+T| Prévision, promesse | futur | **Estudiaré** más.
+! Cherche le petit mot qui donne le temps : ahora, hoy, ayer, antes, mañana.
+E Antes no *entendía* nada, y ahora *entiendo* las canciones. = Avant, je ne comprenais rien, et maintenant je comprends les chansons.
+E Este año *he aprendido* mucho. = Cette année, j'ai beaucoup appris.
+E El año que viene *hablaré* mejor. = L'année prochaine, je parlerai mieux.
+Q Ayer ___ una carta en español. [escribir, yo] = Hier, j'ai écrit une lettre en espagnol. > escribí / escribía / escribiré
+Q Antes no ___ hablar español. [saber, yo] = Avant, je ne savais pas parler espagnol. > sabía / supe / sabré
+Q Ahora mismo estoy ___ un ejercicio. [hacer] = En ce moment, je suis en train de faire un exercice. > haciendo / hecho / hacer
+Q Mañana ___ el examen. [tener, nosotros] = Demain, nous aurons l'examen. > tendremos / teníamos / tuvimos
+Q Hoy todavía no ___ nada. [estudiar, yo] = Aujourd'hui, je n'ai encore rien étudié. > he estudiado / estudiaba / estudiaré
+Q Cuando llegué, la clase ya ___ empezado. [haber] = Quand je suis arrivé, le cours avait déjà commencé. > había / ha / habrá
+Q De niña, Lina ___ mucho. [leer] = Enfant, Lina lisait beaucoup. > leía / leyó / lee
+Q Todos los días ___ diez palabras nuevas. [aprender, yo, ahora] = Tous les jours, j'apprends dix mots nouveaux. > aprendo / aprendí / aprenderé

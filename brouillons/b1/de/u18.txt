@@ -1,0 +1,213 @@
+##
+der Ablauf[die Abläufe] | le déroulement, le processus
+Ich erkläre Ihnen kurz den *Ablauf~Verlauf* des Kurses. | Je vous explique rapidement le *déroulement* du cours.
+die Reihenfolge[die Reihenfolgen] | l'ordre (de succession)
+Die *Reihenfolge* der Schritte ist sehr wichtig. | L'*ordre* des étapes est très important.
+anschließend | ensuite
+Erst waschen, *anschließend~danach~dann* gut trocknen lassen. | D'abord laver, *ensuite* bien laisser sécher.
+zunächst | tout d'abord
+*Zunächst~Zuerst~Als Erstes~Erst~Zuallererst* sollte man alle Teile auf den Boden legen. | *Tout d'abord*, il faudrait poser toutes les pièces par terre.
+gleichzeitig | en même temps
+Man kann nicht *gleichzeitig~zugleich~zur gleichen Zeit* fahren und tippen. | On ne peut pas conduire et taper un message *en même temps*.
+O Man kann nicht gleichzeitig tippen und fahren.
+O Man kann nicht fahren und gleichzeitig tippen.
+O Man kann nicht tippen und gleichzeitig fahren.
+der Vorgang[die Vorgänge] | le processus, l'opération
+Wiederholen Sie den *Vorgang* dreimal hintereinander. | Répétez l'*opération* trois fois de suite.
+O Wiederholen Sie dreimal hintereinander den Vorgang.
+die Vorbereitung[die Vorbereitungen] | la préparation
+Eine gute *Vorbereitung* ist schon die halbe Arbeit. | Une bonne *préparation*, c'est déjà la moitié du travail.
+überspringen[hat übersprungen] | sauter (une étape)
+Diesen Schritt darf man auf keinen Fall *überspringen~auslassen*. | Il ne faut en aucun cas *sauter* cette étape.
+schrittweise | étape par étape
+Wir erhöhen die Temperatur *schrittweise~Schritt für Schritt~stufenweise~nach und nach*. | Nous augmentons la température *étape par étape*.
+O Wir erhöhen schrittweise die Temperatur.
+fertigstellen[hat fertiggestellt] | achever
+Bis Montag müssen wir das Projekt *fertigstellen~beenden~abschließen~fertig machen*. | Nous devons *achever* le projet d'ici lundi.
+### Décrire une fabrication : le passif au présent
+Pour décrire un procédé, l'allemand emploie beaucoup le **passif présent** : **wird / werden** + participe.
+T| recette | Der Teig wird geknetet. | on pétrit la pâte
+T| pluriel | Die Eier werden geschlagen. | on bat les œufs
+T| avec modal | Der Teig muss geknetet werden. | la pâte doit être pétrie
+! Avec un verbe de mode, on a **participe + werden** à la fin : « muss gebacken **werden** ».
+E Zuerst *wird* das Wasser *erhitzt*. = On chauffe d'abord l'eau.
+E Dann *werden* die Blätter *hinzugefügt*. = Ensuite, on ajoute les feuilles.
+E Der Tee *muss* heiß *getrunken werden*. = Le thé doit être bu chaud.
+Q Die Tomaten ___ klein geschnitten. [werden, présent] = On coupe les tomates en petits morceaux. > werden / wird / wurde
+Q Der Käse ___ drei Monate gelagert. [werden, présent] = On conserve le fromage pendant trois mois. > wird / werden / wirst
+Q Die Oliven werden im November ___. [ernten] = Les olives sont récoltées en novembre. > geerntet / ernten / erntet
+Q Die Suppe muss langsam gekocht ___. [werden] = La soupe doit être cuite lentement. > werden / wird / worden
+Q Zum Schluss wird alles ___. [mischen] = À la fin, on mélange le tout. > gemischt / mischen / mischt
+Q Wie ___ Schokolade gemacht? [werden, présent] = Comment fabrique-t-on le chocolat ? > wird / werden / werdet
+Q Das Fleisch kann auch gegrillt ___. [werden] = La viande peut aussi être grillée. > werden / geworden / wird
+Q Die Flaschen werden zweimal ___. [spülen] = On rince les bouteilles deux fois. > gespült / spülen / spült
+##
+der Heimwerker[die Heimwerker] | le bricoleur
+Mein Bruder ist ein leidenschaftlicher *Heimwerker*. | Mon frère est un *bricoleur* passionné.
+sägen | scier
+*Säg~Säge* das Brett genau in der Mitte durch. | *Scie* la planche exactement au milieu.
+das Brett[die Bretter] | la planche
+Aus alten *Brettern* hat er ein Bücherregal gebaut. | Avec de vieilles *planches*, il a construit une bibliothèque.
+streichen[hat gestrichen] | peindre (un mur)
+Dieses Wochenende *streichen* wir das Kinderzimmer. | Ce week-end, nous *peignons* la chambre des enfants.
+der Pinsel[die Pinsel] | le pinceau
+Vergiss nicht, den *Pinsel* sofort auszuwaschen. | N'oublie pas de laver le *pinceau* tout de suite.
+O Vergiss nicht, sofort den Pinsel auszuwaschen.
+die Leiter[die Leitern] | l'échelle
+Halt bitte die *Leiter* fest, während ich hochsteige. | Tiens bien l'*échelle* pendant que je monte.
+der Schraubenzieher[die Schraubenzieher] | le tournevis
+Mit diesem *Schraubenzieher~Schraubendreher* geht es nicht, er ist zu dick. | Ça ne marche pas avec ce *tournevis*, il est trop gros.
+abschleifen[hat abgeschliffen] | poncer
+Der alte Tisch wird zuerst *abgeschliffen~geschliffen* und dann lackiert. | On *ponce* d'abord la vieille table, puis on la vernit.
+gerade (hängen) | droit
+Hängt das Bild jetzt *gerade*? | Est-ce que le tableau est *droit* maintenant ?
+O Hängt jetzt das Bild gerade?
+schief | de travers
+Nein, es hängt immer noch *schief~schräg*. | Non, il est toujours *de travers*.
+O Nein, es hängt noch immer schief.
+### Donne-le-lui : gib es ihm, zeig sie mir
+Avec **deux compléments**, voici l'ordre.
+T| deux noms | datif + accusatif | Gib dem Kind den Pinsel.
+T| un pronom, un nom | pronom d'abord | Gib ihn dem Kind. / Gib ihm den Pinsel.
+T| deux pronoms | accusatif + datif | Gib ihn ihm.
+! Avec **deux pronoms**, l'ordre s'inverse : l'accusatif passe **avant** le datif : « Ich zeige **es dir** ».
+E Wo ist der Hammer? Gib *ihn mir* bitte. = Où est le marteau ? Donne-le-moi, s'il te plaît.
+E Ich erkläre *es dir* noch einmal. = Je te l'explique encore une fois.
+E Er hat *seinem Bruder* die Säge geliehen. = Il a prêté la scie à son frère.
+O Er hat die Säge seinem Bruder geliehen.
+Q Die Leiter? Ich bringe ___ dir morgen. = L'échelle ? Je te l'apporte demain. > sie / ihr / es
+Q Kannst du es ___ zeigen? [ich] = Peux-tu me le montrer ? > mir / mich / ich
+Q Der Pinsel? Ich gebe ___ dir gleich. = Le pinceau ? Je te le donne tout de suite. > ihn / ihm / er
+Q Er hat ___ Nachbarn die Bohrmaschine geliehen. [der, singulier] = Il a prêté la perceuse au voisin. > dem / den / der
+Q Das Buch? Ich habe es ___ schon gegeben. [sie, une femme] = Le livre ? Je le lui ai déjà donné. > ihr / sie / ihm
+Q Schick ___ doch eine Postkarte! [er] = Envoie-lui donc une carte postale ! > ihm / ihn / er
+Q Die Nägel? Gib ___ mir bitte. = Les clous ? Donne-les-moi, s'il te plaît. > sie / ihnen / es
+Q Hast du deiner Schwester ___ Schlüssel gegeben? [der] = As-tu donné la clé à ta sœur ? > den / dem / der
+##
+die Sicherheit | la sécurité
+Aus Gründen der *Sicherheit* bleibt der Turm geschlossen. | Pour des raisons de *sécurité*, la tour reste fermée.
+der Notausgang[die Notausgänge] | la sortie de secours
+Die *Notausgänge* befinden sich links und rechts. | Les *sorties de secours* se trouvent à gauche et à droite.
+O Die Notausgänge befinden sich rechts und links.
+der Feuerlöscher[die Feuerlöscher] | l'extincteur
+Neben der Küche hängt ein *Feuerlöscher*. | Il y a un *extincteur* à côté de la cuisine.
+betreten[betritt, hat betreten] | entrer dans, pénétrer
+Es ist verboten, die Baustelle zu *betreten*. | Il est interdit de *pénétrer* sur le chantier.
+berühren | toucher
+Bitte die Bilder nicht *berühren~anfassen*. | Prière de ne pas *toucher* les tableaux.
+O Bitte nicht die Bilder berühren.
+ätzend | corrosif
+Dieses Mittel ist *ätzend*, trag bitte Handschuhe. | Ce produit est *corrosif*, porte des gants, s'il te plaît.
+O Dieses Mittel ist ätzend, trag Handschuhe, bitte.
+der Handschuh[die Handschuhe] | le gant
+Ohne *Handschuhe* frieren mir die Finger ab. | Sans *gants*, j'ai les doigts gelés.
+O Ohne Handschuhe frieren die Finger mir ab.
+rutschig | glissant
+Der Boden ist frisch geputzt und noch *rutschig~glatt*. | Le sol vient d'être lavé et il est encore *glissant*.
+explodieren[ist explodiert] | exploser
+Die Flasche ist im Gefrierfach *explodiert~geplatzt*. | La bouteille a *explosé* dans le congélateur.
+das Gift[die Gifte] | le poison
+Für Hunde ist Schokolade *Gift*. | Pour les chiens, le chocolat est un *poison*.
+### Interdire et obliger : ist zu + infinitif, ist verboten
+Sur les panneaux et dans les règlements : **sein + zu** + infinitif = « doit être fait » ou « peut être fait ».
+T| obligation | Die Tür ist zu schließen. | la porte doit être fermée
+T| interdiction | Rauchen ist verboten. | interdit de fumer
+T| interdiction, panneau | Betreten verboten! | défense d'entrer
+T| possibilité | Das ist leicht zu verstehen. | c'est facile à comprendre
+! C'est le contexte qui dit s'il s'agit d'une **obligation** ou d'une **possibilité**.
+E Der Helm *ist* immer *zu* tragen. = Le casque doit toujours être porté.
+E *Parken verboten*! = Défense de stationner !
+E Dieses Schild *ist* schwer *zu* lesen. = Ce panneau est difficile à lire.
+Q Die Fenster ___ abends zu schließen. [sein] = Les fenêtres doivent être fermées le soir. > sind / ist / werden
+Q Die Maschine ist täglich ___. [reinigen] = La machine doit être nettoyée tous les jours. > zu reinigen / reinigen / gereinigt
+Q Hier ist ___ verboten. [rauchen] = Ici, il est interdit de fumer. > Rauchen~das Rauchen / Geraucht / Raucher
+Q Seine Schrift ist kaum zu ___. [lesen] = Son écriture est à peine lisible. > lesen / gelesen / liest
+Q Der Unfall ist sofort ___ melden. = L'accident doit être signalé immédiatement. > zu / um / für
+Q Eintritt ___! Privat. = Entrée interdite ! Privé. > verboten / verbietet / Verbot
+Q Das Problem ist leicht ___. [lösen] = Le problème est facile à résoudre. > zu lösen / lösen / löst
+Q Kinder ___ hier nicht spielen. [interdiction, dürfen] = Les enfants n'ont pas le droit de jouer ici. > dürfen / darf / dürft
+##
+der Teig[die Teige] | la pâte
+Der *Teig* muss eine Stunde an einem warmen Ort ruhen. | La *pâte* doit reposer une heure dans un endroit chaud.
+kneten | pétrir
+*Kneten* Sie den Teig, bis er nicht mehr klebt. | *Pétrissez* la pâte jusqu'à ce qu'elle ne colle plus.
+die Hefe | la levure
+Ohne *Hefe* geht das Brot nicht auf. | Sans *levure*, le pain ne lève pas.
+reiben[hat gerieben] | râper
+Zum Schluss *reibt* man etwas Käse über die Nudeln. | Pour finir, on *râpe* un peu de fromage sur les pâtes.
+das Blech[die Bleche] | la plaque (de four)
+Legen Sie die Kekse mit etwas Abstand auf das *Blech~Backblech*. | Posez les biscuits sur la *plaque*, un peu espacés.
+der Keks[die Kekse] | le biscuit
+Die *Kekse~Plätzchen* sind schon alle weg. | Les *biscuits* ont déjà tous disparu.
+O Die Kekse sind alle schon weg.
+köcheln | mijoter
+Die Soße muss zwei Stunden lang leise *köcheln~kochen*. | La sauce doit *mijoter* doucement pendant deux heures.
+vorheizen[hat vorgeheizt] | préchauffer
+Den Ofen auf hundertachtzig Grad *vorheizen*. | *Préchauffer* le four à cent quatre-vingts degrés.
+der Kochlöffel[die Kochlöffel] | la cuillère en bois
+Rühren Sie alles vorsichtig mit einem *Kochlöffel~Holzlöffel* um. | Remuez le tout délicatement avec une *cuillère en bois*.
+abschmecken[hat abgeschmeckt] | goûter et assaisonner
+Vor dem Servieren noch einmal mit Salz *abschmecken*. | Avant de servir, *goûter et rectifier* en sel.
+### Le participe présent : kochendes Wasser
+Le **Partizip I** = infinitif + **-d** : kochen → kochen**d**. Devant un nom, il prend les terminaisons de l'adjectif. Il exprime une action **en cours**.
+T| en cours | kochendes Wasser | de l'eau bouillante
+T| terminé | gekochtes Wasser | de l'eau bouillie
+T| adverbe | Er kam lachend herein. | il est entré en riant
+! **Partizip I** : actif, en cours (« das **schlafende** Kind ») ; **Partizip II** : passif ou accompli (« das **gekochte** Ei »).
+E Vorsicht, *kochendes* Wasser! = Attention, eau bouillante !
+E Weck das *schlafende* Kind nicht. = Ne réveille pas l'enfant qui dort.
+O Weck nicht das schlafende Kind.
+E Sie antwortete *lächelnd*. = Elle a répondu en souriant.
+Q Gib die Nudeln in ___ Wasser. [kochen, en cours] = Mets les pâtes dans l'eau bouillante. > kochendes / gekochtes / kochende
+Q Er kam ___ nach Hause. [weinen, en cours] = Il est rentré en pleurant. > weinend / geweint / weinen
+Q Das ___ Baby hat Hunger. [schreien, en cours] = Le bébé qui crie a faim. > schreiende / geschriene / schreiend
+Q Ein ___ Ei, bitte! [kochen, terminé] = Un œuf dur, s'il vous plaît ! > gekochtes / kochendes / gekochter
+Q Die ___ Preise machen allen Sorgen. [steigen, en cours] = La hausse des prix inquiète tout le monde. > steigenden / gestiegen / steigende
+Q Im ___ Jahr fahren wir nach Oslo. [kommen, en cours] = L'année prochaine, nous irons à Oslo. > kommenden / gekommenen / kommende
+Q Sie saßen ___ am Tisch. [schweigen, en cours] = Ils étaient assis à table en silence. > schweigend / geschwiegen / schweigen
+Q Man soll ___ Hunde nicht wecken. [schlafen, en cours] = Il ne faut pas réveiller les chiens qui dorment. > schlafende / geschlafene / schlafend
+##
+der Würfel[die Würfel] | le dé
+Wer mit dem *Würfel* eine Sechs hat, darf noch einmal. | Celui qui fait un six au *dé* rejoue.
+der Spieler[die Spieler] | le joueur
+Jeder *Spieler* bekommt am Anfang sieben Karten. | Chaque *joueur* reçoit sept cartes au début.
+O Jeder Spieler bekommt sieben Karten am Anfang.
+das Spielfeld[die Spielfelder] | le plateau de jeu, le terrain
+In der Mitte des *Spielfelds~Spielbretts* liegen die Münzen. | Les pièces sont au milieu du *plateau*.
+die Spielfigur[die Spielfiguren] | le pion
+Stell deine *Spielfigur~Figur* auf das erste Feld. | Place ton *pion* sur la première case.
+O Stell auf das erste Feld deine Spielfigur.
+die Runde[die Runden] | la manche, le tour
+Nach fünf *Runden* zählt man die Punkte zusammen. | Après cinq *manches*, on additionne les points.
+der Punkt[die Punkte] | le point
+Mir fehlen noch zwei *Punkte* bis zum Sieg. | Il me manque encore deux *points* pour gagner.
+aussetzen[hat ausgesetzt] | passer son tour
+Pech gehabt, du musst eine Runde *aussetzen*. | Pas de chance, tu dois *passer ton tour*.
+mogeln~schummeln | tricher
+Mein kleiner Bruder *mogelt~schummelt~betrügt* bei jedem Spiel. | Mon petit frère *triche* à chaque jeu.
+das Pech | la malchance
+So ein *Pech*! | Quelle *malchance* !
+die Spielregel[die Spielregeln] | la règle du jeu
+Lies uns bitte zuerst die *Spielregeln~Regeln* vor. | Lis-nous d'abord les *règles du jeu*, s'il te plaît.
+O Lies uns zuerst bitte die Spielregeln vor.
+O Lies uns bitte die Spielregeln zuerst vor.
+O Lies uns zuerst die Spielregeln vor bitte.
+O Lies uns die Spielregeln bitte zuerst vor.
+O Lies uns die Spielregeln zuerst vor bitte.
+### Celui qui : wer …, der …
+Dans les règles et les proverbes, **wer** veut dire « celui qui, quiconque ». La seconde partie commence par **der** (souvent supprimé).
+T| nominatif | Wer fertig ist, (der) ruft «Stopp». | celui qui a fini crie « stop »
+T| accusatif, datif | Wen es trifft, der setzt aus. | celui sur qui ça tombe passe son tour
+T| pluriel | Diejenigen, die gewinnen, … | ceux qui gagnent…
+! On supprime **der** quand les deux pronoms sont au même cas ; on le garde si les cas diffèrent : « **Wem** das nicht gefällt, **der** kann gehen ».
+E *Wer* zuerst lacht, verliert. = Celui qui rit le premier perd.
+E *Wem* es zu laut ist, *der* kann gehen. = Celui qui trouve ça trop bruyant peut partir.
+E *Wer* wagt, gewinnt. = Qui ne risque rien n'a rien.
+Q ___ eine Sechs würfelt, darf noch einmal. [celui qui] = Celui qui fait un six rejoue. > Wer / Wen / Was
+Q Wer keine Karten mehr ___, gewinnt. [haben] = Celui qui n'a plus de cartes gagne. > hat / haben / habt
+Q ___ mitspielen will, setzt sich an den Tisch. [celui qui] = Que celui qui veut jouer s'asseye à table. > Wer / Was / Wem
+Q Wer zu spät ___, muss warten. [kommen] = Celui qui arrive en retard doit attendre. > kommt / kommen / kommst
+Q ___ das nicht schmeckt, der bekommt Brot. [à qui] = Celui à qui ça ne plaît pas aura du pain. > Wem / Wer / Wen
+Q Wer die meisten Punkte hat, ___ hat gewonnen. = Celui qui a le plus de points a gagné. > der / wer / dem
+Q ___ zuerst fertig ist, ruft laut «Stopp»! [celui qui] = Celui qui a fini le premier crie « stop » ! > Wer / Wem / Wen
+Q Wer mogelt, ___ nach Hause gehen. [müssen, présent] = Celui qui triche doit rentrer chez lui. > muss / müssen / musst

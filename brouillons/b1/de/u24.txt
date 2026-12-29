@@ -1,0 +1,208 @@
+##
+die Hauptidee[die Hauptideen] | l'idée principale
+Die *Hauptidee* steht meistens im ersten Absatz. | L'*idée principale* se trouve généralement dans le premier paragraphe.
+O Die Hauptidee steht im ersten Absatz meistens.
+der Absatz (Text)[die Absätze] | le paragraphe
+Der letzte *Absatz~Abschnitt* fasst alles noch einmal zusammen. | Le dernier *paragraphe* résume tout encore une fois.
+die Überschrift[die Überschriften] | le titre (d'un texte)
+Schon die *Überschrift~Schlagzeile* macht neugierig. | Rien que le *titre* donne envie de lire.
+der Artikel (Zeitung)[die Artikel] | l'article
+In der Zeitung steht ein langer *Artikel* über unser Dorf. | Il y a un long *article* sur notre village dans le journal.
+überfliegen[hat überflogen] | parcourir (un texte)
+Vor der Sitzung habe ich den Text nur *überflogen*. | Avant la réunion, je n'ai fait que *parcourir* le texte.
+die Gliederung[die Gliederungen] | le plan (d'un texte)
+Ohne klare *Gliederung~Struktur* verliert man schnell den Faden. | Sans *plan* clair, on perd vite le fil.
+wesentlich | essentiel
+Lass die Details weg, sag nur das *Wesentliche~Wichtigste*! | Laisse tomber les détails, dis seulement l'*essentiel* !
+hervorheben[hat hervorgehoben] | mettre en évidence
+Wichtige Wörter sind im Text gelb *hervorgehoben~markiert*. | Les mots importants sont *mis en évidence* en jaune dans le texte.
+O Wichtige Wörter sind gelb im Text hervorgehoben.
+die Zeile[die Zeilen] | la ligne (de texte)
+Man muss auch zwischen den *Zeilen* lesen können. | Il faut aussi savoir lire entre les *lignes*.
+das Stichwort[die Stichwörter] | le mot-clé
+Notiert beim Lesen nur die wichtigsten *Stichwörter~Stichworte~Schlüsselwörter*. | En lisant, ne notez que les *mots-clés* les plus importants.
+O Notiert nur die wichtigsten Stichwörter beim Lesen.
+### De quoi s'agit-il ? : es geht um, es handelt sich um
+Pour présenter le sujet d'un texte ou d'une affaire. Le sujet est toujours **es**.
+T| es geht um + acc. | Es geht um den Klimawandel. | il s'agit du changement climatique
+T| es handelt sich um + acc. | Es handelt sich um einen Irrtum. | il s'agit d'une erreur
+T| question | Worum geht es? | de quoi s'agit-il ?
+T| personne | Um wen geht es? | de qui s'agit-il ?
+! On ne dit pas « Der Text geht um … » mais « **In dem Text geht es um** … ».
+E *In dem* Film *geht es um* zwei Freunde. = Dans ce film, il s'agit de deux amis.
+E *Worum geht es* in dem Artikel? = De quoi parle l'article ?
+E *Es handelt sich um* ein Missverständnis. = Il s'agit d'un malentendu.
+Q In dem Buch geht es ___ eine Familie aus Köln. = Dans ce livre, il s'agit d'une famille de Cologne. > um / von / über
+Q ___ geht es in diesem Text? [um, question] = De quoi s'agit-il dans ce texte ? > Worum / Wovon / Worüber
+Q Bei dem Paket ___ es sich um ein Geschenk. [handeln, présent] = Ce colis est un cadeau. > handelt / geht / handeln
+Q Es geht um ___ neuen Job. [mein] = Il s'agit de mon nouveau travail. > meinen / mein / meinem
+Q Der Film handelt ___ einem alten Fischer. = Le film parle d'un vieux pêcheur. > von / um / über
+Q Es geht nicht ums Geld, es geht ums ___! [gewinnen] = Il ne s'agit pas d'argent, il s'agit de gagner ! > Gewinnen / Gewonnen / Gewinner
+Q Um ___ geht es? Um deine Schwester? [personne] = De qui s'agit-il ? De ta sœur ? > wen / wer / wem
+Q ___ geht darum, Zeit zu sparen. [sujet] = Il s'agit de gagner du temps. > Es / Er / Man
+##
+die Angabe[die Angaben] | l'indication, la donnée
+Die *Angaben~Informationen* im Prospekt sind leider falsch. | Les *indications* du prospectus sont malheureusement fausses.
+O Die Angaben im Prospekt sind falsch leider.
+der Augenzeuge[die Augenzeugen] | le témoin oculaire
+Ein *Augenzeuge* hat der Polizei alles beschrieben. | Un *témoin oculaire* a tout décrit à la police.
+O Ein Augenzeuge hat alles der Polizei beschrieben.
+chronologisch | chronologique, dans l'ordre
+Erzählen Sie die Ereignisse bitte *chronologisch~der Reihe nach~in chronologischer Reihenfolge*. | Racontez les événements *dans l'ordre chronologique*, s'il vous plaît.
+O Erzählen Sie bitte die Ereignisse chronologisch.
+O Erzählen Sie die Ereignisse chronologisch, bitte.
+der Zeitpunkt[die Zeitpunkte] | le moment, la date
+Zu diesem *Zeitpunkt~Moment* war niemand mehr im Gebäude. | À ce *moment*-là, il n'y avait plus personne dans le bâtiment.
+der Beteiligte[die Beteiligten] | la personne impliquée
+Alle *Beteiligten* wurden noch am selben Abend befragt. | Toutes les *personnes impliquées* ont été interrogées le soir même.
+der Schauplatz[die Schauplätze] | le lieu de l'action
+*Schauplatz~Ort* der Geschichte ist ein kleines Dorf in Tirol. | Le *lieu de l'action* est un petit village du Tyrol.
+betreffen[betrifft, hat betroffen] | concerner
+Diese Regel *betrifft* nur neue Mitarbeiter. | Cette règle ne *concerne* que les nouveaux employés.
+der Hintergrund[die Hintergründe] | l'arrière-plan, le contexte
+Ohne den *Hintergrund~Kontext* versteht man den Streit nicht. | Sans le *contexte*, on ne comprend pas la dispute.
+der Anlass[die Anlässe] | l'occasion, le motif
+Aus welchem *Anlass~Grund* feiert ihr eigentlich? | À quelle *occasion* faites-vous la fête, au fait ?
+folgendermaßen | de la façon suivante
+Der Unfall hat sich *folgendermaßen~wie folgt~so~auf folgende Weise* ereignet. | L'accident s'est produit *de la façon suivante*.
+### Dont : dessen, deren
+Le pronom relatif au **génitif** exprime la possession : « dont le…, dont la… ».
+T| masculin, neutre | der Mann, dessen Auto brennt | l'homme dont la voiture brûle
+T| féminin | die Frau, deren Sohn singt | la femme dont le fils chante
+T| pluriel | die Leute, deren Haus … | les gens dont la maison…
+! **Dessen / deren** dépend du **possesseur**, et le nom qui suit n'a **pas d'article**.
+E Der Autor, *dessen* Buch ich lese, lebt in Bern. = L'auteur dont je lis le livre vit à Berne.
+E Die Frau, *deren* Hund bellt, ist nie zu Hause. = La femme dont le chien aboie n'est jamais chez elle.
+E Kinder, *deren* Eltern arbeiten, essen hier. = Les enfants dont les parents travaillent mangent ici.
+O Kinder essen hier deren Eltern arbeiten.
+Q Der Junge, ___ Rad gestohlen wurde, weint. [dont] = Le garçon dont le vélo a été volé pleure. > dessen / deren / den
+Q Die Stadt, ___ Name mir nicht einfällt, liegt am Rhein. = La ville dont le nom m'échappe se trouve au bord du Rhin. > deren / dessen / der
+Q Die Leute, ___ Haus wir gekauft haben, sind nett. [dont] = Les gens dont nous avons acheté la maison sont gentils. > deren / dessen / denen
+Q Das ist das Kind, ___ Mutter im Krankenhaus liegt. = C'est l'enfant dont la mère est à l'hôpital. > dessen / deren / das
+Q Ich habe eine Kollegin, ___ Mann Pilot ist. = J'ai une collègue dont le mari est pilote. > deren / dessen / die
+Q Ein Land, ___ Sprache man spricht, versteht man besser. = Un pays dont on parle la langue, on le comprend mieux. > dessen / deren / dem
+Q Der Sänger, ___ Lieder du magst, kommt zu uns. = Le chanteur dont tu aimes les chansons vient chez nous. > dessen / deren / der
+Q Schüler, ___ Noten gut sind, bekommen ein Stipendium. = Les élèves dont les notes sont bonnes reçoivent une bourse. > deren / dessen / denen
+##
+zitieren | citer
+Mein Lehrer *zitiert* bei jeder Gelegenheit Goethe. | Mon professeur *cite* Goethe à la moindre occasion.
+O Mein Lehrer zitiert Goethe bei jeder Gelegenheit.
+das Zitat[die Zitate] | la citation
+Dieses *Zitat* stammt nicht von Einstein. | Cette *citation* n'est pas d'Einstein.
+laut | selon, d'après
+*Laut* Wetterbericht soll es morgen schneien. | *D'après* la météo, il devrait neiger demain.
+der Verfasser[die Verfasser] | l'auteur (d'un texte)
+Der *Verfasser~Autor~Schreiber* des Briefes ist unbekannt. | L'*auteur* de la lettre est inconnu.
+umformulieren[hat umformuliert] | reformuler
+Diesen Satz sollten Sie noch einmal *umformulieren~neu formulieren~anders formulieren*. | Vous devriez *reformuler* encore une fois cette phrase.
+wiedergeben (Text)[gibt wieder] | restituer, rapporter
+Können Sie den Inhalt mit eigenen Worten *wiedergeben*? | Pouvez-vous *restituer* le contenu avec vos propres mots ?
+das Anführungszeichen[die Anführungszeichen] | le guillemet
+Zitate stehen immer in *Anführungszeichen*. | Les citations sont toujours entre *guillemets*.
+abschreiben[hat abgeschrieben] | recopier
+Wer einfach aus dem Internet *abschreibt~kopiert*, fällt durch. | Celui qui *recopie* simplement Internet échoue.
+feststellen[hat festgestellt] | constater
+Die Forscher haben etwas Interessantes *festgestellt~bemerkt~herausgefunden*. | Les chercheurs ont *constaté* quelque chose d'intéressant.
+die Fußnote[die Fußnoten] | la note de bas de page
+In der *Fußnote* steht, woher das Zitat stammt. | La *note de bas de page* indique d'où vient la citation.
+### Rapporter un avis : behaupten, meinen, nach Meinung
+Le verbe choisi montre ce que l'on pense des paroles rapportées.
+T| neutre | sagen, erklären | dire, expliquer
+T| opinion | meinen, finden | penser, trouver
+T| doute | behaupten | prétendre
+T| preuve | feststellen, zeigen | constater, montrer
+T| sans verbe | laut + dat., nach Meinung + gén. | selon, de l'avis de
+! Après **laut** et **nach Meinung**, le verbe vient tout de suite : « Laut der Autorin **ist** das falsch ».
+E Er *behauptet*, dass er alles allein gemacht hat. = Il prétend qu'il a tout fait seul.
+E Die Autorin *meint*, dass Kinder mehr Zeit brauchen. = L'autrice pense que les enfants ont besoin de plus de temps.
+E *Laut der* Studie schlafen wir zu wenig. = Selon l'étude, nous dormons trop peu.
+Q Er ___, dass er nichts gesehen hat, aber keiner glaubt ihm. [prétendre] = Il prétend n'avoir rien vu, mais personne ne le croit. > behauptet / beweist / fragt
+Q ___ Meinung des Autors ist Lesen gesund. = De l'avis de l'auteur, lire est bon pour la santé. > Nach / Bei / Von
+Q Laut der Polizei ___ es keine Verletzten. [geben, présent] = Selon la police, il n'y a pas de blessés. > gibt / geben / gab
+Q Die Forscherin ___, dass Pflanzen auf Musik reagieren. [zeigen, présent] = La chercheuse montre que les plantes réagissent à la musique. > zeigt / zeigen / gezeigt
+Q Meiner Meinung ___ ist das übertrieben. = À mon avis, c'est exagéré. > nach / auf / von
+Q Die Autorin ist der ___, dass Schule Spaß machen soll. [avis] = L'autrice est d'avis que l'école doit être amusante. > Meinung~Ansicht~Auffassung / Idee / Frage
+Q ___ dem Bericht war die Tür offen. [selon] = Selon le rapport, la porte était ouverte. > Laut~Nach~Gemäß / Durch / Ohne
+Q In dem Artikel ___, dass Bienen wichtig sind. [stehen, présent] = Dans l'article, il est écrit que les abeilles sont importantes. > steht / schreibt / liegt
+##
+ergänzen | compléter
+Bitte *ergänzen* Sie die fehlenden Wörter. | Veuillez *compléter* les mots manquants.
+darüber hinaus | de plus, en plus
+*Darüber hinaus~Außerdem~Zudem~Zusätzlich~Des Weiteren* bietet die Schule kostenlose Kurse an. | *De plus*, l'école propose des cours gratuits.
+hingegen | en revanche
+Mein Bruder ist ordentlich, ich *hingegen~dagegen~jedoch~aber* bin chaotisch. | Mon frère est ordonné, moi *en revanche* je suis brouillon.
+ebenfalls | également
+Meine Frau war *ebenfalls~auch~ebenso~gleichfalls* sehr zufrieden. | Ma femme a *également* été très satisfaite.
+zusätzlich | en plus, supplémentaire
+Ich brauche *zusätzlich~außerdem* noch zwei Fotos. | J'ai besoin de deux photos *en plus*.
+O Ich brauche noch zwei Fotos zusätzlich.
+O Ich brauche noch zusätzlich zwei Fotos.
+der Gegensatz[die Gegensätze] | le contraste, l'opposition
+Im *Gegensatz* zu dir stehe ich gern früh auf. | *Contrairement* à toi, j'aime me lever tôt.
+infolge | à la suite de
+*Infolge~Wegen~Aufgrund* des Sturms fielen viele Züge aus. | *À la suite de* la tempête, beaucoup de trains ont été supprimés.
+der Übergang[die Übergänge] | la transition
+Zwischen den beiden Teilen fehlt ein *Übergang*. | Il manque une *transition* entre les deux parties.
+sich ergeben aus[ergibt sich] | résulter de
+Daraus *ergibt* sich eine ganz neue Frage. | Il en *résulte* une toute nouvelle question.
+schlüssig | cohérent, concluant
+Ihre Argumentation ist leider nicht *schlüssig~logisch~überzeugend*. | Votre argumentation n'est malheureusement pas *cohérente*.
+O Ihre Argumentation ist nicht schlüssig leider.
+### Opposer et ajouter : jedoch, außerdem, dagegen
+Ces adverbes comptent comme une **place** dans la phrase : après eux, le verbe vient tout de suite.
+T| ajouter | außerdem | de plus, en outre
+T| opposer | jedoch, allerdings | cependant, toutefois
+T| contraster | dagegen | en revanche
+T| conjonction | aber | mais (ordre inchangé)
+! « **Aber** er kommt » (aber ne compte pas), mais « **Außerdem kommt** er » (verbe en 2e place).
+E Das Hotel ist schön, *allerdings* ist es teuer. = L'hôtel est beau, il est toutefois cher.
+E *Außerdem* fehlt uns das Geld. = De plus, l'argent nous manque.
+E Sie liebt Partys, ihr Mann *dagegen* bleibt lieber zu Hause. = Elle adore les fêtes, son mari en revanche préfère rester à la maison.
+Q Ich habe keine Lust, und ___ bin ich müde. [en plus] = Je n'ai pas envie, et en plus je suis fatigué. > außerdem~zudem~obendrein~darüber hinaus~dazu / dagegen / jedoch
+Q Außerdem ___ das Essen kalt. [sein, prétérit] = De plus, le repas était froid. > war / waren / wäre
+Q Die Wohnung ist hell, ___ ist sie sehr klein. [cependant] = L'appartement est lumineux, cependant il est très petit. > jedoch~allerdings~dennoch / außerdem / also
+Q Er ist nett, ___ er redet zu viel. [mais] = Il est gentil, mais il parle trop. > aber~doch / dagegen / trotzdem
+Q Im Süden ist es warm, im Norden ___ schneit es. [en revanche] = Au sud il fait chaud, au nord en revanche il neige. > dagegen~hingegen~jedoch~aber / außerdem / deshalb
+Q Sie spricht Russisch, ___ lernt sie Chinesisch. [de plus] = Elle parle russe, de plus elle apprend le chinois. > außerdem~zudem~darüber hinaus / obwohl / denn
+Q Der Plan ist gut, allerdings ___ er viel Geld. [kosten, présent] = Le plan est bon, toutefois il coûte cher. > kostet / kosten / gekostet
+Q Ich verstehe dich, ___ ich bin anderer Meinung. [mais] = Je te comprends, mais je suis d'un autre avis. > aber~doch / außerdem / allerdings
+##
+die Schlussfolgerung[die Schlussfolgerungen] | la conclusion (déduction)
+Aus den Zahlen ziehen wir eine klare *Schlussfolgerung~Konsequenz*. | Nous tirons des chiffres une *conclusion* claire.
+der Aspekt[die Aspekte] | l'aspect
+Diesen *Aspekt* haben alle anderen Autoren vergessen. | Tous les autres auteurs ont oublié cet *aspect*.
+abwägen[hat abgewogen] | peser (le pour et le contre)
+Vor dem Umzug sollten wir alle Vor- und Nachteile *abwägen*. | Avant de déménager, nous devrions *peser* tous les avantages et les inconvénients.
+überzeugend | convaincant
+Ihr letztes Argument finde ich besonders *überzeugend~stark*. | Je trouve votre dernier argument particulièrement *convaincant*.
+die Grundlage[die Grundlagen] | la base, le fondement
+Vertrauen ist die *Grundlage~Basis* jeder Freundschaft. | La confiance est la *base* de toute amitié.
+die Perspektive[die Perspektiven] | la perspective, le point de vue
+Aus dieser *Perspektive~Sicht* habe ich das nie gesehen. | Je n'ai jamais vu les choses sous cette *perspective*.
+die Sichtweise[die Sichtweisen] | la façon de voir, le point de vue
+Seine *Sichtweise~Sicht~Perspektive* hat sich mit den Jahren geändert. | Sa *façon de voir* a changé avec les années.
+das Gesamtbild | la vue d'ensemble
+Erst am Ende ergibt sich ein klares *Gesamtbild*. | Ce n'est qu'à la fin que se dégage une *vue d'ensemble* claire.
+ausführlich | détaillé, en détail
+Darüber haben wir gestern *ausführlich~im Detail~detailliert* gesprochen. | Nous en avons parlé *en détail* hier.
+unterm Strich | au bout du compte
+*Unterm Strich~Letztendlich~Am Ende~Insgesamt~Alles in allem* war das Jahr ein Erfolg. | *Au bout du compte*, l'année a été une réussite.
+### Bilan B1 : les outils pour argumenter
+Les structures du B1, réunies dans un texte d'opinion.
+T| sujet | Es geht um … | il s'agit de…
+T| avis | Ich bin der Meinung, dass … | je suis d'avis que…
+T| cause, concession | weil, da, obwohl, trotz | parce que, comme, bien que, malgré
+T| hypothèse | Wenn ich … hätte, würde ich … | si j'avais… je…
+T| conclusion | Deshalb bin ich dafür, … zu … | c'est pourquoi je suis pour…
+! À relire à la fin : place du **verbe**, **virgules** devant les subordonnées, **cas** après les prépositions.
+E *Obwohl* es Nachteile gibt, bin ich dafür. = Bien qu'il y ait des inconvénients, je suis pour.
+E *Je* mehr wir lesen, *desto* besser schreiben wir. = Plus nous lisons, mieux nous écrivons.
+E Das Problem *muss* bald *gelöst werden*. = Le problème doit être résolu bientôt.
+Q ___ es teuer ist, kaufen viele das Produkt. [bien que] = Bien que ce soit cher, beaucoup achètent le produit. > Obwohl~Obgleich~Obschon / Trotz / Trotzdem
+Q Wenn alle Rad fahren ___, wäre die Luft sauberer. [werden, Konjunktiv II] = Si tout le monde faisait du vélo, l'air serait plus propre. > würden / werden / wurden
+Q Je länger ich nachdenke, ___ sicherer bin ich. = Plus je réfléchis, plus je suis sûr. > desto~umso / als / wie
+Q Trotz ___ Kritik bleibt er bei seiner Meinung. [die] = Malgré la critique, il garde son opinion. > der / die / das
+Q Die Regeln müssen geändert ___. [passif] = Les règles doivent être modifiées. > werden / worden / geworden
+Q Ich bin dafür, das Rauchen ___ verbieten. = Je suis pour l'interdiction de fumer. > zu / um / dass
+Q Man fragt sich, ___ das wirklich nötig ist. [si] = On se demande si c'est vraiment nécessaire. > ob / wenn / dass
+Q Das ist ein Thema, ___ das viel diskutiert wird. [au sujet de] = C'est un sujet dont on discute beaucoup. > über / von / um

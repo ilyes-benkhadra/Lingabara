@@ -1,0 +1,225 @@
+##
+il reparto | le rayon
+Il *reparto* giocattoli è al secondo piano. | Le *rayon* des jouets est au deuxième étage.
+la marca | la marque
+Non conosco questa *marca* di scarpe. | Je ne connais pas cette *marque* de chaussures.
+la vetrina | la vitrine
+Vorrei provare la gonna in *vetrina*. | Je voudrais essayer la jupe en *vitrine*.
+il camerino | la cabine d'essayage
+Il *camerino~!* è in fondo a destra. | La *cabine d'essayage* est au fond à droite.
+O Il camerino è a destra in fondo.
+i saldi[au pluriel] | les soldes
+I *saldi* cominciano a gennaio. | Les *soldes* commencent en janvier.
+O I saldi a gennaio cominciano.
+lo sconto | la réduction
+C'è uno *sconto* del venti per cento. | Il y a une *réduction* de vingt pour cent.
+l'offerta | la promotion
+Questo prosciutto è in *offerta~promozione* questa settimana. | Ce jambon est en *promotion* cette semaine.
+O Questo prosciutto questa settimana è in offerta.
+O Questo prosciutto è questa settimana in offerta.
+la moneta | la pièce (de monnaie)
+Mi serve una *moneta* da un euro. | J'ai besoin d'une *pièce* d'un euro.
+il portafoglio | le portefeuille
+Ho lasciato il *portafoglio~portafogli* a casa. | J'ai laissé mon *portefeuille* à la maison.
+O Ho lasciato a casa il portafoglio.
+il centro commerciale | le centre commercial
+Il *centro commerciale* è aperto la domenica. | Le *centre commercial* est ouvert le dimanche.
+O Il centro commerciale la domenica è aperto.
+### Deux pronoms : me lo, glielo
+Quand deux pronoms se suivent, celui de la personne vient en premier et **-i** devient **-e**.
+T| mi + lo | me lo | Me lo dai? (Tu me le donnes ?)
+T| ti + la | te la | Te la mando.
+T| gli, le + lo | glielo | Glielo dico. (Je le lui dis.)
+T| ci + li | ce li | Ce li porta.
+T| vi + ne | ve ne | Ve ne do due.
+! « Glielo, gliela, glieli, gliele » s'écrivent en un seul mot et valent pour « à lui » comme « à elle ».
+E Il vestito è bello, *me lo* provo. = La robe est belle, je l'essaie.
+E Lo scontrino? *Glielo* do subito. = Le ticket ? Je vous le donne tout de suite.
+O Lo scontrino? Subito glielo do.
+E Se hai i soldi, *te la* compri. = Si tu as l'argent, tu te l'achètes.
+Q Mi serve il tuo libro, ___ presti? [mi + lo] = J'ai besoin de ton livre, tu me le prêtes ? > me lo / mi lo / me la
+Q Vuoi la foto? ___ mando stasera. [ti + la] = Tu veux la photo ? Je te l'envoie ce soir. > Te la / Ti la / Te lo
+Q Signora, il pacco ___ porto io. [Le + lo] = Madame, le paquet, c'est moi qui vous le porte. > glielo / le lo / gliela
+Q Le chiavi? Adam ___ ha date ieri. [ci + le] = Les clés ? Adam nous les a données hier. > ce le / ci le / ce li
+Q Se volete dei biscotti, ___ do due. [vi + ne] = Si vous voulez des biscuits, je vous en donne deux. > ve ne / vi ne / ce ne
+Q Sara vuole i guanti, ___ compro. [le + li] = Sara veut les gants, je les lui achète. > glieli / le li / gliele
+Q Il prezzo? ___ dice il commesso. [ci + lo] = Le prix ? C'est le vendeur qui nous le dit. > Ce lo / Ci lo / Me lo
+Q La borsa di Lina? Suo padre ___ ha regalata. [le + la] = Le sac de Lina ? Son père le lui a offert. > gliel'~gliela / le la / glielo
+##
+funzionare | marcher, fonctionner
+Il mio computer non *funziona~va* più. | Mon ordinateur ne *marche* plus.
+la macchia | la tache
+C'è una *macchia* sulla camicia nuova. | Il y a une *tache* sur la chemise neuve.
+O C'è sulla camicia nuova una macchia.
+il buco[i buchi] | le trou
+Questi calzini hanno un *buco*. | Ces chaussettes ont un *trou*.
+lo schermo | l'écran
+Lo *schermo* del telefono è rotto. | L'*écran* du téléphone est cassé.
+il bottone | le bouton (de vêtement)
+Al cappotto manca un *bottone*. | Il manque un *bouton* au manteau.
+O Al cappotto un bottone manca.
+la pila | la pile
+L'orologio si è fermato, serve una *pila~batteria*. | L'horloge s'est arrêtée, il faut une *pile*.
+O L'orologio si è fermato, una pila serve.
+guasto | en panne
+L'ascensore è *guasto~rotto~fuori servizio* da ieri. | L'ascenseur est *en panne* depuis hier.
+O L'ascensore da ieri è guasto.
+il difetto | le défaut
+Le scarpe costano poco perché hanno un *difetto*. | Les chaussures ne coûtent pas cher parce qu'elles ont un *défaut*.
+il caricabatterie[invariable] | le chargeur
+Nella scatola manca il *caricabatterie~caricabatteria~caricatore*. | Il manque le *chargeur* dans la boîte.
+O Nella scatola il caricabatterie manca.
+il cavo | le câble
+Il *cavo~filo* è troppo corto. | Le *câble* est trop court.
+### Essere + participe : è rotto, è chiuso
+**Essere** + participe décrit un état. Le participe s'accorde comme un adjectif.
+T| rompere | è rotto, è rotta | cassé
+T| chiudere | è chiuso | fermé
+T| aprire | è aperto | ouvert
+T| accendere, spegnere | è acceso, è spento | allumé, éteint
+T| fare | è fatto di legno | fait en bois
+! « Rotto » se dit d'un objet cassé, et aussi d'une machine en panne. « Guasto » ne se dit que d'une machine en panne.
+E Lo schermo *è rotto*. = L'écran est cassé.
+E Il negozio *è chiuso* il lunedì. = Le magasin est fermé le lundi.
+O Il negozio il lunedì è chiuso.
+E Le luci *sono accese*. = Les lumières sont allumées.
+Q Le tazze sono ___. [rompere] = Les tasses sont cassées. > rotte / rotto / rompute
+Q La porta del camerino è ___. [aprire] = La porte de la cabine est ouverte. > aperta / aperto / aprita
+Q Il telefono è ___, non sento niente. [spegnere] = Le téléphone est éteint, je n'entends rien. > spento / spegnuto / spenta
+Q Questi negozi sono ___ in agosto. [chiudere] = Ces magasins sont fermés en août. > chiusi / chiuso / chiuse
+Q Il tavolo è ___ di plastica. [fare] = La table est faite en plastique. > fatto / fatta / faciuto
+Q La televisione è ___ da stamattina. [accendere] = La télévision est allumée depuis ce matin. > accesa / acceso / accenduta
+Q Il conto è già ___. [pagare] = L'addition est déjà payée. > pagato / pagata / pagare
+Q Il pacco è arrivato ___. [aprire] = Le paquet est arrivé ouvert. > aperto / aprito / aperta
+##
+restituire~riportare | rendre (un article)
+Vorrei *restituire* questa giacca, è stretta. | Je voudrais *rendre* cette veste, elle est étroite.
+la garanzia | la garantie
+La *garanzia* vale due anni. | La *garantie* est valable deux ans.
+il rimborso | le remboursement
+Può chiedere il *rimborso* entro trenta giorni. | Vous pouvez demander le *remboursement* sous trente jours.
+O Può chiedere entro trenta giorni il rimborso.
+lamentarsi | se plaindre
+Un cliente si è *lamentato* del servizio. | Un client s'est *plaint* du service.
+il reclamo | la réclamation
+Dove posso fare un *reclamo*? | Où puis-je faire une *réclamation* ?
+il responsabile | le responsable
+Vorrei parlare con il *responsabile* del negozio. | Je voudrais parler au *responsable* du magasin.
+consegnare | livrer
+*Consegnano* il divano giovedì mattina. | Ils *livrent* le canapé jeudi matin.
+O Consegnano giovedì mattina il divano.
+la consegna | la livraison
+La *consegna* è gratuita da cinquanta euro. | La *livraison* est gratuite à partir de cinquante euros.
+O La consegna da cinquanta euro è gratuita.
+sbagliato | mauvais (pas le bon)
+Mi hanno dato la taglia *sbagliata*. | On m'a donné la *mauvaise* taille.
+il cambio | l'échange
+Il *cambio* è possibile solo con lo scontrino. | L'*échange* est possible seulement avec le ticket.
+O Il cambio solo con lo scontrino è possibile.
+### Stesso, altro, tale
+**Stesso** veut dire « même », **altro** « autre ». Ils s'accordent avec le nom.
+T| lo stesso modello | le même modèle
+T| la stessa marca | la même marque
+T| un altro colore, un'altra taglia | une autre couleur, une autre taille
+T| gli altri due | les deux autres
+T| qualcos'altro, nient'altro | autre chose, rien d'autre
+! « Un altro » s'écrit sans apostrophe au masculin, « un'altra » avec une apostrophe au féminin. On dit « lo stesso » devant s + consonne.
+E Ho preso *la stessa* giacca. = J'ai pris la même veste.
+E Avete *un altro* colore? = Avez-vous une autre couleur ?
+E Desidera *qualcos'altro*? = Désirez-vous autre chose ?
+Q Vorrei ___ taglia. [altro] = Je voudrais une autre taille. > un'altra / un altro / l'altro
+Q Abbiamo ___ scarpe! [stesso] = Nous avons les mêmes chaussures ! > le stesse / gli stessi / la stessa
+Q Non ho visto ___ modello in vetrina. [stesso] = Je n'ai pas vu le même modèle en vitrine. > lo stesso / il stesso / la stessa
+Q Mi dia ___ due bottoni. [altro] = Donnez-moi les deux autres boutons. > gli altri / i altri / le altre
+Q Grazie, nient'___. = Merci, rien d'autre. > altro / altra / stesso
+Q È ___ problema dell'altra volta. [stesso] = C'est le même problème que l'autre fois. > lo stesso / la stessa / un altro
+Q C'è un ___ difetto qui. [altro] = Il y a un autre défaut ici. > altro / altra / stesso
+Q Queste borse sono della ___ marca. [stesso] = Ces sacs sont de la même marque. > stessa / stesso / stesse
+##
+il cotone | le coton
+Una maglietta di *cotone* costa dieci euro. | Un tee-shirt en *coton* coûte dix euros.
+la pelle{le cuir}~il cuoio | le cuir
+Le scarpe di *pelle~cuoio* durano di più. | Les chaussures en *cuir* durent plus longtemps.
+la lana | la laine
+Mia nonna fa maglioni di *lana*. | Ma grand-mère fait des pulls en *laine*.
+il legno | le bois
+Preferisco i giocattoli di *legno*. | Je préfère les jouets en *bois*.
+la plastica | le plastique
+Non prendo più sacchetti di *plastica*. | Je ne prends plus de sacs en *plastique*.
+la tasca[le tasche] | la poche
+Le chiavi sono nella *tasca* della giacca. | Les clés sont dans la *poche* de la veste.
+la manica[le maniche] | la manche
+Una camicia a *maniche* corte, per favore. | Une chemise à *manches* courtes, s'il vous plaît.
+O Una camicia, per favore, a maniche corte.
+la cintura | la ceinture
+Questi pantaloni cadono senza *cintura*. | Ce pantalon tombe sans *ceinture*.
+O Questi pantaloni senza cintura cadono.
+la cravatta | la cravate
+Mio padre mette la *cravatta* solo ai matrimoni. | Mon père met une *cravate* seulement aux mariages.
+l'oro | l'or
+È un anello d'*oro* o d'argento? | C'est une bague en *or* ou en argent ?
+O È un anello d'argento o d'oro?
+### Possessifs seuls : il mio, la tua
+Seul, le possessif garde l'article : **il mio** (le mien), **la tua** (la tienne). Après « essere », on peut l'enlever.
+T| il mio, la mia, i miei, le mie | le mien, la mienne…
+T| il tuo, la tua, i tuoi, le tue | le tien, la tienne…
+T| il suo, la sua, i suoi, le sue | le sien, la sienne…
+T| il nostro, il vostro | le nôtre, le vôtre
+T| il loro, la loro | le leur, la leur
+! « Loro » ne change jamais. « Un mio amico » veut dire « un de mes amis ».
+E Questa cravatta è *mia*. = Cette cravate est à moi.
+E La mia borsa è nera, *la tua* è rossa. = Mon sac est noir, le tien est rouge.
+E Esco con *un mio* amico. = Je sors avec un de mes amis.
+O Esco con un amico mio.
+Q Il mio cappotto è qui, dov'è ___? [tu] = Mon manteau est ici, où est le tien ? > il tuo / la tua / tuo
+Q Queste scarpe non sono ___. [io] = Ces chaussures ne sont pas à moi. > mie / miei / mia
+Q La nostra casa è piccola, ___ è grande. [voi] = Notre maison est petite, la vôtre est grande. > la vostra / il vostro / vostra
+Q I miei guanti sono neri, ___ sono grigi. [lui] = Mes gants sont noirs, les siens sont gris. > i suoi / le sue / i sui
+Q Lina è una ___ amica. [io] = Lina est une de mes amies. > mia / mio / mie
+Q Le mie valigie sono qui, ___ sono in macchina. [loro] = Mes valises sont ici, les leurs sont dans la voiture. > le loro / i loro / le lore
+Q Questo ombrello è ___, signora? [Lei] = Ce parapluie est à vous, madame ? > Suo / Sua / vostro
+Q Il tuo telefono è nuovo, ___ è vecchio. [io] = Ton téléphone est neuf, le mien est vieux. > il mio / la mia / i miei
+##
+il conto (in banca) | le compte (en banque)
+Ho aperto un *conto* in questa banca. | J'ai ouvert un *compte* dans cette banque.
+O Ho aperto in questa banca un conto.
+prestare | prêter
+Mi puoi *prestare* venti euro? | Tu peux me *prêter* vingt euros ?
+prendere in prestito | emprunter
+Ho *preso in prestito* la macchina di mio fratello. | J'ai *emprunté* la voiture de mon frère.
+spendere[speso] | dépenser
+Questo mese abbiamo *speso* troppo. | Ce mois-ci, nous avons trop *dépensé*.
+risparmiare | économiser
+*Risparmio* per comprare una bicicletta elettrica. | J'*économise* pour acheter un vélo électrique.
+la banconota | le billet (de banque)
+Ho solo una *banconota* da cinquanta. | J'ai seulement un *billet* de cinquante.
+prelevare | retirer (de l'argent)
+Devo *prelevare~ritirare* cento euro. | Je dois *retirer* cent euros.
+la bolletta | la facture (d'électricité, de gaz)
+La *bolletta* della luce è carissima. | La *facture* d'électricité est très chère.
+il debito | la dette
+Ho finalmente pagato tutti i miei *debiti*. | J'ai enfin payé toutes mes *dettes*.
+O Ho pagato finalmente tutti i miei debiti.
+O Ho pagato tutti i miei debiti finalmente.
+in contanti | en espèces
+Preferisce pagare *in contanti* o con la carta? | Préférez-vous payer *en espèces* ou par carte ?
+### Troppo, molto, poco, abbastanza
+Devant un **nom**, « troppo, molto, poco, tanto » s'accordent. Devant un **adjectif** ou après un **verbe**, ils ne changent pas.
+T| troppi soldi, troppe spese | trop d'argent, trop de dépenses
+T| molta gente, molti negozi | beaucoup de gens, beaucoup de magasins
+T| pochi clienti, poca luce | peu de clients, peu de lumière
+T| troppo cara, molto belle | trop chère, très belles
+T| abbastanza soldi | assez d'argent (ne change jamais)
+! Le mot « soldi » est pluriel en italien, donc « troppi soldi », « pochi soldi ».
+E Hai speso *troppi* soldi. = Tu as dépensé trop d'argent.
+E C'è *poca* gente oggi. = Il y a peu de monde aujourd'hui.
+O C'è oggi poca gente.
+E Le scarpe sono *molto* care. = Les chaussures sont très chères.
+Q Non ho ___ soldi in tasca. [molto] = Je n'ai pas beaucoup d'argent en poche. > molti / molto / molta
+Q Questa giacca è ___ stretta. [troppo] = Cette veste est trop étroite. > troppo / troppa / troppi
+Q Ci sono ___ negozi nel mio quartiere. [poco] = Il y a peu de magasins dans mon quartier. > pochi / poco / poche
+Q Abbiamo ___ tempo per scegliere. [poco] = Nous avons peu de temps pour choisir. > poco / poca / pochi
+Q C'è ___ gente alla cassa. [troppo] = Il y a trop de monde à la caisse. > troppa / troppo / troppe
+Q Le borse di pelle costano ___. [molto] = Les sacs en cuir coûtent cher. > molto / molte / molti
+Q Ho comprato ___ cose inutili. [troppo] = J'ai acheté trop de choses inutiles. > troppe / troppo / troppi
+Q Non abbiamo ___ monete. [assez] = Nous n'avons pas assez de pièces. > abbastanza / abbastanze / poche

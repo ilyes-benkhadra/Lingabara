@@ -1,0 +1,214 @@
+##
+the email | l'e-mail
+I only read your *email~e-mail* today. | Je n'ai lu ton *e-mail* qu'aujourd'hui.
+O I read your email only today.
+the subject line | l'objet (d'un message)
+Write something short in the *subject line~subject~subject field*. | Écris quelque chose de court dans l'*objet*.
+the file | le fichier
+I can't open this *file*. | Je n'arrive pas à ouvrir ce *fichier*.
+attach | joindre (un fichier)
+Don't forget to *attach* the photo. | N'oublie pas de *joindre* la photo.
+click | cliquer
+*Click* on the blue button. | *Cliquez* sur le bouton bleu.
+delete | supprimer
+I *deleted~erased* your message by mistake. | J'ai *supprimé* ton message par erreur.
+save{enregistrer} | enregistrer
+Did you *save* the document? | As-tu *enregistré* le document ?
+forward | transférer (un message)
+Can you *forward* me his answer? | Peux-tu me *transférer* sa réponse ?
+the at sign | l'arobase
+There's no *at sign~at symbol* in this address. | Il n'y a pas d'*arobase* dans cette adresse.
+the inbox | la boîte de réception
+I have a hundred messages in my *inbox*. | J'ai cent messages dans ma *boîte de réception*.
+### Commencer et finir un message
+T| formel, sans nom | Dear Sir or Madam, | Yours faithfully,
+T| formel, avec nom | Dear Mrs Brown, | Yours sincerely,
+T| neutre | Hello Tom, | Kind regards, Best wishes,
+T| amical | Hi Kate, | Love, See you soon,
+! « **Dear** » s'emploie aussi pour une personne qu'on ne connaît pas : c'est une formule, pas une marque d'affection.
+E *Dear* Mr Green, thank you for your email. = Cher Monsieur Green, je vous remercie de votre e-mail.
+E *Hi* Anna, how are things? = Salut Anna, comment ça va ?
+E *Kind* regards, Paul = Cordialement, Paul
+Q ___ Mrs Taylor, I'm writing about the flat. [formule d'appel] = Chère Madame Taylor, je vous écris au sujet de l'appartement. > Dear / Love / Regards
+Q Dear Sir or ___, [femme, formel] = Madame, Monsieur, > Madam / Mrs / Woman
+Q Dear Ms Hill, … Yours ___, Tom Reed [formule finale, avec nom] = Chère Madame Hill, … Cordialement, Tom Reed > sincerely / sincere / dearly
+Q Kind ___, Lina [formule finale] = Cordialement, Lina > regards / regard / looks
+Q Best ___, Karim [formule finale] = Amitiés, Karim > wishes / wish / wishing
+Q Hi Tom! How ___ you? [be] = Salut Tom ! Comment vas-tu ? > are / is / do
+Q I'm writing ___ ask about the course. = Je vous écris pour me renseigner sur le cours. > to / for / at
+Q See you ___! [bientôt] = À bientôt ! > soon / early / next
+##
+thank | remercier
+I'd like to *thank* you for everything. | Je voudrais vous *remercier* pour tout.
+kind regards | cordialement
+*Kind regards~Best regards~Regards~Yours sincerely~Sincerely*, Anna Brown | *Cordialement*, Anna Brown
+the greeting[surtout au pluriel] | la salutation
+My parents send you their *greetings~regards~best wishes*. | Mes parents t'envoient leurs *salutations*.
+the kiss[the kisses] | le baiser, la bise
+Give Grandma a *kiss* from me. | Fais une *bise* à mamie de ma part.
+the hug | l'accolade, le câlin
+The children want a big *hug~cuddle*. | Les enfants veulent un gros *câlin*.
+see you soon | à bientôt
+Take care and *see you soon*! | Prends soin de toi et *à bientôt* !
+look forward to | attendre avec impatience
+We *look forward to~are looking forward to* your visit. | Nous *attendons avec impatience* votre visite.
+the recipient | le destinataire
+Write the *recipient's~addressee's* name here. | Écrivez ici le nom du *destinataire*.
+O Write here the recipient's name.
+
+formal | formel
+This letter is too *formal* for a friend. | Cette lettre est trop *formelle* pour un ami.
+the reply[the replies] | la réponse
+I'm still waiting for a *reply~response* from them. | J'attends toujours une *réponse* de leur part.
+### Look forward to, thank you for : + -ing
+Dans ces formules, **to** et **for** sont des prépositions : le verbe est en **-ing**.
+T| I look forward to hearing from you. | dans l'attente de votre réponse
+T| I'm looking forward to seeing you. | j'ai hâte de te voir
+T| Thank you for writing. | merci d'avoir écrit
+T| Sorry for being late. | désolé d'être en retard
+! « I look forward to **meet** you » est une faute très courante : c'est « to **meeting** you ».
+E I *look forward to hearing* from you. = Dans l'attente de votre réponse.
+E *Thank you for inviting* me. = Merci de m'avoir invité.
+E We're *looking forward to* the holidays. = Nous avons hâte d'être en vacances.
+Q I look forward to ___ you next week. [meet] = J'ai hâte de vous rencontrer la semaine prochaine. > meeting / meet / met
+Q Thank you for ___ me. [help] = Merci de m'avoir aidé. > helping / help / helped
+Q I'm looking forward ___ the party! = J'ai hâte d'être à la fête ! > to / for / at
+Q Sorry for ___ so late. [answer] = Désolé de répondre si tard. > answering / answer / to answer
+Q Thank you ___ your reply. = Merci pour votre réponse. > for / of / to
+Q We look forward to ___ from you soon. [hear] = Dans l'attente de votre réponse prochaine. > hearing / hear / heard
+Q Are you ___ forward to your trip? [look] = Tu as hâte de partir en voyage ? > looking / look / looked
+Q She thanked us for ___. [come] = Elle nous a remerciés d'être venus. > coming / come / came
+##
+inform~notify | informer
+Please *inform~notify~tell* the other tenants. | Merci d'*informer* les autres locataires.
+the topic | le sujet
+The *topic~subject~theme* of the meeting is safety. | Le *sujet* de la réunion est la sécurité.
+the request | la demande
+I have a small *request*. | J'ai une petite *demande*.
+the deadline | la date limite
+The *deadline~closing date* is the thirtieth of June. | La *date limite* est le trente juin.
+regarding~concerning | au sujet de
+I have a question *regarding~about~concerning* the invoice. | J'ai une question *au sujet de* la facture.
+attached | ci-joint
+Please find *attached* my CV. | Veuillez trouver *ci-joint* mon CV.
+O Please find my CV attached.
+solve | résoudre
+We *solved~resolved* the problem in five minutes. | Nous avons *résolu* le problème en cinq minutes.
+the reason | la raison
+Give me one good *reason*! | Donne-moi une bonne *raison* !
+as soon as possible | dès que possible
+Please answer *as soon as possible~as quickly as possible~asap*. | Merci de répondre *dès que possible*.
+feel free to | ne pas hésiter à
+*Feel free to~Don't hesitate to~Do not hesitate to* contact me. | *N'hésitez pas à* me contacter.
+### It's, its, their, there, they're
+Ces mots se prononcent pareil, mais ne s'écrivent pas de la même façon.
+T| it's = it is | It's late. | il est tard
+T| its | son, sa | The dog lost its ball.
+T| their | leur | their house
+T| there | là, il y a | over there, there is
+T| they're = they are | They're here. | ils sont là
+T| who's = who is ; whose | qui est ; à qui
+! Astuce : si tu peux dire « it is », écris **it's**. Sinon, **its**.
+E The company changed *its* name. = L'entreprise a changé de nom.
+E *They're* waiting for *their* bus. = Ils attendent leur bus.
+E *Whose* file is this? = À qui est ce fichier ?
+O Whose is this file?
+Q ___ a very good idea. [it + be] = C'est une très bonne idée. > It's~It is / Its / Is
+Q The cat is playing with ___ tail. [son, sa] = Le chat joue avec sa queue. > its / it's / it
+Q They sold ___ car. [leur] = Ils ont vendu leur voiture. > their / there / they're
+Q ___ is a mistake in this message. [il y a] = Il y a une erreur dans ce message. > There / Their / They're
+Q ___ not at home. [they + be] = Ils ne sont pas à la maison. > They're~They are / Their / There
+Q ___ calling? [who + be] = Qui appelle ? > Who's~Who is / Whose / Who
+Q ___ glasses are these? [à qui] = À qui sont ces lunettes ? > Whose / Who's / Who
+Q The town is famous for ___ castle. [son, sa] = La ville est célèbre pour son château. > its / it's / it
+##
+the sentence | la phrase
+This *sentence* is too long. | Cette *phrase* est trop longue.
+the spelling mistake | la faute d'orthographe
+There are three *spelling mistakes~spelling errors* in your text. | Il y a trois *fautes d'orthographe* dans ton texte.
+the spelling | l'orthographe
+English *spelling* isn't easy. | L'*orthographe* anglaise n'est pas facile.
+the grammar | la grammaire
+I understand *grammar* better with examples. | Je comprends mieux la *grammaire* avec des exemples.
+O I better understand grammar with examples.
+O I understand grammar with examples better.
+the comma | la virgule
+You need a *comma* after “however”. | Il faut une *virgule* après « however ».
+the capital letter~the capital | la majuscule
+Days start with a *capital letter~capital*. | Les jours commencent par une *majuscule*.
+the paragraph | le paragraphe
+Please read the second *paragraph* aloud. | Lis le deuxième *paragraphe* à voix haute, s'il te plaît.
+O Please read aloud the second paragraph.
+the draft | le brouillon
+This is only a first *draft*. | Ce n'est qu'un premier *brouillon*.
+O This is a first draft only.
+reread[reread, reread] | relire
+Always *reread~re-read* your message before you send it. | *Relis* toujours ton message avant de l'envoyer.
+the accent | l'accent
+She has a lovely Irish *accent*. | Elle a un joli *accent* irlandais.
+### Questions indirectes : do you know where it is?
+Après « do you know, can you tell me, I wonder », on revient à l'ordre **sujet + verbe**, sans « do ».
+T| Where is it? | Do you know where it is?
+T| What does it mean? | Can you tell me what it means?
+T| Is he coming? | I don't know if he's coming.
+T| How do you write it? | Do you know how to write it?
+! Pas d'inversion : « Do you know where **the station is**? », jamais « where is the station ».
+E Can you tell me what this word *means*? = Peux-tu me dire ce que veut dire ce mot ?
+E I don't know *where he lives*. = Je ne sais pas où il habite.
+E Do you know *if* she speaks French? = Sais-tu si elle parle français ?
+Q Do you know what time ___? [it, be] = Sais-tu quelle heure il est ? > it is / is it / it be
+Q Can you tell me where ___? [the bank, be] = Pouvez-vous me dire où est la banque ? > the bank is / is the bank / the bank be
+Q I don't know what she ___. [want] = Je ne sais pas ce qu'elle veut. > wants / does want / want
+Q Do you know how to ___ this word? [spell] = Sais-tu comment s'écrit ce mot ? > spell / spelling / spells
+Q I wonder ___ he's right. [si] = Je me demande s'il a raison. > if~whether / that / what
+Q Could you tell me when the course ___? [start] = Pourriez-vous me dire quand commence le cours ? > starts / does start / start
+Q I can't remember where I ___ my pen. [put, passé] = Je ne me rappelle pas où j'ai mis mon stylo. > put / did put / putted
+Q Do you know who ___ this letter? [write, passé] = Sais-tu qui a écrit cette lettre ? > wrote / did write / writed
+##
+the level | le niveau
+My *level* of English is better now. | Mon *niveau* d'anglais est meilleur maintenant.
+O My level of English is now better.
+carry on~keep going~go on | continuer
+Don't stop now, *carry on~keep going~go on~continue*! | Ne t'arrête pas maintenant, *continue* !
+O Don't stop, carry on now!
+fluently | couramment
+She speaks four languages *fluently*. | Elle parle *couramment* quatre langues.
+O She fluently speaks four languages.
+express oneself | s'exprimer
+Children *express themselves* freely here. | Ici, les enfants *s'expriment* librement.
+O Children freely express themselves here.
+O Children here express themselves freely.
+the conversation | la conversation
+We had a long *conversation~talk~chat* in English. | Nous avons eu une longue *conversation* en anglais.
+the pronunciation | la prononciation
+Your *pronunciation* is already very good. | Ta *prononciation* est déjà très bonne.
+O Your pronunciation already is very good.
+practise~practice | pratiquer, s'entraîner
+You should *practise~practice* a little every day. | Tu devrais *pratiquer* un peu chaque jour.
+the step | l'étape
+The first *step~stage* is the hardest. | La première *étape* est la plus difficile.
+the challenge | le défi
+A new language is a great *challenge*. | Une nouvelle langue est un beau *défi*.
+dare | oser
+I didn't *dare~dare to* speak at first. | Je n'*osais* pas parler au début.
+O I didn't at first dare speak.
+### Bilan : choisir le bon temps
+T| habitude, vérité | présent simple | I live here.
+T| en ce moment ; rendez-vous | be + -ing | I'm working. I'm leaving tomorrow.
+T| passé daté, fini | prétérit | I lived there in 2010.
+T| en cours au passé | was / were + -ing | I was sleeping.
+T| lien avec maintenant | present perfect | I've lost my key.
+T| depuis | present perfect + for, since | I've lived here for a year.
+T| avenir | will, going to | I'll help you.
+! Demande-toi toujours : est-ce fini ? Y a-t-il une date ? Est-ce que ça compte encore maintenant ?
+E I'*ve learned* a lot since January. = J'ai beaucoup appris depuis janvier.
+E Last year I *couldn't* say a word. = L'année dernière, je ne savais pas dire un mot.
+E Next month I'*m going to* start B1. = Le mois prochain, je vais commencer le B1.
+Q I ___ English for two years. [learn] = J'apprends l'anglais depuis deux ans. > have learned~have been learning~'ve been learning~'ve learned~have learnt~'ve learnt / learn / am learning
+Q She ___ to London in 2020. [move] = Elle a déménagé à Londres en 2020. > moved / has moved / moves
+Q Be quiet, the baby ___! [sleep] = Silence, le bébé dort ! > is sleeping~'s sleeping / sleeps / slept
+Q Water ___ at 100 degrees. [boil] = L'eau bout à 100 degrés. > boils / is boiling / boiled
+Q We were eating when he ___. [arrive] = Nous mangions quand il est arrivé. > arrived / was arriving / arrives
+Q ___ you ever been to Ireland? [present perfect] = Es-tu déjà allé en Irlande ? > Have / Did / Were
+Q If you practise, you ___ better. [get] = Si tu pratiques, tu progresseras. > will get~'ll get / got / getting
+Q What ___ you doing at eight last night? [be] = Que faisais-tu hier soir à huit heures ? > were / was / did

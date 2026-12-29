@@ -1,0 +1,206 @@
+##
+the flour | la farine
+We need two cups of *flour*. | Il nous faut deux tasses de *farine*.
+the onion | l'oignon
+*Onions* always make me cry. | Les *oignons* me font toujours pleurer.
+the garlic | l'ail
+I don't want any *garlic* in my salad. | Je ne veux pas d'*ail* dans ma salade.
+the pepper | le poivre
+This soup needs a little *pepper*. | Cette soupe a besoin d'un peu de *poivre*.
+the cream | la crème
+Would you like some *cream* with your cake? | Tu veux de la *crème* avec ton gâteau ?
+the mushroom | le champignon
+We found these *mushrooms* in the forest. | Nous avons trouvé ces *champignons* dans la forêt.
+the pasta[sans pluriel] | les pâtes
+My children eat *pasta* three times a week. | Mes enfants mangent des *pâtes* trois fois par semaine.
+the honey | le miel
+I put *honey* in my tea. | Je mets du *miel* dans mon thé.
+the ingredient | l'ingrédient
+Have we got all the *ingredients*? | Avons-nous tous les *ingrédients* ?
+the strawberry[the strawberries] | la fraise
+These *strawberries* are really sweet. | Ces *fraises* sont vraiment sucrées.
+O These are really sweet strawberries.
+O These strawberries really are sweet.
+### First, then, next, finally : donner une recette
+L'impératif est l'infinitif sans « to ». Des petits mots ordonnent les étapes.
+T| First | d'abord | First, wash the rice.
+T| Then, Next | ensuite | Then add some salt.
+T| After that | après cela | After that, wait ten minutes.
+T| Finally | enfin | Finally, add the cream.
+T| négatif | Don't add sugar! | n'ajoute pas de sucre
+! L'impératif a une seule forme, pour tu et vous, sans sujet.
+E *First*, cut the onions. = D'abord, coupe les oignons.
+E *Then* add the garlic. = Ensuite, ajoute l'ail.
+E *Finally*, put the cake in the oven. = Enfin, mets le gâteau au four.
+Q ___, wash your hands. [d'abord] = D'abord, lave-toi les mains. > First~Firstly~First of all / Final / One
+Q ___ too much salt! [mettre, négatif] = Ne mets pas trop de sel ! > Don't put~Do not put / Not put / No put
+Q Cook the pasta, ___ add the cheese. [ensuite] = Fais cuire les pâtes, puis ajoute le fromage. > then~next~and then / first / after
+Q ___ the butter for one minute. [chauffer] = Fais chauffer le beurre une minute. > Heat~Warm~Heat up / Heating / Heats
+Q After ___, put it in the fridge. = Après cela, mets-le au réfrigérateur. > that / then / next
+Q ___, serve the soup hot. [enfin] = Enfin, sers la soupe chaude. > Finally~Lastly / Final / End
+Q ___ all the ingredients together. [mélanger] = Mélange tous les ingrédients. > Mix~Combine~Blend / Mixing / To mix
+Q Please ___ open the oven! [négatif] = S'il te plaît, n'ouvre pas le four ! > don't~do not / no / not
+##
+the saucepan~the pot | la casserole
+Put some water in the *saucepan~pot~pan*. | Mets de l'eau dans la *casserole*.
+the frying pan | la poêle
+Heat the oil in a *frying pan~pan~skillet*. | Fais chauffer l'huile dans une *poêle*.
+the bowl | le bol
+Mix everything in a big *bowl*. | Mélange tout dans un grand *bol*.
+the lid | le couvercle
+Where is the *lid* of this pan? | Où est le *couvercle* de cette casserole ?
+the kitchen scales[au pluriel] | la balance (de cuisine)
+I never use *kitchen scales~scales* for my recipes. | Je n'utilise jamais de *balance de cuisine* pour mes recettes.
+the blender | le mixeur
+The *blender~mixer* makes a lot of noise. | Le *mixeur* fait beaucoup de bruit.
+the apron | le tablier
+Dad always wears an *apron* in the kitchen. | Papa porte toujours un *tablier* dans la cuisine.
+the tray | le plateau
+She brought the coffee on a *tray*. | Elle a apporté le café sur un *plateau*.
+the wooden spoon | la cuillère en bois
+Use a *wooden spoon* for the sauce. | Utilise une *cuillère en bois* pour la sauce.
+the heat~the flame | le feu (de cuisson)
+Cook the onions on a low *heat~flame*. | Fais cuire les oignons à *feu* doux.
+### A few, a little, a lot of : quelques, un peu de
+Le choix dépend du nom : se compte-t-il ou non ?
+T| se compte | a few | a few eggs | quelques œufs
+T| ne se compte pas | a little, a bit of | a little milk | un peu de lait
+T| les deux | a lot of, lots of | a lot of sugar, a lot of eggs
+T| les deux | some, any | some milk, any eggs
+! « Few » et « little » sans « a » ont un sens négatif : « few people » = peu de gens.
+E There are *a few* mushrooms left. = Il reste quelques champignons.
+E Add *a little* water. = Ajoute un peu d'eau.
+E He puts *a lot of* butter in his cakes. = Il met beaucoup de beurre dans ses gâteaux.
+Q We need ___ more eggs. [quelques] = Il nous faut quelques œufs de plus. > a few / a little / a lot
+Q Can I have ___ milk? [un peu de] = Je peux avoir un peu de lait ? > a little~some~a bit of / a few / many
+Q There's ___ of food in the fridge. [beaucoup] = Il y a beaucoup de nourriture dans le frigo. > a lot~lots~plenty / a few / much
+Q Wait a ___ minutes. [quelques] = Attends quelques minutes. > few / little / some
+Q I only want a ___ sugar. [un peu de] = Je veux seulement un peu de sucre. > little / few / lot
+Q She has ___ friends, she's often alone. [peu de] = Elle a peu d'amis, elle est souvent seule. > few / a few / little
+Q Put a ___ onions in the pan. [quelques] = Mets quelques oignons dans la casserole. > few / little / bit
+Q There is very ___ time. [peu de] = Il y a très peu de temps. > little / few / a little
+##
+cut[cut, cut] | couper
+*Cut* the bread into thin slices. | *Coupe* le pain en tranches fines.
+mix | mélanger
+*Mix~Combine* the eggs and the sugar. | *Mélange* les œufs et le sucre.
+O Mix the sugar and the eggs.
+add | ajouter
+Now you can *add* the milk. | Maintenant, tu peux *ajouter* le lait.
+peel | éplucher
+Who wants to *peel* the potatoes? | Qui veut *éplucher* les pommes de terre ?
+boil | faire bouillir
+*Boil* the eggs for ten minutes. | *Fais bouillir* les œufs dix minutes.
+fry | faire frire
+*Fry* the fish in a little oil. | *Fais frire* le poisson dans un peu d'huile.
+heat up~warm up | faire chauffer
+Can you *heat up~warm up~heat~warm~reheat* the soup? | Tu peux *faire chauffer* la soupe ?
+O Can you heat the soup up?
+stir | remuer
+Don't forget to *stir* the sauce. | N'oublie pas de *remuer* la sauce.
+pour | verser
+*Pour* the milk into the bowl. | *Verse* le lait dans le bol.
+decorate | décorer
+The children *decorated* the birthday cake. | Les enfants ont *décoré* le gâteau d'anniversaire.
+### Before, after, without + -ing
+Après une préposition, le verbe prend toujours **-ing**.
+T| before eating | avant de manger
+T| after washing the rice | après avoir lavé le riz
+T| without looking | sans regarder
+T| by reading | en lisant
+T| until + phrase | until it is brown | jusqu'à ce que ce soit doré
+! Le français dit « avant de manger » avec un infinitif ; l'anglais dit « before **eating** ».
+E Wash the apples *before eating* them. = Lave les pommes avant de les manger.
+O Wash them before eating the apples.
+E You can't cook *without making* a mess! = Tu ne peux pas cuisiner sans mettre le désordre !
+E Cook the onions *until* they are brown. = Fais cuire les oignons jusqu'à ce qu'ils soient dorés.
+Q Turn off the oven before ___. [leave] = Éteins le four avant de partir. > leaving / leave / to leave
+Q After ___ the potatoes, cut them. [peel] = Après avoir épluché les pommes de terre, coupe-les. > peeling / peel / peeled
+Q He left without ___ goodbye. [say] = Il est parti sans dire au revoir. > saying / say / to say
+Q Stir the sauce ___ it is hot. [jusqu'à ce que] = Remue la sauce jusqu'à ce qu'elle soit chaude. > until~till / before / while
+Q ___ adding the milk, mix the eggs. [avant de] = Avant d'ajouter le lait, mélange les œufs. > Before / Until / Without
+Q You learn by ___ mistakes. [make] = On apprend en faisant des erreurs. > making / make / to make
+Q Wait until the water ___. [boil] = Attends que l'eau bouille. > boils / boiling / will boil
+Q Thank you for ___ dinner! [cook] = Merci d'avoir préparé le dîner ! > cooking / cook / to cook
+##
+the gram~the gramme | le gramme
+I need two hundred *grams~grammes* of butter. | Il me faut deux cents *grammes* de beurre.
+the litre~the liter | le litre
+Drink one *litre~liter* of water a day. | Bois un *litre* d'eau par jour.
+the spoonful | la cuillerée
+Add three *spoonfuls~spoons* of sugar. | Ajoute trois *cuillerées* de sucre.
+the slice | la tranche
+Would you like another *slice* of bread? | Tu veux une autre *tranche* de pain ?
+the pinch | la pincée
+Add a *pinch* of salt to the water. | Ajoute une *pincée* de sel à l'eau.
+about~around{environ} | environ
+It takes *about~around~approximately~roughly* twenty minutes. | Ça prend *environ* vingt minutes.
+weigh | peser
+How much does this melon *weigh*? | Combien *pèse* ce melon ?
+the portion~the serving | la portion
+This recipe makes four *portions~servings*. | Cette recette donne quatre *portions*.
+the dozen | la douzaine
+Buy a *dozen* eggs, please. | Achète une *douzaine* d'œufs, s'il te plaît.
+a quarter of an hour | un quart d'heure
+Leave it in the oven for *a quarter of an hour~fifteen minutes*. | Laisse-le au four pendant *un quart d'heure*.
+### If et when dans une explication
+Pour une chose toujours vraie, on met le **présent simple** des deux côtés.
+T| If you heat ice, it melts. | si on chauffe la glace, elle fond
+T| When water boils, it moves. | quand l'eau bout, elle bouge
+T| It burns if you wait too long. | ça brûle si tu attends trop
+T| If it's too thick, add milk. | si c'est trop épais, ajoute du lait
+! La virgule est nécessaire quand « if » ou « when » est en tête, pas quand il est au milieu.
+E *If* you *add* lemon, it *tastes* better. = Si on ajoute du citron, c'est meilleur.
+E *When* the water *boils*, add the pasta. = Quand l'eau bout, ajoute les pâtes.
+E The cake burns *if* the oven *is* too hot. = Le gâteau brûle si le four est trop chaud.
+Q If you ___ butter, it melts. [heat] = Si on chauffe du beurre, il fond. > heat / will heat / heating
+Q When the cake is ready, ___ off the oven. [turn] = Quand le gâteau est prêt, éteins le four. > turn / turns / turning
+Q If the soup ___ too salty, add water. [be] = Si la soupe est trop salée, ajoute de l'eau. > is / be / will be
+Q Fish ___ bad if you leave it outside. [go] = Le poisson s'abîme si on le laisse dehors. > goes / go / going
+Q ___ you eat too much, you feel ill. [si] = Si on mange trop, on se sent mal. > If / Until / Without
+Q Rice gets soft when you ___ it. [boil] = Le riz devient tendre quand on le fait bouillir. > boil / boiling / will boil
+Q If the milk smells strange, ___ drink it. [négatif] = Si le lait sent bizarre, ne le bois pas. > don't~do not / not / doesn't
+Q What happens if you ___ too much salt? [add] = Que se passe-t-il si on ajoute trop de sel ? > add / added / adding
+##
+bitter | amer
+This coffee is too *bitter* for me. | Ce café est trop *amer* pour moi.
+sour | acide
+These lemons are very *sour~acidic~tart*. | Ces citrons sont très *acides*.
+O These are very sour lemons.
+raw | cru
+I can't eat *raw~uncooked* fish. | Je ne peux pas manger de poisson *cru*.
+cooked | cuit
+The potatoes are not *cooked~done* yet. | Les pommes de terre ne sont pas encore *cuites*.
+O The potatoes are not yet cooked.
+burn[burnt~burned] | brûler
+Be careful, don't *burn* the rice! | Attention, ne *brûle* pas le riz !
+the fat | la graisse, le gras
+There's a lot of *fat* in this cheese. | Il y a beaucoup de *gras* dans ce fromage.
+the smell | l'odeur
+I love the *smell~scent~aroma* of fresh bread. | J'adore l'*odeur* du pain frais.
+the taste~the flavour~the flavor | le goût
+This tomato has no *taste~flavour~flavor*. | Cette tomate n'a aucun *goût*.
+serve | servir
+*Serve* the soup with a little cream. | *Sers* la soupe avec un peu de crème.
+cool down | refroidir
+Let the cake *cool down~cool~cool off* first. | Laisse d'abord *refroidir* le gâteau.
+O Let the cake first cool down.
+### Le passif au présent : it is made
+Le passif = **be** + participe passé. On s'intéresse à la chose, pas à la personne qui agit.
+T| It is made in Italy. | c'est fait en Italie
+T| They are cooked in oil. | on les fait cuire dans l'huile
+T| It isn't served cold. | on ne le sert pas froid
+T| Is it eaten raw? | ça se mange cru ?
+T| by | by hand, by my mother | à la main, par ma mère
+! Le français dit souvent « on » ou « se » : « English **is spoken** here » = ici, on parle anglais.
+E Cheese *is made* from milk. = Le fromage est fait avec du lait.
+E These cakes *are eaten* at Christmas. = On mange ces gâteaux à Noël.
+E The soup *is served* hot. = La soupe se sert chaude.
+Q This bread is ___ by hand. [make] = Ce pain est fait à la main. > made / make / making
+Q Pasta ___ cooked in salted water. [be] = Les pâtes se cuisent dans l'eau salée. > is / does / be
+Q Tomatoes ___ grown in Spain. [be] = On cultive des tomates en Espagne. > are / is / be
+Q Breakfast is ___ at eight. [serve] = Le petit déjeuner est servi à huit heures. > served / serve / serving
+Q English is ___ here. [speak] = Ici, on parle anglais. > spoken / speak / spoke
+Q This dish isn't ___ cold. [eat] = Ce plat ne se mange pas froid. > eaten / ate / eating
+Q The bread is made ___ my father. = Le pain est fait par mon père. > by / from / of
+Q ___ this cake made with honey? [be] = Ce gâteau est-il fait avec du miel ? > Is / Does / Are

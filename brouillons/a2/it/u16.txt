@@ -1,0 +1,225 @@
+##
+l'e-mail~la mail~l'email | le courriel
+Ti mando un'*e-mail~email* con le foto. | Je t'envoie un *courriel* avec les photos.
+O Ti mando con le foto un'e-mail.
+l'oggetto (di un messaggio) | l'objet (d'un message)
+Scrivi l'*oggetto* prima di inviare. | Écris l'*objet* avant d'envoyer.
+O Scrivi, prima di inviare, l'oggetto.
+O Scrivi prima di inviare l'oggetto.
+il file[invariable] | le fichier
+Questo *file* è troppo pesante. | Ce *fichier* est trop lourd.
+allegare | joindre (un fichier)
+Hai dimenticato di *allegare* il documento. | Tu as oublié de *joindre* le document.
+cliccare | cliquer
+*Clicca* due volte sull'immagine. | *Clique* deux fois sur l'image.
+O Clicca sull'immagine due volte.
+cancellare | supprimer
+Ho *cancellato~eliminato* il messaggio per errore. | J'ai *supprimé* le message par erreur.
+O Ho cancellato per errore il messaggio.
+O Ho per errore cancellato il messaggio.
+salvare{enregistrer (un fichier)} | enregistrer (un fichier)
+Non dimenticare di *salvare* il file. | N'oublie pas d'*enregistrer* le fichier.
+inoltrare | transférer (un message)
+Puoi *inoltrarmi~girarmi* la sua risposta? | Tu peux me *transférer* sa réponse ?
+la chiocciola | l'arobase
+Il mio indirizzo è sara *chiocciola* posta punto it. | Mon adresse est sara *arobase* posta point it.
+la casella di posta | la boîte de réception
+La mia *casella di posta~casella di posta elettronica* è piena. | Ma *boîte de réception* est pleine.
+### Commencer et finir un message
+La formule dépend de la personne. On met une virgule après le nom, puis souvent une minuscule à la ligne.
+T| Ciao Lina, / Cara Lina, | à une amie
+T| Gentile signora Rossi, | poli, courant
+T| Egregio direttore, | très formel
+T| Un abbraccio, Baci, | pour finir, à un proche
+T| Cordiali saluti, Distinti saluti, | pour finir, formel
+! « Caro » s'accorde : « Caro Adam, Cara Lina, Cari amici, Care amiche ».
+E *Gentile* signora, La ringrazio. = Madame, je vous remercie.
+E *Cara* nonna, come stai? = Chère grand-mère, comment vas-tu ?
+E *Cordiali* saluti, Karim Rossi. = Cordialement, Karim Rossi.
+Q ___ amici, vi scrivo da Roma. [caro] = Chers amis, je vous écris de Rome. > Cari / Caro / Care
+Q ___ signor Bianchi, Le scrivo per l'annuncio. [formel] = Monsieur Bianchi, je vous écris pour l'annonce. > Gentile~Egregio / Ciao / Caro amico
+Q ___ Sara, grazie della cartolina! [caro] = Chère Sara, merci pour la carte postale ! > Cara / Caro / Care
+Q Cordiali ___, Nora Conti. = Cordialement, Nora Conti. > saluti / salute / saluto
+Q ___ abbraccio, a presto! = Je t'embrasse, à bientôt ! > Un / Una / Uno
+Q ___ amiche, la festa è sabato. [caro] = Chères amies, la fête est samedi. > Care / Cari / Cara
+Q Distinti ___. = Veuillez agréer mes salutations. > saluti / saluto / baci
+Q Tanti ___, tua zia. [bacio] = Gros bisous, ta tante. > baci / bacio / bacie
+##
+ringraziare | remercier
+La *ringrazio* per la Sua risposta. | Je vous *remercie* pour votre réponse.
+cordialmente | cordialement
+Può rispondere più *cordialmente*. | Vous pouvez répondre plus *cordialement*.
+il saluto | la salutation
+Tanti *saluti* dalla Sardegna! | Bien des *salutations* de Sardaigne !
+il bacio[i baci] | la bise
+Un *bacio* a tutta la famiglia. | Une *bise* à toute la famille.
+l'abbraccio[gli abbracci] | l'accolade, le câlin
+Ho proprio bisogno di un *abbraccio*. | J'ai vraiment besoin d'un *câlin*.
+O Ho bisogno proprio di un abbraccio.
+a presto | à bientôt
+Grazie di tutto e *a presto*! | Merci pour tout et *à bientôt* !
+in attesa di | dans l'attente de
+*In attesa di* una risposta, La saluto. | *Dans l'attente d'*une réponse, je vous salue.
+il destinatario | le destinataire
+Controlla il nome del *destinatario*. | Vérifie le nom du *destinataire*.
+formale | formel
+Questa lettera è troppo *formale* per un amico. | Cette lettre est trop *formelle* pour un ami.
+O Questa lettera per un amico è troppo formale.
+dare del tu (a qualcuno) | tutoyer
+Possiamo *darci del tu*? | On peut se *tutoyer* ?
+### Remercier : grazie di, ringraziare per
+Après **grazie** et **ringraziare**, on emploie **di** ou **per** + nom. Avec un verbe, on dit **per aver** + participe ou **di** + infinitif passé.
+T| grazie per l'invito | merci pour l'invitation
+T| grazie di tutto | merci pour tout
+T| La ringrazio per l'aiuto | je vous remercie de votre aide
+T| grazie per avermi aiutato | merci de m'avoir aidé
+T| di niente, prego | de rien
+! « Ringraziare » est suivi d'un complément direct : « La ringrazio, ringrazio Sara », sans « a ».
+E *Grazie per* la tua lettera. = Merci pour ta lettre.
+E *La ringrazio* per l'informazione. = Je vous remercie pour l'information.
+E Grazie *per avermi* risposto subito. = Merci de m'avoir répondu tout de suite.
+O Grazie per avermi subito risposto.
+Q Grazie ___ tuo aiuto. [pour] = Merci pour ton aide. > per il~del / per lo / per i
+Q Signora, ___ ringrazio per tutto. [Lei] = Madame, je vous remercie pour tout. > La / Le / Ti
+Q Grazie per ___ chiamato. [avere + mi] = Merci de m'avoir appelé. > avermi / averti / mi avere
+Q Vorrei ___ i miei colleghi. [ringraziare] = Je voudrais remercier mes collègues. > ringraziare / ringrazio / ringraziare a
+Q Grazie ___ cuore! = Merci de tout cœur ! > di / per / a
+Q Ragazzi, ___ ringrazio per i fiori. [voi] = Les enfants, je vous remercie pour les fleurs. > vi / ti / ci
+Q Grazie mille! ___. = Merci beaucoup ! De rien. > Prego / Per favore / Scusi
+Q Grazie per ___ invitati. [avere + ci] = Merci de nous avoir invités. > averci / avermi / averli
+##
+informare | informer
+La *informo~avviso~avverto* che il corso è pieno. | Je vous *informe* que le cours est complet.
+l'argomento | le sujet
+L'*argomento~oggetto* della lettera è chiaro. | Le *sujet* de la lettre est clair.
+la richiesta | la demande
+Abbiamo ricevuto la Sua *richiesta~domanda*. | Nous avons reçu votre *demande*.
+la scadenza | la date limite
+La *scadenza~data limite~data di scadenza* è il trenta giugno. | La *date limite* est le trente juin.
+riguardo a | au sujet de
+Le scrivo *riguardo alla~a proposito della~in merito alla~in relazione alla~circa la* Sua richiesta. | Je vous écris *au sujet de* votre demande.
+in allegato | ci-joint
+*In allegato* trova il mio curriculum. | Vous trouverez *ci-joint* mon CV.
+risolvere[risolto] | résoudre
+Speriamo di *risolvere* presto il problema. | Nous espérons *résoudre* bientôt le problème.
+O Speriamo di risolvere il problema presto.
+il motivo~la ragione | la raison
+Il *motivo* della mia lettera è semplice. | La *raison* de ma lettre est simple.
+appena possibile | dès que possible
+Ci risponda *appena possibile~il prima possibile~al più presto~quanto prima*, per favore. | Répondez-nous *dès que possible*, s'il vous plaît.
+O Ci risponda, per favore, appena possibile.
+a disposizione | à disposition
+Siamo *a disposizione* per ogni domanda. | Nous sommes *à disposition* pour toute question.
+O Siamo per ogni domanda a disposizione.
+### Écrire à quelqu'un : gli, le, loro
+Avec « scrivere, rispondere, mandare, dire, chiedere », la personne est un complément **indirect**.
+T| scrivo a Karim | gli scrivo | je lui écris
+T| scrivo a Lina | le scrivo | je lui écris
+T| scrivo ai colleghi | gli scrivo, scrivo loro | je leur écris
+T| scrivo a Lei | Le scrivo | je vous écris
+T| scrivo a voi | vi scrivo | je vous écris
+! « Gli » remplace « a lui » et, dans la langue courante, « a loro ». « Loro », plus soigné, se place après le verbe.
+E *Le* scrivo per avere informazioni. = Je vous écris pour avoir des informations.
+E Karim? *Gli* ho risposto ieri. = Karim ? Je lui ai répondu hier.
+O Karim? Ieri gli ho risposto.
+E *Vi* manderemo il contratto lunedì. = Nous vous enverrons le contrat lundi.
+O Vi manderemo lunedì il contratto.
+Q Nora aspetta: ___ rispondi tu? [à elle] = Nora attend : tu lui réponds ? > le / la / gli
+Q Il direttore? ___ ho mandato tutto. [à lui] = Le directeur ? Je lui ai tout envoyé. > Gli / Lo / Le
+Q Signora, ___ scrivo per un problema. [Lei] = Madame, je vous écris pour un problème. > Le / La / Vi
+Q I clienti? ___ ho chiesto l'indirizzo. [à eux] = Les clients ? Je leur ai demandé l'adresse. > Gli / Li / Le
+Q Cari amici, ___ mando le foto. [voi] = Chers amis, je vous envoie les photos. > vi / ci / ti
+Q Tua zia? ___ telefono subito. [à elle] = Ta tante ? Je lui téléphone tout de suite. > Le / La / Gli
+Q ___ potete dare una risposta? [noi] = Pouvez-vous nous donner une réponse ? > Ci / Vi / Noi
+Q Adam? ___ ho visto ieri. = Adam ? Je l'ai vu hier. > L' / Gli / Le
+##
+la frase | la phrase
+Questa *frase* non è chiara. | Cette *phrase* n'est pas claire.
+l'errore di ortografia | la faute d'orthographe
+C'è un *errore di ortografia~errore ortografico~errore d'ortografia* nel titolo. | Il y a une *faute d'orthographe* dans le titre.
+O C'è nel titolo un errore di ortografia.
+la grammatica | la grammaire
+La *grammatica* mi sembra più facile adesso. | La *grammaire* me semble plus facile maintenant.
+O La grammatica adesso mi sembra più facile.
+la virgola | la virgule
+Qui manca una *virgola*. | Ici, il manque une *virgule*.
+O Qui una virgola manca.
+la maiuscola | la majuscule
+In italiano i giorni non hanno la *maiuscola*. | En italien, les jours ne prennent pas de *majuscule*.
+il paragrafo | le paragraphe
+Ho riscritto il primo *paragrafo~capoverso*. | J'ai réécrit le premier *paragraphe*.
+la bozza | le brouillon
+È solo una *bozza~brutta copia*, non inviarla. | C'est seulement un *brouillon*, ne l'envoie pas.
+rileggere[riletto] | relire
+*Rileggi* il testo prima di inviarlo. | *Relis* le texte avant de l'envoyer.
+O Rileggi, prima di inviarlo, il testo.
+l'accento | l'accent
+L'*accento* cambia il senso della parola. | L'*accent* change le sens du mot.
+il punto | le point
+Alla fine della frase metti un *punto*. | À la fin de la phrase, mets un *point*.
+### L'accent écrit
+L'italien écrit l'accent sur la dernière voyelle quand elle est tonique, et sur quelques petits mots pour éviter une confusion.
+T| è / e | est / et
+T| dà / da | donne / de, chez
+T| sì / si | oui / se, on
+T| là, lì / la, li | là / la, les
+T| né / ne | ni / en
+T| perché, città, caffè, più, può | accent final
+! L'accent est aigu dans « perché, né, sé », grave dans « è, caffè, città, più, può ». « Qui » et « qua » n'en ont jamais.
+E Lina *è* qui *e* sta bene. = Lina est ici et elle va bien.
+E *Sì*, *si* può entrare. = Oui, on peut entrer.
+E Il *caffè* della *città* è buono. = Le café de la ville est bon.
+Q Karim ___ in ritardo. [être] = Karim est en retard. > è / e / é
+Q ___, grazie, ne prendo due. [oui] = Oui, merci, j'en prends deux. > Sì / Si / Sé
+Q Mio zio mi ___ un consiglio. [dare] = Mon oncle me donne un conseil. > dà / da / dá
+Q Non mangio ___ carne né pesce. [ni] = Je ne mange ni viande ni poisson. > né / ne / né che
+Q La chiave è ___, sul tavolo. [adverbe de lieu] = La clé est là, sur la table. > lì~là / la / li
+Q Oggi non ___ venire. [potere, lei] = Aujourd'hui, elle ne peut pas venir. > può / puo / puó
+Q Vengo ___ Milano. [de] = Je viens de Milan. > da / dà / di
+Q ___ ridi? [pourquoi] = Pourquoi ris-tu ? > Perché / Perche / Perchè
+##
+il livello | le niveau
+Hai raggiunto un buon *livello*. | Tu as atteint un bon *niveau*.
+continuare | continuer
+Voglio *continuare* a studiare l'italiano. | Je veux *continuer* à étudier l'italien.
+correntemente~fluentemente | couramment
+Sara parla *correntemente* tre lingue. | Sara parle *couramment* trois langues.
+O Sara parla tre lingue correntemente.
+esprimersi[espresso] | s'exprimer
+Ora riesco a *esprimermi* con poche parole. | Maintenant, j'arrive à m'*exprimer* avec peu de mots.
+O Ora riesco con poche parole a esprimermi.
+la conversazione | la conversation
+Abbiamo avuto una lunga *conversazione*. | Nous avons eu une longue *conversation*.
+O Abbiamo avuto una conversazione lunga.
+la pronuncia | la prononciation
+La tua *pronuncia* è molto chiara. | Ta *prononciation* est très claire.
+fare pratica | pratiquer, s'exercer
+Per *fare pratica~esercitarmi* parlo con i vicini. | Pour *pratiquer*, je parle avec les voisins.
+O Per fare pratica con i vicini parlo.
+la tappa | l'étape
+La prossima *tappa* è il livello B1. | La prochaine *étape* est le niveau B1.
+la sfida | le défi
+Imparare l'italiano è una bella *sfida*. | Apprendre l'italien est un beau *défi*.
+osare | oser
+Bisogna *osare* parlare, anche con errori. | Il faut *oser* parler, même avec des fautes.
+### Bilan : les temps du A2
+Pour raconter, on combine les temps appris dans ce niveau.
+T| présent | studio | j'étudie
+T| passato prossimo | ho studiato | j'ai étudié
+T| imparfait | studiavo | j'étudiais
+T| plus-que-parfait | avevo studiato | j'avais étudié
+T| futur | studierò | j'étudierai
+T| conditionnel | studierei | j'étudierais
+! Demande-toi toujours : fait terminé (passato prossimo) ou décor (imparfait) ?
+E L'anno scorso non *capivo* niente. = L'année dernière, je ne comprenais rien.
+E Oggi *ho scritto* una lettera intera. = Aujourd'hui, j'ai écrit une lettre entière.
+E L'anno prossimo *parlerò* ancora meglio. = L'année prochaine, je parlerai encore mieux.
+O L'anno prossimo ancora meglio parlerò.
+Q Prima ___ paura di parlare. [avere, io] = Avant, j'avais peur de parler. > avevo / ho avuto / avrò
+Q Ieri ___ un film in italiano. [vedere, io] = Hier, j'ai vu un film en italien. > ho visto~ho veduto / vedevo / vedrò
+Q Domani ___ il primo esame. [fare, noi] = Demain, nous passerons le premier examen. > faremo~facciamo / facevamo / abbiamo fatto
+Q Al posto tuo ___ ogni giorno. [studiare, io] = À ta place, j'étudierais tous les jours. > studierei / studierò / studiavo
+Q Non avevo mai ___ una poesia. [scrivere] = Je n'avais jamais écrit de poème. > scritto / scrivere / scrivevo
+Q Da due anni ___ l'italiano. [studiare, io] = J'étudie l'italien depuis deux ans. > studio / ho studiato / studierò
+Q Mentre ___, prendevo appunti. [ascoltare, io] = Pendant que j'écoutais, je prenais des notes. > ascoltavo / ho ascoltato / ascolto
+Q Un giorno ___ in Italia. [vivere, noi] = Un jour, nous vivrons en Italie. > vivremo / vivevamo / vivremmo

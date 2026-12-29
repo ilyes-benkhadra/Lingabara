@@ -1,0 +1,243 @@
+##
+la prenotazione | la réservation
+Ho una *prenotazione* a nome Rossi. | J'ai une *réservation* au nom de Rossi.
+O Ho a nome Rossi una prenotazione.
+i bagagli[aussi : il bagaglio] | les bagages
+Può lasciare i *bagagli* alla reception. | Vous pouvez laisser les *bagages* à la réception.
+O Può lasciare alla reception i bagagli.
+lo zaino | le sac à dos
+Viaggia sempre solo con uno *zaino*. | Il voyage toujours seulement avec un *sac à dos*.
+O Viaggia solo con uno zaino sempre.
+la carta d'identità | la carte d'identité
+Ha la *carta d'identità*, signora? | Avez-vous votre *carte d'identité*, madame ?
+O Ha, signora, la carta d'identità?
+il confine~la frontiera | la frontière
+Il treno si ferma al *confine* svizzero. | Le train s'arrête à la *frontière* suisse.
+O Il treno al confine svizzero si ferma.
+la dogana | la douane
+Alla *dogana* hanno aperto la mia valigia. | À la *douane*, ils ont ouvert ma valise.
+O Alla dogana la mia valigia hanno aperto.
+l'assicurazione | l'assurance
+L'*assicurazione* di viaggio costa venti euro. | L'*assurance* voyage coûte vingt euros.
+annullare~cancellare | annuler
+Vorrei *annullare~cancellare~disdire* la mia prenotazione. | Je voudrais *annuler* ma réservation.
+il volo | le vol
+Il *volo~!* per Palermo parte alle nove. | Le *vol* pour Palerme part à neuf heures.
+O Il volo parte per Palermo alle nove.
+O Il volo parte alle nove per Palermo.
+fare la valigia | faire sa valise
+Devo ancora *fare la valigia~fare le valigie~fare i bagagli~preparare la valigia~preparare le valigie*. | Je dois encore *faire ma valise*.
+O Devo fare ancora la valigia.
+O Devo fare la valigia ancora.
+### Le futur proche avec le présent, et « voi »
+Pour un projet proche et sûr, l'italien emploie le **présent** avec un mot de temps. Avec plusieurs personnes, on dit **voi**.
+T| parlare | parlate | vous parlez
+T| prendere | prendete | vous prenez
+T| partire | partite | vous partez
+T| essere, avere | siete, avete | vous êtes, vous avez
+T| fare, andare | fate, andate | vous faites, vous allez
+! « Voi » s'emploie pour plusieurs personnes. Pour une seule personne qu'on ne connaît pas, c'est « Lei ».
+E A che ora *partite* domani? = À quelle heure partez-vous demain ?
+O A che ora domani partite?
+E Voi *prendete* il treno o l'aereo? = Vous prenez le train ou l'avion ?
+O Voi prendete l'aereo o il treno?
+E Dove *andate* in vacanza quest'anno? = Où allez-vous en vacances cette année ?
+O Dove andate quest'anno in vacanza?
+Q Ragazzi, ___ i passaporti? [avere] = Les amis, vous avez les passeports ? > avete / hanno / hai
+Q Quanto tempo ___ a Roma? [restare, voi] = Combien de temps restez-vous à Rome ? > restate / restano / resta
+Q Voi ___ di Torino? [essere] = Vous êtes de Turin ? > siete / sono / sei
+Q Domani noi ___ in Sicilia. [andare] = Demain, nous allons en Sicile. > andiamo / andate / vanno
+Q Che cosa ___ stasera? [fare, voi] = Qu'est-ce que vous faites ce soir ? > fate / fanno / fai
+Q ___ in aereo o in macchina? [venire, voi] = Vous venez en avion ou en voiture ? > Venite / Vengono / Venete
+Q Perché non ___ la mappa? [leggere, voi] = Pourquoi ne lisez-vous pas la carte ? > leggete / leggono / leggite
+Q Quando ___ le valigie? [finire, voi] = Quand finissez-vous les valises ? > finite / finiscono / finiscite
+##
+il tragitto | le trajet
+Il *tragitto~viaggio~percorso* dura circa due ore. | Le *trajet* dure environ deux heures.
+O Il tragitto dura due ore circa.
+il passeggero | le passager
+I *passeggeri~viaggiatori* aspettano davanti alla porta. | Les *passagers* attendent devant la porte.
+O I passeggeri davanti alla porta aspettano.
+il sedile | le siège (d'un véhicule)
+Il mio *sedile~posto* è accanto al finestrino. | Mon *siège* est à côté de la fenêtre.
+la coincidenza | la correspondance
+Abbiamo solo dieci minuti per la *coincidenza*. | Nous avons seulement dix minutes pour la *correspondance*.
+O Abbiamo per la coincidenza solo dieci minuti.
+perdere il treno | rater le train
+Corri, o *perdiamo il treno*! | Cours, ou nous allons *rater le train* !
+atterrare | atterrir
+L'aereo è *atterrato* con un'ora di ritardo. | L'avion a *atterri* avec une heure de retard.
+O L'aereo con un'ora di ritardo è atterrato.
+decollare | décoller
+L'aereo *decolla* tra pochi minuti. | L'avion *décolle* dans quelques minutes.
+O L'aereo tra pochi minuti decolla.
+l'autostrada | l'autoroute
+C'era molto traffico in *autostrada*. | Il y avait beaucoup de circulation sur l'*autoroute*.
+O C'era in autostrada molto traffico.
+la benzina | l'essence
+Dobbiamo fare *benzina~rifornimento* prima di partire. | Nous devons prendre de l'*essence* avant de partir.
+O Dobbiamo, prima di partire, fare benzina.
+O Dobbiamo prima di partire fare benzina.
+il traffico | la circulation
+Il *traffico* a quest'ora è terribile. | La *circulation* à cette heure-ci est terrible.
+O Il traffico è terribile a quest'ora.
+### Participes irréguliers
+Beaucoup de verbes en **-ere** ont un participe passé court, à apprendre par cœur.
+T| prendere, scendere | preso, sceso
+T| perdere, vedere | perso, visto
+T| mettere, succedere | messo, successo
+T| leggere, scrivere, rompere | letto, scritto, rotto
+T| chiudere, rispondere, chiedere | chiuso, risposto, chiesto
+T| aprire, dire, fare, venire | aperto, detto, fatto, venuto
+! « Vedere » et « perdere » ont deux formes correctes : « visto / veduto », « perso / perduto ».
+E Abbiamo *preso* il treno sbagliato. = Nous avons pris le mauvais train.
+E Ho *perso* il biglietto. = J'ai perdu le billet.
+E Che cosa è *successo*? = Que s'est-il passé ?
+Q Ho ___ la valigia in macchina. [mettere] = J'ai mis la valise dans la voiture. > messo / mettuto / misso
+Q Lina ha ___ una cartolina. [scrivere] = Lina a écrit une carte postale. > scritto / scrivuto / scritta
+Q Avete ___ il giornale? [leggere] = Avez-vous lu le journal ? > letto / leggiuto / leggeto
+Q Il museo ha ___ alle cinque. [chiudere] = Le musée a fermé à cinq heures. > chiuso / chiuduto / chiusto
+Q Non mi hanno ___. [rispondere] = Ils ne m'ont pas répondu. > risposto / rispondato / rispuesto
+Q Chi ha ___ la finestra? [aprire] = Qui a ouvert la fenêtre ? > aperto / aprito / apperto
+Q Abbiamo ___ informazioni alla stazione. [chiedere] = Nous avons demandé des renseignements à la gare. > chiesto / chieduto / chiedato
+Q Siamo ___ alla fermata sbagliata. [scendere] = Nous sommes descendus au mauvais arrêt. > scesi~scese / scenduti / sceso
+##
+la reception | la réception
+La *reception* è aperta ventiquattr'ore su ventiquattro. | La *réception* est ouverte vingt-quatre heures sur vingt-quatre.
+O La reception ventiquattr'ore su ventiquattro è aperta.
+la camera doppia | la chambre double
+Una *camera doppia~camera matrimoniale* per tre notti, per favore. | Une *chambre double* pour trois nuits, s'il vous plaît.
+colazione inclusa~colazione compresa | petit déjeuner compris
+Il prezzo è di cento euro, *colazione inclusa~colazione compresa*. | Le prix est de cent euros, *petit déjeuner compris*.
+la mezza pensione | la demi-pension
+Con la *mezza pensione* ceniamo in albergo. | Avec la *demi-pension*, nous dînons à l'hôtel.
+O Con la mezza pensione in albergo ceniamo.
+il cuscino | l'oreiller
+Può portarmi un altro *cuscino~guanciale*? | Pouvez-vous m'apporter un autre *oreiller* ?
+la coperta | la couverture
+Ho freddo, mi serve una *coperta*. | J'ai froid, il me faut une *couverture*.
+O Ho freddo, una coperta mi serve.
+l'asciugamano[gli asciugamani] | la serviette (de bain)
+Non ci sono *asciugamani* in bagno. | Il n'y a pas de *serviettes* dans la salle de bains.
+O Non ci sono in bagno asciugamani.
+il lenzuolo[pluriel : le lenzuola] | le drap
+Le *lenzuola* sono bianche e pulite. | Les *draps* sont blancs et propres.
+O Le lenzuola sono pulite e bianche.
+la piscina | la piscine
+La *piscina* chiude alle otto di sera. | La *piscine* ferme à huit heures du soir.
+O La piscina alle otto di sera chiude.
+alloggiare | loger
+Dove *alloggiate~alloggia~state~pernottate* durante le vacanze? | Où *logez*-vous pendant les vacances ?
+O Dove, durante le vacanze, alloggiate?
+### Avere ou essere au passé
+La plupart des verbes prennent **avere**. Les verbes de mouvement, d'état ou de changement et tous les verbes réfléchis prennent **essere**, et le participe s'accorde alors avec le sujet.
+T| avere | Ho dormito bene.
+T| essere | Siamo arrivati ieri.
+T| réfléchi | Mi sono svegliata tardi.
+T| piacere, costare, durare | È piaciuto. È costato. È durato.
+! « Camminare, viaggiare, nuotare, ballare » prennent « avere » : « Ho viaggiato molto ».
+E *Siamo arrivati* in albergo a mezzanotte. = Nous sommes arrivés à l'hôtel à minuit.
+O Siamo arrivati a mezzanotte in albergo.
+E Lina *è restata* tre giorni. = Lina est restée trois jours.
+E *Abbiamo dormito* benissimo. = Nous avons très bien dormi.
+Q Il viaggio ___ durato sei ore. = Le voyage a duré six heures. > è / ha / sono
+Q Noi ___ viaggiato tutta la notte. = Nous avons voyagé toute la nuit. > abbiamo / siamo / hanno
+Q Le mie amiche sono ___ ieri. [partire] = Mes amies sont parties hier. > partite / partiti / partito
+Q L'albergo ci ___ piaciuto molto. = L'hôtel nous a beaucoup plu. > è / ha / siamo
+Q Sara si ___ svegliata alle cinque. = Sara s'est réveillée à cinq heures. > è / ha / sono
+Q Quanto ___ costata la camera? = Combien a coûté la chambre ? > è / ha / sei
+Q I bambini ___ nuotato in piscina. = Les enfants ont nagé dans la piscine. > hanno / sono / ha
+Q Mia madre è ___ alla reception. [scendere] = Ma mère est descendue à la réception. > scesa / sceso / scenduta
+##
+il castello | le château
+Il *castello* si visita solo d'estate. | Le *château* se visite seulement l'été.
+O Il castello solo d'estate si visita.
+la chiesa | l'église
+La *chiesa* più antica è del Trecento. | L'*église* la plus ancienne date du quatorzième siècle.
+la piazza | la place (d'une ville)
+Ci vediamo in *piazza* alle sei. | On se retrouve sur la *place* à six heures.
+O Ci vediamo alle sei in piazza.
+la guida | le guide
+La *guida* parla quattro lingue. | Le *guide* parle quatre langues.
+il monumento | le monument
+Questo *monumento* ricorda la fine della guerra. | Ce *monument* rappelle la fin de la guerre.
+il lago[i laghi] | le lac
+Abbiamo fatto il giro del *lago* in bicicletta. | Nous avons fait le tour du *lac* à vélo.
+la torre | la tour
+Dalla *torre* si vedono i tetti rossi. | De la *tour*, on voit les toits rouges.
+O Dalla torre i tetti rossi si vedono.
+la moschea | la mosquée
+La *moschea* di Roma è molto grande. | La *mosquée* de Rome est très grande.
+famoso | célèbre
+È il quadro più *famoso~celebre~noto~conosciuto* del museo. | C'est le tableau le plus *célèbre* du musée.
+O È il quadro del museo più famoso.
+O È del museo il quadro più famoso.
+il paesaggio | le paysage
+Dal treno il *paesaggio~panorama* è splendido. | Depuis le train, le *paysage* est splendide.
+O Dal treno è splendido il paesaggio.
+### Accord avec lo, la, li, le : l'ho vista
+Quand **lo, la, li, le** est devant « avere », le participe s'accorde avec le pronom.
+T| Hai visto la torre? | Sì, l'ho vista.
+T| Hai visto il castello? | Sì, l'ho visto.
+T| Hai preso i biglietti? | Sì, li ho presi.
+T| Hai preso le chiavi? | Sì, le ho prese.
+! « Lo » et « la » deviennent « l' » devant « ho, hai, ha… ». « Li » et « le » ne s'élident jamais.
+E La chiesa? *L'abbiamo visitata* ieri. = L'église ? Nous l'avons visitée hier.
+O La chiesa? Ieri l'abbiamo visitata.
+E Le foto? *Le ho fatte* io. = Les photos ? C'est moi qui les ai prises.
+O Le foto? Io le ho fatte.
+E I biglietti? Karim *li ha comprati*. = Les billets ? Karim les a achetés.
+O I biglietti? Li ha comprati Karim.
+Q La guida? Non l'ho ___. [ascoltare] = Le guide ? Je ne l'ai pas écouté. > ascoltata / ascoltato / ascoltate
+Q I monumenti? Li abbiamo ___ tutti. [vedere] = Les monuments ? Nous les avons tous vus. > visti~veduti / visto / viste
+Q Le cartoline? ___ ho scritte ieri. = Les cartes postales ? Je les ai écrites hier. > Le / L' / Li
+Q Il castello? L'abbiamo ___ stamattina. [visitare] = Le château ? Nous l'avons visité ce matin. > visitato / visitata / visitati
+Q Hai le chiavi? Sì, le ho ___. [prendere] = Tu as les clés ? Oui, je les ai prises. > prese / preso / presi
+Q Dov'è la mappa? ___ ho persa. = Où est la carte ? Je l'ai perdue. > L' / La / Le
+Q I miei zii? ___ ho visti a Roma. = Mes oncles ? Je les ai vus à Rome. > Li / Le / L'
+Q Questa canzone l'ho già ___. [sentire] = Cette chanson, je l'ai déjà entendue. > sentita / sentito / sentite
+##
+l'avventura | l'aventure
+Quel viaggio è stato una vera *avventura*. | Ce voyage a été une vraie *aventure*.
+il deserto | le désert
+Abbiamo dormito due notti nel *deserto*. | Nous avons dormi deux nuits dans le *désert*.
+O Abbiamo dormito nel deserto due notti.
+il pericolo | le danger
+Non c'era nessun *pericolo*, ma avevo paura. | Il n'y avait aucun *danger*, mais j'avais peur.
+la fortuna | la chance
+Che *fortuna*, c'è ancora posto! | Quelle *chance*, il y a encore de la place !
+O Che fortuna, c'è posto ancora!
+per fortuna~fortunatamente | heureusement
+*Per fortuna~Fortunatamente* non abbiamo perso niente. | *Heureusement*, nous n'avons rien perdu.
+purtroppo~sfortunatamente | malheureusement
+*Purtroppo~Sfortunatamente* il museo era chiuso. | *Malheureusement*, le musée était fermé.
+O Purtroppo era chiuso il museo.
+durare | durer
+Il viaggio è *durato* tutta la giornata. | Le voyage a *duré* toute la journée.
+O Il viaggio tutta la giornata è durato.
+la gita~l'escursione | l'excursion
+Domani facciamo una *gita~!* in montagna. | Demain, nous faisons une *excursion* à la montagne.
+O Domani facciamo in montagna una gita.
+scoprire[scoperto] | découvrir
+Abbiamo *scoperto* una spiaggia deserta. | Nous avons *découvert* une plage déserte.
+indimenticabile | inoubliable
+È stata una serata *indimenticabile*. | Ça a été une soirée *inoubliable*.
+### Ci : y
+**Ci** remplace un lieu déjà nommé. Il se place devant le verbe conjugué.
+T| Vai a Roma? Sì, ci vado domani. | Oui, j'y vais demain.
+T| Sei mai stato in Sicilia? No, non ci sono mai stato. | Non, je n'y suis jamais allé.
+T| Ci voglio andare. Voglio andarci. | Je veux y aller.
+! Avec « potere, volere, dovere », « ci » se met avant le verbe ou se colle à l'infinitif : les deux sont corrects.
+E Il castello è bello, *ci* torniamo domani. = Le château est beau, nous y retournons demain.
+O Il castello è bello, domani ci torniamo.
+E Non *ci* sono mai stata. = Je n'y suis jamais allée.
+O Non ci sono stata mai.
+E Voglio *andarci* in treno. = Je veux y aller en train.
+Q Conosci Palermo? Sì, ___ vado ogni estate. [y] = Tu connais Palerme ? Oui, j'y vais chaque été. > ci / ne / la
+Q Quando andate al lago? ___ andiamo sabato. [y] = Quand allez-vous au lac ? Nous y allons samedi. > Ci / Lo / Ne
+Q Sei mai stato a Napoli? No, non ___ sono mai stato. = Es-tu déjà allé à Naples ? Non, je n'y suis jamais allé. > ci / ne / la
+Q È un'isola bellissima, vorrei tornar___. = C'est une île magnifique, je voudrais y retourner. > ci / ne / la
+Q Hai visitato la torre? No, non ___ ho visitata. = As-tu visité la tour ? Non, je ne l'ai pas visitée. > l' / ci / ne
+Q Vieni al mercato? No, ___ sono andata ieri. [y] = Tu viens au marché ? Non, j'y suis allée hier. > ci / ne / lo
+Q Quanti musei hai visto? ___ ho visti tre. = Combien de musées as-tu vus ? J'en ai vu trois. > Ne / Ci / Li
+Q In quell'albergo non ___ torno più! = Dans cet hôtel, je n'y retourne plus ! > ci / ne / lo

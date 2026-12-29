@@ -1,0 +1,200 @@
+##
+the farm | la ferme
+My grandparents live on a *farm*. | Mes grands-parents vivent dans une *ferme*.
+the cow | la vache
+The *cows* give milk every day. | Les *vaches* donnent du lait tous les jours.
+the horse | le cheval
+This *horse* runs very fast. | Ce *cheval* court très vite.
+the sheep[the sheep] | le mouton
+There are a hundred *sheep* on the hill. | Il y a cent *moutons* sur la colline.
+the hen | la poule
+Our *hens~chickens* lay lots of eggs. | Nos *poules* pondent beaucoup d'œufs.
+the pig | le cochon
+The *pig* eats everything. | Le *cochon* mange tout.
+the goat | la chèvre
+This cheese comes from our *goats*. | Ce fromage vient de nos *chèvres*.
+the donkey | l'âne
+The *donkey* is carrying heavy bags. | L'*âne* porte des sacs lourds.
+the duck | le canard
+Three *ducks* are swimming on the pond. | Trois *canards* nagent sur la mare.
+the rabbit | le lapin
+*Rabbits* love carrots. | Les *lapins* adorent les carottes.
+### Avec ou sans « the » : parler en général
+Pour parler d'une chose **en général**, l'anglais ne met **aucun article**.
+T| en général | Dogs are friendly. | les chiens sont gentils
+T| en général | I love music. | j'adore la musique
+T| cas précis | The dogs next door are noisy. | les chiens d'à côté
+T| lieux habituels | go to school, to bed, to work | sans article
+! Le français met « les, la » dans les deux cas ; demande-toi : tous, ou ceux-là en particulier ?
+E *Cows* eat grass. = Les vaches mangent de l'herbe.
+E *The* cows are in the field. = Les vaches sont dans le champ.
+E I don't like *milk*. = Je n'aime pas le lait.
+Q ___ are intelligent animals. [le cochon, en général] = Les cochons sont des animaux intelligents. > Pigs / The pigs / Pig
+Q I love ___! [le cheval, en général] = J'adore les chevaux ! > horses / the horses / horse
+Q ___ milk in the fridge is bad. [ce lait-là] = Le lait qui est dans le frigo est mauvais. > The / A / Any
+Q Children should drink ___. [le lait, en général] = Les enfants devraient boire du lait. > milk / the milk / a milk
+Q What time do you go to ___? [le lit] = À quelle heure vas-tu au lit ? > bed / the bed / a bed
+Q ___ is important in life. [l'amitié, en général] = L'amitié est importante dans la vie. > Friendship / The friendship / A friendship
+Q Did you feed ___ hens this morning? [nos poules] = Tu as donné à manger aux poules ce matin ? > the / a / an
+Q My brother is at ___. [l'école, comme élève] = Mon frère est à l'école. > school / the school / a school
+##
+the lion | le lion
+The *lion* sleeps twenty hours a day. | Le *lion* dort vingt heures par jour.
+the elephant | l'éléphant
+*Elephants* have very good memories. | Les *éléphants* ont une très bonne mémoire.
+the monkey | le singe
+The *monkeys* are stealing our bananas! | Les *singes* nous volent nos bananes !
+the bear | l'ours
+*Bears* sleep in winter. | Les *ours* dorment en hiver.
+the wolf[the wolves] | le loup
+You can hear the *wolves* at night. | On entend les *loups* la nuit.
+the snake | le serpent
+Not all *snakes* are dangerous. | Tous les *serpents* ne sont pas dangereux.
+the bird | l'oiseau
+The *birds* start singing at five. | Les *oiseaux* commencent à chanter à cinq heures.
+the fox[the foxes] | le renard
+A *fox* came into the garden last night. | Un *renard* est venu dans le jardin cette nuit.
+the tiger | le tigre
+*Tigers* can swim very well. | Les *tigres* savent très bien nager.
+wild | sauvage
+Don't feed the *wild* animals. | Ne nourrissez pas les animaux *sauvages*.
+### Pluriels irréguliers
+T| man, woman | men, women
+T| child, person | children, people
+T| foot, tooth, mouse, goose | feet, teeth, mice, geese
+T| sheep, fish, deer | sheep, fish, deer (invariables)
+T| -f, -fe | wolf → wolves, knife → knives, leaf → leaves
+! « People » est déjà un pluriel : « People **are** strange », sans -s.
+E Two *sheep* are on the road. = Deux moutons sont sur la route.
+E There are *mice* in the kitchen! = Il y a des souris dans la cuisine !
+E Three *women* saw the fox. = Trois femmes ont vu le renard.
+Q The lion has very big ___. [tooth, pluriel] = Le lion a de très grandes dents. > teeth / tooths / toothes
+Q I saw ten ___ in the river. [fish, pluriel] = J'ai vu dix poissons dans la rivière. > fish~fishes / fishs / fishies
+Q The ___ are playing with the dog. [child, pluriel] = Les enfants jouent avec le chien. > children / childs / childrens
+Q In autumn, the ___ fall. [leaf, pluriel] = En automne, les feuilles tombent. > leaves / leafs / leave
+Q People ___ afraid of snakes. [be] = Les gens ont peur des serpents. > are / is / be
+Q My ___ are cold. [foot, pluriel] = J'ai froid aux pieds. > feet / foots / feets
+Q Two ___ work on this farm. [man, pluriel] = Deux hommes travaillent dans cette ferme. > men / mans / man
+Q My cat catches ___. [mouse, pluriel] = Mon chat attrape des souris. > mice / mouses / mices
+##
+the river | la rivière, le fleuve
+This *river* flows into the sea. | Ce *fleuve* se jette dans la mer.
+the hill | la colline
+We climbed to the top of the *hill*. | Nous sommes montés jusqu'au sommet de la *colline*.
+the flower | la fleur
+What beautiful *flowers*! | Quelles belles *fleurs* !
+the grass | l'herbe
+Let's sit on the *grass*. | Asseyons-nous dans l'*herbe*.
+the leaf[the leaves] | la feuille
+The *leaves* are turning red. | Les *feuilles* deviennent rouges.
+the stone | la pierre
+He threw a *stone~rock~pebble* into the water. | Il a jeté une *pierre* dans l'eau.
+the valley | la vallée
+The village is in a green *valley*. | Le village est dans une *vallée* verte.
+the sand | le sable
+There's *sand* in my shoes! | J'ai du *sable* dans mes chaussures !
+the earth~the soil | la terre
+The *soil~earth~ground~land* here is good for tomatoes. | La *terre* est bonne ici pour les tomates.
+O The soil is good here for tomatoes.
+O The soil is good for tomatoes here.
+the waterfall | la cascade
+You can swim under the *waterfall*. | On peut se baigner sous la *cascade*.
+### More and more, less and less, fewer
+T| court + court | bigger and bigger | de plus en plus grand
+T| more and more + long | more and more beautiful
+T| less + non dénombrable | less water | moins d'eau
+T| fewer + pluriel | fewer trees | moins d'arbres
+T| the more…, the more… | plus…, plus…
+! Au pluriel, « moins de » se dit **fewer** ; « less » va avec ce qu'on ne compte pas.
+E The river is getting *wider and wider*. = La rivière devient de plus en plus large.
+E There are *fewer and fewer* birds. = Il y a de moins en moins d'oiseaux.
+E There is *less* snow than last year. = Il y a moins de neige que l'année dernière.
+Q The days are getting ___ and shorter. [short] = Les jours sont de plus en plus courts. > shorter / short / more short
+Q There are ___ flowers this year. [moins de] = Il y a moins de fleurs cette année. > fewer / less / least
+Q We should use ___ water. [moins de] = Nous devrions utiliser moins d'eau. > less / fewer / little
+Q This place is more and ___ popular. [plus] = Cet endroit est de plus en plus populaire. > more / most / popular
+Q It's getting ___ and hotter. [hot] = Il fait de plus en plus chaud. > hotter / more hot / hot
+Q More and more people ___ to the lake. [come] = De plus en plus de gens viennent au lac. > come / comes / coming
+Q The higher you climb, the ___ it gets. [cold] = Plus on monte, plus il fait froid. > colder / cold / coldest
+Q There are fewer cars and ___ noise. [moins de] = Il y a moins de voitures et moins de bruit. > less / fewer / few
+##
+the storm~the thunderstorm | l'orage
+The dog is afraid of *storms~thunderstorms*. | Le chien a peur des *orages*.
+the fog | le brouillard
+I can't see anything in this *fog~mist*. | Je ne vois rien dans ce *brouillard*.
+the temperature | la température
+The *temperature* is below zero. | La *température* est au-dessous de zéro.
+the pollution | la pollution
+Cars cause a lot of *pollution*. | Les voitures causent beaucoup de *pollution*.
+the environment | l'environnement
+We must protect the *environment*. | Nous devons protéger l'*environnement*.
+the rubbish~the garbage~the trash | les ordures
+Who's going to take out the *rubbish~garbage~trash*? | Qui va sortir les *ordures* ?
+O Who's going to take the rubbish out?
+recycle | recycler
+You can *recycle* glass and paper. | On peut *recycler* le verre et le papier.
+O You can recycle paper and glass.
+the star | l'étoile
+The sky is full of *stars*. | Le ciel est plein d'*étoiles*.
+the moon | la lune
+There's a full *moon* tonight. | C'est la pleine *lune* ce soir.
+the planet | la planète
+Our *planet* is getting warmer. | Notre *planète* se réchauffe.
+### Bored ou boring ? Adjectifs en -ed et -ing
+**-ing** décrit la chose qui provoque le sentiment, **-ed** la personne qui le ressent.
+T| boring | ennuyeux | bored | qui s'ennuie
+T| interesting | intéressant | interested | intéressé
+T| tiring | fatigant | tired | fatigué
+T| frightening | effrayant | frightened | effrayé
+T| surprising, exciting | surprised, excited
+! « I'm **bored** » = je m'ennuie. « I'm **boring** » = je suis ennuyeux !
+E The storm was *frightening*. = L'orage était effrayant.
+E The children were *frightened*. = Les enfants étaient effrayés.
+E I'm very *interested* in the planets. = Je m'intéresse beaucoup aux planètes.
+Q This documentary is really ___. [interest] = Ce documentaire est vraiment intéressant. > interesting / interested / interest
+Q I'm ___, there's nothing to do. [bore] = Je m'ennuie, il n'y a rien à faire. > bored / boring / bore
+Q We were ___ to see snow in May. [surprise] = Nous étions surpris de voir de la neige en mai. > surprised / surprising / surprise
+Q It was a long and ___ walk. [tire] = Ce fut une marche longue et fatigante. > tiring / tired / tire
+Q The kids are very ___ about the trip. [excite] = Les enfants sont très excités par le voyage. > excited / exciting / excite
+Q Are you ___ in science? [interest] = Tu t'intéresses à la science ? > interested / interesting / interest
+Q That's ___ news! [surprise] = C'est une nouvelle surprenante ! > surprising / surprised / surprise
+Q I was ___ by the noise. [frighten] = J'ai été effrayé par le bruit. > frightened / frightening / frighten
+##
+feed[fed, fed] | nourrir, donner à manger à
+Don't forget to *feed* the cat! | N'oublie pas de *donner à manger au* chat !
+the vet | le vétérinaire
+The *vet~veterinarian* saved our dog. | Le *vétérinaire* a sauvé notre chien.
+the pet | l'animal de compagnie
+*Pets* are not allowed in the hotel. | Les *animaux de compagnie* sont interdits dans l'hôtel.
+O Pets in the hotel are not allowed.
+plant | planter
+We *planted* an apple tree last spring. | Nous avons *planté* un pommier au printemps dernier.
+water{arroser} | arroser
+Can you *water* my plants in August? | Tu peux *arroser* mes plantes en août ?
+bite[bit, bitten] | mordre
+Don't worry, he doesn't *bite*. | N'aie pas peur, il ne *mord* pas.
+stroke~pet{caresser} | caresser
+Can I *stroke~pet* your dog? | Je peux *caresser* votre chien ?
+fly[flew, flown] | voler (dans l'air)
+These birds *fly* to Africa in autumn. | Ces oiseaux *volent* vers l'Afrique en automne.
+the bee | l'abeille
+*Bees* make honey. | Les *abeilles* font du miel.
+the insect | l'insecte
+There are lots of *insects~bugs* under this stone. | Il y a beaucoup d'*insectes* sous cette pierre.
+### So that, not to : exprimer un but
+T| to + verbe | pour | to feed the cat
+T| not to, so as not to | pour ne pas | so as not to wake him
+T| so that + sujet + can | pour que | so that they can grow
+T| for + nom | pour | for the birds
+! Si la personne change, « to » ne suffit pas : « I water the flowers **so that** they grow ».
+E I left the door open *so that* the cat could come in. = J'ai laissé la porte ouverte pour que le chat puisse entrer.
+E She walked quietly *so as not to* wake the baby. = Elle marchait doucement pour ne pas réveiller le bébé.
+E We need water *for* the plants. = Il nous faut de l'eau pour les plantes.
+Q I bought some fish ___ the cat. [pour] = J'ai acheté du poisson pour le chat. > for / to / so
+Q He got up early ___ feed the hens. [pour] = Il s'est levé tôt pour nourrir les poules. > to / for / so that
+Q Speak slowly so ___ I can understand. [pour que] = Parle lentement pour que je puisse comprendre. > that / to / for
+Q Be careful ___ to fall! [pour ne pas] = Fais attention à ne pas tomber ! > not / don't / no
+Q We opened the window so that the bird ___ fly away. [can, passé] = Nous avons ouvert la fenêtre pour que l'oiseau puisse s'envoler. > could / cans / couldn't
+Q I'm writing it down so as ___ to forget. [négatif] = Je l'écris pour ne pas oublier. > not / don't / no
+Q We went to the vet ___ some medicine. [get] = Nous sommes allés chez le vétérinaire pour avoir un médicament. > to get / for get / getting
+Q Give him water so that he ___ thirsty. [be, négatif] = Donne-lui de l'eau pour qu'il n'ait pas soif. > isn't~is not~'s not~won't be~will not be / aren't / don't

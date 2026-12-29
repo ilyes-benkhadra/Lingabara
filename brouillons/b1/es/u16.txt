@@ -1,0 +1,207 @@
+##
+el remitente | l'expéditeur
+El *remitente* olvidó escribir su dirección. | L'*expéditeur* a oublié d'écrire son adresse.
+la carta certificada | la lettre recommandée
+Mande la solicitud por *carta certificada~correo certificado*. | Envoyez la demande par *lettre recommandée*.
+O Mande por carta certificada la solicitud.
+el encabezamiento | l'en-tête
+En el *encabezamiento~encabezado* se ponen la fecha y el lugar. | Dans l'*en-tête*, on met la date et le lieu.
+la despedida | la formule de politesse finale
+Tu carta es correcta, pero falta la *despedida*. | Ta lettre est correcte, mais il manque la *formule de politesse finale*.
+estimado | cher (lettre formelle)
+*Estimada~Apreciada~Querida* señora: Le escribo por el anuncio. | *Chère* Madame, je vous écris au sujet de l'annonce.
+afectuosamente | affectueusement
+Te saluda *afectuosamente~cariñosamente* tu antigua profesora de música. | Ton ancienne professeure de musique te salue *affectueusement*.
+en nombre de | au nom de
+Escribo *en nombre de* todos los vecinos. | J'écris *au nom de* tous les voisins.
+el buzón | la boîte aux lettres
+He echado la carta en el *buzón*. | J'ai mis la lettre dans la *boîte aux lettres*.
+O He echado en el buzón la carta.
+el correo postal | le courrier postal
+Contestan solo por *correo postal~correo*. | Ils répondent seulement par *courrier postal*.
+O Contestan por correo postal solo.
+con respecto a | concernant, au sujet de
+Le escribo *con respecto a~respecto a~en relación con~acerca de~sobre* su factura. | Je vous écris *au sujet de* votre facture.
+### Les formules d'une lettre
+Une lettre formelle commence par **Estimado señor** ou **Muy señor mío** suivi de **deux points**. Elle se termine par **Atentamente** ou **Un cordial saludo**.
+T| Me dirijo a usted para… | Je m'adresse à vous pour…
+T| A la espera de su respuesta, | Dans l'attente de votre réponse,
+T| Le saluda atentamente, | Je vous prie d'agréer mes salutations distinguées,
+! Après les deux points, on va à la ligne et on commence par une majuscule.
+E *Me dirijo a* usted para solicitar información. = Je m'adresse à vous pour demander des informations.
+E *Estimados* señores: Les escribo por un error. = Messieurs, je vous écris au sujet d'une erreur.
+E Quedo *a la espera de* su respuesta. = Je reste dans l'attente de votre réponse.
+Q Me ___ a ustedes para pedir un certificado. [dirigir, yo] = Je m'adresse à vous pour demander un certificat. > dirijo / dirigo / dirige
+Q ___ señor López: Gracias por su carta. [estimado] = Cher Monsieur López, merci pour votre lettre. > Estimado / Estimada / Estimados
+Q ___ señoras: Les mando los documentos. [estimado] = Mesdames, je vous envoie les documents. > Estimadas / Estimada / Estimados
+Q A la espera ___ sus noticias, le saludo atentamente. = Dans l'attente de vos nouvelles, je vous salue. > de / en / por
+Q Le saluda ___, Nora Benali. [atento] = Veuillez agréer mes salutations, Nora Benali. > atentamente / atento / atención
+Q Reciba un ___ saludo. [cordialidad] = Recevez mes cordiales salutations. > cordial / cordialmente / corazón
+Q Le escribo ___ informarle de un cambio. = Je vous écris pour vous informer d'un changement. > para / por / de
+Q En relación ___ su carta, le comunico lo siguiente. = Concernant votre lettre, je vous communique ce qui suit. > con / por / en
+##
+el duplicado | le duplicata
+He perdido la tarjeta y necesito un *duplicado*. | J'ai perdu ma carte et j'ai besoin d'un *duplicata*.
+la partida de nacimiento | l'acte de naissance
+La *partida de nacimiento* se pide en el registro. | L'*acte de naissance* se demande à l'état civil.
+el registro civil | l'état civil (service)
+El *registro civil* cierra a las dos. | L'*état civil* ferme à deux heures.
+la autorización | l'autorisation
+Los menores necesitan una *autorización* de sus padres. | Les mineurs ont besoin d'une *autorisation* de leurs parents.
+el trámite | la démarche
+Este *trámite* se puede hacer por internet. | Cette *démarche* peut se faire par internet.
+O Este trámite por internet se puede hacer.
+el expediente | le dossier (administratif)
+Su *expediente* está incompleto. | Votre *dossier* est incomplet.
+expedir | délivrer (un document)
+El ayuntamiento *expide~emite~entrega* el documento en el acto. | La mairie *délivre* le document sur-le-champ.
+vigente | en cours de validité, en vigueur
+Se necesita un pasaporte *vigente~en vigor~válido*. | Il faut un passeport *en cours de validité*.
+renovar | renouveler
+Tengo que *renovar* el carné antes del verano. | Je dois *renouveler* ma carte avant l'été.
+el original | l'original
+Traiga el *original* y dos copias. | Apportez l'*original* et deux copies.
+O Traiga dos copias y el original.
+### Demander par écrit : le agradecería que + subjonctif imparfait
+**Le agradecería que** (« je vous serais reconnaissant de ») est suivi du **subjonctif imparfait**. **Le ruego que** et **solicito que**, au présent, sont suivis du subjonctif présent.
+T| Le agradecería que me enviara… | Je vous serais reconnaissant de m'envoyer…
+T| Le ruego que me envíe… | Je vous prie de m'envoyer…
+! « Le agradezco » (présent) sert à remercier : « Le agradezco su ayuda ».
+E Le agradecería que me *mandara* un duplicado. = Je vous serais reconnaissant de m'envoyer un duplicata.
+E Les agradecería que *contestaran* antes del lunes. = Je vous serais reconnaissante de répondre avant lundi.
+O Les agradecería que antes del lunes contestaran.
+E Le *agradezco* de antemano su ayuda. = Je vous remercie d'avance de votre aide.
+O Le agradezco su ayuda de antemano.
+Q Le agradecería que me ___ por correo. [informar, usted] = Je vous serais reconnaissant de m'informer par courrier. > informara~informase / informe / informar
+Q Le ruego que me ___ una copia. [enviar, usted] = Je vous prie de m'envoyer une copie. > envíe / envía / enviar
+Q Les agradecería que ___ mi expediente. [revisar, ustedes] = Je vous serais reconnaissant de revoir mon dossier. > revisaran~revisasen / revisen / revisar
+Q Le ___ su rápida respuesta. [agradecer, yo, présent] = Je vous remercie de votre réponse rapide. > agradezco / agradeco / agradece
+Q Le agradecería que me ___ una cita. [dar, usted] = Je vous serais reconnaissant de me donner un rendez-vous. > diera~diese / dé / dará
+Q Solicito que se me ___ el importe. [devolver] = Je demande que l'on me rembourse la somme. > devuelva / devuelve / devolver
+Q ¿Le ___ mandarme el formulario? [importar, conditionnel] = Cela vous ennuierait-il de m'envoyer le formulaire ? > importaría / importara / importaba
+Q Le agradecería que lo ___ cuanto antes. [hacer, usted] = Je vous serais reconnaissant de le faire au plus vite. > hiciera~hiciese / haga / hacer
+##
+la baja médica | l'arrêt maladie
+Estoy de *baja médica~baja* desde el lunes. | Je suis en *arrêt maladie* depuis lundi.
+O Estoy desde el lunes de baja médica.
+la circunstancia | la circonstance
+Dadas las *circunstancias*, le concedemos una semana más. | Vu les *circonstances*, nous vous accordons une semaine de plus.
+la discapacidad | le handicap
+El edificio está adaptado a personas con *discapacidad*. | Le bâtiment est adapté aux personnes en situation de *handicap*.
+el recargo | la majoration, le supplément
+Pagar tarde supone un *recargo* del diez por ciento. | Payer en retard entraîne une *majoration* de dix pour cent.
+la subvención | la subvention
+La asociación recibe una *subvención~ayuda* de la región. | L'association reçoit une *subvention* de la région.
+tener derecho a | avoir droit à
+*Tiene derecho a~Tienen derecho a~Tenéis derecho a* una reducción de la tarifa. | Vous *avez droit à* une réduction de tarif.
+la tarifa | le tarif
+Los estudiantes pagan una *tarifa* reducida. | Les étudiants paient un *tarif* réduit.
+excepcional | exceptionnel
+Se trata de una situación *excepcional*. | Il s'agit d'une situation *exceptionnelle*.
+acreditar | justifier de, attester
+Debe *acreditar~demostrar~justificar* dos años de experiencia. | Vous devez *justifier de* deux ans d'expérience.
+la fecha límite | la date limite
+La *fecha límite~fecha tope* es el quince de marzo. | La *date limite* est le quinze mars.
+### Donner la cause : debido a, dado que, por
+**Debido a** et **a causa de** + nom. **Dado que, puesto que, ya que** + verbe conjugué. **Por** + infinitif donne aussi la cause.
+T| debido a la huelga | en raison de la grève
+T| dado que hay huelga | étant donné qu'il y a grève
+T| por llegar tarde | pour être arrivé en retard
+! « Gracias a » s'emploie pour une cause heureuse, « por culpa de » pour une cause malheureuse.
+E El vuelo se canceló *debido a* la tormenta. = Le vol a été annulé en raison de la tempête.
+E *Dado que* no contestan, iré en persona. = Étant donné qu'ils ne répondent pas, j'irai en personne.
+E Le pusieron una multa *por* aparcar mal. = On lui a mis une amende pour s'être mal garé.
+O Le pusieron por aparcar mal una multa.
+Q Cerramos antes debido ___ las obras. = Nous fermons plus tôt en raison des travaux. > a / de / por
+Q Solicito un plazo ___ que estoy enfermo. [étant donné] = Je demande un délai étant donné que je suis malade. > dado~puesto~ya~visto / debido / causa
+Q A ___ de la nieve, el tren va con retraso. [cause] = À cause de la neige, le train a du retard. > causa / razón / gracias
+Q Me despidieron ___ decir la verdad. = On m'a licencié pour avoir dit la vérité. > por / para / a
+Q ___ a su ayuda, encontré piso. [merci] = Grâce à son aide, j'ai trouvé un appartement. > Gracias / Debido / Causa
+Q Perdimos el avión por ___ del atasco. [faute] = Nous avons raté l'avion à cause de l'embouteillage. > culpa~causa / gracias / dado
+Q Puesto ___ ha pagado, puede entrar. = Puisque vous avez payé, vous pouvez entrer. > que / de / a
+Q Debido ___ mal tiempo, no hay ferri. [a + el] = En raison du mauvais temps, il n'y a pas de ferry. > al / el / del
+##
+el contribuyente | le contribuable
+Cada *contribuyente* recibe una carta en abril. | Chaque *contribuable* reçoit une lettre en avril.
+O Cada contribuyente recibe en abril una carta.
+la hacienda pública | le fisc, l'administration fiscale
+Le debe dinero a la *hacienda pública*. | Il doit de l'argent au *fisc*.
+O Le debe a la hacienda pública dinero.
+la declaración de la renta | la déclaration de revenus
+Mi hermana me ayuda con la *declaración de la renta~declaración de impuestos*. | Ma sœur m'aide pour ma *déclaration de revenus*.
+la multa | l'amende
+Hay que pagar la *multa* antes de fin de mes. | Il faut payer l'*amende* avant la fin du mois.
+comunicar | communiquer, faire savoir
+Le *comunicamos~informamos* que su solicitud ha sido aceptada. | Nous vous *informons* que votre demande a été acceptée.
+el recurso | le recours
+Voy a presentar un *recurso* contra esta decisión. | Je vais déposer un *recours* contre cette décision.
+la notificación | la notification, l'avis
+Recibí la *notificación* con dos semanas de retraso. | J'ai reçu l'*avis* avec deux semaines de retard.
+el funcionario | le fonctionnaire
+La *funcionaria* fue muy amable conmigo. | La *fonctionnaire* a été très aimable avec moi.
+O La funcionaria fue conmigo muy amable.
+la domiciliación bancaria | le prélèvement automatique
+Prefiero pagar por *domiciliación bancaria*. | Je préfère payer par *prélèvement automatique*.
+abonar | régler (une somme)
+Puede *abonar~pagar* la multa por internet. | Vous pouvez *régler* l'amende par Internet.
+O Puede abonar por internet la multa.
+### Vouvoyer à l'écrit : lo, la, le et usted
+**Usted** demande les formes de la 3e personne : **lo / la** (complément direct), **le** (complément indirect), **su, suyo**. Avec deux pronoms : **se lo**.
+T| Le escribo. | Je vous écris.
+T| La llamaré, señora. | Je vous appellerai, Madame.
+T| Se lo mandaré. | Je vous l'enverrai.
+! En Espagne, « le » est accepté pour un homme vouvoyé : « Le llamaré, señor ».
+E *Le* envío el justificante que me pidió. = Je vous envoie le justificatif que vous m'avez demandé.
+E Señora Ruiz, *la* esperamos el martes. = Madame Ruiz, nous vous attendons mardi.
+O Señora Ruiz, el martes la esperamos.
+E *Se lo* explicaré por teléfono. = Je vous l'expliquerai par téléphone.
+Q ___ comunico que hay un error, señor. [a usted] = Je vous informe qu'il y a une erreur, Monsieur. > Le / La / Se
+Q Señoras, ___ acompaño a la salida. [a ustedes] = Mesdames, je vous accompagne à la sortie. > las~les / la / se
+Q ¿El recibo? ___ lo mando hoy. [a usted] = Le reçu ? Je vous l'envoie aujourd'hui. > Se / Le / La
+Q Hemos recibido ___ carta. [de usted] = Nous avons reçu votre lettre. > su / vuestra / tu
+Q Señora, ___ llamaré mañana. [a usted] = Madame, je vous appellerai demain. > la~le / lo / se
+Q ¿Es ___ este paraguas, señor? [de usted] = Ce parapluie est-il à vous, Monsieur ? > suyo / su / vuestro
+Q ___ recuerdo que el plazo termina hoy. [a ustedes] = Je vous rappelle que le délai se termine aujourd'hui. > Les / Los / Se
+Q Las fotos se ___ devolveremos por correo. [ellas] = Les photos, nous vous les rendrons par la poste. > las / les / la
+##
+rescindir | résilier
+Quiero *rescindir~cancelar~anular* mi contrato de teléfono. | Je veux *résilier* mon contrat de téléphone.
+darse de baja | se désinscrire, résilier son abonnement
+Me *di de baja* del gimnasio en junio. | Je me suis *désinscrite* de la salle de sport en juin.
+la permanencia | la durée d'engagement
+Mi contrato tiene un año de *permanencia*. | Mon contrat a une *durée d'engagement* d'un an.
+el operador | l'opérateur
+He cambiado de *operador* para pagar menos. | J'ai changé d'*opérateur* pour payer moins.
+O He cambiado para pagar menos de operador.
+el preaviso | le préavis
+El contrato exige un mes de *preaviso*. | Le contrat exige un mois de *préavis*.
+la penalización | la pénalité
+No me cobraron ninguna *penalización*. | On ne m'a fait payer aucune *pénalité*.
+cobrar | faire payer, encaisser
+Me han *cobrado* dos veces la misma factura. | On m'a *fait payer* deux fois la même facture.
+O Me han cobrado la misma factura dos veces.
+a partir de | à partir de
+El servicio se corta *a partir del~desde el* lunes. | Le service est coupé *à partir de* lundi.
+el consentimiento | le consentement
+Cambiaron la tarifa sin mi *consentimiento~permiso~acuerdo*. | Ils ont changé le tarif sans mon *consentement*.
+O Cambiaron sin mi consentimiento la tarifa.
+automático | automatique
+La renovación es *automática* si no avisa antes. | Le renouvellement est *automatique* si vous ne prévenez pas avant.
+### Les délais : antes de, dentro de, a partir de
+**Dentro de** : dans (délai futur). **En** : en (durée nécessaire). **Antes de, a partir de, hasta** fixent une limite.
+T| dentro de quince días | dans quinze jours
+T| en quince días | en quinze jours
+T| en un plazo de un mes | dans un délai d'un mois
+! « En dos días » dit la durée du travail, « dentro de dos días » le moment où il arrivera.
+E El contrato termina *dentro de* tres meses. = Le contrat se termine dans trois mois.
+O El contrato dentro de tres meses termina.
+E Contestaremos *en un plazo de* diez días. = Nous répondrons dans un délai de dix jours.
+E Avise *antes del* treinta de abril. = Prévenez avant le trente avril.
+Q La oficina abre dentro ___ media hora. = Le bureau ouvre dans une demi-heure. > de / en / a
+Q Terminé el informe ___ dos horas. [durée] = J'ai terminé le rapport en deux heures. > en / dentro de / desde
+Q A partir ___ enero, sube la tarifa. = À partir de janvier, le tarif augmente. > de / en / a
+Q Tiene ___ el viernes para pagar. [jusqu'à] = Vous avez jusqu'à vendredi pour payer. > hasta / desde / hacia
+Q Le contestaremos en un ___ de una semana. = Nous vous répondrons dans un délai d'une semaine. > plazo / tiempo / momento
+Q Debe avisar ___ un mes de antelación. = Vous devez prévenir un mois à l'avance. > con / en / por
+Q Vuelva ___ de quince días. [dans] = Revenez dans quinze jours. > dentro / desde / hace
+Q Hay que entregarlo ___ del lunes. [avant] = Il faut le rendre avant lundi. > antes / delante / dentro

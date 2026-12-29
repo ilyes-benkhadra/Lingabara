@@ -9,8 +9,8 @@ gestionar | gérer
 Un programa *gestiona~controla~administra* el agua de las fuentes. | Un programme *gère* l'eau des fontaines.
 la vigilancia | la surveillance
 Aceptamos la *vigilancia* a cambio de comodidad. | Nous acceptons la *surveillance* en échange du confort.
-la farola | le réverbère
-Las *farolas* se apagan si nadie pasa. | Les *réverbères* s'éteignent si personne ne passe.
+la antena | l'antenne
+La nueva *antena* capta hasta los ronquidos del alcalde. | La nouvelle *antenne* capte même les ronflements du maire.
 el contador | le compteur
 El *contador* sabe cuándo me ducho. | Le *compteur* sait quand je me douche.
 la fibra óptica | la fibre optique

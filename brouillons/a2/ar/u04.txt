@@ -1,0 +1,252 @@
+##
+الْحَجْز | la réservation
+عِنْدِي *حَجْزٌ* بِاسْمِ كَرِيمٍ. | J'ai une *réservation* au nom de Karim.
+O عِنْدِي بِاسْمِ كَرِيمٍ حَجْزٌ.
+الْأَمْتِعَة | les bagages
+أَيْنَ أَضَعُ *أَمْتِعَتِي~حقائبي~متاعي*؟ | Où puis-je mettre mes *bagages* ?
+حَقِيبَةُ الظَّهْر | le sac à dos
+*حَقِيبَةُ ظَهْرِي* خَفِيفَةٌ جِدًّا. | Mon *sac à dos* est très léger.
+بِطَاقَةُ الْهُوِيَّة | la carte d'identité
+لَا تَنْسَ *بِطَاقَةَ هُوِيَّتِكَ~هويتك~بطاقتك الشخصية~بطاقة الهوية*! | N'oublie pas ta *carte d'identité* !
+الْحُدُود | la frontière
+وَقَفَتِ الْحَافِلَةُ عِنْدَ *الْحُدُودِ*. | Le bus s'est arrêté à la *frontière*.
+O وَقَفَتْ عِنْدَ الْحُدُودِ الْحَافِلَةُ.
+الْجُمْرُك[الْجَمَارِك] | la douane
+اِنْتَظَرْنَا سَاعَةً فِي *الْجُمْرُكِ~الْجَمَارِكِ*. | Nous avons attendu une heure à la *douane*.
+O اِنْتَظَرْنَا فِي الْجُمْرُكِ سَاعَةً.
+التَّأْمِين | l'assurance
+هَلْ عِنْدَكَ *تَأْمِينٌ* لِلسَّفَرِ؟ | As-tu une *assurance* voyage ?
+O هَلْ عِنْدَكَ لِلسَّفَرِ تَأْمِينٌ؟
+أَلْغَى | annuler
+*أَلْغَتْ* أُمِّي رِحْلَتَهَا إِلَى رُومَا. | Ma mère a *annulé* son voyage à Rome.
+O أَلْغَتْ رِحْلَتَهَا إِلَى رُومَا أُمِّي.
+O أَلْغَتْ رِحْلَتَهَا أُمِّي إِلَى رُومَا.
+الرِّحْلَةُ الْجَوِّيَّة | le vol (en avion)
+*رِحْلَتُنَا الْجَوِّيَّةُ~رحلتنا~طائرتنا* فِي السَّاعَةِ التَّاسِعَةِ. | Notre *vol* est à neuf heures.
+حَزَمَ | faire (ses valises)
+هَلْ *حَزَمْتِ~جهزت~حضرت~أعددت* حَقَائِبَكِ يَا سَلْمَى؟ | As-tu *fait* tes valises, Salma ?
+O هَلْ حَزَمْتِ يَا سَلْمَى حَقَائِبَكِ؟
+O هَلْ يَا سَلْمَى حَزَمْتِ حَقَائِبَكِ؟
+### Le nom d'action : السَّفَرُ, الْقِرَاءَةُ
+Chaque verbe a un nom d'action (le **masdar**), qui remplace souvent notre infinitif. Il s'apprend avec le verbe.
+T| سَافَرَ | voyager | السَّفَرُ
+T| قَرَأَ | lire | الْقِرَاءَةُ
+T| سَبَحَ | nager | السِّبَاحَةُ
+T| عَمِلَ | travailler | الْعَمَلُ
+T| نَامَ | dormir | النَّوْمُ
+T| وَصَلَ | arriver | الْوُصُولُ
+Il prend l'article quand on parle en général : أُحِبُّ **السَّفَرَ** (j'aime voyager). C'est plus court que أُحِبُّ أَنْ أُسَافِرَ.
+! Après قَبْلَ et بَعْدَ, il finit en -i : قَبْلَ **السَّفَرِ** (avant de voyager).
+E أُحِبُّ *الْقِرَاءَةَ* فِي الْقِطَارِ. = J'aime lire dans le train.
+O أُحِبُّ فِي الْقِطَارِ الْقِرَاءَةَ.
+E *السِّبَاحَةُ* مَمْنُوعَةٌ هُنَا. = Il est interdit de nager ici.
+E اِتَّصِلْ بِي قَبْلَ *الْوُصُولِ*. = Appelle-moi avant d'arriver.
+O اِتَّصِلْ قَبْلَ الْوُصُولِ بِي.
+Q أُحِبُّ ___ بِالْقِطَارِ. [سَافَرَ, nom] = J'aime voyager en train. > السَّفَرَ / سَافَرَ / الْمُسَافِرَ
+Q ___ مُفِيدَةٌ لِلصِّحَّةِ. [سَبَحَ, nom] = Nager est bon pour la santé. > السِّبَاحَةُ / يَسْبَحُ / سَبَحَتْ
+Q أَشْعُرُ بِالتَّعَبِ بَعْدَ ___. [عَمِلَ, nom] = Je me sens fatigué après le travail. > الْعَمَلِ / يَعْمَلُ / الْعَامِلِ
+Q لَا أَسْتَطِيعُ ___ فِي الطَّائِرَةِ. [نَامَ, nom] = Je ne peux pas dormir dans l'avion. > النَّوْمَ / نَامَ / نَائِمٌ
+Q ___ بِالْعَرَبِيَّةِ صَعْبَةٌ فِي الْبِدَايَةِ. [قَرَأَ, nom] = Lire en arabe est difficile au début. > الْقِرَاءَةُ / يَقْرَأُ / الْقَارِئُ
+Q أَغْلِقْ هَاتِفَكَ قَبْلَ ___ إِلَى الْمَتْحَفِ. [دَخَلَ, nom] = Éteins ton téléphone avant d'entrer au musée. > الدُّخُولِ / يَدْخُلُ / دَخَلَ
+Q عِنْدَ ___ إِلَى الْمَطَارِ، اِتَّصِلْ بِي. [وَصَلَ, nom] = En arrivant à l'aéroport, appelle-moi. > الْوُصُولِ / وَصَلَ / يَصِلُ
+Q أُرِيدُ أَنْ ___ إِلَى مِصْرَ. = Je veux voyager en Égypte. > أُسَافِرَ / السَّفَرَ / سَافَرْتُ
+##
+الْمَسَافَة | la distance
+*الْمَسَافَةُ* بَيْنَ الْمَدِينَتَيْنِ مِئَةُ كِيلُومِتْرٍ. | La *distance* entre les deux villes est de cent kilomètres.
+O الْمَسَافَةُ مِئَةُ كِيلُومِتْرٍ بَيْنَ الْمَدِينَتَيْنِ.
+الرَّاكِب[الرُّكَّاب] | le passager
+صَعِدَ *الرُّكَّابُ~المسافرون* إِلَى الطَّائِرَةِ. | Les *passagers* sont montés dans l'avion.
+O صَعِدَ إِلَى الطَّائِرَةِ الرُّكَّابُ.
+الْمَقْعَد[الْمَقَاعِد] | le siège
+أُرِيدُ *مَقْعَدًا~كرسيا~مكانا* بِجَانِبِ النَّافِذَةِ. | Je voudrais un *siège* côté fenêtre.
+O أُرِيدُ بِجَانِبِ النَّافِذَةِ مَقْعَدًا.
+مُبَاشِرٌ | direct
+هَلْ هَذَا الْقِطَارُ *مُبَاشِرٌ*؟ | Ce train est-il *direct* ?
+O هَلِ الْقِطَارُ هَذَا مُبَاشِرٌ؟
+فَاتَ | rater (« il m'a échappé »)
+*فَاتَنِي* الْقِطَارُ هَذَا الصَّبَاحَ. | J'ai *raté* le train ce matin.
+O فَاتَنِي هَذَا الصَّبَاحَ الْقِطَارُ.
+هَبَطَ | atterrir
+*هَبَطَتِ~نزلت~حطت* الطَّائِرَةُ فِي الْقَاهِرَةِ. | L'avion a *atterri* au Caire.
+O هَبَطَتْ فِي الْقَاهِرَةِ الطَّائِرَةُ.
+أَقْلَعَ | décoller
+مَتَى *تُقْلِعُ* الطَّائِرَةُ إِلَى تُونِسَ؟ | Quand *décolle* l'avion pour Tunis ?
+O مَتَى تُقْلِعُ إِلَى تُونِسَ الطَّائِرَةُ؟
+الطَّرِيق[الطُّرُق] | la route
+*الطَّرِيقُ* إِلَى الْجَبَلِ خَطِيرٌ فِي الشِّتَاءِ. | La *route* vers la montagne est dangereuse en hiver.
+O الطَّرِيقُ إِلَى الْجَبَلِ فِي الشِّتَاءِ خَطِيرٌ.
+الطَّرِيقُ السَّرِيع | l'autoroute
+هُنَاكَ حَادِثٌ عَلَى *الطَّرِيقِ السَّرِيعِ~الطريق السريعة~الطريق السيار*. | Il y a un accident sur l'*autoroute*.
+O هُنَاكَ عَلَى الطَّرِيقِ السَّرِيعِ حَادِثٌ.
+الْبَنْزِين | l'essence
+نَحْتَاجُ إِلَى *الْبَنْزِينِ~الوقود* قَبْلَ السَّفَرِ. | Nous avons besoin d'*essence* avant de partir.
+O نَحْتَاجُ قَبْلَ السَّفَرِ إِلَى الْبَنْزِينِ.
+### Puis, alors, ensuite : ثُمَّ, فَـ, بَعْدَ ذَلِكَ
+T| وَ | et (sans ordre précis) | أَكَلْتُ وَشَرِبْتُ
+T| ثُمَّ | puis (un peu après) | أَكَلْتُ ثُمَّ نِمْتُ
+T| فَـ | alors, et aussitôt (se colle au mot) | وَقَعَ فَبَكَى
+T| بَعْدَ ذَلِكَ | ensuite, après cela | بَعْدَ ذَلِكَ خَرَجْنَا
+T| أَوَّلًا… أَخِيرًا | d'abord… enfin | أَوَّلًا احْجِزْ
+**فَـ** montre souvent une conséquence : الْقِطَارُ مُتَأَخِّرٌ **فَ**انْتَظَرْنَا (le train est en retard, alors nous avons attendu).
+! وَ et فَـ se collent toujours au mot suivant ; ثُمَّ reste seul.
+E وَصَلْنَا إِلَى الْفُنْدُقِ *ثُمَّ* أَكَلْنَا. = Nous sommes arrivés à l'hôtel, puis nous avons mangé.
+E أَضَاعَ الْمِفْتَاحَ *فَبَقِيَ* فِي الشَّارِعِ. = Il a perdu la clé, alors il est resté dans la rue.
+E زُرْنَا الْمَتْحَفَ، *وَبَعْدَ ذَلِكَ* شَرِبْنَا قَهْوَةً. = Nous avons visité le musée ; ensuite, nous avons bu un café.
+Q اِسْتَيْقَظْتُ ___ أَكَلْتُ الْفَطُورَ. [puis] = Je me suis réveillé, puis j'ai pris le petit déjeuner. > ثُمَّ~وبعد ذلك~وبعدها / حَتَّى / قَبْلَ
+Q كُنْتُ مَرِيضًا ___ فِي الْبَيْتِ. [بَقِيَ, alors je suis resté] = J'étais malade, alors je suis resté à la maison. > فَبَقِيتُ / لِأَبْقَى / بَقِيَ
+Q ___، اِحْجِزِ التَّذَاكِرَ. [d'abord] = D'abord, réserve les billets. > أَوَّلًا~في البداية~بداية / أَخِيرًا / الْأَوَّلُ
+Q زُرْنَا الْقَاهِرَةَ، وَبَعْدَ ___ سَافَرْنَا إِلَى الْأُرْدُنِّ. [cela] = Nous avons visité Le Caire, et ensuite nous sommes allés en Jordanie. > ذَلِكَ~هذا / هِيَ / الَّذِي
+Q ___ وَصَلْنَا إِلَى الْفُنْدُقِ! [enfin] = Enfin, nous sommes arrivés à l'hôtel ! > أَخِيرًا~وأخيرا / أَوَّلًا / آخِرُ
+Q نَزَلْنَا مِنَ الْقِطَارِ ___ حَقَائِبَنَا. [et nous avons pris, أَخَذَ] = Nous sommes descendus du train et avons pris nos valises. > وَأَخَذْنَا~فَأَخَذْنَا / لِأَخْذِ / أَخَذَ
+Q فَاتَنَا الْقِطَارُ ___ الْحَافِلَةَ. [أَخَذَ, alors nous avons pris] = Nous avons raté le train, alors nous avons pris le bus. > فَأَخَذْنَا / لِنَأْخُذَ / أَخَذَ
+Q سَنَأْكُلُ أَوَّلًا ___ نَخْرُجُ. [puis] = Nous mangerons d'abord, puis nous sortirons. > ثُمَّ~وبعد ذلك~وبعدها / بَعْدَ / قَبْلَ
+##
+الِاسْتِقْبَال | la réception
+اُتْرُكِ الْمِفْتَاحَ فِي *الِاسْتِقْبَالِ~مكتب الاستقبال*. | Laisse la clé à la *réception*.
+O اُتْرُكْ فِي الِاسْتِقْبَالِ الْمِفْتَاحَ.
+غُرْفَةٌ مُزْدَوِجَة | une chambre double
+نُرِيدُ *غُرْفَةً مُزْدَوِجَةً~غرفة لشخصين~غرفة ثنائية* مَعَ حَمَّامٍ. | Nous voulons une *chambre double* avec salle de bains.
+مَشْمُولٌ | compris, inclus
+الْفَطُورُ *مَشْمُولٌ~مُتَضَمَّنٌ* فِي السِّعْرِ. | Le petit déjeuner est *compris* dans le prix.
+O الْفَطُورُ فِي السِّعْرِ مَشْمُولٌ.
+الْإِقَامَة | le séjour
+كَانَتْ *إِقَامَتُنَا* فِي الْفُنْدُقِ مُمْتَازَةً. | Notre *séjour* à l'hôtel a été excellent.
+O كَانَتْ إِقَامَتُنَا مُمْتَازَةً فِي الْفُنْدُقِ.
+O كَانَتْ فِي الْفُنْدُقِ إِقَامَتُنَا مُمْتَازَةً.
+O كَانَتْ فِي الْفُنْدُقِ مُمْتَازَةً إِقَامَتُنَا.
+O كَانَتْ مُمْتَازَةً إِقَامَتُنَا فِي الْفُنْدُقِ.
+O كَانَتْ مُمْتَازَةً فِي الْفُنْدُقِ إِقَامَتُنَا.
+الْوِسَادَة | l'oreiller
+هَذِهِ *الْوِسَادَةُ~المخدة* نَاعِمَةٌ جِدًّا. | Cet *oreiller* est très doux.
+الْبَطَّانِيَّة | la couverture
+أَنَا بَرْدَانُ، أَعْطِنِي *بَطَّانِيَّةً~غطاء~لحافا*. | J'ai froid, donne-moi une *couverture*.
+الْمِنْشَفَة[الْمَنَاشِف] | la serviette (de bain)
+*الْمَنَاشِفُ~الفوط* النَّظِيفَةُ فِي الْحَمَّامِ. | Les *serviettes* propres sont dans la salle de bains.
+الشَّرْشَف[الشَّرَاشِف] | le drap
+يُغَيِّرُونَ *الشَّرَاشِفَ~الملاءات~أغطية السرير* كُلَّ يَوْمٍ. | Ils changent les *draps* tous les jours.
+O يُغَيِّرُونَ كُلَّ يَوْمٍ الشَّرَاشِفَ.
+الْمَسْبَح | la piscine
+فِي فُنْدُقِنَا *مَسْبَحٌ~حوض سباحة* كَبِيرٌ. | Il y a une grande *piscine* dans notre hôtel.
+أَقَامَ | séjourner, loger
+*أَقَمْنَا~نزلنا~سكنا~مكثنا* فِي فُنْدُقٍ صَغِيرٍ. | Nous avons *logé* dans un petit hôtel.
+### Depuis, jusqu'à, pendant : مُنْذُ, حَتَّى, لِمُدَّةِ
+T| مُنْذُ | depuis, il y a | مُنْذُ يَوْمَيْنِ
+T| حَتَّى | jusqu'à | حَتَّى الْمَسَاءِ
+T| لِمُدَّةِ | pendant (une durée) | لِمُدَّةِ أُسْبُوعٍ
+T| مِنْ… إِلَى | de… à | مِنَ الِاثْنَيْنِ إِلَى الْخَمِيسِ
+T| بَعْدَ | dans, après | بَعْدَ سَاعَةٍ
+Après ces mots, le nom finit en **-i**.
+! **مُنْذُ** avec le présent veut dire « depuis » ; avec le passé, « il y a » : وَصَلْتُ مُنْذُ سَاعَةٍ (je suis arrivé il y a une heure).
+E أَنَا هُنَا *مُنْذُ* ثَلَاثَةِ أَيَّامٍ. = Je suis ici depuis trois jours.
+O أَنَا مُنْذُ ثَلَاثَةِ أَيَّامٍ هُنَا.
+E الْمَسْبَحُ مَفْتُوحٌ *حَتَّى* الْمَسَاءِ. = La piscine est ouverte jusqu'au soir.
+O الْمَسْبَحُ حَتَّى الْمَسَاءِ مَفْتُوحٌ.
+E حَجَزْنَا الْغُرْفَةَ *لِمُدَّةِ* أُسْبُوعٍ. = Nous avons réservé la chambre pour une semaine.
+O حَجَزْنَا لِمُدَّةِ أُسْبُوعٍ الْغُرْفَةَ.
+Q أَسْكُنُ هُنَا ___ خَمْسِ سَنَوَاتٍ. [depuis] = J'habite ici depuis cinq ans. > مُنْذُ / حَتَّى / بَعْدَ
+Q الْمَتْحَفُ مَفْتُوحٌ ___ السَّاعَةِ السَّادِسَةِ. [jusqu'à] = Le musée est ouvert jusqu'à six heures. > حَتَّى~إِلَى~لغاية / مُنْذُ / لِمُدَّةِ
+Q سَيَصِلُ الْقِطَارُ ___ عَشْرِ دَقَائِقَ. [dans] = Le train arrivera dans dix minutes. > بَعْدَ~خِلَالَ~في غضون / مُنْذُ / حَتَّى
+Q أَقَمْنَا فِي تُونِسَ ___ شَهْرٍ. [pendant] = Nous avons séjourné à Tunis pendant un mois. > لِمُدَّةِ~مُدَّةَ~طوال~طيلة / حَتَّى / قَبْلَ
+Q وَصَلَ الضُّيُوفُ ___ سَاعَةٍ. [il y a] = Les invités sont arrivés il y a une heure. > مُنْذُ~قَبْلَ / بَعْدَ / حَتَّى
+Q الِاسْتِقْبَالُ مَفْتُوحٌ ___ الثَّامِنَةِ إِلَى الْعَاشِرَةِ. [de] = La réception est ouverte de huit heures à dix heures. > مِنَ / فِي / حَتَّى
+Q اِنْتَظَرْتُكَ ___ مُنْتَصَفِ اللَّيْلِ! [jusqu'à] = Je t'ai attendu jusqu'à minuit ! > حَتَّى~إِلَى~لغاية / لِمُدَّةِ / بَيْنَ
+Q لَمْ أَرَهُ ___ سَنَةٍ. [depuis] = Je ne l'ai pas vu depuis un an. > مُنْذُ / حَتَّى / بَعْدَ
+##
+الْقَلْعَة[الْقِلَاع] | la citadelle, le château fort
+بَنَى الْمَلِكُ هَذِهِ *الْقَلْعَةَ*. | Le roi a construit cette *citadelle*.
+O بَنَى هَذِهِ الْقَلْعَةَ الْمَلِكُ.
+O بَنَى الْمَلِكُ الْقَلْعَةَ هَذِهِ.
+الْكَنِيسَة[الْكَنَائِس] | l'église
+هُنَاكَ *كَنِيسَةٌ* قَدِيمَةٌ أَمَامَ الْفُنْدُقِ. | Il y a une vieille *église* devant l'hôtel.
+O هُنَاكَ أَمَامَ الْفُنْدُقِ كَنِيسَةٌ قَدِيمَةٌ.
+الْمَسْجِد~الْجَامِع[الْمَسَاجِد] | la mosquée
+هَذَا أَكْبَرُ *مَسْجِدٍ~جَامِعٍ* فِي الْمَدِينَةِ. | C'est la plus grande *mosquée* de la ville.
+O هَذَا فِي الْمَدِينَةِ أَكْبَرُ مَسْجِدٍ.
+الْمَيْدَان[الْمَيَادِين] | la place (d'une ville)
+سَنَلْتَقِي فِي *الْمَيْدَانِ* الْكَبِيرِ. | Nous nous retrouverons sur la grande *place*.
+الْمُرْشِد | le guide
+*الْمُرْشِدُ~المرشد السياحي~الدليل* يَعْرِفُ تَارِيخَ الْمَدِينَةِ جَيِّدًا. | Le *guide* connaît bien l'histoire de la ville.
+O الْمُرْشِدُ يَعْرِفُ جَيِّدًا تَارِيخَ الْمَدِينَةِ.
+الْآثَار | les ruines, les vestiges
+فِي هَذِهِ الْمِنْطَقَةِ *آثَارٌ~أطلال* رُومَانِيَّةٌ. | Il y a des *vestiges* romains dans cette région.
+O فِي الْمِنْطَقَةِ هَذِهِ آثَارٌ رُومَانِيَّةٌ.
+الْبُحَيْرَة | le lac
+سَبَحْنَا فِي *الْبُحَيْرَةِ* أَمْسِ. | Nous avons nagé dans le *lac* hier.
+O سَبَحْنَا أَمْسِ فِي الْبُحَيْرَةِ.
+الْبُرْج[الْأَبْرَاج] | la tour
+نَرَى الْمَدِينَةَ كُلَّهَا مِنَ *الْبُرْجِ*. | On voit toute la ville depuis la *tour*.
+O نَرَى مِنَ الْبُرْجِ الْمَدِينَةَ كُلَّهَا.
+مَشْهُورٌ بِـ | célèbre pour
+مَرَّاكُشُ *مَشْهُورَةٌ~معروفة* بِأَسْوَاقِهَا. | Marrakech est *célèbre* pour ses marchés.
+الطَّبِيعَة | la nature
+*الطَّبِيعَةُ* هُنَا جَمِيلَةٌ جِدًّا. | La *nature* est très belle ici.
+O الطَّبِيعَةُ جَمِيلَةٌ جِدًّا هُنَا.
+### Que, vraiment : أَنَّ et إِنَّ
+**إِنَّ** ouvre une phrase et la renforce. **أَنَّ** veut dire « que » après un verbe, sauf après قَالَ. Le nom qui suit finit en **-a**.
+T| إِنَّ الْمَدِينَةَ جَمِيلَةٌ | (vraiment,) la ville est belle
+T| أَعْرِفُ أَنَّ الْمَدِينَةَ جَمِيلَةٌ | je sais que la ville est belle
+T| قَالَ إِنَّ الْمَدِينَةَ جَمِيلَةٌ | il a dit que la ville est belle
+Au lieu d'un nom, on colle un pronom :
+T| أَنَّنِي, أَنِّي | que je | أَنَّكَ | que tu
+T| أَنَّهُ | qu'il | أَنَّهَا | qu'elle
+T| أَنَّنَا, أَنَّا | que nous | أَنَّهُمْ | qu'ils
+Même règle pour **لِأَنَّ** (parce que) et **لَكِنَّ** (mais).
+! Après le verbe قَالَ (dire), « que » s'écrit toujours **إِنَّ** : قَالَ **إِنَّهُ** هُنَا (il a dit qu'il est ici).
+! أَنَّ est suivi d'un nom ou d'un pronom, أَنْ d'un verbe : أَعْرِفُ **أَنَّهُ** هُنَا, mais أُرِيدُ **أَنْ** أَذْهَبَ.
+E أَعْتَقِدُ *أَنَّ* الْقَلْعَةَ مُغْلَقَةٌ. = Je crois que la citadelle est fermée.
+E قَرَأْتُ *أَنَّهَا* مَدِينَةٌ قَدِيمَةٌ. = J'ai lu que c'est une ville ancienne.
+E *إِنَّ* الْمَنْظَرَ رَائِعٌ! = La vue est vraiment magnifique !
+Q أَظُنُّ ___ مُتْعَبٌ. [que tu, homme] = Je pense que tu es fatigué. > أَنَّكَ / أَنْتَ / أَنْ
+Q أَعْرِفُ ___ تُحِبِّينَ الْآثَارَ. [que tu, femme] = Je sais que tu aimes les vestiges. > أَنَّكِ / أَنَّهُ / أَنْتِ
+Q أُرِيدُ ___ أَزُورَ الْقَلْعَةَ. = Je veux visiter la citadelle. > أَنْ / أَنَّنِي / الَّذِي
+Q قَالَتِ الْمُعَلِّمَةُ ___ مَرِيضٌ. [qu'il] = La maîtresse a dit qu'il était malade. > إِنَّهُ / هُوَ / أَنَّكَ
+Q لَمْ أَخْرُجْ ___ مُتْعَبٌ. [parce que je] = Je ne suis pas sorti parce que je suis fatigué. > لِأَنَّنِي~لِأَنِّي / لِأَنَّهُ / لَكِنَّنِي
+Q أَعْتَقِدُ ___ وَصَلُوا. [qu'ils] = Je crois qu'ils sont arrivés. > أَنَّهُمْ / هُمْ / أَنَّنَا
+Q سَمِعْتُ ___ سَتُسَافِرُ. [qu'elle] = J'ai entendu qu'elle allait partir en voyage. > أَنَّهَا / هِيَ / أَنَّهُ
+Q الْمَدِينَةُ صَغِيرَةٌ ___ جَمِيلَةٌ. [mais elle] = La ville est petite mais belle. > لَكِنَّهَا / لَكِنَّهُ / لِأَنَّهَا
+##
+الْمُغَامَرَة | l'aventure
+كَانَتْ رِحْلَتُنَا *مُغَامَرَةً* حَقِيقِيَّةً. | Notre voyage a été une vraie *aventure*.
+O كَانَتْ مُغَامَرَةً حَقِيقِيَّةً رِحْلَتُنَا.
+الصَّحْرَاء[الصَّحَارَى] | le désert
+قَضَيْنَا لَيْلَةً فِي *الصَّحْرَاءِ*. | Nous avons passé une nuit dans le *désert*.
+O قَضَيْنَا فِي الصَّحْرَاءِ لَيْلَةً.
+الْخَطَر[الْأَخْطَار] | le danger
+لَا تَخَفْ، لَا يُوجَدُ *خَطَرٌ*. | N'aie pas peur, il n'y a pas de *danger*.
+الْحَظّ | la chance
+أَتَمَنَّى لَكَ *حَظًّا* سَعِيدًا. | Je te souhaite bonne *chance*.
+O أَتَمَنَّى حَظًّا سَعِيدًا لَكَ.
+لِحُسْنِ الْحَظّ | heureusement
+*لِحُسْنِ الْحَظِّ~من حسن الحظ~لحسن حظنا~من حسن حظنا*، كَانَ عِنْدَنَا مَاءٌ. | *Heureusement*, nous avions de l'eau.
+لِلْأَسَفِ~مَعَ الْأَسَفِ | malheureusement
+*لِلْأَسَفِ~مَعَ الْأَسَفِ~لسوء الحظ~يا للأسف*، نَسِيتُ آلَةَ التَّصْوِيرِ. | *Malheureusement*, j'ai oublié l'appareil photo.
+اِسْتَغْرَقَ | durer, prendre (du temps)
+*اِسْتَغْرَقَتِ~دامت~استمرت~أخذت* الرِّحْلَةُ سِتَّ سَاعَاتٍ. | Le voyage a *duré* six heures.
+O اِسْتَغْرَقَتْ سِتَّ سَاعَاتٍ الرِّحْلَةُ.
+النُّزْهَة | la balade
+هَيَّا نَخْرُجْ فِي *نُزْهَةٍ~جولة*! | Partons en *balade* !
+اِكْتَشَفَ | découvrir
+*اِكْتَشَفْنَا* شَاطِئًا صَغِيرًا بَيْنَ الْجِبَالِ. | Nous avons *découvert* une petite plage entre les montagnes.
+O اِكْتَشَفْنَا بَيْنَ الْجِبَالِ شَاطِئًا صَغِيرًا.
+لَا يُنْسَى | inoubliable
+كَانَ يَوْمًا *لَا يُنْسَى*. | C'était un jour *inoubliable*.
+### Les verbes et leur préposition : وَصَلَ إِلَى
+Beaucoup de verbes ont une préposition fixe, souvent différente du français.
+T| سَافَرَ إِلَى | voyager à, en | وَصَلَ إِلَى | arriver à
+T| بَحَثَ عَنْ | chercher | سَأَلَ عَنْ | demander (se renseigner sur)
+T| حَصَلَ عَلَى | obtenir | تَعَرَّفَ عَلَى | faire la connaissance de
+T| اِحْتَاجَ إِلَى | avoir besoin de | خَافَ مِنْ | avoir peur de
+T| اِنْتَهَى مِنْ | finir | اِسْتَمَعَ إِلَى | écouter
+! Certains verbes français ont une préposition, et l'arabe n'en a pas : دَخَلَ الْغُرْفَةَ (entrer **dans** la chambre), سَأَلَ أُمَّهُ (demander **à** sa mère).
+E حَصَلْتُ *عَلَى* جَوَازِ السَّفَرِ. = J'ai obtenu le passeport.
+E تَعَرَّفْنَا *عَلَى* مُرْشِدٍ لَطِيفٍ. = Nous avons fait la connaissance d'un guide sympathique.
+E هُوَ يَخَافُ *مِنَ* الطَّائِرَةِ. = Il a peur de l'avion.
+O هُوَ مِنَ الطَّائِرَةِ يَخَافُ.
+Q وَصَلْنَا ___ الْقَاهِرَةِ مَسَاءً. = Nous sommes arrivés au Caire le soir. > إِلَى / عَلَى / مِنَ
+Q أَبْحَثُ ___ فُنْدُقٍ رَخِيصٍ. = Je cherche un hôtel bon marché. > عَنْ / عَلَى / إِلَى
+Q هَلْ حَصَلْتَ ___ التَّذَاكِرِ؟ = As-tu obtenu les billets ? > عَلَى / عَنِ / مِنَ
+Q نَحْتَاجُ ___ مَاءٍ وَخَرِيطَةٍ. = Nous avons besoin d'eau et d'une carte. > إِلَى / مِنْ / عَنْ
+Q الطِّفْلُ يَخَافُ ___ الظَّلَامِ. = L'enfant a peur du noir. > مِنَ / عَنِ / عَلَى
+Q اِسْتَمَعْنَا ___ الْمُرْشِدِ. = Nous avons écouté le guide. > إِلَى / عَلَى / عَنِ
+Q ___ عَنِ الطَّرِيقِ. [سَأَلَ, nous] = Nous avons demandé le chemin. > سَأَلْنَا / بَحَثَ / سَأَلُوا
+Q ___ عَلَى أَصْدِقَاءَ جُدُدٍ. [تَعَرَّفَ, je] = J'ai fait la connaissance de nouveaux amis. > تَعَرَّفْتُ / عَرَفَ / تَعَرَّفُوا

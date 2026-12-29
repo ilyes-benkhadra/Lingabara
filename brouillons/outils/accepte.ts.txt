@@ -1,0 +1,15 @@
+// npx tsx accepte.ts <niveau> <langue> : phrase à trou -> réponses acceptées à l'écrit, quand il y en a plusieurs
+import { readFileSync, existsSync } from 'fs';
+import { join } from 'path';
+const [lv, l] = process.argv.slice(2);
+(async () => {
+  const R = process.cwd();
+  const { buildIndex } = await import(join(R, 'src/engine/course'));
+  const Q = await import(join(R, 'src/engine/questions')); const { seeded } = await import(join(R, 'src/engine/random'));
+  const LV = ['a1', 'a2', 'b1', 'b2']; const vs = LV.slice(0, LV.indexOf(lv) + 1);
+  const ix = buildIndex(l as any, vs.map(v => JSON.parse(readFileSync(join(R, `src/content/generated/${v}.${l}.json`), 'utf8'))));
+  const rng = seeded(3);
+  for (const L of ix.lessons) { if (L.level.toLowerCase() !== lv) continue;
+    for (const w of L.lesson.words) { const vu = w.s.replace(/\*[^*]+\*/, '___'); let q; try { q = Q.wordQuestion(ix, w, 'cloze_write', rng); } catch { continue; }
+      const a = [...new Set(q.accepted as string[])]; if (a.length > 1) console.log(`${L.id.split('.').slice(1).join('.')} | ${vu} | ${a.join(' ~ ')}`); } }
+})();

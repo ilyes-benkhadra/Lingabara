@@ -1,0 +1,211 @@
+##
+schüchtern | timide
+Als Kind war ich sehr *schüchtern*. | Enfant, j'étais très *timide*.
+sympathisch | sympathique
+Deine Kollegen sind wirklich *sympathisch~nett*. | Tes collègues sont vraiment *sympathiques*.
+großzügig | généreux
+Mein Opa ist ein *großzügiger* Mensch. | Mon papi est quelqu'un de *généreux*.
+ehrlich | honnête
+Sei bitte *ehrlich~aufrichtig* zu mir. | Sois *honnête* avec moi, s'il te plaît.
+O Sei ehrlich zu mir, bitte.
+O Sei bitte zu mir ehrlich.
+O Sei zu mir bitte ehrlich.
+mutig | courageux
+Feuerwehrleute müssen *mutig~tapfer* sein. | Les pompiers doivent être *courageux*.
+kontaktfreudig~gesellig | sociable
+Nora ist *kontaktfreudig~gesellig* und hat viele Freunde. | Nora est *sociable* et a beaucoup d'amis.
+O Nora hat viele Freunde und ist kontaktfreudig.
+höflich | poli
+Der Junge ist *höflich*, er grüßt immer. | Ce garçon est *poli*, il salue toujours.
+optimistisch | optimiste
+Ich bleibe auch in schweren Zeiten *optimistisch*. | Je reste *optimiste* même dans les moments difficiles.
+O Ich bleibe optimistisch auch in schweren Zeiten.
+zärtlich | tendre, affectueux
+Sie hat ihrem Sohn *zärtlich~liebevoll~sanft* über das Haar gestrichen. | Elle a caressé d'un geste *tendre* les cheveux de son fils.
+fleißig | travailleur
+Meine Schwester ist die *Fleißigste* in der Klasse. | Ma sœur est la plus *travailleuse* de la classe.
+### Comparer avec un nom : ein größeres Haus
+Le comparatif (-er) placé devant un nom prend **en plus** la terminaison de l'adjectif.
+T| groß → größer | ein größeres Haus | une maison plus grande
+T| nett → netter | ein netterer Chef | un chef plus gentil
+T| alt → älter | meine ältere Schwester | ma grande sœur
+T| gut → besser | eine bessere Idee | une meilleure idée
+T| viel → mehr | mehr Geduld (sans terminaison) | plus de patience
+! « Mehr » et « weniger » ne prennent jamais de terminaison : « mehr Freunde, weniger Zeit ».
+E Ich brauche eine *größere* Wohnung. = J'ai besoin d'un appartement plus grand.
+E Er hat einen *jüngeren* Bruder. = Il a un petit frère.
+E Wir suchen eine *bessere* Lösung. = Nous cherchons une meilleure solution.
+Q Hast du eine ___ Idee? [gut, plus] = Tu as une meilleure idée ? > bessere / besser / besseres
+Q Ich möchte ein ___ Auto. [klein, plus] = Je voudrais une voiture plus petite. > kleineres / kleiner / kleinere
+Q Sie ist ___ als ihr Bruder. [mutig, plus] = Elle est plus courageuse que son frère. > mutiger / mutigere / mehr mutig
+Q Mein ___ Bruder wohnt in Bern. [alt, plus] = Mon grand frère habite à Berne. > älterer / älter / ältere
+Q Du brauchst ___ Geduld. [viel, plus] = Tu as besoin de plus de patience. > mehr / mehrere / vielere
+Q Gibt es einen ___ Weg? [kurz, plus] = Y a-t-il un chemin plus court ? > kürzeren / kürzerer / kürzer
+Q Er ist nicht so höflich ___ du. = Il n'est pas aussi poli que toi. > wie / als / dass
+Q Adam ist größer ___ sein Vater. = Adam est plus grand que son père. > als / wie / dass
+##
+faul | paresseux
+Am Sonntag bin ich gern *faul*. | Le dimanche, j'aime être *paresseux*.
+egoistisch | égoïste
+Sei nicht so *egoistisch~selbstsüchtig* und teil die Kekse! | Ne sois pas si *égoïste*, partage les biscuits !
+stur | têtu
+Sie ist *stur~dickköpfig~störrisch~eigensinnig* wie ein Esel. | Elle est *têtue* comme un âne.
+ungeduldig | impatient
+Die Kinder werden langsam *ungeduldig*. | Les enfants commencent à s'*impatienter*.
+gesprächig | bavard
+Mein Nachbar ist heute sehr *gesprächig~redselig*. | Mon voisin est très *bavard* aujourd'hui.
+böse | méchant
+Der Hund ist nicht *böse~bösartig*, er bellt nur. | Le chien n'est pas *méchant*, il aboie seulement.
+der Lügner[die Lügner] | le menteur
+Ich glaube ihm nicht, er ist ein *Lügner*. | Je ne le crois pas, c'est un *menteur*.
+nervös | nerveux
+Vor Prüfungen bin ich immer *nervös~aufgeregt*. | Avant les examens, je suis toujours *nerveux*.
+unordentlich | désordonné
+Mein Zimmer ist *unordentlich~unaufgeräumt~chaotisch*, ich finde nichts. | Ma chambre est en *désordre*, je ne trouve rien.
+unhöflich | impoli
+Es ist *unhöflich*, mit vollem Mund zu sprechen. | C'est *impoli* de parler la bouche pleine.
+### Le superlatif devant un nom : der netteste
+Devant un nom, le superlatif se forme avec **-(e)st** + terminaison, le plus souvent après l'article défini.
+T| nett | der netteste Kollege | le collègue le plus gentil
+T| groß | die größte Stadt | la plus grande ville
+T| gut | das beste Restaurant | le meilleur restaurant
+T| viel | die meisten Leute | la plupart des gens
+T| sans nom | am nettesten, am besten | le plus gentil, le mieux
+! On ajoute le plus souvent **-est** après t, d, s, ß, z : « der net**test**e, der kür**zest**e ». Exception : « größte ».
+E Er ist mein *bester* Freund. = C'est mon meilleur ami.
+E Das ist die *lauteste* Straße der Stadt. = C'est la rue la plus bruyante de la ville.
+E *Die meisten* Leute sind höflich. = La plupart des gens sont polis.
+Q Sie ist die ___ in der Familie. [klein, le plus] = C'est la plus petite de la famille. > Kleinste / Kleinere / Kleinsten
+Q Das ist der ___ Tag meines Lebens. [schön, le plus] = C'est le plus beau jour de ma vie. > schönste / schönere / schönsten
+Q Wer ist der ___ Schüler? [gut, le plus] = Qui est le meilleur élève ? > beste / gutste / bessere
+Q Ich mag die ___ Kollegen. [viel, le plus] = J'aime bien la plupart de mes collègues. > meisten / mehrsten / meiste
+Q Von allen ist er am ___. [faul, le plus] = De tous, c'est lui le plus paresseux. > faulsten / faulste / fauler
+Q Wir nehmen den ___ Weg. [kurz, le plus] = Nous prenons le chemin le plus court. > kürzesten / kürzeste / kürzeren
+Q Das war die ___ Lüge! [dumm, le plus] = C'était le mensonge le plus bête ! > dümmste / dümmere / dummeste
+Q Mit ihr lache ich am ___. [viel, le plus] = C'est avec elle que je ris le plus. > meisten / mehr / meiste
+##
+schlank | mince
+Er ist groß und *schlank~dünn* wie sein Vater. | Il est grand et *mince* comme son père.
+dick | gros
+Die Katze unseres Nachbarn ist zu *dick~fett*. | Le chat de notre voisin est trop *gros*.
+der Bart[die Bärte] | la barbe
+Mein Onkel hat sich den *Bart* rasiert. | Mon oncle s'est rasé la *barbe*.
+der Schnurrbart[die Schnurrbärte] | la moustache
+Mit *Schnurrbart~Schnauzer* sieht er älter aus. | Avec une *moustache*, il a l'air plus vieux.
+die Brille[die Brillen] | les lunettes
+Ohne *Brille* sehe ich nichts. | Sans *lunettes*, je ne vois rien.
+blond | blond
+Als Baby hatte sie *blonde* Haare. | Bébé, elle avait les cheveux *blonds*.
+dunkelhaarig | brun (de cheveux)
+Karim ist *dunkelhaarig~brünett* und hat grüne Augen. | Karim est *brun* et a les yeux verts.
+O Karim hat grüne Augen und ist dunkelhaarig.
+die Glatze[die Glatzen] | la tête chauve
+Mein Chemielehrer hat eine *Glatze*. | Mon professeur de chimie est *chauve*.
+lockig | frisé
+Ich habe *lockiges~krauses~gelocktes* Haar wie meine Oma. | J'ai les cheveux *frisés* comme ma mamie.
+O Ich habe wie meine Oma lockiges Haar.
+das Gesicht[die Gesichter] | le visage
+Sie hat ein freundliches *Gesicht*. | Elle a un *visage* aimable.
+### Der Mann, der… : le relatif sujet
+Le pronom relatif a le genre du nom qu'il remplace. Au nominatif (sujet), c'est **der, die, das, die**. Le verbe va à la fin.
+T| masculin | der Mann, der hier wohnt | l'homme qui habite ici
+T| féminin | die Frau, die singt | la femme qui chante
+T| neutre | das Kind, das lacht | l'enfant qui rit
+T| pluriel | die Leute, die warten | les gens qui attendent
+! Il y a toujours une virgule avant le pronom relatif, et une autre après la relative si la phrase continue.
+E Das ist die Frau, *die* mir geholfen hat. = C'est la femme qui m'a aidé.
+E Ich habe einen Freund, *der* in Rom lebt. = J'ai un ami qui vit à Rome.
+E Das Mädchen, *das* dort steht, ist Lina. = La fille qui est là-bas, c'est Lina.
+Q Wer ist der Mann, ___ dort sitzt? [qui] = Qui est l'homme qui est assis là-bas ? > der~welcher / den / er
+Q Ich suche eine Person, ___ Deutsch spricht. [qui] = Je cherche une personne qui parle allemand. > die~welche / der / sie
+Q Das Kind, ___ weint, ist mein Sohn. [qui] = L'enfant qui pleure est mon fils. > das~welches / der / es
+Q Das sind die Nachbarn, ___ immer so laut sind. [qui] = Ce sont les voisins qui sont toujours si bruyants. > die~welche / der / sie
+Q Er ist ein Mensch, der gern ___. [lachen] = C'est quelqu'un qui aime rire. > lacht / lachen / lache
+Q Ich mag Leute, die ehrlich ___. [sein] = J'aime les gens qui sont honnêtes. > sind / ist / sein
+Q Der Hund, ___ bellt, gehört uns. [qui] = Le chien qui aboie est à nous. > der~welcher / den / das
+Q Das ist ein Buch, ___ mir gefällt. [qui] = C'est un livre qui me plaît. > das~welches / der / die
+##
+das Vertrauen | la confiance
+Ich habe großes *Vertrauen* zu dir. | J'ai une grande *confiance* en toi.
+O Ich habe zu dir großes Vertrauen.
+die Freundschaft[die Freundschaften] | l'amitié
+Unsere *Freundschaft* hält seit zwanzig Jahren. | Notre *amitié* tient depuis vingt ans.
+respektieren | respecter
+Man muss die Meinung der anderen *respektieren~achten*. | Il faut *respecter* l'opinion des autres.
+bewundern | admirer
+Ich *bewundere* deinen Mut. | J'*admire* ton courage.
+der Streit | la dispute
+Nach dem *Streit* haben sie nicht mehr miteinander gesprochen. | Après la *dispute*, ils ne se sont plus parlé.
+der Charakter[die Charaktere] | le caractère
+Sara hat einen starken *Charakter*. | Sara a un fort *caractère*.
+die Laune[die Launen] | l'humeur
+Heute habe ich gute *Laune*. | Aujourd'hui, je suis de bonne *humeur*.
+ertragen[erträgt, hat ertragen] | supporter
+Ich kann diesen Lärm nicht mehr *ertragen~aushalten~ausstehen*. | Je ne *supporte* plus ce bruit.
+verzeihen[hat verziehen] | pardonner
+Kannst du mir noch einmal *verzeihen~vergeben*? | Peux-tu me *pardonner* encore une fois ?
+die Stärke[die Stärken] | le point fort
+Geduld ist nicht meine *Stärke*. | La patience n'est pas mon *point fort*.
+O Geduld ist meine Stärke nicht.
+### Den, die, das : le relatif complément
+Si le relatif est complément d'objet direct, il est à l'**accusatif** : seul le masculin change (**den**).
+T| masculin | der Freund, den ich besuche | l'ami que je vais voir
+T| féminin | die Frau, die ich kenne | la femme que je connais
+T| neutre | das Bild, das er malt | le tableau qu'il peint
+T| pluriel | die Leute, die wir einladen | les gens que nous invitons
+T| avec préposition | der Freund, mit dem ich lerne | l'ami avec qui j'étudie
+! Demande-toi qui fait l'action dans la relative : s'il y a déjà un sujet (ich, er, wir…), le relatif est à l'accusatif.
+E Das ist der Film, *den* ich gesehen habe. = C'est le film que j'ai vu.
+E Die Frau, *die* du suchst, ist nicht da. = La femme que tu cherches n'est pas là.
+E Hier ist das Foto, *das* er gemacht hat. = Voici la photo qu'il a prise.
+Q Der Kollege, ___ ich meine, ist sehr nett. [que] = Le collègue dont je parle est très gentil. > den~welchen / der / dem
+Q Das ist die Freundin, ___ ich bewundere. [que] = C'est l'amie que j'admire. > die~welche / den / der
+Q Wie heißt das Buch, ___ du liest? [que] = Comment s'appelle le livre que tu lis ? > das~welches / den / was
+Q Der Mann, ___ uns begrüßt, ist mein Chef. [qui] = L'homme qui nous salue est mon chef. > der~welcher / den / dem
+Q Die Gäste, ___ wir eingeladen haben, kommen um acht. [que] = Les invités que nous avons conviés arrivent à huit heures. > die~welche / den / denen
+Q Ist das der Mantel, ___ du gekauft hast? [que] = C'est le manteau que tu as acheté ? > den~welchen / der / dem
+Q Das ist der Freund, mit ___ ich verreise. = C'est l'ami avec qui je pars en voyage. > dem / den / der
+Q Das Mädchen, ___ ich helfe, heißt Lina. [à qui] = La fille que j'aide s'appelle Lina. > dem~welchem / das / die
+##
+das Verhalten | le comportement
+Sein *Verhalten~Benehmen* hat mich überrascht. | Son *comportement* m'a surpris.
+ernst | sérieux
+Er sieht *ernst* aus, aber er macht gern Witze. | Il a l'air *sérieux*, mais il aime plaisanter.
+fähig | capable
+Sie ist zu allem *fähig~in der Lage*. | Elle est *capable* de tout.
+O Sie ist fähig zu allem.
+seltsam~komisch | bizarre
+Im Keller war ein *seltsames~komisches~merkwürdiges~sonderbares~eigenartiges* Geräusch. | Il y avait un bruit *bizarre* à la cave.
+unterschiedlich~verschieden | différent
+Die Zwillinge sind sehr *unterschiedlich~verschieden*. | Les jumeaux sont très *différents*.
+gleich{pareil} | pareil
+Unsere Jacken sind fast *gleich~identisch*. | Nos vestes sont presque *pareilles*.
+der Unterschied[die Unterschiede] | la différence
+Ich sehe keinen *Unterschied* zwischen den beiden. | Je ne vois aucune *différence* entre les deux.
+O Ich sehe zwischen den beiden keinen Unterschied.
+reif | mûr
+Für sein Alter ist er sehr *reif*. | Il est très *mûr* pour son âge.
+das Lächeln | le sourire
+Ihr *Lächeln* macht alle glücklich. | Son *sourire* rend tout le monde heureux.
+die Persönlichkeit[die Persönlichkeiten] | la personnalité
+Lina ist eine starke *Persönlichkeit*. | Lina est une forte *personnalité*.
+### Der Student, den Studenten : la déclinaison en -n
+Quelques noms masculins prennent **-(e)n** partout, sauf au nominatif singulier.
+T| nominatif | der Student | der Junge, der Herr
+T| accusatif | den Studenten | den Jungen, den Herrn
+T| datif | dem Studenten | dem Jungen, dem Herrn
+T| pluriel | die Studenten | die Jungen, die Herren
+T| en font partie | Kollege, Kunde, Nachbar, Mensch, Name | -ist, -ent, -ant
+! Ce sont surtout des personnes et des animaux, au masculin : « der Junge, der Löwe, der Polizist, der Patient ».
+E Ich kenne einen *Studenten* aus Mali. = Je connais un étudiant du Mali.
+E Fragen Sie den *Herrn* dort. = Demandez au monsieur là-bas.
+O Fragen Sie dort den Herrn.
+E Er spricht mit einem *Kollegen*. = Il parle avec un collègue.
+Q Ich habe meinen ___ getroffen. [Nachbar] = J'ai rencontré mon voisin. > Nachbarn / Nachbar / Nachbars
+Q Der ___ ist sehr höflich. [Junge] = Le garçon est très poli. > Junge / Jungen / Junger
+Q Wir helfen einem ___. [Kunde] = Nous aidons un client. > Kunden / Kunde / Kunder
+Q Kennst du ___ Weber? [Herr] = Tu connais monsieur Weber ? > Herrn / Herr / Herren
+Q Der Arzt spricht mit dem ___. [Patient] = Le médecin parle avec le patient. > Patienten / Patient / Patients
+Q Ich sehe den ___ vor der Bank. [Polizist] = Je vois le policier devant la banque. > Polizisten / Polizist / Polizister
+Q Sie hat ihren ___ geschrieben. [Name] = Elle a écrit son nom. > Namen / Name / Names
+Q Mein ___ kommt aus Ghana. [Kollege] = Mon collègue vient du Ghana. > Kollege / Kollegen / Kolleger

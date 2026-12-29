@@ -1,0 +1,198 @@
+##
+the object[the objects] | l'objet
+Describe the *object~thing* without saying its name. | Décris l'*objet* sans dire son nom.
+round | rond
+We're looking for a *round* table for six people. | Nous cherchons une table *ronde* pour six personnes.
+the shape[the shapes] | la forme
+The *shape* of this bottle reminds me of a bird. | La *forme* de cette bouteille me rappelle un oiseau.
+the metal[the metals] | le métal
+The box is made of a very light *metal*. | La boîte est faite d'un *métal* très léger.
+fragile | fragile
+Careful, that box is full of *fragile~delicate~breakable* things! | Attention, ce carton est plein d'objets *fragiles* !
+thick | épais
+The walls are so *thick* that you can't hear anything. | Les murs sont si *épais* qu'on n'entend rien.
+thin | fin, mince
+This paper is too *thin~fine* to paint on. | Ce papier est trop *fin* pour peindre dessus.
+sharp | tranchant, pointu
+Watch your fingers, this knife is very *sharp*! | Attention à tes doigts, ce couteau est très *tranchant* !
+soft | doux, mou
+The baby fell asleep on a *soft* blanket. | Le bébé s'est endormi sur une couverture *douce*.
+the weight[the weights] | le poids
+What's the *weight* of this suitcase? | Quel est le *poids* de cette valise ?
+### En quoi c'est fait : made of, made from, made in
+La préposition après **made** dit s'il s'agit de la matière, de l'origine, du lieu ou du moyen de fabrication.
+T| made of (matière visible) | It's made of wood. | c'est en bois
+T| made from (matière transformée) | Paper is made from wood. | le papier est fait à partir de bois
+T| made in, made by | made in Italy, made by hand | fabriqué en Italie, à la main
+T| adjectif | a wooden box, a leather bag | une boîte en bois
+! Ordre des adjectifs : **opinion, taille, âge, forme, couleur, origine, matière** : « a **nice small old round red** box ».
+E This table *is made of* glass. = Cette table est en verre.
+E Wine *is made from* grapes. = Le vin est fait à partir de raisin.
+E She has a *beautiful old wooden* chair. = Elle a une belle vieille chaise en bois.
+Q These shoes are made ___ leather. [matière visible] = Ces chaussures sont en cuir. > of / with / by
+Q Cheese is made ___ milk. [transformé] = Le fromage est fait à partir de lait. > from / by / in
+Q My watch was made ___ Switzerland. = Ma montre a été fabriquée en Suisse. > in / of / from
+Q He gave me a ___ spoon. [wood] = Il m'a donné une cuillère en bois. > wooden / woods / woody
+Q I bought a ___ bag. [petit, rouge] = J'ai acheté un petit sac rouge. > small red~little red / red small / red and small
+Q This jumper was made ___ hand. = Ce pull a été fait à la main. > by / with / from
+Q She has ___ eyes. [grands, bleus] = Elle a de grands yeux bleus. > big blue~large blue / blue big / bigger blue
+Q What is this toy made ___? = En quoi est fait ce jouet ? > of / in / by
+##
+the part[the parts] | la pièce, la partie
+One small *part~piece* is missing. | Il manque une petite *pièce*.
+the handle[the handles] | la poignée, le manche
+The *handle* came off in my hand. | La *poignée* m'est restée dans la main.
+the switch[the switches] | l'interrupteur
+The light *switch* is behind the door. | L'*interrupteur* est derrière la porte.
+the plug[the plugs] | la fiche, la prise (mâle)
+British *plugs* have three pins. | Les *prises* britanniques ont trois broches.
+the wheel[the wheels] | la roue
+One *wheel* of my suitcase is broken. | Une *roue* de ma valise est cassée.
+the screw[the screws] | la vis
+There are always two *screws* left at the end. | Il reste toujours deux *vis* à la fin.
+the container[the containers] | le récipient
+Put the rest of the soup in a plastic *container*. | Mets le reste de la soupe dans un *récipient* en plastique.
+the engine[the engines] | le moteur
+The *engine~motor* makes a strange noise when it's cold. | Le *moteur* fait un drôle de bruit quand il fait froid.
+the device[the devices] | l'appareil
+This little *device~gadget~appliance* measures your heartbeat. | Ce petit *appareil* mesure ton rythme cardiaque.
+the remote control[the remote controls] | la télécommande
+Who has hidden the *remote control~remote* again? | Qui a encore caché la *télécommande* ?
+O Who has again hidden the remote control?
+### Former des noms d'objets : -er, -or, noms composés
+Beaucoup d'outils tirent leur nom de l'action qu'ils font : on ajoute **-er** ou **-or** au verbe, ou l'on assemble deux noms.
+T| verbe + -er | open → opener | ouvre-…
+T| verbe + -or | calculate → calculator | calculatrice
+T| nom + verbe-er | a dishwasher, a tin opener | un lave-vaisselle, un ouvre-boîte
+T| nom + nom | a coffee machine, a phone case | une machine à café
+! Dans un nom composé, le mot important est le **dernier**, et le premier reste au **singulier** : « a **shoe** shop », pas « a shoes shop ».
+E Have you seen the *tin opener*? = As-tu vu l'ouvre-boîte ?
+E I need a new *phone charger*. = Il me faut un nouveau chargeur de téléphone.
+E Our *dishwasher* is out of order. = Notre lave-vaisselle est en panne.
+Q Put the plates in the ___. [dish + wash] = Mets les assiettes dans le lave-vaisselle. > dishwasher / washing dish / dishes washer
+Q Where's the bottle ___? [open] = Où est l'ouvre-bouteille ? > opener / opening / opened
+Q I bought this in a ___ shop. [chaussures] = J'ai acheté ça dans un magasin de chaussures. > shoe / shoes / shoemaker
+Q Use a ___ if you're bad at maths. [calculate] = Prends une calculatrice si tu es mauvais en maths. > calculator / calculation / calculated
+Q I drank a glass of ___. [jus d'orange] = J'ai bu un verre de jus d'orange. > orange juice / juice orange / oranges juice
+Q The hair ___ is in the bathroom. [dry] = Le sèche-cheveux est dans la salle de bains. > dryer~drier / drying / dried
+Q She works in a ___ factory. [voitures] = Elle travaille dans une usine de voitures. > car / cars / driver
+Q We need a new ___ machine. [café] = Il nous faut une nouvelle machine à café. > coffee / coffees / cafe
+##
+useful | utile
+A map is still *useful~handy~helpful* when your phone is dead. | Une carte reste *utile* quand le téléphone est déchargé.
+useless | inutile, qui ne sert à rien
+This umbrella is completely *useless* in the wind. | Ce parapluie ne *sert à rien* avec le vent.
+the hammer[the hammers] | le marteau
+Never give a *hammer* to a three-year-old. | Ne donnez jamais un *marteau* à un enfant de trois ans.
+the nail[the nails] | le clou, l'ongle
+Hang the picture on that *nail*. | Accroche le tableau à ce *clou*.
+the drill[the drills] | la perceuse
+My neighbour uses his *drill* every Sunday morning. | Mon voisin utilise sa *perceuse* tous les dimanches matin.
+the glue | la colle
+Hold it for a minute until the *glue* is dry. | Tiens-le une minute, le temps que la *colle* sèche.
+measure | mesurer
+*Measure* the door before you buy the sofa! | *Mesure* la porte avant d'acheter le canapé !
+the pocket knife[the pocket knives] | le canif, le couteau de poche
+My grandfather never goes out without his *pocket knife~penknife~pocketknife*. | Mon grand-père ne sort jamais sans son *couteau de poche*.
+the rope[the ropes] | la corde
+The *rope* was too short to reach the boat. | La *corde* était trop courte pour atteindre le bateau.
+handy | pratique, utile
+This little bag is really *handy~useful~practical~convenient* when you travel by train. | Ce petit sac est vraiment *pratique* quand on voyage en train.
+### À quoi ça sert : used for + -ing, used to + verbe
+Pour donner la fonction d'un objet, on emploie le passif **be used**, suivi de **for** + -ing ou de **to** + verbe.
+T| used for + -ing | It's used for cutting paper. | ça sert à couper du papier
+T| used to + verbe | It's used to cut paper. | même sens
+T| question | What is it for? | à quoi ça sert ?
+T| en guise de | I use it as a vase. | je m'en sers comme vase
+! Trois constructions à ne pas mélanger : it's **used to** cut (ça sert à), I **used to** cut (avant, je coupais), I'm **used to cutting** (j'ai l'habitude).
+E What's this button *for*? = À quoi sert ce bouton ?
+E This knife *is used for opening* oysters. = Ce couteau sert à ouvrir les huîtres.
+E We *use* the old bath *as* a flowerpot. = Nous nous servons de la vieille baignoire comme pot de fleurs.
+Q This is used for ___ wood. [cut] = Ça sert à couper du bois. > cutting / cut / to cut
+Q What is this thing ___? = À quoi sert ce truc ? > for / to / used
+Q It's used to ___ the temperature. [measure] = Ça sert à mesurer la température. > measure / measuring / measured
+Q I use this box ___ a chair. [comme] = Je me sers de cette caisse comme chaise. > as / like / for
+Q Salt is ___ for keeping food fresh. [use] = Le sel sert à conserver les aliments. > used / using / use
+Q A drill is a tool for ___ holes. [make] = Une perceuse est un outil pour faire des trous. > making / make / made
+Q You can use an app ___ learn the words. [but] = Tu peux utiliser une application pour apprendre les mots. > to~in order to~so as to / for / as
+Q What do you ___ this for? [use] = À quoi te sert ceci ? > use / used / using
+##
+crash (computer) | planter (informatique)
+My computer *crashed~froze* just before I saved the file. | Mon ordinateur a *planté* juste avant que j'enregistre le fichier.
+the plumber[the plumbers] | le plombier
+The *plumber* can't come before next Thursday. | Le *plombier* ne peut pas venir avant jeudi prochain.
+the electrician[the electricians] | l'électricien
+Don't touch that wire, call an *electrician*! | Ne touche pas à ce fil, appelle un *électricien* !
+the power cut[the power cuts] | la coupure de courant
+We played cards by candlelight during the *power cut~power outage~blackout*. | Nous avons joué aux cartes à la bougie pendant la *coupure de courant*.
+the light bulb[the light bulbs] | l'ampoule
+How many people does it take to change a *light bulb~bulb~lightbulb*? | Combien faut-il de personnes pour changer une *ampoule* ?
+blocked | bouché
+The kitchen sink is *blocked~clogged~clogged up* again. | L'évier de la cuisine est encore *bouché*.
+O The kitchen sink is again blocked.
+drip | goutter
+The tap *dripped~leaked* all night and I couldn't sleep. | Le robinet a *goutté* toute la nuit et je n'ai pas pu dormir.
+the wire[the wires] | le fil électrique
+The red *wire~cable* goes on the left. | Le *fil* rouge va à gauche.
+restart | redémarrer
+Have you tried to *restart~reboot* it? | As-tu essayé de le *redémarrer* ?
+go off (alarm)[went off] | se déclencher
+The alarm *went off~sounded* at four in the morning. | L'alarme s'est *déclenchée* à quatre heures du matin.
+### Verbes à particule séparables : turn it off
+Le complément peut se placer **après** la particule ou **entre** les deux.
+T| avec un nom | turn off the light = turn the light off | éteindre la lumière
+T| avec un pronom | turn it off | l'éteindre
+T| autres | plug in, take apart, put back, throw away | brancher, démonter, remettre, jeter
+! Le **pronom** se met **toujours au milieu** : « turn **it** off », jamais « turn off it ».
+E The heating is on. Can you *turn it off*? = Le chauffage est allumé. Tu peux l'éteindre ?
+E *Plug* the lamp *in* and try again. = Branche la lampe et réessaie.
+O Plug in the lamp and try again.
+E Don't *throw them away*! = Ne les jette pas !
+Q The radio is too loud. Turn ___! [it + down] = La radio est trop forte. Baisse-la ! > it down / down it / down
+Q Did you plug ___ in? [le, une chose] = Est-ce que tu l'as branché ? > it / its / him
+Q These papers are useless, throw ___. [them + away] = Ces papiers ne servent à rien, jette-les. > them away / away them / away
+Q He took the clock ___ and couldn't put it back together. = Il a démonté l'horloge et n'a pas su la remonter. > apart / part / aside
+Q Please ___ off the lights when you leave. [éteindre] = Éteignez les lumières en partant, s'il vous plaît. > turn~switch / close / go
+Q When you've finished, put the tools ___. [remettre à sa place] = Quand tu auras fini, remets les outils à leur place. > back~away / on / up
+Q I can't hear the film. Can you turn it ___? [plus fort] = Je n'entends pas le film. Tu peux monter le son ? > up / down / off
+Q Where's the old phone? I ___ it away. [throw, passé] = Où est le vieux téléphone ? Je l'ai jeté. > threw / throw / thrown
+##
+the manual[the manuals] | le manuel, la notice
+Nobody reads the *manual~instructions~instruction manual~user manual*, and then everybody complains. | Personne ne lit la *notice*, et ensuite tout le monde se plaint.
+assemble | monter, assembler
+It took us three hours to *assemble~put together~build* the wardrobe. | Il nous a fallu trois heures pour *monter* l'armoire.
+press | appuyer (sur)
+*Press~Push* the green button to start. | *Appuyez sur* le bouton vert pour démarrer.
+hold down[held down] | maintenir appuyé
+*Hold down~Press and hold* both buttons for five seconds. | *Appuyez* cinq secondes *sans relâcher* sur les deux boutons.
+O Hold both buttons down for five seconds.
+charge | recharger
+*Charge~Recharge* the phone for two hours before using it. | *Rechargez* le téléphone pendant deux heures avant de l'utiliser.
+unplug | débrancher
+*Unplug~Disconnect* the machine before you clean it. | *Débranchez* la machine avant de la nettoyer.
+the settings | les paramètres
+You can change the language in the *settings*. | On peut changer la langue dans les *paramètres*.
+the warning[the warnings] | l'avertissement
+There's a *warning* in red on the back of the box. | Il y a un *avertissement* en rouge au dos de la boîte.
+tighten | serrer (une vis)
+Don't *tighten* the screws too much at first. | Ne *serre* pas trop les vis au début.
+the diagram[the diagrams] | le schéma
+The *diagram~drawing* on page two is upside down! | Le *schéma* de la page deux est à l'envers !
+### Donner des consignes : make sure, if + impératif
+Une consigne se donne à l'impératif ; on y ajoute une vérification, une condition ou une précaution.
+T| make sure (that) | Make sure it's clean. | assurez-vous que c'est propre
+T| if + impératif | If it's hot, wait. | si c'est chaud, attendez
+T| in case | Keep the box in case it breaks. | au cas où
+T| before / after + -ing | before using it | avant de l'utiliser
+! Après **make sure, if, in case** : verbe au **présent**, même pour l'avenir.
+E *Make sure* the door *is* closed. = Assurez-vous que la porte est fermée.
+E *If* a red light *appears*, *stop* the machine. = Si un voyant rouge apparaît, arrêtez la machine.
+E Keep the receipt *in case* you *need* it. = Gardez le ticket au cas où vous en auriez besoin.
+Q Make ___ the battery is full. = Assure-toi que la batterie est pleine. > sure / safe / certainly
+Q If the screen ___ black, press here. [go, présent] = Si l'écran devient noir, appuyez ici. > goes / go / going
+Q Wash your hands before ___ the product. [use] = Lavez-vous les mains avant d'utiliser le produit. > using / use / to use
+Q Take a torch in ___ there's a power cut. = Prends une lampe au cas où il y aurait une coupure. > case / fact / time
+Q Make sure you ___ the plug first. [remove, présent] = Pensez bien à retirer la prise d'abord. > remove / removing / to remove
+Q If it doesn't work, ___ us. [call] = Si ça ne marche pas, appelez-nous. > call / calling / to call
+Q After ___ the machine, dry it with a cloth. [clean] = Après avoir nettoyé la machine, séchez-la avec un chiffon. > cleaning / clean / cleaned
+Q Take some water in case you ___ thirsty. [get, présent] = Prends de l'eau au cas où tu aurais soif. > get / will get / getting
