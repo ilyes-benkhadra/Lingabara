@@ -1,0 +1,201 @@
+##
+die Schlagzeile[die Schlagzeilen] | le gros titre
+Ihre Hochzeit war wochenlang in den *Schlagzeilen*. | Son mariage a fait les *gros titres* pendant des semaines.
+die Nachrichten | les informations (journal)
+Mein Opa verpasst nie die *Nachrichten* um acht. | Mon papi ne rate jamais les *informations* de vingt heures.
+der Bericht[die Berichte] | le reportage, le rapport
+Der *Bericht~Beitrag* über die Pflegeheime hat viele Menschen schockiert. | Le *reportage* sur les maisons de retraite a choqué beaucoup de gens.
+berichten (über) | rapporter, faire un reportage
+Alle Sender *berichten* heute live aus Brüssel. | Aujourd'hui, toutes les chaînes *font des reportages* en direct de Bruxelles.
+O Alle Sender berichten heute aus Brüssel live.
+O Alle Sender berichten live heute aus Brüssel.
+O Alle Sender berichten live aus Brüssel heute.
+die Quelle[die Quellen] | la source
+Ein guter Journalist prüft jede *Quelle* zweimal. | Un bon journaliste vérifie chaque *source* deux fois.
+O Ein guter Journalist prüft zweimal jede Quelle.
+der Sender[die Sender] | la chaîne (TV, radio)
+Auf welchem *Sender~Kanal* kommt das Fußballspiel? | Sur quelle *chaîne* passe le match de foot ?
+abonnieren[hat abonniert] | s'abonner à
+Seit zwanzig Jahren haben meine Eltern dieselbe Zeitung *abonniert*. | Mes parents sont *abonnés* au même journal depuis vingt ans.
+veröffentlichen | publier
+Die Zeitung hat gestern ein geheimes Dokument *veröffentlicht~publiziert*. | Le journal a *publié* hier un document secret.
+das Ereignis[die Ereignisse] | l'événement
+Das wichtigste *Ereignis* der Woche war der Besuch des Königs. | L'*événement* le plus important de la semaine a été la visite du roi.
+weltweit | dans le monde entier
+Über diesen Skandal wird *weltweit~auf der ganzen Welt~in der ganzen Welt~überall auf der Welt* berichtet. | On parle de ce scandale *dans le monde entier*.
+### Le passif au parfait : ist gebaut worden
+Au **parfait**, le passif se forme avec **sein** + participe passé + **worden**.
+T| présent | wird gewählt | est élu
+T| prétérit | wurde gewählt | fut élu, a été élu
+T| parfait | ist gewählt worden | a été élu
+! On dit **worden** et non « geworden » : « er ist gewählt **worden** » (il a été élu), mais « er ist Präsident **geworden** » (il est devenu président).
+E Der Täter *ist* gestern *verhaftet worden*. = Le coupable a été arrêté hier.
+E Zwei Artikel *sind gelöscht worden*. = Deux articles ont été supprimés.
+E Die Brücke *ist* 1990 *gebaut worden*. = Le pont a été construit en 1990.
+Q Das Buch ist in zehn Sprachen übersetzt ___. [werden] = Le livre a été traduit en dix langues. > worden / geworden / wurde
+Q Die Straße ___ gesperrt worden. [sein, présent] = La rue a été barrée. > ist / hat / sind
+Q Die Nachricht ist sofort ___ worden. [löschen] = Le message a été supprimé tout de suite. > gelöscht / löschen / löschte
+Q Sie ist berühmt ___. [werden, devenir] = Elle est devenue célèbre. > geworden / worden / wurde
+Q Viele Fotos ___ veröffentlicht worden. [sein, présent] = Beaucoup de photos ont été publiées. > sind / haben / ist
+Q Ist der Dieb schon gefunden ___? [werden] = Le voleur a-t-il déjà été retrouvé ? > worden / geworden / werden
+Q Mein Bruder ist Journalist ___. [werden, devenir] = Mon frère est devenu journaliste. > geworden / worden / werden
+Q Das Rathaus ist 1850 ___ worden. [bauen] = La mairie a été construite en 1850. > gebaut / bauen / baute
+##
+die Katastrophe[die Katastrophen] | la catastrophe
+Die *Katastrophe* hätte man leicht verhindern können. | On aurait facilement pu empêcher cette *catastrophe*.
+der Brand[die Brände] | l'incendie
+Der *Brand* zerstörte in einer Nacht das ganze Lager. | L'*incendie* a détruit tout l'entrepôt en une nuit.
+zerstören | détruire
+Das Erdbeben *zerstörte* Hunderte von Häusern. | Le tremblement de terre a *détruit* des centaines de maisons.
+das Opfer[die Opfer] | la victime
+Zum Glück gab es keine *Opfer*. | Heureusement, il n'y a pas eu de *victimes*.
+der Einbruch[die Einbrüche] | le cambriolage
+In unserer Straße gab es letzte Woche drei *Einbrüche*. | Il y a eu trois *cambriolages* dans notre rue la semaine dernière.
+verletzt | blessé
+Bei dem Unfall wurden zwei Kinder leicht *verletzt*. | Deux enfants ont été légèrement *blessés* dans l'accident.
+die Überschwemmung[die Überschwemmungen] | l'inondation
+Nach der *Überschwemmung~Flut~Überflutung* stand das Wasser bis zu den Fenstern. | Après l'*inondation*, l'eau arrivait jusqu'aux fenêtres.
+der Verdächtige[die Verdächtigen] | le suspect
+Der *Verdächtige* wurde am Flughafen gefasst. | Le *suspect* a été arrêté à l'aéroport.
+verhaften | arrêter (police)
+Die Polizei hat gestern drei Männer *verhaftet~festgenommen*. | La police a *arrêté* trois hommes hier.
+O Die Polizei hat drei Männer gestern verhaftet.
+die Ermittlung[die Ermittlungen] | l'enquête
+Die *Ermittlungen~Untersuchungen* haben monatelang gedauert. | L'*enquête* a duré des mois.
+### Les noms en -ung : die Ermittlung, die Verletzung
+Beaucoup de verbes donnent un nom en **-ung**, toujours **féminin**, pluriel en **-en**. Les titres de presse les adorent.
+T| ermitteln | die Ermittlung | l'enquête
+T| retten | die Rettung | le sauvetage
+T| zerstören | die Zerstörung | la destruction
+T| landen | die Landung | l'atterrissage
+! Autres finales toujours féminines : **-heit, -keit, -schaft, -tion, -tät** : die Freiheit, die Gesellschaft, die Situation.
+E Die *Rettung* dauerte sechs Stunden. = Le sauvetage a duré six heures.
+E Nach der *Landung* klatschten alle. = Après l'atterrissage, tout le monde a applaudi.
+E Die *Untersuchung* des Falls beginnt morgen. = L'examen de l'affaire commence demain.
+Q Die ___ des Gebäudes war total. [zerstören] = La destruction du bâtiment était totale. > Zerstörung / Zerstören / Zerstört
+Q ___ Rettung kam in letzter Minute. = Les secours sont arrivés à la dernière minute. > Die / Der / Das
+Q Seine ___ war zum Glück nur leicht. [verletzen] = Sa blessure n'était heureusement que légère. > Verletzung / Verletzt / Verletzen
+Q Wir warten auf die ___ des Problems. [lösen] = Nous attendons la solution du problème. > Lösung / Löse / Gelöst
+Q ___ Freiheit ist wichtiger als Geld. = La liberté est plus importante que l'argent. > Die / Das / Der
+Q Danke für ___ Einladung! [ihr, familier pluriel] = Merci pour votre invitation ! > eure / euer / euren
+Q Die ___ des Museums ist am Sonntag. [eröffnen] = L'inauguration du musée est dimanche. > Eröffnung / Eröffnen / Eröffnet
+Q In der Zeitung stand eine kurze ___. [mitteilen] = Il y avait un court communiqué dans le journal. > Mitteilung / Mitteilen / Mitgeteilt
+##
+die Regierung[die Regierungen] | le gouvernement
+Die neue *Regierung* verspricht niedrigere Steuern. | Le nouveau *gouvernement* promet des impôts plus bas.
+die Wahl[die Wahlen] | l'élection, le choix
+Bei der letzten *Wahl* war ich noch zu jung. | À la dernière *élection*, j'étais encore trop jeune.
+der Wähler[die Wähler] | l'électeur
+Viele *Wähler* entscheiden sich erst am letzten Tag. | Beaucoup d'*électeurs* ne se décident que le dernier jour.
+die Partei[die Parteien] | le parti (politique)
+Keine *Partei* hat allein die Mehrheit bekommen. | Aucun *parti* n'a obtenu la majorité à lui seul.
+O Keine Partei hat die Mehrheit allein bekommen.
+die Mehrheit | la majorité
+Die *Mehrheit* der Bürger ist gegen das Projekt. | La *majorité* des citoyens est contre le projet.
+der Bürger[die Bürger] | le citoyen
+Jeder *Bürger* über achtzehn darf wählen. | Tout *citoyen* de plus de dix-huit ans a le droit de voter.
+die Stimme (Wahl)[die Stimmen] | la voix (vote)
+Meine *Stimme* bekommt der Kandidat, der ehrlich ist. | Je donnerai ma *voix* au candidat qui est honnête.
+der Bürgermeister[die Bürgermeister] | le maire
+Unser *Bürgermeister* fährt jeden Tag mit dem Rad ins Rathaus. | Notre *maire* va tous les jours à la mairie à vélo.
+abstimmen (über)[hat abgestimmt] | voter (sur)
+Morgen wird im Parlament über das Gesetz *abgestimmt*. | Demain, on *votera* la loi au Parlement.
+zurücktreten[ist zurückgetreten] | démissionner (homme politique)
+Nach dem Skandal ist die Ministerin *zurückgetreten*. | Après le scandale, la ministre a *démissionné*.
+### Le génitif : die Wahl des Präsidenten
+Le **génitif** marque la possession, surtout à l'écrit. Masculin et neutre : **des … -(e)s** ; féminin et pluriel : **der**.
+T| masculin | des Mannes, eines Mannes | de l'homme, d'un homme
+T| neutre | des Landes, eines Landes | du pays, d'un pays
+T| féminin | der Partei, einer Partei | du parti, d'un parti
+T| pluriel | der Bürger, vieler Bürger | des citoyens, de beaucoup de citoyens
+! Les noms faibles prennent **-en** au lieu de **-s** : « des Präsident**en** », « des Student**en** ».
+E Das Programm *der Partei* ist kurz. = Le programme du parti est court.
+E Die Meinung *des Ministers* ist bekannt. = L'opinion du ministre est connue.
+E Die Rechte *aller Bürger* sind gleich. = Les droits de tous les citoyens sont égaux.
+Q Der Sohn ___ Königs ist krank. [der] = Le fils du roi est malade. > des / der / dem
+Q Das Ende ___ Krieges war 1945. [der] = La fin de la guerre, c'était en 1945. > des / der / den
+Q Die Zukunft ___ Kinder ist wichtig. [die, pluriel] = L'avenir des enfants est important. > der / des / die
+Q Der Name ___ Stadt ist Bern. [die] = Le nom de la ville est Berne. > der / die / des
+Q Die Rede ___ hat eine Stunde gedauert. [der Präsident] = Le discours du président a duré une heure. > des Präsidenten / des Präsidents / der Präsident
+Q Das ist das Auto ___ Freundes. [mein] = C'est la voiture de mon ami. > meines / meiner / meinem
+Q Am Ende ___ Jahres wird gewählt. [das] = On vote à la fin de l'année. > des / der / dem
+Q Die Wohnung ___ Eltern ist groß. [meine] = L'appartement de mes parents est grand. > meiner / meines / meinen
+##
+die Wirtschaft | l'économie
+Die *Wirtschaft* wächst zum ersten Mal seit drei Jahren. | L'*économie* est en croissance pour la première fois depuis trois ans.
+steigen[ist gestiegen] | augmenter, monter
+Die Preise für Öl *steigen* schon wieder. | Les prix du pétrole *augmentent* encore.
+sinken[ist gesunken] | baisser, couler
+Zum ersten Mal ist die Zahl der Arbeitslosen *gesunken~gefallen~zurückgegangen*. | Pour la première fois, le nombre de chômeurs a *baissé*.
+die Arbeitslosigkeit | le chômage
+Im Osten ist die *Arbeitslosigkeit* höher als im Süden. | Dans l'est, le *chômage* est plus élevé que dans le sud.
+die Steuer[die Steuern] | l'impôt
+Wer viel verdient, zahlt auch viele *Steuern*. | Qui gagne beaucoup paie aussi beaucoup d'*impôts*.
+das Unternehmen[die Unternehmen] | l'entreprise
+Das *Unternehmen* hat weltweit vierzigtausend Mitarbeiter. | L'*entreprise* a quarante mille employés dans le monde.
+O Das Unternehmen hat vierzigtausend Mitarbeiter weltweit.
+der Streik[die Streiks] | la grève
+Wegen des *Streiks* fallen heute alle Flüge aus. | À cause de la *grève*, tous les vols sont annulés aujourd'hui.
+entlassen[entlässt, hat entlassen] | licencier
+Die Fabrik musste zweihundert Arbeiter *entlassen*. | L'usine a dû *licencier* deux cents ouvriers.
+die Krise[die Krisen] | la crise
+Viele Betriebe haben die *Krise* nicht überlebt. | Beaucoup d'entreprises n'ont pas survécu à la *crise*.
+das Prozent[die Prozente] | le pour cent
+Fast sechzig *Prozent* der Kunden bezahlen mit dem Handy. | Près de soixante *pour cent* des clients paient avec leur portable.
+### Évoluer de… à… : um, auf, von … auf
+Pour décrire une évolution, on emploie **um** (de combien) et **auf** (jusqu'à combien).
+T| um + acc. | Der Preis ist um 5 Euro gestiegen. | le prix a augmenté de 5 euros
+T| auf + acc. | Er ist auf 20 Euro gestiegen. | il est monté à 20 euros
+T| von… auf | von 15 auf 20 Euro | de 15 à 20 euros
+! Une erreur sur **um** et **auf** change tout : « **um** 10 Prozent steigen » (augmenter de 10 %) et « **auf** 10 Prozent steigen » (monter jusqu'à 10 %).
+E Die Miete ist *um* fünfzig Euro gestiegen. = Le loyer a augmenté de cinquante euros.
+E Die Temperatur sinkt heute Nacht *auf* null Grad. = La température descend à zéro degré cette nuit.
+E Die Zahl stieg *von* drei *auf* sieben. = Le nombre est passé de trois à sept.
+O Die Zahl stieg auf sieben von drei.
+Q Die Preise sind ___ zehn Prozent gestiegen. [de] = Les prix ont augmenté de dix pour cent. > um / auf / an
+Q Der Preis fiel von acht ___ fünf Euro. = Le prix est tombé de huit à cinq euros. > auf / um / in
+Q Mein Gehalt steigt ___ 200 Euro. [de] = Mon salaire augmente de 200 euros. > um / auf / von
+Q Die Preise ___ seit Monaten. [baisser, présent] = Les prix baissent depuis des mois. > sinken~fallen / sinkt / gesunken
+Q Die Miete ist wieder ___. [steigen] = Le loyer a encore augmenté. > gestiegen / gesteigt / steigen
+Q Das Thermometer ist ___ dreißig Grad gestiegen. [jusqu'à] = Le thermomètre est monté à trente degrés. > auf / um / bei
+Q ___ zwölf auf fünfzehn Prozent ist viel. [de] = De douze à quinze pour cent, c'est beaucoup. > Von / Um / Ab
+Q Die Zahl der Touristen ___ jedes Jahr. [augmenter, présent] = Le nombre de touristes augmente chaque année. > steigt~wächst / steigen / gestiegen
+##
+die Falschmeldung[die Falschmeldungen] | la fausse nouvelle
+Diese *Falschmeldung~falsche Nachricht~Fake News~Falschnachricht* wurde millionenfach geteilt. | Cette *fausse nouvelle* a été partagée des millions de fois.
+angeblich | prétendument, soi-disant
+*Angeblich* hat der Star eine geheime Insel gekauft. | La star aurait *soi-disant* acheté une île secrète.
+glaubwürdig | crédible
+Die Geschichte klingt nicht sehr *glaubwürdig~glaubhaft*. | L'histoire ne paraît pas très *crédible*.
+die Tatsache[die Tatsachen] | le fait
+Eine Meinung ist noch lange keine *Tatsache*. | Une opinion est loin d'être un *fait*.
+beweisen[hat bewiesen] | prouver
+Niemand konnte bisher *beweisen~belegen*, dass das Foto echt ist. | Personne n'a pu *prouver* jusqu'ici que la photo est authentique.
+der Beweis[die Beweise] | la preuve
+Ohne *Beweise~Belege* glaube ich dir kein Wort. | Sans *preuves*, je ne crois pas un mot de ce que tu dis.
+echt | authentique, vrai
+Ist dieses Bild *echt~authentisch* oder hat es ein Computer gemacht? | Cette image est-elle *authentique* ou faite par un ordinateur ?
+erfunden | inventé
+Das ganze Interview war von Anfang bis Ende *erfunden~ausgedacht*. | Toute l'interview était *inventée* du début à la fin.
+verbreiten | diffuser, propager
+Bitte *verbreite* keine Gerüchte über unsere Kollegen. | S'il te plaît, ne *propage* pas de rumeurs sur nos collègues.
+O Bitte verbreite über unsere Kollegen keine Gerüchte.
+misstrauisch | méfiant
+Bei zu schönen Nachrichten werde ich sofort *misstrauisch~skeptisch*. | Quand les nouvelles sont trop belles, je deviens tout de suite *méfiant*.
+### Selon : laut, nach Angaben, soll
+Pour rapporter une information sans la garantir, on emploie **laut** + datif, **nach Angaben** + génitif ou le verbe **sollen**.
+T| laut + dat. | laut einem Bericht | selon un rapport
+T| nach Angaben + gén. | nach Angaben der Polizei | selon la police
+T| sollen | Er soll sehr reich sein. | il serait très riche, à ce qu'on dit
+! « Er **soll** krank sein » : on dit qu'il est malade. « Er **sollte** zum Arzt gehen » : il devrait aller chez le médecin.
+E *Laut* Wetterbericht schneit es morgen. = D'après la météo, il neigera demain.
+E Der Sänger *soll* in Paris wohnen. = Le chanteur habiterait à Paris.
+E *Nach Angaben der Polizei* gab es keine Verletzten. = Selon la police, il n'y a pas eu de blessés.
+Q ___ einer Studie schlafen wir zu wenig. [selon] = Selon une étude, nous dormons trop peu. > Laut~Nach~Gemäß / Für / Trotz
+Q Der Schauspieler ___ krank sein. [on dit que] = L'acteur serait malade. > soll / will / muss
+Q Nach Angaben ___ Regierung sinken die Preise. [die] = Selon le gouvernement, les prix baissent. > der / die / dem
+Q Die beiden ___ heimlich geheiratet haben. [on dit que] = Ils se seraient mariés en secret. > sollen / soll / sollt
+Q Laut ___ Zeitung war er es. [diese] = D'après ce journal, c'était lui. > dieser / diese / diesen
+Q Es ___ dort sehr schön sein. [on dit que] = Il paraît que c'est très beau là-bas. > soll / muss / will
+Q ___ meiner Meinung ist das falsch. [selon] = À mon avis, c'est faux. > Nach / Wegen / Für
+Q ___ meinem Arzt soll ich mehr schlafen. [selon] = D'après mon médecin, je dois dormir plus. > Laut~Nach / Mit / Wegen

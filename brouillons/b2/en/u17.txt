@@ -1,0 +1,203 @@
+##
+the sensor[the sensors] | le capteur
+A *sensor* warns the bin when it smells. | Un *capteur* prévient la poubelle quand elle sent mauvais.
+the network[the networks] | le réseau
+The lampposts have their own *network* of gossip. | Les réverbères ont leur propre *réseau* de commérages.
+monitor | surveiller, suivre (des données)
+Cameras *monitor~track* the traffic and the pigeons. | Des caméras *surveillent* la circulation et les pigeons.
+O Cameras monitor the pigeons and the traffic.
+the hub[the hubs] | la plaque tournante, le pôle
+The new station is a *hub* for lost tourists. | La nouvelle gare est une *plaque tournante* pour touristes perdus.
+real-time | en temps réel
+A screen gives *real-time~live* news of the lift. | Un écran donne des nouvelles *en temps réel* de l'ascenseur.
+seamless | fluide, sans accroc
+They promised a *seamless~smooth* journey; I got stuck twice. | Ils promettaient un trajet *fluide* ; je suis resté coincé deux fois.
+tailor | adapter (sur mesure)
+The bus *tailors* its music to the weather. | Le bus *adapte* sa musique à la météo.
+the charging point[the charging points] | la borne de recharge
+The only *charging point* is inside the fish market. | L'unique *borne de recharge* est dans le marché aux poissons.
+automate | automatiser
+They *automated* everything except the apologies. | Ils ont tout *automatisé*, sauf les excuses.
+intrusive | intrusif, indiscret
+A fridge that counts my snacks is too *intrusive*. | Un frigo qui compte mes en-cas, c'est trop *intrusif*.
+### En cours ou achevé dans l'avenir : will be doing, will have done
+Ces deux futurs situent l'action par rapport à un **moment précis** de l'avenir.
+T| will be + -ing (en cours) | At noon, I**'ll be flying** over Rome. | à midi, je survolerai Rome
+T| will have + participe (achevé) | By 2040, they **will have built** it. | d'ici 2040, ils l'auront construit
+T| by + date | **By** next year, it will have changed. | d'ici l'an prochain
+T| in + durée | **In** ten years' time, we'll be living here. | dans dix ans
+! **By** fixe une limite et appelle souvent **will have done** ; **at** fixe un instant et appelle **will be doing**.
+E Soon, robots *will be cleaning* our streets. = Bientôt, des robots nettoieront nos rues.
+E By spring, the city *will have planted* a forest. = D'ici au printemps, la ville aura planté une forêt.
+E This time tomorrow, I*'ll be testing* the lift. = Demain à cette heure, je serai en train de tester l'ascenseur.
+Q By next June, they will have ___ the network. [finish] = D'ici juin prochain, ils auront terminé le réseau. > finished~completed / finishing / finish
+Q This time next week, we'll be ___ on a beach. [lie, « être allongé »] = La semaine prochaine à cette heure-ci, nous serons allongés sur une plage. > lying / laying / lied
+Q By the time you wake up, I ___ have left. = Quand tu te réveilleras, je serai déjà parti. > will / would / am
+Q Don't call at eight: I'll ___ driving. [be] = N'appelle pas à huit heures : je serai en train de conduire. > be / been / being
+Q ___ the end of the year, prices will have doubled. = D'ici à la fin de l'année, les prix auront doublé. > By / Until / Since
+Q In ten years, will we still be ___ in cities? [live] = Dans dix ans, vivrons-nous encore dans des villes ? > living / live / lived
+Q She'll have ___ three jobs by then. [have] = Elle aura eu trois emplois d'ici là. > had / have / having
+Q By Friday, the snow will have ___. [melt] = D'ici vendredi, la neige aura fondu. > melted / melt / melting
+##
+pedestrianise | rendre piéton
+They *pedestrianised~pedestrianized* the square, and the ducks moved in. | On a *rendu* la place *piétonne*, et les canards s'y sont installés.
+the cycle lane[the cycle lanes] | la piste cyclable
+The *cycle lane~bike lane~cycle path~bike path* ends in a pond. | La *piste cyclable* se termine dans un étang.
+the congestion | les embouteillages, l'encombrement
+To reduce *congestion~traffic*, the mayor sold her car. | Pour réduire les *embouteillages*, la maire a vendu sa voiture.
+the bypass[the bypasses] | la rocade, le contournement
+Since the *bypass* opened, only lost drivers visit us. | Depuis l'ouverture de la *rocade*, seuls des conducteurs perdus nous rendent visite.
+the toll[the tolls] | le péage
+He pays the *toll* with a bag of coins. | Il paie le *péage* avec un sac de pièces.
+the commuter[the commuters] | le banlieusard, la personne qui fait la navette
+Every morning, sleepy *commuters* fill the ferry. | Chaque matin, des *banlieusards* endormis remplissent le ferry.
+the scooter[the scooters] | la trottinette, le scooter
+My grandmother overtook me on a *scooter*. | Ma grand-mère m'a doublé en *trottinette*.
+O My grandmother on a scooter overtook me.
+the parking space[the parking spaces] | la place de parking
+I found love while looking for a *parking space~parking spot*. | J'ai trouvé l'amour en cherchant une *place de parking*.
+reclaim | se réapproprier, reconquérir
+Children have *reclaimed~taken back* the streets with chalk. | Les enfants se sont *réapproprié* les rues avec de la craie.
+O Children with chalk have reclaimed the streets.
+the bench[the benches] | le banc
+On every *bench*, someone is arguing about parking. | Sur chaque *banc*, quelqu'un se dispute à propos du stationnement.
+### Plus… plus, moins… moins : the fewer the better
+Deux comparatifs précédés de **the** montrent que deux choses **évoluent ensemble**.
+T| the + comparatif…, the + comparatif | **The faster** I go, **the later** I arrive. | plus je vais vite, plus j'arrive tard
+T| the more / the less + sujet | **The more** it rains, **the less** I walk. | plus il pleut, moins je marche
+T| the fewer + nom pluriel | **The fewer** cars, **the cleaner** the air. | moins il y a de voitures, plus l'air est pur
+T| forme courte | **The sooner, the better.** | le plus tôt sera le mieux
+! **Fewer** va avec un nom comptable au pluriel, **less** avec un nom indénombrable : **fewer cars**, **less noise**.
+E *The more* roads we build, the more traffic we get. = Plus on construit de routes, plus il y a de circulation.
+E *The less* noise there is, the better I sleep. = Moins il y a de bruit, mieux je dors.
+E "How many guests?" "*The fewer*, the better." = « Combien d'invités ? — Moins il y en a, mieux c'est. »
+Q The ___ cars there are, the quieter it gets. = Moins il y a de voitures, plus c'est calme. > fewer / less / few
+Q The ___ you wait, the worse it gets. [long] = Plus on attend, pire c'est. > longer / long / longest
+Q The more he explains, the ___ I understand. = Plus il explique, moins je comprends. > less / fewer / least
+Q The sooner you leave, ___ better. = Plus tôt tu partiras, mieux ce sera. > the / so / as
+Q The ___ the street, the higher the rent. [quiet] = Plus la rue est calme, plus le loyer est élevé. > quieter / quiet / quietest
+Q The less sugar you eat, the ___ you feel. [good] = Moins tu manges de sucre, mieux tu te sens. > better / best / good
+Q The ___ you try, the easier it becomes. [« plus »] = Plus on essaie, plus cela devient facile. > more~harder / most / much
+Q The bigger the town, the ___ the queues. [long] = Plus la ville est grande, plus les files d'attente sont longues. > longer / longest / long
+##
+the timber | le bois de construction
+The new school is built entirely of *timber~wood*. | La nouvelle école est entièrement construite en *bois*.
+O The new school is entirely built of timber.
+the brick[the bricks] | la brique
+He builds one wall a year, *brick* by brick. | Il construit un mur par an, *brique* par brique.
+the insulation | l'isolation
+Sheep's wool makes excellent *insulation*. | La laine de mouton fait une excellente *isolation*.
+the crane[the cranes] | la grue
+The *crane* lifted the piano, then the pianist. | La *grue* a soulevé le piano, puis le pianiste.
+O The crane lifted the pianist, then the piano.
+the building site[the building sites] | le chantier
+Our street has been a *building site~construction site* since my childhood. | Notre rue est un *chantier* depuis mon enfance.
+energy-efficient | économe en énergie
+Our house is so *energy-efficient* that a candle heats it. | Notre maison est si *économe en énergie* qu'une bougie la chauffe.
+the straw | la paille
+His *straw* house survived the wolf and the inspector. | Sa maison de *paille* a survécu au loup et à l'inspecteur.
+the scaffolding | l'échafaudage
+A family of owls has moved into the *scaffolding*. | Une famille de hiboux s'est installée dans l'*échafaudage*.
+demolish | démolir
+They *demolished~knocked down~pulled down~tore down* the wrong building by mistake. | Ils ont *démoli* le mauvais immeuble par erreur.
+O They demolished by mistake the wrong building.
+sturdy | solide, robuste
+It looks fragile, but this paper bridge is *sturdy~solid~strong~robust*. | Il a l'air fragile, mais ce pont en papier est *solide*.
+### Plutôt que : rather than, instead of
+Ces mots **écartent** une solution au profit d'une autre.
+T| rather than + verbe (base ou -ing) | They repair **rather than demolish**. | ils réparent plutôt que de démolir
+T| rather than + nom | They chose wood **rather than** steel. | du bois plutôt que de l'acier
+T| instead of + -ing / nom | **Instead of moving**, she built upwards. | au lieu de déménager
+T| would rather + base | I**'d rather live** in a tree. | je préférerais vivre dans un arbre
+! Après **instead of**, le verbe est en **-ing** ; après **would rather**, il est à la **base verbale**, sans **to**.
+E We use straw *rather than* concrete. = Nous utilisons de la paille plutôt que du béton.
+E *Rather than* complain, they planted trees. = Plutôt que de se plaindre, ils ont planté des arbres.
+E He slept on site *instead of* going home. = Il a dormi sur le chantier au lieu de rentrer chez lui.
+Q They renovated the house instead of ___ it. [sell] = Ils ont rénové la maison au lieu de la vendre. > selling / sell / sold
+Q She chose bricks ___ than wood. [« plutôt »] = Elle a choisi des briques plutôt que du bois. > rather / better / instead
+Q I'd rather ___ in a small house. [live] = Je préférerais vivre dans une petite maison. > live / living / to live
+Q ___ of building up, they built down. [« au lieu »] = Au lieu de construire en hauteur, ils ont construit en profondeur. > Instead / Rather / Place
+Q Rather ___ drive, he walks to the site. = Plutôt que de conduire, il va au chantier à pied. > than / that / of
+Q We'd rather ___ the old roof. [keep] = Nous préférerions garder l'ancien toit. > keep / keeping / to keep
+Q You should recycle it rather than ___ it away. [throw] = Tu devrais le recycler plutôt que de le jeter. > throw~throwing / threw / thrown
+Q He paints instead of ___. [work] = Il peint au lieu de travailler. > working / work / worked
+##
+the driverless car[the driverless cars] | la voiture sans conducteur
+The *driverless car~self-driving car~autonomous car* stopped to let a snail pass. | La *voiture sans conducteur* s'est arrêtée pour laisser passer un escargot.
+the airship[the airships] | le dirigeable
+We crossed the Alps by *airship*, very slowly. | Nous avons traversé les Alpes en *dirigeable*, très lentement.
+O We crossed the Alps, very slowly, by airship.
+O We crossed, very slowly, the Alps by airship.
+the high-speed train[the high-speed trains] | le train à grande vitesse
+The *high-speed train* waited an hour for a cow. | Le *train à grande vitesse* a attendu une vache pendant une heure.
+the drone[the drones] | le drone
+A *drone* delivered my pizza to the neighbour's dog. | Un *drone* a livré ma pizza au chien du voisin.
+the cable car[the cable cars] | le téléphérique
+The *cable car* goes over the traffic jams. | Le *téléphérique* passe au-dessus des embouteillages.
+the range | l'autonomie (d'un véhicule), la portée
+With a *range* of six miles, stay close to home. | Avec une *autonomie* de dix kilomètres, reste près de chez toi.
+the sleeper train[the sleeper trains] | le train de nuit
+Nobody ever sleeps on the *sleeper train~night train*. | Personne ne dort jamais dans le *train de nuit*.
+the emission[the emissions] | l'émission (de gaz)
+Bicycles produce no *emissions*, except bad language. | Les vélos ne produisent aucune *émission*, à part des gros mots.
+the seat belt[the seat belts] | la ceinture de sécurité
+Fasten your *seat belt~seatbelt~safety belt*: my niece is driving. | Attache ta *ceinture de sécurité* : c'est ma nièce qui conduit.
+the electric bike[the electric bikes] | le vélo électrique
+On his *electric bike~e-bike*, he feels like a champion. | Sur son *vélo électrique*, il se prend pour un champion.
+### Sinon : otherwise, or else, unless
+Ces mots annoncent ce qui arrivera si la condition **n'est pas remplie**.
+T| otherwise (soigné, souvent en tête) | Book now; **otherwise**, you'll stand. | sinon, tu voyageras debout
+T| or else (courant, parfois menaçant) | Hurry, **or else** we'll miss it! | sinon nous allons le rater
+T| or (après un ordre) | Hold on **or** you'll fall. | tiens-toi, sinon tu vas tomber
+T| unless + présent | We'll be late **unless** you run. | à moins que tu ne coures
+! **Unless** contient déjà une négation : **unless it rains** = **if it doesn't rain**.
+E Charge the car tonight; *otherwise*, we'll have to push. = Recharge la voiture ce soir ; sinon, il faudra pousser.
+E Close the window, *or else* the drone will come in. = Ferme la fenêtre, sinon le drone va entrer.
+E I won't travel by airship *unless* you come. = Je ne voyagerai pas en dirigeable à moins que tu ne viennes.
+Q Buy your ticket now, or ___ you'll pay double. = Achète ton billet maintenant, sinon tu paieras le double. > else / other / unless
+Q Leave early; ___, you'll be stuck in traffic. [« sinon »] = Pars tôt ; sinon, tu seras coincé dans la circulation. > otherwise~or else / unless / therefore
+Q We'll walk ___ the bus comes. [« à moins que »] = Nous irons à pied à moins que le bus n'arrive. > unless / otherwise / else
+Q Slow down ___ you'll hit the penguin! = Ralentis, sinon tu vas heurter le pingouin ! > or~or else~otherwise / unless / so
+Q I won't fly unless there ___ a parachute. [be] = Je ne prendrai pas l'avion à moins qu'il n'y ait un parachute. > is / isn't / will be
+Q Don't move, or ___! [« sinon gare à toi »] = Ne bouge pas, sinon… ! > else / otherwise / unless
+Q Unless it ___, we'll take the scooters. [rain] = À moins qu'il ne pleuve, nous prendrons les trottinettes. > rains / doesn't rain / will rain
+Q I set two alarms; otherwise, I ___ miss my train. = Je mets deux réveils ; sinon, je raterais mon train. > would / had / did
+##
+the town council[the town councils] | le conseil municipal
+The *town council~city council~council* debated the colour of the bins. | Le *conseil municipal* a débattu de la couleur des poubelles.
+the councillor[the councillors] | le conseiller municipal
+One *councillor* fell asleep on the budget. | Un *conseiller municipal* s'est endormi sur le budget.
+the referendum[the referendums] | le référendum
+They held a *referendum* about the clock's name. | Ils ont organisé un *référendum* sur le nom de l'horloge.
+the resident[the residents] | l'habitant, le riverain
+Angry *residents~inhabitants~locals* have adopted the hole in the road. | Des *riverains* en colère ont adopté le trou dans la route.
+the consultation[the consultations] | la consultation (publique)
+After a long *consultation*, nothing changed. | Après une longue *consultation*, rien n'a changé.
+the planning permission | le permis de construire
+You need *planning permission* for a castle, even a small one. | Il faut un *permis de construire* pour un château, même petit.
+have a say[had a say] | avoir son mot à dire
+Even the cats want to *have a say*. | Même les chats veulent *avoir leur mot à dire*.
+the ballot box[the ballot boxes] | l'urne
+Someone had put a sandwich in the *ballot box*. | Quelqu'un avait mis un sandwich dans l'*urne*.
+oversee[oversaw, overseen] | superviser
+A retired general *oversees~supervises* the flower beds. | Un général à la retraite *supervise* les massifs de fleurs.
+the red tape | la paperasse, la lourdeur administrative
+Because of *red tape~bureaucracy*, the bench took nine years. | À cause de la *paperasse*, le banc a pris neuf ans.
+### Ce que la ville gagnerait : would benefit from, would do well to
+Pour **proposer** sans imposer, l'anglais préfère le conditionnel.
+T| would benefit from + nom / -ing | The square **would benefit from** more shade. | la place gagnerait à être plus ombragée
+T| would do well to + verbe | The mayor **would do well to** listen. | le maire ferait bien d'écouter
+T| could do with + nom (courant) | We **could do with** a playground. | une aire de jeux ne serait pas de trop
+T| there is a case for + -ing | **There's a case for closing** the road. | il y a de bonnes raisons de fermer la route
+! **Benefit** se construit sans objet direct ici : on dit **benefit from** quelque chose.
+E The area *would benefit from* a library. = Le quartier gagnerait à avoir une bibliothèque.
+E The council *would do well to* ask us first. = Le conseil ferait bien de nous consulter d'abord.
+E This street *could do with* some trees. = Quelques arbres ne feraient pas de mal à cette rue.
+Q Our town would benefit ___ a new pool. = Notre ville gagnerait à avoir une nouvelle piscine. > from / of / with
+Q They would do ___ to read the petition. = Ils feraient bien de lire la pétition. > well / good / better
+Q This park could ___ with a few benches. = Quelques bancs ne feraient pas de mal à ce parc. > do / make / be
+Q There's a case for ___ buses free. [make] = Il y a de bonnes raisons de rendre les bus gratuits. > making / make / made
+Q The mayor would do well ___ on time. [arrive] = La maire ferait bien d'arriver à l'heure. > to arrive / arriving / arrived
+Q Everyone would ___ from cleaner air. [« profiter »] = Tout le monde profiterait d'un air plus pur. > benefit~profit / enjoy / gain
+Q The plan would benefit from ___ simplified. [be] = Le projet gagnerait à être simplifié. > being / be / been
+Q I could ___ with some help, councillor. = Un peu d'aide ne serait pas de refus, monsieur le conseiller. > do / use / need

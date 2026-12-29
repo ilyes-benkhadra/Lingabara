@@ -1,0 +1,209 @@
+##
+el titular | le gros titre
+Solo leo los *titulares* por la mañana. | Je lis seulement les *gros titres* le matin.
+O Solo leo por la mañana los titulares.
+O Solo por la mañana leo los titulares.
+la prensa | la presse
+La *prensa* extranjera habla mucho de nuestro país. | La *presse* étrangère parle beaucoup de notre pays.
+el telediario | le journal télévisé
+Mis padres cenan viendo el *telediario~informativo~noticiero*. | Mes parents dînent en regardant le *journal télévisé*.
+el presentador | le présentateur
+El *presentador~locutor* se equivocó de nombre en directo. | Le *présentateur* s'est trompé de nom en direct.
+en directo | en direct
+El partido se emite *en directo~en vivo* a las nueve. | Le match est diffusé *en direct* à neuf heures.
+el reportaje | le reportage
+Vi un *reportaje* sobre los pescadores de Galicia. | J'ai vu un *reportage* sur les pêcheurs de Galice.
+el acontecimiento | l'événement
+Fue el *acontecimiento~evento~suceso* más importante del año. | Ce fut l'*événement* le plus important de l'année.
+O Fue el acontecimiento del año más importante.
+O Fue el más importante acontecimiento del año.
+la portada | la une, la couverture
+Su foto salió en la *portada~primera página~primera plana* de todos los periódicos. | Sa photo est parue à la *une* de tous les journaux.
+la fuente | la source
+¿Cuál es la *fuente* de esta información? | Quelle est la *source* de cette information ?
+actual | actuel
+La situación *actual* preocupa a los vecinos. | La situation *actuelle* inquiète les habitants.
+O La actual situación preocupa a los vecinos.
+### Se ha abierto, se construyó : le passif avec se
+Dans les informations, l'espagnol préfère **se** + verbe au passif avec « ser ». Le verbe s'accorde avec la chose dont on parle, qui vient en général après lui.
+T| Se ha abierto una escuela. | Une école a été ouverte.
+T| Se han abierto dos escuelas. | Deux écoles ont été ouvertes.
+! Quand la phrase dit qui a fait l'action, on n'emploie pas « se » : « El alcalde abrió la escuela ».
+E *Se ha inaugurado* un nuevo hospital en Murcia. = Un nouvel hôpital a été inauguré à Murcie.
+E *Se vendieron* todas las entradas en una hora. = Toutes les places ont été vendues en une heure.
+E El puente *se construyó* en 1932. = Le pont a été construit en 1932.
+O El puente en 1932 se construyó.
+Q Se ___ cerrado dos carreteras. [haber] = Deux routes ont été fermées. > han / ha / hemos
+Q La noticia se ___ ayer por la noche. [publicar, passé simple] = La nouvelle a été publiée hier soir. > publicó / publicaron / publiqué
+Q Se ___ cien viviendas el año que viene. [construir, futur] = Cent logements seront construits l'année prochaine. > construirán / construirá / construirían
+Q Se ha ___ una vacuna nueva. [descubrir] = Un nouveau vaccin a été découvert. > descubierto / descubrido / descubierta
+Q En 1969 se ___ a la Luna. [llegar, passé simple] = En 1969, on est arrivé sur la Lune. > llegó / llegaron / llegaba
+Q Todavía no se ___ las causas. [conocer] = On ne connaît pas encore les causes. > conocen / conoce / conocemos
+Q ___ han encontrado los cuadros robados. = Les tableaux volés ont été retrouvés. > Se / Lo / Los
+Q Se ___ el partido por la lluvia. [suspender, passé composé] = Le match a été annulé à cause de la pluie. > ha suspendido / han suspendido / ha suspendida
+##
+el choque | la collision
+El *choque* se produjo a las siete de la mañana. | La *collision* s'est produite à sept heures du matin.
+el herido | le blessé
+Los tres *heridos* fueron trasladados al hospital. | Les trois *blessés* ont été transportés à l'hôpital.
+el incendio | l'incendie
+El *incendio~fuego* empezó en la cocina de un restaurante. | L'*incendie* a commencé dans la cuisine d'un restaurant.
+el humo | la fumée
+El *humo* se veía desde el puerto. | On voyait la *fumée* depuis le port.
+O El humo desde el puerto se veía.
+el robo | le vol (délit)
+La policía investiga un *robo* en una joyería. | La police enquête sur un *vol* dans une bijouterie.
+robar | voler (dérober)
+Le *robaron* el bolso a plena luz del día. | On lui a *volé* son sac en plein jour.
+detener{arrêter} | arrêter (un suspect)
+La policía ha *detenido~arrestado* a dos sospechosos. | La police a *arrêté* deux suspects.
+el sospechoso | le suspect
+El *sospechoso* niega haber entrado en la casa. | Le *suspect* nie être entré dans la maison.
+la víctima | la victime
+Por suerte, no hubo ninguna *víctima*. | Heureusement, il n'y a eu aucune *victime*.
+rescatar | secourir, sauver
+Los bomberos *rescataron~salvaron~socorrieron* a una familia atrapada. | Les pompiers ont *secouru* une famille bloquée.
+### Dijeron, trajeron, condujeron : passés simples en -j-
+Quelques verbes ont un radical en **-j-** au passé simple. La 3e personne du pluriel est alors en **-eron**, sans « i ».
+T| decir | dije | dijo | dijeron
+T| traer | traje | trajo | trajeron
+T| conducir | conduje | condujo | condujeron
+! Tous les verbes en -ducir suivent ce modèle : « producir → produjo », « traducir → tradujo ».
+E El accidente *se produjo* en un cruce. = L'accident s'est produit à un croisement.
+E Los testigos *dijeron* que no vieron nada. = Les témoins ont dit qu'ils n'avaient rien vu.
+E Los bomberos *trajeron* mantas para todos. = Les pompiers ont apporté des couvertures pour tout le monde.
+O Los bomberos trajeron para todos mantas.
+Q La conductora ___ que no vio el semáforo. [decir, passé simple] = La conductrice a dit qu'elle n'avait pas vu le feu. > dijo / dije / dició
+Q El hombre ___ sin carné durante años. [conducir, passé simple] = L'homme a conduit sans permis pendant des années. > condujo / condució / conduje
+Q Los vecinos ___ agua para los heridos. [traer, passé simple] = Les voisins ont apporté de l'eau pour les blessés. > trajeron / trajieron / trayeron
+Q ¿Quién ___ el artículo al español? [traducir, passé simple] = Qui a traduit l'article en espagnol ? > tradujo / tradució / traduje
+Q Yo se lo ___ a la policía. [decir, passé simple] = Je l'ai dit à la police. > dije / dijo / decí
+Q El choque ___ un atasco enorme. [producir, passé simple] = La collision a provoqué un énorme embouteillage. > produjo / produció / produjeron
+Q ¿Me ___ el periódico ayer? [traer, tú] = Tu m'as apporté le journal hier ? > trajiste / traíste / trajistes
+Q Mis primos ___ toda la noche. [conducir, passé simple] = Mes cousins ont conduit toute la nuit. > condujeron / condujieron / conducieron
+##
+las elecciones[au pluriel] | les élections
+Las *elecciones* se celebran cada cuatro años. | Les *élections* ont lieu tous les quatre ans.
+O Las elecciones cada cuatro años se celebran.
+votar | voter
+Este año *votaré* por primera vez. | Cette année, je *voterai* pour la première fois.
+O Este año por primera vez votaré.
+el gobierno | le gouvernement
+El *gobierno* ha presentado una reforma de las pensiones. | Le *gouvernement* a présenté une réforme des retraites.
+el presidente | le président
+La *presidenta* dará un discurso a las ocho. | La *présidente* fera un discours à huit heures.
+O La presidenta a las ocho dará un discurso.
+el ministro | le ministre
+El *ministro* de Sanidad visitó tres hospitales. | Le *ministre* de la Santé a visité trois hôpitaux.
+el partido político | le parti politique
+Ningún *partido político~partido* tiene la mayoría. | Aucun *parti politique* n'a la majorité.
+el alcalde | le maire
+El *alcalde* quiere cerrar el centro a los coches. | Le *maire* veut fermer le centre aux voitures.
+la manifestación | la manifestation
+Miles de personas fueron a la *manifestación*. | Des milliers de personnes sont allées à la *manifestation*.
+la huelga | la grève
+Hoy no hay clase: los profesores están en *huelga*. | Aujourd'hui, il n'y a pas cours : les professeurs sont en *grève*.
+el ciudadano | le citoyen
+Los *ciudadanos* piden más transporte público. | Les *citoyens* demandent plus de transports publics.
+### La gente, la mayoría : singulier ou pluriel ?
+**La gente** et **todo el mundo** sont suivis du singulier. Avec **la mayoría de los…, la mitad de los…**, le verbe se met en général au pluriel.
+T| La gente quiere cambios. | Les gens veulent des changements.
+T| La mayoría de los jóvenes quieren cambios. | La plupart des jeunes veulent des changements.
+! « La policía » est au singulier : « La policía busca al ladrón ».
+E *La gente* está cansada de promesas. = Les gens sont fatigués des promesses.
+E *La mayoría de* los ciudadanos votaron por la tarde. = La plupart des citoyens ont voté l'après-midi.
+E *Todo el mundo* habla de las elecciones. = Tout le monde parle des élections.
+Q La gente no ___ esperar más. [querer] = Les gens ne veulent plus attendre. > quiere / quieren / queremos
+Q La mitad de los alumnos no ___ votar todavía. [poder] = La moitié des élèves ne peuvent pas encore voter. > pueden~puede / podemos / poder
+Q Todo el mundo ___ la noticia. [saber] = Tout le monde connaît la nouvelle. > sabe / saben / sabemos
+Q La policía ___ el edificio. [rodear] = La police encercle le bâtiment. > rodea / rodean / rodear
+Q ___ mayoría de los médicos está de acuerdo. = La plupart des médecins sont d'accord. > La / El / Los
+Q Aquí la gente ___ muy abierta. [ser] = Ici, les gens sont très ouverts. > es / son / están
+Q Todo el mundo ___ derecho a opinar. [tener] = Tout le monde a le droit de donner son avis. > tiene / tienen / tenemos
+Q La familia de Lina siempre ___ junta. [votar] = La famille de Lina vote toujours ensemble. > vota / votan / votamos
+##
+la economía | l'économie
+La *economía* del país mejora poco a poco. | L'*économie* du pays s'améliore peu à peu.
+O La economía del país poco a poco mejora.
+la crisis[invariable] | la crise
+Durante la *crisis* cerraron muchas tiendas. | Pendant la *crise*, beaucoup de magasins ont fermé.
+O Durante la crisis muchas tiendas cerraron.
+el desempleo~el paro | le chômage
+El *desempleo~paro* ha bajado este trimestre. | Le *chômage* a baissé ce trimestre.
+O El desempleo este trimestre ha bajado.
+aumentar | augmenter
+El precio de la luz ha *aumentado~subido* otra vez. | Le prix de l'électricité a encore *augmenté*.
+O El precio de la luz otra vez ha aumentado.
+disminuir | diminuer
+El número de turistas *disminuye~baja~desciende~se reduce* en otoño. | Le nombre de touristes *diminue* en automne.
+O El número de turistas en otoño disminuye.
+el sindicato | le syndicat
+Los *sindicatos* negocian con la dirección. | Les *syndicats* négocient avec la direction.
+la exportación | l'exportation
+Las *exportaciones* de aceite crecen cada año. | Les *exportations* d'huile augmentent chaque année.
+O Las exportaciones de aceite cada año crecen.
+el beneficio | le bénéfice
+La empresa anunció *beneficios~ganancias* récord. | L'entreprise a annoncé des *bénéfices* records.
+la quiebra | la faillite
+Dos aerolíneas están al borde de la *quiebra~bancarrota*. | Deux compagnies aériennes sont au bord de la *faillite*.
+la cifra | le chiffre
+Las *cifras* oficiales se publican cada mes. | Les *chiffres* officiels sont publiés chaque mois.
+O Las cifras oficiales cada mes se publican.
+### Ha subido un 3 % : parler de chiffres
+Un pourcentage prend un article : **un 3 %, el 20 %**. **Subir, aumentar, bajar** se suivent directement de l'article, sans préposition.
+T| subir un 3 % | augmenter de 3 %
+T| pasar de… a… | passer de… à…
+T| el 20 % de los jóvenes | 20 % des jeunes
+! La virgule sépare les décimales : « 3,5 % » se lit « tres coma cinco por ciento ».
+E Los alquileres han subido *un* cinco por ciento. = Les loyers ont augmenté de cinq pour cent.
+E El paro ha pasado *del doce al diez* por ciento. = Le chômage est passé de douze à dix pour cent.
+E *El* veinte por ciento de los jóvenes no encuentra trabajo. = Vingt pour cent des jeunes ne trouvent pas de travail.
+Q Las ventas han bajado ___ diez por ciento. = Les ventes ont baissé de dix pour cent. > un / de / por
+Q ___ sesenta por ciento de la población vive en ciudades. = Soixante pour cent de la population vit en ville. > El / De / Los
+Q El precio pasó ___ dos a tres euros. [préposition] = Le prix est passé de deux à trois euros. > de / desde / por
+Q La inflación es del dos coma cinco ___ ciento. = L'inflation est de deux virgule cinq pour cent. > por / para / al
+Q Los sueldos no han ___ este año. [augmenter] = Les salaires n'ont pas augmenté cette année. > subido~aumentado~crecido / subidos / suben
+Q Uno ___ cada tres hogares ahorra. [sur] = Un foyer sur trois épargne. > de / sobre / por
+Q El déficit ___ un cuatro por ciento. [ser] = Le déficit est de quatre pour cent. > es de / está / es por
+Q Hay más ___ un millón de parados. = Il y a plus d'un million de chômeurs. > de / que / a
+##
+la noticia falsa~el bulo | la fausse nouvelle
+Comparten *noticias falsas~bulos~fake news* sin comprobar nada. | Ils partagent de *fausses nouvelles* sans rien vérifier.
+O Comparten sin comprobar nada noticias falsas.
+O Comparten falsas noticias sin comprobar nada.
+creíble | crédible
+La historia no me parece *creíble~verosímil*. | L'histoire ne me semble pas *crédible*.
+dudoso | douteux
+La foto viene de una página *dudosa*. | La photo vient d'un site *douteux*.
+O La foto viene de una dudosa página.
+desmentir | démentir
+El actor *desmintió~negó* la noticia de su boda. | L'acteur a *démenti* la nouvelle de son mariage.
+difundir | diffuser, répandre
+El vídeo se *difundió~propagó~divulgó* en pocas horas. | La vidéo s'est *répandue* en quelques heures.
+O El vídeo en pocas horas se difundió.
+el rumor infundado | la rumeur sans fondement
+Solo era un *rumor infundado~rumor sin fundamento* que circulaba en internet. | Ce n'était qu'une *rumeur sans fondement* qui circulait sur internet.
+manipular | manipuler
+La imagen ha sido *manipulada~retocada~alterada* con un programa. | L'image a été *manipulée* avec un logiciel.
+ingenuo | naïf
+No seas *ingenuo~ingenua~crédulo~inocente*, nadie regala un coche. | Ne sois pas *naïf*, personne n'offre une voiture.
+la exclusiva | le scoop
+La revista pagó mucho dinero por la *exclusiva~primicia*. | Le magazine a payé très cher ce *scoop*.
+la investigación | l'enquête, la recherche
+La *investigación* ha durado más de dos años. | L'*enquête* a duré plus de deux ans.
+### Citer sans affirmer : según, al parecer, parece que
+**Según** + nom indique la source. **Al parecer** et **por lo visto** disent qu'on n'est pas sûr de l'information. **Parece que** est suivi de l'indicatif.
+! « Según yo » est à éviter : on dit « en mi opinión » ou « para mí ».
+E *Según* la policía, no hubo heridos. = Selon la police, il n'y a pas eu de blessés.
+E *Al parecer*, el actor vive en Suiza. = Apparemment, l'acteur vit en Suisse.
+O Al parecer, en Suiza vive el actor.
+O Al parecer, vive en Suiza el actor.
+E *Parece que* van a cerrar la fábrica. = Il paraît qu'ils vont fermer l'usine.
+Q ___ un estudio, dormimos menos que antes. [selon] = Selon une étude, nous dormons moins qu'avant. > Según / Segundo / Porque
+Q Al ___, el museo abrirá en junio. = Apparemment, le musée ouvrira en juin. > parecer / parece / visto
+Q ___ que mañana habrá huelga. [parecer] = Il paraît qu'il y aura grève demain. > Parece / Parezca / Según
+Q Por lo ___, nadie vio nada. = Apparemment, personne n'a rien vu. > visto / parecer / dicho
+Q Según ___ expertos, el riesgo es bajo. = Selon les experts, le risque est faible. > los / de los / a los
+Q Parece que el tren ___ con retraso. [llegar, présent] = Il paraît que le train arrive en retard. > llega / llegue / llegar
+Q En mi ___, la noticia es falsa. = À mon avis, la nouvelle est fausse. > opinión / según / parece
+Q Dicen que el rey ___ enfermo. [estar] = On dit que le roi est malade. > está / es / esté

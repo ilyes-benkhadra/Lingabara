@@ -1,0 +1,216 @@
+##
+الْعَرْض[الْعُرُوض] | l'exposé, la présentation
+بَدَأَتِ *الْعَرْضَ~التَّقْدِيمَ~عَرْضَهَا* بِسُؤَالٍ لَمْ يَتَوَقَّعْهُ أَحَدٌ فِي الْقَاعَةِ. | Elle a commencé son *exposé* par une question que personne n'attendait dans la salle.
+الْمَوْضُوعُ الرَّئِيسِيّ | le sujet principal
+لَمْ نَفْهَمِ *الْمَوْضُوعَ الرَّئِيسِيَّ~الْمَوْضُوعَ الْأَسَاسِيَّ~الْمَوْضُوعَ الرَّئِيسَ* إِلَّا فِي الشَّرِيحَةِ الْأَخِيرَةِ. | Nous n'avons compris le *sujet principal* qu'à la dernière diapositive.
+الشَّرِيحَة[الشَّرَائِح] | la diapositive
+لَا تَكْتُبْ خَمْسِينَ كَلِمَةً عَلَى *شَرِيحَةٍ* وَاحِدَةٍ. | N'écris pas cinquante mots sur une seule *diapositive*.
+O لَا تَكْتُبْ عَلَى شَرِيحَةٍ وَاحِدَةٍ خَمْسِينَ كَلِمَةً.
+الْحُضُور | l'assistance, les personnes présentes
+طَلَبَ مِنَ *الْحُضُورِ~الْجُمْهُورِ~الْحَاضِرِينَ* أَنْ يَقِفُوا ثُمَّ نَسِيَ السَّبَبَ. | Il a demandé à l'*assistance* de se lever, puis a oublié pourquoi.
+تَنَاوَلَ | aborder, traiter (un sujet)
+سَوْفَ *أَتَنَاوَلُ~أُعَالِجُ~أُنَاقِشُ* الْيَوْمَ مُشْكِلَةَ النَّوْمِ عِنْدَ الْآبَاءِ الْجُدُدِ. | Je vais *aborder* aujourd'hui le problème du sommeil chez les jeunes parents.
+الْمُكَبِّر[الْمُكَبِّرَات] | le haut-parleur, l'amplificateur
+كَانَ *الْمُكَبِّرُ~مُكَبِّرُ الصَّوْتِ* مَفْتُوحًا وَسَمِعَ الْجَمِيعُ مَا هَمَسَ بِهِ الْمُدِيرُ. | Le *haut-parleur* était allumé et tout le monde a entendu ce que le directeur chuchotait.
+التَّوَتُّرُ الْعَصَبِيّ | la nervosité, la tension nerveuse
+يَخْتَفِي *التَّوَتُّرُ الْعَصَبِيُّ~الضَّغْطُ الْعَصَبِيُّ~التَّوَتُّرُ* بَعْدَ الدَّقِيقَةِ الْأُولَى مِنَ الْكَلَامِ. | La *tension nerveuse* disparaît après la première minute de parole.
+الْمُحَاضِر[الْمُحَاضِرُونَ] | le conférencier
+وَصَلَ *الْمُحَاضِرُ~الْمُتَحَدِّثُ* مُتَأَخِّرًا لِيَتَكَلَّمَ عَنْ إِدَارَةِ الْوَقْتِ. | Le *conférencier* est arrivé en retard pour parler de la gestion du temps.
+O وَصَلَ مُتَأَخِّرًا الْمُحَاضِرُ لِيَتَكَلَّمَ عَنْ إِدَارَةِ الْوَقْتِ.
+اِسْتَهَلَّ | ouvrir, entamer (un discours)
+*اِسْتَهَلَّتِ~بَدَأَتِ~اِفْتَتَحَتِ* الطَّبِيبَةُ كَلَامَهَا بِصُورَةِ قَلْبٍ مِنَ الشُّوكُولَاتَةِ الدَّاكِنَةِ. | La médecin a *ouvert* son propos par la photo d'un cœur en chocolat noir.
+الْمِحْوَر[الْمَحَاوِر] | l'axe, le grand point
+يَنْقَسِمُ حَدِيثِي إِلَى ثَلَاثَةِ *مَحَاوِرَ* وَاسْتِرَاحَةٍ لِلْقَهْوَةِ. | Mon propos se divise en trois *axes* et une pause café.
+### Annoncer son plan
+Au début d'un exposé, on annonce le sujet au futur, puis on numérote les parties.
+T| Je vais parler de | **سَأَتَحَدَّثُ عَنْ**, **سَأَتَنَاوَلُ** + accusatif
+T| Mon exposé porte sur | **يَدُورُ عَرْضِي حَوْلَ**
+T| Il se divise en | **يَنْقَسِمُ إِلَى** ثَلَاثَةِ أَقْسَامٍ
+T| Premièrement, deuxièmement | **أَوَّلًا**, **ثَانِيًا**, **ثَالِثًا**
+T| Dans la première partie | **فِي الْجُزْءِ الْأَوَّلِ**
+T| Commençons par | **لِنَبْدَأْ بِـ**
+! سَأَتَنَاوَلُ prend un complément direct (الْمَوْضُوع**َ**), سَأَتَحَدَّثُ veut **عَنْ**.
+E *سَأَتَحَدَّثُ* الْيَوْمَ *عَنْ* مَدِينَةٍ عَاشَتْ تَحْتَ الْمَاءِ أَلْفَ سَنَةٍ. = Je vais parler aujourd'hui d'une ville qui a passé mille ans sous l'eau.
+E *يَنْقَسِمُ* عَرْضِي *إِلَى* قِسْمَيْنِ: الْمُشْكِلَةِ ثُمَّ الْحُلُولِ الْمُمْكِنَةِ. = Mon exposé se divise en deux parties : le problème, puis les solutions possibles.
+E *لِنَبْدَأْ *بِسُؤَالٍ بَسِيطٍ: مَنْ مِنْكُمْ نَامَ ثَمَانِيَ سَاعَاتٍ؟ = Commençons par une question simple : qui parmi vous a dormi huit heures ?
+Q سَأَتَحَدَّثُ ___ تَارِيخِ الْقَهْوَةِ. = Je vais parler de l'histoire du café. > عَنْ / عَلَى / إِلَى
+Q ___ الْعَرْضُ إِلَى جُزْأَيْنِ. [اِنْقَسَمَ, présent] = L'exposé se divise en deux parties. > يَنْقَسِمُ / تَنْقَسِمُ / يَقْسِمُ
+Q أَوَّلًا الْأَسْبَابُ، ___ الْحُلُولُ. [deuxièmement] = Premièrement les causes, deuxièmement les solutions. > ثَانِيًا / الِاثْنَيْنِ / ثُنَائِيًّا
+Q ___ بِالْجُزْءِ الْأَوَّلِ. [لِـ + بَدَأَ, nous] = Commençons par la première partie. > لِنَبْدَأْ / بَدَأْتُ / لِيَبْدَأْ
+Q سَأَتَنَاوَلُ ثَلَاثَةَ ___. [مَوْضُوع, pluriel] = J'aborderai trois sujets. > مَوَاضِيعَ~مَوْضُوعَاتٍ / مَوْضُوعًا / الْمَوْضُوعِ
+Q يَدُورُ هَذَا الْعَرْضُ ___ الْمَاءِ. [autour de] = Cet exposé porte sur l'eau. > حَوْلَ / بَيْنَ / تَحْتَ
+Q فِي الْجُزْءِ ___ سَنَرَى بَعْضَ الْأَمْثِلَةِ. [troisième] = Dans la troisième partie, nous verrons quelques exemples. > الثَّالِثِ / الثُّلُثَيْنِ / الثَّلَاثَةِ
+Q سَأَبْدَأُ ___ قَصِيرَةٍ. [بِـ + قِصَّة] = Je commencerai par une courte histoire. > بِقِصَّةٍ / عَنْ قِصَّةٍ / قِصَصًا
+##
+التَّجْرِبَةُ الْعِلْمِيَّة[التَّجَارِبُ الْعِلْمِيَّةُ] | l'expérience scientifique
+نَجَحَتِ *التَّجْرِبَةُ الْعِلْمِيَّةُ* بَعْدَ أَنْ غَيَّرُوا الْقِطَّ. | L'*expérience scientifique* a réussi après qu'ils eurent changé de chat.
+الْبَاحِث[الْبَاحِثُونَ] | le chercheur
+رَاقَبَ *الْبَاحِثُونَ~الْعُلَمَاءُ* النَّمْلَ سِتَّةَ أَشْهُرٍ وَمَا زَالُوا يَحْلُمُونَ بِهِ. | Les *chercheurs* ont observé les fourmis pendant six mois et en rêvent encore.
+الْمُخْتَبَر[الْمُخْتَبَرَات] | le laboratoire
+رَائِحَةُ الْكَعْكِ فِي *الْمُخْتَبَرِ~الْمَعْمَلِ~الْمَخْبَرِ* لَيْسَتْ عَلَامَةً جَيِّدَةً. | Une odeur de gâteau dans le *laboratoire* n'est pas bon signe.
+O رَائِحَةُ الْكَعْكِ لَيْسَتْ عَلَامَةً جَيِّدَةً فِي الْمُخْتَبَرِ.
+O رَائِحَةُ الْكَعْكِ لَيْسَتْ فِي الْمُخْتَبَرِ عَلَامَةً جَيِّدَةً.
+الْفَرْضِيَّة[الْفَرْضِيَّات] | l'hypothèse
+كَانَتْ *فَرْضِيَّتِي* جَمِيلَةً لَكِنَّ الْأَرْقَامَ لَمْ تُوَافِقْ عَلَيْهَا. | Mon *hypothèse* était belle, mais les chiffres n'étaient pas d'accord avec elle.
+الْمَنْهَج[الْمَنَاهِج] | la méthode, le programme d'études
+يَعْتَمِدُ هَذَا *الْمَنْهَجُ~الْأُسْلُوبُ* عَلَى الْمُلَاحَظَةِ لَا عَلَى الْحِفْظِ. | Cette *méthode* repose sur l'observation et non sur la mémorisation.
+حَلَّلَ | analyser
+*حَلَّلَتِ~فَحَصَتِ* الْعَالِمَةُ مَاءَ الْبِئْرِ ثُمَّ نَصَحَتْنَا بِشُرْبِ الْعَصِيرِ. | La scientifique a *analysé* l'eau du puits, puis nous a conseillé de boire du jus de fruits.
+الْعَيِّنَة[الْعَيِّنَات] | l'échantillon
+شَمِلَتِ *الْعَيِّنَةُ* أَلْفَ شَخْصٍ مِنْ كُلِّ الْأَعْمَارِ. | L'*échantillon* comprenait mille personnes de tous les âges.
+الْمِجْهَر[الْمَجَاهِر] | le microscope
+تَحْتَ *الْمِجْهَرِ~الْمِيكْرُوسْكُوبِ* تُشْبِهُ حَبَّةُ الرَّمْلِ الْوَاحِدَةُ جَوْهَرَةً صَغِيرَةً. | Au *microscope*, un seul grain de sable ressemble à un petit bijou.
+تَدْرِيجِيًّا | progressivement
+اِرْفَعُوا الْحَرَارَةَ *تَدْرِيجِيًّا~شَيْئًا فَشَيْئًا~بِالتَّدْرِيجِ* وَلَا تَتْرُكُوا الْأُنْبُوبَ وَحْدَهُ أَبَدًا. | Augmentez *progressivement* la température et ne laissez jamais le tube sans surveillance.
+أَسْفَرَ عَنْ | aboutir à, donner lieu à
+*أَسْفَرَتِ* التَّجْرِبَةُ الْمِئَةُ عَنْ ضَوْءٍ صَغِيرٍ وَفَرْحَةٍ كَبِيرَةٍ. | La centième expérience a *abouti* à une petite lumière et à une grande joie.
+### Aura fini : سَيَكُونُ قَدْ
+Le futur antérieur montre qu'une action sera finie à un moment de l'avenir : futur de كَانَ + **قَدْ** + passé.
+T| Futur antérieur | **سَيَكُونُ قَدْ** + passé | سَيَكُونُ قَدْ وَصَلَ
+T| Accord | **سَنَكُونُ قَدْ** أَنْهَيْنَا, **سَتَكُونُ قَدْ** أَنْهَتْ
+T| D'ici demain | **بِحُلُولِ** الْغَدِ
+T| Avant que | **قَبْلَ أَنْ** تَصِلَ سَنَكُونُ قَدْ نِمْنَا
+T| Quand tu auras fini | **عِنْدَمَا تَنْتَهِي**, **بَعْدَ أَنْ تَنْتَهِيَ**
+! Les deux verbes s'accordent : سَ**أَ**كُونُ قَدْ أَنْهَيْ**تُ**. Pour l'avenir, بَعْدَ أَنْ prend le subjonctif.
+E بِحُلُولِ الصَّيْفِ *سَنَكُونُ قَدْ جَمَعْنَا* كُلَّ الْعَيِّنَاتِ الَّتِي نَحْتَاجُ إِلَيْهَا. = D'ici l'été, nous aurons recueilli tous les échantillons dont nous avons besoin.
+E عِنْدَمَا تَقْرَئِينَ رِسَالَتِي *سَأَكُونُ قَدْ غَادَرْتُ* الْمَدِينَةَ. = Quand tu liras ma lettre, j'aurai quitté la ville.
+E *سَيَكُونُ* الْبَاحِثُونَ *قَدْ أَنْهَوُا* التَّجْرِبَةَ قَبْلَ نِهَايَةِ الْعَامِ. = Les chercheurs auront terminé l'expérience avant la fin de l'année.
+Q غَدًا سَأَكُونُ ___ وَصَلْتُ. = Demain, je serai arrivé. > قَدْ / أَنْ / لَمْ
+Q بَعْدَ سَاعَةٍ ___ قَدْ أَكَلْنَا. [كَانَ, nous, futur] = Dans une heure, nous aurons mangé. > سَنَكُونُ / كُنَّا / سَيَكُونُ
+Q سَتَكُونُ قَدْ ___ قَبْلَ الْمَسَاءِ. [أَنْهَى, elle] = Elle aura terminé avant le soir. > أَنْهَتْ / تُنْهِي / أَنْهَيْنَ
+Q ___ الشِّتَاءِ سَيَكُونُ الْبَيْتُ جَاهِزًا. [بِـ + حَلَّ, nom d'action] = D'ici l'hiver, la maison sera prête. > بِحُلُولِ / بِحَلَالِ / بِمَحَلِّ
+Q سَيَكُونُونَ قَدْ ___ عِنْدَمَا نَصِلُ. [نَامَ] = Ils se seront endormis quand nous arriverons. > نَامُوا / يَنَامُونَ / نَامَ
+Q عِنْدَمَا ___ عَمَلَكَ، اتَّصِلْ بِي. [أَنْهَى, présent, tu] = Quand tu auras fini ton travail, appelle-moi. > تُنْهِي / يُنْهِي / نُنْهِي
+Q ___ الدَّرْسُ قَدِ انْتَهَى. [كَانَ, futur] = Le cours sera terminé. > سَيَكُونُ / سَتَكُونُ / كَانَ
+Q هَلْ سَتَكُونُونَ قَدْ ___ الْغُرْفَةَ؟ [نَظَّفَ] = Est-ce que vous aurez nettoyé la chambre ? > نَظَّفْتُمُ / تُنَظِّفُونَ / نَظَّفُوا
+##
+الْإِحْصَاء[الْإِحْصَاءَات] | la statistique
+تَقُولُ *الْإِحْصَاءَاتُ~الْإِحْصَائِيَّاتُ* إِنَّنَا نَنَامُ أَقَلَّ مِنْ أَجْدَادِنَا بِسَاعَةٍ. | Les *statistiques* disent que nous dormons une heure de moins que nos grands-parents.
+الرَّسْمُ الْبَيَانِيّ[الرُّسُومُ الْبَيَانِيَّةُ] | le graphique
+يُشْبِهُ *الرَّسْمُ الْبَيَانِيُّ~الْمُخَطَّطُ الْبَيَانِيُّ~الْمُنْحَنَى* لِمَبِيعَاتِنَا جَبَلًا نَزَلْنَا مِنْهُ لِلتَّوِّ. | Le *graphique* de nos ventes ressemble à une montagne dont nous venons de descendre.
+النِّسْبَةُ الْمِئَوِيَّة[النِّسَبُ الْمِئَوِيَّةُ] | le pourcentage
+لَا أَعْرِفُ *النِّسْبَةَ الْمِئَوِيَّةَ~النِّسْبَةَ* بِالضَّبْطِ لَكِنَّهَا كَبِيرَةٌ. | Je ne connais pas exactement le *pourcentage*, mais il est élevé.
+O لَا أَعْرِفُ بِالضَّبْطِ النِّسْبَةَ الْمِئَوِيَّةَ لَكِنَّهَا كَبِيرَةٌ.
+الْمُعَدَّل[الْمُعَدَّلَات] | la moyenne, le taux
+يَشْرَبُ زَمِيلِي *بِمُعَدَّلِ~بِمُتَوَسِّطِ* ثَمَانِيَةِ فَنَاجِينَ مِنَ الْقَهْوَةِ يَوْمِيًّا. | Mon collègue boit en *moyenne* huit tasses de café par jour.
+تَضَاعَفَ | doubler
+*تَضَاعَفَ* عَدَدُ زُوَّارِ الْمَتْحَفِ بَعْدَ سَرِقَةِ لَوْحَتِهِ الْمَشْهُورَةِ. | Le nombre de visiteurs du musée a *doublé* après le vol de son célèbre tableau.
+الْفِئَة[الْفِئَات] | la catégorie, la tranche
+أَنَا مِنْ *فِئَةِ~نَوْعِ~صِنْفِ* النَّاسِ الَّذِينَ يَقُولُونَ نَعَمْ ثُمَّ يَنْدَمُونَ. | Je suis de la *catégorie* des gens qui disent oui, puis le regrettent.
+الْأَقَلِّيَّة[الْأَقَلِّيَّات] | la minorité
+نَحْنُ *أَقَلِّيَّةٌ* فِي الْمَكْتَبِ فَلَا أَحَدَ غَيْرُنَا يُحِبُّ الِاثْنَيْنِ. | Nous sommes une *minorité* au bureau : personne d'autre que nous n'aime le lundi.
+تَقْرِيبِيٌّ | approximatif
+هَذِهِ أَرْقَامٌ *تَقْرِيبِيَّةٌ~غَيْرُ دَقِيقَةٍ* لِأَنَّ الْآلَةَ الْحَاسِبَةَ سَقَطَتْ فِي الشَّايِ. | Ce sont des chiffres *approximatifs* : la calculatrice est tombée dans le thé.
+الضِّعْف[الْأَضْعَاف] | le double
+يَدْفَعُ السَّائِحُ *ضِعْفَ* مَا يَدْفَعُهُ ابْنُ الْحَيِّ. | Le touriste paie le *double* de ce que paie un gars du quartier.
+الْمِحْوَرُ الْعَمُودِيّ | l'axe vertical
+يُبَيِّنُ *الْمِحْوَرُ الْعَمُودِيُّ~الْمِحْوَرُ الرَّأْسِيُّ* الْأَسْعَارَ وَالْأُفُقِيُّ السَّنَوَاتِ. | L'*axe vertical* montre les prix et l'horizontal les années.
+O يُبَيِّنُ الْأَسْعَارَ الْمِحْوَرُ الْعَمُودِيُّ وَالْأُفُقِيُّ السَّنَوَاتِ.
+### Un tiers, 20 % : les fractions
+D'un tiers à un dixième, les fractions suivent le modèle **فُعُل** (ou فُعْل).
+T| la moitié | **النِّصْف** | نِصْفُ السُّكَّانِ
+T| un tiers, un quart, un cinquième | **ثُلُث**, **رُبُع**, **خُمُس** | modèle فُعُل
+T| deux tiers | **ثُلُثَا** النَّاسِ, **ثُلُثَيِ** النَّاسِ
+T| trois quarts | **ثَلَاثَةُ أَرْبَاعِ** السُّكَّانِ
+T| 20 % | **عِشْرُونَ بِالْمِئَةِ** ou **فِي الْمِئَةِ**
+T| Augmenter de 5 % | اِرْتَفَعَ **بِنِسْبَةِ** خَمْسَةٍ بِالْمِئَةِ
+! La fraction et son nom forment une annexion : le nom est au **génitif** (رُبُعُ الطُّلَّاب**ِ**).
+E يَسْكُنُ *ثُلُثُ* الطُّلَّابِ مَعَ وَالِدِيهِمْ لِأَنَّ الْإِيجَارَ غَالٍ. = Un tiers des étudiants habitent chez leurs parents parce que le loyer est cher.
+E اِرْتَفَعَ ثَمَنُ الْخُبْزِ *بِنِسْبَةِ عَشَرَةٍ بِالْمِئَةِ* خِلَالَ سَنَةٍ وَاحِدَةٍ. = Le prix du pain a augmenté de dix pour cent en un an.
+E *ثَلَاثَةُ أَرْبَاعِ* مَا نَقُولُهُ فِي الِاجْتِمَاعَاتِ لَا يَسْمَعُهُ أَحَدٌ. = Personne n'écoute les trois quarts de ce que nous disons en réunion.
+Q أَكَلَ ___ الْكَعْكَةِ وَحْدَهُ. [1/2] = Il a mangé la moitié du gâteau à lui seul. > نِصْفَ / نَظِيفَ / مُنْتَصَفُ
+Q ___ الْمُوَظَّفِينَ يَعْمَلُونَ مِنَ الْبَيْتِ. [1/4] = Un quart des employés travaillent à la maison. > رُبُعُ / أَرْبَعَةُ / الرَّابِعُ
+Q نَجَحَ ثَمَانُونَ ___ مِنَ الطُّلَّابِ. [%] = Quatre-vingts pour cent des étudiants ont réussi. > بِالْمِئَةِ~فِي الْمِئَةِ~بِالْمِائَةِ~فِي الْمِائَةِ / مِئَةٍ / مِئَاتٌ
+Q اِنْخَفَضَ الْعَدَدُ ___ خَمْسِينَ بِالْمِئَةِ. [بِـ + نِسْبَة] = Le nombre a baissé de cinquante pour cent. > بِنِسْبَةِ / مُنَاسَبَةِ / بِالنِّسَبِ
+Q قَرَأْتُ ___ الْكِتَابِ. [1/3] = J'ai lu un tiers du livre. > ثُلُثَ / ثَلَاثَةَ / الثَّالِثَ
+Q ثَلَاثَةُ ___ الْأَرْضِ مَاءٌ. [quarts] = Les trois quarts de la Terre sont de l'eau. > أَرْبَاعِ / أَرْبَعَةِ / رُبُعٍ
+Q نِصْفُ ___ فِي عُطْلَةٍ. [الزَّمِيل, pluriel] = La moitié des collègues sont en congé. > الزُّمَلَاءِ / زَمِيلٍ / لِلزُّمَلَاءِ
+Q اِشْتَرَيْنَا ___ كِيلُو مِنَ الزَّيْتُونِ. [1/4] = Nous avons acheté un quart de kilo d'olives. > رُبُعَ / أَرْبَعَةَ / الرَّابِعَ
+##
+طَرَحَ | poser (une question)
+*طَرَحَتِ~سَأَلَتِ~وَجَّهَتِ* الطِّفْلَةُ سُؤَالًا بَقِيَ الْعُلَمَاءُ أَمَامَهُ صَامِتِينَ. | La fillette a *posé* une question devant laquelle les savants sont restés muets.
+O طَرَحَتِ الطِّفْلَةُ سُؤَالًا بَقِيَ الْعُلَمَاءُ صَامِتِينَ أَمَامَهُ.
+O طَرَحَتِ الطِّفْلَةُ سُؤَالًا بَقِيَ أَمَامَهُ الْعُلَمَاءُ صَامِتِينَ.
+التَّعْقِيب[التَّعْقِيبَات] | la remarque, le commentaire en réponse
+عِنْدِي *تَعْقِيبٌ~تَعْلِيقٌ* صَغِيرٌ سَيَسْتَغْرِقُ عِشْرِينَ دَقِيقَةً. | J'ai une petite *remarque* qui va prendre vingt minutes.
+الْمُدَاخَلَة[الْمُدَاخَلَات] | l'intervention (orale)
+شُكْرًا عَلَى هَذِهِ *الْمُدَاخَلَةِ* الطَّوِيلَةِ يَا سَيِّدِي، لَكِنْ مَا سُؤَالُكَ؟ | Merci pour cette longue *intervention*, monsieur, mais quelle est votre question ?
+الْوُضُوح | la clarté
+شُكْرًا عَلَى *وُضُوحِكَ* فَقَدْ فَهِمْتُ حَتَّى الْأَرْقَامَ. | Merci pour ta *clarté* : j'ai même compris les chiffres.
+بِالضَّبْط | exactement
+لَا أَعْرِفُ *بِالضَّبْطِ~تَمَامًا~بِالتَّحْدِيدِ~بِدِقَّةٍ* مَتَى اخْتُرِعَ الصَّابُونُ. | Je ne sais pas *exactement* quand le savon a été inventé.
+O لَا أَعْرِفُ مَتَى اخْتُرِعَ الصَّابُونُ بِالضَّبْطِ.
+O لَا أَعْرِفُ مَتَى بِالضَّبْطِ اخْتُرِعَ الصَّابُونُ.
+O لَا أَعْرِفُ مَتَى اخْتُرِعَ بِالضَّبْطِ الصَّابُونُ.
+اِسْتَطْرَدَ | faire une digression
+*اِسْتَطْرَدَ* الْأُسْتَاذُ كَثِيرًا فَعَرَفْنَا كُلَّ شَيْءٍ عَنْ كَلْبِهِ. | Le professeur a tant *fait de digressions* que nous savons tout de son chien.
+أَلَحَّ عَلَى | insister auprès de
+*أَلَحَّ~أَصَرَّ* الصَّحَفِيُّ عَلَى الْوَزِيرِ حَتَّى أَجَابَ عَنِ السُّؤَالِ. | Le journaliste a *insisté* auprès du ministre jusqu'à ce qu'il réponde à la question.
+خَارِجَ الْمَوْضُوع | hors sujet
+سُؤَالُكَ *خَارِجَ الْمَوْضُوعِ~بَعِيدٌ عَنِ الْمَوْضُوعِ* لَكِنَّهُ أَفْضَلُ مِنَ الْعَرْضِ. | Ta question est *hors sujet*, mais elle est meilleure que l'exposé.
+بِاخْتِصَار | en bref
+*بِاخْتِصَارٍ~بِإِيجَازٍ~اِخْتِصَارًا* لَا نَعْرِفُ الْجَوَابَ وَنَحْنُ نَبْحَثُ عَنْهُ. | *En bref*, nous ne connaissons pas la réponse et nous la cherchons.
+الِاهْتِمَام[الِاهْتِمَامَات] | l'intérêt, l'attention
+أَشْكُرُكُمْ عَلَى *اهْتِمَامِكُمْ~اِنْتِبَاهِكُمْ~إِصْغَائِكُمْ~حُسْنِ اسْتِمَاعِكُمْ* رَغْمَ حَرَارَةِ الْقَاعَةِ. | Je vous remercie de votre *attention* malgré la chaleur de la salle.
+O أَشْكُرُكُمْ رَغْمَ حَرَارَةِ الْقَاعَةِ عَلَى اهْتِمَامِكُمْ.
+### C'est-à-dire, autrement dit : أَيْ
+Pour reformuler, on introduit la seconde version par une expression qui prévient l'auditeur.
+T| c'est-à-dire | **أَيْ** | يَوْمَ الْأَحَدِ، أَيْ غَدًا
+T| autrement dit | **بِعِبَارَةٍ أُخْرَى**, **بِمَعْنًى آخَرَ**
+T| je veux dire | **أَقْصِدُ**, **أَعْنِي**
+T| si j'ai bien compris | **إِذَا فَهِمْتُ جَيِّدًا**
+T| bonne question | **سُؤَالٌ جَيِّدٌ** ; je n'en ai pas idée : **لَيْسَ لَدَيَّ جَوَابٌ**
+! Ne confonds pas **أَيْ** (c'est-à-dire, avec sukun) et **أَيّ** (quel, n'importe quel, avec chadda).
+E يَنَامُ الْإِنْسَانُ ثُلُثَ حَيَاتِهِ، *أَيْ* حَوَالَيْ سِتٍّ وَعِشْرِينَ سَنَةً. = L'être humain dort un tiers de sa vie, c'est-à-dire environ vingt-six ans.
+E *بِعِبَارَةٍ أُخْرَى*، لَمْ يَنْجَحِ الْمَشْرُوعُ لَكِنَّنَا تَعَلَّمْنَا كَثِيرًا. = Autrement dit, le projet n'a pas réussi, mais nous avons beaucoup appris.
+E *إِذَا فَهِمْتُ جَيِّدًا*، تُرِيدُونَ أَنْ نَبْدَأَ كُلَّ شَيْءٍ مِنَ الصِّفْرِ؟ = Si j'ai bien compris, vous voulez que nous recommencions tout à zéro ?
+Q سَأَصِلُ بَعْدَ غَدٍ، ___ يَوْمَ الْخَمِيسِ. [c'est-à-dire] = J'arriverai après-demain, c'est-à-dire jeudi. > أَيْ~يَعْنِي / أَوْ / إِلَى
+Q بِعِبَارَةٍ ___، لَا. [آخَر] = Autrement dit, non. > أُخْرَى / أَخِيرَةٍ / آخَرَ
+Q مَاذَا ___ بِهَذِهِ الْكَلِمَةِ؟ [قَصَدَ, tu, homme] = Que veux-tu dire par ce mot ? > تَقْصِدُ / يَقْصِدُ / أَقْصِدُ
+Q إِذَا ___ جَيِّدًا، أَنْتَ لَا تُوَافِقُ. [فَهِمَ, je] = Si j'ai bien compris, tu n'es pas d'accord. > فَهِمْتُ / أَفْهَمُ / فَهِمُوا
+Q ___ أَنَّ الْمَشْرُوعَ صَعْبٌ. [عَنَى, je] = Je veux dire que le projet est difficile. > أَعْنِي / يَعْنِي / عَنْ
+Q بِمَعْنًى ___، سَنَنْتَظِرُ. = En d'autres termes, nous attendrons. > آخَرَ / أُخْرَى / أَخِيرٍ
+Q لَيْسَ ___ جَوَابٌ عَلَى سُؤَالِكُمْ. [لَدَى + je] = Je n'ai pas de réponse à votre question. > لَدَيَّ~عِنْدِي~لِي / لَدَيْهِ / إِلَيَّ
+Q هَلْ يُمْكِنُكَ أَنْ ___ سُؤَالَكَ؟ [أَعَادَ] = Pourrais-tu répéter ta question ? > تُعِيدَ / تَعُودَ / أَعَدْتَ
+##
+الِاسْتِنْتَاج[الِاسْتِنْتَاجَات] | la conclusion, la déduction
+وَصَلَ الْمُحَقِّقُ إِلَى *اسْتِنْتَاجٍ* غَرِيبٍ: السَّارِقُ هُوَ الْبَبْغَاءُ. | L'enquêteur est arrivé à une étrange *conclusion* : le voleur, c'est le perroquet.
+لَخَّصَ | résumer
+*لَخِّصْ~اِخْتَصِرْ~لَخِّصِي~اِخْتَصِرِي* لِي الْكِتَابَ فَقَدْ وَصَلْنَا تَقْرِيبًا إِلَى بَابِ الْمَدْرَسَةِ. | *Résume*-moi le livre, nous sommes presque arrivés à la porte de l'école.
+الْحَصِيلَة | le bilan
+*حَصِيلَةُ* السَّنَةِ: كِتَابٌ وَاحِدٌ وَأَرْبَعُونَ مُسَلْسَلًا وَثَلَاثَةُ كِيلُوغْرَامَاتٍ زَائِدَةٍ. | *Bilan* de l'année : un livre, quarante séries et trois kilos en trop.
+الْجَوْهَر | l'essentiel, l'essence
+هَذِهِ تَفَاصِيلُ فَلْنَرْجِعْ إِلَى *جَوْهَرِ~صُلْبِ~لُبِّ~أَصْلِ* الْمَوْضُوعِ. | Ce sont des détails ; revenons à l'*essentiel* du sujet.
+التَّوْصِيَة[التَّوْصِيَات] | la recommandation
+أَهَمُّ *تَوْصِيَةٍ~نَصِيحَةٍ* فِي التَّقْرِيرِ هِيَ أَنْ نَشْتَرِيَ كَرَاسِيَّ مُرِيحَةً. | La principale *recommandation* du rapport est d'acheter des chaises confortables.
+خِتَامًا | pour finir, en conclusion
+*خِتَامًا~فِي الْخِتَامِ~أَخِيرًا~فِي النِّهَايَةِ~وَأَخِيرًا* أَشْكُرُ زَوْجَتِي الَّتِي سَمِعَتْ هَذَا الْعَرْضَ سَبْعَ مَرَّاتٍ. | *Pour finir*, je remercie ma femme, qui a entendu cet exposé sept fois.
+نَوَّهَ بِـ | saluer, souligner (un mérite)
+*نَوَّهَ~أَشَادَ* الْمُدِيرُ بِعَمَلِ الْفَرِيقِ وَنَسِيَ زِيَادَةَ الرَّوَاتِبِ. | Le directeur a *salué* le travail de l'équipe et a oublié l'augmentation des salaires.
+O نَوَّهَ بِعَمَلِ الْفَرِيقِ الْمُدِيرُ وَنَسِيَ زِيَادَةَ الرَّوَاتِبِ.
+الْمَرْجِع[الْمَرَاجِع] | la référence, la source
+سَتَجِدُونَ كُلَّ *الْمَرَاجِعِ~الْمَصَادِرِ* فِي الصَّفْحَةِ الْأَخِيرَةِ. | Vous trouverez toutes les *références* à la dernière page.
+O سَتَجِدُونَ فِي الصَّفْحَةِ الْأَخِيرَةِ كُلَّ الْمَرَاجِعِ.
+مَلْمُوسٌ | concret, tangible
+نُرِيدُ نَتَائِجَ *مَلْمُوسَةً~مَحْسُوسَةً~وَاقِعِيَّةً* لَا وُعُودًا جَمِيلَةً عَلَى الشَّاشَةِ. | Nous voulons des résultats *concrets*, pas de belles promesses à l'écran.
+شَامِلٌ | complet, global
+نَحْتَاجُ إِلَى نَظْرَةٍ *شَامِلَةٍ~عَامَّةٍ~كُلِّيَّةٍ* لَا إِلَى مِئَةِ تَفْصِيلٍ صَغِيرٍ. | Nous avons besoin d'une vision *globale*, pas de cent petits détails.
+### Par conséquent, en somme : وَبِالتَّالِي
+Ces expressions tirent la conséquence ou résument ce qui vient d'être dit.
+T| par conséquent | **وَبِالتَّالِي**, **لِذَلِكَ**, **إِذَنْ**
+T| c'est pourquoi | **وَلِهَذَا السَّبَبِ**, **مِنْ هُنَا**
+T| en résumé | **بِاخْتِصَارٍ**, **خُلَاصَةُ الْقَوْلِ**
+T| on peut dire que | **يُمْكِنُ الْقَوْلُ إِنَّ**
+T| on en conclut que | **نَسْتَنْتِجُ مِنْ ذَلِكَ أَنَّ**
+! Après الْقَوْل et le verbe قَالَ, on écrit **إِنَّ** ; après نَسْتَنْتِجُ, on écrit **أَنَّ**.
+E الْمَاءُ يَقِلُّ كُلَّ سَنَةٍ، *وَبِالتَّالِي* يَجِبُ أَنْ نُغَيِّرَ عَادَاتِنَا. = L'eau diminue chaque année ; par conséquent, nous devons changer nos habitudes.
+E *يُمْكِنُ الْقَوْلُ إِنَّ* التَّجْرِبَةَ نَجَحَتْ رَغْمَ احْتِرَاقِ الطَّاوِلَةِ. = On peut dire que l'expérience a réussi, bien que la table ait brûlé.
+E *نَسْتَنْتِجُ مِنْ ذَلِكَ أَنَّ* الضَّحِكَ أَرْخَصُ دَوَاءٍ فِي الْعَالَمِ. = On en conclut que le rire est le médicament le moins cher du monde.
+Q الطَّرِيقُ مُغْلَقٌ، ___ سَنَتَأَخَّرُ. [par conséquent] = La route est fermée, par conséquent nous serons en retard. > وَبِالتَّالِي~لِذَلِكَ~إِذَنْ~لِذَا~وَلِذَلِكَ~وَلِذَا~إِذًا / لِأَنَّ / رَغْمَ ذَلِكَ
+Q يُمْكِنُ ___ إِنَّ الْحَيَاةَ جَمِيلَةٌ. [قَالَ, nom d'action] = On peut dire que la vie est belle. > الْقَوْلُ / يَقُولُ / الْأَقْوَالَ
+Q نَسْتَنْتِجُ أَنَّ ___ خَاطِئَةٌ. [فَرْضِيَّة] = Nous en concluons que l'hypothèse est fausse. > الْفَرْضِيَّةَ / لِلْفَرْضِيَّةِ / الْفَرْضِيَّاتُ
+Q هُوَ مَرِيضٌ، وَ___ السَّبَبِ غَابَ. [لِـ + هَذَا] = Il est malade, c'est pourquoi il était absent. > لِهَذَا / بِهَذِهِ / هَؤُلَاءِ
+Q خُلَاصَةُ ___: لَا نَعْرِفُ. [قَالَ, nom d'action] = En somme, nous ne savons pas. > الْقَوْلِ / يَقُولُ / الْقَائِلُونَ
+Q ___ مِنَ الْأَرْقَامِ أَنَّنَا نَرْبَحُ. [اِسْتَنْتَجَ, nous] = Nous déduisons des chiffres que nous gagnons. > نَسْتَنْتِجُ / يَسْتَنْتِجُ / اسْتَنْتَجُوا
+Q لَا يُوجَدُ خُبْزٌ، ___ سَنَأْكُلُ الْأُرْزَ. [donc] = Il n'y a pas de pain, nous mangerons donc du riz. > إِذَنْ~لِذَلِكَ~وَبِالتَّالِي~لِذَا~وَلِذَلِكَ~وَلِذَا~إِذًا / لَكِنَّ / كَأَنَّ
+Q ___ عَامٍّ، كَانَ الْعَرْضُ نَاجِحًا. [en général : بِـ + شَكْل] = En général, l'exposé a été réussi. > بِشَكْلٍ / شَكْلًا / أَشْكَالٌ

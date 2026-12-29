@@ -1,0 +1,245 @@
+##
+خَجُولٌ | timide
+كُنْتُ *خَجُولًا~خجولة~خجلا* فِي الْمَدْرَسَةِ. | J'étais *timide* à l'école.
+O كُنْتُ فِي الْمَدْرَسَةِ خَجُولًا.
+وَدُودٌ | sympathique
+جِيرَانُنَا الْجُدُدُ *وَدُودُونَ~لطفاء~ظرفاء~لطيفون* جِدًّا. | Nos nouveaux voisins sont très *sympathiques*.
+كَرِيمٌ[كُرَمَاءُ] | généreux
+جَدَّتِي *كَرِيمَةٌ~سخية* مَعَ كُلِّ النَّاسِ. | Ma grand-mère est *généreuse* avec tout le monde.
+O جَدَّتِي مَعَ كُلِّ النَّاسِ كَرِيمَةٌ.
+صَادِقٌ | honnête, sincère
+كُنْ *صَادِقًا~صريحا~أمينا* مَعِي مِنْ فَضْلِكَ. | Sois *honnête* avec moi, s'il te plaît.
+O كُنْ مَعِي صَادِقًا مِنْ فَضْلِكَ.
+O كُنْ مِنْ فَضْلِكَ صَادِقًا مَعِي.
+شُجَاعٌ | courageux
+أَنْتِ *شُجَاعَةٌ* جِدًّا يَا سَلْمَى. | Tu es très *courageuse*, Salma.
+O أَنْتِ يَا سَلْمَى شُجَاعَةٌ جِدًّا.
+اِجْتِمَاعِيٌّ | sociable
+اِبْنِي *اجْتِمَاعِيٌّ* وَعِنْدَهُ أَصْدِقَاءُ كَثِيرُونَ. | Mon fils est *sociable* et il a beaucoup d'amis.
+مُهَذَّبٌ~مُؤَدَّبٌ | poli
+قَالَ شُكْرًا، إِنَّهُ وَلَدٌ *مُهَذَّبٌ~مُؤَدَّبٌ*. | Il a dit merci, c'est un garçon *poli*.
+مُتَفَائِلٌ | optimiste
+أَنَا *مُتَفَائِلَةٌ~متفائل* رَغْمَ كُلِّ شَيْءٍ. | Je suis *optimiste* malgré tout.
+O أَنَا رَغْمَ كُلِّ شَيْءٍ مُتَفَائِلَةٌ.
+حَنُونٌ | affectueux, tendre
+أَبِي رَجُلٌ *حَنُونٌ~عطوف* جِدًّا. | Mon père est un homme très *tendre*.
+مُجْتَهِدٌ | travailleur, appliqué
+الطَّالِبَةُ *الْمُجْتَهِدَةُ~المجدة* تَنْجَحُ دَائِمًا. | L'étudiante *travailleuse* réussit toujours.
+O الطَّالِبَةُ الْمُجْتَهِدَةُ دَائِمًا تَنْجَحُ.
+### Blond, brun, chauve : أَشْقَرُ, شَقْرَاءُ
+Les couleurs et beaucoup de traits physiques suivent un modèle spécial.
+H| | Masculin | Féminin | Pluriel
+T| blond | أَشْقَرُ | شَقْرَاءُ | شُقْرٌ
+T| brun de peau | أَسْمَرُ | سَمْرَاءُ | سُمْرٌ
+T| noir | أَسْوَدُ | سَوْدَاءُ | سُودٌ
+T| chauve | أَصْلَعُ | صَلْعَاءُ | صُلْعٌ
+Sans article, ces mots ne prennent jamais de -n final : رَجُلٌ أَصْلَعُ, فَتَاةٌ شَقْرَاءُ.
+! Ne confonds pas avec le comparatif, qui a la même forme au masculin mais ne change pas : هِيَ **أَكْبَرُ** مِنِّي (elle est plus grande que moi).
+E أُخْتِي *شَقْرَاءُ* وَأَخِي أَسْمَرُ. = Ma sœur est blonde et mon frère est brun.
+E عَيْنَاهُ *سَوْدَاوَانِ* مِثْلَ أَبِيهِ. = Il a les yeux noirs, comme son père.
+O عَيْنَاهُ مِثْلَ أَبِيهِ سَوْدَاوَانِ.
+E هَذِهِ حَقِيبَةٌ *حَمْرَاءُ* جَمِيلَةٌ. = C'est un beau sac rouge.
+O هَذِهِ حَقِيبَةٌ جَمِيلَةٌ حَمْرَاءُ.
+Q لِأُمِّي سَيَّارَةٌ ___. [أَزْرَق] = Ma mère a une voiture bleue. > زَرْقَاءُ / أَزْرَقُ / الزَّرْقَاءُ
+Q هُوَ رَجُلٌ ___. [أَصْلَع] = C'est un homme chauve. > أَصْلَعُ / صَلْعَاءُ / الْأَصْلَعُ
+Q هِيَ فَتَاةٌ ___. [أَسْمَر] = C'est une fille brune. > سَمْرَاءُ / أَسْمَرُ / السَّمْرَاءُ
+Q أُرِيدُ الْفُسْتَانَ ___. [أَسْوَد] = Je veux la robe noire. > الْأَسْوَدَ / السَّوْدَاءَ / أَسْوَدَ
+Q جَاءَتِ الْبِنْتُ ___. [أَشْقَر] = La fille blonde est venue. > الشَّقْرَاءُ / الْأَشْقَرُ / شَقْرَاءُ
+Q سَارَةُ ___ مِنْ أُخْتِهَا. [طَوِيل, plus grande] = Sara est plus grande que sa sœur. > أَطْوَلُ / طَوِيلٌ / طَوِيلَةٌ
+Q الْوَرْدَةُ ___ لَكِ. [أَحْمَر] = La rose rouge est pour toi. > الْحَمْرَاءُ / الْأَحْمَرُ / حَمْرَاءُ
+Q عِنْدَنَا قِطٌّ ___. [أَبْيَض] = Nous avons un chat blanc. > أَبْيَضُ / بَيْضَاءُ / الْأَبْيَضُ
+##
+كَسُولٌ | paresseux
+أَنَا *كَسُولٌ~كسولة~كسلان* يَوْمَ الْأَحَدِ. | Je suis *paresseux* le dimanche.
+O أَنَا يَوْمَ الْأَحَدِ كَسُولٌ.
+أَنَانِيٌّ | égoïste
+لَا تَكُنْ *أَنَانِيًّا*! | Ne sois pas *égoïste* !
+عَنِيدٌ | têtu
+الْحِمَارُ حَيَوَانٌ *عَنِيدٌ*. | L'âne est un animal *têtu*.
+صَبُورٌ | patient
+الْمُعَلِّمَةُ *صَبُورَةٌ~صابرة* مَعَ التَّلَامِيذِ. | La maîtresse est *patiente* avec les élèves.
+O الْمُعَلِّمَةُ مَعَ التَّلَامِيذِ صَبُورَةٌ.
+ثَرْثَارٌ | bavard
+حَلَّاقِي *ثَرْثَارٌ~كثير الكلام* لَكِنَّهُ مُضْحِكٌ. | Mon coiffeur est *bavard*, mais drôle.
+شِرِّيرٌ | méchant
+فِي الْقِصَّةِ مَلِكَةٌ *شِرِّيرَةٌ~خبيثة*. | Dans l'histoire, il y a une *méchante* reine.
+كَاذِبٌ~كَذَّابٌ | menteur
+لَا تُصَدِّقْهُ، إِنَّهُ *كَاذِبٌ~كَذَّابٌ*. | Ne le crois pas, c'est un *menteur*.
+عَصَبِيٌّ | nerveux
+أَخِي *عَصَبِيٌّ~متوتر* قَبْلَ كُلِّ مُبَارَاةٍ. | Mon frère est *nerveux* avant chaque match.
+O أَخِي قَبْلَ كُلِّ مُبَارَاةٍ عَصَبِيٌّ.
+فَوْضَوِيٌّ | désordonné
+غُرْفَةُ ابْنَتِي *فَوْضَوِيَّةٌ~غير مرتبة~في فوضى* دَائِمًا. | La chambre de ma fille est toujours en *désordre*.
+O غُرْفَةُ ابْنَتِي دَائِمًا فَوْضَوِيَّةٌ.
+وَقِحٌ | insolent
+كَانَ جَوَابُهُ *وَقِحًا~غير مهذب*. | Sa réponse était *insolente*.
+### Sembler, comme : يَبْدُو, مِثْلَ
+T| يَبْدُو + adjectif en -an | sembler, avoir l'air | تَبْدُو حَزِينًا (tu as l'air triste)
+T| يَبْدُو أَنَّ… | il semble que | يَبْدُو أَنَّهُ مَرِيضٌ
+T| مِثْلَ + nom en -i | comme | مِثْلَ أَبِيهِ (comme son père)
+T| يُشْبِهُ + nom en -a | ressembler à | يُشْبِهُ أَبَاهُ
+T| كَأَنَّ | comme si | كَأَنَّهُ نَائِمٌ (on dirait qu'il dort)
+Conjugaison : أَبْدُو (je semble), تَبْدُو (tu sembles, elle semble), يَبْدُو (il semble).
+! يُشْبِهُ n'a pas de préposition : « ressembler **à** » se dit sans « à ».
+E *تَبْدُو* مُتْعَبًا الْيَوْمَ. = Tu as l'air fatigué aujourd'hui.
+O تَبْدُو الْيَوْمَ مُتْعَبًا.
+E هُوَ عَنِيدٌ *مِثْلَ* جَدِّهِ. = Il est têtu comme son grand-père.
+O هُوَ مِثْلَ جَدِّهِ عَنِيدٌ.
+E *يَبْدُو أَنَّ* الْمُدِيرَ غَاضِبٌ. = On dirait que le directeur est en colère.
+Q هِيَ ___ سَعِيدَةً. [بَدَا, présent] = Elle a l'air heureuse. > تَبْدُو / يَبْدُو / أَبْدُو
+Q ___ أَنَّهُمْ نَسُوا الْمَوْعِدَ. [il semble] = Il semble qu'ils aient oublié le rendez-vous. > يَبْدُو / نَبْدُو / تُشْبِهُ
+Q أَنْتَ كَرِيمٌ ___ أَبِيكَ. [comme] = Tu es généreux comme ton père. > مِثْلَ / أَنَّ / لِأَنَّ
+Q ___ أُخْتَكِ كَثِيرًا يَا لَيْلَى. [أَشْبَهَ, présent] = Tu ressembles beaucoup à ta sœur, Leïla. > تُشْبِهِينَ / يُشْبِهُ / تُشْبِهُونَ
+Q هَلْ ___ مُتَوَتِّرًا؟ [بَدَا, présent, je] = Est-ce que j'ai l'air stressé ? > أَبْدُو / يَبْدُو / نَبْدُو
+Q الْبِنْتُ تُشْبِهُ ___. [أُمّ, sa] = La fille ressemble à sa mère. > أُمَّهَا / لِأُمِّهَا / أُمَّهُ
+Q يَبْدُو ___ الْمَطْعَمَ مُغْلَقٌ. [que] = Il semble que le restaurant soit fermé. > أَنَّ / كَيِ / هَلِ
+Q تَضْحَكُ ___ طِفْلَةٍ. [comme] = Elle rit comme une petite fille. > مِثْلَ / لَكِنَّ / يُشْبِهُ
+##
+نَحِيفٌ | mince
+كَانَ أَبِي *نَحِيفًا~نحيلا~رشيقا* فِي شَبَابِهِ. | Mon père était *mince* dans sa jeunesse.
+O كَانَ أَبِي فِي شَبَابِهِ نَحِيفًا.
+O كَانَ فِي شَبَابِهِ أَبِي نَحِيفًا.
+O كَانَ نَحِيفًا أَبِي فِي شَبَابِهِ.
+O كَانَ نَحِيفًا فِي شَبَابِهِ أَبِي.
+O كَانَ فِي شَبَابِهِ نَحِيفًا أَبِي.
+سَمِينٌ | gros
+قِطُّنَا *سَمِينٌ~بدين* وَكَسُولٌ. | Notre chat est *gros* et paresseux.
+اللِّحْيَة[اللِّحَى] | la barbe
+لِلْمَلِكِ *لِحْيَةٌ* بَيْضَاءُ طَوِيلَةٌ. | Le roi a une longue *barbe* blanche.
+O لِلْمَلِكِ لِحْيَةٌ طَوِيلَةٌ بَيْضَاءُ.
+الشَّارِب | la moustache
+حَلَقَ عَمِّي *شَارِبَهُ~شاربيه~شواربه* أَمْسِ. | Mon oncle s'est rasé la *moustache* hier.
+O حَلَقَ عَمِّي أَمْسِ شَارِبَهُ.
+O حَلَقَ أَمْسِ عَمِّي شَارِبَهُ.
+O حَلَقَ شَارِبَهُ عَمِّي أَمْسِ.
+O حَلَقَ شَارِبَهُ أَمْسِ عَمِّي.
+O حَلَقَ أَمْسِ شَارِبَهُ عَمِّي.
+النَّظَّارَة | les lunettes
+لَا أَرَى شَيْئًا بِدُونِ *نَظَّارَتِي~نظاراتي*. | Je ne vois rien sans mes *lunettes*.
+O لَا أَرَى بِدُونِ نَظَّارَتِي شَيْئًا.
+أَشْقَرُ[شَقْرَاءُ] | blond
+كَانَ شَعْرِي *أَشْقَرَ* وَأَنَا طِفْلٌ. | Mes cheveux étaient *blonds* quand j'étais enfant.
+O كَانَ شَعْرِي وَأَنَا طِفْلٌ أَشْقَرَ.
+أَسْمَرُ[سَمْرَاءُ] | brun
+تَزَوَّجَتْ رَجُلًا *أَسْمَرَ* طَوِيلًا. | Elle a épousé un homme *brun* et grand.
+O تَزَوَّجَتْ رَجُلًا طَوِيلًا أَسْمَرَ.
+أَصْلَعُ[صَلْعَاءُ] | chauve
+خَالِي *أَصْلَعُ* وَيَلْبَسُ قُبَّعَةً دَائِمًا. | Mon oncle est *chauve* et porte toujours un chapeau.
+O خَالِي أَصْلَعُ وَيَلْبَسُ دَائِمًا قُبَّعَةً.
+مُجَعَّدٌ | frisé
+شَعْرُ سَلْمَى أَسْوَدُ *مُجَعَّدٌ~أجعد~متجعد*. | Les cheveux de Salma sont noirs et *frisés*.
+O شَعْرُ سَلْمَى مُجَعَّدٌ أَسْوَدُ.
+الْوَجْه[الْوُجُوه] | le visage
+أَتَذَكَّرُ *وَجْهَهُ*، لَكِنِّي نَسِيتُ اسْمَهُ. | Je me souviens de son *visage*, mais j'ai oublié son nom.
+### Tout, certains, la plupart : كُلّ, بَعْض, مُعْظَم
+Ces mots se placent devant un nom en **-i**.
+T| كُلُّ + singulier sans article | chaque | كُلُّ يَوْمٍ
+T| كُلُّ + singulier avec الـ | tout le | كُلُّ الْيَوْمِ (toute la journée)
+T| كُلُّ, جَمِيعُ + pluriel avec الـ | tous les | كُلُّ الْأَيَّامِ
+T| بَعْضُ | certains, quelques | بَعْضُ النَّاسِ
+T| مُعْظَمُ | la plupart de | مُعْظَمُ النَّاسِ
+T| لَا أَحَدَ | personne | لَا أَحَدَ يَعْرِفُ
+On peut aussi dire النَّاسُ **كُلُّهُمْ** (les gens, tous).
+! كُلُّ يَوْمٍ (chaque jour) et كُلُّ **الْ**يَوْمِ (toute la journée) : l'article change tout.
+E *مُعْظَمُ* أَصْدِقَائِي مُتَزَوِّجُونَ. = La plupart de mes amis sont mariés.
+E *بَعْضُ* الرِّجَالِ لَهُمْ لِحْيَةٌ. = Certains hommes ont une barbe.
+E نَامَ الطِّفْلُ *كُلَّ* اللَّيْلِ. = L'enfant a dormi toute la nuit.
+O نَامَ كُلَّ اللَّيْلِ الطِّفْلُ.
+Q ___ الطُّلَّابِ نَجَحُوا. [la plupart de] = La plupart des étudiants ont réussi. > مُعْظَمُ~أغلب~أكثر~أغلبية~غالبية / بَعْضُ / كَمِ
+Q أَعْرِفُ ___ النَّاسِ هُنَا. [quelques] = Je connais quelques personnes ici. > بَعْضَ / كُلَّ / أَحَدَ
+Q ___ شَخْصٍ عِنْدَهُ أَسْرَارٌ. [chaque] = Chaque personne a ses secrets. > كُلُّ / مُعْظَمُ / جَمِيعُ
+Q ___ أَحَدَ يَلْبَسُ نَظَّارَةً فِي عَائِلَتِي. [personne] = Personne ne porte de lunettes dans ma famille. > لَا / كُلُّ / لَيْسَتْ
+Q عَمِلْتُ كُلَّ ___. [يَوْم, toute la journée] = J'ai travaillé toute la journée. > الْيَوْمِ / يَوْمٍ / أَيَّامٍ
+Q أَتَّصِلُ بِأُمِّي كُلَّ ___. [يَوْم, chaque jour] = J'appelle ma mère chaque jour. > يَوْمٍ / الْيَوْمِ / الْأَيَّامِ
+Q ___ أَقَارِبِي يَسْكُنُونَ فِي الْمَغْرِبِ. [tous] = Tous mes proches habitent au Maroc. > كُلُّ~جَمِيعُ~كافة / بَعْضُ / أَيُّ
+Q الْأَوْلَادُ ___ هُنَا. [كُلّ, eux tous] = Les garçons sont tous ici. > كُلُّهُمْ~جَمِيعُهُمْ / كُلُّهَا / كُلُّنَا
+##
+الثِّقَة | la confiance
+عِنْدِي *ثِقَةٌ* كَبِيرَةٌ بِهَا. | J'ai une grande *confiance* en elle.
+O عِنْدِي بِهَا ثِقَةٌ كَبِيرَةٌ.
+الصَّدَاقَة | l'amitié
+*صَدَاقَتُنَا* عُمْرُهَا عِشْرُونَ سَنَةً. | Notre *amitié* a vingt ans.
+اِحْتَرَمَ | respecter
+يَجِبُ أَنْ *نَحْتَرِمَ* رَأْيَ الْآخَرِينَ. | Nous devons *respecter* l'avis des autres.
+أُعْجِبَ بِـ | admirer
+أَنَا *مُعْجَبَةٌ~معجب* بِشَجَاعَتِكَ. | J'*admire* ton courage.
+الشِّجَار | la dispute
+بَدَأَ *الشِّجَارُ~الخلاف~النزاع~الخصام* بِسَبَبِ كَلِمَةٍ. | La *dispute* a commencé à cause d'un mot.
+O بَدَأَ بِسَبَبِ كَلِمَةٍ الشِّجَارُ.
+الطَّبْع | le caractère
+لَهُ *طَبْعٌ* هَادِئٌ مِثْلَ أُمِّهِ. | Il a un *caractère* calme, comme sa mère.
+الْمِزَاج | l'humeur
+الْمُدِيرُ فِي *مِزَاجٍ* جَيِّدٍ الْيَوْمَ. | Le directeur est de bonne *humeur* aujourd'hui.
+O الْمُدِيرُ الْيَوْمَ فِي مِزَاجٍ جَيِّدٍ.
+تَحَمَّلَ | supporter
+لَمْ أَعُدْ *أَتَحَمَّلُ~أحتمل~أطيق* هَذَا الضَّجِيجَ. | Je ne *supporte* plus ce bruit.
+O لَمْ أَعُدْ أَتَحَمَّلُ الضَّجِيجَ هَذَا.
+سَامَحَ | pardonner
+*سَامِحْنِي~سامحيني~اعذرني~اعذريني~اغفر لي~اغفري لي*، لَمْ أَقْصِدْ ذَلِكَ. | *Pardonne*-moi, je n'ai pas fait exprès.
+الصِّفَة | la qualité, le trait
+الصَّبْرُ أَجْمَلُ *صِفَاتِكِ~مزاياك~خصالك*. | La patience est la plus belle de tes *qualités*.
+### Grand de taille, aux yeux bleus : طَوِيلُ الْقَامَةِ
+Pour décrire quelqu'un, on met l'adjectif devant une partie du corps avec الـ, en **-i**.
+T| طَوِيلُ الْقَامَةِ | de grande taille
+T| أَزْرَقُ الْعَيْنَيْنِ | aux yeux bleus
+T| طَيِّبُ الْقَلْبِ | qui a bon cœur
+T| خَفِيفُ الدَّمِ | plein d'humour (« au sang léger »)
+L'adjectif s'accorde avec la personne : هِيَ طَوِيلَ**ةُ** الْقَامَةِ.
+**ذُو** (à un homme) et **ذَاتُ** (à une femme) veulent dire « qui a, doté de » : رَجُلٌ **ذُو** لِحْيَةٍ (un homme à barbe), فَتَاةٌ **ذَاتُ** شَعْرٍ طَوِيلٍ (une fille aux cheveux longs).
+! Le mot après l'adjectif garde toujours son article, même dans « un homme aux yeux bleus » : رَجُلٌ أَزْرَقُ **الْ**عَيْنَيْنِ.
+E خَطِيبُهَا *طَوِيلُ الْقَامَةِ*. = Son fiancé est de grande taille.
+E جَدَّتِي امْرَأَةٌ *طَيِّبَةُ الْقَلْبِ*. = Ma grand-mère est une femme de bon cœur.
+E رَأَيْتُ رَجُلًا *ذَا* لِحْيَةٍ سَوْدَاءَ. = J'ai vu un homme à la barbe noire.
+Q هِيَ ___ الْقَامَةِ. [طَوِيل] = Elle est de grande taille. > طَوِيلَةُ / طَوِيلُ / الطَّوِيلَةُ
+Q أَخِي خَفِيفُ ___. [le sang] = Mon frère est plein d'humour. > الدَّمِ / دَمٌ / دَمُهُ
+Q هُوَ ___ الْقَلْبِ. [طَيِّب] = Il a bon cœur. > طَيِّبُ / طَيِّبَةُ / الطَّيِّبُ
+Q هِيَ فَتَاةٌ ___ شَعْرٍ قَصِيرٍ. [qui a] = C'est une fille aux cheveux courts. > ذَاتُ / ذُو / لَهَا
+Q هُوَ رَجُلٌ ___ خِبْرَةٍ. [qui a] = C'est un homme d'expérience. > ذُو / ذَاتُ / لَهُ
+Q طِفْلٌ أَزْرَقُ ___. [les yeux] = un enfant aux yeux bleus > الْعَيْنَيْنِ / عَيْنَانِ / عَيْنَاهُ
+Q جَارَتِي ___ الْقَامَةِ. [قَصِير] = Ma voisine est de petite taille. > قَصِيرَةُ / قَصِيرُ / الْقَصِيرَةُ
+Q هَذِهِ امْرَأَةٌ ___ الْقَلْبِ. [طَيِّب] = C'est une femme de bon cœur. > طَيِّبَةُ / طَيِّبُ / الطَّيِّبَةُ
+##
+السُّلُوك | le comportement
+لَا يُعْجِبُنِي *سُلُوكُهُ~تصرفه* مَعَ النَّاسِ. | Son *comportement* avec les gens ne me plaît pas.
+جَادٌّ | sérieux
+هَلْ أَنْتَ *جَادٌّ~جدي* أَمْ تَمْزَحُ؟ | Es-tu *sérieux* ou plaisantes-tu ?
+قَادِرٌ عَلَى | capable de
+هِيَ *قَادِرَةٌ* عَلَى كُلِّ شَيْءٍ. | Elle est *capable* de tout.
+O هِيَ عَلَى كُلِّ شَيْءٍ قَادِرَةٌ.
+غَرِيبٌ | bizarre
+سَمِعْتُ صَوْتًا *غَرِيبًا~عجيبا* فِي الْحَدِيقَةِ. | J'ai entendu un bruit *bizarre* dans le jardin.
+O سَمِعْتُ فِي الْحَدِيقَةِ صَوْتًا غَرِيبًا.
+مُخْتَلِفٌ | différent
+أَنَا وَأَخِي *مُخْتَلِفَانِ* جِدًّا. | Mon frère et moi sommes très *différents*.
+مُتَشَابِهٌ | semblable
+التَّوْأَمَانِ لَيْسَا *مُتَشَابِهَيْنِ~متماثلين~متطابقين* تَمَامًا. | Les jumeaux ne sont pas tout à fait *semblables*.
+O التَّوْأَمَانِ لَيْسَا تَمَامًا مُتَشَابِهَيْنِ.
+الْفَرْق[الْفُرُوق] | la différence
+مَا *الْفَرْقُ~الاختلاف* بَيْنَ هَاتَيْنِ الْكَلِمَتَيْنِ؟ | Quelle est la *différence* entre ces deux mots ?
+وَاثِقٌ | sûr, confiant
+كُنْ *وَاثِقًا* مِنْ نَفْسِكَ! | Aie *confiance* en toi !
+O كُنْ مِنْ نَفْسِكَ وَاثِقًا!
+الِابْتِسَامَة | le sourire
+لَهَا *ابْتِسَامَةٌ~بسمة* جَمِيلَةٌ. | Elle a un beau *sourire*.
+الشَّخْصِيَّة | la personnalité
+مَرْيَمُ لَهَا *شَخْصِيَّةٌ* قَوِيَّةٌ. | Mariam a une forte *personnalité*.
+### Le pluriel des personnes : ـُونَ, ـِينَ, ـَاتٌ
+H| | Masculin | Féminin
+T| Singulier | مُهَنْدِسٌ | مُهَنْدِسَةٌ
+T| Pluriel, sujet | مُهَنْدِس**ُونَ** | مُهَنْدِس**َاتٌ**
+T| Pluriel, autres cas | مُهَنْدِس**ِينَ** | مُهَنْدِس**َاتٍ**
+L'adjectif suit la même règle : نَحْنُ جَاهِز**ُونَ**, كُنَّا جَاهِز**ِينَ**, هُنَّ جَاهِز**َاتٌ**.
+Un groupe mixte prend le masculin. D'autres mots ont un pluriel irrégulier, à apprendre : صَدِيقٌ, **أَصْدِقَاءُ** ; رَجُلٌ, **رِجَالٌ** ; طَالِبٌ, **طُلَّابٌ**.
+! Le ن de ـُونَ et ـِينَ tombe devant un complément : مُعَلِّم**ُو** الْمَدْرَسَةِ (les professeurs de l'école).
+E *الْمُعَلِّمُونَ* فِي الِاجْتِمَاعِ. = Les professeurs sont en réunion.
+E نَبْحَثُ عَنْ *مُتَدَرِّبِينَ* جَادِّينَ. = Nous cherchons des stagiaires sérieux.
+E *الْمُمَرِّضَاتُ* هُنَا لَطِيفَاتٌ جِدًّا. = Les infirmières ici sont très gentilles.
+O الْمُمَرِّضَاتُ لَطِيفَاتٌ جِدًّا هُنَا.
+Q نَحْنُ ___ مِنَ الْجَوَابِ. [وَاثِق, hommes] = Nous sommes sûrs de la réponse. > وَاثِقُونَ / وَاثِقِينَ / وَاثِقَاتٌ
+Q تَكَلَّمْتُ مَعَ ___. [الْمُهَنْدِس, hommes] = J'ai parlé avec les ingénieurs. > الْمُهَنْدِسِينَ / الْمُهَنْدِسُونَ / الْمُهَنْدِسُ
+Q الطَّالِبَاتُ ___. [مُجْتَهِد] = Les étudiantes sont travailleuses. > مُجْتَهِدَاتٌ / مُجْتَهِدُونَ / مُجْتَهِدَةٌ
+Q كَانُوا ___ جِدًّا. [مُتْعَب] = Ils étaient très fatigués. > مُتْعَبِينَ / مُتْعَبُونَ / مُتْعَبًا
+Q هَؤُلَاءِ ___ كُرَةِ الْقَدَمِ. [لَاعِب, hommes] = Ce sont les joueurs de football. > لَاعِبُو / لَاعِبُونَ / لَاعِبِينَ
+Q جَاءَ ___ مُبَكِّرًا. [الصَّدِيق, pluriel, mes] = Mes amis sont venus tôt. > أَصْدِقَائِي / صَدِيقُونَ / صَدِيقَاتٌ
+Q أَخَوَاتِي ___. [مُتَزَوِّج] = Mes sœurs sont mariées. > مُتَزَوِّجَاتٌ / مُتَزَوِّجُونَ / مُتَزَوِّجِينَ
+Q الشَّرِكَةُ تَحْتَاجُ إِلَى ___. [مُتَرْجِم, hommes] = L'entreprise a besoin de traducteurs. > مُتَرْجِمِينَ / مُتَرْجِمُونَ / مُتَرْجِمًا

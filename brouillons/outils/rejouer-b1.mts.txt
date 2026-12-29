@@ -1,0 +1,102 @@
+// Rejoue les réponses justes refusées. À lancer depuis la racine du dépôt (commit 1d80811, dépendances installées) :
+//   npx tsx /chemin/rejouer-defauts.mts
+// Chaque ligne « REFUSÉ » est un défaut encore présent. Ne modifie rien.
+import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
+
+const at = (p: string) => resolve(process.cwd(), p);
+const { buildIndex } = await import(at('src/engine/course.ts'));
+const { wordQuestion, wordKinds, grammarQuestions, grammarQuestion, judge } = await import(at('src/engine/questions.ts'));
+const { checkTyped } = await import(at('src/engine/text.ts'));
+
+const ORDRES: Record<string, [string, string][]> = {
+  es: [
+    ['u01l1', 'Me gradué en Historia el pasado verano'], ['u01l3', 'Tengo parientes en tres distintos países'],
+    ['u03l5', 'Es normal que hable alto la gente'], ['u05l5', 'Quisiera saber si teletrabajar es posible'],
+    ['u06l1', 'La actual situación preocupa a los vecinos'], ['u06l5', 'Comparten falsas noticias sin comprobar nada'],
+    ['u12l1', 'Se notaba entre los dos la tensión'], ['u13l1', 'No recuerdo sus exactas palabras'],
+    ['u13l4', 'Me explicaron que habían pagado ya'], ['u24l1', 'Se trata de una importante noticia'],
+    ['u24l3', 'El informe señala varios graves errores'],
+  ],
+  fr: [
+    ['u04l5', "Je prends plutôt l'échange que l'avoir"], ['u08l1', 'Ce tableau minuscule a coûté une fortune'],
+    ['u08l5', "Ce menu est d'un rapport qualité-prix excellent"], ['u12l4', "Je reconnais que j'ai trop vite réagi"],
+    ['u14l5', 'Je trouve complètement injuste cette règle'], ['u15l3', "L'éclairage au gaz donnait une douce lumière"],
+    ['u18l3', 'Il est ici interdit de nager'], ['u19l5', 'Je ne recommencerai jamais plus'],
+    ['u20l3', 'Impossible depuis ce matin de me connecter'], ['u21l1', 'Ma présentation questions comprises dure dix minutes'],
+    ['u21l5', 'Récapitulons les trois principales idées'], ['u23l2', 'Votre époux doit aussi signer'],
+    ['u23l2', 'Votre époux aussi doit signer'], ['u23l4', 'Qui chez vous fait les tâches ménagères'],
+    ['u23l5', 'Ni moi ni lui ne cuisinons'],
+  ],
+  de: [
+    ['u04l2', 'Nennen Sie mir zuerst Ihre Kundennummer bitte'], ['u05l3', 'Sie hat für Sprachen ein natürliches Talent'],
+    ['u13l3', 'Erinnere mich daran den Müll rauszubringen bitte'], ['u18l5', 'Lies uns bitte die Spielregeln zuerst vor'],
+    ['u24l4', 'Ich brauche noch zusätzlich zwei Fotos'],
+  ],
+  it: [
+    ['u01l5', 'I nuovi arrivati ricevono una mappa piccola'], ['u02l4', 'Indovina chi ho visto al mercato stamattina'],
+    ['u04l1', "C'è un graffio lungo sullo schermo nuovo"], ['u04l3', 'Propongo che votino tutti'],
+    ['u06l1', "Non ha concesso mai un'intervista"], ['u07l2', "La principale causa dell'incidente è la velocità"],
+    ['u08l4', 'Di debiti ne ha pagati già parecchi'], ['u09l3', 'A che cosa serve questo oggetto strano'],
+    ['u09l3', 'Una batteria ricaricabile dura tre anni circa'], ['u09l3', 'Alzo la voce affinché sentano tutti'],
+    ['u10l2', 'Spero che vada tutto bene'], ['u10l2', 'Ti siamo vicini in questo difficile momento'],
+    ['u12l1', 'Dubito che accetti il capo'], ['u13l1', 'Ha affermato che tutto era a posto'],
+    ['u13l4', 'Questo fatto non è stato mai spiegato'], ['u13l4', "Nel suo racconto c'è una evidente contraddizione"],
+    ['u18l1', "La prima fase richiede mezz'ora circa"], ['u18l1', 'Controlla che sia ben chiusa la porta'],
+    ['u18l4', 'Inforna per venti minuti a duecento gradi'], ['u19l1', "Mise l'orgoglio da parte e chiese scusa"],
+    ['u19l4', 'Non ho potuto neanche difendermi'], ['u20l5', 'I bambini devono anche imparare ad annoiarsi'],
+    ['u21l3', 'Abbiamo speso già due terzi dei soldi'], ['u21l5', 'Il nostro principale obiettivo è già raggiunto'],
+    ['u21l5', 'Ricapitoliamo i tre principali punti'], ['u22l2', 'Prova a ripetere tre volte questo scioglilingua'],
+    ['u22l4', 'Mi hanno scambiato per un famoso attore'], ['u22l4', "C'è stato un imbarazzante silenzio"],
+    ['u22l5', 'Dopo le vacanze tutti siamo al verde'], ['u23l4', 'Cerchiamo una divisione dei lavori più equa'],
+    ['u24l4', 'Faccio una premessa breve e poi comincio'], ['u24l5', 'In definitiva spetta a voi la scelta'],
+  ],
+  en: [
+    ['u04l4', 'I expect you to promptly reply'], ['u05l3', 'What about this company appeals to you'],
+    ['u05l5', 'She was promoted after six months only'], ['u20l4', 'This email obviously is a scam'],
+    ['u21l4', 'If I correctly understand you disagree'], ['u22l3', "You're an expert on the subject obviously"],
+    ['u24l2', 'This rule concerns only new employees'], ['u24l2', 'This rule concerns new employees only'],
+  ],
+  ar: [
+    ['u15l3', 'كانت النساء عند البئر يلتقين ويتبادلن الأخبار'], ['u16l2', 'تفتح القنصلية أبوابها فقط ساعتين كل صباح'],
+    ['u16l5', 'سيصلك خلال عشرة أيام كحد أقصى الجواب'], ['u17l1', 'احتفلنا بالفوز حتى الثالثة صباحا في النادي'],
+    ['u17l5', 'صمد الملاحون أمام العاصفة بلا نوم ليلتين'], ['u21l2', 'رائحة الكعك ليست علامة جيدة في المختبر'],
+  ],
+};
+/** [leçon, numéro de la question de grammaire, réponse tapée] */
+const ECRITS: Record<string, [string, number, string][]> = {
+  es: [['u18l3', 7, 'pueden']],
+  fr: [['u05l5', 1, 'Vous travaillez'], ['u05l5', 3, 'Vous avez'], ['u05l5', 8, 'Je peux poser'], ['u12l5', 8, 'chacune'], ['u03l2', 8, 'nous lever']],
+  it: [['u05l2', 4, 'da'], ['u09l1', 4, 'di'], ['u12l4', 8, 'malgrado'], ['u18l5', 6, 'Colui'], ['u19l4', 4, 'per nulla'], ['u21l4', 1, 'ovvero']],
+  en: [['u01l3', 6, 'that we live in'], ['u01l3', 6, 'which we live in'], ['u05l4', 6, 'has passed'], ['u07l2', 5, 'owing to']],
+  ar: [['u05l5', 7, 'هل'], ['u20l3', 7, 'شخص'], ['u20l3', 7, 'شخص ما'], ['u09l4', 3, 'انقطع']],
+};
+
+const key = (s: string) => s.normalize('NFC').toLowerCase().replace(/[\u064B-\u0652\u0670\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/[’]/g, "'").replace(/[.,;:!?¡¿،؟«»"]/g, ' ').split(/\s+/).filter(Boolean);
+const bag = (s: string) => [...key(s)].sort().join(' ');
+let refused = 0, total = 0;
+for (const lang of ['es', 'fr', 'de', 'it', 'en', 'ar']) {
+  const ix = buildIndex(lang, ['a1', 'a2', 'b1'].map((l) => JSON.parse(readFileSync(at(`src/content/generated/${l}.${lang}.json`), 'utf8'))));
+  const lesson = (id: string) => ix.lessons.find((l: any) => l.id === `B1.${id}`);
+  for (const [id, given] of ORDRES[lang] ?? []) {
+    const l = lesson(id);
+    const all = [...grammarQuestions(l).filter((r: any) => r.kind === 'grammar_order').map((r: any) => grammarQuestion(ix, l, r, Math.random)),
+      ...l.lesson.words.filter((w: any) => wordKinds(w).includes('order')).map((w: any) => wordQuestion(ix, w, 'order', Math.random))];
+    const q = all.find((x: any) => bag(x.answer) === bag(given));
+    if (!q) { console.log(`INTROUVABLE ${lang} ${id} ${given}`); continue; }
+    // Les étiquettes de la question, remises dans l'ordre proposé.
+    const left = q.answer.split(/\s+/) as string[];
+    const typed = key(given).map((k) => left.splice(left.findIndex((t) => key(t).join(' ') === k), 1)[0]).join(' ');
+    const ok = judge(ix, q, typed).ok; total++; if (!ok) refused++;
+    console.log(`${ok ? 'accepté' : 'REFUSÉ '} ordre ${lang} ${id} : ${typed}   (attendu : ${q.answer})`);
+  }
+  for (const [id, n, given] of ECRITS[lang] ?? []) {
+    const l = lesson(id);
+    const r = grammarQuestions(l).find((x: any) => x.kind === 'grammar_write' && x.i === n - 1);
+    if (!r) { console.log(`INTROUVABLE ${lang} ${id} question ${n}`); continue; }
+    const q = grammarQuestion(ix, l, r, Math.random);
+    const ok = checkTyped(lang, given, q.accepted, q.wrong).ok; total++; if (!ok) refused++;
+    console.log(`${ok ? 'accepté' : 'REFUSÉ '} écrit ${lang} ${id} question ${n} : ${q.gap.join('___')} [${q.cue}] ← « ${given} »   (accepté : ${q.accepted.join(' / ')})`);
+  }
+}
+console.log(`${refused} réponses justes refusées sur ${total}`);

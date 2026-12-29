@@ -1,0 +1,195 @@
+##
+الْمَنْشَأ | l'origine, la source
+*مَنْشَأُ~أَصْلُ~مَصْدَرُ* الْخِلَافِ بَيْنَ الْقَرْيَتَيْنِ عَنْزَةٌ تُدْعَى سُعَادَ. | L'*origine* du différend entre les deux villages est une chèvre nommée Souad.
+السَّبَبُ الرَّئِيسِيّ[الْأَسْبَابُ الرَّئِيسِيَّة] | la cause principale
+*السَّبَبُ الرَّئِيسِيُّ~السَّبَبُ الْأَسَاسِيُّ~السَّبَبُ الْأَوَّلُ* لِتَأَخُّرِي هُوَ السَّرِيرُ وَلَيْسَ الْقِطَارَ. | La *cause principale* de mon retard, c'est le lit et non le train.
+نَبَعَ مِنْ | provenir de, découler de
+*يَنْبُعُ~يَنْشَأُ~يَنْتُجُ* مُعْظَمُ مَشَاكِلِنَا مِنْ أَنَّ أَحَدًا لَا يَقْرَأُ التَّعْلِيمَاتِ. | La plupart de nos problèmes *proviennent* du fait que personne ne lit les instructions.
+مُتَشَابِكٌ | enchevêtré, imbriqué
+كَانَتِ الْأَسْبَابُ *مُتَشَابِكَةً~مُتَدَاخِلَةً* مِثْلَ أَسْلَاكٍ خَلْفَ التِّلْفَازِ. | Les causes étaient *enchevêtrées* comme des fils derrière la télévision.
+التَّعْقِيد[التَّعْقِيدَات] | la complexité, la complication
+لِشِدَّةِ *تَعْقِيدِ~صُعُوبَةِ* الْمَسْأَلَةِ اسْتَشَارَ الْوَزِيرُ مَنْ يَقْرَأُ الْفِنْجَانَ. | Vu la grande *complexité* de la question, le ministre a consulté une diseuse de bonne aventure.
+مُتَجَذِّرٌ | enraciné, bien ancré
+الْخَوْفُ مِنَ الْعَنَاكِبِ *مُتَجَذِّرٌ~مُتَأَصِّلٌ~رَاسِخٌ* فِي عَائِلَتِنَا وَخَاصَّةً فِي أَبِي. | La peur des araignées est bien *ancrée* dans notre famille, surtout chez mon père.
+اِسْتَفْحَلَ | prendre de l'ampleur, s'aggraver
+*اِسْتَفْحَلَتِ~تَفَاقَمَتِ~اِشْتَدَّتِ* الْمُشْكِلَةُ وَصَارَ عِنْدَنَا فِئْرَانٌ أَكْثَرُ مِنَ الْمُوَظَّفِينَ. | Le problème *s'est aggravé*, et nous avons maintenant plus de souris que d'employés.
+اِزْدَادَ سُوءًا | empirer, s'aggraver
+أَرَادَ خَالِي أَنْ يُصَلِّحَ الْوَضْعَ بِالْعِلْكَةِ *فَازْدَادَ سُوءًا~فَأَصْبَحَ أَسْوَأَ~فَصَارَ أَسْوَأَ*. | Mon oncle a voulu réparer la situation avec du chewing-gum, et elle a *empiré*.
+الْحَلْقَةُ الْمُفْرَغَة | le cercle vicieux
+آكُلُ لِأَنَّنِي حَزِينٌ وَأَحْزَنُ لِأَنَّنِي آكُلُ إِنَّهَا *حَلْقَةٌ مُفْرَغَةٌ* لَذِيذَةٌ. | Je mange parce que je suis triste, et je suis triste parce que je mange : c'est un délicieux *cercle vicieux*.
+جَذْرِيٌّ | radical
+وَجَدَتْ أُمِّي حَلًّا *جَذْرِيًّا~حَاسِمًا* لِلْفَوْضَى فَرَمَتِ الْغُرْفَةَ كُلَّهَا. | Ma mère a trouvé une solution *radicale* au désordre : elle a jeté toute la chambre.
+### Résulter de : نَتَجَ عَنْ, نَجَمَ عَنْ
+Pour aller **de l'effet vers la cause**, l'arabe utilise des verbes suivis de **عَنْ**. L'effet est le sujet du verbe.
+T| Résulter de | **نَتَجَ عَنْ** + génitif | نَتَجَ الْحَرِيقُ عَنْ إِهْمَالٍ
+T| Même sens, soutenu | **نَجَمَ عَنْ** + génitif | نَجَمَ الْحَادِثُ عَنِ السُّرْعَةِ
+T| Résultant de (adjectif) | **النَّاتِجُ عَنْ**, **النَّاجِمُ عَنْ** | الضَّجِيجُ النَّاتِجُ عَنِ الْمَصْنَعِ
+T| Ce qui en a résulté | **مَا نَتَجَ عَنْهُ** | مَا نَتَجَ عَنْهُ مِنْ مَشَاكِلَ
+! Le sens de la flèche change selon la préposition : نَتَجَ **عَنْ** remonte à la cause, أَدَّى **إِلَى** descend vers l'effet. الْإِهْمَالُ **أَدَّى إِلَى** الْحَرِيقِ.
+E *نَتَجَ* الِازْدِحَامُ *عَنْ* بَطَّةٍ قَرَّرَتْ أَنْ تَعْبُرَ الشَّارِعَ مَشْيًا. = L'embouteillage a résulté d'une cane qui avait décidé de traverser la rue à pied.
+E الْأَلَمُ *النَّاجِمُ عَنِ* الْحِذَاءِ الْجَدِيدِ لَا يَظْهَرُ فِي الْإِعْلَانِ. = La douleur due aux chaussures neuves n'apparaît pas dans la publicité.
+E *نَجَمَتِ* الْفَيَضَانَاتُ *عَنْ* حَمَّامِ ابْنِي وَلَيْسَ عَنِ الْمَطَرِ. = Les inondations ont résulté du bain de mon fils et non de la pluie.
+Q نَتَجَ التَّأَخُّرُ ___ خَطَإٍ صَغِيرٍ. = Le retard a résulté d'une petite erreur. > عَنْ~مِنْ / إِلَى / عَلَى
+Q الْأَضْرَارُ ___ عَنِ الْعَاصِفَةِ كَبِيرَةٌ. [نَتَجَ, qui résulte] = Les dégâts résultant de la tempête sont importants. > النَّاتِجَةُ / الْمُنْتَجَةُ / النَّتِيجَةُ
+Q ___ الْأَزْمَةُ عَنْ سُوءِ الْإِدَارَةِ. [نَجَمَ, passé] = La crise a résulté d'une mauvaise gestion. > نَجَمَتِ / نُجُومُ / نَجَمُوا
+Q أَدَّى الْبَرْدُ ___ مَوْتِ النَّبَاتَاتِ. = Le froid a conduit à la mort des plantes. > إِلَى / عَنْ / مِنْ
+Q مَا هِيَ الْمَشَاكِلُ الَّتِي ___ عَنْ ذَلِكَ؟ [نَتَجَ, passé] = Quels sont les problèmes qui en ont résulté ? > نَتَجَتْ / نَتَجَ / نَتَائِجُ
+Q نَجَمَ الْحَرِيقُ عَنِ ___. [أَهْمَلَ, nom d'action, le] = L'incendie a résulté de la négligence. > الْإِهْمَالِ / الْمُهْمَلِ / أَهْمَلُوا
+Q الْفَقْرُ ___ عَنِ الْحَرْبِ يَزْدَادُ. [نَجَمَ, qui résulte] = La pauvreté résultant de la guerre augmente. > النَّاجِمُ / النَّجْمُ / النَّاجِمَةُ
+Q لَمْ ___ عَنِ الْحَادِثِ أَيُّ جَرْحَى. [نَتَجَ] = L'accident n'a fait aucun blessé. > يَنْتُجْ / نَتَجَ / نَتِيجَةُ
+##
+السِّلْسِلَة[السَّلَاسِل] | la chaîne, la série
+بَدَأَتْ *سِلْسِلَةُ* الْكَوَارِثِ بِقِشْرَةِ مَوْزٍ أَمَامَ بَابِ الْمَخْبَزِ. | La *série* de catastrophes a commencé par une peau de banane devant la porte de la boulangerie.
+التَّدَاعِيَات | les répercussions, les retombées
+لَا يَزَالُ الْحَيُّ يَعِيشُ *تَدَاعِيَاتِ~عَوَاقِبَ~نَتَائِجَ* حَفْلَةِ الْكَارَاوْكِي الْأَخِيرَةِ. | Le quartier vit encore les *répercussions* de la dernière soirée karaoké.
+الْأَثَرُ الْجَانِبِيّ[الْآثَارُ الْجَانِبِيَّة] | l'effet secondaire
+لِهَذَا الدَّوَاءِ *أَثَرٌ جَانِبِيٌّ* غَرِيبٌ فَهُوَ يَجْعَلُ الْمَرِيضَ يُغَنِّي. | Ce médicament a un étrange *effet secondaire* : il fait chanter le malade.
+مُتَتَالٍ[مُتَتَالِيَةٌ] | successif, consécutif
+أَكَلْنَا الْعَدَسَ عَشَرَةَ أَيَّامٍ *مُتَتَالِيَةٍ~مُتَوَالِيَةٍ~مُتَتَابِعَةٍ* بِسَبَبِ خَطَإٍ فِي الطَّلَبِ. | Nous avons mangé des lentilles dix jours *consécutifs* à cause d'une erreur de commande.
+الِانْهِيَار[الِانْهِيَارَات] | l'effondrement
+سَبَّبَتْ قِطَّةٌ وَاحِدَةٌ *انْهِيَارَ~سُقُوطَ* بُرْجٍ مِنْ أَلْفِ وَرَقَةٍ. | Une seule chatte a provoqué l'*effondrement* d'une tour de mille cartes.
+شَلَّ | paralyser
+*شَلَّ* الثَّلْجُ الْمَدِينَةَ فَذَهَبَ الْمُدِيرُ إِلَى عَمَلِهِ عَلَى صِينِيَّةٍ. | La neige a *paralysé* la ville, et le directeur est allé au travail sur un plateau.
+أَرْبَكَ | perturber, déconcerter
+*أَرْبَكَ~شَوَّشَ* إِضْرَابُ الْخَبَّازِينَ فَطُورَ الْبَلَدِ كُلِّهِ. | La grève des boulangers a *perturbé* le petit déjeuner de tout le pays.
+كُرَةُ الثَّلْج[كُرَاتُ الثَّلْج] | la boule de neige
+كَبِرَتِ الْكِذْبَةُ مِثْلَ *كُرَةِ ثَلْجٍ~كُرَةِ الثَّلْجِ* وَنَحْنُ فِي شَهْرِ يُولْيُو. | Le mensonge a grossi comme une *boule de neige*, alors qu'on était en juillet.
+الْهَزَّة[الْهَزَّات] | la secousse
+لَمْ تَكُنْ *هَزَّةً~رَجَّةً* أَرْضِيَّةً بَلْ كَانَ جَارُنَا يَقْفِزُ عَلَى الْحَبْلِ. | Ce n'était pas une *secousse* sismique, mais notre voisin qui sautait à la corde.
+الْخَسَائِر | les pertes, les dégâts
+كَانَتِ *الْخَسَائِرُ~الْأَضْرَارُ* قَلِيلَةً وَهِيَ مِزْهَرِيَّتَانِ وَكَرَامَةُ أَبِي. | Les *pertes* ont été légères : deux vases et la dignité de mon père.
+### Provoquer, aboutir à : تَسَبَّبَ فِي, أَسْفَرَ عَنْ
+Pour aller **de la cause vers l'effet**, on choisit un verbe avec sa préposition. La cause est le sujet.
+T| Provoquer | **سَبَّبَ** + accusatif | سَبَّبَ الْمَطَرُ حَوَادِثَ
+T| Être la cause de | **تَسَبَّبَ فِي** + génitif | تَسَبَّبَ فِي حَادِثٍ
+T| Avoir pour bilan | **أَسْفَرَ عَنْ** + génitif | أَسْفَرَ الْحَادِثُ عَنْ جَرِيحَيْنِ
+T| Entraîner à sa suite | **تَرَتَّبَ عَلَى** + cause | تَرَتَّبَتْ عَلَى ذَلِكَ دُيُونٌ
+! Avec **تَرَتَّبَ عَلَى**, l'ordre s'inverse : l'effet est le sujet et la cause suit عَلَى. **عَنْ** suit la cause après نَتَجَ, mais l'effet après أَسْفَرَ.
+E *تَسَبَّبَتْ* نَحْلَةٌ وَاحِدَةٌ *فِي* إِلْغَاءِ مُبَارَاةِ التِّنِسِ. = Une seule abeille a causé l'annulation du match de tennis.
+E *أَسْفَرَ* الِاجْتِمَاعُ *عَنْ* صَدَاقَتَيْنِ جَدِيدَتَيْنِ وَعَنْ كُرْسِيٍّ مَكْسُورٍ. = La réunion a eu pour bilan deux nouvelles amitiés et une chaise cassée.
+E *سَبَّبَتِ* الرِّيَاحُ أَضْرَارًا فِي الْحَدِيقَةِ وَأَعْطَتْنَا مِظَلَّةَ الْجَارِ. = Le vent a provoqué des dégâts dans le jardin et nous a donné le parasol du voisin.
+Q تَسَبَّبَ السَّائِقُ ___ حَادِثٍ خَطِيرٍ. = Le chauffeur a causé un grave accident. > فِي~بِـ / عَنْ / إِلَى
+Q أَسْفَرَتِ الْمُفَاوَضَاتُ ___ اتِّفَاقٍ. = Les négociations ont abouti à un accord. > عَنِ / فِي / عَلَى
+Q ___ الْبَقَرَةُ خَسَائِرَ كَبِيرَةً. [سَبَّبَ, passé] = La vache a provoqué de grandes pertes. > سَبَّبَتِ / السَّبَبُ / يُسَبِّبُونَ
+Q تَرَتَّبَتْ ___ ذَلِكَ مَشَاكِلُ كَثِيرَةٌ. = Cela a entraîné beaucoup de problèmes. > عَلَى~عَنْ / إِلَى / فِي
+Q ___ الْعَاصِفَةُ عَنْ سُقُوطِ أَشْجَارٍ. [أَسْفَرَ, passé] = La tempête a fait tomber des arbres. > أَسْفَرَتِ / السَّفَرُ / أَسْفَرُوا
+Q تَسَبَّبَتْ كَلِمَةٌ وَاحِدَةٌ فِي ___ طَوِيلٍ. [خَاصَمَ, nom d'action] = Un seul mot a causé une longue dispute. > خِصَامٍ / خُصُومٍ / يُخَاصِمُ
+Q مَنِ الَّتِي ___ فِي هَذَا الْعُطْلِ؟ [تَسَبَّبَ, passé] = Qui est celle qui a causé cette panne ? > تَسَبَّبَتْ / سَبَبُهُ / مُسَبَّبٌ
+Q سَبَّبَ لَنَا التَّأْخِيرُ ___ كَثِيرَةً. [مُشْكِلَة, pluriel] = Le retard nous a causé beaucoup de problèmes. > مَشَاكِلَ~مُشْكِلَاتٍ / مُشْكِلَةً / الشَّكْلَ
+##
+أَلْقَى اللَّوْمَ عَلَى | rejeter la faute sur
+اِحْتَرَقَ الْأُرْزُ فَغَضِبَ أَبِي *وَأَلْقَى اللَّوْمَ~وَأَلْقَى بِاللَّوْمِ~وَأَلْقَى الذَّنْبَ* عَلَى الْمِلْعَقَةِ. | Le riz a brûlé ; mon père s'est fâché et a *rejeté la faute* sur la cuillère.
+كَبْشُ الْفِدَاء[أَكْبَاشُ الْفِدَاء] | le bouc émissaire
+يَبْحَثُ الْمُدِيرُ عَنْ *كَبْشِ فِدَاءٍ* وَلِذَلِكَ اخْتَبَأَ الْمُتَدَرِّبُ فِي الْخِزَانَةِ. | Le directeur cherche un *bouc émissaire* ; c'est pourquoi le stagiaire s'est caché dans l'armoire.
+تَحَمَّلَ الْمَسْؤُولِيَّة | assumer la responsabilité
+*تَحَمَّلَ الْمَسْؤُولِيَّةَ~حَمَلَ الْمَسْؤُولِيَّةَ* كَامِلَةً لِأَنَّ وَجْهَهُ كَانَ مُغَطًّى بِالشُّوكُولَاتَةِ. | Il a *assumé* l'entière *responsabilité*, car son visage était couvert de chocolat.
+التَّبْرِير[التَّبْرِيرَات] | la justification
+كَتَبَ التِّلْمِيذُ *تَبْرِيرًا~عُذْرًا* فِيهِ دِينَاصُورٌ وَحَافِلَةٌ وَجَدَّةٌ مَرِيضَةٌ. | L'élève a écrit une *justification* avec un dinosaure, un bus et une grand-mère malade.
+سُوءُ الْحَظّ | la malchance
+أَلَيْسَ مِنْ *سُوءِ الْحَظِّ~سُوءِ حَظِّي* أَنْ أَلْتَقِيَ بِطَبِيبِ أَسْنَانِي فِي مَحَلِّ الْحَلْوَى؟ | N'est-ce pas de la *malchance* que de rencontrer mon dentiste à la pâtisserie ?
+الْمُتَسَبِّب[الْمُتَسَبِّبُونَ] | le responsable (d'un dommage)
+عَثَرَتِ الشُّرْطَةُ عَلَى *الْمُتَسَبِّبِ~الْمَسْؤُولِ* فِي الْحَرِيقِ وَهُوَ يَشْوِي السَّمَكَ. | La police a trouvé le *responsable* de l'incendie en train de griller du poisson.
+التَّقْصِير | le manquement, la négligence
+اِعْتَرَفَ الْحَارِسُ *بِالتَّقْصِيرِ~بِتَقْصِيرِهِ~بِالْإِهْمَالِ* فَقَدْ نَامَ فِي سَرِيرِ الْمَلِكِ. | Le gardien a reconnu son *manquement* : il avait dormi dans le lit du roi.
+الْجَانِي[الْجُنَاة] | le coupable, le responsable
+كَانَ *الْجَانِي~الْمُذْنِبُ~الْفَاعِلُ~الْمُجْرِمُ* مَعْرُوفًا مُنْذُ الْبِدَايَةِ فَهُوَ الْوَحِيدُ الَّذِي لَهُ ذَيْلٌ. | Le *coupable* était connu dès le début : c'est le seul qui ait une queue.
+الْخَطَأُ الْبَشَرِيّ[الْأَخْطَاءُ الْبَشَرِيَّة] | l'erreur humaine
+قَالَ الرُّوبُوتُ إِنَّهُ *خَطَأٌ بَشَرِيٌّ* وَلَمْ يَجْرُؤْ أَحَدٌ عَلَى مُنَاقَشَتِهِ. | Le robot a dit que c'était une *erreur humaine*, et personne n'a osé le contredire.
+تَنَصَّلَ مِنْ | se dérober à, se défausser de
+*يَتَنَصَّلُ~يَتَهَرَّبُ~يَتَمَلَّصُ* أَخِي مِنْ كُلِّ مَسْؤُولِيَّةٍ وَخَاصَّةً الَّتِي فِيهَا مَاءٌ وَصَابُونٌ. | Mon frère *se dérobe* à toute responsabilité, surtout celles qui demandent de l'eau et du savon.
+### Par peur, par respect : خَوْفًا مِنْ, اِحْتِرَامًا لِـ
+Un nom d'action **indéfini à l'accusatif** suffit à dire **pourquoi** on agit : c'est le complément de cause.
+T| Par peur de | **خَوْفًا مِنْ** | سَكَتَ خَوْفًا مِنَ الْمُدِيرِ
+T| Par souci de | **حِرْصًا عَلَى** | حِرْصًا عَلَى صِحَّتِكُمْ
+T| Par respect pour | **اِحْتِرَامًا لِـ** | وَقَفُوا احْتِرَامًا لَهَا
+T| À la recherche de | **بَحْثًا عَنْ** | سَافَرَ بَحْثًا عَنِ الْعَمَلِ
+! Ce nom exprime un **sentiment** ou une **intention** du sujet lui-même. Pour une cause extérieure, on garde بِسَبَبِ : تَأَخَّرَ **بِسَبَبِ** الْمَطَرِ.
+E كَذَبَ الْمُوَظَّفُ *خَوْفًا مِنَ* الْمُدِيرِ، وَكَذَبَ الْمُدِيرُ *خَوْفًا مِنْ* زَوْجَتِهِ. = L'employé a menti par peur du directeur, et le directeur, par peur de sa femme.
+E تَرَكْنَا لَهُ آخِرَ قِطْعَةٍ *احْتِرَامًا لِـ*سِنِّهِ وَلِحَجْمِ كَلْبِهِ. = Nous lui avons laissé le dernier morceau par respect pour son âge et pour la taille de son chien.
+E قَلَبَ أَبِي الْبَيْتَ كُلَّهُ *بَحْثًا عَنِ* الْمَفَاتِيحِ الَّتِي فِي يَدِهِ. = Mon père a retourné toute la maison à la recherche des clés qu'il avait à la main.
+Q بَكَتْ ___ بِالْفَوْزِ. [فَرِحَ, nom d'action] = Elle a pleuré de joie pour la victoire. > فَرَحًا / فَرِحَةٌ / الْفَرَحُ
+Q سَكَتْنَا خَوْفًا ___ الْمُعَلِّمِ. = Nous nous sommes tus par peur du maître. > مِنَ / عَلَى / إِلَى
+Q وَقَفَ الْجَمِيعُ ___ لِلْعَجُوزِ. [اِحْتَرَمَ, nom d'action] = Tout le monde s'est levé par respect pour la vieille dame. > احْتِرَامًا / مُحْتَرَمُونَ / يَحْتَرِمُونَ
+Q سَافَرَ ___ عَنْ حَيَاةٍ أَفْضَلَ. [بَحَثَ, nom d'action] = Il est parti à la recherche d'une vie meilleure. > بَحْثًا / بَاحِثُونَ / الْبَحْثُ
+Q حِرْصًا ___ سَلَامَتِكُمْ، اِرْبِطُوا الْأَحْزِمَةَ. = Par souci de votre sécurité, attachez vos ceintures. > عَلَى / عَنْ / لِـ
+Q لَمْ يَخْرُجْ ___ الْبَرْدِ. [cause extérieure] = Il n'est pas sorti à cause du froid. > بِسَبَبِ / بِفَضْلِ / بَحْثًا عَنِ
+Q ضَحِكَتْ ___ مِنْ كَلَامِهِ. [سَخِرَ, nom d'action] = Elle a ri pour se moquer de ses paroles. > سُخْرِيَةً / سَاخِرُونَ / مَسْخَرَةً
+Q فَعَلْتُ ذَلِكَ ___ فِي مُسَاعَدَتِكَ. [رَغِبَ, nom d'action] = J'ai fait cela par désir de t'aider. > رَغْبَةً / رَاغِبُونَ / رَغِبَتْ
+##
+فَاقَ التَّوَقُّعَات | dépasser les attentes
+نَجَاحُ الْحَفْلَةِ *فَاقَ التَّوَقُّعَاتِ~فَاقَ كُلَّ التَّوَقُّعَاتِ~تَجَاوَزَ التَّوَقُّعَاتِ* فَنَفِدَ الْكُسْكُسُ قَبْلَ وُصُولِ الضُّيُوفِ. | Le succès de la fête a *dépassé les attentes* : il n'y avait plus de couscous avant l'arrivée des invités.
+رُبَّ ضَارَّةٍ نَافِعَة | à quelque chose malheur est bon
+تَأَخَّرَ الْقِطَارُ فَتَعَرَّفْتُ عَلَى زَوْجَتِي *وَرُبَّ ضَارَّةٍ نَافِعَةٌ*. | Le train a eu du retard, et j'ai rencontré ma femme : *à quelque chose malheur est bon*.
+عَكْسِيٌّ | inverse, contraire
+كَانَتِ النَّتِيجَةُ *عَكْسِيَّةً~مُعَاكِسَةً* فَالْفِئْرَانُ أَحَبَّتِ السُّمَّ وَسَمِنَتْ. | Le résultat a été *inverse* : les souris ont aimé le poison et ont grossi.
+الْمَنْفَعَة[الْمَنَافِع] | l'utilité, le profit
+وَجَدَ أَبِي *مَنْفَعَةً~فَائِدَةً* لِآلَةِ الرِّيَاضَةِ فَصَارَ يُعَلِّقُ عَلَيْهَا قُمْصَانَهُ. | Mon père a trouvé une *utilité* à l'appareil de sport : il y accroche maintenant ses chemises.
+الْمُنْعَطَف[الْمُنْعَطَفَات] | le tournant
+كَانَ دَرْسُ الْبِيَانُو *مُنْعَطَفًا* فِي حَيَاتِهِ وَخَاصَّةً فِي حَيَاةِ الْجِيرَانِ. | Le cours de piano a été un *tournant* dans sa vie, et surtout dans celle des voisins.
+الْمَكْسَب[الْمَكَاسِب] | le gain, le profit
+خَسِرْنَا الْمُبَارَاةَ لَكِنَّ *مَكْسَبَنَا~رِبْحَنَا* الْكَبِيرَ كَانَ شَطَائِرَ الْفَرِيقِ الْآخَرِ. | Nous avons perdu le match, mais notre grand *gain* a été les sandwichs de l'autre équipe.
+تَلَاشَى | s'évanouir, se dissiper
+*تَلَاشَى~تَبَدَّدَ~زَالَ* غَضَبُهَا كُلُّهُ حِينَ رَأَتِ الْكَلْبَ يَلْبَسُ رَبْطَةَ عُنُقٍ. | Toute sa colère *s'est dissipée* quand elle a vu le chien porter une cravate.
+طَرَأَ | survenir
+*طَرَأَ~حَدَثَ* تَغْيِيرٌ بَسِيطٌ عَلَى الْخُطَّةِ وَهُوَ أَنَّ الطَّائِرَةَ رَحَلَتْ أَمْسِ. | Un petit changement est *survenu* dans le programme : l'avion est parti hier.
+النِّعْمَة[النِّعَم] | la bénédiction, le bienfait
+اِنْقِطَاعُ الْإِنْتَرْنِت *نِعْمَةٌ~بَرَكَةٌ* فَقَدِ اكْتَشَفْتُ أَنَّ لِي أُخْتًا. | La coupure d'Internet est une *bénédiction* : j'ai découvert que j'avais une sœur.
+الْمُصَادَفَة[الْمُصَادَفَات] | la coïncidence
+يَا لَهَا مِنْ *مُصَادَفَةٍ~صُدْفَةٍ* فَطَبِيبِي وَخَبَّازِي وَقَاضِيَّ إِخْوَةٌ. | Quelle *coïncidence* ! Mon médecin, mon boulanger et mon juge sont frères.
+### Finir par, ne pas tarder à : اِنْتَهَى بِهِ الْأَمْرُ إِلَى, مَا لَبِثَ أَنْ
+Pour raconter une **issue imprévue**, l'arabe a des tournures toutes faites, suivies d'un verbe ou d'un nom d'action.
+T| Il a fini par | **اِنْتَهَى بِهِ الْأَمْرُ إِلَى** + nom | اِنْتَهَى بِهِ الْأَمْرُ إِلَى السَّجْنِ
+T| Il n'a pas tardé à | **مَا لَبِثَ أَنْ** + passé | مَا لَبِثَ أَنْ عَادَ
+T| Il s'est trouvé que | **صَادَفَ أَنْ** + passé | صَادَفَ أَنْ كَانَ هُنَاكَ
+T| Contre toute attente | **عَلَى غَيْرِ الْمُتَوَقَّعِ** | فَازَ عَلَى غَيْرِ الْمُتَوَقَّعِ
+! Après مَا لَبِثَ أَنْ, le verbe est au **passé**, comme après مُنْذُ أَنْ. Dans اِنْتَهَى **بِهِ** الْأَمْرُ, c'est le pronom qui change : بِ**ي**, بِ**هَا**, بِ**هِمْ**.
+E *اِنْتَهَى بِنَا الْأَمْرُ إِلَى* بَيْعِ الْيَخْتِ وَشِرَاءِ بَطَّةٍ مَطَّاطِيَّةٍ. = Nous avons fini par vendre le yacht et acheter un canard en caoutchouc.
+E غَضِبَ مِنِّي يَوْمًا كَامِلًا ثُمَّ *مَا لَبِثَ أَنْ* شَمَّ رَائِحَةَ الْكَعْكِ. = Il m'en a voulu toute une journée, puis il n'a pas tardé à sentir l'odeur du gâteau.
+E *صَادَفَ أَنْ* كَانَ اللِّصُّ وَالشُّرْطِيُّ فِي حِصَّةِ الْيُوغَا نَفْسِهَا. = Il s'est trouvé que le voleur et le policier étaient au même cours de yoga.
+Q مَا لَبِثَتْ أَنْ ___ إِلَى النَّوْمِ. [عَادَ] = Elle n'a pas tardé à se rendormir. > عَادَتْ / تَعُودِينَ / الْعَوْدَةُ
+Q اِنْتَهَى ___ الْأَمْرُ إِلَى الْمُسْتَشْفَى. [بِـ + elle] = Elle a fini à l'hôpital. > بِهَا / لَهَا / عَلَيْهَا
+Q قَدْ ___ أَنْ نَلْتَقِيَ فِي الْقِطَارِ. [صَادَفَ, présent] = Il peut arriver que nous nous croisions dans le train. > يُصَادِفُ / صُدْفَةٌ / صِدْقُ
+Q اِنْتَهَى بِهِمُ ___ إِلَى الزَّوَاجِ. [أَمْر, le] = Ils ont fini par se marier. > الْأَمْرُ / الْأُمُورُ / الْأَمِيرُ
+Q مَا ___ الْمُدِيرَةُ أَنْ ضَحِكَتْ. [لَبِثَ, passé] = La directrice n'a pas tardé à rire. > لَبِثَتِ / لَبِثُوا / تَلْبَسُ
+Q فَازَ الصَّغِيرُ عَلَى ___ الْمُتَوَقَّعِ. = Le petit a gagné contre toute attente. > غَيْرِ / لَيْسَ / دُونَ
+Q اِنْتَهَى بِي الْأَمْرُ إِلَى ___ الْحَقِيقَةِ. [قَالَ, nom d'action] = J'ai fini par dire la vérité. > قَوْلِ / قُلْتُ / أَقُولُ
+Q مَا لَبِثَتْ أَنْ ___ رَأْيَهَا. [غَيَّرَ, passé] = Elle n'a pas tardé à changer d'avis. > غَيَّرَتْ / تَغْيِيرَ / غَيْرَ
+##
+تَرَيَّثَ | prendre son temps, attendre avant d'agir
+*تَرَيَّثْ~تَمَهَّلْ~اِنْتَظِرْ* قَبْلَ أَنْ تُجِيبَ وَعُدَّ إِلَى الْعَشَرَةِ أَوْ إِلَى الْأَلْفِ. | *Prends ton temps* avant de répondre et compte jusqu'à dix, ou jusqu'à mille.
+الْحِيطَة | la prudence, la précaution
+مِنْ بَابِ *الْحِيطَةِ~الِاحْتِيَاطِ~الْحَذَرِ* اشْتَرَتْ حَمَاتِي خِزَانَةً حَدِيدِيَّةً وَوَضَعَتْ فِيهَا الْمُرَبَّى. | Par *précaution*, ma belle-mère a acheté un coffre-fort et y a rangé la confiture.
+الْخُطَّةُ الْبَدِيلَة[الْخُطَطُ الْبَدِيلَة] | le plan B, la solution de rechange
+فِي حَالِ سُقُوطِ الْكَعْكَةِ لَدَيْنَا *خُطَّةٌ بَدِيلَةٌ* وَهِيَ الْمِلْعَقَةُ. | Au cas où le gâteau tomberait, nous avons un *plan B* : la cuillère.
+اِسْتَبَقَ | anticiper, devancer
+*اِسْتَبَقَتْ~سَبَقَتْ* أُمِّي سُؤَالِي وَقَالَتْ لَا قَبْلَ أَنْ أَفْتَحَ فَمِي. | Ma mère a *anticipé* ma question et a dit non avant que j'ouvre la bouche.
+وِقَائِيٌّ | préventif
+كَإِجْرَاءٍ *وِقَائِيٍّ~احْتِرَازِيٍّ* أَخْفَيْنَا الْمِيكْرُوفُونَ عَنْ خَالِي قَبْلَ الْعُرْسِ. | À titre *préventif*, nous avons caché le micro à mon oncle avant le mariage.
+اِحْتَاطَ | prendre ses précautions
+مَنْ *يَحْتَاطُ* لِلشِّتَاءِ يَضْحَكُ حِينَ يَرَى جَارَهُ يُدْخِلُ الشَّوَّايَةَ إِلَى الصَّالُونِ. | Celui qui *prend ses précautions* pour l'hiver rit quand il voit son voisin rentrer le barbecue au salon.
+بَعْدَ فَوَاتِ الْأَوَان | trop tard, après coup
+فَهِمَ أَنَّ الْمَاءَ سَاخِنٌ *بَعْدَ فَوَاتِ الْأَوَانِ~مُتَأَخِّرًا* وَسَمِعَهُ الْحَيُّ كُلُّهُ. | Il a compris *trop tard* que l'eau était chaude, et tout le quartier l'a entendu.
+مِنَ الْآنَ فَصَاعِدًا | dorénavant, désormais
+*مِنَ الْآنَ فَصَاعِدًا~مُنْذُ الْآنَ~بَعْدَ الْيَوْمِ* سَأَقْرَأُ اسْمَ الْمُرْسَلِ إِلَيْهِ قَبْلَ أَنْ أَضْغَطَ. | *Dorénavant*, je lirai le nom du destinataire avant d'appuyer.
+الْبَصِيرَة | la clairvoyance, le discernement
+لَوْ كَانَتْ عِنْدَهُ *بَصِيرَةٌ~حِكْمَةٌ* لَمَا رَكِبَ الْجَمَلَ بَعْدَ الْغَدَاءِ. | S'il avait eu du *discernement*, il ne serait pas monté sur le chameau après le déjeuner.
+اِتَّعَظَ | tirer la leçon, en prendre de la graine
+وَقَعَ فِي الْحُفْرَةِ نَفْسِهَا مَرَّتَيْنِ وَلَمْ *يَتَّعِظْ~يَعْتَبِرْ* فَسَمَّيْنَاهَا بِاسْمِهِ. | Il est tombé deux fois dans le même trou sans *en tirer la leçon*, alors nous lui avons donné son nom.
+### Au point que : لِدَرَجَةِ أَنَّ, مِنْ شِدَّةِ
+Pour relier une **intensité** et sa **conséquence**, on commence par la conséquence ou par la cause.
+T| Au point que | **لِدَرَجَةِ أَنَّ**, **إِلَى حَدِّ أَنَّ** | تَعِبَ لِدَرَجَةِ أَنَّهُ نَامَ وَاقِفًا
+T| À force de, tant… | **مِنْ شِدَّةِ** + nom | نَامَ مِنْ شِدَّةِ التَّعَبِ
+T| À force de (quantité) | **مِنْ كَثْرَةِ** + nom | تَعِبَ مِنْ كَثْرَةِ الْكَلَامِ
+T| Tellement… que | **مِنَ** + nom **بِحَيْثُ** | كَانَ مِنَ الْبُطْءِ بِحَيْثُ سَبَقَتْهُ سُلَحْفَاةٌ
+! شِدَّة mesure l'**intensité** (مِنْ شِدَّةِ الْبَرْدِ), كَثْرَة la **quantité** ou la répétition (مِنْ كَثْرَةِ الْأَسْئِلَةِ). Les deux noms suivants sont au génitif.
+E خَافَ مِنَ الْفِيلْمِ *لِدَرَجَةِ أَنَّهُ* طَلَبَ مِنْ قِطَّتِهِ أَنْ تُرَافِقَهُ إِلَى الْحَمَّامِ. = Il a eu si peur du film qu'il a demandé à sa chatte de l'accompagner aux toilettes.
+E *مِنْ كَثْرَةِ* الِاجْتِمَاعَاتِ نَسِيَ الْمُوَظَّفُونَ مَاذَا تَبِيعُ الشَّرِكَةُ. = À force de réunions, les employés ont oublié ce que vend l'entreprise.
+E رَقَصَتِ الْجَدَّةُ عَلَى الطَّاوِلَةِ *مِنْ شِدَّةِ* الْفَرَحِ بِالنَّتِيجَةِ. = La grand-mère a dansé sur la table, tant elle était heureuse du résultat.
+Q بَكَى مِنْ ___ الْأَلَمِ. [شَدِيد, nom] = Il a pleuré tant la douleur était forte. > شِدَّةِ / شَدِيدٍ / تَشْدِيدِ
+Q تَعِبَتْ مِنْ ___ الْعَمَلِ. [كَثِير, nom] = Elle s'est fatiguée à force de travail. > كَثْرَةِ / أَكْثَرِ / كَثِيرٍ
+Q ضَحِكْنَا لِدَرَجَةِ ___ بَكَيْنَا. [أَنَّ + nous] = Nous avons ri au point d'en pleurer. > أَنَّنَا~أَنَّا / لِأَنَّنَا / كَأَنَّنَا
+Q كَانَ الْجَوُّ بَارِدًا إِلَى ___ أَنَّ الْمَاءَ تَجَمَّدَ. = Il faisait froid au point que l'eau a gelé. > حَدِّ~دَرَجَةِ / كَمْ / عَدَدِ
+Q لَمْ يَنَمْ مِنْ شِدَّةِ ___. [قَلِقَ, nom, le] = Il n'a pas dormi, tant il était inquiet. > الْقَلَقِ / قَلِقٍ / يَقْلَقُ
+Q صَاحَ ___ أَنَّ الْجِيرَانَ اسْتَيْقَظُوا. [au point] = Il a crié au point que les voisins se sont réveillés. > لِدَرَجَةِ~إِلَى دَرَجَةِ~إِلَى حَدِّ / بِشَرْطِ / بِفَضْلِ
+Q ضَاعَ صَوْتُهُ مِنْ كَثْرَةِ ___. [غَنَّى, nom d'action, le] = Il a perdu sa voix à force de chanter. > الْغِنَاءِ / الْمُغَنِّي / غَنَّى
+Q نَامَ عَلَى الْكُرْسِيِّ ___ شِدَّةِ التَّعَبِ. = Il s'est endormi sur la chaise, tant il était fatigué. > مِنْ / عَنْ / إِلَى

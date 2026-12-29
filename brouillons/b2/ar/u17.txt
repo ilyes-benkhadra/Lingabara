@@ -1,0 +1,195 @@
+##
+الْمُسْتَشْعِر[الْمُسْتَشْعِرَات] | le capteur
+يَعْرِفُ *الْمُسْتَشْعِرُ~الْحَسَّاسُ* أَنَّ الْمَقْعَدَ مُبْتَلٌّ لَكِنَّهُ لَا يَقُولُ شَيْئًا. | Le *capteur* sait que le banc est mouillé, mais il ne dit rien.
+الْعَدَّاد[الْعَدَّادَات] | le compteur
+يَدُورُ *الْعَدَّادُ* بِسُرْعَةٍ كُلَّمَا أَخَذَ ابْنِي حَمَّامًا سَاخِنًا. | Le *compteur* tourne vite chaque fois que mon fils prend un bain chaud.
+التَّرْشِيد | la gestion économe, la rationalisation
+بِاسْمِ *تَرْشِيدِ~تَوْفِيرِ* الطَّاقَةِ يَقْرَأُ جَدِّي عَلَى ضَوْءِ الثَّلَّاجَةِ. | Au nom des *économies* d'énergie, mon grand-père lit à la lumière du réfrigérateur.
+الْإِنَارَة | l'éclairage (public)
+تَنْطَفِئُ *إِنَارَةُ~إِضَاءَةُ* الشَّارِعِ وَحْدَهَا حِينَ يَمُرُّ عَاشِقَانِ. | L'*éclairage* de la rue s'éteint tout seul quand passent deux amoureux.
+التَّنْسِيق | la coordination
+بِفَضْلِ *التَّنْسِيقِ* بَيْنَ الْإِشَارَاتِ أَصْبَحَتْ كُلُّهَا حَمْرَاءَ فِي وَقْتٍ وَاحِدٍ. | Grâce à la *coordination* entre les feux, ils sont maintenant tous rouges en même temps.
+الْكَفَاءَة | l'efficacité, la compétence
+الْمِصْعَدُ الذَّكِيُّ ذُو *كَفَاءَةٍ~فَاعِلِيَّةٍ~فَعَّالِيَّةٍ* عَالِيَةٍ فَهُوَ يَصِلُ قَبْلَ أَنْ نُقَرِّرَ الْخُرُوجَ. | L'ascenseur intelligent est d'une grande *efficacité* : il arrive avant que nous décidions de sortir.
+الْمُرَاقَبَة | la surveillance
+أَحْسَنُ نِظَامِ *مُرَاقَبَةٍ~حِرَاسَةٍ* فِي الشَّارِعِ هُوَ السَّيِّدَةُ فَاطِمَةُ وَنَافِذَتُهَا. | Le meilleur système de *surveillance* de la rue, c'est madame Fatima et sa fenêtre.
+الْبِنْيَةُ التَّحْتِيَّة | les infrastructures
+اِسْتَثْمَرَتِ الْمَدِينَةُ فِي *الْبِنْيَةِ التَّحْتِيَّةِ* وَنَسِيَتِ الْحُفْرَةَ أَمَامَ بَيْتِنَا. | La ville a investi dans les *infrastructures* et a oublié le trou devant chez nous.
+حَرَكَةُ الْمُرُور | la circulation
+يُنَظِّمُ الْحَاسُوبُ *حَرَكَةَ الْمُرُورِ~حَرَكَةَ السَّيْرِ* إِلَى أَنْ يَصِلَ مَوْكِبُ الْإِوَزِّ. | L'ordinateur règle la *circulation* jusqu'à l'arrivée du cortège d'oies.
+آلِيٌّ | automatique, automatisé
+قَالَ لِي بَابٌ *آلِيٌّ~أُوتُومَاتِيكِيٌّ~إِلِكْتُرُونِيٌّ* صَبَاحَ الْخَيْرِ فَاعْتَذَرْتُ لَهُ عَنِ التَّأَخُّرِ. | Une porte *automatique* m'a dit bonjour, et je me suis excusé de mon retard.
+### Sur le point de, en passe de : عَلَى وَشْكِ, فِي طَرِيقِهِ إِلَى
+Pour parler de **ce qui arrive bientôt**, le futur en سَـ ne suffit pas toujours : ces tournures disent à quel point c'est proche.
+T| Sur le point de | **عَلَى وَشْكِ** + nom, **أَنْ** | عَلَى وَشْكِ الِانْتِهَاءِ
+T| En passe de devenir | **فِي طَرِيقِهِ إِلَى** + nom | فِي طَرِيقِهَا إِلَى النَّجَاحِ
+T| Il est prévu que | **مِنَ الْمُقَرَّرِ أَنْ** + subj. | مِنَ الْمُقَرَّرِ أَنْ يُفْتَحَ غَدًا
+T| Tôt ou tard | **عَاجِلًا أَمْ آجِلًا** | سَيَفْهَمُ عَاجِلًا أَمْ آجِلًا
+! عَلَى وَشْكِ n'est pas un verbe : il lui faut un sujet, et كَانَ pour le passé. **كَانَ** الْقِطَارُ **عَلَى وَشْكِ** الرَّحِيلِ.
+E الْمَدِينَةُ *عَلَى وَشْكِ أَنْ* تَعْرِفَ مَاذَا نَأْكُلُ قَبْلَ أَنْ نَطْبُخَهُ. = La ville est sur le point de savoir ce que nous mangeons avant que nous le cuisinions.
+E هَذَا الْمَصْنَعُ الْقَدِيمُ *فِي طَرِيقِهِ إِلَى* أَنْ يُصْبِحَ فُنْدُقًا لِلْحَمَامِ. = Cette vieille usine est en passe de devenir un hôtel à pigeons.
+E *مِنَ الْمُقَرَّرِ أَنْ* تَتَكَلَّمَ كُلُّ مَقَاعِدِ الْحَدِيقَةِ قَبْلَ نِهَايَةِ السَّنَةِ. = Il est prévu que tous les bancs du parc parlent avant la fin de l'année.
+Q الْفِيلْمُ عَلَى ___ الِانْتِهَاءِ. = Le film est sur le point de finir. > وَشْكِ / شَكِّ / بُعْدِ
+Q نَحْنُ عَلَى وَشْكِ أَنْ ___. [وَصَلَ, nous] = Nous sommes sur le point d'arriver. > نَصِلَ / وَصَلْنَا / الْوُصُولِ
+Q مِنَ ___ أَنْ يَبْدَأَ الْعَمَلُ فِي مَايُو. [قَرَّرَ, prévu] = Il est prévu que les travaux commencent en mai. > الْمُقَرَّرِ / الْقَرَارِ / التَّقْرِيرِ
+Q هَذَا الْحَيُّ فِي ___ إِلَى التَّغَيُّرِ. [طَرِيق + lui] = Ce quartier est en passe de changer. > طَرِيقِهِ / طَرِيقَتِهِ / طُرُقٍ
+Q ___ الطِّفْلَةُ عَلَى وَشْكِ الْبُكَاءِ. [كَانَ, passé] = La petite fille était sur le point de pleurer. > كَانَتِ / يَكُنِ / كَانُوا
+Q سَنَعْرِفُ الْحَقِيقَةَ عَاجِلًا أَمْ ___. = Nous saurons la vérité tôt ou tard. > آجِلًا / مُؤَجَّلًا / أَبَدًا
+Q مِنَ الْمُقَرَّرِ أَنْ ___ الْمَحَطَّةُ قَرِيبًا. [فَتَحَ, passif] = Il est prévu que la gare soit bientôt ouverte. > تُفْتَحَ / فُتِحَتِ / مَفْتُوحَةَ
+Q الشَّرِكَةُ عَلَى وَشْكِ ___. [أَفْلَسَ, nom d'action, le] = L'entreprise est sur le point de faire faillite. > الْإِفْلَاسِ / الْمُفْلِسِ / أَفْلَسَتْ
+##
+مِنْطَقَةُ الْمُشَاة[مَنَاطِقُ الْمُشَاة] | la zone piétonne
+مُنْذُ أَنْ أَصْبَحَ شَارِعُنَا *مِنْطَقَةَ مُشَاةٍ~مِنْطَقَةً لِلْمُشَاةِ* صَارَ الْعُمْدَةُ يَرْقُصُ فِيهِ. | Depuis que notre rue est devenue une *zone piétonne*, le maire y danse.
+النَّقْلُ الْعَامّ | les transports en commun
+فِي *النَّقْلِ الْعَامِّ~النَّقْلِ الْعُمُومِيِّ~الْمُوَاصَلَاتِ الْعَامَّةِ* نَعْرِفُ عِطْرَ الْجَمِيعِ وَمَشَاكِلَهُمْ. | Dans les *transports en commun*, on connaît le parfum et les problèmes de tout le monde.
+خَنَقَ | étouffer
+كَانَ الدُّخَانُ *يَخْنُقُ* الْمَدِينَةَ حَتَّى إِنَّ الْعَصَافِيرَ تَسْعُلُ. | La fumée *étouffait* tellement la ville que les moineaux toussaient.
+نَقِيٌّ | pur
+كَانَ الْهَوَاءُ *نَقِيًّا~نَظِيفًا~صَافِيًا* جِدًّا فَأَصَابَنَا الدُّوَارُ. | L'air était si *pur* que nous avons eu le vertige.
+أَفْسَحَ الْمَجَال | laisser la place, faire place
+*أَفْسَحَتِ الْمَجَالَ~تَرَكَتِ الْمَكَانَ* السَّيَّارَاتُ لِلدَّرَّاجَاتِ وَلِلسَّلَاحِفِ الْمُسْتَعْجِلَةِ. | Les voitures ont *laissé la place* aux vélos et aux tortues pressées.
+الْمَارَّة | les passants
+يَبْتَسِمُ *الْمَارَّةُ* بَعْضُهُمْ لِبَعْضٍ مُنْذُ أَنْ سَكَتَتِ السَّيَّارَاتُ. | Les *passants* se sourient depuis que les voitures se sont tues.
+التَّحْوِيلَة[التَّحْوِيلَات] | la déviation
+تَبِعَ أَبِي *التَّحْوِيلَةَ~الطَّرِيقَ الْبَدِيلَ* فَقَضَيْنَا الْعُطْلَةَ فِي بَلَدٍ آخَرَ. | Mon père a suivi la *déviation*, et nous avons passé les vacances dans un autre pays.
+رَكَنَ | garer
+*رَكَنَ~أَوْقَفَ~صَفَّ* خَالِي سَيَّارَتَهُ بَعِيدًا جِدًّا وَأَخَذَ الْحَافِلَةَ لِيَعُودَ إِلَيْهَا. | Mon oncle a *garé* sa voiture très loin et a pris le bus pour y retourner.
+الْبُوق[الْأَبْوَاق] | le klaxon, la trompette
+حَلَّ جَرَسُ الدَّرَّاجَةِ مَحَلَّ *الْأَبْوَاقِ~الْبُوقِ~الزَّمَّارَاتِ* وَاسْتَيْقَظَ الدِّيكُ أَخِيرًا قَبْلَنَا. | La sonnette du vélo a remplacé les *klaxons*, et le coq s'est enfin réveillé avant nous.
+مَمَرُّ الدَّرَّاجَات[مَمَرَّاتُ الدَّرَّاجَات] | la piste cyclable
+يَنْتَهِي *مَمَرُّ الدَّرَّاجَاتِ~مَسَارُ الدَّرَّاجَاتِ* فَجْأَةً أَمَامَ شَجَرَةٍ مُنْدَهِشَةٍ. | La *piste cyclable* se termine brusquement devant un arbre étonné.
+### Moins il y a de…, plus… : كُلَّمَا قَلَّ… زَادَ, بِقَدْرِ مَا
+Pour comparer deux évolutions **opposées** ou **égales**, on combine كُلَّمَا avec قَلَّ et زَادَ, ou l'on emploie بِقَدْرِ مَا.
+T| Moins il y a de…, plus il y a de | **كُلَّمَا قَلَّ**… **زَادَ** | كُلَّمَا قَلَّ الضَّجِيجُ زَادَ النَّوْمُ
+T| Plus…, moins… | **كُلَّمَا زَادَ**… **قَلَّ** | كُلَّمَا زَادَ الثَّمَنُ قَلَّ الزَّبَائِنُ
+T| Autant que, dans la mesure où | **بِقَدْرِ مَا** + verbe | سَاعِدْهُ بِقَدْرِ مَا تَسْتَطِيعُ
+T| D'autant plus que | **لَا سِيَّمَا أَنَّ** | أَنَا مُتْعَبٌ لَا سِيَّمَا أَنَّنِي لَمْ أَنَمْ
+! On ne répète **pas** كُلَّمَا devant le second verbe : كُلَّمَا قَلَّتِ السَّيَّارَاتُ **زَادَ** الْهُدُوءُ. Les deux verbes sont au passé.
+E *كُلَّمَا قَلَّتِ* السَّيَّارَاتُ *زَادَ* عَدَدُ الْأَطْفَالِ الَّذِينَ يَرْسُمُونَ عَلَى الطَّرِيقِ. = Moins il y a de voitures, plus il y a d'enfants qui dessinent sur la route.
+E *كُلَّمَا زَادَتْ* سُرْعَةُ الْقِطَارِ *قَلَّ* وَقْتُ قَيْلُولَتِي. = Plus le train va vite, moins ma sieste dure longtemps.
+E يُحِبُّ الْجِيرَانُ الْهُدُوءَ *بِقَدْرِ مَا* يُحِبُّ ابْنِي الطَّبْلَ. = Les voisins aiment le calme autant que mon fils aime le tambour.
+Q كُلَّمَا قَلَّ السُّكَّرُ ___ الصِّحَّةُ. [تَحَسَّنَ, passé] = Moins il y a de sucre, meilleure est la santé. > تَحَسَّنَتِ / سَاءَتِ / تَحْسِينُ
+Q كُلَّمَا زَادَ الْعَمَلُ ___ النَّوْمُ. [diminuer, passé] = Plus il y a de travail, moins on dort. > قَلَّ / زَادَ / قَلِيلُ
+Q ___ قَلَّتِ السَّيَّارَاتُ صَارَ الْهَوَاءُ أَنْقَى. = Moins il y a de voitures, plus l'air est pur. > كُلَّمَا / كُلُّ مَنْ / لَمَّا لَمْ
+Q سَأُسَاعِدُكَ ___ مَا أَسْتَطِيعُ. [autant que] = Je t'aiderai autant que je peux. > بِقَدْرِ~قَدْرَ / بِفَضْلِ / بَعْدَ
+Q كُلَّمَا قَلَّتِ الْكَلِمَاتُ ___ الْوُضُوحُ. [« augmenter », passé] = Moins il y a de mots, plus c'est clair. > زَادَ~ازْدَادَ / زَادَتِ / الزِّيَادَةُ
+Q الْمَشْيُ مُفِيدٌ، لَا ___ أَنَّهُ مَجَّانِيٌّ. [d'autant plus que] = La marche est bonne pour la santé, d'autant plus qu'elle est gratuite. > سِيَّمَا / شَكَّ / بُدَّ
+Q كُلَّمَا ___ الْمَسَافَةُ زَادَ الشَّوْقُ. [طَالَ, passé] = Plus la distance est longue, plus on se manque. > طَالَتِ / طَوِيلَةُ / الطُّولُ
+Q نَدْفَعُ بِقَدْرِ ___ نَسْتَهْلِكُ. = Nous payons autant que nous consommons. > مَا / مَنْ / أَنَّ
+##
+الْعَزْل | l'isolation
+*عَزْلُ* بَيْتِنَا مُمْتَازٌ فَنَحْنُ لَا نَسْمَعُ الْجَرَسَ وَلَا حَمَاتِي. | L'*isolation* de notre maison est excellente : on n'entend ni la sonnette ni ma belle-mère.
+الطُّوب | la brique
+بَنَى الْخِنْزِيرُ الثَّالِثُ بَيْتَهُ مِنَ *الطُّوبِ~الْآجُرِّ~الْقِرْمِيدِ* وَطَلَبَ إِيجَارًا مِنْ أَخَوَيْهِ. | Le troisième petit cochon a construit sa maison en *brique* et a demandé un loyer à ses deux frères.
+الْخَرَسَانَة | le béton
+تَرَكَ الْقِطُّ آثَارَهُ فِي *الْخَرَسَانَةِ~الْإِسْمَنْتِ* فَصَارَ مَشْهُورًا مِثْلَ نُجُومِ السِّينِمَا. | Le chat a laissé ses empreintes dans le *béton*, et il est devenu célèbre comme les stars de cinéma.
+الرَّافِعَة[الرَّافِعَات] | la grue
+رَفَعَتِ *الرَّافِعَةُ~الْوِنْشُ* الْبِيَانُو إِلَى الطَّابَقِ الْعَاشِرِ ثُمَّ نَزَلَ بِسُرْعَةٍ أَكْبَرَ. | La *grue* a monté le piano au dixième étage, et il est redescendu plus vite.
+الْأَسَاسَات | les fondations
+وَجَدَ الْعُمَّالُ تَحْتَ *الْأَسَاسَاتِ~أَسَاسَاتِ الْبَيْتِ* قَصْرًا رُومَانِيًّا وَمِفْتَاحَ سَيَّارَةٍ. | Les ouvriers ont trouvé sous les *fondations* un palais romain et une clé de voiture.
+الْقَشّ | la paille
+بَيْتُ *الْقَشِّ~التِّبْنِ* دَافِئٌ جِدًّا لَكِنَّ الْبَقَرَةَ بَدَأَتْ تَأْكُلُ غُرْفَتِي. | La maison en *paille* est très chaude, mais la vache a commencé à manger ma chambre.
+التَّرْمِيم[التَّرْمِيمَات] | la restauration (d'un bâtiment)
+دَامَ *تَرْمِيمُ~إِصْلَاحُ* الْكَنِيسَةِ أَكْثَرَ مِنْ بِنَائِهَا كَمَا يَقُولُ حَمَامُهَا. | La *restauration* de l'église a duré plus longtemps que sa construction, disent ses pigeons.
+وَرْشَةُ الْبِنَاء[وِرَشُ الْبِنَاء] | le chantier
+يَجْلِسُ الْأَجْدَادُ كُلَّ صَبَاحٍ أَمَامَ *وَرْشَةِ الْبِنَاءِ~مَوْقِعِ الْبِنَاءِ* وَيَنْتَقِدُونَ الْعُمَّالَ. | Les grands-pères s'installent chaque matin devant le *chantier* et critiquent les ouvriers.
+قَابِلٌ لِلتَّحَلُّل | biodégradable
+هَذِهِ الْأَطْبَاقُ *قَابِلَةٌ لِلتَّحَلُّلِ* وَقَدْ بَدَأَتْ تَتَحَلَّلُ أَثْنَاءَ الْحَسَاءِ. | Ces assiettes sont *biodégradables*, et elles ont commencé à se dégrader pendant la soupe.
+مُتَعَدِّدُ الطَّوَابِق | à plusieurs étages
+صَمَّمَتِ ابْنَتِي بَيْتًا *مُتَعَدِّدَ الطَّوَابِقِ* لِدُبٍّ وَاحِدٍ مِنَ الْقُمَاشِ. | Ma fille a conçu une maison *à plusieurs étages* pour un seul ours en peluche.
+### Au lieu de : عِوَضًا عَنْ, بَدَلًا مِنْ أَنْ
+Pour opposer ce qu'on fait et ce qu'on **aurait pu faire**, plusieurs locutions sont possibles. Seule la préposition change.
+T| Au lieu de + nom | **عِوَضًا عَنْ**, **بَدَلًا مِنْ** | عِوَضًا عَنِ الْخَرَسَانَةِ
+T| Au lieu de + verbe | **بَدَلًا مِنْ أَنْ** + subj. | بَدَلًا مِنْ أَنْ نَهْدِمَ
+T| Remplacer | **حَلَّ مَحَلَّ** + génitif | حَلَّ الْخَشَبُ مَحَلَّ الْحَدِيدِ
+T| Remplacer A par B | **اِسْتَبْدَلَ** B **بِـ** A | اِسْتَبْدَلَ الْجَدِيدَ بِالْقَدِيمِ
+! Avec اِسْتَبْدَلَ, l'arabe soigné met **بِـ** devant ce qu'on **abandonne** : اِسْتَبْدَلَ الْخَشَبَ **بِـ**الْحَدِيدِ, il a pris le bois à la place du fer. L'usage courant inverse souvent.
+E رَمَّمُوا الْمَصْنَعَ *عِوَضًا عَنْ* هَدْمِهِ فَبَقِيَتِ الْأَشْبَاحُ سَعِيدَةً. = Ils ont restauré l'usine au lieu de la démolir, et les fantômes sont restés contents.
+E *بَدَلًا مِنْ أَنْ* نَشْتَرِيَ مُكَيِّفًا زَرَعْنَا شَجَرَةً فِي الصَّالُونِ. = Au lieu d'acheter un climatiseur, nous avons planté un arbre dans le salon.
+E *حَلَّتِ* الْحَدِيقَةُ *مَحَلَّ* مَوْقِفِ السَّيَّارَاتِ وَلَا يَزَالُ أَبِي يَبْحَثُ عَنْ سَيَّارَتِهِ. = Le jardin a remplacé le parking, et mon père cherche encore sa voiture.
+Q عِوَضًا ___ الطَّائِرَةِ أَخَذْنَا الْقِطَارَ. = Au lieu de l'avion, nous avons pris le train. > عَنِ / مِنَ / إِلَى
+Q بَدَلًا مِنْ أَنْ ___، سَاعِدْنَا. [بَكَى, tu, homme] = Au lieu de pleurer, aide-nous. > تَبْكِيَ / بَكَيْتَ / الْبُكَاءِ
+Q حَلَّ الْقِطَارُ ___ الطَّائِرَةِ. = Le train a remplacé l'avion. > مَحَلَّ~مَكَانَ / حَلَّ / بَدَلًا
+Q ___ مِنَ الشِّجَارِ، لِنَتَكَلَّمْ. [au lieu] = Au lieu de nous disputer, parlons. > بَدَلًا / شُكْرًا / خَوْفًا
+Q ___ الْآلَةُ مَحَلَّ الْعَامِلِ. [حَلَّ, passé] = La machine a remplacé l'ouvrier. > حَلَّتِ / الْحَلُّ / حَلُّوا
+Q رَمَّمَتِ الْبَيْتَ عِوَضًا عَنْ ___. [بَاعَ, nom d'action + lui] = Elle a restauré la maison au lieu de la vendre. > بَيْعِهِ / تَبِيعَهُ / بَائِعِهِ
+Q بَدَلًا مِنْ ___ يَهْدِمُوا الْجِدَارَ، رَسَمُوا عَلَيْهِ. = Au lieu de démolir le mur, ils ont dessiné dessus. > أَنْ / كَيْ / لَمْ
+Q نَبْنِي بِالْخَشَبِ بَدَلًا ___ الْحَدِيدِ. = Nous construisons en bois au lieu du fer. > مِنَ~عَنِ / إِلَى / عَلَى
+##
+ذَاتِيُّ الْقِيَادَة | autonome (véhicule), sans conducteur
+رَكِبَ جَدِّي سَيَّارَةً *ذَاتِيَّةَ الْقِيَادَةِ~بِلَا سَائِقٍ~بِدُونِ سَائِقٍ* وَنَاقَشَهَا طَوَالَ الطَّرِيقِ. | Mon grand-père est monté dans une voiture *autonome* et a discuté avec elle tout le trajet.
+فَائِقُ السُّرْعَة | à grande vitesse
+الْقِطَارُ *فَائِقُ السُّرْعَةِ* وَلِذَلِكَ وَصَلْنَا قَبْلَ حَقَائِبِنَا بِيَوْمَيْنِ. | Le train est *à grande vitesse* ; c'est pourquoi nous sommes arrivés deux jours avant nos valises.
+الطَّائِرَةُ الْمُسَيَّرَة[الطَّائِرَاتُ الْمُسَيَّرَة] | le drone
+أَوْصَلَتِ *الطَّائِرَةُ الْمُسَيَّرَةُ~الْمُسَيَّرَةُ* الْبِيتْزَا إِلَى نَسْرٍ جَائِعٍ. | Le *drone* a livré la pizza à un aigle affamé.
+الْهِيدْرُوجِين | l'hydrogène
+يَسِيرُ هَذَا الْبَاصُ *بِالْهِيدْرُوجِينِ* وَيَسِيرُ سَائِقُهُ بِالْقَهْوَةِ. | Ce bus roule à l'*hydrogène*, et son chauffeur au café.
+الْكَبْسُولَة[الْكَبْسُولَات] | la capsule
+فِي *الْكَبْسُولَةِ* مَكَانٌ لِشَخْصَيْنِ أَوْ لِشَخْصٍ وَاحِدٍ وَحَقِيبَةِ زَوْجَتِهِ. | Dans la *capsule*, il y a de la place pour deux personnes, ou pour une seule et le sac de sa femme.
+التَّنَقُّل[التَّنَقُّلَات] | le déplacement, la mobilité
+سَيَكُونُ *التَّنَقُّلُ~السَّفَرُ* مَجَّانِيًّا غَدًا وَلَكِنَّ الْقَهْوَةَ عَلَى الْمَتْنِ سَتَكُونُ غَالِيَةً. | Les *déplacements* seront gratuits demain, mais le café à bord sera cher.
+عَابِرٌ لِلْقَارَّات | intercontinental, transcontinental
+حُبُّهُمَا *عَابِرٌ لِلْقَارَّاتِ* أَمَّا الشَّبَكَةُ فَلَا تَعْبُرُ الشَّارِعَ. | Leur amour est *intercontinental* ; le réseau, lui, ne traverse même pas la rue.
+قَطَعَ مَسَافَةً | parcourir une distance
+*قَطَعَتِ~اِجْتَازَتِ~مَشَتِ* السُّلَحْفَاةُ مَسَافَةً طَوِيلَةً وَوَصَلَتْ قَبْلَ الْحَافِلَةِ. | La tortue a *parcouru* une longue distance et est arrivée avant le bus.
+الْبَصْمَةُ الْكَرْبُونِيَّة | l'empreinte carbone
+لِتَقْلِيلِ *الْبَصْمَةِ الْكَرْبُونِيَّةِ~بَصْمَتِهِ الْكَرْبُونِيَّةِ* صَارَ يُسَافِرُ أَمَامَ التِّلْفَازِ. | Pour réduire son *empreinte carbone*, il voyage désormais devant la télévision.
+التَّحْلِيق | le vol, le fait de planer
+يَحْلُمُ الدَّجَاجُ *بِالتَّحْلِيقِ~بِالطَّيَرَانِ* وَيَحْلُمُ الطَّيَّارُ بِعُشٍّ دَافِئٍ. | Les poules rêvent de *planer*, et le pilote rêve d'un nid chaud.
+### Au cas où, dès que : فِي حَالِ, حَالَمَا
+Pour lier un événement **futur** et sa suite, l'arabe a d'autres mots que إِذَا.
+T| En cas de + nom | **فِي حَالِ**, **فِي حَالَةِ** | فِي حَالِ الْحَرِيقِ
+T| Au cas où + verbe | **فِي حَالِ** + passé, ou **أَنْ** | فِي حَالِ تَأَخَّرَ الْقِطَارُ
+T| Dès que | **حَالَمَا**, **فَوْرَ أَنْ** | حَالَمَا نَصِلُ
+T| Tant que | **مَا دَامَ**, **طَالَمَا** | مَا دَامَ الْمَطَرُ يَنْزِلُ
+! حَالَمَا est suivi directement du verbe ; فِي حَالِ s'emploie très souvent avec un **nom d'action** : فِي حَالِ **تَأَخُّرِ** الْقِطَارِ, en cas de retard du train.
+E *فِي حَالِ* انْقِطَاعِ الْكَهْرَبَاءِ تَسْأَلُ السَّيَّارَةُ الطَّرِيقَ مِنَ الْمَارَّةِ. = En cas de coupure d'électricité, la voiture demande son chemin aux passants.
+E سَنَأْكُلُ *حَالَمَا* تَجِدُ الطَّائِرَةُ الْمُسَيَّرَةُ شُرْفَتَنَا. = Nous mangerons dès que le drone aura trouvé notre balcon.
+E لَنْ أَرْكَبَ هَذَا الْقِطَارَ *مَا دَامَ* السَّائِقُ يُصَلِّحُهُ بِالْمِطْرَقَةِ. = Je ne monterai pas dans ce train tant que le conducteur le répare au marteau.
+Q اِتَّصِلْ بِي ___ تَصِلُ. [dès que] = Appelle-moi dès que tu arrives. > حَالَمَا~عِنْدَمَا / مَا لَمْ / لِأَنَّ
+Q فِي ___ الْخَطَرِ، اِضْغَطْ هُنَا. = En cas de danger, appuie ici. > حَالِ~حَالَةِ / مَحَلِّ / حَوْلِ
+Q لَنْ نَخْرُجَ مَا ___ الرِّيَاحُ قَوِيَّةً. [دَامَ] = Nous ne sortirons pas tant que le vent est fort. > دَامَتِ / يَدُومُ / الدَّوَامُ
+Q فِي حَالِ ___ الرِّحْلَةِ نَسْتَرِدُّ الْمَالَ. [أَلْغَى, nom d'action] = En cas d'annulation du voyage, nous récupérons l'argent. > إِلْغَاءِ / أُلْغِيَتِ / يُلْغِي
+Q حَالَمَا ___ الشَّمْسُ، نَنْطَلِقُ. [أَشْرَقَ, présent] = Dès que le soleil se lèvera, nous partirons. > تُشْرِقُ / الْمُشْرِقَةُ / شُرُوقُ
+Q فِي حَالِ ___ أُخْتِي، خُذُوا الْحَافِلَةَ. [تَأَخَّرَ, passé] = Au cas où ma sœur aurait du retard, prenez le bus. > تَأَخَّرَتْ / يَتَأَخَّرُوا / مُتَأَخِّرَةً
+Q سَأَنْتَظِرُ ___ عِنْدِي أَمَلٌ. [tant que] = J'attendrai tant que j'ai de l'espoir. > مَا دَامَ~طَالَمَا / حَتَّى لَا / لَوْلَا
+Q نَبْدَأُ ___ وُصُولِ الضُّيُوفِ. [dès] = Nous commençons dès l'arrivée des invités. > فَوْرَ~حَالَ~عِنْدَ / كُلَّمَا / بَيْنَمَا
+##
+الْمَجْلِسُ الْبَلَدِيّ[الْمَجَالِسُ الْبَلَدِيَّة] | le conseil municipal
+نَاقَشَ *الْمَجْلِسُ الْبَلَدِيُّ* مُشْكِلَةَ النَّوْمِ أَثْنَاءَ الِاجْتِمَاعَاتِ وَهُوَ نَائِمٌ. | Le *conseil municipal* a débattu du problème du sommeil en réunion, tout en dormant.
+الِاسْتِفْتَاء[الِاسْتِفْتَاءَات] | le référendum
+نَظَّمَتِ الْعَائِلَةُ *اسْتِفْتَاءً* لِتَخْتَارَ اسْمَ السَّمَكَةِ وَفَازَ اسْمُ أَبِي. | La famille a organisé un *référendum* pour choisir le nom du poisson, et c'est celui de mon père qui a gagné.
+تَشَارُكِيٌّ | participatif
+بِفَضْلِ الْمِيزَانِيَّةِ *التَّشَارُكِيَّةِ* حَصَلَ أَطْفَالُ الْحَيِّ عَلَى زَلَّاقَةٍ لِلْجَدَّاتِ. | Grâce au budget *participatif*, les enfants du quartier ont obtenu un toboggan pour les grands-mères.
+الْمُقَاوِل[الْمُقَاوِلُونَ] | l'entrepreneur (du bâtiment)
+وَعَدَ *الْمُقَاوِلُ* بِمَنْظَرٍ عَلَى الْبَحْرِ وَالْبَحْرُ عَلَى بُعْدِ أَلْفِ كِيلُومِتْرٍ. | L'*entrepreneur* a promis une vue sur la mer, et la mer est à mille kilomètres.
+التَّخْطِيطُ الْعُمْرَانِيّ | l'urbanisme
+يَدْرُسُ أَخِي *التَّخْطِيطَ الْعُمْرَانِيَّ~التَّخْطِيطَ الْحَضَرِيَّ* وَلَا يَعْرِفُ أَيْنَ يَضَعُ سَرِيرَهُ. | Mon frère étudie l'*urbanisme* et ne sait pas où mettre son lit.
+الْمَصْلَحَةُ الْعَامَّة | l'intérêt général
+بِاسْمِ *الْمَصْلَحَةِ الْعَامَّةِ~الصَّالِحِ الْعَامِّ* مُنِعَ عَمِّي مِنَ الْغِنَاءِ فِي الشُّرْفَةِ. | Au nom de l'*intérêt général*, on a interdit à mon oncle de chanter au balcon.
+أَشْرَكَ | associer, faire participer
+لَمْ *يُشْرِكِ* الْعُمْدَةُ أَحَدًا فِي الْقَرَارِ إِلَّا حَلَّاقَهُ. | Le maire n'a *associé* personne à la décision, sauf son coiffeur.
+جَمَاعَةُ الضَّغْط[جَمَاعَاتُ الضَّغْط] | le groupe de pression, le lobby
+أَقْوَى *جَمَاعَةِ ضَغْطٍ~لُوبِي* فِي الْمَدِينَةِ هِيَ رَابِطَةُ مُحِبِّي الْكِلَابِ. | Le plus puissant *groupe de pression* de la ville est l'association des amis des chiens.
+تَرَشَّحَ | se porter candidat
+*تَرَشَّحَتْ~رَشَّحَتْ نَفْسَهَا* جَارَتِي لِلْبَلَدِيَّةِ وَبَرْنَامَجُهَا كَعْكٌ لِكُلِّ مُوَاطِنٍ. | Ma voisine s'est *portée candidate* à la mairie ; son programme : un gâteau pour chaque citoyen.
+الْعَقَار[الْعَقَارَات] | le bien immobilier
+اِرْتَفَعَ ثَمَنُ *الْعَقَارِ~الْعَقَارَاتِ* حَتَّى إِنَّ الْفِئْرَانَ تَتَقَاسَمُ الْإِيجَارَ. | Le prix de l'*immobilier* a tellement augmenté que les souris partagent le loyer.
+### De nature à, il convient de : مِنْ شَأْنِهِ أَنْ, يَجْدُرُ بِـ
+Pour évaluer un projet, on dit ce qu'il **peut produire** ou ce qu'il **conviendrait** de faire.
+T| Être de nature à | **مِنْ شَأْنِهِ أَنْ** + subj. | قَرَارٌ مِنْ شَأْنِهِ أَنْ يُسَاعِدَنَا
+T| Il convient à X de | **يَجْدُرُ بِـ** X **أَنْ** | يَجْدُرُ بِنَا أَنْ نَسْأَلَ
+T| Il appartient à X de | **مِنْ حَقِّ** X **أَنْ** | مِنْ حَقِّ السُّكَّانِ أَنْ يَعْرِفُوا
+T| Il incombe à X de | **عَلَى عَاتِقِ** X | تَقَعُ عَلَى عَاتِقِ الدَّوْلَةِ
+! Le pronom de شَأْن s'accorde avec le nom qui précède : مَشْرُوعٌ مِنْ شَأْنِ**هِ**, فِكْرَةٌ مِنْ شَأْنِ**هَا**. Ce n'est pas une certitude, mais un effet attendu.
+E هَذِهِ ضَرِيبَةٌ *مِنْ شَأْنِهَا أَنْ* تُغْضِبَ حَتَّى الْحَمَامَ. = C'est un impôt de nature à fâcher même les pigeons.
+E *يَجْدُرُ بِالْعُمْدَةِ أَنْ* يَسْأَلَ مَنْ يَسْكُنُ هُنَا قَبْلَ أَنْ يَبِيعَ الْحَدِيقَةَ. = Il conviendrait que le maire interroge ceux qui habitent ici avant de vendre le parc.
+E *مِنْ حَقِّ* الْأَطْفَالِ *أَنْ* يُصَوِّتُوا عَلَى لَوْنِ الْأُرْجُوحَةِ. = Les enfants ont le droit de voter sur la couleur de la balançoire.
+Q هَذَا حَلٌّ مِنْ ___ أَنْ يُرْضِيَ الْجَمِيعَ. [شَأْن + lui] = C'est une solution de nature à satisfaire tout le monde. > شَأْنِهِ / شَأْنِهَا / الشُّؤُونِ
+Q ___ بِكَ أَنْ تَعْتَذِرَ. [جَدُرَ, présent] = Il conviendrait que tu t'excuses. > يَجْدُرُ / الْجِدَارُ / جَدِيرَةٌ
+Q مِنْ حَقِّ السُّكَّانِ أَنْ ___. [رَفَضَ] = Les habitants ont le droit de refuser. > يَرْفُضُوا / يَرْفُضُونَ / الرَّفْضُ
+Q فِكْرَتُكِ مِنْ شَأْنِهَا أَنْ ___ الْوَضْعَ. [غَيَّرَ] = Ton idée est de nature à changer la situation. > تُغَيِّرَ / تُغَيِّرِي / تَغْيِيرَ
+Q يَجْدُرُ ___ أَنْ نَسْمَعَ الْجَمِيعَ. [بِـ + nous] = Il conviendrait que nous écoutions tout le monde. > بِنَا / لَنَا / إِلَيْنَا
+Q تَقَعُ الْمَسْؤُولِيَّةُ عَلَى ___ الْبَلَدِيَّةِ. [incomber à] = La responsabilité incombe à la mairie. > عَاتِقِ / عِتْقِ / عَلَاقَةِ
+Q ___ حَقِّكُمْ أَنْ تَعْرِفُوا الْحَقِيقَةَ. = Vous avez le droit de connaître la vérité. > مِنْ / إِلَى / عَنْ
+Q هَذِهِ قَرَارَاتٌ مِنْ ___ أَنْ تُؤَخِّرَ الْعَمَلَ. [شَأْن + elles] = Ce sont des décisions de nature à retarder le travail. > شَأْنِهَا / شَأْنِهِ / شُؤُونُهُمْ

@@ -1,0 +1,17 @@
+// toutes les phrases d'une langue pour les correcteurs : npx tsx textes.ts <lang> <niveau> → /tmp/txt/<lang>.<niveau>.{cible,base}.tsv
+import fs from 'node:fs';
+import { buildCourse, takeErrors } from '/home/user/lingabara/scripts/parse';
+const [lang, level] = process.argv.slice(2);
+const c: any = buildCourse('/home/user/wip', level, lang as any); takeErrors();
+const T: string[] = [], B: string[] = [];
+const cl = (s: string) => s.replace(/\*([^*~]*)(~[^*]*)?\*/g, '$1').replace(/\*/g, '').replace(/\s+/g, ' ').trim();
+if (process.argv[4]) console.log(JSON.stringify(c.units[0].lessons[0], null, 1).slice(0, 2500));
+for (const u of c.units) for (const l of u.lessons) {
+  for (const w of l.words) { T.push(`${l.id}m\t${w.t}`); T.push(`${l.id}\t${cl(w.s)}`); B.push(`${l.id}\t${cl(w.sg)}`); }
+  const g = l.grammar;
+  for (const e of g.ex) { T.push(`${l.id}\t${cl(e.s)}`); B.push(`${l.id}\t${cl(e.g ?? '')}`); }
+  for (const q of g.q) { const a = Array.isArray(q.a) ? q.a[0] : q.a; const opts = q.o ?? []; T.push(`${l.id}\t${cl(q.q.replace('___', String(a ?? opts[0]).split('~')[0]))}`); B.push(`${l.id}\t${cl(q.g ?? '')}`); }
+  if (process.env.TEXTE) for (const x of g.text ?? []) B.push(`${l.id}\t${cl(x)}`);
+}
+fs.mkdirSync('/tmp/txt', { recursive: true });
+fs.writeFileSync(`/tmp/txt/${lang}.${level}.cible.tsv`, T.join('\n')); fs.writeFileSync(`/tmp/txt/${lang}.${level}.base.tsv`, B.join('\n'));

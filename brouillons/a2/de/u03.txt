@@ -1,0 +1,226 @@
+##
+das Mehl | la farine
+Für den Kuchen brauchen wir zweihundert Gramm *Mehl*. | Pour le gâteau, il nous faut deux cents grammes de *farine*.
+die Zwiebel[die Zwiebeln] | l'oignon
+Wegen der *Zwiebeln* muss ich weinen. | Je pleure à cause des *oignons*.
+der Knoblauch | l'ail
+Ich gebe etwas *Knoblauch* in die Pfanne. | Je mets un peu d'*ail* dans la poêle.
+O Ich gebe in die Pfanne etwas Knoblauch.
+der Pfeffer | le poivre
+Möchtest du *Pfeffer* auf den Nudeln? | Tu veux du *poivre* sur les pâtes ?
+O Möchtest du auf den Nudeln Pfeffer?
+die Sahne | la crème
+Zum Kuchen gibt es *Sahne~Schlagsahne~Rahm*. | On sert de la *crème* avec le gâteau.
+der Pilz[die Pilze] | le champignon
+Im Herbst suchen wir im Wald *Pilze*. | En automne, nous cherchons des *champignons* dans la forêt.
+O Im Herbst suchen wir Pilze im Wald.
+die Nudeln[au singulier : die Nudel] | les pâtes
+Die *Nudeln* kochen seit zehn Minuten. | Les *pâtes* cuisent depuis dix minutes.
+der Honig | le miel
+Ich trinke Tee mit *Honig* und Zitrone. | Je bois du thé avec du *miel* et du citron.
+O Ich trinke Tee mit Zitrone und Honig.
+die Zutat[die Zutaten] | l'ingrédient
+Hast du alle *Zutaten* gekauft? | As-tu acheté tous les *ingrédients* ?
+die Erdbeere[die Erdbeeren] | la fraise
+Diese *Erdbeeren* sind süß und saftig. | Ces *fraises* sont sucrées et juteuses.
+O Diese Erdbeeren sind saftig und süß.
+### L'impératif avec « du » : nimm, gib, schneide
+On part de la forme « du » du présent et on enlève **-st** et le pronom.
+T| du machst | mach! | fais !
+T| du nimmst | nimm! | prends !
+T| du gibst | gib! | donne !
+T| du liest, du isst | lies!, iss! | lis !, mange !
+T| du fährst | fahr! (sans ä) | roule !
+T| du schneidest | schneide! (avec -e) | coupe !
+T| sein, haben | sei!, hab! | sois !, aie !
+! Les verbes en **e → i** gardent le i à l'impératif, mais les verbes en **a → ä** perdent le tréma : « nimm! », « fahr! ».
+E *Nimm* zwei Eier. = Prends deux œufs.
+E *Gib* mir bitte das Mehl. = Donne-moi la farine, s'il te plaît.
+O Gib mir das Mehl, bitte.
+E *Schneide* die Zwiebeln klein. = Coupe les oignons en petits morceaux.
+Q ___ das Salz in das Wasser. [geben] = Mets le sel dans l'eau. > Gib / Geb / Gibst
+Q ___ noch ein bisschen! [essen] = Mange encore un peu ! > Iss / Ess / Isst
+Q ___ einen Topf aus dem Schrank. [nehmen] = Prends une marmite dans le placard. > Nimm / Nehm / Nimmst
+Q ___ vorsichtig, der Topf ist heiß! [sein] = Fais attention, la marmite est chaude ! > Sei / Bist / Sein
+Q ___ das Rezept laut vor! [vorlesen] = Lis la recette à voix haute ! > Lies / Les / Liest
+Q ___ das Fenster, bitte! [öffnen] = Ouvre la fenêtre, s'il te plaît ! > Öffne / Öffn / Öffnest
+Q ___ bitte zum Markt! [fahren] = Va au marché, s'il te plaît ! > Fahr~Fahre / Fähr / Fährst
+Q ___ mir beim Kochen! [helfen] = Aide-moi à cuisiner ! > Hilf / Helf / Hilfst
+##
+der Topf[die Töpfe] | la marmite, la casserole
+Stell den großen *Topf~Kochtopf* auf den Herd. | Mets la grande *casserole* sur la cuisinière.
+die Pfanne[die Pfannen] | la poêle
+Gib mir bitte die *Pfanne~Bratpfanne*. | Donne-moi la *poêle*, s'il te plaît.
+O Gib mir die Pfanne, bitte.
+O Gib mir die Pfanne bitte.
+die Schüssel[die Schüsseln] | le saladier
+Schlag die Eier in eine *Schüssel*. | Casse les œufs dans un *saladier*.
+der Deckel[die Deckel] | le couvercle
+Wo ist der *Deckel* von diesem Topf? | Où est le *couvercle* de cette casserole ?
+die Waage[die Waagen] | la balance
+Ohne *Waage~Küchenwaage* ist Backen schwierig. | Sans *balance*, c'est difficile de faire de la pâtisserie.
+der Mixer[die Mixer] | le mixeur
+Der neue *Mixer* ist ziemlich laut. | Le nouveau *mixeur* est assez bruyant.
+die Schürze[die Schürzen] | le tablier
+Mein Vater trägt beim Kochen eine *Schürze*. | Mon père porte un *tablier* pour cuisiner.
+O Mein Vater trägt eine Schürze beim Kochen.
+das Tablett[die Tabletts] | le plateau
+Bring die Gläser auf einem *Tablett*. | Apporte les verres sur un *plateau*.
+O Bring auf einem Tablett die Gläser.
+der Herd[die Herde] | la cuisinière
+Vergiss nicht, den *Herd* auszumachen. | N'oublie pas d'éteindre la *cuisinière*.
+das Feuer[die Feuer] | le feu
+Wir grillen die Würste über dem *Feuer*. | Nous grillons les saucisses sur le *feu*.
+O Wir grillen über dem Feuer die Würste.
+### Zuerst, dann, danach, zum Schluss
+Ces mots donnent l'ordre des étapes. En tête de phrase, ils sont suivis du **verbe**, puis du sujet.
+T| zuerst | d'abord
+T| dann, danach | ensuite, après
+T| schließlich | finalement
+T| zum Schluss | à la fin
+T| Zuerst schneide ich die Zwiebeln. | verbe en deuxième place
+! Dans une consigne, l'impératif prend cette place : « Dann gib das Salz dazu ».
+E *Zuerst* wasche ich das Gemüse. = D'abord, je lave les légumes.
+E *Danach* kommt das Fleisch in die Pfanne. = Ensuite, la viande va dans la poêle.
+E *Zum Schluss* gebe ich Salz dazu. = À la fin, j'ajoute du sel.
+Q ___ schneide ich das Brot, dann esse ich. [d'abord] = D'abord je coupe le pain, puis je mange. > Zuerst~Erst~Zunächst~Als Erstes / Danach / Zum Schluss
+Q Dann ___ wir die Eier in die Schüssel. [geben] = Ensuite, nous mettons les œufs dans le saladier. > geben / gibt / gebt
+Q Zum ___ gibt es Kuchen. = Pour finir, il y a du gâteau. > Schluss / Ende / Schließlich
+Q Zuerst ___ man die Kartoffeln waschen. [müssen] = D'abord, il faut laver les pommes de terre. > muss / müssen / musst
+Q Wir essen, und ___ machen wir einen Spaziergang. [ensuite] = Nous mangeons, et ensuite nous faisons une promenade. > danach~dann~anschließend / zuerst / vorher
+Q Danach ___ ich den Tisch gedeckt. [haben] = Après, j'ai mis la table. > habe / hatten / hat
+Q ___ waren alle satt und zufrieden. [finalement] = Finalement, tout le monde était rassasié et content. > Schließlich~Am Ende~Zum Schluss / Zuerst / Vorher
+Q Dann ___ die Suppe zwanzig Minuten kochen. [müssen] = Ensuite, la soupe doit cuire vingt minutes. > muss / müssen / musst
+##
+schneiden[hat geschnitten] | couper
+*Schneide~Schneid* das Brot mit diesem Messer. | *Coupe* le pain avec ce couteau.
+O Schneide mit diesem Messer das Brot.
+mischen~vermischen | mélanger
+*Misch~Mische~Vermische~Vermisch~Verrühre~Verrühr* den Zucker mit den Eiern. | *Mélange* le sucre avec les œufs.
+O Misch mit den Eiern den Zucker.
+hinzufügen~dazugeben | ajouter
+Am Ende etwas Salz *hinzufügen~dazugeben~zugeben~hinzugeben*. | *Ajouter* un peu de sel à la fin.
+schälen | éplucher
+Kannst du bitte die Kartoffeln *schälen*? | Peux-tu *éplucher* les pommes de terre, s'il te plaît ?
+O Kannst du die Kartoffeln bitte schälen?
+O Kannst du die Kartoffeln schälen bitte?
+kochen{bouillir}[(aussi : cuisiner)] | bouillir
+Das Wasser *kocht~siedet* schon. | L'eau *bout* déjà.
+braten[brät, hat gebraten] | faire frire, rôtir
+Oma *brät* die Kartoffeln in Butter. | Mamie fait *frire* les pommes de terre dans du beurre.
+O Oma brät in Butter die Kartoffeln.
+erhitzen~warm machen | faire chauffer
+*Erhitze~Erwärme~Erhitz~Erwärm* die Milch zwei Minuten lang. | *Fais chauffer* le lait pendant deux minutes.
+O Erhitze zwei Minuten lang die Milch.
+rühren~umrühren | remuer
+Du musst die Soße immer *rühren~umrühren*. | Tu dois *remuer* la sauce sans arrêt.
+O Du musst immer die Soße rühren.
+backen[bäckt ou backt, hat gebacken] | faire cuire au four
+Am Sonntag *backen~machen* wir einen Apfelkuchen. | Dimanche, nous *faisons* un gâteau aux pommes.
+dekorieren | décorer
+Die Kinder *dekorieren~verzieren~schmücken~garnieren* die Torte. | Les enfants *décorent* le gâteau.
+O Die Torte dekorieren die Kinder.
+### Um … zu : pour faire quelque chose
+**Um … zu** + infinitif exprime le but. L'infinitif va à la fin, et **zu** se place juste devant lui.
+T| Ich stehe früh auf, um zu joggen. | je me lève tôt pour courir
+T| um Brot zu kaufen | pour acheter du pain
+T| um die Tür aufzumachen | pour ouvrir la porte
+T| ohne zu fragen | sans demander
+! Avec un verbe à particule, **zu** se glisse au milieu : « auf-zu-machen, ein-zu-kaufen ».
+E Ich brauche ein Messer, *um* Brot *zu* schneiden. = J'ai besoin d'un couteau pour couper du pain.
+E Er kocht, *ohne* das Rezept *zu* lesen. = Il cuisine sans lire la recette.
+E Wir gehen auf den Markt, *um einzukaufen*. = Nous allons au marché pour faire les courses.
+Q Man braucht Eier, ___ einen Kuchen zu backen. [pour] = Il faut des œufs pour faire un gâteau. > um / für / damit
+Q Ich mache Licht, um besser ___ sehen. = J'allume pour mieux voir. > zu / um / für
+Q Er geht in die Küche, um Tee ___. [machen] = Il va à la cuisine pour faire du thé. > zu machen / machen / machen zu
+Q Sie isst, ___ etwas zu sagen. [sans] = Elle mange sans rien dire. > ohne / um / nicht
+Q Ich rufe an, um einen Tisch ___. [reservieren] = J'appelle pour réserver une table. > zu reservieren / reservieren / zureservieren
+Q Wir gehen in die Stadt, um ___. [einkaufen] = Nous allons en ville pour faire des courses. > einzukaufen / zu einkaufen / einkaufen
+Q Er ist früh gekommen, um uns zu ___. [helfen] = Il est venu tôt pour nous aider. > helfen / hilft / geholfen
+Q Öffne den Deckel, um die Suppe ___. [umrühren] = Ouvre le couvercle pour remuer la soupe. > umzurühren / zu umrühren / umrühren
+##
+das Gramm | le gramme
+Dreihundert *Gramm* Käse, bitte. | Trois cents *grammes* de fromage, s'il vous plaît.
+der Liter[die Liter] | le litre
+Koch zwei *Liter* Wasser für die Nudeln. | Fais bouillir deux *litres* d'eau pour les pâtes.
+O Koch für die Nudeln zwei Liter Wasser.
+der Esslöffel[die Esslöffel] | la cuillère à soupe
+Zwei *Esslöffel* Öl reichen. | Deux *cuillères à soupe* d'huile suffisent.
+die Scheibe[die Scheiben] | la tranche
+Möchtest du noch eine *Scheibe* Brot? | Tu veux encore une *tranche* de pain ?
+die Prise[die Prisen] | la pincée
+Eine *Prise* Salz gehört in jeden Kuchen. | Une *pincée* de sel a sa place dans tout gâteau.
+ungefähr~etwa~circa | environ
+Der Kuchen braucht *ungefähr~etwa~circa~rund* vierzig Minuten. | Le gâteau a besoin d'*environ* quarante minutes.
+wiegen[hat gewogen] | peser
+Hast du das Mehl schon *gewogen~abgewogen*? | Tu as déjà *pesé* la farine ?
+O Hast du schon das Mehl gewogen?
+die Portion[die Portionen] | la portion
+Das Rezept reicht für vier *Portionen*. | La recette suffit pour quatre *portions*.
+das Dutzend[die Dutzende] | la douzaine
+Kauf bitte ein *Dutzend* Eier. | Achète une *douzaine* d'œufs, s'il te plaît.
+O Kauf ein Dutzend Eier, bitte.
+die Viertelstunde[die Viertelstunden] | le quart d'heure
+In einer *Viertelstunde* können wir essen. | Dans un *quart d'heure*, nous pourrons manger.
+### Jeder, dieser, welcher et l'adjectif
+**Jeder, dieser, welcher** prennent les mêmes terminaisons que **der, die, das**. L'adjectif qui suit se comporte comme après « der ».
+T| masculin | jeder, dieser, welcher | jeder gute Koch
+T| féminin | jede, diese, welche | diese große Pfanne
+T| neutre | jedes, dieses, welches | dieses scharfe Messer
+T| pluriel | alle, diese, welche | diese frischen Eier
+T| accusatif masculin | jeden, diesen, welchen | diesen kleinen Topf
+! « Jeder » n'existe qu'au singulier. Au pluriel, on dit **alle** + adjectif en -en : « alle neuen Rezepte ».
+E *Welchen* Topf brauchst du? = De quelle casserole as-tu besoin ?
+E Ich backe *jeden* Sonntag. = Je fais un gâteau chaque dimanche.
+E *Diese* rote Schüssel ist kaputt. = Ce saladier rouge est cassé.
+Q ___ Rezept nehmen wir? [welcher] = Quelle recette prenons-nous ? > Welches / Welcher / Welche
+Q ___ Kind bekommt ein Stück Kuchen. [jeder] = Chaque enfant reçoit une part de gâteau. > Jedes / Jeder / Alle
+Q Ich nehme ___ Pfanne hier. [dieser] = Je prends cette poêle-ci. > diese / dieser / dieses
+Q ___ Löffel ist zu klein. [dieser] = Cette cuillère est trop petite. > Dieser / Diese / Dieses
+Q Kennst du ___ Koch? [dieser] = Tu connais ce cuisinier ? > diesen / dieser / diesem
+Q ___ Gäste haben Hunger. [tous] = Tous les invités ont faim. > Alle / Jede / Jeder
+Q Dieses ___ Brot schmeckt gut. [frisch] = Ce pain frais est bon. > frische / frisches / frischen
+Q Er kocht ___ Tag. [jeder] = Il cuisine chaque jour. > jeden / jeder / jede
+##
+bitter | amer
+Der Kaffee ist mir zu *bitter*. | Le café est trop *amer* pour moi.
+sauer | acide
+Zitronensaft schmeckt sehr *sauer*. | Le jus de citron est très *acide*.
+roh | cru
+In Japan isst man oft *rohen* Fisch. | Au Japon, on mange souvent du poisson *cru*.
+O In Japan isst man rohen Fisch oft.
+gekocht | cuit (à l'eau)
+Ich mag *gekochte* Kartoffeln mit Butter. | J'aime les pommes de terre *cuites* à l'eau avec du beurre.
+anbrennen[ist angebrannt] | brûler (au fond de la casserole)
+Oh nein, die Milch ist *angebrannt*! | Oh non, le lait a *brûlé* !
+das Fett[die Fette] | la graisse
+Das Fleisch hat zu viel *Fett*. | La viande a trop de *graisse*.
+riechen[hat gerochen] | sentir (une odeur)
+Hier *riecht~duftet* es nach frischem Brot. | Ça *sent* le pain frais ici.
+der Geschmack[die Geschmäcker] | le goût
+Der *Geschmack* dieser Soße gefällt mir. | Le *goût* de cette sauce me plaît.
+servieren | servir
+Man *serviert* die Suppe mit Brot. | On *sert* la soupe avec du pain.
+O Man serviert mit Brot die Suppe.
+abkühlen | refroidir
+Lass den Kuchen eine Stunde *abkühlen~auskühlen~kalt werden*. | Laisse *refroidir* le gâteau pendant une heure.
+O Lass eine Stunde den Kuchen abkühlen.
+### Ein paar, einige, mehrere, ein wenig
+Ces mots donnent une quantité imprécise.
+T| ein paar Eier | quelques œufs
+T| einige Leute, mehrere Töpfe | quelques personnes, plusieurs casseroles
+T| ein wenig Salz, etwas Salz | un peu de sel
+T| wenig Zeit, wenige Leute | peu de temps, peu de gens
+T| viel Zeit, viele Leute | beaucoup de temps, beaucoup de gens
+! « Ein paar » (minuscule) = quelques. « Ein Paar » (majuscule) = une paire : « ein Paar Schuhe ».
+E Ich brauche noch *ein paar* Tomaten. = J'ai encore besoin de quelques tomates.
+E Gib *ein wenig* Zucker dazu. = Ajoute un peu de sucre.
+E Er hat *mehrere* Rezepte probiert. = Il a essayé plusieurs recettes.
+Q Wir haben nur ___ Milch. [wenig] = Nous avons seulement peu de lait. > wenig / wenige / wenigen
+Q Nur ___ Leute mögen das. [wenig] = Peu de gens aiment ça. > wenige / wenig / weniges
+Q Kaufst du ein ___ Äpfel? [quelques] = Tu achètes quelques pommes ? > paar / viele / einige
+Q Ich habe ___ Kochbücher. [viel] = J'ai beaucoup de livres de cuisine. > viele / viel / vielen
+Q Möchtest du ___ Sahne? [un peu de] = Tu veux un peu de crème ? > etwas~ein wenig~ein bisschen / einige / mehrere
+Q Das kostet zu ___ Zeit. [viel] = Cela prend trop de temps. > viel / viele / vielen
+Q ___ Gäste sind schon da. [quelques] = Quelques invités sont déjà là. > Einige~Ein paar / Etwas / Wenig
+Q Es gibt ___ Möglichkeiten. [plusieurs] = Il y a plusieurs possibilités. > mehrere / mehr / etwas

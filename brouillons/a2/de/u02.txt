@@ -1,0 +1,214 @@
+##
+die Miete[die Mieten] | le loyer
+Die *Miete* beträgt siebenhundert Euro im Monat. | Le *loyer* coûte sept cents euros par mois.
+O Die Miete beträgt im Monat siebenhundert Euro.
+mieten | louer
+Wir möchten eine größere Wohnung *mieten*. | Nous voudrions *louer* un appartement plus grand.
+der Vermieter[die Vermieter] | le propriétaire (qui loue)
+Der *Vermieter~Hausbesitzer~Eigentümer~Besitzer* wohnt im selben Haus. | Le *propriétaire* habite dans le même immeuble.
+der Mieter[die Mieter] | le locataire
+Der neue *Mieter* kommt aus Leipzig. | Le nouveau *locataire* vient de Leipzig.
+das Gebäude[die Gebäude] | le bâtiment
+Dieses *Gebäude* hat sechs Stockwerke. | Ce *bâtiment* a six étages.
+das Stadtviertel~das Viertel[die Stadtviertel] | le quartier
+Unser *Stadtviertel~Viertel~Stadtteil~Quartier* ist ruhig und grün. | Notre *quartier* est calme et vert.
+O Unser Stadtviertel ist grün und ruhig.
+möbliert | meublé
+Ich suche ein *möbliertes* Zimmer. | Je cherche une chambre *meublée*.
+der Quadratmeter[(m²)] | le mètre carré
+Die Wohnung hat sechzig *Quadratmeter*. | L'appartement fait soixante *mètres carrés*.
+der Makler[die Makler] | l'agent immobilier
+Der *Makler~Immobilienmakler* hat uns drei Wohnungen gezeigt. | L'*agent immobilier* nous a montré trois appartements.
+die Wohngemeinschaft[die WG] | la colocation
+Nora wohnt in einer *Wohngemeinschaft~WG* mit drei Studenten. | Nora vit en *colocation* avec trois étudiants.
+### L'adjectif après der, die, das
+Devant un nom, l'adjectif prend une terminaison. Après **der, die, das**, au nominatif, c'est **-e** au singulier et **-en** au pluriel.
+T| masculin | der große Balkon | le grand balcon
+T| féminin | die kleine Küche | la petite cuisine
+T| neutre | das helle Zimmer | la chambre claire
+T| pluriel | die neuen Nachbarn | les nouveaux voisins
+T| accusatif masculin | den großen Balkon | le grand balcon (complément)
+! À l'accusatif, seul le masculin change : « Ich sehe den großen Balkon, die kleine Küche, das helle Zimmer ».
+E Der *neue* Mieter ist nett. = Le nouveau locataire est gentil.
+E Mir gefällt das *große* Fenster. = La grande fenêtre me plaît.
+E Die *alten* Häuser sind schön. = Les vieilles maisons sont belles.
+Q Die ___ Wohnung ist teuer. [neu] = Le nouvel appartement est cher. > neue / neuer / neuen
+Q Der ___ Garten gehört dem Vermieter. [groß] = Le grand jardin appartient au propriétaire. > große / großer / großes
+Q Das ___ Zimmer kostet dreihundert Euro. [klein] = La petite chambre coûte trois cents euros. > kleine / kleines / kleinen
+Q Die ___ Nachbarn sind laut. [jung] = Les jeunes voisins sont bruyants. > jungen / junge / junger
+Q Wir nehmen den ___ Tisch. [rund] = Nous prenons la table ronde. > runden / runde / runder
+Q Ich mag die ___ Küche. [hell] = J'aime la cuisine claire. > helle / hellen / heller
+Q Siehst du das ___ Haus dort? [gelb] = Tu vois la maison jaune là-bas ? > gelbe / gelbes / gelben
+Q Wo sind die ___ Schlüssel? [ander] = Où sont les autres clés ? > anderen / andere / anderer
+##
+die Treppe[die Treppen] | l'escalier
+Ich nehme immer die *Treppe*. | Je prends toujours l'*escalier*.
+O Ich nehme die Treppe immer.
+der Aufzug~der Fahrstuhl~der Lift[die Aufzüge] | l'ascenseur
+Der *Aufzug~Fahrstuhl~Lift* ist seit zwei Wochen kaputt. | L'*ascenseur* est en panne depuis deux semaines.
+O Der Aufzug ist kaputt seit zwei Wochen.
+der Balkon[die Balkone] | le balcon
+Vom *Balkon* sieht man die ganze Stadt. | Du *balcon*, on voit toute la ville.
+die Terrasse[die Terrassen] | la terrasse
+Abends essen wir auf der *Terrasse*. | Le soir, nous mangeons sur la *terrasse*.
+die Decke{le plafond}[die Decken] | le plafond
+Die *Decke~Zimmerdecke* ist in alten Häusern sehr hoch. | Le *plafond* est très haut dans les vieilles maisons.
+die Wand[die Wände] | le mur
+Ich möchte diese *Wand* gelb streichen. | Je voudrais peindre ce *mur* en jaune.
+der Boden~der Fußboden[die Böden] | le sol
+Der *Boden~Fußboden* in der Küche ist kalt. | Le *sol* de la cuisine est froid.
+O Der Boden ist in der Küche kalt.
+der Flur[die Flure] | le couloir
+Das Bad ist am Ende des *Flurs~Flures~Gangs~Ganges~Korridors*. | La salle de bains est au bout du *couloir*.
+der Keller[die Keller] | la cave
+Unsere Fahrräder stehen im *Keller*. | Nos vélos sont à la *cave*.
+die Garage[die Garagen] | le garage
+In der *Garage* ist Platz für zwei Autos. | Il y a de la place pour deux voitures dans le *garage*.
+O In der Garage ist für zwei Autos Platz.
+### L'adjectif après ein, eine, kein, mein
+Après **ein**, qui ne montre pas le genre, c'est l'adjectif qui le montre : **-er** au masculin, **-es** au neutre.
+T| masculin | ein großer Balkon | un grand balcon
+T| féminin | eine kleine Küche | une petite cuisine
+T| neutre | ein helles Zimmer | une chambre claire
+T| pluriel sans article | neue Nachbarn | de nouveaux voisins
+T| pluriel avec kein, mein | meine neuen Nachbarn | mes nouveaux voisins
+! Compare : « der große Balkon » mais « ein großer Balkon » ; « das helle Zimmer » mais « ein helles Zimmer ».
+E Das ist ein *schöner* Balkon. = C'est un beau balcon.
+E Wir haben ein *kleines* Bad. = Nous avons une petite salle de bains.
+E Hier wohnen *nette* Leute. = Des gens sympathiques habitent ici.
+Q Das ist eine ___ Wohnung. [schön] = C'est un bel appartement. > schöne / schöner / schönes
+Q Wir suchen ein ___ Haus. [groß] = Nous cherchons une grande maison. > großes / große / großer
+Q Mein ___ Nachbar spielt Klavier. [neu] = Mon nouveau voisin joue du piano. > neuer / neue / neues
+Q Das ist ein ___ Keller. [dunkel] = C'est une cave sombre. > dunkler / dunkle / dunkles
+Q Dort stehen ___ Bäume. [alt] = Il y a de vieux arbres là-bas. > alte / alten / alter
+Q Meine ___ Möbel sind im Keller. [alt] = Mes vieux meubles sont à la cave. > alten / alte / alter
+Q Haben Sie ein ___ Zimmer? [frei] = Avez-vous une chambre libre ? > freies / freie / freier
+Q Es ist keine ___ Idee. [gut] = Ce n'est pas une bonne idée. > gute / guten / guter
+##
+die Waschmaschine[die Waschmaschinen] | le lave-linge
+Die *Waschmaschine* ist nachts zu laut. | Le *lave-linge* est trop bruyant la nuit.
+der Backofen~der Ofen[die Backöfen] | le four
+Ich stelle den Kuchen in den *Backofen~Ofen*. | Je mets le gâteau au *four*.
+das Waschbecken[die Waschbecken] | le lavabo
+Das *Waschbecken* im Bad ist sehr klein. | Le *lavabo* de la salle de bains est très petit.
+O Das Waschbecken ist im Bad sehr klein.
+der Spiegel[die Spiegel] | le miroir
+Über dem Tisch hängt ein *Spiegel*. | Un *miroir* est accroché au-dessus de la table.
+das Regal[die Regale] | l'étagère
+Meine Bücher stehen in diesem *Regal~Bücherregal*. | Mes livres sont sur cette *étagère*.
+der Teppich[die Teppiche] | le tapis
+Der Hund schläft auf dem *Teppich*. | Le chien dort sur le *tapis*.
+der Vorhang[die Vorhänge] | le rideau
+Mach bitte die *Vorhänge~Gardinen* zu. | Ferme les *rideaux*, s'il te plaît.
+O Mach die Vorhänge bitte zu.
+O Mach die Vorhänge zu, bitte.
+die Heizung[die Heizungen] | le chauffage
+Die *Heizung* funktioniert im Schlafzimmer nicht. | Le *chauffage* ne marche pas dans la chambre.
+O Die Heizung funktioniert nicht im Schlafzimmer.
+der Wasserhahn[die Wasserhähne] | le robinet
+Der *Wasserhahn~Hahn* in der Küche tropft. | Le *robinet* de la cuisine goutte.
+O Der Wasserhahn tropft in der Küche.
+die Steckdose[die Steckdosen] | la prise (électrique)
+Neben dem Bett ist keine *Steckdose*. | Il n'y a pas de *prise* à côté du lit.
+### L'accusatif avec un adjectif : einen großen
+À l'accusatif, seul le masculin change : **einen … -en**. Féminin et neutre restent comme au nominatif.
+T| masculin | Ich habe einen großen Tisch. | j'ai une grande table
+T| féminin | Ich habe eine kleine Küche. | j'ai une petite cuisine
+T| neutre | Ich habe ein helles Zimmer. | j'ai une chambre claire
+T| pluriel | Ich habe schöne Pflanzen. | j'ai de belles plantes
+! Deux fois **-en** au masculin : « ein**en** groß**en** Tisch ».
+E Ich brauche einen *neuen* Teppich. = J'ai besoin d'un nouveau tapis.
+E Wir haben eine *moderne* Küche. = Nous avons une cuisine moderne.
+E Sie kauft ein *großes* Regal. = Elle achète une grande étagère.
+Q Ich suche einen ___ Spiegel. [groß] = Je cherche un grand miroir. > großen / großer / große
+Q Wir haben eine ___ Heizung. [neu] = Nous avons un nouveau chauffage. > neue / neuen / neuer
+Q Er kauft ein ___ Bett. [bequem] = Il achète un lit confortable. > bequemes / bequeme / bequemen
+Q Hast du einen ___ Schrank? [alt] = As-tu une vieille armoire ? > alten / alter / altes
+Q Sie hat ___ Vorhänge gekauft. [blau] = Elle a acheté des rideaux bleus. > blaue / blauen / blauer
+Q Ich möchte keinen ___ Boden. [kalt] = Je ne veux pas de sol froid. > kalten / kalter / kalte
+Q Wir brauchen eine ___ Waschmaschine. [leise] = Nous avons besoin d'un lave-linge silencieux. > leise / leisen / leises
+Q Sie haben ein ___ Bad. [schön] = Ils ont une belle salle de bains. > schönes / schöne / schönen
+##
+laut | bruyant
+Die Straße ist morgens sehr *laut*. | La rue est très *bruyante* le matin.
+hell | lumineux, clair
+Das Wohnzimmer ist den ganzen Tag *hell*. | Le salon est *lumineux* toute la journée.
+dunkel | sombre
+Der Flur ist *dunkel~düster* und schmal. | Le couloir est *sombre* et étroit.
+O Der Flur ist schmal und dunkel.
+modern | moderne
+Ich finde *moderne* Häuser schöner als alte. | Je trouve les maisons *modernes* plus belles que les vieilles.
+bequem | confortable
+Das Sofa ist alt, aber *bequem~komfortabel*. | Le canapé est vieux, mais *confortable*.
+O Das Sofa ist bequem, aber alt.
+eng~schmal | étroit
+Die Treppe ist zu *eng~schmal* für das Sofa. | L'escalier est trop *étroit* pour le canapé.
+breit | large
+Das Bett ist einen Meter sechzig *breit*. | Le lit fait un mètre soixante de *large*.
+der Lärm | le bruit
+Der *Lärm~Krach* der Autos stört mich nicht. | Le *bruit* des voitures ne me dérange pas.
+die Aussicht[die Aussichten] | la vue
+Vom Schlafzimmer hat man eine tolle *Aussicht~Sicht*. | De la chambre, on a une *vue* superbe.
+hoch[hohe, hoher, hohes] | haut
+Der Turm ist hundert Meter *hoch*. | La tour fait cent mètres de *haut*.
+### Où ? ou vers où ? : wo, wohin
+Neuf prépositions changent de cas : **datif** pour le lieu où l'on est (wo?), **accusatif** pour le lieu où l'on va (wohin?).
+T| in, an, auf, über, unter | dans, à, sur, au-dessus, sous
+T| vor, hinter, neben, zwischen | devant, derrière, à côté, entre
+T| wo? + datif | Das Bild hängt an der Wand.
+T| wohin? + accusatif | Ich hänge das Bild an die Wand.
+T| contractions | im, ins, am, ans
+! Il ne suffit pas de bouger : « Ich laufe im Park » (je cours dans le parc) reste au datif, car on ne change pas de lieu.
+E Der Teppich liegt *im* Wohnzimmer. = Le tapis est dans le salon.
+E Ich lege den Teppich *ins* Wohnzimmer. = Je mets le tapis dans le salon.
+E Die Katze springt *auf den* Tisch. = Le chat saute sur la table.
+Q Das Bild hängt an ___ Wand. [der, die, das] = Le tableau est accroché au mur. > der / die / den
+Q Stell die Lampe neben ___ Bett. [der, die, das] = Mets la lampe à côté du lit. > das / dem / der
+Q Die Schuhe stehen unter ___ Stuhl. [der, die, das] = Les chaussures sont sous la chaise. > dem / den / der
+Q Wir gehen auf ___ Balkon. [der, die, das] = Nous allons sur le balcon. > den / dem / der
+Q ___ hängst du den Spiegel? [où] = Où accroches-tu le miroir ? > Wohin / Wo / Woher
+Q Ich sitze gern auf ___ Terrasse. [der, die, das] = J'aime être assis sur la terrasse. > der / die / dem
+Q Er stellt das Auto in ___ Garage. [der, die, das] = Il met la voiture au garage. > die / der / das
+Q ___ steht das Regal? [où] = Où est l'étagère ? > Wo / Wohin / Woher
+##
+der Vertrag~der Mietvertrag[die Verträge] | le contrat
+Der *Vertrag~Mietvertrag* läuft drei Jahre. | Le *contrat* court sur trois ans.
+unterschreiben[hat unterschrieben] | signer
+Bitte *unterschreiben~unterzeichnen* Sie hier unten. | *Signez* ici en bas, s'il vous plaît.
+die Kaution[die Kautionen] | la caution
+Die *Kaution* beträgt zwei Monatsmieten. | La *caution* est de deux mois de loyer.
+der Umzug[die Umzüge] | le déménagement
+Beim *Umzug* haben uns Freunde geholfen. | Des amis nous ont aidés pour le *déménagement*.
+O Beim Umzug haben Freunde uns geholfen.
+der Karton~die Kiste[die Kartons] | le carton
+Ich habe zwanzig *Kartons~Kisten~Umzugskartons* mit Büchern gepackt. | J'ai rempli vingt *cartons* de livres.
+einziehen[ist eingezogen] | emménager
+Wir möchten im März *einziehen*. | Nous voudrions *emménager* en mars.
+reparieren | réparer
+Der Vermieter muss die Heizung *reparieren*. | Le propriétaire doit *réparer* le chauffage.
+die Möbel[au pluriel] | les meubles
+Unsere *Möbel* kommen erst morgen. | Nos *meubles* n'arrivent que demain.
+O Unsere Möbel kommen morgen erst.
+die Nebenkosten[au pluriel] | les charges
+Sind die *Nebenkosten* in der Miete enthalten? | Les *charges* sont-elles comprises dans le loyer ?
+O Sind in der Miete die Nebenkosten enthalten?
+der Strom | l'électricité
+Den *Strom* zahlen wir selbst. | L'*électricité*, nous la payons nous-mêmes.
+### Stehen, liegen, stellen, legen
+Pour dire où est une chose, l'allemand précise sa position. Chaque verbe de position a un verbe d'action.
+T| stehen (être debout) + datif | stellen (poser debout) + accusatif
+T| liegen (être couché) + datif | legen (poser à plat) + accusatif
+T| sitzen (être assis) + datif | setzen (asseoir) + accusatif
+T| hängen (être accroché) + datif | hängen (accrocher) + accusatif
+! « Stellen » et « legen » sont réguliers : « gestellt, gelegt ». « Stehen » et « liegen » sont forts : « gestanden, gelegen ».
+E Die Flasche *steht* auf dem Tisch. = La bouteille est sur la table.
+E Ich *stelle* die Flasche auf den Tisch. = Je pose la bouteille sur la table.
+E Das Buch *liegt* auf dem Bett. = Le livre est sur le lit.
+Q Der Teppich ___ auf dem Boden. [liegen] = Le tapis est par terre. > liegt / legt / steht
+Q ___ du bitte die Gläser in den Schrank? [stellen] = Tu mets les verres dans le placard, s'il te plaît ? > Stellst / Stehst / Liegst
+Q Der Schrank ___ im Flur. [stehen] = L'armoire est dans le couloir. > steht / stellt / legt
+Q Ich ___ das Handy auf den Tisch. [legen] = Je pose le portable sur la table. > lege / liege / stehe
+Q Das Foto ___ an der Wand. [hängen] = La photo est accrochée au mur. > hängt / hängst / legt
+Q Wir haben das Bett ans Fenster ___. [stellen] = Nous avons mis le lit près de la fenêtre. > gestellt / gestanden / gelegen
+Q Die Katze ___ auf dem Sofa und schläft. [liegen] = Le chat est couché sur le canapé et dort. > liegt / legt / stellt
+Q Setz dich ___ den Stuhl! = Assieds-toi sur la chaise ! > auf / an / im

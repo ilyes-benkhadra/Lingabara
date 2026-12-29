@@ -1,0 +1,12 @@
+// rep.ts <langue> <niveau> [u01 u02…] : chaque phrase à trou écrite avec toutes les réponses acceptées, pour chercher celles qui manquent
+import { buildCourse, takeErrors } from '/home/user/lingabara/scripts/parse';
+import { splitMarked, plain } from '/home/user/lingabara/src/engine/text';
+const [lang, lv, ...us] = process.argv.slice(2) as any[];
+const root = process.env.ROOT ?? (lv === 'a2' || lv === 'a1' ? '/home/user/lingabara/content' : '/home/user/wip');
+const c = buildCourse(root, lv, lang); takeErrors();
+const nh = (s: string) => lang === 'ar' && !process.env.H ? s.replace(/[\u064B-\u0652\u0670]/g, '') : s;
+for (const u of c.units) if (!us.length || us.includes(u.id)) for (const l of u.lessons) {
+  console.log(`== ${l.id}`);
+  for (const w of l.words) { const [a, m, b] = splitMarked(w.s); console.log(nh(`${a}«${[m, ...(w.m ?? []), ...(w.h ?? []).map((x) => '=' + x)].join('~')}»${b}`) + ` | ${w.sg}`); }
+  for (const q of l.grammar.q) if (q.c) console.log(nh('G ' + q.q.replace('___', `«${[q.o[0], ...(q.a ?? [])].join('~')}»`) + ` [${q.c}]`) + ` = ${q.g}` + nh(` // ${q.o.slice(1).join(' / ')}`));
+}

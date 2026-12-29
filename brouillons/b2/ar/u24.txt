@@ -1,0 +1,195 @@
+##
+الْجَدْوَل[الْجَدَاوِل] | le tableau (de données)
+قَرَأَ جَدِّي *الْجَدْوَلَ* مِنَ الْيَمِينِ إِلَى الْيَسَارِ فَصَارَ غَنِيًّا. | Mon grand-père a lu le *tableau* de droite à gauche et il est devenu riche.
+الِاسْتِطْلَاع[الِاسْتِطْلَاعَات] | le sondage
+حَسَبَ *اسْتِطْلَاعٍ* فِي مَطْبَخِنَا يُفَضِّلُ الْجَمِيعُ الْحَلْوَى عَلَى السَّبَانِخِ. | Selon un *sondage* réalisé dans notre cuisine, tout le monde préfère les gâteaux aux épinards.
+الْمُنْحَنَى[الْمُنْحَنَيَات] | la courbe
+رَسَمَ ابْنِي *مُنْحَنَى* جُوعِهِ عَلَى الْجِدَارِ وَوَصَلَ إِلَى السَّقْفِ. | Mon fils a dessiné la *courbe* de sa faim sur le mur, et elle est arrivée au plafond.
+الْفِئَةُ الْعُمْرِيَّة[الْفِئَاتُ الْعُمْرِيَّة] | la tranche d'âge
+تَنْتَمِي جَدَّتِي إِلَى *الْفِئَةِ الْعُمْرِيَّةِ~الشَّرِيحَةِ الْعُمْرِيَّةِ* الَّتِي لَا تَقُولُ عُمْرَهَا. | Ma grand-mère appartient à la *tranche d'âge* qui ne dit pas son âge.
+تَمْثِيلِيٌّ | représentatif
+سَأَلُوا ثَلَاثَةَ قِطَطٍ فَقَطْ وَقَالُوا إِنَّ الْعَيِّنَةَ *تَمْثِيلِيَّةٌ*. | Ils n'ont interrogé que trois chats et ont dit que l'échantillon était *représentatif*.
+الْمَرْتَبَة[الْمَرَاتِب] | le rang, la place
+يَحْتَلُّ حَيُّنَا *الْمَرْتَبَةَ~الْمَرْكَزَ* الْأُولَى فِي عَدَدِ الدِّيكَةِ. | Notre quartier occupe le premier *rang* pour le nombre de coqs.
+إِجْمَالِيٌّ | total, global
+الْعَدَدُ *الْإِجْمَالِيُّ~الْكُلِّيُّ* لِلْجَوَارِبِ الضَّائِعَةِ فِي بَيْتِنَا هُوَ سَبْعَةٌ وَأَرْبَعُونَ. | Le nombre *total* de chaussettes perdues chez nous est de quarante-sept.
+التَّوْزِيع | la répartition
+يُظْهِرُ الرَّسْمُ الْبَيَانِيُّ *تَوْزِيعَ~تَقْسِيمَ* الْأَعْمَالِ الْمَنْزِلِيَّةِ وَلَوْنِي غَائِبٌ عَنْهُ. | Le graphique montre la *répartition* des tâches ménagères, et ma couleur en est absente.
+التَّعْدَاد | le recensement
+فِي *تَعْدَادِ~إِحْصَاءِ* السُّكَّانِ كَتَبَ عَمِّي أَسْمَاءَ أَبْقَارِهِ أَيْضًا. | Au *recensement* de la population, mon oncle a aussi écrit le nom de ses vaches.
+الْمُسْتَجْوَب[الْمُسْتَجْوَبُونَ] | la personne interrogée
+أَجَابَ نِصْفُ *الْمُسْتَجْوَبِينَ* بِنَعَمْ وَنَامَ النِّصْفُ الْآخَرُ. | La moitié des *personnes interrogées* a répondu oui, et l'autre moitié s'est endormie.
+### Un sur cinq : وَاحِدٌ مِنْ كُلِّ خَمْسَةٍ
+Pour lire une **proportion**, on emploie مِنْ كُلِّ ou مِنْ أَصْلِ devant le nombre total.
+T| Un sur quatre | **وَاحِدٌ مِنْ كُلِّ أَرْبَعَةٍ** | un sur quatre
+T| Avec le nom, au masculin | **شَخْصٌ مِنْ كُلِّ ثَلَاثَةٍ** | une personne sur trois
+T| Avec le nom, au féminin | **اِمْرَأَةٌ مِنْ كُلِّ خَمْسٍ** | une femme sur cinq
+T| Sur un total de | **سَبْعَةٌ مِنْ أَصْلِ عَشَرَةٍ** | sept sur dix
+! Le nombre suit la règle habituelle : avec **ة** si l'on compte du masculin (رِجَال : **ثَلَاثَةٍ**), sans ة si l'on compte du féminin (نِسَاء : **ثَلَاثٍ**).
+E يَشْخَرُ *شَخْصٌ مِنْ كُلِّ ثَلَاثَةٍ* وَهُوَ دَائِمًا فِي غُرْفَتِي. = Une personne sur trois ronfle, et elle est toujours dans ma chambre.
+E رَفَضَ *تِسْعَةُ أَطْفَالٍ مِنْ أَصْلِ عَشَرَةٍ* الْقَرْنَبِيطَ وَنَامَ الْعَاشِرُ. = Neuf enfants sur dix ont refusé le chou-fleur, et le dixième dormait.
+E *جَوْرَبٌ مِنْ كُلِّ اثْنَيْنِ* يَخْتَفِي فِي الْغَسَّالَةِ. = Une chaussette sur deux disparaît dans la machine à laver.
+Q وَاحِدٌ مِنْ ___ خَمْسَةٍ لَا يَقْرَأُ. = Un sur cinq ne lit pas. > كُلِّ / كِلَا / كُلُّهُمْ
+Q طَالِبٌ مِنْ كُلِّ ___ يَعْمَلُ لَيْلًا. [quatre] = Un étudiant sur quatre travaille la nuit. > أَرْبَعَةٍ / أَرْبَعٍ / الرَّابِعِ
+Q اِمْرَأَةٌ مِنْ كُلِّ ___ تَقُودُ شَاحِنَةً. [dix] = Une femme sur dix conduit un camion. > عَشْرٍ / عَشَرَةٍ / الْعَاشِرَةِ
+Q وَافَقَ ثَمَانِيَةٌ مِنْ ___ عَشَرَةٍ. [sur un total de] = Huit sur dix ont accepté. > أَصْلِ~كُلِّ / وَسَطِ / أَجْلِ
+Q بَيْتٌ ___ كُلِّ ثَلَاثَةٍ فَارِغٌ. = Une maison sur trois est vide. > مِنْ / عَلَى / إِلَى
+Q سَيَّارَةٌ مِنْ كُلِّ ___ حَمْرَاءُ. [cinq] = Une voiture sur cinq est rouge. > خَمْسٍ / خَمْسَةٍ / خَامِسٍ
+Q ثَلَاثَةُ ___ مِنْ أَصْلِ تِسْعَةٍ نَجَحُوا. [طَالِب, pluriel] = Trois étudiants sur neuf ont réussi. > طُلَّابٍ / طَالِبٍ / الطَّالِبَانِ
+Q نَجَحَتْ سَبْعُ بَنَاتٍ مِنْ أَصْلِ ___. [huit] = Sept filles sur huit ont réussi. > ثَمَانٍ / ثَمَانِيَةٍ / الثَّامِنَةِ
+##
+الذِّرْوَة[الذُّرَى] | le pic, le sommet
+بَلَغَ ضَحِكُ الْأَطْفَالِ *ذِرْوَتَهُ~أَوْجَهُ~قِمَّتَهُ* حِينَ سَقَطَ سِرْوَالُ الْمُدِيرِ. | Le rire des enfants a atteint son *pic* quand le pantalon du directeur est tombé.
+طَفِيفٌ | léger, faible (variation)
+سَجَّلْنَا انْخِفَاضًا *طَفِيفًا~بَسِيطًا~خَفِيفًا* فِي عَدَدِ الْأَسْئِلَةِ بَعْدَ نَوْمِ ابْنَتِي. | Nous avons enregistré une *légère* baisse du nombre de questions après le coucher de ma fille.
+مَلْحُوظٌ | notable, sensible
+هُنَاكَ تَحَسُّنٌ *مَلْحُوظٌ* فِي طَبْخِ أَبِي فَقَدْ صَارَ الدُّخَانُ أَبْيَضَ. | Il y a une amélioration *notable* dans la cuisine de mon père : la fumée est devenue blanche.
+التَّذَبْذُب[التَّذَبْذُبَات] | la fluctuation
+يُقْلِقُ *تَذَبْذُبُ~تَقَلُّبُ* سِعْرِ الشُّوكُولَاتَةِ أُخْتِي أَكْثَرَ مِنَ الِامْتِحَانَاتِ. | La *fluctuation* du prix du chocolat inquiète plus ma sœur que les examens.
+الرُّكُود | la stagnation
+بَعْدَ سَنَوَاتٍ مِنَ *الرُّكُودِ* بَاعَ خَالِي مِظَلَّةً وَاحِدَةً فِي الصَّيْفِ. | Après des années de *stagnation*, mon oncle a vendu un parapluie, en été.
+مُطَّرِدٌ | constant, continu (évolution)
+مِعْدَةُ جَدِّي فِي نُمُوٍّ *مُطَّرِدٍ~مُسْتَمِرٍّ~مُتَوَاصِلٍ* مُنْذُ أَنْ تَقَاعَدَ. | L'estomac de mon grand-père est en croissance *constante* depuis sa retraite.
+الْحَضِيض | le point le plus bas
+وَصَلَ رَصِيدِي إِلَى *الْحَضِيضِ~الْقَاعِ* فَوَجَدَ هُنَاكَ رَصِيدَ أَخِي. | Mon solde est tombé au *plus bas* et y a retrouvé celui de mon frère.
+تَقَلَّصَ | se réduire, rétrécir
+*تَقَلَّصَ~اِنْكَمَشَ* قَمِيصِي فِي الْغَسَّالَةِ فَصَارَ يُنَاسِبُ الْقِطَّ. | Ma chemise a *rétréci* dans la machine à laver et va maintenant au chat.
+تَبَاطَأَ | ralentir (d'une évolution)
+*تَبَاطَأَ* نُمُوُّ الشَّرِكَةِ بَعْدَ أَنِ اشْتَرَى الْمُدِيرُ أَرَائِكَ مُرِيحَةً. | La croissance de l'entreprise a *ralenti* après que le directeur a acheté des canapés confortables.
+تَسَارَعَ | s'accélérer
+*تَسَارَعَتِ* الْمَبِيعَاتُ قَبْلَ الْعِيدِ وَتَسَارَعَتْ دَقَّاتُ قَلْبِ أَبِي. | Les ventes se sont *accélérées* avant la fête, et les battements de cœur de mon père aussi.
+### Atteindre, dépasser, varier entre : بَلَغَ, تَجَاوَزَ, تَرَاوَحَ
+Pour commenter un **chiffre**, on choisit un verbe précis ; plusieurs prennent un complément direct.
+T| Atteindre, s'élever à | **بَلَغَ** + direct | بَلَغَ السِّعْرُ مِئَةَ يُورُو
+T| Dépasser | **تَجَاوَزَ** + direct | تَجَاوَزَ الْعَدَدُ الْأَلْفَ
+T| Varier entre… et | **تَرَاوَحَ بَيْنَ… وَ** | يَتَرَاوَحُ بَيْنَ خَمْسَةٍ وَعَشَرَةٍ
+T| Passer de… à | **اِنْتَقَلَ مِنْ… إِلَى** | اِنْتَقَلَ مِنْ عَشَرَةٍ إِلَى مِئَةٍ
+! بَلَغَ et تَجَاوَزَ se construisent **sans préposition** : بَلَغَ **أَلْفًا**. Pour l'ampleur du changement, on emploie **بِـ** : اِرْتَفَعَ **بِـ**عَشَرَةٍ, il a augmenté **de** dix.
+E *بَلَغَ* عَدَدُ الْكَعْكَاتِ عِشْرِينَ ثُمَّ مَرَّ أَخِي. = Le nombre de gâteaux a atteint vingt, puis mon frère est passé.
+E *يَتَرَاوَحُ* نَوْمُ ابْنِي *بَيْنَ* سَاعَتَيْنِ *وَثَلَاثٍ* وَنَوْمِي بَيْنَ دَقِيقَتَيْنِ وَثَلَاثٍ. = Le sommeil de mon fils varie entre deux et trois heures, et le mien entre deux et trois minutes.
+E *تَجَاوَزَتْ* دَرَجَةُ الْحَرَارَةِ الْأَرْبَعِينَ فَتَجَاوَزَتْ جَدَّتِي حُدُودَ الصَّبْرِ. = La température a dépassé les quarante degrés, et ma grand-mère, les limites de la patience.
+Q قَدْ ___ الْعَدَدُ خَمْسِينَ. [بَلَغَ, présent] = Le nombre atteindra peut-être cinquante. > يَبْلُغُ / الْبُلُوغُ / بَالِغَةٌ
+Q تَجَاوَزَ السِّعْرُ ___. [مِئَة, la] = Le prix a dépassé la centaine. > الْمِئَةَ / عَنِ الْمِئَةِ / فِي الْمِئَةِ
+Q يَتَرَاوَحُ الْعُمْرُ ___ عَشْرٍ وَعِشْرِينَ سَنَةً. = L'âge varie entre dix et vingt ans. > بَيْنَ / مِنْ / إِلَى
+Q اِنْتَقَلَتِ النِّسْبَةُ مِنَ الثُّلُثِ ___ النِّصْفِ. = La proportion est passée du tiers à la moitié. > إِلَى / عَلَى / بِـ
+Q اِرْتَفَعَ الْإِيجَارُ ___ يُورُو. [بِـ + مِئَة] = Le loyer a augmenté de cent euros. > بِمِئَةِ / الْمِئَةُ / إِلَى مِئَةِ
+Q ___ الْأَسْعَارُ بَيْنَ عَشَرَةٍ وَمِئَةٍ. [تَرَاوَحَ, présent] = Les prix varient entre dix et cent. > تَتَرَاوَحُ / التَّرَاوُحُ / يَتَرَاوَحُونَ
+Q لَمْ ___ عَدَدُهُمُ الْعَشَرَةَ. [تَجَاوَزَ, présent] = Leur nombre n'a pas dépassé dix. > يَتَجَاوَزْ / تَجَاوَزَ / تَتَجَاوَزُوا
+Q كَمْ ___ الْمَجْمُوعُ؟ [بَلَغَ, présent] = À combien s'élève le total ? > يَبْلُغُ / بُلُوغُ / نَبْلُغُ
+##
+سَاوَى | égaler, valoir
+لَا شَيْءَ *يُسَاوِي~يُعَادِلُ* كَأْسَ شَايٍ مَعَ جَارَةٍ تَعْرِفُ كُلَّ شَيْءٍ. | Rien ne *vaut* un verre de thé avec une voisine qui sait tout.
+مُمَاثِلٌ | similaire, identique
+يَلْبَسُ التَّوْأَمَانِ مَلَابِسَ *مُمَاثِلَةً~مُتَشَابِهَةً~مُتَمَاثِلَةً* وَيَأْكُلَانِ حِصَّتِي بِالسُّرْعَةِ نَفْسِهَا. | Les jumeaux portent des vêtements *similaires* et mangent ma part à la même vitesse.
+تَفَوَّقَ عَلَى | surpasser
+*تَفَوَّقَتِ~تَقَدَّمَتِ* السُّلَحْفَاةُ عَلَى أَخِي فِي سِبَاقِ الذَّهَابِ إِلَى الْمَدْرَسَةِ. | La tortue a *surpassé* mon frère dans la course pour aller à l'école.
+شَاسِعٌ | immense
+بَيْنَ وَعْدِ السَّبَّاكِ وَوُصُولِهِ فَرْقٌ *شَاسِعٌ~كَبِيرٌ~هَائِلٌ*. | Entre la promesse du plombier et son arrivée, il y a un écart *immense*.
+ضَئِيلٌ | infime, dérisoire
+رَبِحَ الْحِمَارُ السِّبَاقَ بِفَارِقٍ *ضَئِيلٍ~بَسِيطٍ~طَفِيفٍ* هُوَ طُولُ أُذُنَيْهِ. | L'âne a gagné la course avec une avance *infime* : la longueur de ses oreilles.
+مُتَقَارِبٌ | proche, voisin (résultat)
+كَانَتِ النَّتَائِجُ *مُتَقَارِبَةً~قَرِيبَةً* جِدًّا فَأَعَدْنَا عَدَّ الزَّيْتُونِ. | Les résultats étaient si *proches* que nous avons recompté les olives.
+الصَّدَارَة | la première place, la tête (du classement)
+تَحْتَلُّ جَدَّتِي *الصَّدَارَةَ* فِي بُطُولَةِ الدُّومِينُو مُنْذُ أَرْبَعِينَ سَنَةً. | Ma grand-mère occupe la *première place* du championnat de dominos depuis quarante ans.
+عَلَى التَّوَالِي | respectivement
+يَأْكُلُ أَخَوَايَ أَرْبَعَ بَيْضَاتٍ وَسِتًّا *عَلَى التَّوَالِي* وَتَبْكِي الدَّجَاجَةُ. | Mes deux frères mangent *respectivement* quatre et six œufs, et la poule pleure.
+الْكَثَافَة | la densité
+*كَثَافَةُ* السُّكَّانِ فِي غُرْفَتِي عَالِيَةٌ بِسَبَبِ الدُّمَى. | La *densité* de population de ma chambre est élevée à cause des peluches.
+نَصِيبُ الْفَرْدِ | la part par personne
+كَانَ *نَصِيبُ الْفَرْدِ~نَصِيبُ الشَّخْصِ* مِنَ الْبِيتْزَا قِطْعَةً وَنِصْفَ زَيْتُونَةٍ. | La *part par personne* était d'un morceau de pizza et une demi-olive.
+### Trois fois plus : ثَلَاثَةُ أَضْعَافِ, مُقَارَنَةً بِـ
+Pour **comparer** deux quantités, on emploie ضِعْفُ et son pluriel **أَضْعَافٌ**.
+T| Le double de | **ضِعْفُ** + génitif | ضِعْفُ الْعَدَدِ
+T| Trois fois (autant que) | **ثَلَاثَةُ أَضْعَافِ** + génitif | ثَلَاثَةُ أَضْعَافِ السِّعْرِ
+T| Être multiplié par quatre | **تَضَاعَفَ أَرْبَعَ مَرَّاتٍ** | تَضَاعَفَ الْعَدَدُ أَرْبَعَ مَرَّاتٍ
+T| Par rapport à | **مُقَارَنَةً بِـ** | مُقَارَنَةً بِالْعَامِ الْمَاضِي
+! ضِعْفٌ est **masculin** : le nombre prend donc **ة**, **خَمْسَةُ** أَضْعَافٍ. Mais مَرَّةٌ est féminin : **خَمْسُ** مَرَّاتٍ.
+E دَفَعَ أَبِي *ثَلَاثَةَ أَضْعَافِ* الثَّمَنِ لِأَنَّ الْبَائِعَ مَدَحَ شَارِبَهُ. = Mon père a payé trois fois le prix parce que le vendeur avait complimenté sa moustache.
+E يَنَامُ الْقِطُّ *ضِعْفَ* مَا أَنَامُ وَيَشْتَكِي أَكْثَرَ مِنِّي. = Le chat dort deux fois plus que moi et se plaint davantage.
+E *مُقَارَنَةً بِجَارِنَا* نَحْنُ عَائِلَةٌ هَادِئَةٌ جِدًّا مَعَ أَنَّ عِنْدَنَا طَبْلًا. = Comparés à notre voisin, nous sommes une famille très calme, bien que nous ayons un tambour.
+Q هَذَا أَغْلَى بِثَلَاثَةِ ___. [ضِعْف, pluriel] = C'est trois fois plus cher. > أَضْعَافٍ / ضِعْفٍ / الضُّعَفَاءِ
+Q يَرْبَحُ ___ أَضْعَافِ رَاتِبِي. [quatre] = Il gagne quatre fois mon salaire. > أَرْبَعَةَ / أَرْبَعَ / الرُّبْعَ
+Q ___ بِالسَّنَةِ الْمَاضِيَةِ، الطَّقْسُ أَبْرَدُ. [قَارَنَ, nom d'action] = Par rapport à l'année dernière, il fait plus froid. > مُقَارَنَةً~بِالْمُقَارَنَةِ / قَارِنُوا / مُقَارِنُونَ
+Q تَضَاعَفَ الْعَدَدُ خَمْسَ ___. [مَرَّة, pluriel] = Le nombre a été multiplié par cinq. > مَرَّاتٍ / مَرَّةً / الْمُرُورِ
+Q مِسَاحَةُ الْبَيْتِ الْجَدِيدِ ___ مِسَاحَةِ الْقَدِيمِ. [le double de] = La surface de la nouvelle maison est le double de celle de l'ancienne. > ضِعْفُ / تَضَاعَفَ / ضَعِيفُ
+Q عَدَدُهُمْ عَشَرَةُ ___ عَدَدِنَا. [ضِعْف, pluriel] = Ils sont dix fois plus nombreux que nous. > أَضْعَافِ / ضِعْفِ / ضُعَفَاءِ
+Q مُقَارَنَةً ___، أَنَا طَوِيلَةٌ. [بِـ + toi, homme] = Comparée à toi, je suis grande. > بِكَ / إِلَيْكَ / عَنْكَ
+Q ___ الْمَبِيعَاتُ مَرَّتَيْنِ. [تَضَاعَفَ, passé] = Les ventes ont doublé. > تَضَاعَفَتِ / التَّضَاعُفُ / تَضَاعَفُوا
+##
+عَزَا إِلَى | attribuer à
+*يَعْزُو~يُرْجِعُ~يَنْسُبُ* الْخُبَرَاءُ ارْتِفَاعَ الضَّجِيجِ إِلَى وُصُولِ ابْنِ أَخِي. | Les experts *attribuent* la hausse du bruit à l'arrivée de mon neveu.
+الِارْتِبَاط | la corrélation, le lien
+هُنَاكَ *ارْتِبَاطٌ~عَلَاقَةٌ~تَرَابُطٌ* وَاضِحٌ بَيْنَ الْمَطَرِ وَالْيَوْمِ الَّذِي أَغْسِلُ فِيهِ السَّيَّارَةَ. | Il y a une *corrélation* nette entre la pluie et le jour où je lave la voiture.
+مَوْسِمِيٌّ | saisonnier
+كَسَلُ أَخِي لَيْسَ *مَوْسِمِيًّا* فَهُوَ يَسْتَمِرُّ فِي الْفُصُولِ الْأَرْبَعَةِ. | La paresse de mon frère n'est pas *saisonnière* : elle dure les quatre saisons.
+الْإِقْبَال | l'engouement, l'affluence
+كَانَ *الْإِقْبَالُ* عَلَى دَرْسِ الْقَيْلُولَةِ أَكْبَرَ مِنَ الْمُتَوَقَّعِ. | L'*engouement* pour le cours de sieste a dépassé les prévisions.
+الِانْكِمَاش | la contraction, le recul (économique)
+بَعْدَ *انْكِمَاشِ~تَرَاجُعِ* السُّوقِ صَارَ بَائِعُ الْبُوظَةِ يَبِيعُ الْحَسَاءَ. | Après la *contraction* du marché, le glacier s'est mis à vendre de la soupe.
+اِنْعَكَسَ عَلَى | se répercuter sur
+*اِنْعَكَسَتْ~أَثَّرَتْ* خَسَارَةُ الْفَرِيقِ عَلَى طَعْمِ الْعَشَاءِ فِي بَيْتِنَا. | La défaite de l'équipe *s'est répercutée* sur le goût du dîner chez nous.
+عَابِرٌ | passager, éphémère
+قَالَ إِنَّ حُبَّ الْبُوقِ *عَابِرٌ~مُؤَقَّتٌ* وَمَا زَالَ يَعْزِفُ مُنْذُ عَامَيْنِ. | Il a dit que l'amour de la trompette était *passager*, et il joue encore depuis deux ans.
+عَلَى الْمَدَى الطَّوِيلِ | à long terme
+*عَلَى الْمَدَى الطَّوِيلِ~عَلَى الْمَدَى الْبَعِيدِ* سَأَصِيرُ رِيَاضِيًّا وَالْيَوْمَ سَآكُلُ كَعْكَةً. | *À long terme*, je deviendrai sportif ; aujourd'hui, je mangerai un gâteau.
+تَرَسَّخَ | s'ancrer, s'enraciner
+*تَرَسَّخَتْ* عَادَةُ الشَّايِ عِنْدَنَا حَتَّى إِنَّ السَّمَكَ يَنْتَظِرُ الرَّابِعَةَ. | L'habitude du thé s'est si bien *ancrée* chez nous que même les poissons attendent quatre heures.
+بِنْيَوِيٌّ | structurel
+قَالَ الْمُهَنْدِسُ إِنَّ الْمُشْكِلَةَ *بِنْيَوِيَّةٌ* لِأَنَّ الْبُرْجَ مِنْ بِسْكُوِيتٍ. | L'ingénieur a dit que le problème était *structurel*, car la tour était en biscuits.
+### En hausse constante : فِي تَزَايُدٍ, آخِذٌ فِي
+Pour décrire une **tendance** en cours, l'arabe préfère souvent un nom ou un participe au verbe.
+T| En hausse, en baisse | **فِي تَزَايُدٍ**, **فِي تَرَاجُعٍ** | الْعَدَدُ فِي تَزَايُدٍ
+T| Être en train de monter | **آخِذٌ فِي** + nom d'action | السِّعْرُ آخِذٌ فِي الِارْتِفَاعِ
+T| De plus en plus | **يَزْدَادُ** + nom à l'accusatif | يَزْدَادُ الطَّقْسُ بَرْدًا
+T| D'année en année | **سَنَةً بَعْدَ سَنَةٍ** | يَوْمًا بَعْدَ يَوْمٍ
+! آخِذٌ est un participe : il **s'accorde**, الْأَسْعَارُ **آخِذَةٌ** فِي الِارْتِفَاعِ. Après يَزْدَادُ, le nom est **indéfini à l'accusatif** : يَزْدَادُ **صُعُوبَةً**.
+E عَدَدُ الْقِطَطِ فِي حَيِّنَا *فِي تَزَايُدٍ* وَعَدَدُ السَّمَكِ فِي تَرَاجُعٍ. = Le nombre de chats dans notre quartier est en hausse, et celui des poissons en baisse.
+E شَعْرُ أَبِي *آخِذٌ فِي* الِاخْتِفَاءِ وَأُذُنَاهُ آخِذَتَانِ فِي الظُّهُورِ. = Les cheveux de mon père sont en train de disparaître, et ses oreilles d'apparaître.
+E *تَزْدَادُ* جَدَّتِي *ذَكَاءً* سَنَةً بَعْدَ سَنَةٍ وَأَزْدَادُ أَنَا وَزْنًا. = Ma grand-mère devient plus intelligente d'année en année, et moi, plus gros.
+Q الْأَسْعَارُ فِي ___ مُسْتَمِرٍّ. [« hausse »] = Les prix sont en hausse continue. > تَزَايُدٍ~ارْتِفَاعٍ~ازْدِيَادٍ~صُعُودٍ / تَزَايَدَتْ / زَائِدَةٍ
+Q الْمُشْكِلَةُ ___ فِي الِاخْتِفَاءِ. [آخِذ] = Le problème est en train de disparaître. > آخِذَةٌ / آخِذٌ / الْأَخْذُ
+Q يَزْدَادُ الِامْتِحَانُ ___. [صَعْب, nom : la difficulté] = L'examen devient de plus en plus difficile. > صُعُوبَةً / أَصْعَبُ / الصَّعْبَ
+Q ___ اللَّيَالِي بَرْدًا. [اِزْدَادَ, présent] = Les nuits deviennent de plus en plus froides. > تَزْدَادُ / الِازْدِيَادُ / مُزْدَادٌ
+Q يَكْبُرُ يَوْمًا ___ يَوْمٍ. = Il grandit de jour en jour. > بَعْدَ / قَبْلَ / مِنْ
+Q الْمِيَاهُ آخِذَةٌ ___ الِارْتِفَاعِ. = Les eaux sont en train de monter. > فِي / عَلَى / إِلَى
+Q عَدَدُ الْقُرَّاءِ فِي ___. [« recul, baisse »] = Le nombre de lecteurs est en recul. > تَرَاجُعٍ~انْخِفَاضٍ~تَنَاقُصٍ~هُبُوطٍ / الْمُرَاجَعَةِ / تَتَرَاجَعُ
+Q أَزْدَادُ ___ كُلَّمَا قَرَأْتُ. = Plus je lis, plus je suis perplexe. > حَيْرَةً / حَائِرٌ / الْحَيْرَةُ
+##
+التَّضْلِيل | la désinformation, le fait d'induire en erreur
+هَذَا الْإِعْلَانُ *تَضْلِيلٌ~خِدَاعٌ* فَالصَّابُونُ لَمْ يَجْعَلْنِي أَطِيرُ. | Cette publicité est de la *désinformation* : le savon ne m'a pas fait voler.
+ضَخَّمَ | gonfler, exagérer (des chiffres)
+*ضَخَّمَ* الصَّيَّادُ حَجْمَ السَّمَكَةِ حَتَّى صَارَتْ أَطْوَلَ مِنَ الْقَارِبِ. | Le pêcheur a tellement *gonflé* la taille du poisson qu'il est devenu plus long que la barque.
+هَوَّنَ مِنْ | minimiser
+*هَوَّنَ~قَلَّلَ* أَبِي مِنَ الْمُشْكِلَةِ وَالْمَاءُ يَصِلُ إِلَى رُكْبَتَيْهِ. | Mon père a *minimisé* le problème, de l'eau jusqu'aux genoux.
+التَّلَاعُب | la manipulation
+كَشَفَ الْأَوْلَادُ *تَلَاعُبَ* أُمِّهِمْ بِسَاعَةِ الْحَائِطِ لِيَنَامُوا بَاكِرًا. | Les enfants ont découvert la *manipulation* de l'horloge par leur mère pour les coucher tôt.
+اِنْتِقَائِيٌّ | sélectif
+ذَاكِرَةُ أَخِي *انْتِقَائِيَّةٌ* فَهِيَ تَحْفَظُ الْحَلْوَى وَتَنْسَى الصُّحُونَ. | La mémoire de mon frère est *sélective* : elle retient les desserts et oublie la vaisselle.
+السَّبَبِيَّة | la causalité
+لَا تَخْلِطْ بَيْنَ الْمُصَادَفَةِ *وَالسَّبَبِيَّةِ* فَالدِّيكُ لَا يُوقِظُ الشَّمْسَ. | Ne confonds pas coïncidence et *causalité* : ce n'est pas le coq qui réveille le soleil.
+هَوَّلَ | dramatiser
+*هَوَّلَ~ضَخَّمَ* التِّلْفَازُ الْخَبَرَ وَكَانَتِ الْعَاصِفَةُ نَسْمَةً. | La télévision a *dramatisé* la nouvelle : la tempête était une petite brise.
+التَّقْرِيب | l'arrondi, l'approximation
+عُمْرُ خَالَتِي *بِالتَّقْرِيبِ~تَقْرِيبًا* ثَلَاثُونَ سَنَةً مُنْذُ عِشْرِينَ سَنَةً. | Ma tante a *approximativement* trente ans, depuis vingt ans.
+الْإِغْفَال | l'omission
+كَانَ *إِغْفَالُ* السَّعَرَاتِ فِي الْإِعْلَانِ مُتَعَمَّدًا وَلَذِيذًا. | L'*omission* des calories dans la publicité était volontaire, et délicieuse.
+مُطْلَقٌ | absolu
+لَا أَثِقُ بِالْأَرْقَامِ ثِقَةً *مُطْلَقَةً~كَامِلَةً~تَامَّةً* وَلَا بِمِيزَانِ الْحَمَّامِ. | Je n'ai une confiance *absolue* ni dans les chiffres ni dans le pèse-personne.
+### Environ, quelques, près de : نَحْوَ, بِضْعَةُ, مَا يُقَارِبُ
+Quand un chiffre n'est **pas exact**, il faut le dire.
+T| Environ | **نَحْوَ**, **حَوَالَيْ** + génitif | نَحْوَ خَمْسِينَ شَخْصًا
+T| Près de | **مَا يُقَارِبُ** + direct | مَا يُقَارِبُ الْأَلْفَ
+T| Quelques (3 à 9), masculin | **بِضْعَةُ** + pluriel | بِضْعَةُ أَيَّامٍ
+T| Quelques (3 à 9), féminin | **بِضْعُ** + pluriel | بِضْعُ سَنَوَاتٍ
+! بِضْعَةُ suit la règle de **3 à 9** : avec ة devant un nom **masculin**, sans ة devant un nom **féminin**. Pour préciser « au moins », on dit **عَلَى الْأَقَلِّ**.
+E حَضَرَ الْحَفْلَةَ *نَحْوَ* مِئَةِ شَخْصٍ وَخَمْسُمِئَةِ بَعُوضَةٍ. = Environ cent personnes ont assisté à la fête, et cinq cents moustiques.
+E سَأُنْهِي هَذِهِ الْفُصُولَ فِي *بِضْعَةِ* أَيَّامٍ أَوْ *بِضْعِ* سَنَوَاتٍ. = Je terminerai ces chapitres en quelques jours, ou en quelques années.
+E اِنْتَظَرْتُ السَّبَّاكَ *مَا يُقَارِبُ* ثَلَاثَةَ أَشْهُرٍ وَنَبَتَ الْعُشْبُ فِي الْمَطْبَخِ. = J'ai attendu le plombier près de trois mois, et l'herbe a poussé dans la cuisine.
+Q بَعْدَ ___ أَيَّامٍ. [quelques] = Après quelques jours. > بِضْعَةِ / بِضْعِ / الْبِضَاعَةِ
+Q عِشْتُ هُنَا ___ سَنَوَاتٍ. [quelques] = J'ai vécu ici quelques années. > بِضْعَ / بِضْعَةَ / بَيْضَاءَ
+Q فِي الْقَرْيَةِ ___ أَلْفِ شَخْصٍ. [environ] = Il y a environ mille personnes au village. > نَحْوُ~حَوَالَيْ~زُهَاءُ / نَحْنُ / حَوْلَهَا
+Q دَفَعْتُ مَا ___ الْمِئَةَ يُورُو. [قَارَبَ, présent] = J'ai payé près de cent euros. > يُقَارِبُ / تَقْرِيبًا / قَرِيبٌ
+Q كَتَبَتْ ___ رَسَائِلَ. [quelques] = Elle a écrit quelques lettres. > بِضْعَ / بِضْعَةَ / الْبِضْعَةَ
+Q شَرِبْنَا ___ أَكْوَابٍ مِنَ الشَّايِ. [quelques] = Nous avons bu quelques tasses de thé. > بِضْعَةَ / بِضْعَ / بِضَاعَةَ
+Q بَقِيَتْ دَقِيقَتَانِ ___ الْأَقَلِّ. [au moins] = Il reste au moins deux minutes. > عَلَى / فِي / مِنَ
+Q وَصَلَ ___ عِشْرِينَ طَالِبًا. [environ] = Environ vingt étudiants sont arrivés. > نَحْوُ~حَوَالَيْ~زُهَاءُ / نَحْنُ / بَعْدَمَا

@@ -1,0 +1,195 @@
+##
+دَامِسٌ | très noir, épais (obscurité)
+فِي الظَّلَامِ *الدَّامِسِ~الْحَالِكِ* صَافَحْتُ يَدًا وَلَمْ تَكُنْ يَدَ أَخِي. | Dans l'obscurité *épaisse*, j'ai serré une main, et ce n'était pas celle de mon frère.
+اِرْتَعَدَ | trembler (de peur, de froid)
+*اِرْتَعَدَ~اِرْتَعَشَ~اِرْتَجَفَ* الْحَارِسُ مِنَ الْخَوْفِ لِأَنَّ التِّمْثَالَ عَطَسَ مَرَّتَيْنِ. | Le gardien a *tremblé* de peur, car la statue avait éternué deux fois.
+الْخُطَى | les pas (de quelqu'un qui marche)
+سَمِعْنَا *خُطًى~خُطُوَاتٍ* عَلَى السَّطْحِ وَلَيْسَ لِبَيْتِنَا سَطْحٌ. | Nous avons entendu des *pas* sur le toit, or notre maison n'a pas de toit.
+تَسَلَّلَ | se glisser, s'introduire en douce
+*تَسَلَّلَ* ظِلٌّ إِلَى الْمَطْبَخِ وَاخْتَفَى مَعَهُ آخِرُ طَبَقِ حَلْوَى. | Une ombre *s'est glissée* dans la cuisine, et le dernier plat de dessert a disparu avec elle.
+مَذْعُورٌ | terrifié, pris de panique
+اِسْتَيْقَظَ *مَذْعُورًا~مَرْعُوبًا~خَائِفًا* لِأَنَّ أَحَدًا كَانَ يَشْخِرُ تَحْتَ سَرِيرِهِ. | Il s'est réveillé *terrifié*, car quelqu'un ronflait sous son lit.
+الرَّعْد | le tonnerre
+كُلَّمَا دَوَّى *الرَّعْدُ* انْطَفَأَتْ شَمْعَةٌ وَضَحِكَ أَحَدٌ فِي الْقَبْوِ. | Chaque fois que le *tonnerre* grondait, une bougie s'éteignait et quelqu'un riait dans la cave.
+الْقُشَعْرِيرَة | le frisson
+شَعَرَتْ *بِقُشَعْرِيرَةٍ~بِرِعْشَةٍ* فِي ظَهْرِهَا ثُمَّ تَذَكَّرَتْ أَنَّ النَّافِذَةَ مَفْتُوحَةٌ. | Elle a senti un *frisson* dans son dos, puis elle s'est rappelé que la fenêtre était ouverte.
+الصَّدَى[الْأَصْدَاء] | l'écho
+نَادَيْتُ فِي الْوَادِي فَأَجَابَنِي *الصَّدَى* بِاسْمِ شَخْصٍ آخَرَ. | J'ai appelé dans la vallée, et l'*écho* m'a répondu avec le nom de quelqu'un d'autre.
+حَبَسَ أَنْفَاسَهُ | retenir son souffle
+*حَبَسْنَا أَنْفَاسَنَا~كَتَمْنَا أَنْفَاسَنَا~حَبَسْنَا نَفَسَنَا* حِينَ تَحَرَّكَ مِقْبَضُ الْبَابِ وَحْدَهُ. | Nous avons *retenu notre souffle* quand la poignée de la porte a bougé toute seule.
+خَيَّمَ | planer, s'étendre sur (silence, nuit)
+*خَيَّمَ~سَادَ* الصَّمْتُ عَلَى الْقَصْرِ حَتَّى الْفِئْرَانُ خَلَعَتْ أَحْذِيَتَهَا. | Le silence *planait* sur le château ; même les souris avaient enlevé leurs chaussures.
+### À peine… que : مَا إِنْ… حَتَّى
+Pour deux faits qui se suivent **immédiatement**, on place مَا إِنْ devant le premier verbe et حَتَّى devant le second. Les deux verbes sont au **passé**.
+T| À peine… que | **مَا إِنْ** + passé… **حَتَّى** + passé | مَا إِنْ نَامَ حَتَّى رَنَّ الْهَاتِفُ
+T| Dès + nom | **فَوْرَ** + nom | فَوْرَ وُصُولِهِ
+T| Au moment où | **لَحْظَةَ** + passé | لَحْظَةَ دَخَلَتْ
+T| Aussitôt après | **بُعَيْدَ** + nom | بُعَيْدَ الْغُرُوبِ
+! La phrase arabe est affirmative malgré مَا : ce mot ne nie rien ici. مَا إِنْ وَصَلَ حَتَّى جَلَسَ : il est bien arrivé et s'est assis.
+E *مَا إِنْ* أَطْفَأْتُ الْمِصْبَاحَ *حَتَّى* سَمِعْتُ أَحَدًا يَقُولُ لِي: تُصْبِحُ عَلَى خَيْرٍ. = À peine avais-je éteint la lampe que j'ai entendu quelqu'un me dire « bonne nuit ».
+E *مَا إِنْ* فَتَحَتِ الْبَابَ *حَتَّى* طَارَتْ فَوْقَ رَأْسِهَا بُومَةٌ غَاضِبَةٌ. = À peine avait-elle ouvert la porte qu'une chouette en colère a volé au-dessus de sa tête.
+E هَرَبَ الشَّبَحُ *فَوْرَ* وُصُولِ حَمَاتِي وَلَمْ يَرْجِعْ أَبَدًا. = Le fantôme s'est enfui dès l'arrivée de ma belle-mère et n'est jamais revenu.
+Q مَا إِنْ وَصَلْنَا ___ بَدَأَ الْمَطَرُ. = À peine étions-nous arrivés que la pluie a commencé. > حَتَّى / لَكِنْ / كَيْ
+Q مَا ___ جَلَسَ حَتَّى نَامَ. = À peine s'était-il assis qu'il s'est endormi. > إِنْ / لَمْ / قَدْ
+Q مَا إِنْ ___ الْحَلِيبَ حَتَّى نَامَتِ الطِّفْلَةُ. [شَرِبَ] = À peine la petite fille avait-elle bu le lait qu'elle s'est endormie. > شَرِبَتِ / شَرِبُوا / تَشْرَبِينَ
+Q اِتَّصَلَتْ بِي فَوْرَ ___. [وَصَلَ, nom d'action + elle] = Elle m'a appelé dès son arrivée. > وُصُولِهَا / وَصَلَتْ / وَاصِلَةً
+Q مَا إِنْ رَأَتْنِي الْقِطَّةُ حَتَّى ___. [هَرَبَ] = À peine la chatte m'avait-elle vu qu'elle s'est enfuie. > هَرَبَتْ / تَهْرُبُ / الْهُرُوبُ
+Q ضَحِكَ لَحْظَةَ ___ الْمُدِيرَةُ. [دَخَلَ, passé] = Il a ri au moment où la directrice entrait. > دَخَلَتِ / دَاخِلَةَ / تَدْخُلِي
+Q مَا إِنْ سَكَتَ الرَّعْدُ حَتَّى ___ الْقِطَّةُ. [عَادَ] = À peine le tonnerre s'était-il tu que la chatte est revenue. > عَادَتِ / تَعُودِينَ / الْعَائِدَةُ
+Q ___ خُرُوجِكُمْ، أَغْلِقُوا النَّوَافِذَ. [dès] = Dès votre sortie, fermez les fenêtres. > فَوْرَ~عِنْدَ / كُلَّمَا / مَا إِنْ
+##
+الْمُشْتَبَهُ بِهِ[الْمُشْتَبَهُ بِهِمْ] | le suspect
+كَانَ *الْمُشْتَبَهُ بِهِ~الْمُشْتَبَهُ فِيهِ* الْوَحِيدُ يَنَامُ فِي قَفَصِهِ وَيَقُولُ مَرْحَبًا. | Le seul *suspect* dormait dans sa cage et disait bonjour.
+التَّلْمِيح[التَّلْمِيحَات] | l'allusion, le sous-entendu
+تَرَكَ الْكَاتِبُ *تَلْمِيحًا~إِشَارَةً* فِي الصَّفْحَةِ الْأُولَى لَمْ يَفْهَمْهُ إِلَّا نَاشِرُهُ. | L'écrivain a laissé à la première page une *allusion* que seul son éditeur a comprise.
+غَفَلَ عَنْ | ne pas remarquer, négliger
+*غَفَلَ* الْمُحَقِّقُ عَنْ أَهَمِّ دَلِيلٍ لِأَنَّهُ كَانَ جَالِسًا فَوْقَهُ. | L'enquêteur *n'a pas remarqué* la preuve la plus importante, car il était assis dessus.
+أَلْقَى نَظْرَةً | jeter un coup d'œil
+*أَلْقَتْ نَظْرَةً* عَلَى الصَّفْحَةِ الْأَخِيرَةِ ثُمَّ أَقْسَمَتْ أَنَّهَا لَمْ تَفْعَلْ. | Elle a *jeté un coup d'œil* à la dernière page, puis elle a juré qu'elle ne l'avait pas fait.
+مُرِيبٌ | suspect, louche
+لَاحَظَتِ الْبَوَّابَةُ شَيْئًا *مُرِيبًا~مَشْبُوهًا* وَهُوَ أَنَّ الْجَارَ يَشْتَرِي وَرْدًا. | La concierge a remarqué quelque chose de *louche* : le voisin achetait des roses.
+دَقَّقَ فِي | examiner minutieusement
+كُلَّمَا *دَقَّقْتُ* فِي الصُّورَةِ وَجَدْتُ فِيهَا نَعَامَةً جَدِيدَةً. | Chaque fois que j'*examinais minutieusement* la photo, j'y trouvais une nouvelle autruche.
+الْمُؤَامَرَة[الْمُؤَامَرَات] | le complot
+كَانَتِ *الْمُؤَامَرَةُ* الَّتِي اكْتَشَفَهَا مُجَرَّدَ حَفْلَةٍ لِعِيدِ مِيلَادِهِ. | Le *complot* qu'il avait découvert n'était qu'une fête pour son anniversaire.
+الْمَخْبَأ[الْمَخَابِئ] | la cachette
+اِخْتَارَ اللِّصُّ أَسْوَأَ *مَخْبَإٍ* فِي الْمَدِينَةِ وَهُوَ خِزَانَةُ الشُّرْطِيِّ. | Le voleur a choisi la pire *cachette* de la ville : l'armoire du policier.
+عَنْ غَيْرِ قَصْد | involontairement, sans le vouloir
+أَكَلْتُ الرِّسَالَةَ السِّرِّيَّةَ *عَنْ غَيْرِ قَصْدٍ~بِغَيْرِ قَصْدٍ~دُونَ قَصْدٍ~بِدُونِ قَصْدٍ* لِأَنَّهَا كَانَتْ دَاخِلَ الْفَطِيرَةِ. | J'ai mangé le message secret *sans le vouloir*, car il était à l'intérieur de la tarte.
+اِسْتَنْتَجَ | déduire, conclure
+*اِسْتَنْتَجَتِ~اِسْتَخْلَصَتِ* الْجَدَّةُ مِنْ أَثَرِ الشُّوكُولَاتَةِ أَنَّ الْمُجْرِمَ فِي الرَّابِعَةِ مِنْ عُمْرِهِ. | La grand-mère a *déduit* de la trace de chocolat que le coupable avait quatre ans.
+### Et voilà que… : إِذَا الْفُجَائِيَّةُ
+Pour une **surprise** dans un récit, on emploie **فَإِذَا** ou **وَإِذَا بِـ**. Ce إِذَا ne veut pas dire « si » : il annonce ce qu'on découvre.
+T| Et voilà que + nom | **فَإِذَا** + nominatif | فَإِذَا الْبَابُ مَفْتُوحٌ
+T| Même sens, avec بِـ | **وَإِذَا بِـ** + génitif | وَإِذَا بِرَجُلٍ يَدْخُلُ
+T| Soudain | **فَجْأَةً** | فَجْأَةً انْطَفَأَ الضَّوْءُ
+T| Quand soudain | **إِذْ** + passé, après بَيْنَمَا | بَيْنَمَا كُنَّا نَأْكُلُ إِذْ صَرَخَ
+! Après فَإِذَا de surprise vient un **nom** ou بِـ, jamais directement un verbe. Le إِذَا de condition, lui, est suivi d'un verbe : إِذَا **وَصَلَ**.
+E فَتَحْتُ الصُّنْدُوقَ السِّرِّيَّ *فَإِذَا* فِيهِ وَصْفَةُ حَسَاءِ الْعَدَسِ. = J'ai ouvert la caisse secrète, et voilà qu'elle contenait une recette de soupe aux lentilles.
+E اِلْتَفَتَ الْمُحَقِّقُ *وَإِذَا بِالْبَبَّغَاءِ* يَلْبَسُ قُبَّعَتَهُ. = L'enquêteur s'est retourné, et voilà que le perroquet portait son chapeau.
+E بَيْنَمَا كَانَ الْجَمِيعُ يَنَامُونَ *إِذْ* سُمِعَ صَوْتُ مِلْعَقَةٍ فِي الْمَطْبَخِ. = Tandis que tout le monde dormait, on a soudain entendu un bruit de cuillère dans la cuisine.
+Q دَخَلْتُ الْغُرْفَةَ ___ الْقِطَّةُ عَلَى سَرِيرِي. [surprise] = Je suis entré dans la chambre, et voilà que la chatte était sur mon lit. > فَإِذَا / لِأَنَّ / كَأَنَّ
+Q نَظَرْتُ خَلْفِي وَإِذَا ___ يَتْبَعُنِي. [رَجُل] = J'ai regardé derrière moi, et voilà qu'un homme me suivait. > بِرَجُلٍ / رَجُلًا / لِرَجُلٍ
+Q بَحَثْنَا عَنْهُ فَإِذَا ___ تَحْتَ الطَّاوِلَةِ. [lui] = Nous l'avons cherché, et voilà qu'il était sous la table. > هُوَ~بِهِ / إِيَّاهُ / لَهُ
+Q بَيْنَمَا كُنَّا نَلْعَبُ ___ وَصَلَ أَبِي. = Tandis que nous jouions, mon père est soudain arrivé. > إِذْ~إِذَا / لَوْ / كَيْ
+Q فَتَحَتِ الْحَقِيبَةَ فَإِذَا هِيَ ___. [فَارِغ] = Elle a ouvert la valise, et voilà qu'elle était vide. > فَارِغَةٌ / فَارِغًا / فَرَاغٌ
+Q ___ سَمِعْنَا صَرْخَةً. = Soudain, nous avons entendu un cri. > فَجْأَةً / مُفَاجَأَةٌ / يُفَاجِئُ
+Q رَفَعْنَا الْغِطَاءَ وَإِذَا ___ يَنْظُرُ إِلَيْنَا. [ضِفْدَع] = Nous avons soulevé le couvercle, et voilà qu'une grenouille nous regardait. > بِضِفْدَعٍ / ضِفْدَعًا / ضَفَادِعَ
+Q نَزَلْنَا إِلَى الْقَبْوِ فَإِذَا ___ مَكْسُورٌ. [بَاب, le] = Nous sommes descendus à la cave, et voilà que la porte était cassée. > الْبَابُ~بِالْبَابِ / الْأَبْوَابُ / الْبَوَّابَةُ
+##
+تَصَاعَدَ | monter, s'intensifier
+*يَتَصَاعَدُ~يَتَزَايَدُ~يَشْتَدُّ* التَّوَتُّرُ مُنْذُ أَنْ بَقِيَتْ قِطْعَةُ بِيتْزَا وَاحِدَةٌ. | La tension *monte* depuis qu'il ne reste qu'une part de pizza.
+التَّرَقُّب | l'attente fébrile, le suspense
+اِنْتَهَتِ الْحَلْقَةُ وَتَرَكَتْنَا فِي *تَرَقُّبٍ* فَأَكَلْتُ أَظَافِرِي وَأَظَافِرَ أَخِي. | L'épisode s'est terminé en nous laissant en plein *suspense*, et j'ai rongé mes ongles et ceux de mon frère.
+طَارَدَ | poursuivre, pourchasser
+*طَارَدَتِ~لَاحَقَتِ* الشُّرْطَةُ اللِّصَّ سَاعَتَيْنِ وَكَانَ الِاثْنَانِ عَلَى دَرَّاجَةٍ. | La police a *poursuivi* le voleur pendant deux heures, tous les deux à vélo.
+لَهَثَ | haleter, être essoufflé
+وَصَلَ الْبَطَلُ *يَلْهَثُ* مِنَ الطَّابَقِ الثَّانِي وَطَلَبَ كُرْسِيًّا. | Le héros est arrivé du deuxième étage en *haletant* et a demandé une chaise.
+الْمَأْزِق[الْمَآزِق] | l'impasse, la situation difficile
+وَقَعَ الْجَاسُوسُ فِي *مَأْزِقٍ~وَرْطَةٍ* لِأَنَّ حَمَاتَهُ عَرَفَتْهُ فِي السُّوقِ. | L'espion s'est retrouvé dans une *impasse*, car sa belle-mère l'avait reconnu au marché.
+حَاصَرَ | encercler, assiéger
+*حَاصَرَ~طَوَّقَ* الْإِوَزُّ السَّيَّارَةَ وَلَمْ يَجْرُؤْ أَحَدٌ عَلَى النُّزُولِ. | Les oies ont *encerclé* la voiture, et personne n'a osé descendre.
+دَقَّاتُ الْقَلْب | les battements de cœur
+كَانَ الْجَوُّ هَادِئًا حَتَّى إِنَّنِي سَمِعْتُ *دَقَّاتِ قَلْبِي~نَبَضَاتِ قَلْبِي~ضَرَبَاتِ قَلْبِي* وَقَلْبِ الْحَارِسِ. | Tout était si calme que j'entendais les *battements de mon cœur* et de celui du gardien.
+الْهَاوِيَة | le précipice, l'abîme
+تَوَقَّفَتِ الْحَافِلَةُ عَلَى حَافَّةِ *الْهَاوِيَةِ* وَقَالَ السَّائِقُ إِنَّ الْمَنْظَرَ جَمِيلٌ. | Le bus s'est arrêté au bord du *précipice*, et le chauffeur a dit que la vue était belle.
+النَّجَاة | le salut, le fait d'en réchapper
+كَانَ أَمَلُهُ الْوَحِيدُ فِي *النَّجَاةِ~الْخَلَاصِ* حَبْلًا مِنَ الْمَعْكَرُونَةِ. | Son seul espoir de *salut* était une corde en spaghettis.
+فِي آخِرِ لَحْظَة | à la dernière minute, au dernier moment
+أَنْقَذَتِ الْبَطَلَةُ الْعَالَمَ *فِي آخِرِ لَحْظَةٍ~فِي اللَّحْظَةِ الْأَخِيرَةِ* وَلَكِنَّهَا نَسِيَتْ عِيدَ مِيلَادِ أُمِّهَا. | L'héroïne a sauvé le monde *à la dernière minute*, mais elle a oublié l'anniversaire de sa mère.
+### Se mettre à : أَخَذَ, رَاحَ, بَدَأَ + présent
+Pour montrer le **début** d'une action, l'arabe met un verbe au passé suivi d'un verbe au **présent indicatif**, sans أَنْ.
+T| Se mettre à | **أَخَذَ** + présent | أَخَذَ يَرْكُضُ
+T| Se mettre à, vif | **رَاحَ** + présent | رَاحَتْ تَضْحَكُ
+T| Commencer à | **بَدَأَ** + présent | بَدَأَ يَفْهَمُ
+T| Se mettre à, soutenu | **جَعَلَ**, **طَفِقَ** + présent | طَفِقُوا يُغَنُّونَ
+! Le second verbe reste au présent et s'accorde avec le sujet : أَخَذ**ُوا** يَرْكُضُ**ونَ**. Avec un nom, أَخَذَ garde son sens de « prendre ».
+E رَأَى الْبَطَلُ فَاتُورَةَ الْفُنْدُقِ *فَأَخَذَ يَلْهَثُ* مِنْ جَدِيدٍ. = Le héros a vu la facture de l'hôtel et s'est remis à haleter.
+E *رَاحَتِ* الْجَدَّةُ *تُطَارِدُ* اللِّصَّ بِمِكْنَسَتِهَا حَتَّى اعْتَذَرَ لَهَا. = La grand-mère s'est mise à poursuivre le voleur avec son balai jusqu'à ce qu'il lui présente ses excuses.
+E *بَدَأَتِ* الْجُدْرَانُ *تَقْتَرِبُ* وَأَدْرَكْنَا أَنَّنَا فِي مِصْعَدٍ صَغِيرٍ جِدًّا. = Les murs ont commencé à se rapprocher, et nous avons compris que nous étions dans un tout petit ascenseur.
+Q أَخَذَ الطِّفْلُ ___. [بَكَى] = L'enfant s'est mis à pleurer. > يَبْكِي / بَكَى / بُكَاءٌ
+Q رَاحُوا ___ فِي الشَّارِعِ. [رَكَضَ] = Ils se sont mis à courir dans la rue. > يَرْكُضُونَ / يَرْكُضُوا / رَاكِضُونَ
+Q ___ الْبِنْتُ تَضْحَكُ. [أَخَذَ] = La petite fille s'est mise à rire. > أَخَذَتِ / تَأْخُذِينَ / الْأَخْذُ
+Q بَدَأَتِ السَّيَّارَةُ ___. [تَحَرَّكَ] = La voiture a commencé à bouger. > تَتَحَرَّكُ / يَتَحَرَّكُ / مُتَحَرِّكَةٌ
+Q أَخَذْنَا ___ عَنِ الْمِفْتَاحِ. [بَحَثَ] = Nous nous sommes mis à chercher la clé. > نَبْحَثُ / بَحَثْنَا / الْبَحْثَ
+Q رَاحَتْ ___ بِصَوْتٍ عَالٍ. [ضَحِكَ] = Elle s'est mise à rire bruyamment. > تَضْحَكُ / ضَحِكَتْ / نَضْحَكُ
+Q ___ الْكِلَابُ تَنْبَحُ. [رَاحَ] = Les chiens se sont mis à aboyer. > رَاحَتِ / رَاحُوا / تَرُوحِينَ
+Q بَدَأْتُ ___ الْقِصَّةَ. [فَهِمَ] = J'ai commencé à comprendre l'histoire. > أَفْهَمُ / فَهِمْتُ / فَاهِمٌ
+##
+اِنْكَشَفَ | se révéler, être découvert
+*اِنْكَشَفَتِ~ظَهَرَتِ* الْحَقِيقَةُ عِنْدَمَا عَطَسَ الْمَيِّتُ أَثْنَاءَ التَّحْقِيقِ. | La vérité *s'est révélée* quand le mort a éternué pendant l'enquête.
+الْقِنَاع[الْأَقْنِعَة] | le masque
+سَقَطَ *الْقِنَاعُ* فَرَأَيْنَا تَحْتَهُ قِنَاعًا آخَرَ أَقْبَحَ مِنْهُ. | Le *masque* est tombé, et nous avons vu dessous un autre masque, plus laid encore.
+الْخَائِن[الْخَوَنَة] | le traître
+لَمْ يَشُكَّ أَحَدٌ فِي أَنَّ *الْخَائِنَ~الْغَدَّارَ* هُوَ الطَّبَّاخُ إِلَّا الْحَسَاءُ. | Personne ne s'est douté que le *traître* était le cuisinier, à part la soupe.
+مَذْهُولٌ | stupéfait, abasourdi
+بَقِيَ الْجُمْهُورُ *مَذْهُولًا~مُنْدَهِشًا~مَدْهُوشًا~مَصْدُومًا* حِينَ تَزَوَّجَتِ الْأَمِيرَةُ التِّنِّينَ. | Le public est resté *stupéfait* quand la princesse a épousé le dragon.
+فِي غَمْضَةِ عَيْن | en un clin d'œil
+اِخْتَفَى الْكَنْزُ *فِي غَمْضَةِ عَيْنٍ~فِي لَمْحِ الْبَصَرِ~فِي طَرْفَةِ عَيْنٍ* وَبَقِيَتْ مَكَانَهُ فَاتُورَةٌ. | Le trésor a disparu *en un clin d'œil*, et une facture est restée à sa place.
+عَلَى حِينِ غِرَّة | à l'improviste, par surprise
+دَخَلَتِ الْعَمَّةُ *عَلَى حِينِ غِرَّةٍ~فَجْأَةً~بَغْتَةً* وَفِي يَدِهَا وَصِيَّةٌ ثَالِثَةٌ. | La tante est entrée *à l'improviste*, un troisième testament à la main.
+الْوَرِيث[الْوَرَثَة] | l'héritier
+كَانَ *الْوَرِيثُ~الْوَارِثُ* الْحَقِيقِيُّ سَمَكَةً حَمْرَاءَ تُدْعَى الْبَارُونَ. | Le véritable *héritier* était un poisson rouge nommé le Baron.
+الْمَكِيدَة[الْمَكَائِد] | la machination, le complot
+كَشَفَتِ الطَّبَّاخَةُ *الْمَكِيدَةَ~الْمُؤَامَرَةَ* لِأَنَّ السُّمَّ كَانَ بِطَعْمِ الْفَرَاوِلَةِ. | La cuisinière a découvert la *machination*, car le poison avait un goût de fraise.
+تَوَاطَأَ مَعَ | être de mèche avec, être complice de
+*تَوَاطَأَ* الْكَلْبُ مَعَ اللِّصِّ مُقَابِلَ عَظْمَةٍ وَاحِدَةٍ. | Le chien *a été de mèche* avec le voleur en échange d'un seul os.
+الْعُقْدَة[الْعُقَد] | le nœud (de l'intrigue)
+حَلَّتِ الْكَاتِبَةُ *عُقْدَةَ~حَبْكَةَ* الرِّوَايَةِ فِي جُمْلَةٍ وَاحِدَةٍ لِأَنَّ الْحِبْرَ انْتَهَى. | L'écrivaine a dénoué le *nœud* du roman en une seule phrase, car il n'y avait plus d'encre.
+### Il avait à peine… que : لَمْ يَكَدْ… حَتَّى
+**كَادَ** à la forme négative exprime ce qui s'est fait **de justesse**, juste avant un autre événement.
+T| Avoir à peine… que | **لَمْ يَكَدْ** + présent… **حَتَّى** | لَمْ يَكَدْ يَجْلِسُ حَتَّى نُودِيَ
+T| Avec elle, avec je | **لَمْ تَكَدْ**, **لَمْ أَكَدْ** | لَمْ أَكَدْ أَنَامُ حَتَّى اسْتَيْقَظْتُ
+T| Même sens, au passé | **مَا كَادَ** + présent | مَا كَادَتْ تَصِلُ حَتَّى رَحَلَتْ
+T| Affirmatif : faillir | **كَادَ** + présent | كَادَ يَسْقُطُ
+! Attention au sens : كَادَ يَسْقُطُ, il a **failli** tomber (il n'est pas tombé), mais لَمْ يَكَدْ يَدْخُلُ حَتَّى…, il **est** entré, juste avant.
+E *لَمْ يَكَدِ* الْمُحَقِّقُ *يَنْطِقُ* بِاسْمِ الْخَائِنِ *حَتَّى* انْطَفَأَتِ الْأَنْوَارُ. = L'enquêteur avait à peine prononcé le nom du traître que les lumières se sont éteintes.
+E *مَا كِدْنَا نَفْهَمُ* الْقِصَّةَ *حَتَّى* ظَهَرَتْ أُخْتٌ تَوْأَمٌ جَدِيدَةٌ. = Nous avions à peine compris l'histoire qu'une nouvelle sœur jumelle est apparue.
+E *لَمْ أَكَدْ أَفْتَحُ* الرِّسَالَةَ *حَتَّى* طَارَتْ مِنَ النَّافِذَةِ. = J'avais à peine ouvert la lettre qu'elle s'est envolée par la fenêtre.
+Q لَمْ ___ أَجْلِسُ حَتَّى رَنَّ الْجَرَسُ. [كَادَ] = Je m'étais à peine assis que la cloche a sonné. > أَكَدْ / أَكَادُ / كِدْتُ
+Q لَمْ يَكَدْ يَصِلُ ___ رَحَلَ. = Il était à peine arrivé qu'il est reparti. > حَتَّى / لَكِنَّ / كَيْ
+Q لَمْ تَكَدْ ___ الْبَابَ حَتَّى صَرَخَتْ. [فَتَحَ] = Elle avait à peine ouvert la porte qu'elle a crié. > تَفْتَحُ / فَتَحَتِ / الْفَتْحُ
+Q مَا ___ الْمُغَنِّيَةُ تَبْدَأُ حَتَّى نِمْتُ. [كَادَ, passé] = La chanteuse avait à peine commencé que je me suis endormi. > كَادَتِ / كَادُوا / كَيْدُ
+Q لَمْ ___ الشَّمْسُ تَظْهَرُ حَتَّى نَزَلَ الثَّلْجُ. [كَادَ] = Le soleil était à peine apparu que la neige est tombée. > تَكَدِ~يَكَدِ / تَكَادُ / كَادَتِ
+Q لَمْ نَكَدْ ___ حَتَّى اتَّصَلُوا بِنَا. [خَرَجَ] = Nous étions à peine sortis qu'ils nous ont appelés. > نَخْرُجُ / خَرَجْنَا / خَارِجِينَ
+Q اِنْزَلَقَ الْبَطَلُ وَ___ يَسْقُطُ. [faillir] = Le héros a glissé et a failli tomber. > كَادَ~أَوْشَكَ / كَانَ / صَارَ
+Q لَمْ يَكَادُوا ___ حَتَّى نَامُوا. [أَكَلَ] = Ils avaient à peine mangé qu'ils se sont endormis. > يَأْكُلُونَ / أَكَلُوا / الْأَكْلَ
+##
+غَفَرَ | pardonner
+*غَفَرَتِ~سَامَحَتِ* السَّاحِرَةُ لِلْأَمِيرِ بَعْدَ أَنْ غَسَلَ كُلَّ الصُّحُونِ. | La sorcière a *pardonné* au prince après qu'il a lavé toute la vaisselle.
+الْوَدَاع | l'adieu, les adieux
+طَالَ مَشْهَدُ *الْوَدَاعِ~التَّوْدِيعِ* حَتَّى إِنَّ الْقِطَارَ رَحَلَ وَحْدَهُ. | La scène des *adieux* a duré si longtemps que le train est parti tout seul.
+رَحَلَ | s'en aller, partir
+*رَحَلَ~ذَهَبَ* الْفَارِسُ عِنْدَ الْغُرُوبِ ثُمَّ رَجَعَ لِأَنَّهُ نَسِيَ حِصَانَهُ. | Le chevalier *s'en est allé* au coucher du soleil, puis il est revenu, car il avait oublié son cheval.
+تَرَكَ أَثَرًا | laisser une trace, marquer
+هَذَا الْكِتَابُ *تَرَكَ أَثَرًا~تَرَكَ أَثَرَهُ* فِي قَلْبِي وَعَلَى قَدَمِي حِينَ سَقَطَ. | Ce livre a *laissé une trace* dans mon cœur, et sur mon pied quand il est tombé.
+الْعِقَاب | la punition, le châtiment
+كَانَ *عِقَابُ* الشِّرِّيرِ أَنْ يَحْضُرَ كُلَّ أَعْرَاسِ الْعَائِلَةِ. | La *punition* du méchant était d'assister à tous les mariages de la famille.
+فِي نِهَايَةِ الْمَطَاف | en fin de compte, au bout du compte
+*فِي نِهَايَةِ الْمَطَافِ~فِي النِّهَايَةِ~فِي آخِرِ الْمَطَافِ~أَخِيرًا* لَمْ يَكُنِ الْكَنْزُ إِلَّا بَيْضَةً مَسْلُوقَةً. | *En fin de compte*, le trésor n'était qu'un œuf dur.
+الِانْتِقَام | la vengeance
+اِنْتَظَرَ *الِانْتِقَامَ~الثَّأْرَ* عِشْرِينَ سَنَةً ثُمَّ نَسِيَ مِمَّنْ كَانَ غَاضِبًا. | Il a attendu la *vengeance* pendant vingt ans, puis il a oublié contre qui il était en colère.
+نَالَ جَزَاءَهُ | recevoir ce qu'on mérite
+لَمْ يَبْقَ شِرِّيرٌ وَاحِدٌ إِلَّا *نَالَ جَزَاءَهُ* بِالْمِكْنَسَةِ أَوْ بِالْقَانُونِ. | Il n'est pas resté un seul méchant qui n'ait *reçu ce qu'il méritait*, par le balai ou par la loi.
+السِّتَار | le rideau (de scène)
+نَزَلَ *السِّتَارُ~السِّتَارَةُ* عَلَى رَأْسِ الْمُمَثِّلِ الَّذِي كَانَ يُحَيِّي الْجُمْهُورَ. | Le *rideau* est tombé sur la tête de l'acteur qui saluait le public.
+لَمُّ الشَّمْل | les retrouvailles, la réunion (de proches séparés)
+اِنْتَهَتِ الْقِصَّةُ *بِلَمِّ شَمْلِ* الْعَائِلَةِ وَبِخِصَامٍ عَلَى آخِرِ كَعْكَةٍ. | L'histoire s'est terminée par les *retrouvailles* de la famille et par une dispute pour le dernier gâteau.
+### Ce qui allait arriver : كَانَ سَـ
+Pour raconter un **futur vu du passé**, on met كَانَ devant le futur en سَـ ou سَوْفَ.
+T| Il allait faire | **كَانَ سَيَفْعَلُ** | قَالَ إِنَّهُ كَانَ سَيَرْحَلُ
+T| Il n'allait pas, ce n'était pas son genre | **لَمْ يَكُنْ لِـ** + subj. | لَمْ يَكُنْ لِيَعُودَ
+T| Dans un récit, discours rapporté | passé + **سَـ** | عَرَفَ أَنَّهُ سَيَفُوزُ
+T| Le lendemain, plus tard | **فِي الْيَوْمِ التَّالِي**, **فِيمَا بَعْدُ** | سَنَلْتَقِي فِيمَا بَعْدُ
+! كَانَ s'accorde avec le sujet, comme le second verbe : كُنْ**تُ** سَ**أَ**رْحَلُ, كَانُ**وا** سَيَرْحَلُ**ونَ**. Souvent, l'action ne s'est pas réalisée.
+E *كَانَ* الشِّرِّيرُ *سَيَعْتَرِفُ* بِكُلِّ شَيْءٍ لَوْلَا أَنَّ فَمَهُ مَلِيءٌ بِالْكَعْكِ. = Le méchant allait tout avouer, si seulement il n'avait pas eu la bouche pleine de gâteau.
+E لَمْ تَعْرِفِ الْأَمِيرَةُ أَنَّهَا *سَتُصْبِحُ* فِيمَا بَعْدُ سَائِقَةَ شَاحِنَةٍ. = La princesse ne savait pas qu'elle deviendrait plus tard chauffeuse de camion.
+E *كُنْتُ سَأَبْكِي* فِي الْمَشْهَدِ الْأَخِيرِ لَكِنَّ جَارِي كَانَ يَأْكُلُ بِصَوْتٍ عَالٍ. = J'allais pleurer à la dernière scène, mais mon voisin mangeait bruyamment.
+Q كُنْتُ ___ بِكَ أَمْسِ. [اِتَّصَلَ] = J'allais t'appeler hier. > سَأَتَّصِلُ / اتَّصَلْتُ / الِاتِّصَالُ
+Q كَانُوا ___ لَكِنَّ الْمَطَرَ نَزَلَ. [خَرَجَ] = Ils allaient sortir, mais il s'est mis à pleuvoir. > سَيَخْرُجُونَ / سَيَخْرُجُوا / سَيَخْرُجُ
+Q ظَنَنْتُ أَنَّكِ ___ مُبَكِّرَةً. [وَصَلَ, futur] = Je pensais que tu arriverais tôt. > سَتَصِلِينَ~سَوْفَ تَصِلِينَ / سَتَصِلِي / سَأَصِلُ
+Q ___ سَتَقُولُ شَيْئًا ثُمَّ سَكَتَتْ. [كَانَ] = Elle allait dire quelque chose, puis elle s'est tue. > كَانَتْ / كَانَ / تَكُونَ
+Q لَمْ ___ لِيَكْذِبَ عَلَيْنَا. [كَانَ] = Il n'était pas homme à nous mentir. > يَكُنْ / يَكُونُ / كَانَ
+Q كُنَّا ___ لَوْلَا الثَّلْجُ. [سَافَرَ] = Nous allions partir en voyage, s'il n'y avait pas eu la neige. > سَنُسَافِرُ / سَافَرْنَا / سَيُسَافِرُ
+Q وَعَدَنِي بِأَنَّهُ ___ غَدًا. [عَادَ, futur] = Il m'a promis qu'il reviendrait demain. > سَيَعُودُ~سَوْفَ يَعُودُ / عَادَ / سَتَعُودُ
+Q عَرَفْنَا الْحَقِيقَةَ فِيمَا ___. = Nous avons appris la vérité plus tard. > بَعْدُ / قَبْلُ / الْبَعِيدُ

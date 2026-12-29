@@ -1,0 +1,209 @@
+##
+pick up{décrocher}~answer | décrocher (le téléphone)
+Nobody wants to *pick up~answer* the phone. | Personne ne veut *décrocher* le téléphone.
+O Nobody wants to pick the phone up.
+hang up[hung up, hung up] | raccrocher
+Don't *hang up*, I'm still here! | Ne *raccroche* pas, je suis encore là !
+O Don't hang up I'm here still!
+ring[rang, rung] | sonner
+Your phone is *ringing* in the kitchen. | Ton téléphone *sonne* dans la cuisine.
+O Your phone in the kitchen is ringing.
+the answering machine | le répondeur
+I left a message on your *answering machine~answerphone~voicemail*. | J'ai laissé un message sur ton *répondeur*.
+the phone call~the call | l'appel
+I'm waiting for an important *call~phone call*. | J'attends un *appel* important.
+call back | rappeler
+Can you *call back~ring back~phone back* tomorrow? | Vous pouvez *rappeler* demain ?
+the signal | le réseau (téléphonique)
+There's no *signal~reception~coverage* in the mountains. | Il n'y a pas de *réseau* à la montagne.
+the battery[the batteries] | la batterie
+My phone *battery* is almost empty. | La *batterie* de mon téléphone est presque vide.
+leave a message | laisser un message
+Would you like to *leave a message*? | Voulez-vous *laisser un message* ?
+the wrong number | le mauvais numéro
+Sorry, you have the *wrong number*. | Désolé, vous avez fait un *mauvais numéro*.
+### Demander poliment : could you, would you mind
+T| Can you…? | peux-tu… ? (courant)
+T| Could you…? | pourriez-vous… ? (poli)
+T| Could I…? May I…? | pourrais-je… ?
+T| Would you mind + -ing? | cela vous dérangerait de… ?
+T| réponse | No, not at all. | non, pas du tout
+! À « Would you mind waiting? », « No, not at all » veut dire que **c'est d'accord**.
+E *Could* you *speak* more slowly, please? = Pourriez-vous parler plus lentement, s'il vous plaît ?
+O Could you please speak more slowly?
+E *Would you mind closing* the door? = Cela vous dérangerait de fermer la porte ?
+E *May I* speak to Mrs Brown? = Puis-je parler à madame Brown ?
+Q ___ you repeat your name, please? [can, poli] = Pourriez-vous répéter votre nom, s'il vous plaît ? > Could / Should / May
+Q Would you mind ___ a moment? [wait] = Cela vous dérangerait d'attendre un instant ? > waiting / wait / to wait
+Q Could I ___ to the manager? [speak] = Pourrais-je parler au responsable ? > speak / to speak / speaking
+Q ___ you mind calling back later? [will, poli] = Cela vous dérangerait de rappeler plus tard ? > Would / Could / Do
+Q May I ___ a message? [leave] = Puis-je laisser un message ? > leave / leaving / to leave
+Q "Would you mind helping me?" "Not ___ all." = « Cela te dérangerait de m'aider ? – Pas du tout. » > at / of / in
+Q ___ I use your phone, please? [can, poli] = Pourrais-je utiliser votre téléphone, s'il vous plaît ? > Could~May / Would / Must
+Q Could you tell me what time it ___? [be] = Pourriez-vous me dire l'heure qu'il est ? > is / be / does
+##
+arrange | fixer, organiser
+Let's *arrange~fix~set up~schedule* a meeting for next week. | *Fixons* une réunion pour la semaine prochaine.
+O Let's arrange for a meeting next week.
+confirm | confirmer
+Please call to *confirm* your appointment. | Merci d'appeler pour *confirmer* votre rendez-vous.
+postpone~put off | reporter
+We have to *postpone~put off~delay* the meeting. | Nous devons *reporter* la réunion.
+the diary | l'agenda
+I'll write it in my *diary~calendar~planner*. | Je vais le noter dans mon *agenda*.
+the day after tomorrow | après-demain
+The doctor is free *the day after tomorrow*. | Le médecin est libre *après-demain*.
+the day before yesterday | avant-hier
+I saw her *the day before yesterday*. | Je l'ai vue *avant-hier*.
+the opening hours[au pluriel] | les horaires d'ouverture
+The *opening hours~opening times* are on the door. | Les *horaires d'ouverture* sont sur la porte.
+punctual~on time | ponctuel
+Please be *punctual~on time* tomorrow. | Sois *ponctuel* demain, s'il te plaît.
+suit | convenir (à quelqu'un)
+Does Thursday morning *suit~work for* you? | Est-ce que jeudi matin te *convient* ?
+the next day | le lendemain
+She called again *the next day~the following day~the day after*. | Elle a rappelé *le lendemain*.
+O She called the next day again.
+### Le présent en -ing pour un rendez-vous
+Pour un projet déjà fixé, avec une date ou une heure, on emploie **be + -ing**.
+T| I'm meeting Tom at six. | je vois Tom à six heures
+T| We're flying on Monday. | nous prenons l'avion lundi
+T| Are you doing anything tonight? | tu fais quelque chose ce soir ?
+T| horaire officiel | The film starts at eight. | présent simple
+! Il faut un mot de temps (tonight, on Friday…), sinon on comprend « en ce moment ».
+E I'*m seeing* the dentist on Tuesday. = Je vois le dentiste mardi.
+E What *are* you *doing* tomorrow evening? = Que fais-tu demain soir ?
+E She *isn't working* on Friday. = Elle ne travaille pas vendredi.
+Q We're ___ lunch with Kate tomorrow. [have] = Nous déjeunons avec Kate demain. > having / have / haveing
+Q ___ you coming to the party on Saturday? [be] = Tu viens à la fête samedi ? > Are / Do / Is
+Q I'm ___ my doctor the day after tomorrow. [see] = Je vois mon médecin après-demain. > seeing / see / saw
+Q He ___ leaving until Sunday. [be, négatif] = Il ne part pas avant dimanche. > isn't~is not~'s not / doesn't / aren't
+Q What time ___ they arriving? [be] = À quelle heure arrivent-ils ? > are / do / is
+Q My sister is ___ married in May. [get] = Ma sœur se marie en mai. > getting / get / gets
+Q The train ___ at 9.15. [leave] = Le train part à 9 h 15. > leaves / leave / leaving
+Q ___ you doing anything tonight? [be] = Tu fais quelque chose ce soir ? > Are / Do / Will
+##
+the dentist | le dentiste
+I'm afraid of the *dentist*. | J'ai peur du *dentiste*.
+the hairdresser | le coiffeur
+My *hairdresser~barber~hairstylist* is on holiday this week. | Mon *coiffeur* est en vacances cette semaine.
+the secretary[the secretaries] | le secrétaire
+The *secretary* answers the phone. | Le *secrétaire* répond au téléphone.
+the patient | le patient
+The next *patient* can come in. | Le *patient* suivant peut entrer.
+the surname~the last name~the family name | le nom de famille
+Can you write your *surname~last name~family name* here? | Vous pouvez écrire votre *nom de famille* ici ?
+spell | épeler
+How do you *spell* your name? | Comment *épelez*-vous votre nom ?
+the date of birth | la date de naissance
+What's your *date of birth~birth date~birthdate*? | Quelle est votre *date de naissance* ?
+the waiting room | la salle d'attente
+There are six people in the *waiting room*. | Il y a six personnes dans la *salle d'attente*.
+the haircut | la coupe de cheveux
+I really like your new *haircut*. | J'aime beaucoup ta nouvelle *coupe de cheveux*.
+the surgery{le cabinet}~the practice | le cabinet (médical)
+The *surgery~practice~clinic* opens at half past eight. | Le *cabinet* ouvre à huit heures et demie.
+### I'll : décider ou proposer sur le moment
+**Will** ('ll) sert à décider en parlant, à proposer son aide ou à promettre.
+T| décision | I'll take this one. | je prends celui-ci
+T| offre | I'll help you. | je vais t'aider
+T| promesse | I'll call you. | je t'appellerai
+T| refus | I won't tell anyone. | je ne le dirai à personne
+! Le téléphone sonne : « I**'ll** get it! » (décision immédiate), pas « I get it ».
+E Don't worry, *I'll* drive you. = Ne t'inquiète pas, je vais te conduire.
+E *I'll* have the soup, please. = Je prendrai la soupe, s'il vous plaît.
+E It's late, *we'll* come back tomorrow. = Il est tard, nous reviendrons demain.
+O It's late tomorrow we'll come back.
+Q The phone's ringing. – I ___ answer it. [futur] = Le téléphone sonne. – J'y vais. > will~'ll / am / do
+Q It's cold. I'll ___ the window. [close] = Il fait froid. Je vais fermer la fenêtre. > close / closing / to close
+Q I ___ forget your birthday, I promise. [will, négatif] = Je n'oublierai pas ton anniversaire, promis. > won't~will not / don't / am not
+Q That bag looks heavy. I ___ carry it. [futur] = Ce sac a l'air lourd. Je vais le porter. > will~'ll / am / do
+Q We'll ___ you an email tomorrow. [send] = Nous vous enverrons un e-mail demain. > send / sending / sent
+Q "Tea or coffee?" "I'll ___ tea, please." [have] = « Thé ou café ? – Je prendrai du thé, s'il vous plaît. » > have / having / has
+Q OK, I'll ___ you at eight. [see] = D'accord, on se voit à huit heures. > see / seeing / to see
+Q Don't worry, she ___ be late. [will, négatif] = Ne t'inquiète pas, elle ne sera pas en retard. > won't~will not / doesn't / not
+##
+the town hall | la mairie
+The *town hall~city hall* is next to the church. | La *mairie* est à côté de l'église.
+the form | le formulaire
+I don't understand this *form*. | Je ne comprends pas ce *formulaire*.
+fill in~fill out | remplir (un formulaire)
+Please *fill in~fill out~complete* this form. | Veuillez *remplir* ce formulaire.
+O Please fill this form in.
+the signature | la signature
+Your *signature* is missing here. | Il manque votre *signature* ici.
+O Your signature here is missing.
+the photocopy~the copy | la photocopie
+We need a *photocopy~copy* of your passport. | Il nous faut une *photocopie* de votre passeport.
+the counter~the desk | le guichet
+Please go to *counter~desk* number four. | Allez au *guichet* numéro quatre, s'il vous plaît.
+the queue~the line | la file d'attente
+There's always a long *queue~line* here. | Il y a toujours une longue *file d'attente* ici.
+O There's a long queue here always.
+compulsory~mandatory~obligatory | obligatoire
+The photo is *compulsory~mandatory~obligatory~required*. | La photo est *obligatoire*.
+the document | le document
+Have you got all your *documents~papers*? | Avez-vous tous vos *documents* ?
+print~print out | imprimer
+Can you *print~print out* this page for me? | Peux-tu m'*imprimer* cette page ?
+### By, until, at, from… to : l'heure et le délai
+T| at | à (heure précise) | at six o'clock
+T| from … to | de… à | from nine to five
+T| until, till | jusqu'à | open until seven
+T| by | au plus tard | by Friday
+T| in | dans (délai) | in ten minutes
+! « **By** Friday » : vendredi au plus tard. « **Until** Friday » : pendant tout le temps jusqu'à vendredi.
+E The office is open *from* nine *to* four. = Le bureau est ouvert de neuf heures à seize heures.
+E We need the form *by* Monday. = Il nous faut le formulaire lundi au plus tard.
+E I'll be here *until* five. = Je serai ici jusqu'à cinq heures.
+Q The counter closes ___ half past four. [heure précise] = Le guichet ferme à quatre heures et demie. > at / by / in
+Q We're open from Monday ___ Friday. [à] = Nous sommes ouverts du lundi au vendredi. > to / at / by
+Q Please send it ___ the end of the week. [au plus tard] = Merci de l'envoyer avant la fin de la semaine. > by~before / until / from
+Q Wait here ___ I call your name. [jusqu'à ce que] = Attendez ici jusqu'à ce que je vous appelle. > until~till / by / at
+Q Your passport will be ready ___ two weeks. [dans] = Votre passeport sera prêt dans deux semaines. > in / until / by
+Q The town hall is open ___ 8 a.m. to noon. [de] = La mairie est ouverte de 8 h à midi. > from / at / by
+Q I have to pay ___ tomorrow at the latest. [au plus tard] = Je dois payer demain au plus tard. > by / until / in
+Q She worked ___ midnight. [jusqu'à] = Elle a travaillé jusqu'à minuit. > until~till / by / from
+##
+apologise~apologize | s'excuser
+You have to *apologise~apologize~say sorry* to your sister. | Tu dois t'*excuser* auprès de ta sœur.
+let someone know[let, let] | prévenir
+Please *let us know~tell us* if you can't come. | *Prévenez-nous* si vous ne pouvez pas venir.
+hurry up~hurry | se dépêcher
+*Hurry up~Hurry~Be quick*, the film is starting! | *Dépêche-toi*, le film commence !
+count on~rely on | compter sur
+You can always *count on~rely on~depend on* me. | Tu peux toujours *compter sur* moi.
+O You can count on me always.
+the excuse | l'excuse
+He always has a good *excuse*. | Il a toujours une bonne *excuse*.
+impossible | impossible
+It's *impossible* to park here. | C'est *impossible* de se garer ici.
+disturb~bother | déranger
+I'm sorry to *disturb~bother* you. | Désolé de vous *déranger*.
+urgent | urgent
+Can I call you? It's *urgent*. | Je peux t'appeler ? C'est *urgent*.
+the delay | le retard
+The *delay* is about one hour. | Le *retard* est d'environ une heure.
+sorry to hear that | désolé de l'apprendre
+You're ill? I'm *sorry to hear that~sorry to hear it*. | Tu es malade ? Je suis *désolé de l'apprendre*.
+### Les verbes à particule
+Un petit mot (**up, off, on, out, back…**) change le sens du verbe.
+T| turn on, turn off | allumer, éteindre
+T| put on, take off | mettre, enlever (un vêtement)
+T| come back, give back | revenir, rendre
+T| look for, look after | chercher, s'occuper de
+T| give up, find out | abandonner, découvrir
+! Avec un pronom, la particule va **après** : « Turn **it off** », jamais « Turn off it ».
+E Take *off* your shoes, please. = Enlève tes chaussures, s'il te plaît.
+O Take your shoes off, please.
+E Put your coat *on*, it's cold. = Mets ton manteau, il fait froid.
+O Put on your coat, it's cold.
+E The radio is loud, turn *it off*! = La radio est forte, éteins-la !
+Q Can you turn ___ the light? I can't see. [allumer] = Tu peux allumer la lumière ? Je n'y vois rien. > on / off / up
+Q This is my book. Please give it ___. [rendre] = C'est mon livre. Rends-le-moi, s'il te plaît. > back / up / on
+Q I'm looking ___ my glasses. [chercher] = Je cherche mes lunettes. > for / after / at
+Q My aunt looks ___ my children on Mondays. [s'occuper de] = Ma tante s'occupe de mes enfants le lundi. > after / for / up
+Q It's hot in here, take ___! [ton pull, enlever] = Il fait chaud ici, enlève-le ! > it off / off it / it on
+Q Don't give ___, you can do it! [abandonner] = N'abandonne pas, tu peux le faire ! > up / back / off
+Q When are you coming ___? [revenir] = Quand reviens-tu ? > back / off / after
+Q The phone is ringing, pick ___! [décrocher] = Le téléphone sonne, décroche ! > it up / up it / it off

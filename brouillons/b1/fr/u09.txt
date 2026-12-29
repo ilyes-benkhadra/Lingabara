@@ -1,0 +1,207 @@
+##
+la forme[les formes] | the shape
+Cette lampe a la *forme* d'un champignon. | This lamp is in the *shape* of a mushroom.
+rond | round
+Il me faut une table *ronde* pour six personnes. | I need a *round* table for six people.
+carré | square
+La boîte est *carrée* et à peu près de cette taille. | The box is *square* and about this big.
+plat | flat
+Posez l'appareil sur une surface *plate~plane*. | Place the device on a *flat* surface.
+O Posez sur une surface plate l'appareil.
+pointu | pointed
+Attention, le bout de ce parapluie est très *pointu~aiguisé* ! | Careful, the tip of this umbrella is very *pointed*!
+en bois | wooden, made of wood
+Mon grand-père fabrique des jouets *en bois*. | My grandfather makes *wooden* toys.
+le métal[les métaux] | the metal
+Les pieds de la chaise sont en *métal*. | The legs of the chair are made of *metal*.
+lisse | smooth
+Cette pierre est *lisse* comme du verre. | This stone is as *smooth* as glass.
+mou[molle] | soft (not firm)
+Ce matelas est bien trop *mou* pour mon dos. | This mattress is much too *soft* for my back.
+transparent | see-through, transparent
+Le sac doit être *transparent* pour passer le contrôle. | The bag must be *transparent* to go through security.
+### Describing objects: en or de for the material, à for a feature
+A small word between two nouns tells you what an object is made of, what it contains, what it is for or what it looks like.
+T| en + material | une table en bois | a wooden table
+T| de + contents | un verre d'eau | a glass of water
+T| à + purpose | un verre à eau | a water glass
+T| à + feature | une chemise à rayures | a striped shirt
+T| de + size | long de deux mètres | two metres long
+! "Une tasse **de** café" is full of coffee; "une tasse **à** café" is a coffee cup, perhaps empty.
+E C'est une boîte *en* métal. = It's a metal box.
+E Elle a acheté un pull *à* capuche. = She bought a jumper with a hood.
+E La planche est longue *de* deux mètres. = The board is two metres long.
+Q J'aimerais une cuillère ___ soupe, pas une petite. [purpose] = I'd like a soup spoon, not a small one. > à / de / en
+Q Il porte une montre ___ or. [material] = He wears a gold watch. > en~d' / à / pour
+Q Je voudrais une tasse ___ thé bien chaud. [contents] = I'd like a cup of nice hot tea. > de / à / en
+Q Cette tour est haute ___ cent mètres. = This tower is a hundred metres high. > de / à / en
+Q Ils ont une maison ___ volets bleus. = They have a house with blue shutters. > aux / des / en
+Q Où sont mes bottes ___ cuir ? [material] = Where are my leather boots? > en~de / à / par
+Q J'ai cassé trois verres ___ vin. [purpose] = I broke three wine glasses. > à / en / dans
+Q C'est un appareil ___ trois boutons. = It's a device with three buttons. > à / en / par
+##
+l'interrupteur (masculin)[les interrupteurs] | the light switch
+Où est l'*interrupteur* ? Je ne vois rien ! | Where's the *light switch*? I can't see a thing!
+appuyer (sur) | to press
+Il suffit d'*appuyer* deux fois sur le bouton vert. | You just have to *press* the green button twice.
+la rallonge[les rallonges] | the extension lead
+Le fil est trop court, il me faut une *rallonge*. | The cord is too short, I need an *extension lead*.
+brancher | to plug in
+Tu as oublié de le *brancher*, c'est tout ! | You forgot to *plug* it *in*, that's all!
+le compartiment[les compartiments] | the compartment
+Les piles vont dans ce petit *compartiment*. | The batteries go in this little *compartment*.
+la poignée[les poignées] | the handle
+La *poignée* de la porte m'est restée dans la main. | The door *handle* came off in my hand.
+la touche[les touches] | the key (of a keyboard)
+La *touche* rouge arrête la machine immédiatement. | The red *key* stops the machine immediately.
+O La touche rouge arrête immédiatement la machine.
+le fil[les fils] | the wire, the thread
+Ne touche jamais un *fil~câble* électrique avec les mains mouillées. | Never touch an electric *wire* with wet hands.
+la télécommande[les télécommandes] | the remote control
+La *télécommande* est encore entre les coussins du canapé. | The *remote control* is between the sofa cushions again.
+sans fil | wireless, cordless
+Ma souris *sans fil* ne marche plus depuis hier. | My *wireless* mouse hasn't worked since yesterday.
+### Avec lequel, sur laquelle: relative pronouns after a preposition
+After a preposition, use **lequel** for things. It agrees with the noun it replaces. For people, **qui** is more usual.
+T| masculine | le stylo avec lequel j'écris | the pen I write with
+T| feminine | la chaise sur laquelle je suis assis | the chair I'm sitting on
+T| plural | les outils avec lesquels il travaille | the tools he works with
+T| with à | auquel, à laquelle, auxquels, auxquelles | to which
+T| for people | la femme avec qui je travaille | the woman I work with
+! The preposition can never go at the end as in English: "the pen I write **with**" = "le stylo **avec lequel** j'écris".
+E Voici le bouton *sur lequel* il faut appuyer. = Here's the button you have to press.
+E C'est une machine *sans laquelle* je ne peux pas vivre. = It's a machine I can't live without.
+E Le projet *auquel* je pense est cher. = The project I'm thinking of is expensive.
+Q La table sur ___ tu écris est à moi. [quel] = The table you're writing on is mine. > laquelle / lequel / quelle
+Q Le couteau avec ___ je coupe le pain est neuf. [quel] = The knife I cut the bread with is new. > lequel / laquelle / quel
+Q Les amis avec ___ je voyage sont espagnols. = The friends I travel with are Spanish. > qui / que / dont
+Q Les raisons pour ___ il est parti sont claires. [quel] = The reasons why he left are clear. > lesquelles / lesquels / laquelle
+Q Le film ___ je pense est en noir et blanc. [à + quel] = The film I'm thinking of is in black and white. > auquel / duquel / à laquelle
+Q La question ___ il n'a pas répondu était simple. [à + quel] = The question he didn't answer was simple. > à laquelle / auquel / laquelle
+Q Les chaussures dans ___ je suis le mieux sont vieilles. [quel] = The shoes I feel best in are old. > lesquelles / lesquels / laquelle
+Q C'est quelqu'un sur ___ on peut compter. = He's someone you can count on. > qui / que / lequel
+##
+servir à[servi] | to be used for
+Ce petit trou *sert à~permet de* faire sortir la vapeur. | This little hole *is used for* letting the steam out.
+visser | to screw in
+Il faut *visser* les pieds avant de retourner la table. | You have to *screw in* the legs before turning the table over.
+le tournevis[les tournevis] | the screwdriver
+Je n'ai pas de *tournevis*, alors j'ai pris un couteau. | I don't have a *screwdriver*, so I used a knife.
+le marteau[les marteaux] | the hammer
+Range ce *marteau* avant de te faire mal ! | Put that *hammer* away before you hurt yourself!
+la colle | the glue
+Cette *colle* sèche en moins d'une minute. | This *glue* dries in less than a minute.
+mesurer | to measure
+As-tu bien *mesuré* avant de couper ? | Did you *measure* properly before cutting?
+O As-tu avant de couper bien mesuré?
+la caisse à outils[les caisses à outils] | the toolbox
+Le tournevis est dans la *caisse à outils~boîte à outils*, à la cave. | The screwdriver is in the *toolbox*, in the cellar.
+l'échelle (féminin)[les échelles] | the ladder
+Tiens bien l'*échelle*, je monte ! | Hold the *ladder* firmly, I'm going up!
+percer | to drill, to pierce
+Mon voisin *perce* des trous tous les dimanches. | My neighbour *drills* holes every Sunday.
+pratique | handy, practical
+Un couteau suisse, c'est toujours *pratique~utile~commode* en voyage. | A Swiss army knife is always *handy* when travelling.
+### Pour que, afin que + subjunctive; servir à + infinitive
+To express a purpose, use an infinitive if the subject is the same in both parts, and **que** + subjunctive if it changes.
+T| pour + infinitive | same subject | Je note pour me souvenir.
+T| pour que + subjunctive | new subject | Je note pour que tu te souviennes.
+T| servir à + infinitive | Ça sert à ouvrir. | it's for opening
+T| afin de, afin que | more formal | same rules
+! "It's for me to…" with a **new** subject needs **que**: "je parle fort **pour que** tu m'entendes".
+E À quoi ça *sert* ? Ça *sert à* couper le fromage. = What's it for? It's for cutting cheese.
+E Je laisse la lumière *pour que* tu *voies* l'échelle. = I'm leaving the light on so that you can see the ladder.
+E Il a acheté un marteau *pour réparer* le toit. = He bought a hammer to mend the roof.
+Q Je t'explique pour que tu ___. [comprendre] = I'm explaining so that you understand. > comprennes / comprends / comprendre
+Q Cette clé sert ___ ouvrir la cave. = This key is for opening the cellar. > à / de / par
+Q Ferme la porte pour que le chat ne ___ pas. [sortir] = Close the door so that the cat doesn't get out. > sorte / sort / sortir
+Q J'ai acheté une échelle pour ___ les pommes. [cueillir] = I bought a ladder to pick the apples. > cueillir / cueille / cueillais
+Q À ___ sert ce bouton ? = What is this button for? > quoi / que / qui
+Q Parle plus fort pour que tout le monde t'___. [entendre] = Speak louder so that everybody can hear you. > entende / entend / entendre
+Q Je te prête ma clé pour que tu ___ entrer. [pouvoir] = I'm lending you my key so that you can get in. > puisses / peux / pouvoir
+Q Il économise afin ___ acheter une moto. = He's saving up in order to buy a motorbike. > d' / que / à
+##
+tomber en panne | to break down
+La machine à laver est *tombée en panne* juste avant les vacances. | The washing machine *broke down* just before the holidays.
+réparable | repairable
+Votre montre est vieille, mais *réparable*. | Your watch is old, but *repairable*.
+la pièce de rechange[les pièces de rechange] | the spare part
+On ne fabrique plus de *pièces de rechange~pièces détachées* pour ce modèle. | They no longer make *spare parts* for this model.
+le réparateur[la réparatrice] | the repairer, the repairman
+Le *réparateur~technicien~dépanneur* a dit que ça coûterait plus cher qu'un nouveau. | The *repairman* said it would cost more than a new one.
+faire du bruit | to make a noise
+Le frigo *fait du bruit* depuis trois jours. | The fridge has been *making a noise* for three days.
+redémarrer | to restart
+Avez-vous essayé de *redémarrer~relancer~rallumer* l'ordinateur ? | Have you tried *restarting* the computer?
+débrancher | to unplug
+*Débranche~Débranchez* toujours le grille-pain avant de le nettoyer. | Always *unplug* the toaster before cleaning it.
+usé | worn out
+Mes pneus sont *usés*, il faut les changer avant l'hiver. | My tyres are *worn out*, I need to change them before winter.
+bricoler | to do DIY, to tinker
+Mon père passe ses week-ends à *bricoler*. | My father spends his weekends *doing DIY*.
+O Mon père passe à bricoler ses week-ends.
+rouillé | rusty
+La chaîne du vélo est complètement *rouillée*. | The bike chain is completely *rusty*.
+### Faire + infinitive: having something done
+**Faire** + infinitive = you don't do it yourself, someone else does.
+T| I do it | Je répare la voiture. | I repair the car
+T| someone else does | Je fais réparer la voiture. | I have the car repaired
+T| perfect | J'ai fait réparer la voiture. | fait never agrees
+T| to oneself | Je me fais couper les cheveux. | I have my hair cut
+! The object never goes between **faire** and the infinitive, except a pronoun after an order: "Je fais **réparer la montre**", not "je fais la montre réparer".
+E Nous avons *fait repeindre* le salon. = We had the living room repainted.
+E Ce film m'a *fait pleurer*. = That film made me cry.
+E Elle *se fait livrer* les courses. = She has the shopping delivered.
+Q Je vais faire ___ mon vélo. [réparer] = I'm going to have my bike repaired. > réparer / réparé / répare
+Q Il s'est fait ___ les cheveux hier. [couper] = He had his hair cut yesterday. > couper / coupé / coupés
+Q Tes blagues me ___ toujours rire. [faire, present] = Your jokes always make me laugh. > font / fait / faites
+Q Elle a ___ installer une nouvelle douche. [faire] = She had a new shower installed. > fait / faite / faire
+Q On ___ laver la voiture demain. [faire, future] = We'll have the car washed tomorrow. > fera~va faire / fait / ferait
+Q Ne me ___ pas attendre ! [faire, tu] = Don't make me wait! > fais / fait / faire
+Q Il fait ___ ses chemises par un tailleur italien. [faire] = He has his shirts made by an Italian tailor. > faire / fait / font
+Q La montre ? Je ___ ai fait réparer. [la] = The watch? I had it repaired. > l' / lui / la
+##
+le mode d'emploi[les modes d'emploi] | the instructions, the user manual
+Personne ne lit le *mode d'emploi~manuel~manuel d'utilisation* jusqu'au bout. | Nobody reads the *instructions* right to the end.
+rechargeable | rechargeable
+Ce modèle fonctionne avec des piles *rechargeables*. | This model works with *rechargeable* batteries.
+insérer | to insert
+*Insérez~Introduisez~Mettez~Insère~Introduis~Mets* la carte dans le bon sens. | *Insert* the card the right way round.
+O Insérez dans le bon sens la carte.
+déballer | to unpack
+*Déballez~Déballe* soigneusement toutes les pièces. | *Unpack* all the parts carefully.
+O Déballez toutes les pièces soigneusement.
+soigneusement | carefully
+Lisez *soigneusement~attentivement~avec attention~bien* les consignes avant de commencer. | Read the instructions *carefully* before you begin.
+O Lisez les consignes soigneusement avant de commencer.
+O Lisez les consignes avant de commencer soigneusement.
+la consigne[les consignes] | the instruction
+La première *consigne~règle~instruction* est de garder son calme. | The first *instruction* is to stay calm.
+démonter | to take apart
+Il a *démonté* le réveil et n'a jamais pu le remonter. | He *took* the alarm clock *apart* and could never put it back together.
+le schéma[les schémas] | the diagram
+Le *schéma~diagramme~plan* ne ressemble pas du tout à mon armoire. | The *diagram* looks nothing like my wardrobe.
+hors de portée | out of reach
+Gardez ce produit *hors de portée* des enfants. | Keep this product *out of reach* of children.
+la charge (d'une batterie)[les charges] | the charge
+Une *charge~recharge* complète dure environ deux heures. | A full *charge* takes about two hours.
+O Une charge complète dure deux heures environ.
+### Written instructions: imperative, infinitive, il faut
+Written instructions rarely use "tu". The form depends on the kind of text: a sign, a manual or a spoken explanation.
+T| infinitive | Ne pas ouvrir. | signs, recipes, manuals
+T| imperative (vous) | Appuyez sur le bouton. | manuals, adverts
+T| il faut + infinitive | Il faut charger la batterie. | spoken
+T| il suffit de + infinitive | Il suffit d'appuyer. | you only have to
+! With an **infinitive**, both parts of the negative come **before** the verb: "**Ne pas** toucher", but "**Ne** touchez **pas**".
+E *Ne pas utiliser* près de l'eau. = Do not use near water.
+E *Il suffit de* tourner la clé. = You just have to turn the key.
+E *Chargez* la batterie avant la première utilisation. = Charge the battery before first use.
+O Chargez avant la première utilisation la batterie.
+Q ___ laver à la machine. = Do not machine wash. > Ne pas / Pas ne / Ne
+Q ___ d'abord l'appareil, puis ouvrez le couvercle. [débrancher, vous] = Unplug the device first, then open the lid. > Débranchez / Débranche / Débrancher
+Q Il suffit ___ appuyer ici. = You just have to press here. > d' / à / pour
+Q N'___ pas la porte pendant la marche. [ouvrir, vous] = Do not open the door while it's running. > ouvrez / ouvrir / ouvre
+Q Il faut ___ les piles une fois par an. [changer] = You have to change the batteries once a year. > changer / changez / changé
+Q Ne ___ utiliser en cas de pluie. = Do not use in the rain. > pas / rien / que
+Q ___ la vis vers la droite. [tourner, vous] = Turn the screw to the right. > Tournez / Tourner / Tourne
+Q Pour redémarrer, il ___ de débrancher la prise. [suffire, present] = To restart, you only have to pull out the plug. > suffit / suffis / suffire

@@ -1,0 +1,195 @@
+##
+تَعَارَضَ | être en contradiction
+*تَتَعَارَضُ~تَتَنَاقَضُ* رِوَايَةُ الْقِطِّ مَعَ رِوَايَةِ السَّمَكَةِ الَّتِي لَمْ تَعُدْ مَوْجُودَةً. | La version du chat *est en contradiction* avec celle du poisson, qui n'est plus là.
+الْبَيَان | le communiqué
+أَصْدَرَتْ أُمِّي *بَيَانًا* مِنْ سَطْرٍ وَاحِدٍ: لَا عَشَاءَ قَبْلَ غَسْلِ الْأَيْدِي. | Ma mère a publié un *communiqué* d'une ligne : pas de dîner avant de se laver les mains.
+مُتَطَابِقٌ | identique
+كَانَتِ الشَّهَادَتَانِ *مُتَطَابِقَتَيْنِ~مُتَمَاثِلَتَيْنِ* فِي كُلِّ شَيْءٍ حَتَّى فِي الْأَخْطَاءِ الْإِمْلَائِيَّةِ. | Les deux témoignages étaient *identiques* en tout, jusque dans les fautes d'orthographe.
+وَكَالَةُ الْأَنْبَاء[وَكَالَاتُ الْأَنْبَاء] | l'agence de presse
+ذَكَرَتْ *وَكَالَةُ الْأَنْبَاءِ~وَكَالَةُ الْأَخْبَارِ* أَنَّ الْبَطَّةَ الْهَارِبَةَ عَادَتْ إِلَى الْحَدِيقَةِ. | L'*agence de presse* a rapporté que le canard en fuite était rentré au parc.
+أَوْجُهُ الشَّبَه | les points communs, les ressemblances
+*أَوْجُهُ الشَّبَهِ~وُجُوهُ الشَّبَهِ~أَوْجُهُ التَّشَابُهِ~نِقَاطُ التَّشَابُهِ* بَيْنَ الْمَقَالَيْنِ كَثِيرَةٌ وَأَوَّلُهَا أَنَّهُمَا يُسَبِّبَانِ النُّعَاسَ. | Les *points communs* entre les deux articles sont nombreux, et le premier, c'est qu'ils donnent sommeil.
+الْمَنْظُور | la perspective, l'angle
+مِنْ *مَنْظُورِ~وِجْهَةِ نَظَرِ* النَّمْلَةِ هَذِهِ الْكَعْكَةُ قَارَّةٌ كَامِلَةٌ تَنْتَظِرُ مَنْ يَكْتَشِفُهَا. | Dans la *perspective* de la fourmi, ce gâteau est un continent entier qui attend son découvreur.
+الْمُعَالَجَة | le traitement (d'un sujet)
+تَخْتَلِفُ *مُعَالَجَةُ* الْخَبَرِ بَيْنَ الصَّحِيفَتَيْنِ مَعَ أَنَّ الصُّورَةَ هِيَ نَفْسُهَا. | Le *traitement* de la nouvelle diffère entre les deux journaux, bien que la photo soit la même.
+مُوَثَّقٌ | documenté, sourcé
+كُلُّ مَعْلُومَةٍ فِي هَذَا الْكِتَابِ *مُوَثَّقَةٌ* إِلَّا عُمْرَ الْمُؤَلِّفَةِ. | Chaque information de ce livre est *documentée*, sauf l'âge de l'autrice.
+اِنْفَرَدَ بِـ | être le seul à
+*اِنْفَرَدَتْ* جَرِيدَتُنَا بِنَشْرِ هَذَا الْخَبَرِ لِأَنَّهُ لَمْ يَحْدُثْ. | Notre journal *a été le seul à* publier cette nouvelle, parce qu'elle n'a pas eu lieu.
+الْعَنَاوِينُ الْكُبْرَى | les gros titres
+قَرَأْتُ *الْعَنَاوِينَ الْكُبْرَى~الْعَنَاوِينَ الرَّئِيسِيَّةَ* فَقَطْ وَمَعَ ذَلِكَ نَاقَشْتُ الْمَوْضُوعَ سَاعَتَيْنِ. | Je n'ai lu que les *gros titres*, et j'ai pourtant débattu du sujet pendant deux heures.
+### En revanche, contrairement à, à l'instar de
+Pour comparer deux sources, il faut dire clairement si elles **s'opposent** ou se **ressemblent**.
+T| En revanche | **فِي الْمُقَابِلِ** | أَمَّا الثَّانِي فَيَنْفِي ذَلِكَ فِي الْمُقَابِلِ
+T| Contrairement à | **بِخِلَافِ**, **عَلَى عَكْسِ** + génitif | بِخِلَافِ الْمَقَالِ الْأَوَّلِ
+T| Contrairement à ce que | **بِخِلَافِ مَا**, **عَلَى عَكْسِ مَا** + verbe | بِخِلَافِ مَا نَظُنُّ
+T| À l'instar de, comme | **عَلَى غِرَارِ** + génitif | عَلَى غِرَارِ الصُّحُفِ الْأُخْرَى
+! **فِي الْمُقَابِلِ** oppose deux phrases et se déplace librement, tandis que **بِخِلَافِ** et **عَلَى عَكْسِ** sont suivis d'un nom au génitif.
+E الْمَقَالُ الْأَوَّلُ قَصِيرٌ وَالثَّانِي *فِي الْمُقَابِلِ* أَطْوَلُ مِنْ شِتَاءِ الْقُطْبِ. = Le premier article est court ; le second, en revanche, est plus long qu'un hiver polaire.
+E *بِخِلَافِ* زَمِيلِهِ، يَعْتَرِفُ الْكَاتِبُ بِأَنَّهُ لَمْ يَفْهَمْ شَيْئًا. = Contrairement à son collègue, l'auteur reconnaît qu'il n'a rien compris.
+E *عَلَى غِرَارِ* كِبَارِ الْبَاحِثِينَ، تَقْرَأُ خَالَتِي الْهَوَامِشَ أَوَّلًا. = À l'instar des grands chercheurs, ma tante lit d'abord les notes de bas de page.
+Q هِيَ تُسَافِرُ كَثِيرًا، وَنَحْنُ ___ لَا نُغَادِرُ الْبَيْتَ. [en revanche] = Elle voyage beaucoup ; nous, en revanche, nous ne quittons pas la maison. > فِي الْمُقَابِلِ~بِالْمُقَابِلِ / بِالتَّالِي / مُقَابِلَ
+Q ___ أُخْتِي، لَا أُحِبُّ الْقَهْوَةَ. [contrairement à] = Contrairement à ma sœur, je n'aime pas le café. > بِخِلَافِ~عَلَى عَكْسِ~عَلَى خِلَافِ~عَكْسَ~بِعَكْسِ / عَلَى غِرَارِ / بِفَضْلِ
+Q عَلَى ___ الْمُتَوَقَّعِ، فَازَ الْحِمَارُ. [contraire] = Contrairement aux attentes, l'âne a gagné. > عَكْسِ~خِلَافِ / سَبِيلِ / بَابِ
+Q عَلَى ___ جَارَتِنَا، زَرَعْنَا الطَّمَاطِمَ. [à l'instar de] = À l'instar de notre voisine, nous avons planté des tomates. > غِرَارِ / غُرُورِ / غَرَابَةِ
+Q بِخِلَافِ ___ قَالَتِ الْجَرِيدَةُ، لَمْ يَحْضُرْ أَحَدٌ. [ce que] = Contrairement à ce qu'a dit le journal, personne n'est venu. > مَا / مَنْ / أَيْنَ
+Q الْبَيَانُ وَاضِحٌ، وَالْمَقَالُ فِي ___ غَامِضٌ. [en revanche] = Le communiqué est clair ; l'article, en revanche, est obscur. > الْمُقَابِلِ / الْقَبُولِ / الْمُقَابَلَةِ
+Q عَلَى عَكْسِ ___ تَظُنُّ، الْمَصْدَرَانِ مُتَّفِقَانِ. [ce que] = Contrairement à ce que tu crois, les deux sources sont d'accord. > مَا / مَنْ / لَمَّا
+Q ___ غِرَارِ أَبِيهَا، صَارَتْ صِحَافِيَّةً. = À l'instar de son père, elle est devenue journaliste. > عَلَى / إِلَى / عَنْ
+##
+غَرْبَلَ | passer au crible
+*غَرْبَلْتُ~فَرَزْتُ* خَمْسِينَ مَقَالًا وَبَقِيَتْ لِي جُمْلَةٌ وَاحِدَةٌ وَصُدَاعٌ. | J'ai *passé au crible* cinquante articles, et il m'est resté une phrase et un mal de tête.
+جَوْهَرِيٌّ | essentiel, fondamental
+السُّؤَالُ *الْجَوْهَرِيُّ~الْأَسَاسِيُّ* هُوَ مَنْ أَكَلَ آخِرَ قِطْعَةٍ مِنَ الْبَقْلَاوَةِ. | La question *essentielle* est de savoir qui a mangé le dernier morceau de baklava.
+صَنَّفَ | classer
+*صَنَّفَتْ~رَتَّبَتْ* أُخْتِي الْأَخْبَارَ فِي ثَلَاثَةِ مِلَفَّاتٍ: حُزْنٌ وَضَحِكٌ وَطَعَامٌ. | Ma sœur a *classé* les nouvelles en trois dossiers : tristesse, rire et nourriture.
+مُكَرَّرٌ | redondant, répété
+حَذَفْتُ الْجُمَلَ *الْمُكَرَّرَةَ* فَلَمْ يَبْقَ مِنَ الْخِطَابِ إِلَّا التَّحِيَّةُ. | J'ai supprimé les phrases *redondantes*, et il n'est resté du discours que la salutation.
+الْفَائِض | le surplus, l'excédent
+عِنْدَنَا هَذَا الصَّبَاحَ *فَائِضٌ* مِنَ الْمَعْلُومَاتِ وَنَقْصٌ فِي الْقَهْوَةِ. | Nous avons ce matin un *surplus* d'informations et un manque de café.
+هَامِشِيٌّ | marginal, secondaire
+رَكَّزَ الْمَقَالُ عَلَى أَمْرٍ *هَامِشِيٍّ~ثَانَوِيٍّ* وَهُوَ لَوْنُ جَوَارِبِ الْوَزِيرِ. | L'article s'est concentré sur un détail *marginal* : la couleur des chaussettes du ministre.
+الْوَفْرَة | l'abondance
+وَسَطَ هَذِهِ *الْوَفْرَةِ~الْكَثْرَةِ* مِنَ الْمَصَادِرِ يَبْحَثُ الطَّالِبُ عَنْ أَقْصَرِهَا. | Au milieu de cette *abondance* de sources, l'étudiant cherche la plus courte.
+السَّيْل[السُّيُول] | le flot, le torrent
+غَرِقْتُ فِي *سَيْلٍ* مِنَ الرَّسَائِلِ لِأَنَّ جَدِّي اكْتَشَفَ الصُّوَرَ الْمُضْحِكَةَ. | J'ai été noyé sous un *flot* de messages, parce que mon grand-père a découvert les images drôles.
+الْكَوْمَة[الْأَكْوَام] | le tas, la pile
+وَجَدْنَا الْمَعْلُومَةَ تَحْتَ *كَوْمَةٍ* مِنَ الْأَوْرَاقِ وَوَجَدْنَا أَبِي أَيْضًا. | Nous avons trouvé l'information sous un *tas* de papiers, et nous y avons trouvé aussi mon père.
+الِانْتِقَاء | la sélection
+يَحْتَاجُ *انْتِقَاءُ~اِخْتِيَارُ* الْمَصَادِرِ إِلَى صَبْرٍ وَإِلَى كُرْسِيٍّ مُرِيحٍ. | La *sélection* des sources demande de la patience et une chaise confortable.
+### Ce dernier, le premier et le second, susmentionné
+Pour ne pas répéter un nom, un texte renvoie à ce qui **précède**. Ces mots s'accordent avec le nom qu'ils remplacent.
+T| Ce dernier, cette dernière | **هَذَا الْأَخِيرُ**, **هَذِهِ الْأَخِيرَةُ** | فَضَحِكَ هَذَا الْأَخِيرُ
+T| Le premier… le second | **الْأَوَّلُ… وَالثَّانِي** ; **الْأُولَى… وَالثَّانِيَةُ** | الْأَوَّلُ جَدِيدٌ وَالثَّانِي قَدِيمٌ
+T| Susmentionné, style officiel | **السَّالِفُ الذِّكْرِ**, **السَّالِفَةُ الذِّكْرِ** | الْعُنْوَانُ السَّالِفُ الذِّكْرِ
+T| De ce qui précède | **مِمَّا سَبَقَ** | نَسْتَنْتِجُ مِمَّا سَبَقَ
+! **هَذَا الْأَخِيرُ** renvoie au **dernier** nom cité, et à lui seul. Dans **السَّالِفُ الذِّكْرِ**, seul le premier mot s'accorde ; **الذِّكْرِ** reste au génitif.
+E سَأَلَ الْقَاضِي الْبَبْغَاءَ فَطَلَبَ *هَذَا الْأَخِيرُ* مُحَامِيًا. = Le juge a interrogé le perroquet, et ce dernier a demandé un avocat.
+E عِنْدِي هَاتِفَانِ: *الْأَوَّلُ* لِلْعَمَلِ *وَالثَّانِي* لِلِاعْتِذَارِ عَنِ الْعَمَلِ. = J'ai deux téléphones : le premier pour le travail et le second pour me décommander.
+E الْبَقَرَةُ *السَّالِفَةُ الذِّكْرِ* مَا زَالَتْ فِي الْمَكْتَبِ. = La vache susmentionnée est toujours dans le bureau.
+Q سَأَلَ الْمُدِيرُ الْمُحَاسِبَ، فَضَحِكَ ___ الْأَخِيرُ. [démonstratif] = Le directeur a interrogé le comptable, et ce dernier a ri. > هَذَا / هَذِهِ / هَؤُلَاءِ
+Q اِتَّصَلَتْ سَلْمَى بِأُخْتِهَا، لَكِنَّ هَذِهِ ___ لَمْ تُجِبْ. [أَخِير, la] = Salma a appelé sa sœur, mais cette dernière n'a pas répondu. > الْأَخِيرَةَ / الْأَخِيرَ / الْأَوَاخِرَ
+Q قَرَأْتُ كِتَابَيْنِ: ___ مُمِلٌّ وَالثَّانِي رَائِعٌ. [le premier] = J'ai lu deux livres : le premier est ennuyeux et le second, magnifique. > الْأَوَّلُ~أَوَّلُهُمَا / الْأُولَى / أَوَائِلُ
+Q لِي أُخْتَانِ: الْأُولَى طَبِيبَةٌ ___ مُهَرِّجَةٌ. [وَ + ثَانٍ, la] = J'ai deux sœurs : la première est médecin et la seconde, clown. > وَالثَّانِيَةُ / وَالثَّانِي / وَاثْنَتَانِ
+Q الْقَائِمَةُ السَّالِفَةُ ___ نَاقِصَةٌ. [ذَكَرَ, nom d'action, le] = La liste susmentionnée est incomplète. > الذِّكْرِ / الذَّاكِرَةُ / الْمَذْكُورُ
+Q الْعُنْوَانُ ___ الذِّكْرِ خَاطِئٌ. [سَلَفَ, participe actif, le] = L'adresse susmentionnée est fausse. > السَّالِفُ~الْآنِفُ~السَّابِقُ / السَّالِفَةُ / الْأَسْلَافُ
+Q نَسْتَنْتِجُ مِمَّا ___ أَنَّ الْمَصْدَرَيْنِ مُخْتَلِفَانِ. [« précéder », passé] = Nous concluons de ce qui précède que les deux sources sont différentes. > سَبَقَ~تَقَدَّمَ / يَسْبِقُونَ / السِّبَاقُ
+Q زُرْنَا رُومَا وَبَارِيسَ، وَفِي هَذِهِ ___ ضَاعَتْ حَقِيبَتِي. [أَخِير, la] = Nous avons visité Rome et Paris, et c'est dans cette dernière que ma valise s'est perdue. > الْأَخِيرَةِ / الْأَخِيرِ / الْأَوَاخِرِ
+##
+الْمُخَطَّط[الْمُخَطَّطَات] | le plan, le schéma
+كَانَ *مُخَطَّطُ* مَقَالِي وَاضِحًا إِلَى أَنْ رَسَمَ عَلَيْهِ ابْنِي دِينَاصُورًا. | Le *plan* de mon article était clair, jusqu'à ce que mon fils y dessine un dinosaure.
+الْعُنْصُر[الْعَنَاصِر] | l'élément
+يَنْقُصُ هَذَا النَّصَّ الْجَمِيلَ *عُنْصُرٌ~شَيْءٌ* وَاحِدٌ وَهُوَ الْمَعْنَى. | Il manque à ce beau texte un seul *élément* : le sens.
+تَفَرَّعَ | se ramifier
+*تَفَرَّعَتْ~تَشَعَّبَتْ* فِكْرَتُهُ إِلَى سَبْعِ أَفْكَارٍ وَكُلُّهَا عَنِ الْجُبْنِ. | Son idée *s'est ramifiée* en sept idées, toutes sur le fromage.
+الْبِنْيَة[الْبِنَى] | la structure
+أَعْجَبَتْنِي *بِنْيَةُ* الْمَقَالِ فَهِيَ مِثْلُ شَطِيرَةٍ غَنِيَّةٍ فِي الْوَسَطِ. | La *structure* de l'article m'a plu : elle est comme un sandwich riche au milieu.
+الْعَصْفُ الذِّهْنِيّ | le remue-méninges
+بَعْدَ سَاعَةٍ مِنَ *الْعَصْفِ الذِّهْنِيِّ* اتَّفَقْنَا عَلَى طَلَبِ الْبِيتْزَا. | Après une heure de *remue-méninges*, nous nous sommes mis d'accord pour commander une pizza.
+الْخَرِيطَةُ الذِّهْنِيَّة[الْخَرَائِطُ الذِّهْنِيَّة] | la carte mentale
+رَسَمَتِ ابْنَتِي *خَرِيطَةً ذِهْنِيَّةً* لِدُرُوسِهَا وَفِي وَسَطِهَا قِطَّةٌ نَائِمَةٌ. | Ma fille a dessiné une *carte mentale* de ses leçons, avec une chatte endormie au milieu.
+التَّدَرُّج | la progression, la gradation
+يَعْتَمِدُ النَّصُّ عَلَى *التَّدَرُّجِ* مِنَ الْفِكْرَةِ الْبَسِيطَةِ إِلَى الصُّدَاعِ. | Le texte repose sur la *progression* de l'idée simple au mal de tête.
+تَعَمَّقَ فِي | approfondir
+كُلَّمَا *تَعَمَّقْتُ* فِي هَذَا الْمَوْضُوعِ نَسِيتُ لِمَاذَا بَدَأْتُ. | Plus j'*approfondis* ce sujet, plus j'oublie pourquoi j'ai commencé.
+اِخْتَزَلَ | condenser, réduire
+*اِخْتَزَلَ~لَخَّصَ* الْمُعَلِّمُ قَرْنًا كَامِلًا فِي جُمْلَةٍ ثُمَّ ذَهَبَ لِيَشْرَبَ الشَّايَ. | Le professeur a *condensé* un siècle entier en une phrase, puis il est allé boire le thé.
+الْفِكْرَةُ الرَّئِيسِيَّة[الْأَفْكَارُ الرَّئِيسِيَّة] | l'idée principale
+*الْفِكْرَةُ الرَّئِيسِيَّةُ~الْفِكْرَةُ الرَّئِيسَةُ~الْفِكْرَةُ الْأَسَاسِيَّةُ* فِي هَذِهِ الْفِقْرَةِ مُخْتَبِئَةٌ خَلْفَ ثَلَاثِ فَوَاصِلَ. | L'*idée principale* de ce paragraphe est cachée derrière trois virgules.
+### De plus, sans parler de : كَمَا أَنَّ, نَاهِيكَ عَنْ
+Pour **ajouter** un argument, on varie les liens au lieu de répéter **وَ**.
+T| De plus, en outre | **كَمَا أَنَّ** + nom ou pronom | كَمَا أَنَّهُ رَخِيصٌ
+T| Également, aussi | **كَذَلِكَ** | وَهُوَ كَذَلِكَ سَرِيعٌ
+T| En plus de | **إِضَافَةً إِلَى**, **بِالْإِضَافَةِ إِلَى** | إِضَافَةً إِلَى الثَّمَنِ
+T| Sans parler de | **نَاهِيكَ عَنْ** + génitif | نَاهِيكَ عَنِ الضَّجِيجِ
+! **نَاهِيكَ عَنْ** garde l'argument le plus **fort** pour la fin. Après **كَمَا أَنَّ**, le nom est à l'accusatif et le verbe ne vient jamais tout de suite.
+E الْمُخَطَّطُ بَسِيطٌ *كَمَا أَنَّهُ* يَدْخُلُ فِي الْجَيْبِ. = Le plan est simple et, de plus, il tient dans la poche.
+E *إِضَافَةً إِلَى* الْمُقَدِّمَةِ، كَتَبَ أَخِي اسْمَهُ وَنَامَ. = En plus de l'introduction, mon frère a écrit son nom et s'est endormi.
+E الْفُنْدُقُ بَعِيدٌ وَبَارِدٌ *نَاهِيكَ عَنِ* الدَّجَاجَةِ الَّتِي تَنَامُ فِي الْحَوْضِ. = L'hôtel est loin et froid, sans parler de la poule qui dort dans la baignoire.
+Q الْمُخَطَّطُ وَاضِحٌ، كَمَا ___ قَصِيرٌ. [أَنَّ + lui] = Le plan est clair et, de plus, il est court. > أَنَّهُ / أَنَّهَا / لَهُ
+Q إِضَافَةً ___ الْمُقَدِّمَةِ، كَتَبْتُ الْخَاتِمَةَ. = En plus de l'introduction, j'ai écrit la conclusion. > إِلَى / عَنِ / فِي
+Q السَّفَرُ مُتْعِبٌ، نَاهِيكَ ___ ثَمَنِهِ. = Le voyage est fatigant, sans parler de son prix. > عَنْ / إِلَى / عَلَى
+Q الْفِيلْمُ طَوِيلٌ، ___ عَنِ الْمُوسِيقَى. [sans parler de] = Le film est long, sans parler de la musique. > نَاهِيكَ~فَضْلًا / بَدَلًا / النِّهَايَةُ
+Q أُخْتِي رَسَّامَةٌ، وَهِيَ ___ شَاعِرَةٌ. [également] = Ma sœur est peintre, et elle est également poétesse. > كَذَلِكَ~أَيْضًا / ذَلِكَ / لِذَلِكَ
+Q الْخُطَّةُ طَوِيلَةٌ، ___ أَنَّهَا مُعَقَّدَةٌ. [de plus] = Le projet est long et, de plus, il est compliqué. > كَمَا / مَهْمَا / بَيْنَمَا
+Q ___ إِلَى ذَلِكَ، نَسِيَ الْخَطِيبُ أَوْرَاقَهُ. [أَضَافَ, nom d'action] = En plus de cela, l'orateur a oublié ses feuilles. > إِضَافَةً~بِالْإِضَافَةِ / أَضَافَ / الْمُضِيفُ
+Q الْحُجَّةُ ضَعِيفَةٌ، كَمَا أَنَّ ___ قَدِيمٌ. [مِثَال, le] = L'argument est faible et, de plus, l'exemple est ancien. > الْمِثَالَ / الْأَمْثِلَةَ / التَّمْثِيلِيَّةَ
+##
+صِيغَةُ الْمَجْهُول | la voix passive
+كَتَبَ التَّقْرِيرَ *بِصِيغَةِ الْمَجْهُولِ* حَتَّى لَا نَعْرِفَ مَنْ كَسَرَ الْآلَةَ. | Il a écrit le rapport à la *voix passive* pour que nous ne sachions pas qui a cassé la machine.
+النَّزَاهَة | l'intégrité
+يُعْرَفُ هَذَا الْحَكَمُ *بِنَزَاهَتِهِ* فَقَدْ طَرَدَ أَخَاهُ مِنَ الْمَلْعَبِ. | Cet arbitre est connu pour son *intégrité* : il a expulsé son frère du terrain.
+الْكِفَّة[الْكِفَف] | le plateau de la balance
+وَضَعَ الْحُجَجَ فِي *كِفَّةٍ* وَالْكَعْكَةَ فِي الْأُخْرَى فَفَازَتِ الْكَعْكَةُ. | Il a mis les arguments sur un *plateau de la balance* et le gâteau sur l'autre, et le gâteau a gagné.
+مُتَّزِنٌ | équilibré, pondéré
+كَانَ خِطَابُهَا *مُتَّزِنًا~مُتَوَازِنًا* أَمَّا الْكُرْسِيُّ فَسَقَطَ مَرَّتَيْنِ. | Son discours était *équilibré* ; la chaise, elle, est tombée deux fois.
+التَّجَرُّد | le détachement, l'impartialité
+حَكَمَتْ جَدَّتِي *بِتَجَرُّدٍ* بَيْنَ الطَّبَقَيْنِ ثُمَّ فَضَّلَتْ طَبَقَهَا. | Ma grand-mère a jugé avec *détachement* les deux plats, puis elle a préféré le sien.
+اِسْتَنْكَرَ | dénoncer, réprouver
+*اِسْتَنْكَرَ~أَدَانَ* الْكَاتِبُ الضَّجِيجَ فِي مَقَالٍ مَلِيءٍ بِعَلَامَاتِ التَّعَجُّبِ. | L'auteur a *dénoncé* le bruit dans un article plein de points d'exclamation.
+طَرَفٌ ثَالِثٌ | un tiers, une tierce personne
+اِحْتَجْنَا إِلَى *طَرَفٍ ثَالِثٍ~شَخْصٍ ثَالِثٍ* لِنَعْرِفَ مَنْ مِنَّا يَشْخِرُ. | Nous avons eu besoin d'un *tiers* pour savoir lequel de nous ronfle.
+وَازَنَ بَيْنَ | mettre en balance
+*يُوَازِنُ* النَّصُّ بَيْنَ الرَّأْيَيْنِ كَنَادِلٍ مَاهِرٍ يَحْمِلُ صِينِيَّتَيْنِ. | Le texte *met en balance* les deux avis, comme un serveur habile qui porte deux plateaux.
+نَأَى بِنَفْسِهِ عَنْ | prendre ses distances avec
+الْمُتَحَدِّثُ *نَأَى بِنَفْسِهِ~اِبْتَعَدَ* عَنِ الْجَدَلِ وَاخْتَبَأَ وَرَاءَ النَّبَاتَاتِ. | Le porte-parole a *pris ses distances* avec la polémique et s'est caché derrière les plantes.
+الِانْفِعَال[الِانْفِعَالَات] | l'emportement, la vive émotion
+قَرَأَ الْمُذِيعُ نَتِيجَةَ فَرِيقِهِ دُونَ *انْفِعَالٍ* ثُمَّ بَكَى فِي الْمِصْعَدِ. | Le présentateur a lu le résultat de son équipe sans *vive émotion*, puis il a pleuré dans l'ascenseur.
+### Il convient de signaler : تَجْدُرُ الْإِشَارَةُ إِلَى
+Pour rester **neutre**, l'auteur efface le « je » derrière une formule impersonnelle.
+T| Il convient de signaler | **تَجْدُرُ الْإِشَارَةُ إِلَى** + nom, ou **إِلَى أَنَّ** | تَجْدُرُ الْإِشَارَةُ إِلَى هَذَا الْخَطَأِ
+T| On remarque que | **يُلَاحَظُ أَنَّ** | يُلَاحَظُ أَنَّ النَّصَّ قَصِيرٌ
+T| Rappelons, signalons que | **يُذْكَرُ أَنَّ** | يُذْكَرُ أَنَّ الْكَاتِبَ وُلِدَ هُنَا
+T| Il est frappant que | **مِنَ اللَّافِتِ أَنَّ** | مِنَ اللَّافِتِ أَنَّ أَحَدًا لَمْ يَرُدَّ
+! La tournure très fréquente **الْجَدِيرُ بِالذِّكْرِ أَنَّ**, « il est à noter que », a le même rôle. Après **أَنَّ**, le nom est à l'accusatif.
+E *تَجْدُرُ الْإِشَارَةُ إِلَى أَنَّ* الشَّاهِدَ الْوَحِيدَ خَرُوفٌ. = Il convient de signaler que le seul témoin est un mouton.
+E *يُلَاحَظُ أَنَّ* عَدَدَ الزُّوَّارِ يَرْتَفِعُ كُلَّمَا قُدِّمَ الْكَعْكُ. = On remarque que le nombre de visiteurs augmente chaque fois qu'on sert des gâteaux.
+E *مِنَ اللَّافِتِ أَنَّ* الْمُؤَلِّفَ لَا يَذْكُرُ زَوْجَتَهُ الَّتِي كَتَبَتِ الْكِتَابَ. = Il est frappant que l'auteur ne mentionne pas sa femme, qui a écrit le livre.
+Q ___ الْإِشَارَةُ إِلَى أَنَّ الْمَتْحَفَ مُغْلَقٌ. [جَدُرَ, présent, elle] = Il convient de signaler que le musée est fermé. > تَجْدُرُ / الْجَدِيرُ / الْجَدَارَةُ
+Q تَجْدُرُ ___ إِلَى أَنَّ الدُّخُولَ مَجَّانِيٌّ. [أَشَارَ, nom d'action, la] = Il convient de signaler que l'entrée est gratuite. > الْإِشَارَةُ / الْمُشِيرُ / أَشَارَتْ
+Q ___ أَنَّ الْأَسْعَارَ ارْتَفَعَتْ. [لَاحَظَ, passif, présent] = On remarque que les prix ont augmenté. > يُلَاحَظُ / الْمُلَاحَظَاتُ / مُلَاحِظُونَ
+Q مِنَ ___ أَنَّ أَحَدًا لَمْ يَعْتَرِضْ. [لَفَتَ, participe actif, le] = Il est frappant que personne n'ait protesté. > اللَّافِتِ / اللَّافِتَةِ / اللَّفَتَاتِ
+Q ___ أَنَّ الْكَاتِبَ وُلِدَ هُنَا. [ذَكَرَ, passif, présent] = Signalons que l'écrivain est né ici. > يُذْكَرُ / الذَّاكِرَةُ / ذِكْرَيَاتٌ
+Q تَجْدُرُ الْإِشَارَةُ ___ هَذَا الْخَطَأِ. = Il convient de signaler cette erreur. > إِلَى / عَنْ / مِنْ
+Q يُلَاحَظُ ___ الْكَاتِبَ لَا يُعْطِي رَأْيَهُ. = On remarque que l'auteur ne donne pas son avis. > أَنَّ / لِأَنَّ / لَعَلَّ
+Q الْجَدِيرُ ___ أَنَّ الْمَبْنَى تَارِيخِيٌّ. [بِـ + ذِكْر, le] = Il est à noter que le bâtiment est historique. > بِالذِّكْرِ / الذِّكْرَيَاتِ / ذَاكِرًا
+##
+التَّوْلِيف | la synthèse
+*التَّوْلِيفُ* الْجَيِّدُ مِثْلُ الْحَسَاءِ: كَثِيرٌ مِنَ الْمُكَوِّنَاتِ وَطَعْمٌ وَاحِدٌ. | Une bonne *synthèse* est comme une soupe : beaucoup d'ingrédients et un seul goût.
+الْمِشْوَار[الْمَشَاوِير] | le parcours, le chemin
+بَدَأَ *مِشْوَارُهَا* الْفَنِّيُّ فِي الْحَمَّامِ أَمَامَ جُمْهُورٍ مِنَ الْمَنَاشِفِ. | Son *parcours* artistique a commencé dans la salle de bains, devant un public de serviettes.
+الْمُكْتَسَبَات | les acquis
+رَاجِعُوا *مُكْتَسَبَاتِكُمْ* كُلَّ أُسْبُوعٍ وَإِلَّا فَسَتَهْرُبُ مِثْلَ قِطَّتِنَا. | Révisez vos *acquis* chaque semaine, sinon ils s'enfuiront comme notre chatte.
+أَتَمَّ | achever, mener à bien
+*أَتَمَّ~أَكْمَلَ~أَنْهَى* جَدِّي اللَّوْحَةَ بَعْدَ سَنَةٍ وَتَبَيَّنَ أَنَّهَا مَقْلُوبَةٌ. | Mon grand-père a *achevé* le tableau au bout d'un an, et il s'est avéré qu'il était à l'envers.
+الدَّرْب[الدُّرُوب] | le chemin, la voie
+سِرْنَا عَلَى *دَرْبٍ~طَرِيقٍ* طَوِيلٍ مِنَ الْحُرُوفِ الْأُولَى إِلَى النُّكَتِ الْمَفْهُومَةِ. | Nous avons suivi un long *chemin*, des premières lettres aux blagues compréhensibles.
+الْفَخْر | la fierté
+نَظَرَ *بِفَخْرٍ~بِاعْتِزَازٍ* إِلَى شَهَادَتِهِ الَّتِي أَكَلَ الْكَلْبُ نِصْفَهَا. | Il a regardé avec *fierté* son diplôme, dont le chien avait mangé la moitié.
+مُكَثَّفٌ | intensif
+بَعْدَ دَوْرَةٍ *مُكَثَّفَةٍ* صَارَ الْبَبْغَاءُ يُصَحِّحُ أَخْطَاءَنَا النَّحْوِيَّةَ. | Après un cours *intensif*, le perroquet s'est mis à corriger nos fautes de grammaire.
+جَنَى ثِمَارَ | récolter les fruits de
+بَعْدَ سَنَوَاتٍ مِنَ الْعَمَلِ *جَنَى ثِمَارَ~حَصَدَ ثِمَارَ* صَبْرِهِ وَأَكَلَهَا وَحْدَهُ. | Après des années de travail, il a *récolté les fruits de* sa patience et les a mangés tout seul.
+مُتَمَكِّنٌ مِنْ | qui maîtrise bien
+صَارَتْ *مُتَمَكِّنَةً* مِنَ اللُّغَةِ إِلَى دَرَجَةِ أَنَّهَا تَغْضَبُ دُونَ أَخْطَاءٍ. | Elle *maîtrise* désormais si bien la langue qu'elle se fâche sans fautes.
+الِانْطِلَاقَة | le départ, le nouvel élan
+هَذِهِ النِّهَايَةُ *انْطِلَاقَةٌ~بِدَايَةٌ* جَدِيدَةٌ لِمَنْ بَقِيَ عِنْدَهُ دَفْتَرٌ فَارِغٌ. | Cette fin est un nouveau *départ* pour ceux à qui il reste un cahier vide.
+### Conclure une synthèse : خُلَاصَةُ الْقَوْلِ, يَبْقَى أَنْ
+La fin d'une synthèse ne répète pas tout : elle donne le **résultat**, puis ouvre sur la **suite**.
+T| En somme | **خُلَاصَةُ الْقَوْلِ أَنَّ**, **مُجْمَلُ الْقَوْلِ أَنَّ** | خُلَاصَةُ الْقَوْلِ أَنَّ الْخُطَّةَ جَيِّدَةٌ
+T| Ainsi, de cette façon | **وَهَكَذَا**, **وَبِذَلِكَ** + verbe | وَهَكَذَا انْتَهَى الْخِلَافُ
+T| Il reste à | **يَبْقَى أَنْ** + subjonctif | يَبْقَى أَنْ نَخْتَارَ الْعُنْوَانَ
+T| Reste la question | **يَبْقَى السُّؤَالُ** + question directe | يَبْقَى السُّؤَالُ: مَنْ سَيَدْفَعُ؟
+! On n'ajoute **pas d'idée nouvelle** dans la conclusion. **خُلَاصَةُ الْقَوْلِ** se dit à la fin, alors que **يَبْقَى أَنْ** annonce ce qui n'est pas encore réglé.
+E *خُلَاصَةُ الْقَوْلِ أَنَّ* الْجَمِيعَ عَلَى حَقٍّ مَا عَدَا أَخِي. = En somme, tout le monde a raison, sauf mon frère.
+E *وَهَكَذَا* وَصَلْنَا إِلَى آخِرِ الدَّرْسِ وَمَا زَالَ الشَّايُ سَاخِنًا. = C'est ainsi que nous sommes arrivés à la fin de la leçon, et le thé est encore chaud.
+E *يَبْقَى أَنْ* نَعْرِفَ أَيْنَ وَضَعَتْ جَدَّتِي مِفْتَاحَ الْخِزَانَةِ. = Il reste à savoir où ma grand-mère a mis la clé de l'armoire.
+Q ___ الْقَوْلِ أَنَّ النَّصَّيْنِ مُتَّفِقَانِ. [en somme] = En somme, les deux textes sont d'accord. > خُلَاصَةُ~مُجْمَلُ / خَلَاصُ / أَقْوَالُ
+Q يَبْقَى أَنْ ___ رَأْيَ الْقُرَّاءِ. [عَرَفَ, présent, nous] = Il nous reste à connaître l'avis des lecteurs. > نَعْرِفَ / عَرَفْنَا / الْمَعْرِفَةُ
+Q ___ أَنْ نَخْتَارَ الْعُنْوَانَ. [بَقِيَ, présent, il] = Il nous reste à choisir le titre. > يَبْقَى / بَقَايَا / الْبَاقِي
+Q تَرَاجَعَ الطَّرَفَانِ، ___ انْتَهَى الْخِلَافُ. [ainsi] = Les deux parties ont reculé, et ainsi le désaccord a pris fin. > وَهَكَذَا~هَكَذَا~وَبِذَلِكَ~وَبِهَذَا / وَلِمَاذَا / وَعِنْدَمَا
+Q مُجْمَلُ ___ أَنَّ السَّنَةَ كَانَتْ جَمِيلَةً. [قَالَ, nom d'action, le] = En somme, l'année a été belle. > الْقَوْلِ / الْقَائِلُ / يَقُولُ
+Q يَبْقَى ___: مَنْ سَيَدْفَعُ؟ [سُؤَال, le] = Reste la question : qui va payer ? > السُّؤَالُ / السَّائِلِينَ / سَأَلَ
+Q أَنْهَيْنَا الدَّرْسَ الْأَخِيرَ، ___ نُكْمِلُ الْمُسْتَوَى. [ainsi] = Nous avons fini la dernière leçon, et ainsi nous terminons le niveau. > وَبِذَلِكَ~وَهَكَذَا~وَبِهَذَا~بِذَلِكَ~هَكَذَا / وَمَعَ ذَلِكَ / وَلِمَاذَا
+Q خُلَاصَةُ الْقَوْلِ ___ الْخَبَرَ غَيْرُ صَحِيحٍ. = En somme, la nouvelle est fausse. > أَنَّ~إِنَّ / لِأَنَّ / لَوِ

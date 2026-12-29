@@ -1,0 +1,197 @@
+##
+diverger | to differ, to diverge
+Les deux articles *divergent~diffèrent* sur un point : la couleur de l'éléphant. | The two articles *differ* on one point: the colour of the elephant.
+converger | to converge, to agree
+Toutes les études *convergent* : le chocolat rend heureux. | All the studies *agree*: chocolate makes you happy.
+confronter | to compare, to bring face to face
+Il faut *confronter~comparer* les deux sources avant de crier au scandale. | You must *compare* the two sources before crying scandal.
+similaire | similar
+Leurs conclusions sont *similaires~semblables*, leurs cravates aussi. | Their conclusions are *similar*, and so are their ties.
+mettre l'accent sur[mis l'accent sur] | to emphasise
+Le premier texte *met l'accent sur~insiste sur* le prix, le second sur l'odeur. | The first text *emphasises* the price, the second the smell.
+complémentaire | complementary
+Deux documents *complémentaires* : l'un pose la question, l'autre la répète. | Two *complementary* documents: one asks the question, the other repeats it.
+recouper | to cross-check
+En *recoupant~croisant* les témoignages, on trouve trois recettes différentes. | By *cross-checking* the accounts, you find three different recipes.
+contradictoire | contradictory
+Les chiffres sont *contradictoires* : il y a plus de vainqueurs que de joueurs. | The figures are *contradictory*: there are more winners than players.
+distinct | distinct, separate
+Ce sont deux problèmes *distincts~différents*, comme la fourchette et la soupe. | They are two *separate* problems, like the fork and the soup.
+aux antipodes | poles apart
+Leurs opinions sont *aux antipodes*, mais ils partagent un taxi. | Their opinions are *poles apart*, but they share a taxi.
+### À l'inverse, tandis que, de même: comparing two texts
+In a synthesis, **link** the documents instead of describing them one after the other.
+T| similarity | **de même**, **de la même façon** | likewise, in the same way
+T| contrast between two sentences | **à l'inverse**, **au contraire** | conversely, on the contrary
+T| contrast inside one sentence | **tandis que**, **alors que** + ind. | while, whereas
+T| naming the texts | **le premier** …, **le second** … | the former, the latter
+! **Tandis que** and **alors que** join two **clauses**; **à l'inverse** starts a new **sentence**. Do not write « tandis que » on its own after a full stop.
+E L'auteur loue le train ; *à l'inverse*, la journaliste défend l'avion. = The author praises the train; conversely, the journalist defends the plane.
+E Le premier texte est drôle, *tandis que* le second est triste. = The first text is funny, whereas the second is sad.
+E Le tableau montre une baisse. *De même*, l'article parle de crise. = The table shows a fall. Likewise, the article speaks of a crisis.
+Q Le premier document est récent, ___ que le second date de mil neuf cent. [« whereas », tandis] = The first document is recent, whereas the second dates from nineteen hundred. > tandis~alors / pendant / avant
+Q L'un critique ; ___ l'inverse, l'autre applaudit. = One criticises; conversely, the other applauds. > à / en / de
+Q De ___, le graphique confirme cette hausse. [« likewise »] = Likewise, the graph confirms this rise. > même / plus / autre
+Q Le premier auteur doute, le ___ affirme. [« second »] = The first author doubts, the second asserts. > second~deuxième / seconde / dernière
+Q Au ___, le sondage montre une baisse. [« on the contrary »] = On the contrary, the survey shows a fall. > contraire / contrainte / contraste
+Q Elle parle de progrès, alors ___ lui parle de danger. = She speaks of progress, whereas he speaks of danger. > que / qui / de
+Q De la même ___, les deux textes citent un poète. [« way »] = In the same way, both texts quote a poet. > façon~manière / forme / mode
+Q Le second texte, ___ inverse, défend les éoliennes. = The second text, conversely, defends wind turbines. > à l' / en l' / de l'
+##
+trier | to sort
+Il a *trié~classé* ses notes, puis ses notes sur ses notes. | He *sorted* his notes, then his notes on his notes.
+hiérarchiser | to rank, to prioritise
+Il faut *hiérarchiser* : d'abord l'idée principale, ensuite la blague. | You have to *prioritise*: first the main idea, then the joke.
+surligner | to highlight
+À force de *surligner*, elle a rendu la page entièrement jaune. | By *highlighting* so much, she turned the whole page yellow.
+éliminer | to eliminate, to discard
+*Éliminez~Élimine~Supprimez~Supprime* les détails, sauf celui du cochon. | *Eliminate* the details, except the one about the pig.
+sélectionner | to select
+On *sélectionne~choisit* trois idées par texte et un biscuit par idée. | You *select* three ideas per text and one biscuit per idea.
+annoter | to annotate
+Le professeur *annote* les copies avec un stylo qui sent la fraise. | The teacher *annotates* the papers with a strawberry-scented pen.
+accessoire | minor, incidental
+Un détail *accessoire~secondaire* : l'auteur est un cheval. | A *minor* detail: the author is a horse.
+redondant | redundant, repetitive
+« Monter en haut » est *redondant*, et fatigant. | "Going up upstairs" is *redundant*, and tiring.
+O Monter en haut est fatigant et redondant.
+en diagonale | quickly, by skimming
+J'ai lu le contrat *en diagonale*, et me voilà propriétaire d'un zoo. | I *skimmed* the contract, and now I'm the owner of a zoo.
+primordial[primordiale, primordiaux] | essential, vital
+Une information *primordiale~essentielle~capitale* : la pause est à onze heures. | An *essential* piece of information: the break is at eleven.
+### Ce dernier, celui-ci, les premiers: avoiding repetition
+To refer back **without repeating** a noun, use a demonstrative that shows **which one** you mean.
+T| celui-ci, celle-ci | the noun **just mentioned** | Il écrit à Léa ; **celle-ci** répond.
+T| ce dernier, cette dernière | the **last** person or thing named | Paul aide Luc ; **ce dernier** dort.
+T| le premier … le second | two items **in order** | **le premier** parle, **le second** écoute
+T| celui de, celle de | the one **belonging to** | cette idée et **celle de** Marie
+! **Ce dernier** agrees: **cette dernière**, **ces derniers**. Do not use it if only **one** noun is possible: a simple **il** or **elle** is enough.
+E Le maire a reçu l'architecte ; *ce dernier* souriait. = The mayor received the architect; the latter was smiling.
+E Elle cite deux études, mais *celles-ci* datent. = She quotes two studies, but these are out of date.
+E Son avis diffère de *celui de* l'auteur. = Her opinion differs from that of the author.
+Q Le journaliste interroge une avocate ; cette ___ reste prudente. [« the latter »] = The journalist questions a lawyer; the latter remains cautious. > dernière / dernier / première
+Q J'ai lu trois rapports, mais ___-ci se contredisent. [« these », masculine] = I've read three reports, but these contradict each other. > ceux / ces / celles
+Q Ces chiffres sont plus récents que ___ du tableau. [« those », masculine] = These figures are more recent than those in the table. > ceux / celles / eux
+Q Marc a écrit à ses cousins ; ces ___ n'ont pas répondu. [« the latter »] = Marc wrote to his cousins; the latter haven't replied. > derniers / dernières / dernier
+Q Deux textes : le ___ est long, le second est court. [« first »] = Two texts: the first is long, the second is short. > premier / première / premiers
+Q La question est simple, mais ___ de Paul l'est moins. [« the one »] = The question is simple, but Paul's is less so. > celle / celui / cette
+Q Il a perdu sa thèse ; ___-ci était dans le frigo. [« the latter », feminine] = He lost his thesis; it was in the fridge. > celle / celui / cette
+Q L'auteure et sa sœur se disputent ; ces ___ ne se parlent plus. [« the latter »] = The author and her sister are arguing; they are no longer on speaking terms. > dernières / derniers / dernière
+##
+la cohérence | the coherence, the consistency
+Son plan a une certaine *cohérence~logique*, vu de très loin. | His outline has a certain *coherence*, seen from very far away.
+structurer | to structure
+Elle *structure~organise* ses idées avec des pinces à linge. | She *structures* her ideas with clothes pegs.
+la problématique[les problématiques] | the central question, the issue
+La *problématique* tient en une phrase et trois migraines. | The *central question* consists of one sentence and three headaches.
+décousu | disjointed, rambling
+Un exposé *décousu*, avec un beau passage sur les pingouins. | A *rambling* talk, with a nice passage about penguins.
+l'ébauche (féminin)[les ébauches] | the rough draft, the outline
+Ce n'est qu'une *ébauche~esquisse*, dit-il devant ses quatre cents pages. | It's only a *rough draft*, he said, looking at his four hundred pages.
+le connecteur[les connecteurs] | the linking word
+Sans *connecteurs*, le texte ressemble à une liste de courses. | Without *linking words*, the text looks like a shopping list.
+la progression | the progression
+La *progression* est claire : du pire au meilleur. | The *progression* is clear: from the worst to the best.
+énumérer | to list
+Il *énumère* ses qualités, puis reprend au début. | He *lists* his good points, then starts again from the beginning.
+développer | to develop
+*Développez~Développe* cette idée avant qu'elle ne s'enfuie. | *Develop* this idea before it runs away.
+l'introduction (féminin)[les introductions] | the introduction
+Son *introduction* est si longue qu'on applaudit à la fin. | His *introduction* is so long that people clap at the end of it.
+### En outre, par ailleurs, d'une part … d'autre part: adding and ordering
+These connectors **organise** a formal text. Most stand at the **beginning** of the sentence, followed by a comma.
+T| adding an argument | **en outre**, **de plus** | moreover
+T| adding a different point | **par ailleurs** | in addition, besides
+T| two sides of one idea | **d'une part** …, **d'autre part** … | on the one hand, on the other
+T| list of steps | **d'abord**, **ensuite**, **enfin** | first, then, finally
+! **D'une part … d'autre part** adds two **compatible** points; for two **opposed** views, prefer **d'un côté … de l'autre**. **Enfin** ends a list, **finalement** means "in the end".
+E *En outre*, ce projet coûte cher. = Moreover, this project is expensive.
+E *Par ailleurs*, l'auteur évoque les écoles. = In addition, the author mentions schools.
+E *D'une part*, il fait froid ; *d'autre part*, j'ai faim. = For one thing, it's cold; for another, I'm hungry.
+Q D'une ___, le texte informe ; d'autre part, il amuse. = On the one hand, the text informs; on the other, it entertains. > part / côté / partie
+Q ___ outre, les chiffres datent de dix ans. [« moreover »] = Moreover, the figures are ten years old. > En / Par / De
+Q Par ___, l'enquête oublie les enfants. [« besides »] = Besides, the survey leaves out children. > ailleurs / autrement / partout
+Q D'abord on lit, ___ on écrit. [« then »] = First you read, then you write. > ensuite~puis / auparavant / avant
+Q D'un ___, c'est rapide ; de l'autre, c'est dangereux. = On the one hand, it's fast; on the other, it's dangerous. > côté / part / bord
+Q ___ plus, aucun expert n'est cité. [« moreover »] = Moreover, no expert is quoted. > De / En / Au
+Q D'autre ___, les élèves sont ravis. = On the other hand, the pupils are delighted. > part / fois / côté
+Q ___, voici la conclusion ! [« last of all », in a list] = Finally, here is the conclusion! > Enfin / D'abord / En fait
+##
+la neutralité | the neutrality
+La *neutralité* est difficile quand on parle de fromage. | *Neutrality* is difficult when talking about cheese.
+l'objectivité (féminin) | the objectivity
+En toute *objectivité*, mon fils est le plus beau. | In all *objectivity*, my son is the most handsome.
+restituer | to convey, to give back
+Il faut *restituer~rendre* l'idée de l'auteur, même absurde. | You must *convey* the author's idea, however absurd.
+le parti pris[les partis pris] | the bias
+Le *parti pris* du guide est clair : il ne montre que les pâtisseries. | The guide's *bias* is clear: he only shows the cake shops.
+porter un jugement | to pass judgement
+Sans *porter de jugement~juger*, je constate que tu manges avec les pieds. | Without *passing judgement*, I note that you eat with your feet.
+s'en tenir à[tenu] | to stick to
+*Tenez-vous-en~Tiens-t'en* aux faits, et laissez la licorne tranquille. | *Stick to* the facts, and leave the unicorn alone.
+dénué de | devoid of
+Un rapport *dénué d'*humour et de voyelles. | A report *devoid of* humour and vowels.
+O Un rapport dénué de voyelles et d'humour.
+factuel[factuelle] | factual
+Un résumé *factuel* : il est venu, il a mangé, il est reparti. | A *factual* summary: he came, he ate, he left.
+prendre du recul[pris du recul] | to take a step back
+Elle a *pris du recul* et marché sur le chien. | She *took a step back* and trod on the dog.
+la formulation[les formulations] | the wording
+La *formulation* est prudente : « Le gâteau semble cuit. » | The *wording* is cautious: "The cake appears to be cooked."
+### Il convient de, on constate que, force est de: impersonal style
+A synthesis avoids **je**. Use **il** (impersonal), **on**, or the **text** itself as the subject.
+T| il convient de + inf. | **Il convient de** rappeler que… | it should be recalled
+T| on constate, on note que + ind. | **On constate que** tout change. | it can be seen that
+T| force est de constater que + ind. | **Force est de constater que** c'est vrai. | it must be admitted
+T| l'auteur souligne, estime que + ind. | **L'auteur estime que** c'est tard. | the author believes
+! The **verb** you choose reveals your opinion: l'auteur **prétend** suggests that you don't believe it; l'auteur **affirme** is **neutral**.
+E *Il convient de* distinguer deux questions. = Two questions should be distinguished.
+E *On remarque que* les sources divergent. = It can be noted that the sources differ.
+E *Le texte* souligne l'importance du sommeil. = The text stresses the importance of sleep.
+Q Il convient ___ préciser la date. = The date should be specified. > de / à / que
+Q ___ constate que les jeunes lisent encore. [impersonal pronoun] = It can be seen that young people still read. > On / Nous / Il
+Q ___ est de constater que rien n'a changé. [« it must be admitted »] = It must be admitted that nothing has changed. > Force / Fort / Effort
+Q L'auteur ___ que l'école doit changer. [estimer, present] = The author believes that school must change. > estime / estiment / estimer
+Q Le verbe neutre est « affirmer », pas « ___ ». [« to claim » without proof] = The neutral verb is "affirmer", not this one. > prétendre / écrire / dire
+Q Il ___ de noter que l'étude est ancienne. [convenir, present] = It should be noted that the study is old. > convient / conviennent / convenir
+Q On ___ une nette amélioration. [observer, present] = A clear improvement can be observed. > observe / observent / observer
+Q Il est à ___ que les prix ont baissé. [noter] = It should be noted that prices have fallen. > noter / noté / notant
+##
+la synthèse[les synthèses] | the summary, the synthesis
+Sa *synthèse* est plus courte que son titre. | His *summary* is shorter than its title.
+en définitive | in the final analysis
+*En définitive~Finalement~En fin de compte*, tout le monde voulait la même chose : partir. | *In the final analysis*, everyone wanted the same thing: to leave.
+dresser un bilan | to take stock
+Il *dresse~fait* un bilan de l'année sur un post-it. | He is *taking stock* of the year on a sticky note.
+la portée | the significance, the scope
+La *portée* de cette découverte échappe encore à mon chien. | The *significance* of this discovery still escapes my dog.
+mener à terme[mené à terme] | to complete, to see through to the end
+Elle a *mené à terme~mené à bien* sa collection de cailloux. | She *completed* her collection of pebbles.
+achever | to finish, to complete
+Il a *achevé~terminé~fini* son roman, puis perdu la dernière page. | He *finished* his novel, then lost the last page.
+ultime | final, ultimate
+Une *ultime~dernière* vérification : ai-je bien écrit mon nom ? | One *final* check: did I write my name correctly?
+haut la main | hands down, with ease
+Tu réussiras l'examen *haut la main*, avec ou sans café. | You'll pass the exam *with ease*, with or without coffee.
+dans l'ensemble | on the whole
+*Dans l'ensemble~Globalement*, le voyage fut beau, malgré la chèvre. | *On the whole*, the journey was beautiful, despite the goat.
+le chemin parcouru | the distance covered, the progress made
+Regarde le *chemin parcouru* : tu comprends même mes blagues ! | Look at the *progress made*: you even understand my jokes!
+### Bref, somme toute, au bout du compte: drawing a conclusion
+The last sentence of a synthesis should **not repeat** everything: it gives the **balance**.
+T| summing up | **en résumé**, **en somme** | in short, to sum up
+T| final judgement | **au bout du compte**, **tout compte fait** | all things considered
+T| moderate judgement | **somme toute**, **dans l'ensemble** | on the whole
+T| opening up | **reste à savoir si** + ind. | it remains to be seen whether
+! **En conclusion** opens a **last paragraph**; « bref » belongs to speech or lighter writing. After **reste à savoir si**, both the **present** and the **future** are possible.
+E *Tout compte fait*, l'expérience est positive. = All things considered, the experience is positive.
+E *Somme toute*, c'était un bon niveau. = All in all, it was a good level.
+E *Reste à savoir si* les lecteurs suivront. = It remains to be seen whether readers will follow.
+Q Tout ___ fait, je préfère le premier texte. [« all things considered »] = All things considered, I prefer the first text. > compte / conte / comte
+Q Reste à ___ si le public sera d'accord. [« seen »] = It remains to be seen whether the public will agree. > savoir / connaître / su
+Q ___ résumé, les deux auteurs s'entendent. [« in short »] = In short, the two authors agree. > En / Au / Par
+Q Somme ___, le bilan est bon. [« all in all »] = All in all, the results are good. > toute / tout / totale
+Q Au ___ du compte, chacun a appris quelque chose. = In the end, everyone learnt something. > bout / but / bord
+Q ___ l'ensemble, le résultat est encourageant. = On the whole, the result is encouraging. > Dans / En / Sur
+Q Reste à savoir ___ nous serons prêts. = It remains to be seen whether we'll be ready. > si / que / dont
+Q En ___, tout est bien qui finit bien. [« to sum up », four letters] = To sum up, all's well that ends well. > somme~bref~résumé / sommaire / sommet

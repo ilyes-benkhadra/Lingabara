@@ -1,0 +1,205 @@
+##
+le roman | the novel
+Ce *roman* fait huit cents pages. | This *novel* is eight hundred pages long.
+la comédie | the comedy
+Ce soir, on regarde une *comédie*. | Tonight we're watching a *comedy*.
+le film policier | the crime film
+J'adore les vieux *films policiers~polars*. | I love old *crime films*.
+la science-fiction | science fiction
+Mon frère ne lit que de la *science-fiction~SF*. | My brother only reads *science fiction*.
+le dessin animé | the cartoon
+Les enfants regardent un *dessin animé~film d'animation*. | The children are watching a *cartoon*.
+le documentaire | the documentary
+J'ai vu un *documentaire* sur les baleines. | I saw a *documentary* about whales.
+la série | the series
+Cette *série* a déjà six saisons. | This *series* already has six seasons.
+O Cette série a six saisons déjà.
+l'épisode[masculine] | the episode
+Encore un *épisode*, s'il te plaît ! | One more *episode*, please!
+le conte | the tale
+Mamie connaît beaucoup de vieux *contes*. | Grandma knows lots of old *tales*.
+le poème | the poem
+Il a écrit un *poème* pour sa femme. | He wrote a *poem* for his wife.
+O Il a écrit pour sa femme un poème.
+### Telling a story: imperfect and perfect together
+T| imperfect | description, feelings, habits, background | Il faisait nuit.
+T| perfect | events that move the story on | Soudain, on a frappé.
+T| two actions in a row | perfect + perfect | Il est entré et il a crié.
+T| two actions at once | imperfect + imperfect | Elle lisait pendant qu'il dormait.
+! Some verbs change meaning: "je **savais**" (I knew), "j'**ai su**" (I found out); "je **connaissais**" (I knew), "j'**ai connu**" (I met).
+E Il *neigeait* et la rue *était* vide. = It was snowing and the street was empty.
+E Tout à coup, une femme *a ouvert* la porte. = Suddenly, a woman opened the door.
+E Elle *portait* un manteau noir et elle *pleurait*. = She was wearing a black coat and crying.
+Q Il était une fois un roi qui ___ dans un château. [vivre] = Once upon a time there was a king who lived in a castle. > vivait / a vécu / vit
+Q Un matin, le roi ___ une lettre. [recevoir] = One morning, the king received a letter. > a reçu / recevait / reçoit
+Q Les enfants ___ toujours peur du noir. [avoir] = The children were always afraid of the dark. > avaient / ont eu / ont
+Q Elle a pris son sac et elle ___. [partir] = She took her bag and left. > est partie / partait / a parti
+Q Pendant qu'il lisait, le chat ___. [dormir] = While he was reading, the cat was sleeping. > dormait / a dormi / dort
+Q Soudain, quelqu'un ___. [crier] = Suddenly someone shouted. > a crié / criait / crie
+Q La maison ___ vieille et sombre. [être] = The house was old and dark. > était / a été / est
+Q Tous les soirs, le vieil homme ___ la même histoire. [raconter] = Every evening the old man told the same story. > racontait / a raconté / raconte
+##
+le personnage | the character
+Mon *personnage* préféré est la grand-mère. | My favourite *character* is the grandmother.
+le héros[l'héroïne] | the hero
+À la fin, le *héros* sauve la ville. | At the end, the *hero* saves the city.
+l'acteur[l'actrice] | the actor
+Cet *acteur~!* joue très bien le roi. | This *actor* plays the king very well.
+O Cet acteur joue le roi très bien.
+le réalisateur[la réalisatrice] | the director (film)
+Le *réalisateur~metteur en scène* a gagné deux prix. | The *director* won two prizes.
+l'auteur[l'autrice] | the author
+J'ai lu tous les livres de cet *auteur~écrivain*. | I've read all the books by this *author*.
+le roi | the king
+Le *roi* vit seul dans son château. | The *king* lives alone in his castle.
+O Le roi vit dans son château seul.
+la reine | the queen
+La *reine* porte une robe dorée. | The *queen* is wearing a golden dress.
+le voleur[la voleuse] | the thief
+Le *voleur~cambrioleur* est entré par la fenêtre. | The *thief* came in through the window.
+le soldat | the soldier
+Les *soldats~militaires* rentrent enfin chez eux. | The *soldiers* are finally going home.
+O Les soldats rentrent chez eux enfin.
+le monstre | the monster
+Il y a un *monstre* sous mon lit ! | There's a *monster* under my bed!
+O Il y a sous mon lit un monstre !
+### Linking a story: d'abord, soudain, finalement
+T| beginning | d'abord, au début, un jour | first, at the start, one day
+T| next | ensuite, puis, alors, après | then, next
+T| surprise | soudain, tout à coup | suddenly
+T| at the same time | pendant ce temps | meanwhile
+T| end | enfin, finalement, à la fin | at last, finally, in the end
+! *Enfin* often shows relief ("at last!"); *finalement* means "in the end, after all".
+E *Un jour*, le roi est tombé malade. = One day, the king fell ill.
+E *Pendant ce temps*, le voleur dormait. = Meanwhile, the thief was asleep.
+E *Finalement*, elle a épousé le soldat. = In the end, she married the soldier.
+Q Au ___, tout allait bien. [start] = At the start, everything was fine. > début~départ~commencement / fin / premier
+Q Il a mangé, ___ il est parti. [then] = He ate, then he left. > puis~ensuite~après / depuis / pendant
+Q ___ à coup, la porte s'est ouverte. [suddenly] = Suddenly the door opened. > Tout / Tous / Un
+Q À la ___, le héros gagne. [end] = In the end, the hero wins. > fin / fini / dernier
+Q ___, présentez les personnages. [first] = First, introduce the characters. > D'abord~Tout d'abord~Premièrement / Premier / Enfin
+Q Te voilà ___ ! Je t'attends depuis une heure. [at last] = There you are at last! I've been waiting for an hour. > enfin / fini / puis
+Q ___ ce temps, la reine cherchait son fils. [meanwhile] = Meanwhile, the queen was looking for her son. > Pendant / Depuis / Dans
+Q Elle voulait partir, mais ___ elle est restée. [in the end] = She wanted to leave, but in the end she stayed. > finalement~à la fin~au final / d'abord / au début
+##
+le mystère | the mystery
+Personne ne comprend ce *mystère*. | Nobody understands this *mystery*.
+tuer | to kill
+Qui a *tué~assassiné* le vieil homme ? | Who *killed* the old man?
+s'échapper | to escape
+Le prisonnier a réussi à *s'échapper~s'évader~s'enfuir~se sauver*. | The prisoner managed to *escape*.
+sauver | to save, to rescue
+Le chien a *sauvé~secouru* la petite fille. | The dog *saved* the little girl.
+se battre[battu] | to fight
+Les deux frères vont *se battre~se bagarrer~combattre*. | The two brothers are going to *fight*.
+la guerre | the war
+L'histoire se passe après la *guerre*. | The story takes place after the *war*.
+la paix | peace
+Tout le monde veut la *paix*. | Everyone wants *peace*.
+le trésor | the treasure
+Les pirates cherchent un *trésor*. | The pirates are looking for a *treasure*.
+l'indice[masculine] | the clue
+La police n'a trouvé aucun *indice*. | The police haven't found a single *clue*.
+disparaître[disparu] | to disappear
+Le tableau a *disparu* cette nuit. | The painting *disappeared* last night.
+### Il avait oublié: the past before the past
+The **pluperfect** = imperfect of *avoir* or *être* + past participle. It tells what **had** happened earlier.
+T| j'avais mangé | I had eaten
+T| tu avais vu | you had seen
+T| il était parti | he had left
+T| nous avions perdu | we had lost
+T| elles étaient venues | they had come
+! *Déjà* is a frequent partner: "Quand je suis arrivé, le film **avait déjà commencé**".
+E Le voleur *était* déjà *parti*. = The thief had already left.
+E Elle *avait caché* la clé sous le lit. = She had hidden the key under the bed.
+E Je ne savais pas que tu *avais gagné*. = I didn't know you had won.
+Q Il ___ oublié son chapeau chez elle. [avoir] = He had forgotten his hat at her place. > avait / a / était
+Q Quand la police est arrivée, ils ___ partis. [être] = When the police arrived, they had left. > étaient / sont / avaient
+Q Nous avions déjà ___ ce film. [voir] = We had already seen this film. > vu / voir / voyions
+Q La reine ___ tombée malade avant la guerre. [être] = The queen had fallen ill before the war. > était / avait / est
+Q J'___ perdu l'indice le plus important. [avoir] = I had lost the most important clue. > avais / ai / étais
+Q Elles étaient ___ dans la forêt. [aller] = They had gone into the forest. > allées / allé / aller
+Q Tu n'___ pas compris la fin. [avoir] = You hadn't understood the ending. > avais / avait / étais
+Q On nous ___ dit de ne pas entrer. [avoir] = We had been told not to go in. > avait / était / avaient
+##
+passionnant | exciting, gripping
+Le dernier chapitre est vraiment *passionnant~captivant~palpitant~prenant~haletant*. | The last chapter is really *gripping*.
+émouvant | moving
+C'est une histoire très *émouvante~touchante~bouleversante*. | It's a very *moving* story.
+faire peur | to frighten
+Ce film va te *faire peur~terrifier*. | This film is going to *frighten* you.
+surprenant | surprising
+La fin est vraiment très *surprenante~étonnante~inattendue*. | The ending is really very *surprising*.
+l'avis[masculine] | the opinion
+Je voudrais ton *avis~opinion~point de vue* sur ce livre. | I'd like your *opinion* on this book.
+O Je voudrais sur ce livre ton avis.
+le critique[la critique] | the critic
+Les *critiques* n'aiment pas ce film. | The *critics* don't like this film.
+le succès | the success
+La pièce a eu un grand *succès*. | The play was a great *success*.
+convaincre[convaincu] | to convince
+Tu ne m'as pas *convaincu~convaincue~persuadé~persuadée*. | You haven't *convinced* me.
+le spectateur[la spectatrice] | the spectator
+Mille *spectateurs* ont applaudi. | A thousand *spectators* applauded.
+merveilleux[merveilleuse] | wonderful
+Quelle soirée *merveilleuse~magnifique~formidable~superbe~fantastique~extraordinaire* ! | What a *wonderful* evening!
+### À mon avis, je suis d'accord, moi non plus
+T| à mon avis, selon moi, pour moi | in my opinion
+T| je trouve que, je crois que | I find that, I think that
+T| je suis d'accord avec toi | I agree with you
+T| tu as raison, tu as tort | you're right, you're wrong
+T| Moi aussi. / Pas moi. | Me too. / Not me. (after a positive sentence)
+T| Moi non plus. / Moi si. | Me neither. / I do. (after a negative sentence)
+! "I agree" is **je suis** d'accord; "you are right" is **tu as** raison.
+E *À mon avis*, le livre est meilleur. = In my opinion, the book is better.
+E Je ne *suis* pas *d'accord* avec toi. = I don't agree with you.
+E Je n'aime pas la fin. – *Moi non plus*. = I don't like the ending. – Me neither.
+Q Je ___ d'accord avec les critiques. [être, avoir] = I agree with the critics. > suis / ai / es
+Q Tu ___ raison, c'est trop long. [être, avoir] = You're right, it's too long. > as / es / a
+Q J'adore cet acteur ! – ___ ! [me too] = I love this actor! – Me too! > Moi aussi / Moi non plus / Moi si
+Q Je n'ai pas compris. – Moi non ___. [neither] = I didn't understand. – Me neither. > plus / aussi / pas
+Q À ___ avis, c'est un chef-d'œuvre. [je] = In my opinion, it's a masterpiece. > mon / ma / moi
+Q Selon ___, le héros a tort. [il] = According to him, the hero is wrong. > lui / il / son
+Q Je ___ que c'est une belle histoire. [trouver] = I think it's a beautiful story. > trouve / trouves / suis
+Q Je n'aime pas les comédies. – Moi ___, j'adore ! [I do] = I don't like comedies. – I do, I love them! > si / aussi / non
+##
+le titre | the title
+J'ai oublié le *titre* du livre. | I've forgotten the *title* of the book.
+le résumé | the summary
+Écrivez un court *résumé*. | Write a short *summary*.
+la scène | the scene
+La première *scène* est dans un train. | The first *scene* is on a train.
+parler de | to be about
+Le roman *parle de~raconte l'histoire de~traite de* deux sœurs. | The novel *is about* two sisters.
+se passer | to take place
+L'histoire doit *se passer~se dérouler~avoir lieu* en Inde. | The story must *take place* in India.
+le narrateur[la narratrice] | the narrator
+Le *narrateur* a seulement dix ans. | The *narrator* is only ten.
+O Le narrateur a dix ans seulement.
+décrire[décrit] | to describe
+Peux-tu *décrire* le personnage principal ? | Can you *describe* the main character?
+traduire[traduit] | to translate
+Qui a *traduit* ce livre en anglais ? | Who *translated* this book into English?
+O Qui a traduit en anglais ce livre ?
+la traduction | the translation
+La *traduction* est excellente. | The *translation* is excellent.
+le lecteur[la lectrice] | the reader
+Le *lecteur* ne sait pas la vérité. | The *reader* doesn't know the truth.
+### Ce qui, ce que: what
+These mean "what" in the middle of a sentence. **Ce qui** is a subject, **ce que** is an object.
+T| ce qui + verb | Dis-moi ce qui s'est passé. | Tell me what happened.
+T| ce que + subject | Dis-moi ce que tu veux. | Tell me what you want.
+T| tout ce que | J'aime tout ce qu'il écrit. | I like everything he writes.
+T| emphasis | Ce que j'aime, c'est la fin. | What I like is the ending.
+! In a direct question, "what" is **qu'est-ce que**: "Qu'est-ce que tu veux ?", but "Je sais **ce que** tu veux".
+E Je ne comprends pas *ce que* tu dis. = I don't understand what you're saying.
+E *Ce qui* me plaît, c'est le personnage du roi. = What I like is the character of the king.
+E Raconte-moi *ce que* tu as lu. = Tell me what you have read.
+Q Dis-moi ___ te fait peur. [what, subject] = Tell me what frightens you. > ce qui / ce que / quoi
+Q Je sais ___ tu penses. [what, object] = I know what you think. > ce que / ce qui / quoi
+Q ___ m'intéresse, c'est l'histoire. [what, subject] = What interests me is the story. > Ce qui / Ce que / Quoi
+Q Il fait tout ___ il veut. [what, object] = He does whatever he wants. > ce qu' / ce qui / quoi
+Q ___ est-ce que tu lis ? [direct question] = What are you reading? > Qu' / Ce qu' / Quoi
+Q Tu as compris ___ le professeur a dit ? [what, object] = Did you understand what the teacher said? > ce que / ce qui / quoi
+Q Montre-moi ___ est dans la boîte. [what, subject] = Show me what is in the box. > ce qui / ce que / que
+Q ___ je préfère, c'est la première scène. [what, object] = What I like best is the first scene. > Ce que / Ce qui / Que

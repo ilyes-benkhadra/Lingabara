@@ -1,0 +1,29 @@
+// contrôle : npx tsx check.ts es  -> erreurs de format, doublons avec le A1 et dans le A2, phrases à ordre
+import fs from 'node:fs';
+import { buildCourse, takeErrors } from '/home/user/lingabara/scripts/parse';
+import { norm, splitArticle, tokens, plain, splitMarked, meanings } from '/home/user/lingabara/src/engine/text';
+import { baseOf } from '/home/user/lingabara/src/content/types';
+const lang = process.argv[2] as any; const show = process.argv[3];
+const root = '/home/user/wip';
+const LV = process.env.LV ?? 'a2'; const ALL = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+const before = ALL.slice(0, ALL.indexOf(LV)).map((l) => buildCourse(root, l, lang)); takeErrors();
+const a2 = buildCourse(root, LV, lang);
+for (const e of takeErrors()) console.log('ERR', e);
+const seen = new Map<string, string>();
+const k = (t: string) => splitArticle(lang, t.replace(/\(.*?\)/g, ''))[1];
+for (const a1 of before) for (const u of a1.units) if (u.id !== 'u00') for (const l of u.lessons) for (const w of l.words) for (const t of [w.t, ...(w.a ?? [])]) seen.set(k(t), `${a1.level} ${l.id} (${w.g})`);
+const gl = new Map<string, string>();
+for (const u of a2.units) for (const l of u.lessons) {
+  if (l.words.length !== 10) console.log(`${l.id}: ${l.words.length} mots`);
+  const g = l.grammar; if (!g) continue;
+  if (g.ex.length !== 3) console.log(`${l.id}: ${g.ex.length} exemples (${g.title})`);
+  if (g.q.length < 8) console.log(`${l.id}: ${g.q.length} questions (${g.title})`);
+  if (g.q.filter((q) => q.c).length < 2) console.log(`${l.id}: ${g.q.filter((q) => q.c).length} questions écrites (${g.title})`);
+  for (const w of l.words) {
+    for (const t of [w.t]) { const x = seen.get(k(t)); if (x) console.log(`DOUBLE ${l.id} ${w.t} = ${x}`); }
+    seen.set(k(w.t), `${LV.toUpperCase()} ${l.id} (${w.g})`);
+    if (gl.has(w.g)) console.log(`SENS DOUBLE ${l.id} ${w.g} = ${gl.get(w.g)}`); gl.set(w.g, `${l.id} ${w.t}`);
+    if ((plain(w.sg) === w.sg)) console.log(`SANS ETOILE ${l.id} ${w.sg}`);
+  }
+  if (show === 'ordres') for (const x of [...l.words, ...g.ex]) { const n = tokens(x.s).length; if (n >= 4 && n <= 7) console.log(`${plain(x.s)}${x.o ? '   ## ' + x.o.join(' ## ') : ''}`); }
+}

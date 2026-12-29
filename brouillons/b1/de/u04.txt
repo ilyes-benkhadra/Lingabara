@@ -1,0 +1,205 @@
+##
+defekt | défectueux
+Der neue Drucker war schon beim Auspacken *defekt*. | La nouvelle imprimante était déjà *défectueuse* au déballage.
+der Drucker[die Drucker] | l'imprimante
+Der *Drucker* zieht kein Papier mehr ein. | L'*imprimante* ne prend plus le papier.
+der Kratzer[die Kratzer] | la rayure
+Auf dem Bildschirm sind mehrere tiefe *Kratzer*. | Il y a plusieurs *rayures* profondes sur l'écran.
+der Reißverschluss[die Reißverschlüsse] | la fermeture éclair
+Schon nach einer Woche ging der *Reißverschluss* kaputt. | Au bout d'une semaine déjà, la *fermeture éclair* s'est cassée.
+undicht | qui fuit, pas étanche
+Die Kaffeemaschine ist *undicht* und macht alles nass. | La machine à café *fuit* et mouille tout.
+sich ausschalten | s'éteindre (appareil)
+Das Tablet hat sich plötzlich von selbst *ausgeschaltet~abgeschaltet*. | La tablette *s'est éteinte* soudain toute seule.
+ständig | constamment
+Der Motor macht *ständig~stets~dauernd* seltsame Geräusche. | Le moteur fait *constamment* des bruits bizarres.
+das Geräusch[die Geräusche] | le bruit
+Woher kommt dieses komische *Geräusch*? | D'où vient ce drôle de *bruit* ?
+beschädigt | endommagé
+Das Paket kam völlig *beschädigt* bei mir an. | Le colis m'est arrivé complètement *endommagé*.
+der Hersteller[die Hersteller] | le fabricant
+Der *Hersteller* hat sich für den Fehler entschuldigt. | Le *fabricant* s'est excusé pour l'erreur.
+### Le passif au passé : wurde repariert
+Au récit, le passif se forme avec **wurde** + participe passé. On ne précise pas toujours qui agit.
+T| présent | Das Gerät wird repariert. | on répare l'appareil
+T| prétérit | Das Gerät wurde repariert. | l'appareil a été réparé
+T| auteur | Es wurde vom Techniker repariert. | par le technicien
+! L'auteur s'introduit par **von** + datif, le moyen ou la cause par **durch** + accusatif : « **durch** den Regen beschädigt ».
+E Das Handy *wurde* in China *hergestellt*. = Le portable a été fabriqué en Chine.
+E Die Pakete *wurden* gestern *geliefert*. = Les colis ont été livrés hier.
+E Der Karton *wurde durch* Wasser *beschädigt*. = Le carton a été endommagé par l'eau.
+Q Das Auto ___ letzte Woche repariert. [werden, prétérit] = La voiture a été réparée la semaine dernière. > wurde / würde / wurden
+Q Die Möbel ___ nie geliefert. [werden, prétérit] = Les meubles n'ont jamais été livrés. > wurden / wurde / würden
+Q Der Schaden wurde sofort ___. [melden] = Le dégât a été signalé tout de suite. > gemeldet / melden / meldete
+Q Ich wurde ___ Verkäufer schlecht beraten. [par + le] = J'ai été mal conseillé par le vendeur. > vom~von dem / durch / beim
+Q Die Uhr wurde ___ den Fall beschädigt. [par] = La montre a été abîmée par la chute. > durch / von / mit
+Q ___ dir das Geld zurückgegeben? [werden, prétérit] = Est-ce qu'on t'a rendu l'argent ? > Wurde / Wurdest / Würde
+Q Alle Teile wurden vorher ___. [prüfen] = Toutes les pièces ont été contrôlées avant. > geprüft / prüfen / prüfte
+Q Wann wurde das Haus ___? [bauen] = Quand la maison a-t-elle été construite ? > gebaut / bauen / baute
+##
+der Kundendienst | le service client
+Beim *Kundendienst~Kundenservice* hing ich vierzig Minuten in der Warteschleife. | Au *service client*, je suis resté quarante minutes en attente.
+der Mitarbeiter[die Mitarbeiter] | l'employé
+Ein freundlicher *Mitarbeiter~Angestellter* hat mir alles genau erklärt. | Un *employé* aimable m'a tout expliqué précisément.
+die Reparatur[die Reparaturen] | la réparation
+Die *Reparatur* kostet mehr als ein neues Gerät. | La *réparation* coûte plus cher qu'un appareil neuf.
+die Kundennummer[die Kundennummern] | le numéro de client
+Nennen Sie mir bitte zuerst Ihre *Kundennummer*. | Donnez-moi d'abord votre *numéro de client*, s'il vous plaît.
+O Nennen Sie mir zuerst bitte Ihre Kundennummer.
+O Nennen Sie mir bitte Ihre Kundennummer zuerst.
+O Nennen Sie mir zuerst Ihre Kundennummer bitte.
+O Nennen Sie mir Ihre Kundennummer bitte zuerst.
+O Nennen Sie mir Ihre Kundennummer zuerst bitte.
+überprüfen | vérifier, contrôler
+Der Techniker *überprüft~prüft~kontrolliert* gerade die Leitung in Ihrer Straße. | Le technicien *vérifie* en ce moment la ligne dans votre rue.
+verbinden (mit)[hat verbunden] | mettre en relation (au téléphone)
+Einen Moment, ich *verbinde* Sie mit der Technik. | Un instant, je vous *mets en relation* avec le service technique.
+die Geduld | la patience
+Vielen Dank für Ihre *Geduld*! | Merci beaucoup de votre *patience* !
+zuständig (für) | responsable (de), compétent (service)
+Für solche Fälle bin ich leider nicht *zuständig~verantwortlich*. | Je ne suis malheureusement pas *responsable* de ce genre de cas.
+abholen[hat abgeholt] | venir chercher
+Sie können das Gerät ab Freitag bei uns *abholen*. | Vous pouvez *venir chercher* l'appareil chez nous à partir de vendredi.
+die Warteschleife | la file d'attente téléphonique
+Diese Musik in der *Warteschleife* macht mich wahnsinnig. | Cette musique d'*attente téléphonique* me rend dingue.
+### Faire faire : etwas reparieren lassen
+**Lassen** + infinitif = « faire faire » quelque chose par quelqu'un d'autre.
+T| présent | Ich lasse das Auto reparieren. | je fais réparer la voiture
+T| parfait | Ich habe es reparieren lassen. | je l'ai fait réparer
+T| pour soi | Ich lasse mir die Haare schneiden. | je me fais couper les cheveux
+! Au parfait, on emploie l'infinitif **lassen**, et non « gelassen » : « Ich habe es reparieren **lassen** ».
+E Wir *lassen* den Kühlschrank *liefern*. = Nous faisons livrer le réfrigérateur.
+E Sie *hat* das Handy *prüfen lassen*. = Elle a fait contrôler le portable.
+E Wo *lässt* du deinen Computer *reparieren*? = Où fais-tu réparer ton ordinateur ?
+Q Ich ___ mein Fahrrad reparieren. [lassen, présent] = Je fais réparer mon vélo. > lasse / lässt / lassen
+Q Er hat sich die Haare schneiden ___. [lassen] = Il s'est fait couper les cheveux. > lassen / gelassen / ließ
+Q Du musst die Uhr ___ lassen. [prüfen] = Tu dois faire contrôler la montre. > prüfen / geprüft / zu prüfen
+Q Mein Vater ___ das Dach erneuern. [lassen, présent] = Mon père fait refaire le toit. > lässt / lasst / lasse
+Q Lasst ihr ___ das Sofa liefern? [à vous] = Vous faites-vous livrer le canapé ? > euch / sich / uns
+Q Wir haben den Fernseher abholen ___. [lassen] = Nous avons fait enlever le téléviseur. > lassen / gelassen / lasst
+Q Sie lässt ihr Kleid ___. [waschen] = Elle fait laver sa robe. > waschen / gewaschen / zu waschen
+Q Ich möchte mir einen Anzug nähen ___. = J'aimerais me faire faire un costume. > lassen / machen / geben
+##
+das Recht[die Rechte] | le droit
+Sie haben vierzehn Tage lang das *Recht* auf Umtausch. | Vous avez le *droit* d'échanger l'article pendant quatorze jours.
+gesetzlich | légal
+Die *gesetzliche* Garantie dauert zwei Jahre. | La garantie *légale* dure deux ans.
+der Anspruch[die Ansprüche] | le droit (à), la prétention
+Bei Verspätung haben Sie *Anspruch~ein Recht* auf eine Entschädigung. | En cas de retard, vous avez *droit* à une indemnisation.
+die Entschädigung[die Entschädigungen] | l'indemnisation
+Die Fluggesellschaft zahlte mir eine kleine *Entschädigung*. | La compagnie aérienne m'a versé une petite *indemnisation*.
+gültig | valable
+Der Gutschein ist noch bis Ende März *gültig*. | Le bon est encore *valable* jusqu'à fin mars.
+der Gutschein[die Gutscheine] | le bon d'achat
+Ich möchte keinen *Gutschein*, sondern mein Geld zurück. | Je ne veux pas de *bon d'achat*, je veux être remboursé.
+der Verbraucher[die Verbraucher] | le consommateur
+Dieses Gesetz schützt vor allem die *Verbraucher~Konsumenten*. | Cette loi protège avant tout les *consommateurs*.
+widerrufen[hat widerrufen] | se rétracter
+Sie können den Kauf innerhalb von zwei Wochen *widerrufen~rückgängig machen*. | Vous pouvez *vous rétracter* dans les deux semaines suivant l'achat.
+das Gesetz[die Gesetze] | la loi
+Das neue *Gesetz* gilt ab dem ersten Januar. | La nouvelle *loi* s'applique à partir du premier janvier.
+gelten[gilt, hat gegolten] | s'appliquer, être valable
+Diese Regel *gilt* auch für Bestellungen im Internet. | Cette règle *s'applique* aussi aux commandes sur Internet.
+### À cause de, pendant, dans un délai de : wegen, während, innerhalb
+Ces prépositions se construisent avec le **génitif**.
+T| wegen | wegen des Fehlers | à cause de l'erreur
+T| während | während der Garantiezeit | pendant la période de garantie
+T| innerhalb | innerhalb eines Monats | dans un délai d'un mois
+T| trotz | trotz der Garantie | malgré la garantie
+! À l'oral, **wegen** se construit souvent avec le **datif** : « wegen **dem** Wetter ». À l'écrit, préfère le génitif. Avec **innerhalb von**, on met le datif : « innerhalb **von** zwei Tagen ».
+E *Wegen eines Fehlers* bekam ich zwei Pakete. = À cause d'une erreur, j'ai reçu deux colis.
+E Man kann *innerhalb einer Woche* umtauschen. = On peut échanger dans un délai d'une semaine.
+E *Während des Umbaus* bleibt das Geschäft offen. = Pendant les travaux, le magasin reste ouvert.
+Q Wegen ___ Streiks fährt kein Zug. [der] = À cause de la grève, aucun train ne circule. > des / der / den
+Q Während ___ Pause habe ich telefoniert. [die] = Pendant la pause, j'ai téléphoné. > der / die / des
+Q Innerhalb ___ Jahres bekommen Sie Ihr Geld zurück. [ein] = Vous serez remboursé dans un délai d'un an. > eines / einer / einem
+Q Trotz ___ Garantie musste ich zahlen. [die] = Malgré la garantie, j'ai dû payer. > der / die / das
+Q ___ des schlechten Wetters blieben wir zu Hause. [à cause] = À cause du mauvais temps, nous sommes restés à la maison. > Wegen~Aufgrund~Auf Grund~Infolge / Weil / Während
+Q Innerhalb ___ drei Tagen kam die Antwort. = La réponse est arrivée en trois jours. > von / der / mit
+Q ___ des Gesprächs klingelte zweimal das Telefon. [pendant] = Pendant la conversation, le téléphone a sonné deux fois. > Während / Wegen / Trotz
+Q Wegen ___ Problems rufe ich noch einmal an. [dieser] = À cause de ce problème, je rappelle encore une fois. > dieses / diesem / diese
+##
+die Beschwerde[die Beschwerden] | la réclamation
+Auf meine erste *Beschwerde~Reklamation* habe ich nie eine Antwort bekommen. | Je n'ai jamais reçu de réponse à ma première *réclamation*.
+fordern | exiger
+Ich *fordere~verlange* die Rückzahlung des vollen Betrags. | J'*exige* le remboursement de la totalité du montant.
+der Betrag[die Beträge] | le montant
+Bitte überweisen Sie den *Betrag* auf mein Konto. | Veuillez virer le *montant* sur mon compte.
+die Rückzahlung[die Rückzahlungen] | le remboursement
+Die *Rückzahlung~Erstattung~Rückerstattung* dauert leider bis zu zehn Tage. | Le *remboursement* prend malheureusement jusqu'à dix jours.
+unzufrieden | mécontent
+Mit dem Service bin ich äußerst *unzufrieden*. | Je suis extrêmement *mécontent* du service.
+beiliegend | ci-joint (courrier)
+*Beiliegend~Anbei~In der Anlage~Im Anhang~Beigefügt~Beigelegt* finden Sie eine Kopie der Rechnung. | Vous trouverez *ci-joint* une copie de la facture.
+umgehend | immédiatement (soutenu)
+Ich erwarte *umgehend~sofort~unverzüglich* eine schriftliche Antwort von Ihnen. | J'attends *immédiatement* une réponse écrite de votre part.
+schriftlich | par écrit
+Kündigen Sie den Vertrag lieber *schriftlich*. | Résiliez plutôt le contrat *par écrit*.
+O Kündigen Sie lieber den Vertrag schriftlich.
+O Kündigen Sie lieber schriftlich den Vertrag.
+die Lieferzeit[die Lieferzeiten] | le délai de livraison
+Die *Lieferzeit* war doppelt so lang wie versprochen. | Le *délai de livraison* a été deux fois plus long que promis.
+versichern | assurer, garantir (dire)
+Man hatte mir am Telefon das Gegenteil *versichert~zugesichert*. | On m'avait *assuré* le contraire au téléphone.
+### Demander poliment : ich hätte gern, würden Sie bitte
+Le **Konjunktiv II** adoucit une demande.
+T| ich hätte gern | Ich hätte gern mein Geld zurück. | j'aimerais être remboursé
+T| ich würde gern | Ich würde gern mit dem Chef sprechen. | j'aimerais parler au chef
+T| würden Sie | Würden Sie das bitte prüfen? | voudriez-vous vérifier cela ?
+T| es wäre | Es wäre nett, wenn… | ce serait gentil si…
+! **Hätte gern** + **nom** ; **würde gern** + **infinitif** à la fin.
+E Ich *hätte gern* eine Antwort bis Freitag. = J'aimerais avoir une réponse d'ici vendredi.
+O Ich hätte gern bis Freitag eine Antwort.
+O Ich hätte bis Freitag gern eine Antwort.
+O Ich hätte eine Antwort gern bis Freitag.
+E Ich *würde gern* wissen, wann Sie liefern. = J'aimerais savoir quand vous livrez.
+E Es *wäre* schön, bald von Ihnen zu hören. = Je serais heureux d'avoir bientôt de vos nouvelles.
+Q Ich ___ gern ein neues Gerät. [haben] = J'aimerais avoir un nouvel appareil. > hätte / würde / wäre
+Q Ich ___ gern mit Ihrem Kollegen sprechen. [werden] = J'aimerais parler avec votre collègue. > würde / hätte / wurde
+Q ___ Sie mir bitte zurückschreiben? [werden] = Voudriez-vous me répondre, s'il vous plaît ? > Würden / Wurden / Hätten
+Q Es ___ nett, wenn Sie mich anrufen könnten. [sein] = Ce serait gentil si vous pouviez m'appeler. > wäre / hätte / war
+Q Wir würden gern bar ___. [bezahlen] = Nous aimerions payer en espèces. > bezahlen / bezahlt / zu bezahlen
+Q ___ du gern noch einen Tee? [haben] = Aimerais-tu encore un thé ? > Hättest / Würdest / Hattest
+Q Wir ___ gern zwei Zimmer mit Balkon. [haben] = Nous aimerions deux chambres avec balcon. > hätten / würden / hatten
+Q An Ihrer Stelle ___ ich mich beschweren. [werden] = À votre place, je me plaindrais. > würde / wäre / wurde
+##
+die Lösung[die Lösungen] | la solution
+Wir suchen eine *Lösung*, die für beide Seiten fair ist. | Nous cherchons une *solution* juste pour les deux parties.
+der Kompromiss[die Kompromisse] | le compromis
+Am Ende haben wir einen *Kompromiss* gefunden. | Finalement, nous avons trouvé un *compromis*.
+entgegenkommen (jemandem) | faire un geste (envers quelqu'un)
+Könnten Sie mir beim Preis ein wenig *entgegenkommen*? | Pourriez-vous *faire un petit geste* sur le prix ?
+ersetzen | remplacer
+Das Geschäft hat den kaputten Bildschirm sofort *ersetzt~ausgetauscht~umgetauscht*. | Le magasin a tout de suite *remplacé* l'écran cassé.
+der Ersatz | le remplacement
+Als *Ersatz* bekam ich ein viel besseres Modell. | En *remplacement*, j'ai reçu un modèle bien meilleur.
+das Modell[die Modelle] | le modèle
+Dieses *Modell* wird seit letztem Jahr nicht mehr produziert. | Ce *modèle* n'est plus produit depuis l'année dernière.
+der Kostenvoranschlag[die Kostenvoranschläge] | le devis
+Lassen Sie sich vor der Reparatur einen *Kostenvoranschlag* geben. | Faites-vous établir un *devis* avant la réparation.
+übernehmen[übernimmt, hat übernommen] | prendre en charge
+Die Versicherung *übernimmt~zahlt~bezahlt* leider nur die Hälfte. | L'assurance ne *prend en charge* que la moitié, malheureusement.
+O Die Versicherung übernimmt nur die Hälfte leider.
+der Versand | l'envoi, l'expédition
+Ab fünfzig Euro ist der *Versand* kostenlos. | À partir de cinquante euros, l'*expédition* est gratuite.
+erstatten | rembourser
+Der volle Kaufpreis wird Ihnen selbstverständlich *erstattet~zurückerstattet~zurückgezahlt*. | Le prix d'achat total vous sera bien sûr *remboursé*.
+O Der volle Kaufpreis wird selbstverständlich Ihnen erstattet.
+### Au lieu de, sans : statt zu, ohne zu
+**Statt… zu** et **ohne… zu** + infinitif s'emploient quand le sujet est le même.
+T| statt… zu | Statt zu warten, ging er. | au lieu d'attendre, il est parti
+T| ohne… zu | Er ging, ohne zu bezahlen. | il est parti sans payer
+T| um… zu | Er kam, um zu helfen. | il est venu pour aider
+! **Statt** et **anstatt** ont le même sens. Avec un nom, **statt** + génitif : « statt **eines** Gutscheins ».
+E *Statt zu* streiten, sollten wir reden. = Au lieu de nous disputer, nous devrions parler.
+E Sie legte auf, *ohne* sich *zu* verabschieden. = Elle a raccroché sans dire au revoir.
+O Sie legte ohne sich zu verabschieden auf.
+E *Statt eines* Gutscheins bekam ich Bargeld. = Au lieu d'un bon d'achat, j'ai reçu de l'argent liquide.
+Q ___ zu helfen, hat er gelacht. [au lieu de] = Au lieu d'aider, il a ri. > Statt~Anstatt / Ohne / Um
+Q Er kaufte das Auto, ___ es zu testen. [sans] = Il a acheté la voiture sans l'essayer. > ohne / statt / um
+Q Sie rief an, ___ sich zu beschweren. [pour] = Elle a appelé pour se plaindre. > um / ohne / statt
+Q Statt ___, solltest du lernen. [schlafen] = Au lieu de dormir, tu devrais étudier. > zu schlafen / schlafen / geschlafen
+Q Wir gingen, ohne etwas ___ kaufen. = Nous sommes partis sans rien acheter. > zu / um / für
+Q Ohne ein Wort ___, ging sie weg. [sagen] = Sans dire un mot, elle est partie. > zu sagen / sagen / gesagt
+Q Statt ___ Autos kaufte er ein Fahrrad. [ein] = Au lieu d'une voiture, il a acheté un vélo. > eines / einem / einen
+Q Er unterschrieb, ohne den Vertrag ___. [durchlesen] = Il a signé sans lire le contrat en entier. > durchzulesen / durchlesen / durchgelesen

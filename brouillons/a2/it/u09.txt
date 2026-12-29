@@ -1,0 +1,224 @@
+##
+timido | timide
+Da piccola ero molto *timida*. | Quand j'étais petite, j'étais très *timide*.
+simpatico[simpatici, simpatica, simpatiche] | sympathique
+I tuoi colleghi sono *simpatici~gentili*. | Tes collègues sont *sympathiques*.
+generoso | généreux
+Mio nonno era un uomo *generoso*. | Mon grand-père était un homme *généreux*.
+onesto | honnête
+Un commerciante *onesto* dice il prezzo giusto. | Un commerçant *honnête* dit le juste prix.
+O Un onesto commerciante dice il prezzo giusto.
+O Un commerciante onesto dice il giusto prezzo.
+O Un onesto commerciante dice il giusto prezzo.
+coraggioso | courageux
+I pompieri sono molto *coraggiosi*. | Les pompiers sont très *courageux*.
+socievole | sociable
+Nora è *socievole* e ha tanti amici. | Nora est *sociable* et a beaucoup d'amis.
+O Nora ha tanti amici e è socievole.
+educato{poli}~cortese | poli
+È un ragazzo *educato~cortese*: saluta sempre. | C'est un garçon *poli* : il salue toujours.
+ottimista | optimiste
+Resto *ottimista* anche nei momenti difficili. | Je reste *optimiste* même dans les moments difficiles.
+O Resto anche nei momenti difficili ottimista.
+affettuoso | affectueux
+Il nostro gatto è molto *affettuoso*. | Notre chat est très *affectueux*.
+laborioso~che lavora molto | travailleur
+Mia madre è una donna *laboriosa~lavoratrice*. | Ma mère est une femme *travailleuse*.
+### Comparer : più di, più che, meno di
+On compare deux personnes ou deux choses avec **di**. On compare deux qualités, deux verbes ou deux noms introduits par une préposition avec **che**.
+T| più alto di me | plus grand que moi
+T| meno timida di Sara | moins timide que Sara
+T| più simpatico che bello | plus sympathique que beau
+T| meglio qui che là | mieux ici que là-bas
+! « Di » se combine avec l'article : « più alto del padre, più vecchia della sorella ».
+E Karim è più calmo *di* suo fratello. = Karim est plus calme que son frère.
+O Karim è di suo fratello più calmo.
+E È più furbo *che* intelligente. = Il est plus rusé qu'intelligent.
+E Lina è meno paziente *della* madre. = Lina est moins patiente que sa mère.
+O Lina è della madre meno paziente.
+Q Adam è più alto ___ me. = Adam est plus grand que moi. > di / che / da
+Q Mi piace più ascoltare ___ parlare. = J'aime plus écouter que parler. > che / di / come
+Q Sei più gentile ___ tuoi amici. = Tu es plus gentil que tes amis. > dei / che / di
+Q È più timida ___ antipatica. = Elle est plus timide qu'antipathique. > che / di / della
+Q Questo gatto è ___ affettuoso del mio. [moins] = Ce chat est moins affectueux que le mien. > meno / più / meglio
+Q Il direttore è più giovane ___ segretaria. [di + la] = Le directeur est plus jeune que la secrétaire. > della / dalla / che
+Q In campagna si vive meglio ___ in città. = À la campagne, on vit mieux qu'en ville. > che / di / della
+Q Nora è ___ ottimista di te. [plus] = Nora est plus optimiste que toi. > più / meglio / molto
+##
+pigro | paresseux
+Mio fratello è *pigro* solo la domenica. | Mon frère est *paresseux* seulement le dimanche.
+O Mio fratello solo la domenica è pigro.
+egoista | égoïste
+Non essere *egoista*, dividi i biscotti! | Ne sois pas *égoïste*, partage les biscuits !
+testardo~cocciuto | têtu
+È *testarda~cocciuta~ostinata* come un mulo. | Elle est *têtue* comme une mule.
+impaziente | impatient
+I bambini sono *impazienti* di partire. | Les enfants sont *impatients* de partir.
+chiacchierone | bavard
+Il mio vicino è un vero *chiacchierone*. | Mon voisin est un vrai *bavard*.
+cattivo | méchant
+Quel cane non è *cattivo*, abbaia soltanto. | Ce chien n'est pas *méchant*, il aboie seulement.
+O Quel cane non è cattivo, soltanto abbaia.
+bugiardo | menteur
+Non gli credo più, è un *bugiardo*. | Je ne le crois plus, c'est un *menteur*.
+nervoso | nerveux
+Prima degli esami divento *nervosa*. | Avant les examens, je deviens *nerveuse*.
+disordinato | désordonné
+Sono *disordinato*, perdo sempre le chiavi. | Je suis *désordonné*, je perds toujours mes clés.
+O Sono disordinato, perdo le chiavi sempre.
+maleducato | mal élevé
+È *maleducato* parlare con la bocca piena. | C'est *mal élevé* de parler la bouche pleine.
+### Sembrare : avoir l'air
+**Sembrare** suivi d'un adjectif veut dire « avoir l'air ». Suivi d'un nom, il veut dire « ressembler à, avoir l'air de ».
+T| sembri stanco | tu as l'air fatigué
+T| sembra una brava persona | il a l'air d'une bonne personne
+T| mi sembra giusto | cela me semble juste
+T| mi sembra di conoscerlo | j'ai l'impression de le connaître
+! « Sembrare » prend « essere » au passé : « Il viaggio mi è sembrato lungo ».
+E *Sembri* triste, che cosa hai? = Tu as l'air triste, qu'est-ce que tu as ?
+E I tuoi vicini *sembrano* simpatici. = Tes voisins ont l'air sympathiques.
+E *Mi sembra* un po' egoista. = Il me semble un peu égoïste.
+Q Le tue amiche ___ gentili. [sembrare] = Tes amies ont l'air gentilles. > sembrano / sembra / sembrono
+Q Tu ___ arrabbiato oggi. [sembrare] = Tu as l'air fâché aujourd'hui. > sembri / sembra / sembro
+Q ___ sembra una buona idea. [à moi] = Cela me semble une bonne idée. > Mi / Io / Me
+Q Il film mi ___ sembrato lungo. = Le film m'a semblé long. > è / ha / sono
+Q Karim ___ pigro, ma lavora molto. [sembrare] = Karim a l'air paresseux, mais il travaille beaucoup. > sembra / sembri / sembrano
+Q Ci sembra ___ averlo già visto. = Nous avons l'impression de l'avoir déjà vu. > di / che / a
+Q Lina sembra ___. [nervoso] = Lina a l'air nerveuse. > nervosa / nervoso / nervose
+Q Voi ___ stanchi, ragazzi. [sembrare] = Vous avez l'air fatigués, les enfants. > sembrate / sembrano / sembrare
+##
+magro | mince
+È alto e *magro~snello* come suo padre. | Il est grand et *mince* comme son père.
+O È magro e alto come suo padre.
+grasso | gros
+Il gatto del vicino è troppo *grasso*. | Le chat du voisin est trop *gros*.
+la barba | la barbe
+Mio zio si è tagliato la *barba*. | Mon oncle s'est coupé la *barbe*.
+i baffi[au pluriel] | la moustache
+Con i *baffi* sembra più vecchio. | Avec la *moustache*, il a l'air plus vieux.
+gli occhiali[au pluriel] | les lunettes
+Senza *occhiali* non vedo niente. | Sans *lunettes*, je ne vois rien.
+biondo | blond
+Quando era piccola, aveva i capelli *biondi*. | Quand elle était petite, elle avait les cheveux *blonds*.
+castano | châtain
+Karim ha i capelli *castani* e gli occhi verdi. | Karim a les cheveux *châtains* et les yeux verts.
+calvo | chauve
+Il mio professore di chimica è *calvo~pelato*. | Mon professeur de chimie est *chauve*.
+riccio[ricci, riccia, ricce] | frisé
+Ho i capelli *ricci* come mia nonna. | J'ai les cheveux *frisés* comme ma grand-mère.
+O Ho, come mia nonna, i capelli ricci.
+il viso~la faccia~il volto | le visage
+Ha un *viso~volto* dolce e sorridente. | Elle a un *visage* doux et souriant.
+O Ha un viso sorridente e dolce.
+### Décrire avec con et da
+**Con** introduit un détail physique. **Da** dit à quoi sert un objet ou à qui il convient. Avec « avere », le détail prend l'article défini.
+T| la ragazza con gli occhiali | la fille aux lunettes
+T| un uomo con la barba | un homme à barbe
+T| occhiali da sole | lunettes de soleil
+T| scarpe da donna | chaussures pour femme
+T| ha gli occhi verdi | il a les yeux verts
+! « Un bicchiere di vino » est un verre plein de vin ; « un bicchiere da vino » est un verre à vin.
+E Il signore *con* i baffi è mio zio. = Le monsieur à la moustache est mon oncle.
+E Ho perso gli occhiali *da* sole. = J'ai perdu mes lunettes de soleil.
+E Lina ha *i* capelli corti. = Lina a les cheveux courts.
+Q Chi è la donna ___ i capelli rossi? [avec] = Qui est la femme aux cheveux roux ? > con / da / a
+Q Cerco delle scarpe ___ uomo. [pour] = Je cherche des chaussures pour homme. > da~per / con / di
+Q Nora ha ___ occhi marroni. = Nora a les yeux marron. > gli / degli / i
+Q Ho comprato un costume ___ bagno. = J'ai acheté un maillot de bain. > da / di / con
+Q Il bambino ___ la maglietta blu è mio figlio. [avec] = L'enfant au tee-shirt bleu est mon fils. > con / da / di
+Q Mi dai un bicchiere ___ acqua? = Tu me donnes un verre d'eau ? > d' / da / con
+Q Mio nonno aveva ___ barba bianca. = Mon grand-père avait la barbe blanche. > la~una / con / di
+Q È una camera ___ letto molto grande. = C'est une très grande chambre à coucher. > da / di / con
+##
+la fiducia | la confiance
+Ho *fiducia* in te. | J'ai *confiance* en toi.
+O Ho in te fiducia.
+l'amicizia | l'amitié
+La nostra *amicizia* dura da vent'anni. | Notre *amitié* dure depuis vingt ans.
+O La nostra amicizia da vent'anni dura.
+rispettare | respecter
+Bisogna *rispettare* le opinioni degli altri. | Il faut *respecter* les opinions des autres.
+O Bisogna rispettare degli altri le opinioni.
+ammirare | admirer
+*Ammiro* molto il tuo coraggio. | J'*admire* beaucoup ton courage.
+O Ammiro il tuo coraggio molto.
+la lite~il litigio | la dispute
+Dopo la *lite~litigata~discussione~disputa* non si parlano più. | Après la *dispute*, ils ne se parlent plus.
+il carattere | le caractère
+Sara ha un *carattere* forte. | Sara a un fort *caractère*.
+O Sara ha un forte carattere.
+l'umore | l'humeur
+Stamattina sono di buon *umore*. | Ce matin, je suis de bonne *humeur*.
+sopportare | supporter
+Non *sopporto~tollero* le persone bugiarde. | Je ne *supporte* pas les gens menteurs.
+perdonare | pardonner
+Mi ha chiesto scusa e l'ho *perdonata*. | Elle m'a demandé pardon et je lui ai *pardonné*.
+il pregio | la qualité (d'une personne)
+La pazienza è un grande *pregio*. | La patience est une grande *qualité*.
+### Cui : à qui, dont, avec lequel
+Après une préposition, « che » devient **cui**. Il ne change jamais.
+T| la persona a cui penso | la personne à qui je pense
+T| l'amico con cui vivo | l'ami avec qui je vis
+T| il libro di cui parlo | le livre dont je parle
+T| la casa in cui abito | la maison dans laquelle j'habite
+T| il motivo per cui sono qui | la raison pour laquelle je suis ici
+! On ne dit pas « il ragazzo che ti parlo » : il faut « il ragazzo di cui ti parlo ».
+E È l'amica *con cui* ho viaggiato. = C'est l'amie avec qui j'ai voyagé.
+E Ecco il libro *di cui* ti parlavo. = Voici le livre dont je te parlais.
+E È una persona *a cui* voglio bene. = C'est une personne que j'aime bien.
+Q Il collega con ___ lavoro è simpatico. = Le collègue avec qui je travaille est sympathique. > cui / che / chi
+Q La città ___ cui vivo è piccola. [dans] = La ville dans laquelle je vis est petite. > in / a / di
+Q L'attore ___ mi piace di più è lui. = L'acteur qui me plaît le plus, c'est lui. > che / cui / chi
+Q È il motivo ___ cui abbiamo litigato. [pour] = C'est la raison pour laquelle nous nous sommes disputés. > per / di / da
+Q La ragazza a ___ ho telefonato è Nora. = La fille à qui j'ai téléphoné est Nora. > cui / che / chi
+Q Il film ___ cui parlate è vecchio. [de] = Le film dont vous parlez est vieux. > di / a / con
+Q Conosco qualcuno di ___ puoi fidarti. = Je connais quelqu'un à qui tu peux faire confiance. > cui / che / quale
+Q Le persone ___ ho invitato arrivano alle otto. = Les personnes que j'ai invitées arrivent à huit heures. > che / cui / chi
+##
+il comportamento | le comportement
+Il suo *comportamento* mi ha sorpreso. | Son *comportement* m'a surpris.
+serio[seri, seria, serie] | sérieux
+Sembra *serio*, ma scherza sempre. | Il a l'air *sérieux*, mais il plaisante toujours.
+O Sembra serio, ma sempre scherza.
+capace | capable
+Sei *capace~in grado* di fare tutto da sola. | Tu es *capable* de tout faire toute seule.
+O Sei capace di fare da sola tutto.
+O Sei capace da sola di fare tutto.
+strano | bizarre
+Ho sentito uno *strano* rumore in cantina. | J'ai entendu un bruit *bizarre* à la cave.
+O Ho sentito in cantina uno strano rumore.
+diverso | différent
+I due gemelli sono molto *diversi~differenti*. | Les deux jumeaux sont très *différents*.
+uguale | pareil
+Le nostre giacche sono *uguali~identiche*. | Nos vestes sont *pareilles*.
+la differenza | la différence
+Non vedo nessuna *differenza* tra i due. | Je ne vois aucune *différence* entre les deux.
+O Non vedo tra i due nessuna differenza.
+maturo | mûr
+È molto *matura* per la sua età. | Elle est très *mûre* pour son âge.
+O È, per la sua età, molto matura.
+il sorriso | le sourire
+Il suo *sorriso* mette tutti di buon umore. | Son *sourire* met tout le monde de bonne humeur.
+la personalità | la personnalité
+Lina ha una forte *personalità*. | Lina a une forte *personnalité*.
+O Lina ha una personalità forte.
+### Les adverbes en -mente
+On ajoute **-mente** au féminin de l'adjectif. Si l'adjectif finit en -le ou -re, on enlève le **e**.
+T| calma | calmamente | calmement
+T| veloce | velocemente | rapidement
+T| facile | facilmente | facilement
+T| regolare | regolarmente | régulièrement
+T| buono, cattivo | bene, male | bien, mal
+! « Gentilemente » n'existe pas : on dit « gentilmente », comme « facilmente ».
+E Rispondi *sinceramente*. = Réponds sincèrement.
+E Mi ha parlato *gentilmente*. = Il m'a parlé gentiment.
+O Mi ha gentilmente parlato.
+E *Normalmente* andiamo d'accordo. = Normalement, nous nous entendons bien.
+Q Sara guida ___. [prudente] = Sara conduit prudemment. > prudentemente / prudentamente / prudente
+Q Ha risposto ___ alla domanda. [facile] = Il a répondu facilement à la question. > facilmente / facilemente / facile
+Q Parla più ___, per favore. [lento] = Parle plus lentement, s'il te plaît. > lentamente / lentomente / lento
+Q I bambini dormono ___. [tranquillo] = Les enfants dorment tranquillement. > tranquillamente / tranquillomente / tranquilli
+Q È ___ una brava persona. [vero] = C'est vraiment une bonne personne. > veramente / veromente / vera
+Q Ci vediamo ___. [regolare] = Nous nous voyons régulièrement. > regolarmente / regolaremente / regolare
+Q Mi sento ___, chiamo il medico. [cattivo] = Je me sens mal, j'appelle le médecin. > male / cattivo / cattivamente
+Q Abbiamo ___ finito! [finale] = Nous avons enfin fini ! > finalmente / finalemente / finale

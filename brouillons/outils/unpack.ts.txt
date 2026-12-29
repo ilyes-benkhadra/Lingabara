@@ -1,0 +1,16 @@
+// remet les mp3 déjà livrés (paquets) dans build/audio/<langue>/<clé>.mp3 et note-les comme faits
+import fs from 'node:fs'; import path from 'node:path';
+import { LANGS, buildCourse, clipsOf, takeErrors } from '/home/user/lingabara/scripts/parse';
+import { clipHash } from '/home/user/lingabara/src/content/types';
+const R = '/home/user/lingabara';
+for (const lang of LANGS) {
+  const idx = JSON.parse(fs.readFileSync(`${R}/src/content/generated/audio.${lang}.json`, 'utf8'));
+  const dir = `${R}/assets/audio/a1/${lang}`; const packs = fs.readdirSync(dir).sort().map((f) => fs.readFileSync(path.join(dir, f)));
+  fs.mkdirSync(`${R}/build/audio/${lang}`, { recursive: true }); const done: any = {}; let n = 0, miss = 0;
+  for (const u of buildCourse(`${R}/content`, 'a1', lang).units) for (const l of u.lessons) for (const c of clipsOf(lang, l)) {
+    const e = idx[clipHash(c.text)]; if (!e) { miss++; continue; }
+    fs.writeFileSync(`${R}/build/audio/${lang}/${c.key}.mp3`, packs[e[0]].subarray(e[1], e[1] + e[2])); done[c.key] = { t: c.text, k: c.kind, s: 1, h: '' }; n++;
+  }
+  fs.writeFileSync(`${R}/build/voix-${lang}.json`, JSON.stringify(done)); console.log(lang, n, 'repris', miss, 'absents');
+}
+takeErrors();
