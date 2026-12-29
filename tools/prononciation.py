@@ -92,6 +92,15 @@ PASSAGES = {
 KEEP_LIVES = re.compile(r"\b(?:our|their|your|many|three|save|saved|nine|people's) lives\b")
 
 
+# Écriture donnée à la voix de relais (celle de l'arabe) pour les mots seuls : elle lit parfois une consonne finale muette, ou en oublie une.
+RELAY = {
+    'fr': {'froid': 'froi', 'le riz': 'le ri', 'long': 'lon', 'chaud': 'chô', 'plus': 'plu', 'le jus': 'le ju', 'blanc': 'blan', 'gris': 'gri', 'le prix': 'le pri',
+           'quand': 'quan', 'fermer': 'fermé', 'trouver': 'trouvé', 'monter': 'monté', 'tomber': 'tombé', 'payer': 'payé', 'rester': 'resté', 'fumer': 'fumé',
+           'aider': 'aidé', 'rentrer': 'rentré', 'essayer': 'essayé', 'ils': 'il', 'vingt': 'vin', 'juillet': 'juillé', 'le nez': 'le né', 'le fils': 'le fisse', 'six': 'sisse',
+           'août': 'oute', 'faux': 'fô', 'marron': 'maron', 'huit': 'uite', 'porter': 'porté', 'gagner': 'gagné', 'qui': 'ki'},
+}
+
+
 def spell(lang, text):
     """Ce que la voix doit lire à la place de `text`."""
     for a, b in PASSAGES.get(lang, []):
