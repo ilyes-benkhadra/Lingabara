@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 
-import { LANGS, baseOf, clipHash, meaningClip, type Lang, type Word, type Grammar, type Lesson, type Unit, type Course, type LevelId } from '../src/content/types';
+import { LANGS, LEVEL_IDS, baseOf, clipHash, meaningClip, type Lang, type Word, type Grammar, type Lesson, type Unit, type Course, type LevelId } from '../src/content/types';
 import { fill, norm, splitArticle, splitMarked, spokenForm, spokenMeaning, tokens } from '../src/engine/text';
 export { LANGS, baseOf };
 export type { Lang, Word, Grammar, Lesson, Unit, Course };
@@ -13,6 +13,10 @@ export const stripHarakat = (s: string) => s.replace(HARAKAT, '');
 export const plain = (s: string) => s.replace(/\*/g, '');
 export const clipKey = (lang: string, text: string) =>
   createHash('sha1').update(lang + '|' + text).digest('hex').slice(0, 12);
+
+/** Les niveaux finis : un niveau sans récap de grammaire est encore en chantier, l'app l'affiche « à venir ». */
+export const writtenLevels = (root: string): LevelId[] =>
+  LEVEL_IDS.filter((l) => ['vocab', 'recap'].every((d) => fs.existsSync(path.join(root, l.toLowerCase(), d))));
 
 const errors: string[] = [];
 export const fail = (m: string) => { errors.push(m); };

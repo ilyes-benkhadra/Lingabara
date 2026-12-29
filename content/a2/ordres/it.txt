@@ -1,0 +1,517 @@
+// Phrase du cours = autre ordre correct = autre ordre correct. Le premier mot est déjà posé dans l'exercice : il ne change pas.
+Mio padre è nato a Napoli nel 1975. = Mio padre è nato nel 1975 a Napoli.
+Mia cugina portava la sua bambola dappertutto. = Mia cugina portava dappertutto la sua bambola.
+Mio nonno mi faceva ridere tanto. = Mio nonno mi faceva tanto ridere.
+Il neonato piangeva tutta la notte. = Il neonato tutta la notte piangeva.
+Mia nonna giocava a carte con suo nipote. = Mia nonna con suo nipote giocava a carte.
+Io giocavo in strada con i miei amici. = Io giocavo con i miei amici in strada.
+Noi studiavamo nella stessa scuola. = Noi nella stessa scuola studiavamo.
+Mio fratello nascondeva le caramelle sotto il letto. = Mio fratello nascondeva sotto il letto le caramelle.
+Durante la ricreazione correvamo in cortile. = Durante la ricreazione in cortile correvamo.
+Mio cugino faceva tante marachelle a scuola. = Mio cugino a scuola faceva tante marachelle. = Mio cugino faceva a scuola tante marachelle.
+Da piccola vivevo a Firenze. = Da piccola a Firenze vivevo.
+Lina assomiglia molto a sua madre. = Lina assomiglia a sua madre molto.
+A scuola il mio soprannome era «Topo». = A scuola era «Topo» il mio soprannome.
+Che cosa facevate la domenica? = Che cosa la domenica facevate?
+Mio nonno diceva sempre la verità. = Mio nonno sempre diceva la verità. = Mio nonno diceva la verità sempre.
+Ogni estate andavamo al mare. = Ogni estate al mare andavamo.
+Quasi tutti i miei amici abitavano lì vicino. = Quasi tutti i miei amici lì vicino abitavano.
+Durante la guerra la vita era difficile. = Durante la guerra era difficile la vita.
+D'estate giocavamo fuori fino a mezzanotte. = D'estate giocavamo fino a mezzanotte fuori.
+Una volta la gente scriveva più lettere. = Una volta scriveva più lettere la gente.
+Il nostro quartiere era pieno di negozi. = Il nostro quartiere di negozi era pieno.
+Era il momento più bello della giornata. = Era il momento della giornata più bello. = Era della giornata il momento più bello.
+In quell'epoca non c'erano i telefoni cellulari. = In quell'epoca i telefoni cellulari non c'erano.
+Da bambino andavo a scuola a piedi. = Da bambino andavo a piedi a scuola.
+Di solito mangiavamo alle otto. = Di solito alle otto mangiavamo.
+La domenica andavamo dai nonni. = La domenica dai nonni andavamo.
+Mio padre era orgoglioso dei miei voti. = Mio padre era dei miei voti orgoglioso.
+Mia madre si arrabbiava quando tornavo tardi. = Mia madre quando tornavo tardi si arrabbiava.
+Mi vergognavo di parlare davanti alla classe. = Mi vergognavo davanti alla classe di parlare.
+Sognavo di diventare un cantante famoso. = Sognavo di diventare un famoso cantante.
+Da piccoli immaginavamo mondi incredibili. = Da piccoli immaginavamo incredibili mondi.
+Mi mancano molto i miei amici di scuola. = Mi mancano i miei amici di scuola molto.
+Ero a letto quando è arrivato mio padre. = Ero a letto quando mio padre è arrivato.
+Pioveva, ma siamo usciti lo stesso. = Pioveva, ma siamo lo stesso usciti.
+L'affitto è di settecento euro al mese. = L'affitto al mese è di settecento euro.
+Vorrei affittare un appartamento in centro. = Vorrei affittare in centro un appartamento.
+Il proprietario vive al primo piano. = Il proprietario al primo piano vive.
+Il nuovo inquilino arriva a settembre. = Il nuovo inquilino a settembre arriva.
+Cerco una stanza arredata vicino all'università. = Cerco vicino all'università una stanza arredata.
+In salotto c'era un vecchio tappeto. = In salotto un vecchio tappeto c'era.
+Non c'erano mobili nella camera. = Non c'erano nella camera mobili.
+Ieri c'è stata una festa nel palazzo. = Ieri nel palazzo c'è stata una festa. = Ieri c'è stata nel palazzo una festa.
+L'ascensore è rotto da due settimane. = L'ascensore da due settimane è rotto.
+Dal balcone si vede tutta la città. = Dal balcone tutta la città si vede.
+La sera ceniamo in terrazza. = La sera in terrazza ceniamo.
+Vorrei dipingere questo muro di giallo. = Vorrei dipingere di giallo questo muro.
+Teniamo il vino in cantina. = Teniamo in cantina il vino.
+C'è posto per due macchine nel garage. = C'è posto nel garage per due macchine. = C'è nel garage posto per due macchine.
+La lavatrice fa troppo rumore di notte. = La lavatrice di notte fa troppo rumore. = La lavatrice fa di notte troppo rumore.
+Metto la torta nel forno. = Metto nel forno la torta.
+Mi guardo allo specchio prima di uscire. = Mi guardo prima di uscire allo specchio.
+Il cane dorme sul tappeto del salotto. = Il cane sul tappeto del salotto dorme.
+Il riscaldamento non è compreso nel prezzo. = Il riscaldamento nel prezzo non è compreso.
+Non c'è una presa vicino al letto. = Non c'è vicino al letto una presa.
+La strada è molto rumorosa la mattina. = La strada la mattina è molto rumorosa.
+Il soggiorno è luminoso tutto il giorno. = Il soggiorno tutto il giorno è luminoso.
+Il corridoio è buio e un po' stretto. = Il corridoio è un po' stretto e buio.
+Preferisco i palazzi moderni a quelli antichi. = Preferisco a quelli antichi i palazzi moderni.
+Questo divano è vecchio ma comodo. = Questo divano è comodo ma vecchio.
+Non sopporto il rumore del traffico. = Non sopporto del traffico il rumore.
+La camera ha una vista bellissima sul mare. = La camera ha una bellissima vista sul mare.
+Viviamo in un palazzo antico del Settecento. = Viviamo in un antico palazzo del Settecento.
+Deve firmare qui, in fondo alla pagina. = Deve firmare in fondo alla pagina, qui.
+L'appartamento è disponibile dal primo marzo. = L'appartamento dal primo marzo è disponibile.
+Ho riempito venti scatoloni di libri. = Ho riempito di libri venti scatoloni.
+Le spese sono comprese nell'affitto. = Le spese nell'affitto sono comprese.
+La cipolla mi fa sempre piangere. = La cipolla mi fa piangere sempre. = La cipolla sempre mi fa piangere.
+Aggiungo un po' d'aglio nella padella. = Aggiungo nella padella un po' d'aglio.
+Vuoi del pepe sulla pasta? = Vuoi sulla pasta del pepe?
+La vera carbonara si fa senza panna. = La vera carbonara senza panna si fa.
+In autunno raccogliamo funghi nel bosco. = In autunno raccogliamo nel bosco funghi. = In autunno nel bosco raccogliamo funghi.
+Prendo il tè con miele e limone. = Prendo il tè con limone e miele.
+Hai tutti gli ingredienti per la torta? = Hai per la torta tutti gli ingredienti?
+Taglia le cipolle, per favore. = Taglia, per favore, le cipolle.
+Metti il sale nell'acqua. = Metti nell'acqua il sale.
+Metti la pentola grande sul fuoco. = Metti sul fuoco la pentola grande.
+Passami la padella, per favore. = Passami, per favore, la padella.
+Rompi le uova in una ciotola. = Rompi in una ciotola le uova.
+Senza bilancia è difficile fare un dolce. = Senza bilancia fare un dolce è difficile.
+Il frullatore nuovo è molto rumoroso. = Il nuovo frullatore è molto rumoroso.
+Mio padre cucina sempre con il grembiule. = Mio padre con il grembiule cucina sempre. = Mio padre cucina con il grembiule sempre.
+Porta i bicchieri su un vassoio. = Porta su un vassoio i bicchieri.
+Mescola la salsa con un cucchiaio di legno. = Mescola con un cucchiaio di legno la salsa.
+Abbassa il fuoco: l'acqua bolle già. = Abbassa il fuoco: l'acqua già bolle.
+Il sale? Mettilo alla fine. = Il sale? Alla fine mettilo.
+Dammi la padella, per favore. = Dammi, per favore, la padella.
+Taglia il pane con questo coltello. = Taglia con questo coltello il pane.
+Mescola bene lo zucchero e le uova. = Mescola bene le uova e lo zucchero.
+Aggiungi un po' di sale alla fine. = Aggiungi alla fine un po' di sale.
+Sbuccia le patate prima di lavarle. = Sbuccia, prima di lavarle, le patate.
+Mia nonna friggeva le patate nell'olio d'oliva. = Mia nonna friggeva nell'olio d'oliva le patate.
+Scalda il latte per due minuti. = Scalda per due minuti il latte.
+Grattugia il parmigiano sulla pasta. = Grattugia sulla pasta il parmigiano.
+Versa l'olio nella padella calda. = Versa nella padella calda l'olio.
+Prima si lava l'insalata. = Prima l'insalata si lava.
+Poi si aggiungono i pomodori. = Poi i pomodori si aggiungono.
+Come si dice «sel» in italiano? = Come si dice in italiano «sel»?
+La torta cuoce in circa quaranta minuti. = La torta cuoce in quaranta minuti circa.
+Bisogna pesare bene la farina. = Bisogna pesare la farina bene.
+Compra una dozzina di uova al mercato. = Compra al mercato una dozzina di uova.
+La cena è pronta fra un quarto d'ora. = La cena fra un quarto d'ora è pronta.
+Prima di cucinare mi lavo le mani. = Prima di cucinare le mani mi lavo.
+Questo caffè è troppo amaro per me. = Questo caffè per me è troppo amaro.
+Il riso non è ancora cotto. = Il riso ancora non è cotto.
+Attento, la carne sta bruciando! = Attento, sta bruciando la carne!
+Tolgo sempre il grasso dalla carne. = Tolgo il grasso dalla carne sempre. = Tolgo sempre dalla carne il grasso.
+Che buon odore viene dalla cucina! = Che buon odore dalla cucina viene!
+Mi piace il sapore di questa salsa. = Mi piace di questa salsa il sapore.
+Potete servire il risotto adesso. = Potete servire adesso il risotto. = Potete adesso servire il risotto.
+Lascia raffreddare la torta per un'ora. = Lascia raffreddare per un'ora la torta.
+Le mele sono buone, ne prendo tre. = Le mele sono buone, tre ne prendo.
+Ne vorrei mezzo chilo, grazie. = Ne vorrei, grazie, mezzo chilo.
+Ho una prenotazione a nome Rossi. = Ho a nome Rossi una prenotazione.
+Può lasciare i bagagli alla reception. = Può lasciare alla reception i bagagli.
+Viaggia sempre solo con uno zaino. = Viaggia solo con uno zaino sempre.
+Ha la carta d'identità, signora? = Ha, signora, la carta d'identità?
+Il treno si ferma al confine svizzero. = Il treno al confine svizzero si ferma.
+Alla dogana hanno aperto la mia valigia. = Alla dogana la mia valigia hanno aperto.
+Il volo per Palermo parte alle nove. = Il volo parte per Palermo alle nove. = Il volo parte alle nove per Palermo.
+Devo ancora fare la valigia. = Devo fare ancora la valigia. = Devo fare la valigia ancora.
+A che ora partite domani? = A che ora domani partite?
+Voi prendete il treno o l'aereo? = Voi prendete l'aereo o il treno?
+Dove andate in vacanza quest'anno? = Dove andate quest'anno in vacanza?
+Il tragitto dura circa due ore. = Il tragitto dura due ore circa.
+I passeggeri aspettano davanti alla porta. = I passeggeri davanti alla porta aspettano.
+Abbiamo solo dieci minuti per la coincidenza. = Abbiamo per la coincidenza solo dieci minuti.
+L'aereo è atterrato con un'ora di ritardo. = L'aereo con un'ora di ritardo è atterrato.
+L'aereo decolla tra pochi minuti. = L'aereo tra pochi minuti decolla.
+C'era molto traffico in autostrada. = C'era in autostrada molto traffico.
+Dobbiamo fare benzina prima di partire. = Dobbiamo, prima di partire, fare benzina. = Dobbiamo prima di partire fare benzina.
+Il traffico a quest'ora è terribile. = Il traffico è terribile a quest'ora.
+La reception è aperta ventiquattr'ore su ventiquattro. = La reception ventiquattr'ore su ventiquattro è aperta.
+Con la mezza pensione ceniamo in albergo. = Con la mezza pensione in albergo ceniamo.
+Ho freddo, mi serve una coperta. = Ho freddo, una coperta mi serve.
+Non ci sono asciugamani in bagno. = Non ci sono in bagno asciugamani.
+Le lenzuola sono bianche e pulite. = Le lenzuola sono pulite e bianche.
+La piscina chiude alle otto di sera. = La piscina alle otto di sera chiude.
+Dove alloggiate durante le vacanze? = Dove, durante le vacanze, alloggiate?
+Siamo arrivati in albergo a mezzanotte. = Siamo arrivati a mezzanotte in albergo.
+Il castello si visita solo d'estate. = Il castello solo d'estate si visita.
+Ci vediamo in piazza alle sei. = Ci vediamo alle sei in piazza.
+Dalla torre si vedono i tetti rossi. = Dalla torre i tetti rossi si vedono.
+È il quadro più famoso del museo. = È il quadro del museo più famoso. = È del museo il quadro più famoso.
+Dal treno il paesaggio è splendido. = Dal treno è splendido il paesaggio.
+La chiesa? L'abbiamo visitata ieri. = La chiesa? Ieri l'abbiamo visitata.
+Le foto? Le ho fatte io. = Le foto? Io le ho fatte.
+I biglietti? Karim li ha comprati. = I biglietti? Li ha comprati Karim.
+Abbiamo dormito due notti nel deserto. = Abbiamo dormito nel deserto due notti.
+Che fortuna, c'è ancora posto! = Che fortuna, c'è posto ancora!
+Purtroppo il museo era chiuso. = Purtroppo era chiuso il museo.
+Il viaggio è durato tutta la giornata. = Il viaggio tutta la giornata è durato.
+Domani facciamo una gita in montagna. = Domani facciamo in montagna una gita.
+Il castello è bello, ci torniamo domani. = Il castello è bello, domani ci torniamo.
+Non ci sono mai stata. = Non ci sono stata mai.
+Nessuno risponde al telefono in ufficio. = Nessuno in ufficio risponde al telefono.
+Il telefono squilla da un minuto. = Il telefono da un minuto squilla.
+Ho lasciato un messaggio in segreteria. = Ho lasciato in segreteria un messaggio.
+Può richiamare domani mattina, signore? = Può domani mattina richiamare, signore? = Può, signore, richiamare domani mattina?
+In montagna non c'è campo. = In montagna campo non c'è.
+Vuole lasciare un messaggio, signora? = Vuole, signora, lasciare un messaggio?
+Dobbiamo fissare una data per la riunione. = Dobbiamo fissare per la riunione una data.
+Possiamo rimandare l'incontro a giovedì? = Possiamo rimandare a giovedì l'incontro?
+Lo scrivo subito nella mia agenda. = Lo scrivo nella mia agenda subito.
+Il dentista è libero dopodomani. = Il dentista dopodomani è libero.
+L'altro ieri ho aspettato due ore. = L'altro ieri due ore ho aspettato.
+Sia puntuale, per favore. = Sia, per favore, puntuale.
+Le va bene martedì alle dieci? = Le va bene alle dieci martedì?
+Il giorno dopo mi sentivo già meglio. = Il giorno dopo già mi sentivo meglio.
+Ho paura del dentista fin da bambino. = Ho fin da bambino paura del dentista. = Ho paura fin da bambino del dentista.
+Il mio parrucchiere lavora anche la domenica. = Il mio parrucchiere anche la domenica lavora.
+Il medico vede venti pazienti al giorno. = Il medico vede al giorno venti pazienti. = Il medico al giorno vede venti pazienti.
+Qual è il Suo cognome, per favore? = Qual è, per favore, il Suo cognome?
+Il medico arriva fra dieci minuti. = Il medico fra dieci minuti arriva.
+Il comune apre alle otto e mezza. = Il comune alle otto e mezza apre.
+Deve compilare questo modulo in stampatello. = Deve compilare in stampatello questo modulo.
+Manca la firma in fondo alla pagina. = Manca in fondo alla pagina la firma.
+Mi serve una fotocopia del passaporto. = Mi serve del passaporto una fotocopia.
+C'è una fila lunghissima davanti al comune. = C'è davanti al comune una fila lunghissima. = C'è una lunghissima fila davanti al comune. = C'è davanti al comune una lunghissima fila.
+La fotografia è obbligatoria per questo documento. = La fotografia per questo documento è obbligatoria.
+Posso stampare questo documento qui? = Posso stampare qui questo documento? = Posso qui stampare questo documento?
+Vorrei un appuntamento, per favore. = Vorrei, per favore, un appuntamento.
+Potrebbe ripetere, signora? = Potrebbe, signora, ripetere?
+Se non puoi venire, avvisami prima. = Se non puoi venire, prima avvisami.
+Sbrigati, il dentista ci aspetta! = Sbrigati, ci aspetta il dentista!
+Trova sempre una buona scusa. = Trova una buona scusa sempre.
+Lunedì per me è impossibile. = Lunedì è impossibile per me.
+Scusi se La disturbo a quest'ora. = Scusi se a quest'ora La disturbo.
+Il ritardo non è colpa mia. = Il ritardo non è mia colpa.
+Le mando il modulo oggi. = Le mando oggi il modulo.
+Il camerino è in fondo a destra. = Il camerino è a destra in fondo.
+I saldi cominciano a gennaio. = I saldi a gennaio cominciano.
+Questo prosciutto è in offerta questa settimana. = Questo prosciutto questa settimana è in offerta. = Questo prosciutto è questa settimana in offerta.
+Ho lasciato il portafoglio a casa. = Ho lasciato a casa il portafoglio.
+Il centro commerciale è aperto la domenica. = Il centro commerciale la domenica è aperto.
+Lo scontrino? Glielo do subito. = Lo scontrino? Subito glielo do.
+C'è una macchia sulla camicia nuova. = C'è sulla camicia nuova una macchia.
+Al cappotto manca un bottone. = Al cappotto un bottone manca.
+L'orologio si è fermato, serve una pila. = L'orologio si è fermato, una pila serve.
+L'ascensore è guasto da ieri. = L'ascensore da ieri è guasto.
+Nella scatola manca il caricabatterie. = Nella scatola il caricabatterie manca.
+Il negozio è chiuso il lunedì. = Il negozio il lunedì è chiuso.
+Può chiedere il rimborso entro trenta giorni. = Può chiedere entro trenta giorni il rimborso.
+Consegnano il divano giovedì mattina. = Consegnano giovedì mattina il divano.
+La consegna è gratuita da cinquanta euro. = La consegna da cinquanta euro è gratuita.
+Il cambio è possibile solo con lo scontrino. = Il cambio solo con lo scontrino è possibile.
+Una camicia a maniche corte, per favore. = Una camicia, per favore, a maniche corte.
+Questi pantaloni cadono senza cintura. = Questi pantaloni senza cintura cadono.
+È un anello d'oro o d'argento? = È un anello d'argento o d'oro?
+Esco con un mio amico. = Esco con un amico mio.
+Ho aperto un conto in questa banca. = Ho aperto in questa banca un conto.
+Ho finalmente pagato tutti i miei debiti. = Ho pagato finalmente tutti i miei debiti. = Ho pagato tutti i miei debiti finalmente.
+C'è poca gente oggi. = C'è oggi poca gente.
+Ci sono ventitré alunni nella mia classe. = Ci sono nella mia classe ventitré alunni.
+Ho frequentato la scuola elementare nel mio paese. = Ho frequentato nel mio paese la scuola elementare.
+Mia sorella finisce il liceo quest'anno. = Mia sorella quest'anno finisce il liceo. = Mia sorella finisce quest'anno il liceo.
+Studio lingue all'università di Bologna. = Studio all'università di Bologna lingue.
+Ho preso un bel voto in inglese. = Ho preso in inglese un bel voto.
+Hai già fatto i compiti? = Hai fatto già i compiti?
+Adam è stato bocciato all'esame di guida. = Adam all'esame di guida è stato bocciato.
+In Italia l'anno scolastico comincia a settembre. = In Italia comincia a settembre l'anno scolastico. = In Italia l'anno scolastico a settembre comincia.
+Ha cominciato a lavorare a sedici anni. = Ha cominciato a sedici anni a lavorare.
+La matematica mi è sempre piaciuta. = La matematica sempre mi è piaciuta. = La matematica mi è piaciuta sempre.
+Nora studia chimica per diventare farmacista. = Nora per diventare farmacista studia chimica.
+Mio cugino studia diritto a Torino. = Mio cugino a Torino studia diritto. = Mio cugino studia a Torino diritto.
+L'informatica serve in tutti i lavori. = L'informatica in tutti i lavori serve.
+Mi interessa molto l'arte moderna. = Mi interessa l'arte moderna molto.
+Lina si è laureata in chimica. = Lina in chimica si è laureata.
+Preferisco studiare la mattina presto. = Preferisco la mattina presto studiare.
+Mia zia insegna italiano agli stranieri. = Mia zia insegna agli stranieri italiano.
+Stasera devo ripassare tutta la lezione. = Stasera tutta la lezione devo ripassare.
+Aprite il libro a pagina venti. = Aprite a pagina venti il libro.
+Cerca questa parola nel dizionario. = Cerca nel dizionario questa parola.
+Non riesco a concentrarmi con la musica. = Non riesco con la musica a concentrarmi.
+Penso sempre all'esame. = Penso all'esame sempre.
+La formazione dura tutta l'estate. = La formazione tutta l'estate dura.
+Lo stipendio non è male per cominciare. = Lo stipendio per cominciare non è male.
+Ho mandato il curriculum a dieci aziende. = Ho mandato a dieci aziende il curriculum.
+Mio padre ha lavorato trent'anni in fabbrica. = Mio padre ha lavorato in fabbrica trent'anni.
+L'apprendista impara il mestiere dal cuoco. = L'apprendista dal cuoco impara il mestiere. = L'apprendista impara dal cuoco il mestiere.
+I pompieri sono arrivati in cinque minuti. = I pompieri in cinque minuti sono arrivati.
+L'agricoltore si alza prima del sole. = L'agricoltore prima del sole si alza.
+Questa artista lavora con la carta. = Questa artista con la carta lavora.
+Questo scrittore ha vinto un premio importante. = Questo scrittore ha vinto un importante premio.
+Ho dovuto lavorare anche sabato. = Ho dovuto anche sabato lavorare.
+Ho una bella notizia per voi! = Ho per voi una bella notizia!
+A casa va tutto bene, grazie. = A casa tutto va bene, grazie. = A casa, grazie, va tutto bene. = A casa, grazie, tutto va bene.
+I miei parenti vivono tutti in Calabria. = I miei parenti tutti vivono in Calabria. = I miei parenti vivono in Calabria tutti.
+Saluta i tuoi genitori da parte mia. = Saluta da parte mia i tuoi genitori.
+Ultimamente lavoro troppo e dormo poco. = Ultimamente dormo poco e lavoro troppo.
+Mio padre va in pensione l'anno prossimo. = Mio padre l'anno prossimo va in pensione.
+Hai già sentito la notizia? = Hai sentito già la notizia?
+Non ho ancora chiamato mia zia. = Non ho chiamato ancora mia zia.
+Non ci siamo più visti. = Non ci siamo visti più.
+Mia sorella è incinta di cinque mesi. = Mia sorella di cinque mesi è incinta.
+I miei vicini hanno divorziato un anno fa. = I miei vicini un anno fa hanno divorziato.
+Il loro cane è morto la settimana scorsa. = Il loro cane la settimana scorsa è morto.
+Tutto il paese è venuto al funerale. = Tutto il paese al funerale è venuto.
+Ho avuto una promozione in ufficio. = Ho avuto in ufficio una promozione.
+Come sono cresciuti i bambini! = Come i bambini sono cresciuti!
+Non ti preoccupare, non è grave. = Non è grave, non ti preoccupare.
+Sono sollevato, l'operazione è andata bene. = Sono sollevato, è andata bene l'operazione.
+Eravamo tutti sorpresi dalla notizia. = Eravamo sorpresi tutti dalla notizia.
+Tutta la famiglia si rallegra per te. = Tutta la famiglia per te si rallegra.
+La tristezza passerà con il tempo. = La tristezza con il tempo passerà.
+Ho scritto un biglietto di auguri a tutti. = Ho scritto a tutti un biglietto di auguri.
+Scrivi l'indirizzo sulla busta. = Scrivi sulla busta l'indirizzo.
+Mi servono due francobolli per la Francia. = Mi servono per la Francia due francobolli.
+Mandaci una cartolina da Capri! = Mandaci da Capri una cartolina!
+Passa troppo tempo sui social. = Passa sui social troppo tempo.
+La connessione è lenta stasera. = La connessione stasera è lenta.
+Clicca sul link per vedere il video. = Clicca, per vedere il video, sul link.
+Dice che arriva domani. = Dice che domani arriva.
+Non sa mentire, diventa subito rosso. = Non sa mentire, subito diventa rosso.
+Una piccola bugia può fare molto male. = Una bugia piccola può fare molto male.
+Voglio sapere tutta la verità. = Voglio sapere la verità tutta.
+Abbiamo litigato per una sciocchezza. = Abbiamo per una sciocchezza litigato.
+Mi fido di te al cento per cento. = Mi fido al cento per cento di te.
+Un commerciante onesto dice il prezzo giusto. = Un onesto commerciante dice il prezzo giusto. = Un commerciante onesto dice il giusto prezzo. = Un onesto commerciante dice il giusto prezzo.
+Nora è socievole e ha tanti amici. = Nora ha tanti amici e è socievole.
+Resto ottimista anche nei momenti difficili. = Resto anche nei momenti difficili ottimista.
+Karim è più calmo di suo fratello. = Karim è di suo fratello più calmo.
+Lina è meno paziente della madre. = Lina è della madre meno paziente.
+Mio fratello è pigro solo la domenica. = Mio fratello solo la domenica è pigro.
+Quel cane non è cattivo, abbaia soltanto. = Quel cane non è cattivo, soltanto abbaia.
+Sono disordinato, perdo sempre le chiavi. = Sono disordinato, perdo le chiavi sempre.
+È alto e magro come suo padre. = È magro e alto come suo padre.
+Ho i capelli ricci come mia nonna. = Ho, come mia nonna, i capelli ricci.
+Ha un viso dolce e sorridente. = Ha un viso sorridente e dolce.
+Ho fiducia in te. = Ho in te fiducia.
+La nostra amicizia dura da vent'anni. = La nostra amicizia da vent'anni dura.
+Bisogna rispettare le opinioni degli altri. = Bisogna rispettare degli altri le opinioni.
+Ammiro molto il tuo coraggio. = Ammiro il tuo coraggio molto.
+Sara ha un carattere forte. = Sara ha un forte carattere.
+Sembra serio, ma scherza sempre. = Sembra serio, ma sempre scherza.
+Sei capace di fare tutto da sola. = Sei capace di fare da sola tutto. = Sei capace da sola di fare tutto.
+Ho sentito uno strano rumore in cantina. = Ho sentito in cantina uno strano rumore.
+Non vedo nessuna differenza tra i due. = Non vedo tra i due nessuna differenza.
+È molto matura per la sua età. = È, per la sua età, molto matura.
+Lina ha una forte personalità. = Lina ha una personalità forte.
+Mi ha parlato gentilmente. = Mi ha gentilmente parlato.
+Chi organizza la festa quest'anno? = Chi quest'anno organizza la festa? = Chi organizza quest'anno la festa?
+Mia madre prepara il dolce il giorno prima. = Mia madre prepara il giorno prima il dolce. = Mia madre il giorno prima prepara il dolce.
+Abbiamo affittato una sala vicino al fiume. = Abbiamo affittato vicino al fiume una sala.
+Io mi occupo della musica. = Io della musica mi occupo.
+Ci vediamo alle sette per l'aperitivo. = Ci vediamo per l'aperitivo alle sette.
+Metti le patatine in una ciotola. = Metti in una ciotola le patatine.
+La tovaglia bianca è già macchiata. = La tovaglia bianca già è macchiata.
+Mancano i tovaglioli sul tavolo. = Mancano sul tavolo i tovaglioli.
+Chi apparecchia la tavola stasera? = Chi stasera apparecchia la tavola?
+Ho preparato dei panini con il prosciutto. = Ho preparato con il prosciutto dei panini.
+Tutti cantano insieme. = Tutti insieme cantano.
+Abbiamo ballato tutta la notte. = Abbiamo tutta la notte ballato.
+Che bella atmosfera in questa piazza! = Che atmosfera bella in questa piazza!
+Il pubblico ha applaudito per cinque minuti. = Il pubblico per cinque minuti ha applaudito.
+Mio zio racconta sempre la stessa barzelletta. = Mio zio racconta la stessa barzelletta sempre.
+I musicisti suonano fino alle due. = I musicisti fino alle due suonano.
+Adam suona il pianoforte da dieci anni. = Adam suona da dieci anni il pianoforte. = Adam da dieci anni suona il pianoforte.
+Si sentivano le risate dalla strada. = Si sentivano dalla strada le risate.
+Manca ancora il ghiaccio. = Manca il ghiaccio ancora.
+Ti propongo una passeggiata al parco. = Ti propongo al parco una passeggiata.
+Vengo volentieri alla tua festa. = Vengo alla tua festa volentieri.
+Non ho voglia di cucinare stasera. = Non ho voglia stasera di cucinare.
+Mi dispiace, sabato sono occupata. = Mi dispiace, sono occupata sabato.
+La tua proposta mi piace molto. = La tua proposta molto mi piace.
+Da piccola mi piaceva il circo. = Da piccola il circo mi piaceva.
+A Natale mangiamo dai nonni. = A Natale dai nonni mangiamo.
+Durante il Ramadan ceniamo dopo il tramonto. = Durante il Ramadan dopo il tramonto ceniamo.
+Come festeggiate i compleanni da voi? = Come festeggiate da voi i compleanni? = Come da voi festeggiate i compleanni?
+I fuochi d'artificio cominciano a mezzanotte. = I fuochi d'artificio a mezzanotte cominciano.
+La sfilata passa per il centro. = La sfilata per il centro passa.
+Che cosa regaliamo a Sara? = Che cosa a Sara regaliamo?
+Mi fa male il ginocchio quando corro. = Mi fa male, quando corro, il ginocchio.
+Porta la borsa sulla spalla sinistra. = Porta sulla spalla sinistra la borsa.
+Metti la sciarpa intorno al collo. = Metti intorno al collo la sciarpa.
+Hai la fronte caldissima. = Hai caldissima la fronte.
+Non mettere i gomiti sul tavolo. = Non mettere sul tavolo i gomiti.
+Ho la caviglia molto gonfia. = Ho molto gonfia la caviglia.
+Il latte fa bene alle ossa. = Il latte alle ossa fa bene.
+Ho la pelle secca d'inverno. = Ho d'inverno la pelle secca.
+Il fumo fa male ai polmoni. = Il fumo ai polmoni fa male.
+Il bambino ha tossito tutta la notte. = Il bambino tutta la notte ha tossito.
+Questa tosse dura da una settimana. = Questa tosse da una settimana dura.
+Il dolore è più forte di notte. = Il dolore di notte è più forte.
+Ha vomitato due volte stamattina. = Ha vomitato stamattina due volte.
+In primavera starnutisco sempre. = In primavera sempre starnutisco.
+Prenda una compressa dopo i pasti. = Prenda dopo i pasti una compressa.
+Hai un cerotto per il mio dito? = Hai per il mio dito un cerotto?
+Adam è guarito in pochi giorni. = Adam in pochi giorni è guarito.
+Metti questa crema due volte al giorno. = Metti due volte al giorno questa crema.
+Apra la bocca, per favore. = Apra, per favore, la bocca.
+D'inverno ingrasso sempre un po'. = D'inverno ingrasso un po' sempre.
+Vado in palestra dopo il lavoro. = Vado dopo il lavoro in palestra.
+Ci vuole tempo per guarire. = Ci vuole, per guarire, tempo.
+Grazie del suggerimento, ci provo subito. = Grazie del suggerimento, subito ci provo.
+Cerco di dormire almeno sette ore. = Cerco di dormire sette ore almeno.
+Sii prudente in macchina. = Sii in macchina prudente.
+Questa crema protegge la pelle dal sole. = Questa crema protegge dal sole la pelle.
+Con la pazienza si ottiene tutto. = Con la pazienza tutto si ottiene.
+Dormire è importante per il benessere. = Dormire per il benessere è importante.
+Non dovrebbe lavorare così tanto. = Non dovrebbe così tanto lavorare.
+Ho letto il Suo annuncio su Internet. = Ho letto su Internet il Suo annuncio.
+Su questo sito si vende di tutto. = Su questo sito di tutto si vende.
+Cerco una bici usata per mia figlia. = Cerco per mia figlia una bici usata.
+Il primo acquirente arriva stasera. = Il primo acquirente stasera arriva.
+Mi può contattare dopo le sei. = Mi può dopo le sei contattare.
+Qui si vendono mobili antichi. = Qui mobili antichi si vendono.
+Ha trovato un impiego in banca. = Ha trovato in banca un impiego.
+Leggo le offerte di lavoro ogni mattina. = Leggo ogni mattina le offerte di lavoro.
+La posizione è libera da maggio. = La posizione da maggio è libera.
+Domani ho un colloquio alle dieci. = Domani alle dieci ho un colloquio. = Domani ho alle dieci un colloquio.
+Mia moglie lavora a tempo pieno. = Mia moglie a tempo pieno lavora.
+È disoccupato da tre mesi. = È da tre mesi disoccupato.
+Ha finito gli studi l'anno scorso. = Ha finito l'anno scorso gli studi.
+Lavorerei volentieri in un negozio. = Lavorerei in un negozio volentieri.
+Sarei libera anche il sabato. = Sarei anche il sabato libera.
+La baby-sitter resta fino a mezzanotte. = La baby-sitter fino a mezzanotte resta.
+Facciamo le pulizie il sabato mattina. = Facciamo il sabato mattina le pulizie.
+Il giardiniere viene una volta al mese. = Il giardiniere una volta al mese viene.
+Cerchiamo volontari per la festa del quartiere. = Cerchiamo per la festa del quartiere volontari.
+Chi porta a spasso il cane stasera? = Chi stasera porta a spasso il cane?
+Se serve aiuto, chiamami. = Se aiuto serve, chiamami.
+Vorrei un'informazione sul corso. = Vorrei, sul corso, un'informazione.
+C'è una clausola strana nel contratto. = C'è nel contratto una clausola strana. = C'è una strana clausola nel contratto.
+Possiamo spendere al massimo cento euro. = Possiamo spendere cento euro al massimo. = Possiamo al massimo spendere cento euro.
+Quali sono i requisiti per questo posto? = Quali sono per questo posto i requisiti?
+Con chi parlo, per favore? = Con chi, per favore, parlo?
+Da quando è libera la stanza? = Da quando la stanza è libera?
+Ascolto la radio mentre cucino. = Ascolto, mentre cucino, la radio.
+Mi servono delle forbici per aprire il pacco. = Mi servono per aprire il pacco delle forbici.
+I miei zii hanno una fattoria in Toscana. = I miei zii hanno in Toscana una fattoria.
+Nora va a cavallo ogni domenica. = Nora ogni domenica va a cavallo.
+Le nostre galline fanno un uovo al giorno. = Le nostre galline fanno al giorno un uovo.
+I maiali dormono al sole. = I maiali al sole dormono.
+L'asino porta l'acqua al villaggio. = L'asino porta al villaggio l'acqua.
+Le anatre nuotano nel laghetto. = Le anatre nel laghetto nuotano.
+Abbiamo tante capre quante pecore. = Abbiamo tante pecore quante capre.
+Il leone dorme quasi tutto il giorno. = Il leone quasi tutto il giorno dorme.
+Le scimmie si somigliano tutte. = Le scimmie tutte si somigliano.
+L'orso mangia miele, frutta e pesce. = L'orso mangia miele, pesce e frutta. = L'orso mangia frutta, miele e pesce. = L'orso mangia frutta, pesce e miele. = L'orso mangia pesce, miele e frutta. = L'orso mangia pesce, frutta e miele.
+Di notte si sentono i lupi. = Di notte i lupi si sentono.
+Un uccello canta davanti alla mia finestra. = Un uccello davanti alla mia finestra canta.
+La tigre è più grande del leone. = La tigre è del leone più grande.
+È uno dei più grandi parchi d'Italia. = È uno dei parchi più grandi d'Italia. = È uno dei parchi d'Italia più grandi.
+È l'animale più veloce del mondo. = È l'animale del mondo più veloce.
+Il fiume passa in mezzo al villaggio. = Il fiume in mezzo al villaggio passa.
+L'erba è ancora bagnata. = L'erba ancora è bagnata.
+In autunno cadono le foglie. = In autunno le foglie cadono.
+Dalla cima si vede tutta la valle. = Dalla cima tutta la valle si vede.
+La sabbia scotta sotto i piedi. = La sabbia sotto i piedi scotta.
+La terra qui è molto secca. = La terra è molto secca qui.
+Si può nuotare sotto la cascata. = Si può sotto la cascata nuotare.
+Ho le mani fredde. = Ho fredde le mani.
+Il temporale è durato tutta la notte. = Il temporale tutta la notte è durato.
+Con questa nebbia non si vede la strada. = Con questa nebbia la strada non si vede.
+La temperatura scende sotto zero. = La temperatura sotto zero scende.
+L'inquinamento fa male anche agli alberi. = L'inquinamento anche agli alberi fa male.
+Chi porta fuori la spazzatura? = Chi porta la spazzatura fuori?
+Stasera si vedono bene le stelle. = Stasera le stelle si vedono bene. = Stasera si vedono le stelle bene.
+La luna è piena e molto luminosa. = La luna è molto luminosa e piena.
+Abbiamo un solo pianeta. = Abbiamo un pianeta solo.
+Ci sono due laghi e molti boschi. = Ci sono molti boschi e due laghi.
+Do da mangiare alle galline ogni mattina. = Do ogni mattina da mangiare alle galline. = Do da mangiare ogni mattina alle galline.
+Annaffia i fiori la sera. = Annaffia la sera i fiori.
+Abbiamo una casetta in campagna. = Abbiamo in campagna una casetta.
+Con questo tempaccio resto a casa. = Con questo tempaccio a casa resto.
+Ho letto questo romanzo in due giorni. = Ho letto in due giorni questo romanzo.
+Preferisco le commedie ai film tristi. = Preferisco ai film tristi le commedie.
+Mio padre legge un giallo a settimana. = Mio padre legge a settimana un giallo.
+La fantascienza parla spesso del presente. = La fantascienza spesso parla del presente. = La fantascienza parla del presente spesso.
+Questo cartone animato piace anche ai grandi. = Questo cartone animato anche ai grandi piace.
+Ho visto un documentario sui lupi. = Ho visto sui lupi un documentario.
+Guardiamo una nuova serie coreana. = Guardiamo una serie coreana nuova.
+Lina ha imparato la poesia a memoria. = Lina ha imparato a memoria la poesia.
+Mentre leggevo, è andata via la luce. = Mentre leggevo, la luce è andata via.
+Si è addormentato durante il film. = Si è durante il film addormentato.
+Guardavo la serie quando hai chiamato. = Guardavo, quando hai chiamato, la serie.
+Alla fine l'eroe salva la città. = Alla fine salva la città l'eroe.
+Il regista ha girato il film a Napoli. = Il regista ha girato a Napoli il film.
+L'autore firma i libri nel pomeriggio. = L'autore nel pomeriggio firma i libri. = L'autore firma nel pomeriggio i libri.
+La regina viveva sola nel castello. = La regina viveva nel castello sola.
+Il ladro è entrato dalla finestra. = Il ladro dalla finestra è entrato.
+Il soldato torna a casa dopo la guerra. = Il soldato dopo la guerra torna a casa.
+Non avevo mai letto questo autore. = Non avevo letto mai questo autore. = Non avevo letto questo autore mai.
+Il ladro era scappato prima. = Il ladro prima era scappato.
+Nessuno ha mai risolto questo mistero. = Nessuno mai ha risolto questo mistero. = Nessuno ha risolto mai questo mistero.
+Il leone è scappato dallo zoo. = Il leone dallo zoo è scappato.
+I due eserciti combattono all'alba. = I due eserciti all'alba combattono.
+Alla fine tutti vivono in pace. = Alla fine tutti in pace vivono.
+Il tesoro è nascosto sotto un albero. = Il tesoro sotto un albero è nascosto.
+La polizia cerca nuovi indizi. = La polizia cerca indizi nuovi.
+Il gioiello è scomparso nella notte. = Il gioiello nella notte è scomparso.
+All'improvviso si è aperta la porta. = All'improvviso la porta si è aperta.
+Alla fine l'eroe trova il tesoro. = Alla fine trova il tesoro l'eroe.
+È una storia avvincente dall'inizio alla fine. = È dall'inizio alla fine una storia avvincente.
+Il finale è davvero sorprendente. = Il finale davvero è sorprendente.
+Qual è la tua opinione sul libro? = Qual è sul libro la tua opinione?
+Gli spettatori ridevano tutti insieme. = Gli spettatori tutti insieme ridevano.
+Fammi un breve riassunto della storia. = Fammi della storia un breve riassunto.
+La prima scena è girata di notte. = La prima scena di notte è girata.
+Di che cosa parla questo romanzo? = Di che cosa questo romanzo parla?
+La storia si svolge a Palermo. = La storia a Palermo si svolge.
+Il narratore è un vecchio pescatore. = Il narratore è un pescatore vecchio.
+L'autrice descrive bene le emozioni. = L'autrice descrive le emozioni bene.
+Il libro è tradotto in trenta lingue. = Il libro in trenta lingue è tradotto.
+Il lettore scopre la verità alla fine. = Il lettore scopre alla fine la verità. = Il lettore alla fine scopre la verità.
+Secondo me il libro è migliore. = Secondo me è migliore il libro.
+Non sono d'accordo con il critico. = Non sono con il critico d'accordo.
+L'anno prossimo andremo in Giappone. = L'anno prossimo in Giappone andremo.
+Faranno il giro del mondo in barca. = Faranno in barca il giro del mondo.
+Prenderò la patente quest'estate. = Prenderò quest'estate la patente.
+Domani partirò presto. = Domani presto partirò.
+Costruiranno un nuovo ponte. = Costruiranno un ponte nuovo.
+Karim mantiene sempre le sue promesse. = Karim mantiene le sue promesse sempre.
+Verrò di sicuro, parola d'onore! = Verrò, parola d'onore, di sicuro!
+Quest'anno mi impegnerò di più a scuola. = Quest'anno a scuola mi impegnerò di più. = Quest'anno mi impegnerò a scuola di più.
+Un giorno ti pentirai di questa scelta. = Un giorno di questa scelta ti pentirai.
+Hai fatto la scelta giusta. = Hai fatto la giusta scelta.
+Sarò sempre tuo amico. = Sarò tuo amico sempre.
+Verremo a trovarti presto. = Verremo presto a trovarti.
+Probabilmente arriveremo in ritardo. = Probabilmente in ritardo arriveremo.
+Ci siamo incontrati per caso. = Ci siamo per caso incontrati.
+Ho un dubbio sulla data della partenza. = Ho sulla data della partenza un dubbio.
+Ti chiamerò eventualmente domani. = Ti chiamerò domani, eventualmente.
+In ogni caso ci vediamo sabato. = In ogni caso sabato ci vediamo.
+Chi suona? Sarà il postino. = Chi suona? Il postino sarà.
+Forse andremo al mare. = Forse al mare andremo.
+È caro; tuttavia, la qualità è ottima. = È caro; la qualità, tuttavia, è ottima.
+Potremmo cucinare, per esempio, una zuppa. = Potremmo, per esempio, cucinare una zuppa. = Potremmo cucinare una zuppa, per esempio.
+Torno fra due giorni, cioè giovedì. = Torno giovedì, cioè fra due giorni.
+Se studi, passerai l'esame. = Se studi, l'esame passerai.
+Se fa bello, andiamo al lago. = Se fa bello, al lago andiamo.
+Il robot pulisce la casa da solo. = Il robot pulisce da solo la casa. = Il robot da solo pulisce la casa.
+Un giorno viaggeremo nello spazio. = Un giorno nello spazio viaggeremo.
+La nostra società cambia molto in fretta. = La nostra società molto in fretta cambia.
+Fra cento anni vivremo sulla Luna. = Fra cento anni sulla Luna vivremo.
+Ti mando un'e-mail con le foto. = Ti mando con le foto un'e-mail.
+Scrivi l'oggetto prima di inviare. = Scrivi, prima di inviare, l'oggetto. = Scrivi prima di inviare l'oggetto.
+Clicca due volte sull'immagine. = Clicca sull'immagine due volte.
+Ho cancellato il messaggio per errore. = Ho cancellato per errore il messaggio. = Ho per errore cancellato il messaggio.
+Ho proprio bisogno di un abbraccio. = Ho bisogno proprio di un abbraccio.
+Questa lettera è troppo formale per un amico. = Questa lettera per un amico è troppo formale.
+Grazie per avermi risposto subito. = Grazie per avermi subito risposto.
+Speriamo di risolvere presto il problema. = Speriamo di risolvere il problema presto.
+Ci risponda appena possibile, per favore. = Ci risponda, per favore, appena possibile.
+Siamo a disposizione per ogni domanda. = Siamo per ogni domanda a disposizione.
+Karim? Gli ho risposto ieri. = Karim? Ieri gli ho risposto.
+Vi manderemo il contratto lunedì. = Vi manderemo lunedì il contratto.
+C'è un errore di ortografia nel titolo. = C'è nel titolo un errore di ortografia.
+La grammatica mi sembra più facile adesso. = La grammatica adesso mi sembra più facile.
+Qui manca una virgola. = Qui una virgola manca.
+Rileggi il testo prima di inviarlo. = Rileggi, prima di inviarlo, il testo.
+Sara parla correntemente tre lingue. = Sara parla tre lingue correntemente.
+Ora riesco a esprimermi con poche parole. = Ora riesco con poche parole a esprimermi.
+Abbiamo avuto una lunga conversazione. = Abbiamo avuto una conversazione lunga.
+Per fare pratica parlo con i vicini. = Per fare pratica con i vicini parlo.
+L'anno prossimo parlerò ancora meglio. = L'anno prossimo ancora meglio parlerò.

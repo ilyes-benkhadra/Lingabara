@@ -1,0 +1,202 @@
+##
+ricostruire | retracer, reconstituer
+La cliente *ricostruisce~ripercorre* i fatti ora per ora. | La cliente *retrace* les faits heure par heure.
+il sollecito | la relance, le rappel
+Ho mandato tre *solleciti* e un cioccolatino. | J'ai envoyé trois *relances* et un chocolat.
+constatare | constater
+All'arrivo ho *constatato* la mancanza di una ruota. | À l'arrivée, j'ai *constaté* l'absence d'une roue.
+l'inadempienza | le manquement (à un contrat)
+La vostra *inadempienza* mi è costata una vacanza. | Votre *manquement* m'a coûté des vacances.
+invano | en vain
+Ho telefonato *invano~inutilmente* per due settimane. | J'ai téléphoné *en vain* pendant deux semaines.
+O Ho telefonato per due settimane invano.
+il disservizio | le dysfonctionnement (d'un service)
+Il *disservizio* è durato tutto agosto. | Le *dysfonctionnement* a duré tout le mois d'août.
+pattuire | convenir de
+Il prezzo *pattuito~concordato~stabilito* era un altro. | Le prix *convenu* était différent.
+a tutt'oggi | à ce jour
+*A tutt'oggi~A oggi* non ho ricevuto risposta. | *À ce jour*, je n'ai pas reçu de réponse.
+il sottoscritto | le soussigné
+Il *sottoscritto* aspetta ancora la sedia. | Le *soussigné* attend toujours la chaise.
+O Il sottoscritto ancora aspetta la sedia.
+dettagliato | détaillé
+Il racconto è *dettagliato*: c'è anche il colore dei calzini. | Le récit est *détaillé* : il y a même la couleur des chaussettes.
+### Situer après : dopo che, una volta che, dopo aver
+Pour dire « après que », on emploie **dopo che** + indicatif ; si le sujet est le même, **dopo** + infinitif passé.
+T| dopo + infinitif passé | **Dopo aver pagato**, ho aspettato. | après avoir payé, j'ai attendu
+T| dopo che + indicatif | **Dopo che** il tecnico **è uscito**… | après que le technicien est sorti
+T| una volta che | **Una volta che** l'avrete ricevuto… | une fois que vous l'aurez reçu
+T| da quando | **Da quando** è rotto… | depuis qu'il est cassé
+! On ne dit pas « dopo pagare » : après **dopo**, l'infinitif est toujours au passé.
+E *Dopo aver aperto* il pacco, ho pianto. = Après avoir ouvert le colis, j'ai pleuré.
+E *Dopo che avevo* firmato, il prezzo è cambiato. = Après que j'avais signé, le prix a changé.
+E *Da quando* è venuto il tecnico, piove in cucina. = Depuis que le technicien est venu, il pleut dans la cuisine.
+Q Dopo ___ telefonato tre volte, ho scritto. [auxiliaire] = Après avoir téléphoné trois fois, j'ai écrit. > aver~avere / essere / avendo
+Q Dopo ___ arrivata, la sedia si è rotta. [auxiliaire] = Après être arrivée, la chaise s'est cassée. > essere / avere / essendo
+Q Dopo ___ il corriere è partito, ho visto il danno. = Après que le livreur est parti, j'ai vu le dégât. > che / di / aver
+Q Una volta che ___ i soldi, vi avviserò. [ricevere, io, futur antérieur] = Une fois que j'aurai reçu l'argent, je vous préviendrai. > avrò ricevuto / abbia ricevuto / avessi ricevuto
+Q Da ___ l'ho comprato, fa un rumore strano. [« depuis que »] = Depuis que je l'ai acheté, il fait un bruit bizarre. > quando / dopo / allora
+Q Dopo averlo ___, ho capito il trucco. [leggere] = Après l'avoir lu, j'ai compris l'astuce. > letto / leggere / leggendo
+Q Dopo ___ seduta, ha cominciato a gridare. [sedersi, infinitif passé] = Après s'être assise, elle a commencé à crier. > essersi / aversi / essendosi
+Q Una volta ___ il modulo, spediscilo. [compilare, participe] = Une fois le formulaire rempli, envoie-le. > compilato / compilare / compilando
+##
+ai sensi di | aux termes de, en vertu de
+*Ai sensi dell'~In base all'*articolo 5, chiedo il rimborso. | *En vertu de* l'article 5, je demande le remboursement.
+il codice del consumo | le code de la consommation
+Mio zio cita il *codice del consumo* a tavola. | Mon oncle cite le *code de la consommation* à table.
+il comma | l'alinéa
+Tutto sta nel secondo *comma*. | Tout est dans le deuxième *alinéa*.
+sancire | consacrer, établir (par la loi)
+La legge *sancisce~stabilisce* il diritto al rimborso. | La loi *établit* le droit au remboursement.
+nullo | nul
+Un contratto firmato dal cane è *nullo*. | Un contrat signé par le chien est *nul*.
+la normativa | la réglementation
+La *normativa* europea protegge i passeggeri. | La *réglementation* européenne protège les passagers.
+fare valere | faire valoir
+Vuole *far valere~fare valere* i suoi diritti fino in fondo. | Il veut *faire valoir* ses droits jusqu'au bout.
+in deroga a | par dérogation à
+*In deroga al* regolamento, il pappagallo può entrare. | *Par dérogation au* règlement, le perroquet peut entrer.
+il precedente giuridico | le précédent juridique
+La sentenza crea un *precedente giuridico~precedente*. | Le jugement crée un *précédent juridique*.
+la sentenza | le jugement, l'arrêt
+La *sentenza* dà ragione alla gallina. | Le *jugement* donne raison à la poule.
+### Citer un texte : in base a, a norma di, come previsto da
+Pour s'appuyer sur un texte, l'italien dispose de tournures fixes, surtout écrites.
+T| in base a + nom | in base **al** contratto | sur la base du contrat
+T| secondo + nom | secondo **la** legge | selon la loi
+T| come previsto da | come previsto **dall'**articolo 3 | comme prévu à l'article 3
+T| a norma di, ai sensi di | a norma **di** legge | conformément à la loi
+! **Secondo** est suivi directement du nom, sans **a** : « secondo il giudice ».
+E *In base al* contratto, il tecnico è gratuito. = Sur la base du contrat, le technicien est gratuit.
+E *Come previsto dalla* garanzia, aspetto un apparecchio nuovo. = Comme prévu par la garantie, j'attends un appareil neuf.
+E *Secondo* il regolamento, i cani pagano metà biglietto. = Selon le règlement, les chiens paient demi-tarif.
+Q In base ___ articolo 8, avete torto. [préposition + article] = Sur la base de l'article 8, vous avez tort. > all' / dall' / dell'
+Q Come ___ dal contratto, pagherò in due rate. [prevedere] = Comme prévu par le contrat, je paierai en deux fois. > previsto / prevedere / prevista
+Q ___ la legge, ho trenta giorni. [« selon »] = Selon la loi, j'ai trente jours. > Secondo / In base / Verso
+Q A norma ___ legge, il prodotto va ritirato. = Conformément à la loi, le produit doit être retiré. > di / a / da
+Q Come previsto ___ regolamento, il voto è segreto. [préposition + article] = Comme prévu par le règlement, le vote est secret. > dal / al / il
+Q Il reclamo è conforme ___ regole. [préposition + article] = La réclamation est conforme aux règles. > alle / delle / dalle
+Q In ___ alle foto, il danno è vecchio. = Sur la base des photos, le dégât est ancien. > base / fondo / cima
+Q Secondo ___, chi ha ragione? [« toi »] = Selon toi, qui a raison ? > te / tu / ti
+##
+reclamare | réclamer
+*Reclamo~Esigo~Pretendo* la sostituzione del divano. | Je *réclame* le remplacement du canapé.
+il rimborso integrale | le remboursement intégral
+Chiedo il *rimborso integrale~rimborso totale* del biglietto. | Je demande le *remboursement intégral* du billet.
+il danno morale | le préjudice moral
+Per il *danno morale*, vorrei una torta. | Pour le *préjudice moral*, je voudrais un gâteau.
+a titolo di risarcimento | à titre de dédommagement
+Mi hanno dato una penna *a titolo di risarcimento*. | On m'a donné un stylo *à titre de dédommagement*.
+porre rimedio a | remédier à
+Vi chiedo di *porre rimedio al~rimediare al* problema. | Je vous demande de *remédier au* problème.
+il buono sconto | le bon de réduction
+Un *buono sconto* di un euro non mi consola. | Un *bon de réduction* d'un euro ne me console pas.
+accreditare | créditer, verser
+I soldi saranno *accreditati~versati* sul mio conto. | L'argent sera *versé* sur mon compte.
+O I soldi sul mio conto saranno accreditati.
+con effetto immediato | avec effet immédiat
+Disdico il contratto *con effetto immediato*. | Je résilie le contrat *avec effet immédiat*.
+O Disdico con effetto immediato il contratto.
+la rimostranza | la doléance, la protestation
+Le mie *rimostranze* occupano quattro pagine. | Mes *doléances* occupent quatre pages.
+adempiere a | remplir, s'acquitter de
+La ditta deve *adempiere ai* suoi obblighi. | L'entreprise doit *s'acquitter de* ses obligations.
+### Exiger dans une lettre : esigo che, La invito a
+Une lettre ferme reste polie : on y emploie **esigere che** + subjonctif, **invitare a** ou **pregare di** + infinitif.
+T| esigo che + subjonctif | Esigo che il pezzo **sia** sostituito. | j'exige que la pièce soit remplacée
+T| La invito a + infinitif | **La invito a** rispondere. | je vous invite à répondre
+T| Vi prego di + infinitif | **Vi prego di** intervenire. | je vous prie d'intervenir
+T| resto in attesa di + nom | resto in attesa **di una** risposta | dans l'attente d'une réponse
+! **La** (majuscule) s'adresse à une seule personne ; **Vi** à une entreprise.
+E *Esigo che* mi *rimborsiate* entro dieci giorni. = J'exige que vous me remboursiez sous dix jours.
+E *La prego di* controllare la fattura. = Je vous prie de vérifier la facture.
+E *Vi invito a* ritirare il divano. = Je vous invite à reprendre le canapé.
+Q Esigo che qualcuno mi ___. [rispondere, subjonctif présent] = J'exige que quelqu'un me réponde. > risponda / risponde / rispondere
+Q La invito ___ leggere il contratto. = Je vous invite à lire le contrat. > a / di / da
+Q Vi prego ___ venire a vedere il muro. = Je vous prie de venir voir le mur. > di / a / che
+Q Esigiamo che voi ___ l'errore. [correggere, subjonctif présent] = Nous exigeons que vous corrigiez l'erreur. > correggiate / correggete / correggere
+Q Resto in ___ di un Suo riscontro. = Je reste dans l'attente de votre réponse. > attesa / attento / attendere
+Q Signora, ___ prego di scusarci. [« vous », une personne] = Madame, je vous prie de nous excuser. > La / Le / Vi
+Q Chiedo che la porta ___ riparata. [essere, subjonctif présent] = Je demande que la porte soit réparée. > sia / è / essere
+Q Vi ___ a darmi una data precisa. [invitare, io] = Je vous invite à me donner une date précise. > invito / invita / invitare
+##
+entro e non oltre | au plus tard, dernier délai
+Rispondete *entro e non oltre* il primo marzo. | Répondez le premier mars *au plus tard*.
+la diffida | la mise en demeure
+La *diffida* è scritta con una penna rosa. | La *mise en demeure* est écrite au stylo rose.
+decorrere | courir (délai)
+I trenta giorni *decorrono~partono* da oggi. | Les trente jours *courent* à partir d'aujourd'hui.
+tassativo | impératif, strict
+Il termine è *tassativo~inderogabile*: mezzogiorno. | Le délai est *impératif* : midi.
+prorogare | prolonger, proroger
+Hanno *prorogato* la scadenza per lo sciopero. | Ils ont *prolongé* le délai à cause de la grève.
+O Hanno prorogato per lo sciopero la scadenza.
+il lasso di tempo | le laps de temps
+In quel *lasso di tempo~periodo* ho finito un puzzle. | Pendant ce *laps de temps*, j'ai fini un puzzle.
+tempestivo | rapide, en temps utile
+Grazie per la risposta *tempestiva~rapida*: solo otto mesi. | Merci pour votre réponse *rapide* : huit mois seulement.
+il giorno lavorativo | le jour ouvrable
+Il rimborso arriva in dieci *giorni lavorativi*. | Le remboursement arrive sous dix *jours ouvrables*.
+trascorso | écoulé, passé
+*Trascorso~Passato* un mese, ho scritto di nuovo. | Un mois *écoulé*, j'ai écrit à nouveau.
+la dilazione | le report, le délai supplémentaire
+Il cliente chiede una *dilazione~proroga* fino a Natale. | Le client demande un *délai supplémentaire* jusqu'à Noël.
+### Avertir : in caso contrario, altrimenti
+Pour dire ce qui arrivera si la demande est refusée, on relie les phrases par **in caso contrario**, **altrimenti** ou **pena** + nom.
+T| in caso contrario | **In caso contrario**, mi rivolgerò a un avvocato. | dans le cas contraire
+T| altrimenti, langue courante | Paga, **altrimenti** esco io. | sinon
+T| pena + nom, langue du droit | **pena** l'annullamento | sous peine d'annulation
+T| mi vedrò costretto a | **Mi vedrò costretto a** disdire. | je me verrai contraint de résilier
+! **Se no** s'écrit en deux mots et a le même sens que **altrimenti**.
+E Restituite i soldi; *in caso contrario*, andrò dal giudice. = Rendez l'argent ; dans le cas contraire, j'irai devant le juge.
+E Rispondete subito, *altrimenti* disdico. = Répondez tout de suite, sinon je résilie.
+E Entro lunedì, *pena* la chiusura del conto. = Avant lundi, sous peine de clôture du compte.
+Q In caso ___, chiamerò il mio avvocato. = Dans le cas contraire, j'appellerai mon avocat. > contrario / contrari / contraria
+Q Firmi qui, ___ non possiamo procedere. [« sinon »] = Signez ici, sinon nous ne pouvons pas continuer. > altrimenti~se no~sennò / affinché / inoltre
+Q Consegnate tutto oggi, ___ una multa. [« sous peine de »] = Remettez tout aujourd'hui, sous peine d'amende. > pena / causa / dopo
+Q Mi vedrò costretta ___ rifiutare. = Je me verrai contrainte de refuser. > a / di / per
+Q Se non pagate, ___ a un giudice. [rivolgersi, io, futur] = Si vous ne payez pas, je m'adresserai à un juge. > mi rivolgerò / mi rivolgessi / rivolgermi
+Q ___ caso contrario, il contratto è nullo. = Dans le cas contraire, le contrat est nul. > In / A / Per
+Q Ci vedremo ___ a chiudere, dice la direttrice. [costringere, nous, masculin] = Nous nous verrons contraints de fermer, dit la directrice. > costretti / costretto / costringere
+Q Paghi subito, se ___ i costi aumentano. = Payez tout de suite, sinon les frais augmentent. > no / non / né
+##
+per vie legali | par voie de justice
+Se non rispondono, procedo *per vie legali*. | S'ils ne répondent pas, j'agis *par voie de justice*.
+la vertenza | le litige, le différend
+La *vertenza* riguarda una doccia. | Le *litige* concerne une douche.
+l'organo competente | l'organisme compétent
+L'*organo competente* apre il martedì, dalle dieci alle undici. | L'*organisme compétent* ouvre le mardi, de dix heures à onze heures.
+in ultima istanza | en dernier recours
+*In ultima istanza~Come ultima risorsa* scriverò al papa. | *En dernier recours*, j'écrirai au pape.
+O In ultima istanza al papa scriverò.
+fare causa a | faire un procès à, poursuivre
+Ha *fatto causa alla* compagnia aerea. | Il a *fait un procès à* la compagnie aérienne.
+la perizia | l'expertise
+Secondo la *perizia* la torre pende. | Selon l'*expertise*, la tour penche.
+O Secondo la perizia pende la torre.
+il giudice di pace | le juge de proximité
+Il *giudice di pace* ha ascoltato anche il cane. | Le *juge de proximité* a écouté même le chien.
+le spese legali | les frais de justice
+Le *spese legali* superano il prezzo della bici. | Les *frais de justice* dépassent le prix du vélo.
+la copia autenticata | la copie certifiée conforme
+Serve una *copia autenticata~copia conforme* del contratto. | Il faut une *copie certifiée conforme* du contrat.
+impugnare | contester (en justice)
+Vuole *impugnare~contestare* la decisione. | Il veut *contester* la décision.
+### Contrainte et réserve : vedersi costretto a, riservarsi di
+Dans une lettre ferme, on annonce une suite sans menacer : **vedersi costretto a** (obligation) ou **riservarsi di** (possibilité).
+T| essere costretto a + inf. | Sono costretto **a** disdire. | je suis contraint de résilier
+T| vedersi costretto a + inf. | Mi vedo costretta **a** reclamare. | je me vois contrainte de réclamer
+T| riservarsi di + inf. | Mi riservo **di** agire. | je me réserve le droit d'agir
+T| essere obbligato a + inf. | Siete obbligati **a** rispondere. | vous êtes obligés de répondre
+! **Costretto** s'accorde ; son infinitif est **costringere**, au passé composé **ho costretto**.
+E *Ci vediamo costretti a* cambiare fornitore. = Nous nous voyons contraints de changer de fournisseur.
+E *Mi riservo di* pubblicare le foto. = Je me réserve le droit de publier les photos.
+E Nessuno *è obbligato a* firmare. = Personne n'est obligé de signer.
+Q Mi vedo ___ a insistere. [costringere, elle parle] = Je me vois contrainte d'insister. > costretta / costretto / costringo
+Q Ci riserviamo ___ rivedere i prezzi. = Nous nous réservons le droit de revoir les prix. > di / a / per
+Q Mi ___ di chiedere un altro parere. [riservarsi, présent] = Je me réserve le droit de demander un autre avis. > riservo / riserva / riservare
+Q I vicini sono costretti ___ usare le scale. = Les voisins sont contraints d'utiliser l'escalier. > a / di / da
+Q Il ritardo ci ha ___ a dormire in aeroporto. [costringere] = Le retard nous a contraints à dormir à l'aéroport. > costretti~costretto / costringere / costringendo
+Q La ditta si riserva ___ rispondere per iscritto. = L'entreprise se réserve de répondre par écrit. > di / a / da
+Q Non siete ___ a comprare niente. [obbligare] = Vous n'êtes obligés de rien acheter. > obbligati / obbligato / obbligare
+Q Mi vedo costretto a ___ un avvocato. [chiamare] = Je me vois contraint d'appeler un avocat. > chiamare / chiamando / chiamo

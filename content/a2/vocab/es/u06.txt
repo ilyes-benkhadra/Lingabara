@@ -1,0 +1,106 @@
+# Régler un problème dans un magasin | Sort out a problem in a shop
+## Dans les rayons | In the aisles
+la sección | le rayon
+La *sección* de juguetes está en la tercera planta. | Le *rayon* des jouets est au troisième étage.
+la marca | la marque
+Esta *marca* es cara, pero muy buena. | Cette *marque* est chère, mais très bonne.
+el escaparate | la vitrine
+Me gustan los zapatos del *escaparate*. | J'aime les chaussures de la *vitrine*.
+el probador | la cabine d'essayage
+Los *probadores~vestidores* están al fondo, a la derecha. | Les *cabines d'essayage* sont au fond, à droite.
+las rebajas | les soldes
+En enero empiezan las *rebajas*. | Les *soldes* commencent en janvier.
+el descuento | la réduction
+Con esta tarjeta tiene un *descuento* del diez por ciento. | Avec cette carte, vous avez une *réduction* de dix pour cent.
+la oferta | la promotion
+Hoy hay una *oferta~promoción*: dos camisas por treinta euros. | Aujourd'hui, il y a une *promotion* : deux chemises pour trente euros.
+la moneda{la pièce (de monnaie)} | la pièce (de monnaie)
+Solo tengo tres *monedas* de un euro. | Je n'ai que trois *pièces* d'un euro.
+la cartera~la billetera | le portefeuille
+He perdido la *cartera~billetera* en el metro. | J'ai perdu mon *portefeuille* dans le métro.
+el centro comercial | le centre commercial
+El *centro comercial* abre también los domingos. | Le *centre commercial* ouvre aussi le dimanche.
+## Ça ne marche pas | It doesn't work
+funcionar | marcher, fonctionner
+Este móvil no *funciona~va~marcha~anda* desde ayer. | Ce portable ne *marche* plus depuis hier.
+la mancha | la tache
+Esta camisa tiene una *mancha* en la manga. | Cette chemise a une *tache* sur la manche.
+el agujero | le trou
+Hay un *agujero~hoyo* en mi calcetín. | Il y a un *trou* dans ma chaussette.
+la pantalla | l'écran
+La *pantalla* del ordenador está completamente negra. | L'*écran* de l'ordinateur est complètement noir.
+el botón | le bouton
+Falta un *botón* en el abrigo. | Il manque un *bouton* au manteau.
+la pila | la pile
+Tengo que cambiar las *pilas* del juguete. | Je dois changer les *piles* du jouet.
+estropeado~averiado | en panne
+El ascensor está *estropeado~averiado~roto~descompuesto~fuera de servicio* otra vez. | L'ascenseur est encore *en panne*.
+el defecto | le défaut
+La mesa tiene un pequeño *defecto~fallo*, por eso es más barata. | La table a un petit *défaut*, c'est pour ça qu'elle est moins chère.
+el cargador | le chargeur
+He olvidado el *cargador* del móvil en el hotel. | J'ai oublié le *chargeur* du portable à l'hôtel.
+el cable | le câble
+El *cable* de la lámpara es demasiado corto. | Le *câble* de la lampe est trop court.
+## Échanger ou rendre | Exchanging or returning
+devolver[devuelto] | rendre
+Quiero *devolver* estos zapatos porque son pequeños. | Je veux *rendre* ces chaussures parce qu'elles sont petites.
+la garantía | la garantie
+El horno tiene dos años de *garantía*. | Le four a deux ans de *garantie*.
+el reembolso | le remboursement
+Pedí el *reembolso* hace dos semanas. | J'ai demandé le *remboursement* il y a deux semaines.
+quejarse | se plaindre
+El cliente se *queja* del servicio. | Le client se *plaint* du service.
+la reclamación~la queja | la réclamation
+Quiero poner una *reclamación~queja*. | Je veux déposer une *réclamation*.
+el encargado | le responsable
+¿Puedo hablar con el *encargado~responsable~gerente*? | Je peux parler au *responsable* ?
+entregar | livrer
+Nos *entregan* la lavadora el viernes. | On nous *livre* le lave-linge vendredi.
+la entrega{la livraison} | la livraison
+La *entrega* a domicilio es gratuita. | La *livraison* à domicile est gratuite.
+equivocado | mauvais (pas le bon)
+Me han dado la talla *equivocada~incorrecta~errónea*. | On m'a donné la *mauvaise* taille.
+el cambio | l'échange
+Solo hacemos *cambios* con el recibo. | Nous ne faisons d'*échanges* qu'avec le ticket.
+## Matières et détails | Materials and details
+el algodón | le coton
+Prefiero las camisetas de *algodón*. | Je préfère les tee-shirts en *coton*.
+el cuero~la piel | le cuir
+Compré un cinturón de *cuero~piel* negro. | J'ai acheté une ceinture en *cuir* noir.
+la lana | la laine
+Este jersey de *lana* da mucho calor. | Ce pull en *laine* tient très chaud.
+la madera | le bois
+Queremos una mesa de *madera* para la terraza. | Nous voulons une table en *bois* pour la terrasse.
+el plástico | le plastique
+Las bolsas de *plástico* ya no son gratis. | Les sacs en *plastique* ne sont plus gratuits.
+el bolsillo | la poche
+Tengo las llaves en el *bolsillo*. | J'ai les clés dans ma *poche*.
+la manga | la manche
+Busco una camisa de *manga* corta. | Je cherche une chemise à *manches* courtes.
+el cinturón | la ceinture
+Este *cinturón* me queda un poco grande. | Cette *ceinture* est un peu grande pour moi.
+la corbata | la cravate
+Mi padre lleva *corbata* todos los días. | Mon père porte une *cravate* tous les jours.
+el oro | l'or
+Es un anillo de *oro* de mi abuela. | C'est une bague en *or* de ma grand-mère.
+## Mon argent | My money
+la cuenta bancaria | le compte bancaire
+Voy a abrir una *cuenta bancaria~cuenta* para mi hija. | Je vais ouvrir un *compte bancaire* pour ma fille.
+prestar~dejar | prêter
+¿Me puedes *prestar~dejar* veinte euros? | Tu peux me *prêter* vingt euros ?
+pedir prestado | emprunter
+He *pedido prestado* un coche a mi vecino. | J'ai *emprunté* une voiture à mon voisin.
+gastar | dépenser
+*Gastamos* demasiado dinero en restaurantes. | Nous *dépensons* trop d'argent au restaurant.
+ahorrar | économiser
+Quiero *ahorrar~economizar* para comprar una moto. | Je veux *économiser* pour acheter une moto.
+el cajero automático | le distributeur (de billets)
+¿Hay un *cajero automático~cajero* por aquí? | Il y a un *distributeur* par ici ?
+sacar dinero | retirer de l'argent
+Tengo que *sacar dinero~retirar dinero~sacar efectivo* antes de cenar. | Je dois *retirer de l'argent* avant de dîner.
+la factura | la facture
+La *factura~cuenta* de la luz es muy alta este mes. | La *facture* d'électricité est très élevée ce mois-ci.
+la deuda | la dette
+Por fin he pagado todas mis *deudas*. | J'ai enfin payé toutes mes *dettes*.
+en efectivo~al contado | en espèces
+Aquí solo se puede pagar *en efectivo~al contado~en metálico*. | Ici, on ne peut payer qu'*en espèces*.

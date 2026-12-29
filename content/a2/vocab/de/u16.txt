@@ -1,0 +1,106 @@
+# Écrire un courriel simple | Write a simple email
+## La boîte mail | The inbox
+die E-Mail[die E-Mails] | l'e-mail
+Ich habe deine *E-Mail~Mail* erst heute gelesen. | Je n'ai lu ton *e-mail* qu'aujourd'hui.
+der Betreff | l'objet (d'un message)
+Schreib etwas Kurzes in den *Betreff*. | Écris quelque chose de court dans l'*objet*.
+die Datei[die Dateien] | le fichier
+Diese *Datei* kann ich nicht öffnen. | Je n'arrive pas à ouvrir ce *fichier*.
+anhängen | joindre (un fichier)
+Vergiss nicht, das Foto *anzuhängen~beizufügen*! | N'oublie pas de *joindre* la photo !
+klicken | cliquer
+*Klicken* Sie auf den blauen Knopf. | *Cliquez* sur le bouton bleu.
+löschen | supprimer
+Ich habe die Nachricht aus Versehen *gelöscht*. | J'ai *supprimé* le message par erreur.
+speichern | enregistrer
+Hast du den Text *gespeichert~abgespeichert*? | As-tu *enregistré* le texte ?
+weiterleiten | transférer (un message)
+Kannst du mir ihre Antwort *weiterleiten*? | Peux-tu me *transférer* sa réponse ?
+das At-Zeichen | l'arobase
+Das *At-Zeichen* fehlt in der Adresse. | Il manque l'*arobase* dans l'adresse.
+der Posteingang[die Posteingänge] | la boîte de réception
+In meinem *Posteingang* sind hundert Nachrichten. | Il y a cent messages dans ma *boîte de réception*.
+## Les formules | Opening and closing a message
+sich bedanken | remercier
+Ich möchte mich für alles *bedanken*. | Je voudrais vous *remercier* pour tout.
+mit freundlichen Grüßen | cordialement
+*Mit freundlichen Grüßen* Anna Braun | *Cordialement*, Anna Braun
+der Gruß[die Grüße] | la salutation
+Sag deinen Eltern viele *Grüße* von mir! | Transmets toutes mes *salutations* à tes parents !
+das Küsschen[die Küsschen] | la bise
+Zum Abschied gibt sie mir ein *Küsschen*. | Elle me fait une *bise* pour me dire au revoir.
+umarmen | prendre dans ses bras
+Am Bahnhof hat er mich lange *umarmt~in den Arm genommen*. | À la gare, il m'a longuement *pris dans ses bras*.
+wir sehen uns bald | on se voit bientôt
+Mach's gut, *wir sehen uns bald*! | Prends soin de toi, *on se voit bientôt* !
+sich freuen auf | attendre avec impatience
+Wir *freuen uns auf* Ihren Besuch. | Nous *attendons avec impatience* votre visite.
+der Empfänger[die Empfänger] | le destinataire
+Der Name des *Empfängers* ist falsch. | Le nom du *destinataire* est faux.
+förmlich~formell | formel
+Diese E-Mail ist zu *förmlich~formell*. | Cet e-mail est trop *formel*.
+duzen | tutoyer
+Im Büro *duzen* sich alle. | Au bureau, tout le monde se *tutoie*.
+## Le contenu du message | What the message says
+informieren{mettre au courant} | informer
+Bitte *informieren~benachrichtigen* Sie auch die Nachbarn. | Merci d'*informer* aussi les voisins.
+das Thema[die Themen] | le sujet
+Das *Thema* interessiert mich sehr. | Ce *sujet* m'intéresse beaucoup.
+die Bitte{la demande}[die Bitten] | la demande
+Ich habe eine kleine *Bitte* an Sie. | J'ai une petite *demande* à vous faire.
+die Frist[die Fristen] | le délai
+Die *Frist* endet am dreißigsten Juni. | Le *délai* se termine le trente juin.
+bezüglich | au sujet de
+Ich habe eine Frage *bezüglich~wegen~hinsichtlich* der Rechnung. | J'ai une question *au sujet de* la facture.
+im Anhang | en pièce jointe
+Mein Lebenslauf ist *im Anhang~in der Anlage~angehängt~beigefügt*. | Mon CV est *en pièce jointe*.
+lösen | résoudre
+Wir haben das Problem schnell *gelöst*. | Nous avons vite *résolu* le problème.
+der Grund[die Gründe] | la raison
+Nenn mir einen guten *Grund*! | Donne-moi une bonne *raison* !
+so bald wie möglich | dès que possible
+Antworten Sie mir bitte *so bald wie möglich~so schnell wie möglich~möglichst bald~sobald wie möglich~baldmöglichst~schnellstmöglich~möglichst schnell*. | Répondez-moi *dès que possible*, s'il vous plaît.
+zur Verfügung stehen | être à disposition
+Das Auto wird morgen *zur Verfügung stehen*. | La voiture *sera à disposition* demain.
+## Bien écrire | Writing well
+der Satz[die Sätze] | la phrase
+Dieser *Satz* ist zu lang. | Cette *phrase* est trop longue.
+das Fragezeichen[die Fragezeichen] | le point d'interrogation
+Am Ende der Frage steht ein *Fragezeichen*. | À la fin de la question, on met un *point d'interrogation*.
+die Rechtschreibung | l'orthographe
+Die deutsche *Rechtschreibung~Orthografie~Orthographie* ist logisch. | L'*orthographe* allemande est logique.
+die Grammatik | la grammaire
+Mit Beispielen verstehe ich die *Grammatik* besser. | Je comprends mieux la *grammaire* avec des exemples.
+das Komma[die Kommas] | la virgule
+Vor „dass“ steht ein *Komma*. | On met une *virgule* devant « dass ».
+der Großbuchstabe[die Großbuchstaben] | la majuscule
+Nomen beginnen mit einem *Großbuchstaben*. | Les noms commencent par une *majuscule*.
+der Absatz[die Absätze] | le paragraphe
+Lies bitte den zweiten *Absatz~Abschnitt* vor. | Lis à voix haute le deuxième *paragraphe*, s'il te plaît.
+der Entwurf[die Entwürfe] | le brouillon
+Das ist nur ein erster *Entwurf*. | Ce n'est qu'un premier *brouillon*.
+durchlesen[liest durch, hat durchgelesen] | relire
+Hast du deinen Brief noch einmal *durchgelesen~gelesen*? | As-tu *relu* ta lettre encore une fois ?
+der Akzent[die Akzente] | l'accent
+Sie spricht Deutsch ohne *Akzent*. | Elle parle allemand sans *accent*.
+## Le chemin parcouru | How far I've come
+das Niveau[die Niveaus] | le niveau
+Mein *Niveau* in Deutsch ist jetzt besser. | Mon *niveau* en allemand est meilleur maintenant.
+weitermachen | continuer
+Du musst unbedingt *weitermachen~fortfahren*! | Tu dois absolument *continuer* !
+fließend | couramment
+In zwei Jahren will ich *fließend* sprechen. | Dans deux ans, je veux parler *couramment*.
+sich ausdrücken | s'exprimer
+Ich kann mich auf Deutsch gut *ausdrücken*. | J'arrive bien à m'*exprimer* en allemand.
+das Gespräch[die Gespräche] | la conversation
+Das *Gespräch* mit ihr war interessant. | La *conversation* avec elle était intéressante.
+die Aussprache | la prononciation
+Deine *Aussprache* ist schon sehr gut. | Ta *prononciation* est déjà très bonne.
+auswendig | par cœur
+Ich habe alle neuen Wörter *auswendig* gelernt. | J'ai appris tous les nouveaux mots *par cœur*.
+die Etappe[die Etappen] | l'étape
+Die erste *Etappe* ist geschafft! | La première *étape* est réussie !
+die Herausforderung[die Herausforderungen] | le défi
+Eine neue Sprache ist eine *Herausforderung*. | Une nouvelle langue est un *défi*.
+sich trauen | oser
+Am Anfang habe ich mich nicht *getraut* zu sprechen. | Au début, je n'ai pas *osé* parler.

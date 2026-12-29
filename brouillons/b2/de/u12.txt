@@ -1,0 +1,197 @@
+##
+der Staatsanwalt[die Staatsanwälte] | le procureur
+Der *Staatsanwalt* forderte drei Jahre, seine Frau weniger Arbeit. | Le *procureur* demanda trois ans, sa femme moins de travail.
+die Verhandlung[die Verhandlungen] | l'audience
+Die *Verhandlung* wurde unterbrochen, weil ein Handy krähte. | L'*audience* a été interrompue parce qu'un portable faisait cocorico.
+aussagen[sagt aus, sagte aus, hat ausgesagt] | témoigner, déposer
+Der Papagei darf vor Gericht leider nicht *aussagen*. | Le perroquet n'a malheureusement pas le droit de *témoigner* au tribunal.
+der Gerichtssaal[die Gerichtssäle] | la salle d'audience
+Im *Gerichtssaal* war es so still, dass man sein Herz hörte. | Dans la *salle d'audience*, le silence était tel qu'on entendait son cœur.
+der Freispruch[die Freisprüche] | l'acquittement
+Nach dem *Freispruch* umarmte er sogar den Polizisten. | Après l'*acquittement*, il a même serré le policier dans ses bras.
+die Anklage[die Anklagen] | l'accusation
+Die *Anklage* lautet auf Diebstahl von elf Gartenzwergen. | L'*accusation* porte sur le vol de onze nains de jardin.
+der Kläger[die Kläger] | le plaignant
+Der *Kläger* wohnt genau über dem Angeklagten. | Le *plaignant* habite juste au-dessus de l'accusé.
+unter Eid | sous serment
+*Unter Eid* gab er zu, dass er Karneval hasst. | *Sous serment*, il reconnut qu'il détestait le carnaval.
+vertagen | ajourner, reporter
+Der Prozess wurde *vertagt~verschoben*, denn der Zeuge war im Urlaub. | Le procès a été *ajourné*, car le témoin était en vacances.
+die Vorladung[die Vorladungen] | la convocation (en justice)
+Die *Vorladung* kam per Post, zusammen mit einer Pizzawerbung. | La *convocation* est arrivée par la poste, avec une publicité pour des pizzas.
+### Accusé d'avoir fait : infinitif passé avec zu
+Quand l'action est **antérieure**, on emploie : participe + **zu** + **haben** ou **sein**.
+T| infinitif présent | Er behauptet, sie **zu kennen**. | il affirme la connaître
+T| infinitif passé, haben | Er behauptet, sie **gesehen zu haben**. | il affirme l'avoir vue
+T| infinitif passé, sein | Er behauptet, dort **gewesen zu sein**. | il affirme y avoir été
+T| après beschuldigen | Man beschuldigt ihn, Geld **gestohlen zu haben**. | on l'accuse d'avoir volé de l'argent
+! Le choix entre **haben** et **sein** suit celui du parfait : er **ist** gegangen → gegangen **zu sein**.
+E Sie behauptet, nichts *gehört zu haben*. = Elle affirme n'avoir rien entendu.
+E Er bestreitet, dort *gewesen zu sein*. = Il conteste y avoir été.
+E Man wirft ihr vor, *gelogen zu haben*. = On lui reproche d'avoir menti.
+Q Er behauptet, die ganze Nacht geschlafen zu ___. [auxiliaire] = Il affirme avoir dormi toute la nuit. > haben / sein / werden
+Q Sie bestreitet, am Tatort gewesen zu ___. [auxiliaire] = Elle conteste avoir été sur les lieux. > sein / haben / werden
+Q Man beschuldigt ihn, den Ring ___ zu haben. [stehlen] = On l'accuse d'avoir volé la bague. > gestohlen / stehlen / gestanden
+Q Der Zeuge gibt an, einen Schrei gehört ___ haben. = Le témoin déclare avoir entendu un cri. > zu / um / und
+Q Er behauptet, nie dort ___ zu sein. [sein] = Il affirme n'avoir jamais été là-bas. > gewesen / gehabt / geworden
+Q Sie wirft ihm vor, zu spät gekommen zu ___. [auxiliaire] = Elle lui reproche d'être arrivé trop tard. > sein / haben / werden
+Q Er ist angeklagt, Unterlagen ___ zu haben. [fälschen] = Il est accusé d'avoir falsifié des documents. > gefälscht / fälschen / fälschte
+Q Ich erinnere mich nicht, das ___ zu haben. [sagen] = Je ne me souviens pas d'avoir dit cela. > gesagt / sagen / sagte
+##
+der Diebstahl[die Diebstähle] | le vol
+Der *Diebstahl* eines Käsekuchens hat das Büro gespalten. | Le *vol* d'un gâteau au fromage blanc a divisé le bureau.
+der Betrug | l'escroquerie, la fraude
+Beim Kartenspiel mit Oma ist *Betrug~Schummeln* ganz normal. | Aux cartes avec mamie, la *fraude* est tout à fait normale.
+die Erpressung[die Erpressungen] | le chantage, l'extorsion
+«Kein Eis, kein Kuss», das ist schon fast *Erpressung*. | « Pas de glace, pas de bisou », c'est déjà presque du *chantage*.
+begehen[begeht, beging, hat begangen] | commettre
+Er hat nur einen Fehler *begangen~gemacht*: Er schrieb seinen Namen. | Il n'a *commis* qu'une erreur : il a écrit son nom.
+entführen | enlever, kidnapper
+Jemand hat unseren Gartenzwerg *entführt~gekidnappt* und schickt Fotos. | Quelqu'un a *enlevé* notre nain de jardin et envoie des photos.
+das Lösegeld[die Lösegelder] | la rançon
+Als *Lösegeld* verlangen sie zwanzig Tafeln Schokolade. | Comme *rançon*, ils exigent vingt tablettes de chocolat.
+der Hehler[die Hehler] | le receleur
+Der *Hehler* verkaufte dem Bestohlenen seine eigene Uhr. | Le *receleur* a vendu au volé sa propre montre.
+die Sachbeschädigung[die Sachbeschädigungen] | la dégradation (de biens)
+Ein Herz im Baum ist Liebe, juristisch aber *Sachbeschädigung*. | Un cœur gravé dans l'arbre, c'est de l'amour, mais juridiquement, c'est une *dégradation*.
+vorsätzlich | avec préméditation, intentionnel
+Hat der Hund die Schuhe *vorsätzlich~absichtlich* gefressen? | Le chien a-t-il mangé les chaussures *avec préméditation* ?
+O Hat der Hund vorsätzlich die Schuhe gefressen?
+fahrlässig | par négligence
+Wer im Bett raucht, handelt *fahrlässig*. | Celui qui fume au lit agit *par négligence*.
+### Nier, avouer, se taire : bestreiten, zugeben, verschweigen
+Ces verbes se construisent avec un nom à l'**accusatif**, avec **dass** ou avec un infinitif avec **zu**.
+T| + accusatif | Er **bestreitet** die Tat. | il conteste les faits
+T| + dass | Sie **gibt zu**, **dass** sie da war. | elle admet qu'elle était là
+T| + infinitif passé | Er **gibt zu**, da **gewesen zu sein**. | il admet avoir été là
+T| + datif de la personne | Sie **verschweigt mir** etwas. | elle me cache quelque chose
+! Après **bestreiten** et **leugnen**, pas de négation en plus : « Er bestreitet, es getan zu haben » = il nie l'avoir fait.
+E Er *gibt zu*, den Kuchen gegessen zu haben. = Il avoue avoir mangé le gâteau.
+E Sie *bestreitet*, dass sie dort war. = Elle nie avoir été là-bas.
+E Du *verschweigst* uns die Wahrheit. = Tu nous caches la vérité.
+Q Der Dieb ___ jede Beteiligung. [bestreiten, présent] = Le voleur nie toute participation. > bestreitet / bestreiten / bestritten
+Q Endlich gab sie den Betrug ___. = Elle avoua enfin l'escroquerie. > zu / an / aus
+Q Er verschweigt ___ Polizei etwas. [die, datif] = Il cache quelque chose à la police. > der / die / dem
+Q Er leugnet, das Geld ___ zu haben. [nehmen] = Il nie avoir pris l'argent. > genommen / nehmen / genehmigt
+Q Sie gibt zu, ___ sie gelogen hat. = Elle admet qu'elle a menti. > dass / ob / weil
+Q Warum hast du mir das ___? [verschweigen] = Pourquoi me l'as-tu caché ? > verschwiegen / verschweigt / verschweigen
+Q Er ___ die Tat gleich beim ersten Verhör. [gestehen, prétérit] = Il avoua les faits dès le premier interrogatoire. > gestand / gesteht / gestanden
+Q Sie bestreitet, die Tür geöffnet zu ___. [auxiliaire] = Elle nie avoir ouvert la porte. > haben / sein / hat
+##
+die Geldstrafe[die Geldstrafen] | l'amende (pénale)
+Die *Geldstrafe* war höher als der Wert des Fahrrads. | L'*amende* était plus élevée que la valeur du vélo.
+die Haft | la détention
+Nach zwei Jahren *Haft~Gefängnis* schmeckt sogar Mensaessen. | Après deux ans de *détention*, même la nourriture de la cantine est bonne.
+O Nach zwei Jahren Haft schmeckt Mensaessen sogar.
+die Bewährung | le sursis
+Er bekam sechs Monate auf *Bewährung* und einen neuen Haarschnitt. | Il a eu six mois avec *sursis* et une nouvelle coupe de cheveux.
+lebenslänglich | à perpétuité
+«*Lebenslänglich*», sagt mein Opa über seine Ehe und lächelt. | « *À perpétuité* », dit mon papi de son mariage, et il sourit.
+verurteilen | condamner
+Man *verurteilte* ihn zu hundert Stunden Müllsammeln. | On le *condamna* à ramasser des ordures pendant cent heures.
+mildernde Umstände[au pluriel] | les circonstances atténuantes
+Hunger gilt vor Gericht selten als *mildernde Umstände*. | Devant la justice, la faim compte rarement comme *circonstances atténuantes*.
+vorbestraft | qui a un casier judiciaire
+Ihr sanfter Yogalehrer ist *vorbestraft*, ausgerechnet wegen Lärms. | Son doux professeur de yoga *a un casier judiciaire*, et justement pour tapage.
+der Häftling[die Häftlinge] | le détenu
+Der *Häftling~Gefangene* schreibt Kochbücher mit zwei Zutaten. | Le *détenu* écrit des livres de cuisine à deux ingrédients.
+die Fußfessel[die Fußfesseln] | le bracelet électronique (à la cheville)
+Mit der *Fußfessel* darf sie nur bis zum Briefkasten. | Avec le *bracelet électronique*, elle ne peut aller que jusqu'à la boîte aux lettres.
+abschreckend | dissuasif
+Das Bild auf dem Schild wirkt wirklich *abschreckend*. | L'image sur le panneau est vraiment *dissuasive*.
+### Les verbes du tribunal au génitif : jemanden einer Tat beschuldigen
+Quelques verbes, surtout juridiques, prennent la personne à l'accusatif et la chose au **génitif**.
+T| beschuldigen | Man beschuldigt ihn **des Diebstahls**. | on l'accuse de vol
+T| anklagen | Sie wird **des Betrugs** angeklagt. | elle est accusée d'escroquerie
+T| verdächtigen | Er wird **der Lüge** verdächtigt. | on le soupçonne de mensonge
+T| bedürfen, sich bedienen | Das bedarf **einer Erklärung**. | cela demande une explication
+! À l'oral, on évite le génitif : « Er ist **wegen** Diebstahls angeklagt » ou « Man sagt, er hat gestohlen ».
+E Man beschuldigt sie *des Betrugs*. = On l'accuse d'escroquerie.
+E Der Fall bedarf *einer genauen Prüfung*. = L'affaire demande un examen précis.
+E Er wird *des Mordes* verdächtigt. = On le soupçonne de meurtre.
+Q Sie wird ___ Diebstahls beschuldigt. [article défini] = Elle est accusée de vol. > des / der / dem
+Q Er bediente sich ___ alten Tricks. [ein, génitif] = Il se servit d'une vieille ruse. > eines / einem / einen
+Q Das bedarf ___ Erklärung. [ein, génitif] = Cela demande une explication. > einer / eine / eines
+Q Man verdächtigt ___ des Betrugs. [er] = On le soupçonne d'escroquerie. > ihn / ihm / er
+Q Zwei Männer werden ___ Entführung angeklagt. [article défini, génitif] = Deux hommes sont accusés d'enlèvement. > der / die / des
+Q Er ist ___ Betrugs angeklagt. [« pour »] = Il est poursuivi pour escroquerie. > wegen / trotz / statt
+Q Das Urteil bedarf ___ weiteren Begründung. [kein, génitif] = Le jugement n'a pas besoin d'autre justification. > keiner / keine / keines
+Q Man beschuldigt den Koch des ___. [der Mord, génitif] = On accuse le cuisinier du meurtre. > Mordes~Mords / Mord / Morden
+##
+der Verteidiger[die Verteidiger] | l'avocat de la défense
+Der *Verteidiger* weinte überzeugender als sein Mandant. | L'*avocat de la défense* pleurait de façon plus convaincante que son client.
+das Urteil[die Urteile] | le jugement, le verdict
+Nach dem *Urteil* atmete der ganze Saal auf. | Après le *verdict*, toute la salle respira.
+in Berufung gehen | faire appel
+Gegen das Dessertverbot will meine Tochter *in Berufung gehen*. | Ma fille veut *faire appel* contre l'interdiction de dessert.
+der Mandant[die Mandanten] | le client (d'un avocat)
+Mein *Mandant* sagt nichts, er isst gerade. | Mon *client* ne dit rien, il est en train de manger.
+befangen | partial, qui a un parti pris
+Als Schwiegermutter des Angeklagten ist sie wohl *befangen~parteiisch*. | En tant que belle-mère de l'accusé, elle est sans doute *partiale*.
+die Schweigepflicht | le secret professionnel
+Friseure haben keine *Schweigepflicht*, das weiß die ganze Stadt. | Les coiffeurs n'ont pas de *secret professionnel*, toute la ville le sait.
+der Paragraf[die Paragrafen] | l'article (de loi)
+Sie kennt jeden *Paragrafen*, aber nicht die Namen ihrer Kinder. | Elle connaît chaque *article de loi*, mais pas les prénoms de ses enfants.
+die Kanzlei[die Kanzleien] | le cabinet (d'avocats)
+In der *Kanzlei* riecht es nach Leder und Angst. | Dans le *cabinet*, ça sent le cuir et la peur.
+das Kreuzverhör[die Kreuzverhöre] | le contre-interrogatoire
+Beim Abendessen nahm Mama meinen Freund ins *Kreuzverhör*. | Au dîner, maman a soumis mon ami à un *contre-interrogatoire*.
+die Instanz[die Instanzen] | l'instance, le degré de juridiction
+In der dritten *Instanz* wusste keiner mehr, worum es ging. | À la troisième *instance*, plus personne ne savait de quoi il s'agissait.
+### Au cas où : sollte…, im Falle, sofern
+En langue juridique, une condition possible peut commencer par **sollte**, sans **wenn**.
+T| sollte + sujet | **Sollte** er lügen, wird es teuer. | s'il devait mentir, cela coûterait cher
+T| falls | **Falls** er lügt, … | au cas où il mentirait
+T| im Falle + génitif | **Im Falle eines Streits** entscheidet der Richter. | en cas de litige, le juge décide
+T| sofern | **Sofern** nichts anderes gilt, … | sauf disposition contraire
+! Avec **sollte** en tête, l'autre verbe est à l'infinitif, à la **fin** : « Sollten Sie Fragen **haben**, … »
+E *Sollte* der Zeuge nicht *kommen*, vertagen wir. = Si le témoin ne venait pas, nous ajournerions.
+E *Im Falle* einer Lüge drohen Strafen. = En cas de mensonge, on risque des peines.
+E *Sofern* er zustimmt, beginnen wir. = Pour peu qu'il soit d'accord, nous commençons.
+Q ___ Sie Fragen haben, rufen Sie mich an. [sollen, subjonctif II] = Si vous aviez des questions, appelez-moi. > Sollten / Sollen / Sollte
+Q Im ___ eines Freispruchs feiern wir. = En cas d'acquittement, nous ferons la fête. > Falle~Fall / Fälle / Fallen
+Q Sollte er das Urteil ___, geht er in Berufung. [ablehnen] = S'il refusait le jugement, il ferait appel. > ablehnen / ablehnt / abgelehnt
+Q Im Falle ___ Krankheit wird der Termin verschoben. [ein, génitif] = En cas de maladie, le rendez-vous est reporté. > einer / eine / eines
+Q ___ der Mandant zustimmt, unterschreiben wir. = Pour peu que le client soit d'accord, nous signons. > Sofern~Falls~Wenn / Sofort / Obwohl
+Q ___ es Probleme geben, melden Sie sich! [sollen, subjonctif II] = S'il devait y avoir des problèmes, contactez-nous ! > Sollte / Soll / Sollten
+Q Falls der Richter befangen ___, wird er ersetzt. [sein, présent] = Au cas où le juge serait partial, on le remplacera. > ist / sein / sind
+Q Im Falle ___ Verspätung zahlen wir nichts. [ein, génitif] = En cas de retard, nous ne payons rien. > einer / eines / einem
+##
+der Gesetzentwurf[die Gesetzentwürfe] | le projet de loi
+Der *Gesetzentwurf* ist dicker als mein Kopfkissen. | Le *projet de loi* est plus épais que mon oreiller.
+aufheben[hebt auf, hob auf, hat aufgehoben] | abroger, lever (une interdiction)
+Das Verbot wurde *aufgehoben~abgeschafft*, jetzt darf man wieder Tauben füttern. | L'interdiction a été *levée*, on peut de nouveau nourrir les pigeons.
+die Verfassung[die Verfassungen] | la constitution
+Die *Verfassung* schützt die Meinung, auch die dumme. | La *constitution* protège l'opinion, même la plus bête.
+rückwirkend | rétroactif, rétroactivement
+Die Regel gilt *rückwirkend* ab Januar, meine Diät leider auch. | La règle s'applique *rétroactivement* depuis janvier, mon régime aussi, hélas.
+die Verordnung[die Verordnungen] | le décret, le règlement
+Eine *Verordnung* regelt sogar die Farbe der Mülltonnen. | Un *règlement* fixe même la couleur des poubelles.
+das Grundrecht[die Grundrechte] | le droit fondamental
+Für Teenager ist WLAN ein *Grundrecht*. | Pour les adolescents, le wifi est un *droit fondamental*.
+lockern | assouplir
+Die Schule *lockert* die Kleiderregeln, Badehosen bleiben verboten. | L'école *assouplit* les règles vestimentaires, les maillots de bain restent interdits.
+verschärfen | durcir, renforcer
+Seit dem Vorfall mit der Torte hat man die Kontrollen *verschärft*. | Depuis l'incident de la tarte, on a *renforcé* les contrôles.
+rechtswidrig | illégal, contraire à la loi
+Der Eintritt für Verliebte war *rechtswidrig~illegal*, aber charmant. | L'entrée payante pour amoureux était *illégale*, mais charmante.
+die Übergangsfrist[die Übergangsfristen] | la période de transition
+Nach einer *Übergangsfrist* von zehn Jahren war das Gesetz veraltet. | Après une *période de transition* de dix ans, la loi était dépassée.
+### La vie d'une loi : in Kraft treten, gelten, geltend
+Une loi suit des étapes fixes, dites avec des **expressions verbales** qu'il faut apprendre en bloc.
+T| in Kraft treten | Das Gesetz **tritt in Kraft**. | la loi entre en vigueur
+T| außer Kraft treten | Die Regel **trat außer Kraft**. | la règle a cessé de s'appliquer
+T| gelten für, ab | Es **gilt für** alle **ab** Mai. | elle vaut pour tous à partir de mai
+T| geltend | nach **geltendem** Recht | selon le droit en vigueur
+! **Treten** change de voyelle : es **tritt** in Kraft, es **trat** in Kraft, es **ist** in Kraft **getreten**.
+E Das Gesetz *tritt* am ersten Mai *in Kraft*. = La loi entre en vigueur le premier mai.
+E Die Verordnung *gilt* nur *für* Hunde. = Le règlement ne vaut que pour les chiens.
+E Nach *geltendem* Recht ist das erlaubt. = Selon le droit en vigueur, c'est permis.
+Q Die Reform ist gestern in Kraft ___. [treten] = La réforme est entrée en vigueur hier. > getreten / trat / treten
+Q Das Verbot ___ für alle Parks. [gelten, présent] = L'interdiction vaut pour tous les parcs. > gilt / geltet / gelten
+Q Wann ___ das neue Gesetz in Kraft? [treten, présent] = Quand la nouvelle loi entre-t-elle en vigueur ? > tritt / tretet / trat
+Q Nach ___ Recht ist er unschuldig. [geltend] = Selon le droit en vigueur, il est innocent. > geltendem / geltenden / geltende
+Q Die Regel tritt im Juli ___ Kraft und verschwindet. [« cesser de s'appliquer »] = La règle cesse de s'appliquer en juillet et disparaît. > außer / ohne / von
+Q Die Ausnahme gilt nur ___ Touristen. = L'exception ne vaut que pour les touristes. > für / zu / an
+Q Die ___ Regeln sind zu streng. [geltend] = Les règles en vigueur sont trop strictes. > geltenden / geltende / geltender
+Q Das Gesetz ist seit Montag ___ Kraft. = La loi est en vigueur depuis lundi. > in / auf / bei

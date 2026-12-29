@@ -1,0 +1,106 @@
+# Suivre et expliquer une recette | Follow and explain a recipe
+## Les ingrédients | Ingredients
+la farina | la farine
+Servono duecento grammi di *farina*. | Il faut deux cents grammes de *farine*.
+la cipolla | l'oignon
+La *cipolla* mi fa sempre piangere. | L'*oignon* me fait toujours pleurer.
+l'aglio | l'ail
+Aggiungo un po' d'*aglio* nella padella. | J'ajoute un peu d'*ail* dans la poêle.
+il pepe | le poivre
+Vuoi del *pepe* sulla pasta? | Tu veux du *poivre* sur les pâtes ?
+la panna | la crème
+La vera carbonara si fa senza *panna*. | La vraie carbonara se fait sans *crème*.
+il fungo[i funghi] | le champignon
+In autunno raccogliamo *funghi* nel bosco. | En automne, nous ramassons des *champignons* dans la forêt.
+la pasta | les pâtes
+Domani preparo la *pasta* al forno. | Demain, je prépare des *pâtes* au four.
+il miele | le miel
+Prendo il tè con *miele* e limone. | Je prends le thé avec du *miel* et du citron.
+l'ingrediente | l'ingrédient
+Hai tutti gli *ingredienti* per la torta? | Tu as tous les *ingrédients* pour le gâteau ?
+la fragola | la fraise
+Queste *fragole* sono dolcissime. | Ces *fraises* sont très sucrées.
+## Les ustensiles | Kitchen tools
+la pentola | la marmite
+Metti la *pentola* grande sul fuoco. | Mets la grande *marmite* sur le feu.
+la padella | la poêle
+Passami la *padella*, per favore. | Passe-moi la *poêle*, s'il te plaît.
+la ciotola | le bol
+Rompi le uova in una *ciotola~scodella~terrina*. | Casse les œufs dans un *bol*.
+il coperchio | le couvercle
+Dov'è il *coperchio* di questa pentola? | Où est le *couvercle* de cette marmite ?
+la bilancia | la balance
+Senza *bilancia* è difficile fare un dolce. | Sans *balance*, c'est difficile de faire un gâteau.
+il frullatore | le mixeur
+Il *frullatore~mixer* nuovo è molto rumoroso. | Le nouveau *mixeur* est très bruyant.
+il grembiule | le tablier
+Mio padre cucina sempre con il *grembiule*. | Mon père cuisine toujours avec un *tablier*.
+il vassoio | le plateau
+Porta i bicchieri su un *vassoio*. | Apporte les verres sur un *plateau*.
+il cucchiaio di legno | la cuillère en bois
+Mescola la salsa con un *cucchiaio di legno~mestolo di legno*. | Mélange la sauce avec une *cuillère en bois*.
+il fuoco | le feu
+Abbassa il *fuoco*: l'acqua bolle già. | Baisse le *feu* : l'eau bout déjà.
+## Les gestes du cuisinier | What the cook does
+tagliare | couper
+*Taglia* il pane con questo coltello. | *Coupe* le pain avec ce couteau.
+mescolare | mélanger
+*Mescola~Mischia* bene lo zucchero e le uova. | *Mélange* bien le sucre et les œufs.
+aggiungere[aggiunto] | ajouter
+*Aggiungi~Metti* un po' di sale alla fine. | *Ajoute* un peu de sel à la fin.
+sbucciare~pelare | éplucher
+*Sbuccia~Pela* le patate prima di lavarle. | *Épluche* les pommes de terre avant de les laver.
+bollire | bouillir
+L'acqua per la pasta sta *bollendo*. | L'eau pour les pâtes est en train de *bouillir*.
+friggere[fritto] | frire
+Mia nonna *friggeva* le patate nell'olio d'oliva. | Ma grand-mère faisait *frire* les pommes de terre dans l'huile d'olive.
+scaldare~riscaldare | faire chauffer
+*Scalda~Riscalda* il latte per due minuti. | *Fais chauffer* le lait pendant deux minutes.
+grattugiare | râper
+*Grattugia* il parmigiano sulla pasta. | *Râpe* le parmesan sur les pâtes.
+versare | verser
+*Versa* l'olio nella padella calda. | *Verse* l'huile dans la poêle chaude.
+decorare | décorer
+Decidiamo insieme come *decorare~guarnire* la torta. | Décidons ensemble comment *décorer* le gâteau.
+## Quantités et durées | Quantities and timing
+il grammo | le gramme
+Aggiungi cento *grammi* di burro. | Ajoute cent *grammes* de beurre.
+il litro | le litre
+Fai bollire tre *litri* d'acqua. | Fais bouillir trois *litres* d'eau.
+il cucchiaino | la petite cuillère
+Un *cucchiaino* di zucchero mi basta. | Une *petite cuillère* de sucre me suffit.
+la fetta | la tranche
+Vuoi un'altra *fetta* di torta? | Tu veux une autre *tranche* de gâteau ?
+il pizzico[i pizzichi] | la pincée
+Il segreto è un *pizzico* di sale nel dolce. | Le secret, c'est une *pincée* de sel dans le dessert.
+circa | environ
+La torta cuoce in *circa~più o meno* quaranta minuti. | Le gâteau cuit en *environ* quarante minutes.
+pesare | peser
+Bisogna *pesare* bene la farina. | Il faut bien *peser* la farine.
+la porzione | la portion
+Le *porzioni* di questo ristorante sono enormi. | Les *portions* de ce restaurant sont énormes.
+la dozzina | la douzaine
+Compra una *dozzina* di uova al mercato. | Achète une *douzaine* d'œufs au marché.
+il quarto d'ora | le quart d'heure
+La cena è pronta fra un *quarto d'ora*. | Le dîner est prêt dans un *quart d'heure*.
+## Goûts et cuisson | Tastes and cooking
+amaro | amer
+Questo caffè è troppo *amaro* per me. | Ce café est trop *amer* pour moi.
+acido | acide
+Il succo di limone è molto *acido~aspro*. | Le jus de citron est très *acide*.
+crudo | cru
+In Giappone si mangia spesso il pesce *crudo*. | Au Japon, on mange souvent du poisson *cru*.
+cotto | cuit
+Il riso non è ancora *cotto*. | Le riz n'est pas encore *cuit*.
+bruciare | brûler
+Attento, la carne sta *bruciando*! | Attention, la viande est en train de *brûler* !
+il grasso | la graisse
+Tolgo sempre il *grasso* dalla carne. | J'enlève toujours la *graisse* de la viande.
+l'odore | l'odeur
+Che buon *odore~profumo* viene dalla cucina! | Quelle bonne *odeur* vient de la cuisine !
+il sapore~il gusto | le goût
+Mi piace il *sapore~gusto* di questa salsa. | J'aime le *goût* de cette sauce.
+servire | servir
+Potete *servire* il risotto adesso. | Vous pouvez *servir* le risotto maintenant.
+raffreddare~raffreddarsi | refroidir
+Lascia *raffreddare* la torta per un'ora. | Laisse *refroidir* le gâteau pendant une heure.

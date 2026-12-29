@@ -1,0 +1,106 @@
+# Raconter un voyage du début à la fin | Tell the story of a trip from start to finish
+## Préparer le départ | Getting ready to go
+la reserva | la réservation
+Tengo una *reserva~reservación* a nombre de García. | J'ai une *réservation* au nom de García.
+el equipaje | les bagages
+Mi *equipaje* pesa más de veinte kilos. | Mes *bagages* pèsent plus de vingt kilos.
+la mochila | le sac à dos
+Viaja solo con una *mochila*. | Il voyage seulement avec un *sac à dos*.
+el carné de identidad~el DNI | la carte d'identité
+¿Lleva usted su *carné de identidad~DNI~carnet de identidad~documento de identidad~cédula de identidad*? | Avez-vous votre *carte d'identité* sur vous ?
+la frontera | la frontière
+En la *frontera* nos pidieron los pasaportes. | À la *frontière*, on nous a demandé les passeports.
+la aduana | la douane
+Pasamos una hora en la *aduana*. | Nous avons passé une heure à la *douane*.
+el seguro | l'assurance
+¿Tu *seguro* paga el médico en el extranjero? | Ton *assurance* paie-t-elle le médecin à l'étranger ?
+cancelar~anular | annuler
+Vamos a *cancelar~anular* el viaje por la nieve. | Nous allons *annuler* le voyage à cause de la neige.
+el vuelo | le vol
+El *vuelo~avión* a Bogotá sale con retraso. | Le *vol* pour Bogota part en retard.
+hacer la maleta | faire sa valise
+Siempre *hago la maleta~hago las maletas~hago el equipaje~preparo la maleta~preparo las maletas* la noche antes. | Je *fais* toujours *ma valise* la veille au soir.
+## En route | On the road
+el trayecto | le trajet
+El *trayecto~viaje~recorrido* en tren dura tres horas. | Le *trajet* en train dure trois heures.
+el pasajero~el viajero | le passager
+Los *pasajeros~viajeros* esperan en la puerta doce. | Les *passagers* attendent à la porte douze.
+el asiento | le siège
+Mi *asiento* está al lado de la ventanilla. | Mon *siège* est à côté du hublot.
+el transbordo | la correspondance
+Hay que hacer *transbordo~trasbordo* en Zaragoza. | Il faut prendre une *correspondance* à Saragosse.
+perder el tren | rater le train
+Corre, vamos a *perder el tren*. | Cours, nous allons *rater le train*.
+aterrizar | atterrir
+El avión *aterriza* a las seis y media. | L'avion *atterrit* à six heures et demie.
+despegar | décoller
+Apague su móvil, vamos a *despegar*. | Éteignez votre portable, nous allons *décoller*.
+la carretera | la route
+La *carretera* de la montaña es peligrosa en invierno. | La *route* de la montagne est dangereuse en hiver.
+la autopista | l'autoroute
+Por la *autopista~autovía* llegamos en dos horas. | Par l'*autoroute*, nous arrivons en deux heures.
+la gasolina | l'essence
+Necesitamos *gasolina~combustible* antes de salir de la ciudad. | Il nous faut de l'*essence* avant de quitter la ville.
+## À l'hôtel | At the hotel
+la recepción | la réception
+Deje la llave en la *recepción*. | Laissez la clé à la *réception*.
+la habitación doble | la chambre double
+Quisiera una *habitación doble* para dos noches. | Je voudrais une *chambre double* pour deux nuits.
+el desayuno incluido | le petit déjeuner compris
+Son ochenta euros con *desayuno incluido*. | C'est quatre-vingts euros, *petit déjeuner compris*.
+la estancia | le séjour
+Durante nuestra *estancia~estadía* visitamos tres museos. | Pendant notre *séjour*, nous avons visité trois musées.
+la almohada | l'oreiller
+¿Me puede traer otra *almohada*? | Pouvez-vous m'apporter un autre *oreiller* ?
+la manta | la couverture
+Hace frío, necesito una *manta~cobija~frazada* más. | Il fait froid, il me faut une *couverture* de plus.
+la toalla | la serviette (de bain)
+Las *toallas* están en el armario del baño. | Les *serviettes* sont dans le placard de la salle de bains.
+la sábana | le drap
+Cambian las *sábanas* cada tres días. | On change les *draps* tous les trois jours.
+la piscina | la piscine
+La *piscina~alberca* del hotel cierra a las ocho. | La *piscine* de l'hôtel ferme à huit heures.
+alojarse~hospedarse | loger
+Nos *alojamos~hospedamos~quedamos* en casa de una familia. | Nous *logeons* chez une famille.
+## Visiter une région | Visiting a region
+el castillo | le château
+El *castillo* está en lo alto de la colina. | Le *château* est en haut de la colline.
+la iglesia | l'église
+La *iglesia* tiene quinientos años. | L'*église* a cinq cents ans.
+la plaza{la place (d'une ville)} | la place (d'une ville)
+Los turistas toman café en la *plaza*. | Les touristes prennent un café sur la *place*.
+el guía | le guide
+Nuestro *guía* habla cuatro idiomas. | Notre *guide* parle quatre langues.
+el monumento | le monument
+Es el *monumento* más famoso de la ciudad. | C'est le *monument* le plus célèbre de la ville.
+el lago | le lac
+Alquilamos un barco para cruzar el *lago*. | Nous avons loué un bateau pour traverser le *lac*.
+la torre | la tour
+Subimos a la *torre* a pie. | Nous sommes montés à la *tour* à pied.
+la mezquita | la mosquée
+La *mezquita* de Córdoba es una joya. | La *mosquée* de Cordoue est un bijou.
+famoso | célèbre
+Aquí nació un pintor muy *famoso~célebre~conocido*. | Ici est né un peintre très *célèbre*.
+el paisaje | le paysage
+El *paisaje* cambia después del túnel. | Le *paysage* change après le tunnel.
+## L'aventure du voyage | A travel adventure
+la aventura | l'aventure
+El viaje por el desierto fue una gran *aventura*. | Le voyage dans le désert a été une grande *aventure*.
+el desierto | le désert
+En el *desierto* hace mucho frío por la noche. | Dans le *désert*, il fait très froid la nuit.
+el peligro | le danger
+El guía nos avisó del *peligro*. | Le guide nous a prévenus du *danger*.
+la suerte | la chance
+Tuvimos *suerte* con el tiempo. | Nous avons eu de la *chance* avec le temps.
+por suerte~afortunadamente~menos mal | heureusement
+*Por suerte~Afortunadamente~Felizmente~Por fortuna*, alguien encontró mi pasaporte. | *Heureusement*, quelqu'un a trouvé mon passeport.
+por desgracia~desgraciadamente~lamentablemente | malheureusement
+*Por desgracia~Desgraciadamente~Lamentablemente*, el museo estaba cerrado. | *Malheureusement*, le musée était fermé.
+durar | durer
+El viaje en barco *duró~ha durado* toda la noche. | Le voyage en bateau a *duré* toute la nuit.
+la excursión | l'excursion
+Mañana hacemos una *excursión* a la montaña. | Demain, nous faisons une *excursion* à la montagne.
+descubrir[descubierto] | découvrir
+Me gusta *descubrir~conocer* ciudades nuevas. | J'aime *découvrir* de nouvelles villes.
+inolvidable | inoubliable
+Para nosotros fue un viaje *inolvidable*. | Pour nous, ce fut un voyage *inoubliable*.

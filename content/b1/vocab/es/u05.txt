@@ -1,0 +1,106 @@
+# Passer un entretien d'embauche simple | Handle a simple job interview
+## Préparer son CV | Preparing your CV
+el dato[los datos] | la donnée, l'information
+Sus *datos* personales no aparecen en la primera página. | Ses *données* personnelles n'apparaissent pas sur la première page.
+los conocimientos[au pluriel] | les connaissances
+Tengo buenos *conocimientos* de contabilidad. | J'ai de bonnes *connaissances* en comptabilité.
+la contabilidad | la comptabilité
+Estudié *contabilidad* por las tardes. | J'ai étudié la *comptabilité* le soir.
+la carta de presentación | la lettre de motivation
+La *carta de presentación~carta de motivación* no debe pasar de una página. | La *lettre de motivation* ne doit pas dépasser une page.
+dominar | maîtriser
+*Domino* el francés y me defiendo en inglés. | Je *maîtrise* le français et je me débrouille en anglais.
+el certificado | le certificat, l'attestation
+Necesito un *certificado* de mi antiguo jefe. | J'ai besoin d'une *attestation* de mon ancien chef.
+el logro | la réussite
+Hay que destacar los *logros~éxitos* más recientes. | Il faut mettre en avant les *réussites* les plus récentes.
+destacar | mettre en avant, souligner
+*Destaca~Resalta~Pon de relieve* tus cualidades en pocas líneas. | *Mets en avant* tes qualités en quelques lignes.
+la referencia | la référence
+¿Puede darnos el nombre de alguna *referencia*? | Pouvez-vous nous donner le nom d'une *référence* ?
+actualizar | mettre à jour
+Tengo que *actualizar~poner al día* mi currículum. | Je dois *mettre à jour* mon CV.
+## Parler de son expérience | Talking about your experience
+el cargo | la fonction, le poste
+Ocupé el *cargo~puesto* de subdirectora durante dos años. | J'ai occupé la *fonction* de directrice adjointe pendant deux ans.
+la responsabilidad | la responsabilité
+Tenía la *responsabilidad* de los pedidos internacionales. | J'avais la *responsabilité* des commandes internationales.
+las tareas | les tâches
+Mis *tareas~funciones* eran muy variadas. | Mes *tâches* étaient très variées.
+dirigir | diriger
+*Dirigí~Lideré* un equipo de ocho personas. | J'ai *dirigé* une équipe de huit personnes.
+supervisar | superviser
+Ahora *superviso* la calidad de los productos. | Maintenant, je *supervise* la qualité des produits.
+el proveedor | le fournisseur
+Negociaba los precios con los *proveedores*. | Je négociais les prix avec les *fournisseurs*.
+el sector | le secteur
+Tengo experiencia en el *sector* turístico. | J'ai de l'expérience dans le *secteur* touristique.
+por cuenta propia | à son compte
+Trabajo *por cuenta propia~por mi cuenta~como autónomo~como autónoma* desde 2021. | Je travaille *à mon compte* depuis 2021.
+dimitir | démissionner
+*Dimití~Renuncié* porque no me pagaban las horas extra. | J'ai *démissionné* parce qu'on ne me payait pas les heures supplémentaires.
+despedir | licencier
+La fábrica ha *despedido~echado* a cincuenta trabajadores. | L'usine a *licencié* cinquante ouvriers.
+## Points forts et motivation | Strengths and motivation
+motivado | motivé
+Estoy muy *motivada* para este puesto. | Je suis très *motivée* pour ce poste.
+la motivación | la motivation
+¿Cuál es su *motivación* principal? | Quelle est votre *motivation* principale ?
+el punto fuerte | le point fort
+Mi *punto fuerte* es la organización. | Mon *point fort*, c'est l'organisation.
+eficaz | efficace
+Soy más *eficaz~eficiente* por la mañana. | Je suis plus *efficace* le matin.
+la autonomía | l'autonomie
+Me gusta trabajar con bastante *autonomía~independencia*. | J'aime travailler avec pas mal d'*autonomie*.
+la presión | la pression
+Reacciono bien bajo *presión*. | Je réagis bien sous *pression*.
+fiable | fiable
+Buscamos una persona *fiable~de confianza* y puntual. | Nous cherchons une personne *fiable* et ponctuelle.
+la iniciativa | l'initiative
+Mis jefes valoran mi capacidad de tomar la *iniciativa*. | Mes chefs apprécient ma capacité à prendre l'*initiative*.
+el don de gentes | le bon contact avec les gens
+Para vender hace falta tener *don de gentes*. | Pour vendre, il faut avoir un *bon contact avec les gens*.
+aportar | apporter (contribuer)
+Creo que puedo *aportar* ideas nuevas al equipo. | Je crois que je peux *apporter* de nouvelles idées à l'équipe.
+## Horaires, salaire et contrat | Hours, pay and contract
+la jornada laboral | la journée de travail
+La *jornada laboral~jornada de trabajo* es de ocho horas. | La *journée de travail* est de huit heures.
+las horas extra~las horas extras[au pluriel] | les heures supplémentaires
+En diciembre hacemos muchas *horas extra~horas extras*. | En décembre, nous faisons beaucoup d'*heures supplémentaires*.
+el contrato indefinido~el contrato fijo | le contrat à durée indéterminée
+Por fin me han hecho un *contrato indefinido~contrato fijo*. | On m'a enfin fait un *contrat à durée indéterminée*.
+el contrato temporal | le contrat à durée déterminée
+Empecé con un *contrato temporal~contrato de duración determinada* de tres meses. | J'ai commencé avec un *contrat à durée déterminée* de trois mois.
+el período de prueba~el periodo de prueba | la période d'essai
+El *período de prueba~periodo de prueba* dura dos meses. | La *période d'essai* dure deux mois.
+bruto | brut
+El sueldo es de dos mil euros *brutos* al mes. | Le salaire est de deux mille euros *brut* par mois.
+el aumento | l'augmentation
+Le pedí un *aumento~aumento de sueldo* a mi jefa. | J'ai demandé une *augmentation* à ma chef.
+el teletrabajo | le télétravail
+Con el *teletrabajo* ahorro dos horas al día. | Avec le *télétravail*, je gagne deux heures par jour.
+flexible | souple
+Buscamos a alguien con horario *flexible*. | Nous cherchons quelqu'un avec un horaire *souple*.
+las vacaciones pagadas | les congés payés
+Tenemos treinta días de *vacaciones pagadas*. | Nous avons trente jours de *congés payés*.
+## Poser les bonnes questions | Asking the right questions
+el entrevistador | la personne qui fait passer l'entretien
+El *entrevistador~reclutador* me hizo preguntas difíciles. | Le *recruteur* m'a posé des questions difficiles.
+el entorno | l'environnement (le cadre)
+Trabajamos en un *entorno~ambiente* internacional. | Nous travaillons dans un *environnement* international.
+la plantilla | le personnel, l'effectif
+La *plantilla* tiene unos doscientos empleados. | Le *personnel* compte environ deux cents employés.
+el empleado | l'employé
+Cada *empleado~trabajador* recibe un curso de formación. | Chaque *employé* reçoit une formation.
+la promoción | l'évolution (dans l'entreprise)
+¿Hay posibilidades de *promoción~ascenso*? | Y a-t-il des possibilités d'*évolution* ?
+la sede | le siège (d'une entreprise)
+La *sede* de la empresa está en Zaragoza. | Le *siège* de l'entreprise est à Saragosse.
+incorporarse | prendre ses fonctions
+¿Cuándo podría usted *incorporarse~empezar*? | Quand pourriez-vous *prendre vos fonctions* ?
+el candidato ideal | le candidat idéal
+¿Cómo sería para ustedes el *candidato ideal~candidato perfecto*? | Comment serait pour vous le *candidat idéal* ?
+el seguimiento | le suivi
+¿Quién hace el *seguimiento* de los nuevos? | Qui assure le *suivi* des nouveaux ?
+el proceso de selección | le processus de recrutement
+El *proceso de selección~proceso de contratación~proceso de reclutamiento* tiene tres fases. | Le *processus de recrutement* compte trois phases.

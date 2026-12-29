@@ -1,0 +1,106 @@
+# Suivre et expliquer une recette | Follow and explain a recipe
+## Les ingrédients | Ingredients
+la farine | flour
+Il nous faut deux cents grammes de *farine*. | We need two hundred grams of *flour*.
+l'oignon[masculine] | the onion
+Les *oignons* me font toujours pleurer. | *Onions* always make me cry.
+l'ail[masculine] | garlic
+Il y a trop d'*ail* dans cette sauce. | There is too much *garlic* in this sauce.
+le poivre | pepper
+Tu veux du *poivre* sur ta salade ? | Do you want *pepper* on your salad?
+la crème | cream
+Ajoute un peu de *crème* à la soupe. | Add a little *cream* to the soup.
+le champignon | the mushroom
+J'ai trouvé ces *champignons* dans la forêt. | I found these *mushrooms* in the forest.
+les pâtes[feminine plural] | pasta
+Mes enfants adorent les *pâtes* au fromage. | My children love *pasta* with cheese.
+le miel | honey
+Je mets du *miel* dans mon thé. | I put *honey* in my tea.
+l'ingrédient[masculine] | the ingredient
+Mélangez tous les *ingrédients* dans un bol. | Mix all the *ingredients* in a bowl.
+la fraise | the strawberry
+Ces *fraises* sont vraiment sucrées. | These *strawberries* are really sweet.
+## Les ustensiles | Kitchen tools
+la casserole | the saucepan
+Mets de l'eau dans la *casserole*. | Put some water in the *saucepan*.
+la poêle | the frying pan
+Fais chauffer l'huile dans une *poêle*. | Heat the oil in a *frying pan*.
+le bol | the bowl
+Le soir, je mange un *bol* de soupe. | In the evening, I eat a *bowl* of soup.
+le couvercle | the lid
+Où est le *couvercle* de cette casserole ? | Where is the *lid* of this pan?
+la balance | the scales
+La *balance* est sous les assiettes. | The *scales* are under the plates.
+le mixeur | the blender
+Le *mixeur~blender~mixer* fait beaucoup de bruit. | The *blender* makes a lot of noise.
+le tablier | the apron
+Papa porte un *tablier* pour cuisiner. | Dad wears an *apron* for cooking.
+le plateau[les plateaux] | the tray
+Elle apporte le café sur un *plateau*. | She brings the coffee on a *tray*.
+la cuillère en bois | the wooden spoon
+Utilise une *cuillère en bois~cuiller en bois~cuillère de bois* pour la sauce. | Use a *wooden spoon* for the sauce.
+le feu | the heat (cooking)
+Faites cuire les oignons à *feu* doux. | Cook the onions on a low *heat*.
+## Les gestes du cuisinier | What the cook does
+couper | to cut
+*Coupe~Coupez* le pain en tranches fines. | *Cut* the bread into thin slices.
+mélanger | to mix
+*Mélange~Mélangez* les œufs et le sucre. | *Mix* the eggs and the sugar.
+ajouter | to add
+Maintenant, tu peux *ajouter~rajouter~mettre* le lait. | Now you can *add* the milk.
+éplucher | to peel
+Qui veut *éplucher~peler* les pommes de terre ? | Who wants to *peel* the potatoes?
+faire bouillir | to boil
+Il faut *faire bouillir* l'eau d'abord. | You have to *boil* the water first.
+faire frire | to fry
+On va *faire frire~frire* le poisson. | We're going to *fry* the fish.
+faire chauffer | to heat up
+Tu peux *faire chauffer~réchauffer~chauffer~faire réchauffer* la soupe ? | Can you *heat up* the soup?
+remuer | to stir
+N'oublie pas de *remuer~mélanger~touiller~tourner* la sauce. | Don't forget to *stir* the sauce.
+verser | to pour
+*Verse~Versez* le lait dans le bol. | *Pour* the milk into the bowl.
+décorer | to decorate
+Les enfants ont *décoré* le gâteau. | The children *decorated* the cake.
+## Quantités et durées | Quantities and timing
+le gramme | the gram
+Ajoutez cent *grammes* de beurre. | Add one hundred *grams* of butter.
+le litre | the litre
+Il faut un *litre* de lait. | You need a *litre* of milk.
+la cuillerée | the spoonful
+Mets trois *cuillerées~cuillères~cuillérées~cuillers~cuillères à soupe~cuillerées à soupe* de sucre. | Put in three *spoonfuls* of sugar.
+la tranche | the slice
+Je voudrais quatre *tranches* de pain. | I'd like four *slices* of bread.
+la pincée | the pinch
+Ajoute une *pincée* de sel. | Add a *pinch* of salt.
+environ | about, roughly
+Ça prend *environ~à peu près~approximativement~autour de~dans les* vingt minutes. | It takes *about* twenty minutes.
+peser | to weigh
+Combien *pèse* ce melon ? | How much does this melon *weigh*?
+la portion~la part | the portion
+Il reste une *portion~part* de gâteau. | There's one *portion* of cake left.
+la douzaine | the dozen
+Achète une *douzaine* d'œufs, s'il te plaît. | Buy a *dozen* eggs, please.
+le quart d'heure | the quarter of an hour
+Laissez cuire pendant un *quart d'heure*. | Cook it for a *quarter of an hour*.
+## Goûts et cuisson | Tastes and cooking
+amer[amère] | bitter
+Ce café est trop *amer* pour moi. | This coffee is too *bitter* for me.
+acide | sour
+Ces oranges sont un peu *acides~aigres*. | These oranges are a bit *sour*.
+cru | raw
+Je ne mange pas de viande *crue*. | I don't eat *raw* meat.
+cuit | cooked
+Les pommes de terre ne sont pas *cuites*. | The potatoes aren't *cooked*.
+brûler | to burn
+Attention, le riz est en train de *brûler~cramer* ! | Watch out, the rice is *burning*!
+le gras~la graisse | the fat
+Il y a beaucoup de *gras~graisse~matière grasse~matières grasses* dans cette viande. | There's a lot of *fat* in this meat.
+l'odeur[feminine] | the smell
+J'adore l'*odeur~arôme* du pain chaud. | I love the *smell* of warm bread.
+le goût | the taste
+Cette tomate n'a aucun *goût*. | This tomato has no *taste*.
+servir | to serve
+On peut *servir* ce plat froid. | You can *serve* this dish cold.
+refroidir | to cool down
+Laisse *refroidir* le gâteau. | Let the cake *cool down*.

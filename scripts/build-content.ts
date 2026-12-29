@@ -2,8 +2,8 @@
 // Un nouveau niveau = un nouveau dossier content/<niveau>/. Rien d'autre à changer dans l'app.
 import fs from 'node:fs';
 import path from 'node:path';
-import { LANGS, buildCourse, clipsOf, takeErrors, type Lang } from './parse';
-import { LEVEL_IDS, type LevelId, type PlannedLevel, type PlacementBank } from '../src/content/types';
+import { LANGS, buildCourse, clipsOf, takeErrors, writtenLevels, type Lang } from './parse';
+import { type LevelId, type PlannedLevel, type PlacementBank } from '../src/content/types';
 
 const arg = (name: string, def: string) => {
   const i = process.argv.indexOf(`--${name}`);
@@ -47,7 +47,7 @@ fs.mkdirSync(out, { recursive: true });
 for (const f of fs.readdirSync(out)) fs.rmSync(path.join(out, f));
 
 const programme = readProgramme(path.join(root, 'programme.txt'));
-const levels = LEVEL_IDS.filter((l) => fs.existsSync(path.join(root, l.toLowerCase(), 'vocab')));
+const levels = writtenLevels(root);
 
 const courseLines: string[] = [];
 const placementLines: string[] = [];

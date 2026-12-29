@@ -1,14 +1,18 @@
-// Liste des sons à générer : tsx scripts/clips.ts > build/clips.json
+// Liste des sons à générer, tous niveaux écrits confondus : npx tsx scripts/clips.ts [langue …]
 import fs from 'node:fs';
-import { LANGS, buildCourse, clipsOf, takeErrors } from './parse';
-const out: object[] = [];
+import { LANGS, buildCourse, clipsOf, takeErrors, writtenLevels, type Lang } from './parse';
+
+const wanted = process.argv.slice(2);
 const seen = new Set<string>();
-for (const lang of LANGS) {
-  const c = buildCourse('content', 'a1', lang);
-  for (const u of c.units) for (const l of u.lessons) for (const { hash, ...k } of clipsOf(lang, l)) {
-    if (seen.has(k.key)) continue; // une traduction est souvent aussi un mot du cours de cette langue
-    seen.add(k.key);
-    out.push({ lesson: l.id, ...k });
+const out: object[] = [];
+for (const lang of LANGS.filter((l) => !wanted.length || wanted.includes(l)) as Lang[]) {
+  for (const level of writtenLevels('content').map((l) => l.toLowerCase())) {
+    const c = buildCourse('content', level, lang);
+    for (const u of c.units) for (const l of u.lessons) for (const { hash, ...k } of clipsOf(lang, l)) {
+      if (seen.has(k.key)) continue; // une traduction est souvent aussi un mot du cours de cette langue
+      seen.add(k.key);
+      out.push({ level, lesson: l.id, ...k });
+    }
   }
 }
 const e = takeErrors();

@@ -1,0 +1,106 @@
+# Expliquer comment fonctionne un objet | Explain how something works
+## Décrire un objet | Describing an object
+the object[the objects] | l'objet
+Describe the *object~thing* without saying its name. | Décris l'*objet* sans dire son nom.
+round | rond
+We're looking for a *round* table for six people. | Nous cherchons une table *ronde* pour six personnes.
+the shape[the shapes] | la forme
+The *shape* of this bottle reminds me of a bird. | La *forme* de cette bouteille me rappelle un oiseau.
+the metal[the metals] | le métal
+The box is made of a very light *metal*. | La boîte est faite d'un *métal* très léger.
+fragile | fragile
+Careful, that box is full of *fragile~delicate~breakable* things! | Attention, ce carton est plein d'objets *fragiles* !
+thick | épais
+The walls are so *thick* that you can't hear anything. | Les murs sont si *épais* qu'on n'entend rien.
+thin | fin, mince
+This paper is too *thin~fine* to paint on. | Ce papier est trop *fin* pour peindre dessus.
+sharp | tranchant, pointu
+Watch your fingers, this knife is very *sharp*! | Attention à tes doigts, ce couteau est très *tranchant* !
+soft | doux, mou
+The baby fell asleep on a *soft* blanket. | Le bébé s'est endormi sur une couverture *douce*.
+the weight[the weights] | le poids
+What's the *weight* of this suitcase? | Quel est le *poids* de cette valise ?
+## Les parties et les boutons | Parts and buttons
+the part[the parts] | la pièce, la partie
+One small *part~piece* is missing. | Il manque une petite *pièce*.
+the handle[the handles] | la poignée, le manche
+The *handle* came off in my hand. | La *poignée* m'est restée dans la main.
+the switch[the switches] | l'interrupteur
+The light *switch* is behind the door. | L'*interrupteur* est derrière la porte.
+the plug[the plugs] | la fiche, la prise (mâle)
+British *plugs* have three pins. | Les *prises* britanniques ont trois broches.
+the wheel[the wheels] | la roue
+One *wheel* of my suitcase is broken. | Une *roue* de ma valise est cassée.
+the screw[the screws] | la vis
+There are always two *screws* left at the end. | Il reste toujours deux *vis* à la fin.
+the container[the containers] | le récipient
+Put the rest of the soup in a plastic *container*. | Mets le reste de la soupe dans un *récipient* en plastique.
+the engine[the engines] | le moteur
+The *engine~motor* makes a strange noise when it's cold. | Le *moteur* fait un drôle de bruit quand il fait froid.
+the device[the devices] | l'appareil
+This little *device~gadget~appliance* measures your heartbeat. | Ce petit *appareil* mesure ton rythme cardiaque.
+the remote control[the remote controls] | la télécommande
+Who has hidden the *remote control~remote* again? | Qui a encore caché la *télécommande* ?
+## À quoi ça sert | What it is for
+useful | utile
+A map is still *useful~handy~helpful* when your phone is dead. | Une carte reste *utile* quand le téléphone est déchargé.
+useless | inutile, qui ne sert à rien
+This umbrella is completely *useless* in the wind. | Ce parapluie ne *sert à rien* avec le vent.
+the hammer[the hammers] | le marteau
+Never give a *hammer* to a three-year-old. | Ne donnez jamais un *marteau* à un enfant de trois ans.
+the nail[the nails] | le clou, l'ongle
+Hang the picture on that *nail*. | Accroche le tableau à ce *clou*.
+the drill[the drills] | la perceuse
+My neighbour uses his *drill* every Sunday morning. | Mon voisin utilise sa *perceuse* tous les dimanches matin.
+the glue | la colle
+Hold it for a minute until the *glue* is dry. | Tiens-le une minute, le temps que la *colle* sèche.
+measure | mesurer
+*Measure* the door before you buy the sofa! | *Mesure* la porte avant d'acheter le canapé !
+the pocket knife[the pocket knives] | le canif, le couteau de poche
+My grandfather never goes out without his *pocket knife~penknife~pocketknife*. | Mon grand-père ne sort jamais sans son *couteau de poche*.
+the rope[the ropes] | la corde
+The *rope* was too short to reach the boat. | La *corde* était trop courte pour atteindre le bateau.
+handy | pratique, utile
+This little bag is really *handy~useful~practical~convenient* when you travel by train. | Ce petit sac est vraiment *pratique* quand on voyage en train.
+## Quand ça ne marche plus | When it stops working
+crash (computer) | planter (informatique)
+My computer *crashed~froze* just before I saved the file. | Mon ordinateur a *planté* juste avant que j'enregistre le fichier.
+the plumber[the plumbers] | le plombier
+The *plumber* can't come before next Thursday. | Le *plombier* ne peut pas venir avant jeudi prochain.
+the electrician[the electricians] | l'électricien
+Don't touch that wire, call an *electrician*! | Ne touche pas à ce fil, appelle un *électricien* !
+the power cut[the power cuts] | la coupure de courant
+We played cards by candlelight during the *power cut~power outage~blackout*. | Nous avons joué aux cartes à la bougie pendant la *coupure de courant*.
+the light bulb[the light bulbs] | l'ampoule
+How many people does it take to change a *light bulb~bulb~lightbulb*? | Combien faut-il de personnes pour changer une *ampoule* ?
+blocked | bouché
+The kitchen sink is *blocked~clogged~clogged up* again. | L'évier de la cuisine est encore *bouché*.
+drip | goutter
+The tap *dripped~leaked* all night and I couldn't sleep. | Le robinet a *goutté* toute la nuit et je n'ai pas pu dormir.
+the wire[the wires] | le fil électrique
+The red *wire~cable* goes on the left. | Le *fil* rouge va à gauche.
+restart | redémarrer
+Have you tried to *restart~reboot* it? | As-tu essayé de le *redémarrer* ?
+go off (alarm)[went off] | se déclencher
+The alarm *went off~sounded* at four in the morning. | L'alarme s'est *déclenchée* à quatre heures du matin.
+## Lire un mode d'emploi | Reading a user manual
+the manual[the manuals] | le manuel, la notice
+Nobody reads the *manual~instructions~instruction manual~user manual*, and then everybody complains. | Personne ne lit la *notice*, et ensuite tout le monde se plaint.
+assemble | monter, assembler
+It took us three hours to *assemble~put together~build* the wardrobe. | Il nous a fallu trois heures pour *monter* l'armoire.
+press | appuyer (sur)
+*Press~Push* the green button to start. | *Appuyez sur* le bouton vert pour démarrer.
+hold down[held down] | maintenir appuyé
+*Hold down~Press and hold* both buttons for five seconds. | *Appuyez* cinq secondes *sans relâcher* sur les deux boutons.
+charge | recharger
+*Charge~Recharge* the phone for two hours before using it. | *Rechargez* le téléphone pendant deux heures avant de l'utiliser.
+unplug | débrancher
+*Unplug~Disconnect* the machine before you clean it. | *Débranchez* la machine avant de la nettoyer.
+the settings | les paramètres
+You can change the language in the *settings*. | On peut changer la langue dans les *paramètres*.
+the warning[the warnings] | l'avertissement
+There's a *warning* in red on the back of the box. | Il y a un *avertissement* en rouge au dos de la boîte.
+tighten | serrer (une vis)
+Don't *tighten* the screws too much at first. | Ne *serre* pas trop les vis au début.
+the diagram[the diagrams] | le schéma
+The *diagram~drawing* on page two is upside down! | Le *schéma* de la page deux est à l'envers !

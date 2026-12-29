@@ -1,0 +1,106 @@
+# Décrire un logement et en louer un | Describe a home and rent one
+## Chercher un logement | Looking for a place to live
+el alquiler | le loyer
+El *alquiler~arriendo* es demasiado caro en el centro. | Le *loyer* est trop cher dans le centre.
+alquilar | louer
+Queremos *alquilar~arrendar~rentar* un piso cerca del trabajo. | Nous voulons *louer* un appartement près du travail.
+el dueño~el propietario | le propriétaire
+El *dueño~propietario~casero~arrendador* vive en el primer piso. | Le *propriétaire* habite au premier étage.
+el inquilino | le locataire
+El nuevo *inquilino~arrendatario* es muy tranquilo. | Le nouveau *locataire* est très calme.
+el edificio | l'immeuble
+En este *edificio* hay veinte pisos. | Dans cet *immeuble*, il y a vingt appartements.
+el barrio | le quartier
+Me gusta este *barrio* porque tiene muchas tiendas. | J'aime ce *quartier* parce qu'il a beaucoup de magasins.
+amueblado | meublé
+Busco un piso *amueblado* para seis meses. | Je cherche un appartement *meublé* pour six mois.
+el metro cuadrado | le mètre carré
+El piso tiene setenta *metros cuadrados~m²*. | L'appartement fait soixante-dix *mètres carrés*.
+la agencia | l'agence
+La *agencia* abre a las diez de la mañana. | L'*agence* ouvre à dix heures du matin.
+compartir piso{vivre en colocation} | vivre en colocation
+Muchos estudiantes prefieren *compartir piso*. | Beaucoup d'étudiants préfèrent *vivre en colocation*.
+## Les parties du logement | Parts of the home
+la escalera | l'escalier
+La *escalera* es muy estrecha para el sofá. | L'*escalier* est très étroit pour le canapé.
+el ascensor | l'ascenseur
+Vivo en el quinto piso, pero no hay *ascensor~elevador*. | J'habite au cinquième étage, mais il n'y a pas d'*ascenseur*.
+el balcón | le balcon
+Desayunamos en el *balcón* cuando hace sol. | Nous prenons le petit déjeuner sur le *balcon* quand il y a du soleil.
+la terraza | la terrasse
+Desde la *terraza* se ve toda la ciudad. | Depuis la *terrasse*, on voit toute la ville.
+el techo | le plafond
+El *techo* de esta habitación es muy alto. | Le *plafond* de cette pièce est très haut.
+la pared | le mur
+Quiero pintar esta *pared* de azul. | Je veux peindre ce *mur* en bleu.
+el suelo | le sol
+El *suelo~piso* de la cocina está mojado. | Le *sol* de la cuisine est mouillé.
+el pasillo | le couloir
+El baño está al fondo del *pasillo~corredor*. | La salle de bains est au fond du *couloir*.
+el sótano | la cave
+Guardamos las bicicletas en el *sótano*. | Nous rangeons les vélos à la *cave*.
+el garaje | le garage
+El *garaje* es pequeño para dos coches. | Le *garage* est petit pour deux voitures.
+## Bien équipé | Well equipped
+la lavadora | le lave-linge
+La *lavadora* hace mucho ruido por la noche. | Le *lave-linge* fait beaucoup de bruit la nuit.
+el horno | le four
+El pollo está en el *horno*. | Le poulet est dans le *four*.
+el lavabo | le lavabo
+El *lavabo~lavamanos* del baño es muy pequeño. | Le *lavabo* de la salle de bains est très petit.
+el espejo | le miroir
+Hay un *espejo* grande en la entrada. | Il y a un grand *miroir* dans l'entrée.
+el estante | l'étagère
+Los libros están en el *estante* de arriba. | Les livres sont sur l'*étagère* du haut.
+la alfombra | le tapis
+El gato duerme en la *alfombra* del salón. | Le chat dort sur le *tapis* du salon.
+la cortina | le rideau
+Abre las *cortinas*, por favor. | Ouvre les *rideaux*, s'il te plaît.
+la calefacción | le chauffage
+La *calefacción* no funciona y hace frío. | Le *chauffage* ne marche pas et il fait froid.
+el grifo | le robinet
+Cierra bien el *grifo* de la cocina. | Ferme bien le *robinet* de la cuisine.
+el enchufe | la prise (électrique)
+No hay ningún *enchufe* cerca de la cama. | Il n'y a aucune *prise* près du lit.
+## Décrire un logement | Describing a home
+ruidoso | bruyant
+La calle es muy *ruidosa* por la mañana. | La rue est très *bruyante* le matin.
+luminoso | lumineux
+El salón es grande y *luminoso~claro*. | Le salon est grand et *lumineux*.
+oscuro | sombre
+Mi habitación es un poco *oscura~sombría*. | Ma chambre est un peu *sombre*.
+moderno | moderne
+La cocina es *moderna* y muy cómoda. | La cuisine est *moderne* et très pratique.
+cómodo | confortable
+Este sofá es muy *cómodo~confortable*. | Ce canapé est très *confortable*.
+estrecho | étroit
+El pasillo es largo y *estrecho~angosto*. | Le couloir est long et *étroit*.
+ancho | large
+Esta calle es *ancha~amplia* y tiene muchos árboles. | Cette rue est *large* et a beaucoup d'arbres.
+el ruido | le bruit
+No puedo dormir con este *ruido*. | Je ne peux pas dormir avec ce *bruit*.
+la vista | la vue
+El piso tiene una *vista* increíble del parque. | L'appartement a une *vue* incroyable sur le parc.
+antiguo | ancien
+Es un edificio *antiguo~viejo* del siglo diecinueve. | C'est un immeuble *ancien* du dix-neuvième siècle.
+## Signer et déménager | Signing and moving in
+el contrato | le contrat
+Lee bien el *contrato* antes de firmar. | Lis bien le *contrat* avant de signer.
+firmar | signer
+Tiene que *firmar* aquí, por favor. | Vous devez *signer* ici, s'il vous plaît.
+la fianza | la caution
+La *fianza~garantía* es de dos meses de alquiler. | La *caution* est de deux mois de loyer.
+disponible | disponible
+El piso está *disponible~libre* a partir del uno de marzo. | L'appartement est *disponible* à partir du premier mars.
+la mudanza | le déménagement
+Mis amigos me ayudan con la *mudanza*. | Mes amis m'aident pour le *déménagement*.
+la caja de cartón | le carton
+Necesitamos veinte *cajas de cartón~cajas~cartones* para los libros. | Il nous faut vingt *cartons* pour les livres.
+instalarse | s'installer
+Se *instalaron~establecieron* en Valencia el año pasado. | Ils se sont *installés* à Valence l'année dernière.
+reparar~arreglar | réparer
+El dueño va a *reparar~arreglar* la calefacción. | Le propriétaire va *réparer* le chauffage.
+el mueble | le meuble
+Este *mueble* es demasiado grande para la habitación. | Ce *meuble* est trop grand pour la chambre.
+los gastos | les charges
+El alquiler es de seiscientos euros, *gastos* incluidos. | Le loyer est de six cents euros, *charges* comprises.
