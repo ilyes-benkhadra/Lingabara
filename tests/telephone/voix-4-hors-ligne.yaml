@@ -1,0 +1,16 @@
+# 4. Sans internet, après avoir fermé l'app : la leçon s'ouvre et parle avec les voix téléchargées (lancer.sh le lit dans le journal).
+appId: app.lingabara.mobile
+---
+- launchApp: { clearState: false }
+- extendedWaitUntil: { visible: { id: "suite" }, timeout: 60000 }
+- tapOn: { id: "essai-niveau" }
+- extendedWaitUntil: { visible: { id: "demarrer" }, timeout: 60000 }
+- tapOn: { id: "demarrer" }
+- extendedWaitUntil: { visible: { id: "mot-suivant" }, timeout: 60000 }
+- waitForAnimationToEnd: { timeout: 2500 }
+- takeScreenshot: voix-7-hors-ligne
+- tapOn: { id: "mot-suivant" }
+- waitForAnimationToEnd: { timeout: 2500 }
+- tapOn: { id: "mot-suivant" }
+- waitForAnimationToEnd: { timeout: 2500 }
+- stopApp

@@ -16,6 +16,12 @@ appId: app.lingabara.mobile
 - takeScreenshot: ar-grammaire-u05l3
 - tapOn: { id: "quitter-grammaire" }
 - extendedWaitUntil: { visible: { id: "suite" }, timeout: 60000 }
+- tapOn: { id: "essai-u06l1" }
+- extendedWaitUntil: { visible: { id: "grammaire-A1.u06l1" }, timeout: 60000 }
+- waitForAnimationToEnd: { timeout: 2000 }
+- takeScreenshot: ar-grammaire-u06l1
+- tapOn: { id: "quitter-grammaire" }
+- extendedWaitUntil: { visible: { id: "suite" }, timeout: 60000 }
 - tapOn: { id: "essai-u07l1" }
 - extendedWaitUntil: { visible: { id: "grammaire-A1.u07l1" }, timeout: 60000 }
 - waitForAnimationToEnd: { timeout: 2000 }

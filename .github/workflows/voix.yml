@@ -1,0 +1,29 @@
+# Met en téléchargement les voix des niveaux après le A1.
+# scripts/voix.ts prépare les paquets ; ils arrivent sur la branche « voix », qui ne sert qu'à les transporter.
+# Chaque niveau a sa version GitHub (« voix-a2 »). Un paquet porte une partie de son empreinte dans son nom : s'il est déjà là,
+# il est identique. Les anciens restent, pour les apps déjà installées.
+name: voix
+on:
+  push:
+    branches: [voix]
+permissions:
+  contents: write
+jobs:
+  deposer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          for dossier in */; do
+            niveau=${dossier%/}; version=voix-$niveau
+            gh release view "$version" > /dev/null 2>&1 || gh release create "$version" --prerelease --latest=false \
+              --title "Voix du niveau ${niveau^^}" --notes "Fichiers que l'app télécharge toute seule à l'entrée du niveau ${niveau^^}. Rien à installer ici."
+            gh release view "$version" --json assets --jq '.assets[] | select(.state == "uploaded") | .name' | sort > la.txt
+            ls "$niveau" | sort | comm -23 - la.txt | sed "s|^|$niveau/|" > manque.txt
+            echo "$niveau : $(wc -l < manque.txt) paquets à déposer, $(wc -l < la.txt) déjà là"
+            [ ! -s manque.txt ] || xargs gh release upload "$version" --clobber < manque.txt
+          done

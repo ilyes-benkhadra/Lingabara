@@ -37,3 +37,10 @@ export function minutes(seconds: number, b: Base): string {
   const r = m % 60;
   return b === 'fr' ? `${h} h${r ? ` ${String(r).padStart(2, '0')}` : ''}` : `${h} h${r ? ` ${r} min` : ''}`;
 }
+
+/** 19 Mo, 1,2 Mo : on arrondit toujours vers le haut. */
+export function megabytes(bytes: number, b: Base): string {
+  const mb = bytes / 1_000_000;
+  const n = mb >= 10 ? String(Math.ceil(mb)) : (Math.ceil(mb * 10) / 10).toFixed(1).replace('.0', '');
+  return b === 'fr' ? `${n.replace('.', ',')} Mo` : `${n} MB`;
+}
