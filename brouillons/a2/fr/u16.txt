@@ -1,0 +1,213 @@
+##
+le courriel~le mail~l'e-mail | the email
+J'ai lu ton *courriel~mail~e-mail* ce matin. | I read your *email* this morning.
+O J'ai lu ce matin ton courriel.
+l'objet[masculine] | the subject (of an email)
+Écris quelque chose de court dans l'*objet*. | Write something short in the *subject* line.
+O Écris dans l'objet quelque chose de court.
+le fichier | the file
+Je n'arrive pas à ouvrir ce *fichier*. | I can't open this *file*.
+la pièce jointe | the attachment
+La *pièce jointe* est trop lourde. | The *attachment* is too big.
+cliquer | to click
+Il faut *cliquer* sur le bouton bleu. | You need to *click* on the blue button.
+supprimer | to delete
+J'ai *supprimé~effacé* ton message par erreur. | I *deleted* your message by mistake.
+O J'ai supprimé par erreur ton message.
+enregistrer | to save (a file)
+As-tu *enregistré~sauvegardé* le document ? | Did you *save* the document?
+transférer | to forward
+Peux-tu me *transférer~faire suivre* sa réponse ? | Can you *forward* his answer to me?
+l'arobase[feminine] | the at sign
+Il manque l'*arobase~arrobase* dans cette adresse. | There's no *at sign* in this address.
+O Il manque dans cette adresse l'arobase.
+la boîte de réception | the inbox
+J'ai cent messages dans ma *boîte de réception~boîte mail*. | I have a hundred messages in my *inbox*.
+### Opening and closing a message
+T| formal, no name | Madame, Monsieur, | Je vous prie d'agréer mes salutations distinguées.
+T| formal, known | Chère Madame, Cher Monsieur, | Cordialement,
+T| friendly | Bonjour Karim, Cher Karim, | Bien à toi, Amicalement,
+T| close friends | Salut Léa ! Coucou ! | Bises, Bisous, À bientôt,
+! *Cher* agrees: **Cher** Paul, **Chère** Léa, **Chers** amis, **Chères** collègues.
+E *Madame, Monsieur*, je vous écris au sujet de votre annonce. = Dear Sir or Madam, I am writing about your advert.
+E *Chère* Nadia, merci pour ta lettre. = Dear Nadia, thank you for your letter.
+E *Cordialement*, Paul Martin = Kind regards, Paul Martin
+Q ___ Sophie, comment vas-tu ? [cher] = Dear Sophie, how are you? > Chère / Cher / Chères
+Q ___ amis, nous nous marions ! [cher] = Dear friends, we're getting married! > Chers / Cher / Chères
+Q Madame, ___, je vous écris au sujet du poste. [sir] = Dear Sir or Madam, I am writing about the position. > Monsieur / Mari / Cher
+Q Je ___ écris au sujet de l'appartement. [formal, to you] = I am writing to you about the flat. > vous / te / toi
+Q Gros ___, à dimanche ! [kisses] = Lots of love, see you on Sunday! > bisous / bise / cadeaux
+Q ___, Anne Leroy [formal, kind regards] = Kind regards, Anne Leroy > Cordialement~Bien cordialement~Sincères salutations / Bisous / Salut
+Q ___ Léo ! Ça va ? [informal, hi] = Hi Léo! How are you? > Salut~Coucou / Monsieur / Cordialement
+Q À ___ ! [soon] = See you soon! > bientôt / tôt / vite
+##
+remercier | to thank
+Je voudrais vous *remercier* pour tout. | I would like to *thank* you for everything.
+cordialement | kind regards
+*Cordialement~Bien cordialement~Sincèrement~Salutations*, Anne Petit | *Kind regards*, Anne Petit
+le bisou~la bise | the kiss
+Fais un *bisou~baiser* à ta mère. | Give your mother a *kiss*.
+embrasser | to kiss, to send love to
+Je t'*embrasse* très fort. | I send you lots of *love*.
+serrer dans ses bras | to hug
+Maman veut te *serrer dans ses bras~prendre dans ses bras~faire un câlin*. | Mum wants to *hug* you.
+à bientôt | see you soon
+Prends soin de toi et *à bientôt~à la prochaine* ! | Take care and *see you soon*!
+avoir hâte de | to look forward to
+Tu dois *avoir hâte de~être impatient de~être impatiente de* la voir. | You must *be looking forward to* seeing her.
+le destinataire | the recipient
+Le nom du *destinataire* est faux. | The *recipient's* name is wrong.
+formel[formelle] | formal
+Cette lettre est trop *formelle*. | This letter is too *formal*.
+tutoyer | to say tu to
+On peut se *tutoyer* ? | Can we *say tu to* each other?
+### Merci de, merci pour, désolé de
+T| merci pour + noun | Merci pour ta lettre.
+T| merci de + infinitive | Merci de répondre vite. | Please reply quickly.
+T| merci de + avoir / être + participle | Merci d'être venu. | Thank you for coming.
+T| désolé de + infinitive | Désolé de te déranger.
+T| avoir hâte de + infinitive | J'ai hâte de te voir. | I can't wait to see you.
+! "Merci **de** répondre" is a polite request; "Merci **d'avoir** répondu" thanks someone for something already done.
+E *Merci d'*avoir écrit si vite. = Thank you for writing so quickly.
+E *Merci de* fermer la porte. = Please close the door.
+E Je suis *désolée d'*être en retard. = I'm sorry I'm late.
+Q Merci ___ ton cadeau ! [before a noun] = Thank you for your present! > pour~de / en / à
+Q Merci ___ avoir invité mes parents. = Thank you for inviting my parents. > d' / pour / à
+Q Merci de ___ avant lundi. [répondre] = Please reply before Monday. > répondre / répondu / répondez
+Q J'ai hâte ___ partir en vacances ! = I can't wait to go on holiday! > de / à / pour
+Q Merci de m'avoir ___. [aider] = Thank you for helping me. > aidé~aidée~aidés~aidées / aider / aidez
+Q Désolé ___ vous déranger. = Sorry to disturb you. > de / à / pour
+Q Je vous remercie ___ votre aide. = Thank you for your help. > pour~de / à / en
+Q Merci d'___ venus ! [être, avoir] = Thank you for coming! > être / avoir / êtes
+##
+informer | to inform
+Merci d'*informer~avertir~aviser* les autres locataires. | Please *inform* the other tenants.
+le sujet | the subject, the topic
+Ce *sujet~thème* m'intéresse beaucoup. | This *subject* interests me a lot.
+la demande | the request
+J'ai une petite *demande~requête* à vous faire. | I have a small *request* for you.
+O J'ai à vous faire une petite demande.
+le délai | the time limit
+Le *délai~délai maximum* est de dix jours. | The *time limit* is ten days.
+au sujet de~à propos de | about, regarding
+Je vous écris *au sujet de~à propos de~concernant~pour* ma facture. | I'm writing *about* my bill.
+ci-joint | attached
+Veuillez trouver *ci-joint~en pièce jointe* mon CV. | Please find *attached* my CV.
+O Veuillez trouver mon CV ci-joint.
+résoudre[résolu] | to solve
+Nous avons *résolu~réglé* le problème. | We have *solved* the problem.
+la raison | the reason
+Donne-moi une bonne *raison* ! | Give me one good *reason*!
+dès que possible | as soon as possible
+Répondez-moi *dès que possible~le plus tôt possible~le plus vite possible~aussitôt que possible~au plus vite*. | Please answer me *as soon as possible*.
+à votre disposition | at your disposal
+Je reste *à votre disposition*. | I remain *at your disposal*.
+### À or a? Ou or où? Ces or ses?
+These pairs sound alike. Swap one word to check.
+T| a = avait | Il a faim. → Il avait faim. | a, no accent
+T| à | Il va à Lyon. | preposition, accent
+T| ou = ou bien | thé ou café | or
+T| où | Où vas-tu ? | where
+T| et / est | et puis / il est tard | and / is
+T| ces / ses | ces livres (those) / ses livres (his)
+T| c'est / s'est | c'est moi / il s'est levé
+! If you can replace the word with **avait**, write **a**. If not, write **à**.
+E Elle *a* envoyé un courriel *à* son chef. = She sent an email to her boss.
+E Lundi *ou* mardi ? *Où* est-ce ? = Monday or Tuesday? Where is it?
+E Il *s'est* trompé, *c'est* dommage. = He made a mistake, it's a pity.
+Q Mon père ___ une question. [a, à] = My father has a question. > a / à / as
+Q Je réponds ___ votre demande. [a, à] = I'm replying to your request. > à / a / as
+Q Tu préfères le train ___ l'avion ? [ou, où] = Do you prefer the train or the plane? > ou / où / et
+Q Je ne sais pas ___ il habite. [ou, où] = I don't know where he lives. > où / ou / eu
+Q Paul ___ sa sœur viennent demain. [et, est] = Paul and his sister are coming tomorrow. > et / est / ai
+Q Il a perdu ___ clés. [his] = He has lost his keys. > ses / ces / c'est
+Q ___ une bonne raison. [it is] = It's a good reason. > C'est / S'est / Ses
+Q Elle ___ inscrite hier. [s'inscrire] = She enrolled yesterday. > s'est / c'est / ces
+##
+la phrase | the sentence
+Cette *phrase* est trop longue. | This *sentence* is too long.
+la faute | the mistake (in writing)
+Il y a trois *fautes~erreurs* dans ton texte. | There are three *mistakes* in your text.
+O Il y a dans ton texte trois fautes.
+l'orthographe[feminine] | the spelling
+L'*orthographe* française n'est pas facile. | French *spelling* isn't easy.
+la grammaire | grammar
+Je comprends mieux la *grammaire* avec des exemples. | I understand *grammar* better with examples.
+la virgule | the comma
+Il faut une *virgule* après ce mot. | You need a *comma* after this word.
+O Il faut après ce mot une virgule.
+la majuscule | the capital letter
+Les jours s'écrivent sans *majuscule*. | Days are written without a *capital letter*.
+le paragraphe | the paragraph
+Lis le deuxième *paragraphe* à voix haute. | Read the second *paragraph* aloud.
+O Lis à voix haute le deuxième paragraphe.
+le brouillon | the draft
+Ce n'est qu'un premier *brouillon~jet*. | It's only a first *draft*.
+relire[relu] | to reread
+Tu devrais *relire~réviser* ta lettre. | You should *reread* your letter.
+l'accent[masculine] | the accent
+N'oublie pas l'*accent* sur « été ». | Don't forget the *accent* on "été".
+### Indirect questions: je ne sais pas où il est
+Inside a longer sentence, go back to **subject + verb**: no inversion and no *est-ce que*.
+T| Où est-il ? | Je ne sais pas où il est.
+T| Qu'est-ce que tu veux ? | Dis-moi ce que tu veux.
+T| Est-ce qu'il vient ? | Je me demande s'il vient.
+T| Comment ça s'écrit ? | Tu sais comment ça s'écrit ?
+! *Est-ce que* becomes **si**, *qu'est-ce que* becomes **ce que**, *qu'est-ce qui* becomes **ce qui**.
+E Sais-tu *comment* ce mot s'écrit ? = Do you know how this word is spelt?
+E Je me demande *si* c'est correct. = I wonder if it's correct.
+E Dites-moi *ce que* vous en pensez. = Tell me what you think of it.
+Q Je ne sais pas ___ elle viendra. [if] = I don't know if she'll come. > si / que / quoi
+Q Explique-moi ___ tu ne comprends pas. [what] = Explain to me what you don't understand. > ce que / que / ce qui
+Q Tu sais où ___ ? [il, être] = Do you know where he is? > il est / est-il / il être
+Q Je me demande ___ il est parti. [why] = I wonder why he left. > pourquoi / parce qu' / s'
+Q Demande-lui ___ il s'appelle. [what is his name] = Ask him what his name is. > comment / quel / ce qu'
+Q Dis-moi quand le cours ___. [commencer] = Tell me when the class starts. > commence / commence-t-il / commencer
+Q Je voudrais savoir ___ coûte ce livre. [how much] = I'd like to know how much this book costs. > combien / combien de / quel
+Q Elle ne dit pas ___ se passe. [what] = She isn't saying what's happening. > ce qui / ce que / qui
+##
+le niveau[les niveaux] | the level
+Mon *niveau* de français est meilleur maintenant. | My *level* of French is better now.
+O Mon niveau de français est maintenant meilleur.
+continuer | to continue
+Ne t'arrête pas, il faut *continuer~poursuivre* ! | Don't stop, you have to *continue*!
+couramment | fluently
+Elle parle *couramment~avec aisance* quatre langues. | She speaks four languages *fluently*.
+O Elle parle quatre langues couramment.
+s'exprimer | to express oneself
+J'arrive à *m'exprimer* en français. | I manage to *express myself* in French.
+la conversation | the conversation
+Nous avons eu une longue *conversation~discussion*. | We had a long *conversation*.
+la prononciation | the pronunciation
+Ta *prononciation* est déjà très bonne. | Your *pronunciation* is already very good.
+pratiquer | to practise
+Il faut *pratiquer~s'entraîner~s'exercer* un peu chaque jour. | You have to *practise* a little every day.
+O Il faut pratiquer chaque jour un peu.
+l'étape[feminine] | the step, the stage
+La première *étape* est la plus difficile. | The first *step* is the hardest.
+le défi | the challenge
+Une nouvelle langue est un beau *défi*. | A new language is a great *challenge*.
+oser | to dare
+Au début, je n'*osais* pas parler. | At first, I didn't *dare* speak.
+### Looking back: which tense?
+T| now, habits | present | J'habite à Lille.
+T| just now | venir de | Je viens d'arriver.
+T| one past event | perfect | J'ai compris.
+T| past scene, habit | imperfect | Je ne parlais pas.
+T| earlier in the past | pluperfect | J'avais oublié.
+T| soon / later | aller + infinitive, future | Je vais lire, je lirai.
+T| wish, politeness | conditional | J'aimerais voyager.
+! Ask three questions: when? finished or going on? event or scene?
+E Avant, je ne *comprenais* rien ; maintenant, je *comprends* presque tout. = Before, I understood nothing; now I understand almost everything.
+E J'*ai* beaucoup *appris* cette année. = I've learnt a lot this year.
+O J'ai cette année beaucoup appris.
+O J'ai appris beaucoup cette année.
+E Le mois prochain, je *commencerai* le B1. = Next month I'll start B1.
+Q L'année dernière, j'___ tous les jours. [étudier, habit] = Last year I used to study every day. > étudiais / étudie / étudierai
+Q Hier, elle ___ son examen. [réussir] = She passed her exam yesterday. > a réussi / réussissait / réussira
+Q Un jour, tu ___ comme un Français. [parler] = One day you'll speak like a French person. > parleras / parlais / as parlé
+Q Je ___ de finir la dernière leçon ! [just] = I've just finished the last lesson! > viens / vais / suis
+Q Nous ___ visiter Bruxelles, s'il vous plaît. [aimer, polite] = We would like to visit Brussels, please. > aimerions / aimions / avons aimé
+Q Quand je suis arrivé, le cours ___ déjà commencé. [avoir] = When I arrived, the class had already started. > avait / a / aura
+Q Il ___ nuit quand nous sommes sortis. [faire] = It was dark when we went out. > faisait / a fait / fera
+Q Demain, on ___ faire une pause. [aller] = Tomorrow we're going to take a break. > va / allait / est allé

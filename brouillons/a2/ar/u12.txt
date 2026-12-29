@@ -1,0 +1,263 @@
+##
+الْإِعْلَان | l'annonce
+قَرَأْتُ *إِعْلَانَكَ* عَلَى الْإِنْتَرْنِتِ. | J'ai lu ton *annonce* sur internet.
+O قَرَأْتُ عَلَى الْإِنْتَرْنِتِ إِعْلَانَكَ.
+الْمَوْقِع[الْمَوَاقِع] | le site web
+هَذَا *الْمَوْقِعُ* مُفِيدٌ جِدًّا. | Ce *site* est très utile.
+مُسْتَعْمَلٌ | d'occasion
+أَبْحَثُ عَنْ دَرَّاجَةٍ *مُسْتَعْمَلَةٍ~مستخدمة*. | Je cherche un vélo *d'occasion*.
+الْحَالَة | l'état
+الدَّرَّاجَةُ فِي *حَالَةٍ* جَيِّدَةٍ. | Le vélo est en bon *état*.
+سَاوَمَ | marchander, négocier
+*سَاوَمَ~فاوض* أَبِي الْبَائِعَ عَلَى السِّعْرِ. | Mon père a *négocié* le prix avec le vendeur.
+O سَاوَمَ الْبَائِعَ أَبِي عَلَى السِّعْرِ.
+O سَاوَمَ أَبِي عَلَى السِّعْرِ الْبَائِعَ.
+O سَاوَمَ الْبَائِعَ عَلَى السِّعْرِ أَبِي.
+O سَاوَمَ عَلَى السِّعْرِ أَبِي الْبَائِعَ.
+O سَاوَمَ عَلَى السِّعْرِ الْبَائِعَ أَبِي.
+الْمُشْتَرِي[الْمُشْتَرُونَ] | l'acheteur
+سَيَأْتِي *الْمُشْتَرِي* غَدًا صَبَاحًا. | L'*acheteur* viendra demain matin.
+O سَيَأْتِي غَدًا صَبَاحًا الْمُشْتَرِي.
+تَوَاصَلَ مَعَ | contacter
+*تَوَاصَلْ~تواصلي~اتصل~اتصلي* مَعِي عَلَى هَذَا الرَّقْمِ. | *Contacte*-moi à ce numéro.
+O تَوَاصَلْ عَلَى هَذَا الرَّقْمِ مَعِي.
+الْوَصْف | la description
+*الْوَصْفُ* قَصِيرٌ وَغَيْرُ وَاضِحٍ. | La *description* est courte et peu claire.
+الْفُرْصَة[الْفُرَص] | l'occasion, la chance
+هَذِهِ *فُرْصَةٌ* لَا تَتَكَرَّرُ! | C'est une *occasion* qui ne se répète pas !
+النَّوْع[الْأَنْوَاع] | le type, la sorte
+مَا *نَوْعُ~طراز* هَذَا الْجِهَازِ؟ | De quel *type* est cet appareil ?
+O مَا نَوْعُ الْجِهَازِ هَذَا؟
+### Les noms de lieu et d'outil : مَكْتَبٌ, مِفْتَاحٌ
+Avec **مَـ** devant une racine, on obtient souvent un **lieu** ; avec **مِـ**, un **outil**.
+T| كَتَبَ (écrire) | مَكْتَبٌ | un bureau
+T| كَتَبَ (écrire) | مَكْتَبَةٌ | une bibliothèque
+T| دَرَسَ (étudier) | مَدْرَسَةٌ | une école
+T| لَعِبَ (jouer) | مَلْعَبٌ | un terrain de sport
+T| سَبَحَ (nager) | مَسْبَحٌ | une piscine
+T| فَتَحَ (ouvrir) | مِفْتَاحٌ | une clé
+T| صَعِدَ (monter) | مِصْعَدٌ | un ascenseur
+T| قَصَّ (couper) | مِقَصٌّ | des ciseaux
+Le pluriel suit un modèle commun : مَكَاتِبُ, مَدَارِسُ, مَلَاعِبُ, مَفَاتِيحُ.
+! Repère les trois consonnes de la racine : elles te donnent le sens d'un mot que tu n'as jamais vu.
+E يُوجَدُ *مَلْعَبٌ* خَلْفَ الْمَدْرَسَةِ. = Il y a un terrain de sport derrière l'école.
+O يُوجَدُ خَلْفَ الْمَدْرَسَةِ مَلْعَبٌ.
+E هَذَا *الْمَصْنَعُ* يَصْنَعُ الْأَحْذِيَةَ. = Cette usine fabrique des chaussures.
+E أَيْنَ *الْمِقَصُّ*؟ أُرِيدُ أَنْ أَقُصَّ الْوَرَقَ. = Où sont les ciseaux ? Je veux couper le papier.
+Q نَسْبَحُ فِي ___. [سَبَحَ, lieu] = Nous nageons à la piscine. > الْمَسْبَحِ / السِّبَاحَةِ / السَّابِحِ
+Q نَأْكُلُ فِي ___. [طَعِمَ, lieu] = Nous mangeons au restaurant. > الْمَطْعَمِ / الطَّعَامِ / الطَّاعِمِ
+Q هَذَا ___ الْبَيْتِ. [فَتَحَ, outil] = C'est la clé de la maison. > مِفْتَاحُ / فَاتِحُ / مَفْتُوحُ
+Q الْأَوْلَادُ يَلْعَبُونَ فِي ___. [لَعِبَ, lieu] = Les garçons jouent sur le terrain. > الْمَلْعَبِ / اللَّاعِبِ / اللُّعْبَةِ
+Q ___ مُعَطَّلٌ، خُذِ الدَّرَجَ. [صَعِدَ, outil] = L'ascenseur est en panne, prends l'escalier. > الْمِصْعَدُ / الصُّعُودُ / الصَّاعِدُ
+Q أَعْمَلُ فِي ___ صَغِيرٍ. [كَتَبَ, lieu, un bureau] = Je travaille dans un petit bureau. > مَكْتَبٍ / كِتَابٍ / كَاتِبٍ
+Q أَشْتَرِي الْخُبْزَ مِنَ ___. [خَبَزَ, lieu] = J'achète le pain à la boulangerie. > الْمَخْبَزِ / الْخُبْزِ / الْخَبَّازِ
+Q فِي مَدِينَتِنَا ثَلَاثَةُ ___. [مَسْجِد, pluriel] = Il y a trois mosquées dans notre ville. > مَسَاجِدَ / مَسْجِدًا / سَاجِدِينَ
+##
+الْوَظِيفَة[الْوَظَائِف] | l'emploi
+وَجَدَتْ أُخْتِي *وَظِيفَةً* جَيِّدَةً. | Ma sœur a trouvé un bon *emploi*.
+O وَجَدَتْ وَظِيفَةً جَيِّدَةً أُخْتِي.
+عَرْضُ الْعَمَل[عُرُوضُ الْعَمَلِ] | l'offre d'emploi
+هُنَاكَ *عُرُوضُ عَمَلٍ~عروض وظائف~فرص عمل* كَثِيرَةٌ هُنَا. | Il y a beaucoup d'*offres d'emploi* ici.
+O هُنَاكَ هُنَا عُرُوضُ عَمَلٍ كَثِيرَةٌ.
+تَقَدَّمَ لِـ~تَقَدَّمَ إِلَى | postuler à
+*تَقَدَّمَ~ترشح* لِهَذِهِ الْوَظِيفَةِ خَمْسُونَ شَخْصًا. | Cinquante personnes ont *postulé* à cet emploi.
+O تَقَدَّمَ خَمْسُونَ شَخْصًا لِهَذِهِ الْوَظِيفَةِ.
+الْمُقَابَلَة | l'entretien
+عِنْدِي *مُقَابَلَةُ* عَمَلٍ غَدًا. | J'ai un *entretien* d'embauche demain.
+O عِنْدِي غَدًا مُقَابَلَةُ عَمَلٍ.
+دَوَامٌ كَامِلٌ | un temps plein
+أُفَضِّلُ الْعَمَلَ *بِدَوَامٍ كَامِلٍ~دواما كاملا~بوقت كامل*. | Je préfère travailler *à temps plein*.
+دَوَامٌ جُزْئِيٌّ | un temps partiel
+تَعْمَلُ مَرْيَمُ *بِدَوَامٍ جُزْئِيٍّ~دواما جزئيا~بوقت جزئي~بنصف دوام~نصف دوام* وَتَدْرُسُ. | Mariam travaille *à temps partiel* et étudie.
+O تَعْمَلُ بِدَوَامٍ جُزْئِيٍّ مَرْيَمُ وَتَدْرُسُ.
+O تَعْمَلُ بِدَوَامٍ جُزْئِيٍّ وَتَدْرُسُ مَرْيَمُ.
+الْبِطَالَة | le chômage
+اِرْتَفَعَتِ *الْبِطَالَةُ* هَذِهِ السَّنَةَ. | Le *chômage* a augmenté cette année.
+O اِرْتَفَعَتْ هَذِهِ السَّنَةَ الْبِطَالَةُ.
+الْمُرَشَّح | le candidat
+*الْمُرَشَّحُ~المتقدم~المترشح* الْأَوَّلُ يَتَكَلَّمُ ثَلَاثَ لُغَاتٍ. | Le premier *candidat* parle trois langues.
+الدِّرَاسَة | les études
+أَنْهَيْتُ *دِرَاسَتِي~دراساتي* فِي يُونْيُو. | J'ai terminé mes *études* en juin.
+O أَنْهَيْتُ فِي يُونْيُو دِرَاسَتِي.
+مُؤَهَّلٌ | qualifié
+نَبْحَثُ عَنْ مُهَنْدِسِينَ *مُؤَهَّلِينَ~أكفاء*. | Nous cherchons des ingénieurs *qualifiés*.
+### Le but avec un nom : لِلْعَمَلِ, مِنْ أَجْلِ
+Pour dire « pour, afin de », on peut mettre **لِـ** devant le nom d'action, au lieu d'un verbe.
+T| جِئْتُ لِأَعْمَلَ | je suis venu pour travailler (verbe)
+T| جِئْتُ لِلْعَمَلِ | je suis venu pour travailler (nom)
+T| مِنْ أَجْلِ الْعَمَلِ | pour le travail, dans ce but
+T| لِتَحْسِينِ لُغَتِي | pour améliorer ma langue
+Attention à l'écriture : لِـ + الـ donne **لِلـ** : لِـ + الْعَمَل, **لِلْعَمَلِ**.
+! Quand le nom d'action a un complément, il perd l'article : لِ**شِرَاءِ** بَيْتٍ (pour acheter une maison).
+E سَافَرَ إِلَى بَارِيسَ *لِلْعَمَلِ*. = Il est parti à Paris pour travailler.
+O سَافَرَ لِلْعَمَلِ إِلَى بَارِيسَ.
+E أَدَّخِرُ الْمَالَ *لِشِرَاءِ* سَيَّارَةٍ. = J'économise pour acheter une voiture.
+O أَدَّخِرُ لِشِرَاءِ سَيَّارَةٍ الْمَالَ.
+E أَفْعَلُ هَذَا *مِنْ أَجْلِ* أَوْلَادِي. = Je fais cela pour mes enfants.
+O أَفْعَلُ مِنْ أَجْلِ أَوْلَادِي هَذَا.
+Q ذَهَبَ إِلَى الْمَكْتَبِ ___. [لِـ + عَمِلَ, nom] = Il est allé au bureau pour travailler. > لِلْعَمَلِ / لِالْعَمَلِ / لِيَعْمَلُ
+Q جَاءَتْ ___ أُخْتِهَا. [لِـ + زَارَ, nom] = Elle est venue pour rendre visite à sa sœur. > لِزِيَارَةِ / لِلزِّيَارَةِ / لِتَزُورَ
+Q أَعْمَلُ كَثِيرًا مِنْ ___ عَائِلَتِي. = Je travaille beaucoup pour ma famille. > أَجْلِ / قَبْلِ / بَعْدِ
+Q نَسْتَخْدِمُ هَذَا الْمَوْقِعَ ___ عَنْ عَمَلٍ. [لِـ + بَحَثَ, nom] = Nous utilisons ce site pour chercher du travail. > لِلْبَحْثِ / لِبَحْثِ / لِيَبْحَثَ
+Q سَجَّلْتُ فِي دَوْرَةٍ ___ الْبَرْمَجَةِ. [لِـ + تَعَلَّمَ, nom] = Je me suis inscrit à une formation pour apprendre la programmation. > لِتَعَلُّمِ / لِلتَّعَلُّمِ / لِمُعَلِّمِ
+Q هَذِهِ الْغُرْفَةُ ___. [لِـ + نَامَ, nom] = Cette chambre est faite pour dormir. > لِلنَّوْمِ / لِنَوْمِ / لِلنَّائِمِ
+Q أَحْتَاجُ إِلَى الْمَالِ ___ الْإِيجَارِ. [لِـ + دَفَعَ, nom] = J'ai besoin d'argent pour payer le loyer. > لِدَفْعِ / لِلدَّفْعِ / لِدَافِعِ
+Q تَرَكَتْ وَظِيفَتَهَا مِنْ أَجْلِ ___. [السَّفَر] = Elle a quitté son emploi pour voyager. > السَّفَرِ / سَافَرَتْ / أَنَّ السَّفَرَ
+##
+الْخِدْمَة | le service
+هَلْ يُمْكِنُكَ أَنْ تُسْدِيَ لِي *خِدْمَةً~معروفا*؟ | Peux-tu me rendre un *service* ?
+O هَلْ يُمْكِنُكَ أَنْ تُسْدِيَ خِدْمَةً لِي؟
+جَلِيسَةُ الْأَطْفَال | la baby-sitter
+تَأْتِي *جَلِيسَةُ الْأَطْفَالِ~مربية الأطفال~حاضنة الأطفال~المربية* مَسَاءَ الْجُمُعَةِ. | La *baby-sitter* vient le vendredi soir.
+O تَأْتِي مَسَاءَ الْجُمُعَةِ جَلِيسَةُ الْأَطْفَالِ.
+التَّنْظِيف | le ménage, le nettoyage
+مَنْ سَاعَدَكِ فِي *التَّنْظِيفِ~الأعمال المنزلية~أعمال البيت~تنظيف البيت~تنظيف المنزل*؟ | Qui t'a aidée à faire le *ménage* ?
+الْبُسْتَانِيّ | le jardinier
+يَعْمَلُ *الْبُسْتَانِيُّ~الجنائني~الجنايني* فِي حَدِيقَةِ الْفُنْدُقِ. | Le *jardinier* travaille dans le jardin de l'hôtel.
+O يَعْمَلُ فِي حَدِيقَةِ الْفُنْدُقِ الْبُسْتَانِيُّ.
+الصِّيَانَة | l'entretien, la maintenance
+يَحْتَاجُ الْمِصْعَدُ إِلَى *صِيَانَةٍ*. | L'ascenseur a besoin d'*entretien*.
+O يَحْتَاجُ إِلَى صِيَانَةٍ الْمِصْعَدُ.
+الدَّرْسُ الْخُصُوصِيّ[الدُّرُوسُ الْخُصُوصِيَّةُ] | le cours particulier
+يُعْطِي أَخِي *دُرُوسًا خُصُوصِيَّةً~دروسا خاصة* فِي الْفِيزِيَاءِ. | Mon frère donne des *cours particuliers* de physique.
+O يُعْطِي دُرُوسًا خُصُوصِيَّةً فِي الْفِيزِيَاءِ أَخِي.
+O يُعْطِي أَخِي فِي الْفِيزِيَاءِ دُرُوسًا خُصُوصِيَّةً.
+O يُعْطِي دُرُوسًا خُصُوصِيَّةً أَخِي فِي الْفِيزِيَاءِ.
+O يُعْطِي فِي الْفِيزِيَاءِ أَخِي دُرُوسًا خُصُوصِيَّةً.
+O يُعْطِي فِي الْفِيزِيَاءِ دُرُوسًا خُصُوصِيَّةً أَخِي.
+الْمُتَطَوِّع | le bénévole
+يُوَزِّعُ *الْمُتَطَوِّعُونَ* الطَّعَامَ. | Les *bénévoles* distribuent la nourriture.
+الْجَمْعِيَّة | l'association
+تُسَاعِدُ هَذِهِ *الْجَمْعِيَّةُ* الْمُسِنِّينَ. | Cette *association* aide les personnes âgées.
+O تُسَاعِدُ الْمُسِنِّينَ هَذِهِ الْجَمْعِيَّةُ.
+O تُسَاعِدُ الْجَمْعِيَّةُ هَذِهِ الْمُسِنِّينَ.
+نَزَّهَ | promener
+*أُنَزِّهُ* كَلْبَ جَارَتِي كُلَّ مَسَاءٍ. | Je *promène* le chien de ma voisine tous les soirs.
+O أُنَزِّهُ كُلَّ مَسَاءٍ كَلْبَ جَارَتِي.
+الْمُسَاعَدَة | l'aide
+شُكْرًا جَزِيلًا عَلَى *مُسَاعَدَتِكَ*! | Merci beaucoup pour ton *aide* !
+### Avec qui, à qui, de quoi : مَعَ مَنْ, لِمَنْ, عَمَّ
+La préposition passe **devant** le mot interrogatif, et parfois se colle à lui.
+T| مَعَ مَنْ؟ | avec qui ?
+T| لِمَنْ؟ | à qui, pour qui ?
+T| عَمَّنْ؟ | de qui ? (parler de)
+T| مِمَّنْ؟ | de la part de qui ?
+T| عَمَّ, عَنْ مَاذَا؟ | de quoi ? (parler de)
+T| مِمَّ, مِنْ مَاذَا؟ | de quoi ? (peur, matière)
+T| فِيمَ؟ | à quoi ? (penser)
+T| بِمَ, بِمَاذَا؟ | avec quoi, à quoi ?
+! La question commence toujours par la préposition : on ne dit pas مَنْ تَتَكَلَّمُ مَعَ, mais **مَعَ مَنْ** تَتَكَلَّمُ؟
+E *مَعَ مَنْ* تَعْمَلُ؟ = Avec qui travailles-tu ?
+E *لِمَنْ* هَذِهِ الْأَدَوَاتُ؟ = À qui sont ces outils ?
+E *عَمَّ* تَتَكَلَّمُونَ؟ = De quoi parlez-vous ?
+Q ___ هَذَا الْمِفْتَاحُ؟ [à qui] = À qui est cette clé ? > لِمَنْ / مَعَ مَنْ / مَنْ
+Q ___ سَتَذْهَبُ إِلَى الْحَفْلَةِ؟ [avec qui] = Avec qui iras-tu à la fête ? > مَعَ مَنْ / لِمَنْ / مَاذَا
+Q ___ تَخَافُ؟ [de quoi] = De quoi as-tu peur ? > مِمَّ~مِنْ مَاذَا~مماذا / عَمَّ / لِمَ
+Q ___ تَبْحَثُ؟ [quoi, avec عَنْ] = Que cherches-tu ? > عَمَّ~عَنْ مَاذَا~عماذا / مِمَّ / بِمَ
+Q ___ تَسْكُنِينَ يَا لَيْلَى؟ [avec qui] = Avec qui habites-tu, Leïla ? > مَعَ مَنْ / مَنْ مَعَ / لِمَنْ
+Q ___ اشْتَرَيْتَ هَذِهِ الْهَدِيَّةَ؟ [pour qui] = Pour qui as-tu acheté ce cadeau ? > لِمَنِ / مِمَّنِ / مَنِ
+Q ___ تَكْتُبُ؟ بِالْقَلَمِ؟ [avec quoi] = Avec quoi écris-tu ? Au stylo ? > بِمَ~بِمَاذَا / عَمَّ / لِمَنْ
+Q ___ حَصَلْتَ عَلَى هَذَا الْخَبَرِ؟ [de qui, avec مِنْ] = De qui tiens-tu cette nouvelle ? > مِمَّنْ~مِنْ مَنْ / لِمَنْ / مَعَ مَنْ
+##
+اِسْتَفْسَرَ | se renseigner
+أَوَدُّ أَنْ *أَسْتَفْسِرَ~أستعلم~أسأل* عَنِ الْأَسْعَارِ. | Je voudrais me *renseigner* sur les prix.
+الْمَعْلُومَة[الْمَعْلُومَات] | l'information
+هَلْ عِنْدَكَ *مَعْلُومَاتٌ* أَكْثَرُ؟ | As-tu plus d'*informations* ?
+مُهْتَمٌّ بِـ | intéressé par
+أَنَا *مُهْتَمَّةٌ~مهتم* بِهَذِهِ الدَّوْرَةِ. | Je suis *intéressée* par cette formation.
+O أَنَا بِهَذِهِ الدَّوْرَةِ مُهْتَمَّةٌ.
+الشَّرْط[الشُّرُوط] | la condition
+مَا هِيَ *شُرُوطُ* التَّسْجِيلِ؟ | Quelles sont les *conditions* d'inscription ?
+تَطَلَّبَ | exiger, nécessiter
+هَذَا الْعَمَلُ *يَتَطَلَّبُ~يستلزم~يستدعي~يشترط* خِبْرَةً طَوِيلَةً. | Ce travail *exige* une longue expérience.
+الْحَدُّ الْأَدْنَى | le minimum
+*الْحَدُّ الْأَدْنَى* لِلْعُمْرِ ثَمَانِيَةَ عَشَرَ عَامًا. | L'âge *minimum* est de dix-huit ans.
+الْحَدُّ الْأَقْصَى | le maximum
+*الْحَدُّ الْأَقْصَى* عَشَرَةُ أَشْخَاصٍ. | Le *maximum* est de dix personnes.
+التَّفَاصِيل | les détails
+سَأُرْسِلُ لَكَ *التَّفَاصِيلَ* غَدًا. | Je t'enverrai les *détails* demain.
+O سَأُرْسِلُ التَّفَاصِيلَ لَكَ غَدًا.
+O سَأُرْسِلُ لَكَ غَدًا التَّفَاصِيلَ.
+O سَأُرْسِلُ غَدًا لَكَ التَّفَاصِيلَ.
+O سَأُرْسِلُ غَدًا التَّفَاصِيلَ لَكَ.
+O سَأُرْسِلُ التَّفَاصِيلَ غَدًا لَكَ.
+شَمِلَ | inclure, comprendre
+هَلْ *يَشْمَلُ~يتضمن* السِّعْرُ التَّأْمِينَ؟ | Le prix *inclut*-il l'assurance ?
+O هَلْ يَشْمَلُ التَّأْمِينَ السِّعْرُ؟
+O هَلِ السِّعْرُ يَشْمَلُ التَّأْمِينَ؟
+وَضَّحَ | préciser, éclaircir
+هَلْ يُمْكِنُكَ أَنْ *تُوَضِّحَ~تشرح~تحدد* فِكْرَتَكَ؟ | Peux-tu *préciser* ton idée ?
+### Cent, mille : مِئَةُ يُورُو, أَلْفُ يُورُو
+Après **مِئَةٌ** (100) et **أَلْفٌ** (1000), le nom compté est au **singulier** et finit en **-i**.
+T| 100 | مِئَةُ كِتَابٍ
+T| 200 | مِئَتَا كِتَابٍ
+T| 300 | ثَلَاثُمِئَةِ كِتَابٍ
+T| 1000 | أَلْفُ كِتَابٍ
+T| 2000 | أَلْفَا كِتَابٍ
+T| 3000 | ثَلَاثَةُ آلَافِ كِتَابٍ
+T| une année | سَنَةُ أَلْفَيْنِ وَخَمْسٍ وَعِشْرِينَ (2025)
+On lit de la plus grande valeur à la plus petite, avec **وَ** entre chaque partie ; seules les unités passent avant les dizaines.
+! Trois règles à retenir : 3 à 10, pluriel en -i ; 11 à 99, singulier en -an ; 100 et 1000, singulier en -i.
+E اِشْتَرَيْتُ الْهَاتِفَ *بِمِئَةِ* يُورُو. = J'ai acheté le téléphone cent euros.
+O اِشْتَرَيْتُ بِمِئَةِ يُورُو الْهَاتِفَ.
+E فِي الْقَرْيَةِ *أَلْفُ* شَخْصٍ. = Il y a mille habitants dans le village.
+E وُلِدَتْ سَنَةَ *أَلْفٍ* وَتِسْعِمِئَةٍ وَتِسْعِينَ. = Elle est née en 1990.
+Q عِنْدَهُ مِئَةُ ___. [كِتَاب] = Il a cent livres. > كِتَابٍ / كِتَابًا / كُتُبٍ
+Q هَذَا يُكَلِّفُ أَلْفَ ___. [دُولَار] = Ça coûte mille dollars. > دُولَارٍ / دُولَارَاتٍ / دُولَارًا
+Q فِي الصَّفِّ عِشْرُونَ ___. [طَالِب] = Il y a vingt étudiants dans la classe. > طَالِبًا / طُلَّابٍ / طَالِبٍ
+Q جَاءَ ثَلَاثَةُ ___. [رَجُل] = Trois hommes sont venus. > رِجَالٍ / رَجُلًا / رَجُلٍ
+Q فِي الْمَدْرَسَةِ ثَلَاثُمِئَةِ ___. [تِلْمِيذ] = Il y a trois cents élèves dans l'école. > تِلْمِيذٍ / تَلَامِيذَ / تِلْمِيذًا
+Q الْمَسَافَةُ ___ كِيلُومِتْرٍ. [200] = La distance est de deux cents kilomètres. > مِئَتَا / مِئَةٌ / مِئَاتُ
+Q ___ سَنَةٍ فَتْرَةٌ طَوِيلَةٌ. [1000] = Mille ans, c'est une longue période. > أَلْفُ / آلَافُ / مِئَةُ
+Q بِعْتُ السَّيَّارَةَ بِثَلَاثَةِ ___ يُورُو. [أَلْف] = J'ai vendu la voiture trois mille euros. > آلَافِ / أَلْفِ / أَلْفًا
+##
+آلَةُ التَّصْوِير~الْكَامِيرَا | l'appareil photo
+*آلَةُ تَصْوِيرِي~كَامِيرَتِي* قَدِيمَةٌ، لَكِنَّهَا مُمْتَازَةٌ. | Mon *appareil photo* est vieux, mais excellent.
+لَوْحَةُ الْمَفَاتِيح | le clavier
+لَا يُوجَدُ حَرْفُ الضَّادِ عَلَى *لَوْحَةِ الْمَفَاتِيحِ* هَذِهِ. | Il n'y a pas la lettre ḍâd sur ce *clavier*.
+آلَةُ الْخِيَاطَة | la machine à coudre
+وَرِثْتُ *آلَةَ الْخِيَاطَةِ~ماكينة الخياطة~مكنة الخياطة* مِنْ جَدَّتِي. | J'ai hérité la *machine à coudre* de ma grand-mère.
+O وَرِثْتُ مِنْ جَدَّتِي آلَةَ الْخِيَاطَةِ.
+الْأَدَاة[الْأَدَوَات] | l'outil
+يَبِيعُ جَدِّي *أَدَوَاتِهِ~عدته* الْقَدِيمَةَ. | Mon grand-père vend ses vieux *outils*.
+O يَبِيعُ أَدَوَاتِهِ الْقَدِيمَةَ جَدِّي.
+سَمَّاعَةُ الرَّأْس | le casque audio
+أَضَعُ *سَمَّاعَةَ الرَّأْسِ~السماعة~السماعات~سماعات الرأس~سماعات* عِنْدَمَا أَدْرُسُ. | Je mets un *casque* quand j'étudie.
+O أَضَعُ عِنْدَمَا أَدْرُسُ سَمَّاعَةَ الرَّأْسِ.
+التِّلْفَاز~التِّلِيفِزْيُون | la télévision
+أَطْفِئِ *التِّلْفَازَ~التِّلِيفِزْيُونَ~التلفزيون~التلفزة* مِنْ فَضْلِكَ. | Éteins la *télévision*, s'il te plaît.
+O أَطْفِئْ مِنْ فَضْلِكَ التِّلْفَازَ.
+الْمِذْيَاع~الرَّادْيُو | la radio
+كَانَ أَبِي يَسْتَمِعُ إِلَى *الْمِذْيَاعِ~الرَّادْيُو*. | Mon père écoutait la *radio*.
+O كَانَ يَسْتَمِعُ أَبِي إِلَى الْمِذْيَاعِ.
+O كَانَ يَسْتَمِعُ إِلَى الْمِذْيَاعِ أَبِي.
+O كَانَ أَبِي إِلَى الْمِذْيَاعِ يَسْتَمِعُ.
+سَاعَةُ الْيَد | la montre
+*سَاعَةُ يَدِي~ساعتي* لَا تَعْمَلُ. | Ma *montre* ne marche pas.
+الْمِقَصّ | les ciseaux
+هَذَا *الْمِقَصُّ* لَا يَقْطَعُ جَيِّدًا. | Ces *ciseaux* ne coupent pas bien.
+الْمُجَوْهَرَات | les bijoux
+تَضَعُ أُمِّي *مُجَوْهَرَاتِهَا~حليها~جواهرها* فِي عُلْبَةٍ. | Ma mère met ses *bijoux* dans une boîte.
+O تَضَعُ أُمِّي فِي عُلْبَةٍ مُجَوْهَرَاتِهَا.
+O تَضَعُ فِي عُلْبَةٍ أُمِّي مُجَوْهَرَاتِهَا.
+O تَضَعُ مُجَوْهَرَاتِهَا أُمِّي فِي عُلْبَةٍ.
+O تَضَعُ مُجَوْهَرَاتِهَا فِي عُلْبَةٍ أُمِّي.
+O تَضَعُ فِي عُلْبَةٍ مُجَوْهَرَاتِهَا أُمِّي.
+### Père et frère : أَبُوكَ, أَبَاكَ, أَبِيكَ
+**أَبٌ** (père) et **أَخٌ** (frère) changent de voyelle **longue** selon leur place, quand ils ont un complément.
+T| Sujet | أَبُو | أَبُوكَ فِي الْبَيْتِ | ton père est à la maison
+T| Objet d'un verbe | أَبَا | رَأَيْتُ أَبَاكَ | j'ai vu ton père
+T| Après une préposition ou un nom | أَبِي | مَعَ أَبِيكَ | avec ton père
+De même : أَخُوهُ, أَخَاهُ, أَخِيهِ.
+! Avec « mon », une seule forme pour tout : أَبِي (mon père), أَخِي (mon frère).
+E *أَبُوهُ* يَبِيعُ السَّيَّارَاتِ. = Son père vend des voitures.
+E هَلْ تَعْرِفُ *أَخَاهَا*؟ = Connais-tu son frère ?
+E هَذِهِ سَاعَةُ *أَبِيهِ*. = C'est la montre de son père.
+Q ___ مُحَامٍ مَشْهُورٌ. [أَب, son, à elle] = Son père est un avocat célèbre. > أَبُوهَا / أَبَاهَا / أَبِيهَا
+Q قَابَلْتُ ___ فِي السُّوقِ. [أَخ, ton, homme] = J'ai rencontré ton frère au marché. > أَخَاكَ / أَخُوكَ / أَخِيكَ
+Q سَافَرَتْ مَعَ ___. [أَخ, son, à elle] = Elle est partie en voyage avec son frère. > أَخِيهَا / أَخُوهَا / أَخَاهَا
+Q مَا اسْمُ ___؟ [أَب, ton, homme] = Comment s'appelle ton père ? > أَبِيكَ / أَبُوكَ / أَبَاكَ
+Q يُشْبِهُ الطِّفْلُ ___. [أَب, son, à lui] = L'enfant ressemble à son père. > أَبَاهُ / أَبُوهُ / أَبِيهِ
+Q ___ أَكْبَرُ مِنِّي. [أَخ, son, à lui] = Son frère est plus âgé que moi. > أَخُوهُ / أَخَاهُ / أَخِيهِ
+Q هَذَا ___ وَهَذِهِ أُمِّي. [أَب, mon] = Voici mon père et voici ma mère. > أَبِي / أَبُوكَ / أَبَاهُ
+Q هَلْ هَذِهِ سَيَّارَةُ ___؟ [أَخ, votre] = Est-ce la voiture de votre frère ? > أَخِيكُمْ / أَخُوكُمْ / أَخَاكُمْ

@@ -1,0 +1,214 @@
+##
+die Anzeige[die Anzeigen] | l'annonce
+Ich habe deine *Anzeige~Annonce* im Internet gesehen. | J'ai vu ton *annonce* sur Internet.
+O Ich habe im Internet deine Anzeige gesehen.
+die Website~die Webseite[die Websites] | le site web
+Auf dieser *Website~Webseite~Seite~Internetseite* findet man alles. | Sur ce *site web*, on trouve tout.
+gebraucht | d'occasion
+Wir haben ein *gebrauchtes* Sofa gekauft. | Nous avons acheté un canapé d'*occasion*.
+der Zustand[die Zustände] | l'état
+Das Fahrrad ist in gutem *Zustand*. | Le vélo est en bon *état*.
+verhandeln | négocier
+Über den Preis können wir *verhandeln*. | Nous pouvons *négocier* le prix.
+der Käufer[die Käufer] | l'acheteur
+Der *Käufer* holt den Schrank morgen ab. | L'*acheteur* vient chercher l'armoire demain.
+O Der Käufer holt morgen den Schrank ab.
+kontaktieren | contacter
+Sie können mich per E-Mail *kontaktieren*. | Vous pouvez me *contacter* par e-mail.
+die Beschreibung[die Beschreibungen] | la description
+Lies zuerst die *Beschreibung*! | Lis d'abord la *description* !
+O Lies die Beschreibung zuerst!
+das Bild[die Bilder] | l'image
+Das *Bild* ist ein bisschen dunkel. | L'*image* est un peu sombre.
+die Gelegenheit[die Gelegenheiten] | l'occasion
+Diese *Gelegenheit~Chance* kommt nicht zweimal. | Cette *occasion* ne se présentera pas deux fois.
+### Zu verkaufen, zu vermieten : le style des annonces
+Dans une annonce, on emploie **zu** + infinitif, on supprime souvent l'article et on met la terminaison sur l'adjectif.
+T| zu verkaufen | à vendre
+T| zu vermieten | à louer
+T| gebrauchtes Fahrrad | vélo d'occasion
+T| in gutem Zustand | en bon état
+T| günstig abzugeben | à céder à petit prix
+! Sans article, l'adjectif prend la terminaison de l'article : « gut**er** Zustand (der), gut**es** Bett (das), gut**e** Lage (die) ».
+E Wohnung *zu vermieten*, dritter Stock. = Appartement à louer, troisième étage.
+E Neues Sofa *zu verkaufen*. = Canapé neuf à vendre.
+E Suche *kleines* Zimmer im Zentrum. = Cherche petite chambre dans le centre.
+O Suche im Zentrum kleines Zimmer.
+Q Altes Klavier zu ___. [verkaufen] = Vieux piano à vendre. > verkaufen / verkauft / verkaufe
+Q Zimmer mit Balkon ___ vermieten. = Chambre avec balcon à louer. > zu / für / um
+Q ___ Auto zu verkaufen. [klein] = Petite voiture à vendre. > Kleines / Kleiner / Kleine
+Q Tisch in ___ Zustand. [gut] = Table en bon état. > gutem / guter / gutes
+Q ___ Lampe, fast neu. [schön] = Belle lampe, presque neuve. > Schöne / Schönes / Schöner
+Q Haus mit ___ Garten zu vermieten. [groß] = Maison avec grand jardin à louer. > großem / großer / großes
+Q Suche ___ Computer. [billig] = Cherche ordinateur bon marché. > billigen / billiger / billiges
+Q Das ist nicht leicht ___ finden. = Ce n'est pas facile à trouver. > zu / für / um
+##
+die Stelle{l'emploi}~der Job[die Stellen] | l'emploi, le poste
+Meine Tochter sucht eine *Stelle~Arbeit~Arbeitsstelle~Anstellung* in Hamburg. | Ma fille cherche un *emploi* à Hambourg.
+O Meine Tochter sucht in Hamburg eine Stelle.
+das Stellenangebot[die Stellenangebote] | l'offre d'emploi
+Dieses *Stellenangebot~Jobangebot* ist genau richtig für dich. | Cette *offre d'emploi* est exactement ce qu'il te faut.
+O Dieses Stellenangebot ist für dich genau richtig.
+sich bewerben um[bewirbt sich, hat sich beworben] | postuler à
+Sie *bewirbt sich um* eine neue Stelle. | Elle *postule à* un nouvel emploi.
+der Posten[die Posten] | le poste
+Der *Posten* des Direktors ist noch frei. | Le *poste* de directeur est encore libre.
+das Vorstellungsgespräch[die Vorstellungsgespräche] | l'entretien d'embauche
+Am Montag habe ich ein *Vorstellungsgespräch~Bewerbungsgespräch*. | Lundi, j'ai un *entretien d'embauche*.
+Vollzeit~in Vollzeit | à temps plein
+Seit Mai arbeitet er *Vollzeit~in Vollzeit*. | Il travaille *à temps plein* depuis mai.
+Teilzeit~in Teilzeit | à temps partiel
+Viele Eltern arbeiten *Teilzeit~in Teilzeit*. | Beaucoup de parents travaillent *à temps partiel*.
+arbeitslos | au chômage
+Mein Cousin ist seit sechs Monaten *arbeitslos~ohne Arbeit*. | Mon cousin est *au chômage* depuis six mois.
+O Mein Cousin ist arbeitslos seit sechs Monaten.
+der Bewerber[die Bewerber] | le candidat
+Es gibt mehr als fünfzig *Bewerber~Kandidaten*. | Il y a plus de cinquante *candidats*.
+das Studium | les études
+Nach dem *Studium* möchte sie ins Ausland. | Après ses *études*, elle veut partir à l'étranger.
+### Was für ein… ? quel genre de… ?
+**Was für ein** demande le type de chose. « Ein » s'accorde avec le nom ; au pluriel, « ein » disparaît.
+T| nominatif | Was für ein Job ist das?
+T| accusatif | Was für einen Job suchst du?
+T| féminin | Was für eine Stelle suchst du?
+T| pluriel | Was für Bücher liest du?
+T| choix précis | Welchen Job nimmst du?
+! « Für » ne commande pas l'accusatif ici : c'est le rôle du nom dans la phrase qui compte.
+E *Was für eine* Arbeit suchen Sie? = Quel genre de travail cherchez-vous ?
+E *Was für ein* Chef ist er? = Quel genre de chef est-ce ?
+E *Was für* Leute arbeiten hier? = Quel genre de personnes travaillent ici ?
+Q Was für ___ Computer hast du? [ein] = Quel genre d'ordinateur as-tu ? > einen / ein / einem
+Q Was ___ eine Ausbildung brauche ich? = Quel genre de formation me faut-il ? > für / von / mit
+Q Was für ___ Pullover möchtest du? [ein] = Quel genre de pull veux-tu ? > einen / ein / eine
+Q Was für ___ Firma ist das? [ein] = Quel genre d'entreprise est-ce ? > eine / ein / einen
+Q ___ Stelle ist besser, die erste oder die zweite? [quel] = Quel emploi est le mieux, le premier ou le deuxième ? > Welche / Was für / Welcher
+Q Was für ___ Buch liest du? [ein] = Quel genre de livre lis-tu ? > ein / einen / eine
+Q ___ Zug nehmen wir, den um acht? [quel] = Quel train prenons-nous, celui de huit heures ? > Welchen / Was für ein / Welcher
+Q Was für ___ kaufst du? [Schuh, pluriel] = Quel genre de chaussures achètes-tu ? > Schuhe / einen Schuhe / Schuhen
+##
+der Gefallen[die Gefallen] | le service (rendu)
+Kannst du mir einen *Gefallen* tun? | Tu peux me rendre un *service* ?
+der Babysitter[die Babysitter] | le baby-sitter
+Unser *Babysitter* kommt um sieben. | Notre *baby-sitter* arrive à sept heures.
+der Haushalt | le ménage (de la maison)
+Wir machen den *Haushalt~Hausputz* zusammen. | Nous faisons le *ménage* ensemble.
+O Wir machen zusammen den Haushalt.
+der Gärtner[die Gärtner] | le jardinier
+Der *Gärtner* schneidet die Bäume. | Le *jardinier* taille les arbres.
+basteln | bricoler
+Am Wochenende *bastelt~werkelt* mein Vater im Keller. | Le week-end, mon père *bricole* à la cave.
+O Am Wochenende bastelt im Keller mein Vater.
+die Nachhilfe | les cours particuliers
+Ich gebe zwei Schülern *Nachhilfe~Nachhilfeunterricht~Privatunterricht* in Mathe. | Je donne des *cours particuliers* de maths à deux élèves.
+O Ich gebe zwei Schülern in Mathe Nachhilfe.
+der Freiwillige[die Freiwilligen] | le bénévole
+Am Samstag helfen viele *Freiwillige~Ehrenamtliche*. | Samedi, beaucoup de *bénévoles* viennent aider.
+der Verein[die Vereine] | l'association
+Unser *Verein* hilft alten Menschen. | Notre *association* aide les personnes âgées.
+den Hund ausführen | promener le chien
+Wer kann heute *den Hund ausführen~mit dem Hund rausgehen~mit dem Hund spazieren gehen~mit dem Hund Gassi gehen~den Hund spazieren führen*? | Qui peut *promener le chien* aujourd'hui ?
+O Wer kann den Hund heute ausführen?
+die Hilfe | l'aide
+Ohne deine *Hilfe~Unterstützung* schaffe ich das nicht. | Sans ton *aide*, je n'y arriverai pas.
+### Le passif : wird repariert
+Le passif se forme avec **werden** + participe passé à la fin. On s'intéresse à l'action, pas à celui qui la fait.
+T| ich werde gefragt | on me demande
+T| das Auto wird repariert | on répare la voiture
+T| die Zimmer werden geputzt | on nettoie les chambres
+T| von + datif | vom Gärtner | par le jardinier
+T| au passé | das Haus wurde gebaut | la maison a été construite
+! « Er wird bezahlt » = on le paie. « Er wird bezahlen » (infinitif) = il paiera.
+E Hier *wird* Deutsch *gesprochen*. = Ici, on parle allemand.
+E Die Blumen *werden* jeden Tag *gegossen*. = Les fleurs sont arrosées tous les jours.
+E Der Kurs *wird* von Freiwilligen *organisiert*. = Le cours est organisé par des bénévoles.
+Q Die Wohnung ___ heute geputzt. [werden] = On nettoie l'appartement aujourd'hui. > wird / ist / werden
+Q Die Kinder ___ um vier abgeholt. [werden] = On vient chercher les enfants à quatre heures. > werden / wird / sind
+Q Das Fahrrad wird morgen ___. [reparieren] = Le vélo sera réparé demain. > repariert / reparieren / gerepariert
+Q Der Kuchen wird ___ Lina gemacht. = Le gâteau est fait par Lina. > von / bei / mit
+Q In Österreich wird Deutsch ___. [sprechen] = En Autriche, on parle allemand. > gesprochen / sprechen / gesprecht
+Q Wie ___ das Wort geschrieben? [werden] = Comment s'écrit ce mot ? > wird / werdet / ist
+Q Das Haus ___ 1950 gebaut. [werden, passé] = La maison a été construite en 1950. > wurde / wird / würde
+Q Wir ___ gut bezahlt. [werden] = Nous sommes bien payés. > werden / wird / worden
+##
+sich informieren | se renseigner
+Ich möchte mich über die Preise *informieren*. | Je voudrais me *renseigner* sur les prix.
+die Auskunft[die Auskünfte] | le renseignement
+Können Sie mir eine *Auskunft~Information* geben? | Pouvez-vous me donner un *renseignement* ?
+interessiert | intéressé
+Ich bin an der Wohnung sehr *interessiert*. | Je suis très *intéressé* par l'appartement.
+O Ich bin sehr an der Wohnung interessiert.
+O Ich bin sehr interessiert an der Wohnung.
+die Bedingung[die Bedingungen] | la condition
+Die *Bedingungen~Konditionen* stehen im Vertrag. | Les *conditions* figurent dans le contrat.
+verlangen | exiger
+Der Besitzer *verlangt~fordert* drei Monatsmieten Kaution. | Le propriétaire *exige* trois mois de loyer comme caution.
+mindestens | au minimum
+Man braucht *mindestens~wenigstens* zwei Jahre Erfahrung. | Il faut *au minimum* deux ans d'expérience.
+höchstens~maximal | au maximum
+In den Aufzug passen *höchstens~maximal* vier Personen. | Dans l'ascenseur, on tient à quatre *au maximum*.
+die Einzelheit~das Detail[die Einzelheiten] | le détail
+Die *Einzelheiten~Details* besprechen wir morgen. | Nous parlerons des *détails* demain.
+enthalten[enthält, hat enthalten] | inclure
+Der Preis *enthält~beinhaltet~umfasst* auch das Frühstück. | Le prix *inclut* aussi le petit déjeuner.
+O Der Preis enthält das Frühstück auch.
+die Voraussetzung[die Voraussetzungen] | la condition (préalable), le prérequis
+Gute Englischkenntnisse sind *Voraussetzung~erforderlich~notwendig~nötig*. | De bonnes connaissances d'anglais sont *requises*.
+### Damit : pour que
+**Damit** introduit un but quand les deux sujets sont différents. Le verbe va à la fin.
+T| même sujet | Ich lerne, um zu arbeiten. | j'apprends pour travailler
+T| deux sujets | Ich helfe dir, damit du fertig wirst. | je t'aide pour que tu finisses
+T| nom | für die Prüfung | pour l'examen
+T| zu + verbe-nom | zum Lesen | pour lire
+! « Damit » est suivi du présent de l'indicatif : l'allemand n'a pas besoin de subjonctif ici.
+E Ich rufe an, *damit* du Bescheid *weißt*. = J'appelle pour que tu sois au courant.
+E Sprich lauter, *damit* alle dich hören! = Parle plus fort, pour que tout le monde t'entende !
+E Ich brauche eine Brille *zum* Lesen. = J'ai besoin de lunettes pour lire.
+O Ich brauche zum Lesen eine Brille.
+Q Ich schreibe es auf, ___ du es nicht vergisst. [pour que] = Je le note pour que tu ne l'oublies pas. > damit / um / dass
+Q Er lernt Deutsch, ___ in Wien zu arbeiten. [pour] = Il apprend l'allemand pour travailler à Vienne. > um / damit / für
+Q Mach das Licht an, damit wir etwas ___. [sehen] = Allume la lumière pour que nous voyions quelque chose. > sehen / sieht / zu sehen
+Q Wir sparen ___ den Urlaub. [pour] = Nous économisons pour les vacances. > für / um / damit
+Q Ich gebe dir Geld, damit du Brot ___. [kaufen] = Je te donne de l'argent pour que tu achètes du pain. > kaufst / kaufen / zu kaufen
+Q Er geht früh ins Bett, um fit ___ sein. = Il se couche tôt pour être en forme. > zu / für / damit
+Q Leise, ___ das Baby nicht aufwacht! [pour que] = Doucement, pour que le bébé ne se réveille pas ! > damit / um / weil
+Q Das ist ein Messer ___ Brotschneiden. [pour] = C'est un couteau pour couper le pain. > zum / um / damit
+##
+die Kamera[die Kameras] | l'appareil photo
+Diese *Kamera~Fotokamera* macht sehr gute Fotos. | Cet *appareil photo* prend de très bonnes photos.
+die Tastatur[die Tastaturen] | le clavier
+Auf meiner *Tastatur* fehlt ein Buchstabe. | Il manque une lettre sur mon *clavier*.
+die Nähmaschine[die Nähmaschinen] | la machine à coudre
+Omas *Nähmaschine* funktioniert immer noch. | La *machine à coudre* de mamie marche toujours.
+das Werkzeug[die Werkzeuge] | l'outil
+Das *Werkzeug* liegt in der Garage. | Les *outils* sont dans le garage.
+der Helm[die Helme] | le casque (de protection)
+Beim Radfahren trage ich immer einen *Helm~Fahrradhelm*. | À vélo, je porte toujours un *casque*.
+der Fernseher[die Fernseher] | le téléviseur
+Der alte *Fernseher~Fernsehapparat* ist zu schwer. | Le vieux *téléviseur* est trop lourd.
+das Radio[die Radios] | la radio
+Beim Kochen höre ich *Radio*. | J'écoute la *radio* en cuisinant.
+die Uhr{la montre}~die Armbanduhr[die Uhren] | la montre
+Diese *Uhr~Armbanduhr* hat meinem Großvater gehört. | Cette *montre* appartenait à mon grand-père.
+die Schere[die Scheren] | les ciseaux
+Gib mir bitte die *Schere*! | Passe-moi les *ciseaux*, s'il te plaît !
+O Gib mir die Schere, bitte!
+das Schmuckstück[die Schmuckstücke] | le bijou
+Dieses *Schmuckstück* ist aus Gold. | Ce *bijou* est en or.
+### Les mots composés
+En allemand, on colle les noms. Le **dernier** mot donne le sens principal, le genre et le pluriel.
+T| der Tisch + die Lampe | die Tischlampe | la lampe de table
+T| die Küche + der Schrank | der Küchenschrank | le placard de cuisine
+T| nähen + die Maschine | die Nähmaschine | la machine à coudre
+T| der Geburtstag + s + die Karte | die Geburtstagskarte | la carte d'anniversaire
+! On ajoute parfois une lettre de liaison : -s-, -n-, -en- (« Wohnung**s**tür, Küche**n**uhr »).
+E *Die Haustür* ist offen. = La porte de la maison est ouverte.
+E Wo ist *der Autoschlüssel*? = Où est la clé de voiture ?
+E Ich trinke gern *Orangensaft*. = J'aime boire du jus d'orange.
+Q Wo steht ___ Küchentisch? [der, die, das] = Où est la table de cuisine ? > der / die / das
+Q ___ Taschenlampe ist kaputt. [der, die, das] = La lampe de poche est cassée. > Die / Der / Das
+Q ___ Kinderzimmer ist klein. [der, die, das] = La chambre d'enfant est petite. > Das / Der / Die
+Q Mach bitte die ___ zu! [Wohnung + Tür] = Ferme la porte de l'appartement, s'il te plaît ! > Wohnungstür / Türwohnung / Wohnungentür
+Q Ich schreibe Opa eine ___. [Geburtstag + Karte] = J'écris une carte d'anniversaire à papi. > Geburtstagskarte / Kartengeburtstag / Geburtstagekarte
+Q Heute gibt es ___. [Tomate + Suppe] = Aujourd'hui, il y a de la soupe à la tomate. > Tomatensuppe / Suppentomate / Tomatesuppe
+Q ___ Wörterbuch ist sehr praktisch. [der, die, das] = Le dictionnaire est très pratique. > Das / Die / Der
+Q Hast du den ___ gesehen? [Auto + Schlüssel] = Tu as vu la clé de voiture ? > Autoschlüssel / Schlüsselauto / Autosschlüssel

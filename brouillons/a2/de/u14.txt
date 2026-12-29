@@ -1,0 +1,207 @@
+##
+der Roman[die Romane] | le roman
+Dieser *Roman* hat achthundert Seiten. | Ce *roman* fait huit cents pages.
+die Komödie[die Komödien] | la comédie
+Heute Abend schauen wir eine *Komödie*. | Ce soir, nous regardons une *comédie*.
+der Krimi[die Krimis] | le film policier
+Am Sonntag läuft immer ein *Krimi~Kriminalfilm*. | Le dimanche, il y a toujours un *film policier*.
+die Science-Fiction | la science-fiction
+Mein Bruder liest nur *Science-Fiction~Sciencefiction*. | Mon frère ne lit que de la *science-fiction*.
+der Zeichentrickfilm[die Zeichentrickfilme] | le dessin animé
+Die Kleinen sehen einen *Zeichentrickfilm~Trickfilm~Animationsfilm*. | Les petits regardent un *dessin animé*.
+der Dokumentarfilm[die Dokumentarfilme] | le documentaire
+Der *Dokumentarfilm* über Wale war interessant. | Le *documentaire* sur les baleines était intéressant.
+die Serie[die Serien] | la série
+Diese *Serie* hat schon sechs Staffeln. | Cette *série* compte déjà six saisons.
+die Folge{l'épisode}[die Folgen] | l'épisode
+Nur noch eine *Folge~Episode*, dann schlafen wir! | Encore un *épisode* seulement, et on dort !
+das Märchen[die Märchen] | le conte
+Opa kennt viele alte *Märchen*. | Papi connaît beaucoup de vieux *contes*.
+das Gedicht[die Gedichte] | le poème
+In der Schule lernen wir ein *Gedicht*. | À l'école, nous apprenons un *poème*.
+### -chen et -lein : le petit
+**-chen** (et **-lein**) forme un diminutif. Le mot devient **neutre**, prend souvent un Umlaut et ne change pas au pluriel.
+T| die Katze | das Kätzchen | le chaton
+T| der Hund | das Hündchen | le petit chien
+T| das Haus | das Häuschen | la maisonnette
+T| das Buch | das Büchlein | le petit livre
+T| le e final tombe | die Tasse, das Tässchen | la petite tasse
+! « Das Mädchen » et « das Märchen » sont au départ des diminutifs : c'est pour cela qu'ils sont neutres.
+E *Das Kätzchen* schläft in meinem Schuh. = Le chaton dort dans ma chaussure.
+E Sie wohnen in einem *Häuschen* am See. = Ils habitent une petite maison au bord du lac.
+E Nimm noch *ein Stückchen* Kuchen! = Prends encore un petit morceau de gâteau !
+Q Im Garten steht ein ___. [Haus, petit] = Il y a une maisonnette dans le jardin. > Häuschen~Häuslein / Hauschen / Häusen
+Q ___ Hündchen ist süß. [der, die, das] = Le petit chien est mignon. > Das / Der / Die
+Q Unsere Katze hat fünf ___. [Katze, petit] = Notre chatte a cinq chatons. > Kätzchen~Kätzlein / Kätzchens / Katzchen
+Q Ein ___ singt am Fenster. [Vogel, petit] = Un petit oiseau chante à la fenêtre. > Vögelchen~Vöglein / Vogelchen / Vögeln
+Q Ich trinke noch ein ___ Kaffee. [Tasse, petit] = Je bois encore une petite tasse de café. > Tässchen~Tässlein / Tassechen / Tassen
+Q Kennst du ___ Mädchen mit dem Hut? [der, die, das] = Tu connais la fille au chapeau ? > das / die / den
+Q Warte ein ___! [bisschen] = Attends un peu ! > bisschen / bisschens / bissen
+Q Kennst du diese drei ___? [Märchen] = Tu connais ces trois contes ? > Märchen / Märchens / Märchener
+##
+die Figur[die Figuren] | le personnage
+Meine liebste *Figur* ist die Großmutter. | Mon *personnage* préféré est la grand-mère.
+der Held[die Helden] | le héros
+Am Ende rettet der *Held* die Stadt. | À la fin, le *héros* sauve la ville.
+der Schauspieler[die Schauspieler] | l'acteur
+Der *Schauspieler* spielt den König sehr gut. | L'*acteur* joue très bien le roi.
+der Regisseur[die Regisseure] | le réalisateur
+Der *Regisseur* hat zwei Preise gewonnen. | Le *réalisateur* a gagné deux prix.
+der Autor[die Autoren] | l'auteur
+Von diesem *Autor~Schriftsteller* habe ich alles gelesen. | J'ai tout lu de cet *auteur*.
+der König[die Könige] | le roi
+Der *König* lebt allein im Schloss. | Le *roi* vit seul dans le château.
+O Der König lebt im Schloss allein.
+die Königin[die Königinnen] | la reine
+Die *Königin* trägt ein goldenes Kleid. | La *reine* porte une robe dorée.
+der Dieb[die Diebe] | le voleur
+Der *Dieb~Einbrecher* ist durch das Fenster gekommen. | Le *voleur* est entré par la fenêtre.
+der Soldat[die Soldaten] | le soldat
+Die *Soldaten* kehren endlich nach Hause zurück. | Les *soldats* rentrent enfin chez eux.
+das Monster[die Monster] | le monstre
+Unter meinem Bett wohnt ein *Monster~Ungeheuer*. | Un *monstre* habite sous mon lit.
+### Le prétérit régulier : er machte
+Dans les récits écrits, on raconte au **prétérit**. Verbes réguliers : radical + **-te** + terminaison.
+T| ich machte | wir machten
+T| du machtest | ihr machtet
+T| er, sie machte | sie, Sie machten
+T| radical en -t, -d | er arbeitete, sie wartete
+T| à l'oral | ich habe gemacht (parfait)
+! « Ich » et « er » ont la même forme, sans -t final : « er mach**te** ».
+E Der König *lebte* in einem großen Schloss. = Le roi vivait dans un grand château.
+E Sie *wohnten* am Rand des Waldes. = Ils habitaient à la lisière de la forêt.
+E Der Junge *wartete* drei Tage. = Le garçon attendit trois jours.
+Q Die Königin ___ kein Wort. [sagen, prétérit] = La reine ne dit pas un mot. > sagte / sagt / gesagt
+Q Der Held ___ ans Fenster. [klopfen, prétérit] = Le héros frappa à la fenêtre. > klopfte / klopft / klopftet
+Q Die Kinder ___ im Wald. [spielen, prétérit] = Les enfants jouaient dans la forêt. > spielten / spielte / spielen
+Q Er ___ Tag und Nacht. [arbeiten, prétérit] = Il travaillait jour et nuit. > arbeitete / arbeitet / arbeitte
+Q Der Dieb ___ die Tür. [öffnen, prétérit] = Le voleur ouvrit la porte. > öffnete / öffnet / öffnen
+Q Wir ___ den Weg nicht. [kennen, prétérit] = Nous ne connaissions pas le chemin. > kannten / kennten / kannte
+Q Niemand ___ den Namen. [wissen, prétérit] = Personne ne savait le nom. > wusste / wisste / weiß
+Q Sie ___ laut. [lachen, prétérit, elle] = Elle rit très fort. > lachte / lacht / lachten
+##
+das Rätsel[die Rätsel] | l'énigme, le mystère
+Niemand kann das *Rätsel~Geheimnis* der alten Burg lösen. | Personne n'arrive à résoudre l'*énigme* du vieux château fort.
+töten | tuer
+Wer hat den Grafen *getötet~umgebracht~ermordet*? | Qui a *tué* le comte ?
+fliehen[ist geflohen] | s'échapper
+Der Gefangene ist in der Nacht *geflohen~entkommen~entflohen~ausgebrochen*. | Le prisonnier s'est *échappé* pendant la nuit.
+retten | sauver
+Der Hund hat das Kind *gerettet*. | Le chien a *sauvé* l'enfant.
+kämpfen | se battre
+Sie *kämpfen* für ihre Freiheit. | Ils se *battent* pour leur liberté.
+der Feind[die Feinde] | l'ennemi
+Am Ende wird der *Feind~Gegner* ein Freund. | À la fin, l'*ennemi* devient un ami.
+der Frieden | la paix
+Alle Menschen wünschen sich *Frieden*. | Tous les hommes souhaitent la *paix*.
+der Schatz{le trésor}[die Schätze] | le trésor
+Die Piraten suchen einen *Schatz*. | Les pirates cherchent un *trésor*.
+die Spur[die Spuren] | la trace, l'indice
+Die Polizei hat keine *Spur* gefunden. | La police n'a trouvé aucun *indice*.
+verschwinden[ist verschwunden] | disparaître
+Gestern ist ein Bild *verschwunden*. | Hier, un tableau a *disparu*.
+### Le prétérit irrégulier : er ging, sie sah
+Les verbes forts changent de voyelle au prétérit. « Ich » et « er » n'ont **aucune terminaison**.
+T| gehen | er ging | aller
+T| kommen | er kam | venir
+T| sehen | er sah | voir
+T| finden | er fand | trouver
+T| geben | er gab | donner
+T| nehmen, sprechen | er nahm, er sprach | prendre, parler
+! Terminaisons : ich ging, du ging**st**, er ging, wir ging**en**, ihr ging**t**, sie ging**en**.
+E Der Dieb *kam* durch die Tür. = Le voleur entra par la porte.
+E Sie *sahen* ein Licht im Wald. = Ils virent une lumière dans la forêt.
+O Sie sahen im Wald ein Licht.
+E Er *fand* den Schatz nie. = Il ne trouva jamais le trésor.
+O Er fand nie den Schatz.
+Q Eines Tages ___ ein Brief. [kommen, prétérit] = Un jour, une lettre arriva. > kam / kamt / kommte
+Q Das Mädchen ___ allein in den Wald. [gehen, prétérit] = La fille alla seule dans la forêt. > ging / gehte / gang
+Q Sie ___ einen alten Schlüssel. [finden, prétérit, ils] = Ils trouvèrent une vieille clé. > fanden / findeten / fand
+Q Der König ___ ihm Gold. [geben, prétérit] = Le roi lui donna de l'or. > gab / gebte / gibt
+Q Er ___ den Hut und ging. [nehmen, prétérit] = Il prit son chapeau et partit. > nahm / nehmte / nimmte
+Q Die Soldaten ___ das Feuer. [sehen, prétérit] = Les soldats virent le feu. > sahen / sah / sehten
+Q Der Held ___ kein Wort. [sprechen, prétérit] = Le héros ne disait pas un mot. > sprach / sprechte / spracht
+Q Es ___ einmal ein König. [sein, prétérit] = Il était une fois un roi. > war / hatte / ist
+##
+spannend | passionnant
+Das Buch ist von Anfang an *spannend~fesselnd*. | Le livre est *passionnant* dès le début.
+O Das Buch ist spannend von Anfang an.
+bewegend~rührend | émouvant
+Das Ende ist sehr *bewegend~rührend~ergreifend~berührend*. | La fin est très *émouvante*.
+Angst machen | faire peur
+Dieser Film kann Kindern *Angst machen~Angst einjagen*. | Ce film peut *faire peur* aux enfants.
+überraschend | surprenant
+Das Ergebnis ist wirklich *überraschend~erstaunlich*. | Le résultat est vraiment *surprenant*.
+die Ansicht~die Meinung[die Ansichten] | l'opinion
+Wir haben die gleiche *Ansicht~Meinung*. | Nous avons la même *opinion*.
+der Kritiker[die Kritiker] | le critique
+Die *Kritiker* mögen den Film nicht. | Les *critiques* n'aiment pas ce film.
+der Erfolg[die Erfolge] | le succès
+Das Stück hat großen *Erfolg*. | La pièce a un grand *succès*.
+überzeugen | convaincre
+Die Geschichte hat mich nicht *überzeugt*. | L'histoire ne m'a pas *convaincu*.
+der Zuschauer[die Zuschauer] | le spectateur
+Tausend *Zuschauer* waren im Theater. | Il y avait mille *spectateurs* au théâtre.
+wunderbar | merveilleux
+Was für ein *wunderbarer~wundervoller~herrlicher* Abend! | Quelle *merveilleuse* soirée !
+### Donner son avis : meiner Meinung nach
+Après **meiner Meinung nach**, le verbe vient tout de suite. Avec **ich finde, dass**, il va à la fin.
+T| Meiner Meinung nach ist er gut. | à mon avis, il est bon
+T| Ich finde, dass er gut ist. | je trouve qu'il est bon
+T| Ich finde ihn gut. | je le trouve bon
+T| Ich bin dafür, dagegen. | je suis pour, contre
+T| Das stimmt. Das stimmt nicht. | c'est vrai, c'est faux
+! « Être d'accord avec quelqu'un » : « Ich bin einverstanden » ou « Du hast recht ».
+E *Meiner Meinung nach* ist das Buch besser. = À mon avis, le livre est mieux.
+E Ich finde, *dass* sie recht hat. = Je trouve qu'elle a raison.
+E Ich bin *dagegen*! = Je suis contre !
+Q Meiner Meinung nach ___ der Film zu lang. [sein] = À mon avis, le film est trop long. > ist / sein / sind
+Q Ich finde, dass die Musik zu laut ___. [sein] = Je trouve que la musique est trop forte. > ist / sein / bist
+Q Wie ___ du den Schauspieler? [finden] = Comment trouves-tu l'acteur ? > findest / find / finden
+Q Da ___ du recht! [haben] = Là, tu as raison ! > hast / bist / habst
+Q Bist du dafür oder ___? [contre] = Tu es pour ou contre ? > dagegen / gegen / davon
+Q Das ___ nicht, er ist kein Dieb! [stimmen] = Ce n'est pas vrai, ce n'est pas un voleur ! > stimmt / stimmen / stimme
+Q ___ Meinung nach war das Ende schlecht. [mein] = À mon avis, la fin était mauvaise. > Meiner / Meine / Mein
+Q Ich finde ___ Regisseur sehr gut. [der] = Je trouve le réalisateur très bon. > den / der / dem
+##
+der Buchtitel[die Buchtitel] | le titre du livre
+Ich habe den *Buchtitel~Titel des Buches~Titel des Buchs~Titel vom Buch* vergessen. | J'ai oublié le *titre du livre*.
+die Zusammenfassung[die Zusammenfassungen] | le résumé
+Schreibt eine kurze *Zusammenfassung*! | Écrivez un court *résumé* !
+die Szene[die Szenen] | la scène
+Die letzte *Szene* habe ich nicht verstanden. | Je n'ai pas compris la dernière *scène*.
+handeln von | parler de (raconter)
+Der Roman *handelt von~erzählt von* zwei Schwestern. | Le roman *parle de* deux sœurs.
+stattfinden[hat stattgefunden] | avoir lieu
+Das Konzert wird im Park *stattfinden*. | Le concert va *avoir lieu* au parc.
+der Erzähler[die Erzähler] | le narrateur
+Der *Erzähler* ist ein alter Mann. | Le *narrateur* est un vieil homme.
+beschreiben[hat beschrieben] | décrire
+Kannst du die Figur kurz *beschreiben*? | Peux-tu *décrire* brièvement le personnage ?
+O Kannst du kurz die Figur beschreiben?
+übersetzen[hat übersetzt] | traduire
+Wer hat dieses Buch *übersetzt*? | Qui a *traduit* ce livre ?
+die Übersetzung[die Übersetzungen] | la traduction
+Die deutsche *Übersetzung* ist sehr gut. | La *traduction* allemande est très bonne.
+der Leser[die Leser] | le lecteur
+Der *Leser* erfährt alles erst am Ende. | Le *lecteur* n'apprend tout qu'à la fin.
+O Der Leser erfährt erst am Ende alles.
+### Bevor, während, bis, nachdem, als
+Ces mots relient deux moments. Le verbe conjugué va à la fin de la subordonnée.
+T| bevor | avant que, avant de | bevor ich schlafe
+T| während | pendant que | während er liest
+T| bis | jusqu'à ce que | bis du kommst
+T| nachdem + plus-que-parfait | après que | nachdem er gegessen hatte
+T| als | quand (une fois, passé) | als sie jung war
+! Si la subordonnée est en tête, le verbe principal suit la virgule : « Bevor ich schlafe, **lese** ich ».
+E *Bevor* ich schlafe, lese ich ein Kapitel. = Avant de dormir, je lis un chapitre.
+E *Während* er schläft, kommt der Dieb. = Pendant qu'il dort, le voleur arrive.
+E Warte, *bis* der Film zu Ende ist! = Attends que le film soit fini !
+Q ___ wir gehen, mach das Licht aus. [avant que] = Avant que nous partions, éteins la lumière. > Bevor / Vor / Während
+Q ___ du kochst, decke ich den Tisch. [pendant que] = Pendant que tu cuisines, je mets la table. > Während / Bis / Bevor
+Q Ich bleibe hier, ___ du fertig bist. [jusqu'à ce que] = Je reste ici jusqu'à ce que tu aies fini. > bis / bevor / während
+Q ___ ich ein Kind war, las Oma mir Märchen vor. [quand] = Quand j'étais enfant, mamie me lisait des contes. > Als / Wenn / Wann
+Q Bevor sie ins Kino gehen, ___ sie etwas. [essen] = Avant d'aller au cinéma, ils mangent quelque chose. > essen / esst / isst
+Q Nachdem er das Buch gelesen ___, sah er den Film. [haben] = Après avoir lu le livre, il a vu le film. > hatte / hat / war
+Q Während die Kinder ___, arbeite ich. [spielen] = Pendant que les enfants jouent, je travaille. > spielen / spielt / zu spielen
+Q Immer ___ ich traurig bin, lese ich. [quand] = Chaque fois que je suis triste, je lis. > wenn / als / wann

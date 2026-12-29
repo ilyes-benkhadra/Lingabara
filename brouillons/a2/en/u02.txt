@@ -1,0 +1,205 @@
+##
+the rent | le loyer
+The *rent* is too high for us. | Le *loyer* est trop élevé pour nous.
+rent | louer
+We want to *rent* a flat near the park. | Nous voulons *louer* un appartement près du parc.
+the owner~the landlord | le propriétaire
+The *owner~landlord~landlady* lives on the ground floor. | Le *propriétaire* habite au rez-de-chaussée.
+the tenant | le locataire
+The new *tenant* is very quiet. | Le nouveau *locataire* est très calme.
+the building | l'immeuble
+There are ten flats in our *building~apartment building~block of flats*. | Il y a dix appartements dans notre *immeuble*.
+the neighbourhood~the neighborhood~the area | le quartier
+This *neighbourhood~neighborhood~area~district* is safe at night. | Ce *quartier* est sûr la nuit.
+O This neighbourhood at night is safe.
+furnished | meublé
+I'm looking for a *furnished* room. | Je cherche une chambre *meublée*.
+the square metre~the square meter | le mètre carré
+The living room is twenty *square metres~square meters*. | Le salon fait vingt *mètres carrés*.
+the agency | l'agence
+The *agency* is closed on Saturdays. | L'*agence* est fermée le samedi.
+share a flat | vivre en colocation
+Many students *share a flat~share an apartment*. | Beaucoup d'étudiants *vivent en colocation*.
+### Have got : avoir, posséder
+En anglais britannique, **have got** s'emploie souvent à la place de « have » pour ce qu'on possède.
+T| + | I've got a car. | He's got a car.
+T| – | I haven't got a car. | He hasn't got a car.
+T| ? | Have you got a car? | Has he got a car?
+T| variante | Do you have a car? | I don't have a car.
+! Ne mélange pas les deux formes : « Have you **got**…? » ou « **Do** you have…? », jamais « Do you have got ». Au passé, on dit « had ».
+E The flat *has got* two bathrooms. = L'appartement a deux salles de bains.
+E We *haven't got* a garden. = Nous n'avons pas de jardin.
+E *Have* you *got* a pet? = Avez-vous un animal de compagnie ?
+Q She ___ got a new flat. [have] = Elle a un nouvel appartement. > has~'s / have / is
+Q ___ you got the key? [avoir] = Tu as la clé ? > Have / Do / Has
+Q We ___ got a balcony. [have, négatif] = Nous n'avons pas de balcon. > haven't~have not / don't / hasn't
+Q ___ the kitchen got a window? [have] = Est-ce que la cuisine a une fenêtre ? > Has / Have / Does
+Q They ___ got much money. [have, négatif] = Ils n'ont pas beaucoup d'argent. > haven't~have not / hasn't / don't
+Q Do you ___ a garage? [have] = Avez-vous un garage ? > have / have got / got
+Q My building ___ got six floors. [have] = Mon immeuble a six étages. > has / have / is
+Q Last year we ___ a small flat. [have, passé] = L'année dernière, nous avions un petit appartement. > had / had got / have
+##
+the stairs[au pluriel] | l'escalier
+The children ran down the *stairs~staircase*. | Les enfants ont descendu l'*escalier* en courant.
+the lift~the elevator | l'ascenseur
+The *lift~elevator* stops at every floor. | L'*ascenseur* s'arrête à tous les étages.
+the balcony | le balcon
+We have breakfast on the *balcony*. | Nous prenons le petit déjeuner sur le *balcon*.
+the terrace | la terrasse
+There is a table on the *terrace~patio*. | Il y a une table sur la *terrasse*.
+the ceiling | le plafond
+The *ceiling* is very low here. | Le *plafond* est très bas ici.
+O The ceiling here is very low.
+the wall | le mur
+I want to paint this *wall* green. | Je veux peindre ce *mur* en vert.
+the ground~the floor{le sol} | le sol
+The keys fell on the *ground~floor*. | Les clés sont tombées sur le *sol*.
+the corridor~the hallway | le couloir
+The bathroom is at the end of the *corridor~hallway~hall*. | La salle de bains est au bout du *couloir*.
+the cellar~the basement | la cave
+We keep our bikes in the *cellar~basement*. | Nous gardons nos vélos à la *cave*.
+the garage | le garage
+The car is not in the *garage*. | La voiture n'est pas dans le *garage*.
+### Situer : above, below, opposite, at the end of
+T| above, over | au-dessus de | above the door
+T| below | au-dessous de | below the window
+T| opposite | en face de | opposite the lift
+T| at the back of, at the end of | au fond de, au bout de | at the end of the street
+T| on the first floor | au premier étage
+T| in the corner | dans le coin
+! « Opposite » se construit **sans of** : « opposite the bank ». Mais « in front of » veut dire « devant », pas « en face ».
+E The mirror is *above* the table. = Le miroir est au-dessus de la table.
+E The kitchen is *opposite* the living room. = La cuisine est en face du salon.
+E We live *on* the third floor. = Nous habitons au troisième étage.
+Q There's a lamp ___ the table. [au-dessus de] = Il y a une lampe au-dessus de la table. > above~over / below / opposite
+Q The bank is ___ the station. [en face de] = La banque est en face de la gare. > opposite~across from / opposite of / above
+Q My room is ___ the second floor. = Ma chambre est au deuxième étage. > on / at / to
+Q The toilet is at the ___ of the corridor. = Les toilettes sont au bout du couloir. > end / finish / last
+Q The lamp is ___ the corner. = La lampe est dans le coin. > in / over / to
+Q They live in the flat ___ us. [au-dessous de] = Ils habitent l'appartement en dessous du nôtre. > below~under~beneath~underneath / opposite / above
+Q The garden is at the ___ of the house. = Le jardin est à l'arrière de la maison. > back / behind / after
+Q We stood in front ___ the lift. = Nous étions debout devant l'ascenseur. > of / to / at
+##
+the washing machine | le lave-linge
+Our *washing machine~washer* is very noisy. | Notre *lave-linge* est très bruyant.
+the oven | le four
+The chicken is still in the *oven*. | Le poulet est encore au *four*.
+O The chicken still is in the oven.
+the sink | l'évier, le lavabo
+Leave the cups in the *sink*. | Laisse les tasses dans l'*évier*.
+the mirror | le miroir
+She looks at herself in the *mirror*. | Elle se regarde dans le *miroir*.
+the shelf[the shelves] | l'étagère
+The dictionary is on the top *shelf*. | Le dictionnaire est sur l'*étagère* du haut.
+the carpet~the rug | le tapis
+The cat loves sleeping on this *carpet~rug*. | Le chat adore dormir sur ce *tapis*.
+the curtain | le rideau
+Can you open the *curtains*, please? | Tu peux ouvrir les *rideaux*, s'il te plaît ?
+O Can you please open the curtains?
+the heating | le chauffage
+Turn on the *heating*, I'm cold! | Allume le *chauffage*, j'ai froid !
+O Turn the heating on, I'm cold!
+the tap | le robinet
+Don't forget to turn off the *tap~faucet*. | N'oublie pas de fermer le *robinet*.
+O Don't forget to turn the tap off.
+the socket~the power socket | la prise (électrique)
+There's a *socket~power outlet~plug socket* behind the sofa. | Il y a une *prise* derrière le canapé.
+### Too et enough : trop, assez
+**Too** se met devant l'adjectif, **enough** se met **après** l'adjectif mais **devant** le nom.
+T| too + adjectif | too small | trop petit
+T| adjectif + enough | big enough | assez grand
+T| enough + nom | enough space | assez de place
+T| not … enough | not warm enough | pas assez chaud
+T| + to | too small to live in | trop petit pour y vivre
+! L'ordre change : « warm **enough** » mais « **enough** chairs ».
+E The kitchen is *too small* for a table. = La cuisine est trop petite pour une table.
+E Is the bed *big enough*? = Le lit est-il assez grand ?
+E We haven't got *enough shelves*. = Nous n'avons pas assez d'étagères.
+Q This room is ___ dark. [trop] = Cette pièce est trop sombre. > too / enough / too much
+Q The oven isn't ___. [chaud, assez] = Le four n'est pas assez chaud. > hot enough~warm enough / enough hot / too hot
+Q There aren't ___ chairs. [assez] = Il n'y a pas assez de chaises. > enough / too / very
+Q The rent is too high ___ us. = Le loyer est trop élevé pour nous. > for / to / of
+Q He's tall ___ to touch the ceiling. [assez] = Il est assez grand pour toucher le plafond. > enough / too / very
+Q It's too cold ___ eat outside. = Il fait trop froid pour manger dehors. > to / for / of
+Q Is there ___ space for the sofa? [assez] = Y a-t-il assez de place pour le canapé ? > enough / too / many
+Q The flat is ___ for five people. [petit, trop] = L'appartement est trop petit pour cinq personnes. > too small / small enough / enough small
+##
+noisy | bruyant
+The people upstairs are very *noisy~loud*. | Les gens du dessus sont très *bruyants*.
+bright | lumineux
+I like this flat because it's *bright~light*. | J'aime cet appartement parce qu'il est *lumineux*.
+dark | sombre
+The corridor is long and *dark*. | Le couloir est long et *sombre*.
+O The corridor is dark and long.
+modern | moderne
+My sister prefers *modern* furniture. | Ma sœur préfère les meubles *modernes*.
+comfortable | confortable
+This is the most *comfortable* armchair. | C'est le fauteuil le plus *confortable*.
+O This armchair is the most comfortable.
+narrow | étroit
+The street is too *narrow* for a bus. | La rue est trop *étroite* pour un bus.
+wide | large
+The bed is two metres *wide*. | Le lit fait deux mètres de *large*.
+the noise | le bruit
+Did you hear that *noise~sound*? | Tu as entendu ce *bruit* ?
+the view | la vue
+The *view* of the sea is wonderful. | La *vue* sur la mer est magnifique.
+ancient~old{ancien} | ancien, très vieux
+We visited an *ancient~old* temple in Greece. | Nous avons visité un temple *ancien* en Grèce.
+### Who, which, that, where : relier deux phrases
+Le pronom relatif reprend le nom qui précède.
+T| personne | who, that | the man who lives here
+T| chose | which, that | the house which has a red door
+T| lieu | where | the street where I live
+! « What » n'est jamais un relatif après un nom : on ne dit pas « the house what… ».
+E This is the woman *who* sold us the flat. = C'est la femme qui nous a vendu l'appartement.
+E I want a flat *which* has a balcony. = Je veux un appartement qui a un balcon.
+E That's the house *where* I grew up. = C'est la maison où j'ai grandi.
+Q The man ___ lives upstairs is Italian. [qui] = L'homme qui habite au-dessus est italien. > who~that / which / where
+Q This is the room ___ we sleep. [où] = Voici la pièce où nous dormons. > where / which / who
+Q I need a table ___ isn't too big. [qui] = J'ai besoin d'une table qui ne soit pas trop grande. > which~that / who / where
+Q The people ___ work here are nice. [qui] = Les gens qui travaillent ici sont gentils. > who~that / which / what
+Q That's the shop ___ I bought the lamp. [où] = C'est le magasin où j'ai acheté la lampe. > where / that / who
+Q It's a building ___ has no lift. [qui] = C'est un immeuble qui n'a pas d'ascenseur. > which~that / what / where
+Q Do you know the girl who ___ next door? [live] = Tu connais la fille qui habite à côté ? > lives / live / living
+Q The town ___ my parents live is by the sea. [où] = La ville où vivent mes parents est au bord de la mer. > where / which / that
+##
+the contract | le contrat
+Read the *contract~lease* before you sign it. | Lis le *contrat* avant de le signer.
+O Read it before you sign the contract.
+sign | signer
+Please *sign* at the bottom of the page. | Merci de *signer* au bas de la page.
+the deposit | la caution
+The *deposit* is two months' rent. | La *caution* est de deux mois de loyer.
+available~free{disponible} | disponible
+The flat is *available~free~vacant* from the first of May. | L'appartement est *disponible* à partir du premier mai.
+the move | le déménagement
+My friends helped me with the *move*. | Mes amis m'ont aidé pour le *déménagement*.
+the box~the cardboard box | le carton
+There are books in this *box~carton*. | Il y a des livres dans ce *carton*.
+move in | emménager
+We are going to *move in* next week. | Nous allons *emménager* la semaine prochaine.
+repair~fix | réparer
+Can you *repair~fix~mend* the washing machine? | Tu peux *réparer* le lave-linge ?
+the furniture[sans pluriel] | les meubles
+All this *furniture* is second-hand. | Tous ces *meubles* sont d'occasion.
+the bills | les factures (de la maison)
+The *bills* are not included in the rent. | Les *factures* ne sont pas comprises dans le loyer.
+### One, ones : pour ne pas répéter le nom
+**One** remplace un nom singulier, **ones** un nom pluriel.
+T| singulier | this one, the red one | celui-ci, le rouge
+T| pluriel | these ones, the big ones | ceux-ci, les grands
+T| question | Which one? Which ones? | lequel ? lesquels ?
+T| indéfini | I need one. | il m'en faut un
+! Avec un adjectif, il faut toujours « one » : on ne dit pas « I prefer the blue », mais « the blue **one** ».
+E I prefer the *white one*. = Je préfère la blanche.
+E Which *ones* do you want? = Lesquels veux-tu ?
+E Our old flat was bigger than this *one*. = Notre ancien appartement était plus grand que celui-ci.
+Q This sofa is nice, but that ___ is cheaper. [remplace sofa] = Ce canapé est beau, mais celui-là est moins cher. > one / ones / it
+Q I like the green curtains and the blue ___. [remplace curtains] = J'aime les rideaux verts et les bleus. > ones / one / them
+Q Which ___ is your key? = Laquelle est ta clé ? > one / ones / who
+Q Are there any boxes? We need big ___. [remplace boxes] = Y a-t-il des cartons ? Il nous en faut des grands. > ones / one / some
+Q My lamp is broken, I need a new ___. [remplace lamp] = Ma lampe est cassée, il m'en faut une neuve. > one / ones / it
+Q "Which shoes?" "The black ___." [remplace shoes] = « Quelles chaussures ? – Les noires. » > ones / one / shoe
+Q Have you got a pen? I need ___. = Tu as un stylo ? Il m'en faut un. > one / it / ones
+Q The first flat was better than the second ___. = Le premier appartement était mieux que le deuxième. > one / ones / it

@@ -1,0 +1,227 @@
+##
+el alumno | l'élève
+Hay veinticinco *alumnos~estudiantes* en mi clase. | Il y a vingt-cinq *élèves* dans ma classe.
+O Hay en mi clase veinticinco alumnos.
+la escuela primaria | l'école primaire
+Aprendí a leer en la *escuela primaria~primaria~escuela elemental*. | J'ai appris à lire à l'*école primaire*.
+O Aprendí en la escuela primaria a leer.
+el instituto | le lycée
+Mi hermano estudia en el *instituto~liceo* del barrio. | Mon frère étudie au *lycée* du quartier.
+la universidad | l'université
+Mi prima estudia medicina en la *universidad*. | Ma cousine étudie la médecine à l'*université*.
+O Mi prima estudia en la universidad medicina.
+la nota | la note
+Nora siempre saca buenas *notas~calificaciones*. | Nora a toujours de bonnes *notes*.
+los deberes | les devoirs
+Primero hago los *deberes* y después juego. | D'abord je fais mes *devoirs*, et ensuite je joue.
+O Primero hago los deberes y juego después.
+el título~el diploma | le diplôme
+Por fin tengo mi *título~diploma* de ingeniero. | J'ai enfin mon *diplôme* d'ingénieur.
+suspender{échouer, rater (un examen)} | rater (un examen)
+Mi hijo ha *suspendido~reprobado* el examen de inglés. | Mon fils a *raté* l'examen d'anglais.
+matricularse~inscribirse | s'inscrire
+Me *matriculé~inscribí~he matriculado~he inscrito* en un curso de inglés. | Je me suis *inscrit* à un cours d'anglais.
+el curso escolar | l'année scolaire
+El *curso escolar~año escolar~año académico~curso académico* empieza en septiembre. | L'*année scolaire* commence en septembre.
+O El curso escolar en septiembre empieza.
+### Situer dans sa vie : a los 18 años, al terminar
+T| a los seis años | à six ans
+T| en 2015 | en 2015
+T| cuando tenía diez años | quand j'avais dix ans
+T| al terminar la escuela | en finissant l'école, après l'école
+T| de niño, de joven | enfant, jeune
+T| dos años después | deux ans après
+**Al** + infinitif dit que deux actions ont lieu au même moment.
+! « À dix-huit ans » se dit « a **los** dieciocho años », avec l'article.
+E *A los* seis años empecé la escuela. = À six ans, j'ai commencé l'école.
+E *Al terminar* el instituto, me fui a Madrid. = En finissant le lycée, je suis parti à Madrid.
+E Aprobé el examen *en* 2020. = J'ai réussi l'examen en 2020.
+Q ___ los dieciocho años me fui de casa. = À dix-huit ans, je suis parti de chez moi. > A / En / Con
+Q ___ 2018 terminé la universidad. = En 2018, j'ai terminé l'université. > En / A / El
+Q Al ___ a España, no hablaba español. [llegar] = En arrivant en Espagne, je ne parlais pas espagnol. > llegar / llegué / llegando
+Q Cuando ___ quince años, cambié de instituto. [tener, yo] = Quand j'avais quinze ans, j'ai changé de lycée. > tenía / tuve / era
+Q Un año ___ encontré trabajo. [après] = Un an après, j'ai trouvé du travail. > después~más tarde / antes / luego de
+Q ___ joven, mi madre quería ser actriz. = Jeune, ma mère voulait être actrice. > De / A / En
+Q A ___ cinco años ya sabía leer. = À cinq ans, je savais déjà lire. > los / las / unos
+Q ___ salir del examen, llamé a mi padre. = En sortant de l'examen, j'ai appelé mon père. > Al / En / El
+##
+las matemáticas | les mathématiques
+Las *matemáticas* son difíciles para mí. | Les *mathématiques* sont difficiles pour moi.
+O Las matemáticas para mí son difíciles.
+la geografía | la géographie
+En clase de *geografía* aprendemos los países de África. | En cours de *géographie*, nous apprenons les pays d'Afrique.
+la ciencia | la science
+Mi asignatura favorita es *ciencias*. | Ma matière préférée, ce sont les *sciences*.
+la asignatura~la materia | la matière (scolaire)
+¿Qué *asignatura~materia* te gusta más? | Quelle *matière* préfères-tu ?
+la física | la physique
+El profesor de *física* explica muy bien. | Le professeur de *physique* explique très bien.
+la química | la chimie
+En el laboratorio de *química* huele mal. | Dans le laboratoire de *chimie*, ça sent mauvais.
+el derecho{le droit (études)} | le droit (études)
+Mi primo estudia *derecho* para ser abogado. | Mon cousin étudie le *droit* pour être avocat.
+la informática | l'informatique
+Con un título de *informática~computación* se encuentra trabajo. | Avec un diplôme d'*informatique*, on trouve du travail.
+el arte | l'art
+Me interesa mucho el *arte* moderno. | L'*art* moderne m'intéresse beaucoup.
+la literatura | la littérature
+Leemos una novela en clase de *literatura*. | Nous lisons un roman en cours de *littérature*.
+O Leemos en clase de literatura una novela.
+### Commencer à, arrêter de : empezar a, dejar de
+T| empezar a, ponerse a | commencer à
+T| aprender a | apprendre à
+T| ayudar a | aider à
+T| dejar de | arrêter de
+T| terminar de | finir de
+T| tratar de | essayer de
+Après ces prépositions, toujours l'infinitif.
+! Le sens de « dejar » dépend de « de » : « Dejo **de** fumar » (j'arrête de fumer), « Dejo el libro aquí » (je laisse le livre ici).
+E *Empecé a* estudiar español en 2022. = J'ai commencé à étudier l'espagnol en 2022.
+E Quiero *dejar de* fumar. = Je veux arrêter de fumer.
+E Mi hermana me *ayuda a* hacer los deberes. = Ma sœur m'aide à faire mes devoirs.
+Q Empezó ___ llover durante el examen. = Il a commencé à pleuvoir pendant l'examen. > a / de / en
+Q Dejé ___ estudiar física. = J'ai arrêté d'étudier la physique. > de / a / por
+Q Aprendemos ___ hablar en público. = Nous apprenons à parler en public. > a / de / en
+Q No he terminado ___ leer el libro. = Je n'ai pas fini de lire le livre. > de / a / en
+Q Karim ___ a trabajar a los veinte años. [empezar] = Karim a commencé à travailler à vingt ans. > empezó / empezaba / empieza
+Q Nora trata ___ entender el texto. = Nora essaie de comprendre le texte. > de / a / con
+Q ¿Me ayudas a ___ la lección? [entender] = Tu m'aides à comprendre la leçon ? > entender / entiendo / entendiendo
+Q Mi abuelo ___ de trabajar el año pasado. [dejar] = Mon grand-père a arrêté de travailler l'année dernière. > dejó / dejaba / deja
+##
+estudiar | étudier
+Lina *estudia* todas las tardes en la biblioteca. | Lina *étudie* tous les après-midi à la bibliothèque.
+O Lina estudia en la biblioteca todas las tardes.
+enseñar a leer | apprendre à lire (à quelqu'un)
+Mi abuela me *enseñó a leer~ha enseñado a leer*. | Ma grand-mère m'a *appris à lire*.
+repasar | réviser
+Tengo que *repasar~revisar* los verbos antes del examen. | Je dois *réviser* les verbes avant l'examen.
+O Tengo que repasar antes del examen los verbos.
+la página | la page
+Abrid el libro por la *página* veinte. | Ouvrez le livre à la *page* vingt.
+O Abrid por la página veinte el libro.
+el diccionario | le dictionnaire
+Busco las palabras en el *diccionario*. | Je cherche les mots dans le *dictionnaire*.
+O Busco en el diccionario las palabras.
+concentrarse | se concentrer
+No me puedo *concentrar* con tanto ruido. | Je ne peux pas me *concentrer* avec autant de bruit.
+el ejercicio | l'exercice
+Este *ejercicio* es demasiado fácil para mí. | Cet *exercice* est trop facile pour moi.
+O Este ejercicio para mí es demasiado fácil.
+corregir[corrige] | corriger
+El profesor *corrige* los exámenes el fin de semana. | Le professeur *corrige* les examens le week-end.
+O El profesor corrige el fin de semana los exámenes.
+el ejemplo | l'exemple
+¿Me puedes dar un *ejemplo*? | Tu peux me donner un *exemple* ?
+mejorar | améliorer
+Quiero *mejorar~perfeccionar* mi español este verano. | Je veux *améliorer* mon espagnol cet été.
+O Quiero este verano mejorar mi español.
+O Quiero mejorar este verano mi español.
+### Penser à, rêver de : pensar en, soñar con
+Beaucoup de verbes se construisent avec une préposition qu'il faut apprendre avec eux.
+T| pensar en | penser à
+T| soñar con | rêver de
+T| acordarse de | se souvenir de
+T| olvidarse de | oublier
+T| hablar de | parler de
+T| depender de | dépendre de
+T| casarse con | se marier avec
+! La préposition reste devant la question : « ¿**En** qué piensas? » (à quoi penses-tu ?).
+E *Pienso en* mis vacaciones. = Je pense à mes vacances.
+E Sara *sueña con* ser médica. = Sara rêve d'être médecin.
+E ¿*Te acuerdas de* tu primer profesor? = Te souviens-tu de ton premier professeur ?
+Q Pienso mucho ___ el examen. [à] = Je pense beaucoup à l'examen. > en / a / de
+Q Karim sueña ___ vivir en Argentina. [de] = Karim rêve de vivre en Argentine. > con / de / en
+Q No me acuerdo ___ su nombre. = Je ne me souviens pas de son nom. > de / en / a
+Q ¿___ qué piensas? = À quoi penses-tu ? > En / A / De
+Q La nota depende ___ los deberes. [préposition] = La note dépend des devoirs. > de / en / con
+Q Mi prima se casa ___ un inglés. = Ma cousine se marie avec un Anglais. > con / a / de
+Q Me ___ de hacer el ejercicio. [olvidar] = J'ai oublié de faire l'exercice. > olvidé~he olvidado / olvido a / olvidó
+Q Los alumnos hablan ___ las vacaciones. = Les élèves parlent des vacances. > de / en / con las
+##
+las prácticas | le stage
+Hago *prácticas* en un periódico. | Je fais un *stage* dans un journal.
+O Hago en un periódico prácticas.
+la experiencia | l'expérience
+No tengo mucha *experiencia*, pero aprendo rápido. | Je n'ai pas beaucoup d'*expérience*, mais j'apprends vite.
+la formación | la formation
+La *formación~capacitación* dura seis meses. | La *formation* dure six mois.
+contratar | embaucher
+La empresa va a *contratar~emplear* a tres personas. | L'entreprise va *embaucher* trois personnes.
+el sueldo~el salario | le salaire
+El trabajo es duro, pero el *sueldo~salario* es bueno. | Le travail est dur, mais le *salaire* est bon.
+el currículum | le CV
+Mandé mi *currículum~CV~currículo~currículum vitae~curriculum vitae* a diez empresas. | J'ai envoyé mon *CV* à dix entreprises.
+O Mandé a diez empresas mi currículum.
+la fábrica | l'usine
+Trabajé dos veranos en una *fábrica* de coches. | J'ai travaillé deux étés dans une *usine* de voitures.
+O Trabajé en una fábrica de coches dos veranos.
+el aprendiz | l'apprenti
+Empezó como *aprendiz* en una panadería. | Il a commencé comme *apprenti* dans une boulangerie.
+O Empezó en una panadería como aprendiz.
+el turno | l'équipe, le service (au travail)
+Esta semana trabajo en el *turno* de noche. | Cette semaine, je travaille dans l'*équipe* de nuit.
+la beca | la bourse (d'études)
+Con la *beca* pudo estudiar un año en Chile. | Avec la *bourse*, il a pu étudier un an au Chili.
+### Dire pourquoi : como, por eso, gracias a
+T| porque | parce que | No vine **porque** estaba enfermo.
+T| como | comme | **Como** estaba enfermo, no vine.
+T| por eso | c'est pour ça que | Estaba enfermo, **por eso** no vine.
+T| gracias a | grâce à | **Gracias a** la beca, pude estudiar.
+T| por | à cause de | Llegué tarde **por** el tráfico.
+**Como** se place toujours en tête de phrase quand il donne la cause.
+! « Como » (comme, puisque) n'a pas d'accent ; « ¿cómo? » (comment ?) en a un.
+E *Como* no tenía dinero, trabajaba los sábados. = Comme je n'avais pas d'argent, je travaillais le samedi.
+O Como no tenía dinero, los sábados trabajaba.
+E Hablo inglés, *por eso* me contrataron. = Je parle anglais, c'est pour ça qu'on m'a embauché.
+E Encontré trabajo *gracias a* mi tío. = J'ai trouvé du travail grâce à mon oncle.
+O Encontré gracias a mi tío trabajo.
+Q ___ era joven, no tenía experiencia. = Comme il était jeune, il n'avait pas d'expérience. > Como / Por eso / Porque de
+Q Estudió mucho, ___ aprobó. [c'est pour ça que] = Il a beaucoup étudié, c'est pour ça qu'il a réussi. > por eso~por ello / porque / como
+Q ___ a mi profesora, hablo bien español. = Grâce à ma professeure, je parle bien espagnol. > Gracias / Por / Como
+Q No salí ___ tenía que estudiar. [parce que] = Je ne suis pas sorti parce que je devais étudier. > porque~ya que / por eso / como que
+Q El tren llegó tarde ___ la nieve. [cause] = Le train est arrivé en retard à cause de la neige. > por~a causa de~debido a~por culpa de / para / porque
+Q ___ no funciona el ordenador, escribo a mano. = Comme l'ordinateur ne marche pas, j'écris à la main. > Como / Gracias a / Por eso
+Q Encontré el piso gracias ___ anuncio. [à + l'] = J'ai trouvé l'appartement grâce à l'annonce. > al / a / del
+Q Quería viajar, por ___ aprendí idiomas. = Je voulais voyager, c'est pour ça que j'ai appris des langues. > eso / esto que / que
+##
+el abogado | l'avocat
+Mi tía es *abogada* y trabaja mucho. | Ma tante est *avocate* et travaille beaucoup.
+el periodista | le journaliste
+El *periodista* escribe sobre deportes. | Le *journaliste* écrit sur le sport.
+el mecánico | le mécanicien
+El *mecánico* ha arreglado mi coche. | Le *mécanicien* a réparé ma voiture.
+el bombero | le pompier
+Los *bomberos* llegaron en cinco minutos. | Les *pompiers* sont arrivés en cinq minutes.
+O Los bomberos en cinco minutos llegaron.
+el agricultor | l'agriculteur
+Los *agricultores~campesinos~granjeros* se levantan antes del sol. | Les *agriculteurs* se lèvent avant le soleil.
+O Los agricultores antes del sol se levantan.
+el artista | l'artiste
+De joven quería ser *artista*. | Jeune, je voulais être *artiste*.
+el conductor{le conducteur, le chauffeur} | le chauffeur
+El *conductor~chófer~chofer* del autobús es muy amable. | Le *chauffeur* du bus est très gentil.
+el escritor | l'écrivain
+Gabriel García Márquez es un gran *escritor* colombiano. | Gabriel García Márquez est un grand *écrivain* colombien.
+el científico | le scientifique
+La *científica* trabaja en un laboratorio de Barcelona. | La *scientifique* travaille dans un laboratoire de Barcelone.
+el objetivo | l'objectif
+Mi *objetivo~meta~propósito* es trabajar en el extranjero. | Mon *objectif* est de travailler à l'étranger.
+### Vraiment très : -ísimo
+Pour insister, on ajoute **-ísimo** à l'adjectif ; s'il finit par une voyelle, elle tombe. Il s'accorde.
+T| difícil | dificilísimo | vraiment très difficile
+T| caro | carísimo, carísima | vraiment très cher
+T| interesante | interesantísimo | vraiment très intéressant
+T| mucho | muchísimo | énormément
+L'orthographe s'adapte pour garder le son : rico, **riquísimo** ; largo, **larguísimo** ; feliz, **felicísimo**.
+! On ne dit pas « muy carísimo » : c'est **muy caro** ou **carísimo**.
+E El examen fue *dificilísimo*. = L'examen a été vraiment très difficile.
+E Me gusta *muchísimo* mi trabajo. = J'aime énormément mon travail.
+E Esta paella está *riquísima*. = Cette paella est vraiment délicieuse.
+Q La universidad es ___. [grande + ísimo] = L'université est vraiment très grande. > grandísima / grandísimo / muy grandísima
+Q Los libros son ___. [caro + ísimo] = Les livres sont vraiment très chers. > carísimos / carísimas / carísimo
+Q El trabajo es ___. [fácil + ísimo] = Le travail est vraiment très facile. > facilísimo / facísimo / fácilisimo
+Q La reunión fue ___. [largo + ísimo] = La réunion a été vraiment très longue. > larguísima / largísima / larguísimo
+Q Gracias, me ayudaste ___. [mucho + ísimo] = Merci, tu m'as énormément aidé. > muchísimo / muchísima / muy muchísimo
+Q La tarta está ___. [rico + ísimo] = La tarte est vraiment délicieuse. > riquísima / ricísima / riquísimo
+Q Mi jefa es ___. [inteligente + ísimo] = Ma cheffe est vraiment très intelligente. > inteligentísima / inteligentísimo / inteligentisíma
+Q Hoy estoy ___. [cansado + ísimo, un hombre] = Aujourd'hui, je suis vraiment très fatigué. > cansadísimo / cansadísima / muy cansadísimo

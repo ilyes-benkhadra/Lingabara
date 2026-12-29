@@ -1,0 +1,211 @@
+##
+die Abteilung[die Abteilungen] | le rayon
+Die *Abteilung* für Spielzeug ist im zweiten Stock. | Le *rayon* des jouets est au deuxième étage.
+die Marke[die Marken] | la marque
+Diese *Marke* kenne ich nicht. | Je ne connais pas cette *marque*.
+das Schaufenster[die Schaufenster] | la vitrine
+Ich möchte den Rock aus dem *Schaufenster* anprobieren. | Je voudrais essayer la jupe de la *vitrine*.
+die Umkleidekabine[die Umkleidekabinen] | la cabine d'essayage
+Die *Umkleidekabinen~Umkleiden~Kabinen~Anprobekabinen* sind hinten rechts. | Les *cabines d'essayage* sont au fond à droite.
+O Die Umkleidekabinen sind rechts hinten.
+der Schlussverkauf | les soldes
+Im *Schlussverkauf~Ausverkauf~Sale* ist alles billiger. | Pendant les *soldes*, tout est moins cher.
+der Rabatt[die Rabatte] | la réduction
+Auf diese Jacke gibt es zwanzig Prozent *Rabatt~Ermäßigung~Nachlass~Preisnachlass*. | Il y a vingt pour cent de *réduction* sur cette veste.
+das Angebot[die Angebote] | l'offre, la promotion
+Die Äpfel sind diese Woche im *Angebot~Sonderangebot*. | Les pommes sont en *promotion* cette semaine.
+O Die Äpfel sind im Angebot diese Woche.
+die Münze[die Münzen] | la pièce (de monnaie)
+Hast du eine *Münze* für den Einkaufswagen? | Tu as une *pièce* pour le chariot ?
+der Geldbeutel~das Portemonnaie~die Geldbörse | le porte-monnaie
+Ich habe meinen *Geldbeutel* zu Hause vergessen. | J'ai oublié mon *porte-monnaie* à la maison.
+O Ich habe zu Hause meinen Geldbeutel vergessen.
+das Einkaufszentrum[die Einkaufszentren] | le centre commercial
+Das *Einkaufszentrum~Einkaufscenter~Shoppingcenter* ist sonntags geschlossen. | Le *centre commercial* est fermé le dimanche.
+### L'état : ist kaputt, ist geschlossen
+**Sein** + participe décrit un état, le résultat d'une action. Le participe ne change pas après « sein ».
+T| schließen | ist geschlossen | est fermé
+T| öffnen | ist geöffnet | est ouvert
+T| zerbrechen | ist zerbrochen | est cassé
+T| reservieren | ist reserviert | est réservé
+T| bezahlen | ist bezahlt | est payé
+! Devant un nom, le participe s'accorde comme un adjectif : « die geschlossene Tür ».
+E Das Geschäft *ist* sonntags *geschlossen*. = Le magasin est fermé le dimanche.
+E Die Rechnung *ist* schon *bezahlt*. = L'addition est déjà payée.
+E Alle Tische *sind reserviert*. = Toutes les tables sont réservées.
+Q Die Kasse ist noch nicht ___. [öffnen] = La caisse n'est pas encore ouverte. > geöffnet / öffnen / öffnet
+Q Der Spiegel ist ___. [zerbrechen] = Le miroir est cassé. > zerbrochen / zerbrecht / gezerbrochen
+Q Die Jacke ist schon ___. [verkaufen] = La veste est déjà vendue. > verkauft / geverkauft / verkaufen
+Q Das Licht ___ ausgeschaltet. [sein] = La lumière est éteinte. > ist / hat / haben
+Q Die Schuhe sind schmutzig und ___. [benutzen] = Les chaussures sont sales et usagées. > benutzt / gebenutzt / benutzen
+Q Diese Umkleidekabinen sind ___. [besetzen] = Ces cabines sont occupées. > besetzt / besetzen / gebesetzt
+Q Wir stehen vor der ___ Tür. [geschlossen] = Nous sommes devant la porte fermée. > geschlossenen / geschlossene / geschlossen
+Q Dein Hemd ist noch nicht ___. [waschen] = Ta chemise n'est pas encore lavée. > gewaschen / gewascht / waschen
+##
+funktionieren | fonctionner
+Mein neues Handy *funktioniert~geht* nicht mehr. | Mon nouveau portable ne *fonctionne* plus.
+der Fleck[die Flecken] | la tache
+Auf dem Hemd ist ein *Fleck*. | Il y a une *tache* sur la chemise.
+das Loch[die Löcher] | le trou
+Diese Socken haben ein *Loch*. | Ces chaussettes ont un *trou*.
+der Bildschirm[die Bildschirme] | l'écran
+Der *Bildschirm* ist gestern kaputtgegangen. | L'*écran* s'est cassé hier.
+der Knopf[die Knöpfe] | le bouton
+An meinem Mantel fehlt ein *Knopf*. | Il manque un *bouton* à mon manteau.
+die Batterie[die Batterien] | la pile
+Die Uhr braucht eine neue *Batterie*. | L'horloge a besoin d'une nouvelle *pile*.
+der Automat[die Automaten] | le distributeur automatique
+Der *Automat* nimmt keine Scheine. | Le *distributeur automatique* n'accepte pas les billets.
+der Mangel[die Mängel] | le défaut (d'un article)
+Der Stuhl hat einen kleinen *Mangel~Fehler~Defekt*. | La chaise a un petit *défaut*.
+das Ladegerät[die Ladegeräte] | le chargeur
+In der Schachtel war kein *Ladegerät*. | Il n'y avait pas de *chargeur* dans la boîte.
+das Kabel[die Kabel] | le câble
+Das *Kabel* ist viel zu kurz. | Le *câble* est beaucoup trop court.
+### L'adjectif au datif : mit einem kleinen Fehler
+Au datif, c'est très simple : après un article ou un possessif, l'adjectif prend toujours **-en**.
+T| masculin | mit dem alten Mantel | mit einem alten Mantel
+T| féminin | mit der neuen Jacke | mit einer neuen Jacke
+T| neutre | mit dem weißen Hemd | mit einem weißen Hemd
+T| pluriel | mit den neuen Schuhen | mit meinen neuen Schuhen
+! Sans article, l'adjectif montre le cas lui-même : « mit großem Hunger, mit warmer Milch ».
+E Ich komme mit einem *kleinen* Problem. = Je viens avec un petit problème.
+E Sie steht vor dem *großen* Spiegel. = Elle est devant le grand miroir.
+E Er spricht mit einer *netten* Verkäuferin. = Il parle avec une vendeuse sympathique.
+Q Die Frau mit der ___ Tasche ist meine Tante. [rot] = La femme au sac rouge est ma tante. > roten / rote / roter
+Q Ich zahle mit einem ___ Schein. [groß] = Je paie avec un gros billet. > großen / großem / großer
+Q In diesem ___ Geschäft gibt es alles. [klein] = Dans ce petit magasin, il y a de tout. > kleinen / kleine / kleinem
+Q Er hilft einem ___ Mann. [alt] = Il aide un vieil homme. > alten / altem / alter
+Q Was machst du mit den ___ Schuhen? [kaputt] = Que fais-tu des chaussures abîmées ? > kaputten / kaputte / kaputter
+Q Das Kabel liegt in der ___ Schachtel. [blau] = Le câble est dans la boîte bleue. > blauen / blaue / blauer
+Q Sie geht mit ihrem ___ Bruder einkaufen. [jung, plus] = Elle fait les courses avec son petit frère. > jüngeren / jüngerem / jüngerer
+Q Wir wohnen in einem ___ Haus. [modern] = Nous habitons dans une maison moderne. > modernen / modernem / modernes
+##
+zurückgeben[gibt zurück, hat zurückgegeben] | rendre
+Ich möchte diese Jacke *zurückgeben*. | Je voudrais *rendre* cette veste.
+die Garantie[die Garantien] | la garantie
+Auf das Gerät gibt es zwei Jahre *Garantie*. | L'appareil a deux ans de *garantie*.
+das Gerät[die Geräte] | l'appareil
+Dieses *Gerät* ist ganz leise. | Cet *appareil* est très silencieux.
+sich beschweren | se plaindre
+Ein Kunde hat sich über den Service *beschwert~beklagt*. | Un client s'est *plaint* du service.
+umtauschen | échanger
+Kann ich das Hemd *umtauschen*? | Je peux *échanger* la chemise ?
+der Filialleiter[die Filialleiter] | le responsable du magasin
+Ich möchte mit dem *Filialleiter~Geschäftsführer~Geschäftsleiter* sprechen. | Je voudrais parler au *responsable du magasin*.
+liefern | livrer
+Wir *liefern* das Sofa am Donnerstag. | Nous *livrons* le canapé jeudi.
+O Wir liefern am Donnerstag das Sofa.
+die Lieferung[die Lieferungen] | la livraison
+Die *Lieferung* ist ab fünfzig Euro kostenlos. | La *livraison* est gratuite à partir de cinquante euros.
+O Die Lieferung ist kostenlos ab fünfzig Euro.
+die Rückgabe | le retour (d'un article)
+Eine *Rückgabe* ist nur mit Kassenzettel möglich. | Un *retour* n'est possible qu'avec le ticket de caisse.
+O Eine Rückgabe ist nur möglich mit Kassenzettel.
+enttäuscht | déçu
+Ich bin von der Qualität *enttäuscht*. | Je suis *déçu* de la qualité.
+O Ich bin enttäuscht von der Qualität.
+### Etwas Neues, nichts Schönes
+Après **etwas, nichts, viel, wenig**, l'adjectif devient un nom neutre : majuscule et **-es**. Après **alles**, il prend **-e**.
+T| etwas Neues | quelque chose de nouveau
+T| nichts Besonderes | rien de spécial
+T| etwas Billigeres | quelque chose de moins cher
+T| viel Gutes | beaucoup de bonnes choses
+T| alles Gute! | tous mes vœux !
+! « Anderes » garde souvent la minuscule : « etwas anderes » (autre chose).
+E Haben Sie etwas *Billigeres*? = Avez-vous quelque chose de moins cher ?
+E Ich habe nichts *Schönes* gefunden. = Je n'ai rien trouvé de beau.
+E *Alles Gute* zum Geburtstag! = Joyeux anniversaire !
+Q Gibt es etwas ___? [neu] = Y a-t-il quelque chose de nouveau ? > Neues / Neue / Neuen
+Q Ich möchte etwas ___ trinken. [warm] = Je voudrais boire quelque chose de chaud. > Warmes / Warme / Warmen
+Q Das ist nichts ___. [besonder] = Ce n'est rien de spécial. > Besonderes / Besondere / Besonderer
+Q Ich wünsche dir alles ___! [gut] = Je te souhaite plein de bonnes choses ! > Gute / Gutes / Guten
+Q Hast du etwas ___ zu essen? [süß] = Tu as quelque chose de sucré à manger ? > Süßes / Süße / süß
+Q Sie suchen etwas ___. [groß, plus] = Ils cherchent quelque chose de plus grand. > Größeres / Größere / Größer
+Q Im Urlaub haben wir viel ___ gesehen. [schön] = En vacances, nous avons vu beaucoup de belles choses. > Schönes / Schöne / Schönen
+Q Heute ist nichts ___ passiert. [schlimm] = Aujourd'hui, il ne s'est rien passé de grave. > Schlimmes / Schlimme / Schlimmer
+##
+die Baumwolle | le coton
+Das T-Shirt ist aus *Baumwolle*. | Le tee-shirt est en *coton*.
+das Leder | le cuir
+Schuhe aus *Leder* halten länger. | Les chaussures en *cuir* durent plus longtemps.
+die Wolle | la laine
+Dieser Pullover aus *Wolle* ist sehr warm. | Ce pull en *laine* est très chaud.
+das Holz | le bois
+Ich mag Spielzeug aus *Holz*. | J'aime les jouets en *bois*.
+das Plastik~der Kunststoff | le plastique
+Wir kaufen keine Tüten aus *Plastik~Kunststoff* mehr. | Nous n'achetons plus de sacs en *plastique*.
+O Wir kaufen keine Tüten mehr aus Plastik.
+die Hosentasche[die Hosentaschen] | la poche (de pantalon)
+Der Schlüssel ist in deiner *Hosentasche*. | La clé est dans la *poche* de ton pantalon.
+der Ärmel[die Ärmel] | la manche
+Die *Ärmel* sind mir zu lang. | Les *manches* sont trop longues pour moi.
+der Gürtel[die Gürtel] | la ceinture
+Ohne *Gürtel* rutscht die Hose. | Sans *ceinture*, le pantalon glisse.
+die Krawatte[die Krawatten] | la cravate
+Mein Vater trägt nur auf Hochzeiten eine *Krawatte*. | Mon père ne met une *cravate* qu'aux mariages.
+O Mein Vater trägt eine Krawatte nur auf Hochzeiten.
+das Gold | l'or
+Der Ring ist nicht aus *Gold*. | La bague n'est pas en *or*.
+### Meiner, deine, keins : le mien, aucun
+Sans nom, le possessif prend la terminaison de **der, die, das** : -er, -e, -(e)s. C'est pareil pour **einer** et **keiner**.
+T| masculin | der Mantel | meiner, deiner, keiner
+T| féminin | die Tasche | meine, deine, keine
+T| neutre | das Hemd | meins, deins, keins
+T| pluriel | die Schuhe | meine, deine, keine
+T| accusatif masculin | den Mantel | meinen, einen, keinen
+! « Einer von uns » = l'un de nous. « Keiner weiß es » = personne ne le sait.
+E Ist das dein Mantel? Ja, das ist *meiner*. = C'est ton manteau ? Oui, c'est le mien.
+E Mein Hemd ist weiß, *deins* ist blau. = Ma chemise est blanche, la tienne est bleue.
+E Ich suche einen Gürtel, aber ich finde *keinen*. = Je cherche une ceinture, mais je n'en trouve aucune.
+Q Ist das deine Tasche? Nein, das ist nicht ___. [mein] = C'est ton sac ? Non, ce n'est pas le mien. > meine / meiner / mein
+Q Wessen Buch ist das? Das ist ___. [mein] = À qui est ce livre ? C'est le mien. > meins~meines / mein / meiner
+Q Sein Pullover ist rot, ___ ist grün. [ihr] = Son pull (à lui) est rouge, le sien (à elle) est vert. > ihrer / ihre / ihr
+Q Hast du einen Stift? Ja, hier ist ___. [ein] = Tu as un crayon ? Oui, en voici un. > einer / ein / eins
+Q ___ von uns hat genug Geld. [kein] = Aucun de nous n'a assez d'argent. > Keiner / Kein / Keinen
+Q Meine Schuhe sind alt, ___ sind neu. [dein] = Mes chaussures sont vieilles, les tiennes sont neuves. > deine / deiner / deinen
+Q Du hast ein Auto, wir haben ___. [kein] = Tu as une voiture, nous n'en avons pas. > keins~keines / kein / keinen
+Q Ich brauche einen Koffer. Leihst du mir ___? [dein] = J'ai besoin d'une valise. Tu me prêtes la tienne ? > deinen / deiner / deins
+##
+das Konto[die Konten] | le compte (en banque)
+Ich habe ein *Konto~Bankkonto* bei dieser Bank. | J'ai un *compte* dans cette banque.
+O Ich habe bei dieser Bank ein Konto.
+leihen[hat geliehen] | prêter
+Kannst du mir zwanzig Euro *leihen~borgen~ausleihen*? | Tu peux me *prêter* vingt euros ?
+sich leihen~ausleihen | emprunter
+Ich habe mir das Auto meines Bruders *geliehen~ausgeliehen~geborgt*. | J'ai *emprunté* la voiture de mon frère.
+ausgeben[gibt aus, hat ausgegeben] | dépenser
+Diesen Monat haben wir zu viel *ausgegeben*. | Ce mois-ci, nous avons trop *dépensé*.
+sparen | économiser
+Ich *spare* für ein neues Fahrrad. | J'*économise* pour un nouveau vélo.
+der Geldautomat[die Geldautomaten] | le distributeur (de billets)
+Gibt es hier einen *Geldautomaten~Bankautomaten*? | Y a-t-il un *distributeur* ici ?
+O Gibt es einen Geldautomaten hier?
+abheben[hat abgehoben] | retirer (de l'argent)
+Ich muss noch Geld *abheben*. | Je dois encore *retirer* de l'argent.
+der Schein~der Geldschein[die Scheine] | le billet (de banque)
+Ich habe nur einen *Schein*, kein Kleingeld. | Je n'ai qu'un *billet*, pas de monnaie.
+die Schulden[au pluriel] | les dettes
+Endlich habe ich keine *Schulden* mehr. | Enfin, je n'ai plus de *dettes*.
+bar | en espèces
+Zahlen Sie *bar~in bar* oder mit Karte? | Vous payez *en espèces* ou par carte ?
+O Zahlen Sie mit Karte oder bar?
+### Zu + infinitif
+Après beaucoup de verbes et d'expressions, l'infinitif est précédé de **zu** et se place à la fin.
+T| versuchen, vergessen | essayer de, oublier de
+T| anfangen, aufhören | commencer à, arrêter de
+T| Lust haben, Zeit haben | avoir envie de, le temps de
+T| Es ist schwer, … zu … | il est difficile de…
+T| sans zu | können, müssen, wollen, gehen, lassen
+! Après un verbe de modalité, jamais de **zu** : « Ich muss sparen ».
+E Ich versuche, weniger Geld *auszugeben*. = J'essaie de dépenser moins d'argent.
+E Er hat vergessen, die Miete *zu zahlen*. = Il a oublié de payer le loyer.
+E Hast du Lust, ins Kino *zu gehen*? = Tu as envie d'aller au cinéma ?
+Q Es ist wichtig, Geld ___. [sparen] = Il est important d'économiser de l'argent. > zu sparen / sparen / sparen zu
+Q Ich will heute nichts ___. [kaufen] = Je ne veux rien acheter aujourd'hui. > kaufen / zu kaufen / gekauft
+Q Wir haben keine Zeit, die Jacke ___. [umtauschen] = Nous n'avons pas le temps d'échanger la veste. > umzutauschen / zu umtauschen / umtauschen
+Q Sie hat angefangen ___. [weinen] = Elle a commencé à pleurer. > zu weinen / weinen / geweint
+Q Vergiss nicht, deine Karte ___. [mitnehmen] = N'oublie pas de prendre ta carte. > mitzunehmen / mitnehmen / zu mitnehmen
+Q Er kann sehr gut ___. [handeln] = Il sait très bien marchander. > handeln / zu handeln / gehandelt
+Q Hör auf, so viel zu ___! [arbeiten] = Arrête de travailler autant ! > arbeiten / arbeite / gearbeitet
+Q Es ist schwer, Nein ___. [sagen] = Il est difficile de dire non. > zu sagen / sagen / gesagt

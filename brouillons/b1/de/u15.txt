@@ -1,0 +1,211 @@
+##
+der Stadtrand[die Stadtränder] | la périphérie
+Am *Stadtrand~Rand der Stadt* sind die Mieten noch bezahlbar. | En *périphérie*, les loyers sont encore abordables.
+der Vorort[die Vororte] | la banlieue
+Jeden Morgen fahren Tausende aus den *Vororten~Vorstädten* in die Stadt. | Chaque matin, des milliers de personnes viennent de la *banlieue* en ville.
+der Hafen[die Häfen] | le port
+Am *Hafen* riecht es nach Fisch und Benzin. | Au *port*, ça sent le poisson et l'essence.
+die Altstadt[die Altstädte] | la vieille ville
+Autos dürfen nicht in die *Altstadt* fahren. | Les voitures n'ont pas le droit d'entrer dans la *vieille ville*.
+O Autos dürfen in die Altstadt nicht fahren.
+lebendig | vivant, animé
+Unser Viertel ist abends besonders *lebendig~belebt~lebhaft*. | Notre quartier est particulièrement *animé* le soir.
+O Unser Viertel ist besonders lebendig abends.
+O Unser Viertel ist besonders abends lebendig.
+der Einwohner[die Einwohner] | l'habitant
+Die Stadt hat ungefähr so viele *Einwohner~Bewohner* wie Lyon. | La ville a à peu près autant d'*habitants* que Lyon.
+die Fußgängerzone[die Fußgängerzonen] | la zone piétonne
+In der *Fußgängerzone* spielen im Sommer viele Straßenmusiker. | L'été, beaucoup de musiciens de rue jouent dans la *zone piétonne*.
+das Hochhaus[die Hochhäuser] | la tour, le gratte-ciel
+Vom zwanzigsten Stock des *Hochhauses* sieht man die Alpen. | Du vingtième étage de la *tour*, on voit les Alpes.
+heruntergekommen | délabré
+Früher war diese Gegend *heruntergekommen~verfallen~verwahrlost*, heute ist sie schick. | Autrefois, ce coin était *délabré*, aujourd'hui il est chic.
+die Gegend[die Gegenden] | le coin, la région
+Kennen Sie sich in dieser *Gegend~Ecke* aus? | Vous connaissez bien ce *coin* ?
+### Où : wo, in dem, wohin
+Pour relier un lieu à une phrase : **wo** convient presque toujours ; à l'écrit, on préfère **préposition + relatif**.
+T| wo | das Viertel, wo ich wohne | le quartier où j'habite
+T| in dem | das Viertel, in dem ich wohne | même sens, plus soigné
+T| mouvement | die Stadt, in die ich ziehe | la ville où j'emménage
+T| nom de ville | Köln, wo ich geboren bin | Cologne, où je suis né
+! Après un **nom de ville ou de pays** sans article, on emploie **wo** : « Berlin, **wo** sie lebt », et non « in dem ».
+E Das ist das Café, *in dem* wir uns kennengelernt haben. = C'est le café où nous nous sommes connus.
+E Die Straße, *in der* sie wohnt, ist sehr ruhig. = La rue où elle habite est très calme.
+E Wien, *wo* er studiert hat, ist seine Lieblingsstadt. = Vienne, où il a fait ses études, est sa ville préférée.
+Q Der Platz, auf ___ der Markt stattfindet, ist alt. = La place où a lieu le marché est ancienne. > dem / den / der
+Q Rom, ___ ich zwei Jahre gelebt habe, fehlt mir. = Rome, où j'ai vécu deux ans, me manque. > wo / das / wohin
+Q Die Wohnung, in ___ wir ziehen, hat einen Balkon. [mouvement] = L'appartement où nous emménageons a un balcon. > die / der / dem
+Q Das Haus, in ___ er geboren wurde, ist heute ein Museum. = La maison où il est né est aujourd'hui un musée. > dem / das / der
+Q Das ist die Bäckerei, ___ es das beste Brot gibt. [où] = C'est la boulangerie où il y a le meilleur pain. > wo~in der / die / wohin
+Q Die Bank, ___ der wir sitzen, ist neu. = Le banc sur lequel nous sommes assis est neuf. > auf / in / an
+Q Das Dorf, aus ___ sie kommt, hat hundert Einwohner. = Le village d'où elle vient a cent habitants. > dem / das / der
+Q Zeig mir die Straße, in ___ ihr wohnt. = Montre-moi la rue où vous habitez. > der / die / dem
+##
+das Bauwerk[die Bauwerke] | l'édifice
+Dieses *Bauwerk~Gebäude* aus Beton ist unter Architekten berühmt. | Cet *édifice* en béton est célèbre parmi les architectes.
+der Architekt[die Architekten] | l'architecte
+Der *Architekt* hat die Eröffnung nicht mehr erlebt. | L'*architecte* n'a pas vécu assez longtemps pour voir l'inauguration.
+der Dom[die Dome] | la cathédrale
+Am Kölner *Dom* wurde über sechshundert Jahre gebaut. | La construction de la *cathédrale* de Cologne a duré plus de six cents ans.
+das Tor[die Tore] | la porte (monument), le portail
+Durch dieses *Tor* kamen früher die Händler in die Stadt. | Autrefois, les marchands entraient dans la ville par cette *porte*.
+die Kuppel[die Kuppeln] | la coupole
+Unter der *Kuppel* hört man jedes Flüstern. | Sous la *coupole*, on entend le moindre chuchotement.
+die Fassade[die Fassaden] | la façade
+Die bunten *Fassaden* am Fluss sind ein beliebtes Fotomotiv. | Les *façades* colorées au bord de la rivière sont très photographiées.
+errichten | ériger
+Das Denkmal wurde nach dem Krieg *errichtet~gebaut~aufgestellt*. | Le monument a été *érigé* après la guerre.
+die Säule[die Säulen] | la colonne
+Vom alten Tempel stehen nur noch drei *Säulen*. | Du vieux temple, il ne reste que trois *colonnes* debout.
+die Ruine[die Ruinen] | la ruine
+In der *Ruine* der Burg gibt es im Sommer Theater. | En été, il y a du théâtre dans la *ruine* du château fort.
+die Burg[die Burgen] | le château fort
+Zur *Burg* führt nur ein schmaler Weg. | Seul un sentier étroit mène au *château fort*.
+### Dire l'auteur et l'époque : wurde von … gebaut
+Pour présenter un monument : **wurde** + **von** + auteur + date + participe à la fin.
+T| auteur | Das Schloss wurde von einem Italiener gebaut. | par un Italien
+T| date | Es wurde 1750 eröffnet. | il a été inauguré en 1750
+T| lieu | Die Steine wurden aus Ägypten gebracht. | apportées d'Égypte
+! Ordre le plus courant : **qui, quand, où**, puis le participe : « Der Turm wurde **von Eiffel 1889 in Paris** gebaut ».
+E Die Kirche *wurde von* Mönchen *gegründet*. = L'église a été fondée par des moines.
+E Das Theater *wurde* im Krieg *zerstört*. = Le théâtre a été détruit pendant la guerre.
+E *Von wem wurde* diese Brücke *entworfen*? = Par qui ce pont a-t-il été conçu ?
+Q Der Dom wurde ___ vielen Generationen gebaut. = La cathédrale a été construite par de nombreuses générations. > von / durch / mit
+Q Das Rathaus ___ 1905 eröffnet. [werden, prétérit] = La mairie a été inaugurée en 1905. > wurde / würde / wurden
+Q Die alten Häuser wurden ___. [renovieren] = Les vieilles maisons ont été rénovées. > renoviert / renovieren / renovierte
+Q Von ___ wurde das Bild gemalt? [wer] = Par qui le tableau a-t-il été peint ? > wem / wen / wer
+Q Die Mauern wurden im 12. Jahrhundert ___. [errichten] = Les murs ont été érigés au XIIe siècle. > errichtet / errichten / errichteten
+Q Das Schloss wurde von ___ König gebaut. [ein] = Le château a été construit par un roi. > einem / einen / ein
+Q Wann ___ diese Statuen gefunden? [werden, prétérit] = Quand ces statues ont-elles été trouvées ? > wurden / wurde / würden
+Q Der Turm wurde nie ___ gebaut. [fini, complètement] = La tour n'a jamais été achevée. > fertig~zu Ende / Ende / voll
+##
+einst | jadis
+*Einst~Früher~Ehemals~Damals* war dieser kleine Ort eine reiche Handelsstadt. | *Jadis*, cette petite localité était une riche ville marchande.
+der Händler[die Händler] | le marchand
+Die *Händler~Kaufleute* verkauften Gewürze, Seide und Salz. | Les *marchands* vendaient des épices, de la soie et du sel.
+O Die Händler verkauften Gewürze, Salz und Seide.
+O Die Händler verkauften Seide, Gewürze und Salz.
+O Die Händler verkauften Seide, Salz und Gewürze.
+O Die Händler verkauften Salz, Gewürze und Seide.
+O Die Händler verkauften Salz, Seide und Gewürze.
+die Kutsche[die Kutschen] | la calèche
+Mit der *Kutsche* brauchte man drei Tage bis Prag. | En *calèche*, il fallait trois jours pour aller à Prague.
+das Pflaster (Straße) | les pavés
+Auf dem nassen *Pflaster* rutscht man leicht aus. | On glisse facilement sur les *pavés* mouillés.
+die Stadtmauer[die Stadtmauern] | le rempart
+Von der alten *Stadtmauer* sind nur Reste geblieben. | Il ne reste que des vestiges de l'ancien *rempart*.
+abreißen[hat abgerissen] | démolir
+Das alte Kino soll nächstes Jahr *abgerissen~abgebrochen* werden. | Le vieux cinéma doit être *démoli* l'année prochaine.
+der Handel | le commerce
+Der *Handel* mit Tee machte die Stadt reich. | Le *commerce* du thé a enrichi la ville.
+wiederaufbauen | reconstruire
+Nach dem Krieg wurde das Zentrum *wiederaufgebaut~wieder aufgebaut*. | Après la guerre, le centre a été *reconstruit*.
+der Brunnen[die Brunnen] | la fontaine, le puits
+Am *Brunnen* holten die Frauen früher das Wasser. | Autrefois, les femmes allaient chercher l'eau au *puits*.
+ehemalig | ancien
+Im *ehemaligen~früheren~alten* Gefängnis ist heute ein Hotel. | Dans l'*ancienne* prison, il y a aujourd'hui un hôtel.
+### Autrefois et aujourd'hui : früher, damals, heute
+**Früher** compare avec aujourd'hui (« avant, autrefois »), **damals** renvoie à une époque **précise** déjà mentionnée (« à l'époque »).
+T| früher | Früher gab es hier Felder. | avant, il y avait des champs ici
+T| damals | 1950 war ich zehn. Damals… | à cette époque-là…
+T| nicht mehr | Heute gibt es keine mehr. | aujourd'hui, il n'y en a plus
+T| immer noch | Das Café gibt es immer noch. | le café existe toujours
+! **Früher** peut aussi vouloir dire « plus tôt » : « Komm bitte **früher** ».
+E *Früher* fuhr hier eine Straßenbahn. = Avant, un tramway passait ici.
+O Früher fuhr eine Straßenbahn hier.
+E *Damals* kannte jeder jeden. = À cette époque-là, tout le monde se connaissait.
+E Den Markt gibt es *immer noch*. = Le marché existe toujours.
+O Den Markt gibt es noch immer.
+Q ___ war alles billiger als heute, sagt Opa. [avant] = Avant, tout était moins cher qu'aujourd'hui, dit papi. > Früher~Damals / Seitdem / Bald
+Q 1989 fiel die Mauer. ___ war ich sechs Jahre alt. [à l'époque] = Le mur est tombé en 1989. À l'époque, j'avais six ans. > Damals~Da / Dann / Seitdem
+Q Heute gibt es hier keine Fabrik ___. = Aujourd'hui, il n'y a plus d'usine ici. > mehr / noch / schon
+Q Der alte Baum steht immer ___ da. = Le vieil arbre est toujours là. > noch / mehr / schon
+Q Früher ___ die Kinder auf der Straße. [spielen, prétérit] = Autrefois, les enfants jouaient dans la rue. > spielten / spielen / spielte
+Q Hier ___ es früher ein Schwimmbad. [geben, prétérit] = Avant, il y avait une piscine ici. > gab / gibt / gäbe
+Q Kannst du morgen etwas ___ kommen? [plus tôt] = Peux-tu venir un peu plus tôt demain ? > früher~eher / damals / vor
+Q Diese Straße hieß früher ___. [autrement] = Cette rue s'appelait autrement avant. > anders / andere / anderes
+##
+die Kreuzung[die Kreuzungen] | le carrefour
+An der dritten *Kreuzung* müssen Sie nach links. | Au troisième *carrefour*, vous devez aller à gauche.
+der Fußgänger[die Fußgänger] | le piéton
+Die *Fußgänger* haben hier immer Vorfahrt. | Ici, les *piétons* ont toujours la priorité.
+O Die Fußgänger haben immer hier Vorfahrt.
+die Vorfahrt | la priorité (route)
+Wer von rechts kommt, hat *Vorfahrt*. | Celui qui vient de droite a la *priorité*.
+der Kreisverkehr[die Kreisverkehre] | le rond-point
+Nehmen Sie im *Kreisverkehr* die zweite Ausfahrt. | Au *rond-point*, prenez la deuxième sortie.
+O Nehmen Sie die zweite Ausfahrt im Kreisverkehr.
+die Straßenbahn[die Straßenbahnen] | le tramway
+Die letzte *Straßenbahn~Tram* fährt kurz vor Mitternacht. | Le dernier *tramway* part peu avant minuit.
+der Umweg[die Umwege] | le détour
+Wegen der Baustelle mussten wir einen *Umweg* machen. | À cause des travaux, nous avons dû faire un *détour*.
+die Baustelle[die Baustellen] | le chantier
+Die *Baustelle* vor unserem Haus macht mich verrückt. | Le *chantier* devant chez nous me rend fou.
+sich verlaufen[verläuft sich] | se perdre (à pied)
+In diesen engen Gassen haben wir uns *verlaufen~verirrt*. | Nous nous sommes *perdus* dans ces ruelles étroites.
+die Abkürzung[die Abkürzungen] | le raccourci
+Ich kenne eine *Abkürzung* durch den Park. | Je connais un *raccourci* par le parc.
+O Ich kenne durch den Park eine Abkürzung.
+der Bürgersteig~der Gehweg[die Bürgersteige] | le trottoir
+Bitte fahrt mit dem Rad nicht auf dem *Bürgersteig~Gehweg*. | S'il vous plaît, ne roulez pas à vélo sur le *trottoir*.
+### Le long de, à travers, autour de : entlang, durch, um
+Ces mots décrivent un trajet.
+T| durch + acc. | durch den Park | à travers le parc
+T| um + acc. | um die Ecke | au coin de la rue
+T| acc. + entlang | die Straße entlang | le long de la rue
+T| an + dat. + vorbei | an der Kirche vorbei | devant l'église (en passant)
+! **Entlang** se place **après** le nom à l'accusatif : « **den Fluss** entlang ».
+E Gehen Sie *den Fluss entlang*. = Longez la rivière.
+E Wir liefen *durch die* ganze Stadt. = Nous avons marché à travers toute la ville.
+E Der Bus fährt *am Bahnhof vorbei*. = Le bus passe devant la gare.
+Q Geh ___ den Tunnel, das ist kürzer. [à travers] = Passe par le tunnel, c'est plus court. > durch / um / entlang
+Q Gehen Sie die Straße ___ bis zur Ampel. [le long de] = Longez la rue jusqu'au feu. > entlang / vorbei / durch
+Q Das Kino ist gleich ___ die Ecke. = Le cinéma est juste au coin de la rue. > um / an / durch
+Q Wir fahren an ___ Museum vorbei. [das] = Nous passons devant le musée. > dem / das / den
+Q Der Weg führt durch ___ Wald. [der] = Le chemin traverse la forêt. > den / dem / der
+Q Laufen Sie um ___ See, das dauert eine Stunde. [der] = Faites le tour du lac à pied, cela prend une heure. > den / dem / der
+Q Sie ging an mir ___, ohne mich zu sehen. = Elle est passée devant moi sans me voir. > vorbei / entlang / durch
+Q Gehen Sie über ___ Brücke und dann rechts. [article défini] = Traversez le pont, puis à droite. > die / der / den
+##
+der Kaiser[die Kaiser] | l'empereur
+Der *Kaiser* regierte über ein riesiges Reich. | L'*empereur* régnait sur un immense empire.
+regieren | gouverner, régner
+Die Königin *regierte~herrschte* länger als siebzig Jahre. | La reine a *régné* plus de soixante-dix ans.
+das Reich[die Reiche] | l'empire, le royaume
+Das Römische *Reich* reichte bis nach Schottland. | L'*Empire* romain s'étendait jusqu'en Écosse.
+die Revolution[die Revolutionen] | la révolution
+Die *Revolution* begann mit dem Preis des Brotes. | La *révolution* a commencé par le prix du pain.
+erobern | conquérir
+Napoleon *eroberte* halb Europa, aber nicht Russland. | Napoléon a *conquis* la moitié de l'Europe, mais pas la Russie.
+O Napoleon eroberte halb Europa aber Russland nicht.
+die Armee[die Armeen] | l'armée
+Die *Armee* stand schon vor den Toren der Stadt. | L'*armée* était déjà aux portes de la ville.
+die Schlacht[die Schlachten] | la bataille
+Nach der *Schlacht* war das Dorf menschenleer. | Après la *bataille*, le village était désert.
+die Unabhängigkeit | l'indépendance
+Marokko erlangte 1956 seine *Unabhängigkeit*. | Le Maroc a obtenu son *indépendance* en 1956.
+O Marokko erlangte seine Unabhängigkeit 1956.
+besiegen | vaincre
+Die kleine Stadt hat die große Armee *besiegt~geschlagen*. | La petite ville a *vaincu* la grande armée.
+der Historiker[die Historiker] | l'historien
+*Historiker~Geschichtsforscher* streiten bis heute über die Gründe. | Les *historiens* débattent aujourd'hui encore des raisons.
+O Historiker streiten über die Gründe bis heute.
+### Dater : im 18. Jahrhundert, in den Zwanzigern
+Pour situer un événement dans le temps.
+T| siècle | im 18. (achtzehnten) Jahrhundert | au XVIIIe siècle
+T| début, fin | Anfang, Mitte, Ende des Jahrhunderts | au début, au milieu, à la fin du siècle
+T| décennie | in den Zwanzigern, in den Sechzigerjahren | dans les années vingt, soixante
+T| règne | unter König Ludwig | sous le roi Louis
+T| av. J.-C. | vor Christus (v. Chr.) | avant Jésus-Christ
+! Une année seule s'emploie **sans « in »** : « **1989** fiel die Mauer » ou « **im Jahr** 1989 ».
+E Das Schloss stammt *aus dem 16. Jahrhundert*. = Le château date du XVIe siècle.
+E *In den Achtzigerjahren* trug man bunte Kleidung. = Dans les années quatre-vingt, on portait des vêtements colorés.
+E *Ende des Jahrhunderts* begann der Krieg. = À la fin du siècle, la guerre a commencé.
+Q ___ 19. Jahrhundert gab es noch keine Autos. = Au XIXe siècle, il n'y avait pas encore de voitures. > Im / In / Am
+Q ___ den Siebzigern hörte man Disco. = Dans les années soixante-dix, on écoutait du disco. > In / Im / An
+Q Der Krieg endete ___ Jahr 1945. = La guerre s'est terminée en 1945. > im / in / am
+Q ___ des Jahrhunderts wuchs die Stadt schnell. [au milieu] = Au milieu du siècle, la ville a grandi rapidement. > Mitte / Mitten / Mittel
+Q Die Münze ist ___ dem Mittelalter. [de] = La pièce date du Moyen Âge. > aus / von / seit
+Q ___ König Ludwig wurde das Schloss gebaut. [sous] = Le château a été construit sous le roi Louis. > Unter / Über / Bei
+Q Rom wurde 753 ___ Christus gegründet. = Rome a été fondée en 753 avant Jésus-Christ. > vor / nach / bevor
+Q Im ___ Jahrhundert lebten hier Mönche. [12.] = Au XIIe siècle, des moines vivaient ici. > zwölften / zwölfte / zwölf

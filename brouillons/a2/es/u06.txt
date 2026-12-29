@@ -1,0 +1,227 @@
+##
+la sección | le rayon
+La *sección* de juguetes está en la tercera planta. | Le *rayon* des jouets est au troisième étage.
+la marca | la marque
+Esta *marca* es cara, pero muy buena. | Cette *marque* est chère, mais très bonne.
+el escaparate | la vitrine
+Me gustan los zapatos del *escaparate*. | J'aime les chaussures de la *vitrine*.
+el probador | la cabine d'essayage
+Los *probadores~vestidores* están al fondo, a la derecha. | Les *cabines d'essayage* sont au fond, à droite.
+O Los probadores están a la derecha, al fondo.
+las rebajas | les soldes
+En enero empiezan las *rebajas*. | Les *soldes* commencent en janvier.
+O En enero las rebajas empiezan.
+el descuento | la réduction
+Con esta tarjeta tiene un *descuento* del diez por ciento. | Avec cette carte, vous avez une *réduction* de dix pour cent.
+la oferta | la promotion
+Hoy hay una *oferta~promoción*: dos camisas por treinta euros. | Aujourd'hui, il y a une *promotion* : deux chemises pour trente euros.
+la moneda{la pièce (de monnaie)} | la pièce (de monnaie)
+Solo tengo tres *monedas* de un euro. | Je n'ai que trois *pièces* d'un euro.
+O Solo tengo de un euro tres monedas.
+la cartera~la billetera | le portefeuille
+He perdido la *cartera~billetera* en el metro. | J'ai perdu mon *portefeuille* dans le métro.
+O He perdido en el metro la cartera.
+el centro comercial | le centre commercial
+El *centro comercial* abre también los domingos. | Le *centre commercial* ouvre aussi le dimanche.
+O El centro comercial también abre los domingos.
+O El centro comercial abre los domingos también.
+### Me le, te la, le lui : me lo, te la, se lo
+Quand il y a deux pronoms, l'ordre est toujours : **à qui**, puis **quoi**.
+T| Me da el libro. | **Me lo** da. | Il me le donne.
+T| Te compro la camisa. | **Te la** compro. | Je te l'achète.
+T| Le doy el bolso a Sara. | **Se lo** doy. | Je le lui donne.
+**Le** et **les** deviennent **se** devant lo, la, los, las.
+! À l'infinitif et à l'impératif, les deux se collent à la fin : « Voy a dár**selo** », « Dá**melo** ».
+E ¿El recibo? *Se lo* doy ahora. = Le ticket ? Je vous le donne tout de suite.
+O El recibo ahora Se lo doy.
+E ¿Los zapatos? *Me los* llevo. = Les chaussures ? Je les prends.
+E Si te gusta la falda, *te la* regalo. = Si la jupe te plaît, je te l'offre.
+Q ¿El libro? Te ___ doy mañana. = Le livre ? Je te le donne demain. > lo / la / le
+Q ¿La carta a Nora? ___ la escribo hoy. = La lettre à Nora ? Je la lui écris aujourd'hui. > Se / Le / Te
+Q ¿Las fotos? Lina me ___ enseña esta tarde. = Les photos ? Lina me les montre cet après-midi. > las / los / les
+Q ¿El abrigo? Voy a comprár___. [me + lo] = Le manteau ? Je vais me l'acheter. > melo / lome / mele
+Q ¿El dinero? Ya ___ di a tus padres. [les + lo] = L'argent ? Je le leur ai déjà donné. > se lo / les lo / le lo
+Q ¿La camisa? El vendedor me ___ cambia. = La chemise ? Le vendeur me l'échange. > la / lo / le
+Q ¿Puedes darme la llave? Sí, ___ doy. [te + la] = Peux-tu me donner la clé ? Oui, je te la donne. > te la / la te / se la
+Q ¿Los pantalones? ___ llevo. [me + los] = Les pantalons ? Je les prends. > Me los / Los me / Me les
+##
+funcionar | marcher, fonctionner
+Este móvil no *funciona~va~marcha~anda* desde ayer. | Ce portable ne *marche* plus depuis hier.
+O Este móvil desde ayer no funciona.
+la mancha | la tache
+Esta camisa tiene una *mancha* en la manga. | Cette chemise a une *tache* sur la manche.
+el agujero | le trou
+Hay un *agujero~hoyo* en mi calcetín. | Il y a un *trou* dans ma chaussette.
+O Hay en mi calcetín un agujero.
+la pantalla | l'écran
+La *pantalla* del ordenador está completamente negra. | L'*écran* de l'ordinateur est complètement noir.
+O La pantalla del ordenador está negra completamente.
+el botón | le bouton
+Falta un *botón* en el abrigo. | Il manque un *bouton* au manteau.
+O Falta en el abrigo un botón.
+la pila | la pile
+Tengo que cambiar las *pilas* del juguete. | Je dois changer les *piles* du jouet.
+estropeado~averiado | en panne
+El ascensor está *estropeado~averiado~roto~descompuesto~fuera de servicio* otra vez. | L'ascenseur est encore *en panne*.
+O El ascensor está otra vez estropeado.
+O El ascensor otra vez está estropeado.
+el defecto | le défaut
+La mesa tiene un pequeño *defecto~fallo*, por eso es más barata. | La table a un petit *défaut*, c'est pour ça qu'elle est moins chère.
+el cargador | le chargeur
+He olvidado el *cargador* del móvil en el hotel. | J'ai oublié le *chargeur* du portable à l'hôtel.
+el cable | le câble
+El *cable* de la lámpara es demasiado corto. | Le *câble* de la lampe est trop court.
+### C'est cassé : está roto
+Pour dire le **résultat** d'une action, on emploie **estar** + participe. Le participe s'accorde.
+T| romper | La taza está rota. | La tasse est cassée.
+T| abrir | Las tiendas están abiertas. | Les magasins sont ouverts.
+T| cerrar | El banco está cerrado. | La banque est fermée.
+T| hacer | Está hecho a mano. | C'est fait main.
+T| escribir | Está escrito en la caja. | C'est écrit sur la boîte.
+! Avec « haber », le participe ne s'accorde pas : « He **roto** la taza », mais « La taza está **rota** ».
+E Las gafas están *rotas*. = Les lunettes sont cassées.
+E La tienda está *cerrada* los domingos. = Le magasin est fermé le dimanche.
+E El precio está *escrito* aquí. = Le prix est écrit ici.
+O El precio está aquí escrito.
+O El precio aquí está escrito.
+Q La pantalla está ___. [romper] = L'écran est cassé. > rota / roto / rompida
+Q Las puertas están ___. [abrir] = Les portes sont ouvertes. > abiertas / abiertos / abridas
+Q Este bolso ___ hecho en Marruecos. = Ce sac est fait au Maroc. > está / es estado / ha
+Q Los zapatos están ___ a mano. [hacer] = Les chaussures sont faites à la main. > hechos / hecho / hacidos
+Q El móvil está ___. [estropear] = Le portable est en panne. > estropeado / estropeada / estropear
+Q La dirección está ___ en el recibo. [escribir] = L'adresse est écrite sur le ticket. > escrita / escrito / escribida
+Q He ___ la lámpara. [romper] = J'ai cassé la lampe. > roto / rota / rompido
+Q El centro comercial ya está ___. [cerrar] = Le centre commercial est déjà fermé. > cerrado / cerrada / cierra
+##
+devolver[devuelto] | rendre
+Quiero *devolver* estos zapatos porque son pequeños. | Je veux *rendre* ces chaussures parce qu'elles sont petites.
+la garantía | la garantie
+El horno tiene dos años de *garantía*. | Le four a deux ans de *garantie*.
+O El horno tiene de garantía dos años.
+el reembolso | le remboursement
+Pedí el *reembolso* hace dos semanas. | J'ai demandé le *remboursement* il y a deux semaines.
+O Pedí hace dos semanas el reembolso.
+quejarse | se plaindre
+El cliente se *queja* del servicio. | Le client se *plaint* du service.
+la reclamación~la queja | la réclamation
+Quiero poner una *reclamación~queja*. | Je veux déposer une *réclamation*.
+el encargado | le responsable
+¿Puedo hablar con el *encargado~responsable~gerente*? | Je peux parler au *responsable* ?
+entregar | livrer
+Nos *entregan* la lavadora el viernes. | On nous *livre* le lave-linge vendredi.
+O Nos entregan el viernes la lavadora.
+la entrega{la livraison} | la livraison
+La *entrega* a domicilio es gratuita. | La *livraison* à domicile est gratuite.
+equivocado | mauvais (pas le bon)
+Me han dado la talla *equivocada~incorrecta~errónea*. | On m'a donné la *mauvaise* taille.
+el cambio | l'échange
+Solo hacemos *cambios* con el recibo. | Nous ne faisons d'*échanges* qu'avec le ticket.
+O Solo con el recibo hacemos cambios.
+### Le même, un autre : el mismo, otro
+T| el mismo modelo | le même modèle
+T| la misma talla | la même taille
+T| los mismos zapatos | les mêmes chaussures
+T| otro color, otra talla | une autre couleur, une autre taille
+T| otros dos | deux autres
+**El mismo… que** : « Tengo la misma camisa **que** tú » (la même chemise que toi).
+! **Otro** ne prend jamais « un » devant lui : « Quiero otro », pas « un otro ».
+E ¿Tiene *la misma* falda en azul? = Avez-vous la même jupe en bleu ?
+O ¿Tiene en azul la misma falda?
+E Quiero *otra* talla, por favor. = Je veux une autre taille, s'il vous plaît.
+E Compramos *el mismo* móvil *que* ellos. = Nous avons acheté le même portable qu'eux.
+Q ¿Tiene ___ modelo más barato? [autre] = Avez-vous un autre modèle moins cher ? > otro / un otro / otra
+Q Llevamos los ___ zapatos. [même] = Nous portons les mêmes chaussures. > mismos / mismo / mismas
+Q Tengo la misma marca ___ tú. = J'ai la même marque que toi. > que / de / como
+Q ¿Me da ___ bolsa, por favor? [autre] = Vous me donnez un autre sac, s'il vous plaît ? > otra / una otra / otro
+Q Es la ___ tienda de siempre. [même] = C'est le même magasin que d'habitude. > misma / mismo / mismas
+Q Quiero ___ dos camisas. [autres] = Je veux deux autres chemises. > otras / otros / unas otras
+Q Sara y yo tenemos el ___ abrigo. [même] = Sara et moi avons le même manteau. > mismo / misma / mismos
+Q Este no me gusta, enséñeme ___. [un autre] = Celui-ci ne me plaît pas, montrez-m'en un autre. > otro / un otro / el mismo
+##
+el algodón | le coton
+Prefiero las camisetas de *algodón*. | Je préfère les tee-shirts en *coton*.
+el cuero~la piel | le cuir
+Compré un cinturón de *cuero~piel* negro. | J'ai acheté une ceinture en *cuir* noir.
+la lana | la laine
+Este jersey de *lana* da mucho calor. | Ce pull en *laine* tient très chaud.
+la madera | le bois
+Queremos una mesa de *madera* para la terraza. | Nous voulons une table en *bois* pour la terrasse.
+el plástico | le plastique
+Las bolsas de *plástico* ya no son gratis. | Les sacs en *plastique* ne sont plus gratuits.
+el bolsillo | la poche
+Tengo las llaves en el *bolsillo*. | J'ai les clés dans ma *poche*.
+O Tengo en el bolsillo las llaves.
+la manga | la manche
+Busco una camisa de *manga* corta. | Je cherche une chemise à *manches* courtes.
+el cinturón | la ceinture
+Este *cinturón* me queda un poco grande. | Cette *ceinture* est un peu grande pour moi.
+la corbata | la cravate
+Mi padre lleva *corbata* todos los días. | Mon père porte une *cravate* tous les jours.
+O Mi padre todos los días lleva corbata.
+O Mi padre lleva todos los días corbata.
+el oro | l'or
+Es un anillo de *oro* de mi abuela. | C'est une bague en *or* de ma grand-mère.
+### Le mien, le tien : mío, tuyo, suyo
+Ces possessifs s'emploient sans nom ou après « ser ». Ils s'accordent avec l'objet.
+T| yo | mío, mía, míos, mías
+T| tú | tuyo, tuya, tuyos, tuyas
+T| él, ella, usted, ellos | suyo, suya, suyos, suyas
+T| nosotros | nuestro, nuestra…
+T| vosotros | vuestro, vuestra…
+Avec l'article, on compare : « Mi abrigo es negro, **el tuyo** es gris ».
+! « Un ami à moi » se dit « un amigo **mío** ».
+E Este bolso es *mío*. = Ce sac est à moi.
+E Mi camisa es blanca, *la tuya* es azul. = Ma chemise est blanche, la tienne est bleue.
+E Voy de compras con una amiga *mía*. = Je vais faire les courses avec une amie à moi.
+O Voy con una amiga mía de compras.
+Q ¿Es ___ este abrigo, señora? [usted] = Ce manteau est à vous, madame ? > suyo / suya / tuyo
+Q Las llaves son ___. [mío] = Les clés sont à moi. > mías / míos / mis
+Q Mi casa es pequeña, la ___ es grande. [tú] = Ma maison est petite, la tienne est grande. > tuya / tuyo / tu
+Q Es un compañero ___. [nosotros] = C'est un collègue à nous. > nuestro / nuestra / nuestros
+Q Estos guantes no son ___. [mío] = Ces gants ne sont pas à moi. > míos / mío / mis
+Q ¿Este paraguas es ___, Karim? [tú] = Ce parapluie est à toi, Karim ? > tuyo / tuya / suyo
+Q Mi móvil es viejo, el de Sara es nuevo. El ___ es mejor. [ella] = Mon portable est vieux, celui de Sara est neuf. Le sien est mieux. > suyo / su / suya
+Q Chicos, ¿son ___ estas mochilas? [vosotros] = Les enfants, ces sacs à dos sont à vous ? > vuestras / vuestros / vosotras
+##
+la cuenta bancaria | le compte bancaire
+Voy a abrir una *cuenta bancaria~cuenta* para mi hija. | Je vais ouvrir un *compte bancaire* pour ma fille.
+prestar~dejar | prêter
+¿Me puedes *prestar~dejar* veinte euros? | Tu peux me *prêter* vingt euros ?
+pedir prestado | emprunter
+He *pedido prestado* un coche a mi vecino. | J'ai *emprunté* une voiture à mon voisin.
+gastar | dépenser
+*Gastamos* demasiado dinero en restaurantes. | Nous *dépensons* trop d'argent au restaurant.
+O Gastamos en restaurantes demasiado dinero.
+ahorrar | économiser
+Quiero *ahorrar~economizar* para comprar una moto. | Je veux *économiser* pour acheter une moto.
+el cajero automático | le distributeur (de billets)
+¿Hay un *cajero automático~cajero* por aquí? | Il y a un *distributeur* par ici ?
+O ¿Hay por aquí un cajero automático?
+sacar dinero | retirer de l'argent
+Tengo que *sacar dinero~retirar dinero~sacar efectivo* antes de cenar. | Je dois *retirer de l'argent* avant de dîner.
+la factura | la facture
+La *factura~cuenta* de la luz es muy alta este mes. | La *facture* d'électricité est très élevée ce mois-ci.
+la deuda | la dette
+Por fin he pagado todas mis *deudas*. | J'ai enfin payé toutes mes *dettes*.
+en efectivo~al contado | en espèces
+Aquí solo se puede pagar *en efectivo~al contado~en metálico*. | Ici, on ne peut payer qu'*en espèces*.
+O Aquí se puede pagar solo en efectivo.
+### Trop, assez, peu : demasiado, bastante, poco
+Devant un **nom**, ces mots s'accordent. Devant un **adjectif** ou après un **verbe**, ils ne changent pas.
+T| Nom | demasiado dinero, demasiada gente
+T| Nom | pocos clientes, pocas monedas
+T| Nom | bastantes billetes
+T| Adjectif | demasiado caros, bastante caras, poco clara
+T| Verbe | Gasta demasiado. Trabaja poco.
+! « Un poco de » (un peu de) est positif ; « poco » (peu de) est négatif : « Tengo **un poco de** dinero », « Tengo **poco** dinero ».
+E Hay *demasiada* gente en la tienda. = Il y a trop de monde dans le magasin.
+E Los precios son *demasiado* altos. = Les prix sont trop élevés.
+E Me quedan *pocas* monedas. = Il me reste peu de pièces.
+Q Gasto ___ dinero. [trop] = Je dépense trop d'argent. > demasiado / demasiada / demasiados
+Q Tienes ___ camisas. [trop] = Tu as trop de chemises. > demasiadas / demasiado / demasiados
+Q Estos zapatos son ___ caros. [trop] = Ces chaussures sont trop chères. > demasiado / demasiados / demasiadas
+Q Hay ___ clientes hoy. [peu] = Il y a peu de clients aujourd'hui. > pocos / poco / pocas
+Q ¿Tenemos ___ sillas? [assez] = Avons-nous assez de chaises ? > bastantes~suficientes / bastante / bastantas
+Q Mi hermano trabaja ___. [peu] = Mon frère travaille peu. > poco / pocos / pocas
+Q Tengo ___ tiempo para ir al banco. [peu] = J'ai peu de temps pour aller à la banque. > poco / poca / un poco
+Q En la calle hay ___ ruido. [trop] = Dans la rue, il y a trop de bruit. > demasiado / demasiada / demasiados

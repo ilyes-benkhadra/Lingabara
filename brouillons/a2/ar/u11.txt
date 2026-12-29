@@ -1,0 +1,247 @@
+##
+الرُّكْبَة[الرُّكَب] | le genou
+وَقَعَ الطِّفْلُ عَلَى *رُكْبَتِهِ*. | L'enfant est tombé sur le *genou*.
+O وَقَعَ عَلَى رُكْبَتِهِ الطِّفْلُ.
+الْكَتِف[الْأَكْتَاف] | l'épaule
+تُؤْلِمُنِي *كَتِفِي* الْيُمْنَى. | J'ai mal à l'*épaule* droite.
+الرَّقَبَة | le cou
+لِلزَّرَافَةِ *رَقَبَةٌ~عنق* طَوِيلَةٌ جِدًّا. | La girafe a un très long *cou*.
+الْإِصْبَع[الْأَصَابِع] | le doigt
+جَرَحْتُ *إِصْبَعِي* بِالسِّكِّينِ. | Je me suis coupé le *doigt* avec le couteau.
+O جَرَحْتُ بِالسِّكِّينِ إِصْبَعِي.
+الْجَبِين | le front
+وَضَعَتْ أُمِّي يَدَهَا عَلَى *جَبِينِي~جبهتي*. | Ma mère a posé sa main sur mon *front*.
+O وَضَعَتْ أُمِّي عَلَى جَبِينِي يَدَهَا.
+O وَضَعَتْ يَدَهَا أُمِّي عَلَى جَبِينِي.
+O وَضَعَتْ يَدَهَا عَلَى جَبِينِي أُمِّي.
+O وَضَعَتْ عَلَى جَبِينِي أُمِّي يَدَهَا.
+O وَضَعَتْ عَلَى جَبِينِي يَدَهَا أُمِّي.
+الْمِرْفَق~الْكُوع | le coude
+لَا تَضَعْ *مِرْفَقَيْكَ~كُوعَيْكَ* عَلَى الطَّاوِلَةِ. | Ne mets pas les *coudes* sur la table.
+O لَا تَضَعْ عَلَى الطَّاوِلَةِ مِرْفَقَيْكَ.
+الْكَاحِل | la cheville
+*كَاحِلُهَا* مَكْسُورٌ مُنْذُ أُسْبُوعٍ. | Sa *cheville* est cassée depuis une semaine.
+O كَاحِلُهَا مُنْذُ أُسْبُوعٍ مَكْسُورٌ.
+الْعَظْم[الْعِظَام] | l'os
+أَعْطَيْتُ الْكَلْبَ *عَظْمًا* كَبِيرًا. | J'ai donné un gros *os* au chien.
+O أَعْطَيْتُ عَظْمًا كَبِيرًا الْكَلْبَ.
+الْبَشَرَة | la peau
+الشَّمْسُ تَحْرِقُ *بَشَرَتِي~جلدي* بِسُرْعَةٍ. | Le soleil brûle vite ma *peau*.
+O الشَّمْسُ تَحْرِقُ بِسُرْعَةٍ بَشَرَتِي.
+O الشَّمْسُ بِسُرْعَةٍ تَحْرِقُ بَشَرَتِي.
+الرِّئَة[الرِّئَتَانِ] | le poumon
+التَّدْخِينُ يَضُرُّ *الرِّئَتَيْنِ*. | Fumer abîme les *poumons*.
+### Le corps : masculin ou féminin ?
+Les parties du corps qui vont **par deux** sont presque toutes **féminines**, même sans ة.
+T| Féminins | عَيْنٌ, أُذُنٌ, يَدٌ, رِجْلٌ, قَدَمٌ, سَاقٌ, كَتِفٌ | œil, oreille, main, jambe, pied, jambe (tibia), épaule
+T| Masculins | رَأْسٌ, أَنْفٌ, فَمٌ, ظَهْرٌ, بَطْنٌ, قَلْبٌ | tête, nez, bouche, dos, ventre, cœur
+On dit donc يَدِي **الْيُمْنَى** (ma main droite), عَيْنُهُ **الْيُسْرَى** (son œil gauche), رَأْسِي **كَبِيرٌ**.
+Le ن du duel tombe devant un pronom : يَدَ**انِ**, mais يَدَ**ايَ** (mes deux mains), عَيْنَ**اهُ** (ses yeux).
+! « J'ai mal à » : رَأْسِي **يُؤْلِمُنِي** (masculin), mais يَدِي **تُؤْلِمُنِي** (féminin).
+E كَسَرَ يَدَهُ *الْيُسْرَى*. = Il s'est cassé la main gauche.
+E عَيْنَاهَا *جَمِيلَتَانِ*. = Elle a de beaux yeux.
+E أُذُنِي *تُؤْلِمُنِي* مُنْذُ أَمْسِ. = J'ai mal à l'oreille depuis hier.
+O أُذُنِي مُنْذُ أَمْسِ تُؤْلِمُنِي.
+Q رُكْبَتِي ___. [آلَمَ, me fait mal] = J'ai mal au genou. > تُؤْلِمُنِي / يُؤْلِمُنِي / آلَمَنَا
+Q ظَهْرِي ___. [آلَمَ, me fait mal] = J'ai mal au dos. > يُؤْلِمُنِي / تُؤْلِمُنِي / يُؤْلِمُنَا
+Q يَدِي ___ مَكْسُورَةٌ. [droite] = Ma main droite est cassée. > الْيُمْنَى / الْأَيْمَنُ / يَمِينٌ
+Q أَنْفُهُ ___. [كَبِير] = Il a un grand nez. > كَبِيرٌ / كَبِيرَةٌ / الْكَبِيرَةُ
+Q عَيْنُهُ ___ حَمْرَاءُ. [gauche] = Son œil gauche est rouge. > الْيُسْرَى / الْأَيْسَرُ / يَسَارٌ
+Q قَدَمُهَا ___. [صَغِير] = Son pied est petit. > صَغِيرَةٌ / صَغِيرٌ / الصَّغِيرُ
+Q غَسَلَ الطِّفْلُ ___. [يَد, ses deux] = L'enfant s'est lavé les mains. > يَدَيْهِ / يَدَاهُ / يَدَيْنِ
+Q ___ خَضْرَاوَانِ. [عَيْن, tes deux, femme] = Tu as les yeux verts. > عَيْنَاكِ / عَيْنَيْكِ / عَيْنُكِ
+##
+سَعَلَ | tousser
+*يَسْعُلُ~يكح* جَدِّي كُلَّ اللَّيْلِ. | Mon grand-père *tousse* toute la nuit.
+O يَسْعُلُ كُلَّ اللَّيْلِ جَدِّي.
+السُّعَال | la toux
+هَلْ عِنْدَكَ دَوَاءٌ ضِدَّ *السُّعَالِ~الكحة*؟ | As-tu un médicament contre la *toux* ?
+O هَلْ عِنْدَكَ ضِدَّ السُّعَالِ دَوَاءٌ؟
+الْإِنْفِلْوَنْزَا | la grippe
+عِنْدِي *الْإِنْفِلْوَنْزَا* وَلَا أَسْتَطِيعُ الْعَمَلَ. | J'ai la *grippe* et je ne peux pas travailler.
+الْأَلَم[الْآلَام] | la douleur
+*الْأَلَمُ~الوجع* فِي ظَهْرِي شَدِيدٌ. | La *douleur* dans mon dos est forte.
+O الْأَلَمُ شَدِيدٌ فِي ظَهْرِي.
+الْجُرْح[الْجُرُوح] | la blessure
+هَذَا *الْجُرْحُ* لَيْسَ خَطِيرًا. | Cette *blessure* n'est pas grave.
+تَقَيَّأَ | vomir
+*تَقَيَّأَ~استفرغ* ابْنِي مَرَّتَيْنِ هَذِهِ اللَّيْلَةَ. | Mon fils a *vomi* deux fois cette nuit.
+O تَقَيَّأَ ابْنِي هَذِهِ اللَّيْلَةَ مَرَّتَيْنِ.
+O تَقَيَّأَ مَرَّتَيْنِ ابْنِي هَذِهِ اللَّيْلَةَ.
+O تَقَيَّأَ هَذِهِ اللَّيْلَةَ ابْنِي مَرَّتَيْنِ.
+O تَقَيَّأَ مَرَّتَيْنِ هَذِهِ اللَّيْلَةَ ابْنِي.
+O تَقَيَّأَ هَذِهِ اللَّيْلَةَ مَرَّتَيْنِ ابْنِي.
+عَطَسَ | éternuer
+*أَعْطِسُ* عِنْدَمَا أَقْتَرِبُ مِنْ قِطٍّ. | J'*éternue* quand je m'approche d'un chat.
+الدُّوَار | le vertige
+يُصِيبُنِي *الدُّوَارُ~دوار البحر* فِي السَّفِينَةِ. | J'ai des *vertiges* en bateau.
+O يُصِيبُنِي فِي السَّفِينَةِ الدُّوَارُ.
+التَّعَب | la fatigue
+نِمْتُ فِي الْقِطَارِ مِنَ *التَّعَبِ~الإرهاق*. | De *fatigue*, j'ai dormi dans le train.
+O نِمْتُ مِنَ التَّعَبِ فِي الْقِطَارِ.
+الْأَعْرَاض | les symptômes
+مَتَى بَدَأَتْ هَذِهِ *الْأَعْرَاضُ*؟ | Quand ces *symptômes* ont-ils commencé ?
+O مَتَى بَدَأَتِ الْأَعْرَاضُ هَذِهِ؟
+### Ne fais pas : لَا تَخَفْ, لَا تَنْسَ
+Pour interdire : **لَا** + présent avec « tu », sans voyelle finale. Les voyelles longues se raccourcissent ou tombent.
+T| تَلْمُسُ | tu touches | لَا تَلْمُسْ | ne touche pas
+T| تَخَافُ | tu as peur | لَا تَخَفْ | n'aie pas peur
+T| تَقُولُ | tu dis | لَا تَقُلْ | ne dis pas
+T| تَنْسَى | tu oublies | لَا تَنْسَ | n'oublie pas
+T| تَمْشِي | tu marches | لَا تَمْشِ | ne marche pas
+À une femme : لَا تَخَاف**ِي**. À plusieurs : لَا تَخَاف**ُوا**. La voyelle longue du milieu revient.
+! C'est la même forme qu'après لَمْ : لَمْ يَنْسَ (il n'a pas oublié), لَا تَنْسَ (n'oublie pas).
+E *لَا تَخَفْ* مِنَ الطَّبِيبِ. = N'aie pas peur du médecin.
+E *لَا تَنْسَيْ* مَوْعِدَكِ يَا سَلْمَى. = N'oublie pas ton rendez-vous, Salma.
+O لَا تَنْسَيْ يَا سَلْمَى مَوْعِدَكِ.
+E *لَا تَلْمُسُوا* الْجُرْحَ! = Ne touchez pas la blessure !
+Q لَا ___ مِنَ الْكَلْبِ يَا سَامِي. [خَافَ] = N'aie pas peur du chien, Sami. > تَخَفْ / تَخَافُ / تَخَافِي
+Q لَا ___ الدَّوَاءَ يَا كَرِيمُ. [نَسِيَ] = N'oublie pas le médicament, Karim. > تَنْسَ / تَنْسَى / تَنْسَيِ
+Q لَا ___ مُتَأَخِّرِينَ يَا أَوْلَادُ. [نَامَ] = Ne vous couchez pas tard, les enfants. > تَنَامُوا / تَنَمْ / تَنَامُونَ
+Q لَا ___ لَهُ شَيْئًا يَا مَرْيَمُ. [قَالَ] = Ne lui dis rien, Mariam. > تَقُولِي / تَقُلْ / تَقُولِينَ
+Q لَا ___ بِسُرْعَةٍ يَا جَدِّي. [مَشَى] = Ne marche pas vite, grand-père. > تَمْشِ / تَمْشِي / يَمْشِ
+Q لَا ___ إِلَى الْعَمَلِ وَأَنْتَ مَرِيضٌ. [ذَهَبَ] = Ne va pas au travail quand tu es malade. > تَذْهَبْ / ذَهَبَ / يَذْهَبُ
+Q لَا ___ كَثِيرًا يَا سَارَةُ. [قَلِقَ] = Ne t'inquiète pas trop, Sara. > تَقْلَقِي / تَقْلَقْ / تَقْلَقِينَ
+Q لَا ___ يَا صَغِيرِي، سَتَرْجِعُ أُمُّكَ. [بَكَى] = Ne pleure pas, mon petit, ta mère va revenir. > تَبْكِ / تَبْكِي / بَكَى
+##
+حَبَّةُ الدَّوَاء~الْحَبَّة[الْحُبُوبُ] | le comprimé
+خُذْ *حَبَّةً~قرصا* بَعْدَ كُلِّ وَجْبَةٍ. | Prends un *comprimé* après chaque repas.
+O خُذْ بَعْدَ كُلِّ وَجْبَةٍ حَبَّةً.
+شَرَابُ السُّعَال | le sirop contre la toux
+*شَرَابُ السُّعَالِ~دواء السعال* هَذَا مُرٌّ جِدًّا. | Ce *sirop contre la toux* est très amer.
+الْحُقْنَة~الْإِبْرَة | la piqûre
+يَخَافُ ابْنِي مِنَ *الْحُقْنَةِ~الْإِبْرَةِ*. | Mon fils a peur de la *piqûre*.
+O يَخَافُ مِنَ الْحُقْنَةِ ابْنِي.
+الضِّمَادَة | le pansement
+ضَعْ *ضِمَادَةً~ضمادا~لاصقا~لصقة* عَلَى الْجُرْحِ. | Mets un *pansement* sur la blessure.
+O ضَعْ عَلَى الْجُرْحِ ضِمَادَةً.
+شُفِيَ | guérir
+*شُفِيَ~تعافى* الْمَرِيضُ بَعْدَ أُسْبُوعٍ. | Le malade a *guéri* au bout d'une semaine.
+O شُفِيَ بَعْدَ أُسْبُوعٍ الْمَرِيضُ.
+عَالَجَ | soigner
+*عَالَجَتْنِي~داوتني* طَبِيبَةٌ لَطِيفَةٌ. | Une médecin gentille m'a *soigné*.
+الْعَمَلِيَّة | l'opération
+كَانَتِ *الْعَمَلِيَّةُ~العملية الجراحية~الجراحة* نَاجِحَةً. | L'*opération* a été un succès.
+اللِّقَاح[اللِّقَاحَات] | le vaccin
+هَذَا *اللِّقَاحُ~التطعيم* ضَرُورِيٌّ قَبْلَ السَّفَرِ. | Ce *vaccin* est nécessaire avant de voyager.
+O هَذَا اللِّقَاحُ قَبْلَ السَّفَرِ ضَرُورِيٌّ.
+مِيزَانُ الْحَرَارَة | le thermomètre
+*مِيزَانُ الْحَرَارَةِ~مقياس الحرارة~الترمومتر* يُشِيرُ إِلَى تِسْعٍ وَثَلَاثِينَ. | Le *thermomètre* indique trente-neuf.
+الْمَرْهَم[الْمَرَاهِم] | la pommade
+ضَعِي *الْمَرْهَمَ~الكريم* قَبْلَ النَّوْمِ. | Mets la *pommade* avant de dormir.
+O ضَعِي قَبْلَ النَّوْمِ الْمَرْهَمَ.
+### Il faut : يَجِبُ, يَنْبَغِي, لَا بُدَّ
+T| يَجِبُ أَنْ | il faut, on doit (obligation)
+T| يَنْبَغِي أَنْ | il convient de, on devrait
+T| لَا بُدَّ أَنْ, لَا بُدَّ مِنْ | il faut absolument
+T| لَيْسَ مِنَ الضَّرُورِيِّ أَنْ | il n'est pas nécessaire de
+T| يَجِبُ أَلَّا | il ne faut pas
+Pour dire qui doit : يَجِبُ **عَلَيْكَ** أَنْ (tu dois), يَجِبُ **عَلَيْنَا** أَنْ (nous devons).
+Le verbe après أَنْ finit en **-a**. Avec un nom, on dit لَا بُدَّ **مِنَ** الْعَمَلِيَّةِ (l'opération est indispensable).
+! يَجِبُ ne change jamais de personne : c'est le second verbe qui se conjugue.
+E *يَجِبُ عَلَيْكِ أَنْ* تَرْتَاحِي. = Tu dois te reposer.
+E *يَنْبَغِي أَنْ* تَزُورَ الطَّبِيبَ. = Tu devrais aller voir le médecin.
+E *لَا بُدَّ مِنَ* الذَّهَابِ إِلَى الْمُسْتَشْفَى. = Il faut absolument aller à l'hôpital.
+Q يَجِبُ ___ أَنْ تَشْرَبَ الْمَاءَ يَا كَرِيمُ. [عَلَى, toi] = Tu dois boire de l'eau, Karim. > عَلَيْكَ / لَكَ / عَلَيْهِ
+Q لَا ___ أَنْ تَأْخُذَ هَذَا الدَّوَاءَ. [il faut absolument] = Il faut absolument que tu prennes ce médicament. > بُدَّ / يَجِبُ / يَنْبَغِي
+Q يَجِبُ أَنْ ___ مَعَ الطَّبِيبِ. [تَكَلَّمَ, je] = Je dois parler avec le médecin. > أَتَكَلَّمَ / تَكَلَّمْتُ / يَتَكَلَّمَ
+Q لَا بُدَّ ___ الْعَمَلِيَّةِ. = L'opération est indispensable. > مِنَ / أَنِ / عَلَى
+Q يَجِبُ ___ أَنْ نُسَاعِدَهَا. [عَلَى, nous] = Nous devons l'aider. > عَلَيْنَا / لَنَا / عَلَيْهِمْ
+Q لَيْسَ مِنَ ___ أَنْ تَأْتِيَ. [nécessaire] = Il n'est pas nécessaire que tu viennes. > الضَّرُورِيِّ~اللازم / ضَرُورَةً / يَجِبُ
+Q يَنْبَغِي أَنْ ___ التَّدْخِينَ يَا أَبِي. [تَرَكَ] = Tu devrais arrêter de fumer, papa. > تَتْرُكَ / تَرَكْتَ / يَتْرُكَ
+Q يَجِبُ عَلَى الْمَرِيضِ أَنْ ___. [نَامَ] = Le malade doit dormir. > يَنَامَ / نَامَ / تَنَامَ
+##
+الْحِمْيَة | le régime
+بَدَأَ أَبِي *حِمْيَةً~حمية غذائية~نظاما غذائيا* بِدُونِ سُكَّرٍ. | Mon père a commencé un *régime* sans sucre.
+O بَدَأَ حِمْيَةً بِدُونِ سُكَّرٍ أَبِي.
+الْوَزْن | le poids
+كَمْ *وَزْنُ* هَذَا الطِّفْلِ؟ | Quel est le *poids* de cet enfant ?
+خَسِرَ | perdre
+*خَسِرْتُ~فقدت* خَمْسَةَ كِيلُوغْرَامَاتٍ فِي الصَّيْفِ. | J'ai *perdu* cinq kilos en été.
+O خَسِرْتُ فِي الصَّيْفِ خَمْسَةَ كِيلُوغْرَامَاتٍ.
+اِسْتَرْخَى | se détendre
+*أَسْتَرْخِي~أرتاح* فِي الْحَمَّامِ السَّاخِنِ. | Je me *détends* dans un bain chaud.
+التَّوَتُّر | le stress
+الْمُوسِيقَى تُسَاعِدُنِي ضِدَّ *التَّوَتُّرِ~الضغط~الضغط النفسي~التوتر النفسي*. | La musique m'aide contre le *stress*.
+O الْمُوسِيقَى ضِدَّ التَّوَتُّرِ تُسَاعِدُنِي.
+الْفِيتَامِين[الْفِيتَامِينَات] | la vitamine
+فِي الْبُرْتُقَالِ *فِيتَامِينَاتٌ* كَثِيرَةٌ. | Il y a beaucoup de *vitamines* dans les oranges.
+الطَّاقَة | l'énergie
+لَيْسَ عِنْدِي *طَاقَةٌ~نشاط* الْيَوْمَ. | Je n'ai pas d'*énergie* aujourd'hui.
+O لَيْسَ عِنْدِي الْيَوْمَ طَاقَةٌ.
+O لَيْسَ الْيَوْمَ عِنْدِي طَاقَةٌ.
+تَدَرَّبَ | s'entraîner
+*نَتَدَرَّبُ~نتمرن* مَرَّتَيْنِ فِي الْأُسْبُوعِ. | Nous nous *entraînons* deux fois par semaine.
+O نَتَدَرَّبُ فِي الْأُسْبُوعِ مَرَّتَيْنِ.
+تَجَنَّبَ | éviter
+يَجِبُ أَنْ *تَتَجَنَّبَ~تتجنبي~تتفادى~تتفادي* الدُّهُونَ. | Tu dois *éviter* les matières grasses.
+النَّادِي الرِّيَاضِيّ | la salle de sport
+*النَّادِي الرِّيَاضِيُّ~نادي الرياضة* قَرِيبٌ مِنْ مَكْتَبِي. | La *salle de sport* est près de mon bureau.
+O النَّادِي الرِّيَاضِيُّ مِنْ مَكْتَبِي قَرِيبٌ.
+### Si : إِذَا
+**إِذَا** introduit une condition possible. Le verbe qui suit est au **passé**, même si l'on parle du présent ou du futur.
+T| إِذَا + passé, présent | habitude | إِذَا شَرِبْتُ قَهْوَةً، لَا أَنَامُ
+T| إِذَا + passé, فَـ + ordre | conseil | إِذَا مَرِضْتَ، فَاتَّصِلْ بِي
+T| إِذَا + passé, فَسَـ + présent | futur | إِذَا تَدَرَّبْتَ، فَسَتَنْجَحُ
+« Si je suis… » se dit إِذَا **كُنْتُ**… : إِذَا كُنْتَ مُتْعَبًا (si tu es fatigué).
+! On traduit « si tu **veux** » par إِذَا **أَرَدْتَ** ou إِذَا كُنْتَ تُرِيدُ : on évite le présent tout seul après إِذَا.
+E *إِذَا كُنْتَ* مُتْعَبًا، فَاسْتَرِحْ. = Si tu es fatigué, repose-toi.
+E *إِذَا أَكَلْتُ* مُتَأَخِّرًا، لَا أَنَامُ جَيِّدًا. = Si je mange tard, je ne dors pas bien.
+E سَتَشْعُرُ بِتَحَسُّنٍ *إِذَا مَشَيْتَ* قَلِيلًا. = Tu te sentiras mieux si tu marches un peu.
+O سَتَشْعُرُ إِذَا مَشَيْتَ قَلِيلًا بِتَحَسُّنٍ.
+Q إِذَا ___ بِالْأَلَمِ، فَاتَّصِلْ بِالطَّبِيبِ. [شَعَرَ, tu, homme] = Si tu ressens une douleur, appelle le médecin. > شَعَرْتَ / تَشْعُرُ / شَعَرُوا
+Q إِذَا ___ مَرِيضَةً، فَابْقَيْ فِي الْبَيْتِ. [كَانَ, tu, femme] = Si tu es malade, reste à la maison. > كُنْتِ / تَكُونِينَ / كَانَتْ
+Q ___ تَدَرَّبْنَا كُلَّ يَوْمٍ، فَسَنَنْجَحُ. [si] = Si nous nous entraînons chaque jour, nous réussirons. > إِذَا~إن / هَلْ / مَتَى
+Q إِذَا أَرَدْتَ أَنْ تَخْسَرَ الْوَزْنَ، ___ السُّكَّرَ. [تَجَنَّبَ, ordre] = Si tu veux perdre du poids, évite le sucre. > فَتَجَنَّبِ / تَتَجَنَّبُ / تَجَنَّبُوا
+Q إِذَا نِمْتُ جَيِّدًا، ___ بِالطَّاقَةِ. [شَعَرَ, je, présent] = Si je dors bien, je me sens plein d'énergie. > أَشْعُرُ / شَعَرَ / نَشْعُرُ
+Q إِذَا ___ وَقْتٌ، فَسَنَذْهَبُ إِلَى النَّادِي. [كَانَ عِنْدَنَا] = Si nous avons le temps, nous irons à la salle. > كَانَ عِنْدَنَا / يَكُونُ عِنْدَنَا / كَانُوا عِنْدَنَا
+Q هَلْ تَعْرِفُ ___ كَانَ الطَّبِيبُ هُنَا؟ [si] = Sais-tu si le médecin est là ? > إِذَا~إِنْ~ما إذا / لِأَنَّ / كَيْ
+Q إِذَا أَرَدْتِ ___ فَاجْلِسِي هُنَا. [اِسْتَرْخَى, avec أَنْ] = Si tu veux te détendre, assieds-toi ici. > أَنْ تَسْتَرْخِي / أَنْ يَسْتَرْخِيَ / اسْتَرْخَتْ
+##
+اِتَّبَعَ | suivre
+يَجِبُ أَنْ *تَتَّبِعِي* نَصَائِحَ الطَّبِيبِ. | Tu dois *suivre* les conseils du médecin.
+حَاوَلَ | essayer
+*حَاوِلْ~حاولي* أَنْ تَنَامَ مُبَكِّرًا. | *Essaie* de te coucher tôt.
+الْجُهْد[الْجُهُود] | l'effort
+هَذَا التَّمْرِينُ يَحْتَاجُ إِلَى *جُهْدٍ*. | Cet exercice demande un *effort*.
+O هَذَا التَّمْرِينُ إِلَى جُهْدٍ يَحْتَاجُ.
+حَذِرٌ | prudent
+كُونُوا *حَذِرِينَ~منتبهين~متيقظين* فِي الطَّرِيقِ! | Soyez *prudents* sur la route !
+O كُونُوا فِي الطَّرِيقِ حَذِرِينَ!
+حَمَى | protéger
+هَذِهِ الْقُبَّعَةُ *تَحْمِيكَ* مِنَ الشَّمْسِ. | Ce chapeau te *protège* du soleil.
+O هَذِهِ الْقُبَّعَةُ مِنَ الشَّمْسِ تَحْمِيكَ.
+الْقَاعِدَة[الْقَوَاعِد] | la règle
+*الْقَاعِدَةُ* الْأُولَى هِيَ الصَّبْرُ. | La première *règle*, c'est la patience.
+ضَرُورِيٌّ | nécessaire
+النَّوْمُ *ضَرُورِيٌّ~لازم* لِلصِّحَّةِ. | Le sommeil est *nécessaire* à la santé.
+O النَّوْمُ لِلصِّحَّةِ ضَرُورِيٌّ.
+تَمَكَّنَ مِنْ | réussir à, parvenir à
+أَخِيرًا *تَمَكَّنْتُ* مِنَ النَّوْمِ. | J'ai enfin *réussi* à dormir.
+O أَخِيرًا مِنَ النَّوْمِ تَمَكَّنْتُ.
+الرَّاحَة | le repos
+يَحْتَاجُ الْمَرِيضُ إِلَى *الرَّاحَةِ*. | Le malade a besoin de *repos*.
+O يَحْتَاجُ إِلَى الرَّاحَةِ الْمَرِيضُ.
+مُفِيدٌ | utile, bon pour
+الْمَشْيُ *مُفِيدٌ~جيد~نافع* لِلْقَلْبِ. | La marche est *bonne* pour le cœur.
+O الْمَشْيُ لِلْقَلْبِ مُفِيدٌ.
+### À cause de, grâce à, donc : بِسَبَبِ, بِفَضْلِ, لِذَلِكَ
+T| بِسَبَبِ + nom en -i | à cause de | بِسَبَبِ الْبَرْدِ
+T| بِفَضْلِ + nom en -i | grâce à | بِفَضْلِ الطَّبِيبِ
+T| لِأَنَّ + phrase | parce que | لِأَنَّ الْجَوَّ بَارِدٌ
+T| لِذَلِكَ | c'est pourquoi, donc | لِذَلِكَ بَقِيتُ فِي الْبَيْتِ
+Avec un pronom : بِسَبَبِ**ي** (à cause de moi), بِفَضْلِ**كَ** (grâce à toi).
+! Devant un nom seul : بِسَبَبِ. Devant une phrase entière : لِأَنَّ, avec un nom en -a.
+E بَقِيتُ فِي السَّرِيرِ *بِسَبَبِ* الْحُمَّى. = Je suis resté au lit à cause de la fièvre.
+O بَقِيتُ بِسَبَبِ الْحُمَّى فِي السَّرِيرِ.
+E شُفِيتُ *بِفَضْلِ* هَذَا الدَّوَاءِ. = J'ai guéri grâce à ce médicament.
+O شُفِيتُ بِفَضْلِ الدَّوَاءِ هَذَا.
+E كُنْتُ مَرِيضًا، *لِذَلِكَ* لَمْ آتِ. = J'étais malade, c'est pourquoi je ne suis pas venu.
+Q لَمْ أَنَمْ ___ الْأَلَمِ. [à cause de] = Je n'ai pas dormi à cause de la douleur. > بِسَبَبِ~من / لِأَنَّ / لِذَلِكَ
+Q لَمْ أَنَمْ ___ كَتِفِي تُؤْلِمُنِي. [parce que] = Je n'ai pas dormi parce que j'ai mal à l'épaule. > لِأَنَّ / بِسَبَبِ / لِذَلِكَ
+Q نَجَحْتُ ___ نَصَائِحِكَ. [grâce à] = J'ai réussi grâce à tes conseils. > بِفَضْلِ / لِأَنَّ / لِذَلِكَ
+Q الْجَوُّ بَارِدٌ، ___ أَلْبَسُ مِعْطَفِي. [c'est pourquoi] = Il fait froid, c'est pourquoi je mets mon manteau. > لِذَلِكَ~لهذا~لذا~ولذلك~ولهذا / لِأَنَّ / بِسَبَبِ
+Q تَأَخَّرْنَا ___! [à cause de toi, homme] = Nous sommes en retard à cause de toi ! > بِسَبَبِكَ / بِسَبَبِ أَنْتَ / لِأَنَّكَ
+Q ___ يَا سَامِي، الْأَطْفَالُ بِخَيْرٍ. [grâce à toi] = Grâce à toi, Sami, les enfants vont bien. > بِفَضْلِكَ / بِفَضْلِهِ / بِسَبَبِي
+Q لَا آكُلُ الْمُكَسَّرَاتِ ___ عِنْدِي حَسَاسِيَّةً. [parce que] = Je ne mange pas de fruits à coque parce que je suis allergique. > لِأَنَّ / بِسَبَبِ / بِفَضْلِ
+Q أُلْغِيَتِ الْمُبَارَاةُ بِسَبَبِ ___. [الْمَطَر] = Le match a été annulé à cause de la pluie. > الْمَطَرِ / مَطَرًا / أَنَّ الْمَطَرَ

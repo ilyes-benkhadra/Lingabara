@@ -1,0 +1,239 @@
+##
+l'alunno | l'élève
+Ci sono ventitré *alunni~allievi~studenti~scolari* nella mia classe. | Il y a vingt-trois *élèves* dans ma classe.
+O Ci sono nella mia classe ventitré alunni.
+la scuola elementare | l'école primaire
+Ho frequentato la *scuola elementare~scuola primaria* nel mio paese. | J'ai fréquenté l'*école primaire* dans mon village.
+O Ho frequentato nel mio paese la scuola elementare.
+il liceo | le lycée
+Mia sorella finisce il *liceo* quest'anno. | Ma sœur termine le *lycée* cette année.
+O Mia sorella quest'anno finisce il liceo.
+O Mia sorella finisce quest'anno il liceo.
+l'università | l'université
+Studio lingue all'*università* di Bologna. | J'étudie les langues à l'*université* de Bologne.
+O Studio all'università di Bologna lingue.
+il voto | la note
+Ho preso un bel *voto* in inglese. | J'ai eu une bonne *note* en anglais.
+O Ho preso in inglese un bel voto.
+i compiti[au pluriel] | les devoirs
+Hai già fatto i *compiti*? | Tu as déjà fait tes *devoirs* ?
+O Hai fatto già i compiti?
+la laurea | le diplôme (universitaire)
+Con questa *laurea* puoi insegnare. | Avec ce *diplôme*, tu peux enseigner.
+essere bocciato | échouer (à un examen)
+Adam è stato *bocciato* all'esame di guida. | Adam a *échoué* à l'examen de conduite.
+O Adam all'esame di guida è stato bocciato.
+iscriversi[iscritto] | s'inscrire
+Mi sono *iscritto~iscritta* a un corso di arabo. | Je me suis *inscrit* à un cours d'arabe.
+l'anno scolastico | l'année scolaire
+In Italia l'*anno scolastico* comincia a settembre. | En Italie, l'*année scolaire* commence en septembre.
+O In Italia comincia a settembre l'anno scolastico.
+O In Italia l'anno scolastico a settembre comincia.
+### Dire quand : nel 2015, a diciotto anni
+Une année prend **nel**, un âge prend **a**, un mois prend **a** ou **in**. « Il y a » + durée se dit **fa** et se place après.
+T| nel 2015 | en 2015
+T| a diciotto anni | à dix-huit ans
+T| a settembre, in settembre | en septembre
+T| due anni fa | il y a deux ans
+T| dal 2010 al 2014 | de 2010 à 2014
+! « Sono nato nel 1998 » : le verbe « nascere » se met au passato prossimo avec « essere ».
+E Sono nata *nel* 1998. = Je suis née en 1998.
+E Ha cominciato a lavorare *a* sedici anni. = Il a commencé à travailler à seize ans.
+O Ha cominciato a sedici anni a lavorare.
+E Mi sono laureato tre anni *fa*. = J'ai obtenu mon diplôme il y a trois ans.
+Q Ho finito il liceo ___ 2018. [en] = J'ai fini le lycée en 2018. > nel / in / al
+Q ___ sei anni sapevo già leggere. [à] = À six ans, je savais déjà lire. > A / Con / In
+Q Ho studiato a Pisa ___ 2010 al 2014. = J'ai étudié à Pise de 2010 à 2014. > dal / del / nel
+Q Ci siamo conosciuti dieci anni ___. [il y a] = Nous nous sommes connus il y a dix ans. > fa / fà / prima
+Q Mia madre è ___ nel 1970. [nascere] = Ma mère est née en 1970. > nata / nato / nasciuta
+Q L'esame è ___ giugno. = L'examen est en juin. > a~in / al / nel
+Q Ho lasciato la scuola ___ diciassette anni. = J'ai quitté l'école à dix-sept ans. > a / di / con
+Q Il corso è cominciato ___ settimana fa. = Le cours a commencé il y a une semaine. > una / la / da
+##
+la matematica | les mathématiques
+La *matematica* mi è sempre piaciuta. | J'ai toujours aimé les *mathématiques*.
+O La matematica sempre mi è piaciuta.
+O La matematica mi è piaciuta sempre.
+la geografia | la géographie
+Il professore di *geografia* ha viaggiato in tutto il mondo. | Le professeur de *géographie* a voyagé dans le monde entier.
+la scienza | la science
+La *scienza* cerca risposte. | La *science* cherche des réponses.
+la materia | la matière (scolaire)
+Qual è la tua *materia* preferita? | Quelle est ta *matière* préférée ?
+la fisica | la physique
+L'esame di *fisica* era difficilissimo. | L'examen de *physique* était très difficile.
+la chimica | la chimie
+Nora studia *chimica* per diventare farmacista. | Nora étudie la *chimie* pour devenir pharmacienne.
+O Nora per diventare farmacista studia chimica.
+il diritto{le droit (études)} | le droit (études)
+Mio cugino studia *diritto~legge~giurisprudenza* a Torino. | Mon cousin étudie le *droit* à Turin.
+O Mio cugino a Torino studia diritto.
+O Mio cugino studia a Torino diritto.
+l'informatica | l'informatique
+L'*informatica* serve in tutti i lavori. | L'*informatique* sert dans tous les métiers.
+O L'informatica in tutti i lavori serve.
+l'arte[au féminin] | l'art
+Mi interessa molto l'*arte* moderna. | L'*art* moderne m'intéresse beaucoup.
+O Mi interessa l'arte moderna molto.
+la letteratura | la littérature
+La *letteratura* italiana è molto ricca. | La *littérature* italienne est très riche.
+### Laurearsi, iscriversi : les réfléchis au passé
+Au passé, les verbes réfléchis prennent toujours **essere**, et le participe s'accorde avec le sujet.
+T| mi sono iscritto, iscritta | je me suis inscrit(e)
+T| ti sei iscritto, iscritta | tu t'es inscrit(e)
+T| si è iscritto, iscritta | il, elle s'est inscrit(e)
+T| ci siamo iscritti, iscritte | nous nous sommes inscrits
+T| vi siete iscritti, iscritte | vous vous êtes inscrits
+T| si sono iscritti, iscritte | ils se sont inscrits
+! Avec un groupe mixte, le participe est au masculin pluriel : « Sara e Adam si sono iscritti ».
+E Lina *si è laureata* in chimica. = Lina a obtenu son diplôme de chimie.
+O Lina in chimica si è laureata.
+E *Ci siamo iscritti* a un corso d'arte. = Nous nous sommes inscrits à un cours d'art.
+E *Mi sono annoiato* durante la lezione. = Je me suis ennuyé pendant le cours.
+Q Mia sorella si è ___ all'università. [iscriversi] = Ma sœur s'est inscrite à l'université. > iscritta / iscritto / iscrivuta
+Q Noi ___ siamo svegliati presto per l'esame. = Nous nous sommes réveillés tôt pour l'examen. > ci / si / vi
+Q I miei amici si ___ laureati in diritto. = Mes amis ont obtenu leur diplôme de droit. > sono / hanno / è
+Q Ragazze, vi siete ___? [divertirsi] = Les filles, vous vous êtes amusées ? > divertite / divertiti / divertito
+Q Karim si è ___ in fisica nel 2020. [laurearsi] = Karim a obtenu son diplôme de physique en 2020. > laureato / laureata / laureati
+Q Tu a che ora ti ___ alzata? = Toi, à quelle heure t'es-tu levée ? > sei / hai / è
+Q Le studentesse si sono ___ in biblioteca. [incontrarsi] = Les étudiantes se sont retrouvées à la bibliothèque. > incontrate / incontrati / incontrata
+Q Mi ___ dimenticato il libro di matematica. = J'ai oublié le livre de mathématiques. > sono / ho / è
+##
+studiare{étudier} | étudier
+Preferisco *studiare* la mattina presto. | Je préfère *étudier* tôt le matin.
+O Preferisco la mattina presto studiare.
+insegnare | enseigner
+Mia zia *insegna* italiano agli stranieri. | Ma tante *enseigne* l'italien aux étrangers.
+O Mia zia insegna agli stranieri italiano.
+ripassare | réviser
+Stasera devo *ripassare~rivedere* tutta la lezione. | Ce soir, je dois *réviser* toute la leçon.
+O Stasera tutta la lezione devo ripassare.
+la pagina | la page
+Aprite il libro a *pagina* venti. | Ouvrez le livre à la *page* vingt.
+O Aprite a pagina venti il libro.
+il dizionario~il vocabolario | le dictionnaire
+Cerca questa parola nel *dizionario~vocabolario*. | Cherche ce mot dans le *dictionnaire*.
+O Cerca nel dizionario questa parola.
+concentrarsi | se concentrer
+Non riesco a *concentrarmi* con la musica. | Je n'arrive pas à me *concentrer* avec la musique.
+O Non riesco con la musica a concentrarmi.
+l'esercizio[gli esercizi] | l'exercice
+Fate gli *esercizi* tre e quattro. | Faites les *exercices* trois et quatre.
+correggere[corretto] | corriger
+La professoressa ha *corretto* i miei errori. | La professeure a *corrigé* mes fautes.
+l'esempio[gli esempi] | l'exemple
+Può farmi un *esempio*? | Pouvez-vous me donner un *exemple* ?
+migliorare | améliorer
+Vorrei *migliorare~perfezionare* la mia pronuncia. | Je voudrais *améliorer* ma prononciation.
+### Pensare a, sognare di, occuparsi di
+La préposition change parfois du français à l'italien. On l'apprend avec le verbe.
+T| pensare a | penser à
+T| parlare di, con | parler de, avec
+T| occuparsi di | s'occuper de
+T| avere bisogno di | avoir besoin de
+T| partecipare a | participer à
+T| dipendere da | dépendre de
+! « Chiedere » et « telefonare » demandent « a » : « Chiedo a Sara, telefono a mio padre ». « Aiutare » n'en a pas : « Aiuto Sara ».
+E Penso sempre *all'esame*. = Je pense toujours à l'examen.
+O Penso all'esame sempre.
+E Lina si occupa *dei* bambini. = Lina s'occupe des enfants.
+E Tutto dipende *dal* professore. = Tout dépend du professeur.
+Q A che cosa ___? [pensare, tu] = À quoi penses-tu ? > pensi / pensa / penso
+Q Ho bisogno ___ un dizionario. = J'ai besoin d'un dictionnaire. > di / da / a
+Q Chi partecipa ___ corso? = Qui participe au cours ? > al / nel / del
+Q Dipende ___ voti. = Ça dépend des notes. > dai / dei / ai
+Q Mi ricordo ___ quella lezione. = Je me souviens de cette leçon. > di / da / a
+Q Devo telefonare ___ segretaria. = Je dois téléphoner à la secrétaire. > alla / la / della
+Q Sara si ___ dei suoi fratelli. [occuparsi] = Sara s'occupe de ses frères. > occupa / occupe / occupano
+Q Parliamo ___ esame di domani. = Parlons de l'examen de demain. > dell' / dall' / all'
+##
+il tirocinio~lo stage | le stage
+Ho fatto un *tirocinio* di sei mesi. | J'ai fait un *stage* de six mois.
+l'esperienza | l'expérience
+Cercano una persona con *esperienza*. | Ils cherchent une personne avec de l'*expérience*.
+la formazione | la formation
+La *formazione* dura tutta l'estate. | La *formation* dure tout l'été.
+O La formazione tutta l'estate dura.
+assumere[assunto] | embaucher
+L'azienda ha *assunto* cinque giovani. | L'entreprise a *embauché* cinq jeunes.
+lo stipendio | le salaire
+Lo *stipendio* non è male per cominciare. | Le *salaire* n'est pas mal pour commencer.
+O Lo stipendio per cominciare non è male.
+il curriculum~il CV | le CV
+Ho mandato il *curriculum* a dieci aziende. | J'ai envoyé mon *CV* à dix entreprises.
+O Ho mandato a dieci aziende il curriculum.
+la fabbrica[le fabbriche] | l'usine
+Mio padre ha lavorato trent'anni in *fabbrica*. | Mon père a travaillé trente ans à l'*usine*.
+O Mio padre ha lavorato in fabbrica trent'anni.
+l'apprendista | l'apprenti
+L'*apprendista* impara il mestiere dal cuoco. | L'*apprenti* apprend le métier auprès du cuisinier.
+O L'apprendista dal cuoco impara il mestiere.
+O L'apprendista impara dal cuoco il mestiere.
+il mestiere | le métier
+È un *mestiere~lavoro* difficile, ma mi piace. | C'est un *métier* difficile, mais il me plaît.
+la borsa di studio | la bourse (d'études)
+Nora ha ricevuto una *borsa di studio*. | Nora a reçu une *bourse*.
+### Siccome, perché, quindi, grazie a
+Ces mots relient une cause et sa conséquence.
+T| perché | parce que (au milieu de la phrase)
+T| siccome, poiché | comme (en tête de phrase)
+T| quindi, perciò | donc, c'est pourquoi
+T| grazie a | grâce à
+T| a causa di | à cause de
+! « Siccome » commence la phrase et annonce la cause : « Siccome ero malato, sono rimasto a casa ».
+E *Siccome* pioveva, ho preso l'autobus. = Comme il pleuvait, j'ai pris le bus.
+E Non ho l'auto, *quindi* prendo il treno. = Je n'ai pas de voiture, donc je prends le train.
+E *Grazie a* te ho trovato lavoro. = Grâce à toi, j'ai trouvé du travail.
+Q ___ non avevo esperienza, ho fatto un tirocinio. [comme] = Comme je n'avais pas d'expérience, j'ai fait un stage. > Siccome~Poiché~Dato che~Visto che / Quindi / Grazie
+Q Sono arrivata tardi a ___ del traffico. = Je suis arrivée en retard à cause de la circulation. > causa / perché / grazie
+Q ___ al professore ho capito tutto. = Grâce au professeur, j'ai tout compris. > Grazie / Causa / Perché
+Q Lo stipendio era basso, ___ ho cambiato lavoro. [donc] = Le salaire était bas, donc j'ai changé de travail. > quindi~perciò~così~dunque / siccome / perché
+Q Non vengo ___ devo studiare. [parce que] = Je ne viens pas parce que je dois étudier. > perché / quindi / perciò
+Q A causa ___ sciopero la fabbrica è chiusa. = À cause de la grève, l'usine est fermée. > dello / allo / lo
+Q Grazie ___ tua lettera mi hanno assunto. = Grâce à ta lettre, ils m'ont embauché. > alla / della / la
+Q Ho perso il treno, ___ sono in ritardo. [donc] = J'ai raté le train, donc je suis en retard. > quindi~perciò~così~dunque / siccome / perché
+##
+l'avvocato | l'avocat
+L'*avvocato* ha letto il contratto. | L'*avocat* a lu le contrat.
+il giornalista | le journaliste
+Il *giornalista* fa troppe domande. | Le *journaliste* pose trop de questions.
+il meccanico[i meccanici] | le mécanicien
+Il *meccanico* ha riparato la mia macchina. | Le *mécanicien* a réparé ma voiture.
+il pompiere~il vigile del fuoco | le pompier
+I *pompieri~vigili del fuoco* sono arrivati in cinque minuti. | Les *pompiers* sont arrivés en cinq minutes.
+O I pompieri in cinque minuti sono arrivati.
+l'agricoltore~il contadino | l'agriculteur
+L'*agricoltore* si alza prima del sole. | L'*agriculteur* se lève avant le soleil.
+O L'agricoltore prima del sole si alza.
+l'artista | l'artiste
+Questa *artista* lavora con la carta. | Cette *artiste* travaille avec du papier.
+O Questa artista con la carta lavora.
+l'autista | le chauffeur
+L'*autista* dell'autobus conosce tutti. | Le *chauffeur* du bus connaît tout le monde.
+lo scrittore | l'écrivain
+Questo *scrittore* ha vinto un premio importante. | Cet *écrivain* a gagné un prix important.
+O Questo scrittore ha vinto un importante premio.
+lo scienziato | le scientifique
+Gli *scienziati* studiano il clima. | Les *scientifiques* étudient le climat.
+l'obiettivo | l'objectif
+Il mio *obiettivo~obbiettivo~scopo* è diventare infermiera. | Mon *objectif* est de devenir infirmière.
+### Dovere, potere, volere au passé
+Au passato prossimo, ces verbes prennent en général l'auxiliaire du verbe qui suit : **avere** ou **essere**.
+T| ho dovuto studiare | j'ai dû étudier
+T| sono dovuto partire | j'ai dû partir
+T| non ho potuto dormire | je n'ai pas pu dormir
+T| non è potuta venire | elle n'a pas pu venir
+T| ha voluto cambiare lavoro | il a voulu changer de travail
+! Dans la langue courante, on entend aussi « ho dovuto partire ». La forme avec « essere » reste la plus soignée.
+E Ho *dovuto* lavorare anche sabato. = J'ai dû travailler samedi aussi.
+O Ho dovuto anche sabato lavorare.
+E Sara *è dovuta* tornare a casa. = Sara a dû rentrer à la maison.
+E Non *abbiamo potuto* finire l'esercizio. = Nous n'avons pas pu finir l'exercice.
+Q Karim ha ___ lasciare la scuola. [dovere] = Karim a dû quitter l'école. > dovuto / deve / dovere
+Q Non ho ___ rispondere al telefono. [potere] = Je n'ai pas pu répondre au téléphone. > potuto / poduto / posso
+Q Lina è ___ partire prima. [dovere] = Lina a dû partir plus tôt. > dovuta / dovuto / dovuti
+Q Mio nonno ha ___ fare il pompiere. [volere] = Mon grand-père a voulu être pompier. > voluto / volsuto / vuole
+Q Noi ___ dovuto ripetere l'esame. = Nous avons dû repasser l'examen. > abbiamo / siamo / ci siamo
+Q I miei amici non sono ___ venire. [potere] = Mes amis n'ont pas pu venir. > potuti / potuto / potute
+Q ___ dovuto spiegare tutto due volte. [avere, io] = J'ai dû tout expliquer deux fois. > Ho / Sono / Ha
+Q Perché hai ___ cambiare mestiere? [volere] = Pourquoi as-tu voulu changer de métier ? > voluto / volere / volevi

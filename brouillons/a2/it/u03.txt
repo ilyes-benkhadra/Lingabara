@@ -1,0 +1,254 @@
+##
+la farina | la farine
+Servono duecento grammi di *farina*. | Il faut deux cents grammes de *farine*.
+la cipolla | l'oignon
+La *cipolla* mi fa sempre piangere. | L'*oignon* me fait toujours pleurer.
+O La cipolla mi fa piangere sempre.
+O La cipolla sempre mi fa piangere.
+l'aglio | l'ail
+Aggiungo un po' d'*aglio* nella padella. | J'ajoute un peu d'*ail* dans la poêle.
+O Aggiungo nella padella un po' d'aglio.
+il pepe | le poivre
+Vuoi del *pepe* sulla pasta? | Tu veux du *poivre* sur les pâtes ?
+O Vuoi sulla pasta del pepe?
+la panna | la crème
+La vera carbonara si fa senza *panna*. | La vraie carbonara se fait sans *crème*.
+O La vera carbonara senza panna si fa.
+il fungo[i funghi] | le champignon
+In autunno raccogliamo *funghi* nel bosco. | En automne, nous ramassons des *champignons* dans la forêt.
+O In autunno raccogliamo nel bosco funghi.
+O In autunno nel bosco raccogliamo funghi.
+la pasta | les pâtes
+Domani preparo la *pasta* al forno. | Demain, je prépare des *pâtes* au four.
+il miele | le miel
+Prendo il tè con *miele* e limone. | Je prends le thé avec du *miel* et du citron.
+O Prendo il tè con limone e miele.
+l'ingrediente | l'ingrédient
+Hai tutti gli *ingredienti* per la torta? | Tu as tous les *ingrédients* pour le gâteau ?
+O Hai per la torta tutti gli ingredienti?
+la fragola | la fraise
+Queste *fragole* sono dolcissime. | Ces *fraises* sont très sucrées.
+### L'impératif avec « tu » : taglia, metti, fa'
+Pour donner une consigne à un ami : **-a** pour les verbes en -are, **-i** pour les autres.
+T| tagliare | taglia! | coupe !
+T| mettere | metti! | mets !
+T| aprire | apri! | ouvre !
+T| finire | finisci! | finis !
+T| fare, andare | fa' ou fai, va' ou vai | fais, va
+T| dire, dare, stare | di', da' ou dai, sta' ou stai | dis, donne, reste
+! « Avere », « essere » et « sapere » ont une forme à part : « abbi pazienza », « sii gentile », « sappi che… ».
+E *Taglia* le cipolle, per favore. = Coupe les oignons, s'il te plaît.
+O Taglia, per favore, le cipolle.
+E *Metti* il sale nell'acqua. = Mets le sel dans l'eau.
+O Metti nell'acqua il sale.
+E *Fa'* attenzione al forno! = Fais attention au four !
+Q ___ la farina nella ciotola. [mettere] = Mets la farine dans le bol. > Metti / Metta / Mette
+Q ___ la porta, per favore. [aprire] = Ouvre la porte, s'il te plaît. > Apri / Apra / Apre
+Q ___ la verità! [dire] = Dis la vérité ! > Di'~Dì / Dici / Dice
+Q ___ la carne in piccoli pezzi. [tagliare] = Coupe la viande en petits morceaux. > Taglia / Tagli / Tagliare
+Q ___ pazienza, è quasi pronto. [avere] = Sois patient, c'est presque prêt. > Abbi / Hai / Ha
+Q ___ a comprare il latte! [andare] = Va acheter le lait ! > Va'~Vai / Vanno / Andare
+Q ___ la pasta, è deliziosa. [assaggiare] = Goûte les pâtes, elles sont délicieuses. > Assaggia / Assaggi / Assaggiare
+Q ___ tutto quello che c'è nel piatto. [finire] = Finis tout ce qu'il y a dans l'assiette. > Finisci / Fini / Finisce
+##
+la pentola | la marmite
+Metti la *pentola* grande sul fuoco. | Mets la grande *marmite* sur le feu.
+O Metti sul fuoco la pentola grande.
+la padella | la poêle
+Passami la *padella*, per favore. | Passe-moi la *poêle*, s'il te plaît.
+O Passami, per favore, la padella.
+la ciotola | le bol
+Rompi le uova in una *ciotola~scodella~terrina*. | Casse les œufs dans un *bol*.
+O Rompi in una ciotola le uova.
+il coperchio | le couvercle
+Dov'è il *coperchio* di questa pentola? | Où est le *couvercle* de cette marmite ?
+la bilancia | la balance
+Senza *bilancia* è difficile fare un dolce. | Sans *balance*, c'est difficile de faire un gâteau.
+O Senza bilancia fare un dolce è difficile.
+il frullatore | le mixeur
+Il *frullatore~mixer* nuovo è molto rumoroso. | Le nouveau *mixeur* est très bruyant.
+O Il nuovo frullatore è molto rumoroso.
+il grembiule | le tablier
+Mio padre cucina sempre con il *grembiule*. | Mon père cuisine toujours avec un *tablier*.
+O Mio padre con il grembiule cucina sempre.
+O Mio padre cucina con il grembiule sempre.
+il vassoio | le plateau
+Porta i bicchieri su un *vassoio*. | Apporte les verres sur un *plateau*.
+O Porta su un vassoio i bicchieri.
+il cucchiaio di legno | la cuillère en bois
+Mescola la salsa con un *cucchiaio di legno~mestolo di legno*. | Mélange la sauce avec une *cuillère en bois*.
+O Mescola con un cucchiaio di legno la salsa.
+il fuoco | le feu
+Abbassa il *fuoco*: l'acqua bolle già. | Baisse le *feu* : l'eau bout déjà.
+O Abbassa il fuoco: l'acqua già bolle.
+### Impératif + pronom : tagliala, dimmi
+Le pronom se colle à la fin de l'impératif avec « tu ». L'accent tonique ne bouge pas.
+T| taglia + la | tagliala | coupe-la
+T| metti + lo | mettilo | mets-le
+T| da' + mi | dammi | donne-moi
+T| fa' + lo | fallo | fais-le
+T| di' + gli | digli | dis-lui
+! Après « da', fa', di', va', sta' », la consonne du pronom double : « dammi », « dimmi ». Seul « gli » ne double pas.
+E Prendi la cipolla e *tagliala*. = Prends l'oignon et coupe-le.
+
+E Il sale? *Mettilo* alla fine. = Le sel ? Mets-le à la fin.
+O Il sale? Alla fine mettilo.
+E *Dammi* la padella, per favore. = Donne-moi la poêle, s'il te plaît.
+O Dammi, per favore, la padella.
+Q Le uova? ___ in una ciotola. [mettere] = Les œufs ? Mets-les dans un bol. > Mettile / Mettili / Le metti
+Q ___ dove sono i piatti! [dire] = Dis-moi où sont les assiettes ! > Dimmi / Dimi / Di mi
+Q La torta? ___ nel forno. [lasciare] = Le gâteau ? Laisse-le dans le four. > Lasciala / La lascia / Lascialo
+Q Il latte? ___ in frigorifero. [mettere] = Le lait ? Mets-le au réfrigérateur. > Mettilo / Mettila / Lo metti
+Q ___ una mano, per favore! [dare] = Donne-moi un coup de main, s'il te plaît ! > Dammi / Dami / Mi dai
+Q I pomodori? ___ bene. [lavare] = Les tomates ? Lave-les bien. > Lavali / Lavale / Li lava
+Q ___ con la cena! [aiutare] = Aide-moi pour le dîner ! > Aiutami / Aiutammi / Mi aiuta
+Q Il risotto è pronto, ___! [assaggiare] = Le risotto est prêt, goûte-le ! > assaggialo / assaggiala / lo assaggia
+##
+tagliare | couper
+*Taglia* il pane con questo coltello. | *Coupe* le pain avec ce couteau.
+O Taglia con questo coltello il pane.
+mescolare | mélanger
+*Mescola~Mischia* bene lo zucchero e le uova. | *Mélange* bien le sucre et les œufs.
+O Mescola bene le uova e lo zucchero.
+aggiungere[aggiunto] | ajouter
+*Aggiungi~Metti* un po' di sale alla fine. | *Ajoute* un peu de sel à la fin.
+O Aggiungi alla fine un po' di sale.
+sbucciare~pelare | éplucher
+*Sbuccia~Pela* le patate prima di lavarle. | *Épluche* les pommes de terre avant de les laver.
+O Sbuccia, prima di lavarle, le patate.
+bollire | bouillir
+L'acqua per la pasta sta *bollendo*. | L'eau pour les pâtes est en train de *bouillir*.
+friggere[fritto] | frire
+Mia nonna *friggeva* le patate nell'olio d'oliva. | Ma grand-mère faisait *frire* les pommes de terre dans l'huile d'olive.
+O Mia nonna friggeva nell'olio d'oliva le patate.
+scaldare~riscaldare | faire chauffer
+*Scalda~Riscalda* il latte per due minuti. | *Fais chauffer* le lait pendant deux minutes.
+O Scalda per due minuti il latte.
+grattugiare | râper
+*Grattugia* il parmigiano sulla pasta. | *Râpe* le parmesan sur les pâtes.
+O Grattugia sulla pasta il parmigiano.
+versare | verser
+*Versa* l'olio nella padella calda. | *Verse* l'huile dans la poêle chaude.
+O Versa nella padella calda l'olio.
+decorare | décorer
+Decidiamo insieme come *decorare~guarnire* la torta. | Décidons ensemble comment *décorer* le gâteau.
+### « On » dans une recette : si taglia, si tagliano
+**Si** + verbe veut dire « on ». Le verbe se met au pluriel si le nom qui suit est au pluriel.
+T| si taglia la cipolla | on coupe l'oignon
+T| si tagliano le cipolle | on coupe les oignons
+T| si mette il sale | on met le sel
+T| si mettono le uova | on met les œufs
+T| in Italia si mangia bene | en Italie, on mange bien
+! L'accord est obligatoire : on dit « si aggiungono le uova », et non « si aggiunge le uova ».
+E Prima *si lava* l'insalata. = D'abord, on lave la salade.
+O Prima l'insalata si lava.
+E Poi *si aggiungono* i pomodori. = Ensuite, on ajoute les tomates.
+O Poi i pomodori si aggiungono.
+E Come *si dice* «sel» in italiano? = Comment dit-on « sel » en italien ?
+O Come si dice in italiano «sel»?
+Q Le patate ___ in acqua fredda. [mettersi] = On met les pommes de terre dans l'eau froide. > si mettono / si mette / si metti
+Q La farina ___ alla fine. [aggiungersi] = On ajoute la farine à la fin. > si aggiunge / si aggiungono / si aggiungere
+Q In questo ristorante ___ bene. [mangiare] = Dans ce restaurant, on mange bien. > si mangia / si mangiano / ci mangia
+Q ___ due uova con lo zucchero. [mescolare] = On mélange deux œufs avec le sucre. > Si mescolano / Si mescola / Si mescolate
+Q Come ___ questa salsa? [fare] = Comment fait-on cette sauce ? > si fa / si fanno / si fare
+Q Qui non ___. [fumare] = Ici, on ne fume pas. > si fuma / si fumano / ci fuma
+Q In Italia ___ molti tipi di pasta. [mangiare] = En Italie, on mange beaucoup de sortes de pâtes. > si mangiano / si mangia / si mangiamo
+Q Come ___ il tuo cognome? [scrivere] = Comment s'écrit ton nom de famille ? > si scrive / si scrivono / si scrivi
+##
+il grammo | le gramme
+Aggiungi cento *grammi* di burro. | Ajoute cent *grammes* de beurre.
+il litro | le litre
+Fai bollire tre *litri* d'acqua. | Fais bouillir trois *litres* d'eau.
+il cucchiaino | la petite cuillère
+Un *cucchiaino* di zucchero mi basta. | Une *petite cuillère* de sucre me suffit.
+
+la fetta | la tranche
+Vuoi un'altra *fetta* di torta? | Tu veux une autre *tranche* de gâteau ?
+
+il pizzico[i pizzichi] | la pincée
+Il segreto è un *pizzico* di sale nel dolce. | Le secret, c'est une *pincée* de sel dans le dessert.
+circa | environ
+La torta cuoce in *circa~più o meno* quaranta minuti. | Le gâteau cuit en *environ* quarante minutes.
+O La torta cuoce in quaranta minuti circa.
+pesare | peser
+Bisogna *pesare* bene la farina. | Il faut bien *peser* la farine.
+O Bisogna pesare la farina bene.
+
+la porzione | la portion
+Le *porzioni* di questo ristorante sono enormi. | Les *portions* de ce restaurant sont énormes.
+la dozzina | la douzaine
+Compra una *dozzina* di uova al mercato. | Achète une *douzaine* d'œufs au marché.
+O Compra al mercato una dozzina di uova.
+il quarto d'ora | le quart d'heure
+La cena è pronta fra un *quarto d'ora*. | Le dîner est prêt dans un *quart d'heure*.
+O La cena fra un quarto d'ora è pronta.
+### Prima di, dopo aver, senza
+Devant un infinitif, « avant de » se dit **prima di** et « sans » se dit **senza**. « Après avoir » se dit **dopo aver** (ou **dopo essere**) + participe.
+T| prima di mangiare | avant de manger
+T| senza guardare | sans regarder
+T| dopo aver mangiato | après avoir mangé
+T| dopo essere uscito | après être sorti
+! « Prima di » est obligatoire devant un infinitif : on ne dit pas « prima mangiare ».
+E *Prima di* cucinare mi lavo le mani. = Avant de cuisiner, je me lave les mains.
+O Prima di cucinare le mani mi lavo.
+E *Dopo aver* mangiato faccio il caffè. = Après avoir mangé, je fais le café.
+E Mescola *senza* aggiungere acqua. = Mélange sans ajouter d'eau.
+Q Assaggia la zuppa prima ___ aggiungere il sale. = Goûte la soupe avant d'ajouter le sel. > di / a / che
+Q ___ aver tagliato le cipolle, mettile in padella. = Après avoir coupé les oignons, mets-les dans la poêle. > Dopo / Poi / Prima
+Q Cucina sempre ___ leggere la ricetta. = Il cuisine toujours sans lire la recette. > senza / senza di / non
+Q Dopo ___ cenato, laviamo i piatti. [avere] = Après avoir dîné, nous lavons la vaisselle. > aver~avere / essere / abbiamo
+Q Prima di ___, chiudi il gas. [uscire] = Avant de sortir, ferme le gaz. > uscire / esci / uscito
+Q Dopo ___ arrivato, ha preparato la cena. [essere] = Après être arrivé, il a préparé le dîner. > essere~esser / avere / è
+Q Non uscire senza ___! [mangiare] = Ne sors pas sans manger ! > mangiare / mangi / mangiato
+Q Accendi il forno prima ___ preparare la torta. = Allume le four avant de préparer le gâteau. > di / da / a
+##
+amaro | amer
+Questo caffè è troppo *amaro* per me. | Ce café est trop *amer* pour moi.
+O Questo caffè per me è troppo amaro.
+acido | acide
+Il succo di limone è molto *acido~aspro*. | Le jus de citron est très *acide*.
+crudo | cru
+In Giappone si mangia spesso il pesce *crudo*. | Au Japon, on mange souvent du poisson *cru*.
+cotto | cuit
+Il riso non è ancora *cotto*. | Le riz n'est pas encore *cuit*.
+O Il riso ancora non è cotto.
+bruciare | brûler
+Attento, la carne sta *bruciando*! | Attention, la viande est en train de *brûler* !
+O Attento, sta bruciando la carne!
+il grasso | la graisse
+Tolgo sempre il *grasso* dalla carne. | J'enlève toujours la *graisse* de la viande.
+O Tolgo il grasso dalla carne sempre.
+O Tolgo sempre dalla carne il grasso.
+l'odore | l'odeur
+Che buon *odore~profumo* viene dalla cucina! | Quelle bonne *odeur* vient de la cuisine !
+O Che buon odore dalla cucina viene!
+il sapore~il gusto | le goût
+Mi piace il *sapore~gusto* di questa salsa. | J'aime le *goût* de cette sauce.
+O Mi piace di questa salsa il sapore.
+servire | servir
+Potete *servire* il risotto adesso. | Vous pouvez *servir* le risotto maintenant.
+O Potete servire adesso il risotto.
+O Potete adesso servire il risotto.
+raffreddare~raffreddarsi | refroidir
+Lascia *raffreddare* la torta per un'ora. | Laisse *refroidir* le gâteau pendant une heure.
+O Lascia raffreddare per un'ora la torta.
+### Ne : en
+**Ne** remplace une quantité de quelque chose. On garde le nombre ou la quantité dans la phrase.
+T| Quante uova vuoi? Ne voglio due. | J'en veux deux.
+T| Vuoi del pane? Ne prendo un po'. | J'en prends un peu.
+T| Hai fratelli? No, non ne ho. | Non, je n'en ai pas.
+T| Quanti ne hai comprati? | Combien en as-tu acheté ?
+! Si on parle du tout, on n'emploie pas « ne » : « La torta? La mangio tutta ».
+E Le mele sono buone, *ne* prendo tre. = Les pommes sont bonnes, j'en prends trois.
+O Le mele sono buone, tre ne prendo.
+E Vuoi del vino? No, non *ne* bevo. = Tu veux du vin ? Non, je n'en bois pas.
+E *Ne* vorrei mezzo chilo, grazie. = J'en voudrais un demi-kilo, merci.
+O Ne vorrei, grazie, mezzo chilo.
+Q Quanti caffè bevi? ___ bevo due al giorno. [en] = Combien de cafés bois-tu ? J'en bois deux par jour. > Ne / Li / Ci
+Q La pasta è finita, non ___ è rimasta. = Il n'y a plus de pâtes, il n'en est pas resté. > ne / la / ci
+Q Il pesce? ___ compro domani. [le] = Le poisson ? Je l'achète demain. > Lo / Ne / Ci
+Q Vuoi delle fragole? Sì, ___ voglio cinque. [en] = Tu veux des fraises ? Oui, j'en veux cinq. > ne / le / ci
+Q Le cipolle? ___ taglio tutte. [les] = Les oignons ? Je les coupe tous. > Le / Ne / Li
+Q Quanto formaggio vuole? ___ vorrei due etti. = Combien de fromage voulez-vous ? J'en voudrais deux cents grammes. > Ne / Lo / Li
+Q Hai del latte? No, non ___ ho. = Tu as du lait ? Non, je n'en ai pas. > ne / lo / ci
+Q Ho fatto una torta, ___ vuoi una fetta? = J'ai fait un gâteau, tu en veux une part ? > ne / la / lo

@@ -1,0 +1,211 @@
+##
+el alquiler | le loyer
+El *alquiler~arriendo* es demasiado caro en el centro. | Le *loyer* est trop cher dans le centre.
+alquilar | louer
+Queremos *alquilar~arrendar~rentar* un piso cerca del trabajo. | Nous voulons *louer* un appartement près du travail.
+el dueño~el propietario | le propriétaire
+El *dueño~propietario~casero~arrendador* vive en el primer piso. | Le *propriétaire* habite au premier étage.
+el inquilino | le locataire
+El nuevo *inquilino~arrendatario* es muy tranquilo. | Le nouveau *locataire* est très calme.
+el edificio | l'immeuble
+En este *edificio* hay veinte pisos. | Dans cet *immeuble*, il y a vingt appartements.
+el barrio | le quartier
+Me gusta este *barrio* porque tiene muchas tiendas. | J'aime ce *quartier* parce qu'il a beaucoup de magasins.
+amueblado | meublé
+Busco un piso *amueblado* para seis meses. | Je cherche un appartement *meublé* pour six mois.
+O Busco para seis meses un piso amueblado.
+el metro cuadrado | le mètre carré
+El piso tiene setenta *metros cuadrados~m²*. | L'appartement fait soixante-dix *mètres carrés*.
+la agencia | l'agence
+La *agencia* abre a las diez de la mañana. | L'*agence* ouvre à dix heures du matin.
+compartir piso{vivre en colocation} | vivre en colocation
+Muchos estudiantes prefieren *compartir piso*. | Beaucoup d'étudiants préfèrent *vivre en colocation*.
+### Il y avait : había
+**Había** est l'imparfait de « hay ». Il ne change jamais, même devant un pluriel.
+T| hay | il y a | Hay dos pisos libres.
+T| había | il y avait (décor) | Había dos pisos libres.
+T| hubo | il y a eu (événement) | Hubo un problema con el agua.
+! On ne dit pas « habían dos pisos », mais « **había** dos pisos ».
+E Antes *había* un cine en este barrio. = Avant, il y avait un cinéma dans ce quartier.
+E No *había* muebles en el salón. = Il n'y avait pas de meubles dans le salon.
+E Ayer *hubo* un accidente delante de mi casa. = Hier, il y a eu un accident devant chez moi.
+Q Hoy ___ una visita a las cinco. [haber] = Aujourd'hui, il y a une visite à cinq heures. > hay / había / está
+Q En mi calle ___ muchas tiendas, pero ya no quedan. [haber] = Dans ma rue, il y avait beaucoup de magasins, mais il n'en reste plus. > había / habían / hay
+Q Ayer ___ una fiesta en el edificio. [haber] = Hier, il y a eu une fête dans l'immeuble. > hubo / hay / hubieron
+Q No ___ nadie en la agencia. [haber] = Il n'y avait personne à l'agence. > había / habían / estaba
+Q ¿___ calefacción en tu primer piso? [haber] = Il y avait du chauffage dans ton premier appartement ? > Había / Habían / Era
+Q En el salón ___ dos ventanas grandes. [haber, avant] = Dans le salon, il y avait deux grandes fenêtres. > había / habían / estaban
+Q El sofá ___ delante de la ventana. = Le canapé était devant la fenêtre. > estaba / había / hubo
+Q La semana pasada ___ un problema con la luz. [haber] = La semaine dernière, il y a eu un problème d'électricité. > hubo / hay / hubieron
+##
+la escalera | l'escalier
+La *escalera* es muy estrecha para el sofá. | L'*escalier* est très étroit pour le canapé.
+el ascensor | l'ascenseur
+Vivo en el quinto piso, pero no hay *ascensor~elevador*. | J'habite au cinquième étage, mais il n'y a pas d'*ascenseur*.
+el balcón | le balcon
+Desayunamos en el *balcón* cuando hace sol. | Nous prenons le petit déjeuner sur le *balcon* quand il y a du soleil.
+la terraza | la terrasse
+Desde la *terraza* se ve toda la ciudad. | Depuis la *terrasse*, on voit toute la ville.
+O Desde la terraza toda la ciudad se ve.
+el techo | le plafond
+El *techo* de esta habitación es muy alto. | Le *plafond* de cette pièce est très haut.
+la pared | le mur
+Quiero pintar esta *pared* de azul. | Je veux peindre ce *mur* en bleu.
+O Quiero pintar de azul esta pared.
+el suelo | le sol
+El *suelo~piso* de la cocina está mojado. | Le *sol* de la cuisine est mouillé.
+el pasillo | le couloir
+El baño está al fondo del *pasillo~corredor*. | La salle de bains est au fond du *couloir*.
+el sótano | la cave
+Guardamos las bicicletas en el *sótano*. | Nous rangeons les vélos à la *cave*.
+O Guardamos en el sótano las bicicletas.
+el garaje | le garage
+El *garaje* es pequeño para dos coches. | Le *garage* est petit pour deux voitures.
+O El garaje para dos coches es pequeño.
+### Situer avec précision : encima de, al fondo de
+T| encima de | au-dessus de, sur
+T| debajo de | en dessous de, sous
+T| dentro de, fuera de | à l'intérieur de, à l'extérieur de
+T| enfrente de | en face de
+T| al fondo de | au fond de
+T| alrededor de | autour de
+Toutes ces expressions gardent **de** devant un nom : « encima **de** la mesa ». Sans nom, « de » disparaît : « Está encima ».
+! **De + el** devient **del** : « al fondo **del** pasillo ».
+E La lámpara está *encima de* la mesa. = La lampe est au-dessus de la table.
+E El supermercado está *enfrente de* mi casa. = Le supermarché est en face de chez moi.
+E Hay sillas *alrededor de* la mesa. = Il y a des chaises autour de la table.
+Q La cocina está al fondo ___ pasillo. = La cuisine est au fond du couloir. > del / de / al
+Q El gato duerme ___ de la cama. [sous] = Le chat dort sous le lit. > debajo / encima / enfrente
+Q Las llaves están ___ del bolso. [à l'intérieur] = Les clés sont dans le sac. > dentro / fuera / alrededor
+Q La parada está enfrente ___ la escuela. = L'arrêt est en face de l'école. > de / a / del
+Q El perro no entra: duerme ___ de la casa. [à l'extérieur] = Le chien n'entre pas : il dort hors de la maison. > fuera / dentro / debajo
+Q Hay árboles ___ de la casa. [autour] = Il y a des arbres autour de la maison. > alrededor / al fondo / dentro
+Q El libro está ___ del armario. [sur] = Le livre est sur l'armoire. > encima / debajo / fondo
+Q ¿El sótano? Está ___. = La cave ? Elle est en dessous. > debajo / debajo de / debajo del
+##
+la lavadora | le lave-linge
+La *lavadora* hace mucho ruido por la noche. | Le *lave-linge* fait beaucoup de bruit la nuit.
+el horno | le four
+El pollo está en el *horno*. | Le poulet est dans le *four*.
+el lavabo | le lavabo
+El *lavabo~lavamanos* del baño es muy pequeño. | Le *lavabo* de la salle de bains est très petit.
+el espejo | le miroir
+Hay un *espejo* grande en la entrada. | Il y a un grand *miroir* dans l'entrée.
+O Hay en la entrada un espejo grande.
+el estante | l'étagère
+Los libros están en el *estante* de arriba. | Les livres sont sur l'*étagère* du haut.
+la alfombra | le tapis
+El gato duerme en la *alfombra* del salón. | Le chat dort sur le *tapis* du salon.
+la cortina | le rideau
+Abre las *cortinas*, por favor. | Ouvre les *rideaux*, s'il te plaît.
+la calefacción | le chauffage
+La *calefacción* no funciona y hace frío. | Le *chauffage* ne marche pas et il fait froid.
+el grifo | le robinet
+Cierra bien el *grifo* de la cocina. | Ferme bien le *robinet* de la cuisine.
+O Cierra el grifo de la cocina bien.
+el enchufe | la prise (électrique)
+No hay ningún *enchufe* cerca de la cama. | Il n'y a aucune *prise* près du lit.
+### Relier deux phrases : que, donde
+**Que** remplace une personne ou une chose, sujet ou complément : « qui » et « que » se disent tous les deux **que**. **Donde** remplace un lieu.
+T| qui | el vecino **que** vive arriba | le voisin qui habite en haut
+T| que | el piso **que** alquilamos | l'appartement que nous louons
+T| où | la casa **donde** nací | la maison où je suis né
+! « Donde » s'écrit sans accent ici. L'accent est réservé à la question : « ¿Dónde vives? ».
+E El vecino *que* vive arriba toca el piano. = Le voisin qui habite en haut joue du piano.
+E El sofá *que* compramos es rojo. = Le canapé que nous avons acheté est rouge.
+E Esta es la calle *donde* vivo. = C'est la rue où j'habite.
+Q El vecino ___ vive abajo es médico. = Le voisin qui habite en bas est médecin. > que / quien / donde
+Q La casa ___ crecí ya no existe. [lieu] = La maison où j'ai grandi n'existe plus. > donde~en la que~en que~en la cual / que / dónde
+Q El espejo ___ compré es muy bonito. [chose] = Le miroir que j'ai acheté est très beau. > que / donde / cual
+Q ¿Cómo se llama el barrio ___ trabajas? = Comment s'appelle le quartier où tu travailles ? > donde~en el que~en que / que / quien
+Q Las chicas ___ viven aquí son estudiantes. = Les filles qui vivent ici sont étudiantes. > que / quienes / donde
+Q Es un horno ___ funciona muy bien. = C'est un four qui marche très bien. > que / donde / quien
+Q Esta es la habitación ___ dormimos. [lieu] = C'est la chambre où nous dormons. > donde~en la que~en que~en la cual / que / cual
+Q Los muebles ___ están en el salón son nuevos. = Les meubles qui sont dans le salon sont neufs. > que / donde / quienes
+##
+ruidoso | bruyant
+La calle es muy *ruidosa* por la mañana. | La rue est très *bruyante* le matin.
+luminoso | lumineux
+El salón es grande y *luminoso~claro*. | Le salon est grand et *lumineux*.
+O El salón es luminoso y grande.
+oscuro | sombre
+Mi habitación es un poco *oscura~sombría*. | Ma chambre est un peu *sombre*.
+moderno | moderne
+La cocina es *moderna* y muy cómoda. | La cuisine est *moderne* et très pratique.
+O La cocina es muy cómoda y moderna.
+cómodo | confortable
+Este sofá es muy *cómodo~confortable*. | Ce canapé est très *confortable*.
+estrecho | étroit
+El pasillo es largo y *estrecho~angosto*. | Le couloir est long et *étroit*.
+O El pasillo es estrecho y largo.
+ancho | large
+Esta calle es *ancha~amplia* y tiene muchos árboles. | Cette rue est *large* et a beaucoup d'arbres.
+el ruido | le bruit
+No puedo dormir con este *ruido*. | Je ne peux pas dormir avec ce *bruit*.
+la vista | la vue
+El piso tiene una *vista* increíble del parque. | L'appartement a une *vue* incroyable sur le parc.
+antiguo | ancien
+Es un edificio *antiguo~viejo* del siglo diecinueve. | C'est un immeuble *ancien* du dix-neuvième siècle.
+### L'adjectif avant le nom : buen, gran, primer
+Quelques adjectifs perdent leur fin devant un nom **masculin singulier**.
+T| bueno | un **buen** barrio | un bon quartier
+T| malo | un **mal** momento | un mauvais moment
+T| primero | el **primer** piso | le premier étage
+T| tercero | el **tercer** piso | le troisième étage
+**Grande** devient **gran** devant tout nom singulier, masculin ou féminin : « una gran ciudad » (une grande ville importante).
+! La place change le sens : « una **gran** casa » (une maison formidable), « una casa **grande** » (une maison de grande taille).
+E Es un *buen* barrio para los niños. = C'est un bon quartier pour les enfants.
+O Es para los niños un buen barrio.
+E Vivimos en el *tercer* piso. = Nous habitons au troisième étage.
+E Madrid es una *gran* ciudad. = Madrid est une grande ville.
+Q Es un ___ piso. [bueno] = C'est un bon appartement. > buen / bueno / buena
+Q Es una ___ idea. [bueno] = C'est une bonne idée. > buena / buen / bueno
+Q La agencia está en el ___ piso. [primero] = L'agence est au premier étage. > primer / primero / primera
+Q Gabriel es un ___ amigo. [grande] = Gabriel est un grand ami. > gran / grande / grandes
+Q Hoy es un ___ día para mí. [malo] = Aujourd'hui est un mauvais jour pour moi. > mal / malo / mala
+Q Es la ___ calle a la derecha. [tercero] = C'est la troisième rue à droite. > tercera / tercer / tercero
+Q Tenemos ___ vecinos. [bueno] = Nous avons de bons voisins. > buenos / buen / bueno
+Q Barcelona es una ___ ciudad. [grande] = Barcelone est une grande ville. > gran / grande / grandes
+##
+el contrato | le contrat
+Lee bien el *contrato* antes de firmar. | Lis bien le *contrat* avant de signer.
+O Lee el contrato bien antes de firmar.
+O Lee bien, antes de firmar, el contrato.
+firmar | signer
+Tiene que *firmar* aquí, por favor. | Vous devez *signer* ici, s'il vous plaît.
+O Tiene que firmar, por favor, aquí.
+la fianza | la caution
+La *fianza~garantía* es de dos meses de alquiler. | La *caution* est de deux mois de loyer.
+disponible | disponible
+El piso está *disponible~libre* a partir del uno de marzo. | L'appartement est *disponible* à partir du premier mars.
+la mudanza | le déménagement
+Mis amigos me ayudan con la *mudanza*. | Mes amis m'aident pour le *déménagement*.
+la caja de cartón | le carton
+Necesitamos veinte *cajas de cartón~cajas~cartones* para los libros. | Il nous faut vingt *cartons* pour les livres.
+instalarse | s'installer
+Se *instalaron~establecieron* en Valencia el año pasado. | Ils se sont *installés* à Valence l'année dernière.
+O Se instalaron el año pasado en Valencia.
+reparar~arreglar | réparer
+El dueño va a *reparar~arreglar* la calefacción. | Le propriétaire va *réparer* le chauffage.
+el mueble | le meuble
+Este *mueble* es demasiado grande para la habitación. | Ce *meuble* est trop grand pour la chambre.
+los gastos | les charges
+El alquiler es de seiscientos euros, *gastos* incluidos. | Le loyer est de six cents euros, *charges* comprises.
+### Un, aucun, quelques : algún, ningún
+T| Masculin | algún piso | quelque appartement, un appartement
+T| Féminin | alguna habitación | quelque chambre
+T| Pluriel | algunos muebles, algunas sillas | quelques meubles, quelques chaises
+T| Négatif | ningún piso, ninguna habitación | aucun appartement, aucune chambre
+Seuls, ils deviennent **alguno** et **ninguno** : « ¿Hay pisos libres? — No, no hay ninguno ».
+! Après le verbe, « ningún » demande **no** devant : « **No** tengo **ningún** problema ». Il reste presque toujours au singulier.
+E ¿Tiene *algún* piso con terraza? = Avez-vous un appartement avec terrasse ?
+E No hay *ningún* problema. = Il n'y a aucun problème.
+E Compramos *algunos* muebles nuevos. = Nous avons acheté quelques meubles neufs.
+Q No tengo ___ mueble. [aucun] = Je n'ai aucun meuble. > ningún / ninguno / algún
+Q ¿Hay ___ habitación libre? = Y a-t-il une chambre libre ? > alguna / algún / ninguno
+Q Visitamos ___ pisos ayer. [quelques] = Nous avons visité quelques appartements hier. > algunos~unos / algún / ningunos
+Q No conozco a ___ vecina. [aucune] = Je ne connais aucune voisine. > ninguna / ningún / alguna
+Q —¿Quedan llaves? —No, no queda ___. [aucune] = — Il reste des clés ? — Non, il n'en reste aucune. > ninguna / ningún / alguna
+Q ¿Tienes ___ pregunta sobre el contrato? = As-tu une question sur le contrat ? > alguna / algún / algunos
+Q ___ inquilinos no pagan a tiempo. [certains] = Certains locataires ne paient pas à temps. > Algunos~Ciertos / Algún / Ningunos
+Q Este piso no tiene ___ balcón. [aucun] = Cet appartement n'a aucun balcon. > ningún / ninguno / nada

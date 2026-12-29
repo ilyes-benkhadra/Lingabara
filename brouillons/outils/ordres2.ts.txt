@@ -1,0 +1,7 @@
+// ordres2.ts <langue> <niveau> : phrases à remettre en ordre (4 à 7 mots) et ordres déjà acceptés
+import { buildCourse, takeErrors } from '/home/user/lingabara/scripts/parse';
+import { tokens, plain } from '/home/user/lingabara/src/engine/text';
+const [lang, lv] = process.argv.slice(2) as any[];
+const root = process.env.ROOT ?? (lv === 'a2' || lv === 'a1' ? '/home/user/lingabara/content' : '/home/user/wip');
+const c = buildCourse(root, lv, lang); takeErrors();
+for (const u of c.units) for (const l of u.lessons) { console.log('=='+l.id); for (const x of [...l.words, ...l.grammar.ex]) { const n = tokens(x.s).length; if (n >= 4 && n <= 7) console.log(plain(x.s) + ((x.o ?? []).map((o: string) => ' ## ' + o).join(''))); } }

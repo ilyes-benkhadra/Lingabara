@@ -1,0 +1,214 @@
+##
+l'annonce[feminine] | the advert
+J'ai vu votre *annonce* sur internet. | I saw your *advert* on the internet.
+O J'ai vu sur internet votre annonce.
+le site web | the website
+On trouve tout sur ce *site web~site internet~site*. | You can find everything on this *website*.
+d'occasion | second-hand
+Nous avons acheté un canapé *d'occasion~de seconde main*. | We bought a *second-hand* sofa.
+l'état[masculine] | the condition, the state
+Le vélo est en très bon *état*. | The bike is in very good *condition*.
+négocier | to negotiate
+On peut *négocier~marchander~discuter* le prix ? | Can we *negotiate* the price?
+l'acheteur[masculine] | the buyer
+L'*acheteur* vient demain matin. | The *buyer* is coming tomorrow morning.
+contacter | to contact
+Vous pouvez me *contacter~joindre* le soir. | You can *contact* me in the evening.
+O Vous pouvez le soir me contacter.
+la description | the description
+Lis d'abord la *description*. | Read the *description* first.
+O Lis la description d'abord.
+l'image[feminine] | the picture
+L'*image* n'est pas très nette. | The *picture* isn't very clear.
+l'occasion[feminine] | the opportunity, the chance
+C'est une *occasion~chance~opportunité* à ne pas rater ! | It's a *chance* not to be missed!
+### Lequel, laquelle: which one?
+**Quel** goes with a noun; **lequel** replaces the noun.
+T| masculine | quel vélo ? | lequel ? | lesquels ?
+T| feminine | quelle lampe ? | laquelle ? | lesquelles ?
+T| answer | celui-ci, celle-là | this one, that one
+! *Lequel* is written as one word: "**Laquelle** préfères-tu ?"
+E Il y a deux annonces. *Laquelle* est la plus récente ? = There are two adverts. Which one is the latest?
+E *Lequel* de ces vélos est à vendre ? = Which of these bikes is for sale?
+E *Quelle* table avez-vous choisie ? = Which table did you choose?
+Q J'ai trois lampes. ___ veux-tu ? [la lampe] = I have three lamps. Which one do you want? > Laquelle / Lequel / Quelle
+Q ___ canapé est le moins cher ? [which] = Which sofa is the cheapest? > Quel / Lequel / Quelle
+Q ___ de ces livres as-tu lus ? [les livres] = Which of these books have you read? > Lesquels / Lesquelles / Quels
+Q ___ est votre adresse ? [what] = What is your address? > Quelle / Laquelle / Quel
+Q De ces chaussures, ___ sont à toi ? [les chaussures] = Of these shoes, which ones are yours? > lesquelles / lesquels / quelles
+Q Voici deux sites. ___ est le meilleur ? [le site] = Here are two websites. Which one is best? > Lequel / Laquelle / Quel
+Q ___ images préfères-tu ? [which] = Which pictures do you prefer? > Quelles / Lesquelles / Quels
+Q Laquelle de tes sœurs ___ à Nantes ? [habiter] = Which of your sisters lives in Nantes? > habite / habitent / habites
+##
+l'emploi[masculine] | the job, employment
+Elle cherche un *emploi~travail~boulot~job* à Marseille. | She's looking for a *job* in Marseille.
+O Elle cherche à Marseille un emploi.
+l'offre d'emploi[feminine] | the job offer
+J'ai reçu une *offre d'emploi~offre de travail~proposition d'emploi* intéressante. | I received an interesting *job offer*.
+O J'ai reçu une intéressante offre d'emploi.
+postuler | to apply
+Vous pouvez *postuler~candidater~poser votre candidature~présenter votre candidature~envoyer votre candidature* en ligne. | You can *apply* online.
+le poste | the position
+Le *poste* est encore libre. | The *position* is still open.
+l'entretien[masculine] | the interview
+J'ai un *entretien~entretien d'embauche* lundi matin. | I have an *interview* on Monday morning.
+O J'ai lundi matin un entretien.
+à temps plein | full-time
+Il travaille *à temps plein~à plein temps* depuis mai. | He has worked *full-time* since May.
+O Il travaille depuis mai à temps plein.
+à temps partiel | part-time
+Ma mère travaille *à temps partiel~à mi-temps*. | My mother works *part-time*.
+être au chômage | to be unemployed
+Personne n'aime *être au chômage~être sans emploi~être sans travail*. | Nobody likes *being unemployed*.
+le candidat[la candidate] | the candidate
+Il y a cinquante *candidats~postulants* pour ce poste. | There are fifty *candidates* for this position.
+O Il y a pour ce poste cinquante candidats.
+les études[feminine plural] | studies
+Après ses *études*, elle veut voyager. | After her *studies*, she wants to travel.
+### À qui, avec qui, de quoi: questions with a preposition
+In French, the preposition comes **first**, never at the end.
+T| person | à qui, avec qui, pour qui, de qui
+T| thing | à quoi, avec quoi, de quoi, sur quoi
+T| place | d'où, par où, jusqu'où
+T| everyday order | Tu parles à qui ? | Tu penses à quoi ?
+! "Who are you talking to?" = "**À qui** parles-tu ?" English can leave "to" at the end; French can't.
+E *Avec qui* travaillez-vous ? = Who do you work with?
+E *De quoi* parle cette offre ? = What is this advert about?
+E *D'où* venez-vous ? = Where are you from?
+Q ___ qui est ce CV ? [whose, to] = Whose CV is this? > À / De / Pour
+Q À ___ penses-tu ? – À mes vacances. [what] = What are you thinking about? – My holidays. > quoi / qui / que
+Q ___ qui est cette lettre ? – Pour le directeur. [for] = Who is this letter for? – The manager. > Pour / À / Chez
+Q Avec ___ habites-tu ? – Avec mon frère. [who] = Who do you live with? – My brother. > qui / quoi / quel
+Q ___ quoi parlez-vous ? – Du nouveau poste. [about] = What are you talking about? – The new position. > De / À / Pour
+Q ___ où vient ce candidat ? – D'Espagne. [from] = Where is this candidate from? – Spain. > D' / À / Pour
+Q Avec ___ écris-tu ? – Avec un stylo. [what] = What are you writing with? – A pen. > quoi / qui / que
+Q ___ qui téléphones-tu ? – À ma mère. [to] = Who are you phoning? – My mother. > À / De / Avec
+##
+le service | the favour
+Tu peux me rendre un *service* ? | Can you do me a *favour*?
+la baby-sitter[le baby-sitter] | the babysitter
+La *baby-sitter~nounou* arrive à sept heures. | The *babysitter* arrives at seven.
+le ménage | the housework
+Nous faisons le *ménage* ensemble. | We do the *housework* together.
+O Nous faisons ensemble le ménage.
+le jardinier[la jardinière] | the gardener
+Le *jardinier* coupe les branches. | The *gardener* is cutting the branches.
+le bricolage | DIY
+Mon père adore le *bricolage*. | My father loves *DIY*.
+le cours particulier | the private lesson
+Je donne des *cours particuliers~leçons particulières~cours privés* de maths. | I give *private lessons* in maths.
+le bénévole[la bénévole] | the volunteer
+Les *bénévoles~volontaires* préparent cent repas. | The *volunteers* prepare a hundred meals.
+l'association[feminine] | the charity, the association
+Cette *association~association caritative~œuvre caritative* aide les personnes âgées. | This *charity* helps elderly people.
+promener le chien | to walk the dog
+Qui va *promener le chien~sortir le chien* ce soir ? | Who's going to *walk the dog* tonight?
+O Qui va ce soir promener le chien ?
+l'aide[feminine] | help
+Merci beaucoup pour ton *aide*. | Thank you very much for your *help*.
+### Me, te, le, lui, en: two pronouns together
+When two pronouns meet, the order is fixed.
+T| 1 | me, te, nous, vous
+T| 2 | le, la, les
+T| 3 | lui, leur
+T| 4 | en
+T| example | Il me le donne. | He gives it to me.
+T| example | Je le lui donne. | I give it to him.
+T| example | Je lui en donne. | I give him some.
+! *Me, te, nous, vous* come **before** le/la/les; *lui, leur* come **after** them.
+E Ce livre ? Je *te le* prête. = This book? I'll lend it to you.
+E Mes clés ? Je *les lui* ai données. = My keys? I gave them to her.
+E Du pain ? Je *t'en* apporte. = Bread? I'll bring you some.
+Q Tu veux mon vélo ? Je te ___ prête. [le vélo] = Do you want my bike? I'll lend it to you. > le / lui / en
+Q L'adresse ? Elle me ___ a donnée. [l'adresse] = The address? She gave it to me. > l' / la / lui
+Q Les outils ? Je les ___ ai rendus. [à Paul] = The tools? I gave them back to him. > lui / l' / leur
+Q Des gâteaux ? Je vous ___ apporte demain. [des gâteaux] = Cakes? I'll bring you some tomorrow. > en / les / y
+Q Il ne me l'___ pas dit. [avoir] = He didn't tell me. > a / est / ai
+Q Ce service, je ___ le demande. [à toi] = I'm asking you this favour. > te / toi / lui
+Q La photo ? Je la ___ montre. [à mes parents] = The photo? I'm showing it to them. > leur / les / lui
+Q De l'aide ? Je ___ en demande souvent. [à elle] = Help? I often ask her for some. > lui / la / l'
+##
+se renseigner | to enquire
+Je voudrais *me renseigner~m'informer* sur les prix. | I'd like to *enquire* about the prices.
+le renseignement | the piece of information
+J'ai besoin d'un *renseignement*. | I need some *information*.
+intéressé | interested
+Plusieurs personnes sont *intéressées*. | Several people are *interested*.
+la condition | the condition, the term
+Les *conditions* sont dans le contrat. | The *conditions* are in the contract.
+exiger | to require, to demand
+Ce travail va *exiger~demander~nécessiter~réclamer~requérir* de la patience. | This job will *require* patience.
+au minimum~au moins | at least
+Il faut *au minimum~au moins* deux ans d'expérience. | You need *at least* two years' experience.
+O Il faut deux ans d'expérience au minimum.
+au maximum | at most
+Ça prend dix minutes *au maximum~au plus~maximum~tout au plus*. | It takes ten minutes *at most*.
+O Ça prend au maximum dix minutes.
+le détail | the detail
+Je peux avoir plus de *détails~précisions* ? | Can I have more *details*?
+inclure | to include
+Est-ce que le prix peut *inclure~comprendre* les repas ? | Can the price *include* meals?
+le supplément | the extra charge
+Il y a un *supplément* pour les bagages. | There's an *extra charge* for luggage.
+O Il y a pour les bagages un supplément.
+### Three ways to ask a question
+T| everyday | Tu viens quand ? | intonation, question word last
+T| neutral | Quand est-ce que tu viens ? | est-ce que + normal order
+T| formal, written | Quand viens-tu ? | verb-subject, with a hyphen
+T| -t- between vowels | Où habite-t-il ? A-t-elle un chien ?
+T| with a noun | Le prix est-il fixe ? | noun + verb + pronoun
+! Add **-t-** when the verb ends in a vowel before *il, elle, on*: "Parle-**t**-il français ?"
+E *Combien coûte* cette chambre ? = How much does this room cost?
+E *Y a-t-il* un supplément ? = Is there an extra charge?
+E *Quand est-ce que* je peux visiter ? = When can I visit?
+Q Où ___-vous travailler ? [vouloir] = Where do you want to work? > voulez / voulons / veulent
+Q A-___-elle répondu ? [written form] = Did she reply? > t / s / l
+Q Comment ___-ce que ça marche ? [neutral form] = How does it work? > est / et / es
+Q Quand ___ le cours ? [commencer] = When does the course start? > commence / commences / commencer
+Q Le propriétaire est-___ là ? [le propriétaire] = Is the landlord in? > il / elle / ce
+Q Y a-___-il un ascenseur ? [written form] = Is there a lift? > t / l / d
+Q Pourquoi ___-ce que tu ris ? [neutral form] = Why are you laughing? > est / et / es
+Q ___-tu m'envoyer les détails ? [pouvoir] = Can you send me the details? > Peux / Peut / Pouvez
+##
+l'appareil photo[masculine] | the camera
+Cet *appareil photo* est presque neuf. | This *camera* is nearly new.
+le clavier | the keyboard
+Il manque une touche sur le *clavier*. | There's a key missing on the *keyboard*.
+O Il manque sur le clavier une touche.
+la machine à coudre | the sewing machine
+La *machine à coudre* de mamie marche encore. | Grandma's *sewing machine* still works.
+l'outil[masculine] | the tool
+Tous mes *outils* sont dans le garage. | All my *tools* are in the garage.
+le casque | the helmet
+Porte toujours un *casque* à vélo. | Always wear a *helmet* on your bike.
+O Porte à vélo toujours un casque.
+O Porte toujours à vélo un casque.
+la télévision~la télé | the television
+Nous donnons notre vieille *télévision~télé*. | We're giving away our old *television*.
+la radio | the radio
+J'écoute la *radio* dans la voiture. | I listen to the *radio* in the car.
+O J'écoute dans la voiture la radio.
+la montre | the watch
+Cette *montre* était à mon grand-père. | This *watch* belonged to my grandfather.
+les ciseaux[masculine plural] | scissors
+Où as-tu mis les *ciseaux* ? | Where did you put the *scissors*?
+le bijou[les bijoux] | the piece of jewellery
+Cette bague est mon *bijou* préféré. | This ring is my favourite *piece of jewellery*.
+### À vendre, une tasse à café: nouns joined by à, de, en
+T| à + infinitive | purpose | une machine à laver, à vendre
+T| à + noun | used for | une tasse à café | a coffee cup
+T| de + noun | containing, type | une tasse de café | a cup of coffee
+T| en + material | une table en bois | a wooden table
+T| pour + noun / verb | un casque pour enfant, pour écouter
+! "Une tasse **à** café" may be empty; "une tasse **de** café" is full.
+E Appartement *à louer*, deux pièces. = Flat to let, two rooms.
+E Il me faut une machine *à* écrire. = I need a typewriter.
+E Voici un sac *en* cuir. = Here is a leather bag.
+Q Ma voiture est ___ vendre. = My car is for sale. > à / de / en
+Q J'ai acheté des verres ___ vin, ils sont dans la boîte. [used for] = I bought some wine glasses, they're in the box. > à / de / en
+Q Tu veux un verre ___ eau ? [full of] = Do you want a glass of water? > d' / à / en
+Q C'est une montre ___ or. [material] = It's a gold watch. > en / à / d'
+Q Où est la brosse ___ dents ? [used for] = Where is the toothbrush? > à / de / en
+Q Je cherche un livre ___ apprendre le français. [purpose] = I'm looking for a book to learn French. > pour / de / en
+Q Il y a une chambre ___ louer. = There's a room to let. > à / de / en
+Q J'ai trois pulls ___ laine. [material] = I have three wool jumpers. > en / à / pour

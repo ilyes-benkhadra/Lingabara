@@ -1,0 +1,232 @@
+##
+l'affitto | le loyer
+L'*affitto* è di settecento euro al mese. | Le *loyer* est de sept cents euros par mois.
+O L'affitto al mese è di settecento euro.
+affittare~prendere in affitto | louer
+Vorrei *affittare* un appartamento in centro. | Je voudrais *louer* un appartement dans le centre.
+O Vorrei affittare in centro un appartamento.
+il proprietario | le propriétaire
+Il *proprietario~padrone di casa~locatore* vive al primo piano. | Le *propriétaire* vit au premier étage.
+O Il proprietario al primo piano vive.
+l'inquilino | le locataire
+Il nuovo *inquilino~affittuario~locatario* arriva a settembre. | Le nouveau *locataire* arrive en septembre.
+O Il nuovo inquilino a settembre arriva.
+il palazzo~l'edificio | l'immeuble
+Il nostro *palazzo~edificio~condominio~stabile* ha sei piani. | Notre *immeuble* a six étages.
+la zona | la zone, le secteur
+È una *zona* molto tranquilla, con tanti alberi. | C'est un *secteur* très calme, avec beaucoup d'arbres.
+arredato~ammobiliato | meublé
+Cerco una stanza *arredata~ammobiliata* vicino all'università. | Je cherche une chambre *meublée* près de l'université.
+O Cerco vicino all'università una stanza arredata.
+il metro quadrato[i metri quadrati (m²)] | le mètre carré
+L'appartamento è di sessanta *metri quadrati~metri quadri~m²*. | L'appartement fait soixante *mètres carrés*.
+l'agenzia | l'agence
+L'*agenzia* ci ha mostrato tre appartamenti. | L'*agence* nous a montré trois appartements.
+il coinquilino | le colocataire
+Il mio *coinquilino* cucina meglio di me. | Mon *colocataire* cuisine mieux que moi.
+### C'era, c'erano : il y avait
+**C'è / ci sono** deviennent **c'era / c'erano** à l'imparfait. Le verbe s'accorde avec ce qui suit.
+T| c'era | + singulier | C'era un divano.
+T| c'erano | + pluriel | C'erano due sedie.
+T| c'è stato, c'è stata | événement, singulier | C'è stato un incidente.
+! « C'era » décrit une situation ; « c'è stato » raconte un événement terminé.
+E In salotto *c'era* un vecchio tappeto. = Dans le salon, il y avait un vieux tapis.
+O In salotto un vecchio tappeto c'era.
+E Non *c'erano* mobili nella camera. = Il n'y avait pas de meubles dans la chambre.
+O Non c'erano nella camera mobili.
+E Ieri *c'è stata* una festa nel palazzo. = Hier, il y a eu une fête dans l'immeuble.
+O Ieri nel palazzo c'è stata una festa.
+O Ieri c'è stata nel palazzo una festa.
+Q Prima qui ___ un cinema. [esserci] = Avant, ici, il y avait un cinéma. > c'era / c'erano / ci sono
+Q Nel vecchio palazzo ___ dieci appartamenti. [esserci] = Dans l'ancien immeuble, il y avait dix appartements. > c'erano / c'era / c'è
+Q Non ___ una doccia, solo una vasca. [esserci] = Il n'y avait pas de douche, seulement une baignoire. > c'era / c'erano / ci sono
+Q Davanti a casa ___ molti alberi. [esserci] = Devant la maison, il y avait beaucoup d'arbres. > c'erano / c'era / erano
+Q Stanotte ___ un incidente in strada. = Cette nuit, il y a eu un accident dans la rue. > c'è stato / c'erano / ci sono stati
+Q In cucina ___ solo due sedie. [esserci] = Dans la cuisine, il y avait seulement deux chaises. > c'erano / c'era / erano
+Q ___ gente in agenzia? [esserci] = Il y avait du monde à l'agence ? > C'era / C'erano / Era
+Q L'anno scorso ___ due feste nel quartiere. = L'année dernière, il y a eu deux fêtes dans le quartier. > ci sono state / c'è stato / c'era
+##
+la scala[le scale] | l'escalier
+Prendo sempre le *scale* per restare in forma. | Je prends toujours l'*escalier* pour rester en forme.
+l'ascensore | l'ascenseur
+L'*ascensore* è rotto da due settimane. | L'*ascenseur* est cassé depuis deux semaines.
+O L'ascensore da due settimane è rotto.
+il balcone | le balcon
+Dal *balcone* si vede tutta la città. | Du *balcon*, on voit toute la ville.
+O Dal balcone tutta la città si vede.
+la terrazza~il terrazzo | la terrasse
+La sera ceniamo in *terrazza~terrazzo*. | Le soir, nous dînons sur la *terrasse*.
+O La sera in terrazza ceniamo.
+il soffitto | le plafond
+Nelle case antiche il *soffitto* è molto alto. | Dans les maisons anciennes, le *plafond* est très haut.
+il muro[i muri]~la parete | le mur
+Vorrei dipingere questo *muro* di giallo. | Je voudrais peindre ce *mur* en jaune.
+O Vorrei dipingere di giallo questo muro.
+il pavimento | le sol
+Il *pavimento* della cucina è freddo. | Le *sol* de la cuisine est froid.
+il corridoio | le couloir
+Il bagno è in fondo al *corridoio*. | La salle de bains est au bout du *couloir*.
+la cantina | la cave
+Teniamo il vino in *cantina*. | Nous gardons le vin à la *cave*.
+O Teniamo in cantina il vino.
+il garage | le garage
+C'è posto per due macchine nel *garage~box*. | Il y a de la place pour deux voitures dans le *garage*.
+O C'è posto nel garage per due macchine.
+O C'è nel garage posto per due macchine.
+### Situer : in fondo a, in mezzo a, sopra
+Beaucoup de ces expressions prennent la préposition **a**, qui se combine avec l'article : al, allo, alla, all', ai, agli, alle.
+T| in fondo a | au fond de, au bout de
+T| in mezzo a | au milieu de
+T| in cima a | en haut de
+T| di fronte a | en face de
+T| sopra, sotto | au-dessus de, au-dessous de (sans « a »)
+T| dentro, fuori da | dans, hors de
+! « Sopra » et « sotto » se placent directement devant le nom : « sopra il divano ».
+E La cucina è *in fondo al* corridoio. = La cuisine est au bout du couloir.
+E Il tavolo è *in mezzo alla* stanza. = La table est au milieu de la pièce.
+E La foto è *sopra il* divano. = La photo est au-dessus du canapé.
+Q Il bagno è di fronte ___ camera. = La salle de bains est en face de la chambre. > alla / al / della
+Q C'è un tappeto ___ mezzo al salotto. = Il y a un tapis au milieu du salon. > in / a / di
+Q Lo specchio è ___ il lavandino. [au-dessus de] = Le miroir est au-dessus du lavabo. > sopra / sopra a la / in cima
+Q La terrazza è in cima ___ palazzo. = La terrasse est en haut de l'immeuble. > al / il / nel
+Q Le chiavi sono ___ alla borsa. [au fond de] = Les clés sont au fond du sac. > in fondo / sotto / fondo
+Q Il gatto dorme ___ il letto. [au-dessous de] = Le chat dort sous le lit. > sotto / in fondo / sotto a
+Q Il garage è di fronte ___ scale. = Le garage est en face de l'escalier. > alle / dalle / le
+Q C'è un albero in mezzo ___ cortile. = Il y a un arbre au milieu de la cour. > al / del / nel
+##
+la lavatrice | le lave-linge
+La *lavatrice* fa troppo rumore di notte. | Le *lave-linge* fait trop de bruit la nuit.
+O La lavatrice di notte fa troppo rumore.
+O La lavatrice fa di notte troppo rumore.
+il forno | le four
+Metto la torta nel *forno*. | Je mets le gâteau dans le *four*.
+O Metto nel forno la torta.
+il lavandino | le lavabo
+Il *lavandino~lavabo~lavello* del bagno è piccolissimo. | Le *lavabo* de la salle de bains est tout petit.
+lo specchio[gli specchi] | le miroir
+Mi guardo allo *specchio* prima di uscire. | Je me regarde dans le *miroir* avant de sortir.
+O Mi guardo prima di uscire allo specchio.
+lo scaffale | l'étagère
+I miei libri sono su questo *scaffale~ripiano*. | Mes livres sont sur cette *étagère*.
+il tappeto | le tapis
+Il cane dorme sul *tappeto* del salotto. | Le chien dort sur le *tapis* du salon.
+O Il cane sul tappeto del salotto dorme.
+la tenda | le rideau
+Chiudi le *tende*, c'è troppa luce. | Ferme les *rideaux*, il y a trop de lumière.
+il riscaldamento | le chauffage
+Il *riscaldamento* non è compreso nel prezzo. | Le *chauffage* n'est pas compris dans le prix.
+O Il riscaldamento nel prezzo non è compreso.
+il rubinetto | le robinet
+Il *rubinetto* della cucina perde acqua. | Le *robinet* de la cuisine fuit.
+la presa (elettrica) | la prise (électrique)
+Non c'è una *presa~presa di corrente~presa elettrica* vicino al letto. | Il n'y a pas de *prise* près du lit.
+O Non c'è vicino al letto una presa.
+### Les relatifs : che, dove
+**Che** remplace une personne ou une chose, sujet ou complément. **Dove** remplace un lieu.
+T| la casa che mi piace | la maison qui me plaît
+T| la casa che ho visto | la maison que j'ai vue
+T| la casa dove abito | la maison où j'habite
+! « Che » ne change jamais et ne prend jamais d'apostrophe : « il ragazzo che abita qui ».
+E La casa *che* mi piace ha un giardino. = La maison qui me plaît a un jardin.
+E Ecco il tappeto *che* ho comprato. = Voici le tapis que j'ai acheté.
+E Il quartiere *dove* abito è tranquillo. = Le quartier où j'habite est calme.
+Q L'appartamento ___ cerco deve avere due camere. [que] = L'appartement que je cherche doit avoir deux chambres. > che / dove / chi
+Q Il paese ___ sono nata è piccolo. [où] = Le village où je suis née est petit. > dove~in cui~nel quale / che / chi
+Q Il vicino ___ abita sopra suona il piano. [qui] = Le voisin qui habite au-dessus joue du piano. > che / dove / chi
+Q Questa è la stanza ___ dormono i bambini. = C'est la chambre où dorment les enfants. > dove / che / quale
+Q La lavatrice ___ abbiamo comprato non funziona. = Le lave-linge que nous avons acheté ne marche pas. > che / dove / chi
+Q È un ristorante ___ si mangia bene. = C'est un restaurant où l'on mange bien. > dove / che / chi
+Q Le persone ___ lavorano qui sono gentili. = Les personnes qui travaillent ici sont gentilles. > che / chi / dove
+Q Conosci qualcuno ___ affitta una stanza? = Tu connais quelqu'un qui loue une chambre ? > che / chi / dove
+##
+rumoroso | bruyant
+La strada è molto *rumorosa* la mattina. | La rue est très *bruyante* le matin.
+O La strada la mattina è molto rumorosa.
+luminoso | lumineux
+Il soggiorno è *luminoso~chiaro* tutto il giorno. | Le séjour est *lumineux* toute la journée.
+O Il soggiorno tutto il giorno è luminoso.
+buio~scuro | sombre
+Il corridoio è *buio* e un po' stretto. | Le couloir est *sombre* et un peu étroit.
+O Il corridoio è un po' stretto e buio.
+moderno | moderne
+Preferisco i palazzi *moderni* a quelli antichi. | Je préfère les immeubles *modernes* aux anciens.
+O Preferisco a quelli antichi i palazzi moderni.
+comodo | confortable
+Questo divano è vecchio ma *comodo~confortevole*. | Ce canapé est vieux mais *confortable*.
+O Questo divano è comodo ma vecchio.
+stretto | étroit
+Le scale sono troppo *strette* per il divano. | L'escalier est trop *étroit* pour le canapé.
+largo[larghi, larga, larghe] | large
+Il letto è *largo* un metro e sessanta. | Le lit fait un mètre soixante de *large*.
+il rumore | le bruit
+Non sopporto il *rumore* del traffico. | Je ne supporte pas le *bruit* de la circulation.
+O Non sopporto del traffico il rumore.
+la vista | la vue
+La camera ha una *vista* bellissima sul mare. | La chambre a une *vue* magnifique sur la mer.
+O La camera ha una bellissima vista sul mare.
+antico[antichi, antica, antiche] | ancien
+Viviamo in un palazzo *antico~vecchio* del Settecento. | Nous vivons dans un immeuble *ancien* du dix-huitième siècle.
+O Viviamo in un antico palazzo del Settecento.
+### Bel, bell', buon, gran
+Devant un nom, **bello** change comme l'article défini et **buono** comme l'article indéfini. **Grande** peut devenir **gran**.
+T| il libro | un bel libro | dei bei libri
+T| lo specchio | un bello specchio | dei begli specchi
+T| l'albero | un bell'albero | dei begli alberi
+T| la casa | una bella casa | delle belle case
+T| un amico | un buon amico | uno zio : un buono zio
+! Après le nom ou après « essere », on garde la forme pleine : « Il palazzo è bello ».
+E Che *bel* balcone! = Quel beau balcon !
+E È un *bell'appartamento*. = C'est un bel appartement.
+E È una *gran* bella vista. = C'est vraiment une belle vue.
+Q Abbiamo un ___ giardino. [bello] = Nous avons un beau jardin. > bel / bello / bell'
+Q Che ___ occhi! [bello] = Quels beaux yeux ! > begli / bei / belli
+Q Conosco un ___ ristorante qui vicino. [buono] = Je connais un bon restaurant près d'ici. > buon / buono / buona
+Q Hai dei ___ mobili! [bello] = Tu as de beaux meubles ! > bei / begli / belli
+Q Karim è un ___ amico. [buono] = Karim est un bon ami. > buon / buono / buona
+Q Questo specchio è molto ___. [bello] = Ce miroir est très beau. > bello / bel / bell'
+Q È stata una ___ sorpresa. [buono] = Ça a été une bonne surprise. > buona / buon / buono
+Q È un ___ albergo, ma è caro. [bello] = C'est un bel hôtel, mais il est cher. > bell' / bel / bello
+##
+il contratto | le contrat
+Il *contratto* dura tre anni. | Le *contrat* dure trois ans.
+firmare | signer
+Deve *firmare* qui, in fondo alla pagina. | Vous devez *signer* ici, en bas de la page.
+O Deve firmare in fondo alla pagina, qui.
+la cauzione~il deposito | la caution
+La *cauzione~caparra* è di due mesi. | La *caution* est de deux mois.
+disponibile | disponible
+L'appartamento è *disponibile~libero* dal primo marzo. | L'appartement est *disponible* à partir du premier mars.
+O L'appartamento dal primo marzo è disponibile.
+il trasloco[i traslochi] | le déménagement
+Gli amici ci hanno aiutato per il *trasloco*. | Nos amis nous ont aidés pour le *déménagement*.
+lo scatolone~la scatola | le carton
+Ho riempito venti *scatoloni~scatole* di libri. | J'ai rempli vingt *cartons* de livres.
+O Ho riempito di libri venti scatoloni.
+la novità | la nouveauté
+C'è una *novità*: abbiamo trovato casa! | Il y a une *nouveauté* : nous avons trouvé un logement !
+riparare~aggiustare | réparer
+Il proprietario deve *riparare~aggiustare* il riscaldamento. | Le propriétaire doit *réparer* le chauffage.
+il mobile | le meuble
+Abbiamo comprato dei *mobili* usati. | Nous avons acheté des *meubles* d'occasion.
+le spese[au pluriel] | les charges, les dépenses
+Le *spese* sono comprese nell'affitto. | Les *charges* sont comprises dans le loyer.
+O Le spese nell'affitto sono comprese.
+### Qualche, alcuni, nessuno
+**Qualche** est toujours suivi du singulier, même s'il veut dire « quelques ». **Alcuni / alcune** est suivi du pluriel. **Nessuno** change comme « uno ».
+T| qualche mobile | quelques meubles
+T| alcuni mobili, alcune sedie | quelques meubles, quelques chaises
+T| nessun problema | aucun problème
+T| nessuna risposta | aucune réponse
+T| qualcuno, qualcosa | quelqu'un, quelque chose
+! Avec « nessuno » après le verbe, il faut « non » : « Non ho nessun problema ».
+E Abbiamo comprato *qualche* sedia. = Nous avons acheté quelques chaises.
+E *Alcuni* vicini sono molto gentili. = Quelques voisins sont très gentils.
+E Non c'è *nessun* balcone. = Il n'y a aucun balcon.
+Q Ho visto ___ appartamento interessante. [quelques] = J'ai vu quelques appartements intéressants. > qualche / alcuni / nessuno
+Q ___ stanze sono già arredate. = Quelques pièces sont déjà meublées. > Alcune / Qualche / Alcuni
+Q Non ho ricevuto ___ risposta. [nessuno] = Je n'ai reçu aucune réponse. > nessuna / nessun / qualche
+Q Non c'è ___ problema con il contratto. [nessuno] = Il n'y a aucun problème avec le contrat. > nessun / nessuno / nessuna
+Q C'è ___ in casa? [quelqu'un] = Y a-t-il quelqu'un à la maison ? > qualcuno~nessuno / qualche / alcuni
+Q Ho bisogno di ___ giorno per decidere. = J'ai besoin de quelques jours pour décider. > qualche / alcuni / nessun
+Q Non è venuto ___ a vedere la casa. = Personne n'est venu voir la maison. > nessuno / qualcuno / nessun
+Q Ci sono ___ mobili in cantina. = Il y a quelques meubles à la cave. > alcuni~dei / qualche / alcune

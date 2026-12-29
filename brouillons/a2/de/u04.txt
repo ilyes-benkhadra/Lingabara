@@ -1,0 +1,217 @@
+##
+die Reservierung[die Reservierungen] | la réservation
+Ich habe eine *Reservierung~Buchung* auf den Namen Weber. | J'ai une *réservation* au nom de Weber.
+das Gepäck | les bagages
+Sie können Ihr *Gepäck* hier lassen. | Vous pouvez laisser vos *bagages* ici.
+O Sie können hier Ihr Gepäck lassen.
+der Rucksack[die Rucksäcke] | le sac à dos
+Er reist nur mit einem *Rucksack*. | Il voyage seulement avec un *sac à dos*.
+der Personalausweis~der Ausweis | la carte d'identité
+Zeigen Sie mir bitte Ihren *Ausweis~Personalausweis*. | Montrez-moi votre *carte d'identité*, s'il vous plaît.
+O Zeigen Sie mir Ihren Ausweis, bitte.
+die Grenze[die Grenzen] | la frontière
+An der *Grenze* hält der Zug kurz. | À la *frontière*, le train s'arrête un instant.
+O An der Grenze hält kurz der Zug.
+der Zoll | la douane
+Beim *Zoll* musste ich meinen Koffer öffnen. | À la *douane*, j'ai dû ouvrir ma valise.
+die Versicherung[die Versicherungen] | l'assurance
+Eine *Versicherung* für die Reise kostet zwanzig Euro. | Une *assurance* pour le voyage coûte vingt euros.
+stornieren~absagen | annuler
+Ich möchte meine Reservierung *stornieren~rückgängig machen*. | Je voudrais *annuler* ma réservation.
+der Flug[die Flüge] | le vol
+Unser *Flug* nach Wien hat Verspätung. | Notre *vol* pour Vienne a du retard.
+packen{faire (sa valise)} | faire (sa valise)
+Ich *packe* meinen Koffer immer am Abend vorher. | Je *fais* toujours ma valise la veille au soir.
+### Sein ou haben au passé
+La plupart des verbes prennent **haben**. Prennent **sein** : les verbes de déplacement, de changement d'état, et « sein, bleiben, werden, passieren ».
+T| haben | Ich habe gut geschlafen.
+T| sein, déplacement | Wir sind nach Rom geflogen.
+T| sein, changement | Er ist eingeschlafen.
+T| sein | Was ist passiert?
+T| haben | Ich habe mich ausgeruht.
+! Les verbes réfléchis prennent **haben**, contrairement au français : « Ich habe mich gewaschen ».
+E Wir *sind* mit dem Zug gefahren. = Nous avons voyagé en train.
+E Er *hat* den ganzen Flug geschlafen. = Il a dormi pendant tout le vol.
+E Ich *habe* mich beeilt. = Je me suis dépêché.
+Q Wir ___ drei Tage in Berlin geblieben. = Nous sommes restés trois jours à Berlin. > sind / haben / waren
+Q ___ du schon gepackt? = As-tu déjà fait ta valise ? > Hast / Bist / Wirst
+Q Lina ___ im Bus eingeschlafen. = Lina s'est endormie dans le bus. > ist / hat / wird
+Q Ich ___ meinen Ausweis verloren. [haben, sein] = J'ai perdu ma carte d'identité. > habe / bin / werde
+Q Das Flugzeug ___ um zehn gelandet. [haben, sein] = L'avion a atterri à dix heures. > ist / hat / wurde
+Q Was ___ an der Grenze passiert? [haben, sein] = Que s'est-il passé à la frontière ? > ist / hat / wird
+Q Die Kinder ___ sich gefreut. [haben, sein] = Les enfants se sont réjouis. > haben / sind / werden
+Q Ihr ___ früh aufgestanden. [haben, sein] = Vous vous êtes levés tôt. > seid / habt / sind
+##
+die Fahrt[die Fahrten] | le trajet
+Die *Fahrt~Reise* dauert ungefähr zwei Stunden. | Le *trajet* dure environ deux heures.
+der Passagier~der Fahrgast[die Passagiere] | le passager
+Die *Passagiere~Fahrgäste~Reisenden* warten schon am Gleis. | Les *passagers* attendent déjà sur le quai.
+O Die Passagiere warten am Gleis schon.
+der Sitzplatz~der Sitz[die Sitzplätze] | la place assise
+Ich möchte einen *Sitzplatz~Platz* am Fenster. | Je voudrais une *place assise* côté fenêtre.
+O Ich möchte am Fenster einen Sitzplatz.
+umsteigen[ist umgestiegen] | changer (de train)
+In Köln müssen wir *umsteigen*. | À Cologne, nous devons *changer* de train.
+verpassen | rater (un train)
+Beeil dich, sonst *verpassen* wir den Zug! | Dépêche-toi, sinon nous allons *rater* le train !
+landen | atterrir
+Wir *landen* in zehn Minuten. | Nous *atterrissons* dans dix minutes.
+starten~abfliegen | décoller
+Das Flugzeug kann bei Nebel nicht *starten~abfliegen~abheben*. | L'avion ne peut pas *décoller* par temps de brouillard.
+O Das Flugzeug kann nicht bei Nebel starten.
+die Autobahn[die Autobahnen] | l'autoroute
+Auf der *Autobahn* war viel Verkehr. | Il y avait beaucoup de circulation sur l'*autoroute*.
+das Benzin | l'essence
+Das *Benzin* ist wieder teurer geworden. | L'*essence* a encore augmenté.
+der Stau[die Staus] | l'embouteillage
+Wir standen zwei Stunden im *Stau*. | Nous sommes restés deux heures dans les *embouteillages*.
+O Wir standen im Stau zwei Stunden.
+### Mit, nach, bei, von, zu, aus, seit + datif
+Ces prépositions sont **toujours** suivies du datif.
+T| aus | sortir de, venir de | aus dem Zug
+T| bei | chez, près de | bei meiner Tante
+T| mit | avec, en (transport) | mit dem Auto
+T| nach | après, vers (ville, pays) | nach der Fahrt
+T| seit | depuis | seit einem Jahr
+T| von, zu | de, à (lieu, personne) | vom Bahnhof, zum Arzt
+! Contractions : bei dem → **beim**, von dem → **vom**, zu dem → **zum**, zu der → **zur**.
+E Wir fahren *mit dem* Bus. = Nous prenons le bus.
+E Nach *der* Reise war ich müde. = Après le voyage, j'étais fatigué.
+E Ich wohne *bei meinen* Eltern. = J'habite chez mes parents.
+Q Wie komme ich ___ Bahnhof? [zu + der] = Comment vais-je à la gare ? > zum / zur / zu
+Q Sie kommt gerade aus ___ Schweiz. [die] = Elle arrive de Suisse. > der / die / dem
+Q Ich fahre mit ___ U-Bahn. [die] = Je prends le métro. > der / die / dem
+Q Seit ___ Woche regnet es. [eine] = Il pleut depuis une semaine. > einer / eine / einem
+Q Wir gehen ___ Post. [zu + die] = Nous allons à la poste. > zur / zum / zu
+Q Er spricht mit ___ Fahrer. [der] = Il parle avec le chauffeur. > dem / der / den
+Q Nach ___ Essen fahren wir los. [das] = Après le repas, nous partons. > dem / das / der
+Q Ich war gestern ___ Zahnarzt. [bei + der] = Hier, j'étais chez le dentiste. > beim / zum / bei
+##
+die Rezeption[die Rezeptionen] | la réception
+Die *Rezeption* ist rund um die Uhr geöffnet. | La *réception* est ouverte vingt-quatre heures sur vingt-quatre.
+das Doppelzimmer[die Doppelzimmer] | la chambre double
+Ein *Doppelzimmer* für drei Nächte, bitte. | Une *chambre double* pour trois nuits, s'il vous plaît.
+O Ein Doppelzimmer bitte für drei Nächte.
+inklusive | compris (dans le prix)
+Das Zimmer kostet neunzig Euro, Frühstück *inklusive~inbegriffen~eingeschlossen*. | La chambre coûte quatre-vingt-dix euros, petit déjeuner *compris*.
+der Aufenthalt[die Aufenthalte] | le séjour (à l'hôtel)
+Ich wünsche Ihnen einen schönen *Aufenthalt*. | Je vous souhaite un bon *séjour*.
+das Kissen~das Kopfkissen[die Kissen] | l'oreiller
+Könnte ich noch ein *Kissen* haben? | Pourrais-je avoir un *oreiller* de plus ?
+die Decke{la couverture}[die Decken] | la couverture
+Mir ist kalt, ich brauche eine *Decke~Bettdecke~Wolldecke*. | J'ai froid, j'ai besoin d'une *couverture*.
+das Handtuch[die Handtücher] | la serviette (de toilette)
+Im Bad fehlen *Handtücher*. | Il manque des *serviettes* dans la salle de bains.
+das Bettlaken~das Laken[die Bettlaken] | le drap
+Die *Bettlaken~Betttücher~Leintücher* sind weiß und sauber. | Les *draps* sont blancs et propres.
+O Die Bettlaken sind sauber und weiß.
+das Schwimmbad[die Schwimmbäder] | la piscine
+Das *Schwimmbad~Schwimmbecken* schließt um zwanzig Uhr. | La *piscine* ferme à vingt heures.
+übernachten | passer la nuit
+Wo habt ihr in Wien *übernachtet~die Nacht verbracht~geschlafen*? | Où avez-vous *passé la nuit* à Vienne ?
+### Durch, für, gegen, ohne, um + accusatif
+Ces cinq prépositions sont **toujours** suivies de l'accusatif.
+T| durch | à travers | durch den Park
+T| für | pour | für meinen Bruder
+T| gegen | contre, vers (heure) | gegen die Wand
+T| ohne | sans | ohne einen Koffer
+T| um | autour de, à (heure) | um den See
+! Avec un pronom aussi : « für mich, ohne dich, gegen ihn ».
+E Wir gehen *durch den* Wald. = Nous traversons la forêt à pied.
+E Das Zimmer ist *für meine* Eltern. = La chambre est pour mes parents.
+E Ohne *dich* fahre ich nicht. = Sans toi, je ne pars pas.
+Q Wir sind um ___ See gelaufen. [der] = Nous avons fait le tour du lac en courant. > den / dem / der
+Q Ich habe ein Zimmer für ___ Nacht. [ein] = J'ai une chambre pour une nuit. > eine / einer / einen
+Q Er reist ohne ___ Koffer. [sein] = Il voyage sans sa valise. > seinen / seinem / sein
+Q Das Auto ist gegen ___ Baum gefahren. [ein] = La voiture a percuté un arbre. > einen / einem / ein
+Q Der Bus fährt durch ___ Stadt. [article défini] = Le bus traverse la ville. > die / der / den
+Q Ist das Geschenk für ___? [ich] = Le cadeau est pour moi ? > mich / mir / ich
+Q Ohne ___ Reisepass geht es nicht. [der] = Sans le passeport, ce n'est pas possible. > den / dem / der
+Q Wir treffen uns ___ acht Uhr. = On se retrouve à huit heures. > um / am / im
+##
+das Schloss[die Schlösser] | le château
+Das *Schloss* kann man nur im Sommer besichtigen. | On ne peut visiter le *château* qu'en été.
+die Kirche[die Kirchen] | l'église
+Die älteste *Kirche* der Stadt ist klein. | La plus vieille *église* de la ville est petite.
+der Marktplatz[die Marktplätze] | la place du marché
+Wir treffen uns auf dem *Marktplatz*. | On se retrouve sur la *place du marché*.
+der Stadtführer[die Stadtführer] | le guide (personne)
+Unser *Stadtführer~Fremdenführer~Reiseführer~Reiseleiter* spricht vier Sprachen. | Notre *guide* parle quatre langues.
+das Denkmal[die Denkmäler] | le monument
+Dieses *Denkmal~Monument* erinnert an den Krieg. | Ce *monument* rappelle la guerre.
+der See[die Seen] | le lac
+Wir sind um den ganzen *See* gewandert. | Nous avons fait le tour du *lac* à pied.
+der Turm[die Türme] | la tour
+Vom *Turm* sieht man die Berge. | De la *tour*, on voit les montagnes.
+die Moschee[die Moscheen] | la mosquée
+Die *Moschee* ist auch für Besucher offen. | La *mosquée* est aussi ouverte aux visiteurs.
+O Die Moschee ist für Besucher auch offen.
+berühmt | célèbre
+Das ist das *berühmteste~bekannteste* Bild im Museum. | C'est le tableau le plus *célèbre* du musée.
+O Das ist im Museum das berühmteste Bild.
+O Das berühmteste Bild im Museum ist das.
+die Landschaft[die Landschaften] | le paysage
+Die *Landschaft* am Rhein ist wunderbar. | Le *paysage* au bord du Rhin est magnifique.
+O Die Landschaft ist am Rhein wunderbar.
+### Nach, in, an, auf, zu : où aller ?
+Le mot change selon le lieu où l'on va.
+T| nach | villes, pays sans article, à la maison | nach Wien, nach Hause
+T| in + accusatif | pays avec article, lieux fermés | in die Schweiz, ins Museum
+T| an + accusatif | eau, bord | ans Meer, an den See
+T| auf + accusatif | hauteur, île, surface | auf den Turm, auf eine Insel
+T| zu + datif | personnes, bâtiments, événements | zum Arzt, zur Kirche
+! Pour dire où l'on est : « in Wien, in der Schweiz, am Meer, auf dem Turm, beim Arzt, zu Hause ».
+E Wir fahren *ans* Meer. = Nous allons à la mer.
+E Morgen fliege ich *nach* Marokko. = Demain, je prends l'avion pour le Maroc.
+E Im Sommer reisen wir *in die* Türkei. = En été, nous voyageons en Turquie.
+Q Wir steigen ___ den Turm. = Nous montons sur la tour. > auf / in / nach
+Q Fährst du ___ Österreich? = Tu vas en Autriche ? > nach / in / zu
+Q Am Samstag gehen wir ___ Museum. [in + das] = Samedi, nous allons au musée. > ins / im / zu
+Q Wir machen Urlaub ___ Meer. [an + dem] = Nous passons nos vacances à la mer. > am / ans / im
+Q Ich muss heute ___ Arzt. [zu + dem] = Je dois aller chez le médecin aujourd'hui. > zum / zur / nach
+Q Komm, wir gehen ___ Hause! = Viens, on rentre à la maison ! > nach / zu / in
+Q Sie reisen in ___ USA. [article défini] = Ils voyagent aux États-Unis. > die / den / der
+Q Er wohnt ___ der Schweiz. = Il habite en Suisse. > in / nach / zu
+##
+das Abenteuer[die Abenteuer] | l'aventure
+Diese Reise war ein echtes *Abenteuer*. | Ce voyage a été une vraie *aventure*.
+die Wüste[die Wüsten] | le désert
+Wir haben zwei Nächte in der *Wüste* geschlafen. | Nous avons dormi deux nuits dans le *désert*.
+O Wir haben in der Wüste zwei Nächte geschlafen.
+die Gefahr[die Gefahren] | le danger
+Es gab keine *Gefahr*, aber ich hatte Angst. | Il n'y avait pas de *danger*, mais j'avais peur.
+Glück haben | avoir de la chance
+Ihr *habt Glück*, es gibt noch Plätze. | Vous *avez de la chance*, il y a encore des places.
+zum Glück~glücklicherweise | heureusement
+*Zum Glück~Glücklicherweise* haben wir nichts verloren. | *Heureusement*, nous n'avons rien perdu.
+leider | malheureusement
+*Leider~Unglücklicherweise~Bedauerlicherweise* war das Museum geschlossen. | *Malheureusement*, le musée était fermé.
+dauern | durer
+Die Fahrt hat den ganzen Tag *gedauert*. | Le trajet a *duré* toute la journée.
+der Ausflug[die Ausflüge] | l'excursion
+Morgen machen wir einen *Ausflug* in die Berge. | Demain, nous faisons une *excursion* à la montagne.
+entdecken | découvrir
+Wir haben einen einsamen Strand *entdeckt*. | Nous avons *découvert* une plage déserte.
+unvergesslich | inoubliable
+Es war ein *unvergesslicher* Abend. | C'était une soirée *inoubliable*.
+### Participes mixtes : gebracht, gedacht, gekannt
+Quelques verbes changent de voyelle comme les verbes forts, mais gardent le **-t** des verbes réguliers.
+T| bringen | gebracht | apporté
+T| denken | gedacht | pensé
+T| kennen | gekannt | connu
+T| wissen | gewusst | su
+T| nennen, rennen | genannt, ist gerannt | nommé, couru
+T| verbringen | verbracht | passé (du temps)
+! « Verbringen » s'emploie pour le temps, « passieren » pour un événement : « Was ist passiert? »
+E Ich habe dir ein Souvenir *gebracht*. = Je t'ai apporté un souvenir.
+E Wir haben oft an dich *gedacht*. = Nous avons souvent pensé à toi.
+O Wir haben an dich oft gedacht.
+E Das habe ich nicht *gewusst*. = Ça, je ne le savais pas.
+Q Wir haben eine Woche in Rom ___. [verbringen] = Nous avons passé une semaine à Rome. > verbracht / verbringt / verbrungen
+Q Wer hat das Gepäck ___? [bringen] = Qui a apporté les bagages ? > gebracht / gebringt / gebrungen
+Q Hast du seinen Namen ___? [wissen] = Tu savais son nom ? > gewusst / gewisst / gewissen
+Q Er ist zum Bus ___. [rennen] = Il a couru vers le bus. > gerannt / gerennt / geronnen
+Q Ich habe den Fahrer gut ___. [kennen] = J'ai bien connu le chauffeur. > gekannt / gekonnt / gekennt
+Q Woran hast du ___? [denken] = À quoi as-tu pensé ? > gedacht / gedenkt / gedanken
+Q Sie haben ihr Kind Max ___. [nennen] = Ils ont appelé leur enfant Max. > genannt / genennt / genommen
+Q Was hast du ___? [mitbringen] = Qu'as-tu apporté ? > mitgebracht / mitgebringt / gemitbracht

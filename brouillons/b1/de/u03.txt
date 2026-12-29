@@ -1,0 +1,195 @@
+##
+die Spezialität[die Spezialitäten] | la spécialité
+Maultaschen sind eine *Spezialität* aus Schwaben. | Les Maultaschen sont une *spécialité* de Souabe.
+der Knödel[die Knödel] | la boulette, la quenelle
+Zu Weihnachten gibt es bei uns Gans mit *Knödeln~Klößen*. | À Noël, chez nous, il y a de l'oie avec des *boulettes*.
+die Soße~die Sauce[die Soßen] | la sauce
+Ohne *Soße~Sauce* schmecken mir diese Nudeln einfach nicht. | Sans *sauce*, ces pâtes ne me plaisent tout simplement pas.
+das Gewürz[die Gewürze] | l'épice
+Auf dem Markt in Tunis duftet es nach tausend *Gewürzen*. | Au marché de Tunis, cela sent bon mille *épices*.
+duften | sentir bon
+Die ganze Küche *duftet~riecht* nach frischem Brot. | Toute la cuisine *sent bon* le pain frais.
+das Grillfest[die Grillfeste] | le barbecue (fête)
+Zu unserem *Grillfest~Barbecue~Grillabend* bringt jeder etwas zu essen mit. | À notre *barbecue*, chacun apporte quelque chose à manger.
+satt | rassasié
+Nein danke, ich bin wirklich *satt*. | Non merci, je suis vraiment *rassasié*.
+O Nein ich bin wirklich satt danke.
+der Nachschlag | le rab
+Möchte noch jemand einen *Nachschlag*? | Quelqu'un veut-il encore du *rab* ?
+O Möchte jemand noch einen Nachschlag?
+die Tischmanieren | les bonnes manières à table
+Bei Oma mussten wir auf unsere *Tischmanieren~Manieren* achten. | Chez mamie, nous devions faire attention à nos *manières à table*.
+schmatzen | manger bruyamment
+In manchen Ländern ist es höflich, beim Essen zu *schmatzen*. | Dans certains pays, il est poli de *manger bruyamment*.
+### On : man, einen, einem
+**Man** (« on ») n'existe qu'au **nominatif**. À l'accusatif, on dit **einen**, au datif **einem**.
+T| nominatif | Man isst spät. | On mange tard.
+T| accusatif | Das macht einen müde. | Ça vous fatigue.
+T| datif | Das kann einem gefallen. | Ça peut vous plaire.
+! **Man** ne se remplace pas par « er » : « Wenn **man** Hunger hat, isst **man** ».
+E In Spanien isst *man* erst um zehn. = En Espagne, on ne mange qu'à dix heures.
+E Dieser Lärm macht *einen* verrückt. = Ce bruit vous rend fou.
+E Hier hilft *einem* niemand. = Ici, personne ne vous aide.
+Q ___ sagt nicht «du» zu Fremden. [on] = On ne dit pas « tu » aux inconnus. > Man / Mann / Einer
+Q Diese Musik macht ___ traurig. [man, accusatif] = Cette musique vous rend triste. > einen / einem / man
+Q Hier dankt ___ nie jemand. [man, datif] = Ici, personne ne vous remercie jamais. > einem / einen / man
+Q Wie ___ man dieses Gericht? [kochen] = Comment prépare-t-on ce plat ? > kocht / kochen / kochst
+Q Wenn man satt ist, sollte ___ aufhören. = Quand on n'a plus faim, on devrait s'arrêter. > man / er / einer
+Q So viel Zucker kann ___ krank machen. [man, accusatif] = Tant de sucre peut vous rendre malade. > einen / einem / man
+Q Das Essen hier schmeckt ___ immer. [man, datif] = La nourriture ici vous plaît toujours. > einem / einen / man
+Q In Bayern ___ man «Grüß Gott». [sagen] = En Bavière, on dit « Grüß Gott ». > sagt / sagen / sagst
+##
+die Gastfreundschaft | l'hospitalité
+Die *Gastfreundschaft* der Marokkaner hat uns sehr berührt. | L'*hospitalité* des Marocains nous a beaucoup touchés.
+der Gastgeber[die Gastgeber] | l'hôte (qui reçoit)
+Der *Gastgeber* öffnete eine besonders alte Flasche Wein. | L'*hôte* a ouvert une bouteille de vin particulièrement vieille.
+sich verbeugen | s'incliner
+In Japan *verbeugt* man sich zur Begrüßung. | Au Japon, on *s'incline* pour saluer.
+die Begrüßung[die Begrüßungen] | l'accueil, les salutations
+Nach der *Begrüßung* gab es Kaffee und selbst gebackenen Kuchen. | Après les *salutations*, il y a eu du café et du gâteau maison.
+sich verabschieden | prendre congé, dire au revoir
+Er ging, ohne sich zu *verabschieden*. | Il est parti sans *dire au revoir*.
+der Blumenstrauß[die Blumensträuße] | le bouquet de fleurs
+Wir haben ihr zum Dank einen *Blumenstrauß~Strauß* mitgebracht. | Nous lui avons apporté un *bouquet de fleurs* en remerciement.
+anbieten[bietet an, hat angeboten] | proposer, offrir (à boire)
+Darf ich Ihnen eine Tasse Tee *anbieten*? | Puis-je vous *offrir* une tasse de thé ?
+siezen | vouvoyer
+Meine Schwiegereltern *sieze* ich bis heute. | Mes beaux-parents, je les *vouvoie* encore aujourd'hui.
+der Hausschuh[die Hausschuhe] | le chausson
+Für Gäste stehen neben der Tür *Hausschuhe~Pantoffeln* bereit. | Des *chaussons* sont à la disposition des invités près de la porte.
+der Handschlag | la poignée de main
+Das Geschäft wurde mit einem *Handschlag~Händedruck* besiegelt. | L'affaire a été conclue par une *poignée de main*.
+### Il est d'usage de : es ist üblich, … zu
+**Es ist** + adjectif + **zu** + infinitif permet de décrire un usage : **üblich** (d'usage), **unhöflich** (impoli), **normal**.
+T| usage | Es ist üblich, die Schuhe auszuziehen. | il est d'usage d'enlever ses chaussures
+T| personne | Es ist für uns normal, spät zu essen. | pour nous, il est normal de manger tard
+T| question | Ist es unhöflich, abzulehnen? | est-ce impoli de refuser ?
+! Si la phrase commence par l'infinitif, **es** disparaît : « Zu spät zu kommen **ist** unhöflich ».
+E Es ist *üblich*, ein kleines Geschenk mitzubringen. = Il est d'usage d'apporter un petit cadeau.
+E Es ist *unhöflich*, mit vollem Mund *zu* sprechen. = Il est impoli de parler la bouche pleine.
+E Bei uns ist es normal, laut *zu* reden. = Chez nous, il est normal de parler fort.
+Q Es ist üblich, pünktlich ___. [kommen] = Il est d'usage d'arriver à l'heure. > zu kommen / kommen / gekommen
+Q Es ist unhöflich, den Gastgeber ___ unterbrechen. = Il est impoli d'interrompre son hôte. > zu / um / für
+Q Hier ist es nicht üblich, die Schuhe ___. [ausziehen] = Ici, il n'est pas d'usage d'enlever ses chaussures. > auszuziehen / ausziehen / ausgezogen
+Q ___ ist normal, zweimal Nein zu sagen. = Il est normal de dire non deux fois. > Es / Er / Man
+Q Früher war ___ üblich, den Hut abzunehmen. = Autrefois, il était d'usage d'enlever son chapeau. > es / er / sie
+Q Ist es erlaubt, Freunde ___? [mitbringen] = Est-il permis d'amener des amis ? > mitzubringen / mitbringen / mitgebracht
+Q Es ist für mich wichtig, Danke ___ sagen. = Pour moi, il est important de dire merci. > zu / um / nicht
+Q Es ist leichter, eine Einladung ___. [annehmen] = C'est plus facile d'accepter une invitation. > anzunehmen / annehmen / angenommen
+##
+der Brauch[die Bräuche] | la coutume
+Dieser *Brauch* ist über fünfhundert Jahre alt. | Cette *coutume* a plus de cinq cents ans.
+die Zeremonie[die Zeremonien] | la cérémonie
+Die *Zeremonie* fand in einer kleinen Kapelle statt. | La *cérémonie* a eu lieu dans une petite chapelle.
+das Brautpaar[die Brautpaare] | les mariés
+Alle warfen Reis auf das *Brautpaar~Hochzeitspaar*. | Tout le monde a lancé du riz sur les *mariés*.
+O Alle warfen auf das Brautpaar Reis.
+die Taufe[die Taufen] | le baptême
+Zur *Taufe* bekam das Baby eine silberne Kette. | Pour son *baptême*, le bébé a reçu une chaîne en argent.
+das Fasten | le jeûne
+Am Ende des *Fastens* wird drei Tage lang gefeiert. | À la fin du *jeûne*, on fait la fête pendant trois jours.
+die Menge[die Mengen] | la foule
+In der *Menge~Menschenmenge* habe ich meine Freunde verloren. | J'ai perdu mes amis dans la *foule*.
+der Karneval | le carnaval
+Im *Karneval~Fasching* verkleidet sich in Köln fast jeder. | Pendant le *carnaval*, presque tout le monde se déguise à Cologne.
+sich verkleiden | se déguiser
+Ich möchte mich dieses Jahr als Pirat *verkleiden*. | Cette année, j'aimerais me *déguiser* en pirate.
+das Ritual[die Rituale] | le rituel
+Unser *Ritual* am Sonntag ist ein langes Frühstück. | Notre *rituel* du dimanche, c'est un long petit-déjeuner.
+heilig | sacré, saint
+Der Freitag ist für viele Muslime ein *heiliger* Tag. | Le vendredi est un jour *saint* pour beaucoup de musulmans.
+### Aussi bien… que : sowohl… als auch
+**Sowohl… als auch** réunit deux éléments sur lesquels on insiste. **Nicht nur… sondern auch** est très proche.
+T| noms | sowohl Kinder als auch Erwachsene | aussi bien les enfants que les adultes
+T| verbes | Er kann sowohl singen als auch tanzen. | il sait aussi bien chanter que danser
+T| variante | sowohl Kinder wie auch Erwachsene | même sens
+! Avec deux sujets reliés par **sowohl… als auch**, tous deux au singulier, le verbe se met au **singulier** ou au **pluriel** : « Sowohl Anna als auch Karim **tanzt** » ou « **tanzen** ».
+E *Sowohl* die Braut *als auch* der Bräutigam weinten. = La mariée comme le marié pleuraient.
+E Wir feiern *sowohl* Weihnachten *als auch* Ramadan. = Nous fêtons aussi bien Noël que le ramadan.
+O Wir feiern sowohl Ramadan als auch Weihnachten.
+E Das Fest ist *sowohl* laut *als auch* bunt. = La fête est à la fois bruyante et colorée.
+Q Sie spricht ___ Arabisch als auch Türkisch. = Elle parle aussi bien l'arabe que le turc. > sowohl / entweder / weder
+Q Das Fest ist sowohl für Kinder ___ auch für Erwachsene. = La fête est aussi bien pour les enfants que pour les adultes. > als~wie / und / oder
+Q Er mag sowohl Rock als ___ Jazz. = Il aime aussi bien le rock que le jazz. > auch / noch / und
+Q Sowohl mein Bruder als auch meine Schwester ___ dabei. [sein, présent] = Mon frère comme ma sœur sont présents. > sind~ist / seid / bin
+Q Das Kleid ist ___ schön als auch bequem. = La robe est à la fois belle et confortable. > sowohl / sondern / weder
+Q Wir essen sowohl Fleisch ___ auch Fisch. = Nous mangeons aussi bien de la viande que du poisson. > als~wie / so / denn
+Q Sowohl die Musik als auch das Essen ___ mir gefallen. [haben, présent] = La musique comme le repas m'ont plu. > haben~hat / habt / habe
+Q Sie ist sowohl Ärztin als auch ___. [mère] = Elle est à la fois médecin et mère. > Mutter / Mütter / Vater
+##
+das Vorurteil[die Vorurteile] | le préjugé
+Das *Vorurteil*, alle Deutschen seien pünktlich, ist falsch. | Le *préjugé* selon lequel tous les Allemands sont ponctuels est faux.
+das Klischee[die Klischees] | le cliché
+Lederhosen und Bier sind ein altes *Klischee~Stereotyp*. | Les culottes de cuir et la bière sont un vieux *cliché*.
+verallgemeinern | généraliser
+Man sollte nie nach einer einzigen Reise *verallgemeinern*. | On ne devrait jamais *généraliser* après un seul voyage.
+geizig | radin
+In vielen Witzen sind die Schotten *geizig~knauserig~knausrig*. | Dans beaucoup de blagues, les Écossais sont *radins*.
+humorvoll | plein d'humour
+Entgegen dem Klischee sind meine deutschen Kollegen sehr *humorvoll*. | Contrairement au cliché, mes collègues allemands sont *pleins d'humour*.
+die Mentalität[die Mentalitäten] | la mentalité
+Zwischen Nord und Süd ist die *Mentalität* sehr unterschiedlich. | Entre le nord et le sud, la *mentalité* est très différente.
+das Missverständnis[die Missverständnisse] | le malentendu
+Aus einem kleinen *Missverständnis* wurde ein großer Streit. | Un petit *malentendu* est devenu une grosse dispute.
+weltoffen | ouvert sur le monde
+Hamburg gilt als eine besonders *weltoffene~offene~aufgeschlossene* Stadt. | Hambourg passe pour une ville particulièrement *ouverte sur le monde*.
+übertrieben | exagéré
+Was im Reiseführer steht, ist völlig *übertrieben~überzogen*. | Ce qu'il y a dans le guide est complètement *exagéré*.
+sich irren | se tromper
+Ich habe gedacht, er sei arrogant, aber ich habe mich *geirrt~getäuscht*. | Je pensais qu'il était arrogant, mais je me suis *trompé*.
+### Les habitants : der Deutsche, ein Deutscher, der Franzose
+**Der Deutsche** se décline comme un **adjectif**. Beaucoup d'autres noms en **-e** ajoutent **-n** partout sauf au nominatif singulier.
+T| comme un adjectif | der Deutsche, ein Deutscher, die Deutschen
+T| en -e | der Franzose, den Franzosen, die Franzosen
+T| en -er | der Italiener, die Italiener
+T| féminin | die Deutsche, die Französin, die Italienerin
+! Les adjectifs de nationalité s'écrivent avec une **minuscule** : « ein **d**eutscher Film », mais « ein **D**eutscher ».
+E Mein Nachbar ist *Deutscher*, seine Frau ist *Französin*. = Mon voisin est allemand, sa femme est française.
+E Viele *Deutsche* lieben Brot. = Beaucoup d'Allemands adorent le pain.
+E Ich kenne einen *Franzosen*, der kein Brot isst. = Je connais un Français qui ne mange pas de pain.
+Q Er ist ___ und kommt aus Bonn. [allemand] = Il est allemand et vient de Bonn. > Deutscher~deutsch / Deutsche / Deutschen
+Q Die meisten ___ trinken gern Kaffee. [allemand] = La plupart des Allemands aiment boire du café. > Deutschen / Deutsche / Deutscher
+Q Ich habe einen ___ geheiratet. [Franzose] = J'ai épousé un Français. > Franzosen / Franzose / Französisch
+Q Meine Kollegin ist ___. [italienne] = Ma collègue est italienne. > Italienerin~italienisch / Italiener / Italien
+Q Ich mag ___ Filme. [allemand] = J'aime les films allemands. > deutsche / deutschen / deutscher
+Q Der ___ da drüben ist mein Chef. [allemand] = L'Allemand là-bas est mon patron. > Deutsche / Deutscher / Deutschen
+Q Sie arbeitet mit vielen ___ zusammen. [Spanier] = Elle travaille avec beaucoup d'Espagnols. > Spaniern / Spanier / Spanisch
+Q Eine ___ hat den Preis gewonnen. [allemande] = Une Allemande a gagné le prix. > Deutsche / Deutscher / Deutschen
+##
+sich gehören | être convenable
+Es *gehört sich~schickt sich* nicht, Leute anzustarren. | Il n'est pas *convenable* de fixer les gens.
+anstarren[hat angestarrt] | fixer du regard
+Warum *starrst* du mich so an? | Pourquoi est-ce que tu me *fixes* comme ça ?
+das Trinkgeld | le pourboire
+In den USA wird viel *Trinkgeld* erwartet. | Aux États-Unis, on attend un gros *pourboire*.
+erwarten | attendre (s'attendre à)
+Von einem Gast *erwartet* man ein wenig Höflichkeit. | On *attend* d'un invité un peu de politesse.
+die Höflichkeit | la politesse
+Aus *Höflichkeit* habe ich alles aufgegessen. | Par *politesse*, j'ai tout mangé.
+peinlich | gênant
+Es war mir *peinlich~unangenehm*, seinen Namen vergessen zu haben. | C'était *gênant* pour moi d'avoir oublié son nom.
+das Tabu[die Tabus] | le tabou
+In vielen Familien ist Geld immer noch ein *Tabu*. | Dans beaucoup de familles, l'argent est encore un *tabou*.
+rücksichtsvoll | respectueux, prévenant
+Bitte seien Sie nachts *rücksichtsvoll* und machen Sie leise. | La nuit, soyez *respectueux* et ne faites pas de bruit, s'il vous plaît.
+sich benehmen[benimmt sich] | se comporter
+Er kann sich im Restaurant einfach nicht *benehmen*. | Il ne sait tout simplement pas se *comporter* au restaurant.
+sich anpassen (an)[passt sich an] | s'adapter (à)
+Nach einem Jahr habe ich mich gut *angepasst~eingelebt*. | Au bout d'un an, je me suis bien *adapté*.
+### Conseiller et décrire ce qui se fait : man sollte, man darf nicht
+**Man sollte** donne un conseil, **man darf nicht** une interdiction, **man muss nicht** une absence d'obligation.
+T| conseil | Man sollte pünktlich sein. | on devrait être à l'heure
+T| interdiction | Man darf hier nicht rauchen. | on n'a pas le droit de fumer ici
+T| pas obligatoire | Man muss kein Trinkgeld geben. | on n'est pas obligé de donner un pourboire
+! **Nicht müssen** ne veut pas dire « ne pas devoir faire » mais « ne pas être obligé de ».
+E Man *sollte* vorher anrufen. = On devrait appeler avant.
+E In der Moschee *darf* man keine Schuhe tragen. = Dans la mosquée, on n'a pas le droit de porter des chaussures.
+E Sie *müssen* nicht aufessen. = Vous n'êtes pas obligé de finir votre assiette.
+Q Man ___ alte Leute zuerst grüßen. [conseil] = On devrait saluer d'abord les personnes âgées. > sollte / sollten / solltest
+Q Im Museum ___ man die Bilder nicht anfassen. [interdiction] = Au musée, on n'a pas le droit de toucher les tableaux. > darf / muss / soll
+Q Sie ___ kein Geschenk mitbringen, wirklich nicht! [pas obligatoire] = Vous n'êtes pas obligé d'apporter un cadeau, vraiment pas ! > müssen / dürfen / wollen
+Q Du ___ nicht über Geld reden, das ist unhöflich. [conseil] = Tu ne devrais pas parler d'argent, c'est impoli. > solltest / musst / sollte
+Q ___ man hier fotografieren? [permission] = A-t-on le droit de prendre des photos ici ? > Darf / Dürfen / Darfst
+Q Was sollte man zur Hochzeit ___? [schenken] = Que devrait-on offrir pour le mariage ? > schenken / geschenkt / zu schenken
+Q Ihr ___ euch vorher informieren. [conseil] = Vous devriez vous renseigner avant. > solltet / sollten / sollte
+Q Man muss ___ alles probieren, was auf dem Tisch steht. = On n'est pas obligé de goûter tout ce qu'il y a sur la table. > nicht / kein / nichts

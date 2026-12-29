@@ -1,0 +1,208 @@
+##
+the sender[the senders] | l'expéditeur
+The *sender* forgot to write his address. | L'*expéditeur* a oublié d'écrire son adresse.
+handwritten | écrit à la main
+A *handwritten* letter is a rare gift nowadays. | Une lettre *écrite à la main* est un cadeau rare de nos jours.
+the layout[the layouts] | la mise en page
+The *layout* should be clear and simple. | La *mise en page* doit être claire et simple.
+O The layout should be simple and clear.
+the tone[the tones] | le ton
+The *tone* of your letter is too aggressive. | Le *ton* de ta lettre est trop agressif.
+sincerely | sincèrement
+He seemed *sincerely~genuinely~truly* sorry about the mistake. | Il semblait *sincèrement* désolé de cette erreur.
+the letterbox~the mailbox[the letterboxes] | la boîte aux lettres
+Our *letterbox~mailbox* is full of adverts. | Notre *boîte aux lettres* est pleine de publicités.
+the postcode[the postcodes] | le code postal
+You've written the wrong *postcode~zip code~postal code* on the envelope. | Tu as écrit le mauvais *code postal* sur l'enveloppe.
+old-fashioned | démodé, vieux jeu
+Her style is *old-fashioned~outdated~dated~out of date*, but I like it. | Son style est *démodé*, mais il me plaît.
+the margin[the margins] | la marge
+My teacher writes comments in the *margin*. | Mon professeur écrit des commentaires dans la *marge*.
+registered post~registered mail | en recommandé
+Send the contract by *registered post~registered mail*. | Envoie le contrat *en recommandé*.
+O Send by registered post the contract.
+### Ouvrir et fermer une lettre
+Le choix de la fin dépend de l'ouverture.
+T| nom inconnu | Dear Sir or Madam, … Yours faithfully, | Madame, Monsieur … salutations
+T| nom connu | Dear Mrs Lee, … Yours sincerely, | Chère Madame Lee … salutations
+T| semi-formel | Dear Anna, … Kind regards, | Bonjour Anna … cordialement
+T| ami | Hi Tom, … Love, / Best, | Salut … bises
+! **Mr, Mrs, Ms** sont suivis du **nom de famille**, jamais du prénom seul : « Dear Ms **Brown** ». Ms ne dit pas si la femme est mariée.
+E *Dear Sir or Madam*, I am writing to ask for information. = Madame, Monsieur, je vous écris pour demander des renseignements.
+E *Dear Mr* Clark, thank you for your letter. = Cher Monsieur Clark, merci pour votre lettre.
+E I am writing *with regard to* your advert. = Je vous écris au sujet de votre annonce.
+Q Dear Sir or Madam, … Yours ___, = Madame, Monsieur, … Veuillez agréer mes salutations > faithfully / faithful / friendly
+Q Dear Mr Jones, … Yours ___, = Cher Monsieur Jones, … Salutations distinguées > sincerely / sincere / honestly
+Q ___ Mrs Taylor, thank you for your reply. [formule] = Chère Madame Taylor, merci de votre réponse. > Dear / Darling / Expensive
+Q I am ___ to ask about the job. [write] = Je vous écris au sujet du poste. > writing / write / written
+Q I am writing with ___ to your letter of 3 May. = Je vous écris au sujet de votre lettre du 3 mai. > regard~respect~reference / look / care
+Q Thank you ___ your letter of 12 June. = Je vous remercie de votre lettre du 12 juin. > for / of / to
+Q I look forward to ___ you. [meet] = Au plaisir de vous rencontrer. > meeting / meet / met
+Q Please do not hesitate ___ me. [contact] = N'hésitez pas à me contacter. > to contact / contact / contacting
+##
+the certificate[the certificates] | le certificat, l'attestation
+You need a medical *certificate* to join the club. | Il faut un *certificat* médical pour s'inscrire au club.
+apply for (document) | demander (un document)
+I'd like to *apply for~ask for~request* a new passport. | Je voudrais *demander* un nouveau passeport.
+the authorities | les autorités, l'administration
+The *authorities* haven't answered my letter yet. | Les *autorités* n'ont pas encore répondu à ma lettre.
+O The authorities haven't yet answered my letter.
+the birth certificate[the birth certificates] | l'acte de naissance
+My *birth certificate* has two mistakes in it. | Il y a deux erreurs dans mon *acte de naissance*.
+issue | délivrer (un document)
+This card was *issued* in 2019. | Cette carte a été *délivrée* en 2019.
+renew | renouveler
+You can *renew* your card online in five minutes. | Vous pouvez *renouveler* votre carte en ligne en cinq minutes.
+submit | déposer, remettre (un dossier)
+Please *submit~hand in~send in* your application before 1 June. | Veuillez *déposer* votre dossier avant le 1er juin.
+the civil servant[the civil servants] | le fonctionnaire
+The *civil servant* was patient and very kind. | Le *fonctionnaire* a été patient et très gentil.
+the application[the applications] | la demande, le dossier
+Your *application~file* is being processed. | Votre *dossier* est en cours de traitement.
+the proof of address | le justificatif de domicile
+An electricity bill can be used as *proof of address~proof of residence*. | Une facture d'électricité peut servir de *justificatif de domicile*.
+### Demande soignée : I would appreciate it if you could
+Plus la demande est officielle, plus la phrase est longue et indirecte ; elle évite l'impératif.
+T| très poli | I would appreciate it if you could… | je vous saurais gré de…
+T| poli | I would like to request a copy of… | je souhaiterais obtenir une copie de
+T| nécessité | I require this document for… | j'ai besoin de ce document pour
+T| fin | Thank you in advance. | je vous remercie d'avance
+! Le mot **it** est obligatoire : « I would appreciate **it** if you could… ».
+E *I would appreciate it if you could* send the form. = Je vous serais reconnaissant de m'envoyer le formulaire.
+E *I would like to request* a copy of my file. = Je souhaiterais obtenir une copie de mon dossier.
+E *Thank you in advance* for your help. = Je vous remercie d'avance de votre aide.
+O Thank you for your help in advance.
+Q I would appreciate ___ if you could answer quickly. = Je vous serais reconnaissant de répondre rapidement. > it / that / you
+Q I would like to ___ a copy of the contract. [demander, formel] = Je souhaiterais obtenir une copie du contrat. > request~ask for~obtain / question / wonder
+Q Thank you in ___ for your time. = Merci d'avance pour le temps que vous m'accorderez. > advance / before / future
+Q Could you please ___ me know the opening hours? [let] = Pourriez-vous me communiquer les horaires d'ouverture ? > let / leave / letting
+Q I would appreciate it if you ___ reply by email. = Je vous serais reconnaissant de répondre par courriel. > could~would / can / will
+Q I need this certificate ___ my new job. = J'ai besoin de cette attestation pour mon nouvel emploi. > for / to / by
+Q Which documents ___ required? [be, présent] = Quels documents sont exigés ? > are / is / do
+Q Would it be possible ___ an appointment? [make] = Serait-il possible de prendre rendez-vous ? > to make / make / made
+##
+for work reasons | pour des raisons professionnelles
+I have to move to Lyon *for work reasons~for professional reasons~for business reasons*. | Je dois m'installer à Lyon *pour des raisons professionnelles*.
+the extension[the extensions] | la prolongation, le délai supplémentaire
+I'm writing to ask for a two-week *extension*. | Je vous écris pour demander un *délai supplémentaire* de deux semaines.
+the single parent[the single parents] | le parent isolé
+As a *single parent*, I need flexible hours. | En tant que *parent isolé*, j'ai besoin d'horaires souples.
+the nursery[the nurseries] | la crèche, l'école maternelle
+The *nursery~crèche~daycare~day care* closes at six o'clock sharp. | La *crèche* ferme à six heures précises.
+in time | à temps
+We arrived just *in time* for the last bus. | Nous sommes arrivés juste *à temps* pour le dernier bus.
+the circumstances | les circonstances
+Under the *circumstances*, we can wait another week. | Vu les *circonstances*, nous pouvons attendre une semaine de plus.
+grant | accorder
+The bank *granted~gave* us three more months. | La banque nous a *accordé* trois mois de plus.
+the shortage[the shortages] | la pénurie, le manque
+There is a *shortage~lack* of doctors in the countryside. | Il y a une *pénurie* de médecins à la campagne.
+urgently | de toute urgence
+We *urgently* need a bigger flat. | Il nous faut *de toute urgence* un appartement plus grand.
+O We need a bigger flat urgently.
+the supporting document[the supporting documents] | la pièce justificative
+You'll find all the *supporting documents* in this folder. | Vous trouverez toutes les *pièces justificatives* dans ce dossier.
+### Cause formelle : due to, owing to, on account of
+Devant un **nom**, dans un écrit soigné.
+T| due to | The delay was due to snow. | dû à la neige
+T| owing to | Owing to illness, he was absent. | pour cause de maladie
+T| on account of | on account of the rain | en raison de la pluie
+T| thanks to (positif) | thanks to your help | grâce à votre aide
+T| so that + phrase | so that I can work | afin que je puisse travailler
+! « Grâce à » = **thanks to** ; pour une cause négative, on dit **because of** ou **due to**.
+E The flight was late *due to* fog. = Le vol avait du retard à cause du brouillard.
+O The flight due to fog was late.
+E *Owing to* the strike, the office is closed. = En raison de la grève, le bureau est fermé.
+E I need a permit *so that* I *can* park here. = J'ai besoin d'une autorisation pour pouvoir me garer ici.
+Q The accident was ___ to speed. = L'accident était dû à la vitesse. > due / because / reason
+Q ___ to your advice, I found a flat. [positif] = Grâce à vos conseils, j'ai trouvé un appartement. > Thanks / Thank / According
+Q ___ to bad weather, the picnic is cancelled. [en raison de] = En raison du mauvais temps, le pique-nique est annulé. > Owing~Due / Because / Thanks
+Q I'm learning English so ___ I can work abroad. = J'apprends l'anglais pour pouvoir travailler à l'étranger. > that / as / because
+Q I moved ___ be closer to my parents. [but] = J'ai déménagé pour être plus près de mes parents. > to~in order to~so as to / for / so
+Q The problem is due ___ a mistake in the form. = Le problème est dû à une erreur dans le formulaire. > to / of / from
+Q She couldn't attend because of ___. [ill] = Elle n'a pas pu être présente pour cause de maladie. > illness~an illness~her illness~being ill / ill / sick
+Q He speaks slowly so that everyone ___ understand. = Il parle lentement afin que tout le monde puisse comprendre. > can~could / to / is
+##
+the file (case)[the files] | le dossier (administratif)
+Your *file* is incomplete. | Votre *dossier* est incomplet.
+the tax office[the tax offices] | le centre des impôts
+I got a letter from the *tax office* this morning. | J'ai reçu une lettre du *centre des impôts* ce matin.
+the appeal[the appeals] | le recours
+You have thirty days to make an *appeal*. | Vous avez trente jours pour déposer un *recours*.
+the reminder[the reminders] | le rappel, la relance
+This is the second *reminder* for the same bill. | C'est la deuxième *relance* pour la même facture.
+the fine[the fines] | l'amende
+I refuse to pay this *fine*, because my car was in the garage. | Je refuse de payer cette *amende*, car ma voiture était au garage.
+missing | manquant
+Two pages are *missing* from your application. | Il *manque* deux pages à votre dossier.
+O Two pages from your application are missing.
+respond (to) | répondre (à)
+Please *respond~reply* to this letter within ten days. | Veuillez *répondre* à cette lettre sous dix jours.
+by mistake | par erreur
+The money was sent to me *by mistake~by accident~in error~accidentally*. | L'argent m'a été envoyé *par erreur*.
+the correspondence | la correspondance, le courrier
+Keep all your *correspondence* with the office. | Gardez toute votre *correspondance* avec le bureau.
+the decision[the decisions] | la décision
+I do not agree with your *decision*. | Je ne suis pas d'accord avec votre *décision*.
+### Répondre : further to, enclosed, as requested
+Les lettres officielles emploient des formules toutes faites ; on les apprend en bloc.
+T| suite à | Further to your letter of 5 March, … | suite à votre lettre du 5 mars
+T| ci-joint (papier) | Please find enclosed… | veuillez trouver ci-joint
+T| ci-joint (courriel) | Please find attached… | en pièce jointe
+T| comme demandé | As requested, … | comme demandé
+T| en vain | I have still not received… | je n'ai toujours pas reçu
+! **Enclosed** = dans l'enveloppe ; **attached** = joint au courriel.
+E *Further to* your email, here is the missing page. = Suite à votre courriel, voici la page manquante.
+E *Please find enclosed* two copies of my contract. = Veuillez trouver ci-joint deux copies de mon contrat.
+E *As requested*, I am sending you my bank details. = Comme demandé, je vous envoie mes coordonnées bancaires.
+Q ___ to our phone call, I confirm my address. [suite à] = Suite à notre appel, je confirme mon adresse. > Further~Following on~In reference~With reference / Farther / Later
+Q Please find ___ a photocopy of my passport. [lettre papier] = Veuillez trouver ci-joint une photocopie de mon passeport. > enclosed / closed / enclosing
+Q As ___, I am returning the form. [request] = Comme demandé, je vous renvoie le formulaire. > requested / request / requesting
+Q I have still not ___ an answer. [receive] = Je n'ai toujours pas reçu de réponse. > received / receive / receiving
+Q I would like to draw your ___ to an error. = Je voudrais attirer votre attention sur une erreur. > attention / eyes / intention
+Q I am writing in reply ___ your letter. = Je vous écris en réponse à votre lettre. > to / of / for
+Q Please ___ the attached document. [see] = Veuillez consulter le document joint. > see / seeing / to see
+Q I must inform you ___ I have moved. = Je dois vous informer que j'ai déménagé. > that / of / what
+##
+the membership[the memberships] | l'adhésion, l'abonnement (club)
+My gym *membership* ends in December. | Mon *abonnement* à la salle de sport se termine en décembre.
+the subscription[the subscriptions] | l'abonnement
+I've cancelled my *subscription* to the magazine. | J'ai résilié mon *abonnement* au magazine.
+the provider[the providers] | le fournisseur, l'opérateur
+My internet *provider~service provider~supplier* never answers the phone. | Mon *fournisseur* d'accès ne répond jamais au téléphone.
+automatically | automatiquement
+The contract is renewed *automatically* every year. | Le contrat est renouvelé *automatiquement* chaque année.
+O The contract is automatically renewed every year.
+O The contract is renewed every year automatically.
+the notice (period) | le préavis
+You have to give one month's *notice*. | Il faut donner un mois de *préavis*.
+terminate | mettre fin à (un contrat)
+I would like to *terminate~end~cancel* my contract immediately. | Je voudrais *mettre fin à* mon contrat immédiatement.
+the confirmation[the confirmations] | la confirmation
+You'll receive a written *confirmation* by email. | Vous recevrez une *confirmation* écrite par courriel.
+O You'll receive by email a written confirmation.
+the clause[the clauses] | la clause
+This *clause* is on page twelve, in tiny letters. | Cette *clause* est à la page douze, en minuscules caractères.
+switch (provider) | changer (de fournisseur)
+I'm *switching~changing~moving* to a cheaper phone company. | Je *passe* chez un opérateur téléphonique moins cher.
+effective from | à compter de
+I am cancelling my contract, *effective from~as of~from~starting from~as from~with effect from* 1 July. | Je résilie mon contrat *à compter du* 1er juillet.
+### Délais et échéances : within, by, until, from… onwards
+La préposition dit si la date est une limite, une durée ou un point de départ.
+T| within + durée | within two weeks | dans un délai de deux semaines
+T| by + date limite | by Friday | pour vendredi au plus tard
+T| until + fin | until Friday | jusqu'à vendredi
+T| from … onwards | from 1 May onwards | à partir du 1er mai
+T| in + durée | in two weeks | dans deux semaines (exactement)
+! **By** = au plus tard ; **until** = l'action dure jusque-là : « Finish it **by** six », « I work **until** six ».
+E Please reply *within* ten days. = Veuillez répondre sous dix jours.
+E The form must arrive *by* 31 March. = Le formulaire doit arriver au plus tard le 31 mars.
+E *From* Monday *onwards*, call this number. = À partir de lundi, appelez ce numéro.
+Q You must pay ___ thirty days. [délai] = Vous devez payer dans un délai de trente jours. > within / until / since
+Q I need your answer ___ Friday at the latest. = Il me faut votre réponse vendredi au plus tard. > by / until / within
+Q The shop is open ___ eight o'clock. [jusqu'à] = Le magasin est ouvert jusqu'à huit heures. > until~till / by / within
+Q From next week ___, parking is free. [à partir de] = À partir de la semaine prochaine, le stationnement est gratuit. > onwards~on / until / ahead
+Q My contract runs ___ the end of June. [jusqu'à] = Mon contrat court jusqu'à la fin juin. > until~till~to / by / in
+Q The parcel will arrive ___ three days. [exactement] = Le colis arrivera dans trois jours. > in / until / by
+Q Can you finish it ___ tomorrow morning? [au plus tard] = Peux-tu le finir pour demain matin ? > by~before / until / within
+Q We must leave the flat ___ a month. [délai] = Nous devons quitter l'appartement dans un délai d'un mois. > within / until / since

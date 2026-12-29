@@ -1,0 +1,234 @@
+##
+l'annuncio[gli annunci] | l'annonce
+Ho letto il Suo *annuncio* su Internet. | J'ai lu votre *annonce* sur Internet.
+O Ho letto su Internet il Suo annuncio.
+il sito (web) | le site (web)
+Su questo *sito~sito web~sito Internet* si vende di tutto. | Sur ce *site*, on vend de tout.
+O Su questo sito di tutto si vende.
+usato~di seconda mano | d'occasion
+Cerco una bici *usata~di seconda mano* per mia figlia. | Je cherche un vélo *d'occasion* pour ma fille.
+O Cerco per mia figlia una bici usata.
+lo stato{l'état}~la condizione | l'état
+La moto è in ottimo *stato*. | La moto est en excellent *état*.
+trattare | négocier
+Il prezzo non si può *trattare~negoziare~contrattare~discutere*. | On ne peut pas *négocier* le prix.
+l'acquirente~il compratore | l'acheteur
+Il primo *acquirente~compratore* arriva stasera. | Le premier *acheteur* arrive ce soir.
+O Il primo acquirente stasera arriva.
+contattare | contacter
+Mi può *contattare* dopo le sei. | Vous pouvez me *contacter* après six heures.
+O Mi può dopo le sei contattare.
+la descrizione | la description
+La *descrizione* non dice il prezzo. | La *description* n'indique pas le prix.
+l'immagine | l'image
+L'*immagine* è un po' scura. | L'*image* est un peu sombre.
+l'affare | l'affaire (bon prix)
+A questo prezzo è un vero *affare*! | À ce prix, c'est une vraie *affaire* !
+### Le style des annonces : cercasi, vendesi
+Dans une annonce, **si** se colle au verbe : c'est court et impersonnel. Le verbe s'accorde avec ce qui est offert ou demandé.
+T| cercasi cuoco | on cherche un cuisinier
+T| vendesi bicicletta | vélo à vendre
+T| affittasi stanza | chambre à louer
+T| affittansi appartamenti | appartements à louer
+T| si cercano camerieri | on cherche des serveurs
+! Dans une phrase normale, « si » reste devant : « Qui si vendono libri usati ».
+E *Vendesi* divano in buono stato. = Canapé à vendre en bon état.
+E *Affittasi* camera a studentessa. = Chambre à louer à une étudiante.
+E Qui *si vendono* mobili antichi. = Ici, on vend des meubles anciens.
+O Qui mobili antichi si vendono.
+Q ___ appartamento in centro. [affittare] = Appartement à louer dans le centre. > Affittasi / Affitta / Affittano
+Q In questo negozio si ___ biciclette. [vendere] = Dans ce magasin, on vend des vélos. > vendono / vende / vendano
+Q ___ gatto nero con occhi verdi. [cercare] = On recherche un chat noir aux yeux verts. > Cercasi / Cerca / Cercare
+Q Si ___ due camerieri per l'estate. [cercare] = On cherche deux serveurs pour l'été. > cercano / cerca / cercate
+Q ___ pianoforte, ottimo stato. [vendere] = Piano à vendre, excellent état. > Vendesi / Vende / Vendere
+Q Qui si ___ italiano. [parlare] = Ici, on parle italien. > parla / parlano / parli
+Q Non si ___ animali. [accettare] = On n'accepte pas les animaux. > accettano / accetta / accettate
+Q Si ___ una stanza a studenti. [affittare] = On loue une chambre à des étudiants. > affitta / affittano / affitti
+##
+l'impiego | l'emploi
+Ha trovato un *impiego~lavoro~posto~posto di lavoro* in banca. | Elle a trouvé un *emploi* dans une banque.
+O Ha trovato in banca un impiego.
+l'offerta di lavoro | l'offre d'emploi
+Leggo le *offerte di lavoro* ogni mattina. | Je lis les *offres d'emploi* chaque matin.
+O Leggo ogni mattina le offerte di lavoro.
+candidarsi | postuler
+Vorrei *candidarmi* come commessa. | Je voudrais *postuler* comme vendeuse.
+la posizione | le poste
+La *posizione* è libera da maggio. | Le *poste* est libre à partir de mai.
+O La posizione da maggio è libera.
+il colloquio (di lavoro)[i colloqui] | l'entretien (d'embauche)
+Domani ho un *colloquio~colloquio di lavoro* alle dieci. | Demain, j'ai un *entretien* à dix heures.
+O Domani alle dieci ho un colloquio.
+O Domani ho alle dieci un colloquio.
+a tempo pieno | à temps plein
+Mia moglie lavora *a tempo pieno~full-time*. | Ma femme travaille *à temps plein*.
+O Mia moglie a tempo pieno lavora.
+part-time~a tempo parziale | à temps partiel
+Cerco un lavoro *part-time~a tempo parziale*. | Je cherche un travail *à temps partiel*.
+disoccupato | au chômage
+È *disoccupato~senza lavoro* da tre mesi. | Il est *au chômage* depuis trois mois.
+O È da tre mesi disoccupato.
+il candidato | le candidat
+Abbiamo ricevuto dodici *candidati*. | Nous avons reçu douze *candidats*.
+gli studi[au pluriel] | les études
+Ha finito gli *studi* l'anno scorso. | Il a terminé ses *études* l'année dernière.
+O Ha finito l'anno scorso gli studi.
+### Le conditionnel : lavorerei, sarei
+Le conditionnel exprime un souhait ou une possibilité. Les verbes en -are changent le **a** en **e**, sauf dare, fare et stare : « darei, farei, starei ».
+T| lavorare | lavorerei | je travaillerais
+T| prendere | prenderei | je prendrais
+T| partire | partirei | je partirais
+T| essere, avere | sarei, avrei | je serais, j'aurais
+T| fare, andare | farei, andrei | je ferais, j'irais
+T| terminaisons | -ei, -esti, -ebbe, -emmo, -este, -ebbero |
+! Les verbes irréguliers ont le même radical qu'au futur : « venire → verrei », « volere → vorrei ».
+E *Lavorerei* volentieri in un negozio. = Je travaillerais volontiers dans un magasin.
+O Lavorerei in un negozio volentieri.
+E *Sarei* libera anche il sabato. = Je serais libre aussi le samedi.
+O Sarei anche il sabato libera.
+E Mi *piacerebbe* cambiare lavoro. = J'aimerais changer de travail.
+Q Io ___ subito questo lavoro. [accettare] = J'accepterais ce travail tout de suite. > accetterei / accettarei / accetterò
+Q Karim ___ più felice in campagna. [essere] = Karim serait plus heureux à la campagne. > sarebbe / sarei / sarà
+Q Noi ___ in Italia. [vivere] = Nous vivrions en Italie. > vivremmo / vivremo / viviamo
+Q ___ un momento per me? [avere, tu] = Aurais-tu un moment pour moi ? > Avresti / Averesti / Avrai
+Q Mi ___ parlare con Lei. [piacere] = J'aimerais parler avec vous. > piacerebbe / piacerei / piaccerebbe
+Q Che cosa ___ al posto mio? [fare, tu] = Que ferais-tu à ma place ? > faresti / farai / faceresti
+Q I candidati ___ venire giovedì. [potere] = Les candidats pourraient venir jeudi. > potrebbero / poterebbero / potrebbe
+Q ___ volentieri a Milano. [andare, io] = J'irais volontiers à Milan. > Andrei / Anderei / Andrò
+##
+il favore{le service (rendu à quelqu'un)}~il piacere | le service (rendu à quelqu'un)
+Mi fai un *favore~piacere*? | Tu me rends un *service* ?
+la baby-sitter | la baby-sitter
+La *baby-sitter* resta fino a mezzanotte. | La *baby-sitter* reste jusqu'à minuit.
+O La baby-sitter fino a mezzanotte resta.
+le pulizie[au pluriel] | le ménage
+Facciamo le *pulizie* il sabato mattina. | Nous faisons le *ménage* le samedi matin.
+O Facciamo il sabato mattina le pulizie.
+il giardiniere | le jardinier
+Il *giardiniere* viene una volta al mese. | Le *jardinier* vient une fois par mois.
+O Il giardiniere una volta al mese viene.
+il fai da te | le bricolage
+Mio nonno è bravissimo nel *fai da te~bricolage*. | Mon grand-père est très doué en *bricolage*.
+la lezione privata~la ripetizione | le cours particulier
+Do *lezioni private~ripetizioni* di matematica. | Je donne des *cours particuliers* de mathématiques.
+il volontario | le bénévole
+Cerchiamo *volontari* per la festa del quartiere. | Nous cherchons des *bénévoles* pour la fête du quartier.
+O Cerchiamo per la festa del quartiere volontari.
+l'associazione | l'association
+L'*associazione* aiuta gli anziani soli. | L'*association* aide les personnes âgées seules.
+portare a spasso il cane~portare fuori il cane | promener le chien
+Chi *porta a spasso il cane~porta fuori il cane* stasera? | Qui *promène le chien* ce soir ?
+O Chi stasera porta a spasso il cane?
+l'aiuto | l'aide
+Se serve *aiuto~una mano*, chiamami. | S'il faut de l'*aide*, appelle-moi.
+O Se aiuto serve, chiamami.
+### Qualsiasi, chiunque, dovunque
+**Qualsiasi** (ou **qualunque**) veut dire « n'importe quel ». Il est suivi du singulier et ne change jamais.
+T| qualsiasi lavoro | n'importe quel travail
+T| a qualsiasi ora | à n'importe quelle heure
+T| chiunque | n'importe qui
+T| qualsiasi cosa | n'importe quoi
+T| dovunque, ovunque | n'importe où, partout
+! « Chiunque » s'emploie seul, sans nom : « Chiunque può farlo ».
+E Accetto *qualsiasi* lavoro. = J'accepte n'importe quel travail.
+E Chiamami a *qualsiasi* ora. = Appelle-moi à n'importe quelle heure.
+E *Chiunque* può aiutare. = N'importe qui peut aider.
+Q Posso venire ___ giorno. [n'importe quel] = Je peux venir n'importe quel jour. > qualsiasi~qualunque / chiunque / qualche
+Q ___ può imparare una lingua. [n'importe qui] = N'importe qui peut apprendre une langue. > Chiunque / Qualsiasi / Qualche
+Q Per ___ domanda, mi contatti. [n'importe quel] = Pour toute question, contactez-moi. > qualsiasi~qualunque / chiunque / qualsiasi cosa
+Q Farei ___ cosa per te! [n'importe quel] = Je ferais n'importe quoi pour toi ! > qualsiasi~qualunque / chiunque / alcuna
+Q Il cane mi segue ___. [n'importe où] = Le chien me suit partout. > dovunque~ovunque~dappertutto / chiunque / qualunque
+Q Va bene ___ colore. [n'importe quel] = N'importe quelle couleur convient. > qualsiasi~qualunque / chiunque / tutti
+Q ___ ti può dire dov'è la stazione. [n'importe qui] = N'importe qui peut te dire où est la gare. > Chiunque / Qualunque / Ognuno
+Q Prendi un libro ___. [n'importe quel] = Prends un livre au hasard. > qualsiasi~qualunque / chiunque / qualche
+##
+informarsi | se renseigner
+Mi sono *informata* sui prezzi. | Je me suis *renseignée* sur les prix.
+l'informazione | l'information
+Vorrei un'*informazione* sul corso. | Je voudrais une *information* sur le cours.
+O Vorrei, sul corso, un'informazione.
+interessato | intéressé
+Sono *interessata* alla stanza. | Je suis *intéressée* par la chambre.
+la clausola | la clause
+C'è una *clausola* strana nel contratto. | Il y a une *clause* étrange dans le contrat.
+O C'è nel contratto una clausola strana.
+O C'è una strana clausola nel contratto.
+esigere~richiedere | exiger
+Il direttore *esige~richiede~pretende* molta puntualità. | Le directeur *exige* beaucoup de ponctualité.
+il minimo | le minimum
+Il *minimo* è di quattro ore al giorno. | Le *minimum* est de quatre heures par jour.
+il massimo | le maximum
+Possiamo spendere al *massimo* cento euro. | Nous pouvons dépenser au *maximum* cent euros.
+O Possiamo spendere cento euro al massimo.
+O Possiamo al massimo spendere cento euro.
+il dettaglio~il particolare | le détail
+Mi può dare altri *dettagli~particolari*? | Pouvez-vous me donner d'autres *détails* ?
+compreso~incluso | compris (dans le prix)
+Il trasporto è *compreso~incluso*? | Le transport est-il *compris* ?
+il requisito | la condition requise
+Quali sono i *requisiti* per questo posto? | Quelles sont les *conditions requises* pour ce poste ?
+O Quali sono per questo posto i requisiti?
+### Questions avec une préposition : di che, a chi, per quanto
+En italien, la préposition se met toujours **en tête** de la question.
+T| a chi? | à qui ?
+T| con chi? | avec qui ?
+T| di che cosa? | de quoi ?
+T| da quando? | depuis quand ?
+T| per quanto tempo? | pendant combien de temps ?
+T| in quale città? | dans quelle ville ?
+! « Quale » devient « qual » devant « è » : « Qual è il prezzo? », sans apostrophe.
+E *Con chi* parlo, per favore? = À qui ai-je l'honneur, s'il vous plaît ?
+O Con chi, per favore, parlo?
+E *Per quanto tempo* cercate qualcuno? = Pendant combien de temps cherchez-vous quelqu'un ?
+E *Da quando* è libera la stanza? = Depuis quand la chambre est-elle libre ?
+O Da quando la stanza è libera?
+Q ___ è l'indirizzo? = Quelle est l'adresse ? > Qual / Qual' / Quale
+Q ___ chi devo scrivere? = À qui dois-je écrire ? > A / Di / Da
+Q ___ che cosa si occupa l'associazione? = De quoi s'occupe l'association ? > Di / A / Per
+Q ___ quale piano è l'appartamento? = À quel étage est l'appartement ? > A / In / Di
+Q ___ sono gli orari? [quale] = Quels sont les horaires ? > Quali / Quale / Qual
+Q ___ quando cercate un cuoco? [depuis] = Depuis quand cherchez-vous un cuisinier ? > Da / Per / Di
+Q Per ___ mesi dura il contratto? [quanto] = Combien de mois dure le contrat ? > quanti / quanto / quante
+Q ___ chi è questa bicicletta? = À qui est ce vélo ? > Di / A / Da
+##
+la macchina fotografica | l'appareil photo
+Vendo una *macchina fotografica~fotocamera* quasi nuova. | Je vends un *appareil photo* presque neuf.
+la tastiera | le clavier
+La *tastiera* non funziona bene. | Le *clavier* ne marche pas bien.
+la macchina da cucire | la machine à coudre
+La *macchina da cucire~macchina per cucire* era di mia nonna. | La *machine à coudre* était à ma grand-mère.
+l'attrezzo | l'outil
+Gli *attrezzi~arnesi~utensili* da giardino sono in garage. | Les *outils* de jardin sont dans le garage.
+le cuffie[au pluriel] | le casque (audio)
+Metti le *cuffie~cuffiette*, sto lavorando. | Mets ton *casque*, je travaille.
+la televisione~il televisore | la télévision
+La *televisione~tv~tele* del salotto è enorme. | La *télévision* du salon est énorme.
+la radio[invariable : le radio] | la radio
+Ascolto la *radio* mentre cucino. | J'écoute la *radio* pendant que je cuisine.
+O Ascolto, mentre cucino, la radio.
+l'orologio[gli orologi] | la montre
+Questo *orologio* era di mio nonno. | Cette *montre* était à mon grand-père.
+le forbici[au pluriel] | les ciseaux
+Mi servono delle *forbici* per aprire il pacco. | J'ai besoin de *ciseaux* pour ouvrir le paquet.
+O Mi servono per aprire il pacco delle forbici.
+il gioiello | le bijou
+Vende i *gioielli* della zia. | Elle vend les *bijoux* de sa tante.
+### Da + infinitif, per + infinitif
+**Da** + infinitif dit ce qu'il y a à faire ou à quoi sert un objet. **Per** + infinitif dit le but.
+T| qualcosa da mangiare | quelque chose à manger
+T| ho molto da fare | j'ai beaucoup à faire
+T| la macchina da scrivere | la machine à écrire
+T| niente da dire | rien à dire
+T| per aprire il pacco | pour ouvrir le paquet
+! « Ho una lettera da scrivere » = une lettre que je dois écrire. « Una penna per scrivere » = un stylo qui sert à écrire.
+E Hai qualcosa *da* bere? = Tu as quelque chose à boire ?
+E Ho troppe cose *da* fare. = J'ai trop de choses à faire.
+E Ti chiamo *per* chiedere il prezzo. = Je t'appelle pour demander le prix.
+Q Non c'è niente ___ vedere. [à] = Il n'y a rien à voir. > da / per / di
+Q Uso il telefono ___ fare le foto. [pour] = J'utilise le téléphone pour prendre des photos. > per / da / di
+Q È una casa ___ vendere. [à] = C'est une maison à vendre. > da / per / a
+Q Abbiamo molto ___ imparare. [à] = Nous avons beaucoup à apprendre. > da / per / a
+Q Sono qui ___ vedere la bicicletta. [pour] = Je suis ici pour voir le vélo. > per / da / di
+Q Vuoi qualcosa ___ leggere? [à] = Tu veux quelque chose à lire ? > da / per / a
+Q Quanto costa il ferro ___ stiro? = Combien coûte le fer à repasser ? > da / di / per
+Q Ho comprato gli attrezzi ___ riparare la bici. [pour] = J'ai acheté les outils pour réparer le vélo. > per / da / a

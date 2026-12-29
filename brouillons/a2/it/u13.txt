@@ -1,0 +1,243 @@
+##
+la fattoria | la ferme
+I miei zii hanno una *fattoria* in Toscana. | Mon oncle et ma tante ont une *ferme* en Toscane.
+O I miei zii hanno in Toscana una fattoria.
+la mucca[le mucche] | la vache
+Le *mucche~vacche* mangiano l'erba del prato. | Les *vaches* mangent l'herbe du pré.
+il cavallo | le cheval
+Nora va a *cavallo* ogni domenica. | Nora fait du *cheval* chaque dimanche.
+O Nora ogni domenica va a cavallo.
+la pecora | le mouton
+Il pastore ha duecento *pecore*. | Le berger a deux cents *moutons*.
+la gallina | la poule
+Le nostre *galline* fanno un uovo al giorno. | Nos *poules* pondent un œuf par jour.
+O Le nostre galline fanno al giorno un uovo.
+il maiale | le cochon
+I *maiali~porci* dormono al sole. | Les *cochons* dorment au soleil.
+O I maiali al sole dormono.
+la capra | la chèvre
+Questo formaggio è di *capra*. | Ce fromage est au lait de *chèvre*.
+l'asino | l'âne
+L'*asino* porta l'acqua al villaggio. | L'*âne* porte l'eau au village.
+O L'asino porta al villaggio l'acqua.
+l'anatra | le canard
+Le *anatre* nuotano nel laghetto. | Les *canards* nagent dans le petit lac.
+O Le anatre nel laghetto nuotano.
+il coniglio[i conigli] | le lapin
+Il *coniglio* bianco ha paura del cane. | Le *lapin* blanc a peur du chien.
+### Tanto… quanto, così… come : aussi… que
+Pour dire « aussi… que », on emploie souvent juste **come**. Avec un nom, « autant de… que » se dit **tanto… quanto**, et « tanto » s'accorde.
+T| alto come me | aussi grand que moi
+T| così forte come un cavallo | aussi fort qu'un cheval
+T| tante mucche quante pecore | autant de vaches que de moutons
+T| lavora tanto quanto te | il travaille autant que toi
+T| sempre più | de plus en plus
+! « Così » et « tanto » peuvent disparaître devant un adjectif : « È forte come un cavallo ».
+E L'asino è forte *come* un cavallo. = L'âne est aussi fort qu'un cheval.
+E Abbiamo *tante* capre *quante* pecore. = Nous avons autant de chèvres que de moutons.
+O Abbiamo tante pecore quante capre.
+E Il coniglio è *sempre più* grasso. = Le lapin est de plus en plus gros.
+Q Il gatto è veloce ___ il cane. [comme] = Le chat est aussi rapide que le chien. > come~quanto / che / di
+Q Ho ___ galline quante anatre. [tanto] = J'ai autant de poules que de canards. > tante / tanto / tanti
+Q Lui lavora tanto ___ me. = Il travaille autant que moi. > quanto / che / di
+Q Ci sono ___ conigli quante capre. [tanto] = Il y a autant de lapins que de chèvres. > tanti / tante / tanto
+Q Fa sempre ___ caldo. [plus] = Il fait de plus en plus chaud. > più / molto / tanto
+Q La capra non è grande ___ la mucca. [comme] = La chèvre n'est pas aussi grande que la vache. > come~quanto / che / di
+Q Ci sono sempre ___ fattorie. [moins] = Il y a de moins en moins de fermes. > meno / poche / peggio
+Q Ho tanti cavalli ___ asini. [quanto] = J'ai autant de chevaux que d'ânes. > quanti / quante / quanto
+##
+il leone | le lion
+Il *leone* dorme quasi tutto il giorno. | Le *lion* dort presque toute la journée.
+O Il leone quasi tutto il giorno dorme.
+l'elefante | l'éléphant
+L'*elefante* ha una memoria incredibile. | L'*éléphant* a une mémoire incroyable.
+la scimmia | le singe
+Le *scimmie* si somigliano tutte. | Les *singes* se ressemblent tous.
+O Le scimmie tutte si somigliano.
+l'orso | l'ours
+L'*orso* mangia miele, frutta e pesce. | L'*ours* mange du miel, des fruits et du poisson.
+O L'orso mangia miele, pesce e frutta.
+O L'orso mangia frutta, miele e pesce.
+O L'orso mangia frutta, pesce e miele.
+O L'orso mangia pesce, miele e frutta.
+O L'orso mangia pesce, frutta e miele.
+il lupo | le loup
+Di notte si sentono i *lupi*. | La nuit, on entend les *loups*.
+O Di notte i lupi si sentono.
+il serpente | le serpent
+Questo *serpente* non è pericoloso. | Ce *serpent* n'est pas dangereux.
+l'uccello | l'oiseau
+Un *uccello* canta davanti alla mia finestra. | Un *oiseau* chante devant ma fenêtre.
+O Un uccello davanti alla mia finestra canta.
+la volpe | le renard
+La *volpe* è entrata nel pollaio. | Le *renard* est entré dans le poulailler.
+la tigre[au féminin] | le tigre
+La *tigre* è più grande del leone. | Le *tigre* est plus grand que le lion.
+O La tigre è del leone più grande.
+selvaggio~selvatico | sauvage
+Gli animali *selvatici~selvaggi* vivono liberi. | Les animaux *sauvages* vivent libres.
+### Uno dei più… : l'un des plus…
+Après un superlatif, « de » se dit **di**, combiné avec l'article. « L'un des » se dit **uno dei, uno degli, una delle**.
+T| uno dei più grandi | l'un des plus grands
+T| una delle più belle | l'une des plus belles
+T| uno degli animali più veloci | l'un des animaux les plus rapides
+T| il più alto del mondo | le plus haut du monde
+! Le nom et l'adjectif sont au pluriel, mais « uno » ou « una » suit le genre du nom.
+E È *uno dei più* grandi parchi d'Italia. = C'est l'un des plus grands parcs d'Italie.
+O È uno dei parchi più grandi d'Italia.
+O È uno dei parchi d'Italia più grandi.
+E La tigre è *una delle* specie più rare. = Le tigre est l'une des espèces les plus rares.
+E È l'animale *più* veloce *del* mondo. = C'est l'animal le plus rapide du monde.
+O È l'animale del mondo più veloce.
+Q È uno ___ animali più strani. = C'est l'un des animaux les plus étranges. > degli / dei / delle
+Q Il lupo è ___ dei miei animali preferiti. [uno] = Le loup est l'un de mes animaux préférés. > uno / una / un
+Q È la montagna più alta ___ paese. [di + il] = C'est la montagne la plus haute du pays. > del / nel / al
+Q L'elefante è l'animale ___ grosso della savana. [plus] = L'éléphant est l'animal le plus gros de la savane. > più / molto / migliore
+Q Questa è una ___ foto più belle. = C'est l'une des plus belles photos. > delle / dei / degli
+Q È ___ delle isole più selvagge. [uno] = C'est l'une des îles les plus sauvages. > una / uno / un'
+Q La volpe è ___ animale più furbo del bosco. = Le renard est l'animal le plus rusé de la forêt. > l' / un / il
+Q È lo zoo più vecchio ___ mondo. [di + il] = C'est le plus vieux zoo du monde. > del / nel / dal
+##
+il fiume | la rivière, le fleuve
+Il *fiume* passa in mezzo al villaggio. | La *rivière* passe au milieu du village.
+O Il fiume in mezzo al villaggio passa.
+la collina | la colline
+La casa è in cima alla *collina*. | La maison est en haut de la *colline*.
+il fiore | la fleur
+Non raccogliere i *fiori* del parco. | Ne cueille pas les *fleurs* du parc.
+l'erba | l'herbe
+L'*erba* è ancora bagnata. | L'*herbe* est encore mouillée.
+O L'erba ancora è bagnata.
+la foglia[le foglie] | la feuille (d'arbre)
+In autunno cadono le *foglie*. | En automne, les *feuilles* tombent.
+O In autunno le foglie cadono.
+la pietra~il sasso | la pierre
+Attento alle *pietre* sul sentiero. | Attention aux *pierres* sur le sentier.
+la valle | la vallée
+Dalla cima si vede tutta la *valle~vallata*. | Du sommet, on voit toute la *vallée*.
+O Dalla cima tutta la valle si vede.
+la sabbia | le sable
+La *sabbia* scotta sotto i piedi. | Le *sable* brûle sous les pieds.
+O La sabbia sotto i piedi scotta.
+la terra | la terre
+La *terra* qui è molto secca. | La *terre* est très sèche ici.
+O La terra è molto secca qui.
+la cascata | la cascade
+Si può nuotare sotto la *cascata*. | On peut nager sous la *cascade*.
+O Si può sotto la cascata nuotare.
+### Genres et pluriels piégeux
+Quelques noms ont un genre ou un pluriel surprenant.
+T| il problema | i problemi | masculin en -a
+T| il clima, il pianeta | i climi, i pianeti | masculin en -a
+T| la mano | le mani | féminin en -o
+T| l'uovo, il dito | le uova, le dita | féminin au pluriel
+T| la città, il caffè | le città, i caffè | invariable
+T| la foto, l'auto | le foto, le auto | invariable
+! Les noms en **-ista** servent pour les deux genres : « il turista, la turista », au pluriel « i turisti, le turiste ».
+E Il *clima* sta cambiando. = Le climat est en train de changer.
+E Le *uova* sono fresche. = Les œufs sont frais.
+E Ho le *mani* fredde. = J'ai les mains froides.
+O Ho fredde le mani.
+Q ___ problema è l'acqua. = Le problème, c'est l'eau. > Il / La / Lo
+Q Ho visto due ___ bellissime. [città] = J'ai vu deux villes magnifiques. > città / citte / cittè
+Q Le ___ della statua sono di pietra. [mano] = Les mains de la statue sont en pierre. > mani / mane / mano
+Q Marte è ___ pianeta rosso. = Mars est une planète rouge. > un / una / uno
+Q Compro dieci ___ dal contadino. [uovo] = J'achète dix œufs au paysan. > uova / uovi / uove
+Q Le ___ del viaggio sono qui. [foto] = Les photos du voyage sont ici. > foto / foti / fote
+Q ___ clima di montagna mi piace. = Le climat de montagne me plaît. > Il / La / Lo
+Q Mi fanno male le ___. [dito] = J'ai mal aux doigts. > dita / dite / diti
+##
+il temporale | l'orage
+Il *temporale* è durato tutta la notte. | L'*orage* a duré toute la nuit.
+O Il temporale tutta la notte è durato.
+la nebbia | le brouillard
+Con questa *nebbia* non si vede la strada. | Avec ce *brouillard*, on ne voit pas la route.
+O Con questa nebbia la strada non si vede.
+la temperatura | la température
+La *temperatura* scende sotto zero. | La *température* descend au-dessous de zéro.
+O La temperatura sotto zero scende.
+l'inquinamento | la pollution
+L'*inquinamento* fa male anche agli alberi. | La *pollution* est mauvaise aussi pour les arbres.
+O L'inquinamento anche agli alberi fa male.
+l'ambiente | l'environnement
+Dobbiamo proteggere l'*ambiente*. | Nous devons protéger l'*environnement*.
+la spazzatura~i rifiuti | les ordures
+Chi porta fuori la *spazzatura~!*? | Qui sort les *ordures* ?
+O Chi porta la spazzatura fuori?
+riciclare | recycler
+*Ricicliamo* la carta, il vetro e la plastica. | Nous *recyclons* le papier, le verre et le plastique.
+la stella | l'étoile
+Stasera si vedono bene le *stelle*. | Ce soir, on voit bien les *étoiles*.
+O Stasera le stelle si vedono bene.
+O Stasera si vedono le stelle bene.
+la luna | la lune
+La *luna* è piena e molto luminosa. | La *lune* est pleine et très lumineuse.
+O La luna è molto luminosa e piena.
+il pianeta[i pianeti] | la planète
+Abbiamo un solo *pianeta*. | Nous n'avons qu'une seule *planète*.
+O Abbiamo un pianeta solo.
+### Les pluriels en -chi, -ghi, -ci, -gi
+Les noms et adjectifs en **-ca, -ga** gardent le son dur avec un **h**. Ceux en **-co, -go** aussi, le plus souvent.
+T| il bosco | i boschi | les bois
+T| il lago | i laghi | les lacs
+T| la mucca | le mucche | les vaches
+T| l'amico, il medico | gli amici, i medici | les amis, les médecins
+T| la spiaggia, l'arancia | le spiagge, le arance | les plages, les oranges
+! Règle simple : si l'accent tonique est sur l'avant-dernière syllabe, c'est souvent -chi (« parchi ») ; sinon, -ci (« simpatici »). « Amici » est une exception.
+E Ci sono due *laghi* e molti *boschi*. = Il y a deux lacs et beaucoup de bois.
+O Ci sono molti boschi e due laghi.
+E Le *spiagge* sono pulite. = Les plages sont propres.
+E I miei *amici* amano la natura. = Mes amis aiment la nature.
+Q In questa valle ci sono tre ___. [lago] = Dans cette vallée, il y a trois lacs. > laghi / lagi / lago
+Q Le ___ danno il latte. [mucca] = Les vaches donnent du lait. > mucche / mucce / mucchi
+Q I turisti ___ amano il sole. [tedesco] = Les touristes allemands aiment le soleil. > tedeschi / tedesci / tedesche
+Q Abbiamo raccolto dei ___. [fungo] = Nous avons cueilli des champignons. > funghi / fungi / funghe
+Q Compro un chilo di ___. [arancia] = J'achète un kilo d'oranges. > arance / arancie / aranci
+Q I ___ del paese sono bravi. [medico] = Les médecins du village sont bons. > medici / medichi / mediche
+Q Le ___ di quell'albero sono secche. [foglia] = Les feuilles de cet arbre sont sèches. > foglie / foglia / fogli
+Q Ci sono molti ___ in città. [parco] = Il y a beaucoup de parcs en ville. > parchi / parci / parche
+##
+dare da mangiare a | nourrir, donner à manger
+*Do da mangiare alle* galline ogni mattina. | Je *donne à manger aux* poules chaque matin.
+O Do ogni mattina da mangiare alle galline.
+O Do da mangiare ogni mattina alle galline.
+il cibo | la nourriture
+Il *cibo~mangime* per cani è finito. | Il n'y a plus de *nourriture* pour chien.
+il veterinario | le vétérinaire
+Il *veterinario* ha guarito il nostro gatto. | Le *vétérinaire* a guéri notre chat.
+l'animale domestico | l'animal de compagnie
+Avete un *animale domestico~animale da compagnia~animale di compagnia*? | Avez-vous un *animal de compagnie* ?
+piantare | planter
+Abbiamo *piantato* dieci pomodori. | Nous avons *planté* dix pieds de tomates.
+annaffiare~innaffiare | arroser
+*Annaffia~Innaffia~Bagna* i fiori la sera. | *Arrose* les fleurs le soir.
+O Annaffia la sera i fiori.
+mordere[morso] | mordre
+Un cane ha *morso~morsicato* il postino. | Un chien a *mordu* le facteur.
+accarezzare | caresser
+Posso *accarezzare* il tuo gatto? | Je peux *caresser* ton chat ?
+volare | voler (dans l'air)
+Le galline non sanno *volare*. | Les poules ne savent pas *voler*.
+l'ape | l'abeille
+Le *api* fanno il miele. | Les *abeilles* font le miel.
+### Diminutifs et augmentatifs : -ino, -one
+Un suffixe change la taille ou le ton d'un nom. Le nouveau mot garde en général le genre du premier.
+T| gatto | gattino | chaton, petit chat
+T| casa | casetta | petite maison
+T| ragazzo | ragazzino | jeune garçon
+T| libro | librone | gros livre
+T| tempo | tempaccio | sale temps
+! Le suffixe **-one** peut rendre un nom féminin masculin : « la porta → il portone ».
+E Che bel *gattino*! = Quel beau petit chat !
+E Abbiamo una *casetta* in campagna. = Nous avons une petite maison à la campagne.
+O Abbiamo in campagna una casetta.
+E Con questo *tempaccio* resto a casa. = Avec ce sale temps, je reste à la maison.
+O Con questo tempaccio a casa resto.
+Q Un piccolo gatto è un ___. [gatto] = Un petit chat est un chaton. > gattino / gattone / gattaccio
+Q Un naso molto grande è un ___. [naso] = Un très grand nez est un gros nez. > nasone / nasino / naso
+Q Una piccola casa è una ___. [casa] = Une petite maison est une maisonnette. > casetta~casina / casona / casaccia
+Q Il figlio dell'orso è un ___. [orso] = Le petit de l'ours est un ourson. > orsetto~orsacchiotto / orsone / orsaccio
+Q Una brutta parola è una ___. = Un vilain mot est un gros mot. > parolaccia / parolina / parolona
+Q Un libro molto grosso è un ___. [libro] = Un très gros livre est un pavé. > librone / libretto / libraccio
+Q Una mano piccola è una ___. [mano] = Une petite main est une menotte. > manina / manona / manaccia
+Q Beviamo il caffè al ___ del bar. [tavolo] = Nous prenons le café à la petite table du bar. > tavolino / tavolone / tavolaccio

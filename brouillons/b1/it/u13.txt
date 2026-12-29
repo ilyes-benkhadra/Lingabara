@@ -1,0 +1,215 @@
+##
+affermare | affirmer, déclarer
+Ha *affermato~dichiarato~sostenuto* che era tutto a posto. | Il a *affirmé* que tout était en ordre.
+O Ha affermato che tutto era a posto.
+O Ha affermato che era a posto tutto.
+dichiarare | déclarer
+Il ministro ha *dichiarato~affermato* che non avrebbe lasciato l'incarico. | Le ministre a *déclaré* qu'il ne quitterait pas son poste.
+insinuare | insinuer
+Che cosa vuoi *insinuare* con questa frase? | Que veux-tu *insinuer* avec cette phrase ?
+sussurrare | chuchoter
+Mi ha *sussurrato~bisbigliato~mormorato* qualcosa all'orecchio. | Elle m'a *chuchoté* quelque chose à l'oreille.
+O Mi ha sussurrato all'orecchio qualcosa.
+precisare | préciser
+Vorrei *precisare* che non ero presente. | Je voudrais *préciser* que je n'étais pas présent.
+confessare | avouer
+Mi ha *confessato* che non aveva letto il libro. | Il m'a *avoué* qu'il n'avait pas lu le livre.
+il discorso | le discours, les propos
+Il suo *discorso* è durato quasi due ore. | Son *discours* a duré presque deux heures.
+O Il suo discorso quasi due ore è durato.
+a quanto dicono | à ce qu'on dit
+*A quanto dicono~A quanto si dice~A quanto pare*, il ristorante sta per chiudere. | *À ce qu'on dit*, le restaurant va bientôt fermer.
+parola per parola | mot à mot
+Mi ha raccontato la conversazione *parola per parola*. | Elle m'a raconté la conversation *mot à mot*.
+negare | nier
+*Nega* di avere preso i soldi dalla cassa. | Il *nie* avoir pris l'argent dans la caisse.
+### Rapporter au passé : ha detto che era stanco
+Quand le verbe principal est au passé, le temps change dans la phrase rapportée : le **présent** devient **imparfait**, le **passé composé** devient **plus-que-parfait**.
+T| « Sono stanco. » | Ha detto che era stanco. | Il a dit qu'il était fatigué.
+T| « Ho mangiato. » | Ha detto che aveva mangiato. | Il a dit qu'il avait mangé.
+! Les personnes changent aussi : « **Mio** padre è malato » devient « Ha detto che **suo** padre era malato ».
+E Lina ha detto che *aveva* fame. = Lina a dit qu'elle avait faim.
+E Mi ha detto che *era già partito*. = Il m'a dit qu'il était déjà parti.
+O Mi ha detto che già era partito.
+O Mi ha detto che era partito già.
+E Hanno detto che *non sapevano* niente. = Ils ont dit qu'ils ne savaient rien.
+Q «Sono malata.» Nora ha detto che ___ malata. [essere] = « Je suis malade. » Nora a dit qu'elle était malade. > era / ero / sarà
+Q «Ho perso il treno.» Ha detto che ___ perso il treno. [avere] = « J'ai raté le train. » Il a dit qu'il avait raté le train. > aveva / avevo / avrà
+Q «Lavoro troppo.» Mi ha detto che ___ troppo. [lavorare] = « Je travaille trop. » Il m'a dit qu'il travaillait trop. > lavorava / lavoro / lavorerà
+Q «Siamo tornati ieri.» Hanno detto che ___ tornati il giorno prima. [essere] = « Nous sommes rentrés hier. » Ils ont dit qu'ils étaient rentrés la veille. > erano / era / avevano
+Q «Mia sorella vive a Roma.» Karim ha detto che ___ sorella viveva a Roma. = « Ma sœur vit à Rome. » Karim a dit que sa sœur vivait à Rome. > sua / mia / tua
+Q «Non capiamo.» Hanno detto che non ___. [capire] = « Nous ne comprenons pas. » Ils ont dit qu'ils ne comprenaient pas. > capivano / capivate / capivamo
+Q «Voglio dormire.» Il bambino ha detto che ___ dormire. [volere] = « Je veux dormir. » L'enfant a dit qu'il voulait dormir. > voleva / voglio / volevo
+Q «Ho già pagato.» Il cliente ha detto che aveva già ___. [pagare] = « J'ai déjà payé. » Le client a dit qu'il avait déjà payé. > pagato / pagare / pagava
+##
+curiosare | fouiner, fureter
+Il vicino *curiosa* sempre dietro la tenda. | Le voisin *fouine* toujours derrière le rideau.
+O Il vicino curiosa dietro la tenda sempre.
+O Il vicino sempre curiosa dietro la tenda.
+interrogare | interroger
+La polizia ha *interrogato* il vicino per tre ore. | La police a *interrogé* le voisin pendant trois heures.
+O La polizia ha interrogato per tre ore il vicino.
+l'interrogatorio | l'interrogatoire
+Durante l'*interrogatorio* non ha detto una parola. | Pendant l'*interrogatoire*, il n'a pas dit un mot.
+indiscreto | indiscret
+Scusi la domanda *indiscreta~invadente*, ma quanti anni ha? | Excusez cette question *indiscrète*, mais quel âge avez-vous ?
+domandarsi~chiedersi | se demander
+*Mi domando~Mi chiedo* se ho fatto la cosa giusta. | Je *me demande* si j'ai fait le bon choix.
+la curiosità | la curiosité
+Ti chiedo solo per *curiosità*. | Je te demande juste par *curiosité*.
+O Ti chiedo per curiosità solo.
+insospettirsi | se méfier, avoir des soupçons
+Il poliziotto *si è insospettito~ha avuto dei sospetti~ha avuto sospetti* per la sua risposta. | Le policier *a eu des soupçons* à cause de sa réponse.
+evasivo | évasif
+Le sue risposte erano sempre *evasive~vaghe*. | Ses réponses étaient toujours *évasives*.
+O Le sue risposte sempre erano evasive.
+il questionario | le questionnaire
+Compili questo *questionario* prima della visita. | Remplissez ce *questionnaire* avant la visite.
+O Compili prima della visita questo questionario.
+in dettaglio | en détail
+Mi ha chiesto di spiegarle tutto *in dettaglio~nei dettagli~dettagliatamente~nel dettaglio*. | Elle m'a demandé de tout lui expliquer *en détail*.
+### Rapporter une question : ha chiesto se, ha chiesto dove
+Une question sans mot interrogatif se rapporte avec **se**. Avec un mot interrogatif (**dove, quando, perché, che cosa**), on garde ce mot. L'ordre reste simple et les temps changent comme avec « ha detto che ».
+T| « Hai fame? » | Mi ha chiesto se avevo fame.
+T| « Dove vai? » | Mi ha chiesto dove andavo.
+T| « Che cosa vuoi? » | Mi ha chiesto che cosa volevo.
+! Dans un style soigné, on emploie aussi le subjonctif imparfait : « Mi ha chiesto dove **andassi** ».
+E Mi ha chiesto *se* ero sposata. = Il m'a demandé si j'étais mariée.
+E Le ho chiesto *perché* piangeva. = Je lui ai demandé pourquoi elle pleurait.
+E Volevano sapere *quando* tornavamo. = Ils voulaient savoir quand nous rentrions.
+Q «Parli arabo?» Mi ha chiesto ___ parlavo arabo. = « Tu parles arabe ? » Il m'a demandé si je parlais arabe. > se / che / di
+Q «Dove abiti?» Mi ha chiesto dove ___. [abitare] = « Où habites-tu ? » Elle m'a demandé où j'habitais. > abitavo~abitassi / abiti / abitava
+Q «Hai visto Lina?» Mi ha chiesto se ___ visto Lina. [avere] = « As-tu vu Lina ? » Il m'a demandé si j'avais vu Lina. > avevo~avessi / avevi / hai
+Q «Che ora è?» Mi ha chiesto ___ ora era. = « Quelle heure est-il ? » Il m'a demandé quelle heure il était. > che / se / quanto
+Q «Perché ridete?» Ci ha chiesto perché ___. [ridere] = « Pourquoi riez-vous ? » Il nous a demandé pourquoi nous riions. > ridevamo~ridessimo / ridete / ridevano
+Q «Quanto costa?» Ha chiesto quanto ___. [costare] = « Combien ça coûte ? » Il a demandé combien cela coûtait. > costava~costasse / costavano / costerà
+Q «Chi è quell'uomo?» Ha chiesto ___ era quell'uomo. = « Qui est cet homme ? » Elle a demandé qui était cet homme. > chi / che / se
+Q «Siete stanchi?» Ci ha chiesto se ___ stanchi. [essere] = « Vous êtes fatigués ? » Elle nous a demandé si nous étions fatigués. > eravamo~fossimo / siete / erano
+##
+ordinare | ordonner
+Il generale ha *ordinato~comandato~dato ordine* di fermarsi. | Le général a *ordonné* de s'arrêter.
+incaricare | charger (de faire)
+Mi ha *incaricato~incaricata* di portarvi questa lettera. | Il m'a *chargé* de vous apporter cette lettre.
+supplicare | supplier
+Mi ha *supplicato~implorato~pregato* di non dire niente a nessuno. | Il m'a *supplié* de ne rien dire à personne.
+ubbidire | obéir
+Il cane *ubbidisce* solo a mia sorella. | Le chien n'*obéit* qu'à ma sœur.
+O Il cane solo a mia sorella ubbidisce.
+disubbidire | désobéir
+Da piccolo *disubbidivo~disobbedivo* spesso ai miei genitori. | Petit, je *désobéissais* souvent à mes parents.
+O Da piccolo disubbidivo ai miei genitori spesso.
+O Da piccolo spesso disubbidivo ai miei genitori.
+autorizzare | autoriser
+Il direttore mi ha *autorizzato~autorizzata* a uscire prima. | Le directeur m'a *autorisé* à sortir plus tôt.
+l'ordine | l'ordre
+Non accetto *ordini* da te. | Je n'accepte pas d'*ordres* de ta part.
+O Non accetto da te ordini.
+mantenere una promessa | tenir une promesse
+È uno che *mantiene sempre le promesse~mantiene sempre le sue promesse~tiene sempre fede alle promesse*. | C'est quelqu'un qui *tient toujours ses promesses*.
+O È uno che mantiene le promesse sempre.
+O È uno che sempre mantiene le promesse.
+obbligare | obliger
+Nessuno ti *obbliga~costringe~forza* a restare. | Personne ne t'*oblige* à rester.
+l'ultimatum | l'ultimatum
+Gli ha dato un *ultimatum*: o lei o il calcio. | Elle lui a donné un *ultimatum* : ou elle, ou le football.
+### Rapporter un ordre : dire a qualcuno di fare
+Un impératif rapporté devient **di** + infinitif, après **dire, chiedere, ordinare, consigliare, raccomandare**. La négation se place devant l'infinitif.
+T| « Vieni! » | Mi ha detto di venire. | Il m'a dit de venir.
+T| « Non correre! » | Mi ha detto di non correre. | Il m'a dit de ne pas courir.
+! La personne est au complément indirect : « Ho detto **a** Lina di aspettare », « **Le** ho detto di aspettare ».
+E Il medico mi ha detto *di riposare*. = Le médecin m'a dit de me reposer.
+E Gli ho chiesto *di non gridare*. = Je lui ai demandé de ne pas crier.
+E *Ha promesso di* tornare presto. = Il a promis de rentrer tôt.
+Q «Chiudi la porta!» Mi ha detto ___ chiudere la porta. = « Ferme la porte ! » Il m'a dit de fermer la porte. > di / che / a
+Q «Non toccare!» Mi ha detto di ___ toccare. = « Ne touche pas ! » Elle m'a dit de ne pas toucher. > non / no / mai
+Q «Venite!» Ci ha detto di ___. [venire] = « Venez ! » Il nous a dit de venir. > venire / venite / venuti
+Q Ho consigliato ___ Karim di studiare il tedesco. = J'ai conseillé à Karim d'étudier l'allemand. > a / di / per
+Q Lina era stanca, ___ ho detto di dormire. [à elle] = Lina était fatiguée, je lui ai dit de dormir. > le / la / gli
+Q «Ti aiuterò.» Ha promesso di ___. [aiutare, moi] = « Je t'aiderai. » Il a promis de m'aider. > aiutarmi / aiutarti / aiutare
+Q «Scrivetemi!» Ci ha chiesto di ___. [scrivere, à elle] = « Écrivez-moi ! » Elle nous a demandé de lui écrire. > scriverle / scrivermi / scrivergli
+Q Il vigile ci ha ordinato ___ fermarci. = L'agent nous a ordonné de nous arrêter. > di / a / che
+##
+il testimone | le témoin
+L'unico *testimone* dell'incidente è un bambino. | Le seul *témoin* de l'accident est un enfant.
+la versione | la version
+Ognuno racconta la propria *versione* dei fatti. | Chacun raconte sa propre *version* des faits.
+il fatto | le fait
+Questo *fatto* non è mai stato spiegato. | Ce *fait* n'a jamais été expliqué.
+O Questo fatto non è stato mai spiegato.
+O Questo fatto non è stato spiegato mai.
+sospettare | soupçonner
+Tutti *sospettano* del giardiniere, ma non ci sono prove. | Tout le monde *soupçonne* le jardinier, mais il n'y a pas de preuves.
+innocente | innocent
+Il giudice ha capito che era *innocente*. | Le juge a compris qu'il était *innocent*.
+il giudice | le juge
+Il *giudice* prenderà una decisione entro giovedì. | Le *juge* prendra une décision d'ici jeudi.
+O Il giudice entro giovedì prenderà una decisione.
+O Il giudice prenderà entro giovedì una decisione.
+il processo | le procès
+Il *processo* è cominciato dopo quattro anni. | Le *procès* a commencé au bout de quatre ans.
+O Il processo dopo quattro anni è cominciato.
+la contraddizione | la contradiction
+Nel suo racconto c'è una *contraddizione* evidente. | Dans son récit, il y a une *contradiction* évidente.
+O Nel suo racconto c'è una evidente contraddizione.
+accusare | accuser
+Lo *accusano* di avere mentito alla polizia. | On l'*accuse* d'avoir menti à la police.
+coincidere | coïncider, concorder
+Le due versioni non *coincidono~concordano~corrispondono* affatto. | Les deux versions ne *concordent* pas du tout.
+### Le futur dans le passé : ha detto che sarebbe venuto
+Pour rapporter une action **future** par rapport à un moment passé, l'italien emploie le **conditionnel passé**, là où le français met le conditionnel présent.
+T| « Verrò. » | Ha detto che sarebbe venuto. | Il a dit qu'il viendrait.
+T| « Pagheremo. » | Hanno detto che avrebbero pagato. | Ils ont dit qu'ils paieraient.
+! Ne traduis pas mot à mot : « il a dit qu'il **viendrait** » se dit « ha detto che **sarebbe venuto** », et non « verrebbe ».
+E Mi ha detto che *avrebbe chiamato*. = Il m'a dit qu'il appellerait.
+E Sapevo che *saresti tornata*. = Je savais que tu reviendrais.
+E Hanno promesso che *avrebbero aiutato* tutti. = Ils ont promis qu'ils aideraient tout le monde.
+Q Ha detto che ___ venuto alle otto. [essere] = Il a dit qu'il viendrait à huit heures. > sarebbe / sarà / avrebbe
+Q Pensavo che ___ piovuto. [essere] = Je pensais qu'il pleuvrait. > sarebbe~avrebbe / sarà / fosse
+Q Hanno detto che ___ scritto presto. [avere] = Ils ont dit qu'ils écriraient bientôt. > avrebbero / avranno / sarebbero
+Q Lina era sicura che noi ___ capito. [avere] = Lina était sûre que nous comprendrions. > avremmo / avremo / saremmo
+Q Mi avevi promesso che non lo avresti ___. [dire] = Tu m'avais promis que tu ne le dirais pas. > detto / dire / dicendo
+Q Il testimone ha detto che ___ tornato il giorno dopo. [essere] = Le témoin a dit qu'il reviendrait le lendemain. > sarebbe / sarà / avrebbe
+Q Non sapevo che ___ stato così difficile. [essere] = Je ne savais pas que ce serait si difficile. > sarebbe / sarà / avrebbe
+Q Ero certo che le ragazze sarebbero ___ in tempo. [arrivare] = J'étais certain que les filles arriveraient à temps. > arrivate / arrivati / arrivare
+##
+l'equivoco | le quiproquo, le malentendu
+È stato solo un *equivoco~malinteso~fraintendimento*, nessuno voleva offenderti. | Ce n'était qu'un *quiproquo*, personne ne voulait te vexer.
+fraintendere | mal comprendre
+Forse ho *frainteso~capito male* le tue parole. | J'ai peut-être *mal compris* tes paroles.
+prendersela | se vexer, le prendre mal
+Non *te la prendere~prendertela~offenderti*, stavo scherzando! | Ne *le prends* pas *mal*, je plaisantais !
+di proposito | exprès
+Non l'ho fatto *di proposito~apposta*, te lo giuro. | Je ne l'ai pas fait *exprès*, je te le jure.
+il tono | le ton
+Non mi piace il *tono* della tua lettera. | Je n'aime pas le *ton* de ta lettre.
+riferirsi a | faire allusion à, parler de
+A chi *ti riferisci~alludi* quando dici «qualcuno»? | De qui *parles*-tu quand tu dis « quelqu'un » ?
+confondere | confondre
+Mi *confondono* sempre con mio fratello gemello. | On me *confond* toujours avec mon frère jumeau.
+O Mi confondono con mio fratello gemello sempre.
+chiarirsi | s'expliquer, mettre les choses au clair
+Ci siamo visti in un bar per *chiarirci~spiegarci*. | Nous nous sommes vus dans un café pour *mettre les choses au clair*.
+letteralmente | littéralement
+Ha preso la mia battuta *letteralmente~alla lettera*. | Il a pris ma plaisanterie *au pied de la lettre*.
+O Ha preso letteralmente la mia battuta.
+il fraintendimento | la mauvaise interprétation, le malentendu
+Per evitare *fraintendimenti~malintesi~equivoci*, ti scrivo due righe. | Pour éviter les *mauvaises interprétations*, je t'écris deux lignes.
+### La veille, le lendemain : il giorno prima, il giorno dopo
+Quand on rapporte des paroles au passé, les mots de temps et de lieu changent aussi.
+T| oggi | quel giorno | ce jour-là
+T| ieri | il giorno prima | la veille
+T| domani | il giorno dopo | le lendemain
+T| qui, questo | lì, quello | là, celui-là
+! **Fa** devient **prima** : « due anni **fa** » → « due anni **prima** ». **Tra** devient **dopo** : « tra un mese » → « **un mese dopo** ».
+E Ha detto che era arrivata *il giorno prima*. = Elle a dit qu'elle était arrivée la veille.
+E Mi disse che partiva *il giorno dopo*. = Il me dit qu'il partait le lendemain.
+O Mi disse che il giorno dopo partiva.
+E *Quella sera* nessuno aveva sonno. = Ce soir-là, personne n'avait sommeil.
+Q «Sono arrivato ieri.» Ha detto che era arrivato il giorno ___. [ieri] = « Je suis arrivé hier. » Il a dit qu'il était arrivé la veille. > prima~precedente / dopo / fa
+Q «Parto domani.» Ha detto che partiva il giorno ___. [domani] = « Je pars demain. » Elle a dit qu'elle partait le lendemain. > dopo~seguente~successivo / prima / domani
+Q «Mi sono sposato due anni fa.» Ha detto che si era sposato due anni ___. [due anni fa] = « Je me suis marié il y a deux ans. » Il a dit qu'il s'était marié deux ans auparavant. > prima / fa / dopo
+Q «Oggi sono stanca.» Ha detto che ___ giorno era stanca. [oggi] = « Aujourd'hui, je suis fatiguée. » Elle a dit que ce jour-là elle était fatiguée. > quel / questo / quello
+Q «Abito qui.» Ha detto che abitava ___. = « J'habite ici. » Il a dit qu'il habitait là. > lì~là / qui / dove
+Q «Tornerò tra un mese.» Ha detto che sarebbe tornato un mese ___. = « Je reviendrai dans un mois. » Il a dit qu'il reviendrait un mois plus tard. > dopo / fa / tra
+Q «Stasera esco.» Ha detto che ___ sera usciva. [stasera] = « Ce soir, je sors. » Elle a dit qu'elle sortait ce soir-là. > quella / questa / quelle
+Q «L'ho visto la settimana scorsa.» Ha detto che l'aveva visto la settimana ___. = « Je l'ai vu la semaine dernière. » Il a dit qu'il l'avait vu la semaine d'avant. > prima~precedente / prossima / fa

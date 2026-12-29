@@ -1,0 +1,217 @@
+##
+defectuoso | défectueux
+El aparato que me vendieron es *defectuoso*. | L'appareil qu'on m'a vendu est *défectueux*.
+el fallo | la panne, le défaut
+El técnico no encuentra el *fallo~defecto*. | Le technicien ne trouve pas la *panne*.
+la avería | la panne (de véhicule, de machine)
+Tuvimos una *avería* en plena autopista. | Nous avons eu une *panne* en pleine autoroute.
+O Tuvimos en plena autopista una avería.
+rayado | rayé
+La pantalla ya venía *rayada* de fábrica. | L'écran était déjà *rayé* en sortant de l'usine.
+O La pantalla venía ya rayada de fábrica.
+O La pantalla ya venía de fábrica rayada.
+estallar | exploser, éclater
+La botella *estalló~explotó~reventó* dentro del congelador. | La bouteille a *éclaté* dans le congélateur.
+O La botella dentro del congelador estalló.
+el embalaje | l'emballage
+El *embalaje~envoltorio~empaque* estaba abierto cuando llegó el paquete. | L'*emballage* était ouvert quand le colis est arrivé.
+atascarse | se bloquer, se coincer
+La cremallera *se atasca~se traba~se engancha* cada dos por tres. | La fermeture éclair *se coince* tout le temps.
+la pieza | la pièce (d'un appareil)
+Falta una *pieza* para montar la estantería. | Il manque une *pièce* pour monter l'étagère.
+O Falta para montar la estantería una pieza.
+el fabricante | le fabricant
+El *fabricante* reconoce el problema en su página. | Le *fabricant* reconnaît le problème sur son site.
+gotear | goutter, fuir
+La cafetera nueva *gotea~pierde agua* por debajo. | La nouvelle cafetière *fuit* par en dessous.
+O La cafetera nueva por debajo gotea.
+O La nueva cafetera gotea por debajo.
+### Se me ha roto : ce qui arrive sans le vouloir
+Pour un accident involontaire, l'espagnol dit **se** + pronom + verbe. La chose est le sujet, la personne n'est pas présentée comme coupable.
+T| se me cayó | il m'a échappé des mains
+T| se te rompió | tu l'as cassé (sans le vouloir)
+T| se le perdieron las llaves | il a perdu ses clés
+! Le verbe s'accorde avec la chose : « Se me ha roto el vaso », « Se me han roto los vasos ».
+E *Se me ha roto* el móvil. = Mon portable s'est cassé.
+E A Lina *se le cayó* el plato. = Lina a laissé tomber l'assiette.
+O A Lina el plato se le cayó.
+E *Se nos ha estropeado* la nevera. = Notre réfrigérateur est tombé en panne.
+Q Se me ___ las gafas al suelo. [caer, passé] = Mes lunettes sont tombées par terre. > cayeron~han caído / cayó / caí
+Q A Karim se ___ ha perdido la cartera. [à lui] = Karim a perdu son portefeuille. > le / lo / me
+Q ¿Se te ___ la leche otra vez? [quemar, passé composé] = Tu as encore fait brûler le lait ? > ha quemado / has quemado / han quemado
+Q Se nos ___ el pan. [acabar, passé composé] = Nous n'avons plus de pain. > ha acabado / hemos acabado / han acabado
+Q Se ___ ha ocurrido una idea. [à moi] = Il m'est venu une idée. > me / te / mi
+Q A mis padres se les ___ dos copas. [romper, passé simple] = Mes parents ont cassé deux verres sans le vouloir. > rompieron / rompió / romper
+Q Perdona, se me ___ tu cumpleaños. [olvidar, passé simple] = Pardon, j'ai oublié ton anniversaire. > olvidó / olvidé / olvidaron
+Q Se le ___ el coche en la autopista. [parar, passé simple] = Sa voiture s'est arrêtée sur l'autoroute. > paró / paré / pararon
+##
+el servicio de atención al cliente~la atención al cliente | le service client
+Llevo una hora esperando en el *servicio de atención al cliente~servicio al cliente*. | J'attends depuis une heure au *service client*.
+atender | s'occuper de (un client), servir
+¿Ya le *atienden*, señora? | On *s'occupe* déjà *de* vous, madame ?
+el número de pedido | le numéro de commande
+¿Me puede dar su *número de pedido*? | Pouvez-vous me donner votre *numéro de commande* ?
+el pedido | la commande
+Mi *pedido~encargo* todavía no ha llegado. | Ma *commande* n'est pas encore arrivée.
+O Mi pedido no ha llegado todavía.
+tramitar | traiter (un dossier)
+Estamos *tramitando~gestionando~procesando* su devolución. | Nous *traitons* votre retour.
+el asesor | le conseiller
+El *asesor~consejero* me ha explicado mis opciones. | Le *conseiller* m'a expliqué mes options.
+el malentendido | le malentendu
+Seguro que ha sido un *malentendido*. | C'était sûrement un *malentendu*.
+la paciencia | la patience
+Gracias por su *paciencia*. | Merci de votre *patience*.
+comprobar | vérifier
+Voy a *comprobar~verificar~revisar~mirar* la fecha de compra. | Je vais *vérifier* la date d'achat.
+pasar con | passer (quelqu'un au téléphone)
+Le *paso con~pongo con~comunico con* mi compañera, no cuelgue. | Je vous *passe* ma collègue, ne quittez pas.
+### Vouloir que quelqu'un fasse : quiero que, prefiero que
+Quand les deux verbes ont des **sujets différents**, on emploie **que** + **subjonctif**. Si le sujet est le même, on garde l'infinitif.
+T| Quiero cambiarlo. | Je veux l'échanger.
+T| Quiero que usted lo cambie. | Je veux que vous l'échangiez.
+! « Esperar » suit la même règle : « Espero recibirlo » mais « Espero que lo reciba ».
+E Quiero que me *devuelvan* el dinero. = Je veux qu'on me rende mon argent.
+E Prefiero que me *llamen* por la tarde. = Je préfère qu'on m'appelle l'après-midi.
+O Prefiero que por la tarde me llamen.
+E Prefiero *hablar* con el encargado. = Je préfère parler avec le responsable.
+Q Quiero que ustedes ___ este problema. [solucionar] = Je veux que vous régliez ce problème. > solucionen / solucionan / solucionar
+Q Queremos ___ con un asesor. [hablar] = Nous voulons parler à un conseiller. > hablar / hablemos / hablamos
+Q ¿Prefiere que le ___ un correo? [enviar, yo] = Préférez-vous que je vous envoie un courriel ? > envíe / envío / enviar
+Q Lina quiere que yo ___ con ella a la tienda. [ir] = Lina veut que j'aille avec elle au magasin. > vaya / voy / ir
+Q No quiero ___ más tiempo. [perder] = Je ne veux pas perdre plus de temps. > perder / pierda / pierdo
+Q Espero que ustedes me ___ hoy mismo. [contestar] = J'espère que vous me répondrez aujourd'hui même. > contesten / contestan / contestar
+Q El cliente quiere que le ___ la factura. [dar, nosotros] = Le client veut que nous lui donnions la facture. > demos / damos / dar
+Q Preferimos que usted ___ aquí. [esperar] = Nous préférons que vous attendiez ici. > espere / espera / esperar
+##
+el derecho | le droit (ce qui est permis)
+Tiene *derecho* a cambiar el producto en catorce días. | Vous avez le *droit* d'échanger le produit sous quatorze jours.
+la ley | la loi
+La *ley* protege a los consumidores. | La *loi* protège les consommateurs.
+el consumidor | le consommateur
+Una asociación de *consumidores* me ha aconsejado bien. | Une association de *consommateurs* m'a bien conseillée.
+engañar | tromper
+Nos *engañaron* con una publicidad falsa. | Ils nous ont *trompés* avec une publicité mensongère.
+O Nos engañaron con una falsa publicidad.
+la publicidad | la publicité
+La *publicidad* prometía resultados en una semana. | La *publicité* promettait des résultats en une semaine.
+O La publicidad prometía en una semana resultados.
+el comprobante | le justificatif
+Guarde siempre el *comprobante~justificante~resguardo~recibo* de compra. | Conservez toujours le *justificatif* d'achat.
+O Guarde el comprobante de compra siempre.
+válido | valable
+La garantía es *válida* en toda Europa. | La garantie est *valable* dans toute l'Europe.
+O La garantía en toda Europa es válida.
+caducar | expirer, être périmé
+La garantía *caduca~vence~expira* a los tres años. | La garantie *expire* au bout de trois ans.
+O La garantía a los tres años caduca.
+negarse a | refuser de
+La tienda *se niega a* devolverme el dinero. | Le magasin *refuse de* me rendre mon argent.
+la letra pequeña | les petits caractères
+Lee la *letra pequeña~letra chica* antes de firmar. | Lis les *petits caractères* avant de signer.
+O Lee antes de firmar la letra pequeña.
+### Les subjonctifs irréguliers : sea, vaya, haya, esté, dé, sepa
+Six verbes ne suivent pas la forme « yo » du présent.
+T| ser → sea | ir → vaya | haber → haya
+T| estar → esté | dar → dé | saber → sepa
+! « Esté » et « dé » portent un accent écrit. « Haya » est la forme de « il y ait » : « Espero que haya sitio ».
+E Es posible que *haya* un error en la factura. = Il est possible qu'il y ait une erreur dans la facture.
+E Quiero que *sepan* que no estoy contento. = Je veux que vous sachiez que je ne suis pas content.
+E Espero que el producto *esté* en garantía. = J'espère que le produit est sous garantie.
+O Espero que esté en garantía el producto.
+Q Quiero que ___ más amables. [ser, ustedes] = Je veux que vous soyez plus aimables. > sean / son / estén
+Q Es mejor que ___ a otra tienda. [ir, nosotros] = Il vaut mieux que nous allions dans un autre magasin. > vayamos / vamos / fuimos
+Q Espero que no ___ cola. [haber] = J'espère qu'il n'y aura pas de queue. > haya / hay / hayan
+Q Quiero que me ___ una explicación. [dar, ustedes] = Je veux que vous me donniez une explication. > den / dan / dé
+Q No creo que ella ___ la respuesta. [saber] = Je ne crois pas qu'elle connaisse la réponse. > sepa / sabe / sabrá
+Q Es raro que la tienda ___ cerrada. [estar] = C'est bizarre que le magasin soit fermé. > esté / está / sea
+Q Prefiero que tú ___ sola. [ir] = Je préfère que tu y ailles toute seule. > vayas / vas / irás
+Q Es importante que el precio ___ claro. [estar] = Il est important que le prix soit clair. > esté / está / es
+##
+la hoja de reclamaciones | le formulaire de réclamation
+Por favor, deme una *hoja de reclamaciones~hoja de reclamación*. | Donnez-moi un *formulaire de réclamation*, s'il vous plaît.
+insatisfecho | insatisfait
+Estoy muy *insatisfecho~insatisfecha~descontento~descontenta* con el servicio recibido. | Je suis très *insatisfait* du service reçu.
+O Estoy con el servicio recibido muy insatisfecho.
+la compensación | le dédommagement
+Pedimos una *compensación~indemnización* por las molestias. | Nous demandons un *dédommagement* pour la gêne occasionnée.
+O Pedimos por las molestias una compensación.
+las molestias[au pluriel] | la gêne (occasionnée)
+Sentimos las *molestias* causadas por la avería. | Nous regrettons la *gêne* causée par la panne.
+inaceptable | inacceptable
+Un retraso de dos meses es *inaceptable~inadmisible*. | Un retard de deux mois est *inacceptable*.
+la práctica comercial | la pratique commerciale
+Es una *práctica comercial* poco honesta. | C'est une *pratique commerciale* peu honnête.
+exponer | exposer (des faits)
+En la carta *expongo~explico~presento* los hechos con claridad. | Dans la lettre, j'*expose* les faits clairement.
+los hechos[au pluriel] | les faits
+Describa los *hechos* sin insultar a nadie. | Décrivez les *faits* sans insulter personne.
+O Describa sin insultar a nadie los hechos.
+la prueba | la preuve
+Adjunto dos fotos como *prueba*. | Je joins deux photos comme *preuve*.
+O Adjunto como prueba dos fotos.
+el responsable | le responsable
+Exijo una respuesta del *responsable~encargado~jefe* de ventas. | J'exige une réponse du *responsable* des ventes.
+O Exijo del responsable de ventas una respuesta.
+### Demander avec fermeté : pido que, exijo que, le ruego que
+**Pedir, exigir, rogar** + **que** sont suivis du **subjonctif**. « Le ruego que » est très poli, « exijo que » très ferme.
+T| Le ruego que me conteste. | Je vous prie de me répondre.
+T| Le pido que me conteste. | Je vous demande de me répondre.
+T| Exijo que me conteste. | J'exige que vous me répondiez.
+! « Preguntar » sert pour une question, « pedir » pour une demande : « Pregunto el precio, pido un descuento ».
+E Le ruego que me *envíe* otro aparato. = Je vous prie de m'envoyer un autre appareil.
+E Exijo que me *reembolsen* el importe total. = J'exige qu'on me rembourse le montant total.
+E Les pido que *respeten* la ley. = Je vous demande de respecter la loi.
+Q Le ruego que ___ mi carta con atención. [leer, usted] = Je vous prie de lire ma lettre avec attention. > lea / lee / leer
+Q Le pido que me ___ una solución. [proponer, usted] = Je vous demande de me proposer une solution. > proponga / propone / proponer
+Q Exigimos que ___ el contrato. [cumplir, ustedes] = Nous exigeons que vous respectiez le contrat. > cumplan / cumplen / cumplir
+Q Voy a ___ un reembolso. [pedir/preguntar] = Je vais demander un remboursement. > pedir / preguntar / rogar que
+Q Quiero ___ si hay una garantía. [pedir/preguntar] = Je veux demander s'il y a une garantie. > preguntar / pedir / exigir
+Q Le ruego que me ___ cuanto antes. [llamar, usted] = Je vous prie de m'appeler au plus vite. > llame / llama / llames
+Q Les pido que ___ el error. [corregir, ustedes] = Je vous demande de corriger l'erreur. > corrijan / corrigen / corrigan
+Q Exijo que alguien me ___ el motivo. [explicar] = J'exige que quelqu'un m'explique la raison. > explique / explica / explicar
+##
+reembolsar | rembourser
+Le *reembolsaremos~devolveremos* el dinero en diez días. | Nous vous *rembourserons* sous dix jours.
+O Le reembolsaremos en diez días el dinero.
+sustituir | remplacer
+Podemos *sustituir~reemplazar~cambiar* el aparato por uno nuevo. | Nous pouvons *remplacer* l'appareil par un neuf.
+O Podemos sustituir por uno nuevo el aparato.
+el vale | le bon d'achat
+Me ofrecieron un *vale~bono~cupón* de treinta euros. | On m'a proposé un *bon d'achat* de trente euros.
+el importe | le montant
+El *importe~monto* aparecerá en su cuenta el lunes. | Le *montant* apparaîtra sur votre compte lundi.
+O El importe aparecerá el lunes en su cuenta.
+la reparación | la réparation
+La *reparación* no le costará nada. | La *réparation* ne vous coûtera rien.
+de momento | pour le moment
+*De momento~Por el momento~Por ahora* no tenemos ese modelo en el almacén. | *Pour le moment*, nous n'avons pas ce modèle en stock.
+razonable | raisonnable
+Me parece una solución *razonable* para todos. | Cela me semble une solution *raisonnable* pour tout le monde.
+O Me parece para todos una solución razonable.
+el malestar | le mécontentement
+Entiendo su *malestar~descontento~enfado*, señora. | Je comprends votre *mécontentement*, madame.
+ceder | céder
+Al final la empresa *cedió* y me devolvió todo. | Finalement, l'entreprise a *cédé* et m'a tout rendu.
+quedar satisfecho | être satisfait
+El cliente *quedó satisfecho~quedó contento~estuvo satisfecho* con el cambio. | Le client *a été satisfait* de l'échange.
+O El cliente con el cambio quedó satisfecho.
+### Deux pronoms collés au verbe : devolvérmelo, dándoselo
+Avec un infinitif, un gérondif ou un impératif affirmatif, les pronoms se collent à la fin : d'abord la personne, puis la chose. On ajoute un accent écrit pour garder la même syllabe forte.
+T| infinitif | ¿Puede devolvérmelo? | ¿Me lo puede devolver?
+T| gérondif | Está explicándoselo. | Se lo está explicando.
+T| impératif | Dámelo. | No me lo des.
+! « Le » et « les » deviennent « se » devant lo, la, los, las : « dárselo », jamais « dárlelo ».
+E ¿Podría *cambiármelo* por otro? = Pourriez-vous me l'échanger contre un autre ?
+E Voy a *enviárselas* mañana. = Je vais vous les envoyer demain.
+O Voy mañana a enviárselas.
+E Quiero *devolvértelo* hoy mismo. = Je veux te le rendre aujourd'hui même.
+O Quiero hoy mismo devolvértelo.
+Q ¿El recibo? Voy a ___. [dar + te + lo] = Le reçu ? Je vais te le donner. > dártelo / darlote / dártela
+Q La factura, ¿puede ___? [enviar + me + la] = La facture, pouvez-vous me l'envoyer ? > enviármela / enviármelo / enviárlame
+Q El problema es difícil, estoy ___. [explicar + les + lo] = Le problème est difficile, je suis en train de le leur expliquer. > explicándoselo / explicándoleslo / explicándolos
+Q Ese vale es mío, ___. [dar, tú + me + lo] = Ce bon d'achat est à moi, donne-le-moi. > dámelo / dámela / darmelo
+Q Las botas, quiero ___ a la tienda. [devolver + las] = Les bottes, je veux les rendre au magasin. > devolverlas / devolverles / devolverlos
+Q ¿Las fotos? Voy a ___ al vendedor. [mostrar + le + las] = Les photos ? Je vais les montrer au vendeur. > mostrárselas / mostrárlelas / mostrárselos
+Q Se ___ quiero decir yo misma. [cela] = Je veux le lui dire moi-même. > lo / le / la
+Q El dinero, tienen que ___. [devolver + nos + lo] = L'argent, ils doivent nous le rendre. > devolvérnoslo / devolvernóslo / devolvérnosla

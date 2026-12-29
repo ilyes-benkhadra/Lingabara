@@ -1,0 +1,227 @@
+##
+الطَّيَّة[الطَّيَّات] | le pli
+إِذَا كَانَتِ *الطَّيَّةُ* الْأُولَى مُعْوَجَّةً فَلَنْ تَطِيرَ طَائِرَتُكَ. | Si le premier *pli* est de travers, ton avion ne volera pas.
+الدَّائِرَة[الدَّوَائِر] | le cercle
+اُرْسُمْ *دَائِرَةً* حَوْلَ كَأْسٍ مَقْلُوبَةٍ ثُمَّ قُصَّهَا. | Trace un *cercle* autour d'un verre retourné, puis découpe-le.
+O اُرْسُمْ حَوْلَ كَأْسٍ مَقْلُوبَةٍ دَائِرَةً ثُمَّ قُصَّهَا.
+الْمُثَلَّث[الْمُثَلَّثَات] | le triangle
+قَطَعَتْ أُمِّي الشَّطِيرَةَ إِلَى *مُثَلَّثَاتٍ* لِأَنَّهَا أَلَذُّ هَكَذَا. | Ma mère a coupé le sandwich en *triangles*, parce que c'est meilleur ainsi.
+طَوَى | plier
+*طَوَتْ~ثَنَتْ* رِسَالَتَهُ أَرْبَعَ مَرَّاتٍ وَوَضَعَتْهَا فِي حِذَائِهَا. | Elle a *plié* sa lettre en quatre et l'a mise dans sa chaussure.
+O طَوَتْ أَرْبَعَ مَرَّاتٍ رِسَالَتَهُ وَوَضَعَتْهَا فِي حِذَائِهَا.
+أَلْصَقَ | coller
+*أَلْصَقَ~لَصَقَ* أَخِي الْمِزْهَرِيَّةَ الْمَكْسُورَةَ بِسُرْعَةٍ قَبْلَ عَوْدَةِ أُمِّي. | Mon frère a vite *recollé* le vase cassé avant le retour de ma mère.
+الشَّرِيط[الْأَشْرِطَة] | le ruban, la bande
+اِحْتَفَظَتْ جَدَّتِي بِكُلِّ *أَشْرِطَةِ~شَرَائِطِ* الْهَدَايَا فِي عُلْبَةِ بِسْكُوِيتٍ. | Ma grand-mère a gardé tous les *rubans* de cadeaux dans une boîte à biscuits.
+النَّمُوذَج[النَّمَاذِج] | le modèle
+لَا تُشْبِهُ طَائِرَتِي الْوَرَقِيَّةُ *النَّمُوذَجَ* لَكِنَّهَا تَطِيرُ. | Mon avion en papier ne ressemble pas au *modèle*, mais il vole.
+O لَا تُشْبِهُ النَّمُوذَجَ طَائِرَتِي الْوَرَقِيَّةُ لَكِنَّهَا تَطِيرُ.
+جَفَّ | sécher
+اِنْتَظِرْ حَتَّى *يَجِفَّ~يَنْشَفَ* اللَّوْنُ الْأَوَّلُ وَإِلَّا فَسَيُصْبِحُ كُلُّ شَيْءٍ بُنِّيًّا. | Attends que la première couleur *sèche*, sinon tout deviendra marron.
+الطَّبَقَة[الطَّبَقَات] | la couche
+تَحْتَ وَرَقِ الْجُدْرَانِ وَجَدْنَا خَمْسَ *طَبَقَاتٍ* مِنَ الْجَرَائِدِ. | Sous le papier peint, nous avons trouvé cinq *couches* de journaux.
+بِعِنَايَة | avec soin
+فَتَحَتِ الْهَدِيَّةَ *بِعِنَايَةٍ~بِحَذَرٍ~بِرِفْقٍ* حَتَّى لَا تُمَزِّقَ الْوَرَقَ. | Elle a ouvert le cadeau *avec soin* pour ne pas déchirer le papier.
+O فَتَحَتْ بِعِنَايَةٍ الْهَدِيَّةَ حَتَّى لَا تُمَزِّقَ الْوَرَقَ.
+### D'abord, ensuite, enfin : ordonner des étapes
+Des mots de liaison placés en tête de phrase montrent l'ordre des étapes.
+T| d'abord | **أَوَّلًا**, **فِي الْبِدَايَةِ**
+T| deuxièmement | **ثَانِيًا**, **بَعْدَ ذَلِكَ**
+T| puis (aussitôt) | **فَـ**
+T| puis (plus tard) | **ثُمَّ**
+T| après avoir, après que | **بَعْدَ أَنْ** + passé | بَعْدَ أَنْ جَفَّ
+T| avant de | **قَبْلَ أَنْ** + subjonctif | قَبْلَ أَنْ يَجِفَّ
+T| enfin | **أَخِيرًا**, **فِي النِّهَايَةِ**
+! بَعْدَ أَنْ + **passé** pour un fait accompli, قَبْلَ أَنْ + **subjonctif** toujours.
+E *أَوَّلًا* قُصَّ الْوَرَقَةَ، *ثُمَّ* اطْوِهَا مِنَ الْوَسَطِ بِعِنَايَةٍ. = Découpe d'abord la feuille, puis plie-la soigneusement au milieu.
+E *بَعْدَ أَنْ أَلْصَقْنَا* آخِرَ قِطْعَةٍ، لَاحَظْنَا أَنَّ الْبَابَ مَقْلُوبٌ. = Après avoir collé la dernière pièce, nous avons remarqué que la porte était à l'envers.
+E اِقْرَأِ التَّعْلِيمَاتِ كُلَّهَا *قَبْلَ أَنْ تَبْدَأَ* لَا بَعْدَ الْكَارِثَةِ. = Lis toutes les instructions avant de commencer, pas après la catastrophe.
+Q ___ اغْسِلْ يَدَيْكَ. [أَوَّل] = Tout d'abord, lave-toi les mains. > أَوَّلًا / الْأُولَى / أَوَائِلَ
+Q اِنْتَظِرْ سَاعَةً ___ افْتَحِ الْفُرْنَ. [puis] = Attends une heure, puis ouvre le four. > ثُمَّ~بَعْدَ ذَلِكَ~وَبَعْدَهَا / قَبْلَ / مُنْذُ
+Q بَعْدَ أَنْ ___ الْغِرَاءُ، لَوِّنِ الْبَيْتَ. = Une fois la colle sèche, colorie la maison. > جَفَّ~يَجِفَّ / جَافٌّ / تَجْفِيفِ
+Q نَظِّفِ الطَّاوِلَةَ قَبْلَ أَنْ ___. [بَدَأَ, tu] = Nettoie la table avant de commencer. > تَبْدَأَ / الْبِدَايَةِ / يَبْدَأَ
+Q ___، ضَعِ الشَّرِيطَ حَوْلَ الْعُلْبَةِ. [أَخِير] = Enfin, mets le ruban autour de la boîte. > أَخِيرًا / الْآخَرَ / الْأَخِيرَةَ
+Q بَعْدَ أَنْ ___، نَامُوا. [أَكَلَ, ils] = Après avoir mangé, ils se sont endormis. > أَكَلُوا / الْأَكْلِ / أَكَلَتْ
+Q اِقْرَأِ السُّؤَالَ جَيِّدًا ___ أَنْ تُجِيبَ. [avant] = Lis bien la question avant de répondre. > قَبْلَ / ثُمَّ / بَعْدَمَا
+Q ___ ذَلِكَ، أَضِفِ الْمِلْحَ. [après] = Après cela, ajoute le sel. > بَعْدَ / ثُمَّ / قَدْ
+##
+الْمِثْقَاب[الْمَثَاقِيب] | la perceuse
+يَسْتَعْمِلُ جَارِي *الْمِثْقَابَ~الْمِثْقَبَ* كُلَّ أَحَدٍ فِي السَّابِعَةِ صَبَاحًا. | Mon voisin utilise sa *perceuse* tous les dimanches à sept heures du matin.
+الْمِسْمَار[الْمَسَامِير] | le clou
+ضَرَبَ أَبِي إِصْبَعَهُ ثَلَاثَ مَرَّاتٍ وَ*الْمِسْمَارَ* مَرَّةً وَاحِدَةً. | Mon père a frappé trois fois son doigt et une seule fois le *clou*.
+الْمِفَكّ[الْمِفَكَّات] | le tournevis
+لَا أَجِدُ *الْمِفَكَّ~مِفَكَّ الْبَرَاغِي* فَسَأَسْتَعْمِلُ سِكِّينًا كَمَا يَفْعَلُ عَمِّي. | Je ne trouve pas le *tournevis*, je vais donc prendre un couteau, comme le fait mon oncle.
+الْمِنْشَار[الْمَنَاشِير] | la scie
+قَطَعُوا الشَّجَرَةَ *بِمِنْشَارٍ* قَدِيمٍ وَاحْتَاجُوا إِلَى يَوْمَيْنِ. | Ils ont coupé l'arbre avec une vieille *scie* et il leur a fallu deux jours.
+O قَطَعُوا بِمِنْشَارٍ قَدِيمٍ الشَّجَرَةَ وَاحْتَاجُوا إِلَى يَوْمَيْنِ.
+اللَّوْح[الْأَلْوَاح] | la planche
+وَضَعْنَا *لَوْحًا* مِنَ الْخَشَبِ فَوْقَ حَجَرَيْنِ وَسَمَّيْنَاهُ مَكْتَبَةً. | Nous avons posé une *planche* de bois sur deux pierres et nous l'avons appelée bibliothèque.
+الطِّلَاء | la peinture (pour les murs)
+عَلَى رَأْسِ الْقِطِّ *طِلَاءٌ~دِهَانٌ* أَزْرَقُ وَلَا أَحَدَ يَعْرِفُ لِمَاذَا. | Le chat a de la *peinture* bleue sur la tête et personne ne sait pourquoi.
+الْفُرْشَاة[الْفُرَش] | le pinceau, la brosse
+اِغْسِلِ *الْفُرْشَاةَ~الرِّيشَةَ* جَيِّدًا قَبْلَ أَنْ يَجِفَّ عَلَيْهَا اللَّوْنُ. | Lave bien le *pinceau* avant que la couleur y sèche.
+الْأُنْبُوب[الْأَنَابِيب] | le tuyau, le tube
+*الْأُنْبُوبُ* مَسْدُودٌ وَقَدْ وَجَدَ السَّبَّاكُ فِيهِ خَاتَمَ زَوَاجِي. | Le *tuyau* était bouché et le plombier y a trouvé mon alliance.
+قَاسَ | mesurer
+*قِسِ* الْجِدَارَ مَرَّتَيْنِ لِتَقْطَعَ الْخَشَبَ مَرَّةً وَاحِدَةً. | *Mesure* le mur deux fois pour ne couper le bois qu'une fois.
+O قِسْ مَرَّتَيْنِ الْجِدَارَ لِتَقْطَعَ الْخَشَبَ مَرَّةً وَاحِدَةً.
+O قِسِ الْجِدَارَ مَرَّتَيْنِ لِتَقْطَعَ مَرَّةً وَاحِدَةً الْخَشَبَ.
+O قِسْ مَرَّتَيْنِ الْجِدَارَ لِتَقْطَعَ مَرَّةً وَاحِدَةً الْخَشَبَ.
+ثَبَّتَ | fixer
+*ثَبَّتْنَا* الْمِرْآةَ جَيِّدًا لَكِنَّهَا أَعْلَى مِنْ رَأْسِ جَدَّتِي. | Nous avons bien *fixé* le miroir, mais il est plus haut que la tête de ma grand-mère.
+### Donne-le-lui : deux pronoms
+Quand un verbe a deux pronoms compléments, on attache le premier au verbe et on met le second après **إِيَّا**.
+T| Donne-le-lui | **أَعْطِهِ إِيَّاهُ** | verbe + personne, puis إِيَّا + chose
+T| Il me l'a donné | **أَعْطَانِي إِيَّاهُ**
+T| Donne-la-moi | **أَعْطِنِي إِيَّاهَا**
+T| Avec لِـ | **أَعْطِهِ لِي**, **أَرْسِلْهُ إِلَيَّ** | la chose, puis la personne
+T| Montre-les-nous | **أَرِنَا إِيَّاهَا**
+! Dans la forme avec إِيَّا, la **personne** vient d'abord, collée au verbe ; la **chose** vient ensuite avec إِيَّا.
+E أَحْتَاجُ إِلَى الْمِطْرَقَةِ، *أَعْطِنِي إِيَّاهَا* مِنْ فَضْلِكَ يَا سَامِي. = J'ai besoin du marteau : donne-le-moi, s'il te plaît, Sami.
+E كَانَ الْمِثْقَابُ لِأَخِي وَقَدْ *أَعَارَنِي إِيَّاهُ* قَبْلَ خَمْسِ سَنَوَاتٍ. = La perceuse était à mon frère et il me l'a prêtée il y a cinq ans.
+E وَجَدْتُ صُوَرَ جَدِّكِ، هَلْ تُرِيدِينَ أَنْ *أُرِيَكِ إِيَّاهَا*؟ = J'ai trouvé les photos de ton grand-père, veux-tu que je te les montre ?
+Q هَذَا كِتَابُ أَحْمَدَ، أَعْطِهِ ___. [le livre] = C'est le livre d'Ahmed, donne-le-lui. > إِيَّاهُ / إِيَّاهَا / إِيَّاكَ
+Q أَيْنَ الصُّورَةُ؟ أَعْطِنِي ___. [la photo] = Où est la photo ? Donne-la-moi. > إِيَّاهَا / إِيَّاهُ / إِيَّايَ
+Q طَلَبَتِ الْمِفْتَاحَ ___ إِيَّاهُ. [فَـ + أَعْطَى, je, elle] = Elle a demandé la clé et je la lui ai donnée. > فَأَعْطَيْتُهَا / فَأَعْطَيْتُهُ / فَأَعْطَتْهَا
+Q عِنْدِي رِسَالَةٌ لَكُمْ، سَأُعْطِيكُمْ ___. [la lettre] = J'ai une lettre pour vous, je vais vous la donner. > إِيَّاهَا / إِيَّاهُ / إِيَّاكُمْ
+Q هَذَا الْقَلَمُ لِي، مَنْ أَعْطَاكَ ___؟ [le stylo] = Ce stylo est à moi, qui te l'a donné ? > إِيَّاهُ / إِيَّاهَا / إِيَّاكَ
+Q أُرِيدُ الْمِلَفَّ، أَرْسِلْهُ ___. [à moi] = Je veux le dossier, envoie-le-moi. > إِلَيَّ~لِي / إِلَيْهِ / عَلَيَّ
+Q اِشْتَرَى الْهَدِيَّةَ وَ___ إِيَّاهَا. [أَعْطَى, il, nous] = Il a acheté le cadeau et nous l'a donné. > أَعْطَانَا / أَعْطَيْنَا / أَعْطَاهَا
+Q الْقِصَّةُ جَمِيلَةٌ، ___ لَنَا! [حَكَى, ordre, + la] = L'histoire est belle, raconte-la-nous ! > اِحْكِهَا / اِحْكِهِ / حَكَاهَا
+##
+سَامٌّ | toxique, vénéneux
+هَذَا الْفُطْرُ الْجَمِيلُ *سَامٌّ* فَلَا تَلْمِسْهُ أَبَدًا. | Ce beau champignon est *vénéneux*, n'y touche jamais.
+قَابِلٌ لِلِاشْتِعَال | inflammable
+لَا تَضَعُوا الْمَوَادَّ *الْقَابِلَةَ لِلِاشْتِعَالِ~الْقَابِلَةَ لِلِالْتِهَابِ~السَّرِيعَةَ الِاشْتِعَالِ~سَرِيعَةَ الِاشْتِعَالِ* قُرْبَ الْمَوْقِدِ. | Ne mettez pas de produits *inflammables* près du réchaud.
+O لَا تَضَعُوا قُرْبَ الْمَوْقِدِ الْمَوَادَّ الْقَابِلَةَ لِلِاشْتِعَالِ.
+الْقُفَّاز[الْقُفَّازَات] | le gant
+أَضَعْتُ *قُفَّازًا* وَاحِدًا فَأَصْبَحَتْ يَدِي الْيُسْرَى دَائِمًا فِي جَيْبِي. | J'ai perdu un *gant*, et ma main gauche est désormais toujours dans ma poche.
+مَخْرَجُ الطَّوَارِئ[مَخَارِجُ الطَّوَارِئِ] | la sortie de secours
+وَضَعُوا الْبِيَانُو أَمَامَ *مَخْرَجِ الطَّوَارِئِ~مَخْرَجِ النَّجَاةِ* فَغَضِبَ الْمُفَتِّشُ. | Ils ont mis le piano devant la *sortie de secours* et l'inspecteur s'est fâché.
+O وَضَعُوا أَمَامَ مَخْرَجِ الطَّوَارِئِ الْبِيَانُو فَغَضِبَ الْمُفَتِّشُ.
+طَفَّايَةُ الْحَرِيق[طَفَّايَاتُ الْحَرِيقِ] | l'extincteur
+تُعَلِّقُ الْمَدْرَسَةُ *طَفَّايَةَ حَرِيقٍ~مِطْفَأَةَ حَرِيقٍ~طَفَّايَةً~مِطْفَأَةً* فِي كُلِّ طَابِقٍ. | L'école accroche un *extincteur* à chaque étage.
+O تُعَلِّقُ الْمَدْرَسَةُ فِي كُلِّ طَابِقٍ طَفَّايَةَ حَرِيقٍ.
+O تُعَلِّقُ طَفَّايَةَ حَرِيقٍ الْمَدْرَسَةُ فِي كُلِّ طَابِقٍ.
+الِانْفِجَار[الِانْفِجَارَات] | l'explosion
+سَمِعَ سُكَّانُ الْقَرْيَةِ *انْفِجَارًا* وَكَانَ قِدْرَ خَالَتِي. | Les habitants du village ont entendu une *explosion* : c'était la marmite de ma tante.
+O سَمِعَ انْفِجَارًا سُكَّانُ الْقَرْيَةِ وَكَانَ قِدْرَ خَالَتِي.
+التَّيَّار[التَّيَّارَات] | le courant
+اِقْطَعِ *التَّيَّارَ* الْكَهْرَبَائِيَّ قَبْلَ أَنْ تُغَيِّرَ الْمِصْبَاحَ. | Coupe le *courant* électrique avant de changer l'ampoule.
+التَّهْوِيَة | l'aération
+تَحْتَاجُ هَذِهِ الْغُرْفَةُ إِلَى *تَهْوِيَةٍ* فَأَخِي يَحْتَفِظُ فِيهَا بِأَحْذِيَتِهِ. | Cette pièce a besoin d'*aération* : mon frère y garde ses chaussures.
+اِبْتَلَعَ | avaler
+*اِبْتَلَعَ~بَلَعَ* الصَّغِيرُ قِطْعَةَ نَقْدٍ وَأَصْبَحَ أَغْنَى رَضِيعٍ فِي الْحَيِّ. | Le petit a *avalé* une pièce de monnaie et est devenu le bébé le plus riche du quartier.
+الْمُتَنَاوَل | la portée (de la main)
+اِحْفَظِ الدَّوَاءَ بَعِيدًا عَنْ *مُتَنَاوَلِ~أَيْدِي* الْأَطْفَالِ. | Garde le médicament hors de *portée* des enfants.
+O اِحْفَظْ بَعِيدًا عَنْ مُتَنَاوَلِ الْأَطْفَالِ الدَّوَاءَ.
+### Il est interdit de : مَمْنُوعٌ, يُمْنَعُ
+Une interdiction se dit avec un mot de la racine م ن ع suivi d'un nom, ou avec **لَا** + verbe.
+T| Interdit | **مَمْنُوعٌ** + nom défini | **الْمُرُورُ مَمْنُوعٌ**, **مَمْنُوعٌ** التَّدْخِينُ
+T| Il est interdit de | **يُمْنَعُ** + nom d'action | يُمْنَعُ التَّصْوِيرُ
+T| Ne… pas | **لَا** + apocopé | لَا تَلْمِسْ, لَا تَلْمِسُوا
+T| Il ne faut pas | **يَجِبُ أَلَّا** + subjonctif | يَجِبُ أَلَّا تَلْمِسَ
+T| Il est obligatoire de | **مِنَ الضَّرُورِيِّ أَنْ**, **يَجِبُ**
+! **لَا يَجِبُ أَنْ** est ambigu (« il n'est pas obligatoire »). Pour interdire, dis **يَجِبُ أَلَّا** (أَنْ + لَا).
+E *يُمْنَعُ* اسْتِعْمَالُ الْمِصْعَدِ فِي حَالَةِ الْحَرِيقِ أَوِ الزِّلْزَالِ. = Il est interdit d'utiliser l'ascenseur en cas d'incendie ou de tremblement de terre.
+E *يَجِبُ أَلَّا* تَخْلِطَ هَذَيْنِ السَّائِلَيْنِ لِأَنَّ الْغَازَ سَامٌّ. = Il ne faut pas mélanger ces deux liquides, car le gaz est toxique.
+E إِطْعَامُ الْقُرُودِ *مَمْنُوعٌ* حَتَّى لَوْ نَظَرَتْ إِلَيْكُمْ بِحُزْنٍ. = Il est interdit de nourrir les singes, même s'ils vous regardent tristement.
+Q ___ الدُّخُولُ. [مَنَعَ, passif présent] = Il est interdit d'entrer. > يُمْنَعُ / مَنَعَ / يَمْنَعُونَ
+Q التَّدْخِينُ ___ هُنَا. [مَنَعَ, participe passif] = Il est interdit de fumer ici. > مَمْنُوعٌ / مَانِعٌ / مَمْنُوعَةٌ
+Q يَجِبُ ___ تَلْمِسَ السِّلْكَ. [أَنْ + لَا] = Il ne faut pas que tu touches le fil. > أَلَّا~أَنْ لَا / إِلَى / لَمْ
+Q لَا ___ النَّافِذَةَ مِنْ فَضْلِكُمْ. [فَتَحَ, vous] = N'ouvrez pas la fenêtre, s'il vous plaît. > تَفْتَحُوا / تَفْتَحُونَ / يَفْتَحُوا
+Q الْكِلَابُ ___ فِي الْمَطْعَمِ. [مَنَعَ, participe passif] = Les chiens sont interdits au restaurant. > مَمْنُوعَةٌ / مَمْنُوعُونَ / مَانِعَةٌ
+Q يُمْنَعُ ___ هَذَا الْمَاءِ. [شَرِبَ, nom d'action] = Il est interdit de boire cette eau. > شُرْبُ / شَارِبُ / شَرَابُ
+Q يَجِبُ أَلَّا ___ الْأَطْفَالُ وَحْدَهُمْ. [سَبَحَ] = Il ne faut pas que les enfants nagent seuls. > يَسْبَحَ / يَسْبَحُوا / تَسْبَحِينَ
+Q لَا ___ هَذَا الْبَابَ يَا سُعَادُ. [أَغْلَقَ] = Ne ferme pas cette porte, Souad. > تُغْلِقِي / تُغْلِقِينَ / تُغْلِقُوا
+##
+الْمِقْدَار[الْمَقَادِير] | la quantité, la dose
+لَا تُعْطِي جَدَّتِي *الْمَقَادِيرَ~الْكَمِّيَّاتِ* أَبَدًا وَتَقُولُ حَتَّى تَشْعُرِي أَنَّهُ يَكْفِي. | Ma grand-mère ne donne jamais les *quantités* et dit : « jusqu'à ce que tu sentes que ça suffit ».
+الْعَجِين | la pâte
+غَطِّ *الْعَجِينَ* بِقُمَاشٍ نَظِيفٍ وَاتْرُكْهُ يَرْتَاحُ سَاعَةً. | Couvre la *pâte* d'un linge propre et laisse-la reposer une heure.
+O غَطِّ بِقُمَاشٍ نَظِيفٍ الْعَجِينَ وَاتْرُكْهُ يَرْتَاحُ سَاعَةً.
+O غَطِّ الْعَجِينَ بِقُمَاشٍ نَظِيفٍ وَاتْرُكْهُ سَاعَةً يَرْتَاحُ.
+O غَطِّ بِقُمَاشٍ نَظِيفٍ الْعَجِينَ وَاتْرُكْهُ سَاعَةً يَرْتَاحُ.
+الْخَمِيرَة | la levure
+نَسِيتُ *الْخَمِيرَةَ* فَصَارَ خُبْزِي صَالِحًا لِبِنَاءِ جِدَارٍ. | J'ai oublié la *levure* et mon pain pourrait servir à construire un mur.
+عَجَنَ | pétrir
+*تَعْجِنُ* خَالَتِي الْخُبْزَ وَهِيَ تَسْتَمِعُ إِلَى نَشْرَةِ الْأَخْبَارِ. | Ma tante *pétrit* le pain en écoutant les informations.
+خَفَقَ | battre, fouetter (des œufs)
+*اُخْفُقِ~اِضْرِبِ~اُخْفُقِي~اِضْرِبِي* الْبَيْضَ وَالسُّكَّرَ حَتَّى يُصْبِحَ لَوْنُهُمَا أَبْيَضَ. | *Bats* les œufs et le sucre jusqu'à ce qu'ils blanchissent.
+O اُخْفُقِ الْبَيْضَ وَالسُّكَّرَ حَتَّى يُصْبِحَ أَبْيَضَ لَوْنُهُمَا.
+فَرَمَ | hacher
+بَكَيْتُ كَثِيرًا وَأَنَا *أَفْرِمُ* الْبَصَلَ لِلْحَسَاءِ. | J'ai beaucoup pleuré en *hachant* les oignons pour la soupe.
+O بَكَيْتُ كَثِيرًا وَأَنَا أَفْرِمُ لِلْحَسَاءِ الْبَصَلَ.
+O بَكَيْتُ وَأَنَا أَفْرِمُ الْبَصَلَ لِلْحَسَاءِ كَثِيرًا.
+حَشَا | farcir, fourrer
+*تَحْشُو* أُمِّي الْفُلْفُلَ بِالْأُرْزِ وَاللَّحْمِ وَالنَّعْنَاعِ. | Ma mère *farcit* les poivrons de riz, de viande et de menthe.
+O تَحْشُو أُمِّي الْفُلْفُلَ بِالْأُرْزِ وَالنَّعْنَاعِ وَاللَّحْمِ.
+الْمَرَق | le bouillon
+شَرِبَ الْقِطُّ *الْمَرَقَ* فَأَكَلْنَا الدَّجَاجَ مَعَ الْخُبْزِ فَقَطْ. | Le chat a bu le *bouillon*, alors nous avons mangé le poulet avec du pain, c'est tout.
+النَّارُ الْهَادِئَة | le feu doux
+اُتْرُكِ اللَّحْمَ عَلَى *نَارٍ هَادِئَةٍ~نَارٍ خَفِيفَةٍ~نَارٍ ضَعِيفَةٍ~نَارٍ مُنْخَفِضَةٍ* ثَلَاثَ سَاعَاتٍ دُونَ أَنْ تَفْتَحَ الْقِدْرَ. | Laisse la viande à *feu doux* trois heures sans ouvrir la marmite.
+التَّتْبِيلَة[التَّتْبِيلَات] | la marinade
+تَرَكْنَا الدَّجَاجَ فِي *التَّتْبِيلَةِ* لَيْلَةً كَامِلَةً فَجَاءَ كُلُّ الْجِيرَانِ. | Nous avons laissé le poulet dans la *marinade* une nuit entière et tous les voisins sont venus.
+### En chantant, encore chaud : le ḥāl
+Le ḥāl dit **dans quel état** se fait l'action. Il est indéfini et à l'accusatif.
+T| Un adjectif ou participe | خَرَجَ **ضَاحِكًا** | il est sorti en riant
+T| Accord avec la personne | خَرَجَتْ **ضَاحِكَةً**, خَرَجُوا **ضَاحِكِينَ**
+T| Une phrase : وَ + pronom | خَرَجَ **وَهُوَ يَضْحَكُ**
+T| Pour un plat | يُقَدَّمُ **سَاخِنًا**, أَشْرَبُهُ **بَارِدًا** | servi chaud, je le bois froid
+! Pas d'article : وَصَلَ **مُتَأَخِّرًا**. Avec وَ, le pronom est obligatoire : **وَهُوَ** يَأْكُلُ.
+E يُؤْكَلُ هَذَا الطَّبَقُ *سَاخِنًا* مَعَ قَلِيلٍ مِنَ اللَّيْمُونِ. = Ce plat se mange chaud avec un peu de citron.
+E دَخَلَ أَبِي الْمَطْبَخَ *مُبْتَسِمًا* وَخَرَجَ مِنْهُ *وَهُوَ يَسْعُلُ*. = Mon père est entré dans la cuisine en souriant et en est ressorti en toussant.
+E رَجَعَتِ الْبَنَاتُ مِنَ السُّوقِ *حَامِلَاتٍ* سِلَالًا مَلِيئَةً بِالتِّينِ. = Les filles sont revenues du marché en portant des paniers pleins de figues.
+Q أُحِبُّ الشَّايَ ___. [سَاخِن] = J'aime le thé chaud. > سَاخِنًا / سَاخِنٌ / السُّخُونَةَ
+Q خَرَجَتِ الطِّفْلَةُ ___. [بَاكٍ] = La fillette est sortie en pleurant. > بَاكِيَةً / بَاكِيًا / الْبُكَاءَ
+Q يَطْبُخُ ___ يُغَنِّي. [وَ + il] = Il cuisine en chantant. > وَهُوَ / وَهِيَ / الَّذِي
+Q رَجَعُوا مِنَ الْمُبَارَاةِ ___. [فَرِح] = Ils sont revenus du match tout joyeux. > فَرِحِينَ / فَرِحُونَ / فَرَحًا
+Q نَامَتْ ___ تَقْرَأُ. [وَ + elle] = Elle s'est endormie en lisant. > وَهِيَ / وَهُوَ / لِكَيْ
+Q وَصَلْتُ إِلَى الْعَمَلِ ___. [مُتَأَخِّر, homme] = Je suis arrivé en retard au travail. > مُتَأَخِّرًا / مُتَأَخِّرٌ / تَأَخَّرْتُ
+Q أَكَلْنَا السَّمَكَ ___ نَنْظُرُ إِلَى الْبَحْرِ. [وَ + nous] = Nous avons mangé le poisson en regardant la mer. > وَنَحْنُ / وَهُمْ / لِأَنَّ
+Q عَادَ الْجُنُودُ ___ إِلَى بُيُوتِهِمْ. [سَالِم] = Les soldats sont rentrés chez eux sains et saufs. > سَالِمِينَ / سَالِمُونَ / السَّلَامَ
+##
+النَّرْد | le dé
+رَمَتِ *النَّرْدَ~الزَّهْرَ* سِتَّ مَرَّاتٍ وَحَصَلَتْ كُلَّ مَرَّةٍ عَلَى وَاحِدٍ. | Elle a lancé le *dé* six fois et a fait un à chaque fois.
+الْخَانَة[الْخَانَات] | la case
+إِذَا وَصَلْتَ إِلَى *خَانَةٍ* سَوْدَاءَ فَارْجِعْ إِلَى الْبِدَايَةِ. | Si tu arrives sur une *case* noire, retourne au début.
+الرُّقْعَة[الرِّقَاع] | le plateau de jeu, l'échiquier
+قَلَبَ أَخِي *الرُّقْعَةَ~رُقْعَةَ اللَّعِبِ~اللَّوْحَةَ~لَوْحَةَ اللَّعِبِ* عِنْدَمَا فَهِمَ أَنَّهُ سَيَخْسَرُ. | Mon frère a renversé le *plateau* quand il a compris qu'il allait perdre.
+O قَلَبَ الرُّقْعَةَ أَخِي عِنْدَمَا فَهِمَ أَنَّهُ سَيَخْسَرُ.
+الْبَيْدَق[الْبَيَادِق] | le pion
+نَسْتَعْمِلُ أَزْرَارَ الْقُمْصَانِ لِأَنَّ *الْبَيَادِقَ~الْقِطَعَ* ضَاعَتْ كُلُّهَا. | Nous utilisons des boutons de chemise parce que les *pions* sont tous perdus.
+O نَسْتَعْمِلُ أَزْرَارَ الْقُمْصَانِ لِأَنَّ الْبَيَادِقَ كُلُّهَا ضَاعَتْ.
+غَشَّ | tricher
+*يَغُشُّ* جَدِّي فِي الْوَرَقِ وَالْكُلُّ يَعْرِفُ وَلَا أَحَدَ يَقُولُ شَيْئًا. | Mon grand-père *triche* aux cartes ; tout le monde le sait et personne ne dit rien.
+النُّقْطَة[النِّقَاط] | le point
+يَفُوزُ مَنْ يَصِلُ إِلَى مِئَةِ *نُقْطَةٍ* قَبْلَ الْآخَرِينَ. | Celui qui atteint cent *points* avant les autres gagne.
+خَمَّنَ | deviner
+حَاوِلْ أَنْ *تُخَمِّنَ~تَحْزِرَ* مَاذَا يُوجَدُ فِي جَيْبِي الْأَيْسَرِ. | Essaie de *deviner* ce qu'il y a dans ma poche gauche.
+الْعُقُوبَة[الْعُقُوبَات] | la punition, le gage
+*عُقُوبَةُ* الْخَاسِرِ هِيَ أَنْ يَغْسِلَ الصُّحُونَ أُسْبُوعًا. | La *punition* du perdant est de laver la vaisselle pendant une semaine.
+O عُقُوبَةُ الْخَاسِرِ هِيَ أَنْ يَغْسِلَ أُسْبُوعًا الصُّحُونَ.
+بِالتَّنَاوُب | à tour de rôle
+يَلْعَبُ التَّوْأَمَانِ *بِالتَّنَاوُبِ~بِالدَّوْرِ~كُلٌّ بِدَوْرِهِ* لِأَنَّ عِنْدَهُمَا جِهَازًا وَاحِدًا. | Les jumeaux jouent *à tour de rôle* parce qu'ils n'ont qu'une console.
+O يَلْعَبُ بِالتَّنَاوُبِ التَّوْأَمَانِ لِأَنَّ عِنْدَهُمَا جِهَازًا وَاحِدًا.
+الْمُشَارِك[الْمُشَارِكُونَ] | le participant
+يَخْتَارُ كُلُّ *مُشَارِكٍ* لَوْنًا وَاسْمًا مُضْحِكًا قَبْلَ الْبِدَايَةِ. | Chaque *participant* choisit une couleur et un nom drôle avant de commencer.
+### Celui qui : مَنْ, et ce que : مَا
+**مَنْ** désigne une personne et **مَا** une chose, sans nom avant : « celui qui », « ce que ».
+T| celui qui, quiconque | **مَنْ** يَصِلُ أَوَّلًا **يَفُوزُ**
+T| ce que | **مَا** قُلْتَهُ صَحِيحٌ
+T| tous ceux qui | **كُلُّ مَنْ** يَلْعَبُ
+T| tout ce que | **كُلُّ مَا** عِنْدِي
+T| le premier qui, à | **أَوَّلُ مَنْ** يَصِلُ | le premier à arriver
+Pour une règle générale, on met souvent les deux verbes à l'**apocopé** : **مَنْ يَغُشَّ يَخْسَرْ**, « qui triche perd ».
+! Le verbe après مَنْ se met en général au masculin singulier.
+E *مَنْ* يَغُشُّ مَرَّةً وَاحِدَةً لَا يَلْعَبُ مَعَنَا بَعْدَ الْيَوْمِ. = Celui qui triche une seule fois ne joue plus avec nous.
+E خُذْ *كُلَّ مَا* تَحْتَاجُ إِلَيْهِ مِنَ الْعُلْبَةِ الْحَمْرَاءِ. = Prends tout ce dont tu as besoin dans la boîte rouge.
+E كَانَتْ أُخْتِي *أَوَّلَ مَنْ* فَهِمَ قَوَاعِدَ هَذِهِ اللُّعْبَةِ. = Ma sœur a été la première à comprendre les règles de ce jeu.
+Q ___ يَرْبَحُ يَبْدَأُ الْجَوْلَةَ التَّالِيَةَ. [celui qui] = Celui qui gagne commence la manche suivante. > مَنْ~الَّذِي / مَا / الَّتِي
+Q لَمْ أَفْهَمْ ___ قُلْتَهُ. [ce que] = Je n'ai pas compris ce que tu as dit. > مَا~الَّذِي / مَنْ / الَّذِينَ
+Q سَيَأْكُلُ كُلُّ ___ جَاءَ. [tous ceux qui] = Tous ceux qui sont venus mangeront. > مَنْ / مَا / الَّذِي
+Q هُوَ أَوَّلُ مَنْ ___ الْقَمَرَ. [زَارَ, passé] = C'est le premier à avoir visité la Lune. > زَارَ / زُرْتُ / يَزُورُونَ
+Q هَذَا كُلُّ ___ عِنْدِي. [ce que] = C'est tout ce que j'ai. > مَا~الَّذِي / مَنْ / الَّتِي
+Q مَنْ ___ الْجَوَابَ فَلْيَرْفَعْ يَدَهُ. [عَرَفَ, présent] = Que celui qui connaît la réponse lève la main. > يَعْرِفُ / تَعْرِفُ / أَعْرِفُ
+Q أَعْطَيْنَا الْهَدِيَّةَ ___ يَسْتَحِقُّهَا. [لِـ + celui qui] = Nous avons donné le cadeau à celui qui le mérite. > لِمَنْ~لِلَّذِي / لِمَا / لِلَّتِي
+Q ___ يَأْتِي مُتَأَخِّرًا يَجْلِسُ خَلْفَنَا. [celui qui] = Celui qui arrive en retard s'assied derrière nous. > مَنْ~الَّذِي / مَا / كُلَّمَا

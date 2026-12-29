@@ -1,0 +1,215 @@
+##
+الْمَغْزَى | la portée, le message (d'un texte)
+حَكَى لَنَا قِصَّةَ النَّمْلَةِ ثُمَّ سَأَلَنَا عَنْ *مَغْزَاهَا~عِبْرَتِهَا~مَعْنَاهَا~رِسَالَتِهَا*. | Il nous a raconté l'histoire de la fourmi, puis nous en a demandé le *message*.
+ثَانَوِيٌّ | secondaire
+لَوْنُ سَيَّارَةِ الْقَاتِلِ لَيْسَ تَفْصِيلًا *ثَانَوِيًّا~هَامِشِيًّا* فِي هَذِهِ الرِّوَايَةِ. | La couleur de la voiture du meurtrier n'est pas un détail *secondaire* dans ce roman.
+ضِمْنِيٌّ | implicite
+فِي سُؤَالِهِ نَقْدٌ *ضِمْنِيٌّ~غَيْرُ مُبَاشِرٍ* لِطَرِيقَتِي فِي رُكُوبِ الْجَمَلِ. | Il y a dans sa question une critique *implicite* de ma façon de monter à dos de chameau.
+صَرِيحٌ | franc, explicite
+كَانَ جَوَابُهَا *صَرِيحًا~وَاضِحًا~مُبَاشِرًا*: لَا وَأَلْفُ لَا. | Sa réponse a été *explicite* : non, mille fois non.
+الْفِهْرِس[الْفَهَارِس] | la table des matières, l'index
+بَدَأْتُ *بِالْفِهْرِسِ~بِقَائِمَةِ الْمُحْتَوَيَاتِ~بِجَدْوَلِ الْمُحْتَوَيَاتِ* وَانْتَهَيْتُ إِلَى النَّوْمِ فِي الصَّفْحَةِ الثَّالِثَةِ. | J'ai commencé par la *table des matières* et j'ai fini par m'endormir à la troisième page.
+الْكَلِمَةُ الْمِفْتَاحِيَّة[الْكَلِمَاتُ الْمِفْتَاحِيَّةُ] | le mot-clé
+لَوَّنَتِ *الْكَلِمَاتِ الْمِفْتَاحِيَّةَ~الْكَلِمَاتِ الرَّئِيسِيَّةَ* بِالْأَصْفَرِ حَتَّى أَصْبَحَتِ الصَّفْحَةُ كُلُّهَا صَفْرَاءَ. | Elle a surligné les *mots-clés* en jaune, si bien que toute la page est devenue jaune.
+الْمَقْطَع[الْمَقَاطِع] | le passage, l'extrait
+أَبْكَانِي هَذَا *الْمَقْطَعُ* فِي الْمِتْرُو أَمَامَ مِئَةِ شَخْصٍ. | Ce *passage* m'a fait pleurer dans le métro devant cent personnes.
+الْعُنْوَانُ الْفَرْعِيّ[الْعَنَاوِينُ الْفَرْعِيَّةُ] | le sous-titre (d'un article)
+يَكْفِي أَنْ تَقْرَأَ *الْعَنَاوِينَ الْفَرْعِيَّةَ~الْعَنَاوِينَ الثَّانَوِيَّةَ* لِتَفْهَمَ خُطَّةَ الْمَقَالِ. | Il suffit de lire les *sous-titres* pour comprendre le plan de l'article.
+التَّفْصِيل[التَّفَاصِيل] | le détail
+يَخْتَبِئُ الشَّيْطَانُ فِي *التَّفَاصِيلِ~الْجُزْئِيَّاتِ* وَأَحْيَانًا فِي الْعَنَاوِينِ أَيْضًا. | Le diable se cache dans les *détails*, et parfois aussi dans les titres.
+أَوْجَزَ | être bref, résumer
+طُلِبَ مِنْهُ أَنْ *يُوجِزَ~يَخْتَصِرَ* فَتَكَلَّمَ سَاعَةً وَاحِدَةً فَقَطْ. | On lui a demandé d'*être bref*, et il n'a parlé qu'une heure.
+### De quoi parle le texte ? يَتَنَاوَلُ, يَدُورُ حَوْلَ
+Pour présenter un texte, on choisit un verbe et la construction qui va avec.
+T| Le texte traite de | **يَتَنَاوَلُ** النَّصُّ مَوْضُوعَ… (accusatif)
+T| Il porte sur, tourne autour de | **يَدُورُ حَوْلَ**, **يَتَحَدَّثُ عَنْ**
+T| L'auteur veut montrer que | **يُرِيدُ الْكَاتِبُ أَنْ يُبَيِّنَ أَنَّ**
+T| L'idée principale est que | **الْفِكْرَةُ الرَّئِيسِيَّةُ هِيَ أَنَّ**
+T| Il s'agit de | **يَتَعَلَّقُ الْأَمْرُ بِـ**
+! يَتَنَاوَلُ + accusatif, يَدُورُ **حَوْلَ**, يَتَحَدَّثُ **عَنْ**, يَتَعَلَّقُ **بِـ** : chaque verbe a sa préposition.
+E *يَتَنَاوَلُ* هَذَا الْمَقَالُ *مُشْكِلَةَ* الْمَاءِ فِي الْمُدُنِ الْكَبِيرَةِ. = Cet article traite du problème de l'eau dans les grandes villes.
+E *تَدُورُ* الرِّوَايَةُ *حَوْلَ* امْرَأَةٍ تَكْتُبُ رَسَائِلَ إِلَى جَارٍ لَا تَعْرِفُهُ. = Le roman tourne autour d'une femme qui écrit des lettres à un voisin qu'elle ne connaît pas.
+E *الْفِكْرَةُ الرَّئِيسِيَّةُ هِيَ أَنَّ* الْإِنْسَانَ يَنْسَى مَا لَا يَسْتَعْمِلُهُ. = L'idée principale est que l'homme oublie ce qu'il n'utilise pas.
+Q يَدُورُ النَّصُّ ___ الصَّدَاقَةِ. = Le texte porte sur l'amitié. > حَوْلَ / بِـ / إِلَى
+Q ___ الْمَقَالَةُ مَوْضُوعَ النَّوْمِ. [تَنَاوَلَ, présent] = L'article traite du sommeil. > تَتَنَاوَلُ~يَتَنَاوَلُ / يَتَنَاوَلُونَ / تَتَنَاوَلِينَ
+Q يَتَعَلَّقُ الْأَمْرُ ___. [بِـ + الصِّحَّة] = Il s'agit de la santé. > بِالصِّحَّةِ / عَنِ الصِّحَّةِ / لِلصِّحَّةِ
+Q يَتَحَدَّثُ الْكَاتِبُ ___ طُفُولَتِهِ. = L'auteur parle de son enfance. > عَنْ / حَتَّى / إِلَى
+Q الْفِكْرَةُ الرَّئِيسِيَّةُ هِيَ ___ الْمَالَ لَا يَكْفِي. [que] = L'idée principale est que l'argent ne suffit pas. > أَنَّ / الَّتِي / مَا
+Q يُرِيدُ الْكَاتِبُ أَنْ ___ أَنَّ الْحَرْبَ ظَالِمَةٌ. [بَيَّنَ] = L'auteur veut montrer que la guerre est injuste. > يُبَيِّنَ / تُبَيِّنَ / بَيَّنَ
+Q مَا هِيَ الْفِكْرَةُ ___ فِي النَّصِّ؟ [رَئِيسِيّ] = Quelle est l'idée principale du texte ? > الرَّئِيسِيَّةُ / الرَّئِيسُ / رَئِيسِيٌّ
+Q لَا يَتَعَلَّقُ ___ بِكَ. [أَمْر] = Cela ne te concerne pas. > الْأَمْرُ / الْأَمِيرُ / أَوَامِرُ
+##
+الْوَاقِعَة[الْوَقَائِع] | le fait, l'événement
+كَتَبَ الشُّرْطِيُّ *الْوَقَائِعَ~الْأَحْدَاثَ~الْحَقَائِقَ* كَمَا هِيَ حَتَّى قِصَّةَ الْبَطَّةِ. | Le policier a noté les *faits* tels quels, même l'histoire du canard.
+الزَّمَان | le temps, l'époque
+تَبْدَأُ كُلُّ الْحِكَايَاتِ بِعِبَارَةِ «كَانَ يَا مَا كَانَ فِي قَدِيمِ *الزَّمَانِ*». | Tous les contes commencent par « il était une fois, en des *temps* anciens ».
+التَّقْرِير[التَّقَارِير] | le rapport, le compte rendu
+كَتَبْتُ *التَّقْرِيرَ* لَيْلًا وَفِيهِ جُمْلَةٌ عَنِ الْبِيتْزَا. | J'ai écrit le *rapport* la nuit et il contient une phrase sur la pizza.
+O كَتَبْتُ لَيْلًا التَّقْرِيرَ وَفِيهِ جُمْلَةٌ عَنِ الْبِيتْزَا.
+التَّسَلْسُل | l'ordre, l'enchaînement
+لَا يَحْتَرِمُ الْفِيلْمُ *تَسَلْسُلَ~تَرْتِيبَ~تَتَابُعَ* الْأَحْدَاثِ فَلَمْ أَفْهَمْ مَنْ مَاتَ أَوَّلًا. | Le film ne respecte pas l'*ordre* des événements et je n'ai pas compris qui était mort en premier.
+النَّبَأ[الْأَنْبَاء] | la nouvelle, la dépêche
+وَصَلَنَا *نَبَأُ~خَبَرُ* نَجَاحِهَا قَبْلَ أَنْ تَعْرِفَهُ هِيَ. | La *nouvelle* de sa réussite nous est parvenue avant qu'elle l'apprenne elle-même.
+جَرَى | se dérouler, avoir lieu
+*جَرَتِ~تَمَّتِ~حَدَثَتِ* الْمُقَابَلَةُ فِي مِصْعَدٍ تَوَقَّفَ بَيْنَ طَابِقَيْنِ. | L'entretien s'est *déroulé* dans un ascenseur arrêté entre deux étages.
+الْمَعْنِيّ[الْمَعْنِيُّونَ] | la personne concernée
+لَمْ يَسْأَلْ أَحَدٌ رَأْيَ *الْمَعْنِيِّينَ* بِالْأَمْرِ وَهُمُ الْأَطْفَالُ. | Personne n'a demandé l'avis des principaux *concernés* : les enfants.
+الدِّقَّة | la précision
+وَصَفَ الشَّاهِدُ اللِّصَّ *بِدِقَّةٍ* فَقَدْ كَانَ أَخَاهُ. | Le témoin a décrit le voleur avec *précision* : c'était son frère.
+O وَصَفَ الشَّاهِدُ بِدِقَّةٍ اللِّصَّ فَقَدْ كَانَ أَخَاهُ.
+O وَصَفَ اللِّصَّ الشَّاهِدُ بِدِقَّةٍ فَقَدْ كَانَ أَخَاهُ.
+الْمُلَابَسَات | les circonstances (d'une affaire)
+مَا زَالَتْ *مُلَابَسَاتُ~ظُرُوفُ* اخْتِفَاءِ الْكَعْكَةِ غَامِضَةً إِلَى الْيَوْمِ. | Les *circonstances* de la disparition du gâteau restent mystérieuses à ce jour.
+شَاهِدُ الْعِيَان[شُهُودُ الْعِيَانِ] | le témoin oculaire
+قَالَ *شَاهِدُ عِيَانٍ* إِنَّ الْقِرْدَ خَرَجَ مِنَ الْبَابِ الرَّئِيسِيِّ. | Selon un *témoin oculaire*, le singe est sorti par la porte principale.
+### Dont le fils, dont la voiture
+En arabe, « dont » = pronom relatif + nom **avec pronom de rappel**.
+T| l'homme dont la voiture | الرَّجُلُ **الَّذِي سَيَّارَتُهُ** حَمْرَاءُ
+T| la femme dont le fils | الْمَرْأَةُ **الَّتِي ابْنُهَا** طَبِيبٌ
+T| les gens dont la maison | النَّاسُ **الَّذِينَ احْتَرَقَ بَيْتُهُمْ**
+T| avec préposition | الْمَدِينَةُ **الَّتِي وُلِدْتُ فِيهَا** | la ville où je suis né
+T| après un nom indéfini | رَجُلٌ **سَيَّارَتُهُ** حَمْرَاءُ | pas de relatif
+! Le pronom de rappel s'accorde avec le premier nom : الْمَرْأَةُ الَّتِي ابْنُ**هَا**, الرَّجُلُ الَّذِي ابْنُ**هُ**.
+E اِتَّصَلَتْ بِنَا *الْمَرْأَةُ الَّتِي وَجَدْنَا قِطَّتَهَا* فَوْقَ سَطْحِنَا. = La femme dont nous avions trouvé la chatte sur notre toit nous a appelés.
+E هَذَا هُوَ *الصَّحَفِيُّ الَّذِي غَيَّرَ مَقَالُهُ* الْقَانُونَ. = Voici le journaliste dont l'article a changé la loi.
+O هَذَا هُوَ الصَّحَفِيُّ الَّذِي غَيَّرَ الْقَانُونَ مَقَالُهُ.
+E قَابَلْنَا *طَالِبًا أُمُّهُ* وَزِيرَةٌ وَأَبُوهُ يَبِيعُ السَّمَكَ. = Nous avons rencontré un étudiant dont la mère est ministre et dont le père vend du poisson.
+Q أَعْرِفُ الرَّجُلَ الَّذِي ___ مُمَثِّلَةٌ. [زَوْجَة + lui] = Je connais l'homme dont la femme est actrice. > زَوْجَتُهُ / زَوْجَتُهَا / الزَّوْجَةُ
+Q هَذِهِ هِيَ الْكَاتِبَةُ الَّتِي قَرَأْتُ ___. [كِتَاب + elle] = Voici l'écrivaine dont j'ai lu le livre. > كِتَابَهَا / كِتَابَهُ / الْكُتُبَ
+Q أَيْنَ الْأَوْلَادُ الَّذِينَ ضَاعَتْ ___؟ [حَقِيبَة + eux] = Où sont les enfants dont le sac s'est perdu ? > حَقِيبَتُهُمْ / حَقِيبَتُهُ / حَقَائِبُ
+Q الْبَلَدُ الَّذِي وُلِدْتُ ___ صَغِيرٌ. [فِي + lui] = Le pays où je suis né est petit. > فِيهِ / فِيهَا / مِنْهَا
+Q عِنْدِي صَدِيقٌ ___ طَيَّارٌ. [أَخ + lui] = J'ai un ami dont le frère est pilote. > أَخُوهُ / أَخِي / أَخُوهَا
+Q الشَّارِعُ ___ أَسْكُنُ فِيهِ هَادِئٌ. = La rue où j'habite est calme. > الَّذِي / الَّتِي / مَا
+Q الْفَتَاةُ الَّتِي سَأَلْتَ ___ أُخْتِي. [عَنْ + elle] = La jeune fille au sujet de qui tu as posé des questions est ma sœur. > عَنْهَا / عَنْهُ / مِنْهُ
+Q الْمُوَظَّفُونَ الَّذِينَ تَأَخَّرَ ___ غَاضِبُونَ. [رَاتِب + eux] = Les employés dont le salaire a du retard sont en colère. > رَاتِبُهُمْ / رَاتِبُهُ / رَوَاتِبُ
+##
+اِقْتَبَسَ | citer, emprunter (un texte)
+*اِقْتَبَسَ~نَقَلَ* الْوَزِيرُ جُمْلَةً لِأَفْلَاطُونَ وَكَانَتْ مِنْ فِيلْمٍ. | Le ministre a *cité* une phrase de Platon : elle venait d'un film.
+الِاقْتِبَاس[الِاقْتِبَاسَات] | la citation
+لَا تَبْدَأْ كُلَّ فِقْرَةٍ *بِاقْتِبَاسٍ~بِاسْتِشْهَادٍ* فَنَحْنُ نُرِيدُ رَأْيَكَ أَنْتَ. | Ne commence pas chaque paragraphe par une *citation* : c'est ton avis à toi que nous voulons.
+الْقَوْس[الْأَقْوَاس] | la parenthèse, l'arc
+وَضَعَ أَهَمَّ مَعْلُومَةٍ فِي الرِّسَالَةِ بَيْنَ *قَوْسَيْنِ*. | Il a mis entre *parenthèses* l'information la plus importante de la lettre.
+O وَضَعَ بَيْنَ قَوْسَيْنِ أَهَمَّ مَعْلُومَةٍ فِي الرِّسَالَةِ.
+O وَضَعَ فِي الرِّسَالَةِ أَهَمَّ مَعْلُومَةٍ بَيْنَ قَوْسَيْنِ.
+O وَضَعَ أَهَمَّ مَعْلُومَةٍ بَيْنَ قَوْسَيْنِ فِي الرِّسَالَةِ.
+O وَضَعَ بَيْنَ قَوْسَيْنِ فِي الرِّسَالَةِ أَهَمَّ مَعْلُومَةٍ.
+O وَضَعَ فِي الرِّسَالَةِ بَيْنَ قَوْسَيْنِ أَهَمَّ مَعْلُومَةٍ.
+عَلَامَةُ التَّنْصِيص[عَلَامَاتُ التَّنْصِيصِ] | le guillemet
+نَسِيَ *عَلَامَاتِ التَّنْصِيصِ~عَلَامَتَيِ التَّنْصِيصِ~عَلَامَاتِ الِاقْتِبَاسِ~الْمُزْدَوِجَتَيْنِ* فَظَنَّ النَّاسُ أَنَّهُ مُؤَلِّفُ الْقَصِيدَةِ. | Il a oublié les *guillemets* et les gens ont cru qu'il était l'auteur du poème.
+نَسَبَ إِلَى | attribuer à
+*يَنْسُبُونَ* هَذِهِ الْمَقُولَةَ إِلَى أَيْنِشْتَايْنَ وَهُوَ لَمْ يَقُلْهَا قَطُّ. | On *attribue* cette phrase à Einstein, qui ne l'a jamais dite.
+الْأَمَانَة | l'honnêteté, la fidélité
+تَتَطَلَّبُ التَّرْجَمَةُ *الْأَمَانَةَ* وَالذَّوْقَ وَكَثِيرًا مِنَ الْقَهْوَةِ. | La traduction exige de la *fidélité*, du goût et beaucoup de café.
+الصِّيَاغَة | la formulation, la rédaction
+الْفِكْرَةُ جَيِّدَةٌ لَكِنَّ *الصِّيَاغَةَ* تَحْتَاجُ إِلَى عَمَلٍ. | L'idée est bonne, mais la *formulation* demande du travail.
+زَعَمَ | prétendre, affirmer sans preuve
+*يَزْعُمُ~يَدَّعِي* جَارُنَا أَنَّهُ لَعِبَ الشِّطْرَنْجَ مَعَ رَئِيسِ الْبَرَازِيلِ. | Notre voisin *prétend* avoir joué aux échecs avec le président du Brésil.
+السَّرِقَةُ الْأَدَبِيَّة | le plagiat
+اِكْتَشَفَتِ الْأُسْتَاذَةُ *السَّرِقَةَ الْأَدَبِيَّةَ~الِانْتِحَالَ* لِأَنَّ النَّصَّ كَانَ نَصَّهَا هِيَ. | La professeure a découvert le *plagiat* parce que le texte était le sien.
+الْمَقُولَة[الْمَقُولَات] | la parole célèbre, la maxime
+تُعَلِّقُ أُخْتِي *مَقُولَاتٍ~أَقْوَالًا~عِبَارَاتٍ~حِكَمًا* مُشَجِّعَةً فَوْقَ مِيزَانِ الْحَمَّامِ. | Ma sœur accroche des *phrases célèbres* encourageantes au-dessus du pèse-personne.
+O تُعَلِّقُ أُخْتِي فَوْقَ مِيزَانِ الْحَمَّامِ مَقُولَاتٍ مُشَجِّعَةً.
+O تُعَلِّقُ مَقُولَاتٍ مُشَجِّعَةً أُخْتِي فَوْقَ مِيزَانِ الْحَمَّامِ.
+### Selon l'auteur : أَكَّدَ أَنَّ, حَسَبَ
+Le verbe choisi montre la force de l'affirmation : dire, affirmer, ajouter, signaler.
+T| affirmer que | **أَكَّدَ أَنَّ**, **يَرَى أَنَّ**
+T| dire que | **قَالَ إِنَّ** | toujours إِنَّ après قَالَ
+T| ajouter, signaler que | **أَضَافَ أَنَّ**, **أَشَارَ إِلَى أَنَّ**
+T| selon | **حَسَبَ**, **وَفْقًا لِـ**, **فِي رَأْيِ** الْكَاتِبِ
+T| d'après ses dires | **عَلَى حَدِّ قَوْلِهِ**
+T| en d'autres termes | **بِكَلِمَاتٍ أُخْرَى**
+! Seul قَالَ (et ses formes) prend **إِنَّ** ; les autres verbes prennent **أَنَّ** : أَكَّدَ **أَنَّ**, أَضَافَ **أَنَّ**.
+E *أَكَّدَتِ* الطَّبِيبَةُ *أَنَّ* الشُّوكُولَاتَةَ لَيْسَتْ دَوَاءً، لِلْأَسَفِ الشَّدِيدِ. = La médecin a affirmé que le chocolat n'est pas un médicament, malheureusement.
+E *يَرَى* الْكَاتِبُ *أَنَّ* الْمُدُنَ الصَّغِيرَةَ أَسْعَدُ مِنَ الْكَبِيرَةِ. = L'auteur estime que les petites villes sont plus heureuses que les grandes.
+E كَانَ طُولُ السَّمَكَةِ مِتْرَيْنِ، *عَلَى حَدِّ قَوْلِ* جَدِّي. = Le poisson mesurait deux mètres, à en croire mon grand-père.
+Q أَكَّدَ الْوَزِيرُ ___ الْأَسْعَارَ سَتَنْخَفِضُ. = Le ministre a affirmé que les prix allaient baisser. > أَنَّ / لِأَنَّ / الَّتِي
+Q ___ الْكَاتِبِ، الْحُبُّ أَعْمَى. [selon] = Selon l'auteur, l'amour est aveugle. > حَسَبَ~بِحَسَبِ~وَفْقَ~فِي رَأْيِ / مُنْذُ / رَغْمَ
+Q أَضَافَتْ ___ مُتَفَائِلَةٌ. [أَنَّ + elle] = Elle a ajouté qu'elle était optimiste. > أَنَّهَا / أَنَّهُ / لِأَنَّهَا
+Q أَشَارَ الْمَقَالُ ___ أَنَّ الْمَاءَ يَقِلُّ. = L'article a signalé que l'eau diminuait. > إِلَى / عَلَى / عَنْ
+Q فِي ___ الْكَاتِبَةِ، الصَّمْتُ جَوَابٌ. = De l'avis de l'autrice, le silence est une réponse. > رَأْيِ / رُؤْيَةُ / مِرْآةِ
+Q ___ الْعُلَمَاءُ أَنَّ النَّوْمَ ضَرُورِيٌّ. [أَكَّدَ, présent] = Les scientifiques affirment que le sommeil est nécessaire. > يُؤَكِّدُ / يُؤَكِّدُونَ / تَأْكِيدُ
+Q وَفْقًا ___، نَحْنُ سُعَدَاءُ. [لِـ + التَّقْرِير] = D'après le rapport, nous sommes heureux. > لِلتَّقْرِيرِ / بِالتَّقْرِيرِ / التَّقَارِيرَ
+Q زَعَمَ أَخِي أَنَّ ___ أَكَلَ الْوَاجِبَ. = Mon frère a prétendu que le chien avait mangé le devoir. > الْكَلْبَ / لِلْكَلْبِ / الْكِلَابُ
+##
+رَبَطَ | relier, attacher
+*تَرْبِطُ~تَجْمَعُ* هَذِهِ الْجُمْلَةُ بَيْنَ فِكْرَتَيْنِ لَا تُحِبُّ إِحْدَاهُمَا الْأُخْرَى. | Cette phrase *relie* deux idées qui ne s'aiment pas.
+الْمُقَارَنَة[الْمُقَارَنَات] | la comparaison
+لَا تَنْفَعُ *الْمُقَارَنَةُ* بَيْنَ أَخَوَيْنِ إِلَّا لِبَدْءِ شِجَارٍ. | La *comparaison* entre deux frères ne sert qu'à lancer une dispute.
+التَّشَابُه[التَّشَابُهَات] | la ressemblance
+*التَّشَابُهُ~الشَّبَهُ* بَيْنَ الرَّجُلِ وَكَلْبِهِ أَدْهَشَ حَتَّى الطَّبِيبَ الْبَيْطَرِيَّ. | La *ressemblance* entre l'homme et son chien a surpris même le vétérinaire.
+النَّقِيض | l'opposé, le contraire
+أُخْتِي هِيَ *نَقِيضِي~عَكْسِي* فَهِيَ تُحِبُّ الصَّبَاحَ وَالرِّيَاضَةَ وَالْجَزَرَ. | Ma sœur est mon *opposé* : elle aime le matin, le sport et les carottes.
+مُتَمَاسِكٌ | cohérent, solide
+كَانَتْ حُجَّتُهُ *مُتَمَاسِكَةً~مَنْطِقِيَّةً~مُتَنَاسِقَةً~مُتَّسِقَةً* حَتَّى سَأَلَتْهُ ابْنَتُهُ لِمَاذَا. | Son argument était *cohérent*, jusqu'à ce que sa fille lui demande pourquoi.
+الِانْتِقَال | la transition, le passage
+كَانَ *الِانْتِقَالُ* مِنَ الْمُقَدِّمَةِ إِلَى الْجُزْءِ الْأَوَّلِ مُفَاجِئًا جِدًّا. | La *transition* de l'introduction à la première partie était très brusque.
+الْمَنْطِق | la logique
+لَا مَكَانَ *لِلْمَنْطِقِ* فِي قَلْبِ مُشَجِّعِ كُرَةِ الْقَدَمِ. | Il n'y a pas de place pour la *logique* dans le cœur d'un supporter de football.
+التَّكْرَار | la répétition
+تَجَنَّبِ *التَّكْرَارَ~الْإِعَادَةَ* وَلَا تُكَرِّرْ مَا قُلْتَهُ وَلَا تُكَرِّرْهُ. | Évite la *répétition* : ne répète pas ce que tu as dit et ne le répète pas.
+أَدَاةُ الرَّبْط[أَدَوَاتُ الرَّبْطِ] | le mot de liaison, le connecteur
+يُشْبِهُ النَّصُّ بِلَا *أَدَوَاتِ رَبْطٍ~رَوَابِطَ~كَلِمَاتِ رَبْطٍ* قِطَارًا بِلَا قُضْبَانٍ. | Un texte sans *mots de liaison* ressemble à un train sans rails.
+التَّبَايُن[التَّبَايُنَات] | le contraste
+يَلْفِتُ النَّظَرَ *التَّبَايُنُ~التَّنَاقُضُ~التَّضَادُّ* بَيْنَ لُطْفِ كَلَامِهِ وَقَسْوَةِ عَيْنَيْهِ. | Le *contraste* entre la douceur de ses paroles et la dureté de ses yeux attire l'attention.
+### Tandis que, or : فِي حِينِ أَنَّ
+Ces expressions mettent deux faits face à face dans une même phrase ou dans deux phrases de suite.
+T| tandis que, alors que | **فِي حِينِ أَنَّ**, **بَيْنَمَا**
+T| contrairement à | **عَلَى عَكْسِ**, **خِلَافًا لِـ**
+T| d'une part… d'autre part | **مِنْ جِهَةٍ**… **وَمِنْ جِهَةٍ أُخْرَى**
+T| de même que | **كَمَا أَنَّ** ; ainsi, de même : **كَذَلِكَ**
+T| non seulement… mais aussi | **لَيْسَ**… **فَقَطْ، بَلْ**… **أَيْضًا**
+! فِي حِينِ **أَنَّ** + nom à l'accusatif ; بَيْنَمَا + phrase normale (nom au nominatif ou verbe).
+E يَنَامُ الْأَوَّلُ بَاكِرًا *فِي حِينِ أَنَّ* الثَّانِيَ يَعِيشُ لَيْلًا. = Le premier se couche tôt, tandis que le second vit la nuit.
+E *عَلَى عَكْسِ* أَخِيهِ، لَا يَتَكَلَّمُ سَلِيمٌ إِلَّا عِنْدَ الضَّرُورَةِ. = Contrairement à son frère, Salim ne parle qu'en cas de nécessité.
+E *لَيْسَ* الْكِتَابُ طَوِيلًا *فَقَطْ، بَلْ* هُوَ مُمِلٌّ *أَيْضًا*. = Le livre n'est pas seulement long, il est aussi ennuyeux.
+Q أُحِبُّ الشِّتَاءَ فِي حِينِ ___ زَوْجَتِي تُحِبُّ الصَّيْفَ. = J'aime l'hiver, tandis que ma femme aime l'été. > أَنَّ / لِأَنَّ / الَّتِي
+Q مِنْ جِهَةٍ هُوَ رَخِيصٌ، وَمِنْ جِهَةٍ ___ هُوَ بَعِيدٌ. [آخَر] = D'une part il est bon marché, d'autre part il est loin. > أُخْرَى / آخَرَ / أَخِيرَةٍ
+Q عَلَى ___ أَبِي، أَخَافُ مِنَ الطَّائِرَةِ. [contrairement à] = Contrairement à mon père, j'ai peur de l'avion. > عَكْسِ~خِلَافِ / مِثْلِ / بُعْدِ
+Q كَانَتْ تَقْرَأُ ___ كَانَ هُوَ يَطْبُخُ. [tandis que] = Elle lisait tandis que lui cuisinait. > بَيْنَمَا~فِي حِينِ~فِيمَا / بَعْدَ / لِكَيْ
+Q لَيْسَ ذَكِيًّا فَقَطْ، ___ هُوَ لَطِيفٌ أَيْضًا. [mais] = Il n'est pas seulement intelligent, il est aussi gentil. > بَلْ / أَمْ / لِأَنَّ
+Q فِي حِينِ أَنَّ ___ نَائِمُونَ. [الْجَار, pluriel] = Tandis que les voisins dorment. > الْجِيرَانَ / جَارًا / لِلْجِيرَانِ
+Q الْفُنْدُقُ نَظِيفٌ، كَمَا ___ قَرِيبٌ. [أَنَّ + lui] = L'hôtel est propre, et de plus il est proche. > أَنَّهُ / أَنَّهَا / لَهُ
+Q خِلَافًا ___، لَمْ يَنْزِلِ الْمَطَرُ. [لِـ + التَّوَقُّعَات] = Contrairement aux prévisions, il n'a pas plu. > لِلتَّوَقُّعَاتِ / بِالتَّوَقُّعَاتِ / التَّوَقُّعُ
+##
+الْخُلَاصَة | la synthèse, l'essentiel
+*الْخُلَاصَةُ* أَنَّنَا نَحْتَاجُ إِلَى بَعْضِنَا أَكْثَرَ مِمَّا نَظُنُّ. | *En résumé*, nous avons besoin les uns des autres plus que nous ne le croyons.
+اِسْتَخْلَصَ | tirer, dégager (une conclusion)
+*اِسْتَخْلَصْتُ~أَخَذْتُ~تَعَلَّمْتُ* دَرْسًا وَاحِدًا مِنَ الرِّحْلَةِ: لَا تَثِقْ بِالْخَرَائِطِ الْقَدِيمَةِ. | J'ai *tiré* une seule leçon du voyage : ne pas se fier aux vieilles cartes.
+الْمَوْضُوعِيَّة | l'objectivité
+تَحَدَّثَ عَنْ طَبْخِ أُمِّهِ بِكُلِّ *مَوْضُوعِيَّةٍ* وَنَامَ جَائِعًا. | Il a parlé de la cuisine de sa mère en toute *objectivité* et s'est couché le ventre vide.
+مُتَحَيِّزٌ | partial, de parti pris
+لَسْتُ *مُتَحَيِّزًا~مُنْحَازًا* لَكِنَّ ابْنَتِي أَذْكَى طِفْلَةٍ فِي الْعَالَمِ. | Je ne suis pas *partial*, mais ma fille est l'enfant la plus intelligente du monde.
+قَيَّمَ | évaluer
+*قَيَّمَ* الزَّبُونُ الْمَطْعَمَ بِنَجْمَةٍ وَاحِدَةٍ لِأَنَّ الْحَسَاءَ كَانَ سَاخِنًا. | Le client a *noté* le restaurant d'une seule étoile parce que la soupe était chaude.
+إِجْمَالًا | globalement, dans l'ensemble
+كَانَتِ السَّنَةُ *إِجْمَالًا~عُمُومًا~بِشَكْلٍ عَامٍّ~عَلَى الْعُمُومِ~فِي الْمُجْمَلِ~بِصِفَةٍ عَامَّةٍ* جَيِّدَةً إِذَا نَسِينَا الْفَيَضَانَ. | *Dans l'ensemble*, l'année a été bonne, si l'on oublie l'inondation.
+O كَانَتِ السَّنَةُ جَيِّدَةً إِجْمَالًا إِذَا نَسِينَا الْفَيَضَانَ.
+O كَانَتِ إِجْمَالًا السَّنَةُ جَيِّدَةً إِذَا نَسِينَا الْفَيَضَانَ.
+الْقَنَاعَة[الْقَنَاعَات] | la conviction
+خَرَجْتُ مِنَ النِّقَاشِ *بِالْقَنَاعَةِ* نَفْسِهَا وَبِصَدِيقٍ أَقَلَّ. | Je suis sorti du débat avec la même *conviction* et un ami de moins.
+بَرْهَنَ عَلَى | démontrer
+*بَرْهَنَتِ* التِّلْمِيذَةُ عَلَى أَنَّ الْمُعَلِّمَ أَخْطَأَ فِي الْحِسَابِ. | L'élève a *démontré* que le maître s'était trompé dans son calcul.
+الْمُحَصِّلَة | le résultat final
+فِي *الْمُحَصِّلَةِ~النِّهَايَةِ~نِهَايَةِ الْمَطَافِ~آخِرِ الْمَطَافِ* رَبِحْنَا يُورُو وَاحِدًا بَعْدَ سَنَةٍ مِنَ الْعَمَلِ. | Au *bout du compte*, nous avons gagné un euro après un an de travail.
+الْخِتَام | la clôture, la fin
+فِي *خِتَامِ~نِهَايَةِ~آخِرِ* الْمُسْتَوَى تَسْتَطِيعُونَ أَنْ تَفْهَمُوا حَتَّى نُكَتَ جَدِّي. | À la *fin* de ce niveau, vous pouvez comprendre même les blagues de mon grand-père.
+### Bilan : les liens d'un bon texte
+Dans un texte, chaque mot de liaison a un rôle. En voici les familles.
+T| Annoncer | **فِي الْبِدَايَةِ**, **أَوَّلًا**
+T| Ajouter | **كَمَا أَنَّ**, **بِالْإِضَافَةِ إِلَى ذَلِكَ**
+T| Opposer | **لَكِنْ**, **وَمَعَ ذَلِكَ**, **فِي حِينِ أَنَّ**
+T| Expliquer | **لِأَنَّ**, **بِسَبَبِ**, **نَظَرًا لِـ**
+T| Conclure | **وَبِالتَّالِي**, **لِذَلِكَ**, **فِي الْخِتَامِ**
+T| Donner son avis | **أَرَى أَنَّ**, **فِي رَأْيِي**, **يَبْدُو لِي أَنَّ**
+! أَنَّ, لِأَنَّ, كَأَنَّ, لَكِنَّ, لَيْتَ veulent un **nom à l'accusatif ou un pronom**, jamais un verbe juste après. لَكِنْ, sans chadda, accepte tout.
+E السَّفَرُ مُتْعِبٌ، *وَمَعَ ذَلِكَ* نَشْتَرِي التَّذَاكِرَ كُلَّ صَيْفٍ. = Voyager est fatigant ; malgré cela, nous achetons des billets chaque été.
+E *بِالْإِضَافَةِ إِلَى* الْعَرَبِيَّةِ، تَتَكَلَّمُ جَارَتِي مَعَ النَّبَاتَاتِ بِالْفَرَنْسِيَّةِ. = En plus de l'arabe, ma voisine parle français à ses plantes.
+E *يَبْدُو لِي أَنَّ* السَّعَادَةَ أَبْسَطُ مِمَّا يَقُولُهُ الْفَلَاسِفَةُ. = Il me semble que le bonheur est plus simple que ce que disent les philosophes.
+Q الْبَيْتُ صَغِيرٌ، وَمَعَ ___ نُحِبُّهُ. [malgré cela] = La maison est petite, et pourtant nous l'aimons. > ذَلِكَ~هَذَا / تِلْكَ / هُنَاكَ
+Q بِالْإِضَافَةِ ___ ذَلِكَ، الطَّعَامُ لَذِيذٌ. = De plus, la nourriture est délicieuse. > إِلَى / عَلَى / مِنْ
+Q أَرَى ___ عَلَى حَقٍّ. [أَنَّ + tu, homme] = Je trouve que tu as raison. > أَنَّكَ / أَنَّهُ / أَنْتَ
+Q فِي ___، أَشْكُرُكُمْ جَمِيعًا. [clôture] = Pour finir, je vous remercie tous. > الْخِتَامِ~النِّهَايَةِ / الْخَاتَمِ / الْخَتْمِ
+Q يَبْدُو ___ أَنَّ الْمَطَرَ سَيَنْزِلُ. [لِـ + moi] = Il me semble qu'il va pleuvoir. > لِي / مِنِّي / بِي
+Q لَمْ نَخْرُجْ ___ الْعَاصِفَةِ. [cause] = Nous ne sommes pas sortis à cause de la tempête. > بِسَبَبِ~نَتِيجَةَ~جَرَّاءَ~مِنْ جَرَّاءِ / بِفَضْلِ / لِأَنَّ
+Q أَنْهَيْنَا الْعَمَلَ، ___ نَسْتَطِيعُ أَنْ نَرْتَاحَ. [par conséquent] = Nous avons fini le travail, nous pouvons donc nous reposer. > وَبِالتَّالِي~لِذَلِكَ~إِذَنْ~لِذَا~وَلِذَلِكَ~وَلِذَا~إِذًا / وَمَعَ ذَلِكَ / كَأَنَّ
+Q ___ رَأْيِي، هَذَا أَجْمَلُ دَرْسٍ. = À mon avis, c'est la plus belle leçon. > فِي~حَسَبَ / عَلَى / مِنْ

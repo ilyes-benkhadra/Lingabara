@@ -1,0 +1,214 @@
+##
+la réservation | the booking
+J'ai une *réservation* pour deux nuits. | I have a *booking* for two nights.
+O J'ai pour deux nuits une réservation.
+les bagages[masculine plural] | the luggage
+Vos *bagages* sont trop lourds. | Your *luggage* is too heavy.
+le sac à dos | the backpack
+Elle voyage avec un petit *sac à dos*. | She travels with a small *backpack*.
+la carte d'identité | the identity card
+Vous avez votre *carte d'identité~pièce d'identité* ? | Do you have your *identity card*?
+la frontière | the border
+Nous avons passé la *frontière* de nuit. | We crossed the *border* at night.
+O Nous avons passé de nuit la frontière.
+la douane | customs
+On a attendu une heure à la *douane*. | We waited an hour at *customs*.
+O On a attendu à la douane une heure.
+l'assurance[feminine] | the insurance
+Avez-vous une *assurance* pour ce voyage ? | Do you have *insurance* for this trip?
+annuler | to cancel
+J'ai dû *annuler* mon voyage. | I had to *cancel* my trip.
+le vol | the flight
+Notre *vol~avion* part à six heures. | Our *flight* leaves at six o'clock.
+faire sa valise | to pack
+Tu dois *faire ta valise~faire tes valises~faire tes bagages~préparer ta valise~préparer tes bagages~préparer tes valises~boucler ta valise~faire ton sac* ce soir. | You have to *pack* this evening.
+O Tu dois ce soir faire ta valise.
+### Making the past participle agree
+With **être**, the past participle agrees with the subject. With **avoir**, it doesn't change after the subject.
+T| être | elle est partie | ils sont partis | elles sont parties
+T| avoir | elle a mangé | ils ont mangé | elles ont mangé
+T| avoir + object before | les valises que j'ai faites
+T| la, les before | Ma clé ? Je l'ai perdue.
+! With *avoir*, agree only when the object comes **before** the verb: "la chambre que j'ai réserv**ée**".
+E Ma sœur est *partie* hier matin. = My sister left yesterday morning.
+E Nos bagages sont *arrivés* en retard. = Our luggage arrived late.
+E La valise ? Je l'ai *mise* dans la voiture. = The suitcase? I put it in the car.
+Q Les filles sont ___ à la gare. [aller] = The girls went to the station. > allées / allés / allé
+Q Mon frère et moi sommes ___ à midi. [arriver] = My brother and I arrived at noon. > arrivés / arrivé / arrivées
+Q Elle a ___ son passeport. [oublier] = She forgot her passport. > oublié / oubliée / oubliés
+Q Marie est ___ dans l'avion. [monter] = Marie got on the plane. > montée / monté / monter
+Q Tes clés ? Je les ai ___ ! [trouver] = Your keys? I found them! > trouvées / trouvé / trouvés
+Q Ils ont ___ leur vol. [annuler] = They cancelled their flight. > annulé / annulés / annuler
+Q La chambre que nous avons ___ est petite. [réserver] = The room we booked is small. > réservée / réservé / réservés
+Q Mes parents sont ___ de voyage. [rentrer] = My parents are back from their trip. > rentrés / rentré / rentrées
+##
+le trajet | the journey
+Le *trajet~voyage~parcours* dure environ trois heures. | The *journey* takes about three hours.
+O Le trajet dure trois heures environ.
+le passager | the passenger
+Les *passagers~voyageurs* attendent sur le quai. | The *passengers* are waiting on the platform.
+le siège | the seat
+Je voudrais un *siège* côté fenêtre. | I'd like a window *seat*.
+la correspondance | the connection
+Nous avons une *correspondance* à Lyon. | We have a *connection* in Lyon.
+O Nous avons à Lyon une correspondance.
+rater le train~manquer le train | to miss the train
+Dépêche-toi, on va *rater le train~manquer le train~louper le train* ! | Hurry up, we're going to *miss the train*!
+atterrir | to land
+L'avion va *atterrir~se poser* dans dix minutes. | The plane is going to *land* in ten minutes.
+décoller | to take off
+On ne peut pas *décoller* avec cette neige. | We can't *take off* in this snow.
+la route | the road
+Cette *route* va jusqu'à la plage. | This *road* goes to the beach.
+l'autoroute[feminine] | the motorway
+Il y a un accident sur l'*autoroute*. | There's an accident on the *motorway*.
+O Il y a sur l'autoroute un accident.
+l'essence[feminine] | the petrol
+Il faut acheter de l'*essence*. | We need to buy *petrol*.
+### Je me suis levé: reflexive verbs in the past
+Reflexive verbs always take **être** in the perfect tense.
+T| je me suis levé(e) | nous nous sommes levé(e)s
+T| tu t'es levé(e) | vous vous êtes levé(e)(s)
+T| il s'est levé, elle s'est levée | ils se sont levés
+T| negative | je ne me suis pas levé(e)
+! The pronoun stays right in front of **être**: "ils **se sont** trompés".
+E Nous *nous sommes perdus* dans la ville. = We got lost in the town.
+E Elle *s'est endormie* dans le bus. = She fell asleep on the bus.
+E Je ne *me suis* pas *réveillé* à temps. = I didn't wake up in time.
+Q Je me ___ trompé de train. [être] = I got the wrong train. > suis / ai / est
+Q Ils se ___ arrêtés à la frontière. [être] = They stopped at the border. > sont / ont / est
+Q Le bus ___ arrêté devant l'hôtel. [s'arrêter] = The bus stopped in front of the hotel. > s'est / se / est
+Q Vous vous ___ bien reposés ? [être] = Did you have a good rest? > êtes / avez / sont
+Q Ma mère s'est ___ à cinq heures. [lever] = My mother got up at five. > levée / levé / lever
+Q Tu ___ es amusé pendant le voyage ? [se] = Did you have fun on the trip? > t' / te / s'
+Q On ne s'est ___ reposés. [negative] = We didn't rest. > pas / ne / non
+Q Nous ___ sommes couchés tard. [se] = We went to bed late. > nous / se / vous
+##
+la réception | the reception
+Laissez votre clé à la *réception*. | Leave your key at *reception*.
+O Laissez à la réception votre clé.
+la chambre double | the double room
+Nous voudrions une *chambre double~chambre pour deux~chambre pour deux personnes* avec balcon. | We'd like a *double room* with a balcony.
+petit déjeuner compris | breakfast included
+C'est quatre-vingts euros, *petit déjeuner compris~petit déjeuner inclus*. | It's eighty euros, *breakfast included*.
+le séjour | the stay
+Notre *séjour* était trop court. | Our *stay* was too short.
+l'oreiller[masculine] | the pillow
+Je peux avoir un autre *oreiller* ? | Can I have another *pillow*?
+la couverture | the blanket
+La *couverture* est dans l'armoire. | The *blanket* is in the wardrobe.
+la serviette | the towel
+Les *serviettes* propres sont dans la salle de bains. | The clean *towels* are in the bathroom.
+le drap | the sheet
+On change les *draps* tous les jours. | They change the *sheets* every day.
+O On change tous les jours les draps.
+la piscine | the swimming pool
+L'hôtel a une grande *piscine*. | The hotel has a big *swimming pool*.
+la clé magnétique | the key card
+Ma *clé magnétique~carte magnétique~carte-clé~clé électronique* ne marche pas. | My *key card* doesn't work.
+### Y: there
+**Y** replaces a place that has already been mentioned (à, dans, chez, sur… + place). It goes before the verb.
+T| Tu vas à Nice ? – Oui, j'y vais. | Yes, I'm going (there).
+T| Il est chez lui ? – Non, il n'y est pas. | No, he isn't (there).
+T| On y va ! | Let's go!
+T| Tu y es allé ? | Did you go there?
+T| infinitive | Je veux y retourner. | I want to go back there.
+! English often drops "there", but French needs **y**: "Tu vas à la piscine ? – Oui, j'**y** vais".
+E J'aime cet hôtel, j'*y* vais chaque été. = I like this hotel, I go there every summer.
+E Va à la réception, tu *y* trouveras un plan. = Go to reception, you'll find a map there.
+E Nous *y* sommes restés une semaine. = We stayed there for a week.
+Q Tu connais Marseille ? – Oui, j'___ habite. [à Marseille] = Do you know Marseille? – Yes, I live there. > y / en / la
+Q La plage est belle, on ___ va souvent. [à la plage] = The beach is beautiful, we often go there. > y / la / lui
+Q Le restaurant ? Je n'___ suis jamais allé. [au restaurant] = The restaurant? I've never been there. > y / en / le
+Q Allons-___ ! [there] = Let's go! > y / en / là
+Q Le musée ? Je veux ___ aller demain. [au musée] = The museum? I want to go there tomorrow. > y / le / en
+Q Cette chambre est belle, je ___ prends. [la chambre] = This room is lovely, I'll take it. > la / y / en
+Q Elle est à Rome et elle ___ reste trois jours. [à Rome] = She's in Rome and she's staying there for three days. > y / en / la
+Q Des serviettes ? Il y ___ a dans l'armoire. [des serviettes] = Towels? There are some in the wardrobe. > en / y / les
+##
+le château[les châteaux] | the castle
+Le *château* est sur la colline. | The *castle* is on the hill.
+l'église[feminine] | the church
+Nous avons visité une petite *église*. | We visited a small *church*.
+la place | the square
+Il y a un marché sur la *place*. | There's a market on the *square*.
+O Il y a sur la place un marché.
+le guide | the guide
+Notre *guide* parlait très bien anglais. | Our *guide* spoke very good English.
+O Notre guide parlait anglais très bien.
+le monument | the monument
+Ce *monument* a cinq cents ans. | This *monument* is five hundred years old.
+le lac | the lake
+On peut faire du bateau sur le *lac*. | You can go boating on the *lake*.
+la tour | the tower
+Du haut de la *tour*, on voit la mer. | From the top of the *tower*, you can see the sea.
+la mosquée | the mosque
+La *mosquée* a une belle porte bleue. | The *mosque* has a beautiful blue door.
+célèbre~connu | famous
+C'est le pont le plus *célèbre~connu~réputé~fameux* de Paris. | It's the most *famous* bridge in Paris.
+le paysage | the landscape
+Le *paysage* est magnifique en automne. | The *landscape* is beautiful in autumn.
+O Le paysage en automne est magnifique.
+### Pendant, pour, en, dans: how long?
+T| pendant | for, during (how long it lasts) | J'ai marché pendant deux heures.
+T| pour | for (planned) | Je pars pour une semaine.
+T| en | in (time needed) | On visite la ville en un jour.
+T| dans | in (from now) | Le train part dans cinq minutes.
+T| depuis | for, since (still true) | Je suis ici depuis lundi.
+! **En** une heure = it takes an hour. **Dans** une heure = an hour from now.
+E Nous avons attendu *pendant* une heure. = We waited for an hour.
+E J'ai fait le trajet *en* dix minutes. = I did the journey in ten minutes.
+O J'ai fait en dix minutes le trajet.
+E Le guide arrive *dans* un quart d'heure. = The guide arrives in a quarter of an hour.
+Q Le musée ferme ___ dix minutes, dépêchez-vous ! [from now] = The museum closes in ten minutes, hurry up! > dans / en / pendant
+Q On a visité le château ___ deux heures. [duration] = We visited the castle for two hours. > pendant~durant / dans / depuis
+Q Elle habite à Tours ___ dix ans. [still true] = She has lived in Tours for ten years. > depuis / pendant / en
+Q Il a lu ce livre ___ une nuit. [time needed] = He read this book in one night. > en / dans / pour
+Q Demain, nous partons ___ trois semaines. [planned] = Tomorrow we're leaving for three weeks. > pour / depuis / en
+Q Je t'appelle ___ une heure. [from now] = I'll call you in an hour. > dans / en / depuis
+Q Il a plu ___ toute la visite. [during] = It rained during the whole visit. > pendant~durant / dans / pour
+Q J'apprends le français ___ janvier. [still true] = I've been learning French since January. > depuis / pendant / dans
+##
+l'aventure[feminine] | the adventure
+Ce voyage était une vraie *aventure*. | This trip was a real *adventure*.
+le désert | the desert
+Il fait très froid la nuit dans le *désert*. | It's very cold at night in the *desert*.
+le danger | the danger
+Il n'y a aucun *danger~risque* ici. | There is no *danger* here.
+O Il n'y a ici aucun danger.
+la chance | luck
+Nous avons eu beaucoup de *chance~veine~pot*. | We had a lot of *luck*.
+heureusement | luckily
+*Heureusement~Par chance~Par bonheur*, personne n'était dans la voiture. | *Luckily*, nobody was in the car.
+malheureusement | unfortunately
+*Malheureusement~Hélas~Par malheur*, il a plu tous les jours. | *Unfortunately*, it rained every day.
+O Malheureusement, tous les jours il a plu.
+durer | to last
+Le voyage a *duré~pris* deux mois. | The trip *lasted* two months.
+l'excursion[feminine] | the excursion
+L'*excursion* commence à huit heures. | The *excursion* starts at eight.
+découvrir[découvert] | to discover
+J'ai envie de *découvrir* cette île. | I feel like *discovering* this island.
+inoubliable | unforgettable
+C'était un moment *inoubliable~mémorable*. | It was an *unforgettable* moment.
+O C'était un inoubliable moment.
+### Monter, descendre, sortir, passer: être or avoir?
+These verbs normally take **être**. With a **direct object**, they take **avoir** and change meaning.
+T| Je suis monté. | I went up.
+T| J'ai monté la valise. | I took the suitcase up.
+T| Je suis descendu. / J'ai descendu les sacs. | I went down. / I took the bags down.
+T| Je suis sorti. / J'ai sorti le chien. | I went out. / I took the dog out.
+T| Je suis passé. / J'ai passé une bonne journée. | I dropped by. / I had a good day.
+! Look for the object: "monté **quoi** ?" If there is an answer, use *avoir*.
+E Nous *avons passé* une semaine en Corse. = We spent a week in Corsica.
+O Nous avons passé en Corse une semaine.
+E Il *est sorti* sans son manteau. = He went out without his coat.
+E Tu *as sorti* les passeports ? = Have you got the passports out?
+Q Elle ___ montée en haut de la tour. [être, avoir] = She went up to the top of the tower. > est / a / ont
+Q Nous ___ passé de bonnes vacances. [être, avoir] = We had a good holiday. > avons / sommes / étions
+Q J'___ descendu les bagages. [être, avoir] = I took the luggage down. > ai / suis / es
+Q Ils ___ descendus à la plage. [être, avoir] = They went down to the beach. > sont / ont / a
+Q Tu ___ sorti la voiture du garage ? [être, avoir] = Did you get the car out of the garage? > as / es / est
+Q Le guide ___ sorti à midi. [être, avoir] = The guide went out at noon. > est / a / ai
+Q Mon oncle ___ passé à la maison hier. [être, avoir] = My uncle dropped by the house yesterday. > est / a / as
+Q On ___ monté la tente sous la pluie. [être, avoir] = We put up the tent in the rain. > a / est / sont

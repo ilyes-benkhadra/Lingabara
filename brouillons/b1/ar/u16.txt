@@ -1,0 +1,221 @@
+##
+الْمُرْسِل[الْمُرْسِلُونَ] | l'expéditeur
+يُكْتَبُ اسْمُ *الْمُرْسِلِ* وَعُنْوَانُهُ فِي أَعْلَى الصَّفْحَةِ أَوْ عَلَى ظَهْرِ الظَّرْفِ. | On écrit le nom et l'adresse de l'*expéditeur* en haut de la page ou au dos de l'enveloppe.
+الصِّيغَة[الصِّيَغ] | la formule, la tournure
+لَا أَعْرِفُ أَيَّ *صِيغَةٍ~عِبَارَةٍ* أَسْتَعْمِلُ حِينَ أَكْتُبُ إِلَى وَزِيرَةٍ. | Je ne sais pas quelle *formule* employer quand j'écris à une ministre.
+الْمُقَدِّمَة[الْمُقَدِّمَات] | l'introduction
+كَانَتِ *الْمُقَدِّمَةُ* طَوِيلَةً جِدًّا فَلَمْ يَقْرَأْ أَحَدٌ بَقِيَّةَ الرِّسَالَةِ. | L'*introduction* était si longue que personne n'a lu le reste de la lettre.
+الْخَاتِمَة | la conclusion (d'un texte)
+اُشْكُرِ الْقَارِئَ فِي *الْخَاتِمَةِ~النِّهَايَةِ~الْخِتَامِ* ثُمَّ وَقِّعْ تَحْتَ اسْمِكَ. | Remercie le lecteur dans la *conclusion*, puis signe sous ton nom.
+الْهَامِش[الْهَوَامِش] | la marge
+كَتَبَتِ الْمُعَلِّمَةُ فِي *الْهَامِشِ~الْحَاشِيَةِ* بِالْأَحْمَرِ أَنَّ خَطِّي لَا يُقْرَأُ. | La maîtresse a écrit en rouge dans la *marge* que mon écriture était illisible.
+السَّطْر[السُّطُور] | la ligne (d'un texte)
+وَصَلَتْنِي مِنْ أَخِي رِسَالَةٌ مِنْ *سَطْرَيْنِ* بَعْدَ سَنَةٍ مِنَ الصَّمْتِ. | J'ai reçu de mon frère une lettre de deux *lignes* après un an de silence.
+الْأُسْلُوب[الْأَسَالِيب] | le style
+*أُسْلُوبُ* هَذَا الْخِطَابِ بَارِدٌ كَأَنَّ حَاسُوبًا كَتَبَهُ. | Le *style* de cette lettre est froid, comme si un ordinateur l'avait écrite.
+الْمَضْمُون | le contenu
+الْوَرَقُ جَمِيلٌ لَكِنَّ *مَضْمُونَ~مُحْتَوَى~فَحْوَى* الرِّسَالَةِ لَا يَسُرُّ أَحَدًا. | Le papier est beau, mais le *contenu* de la lettre ne fait plaisir à personne.
+خَالِصٌ | sincère, pur
+أَرْسِلْ إِلَى وَالِدَيْكَ *خَالِصَ~صَادِقَ~جَزِيلَ* شُكْرِي عَلَى هَذِهِ الْأُمْسِيَّةِ. | Transmets à tes parents mes *sincères* remerciements pour cette soirée.
+أَدْنَاهُ | ci-dessous
+تَجِدُونَ *أَدْنَاهُ~فِي الْأَسْفَلِ~أَسْفَلَهُ~فِيمَا يَلِي* رَقْمَ هَاتِفِي وَالسَّاعَاتِ الَّتِي أَكُونُ فِيهَا فِي الْمَنْزِلِ. | Vous trouverez *ci-dessous* mon numéro de téléphone et les heures où je suis chez moi.
+### Ouvrir et fermer une lettre
+Une lettre officielle suit un ordre fixe : l'adresse, le salut, l'objet, puis la formule finale.
+T| Monsieur le Directeur, | **السَّيِّدُ الْمُدِيرُ الْمُحْتَرَمُ**، | السَّيِّدَةُ الْمُدِيرَةُ الْمُحْتَرَمَةُ
+T| Salutation d'ouverture | **تَحِيَّةً طَيِّبَةً وَبَعْدُ**،
+T| Je vous écris pour… | **أَكْتُبُ إِلَيْكُمْ** + لِـ, بِشَأْنِ
+T| Cordialement | **مَعَ خَالِصِ التَّحِيَّاتِ**
+T| Veuillez agréer… | **وَتَفَضَّلُوا بِقَبُولِ فَائِقِ الِاحْتِرَامِ**
+Dans une lettre officielle, on dit **كُمْ** (vous) même à une seule personne.
+! تَحِيَّةً طَيِّبَةً est à l'accusatif : on sous-entend « je vous adresse ». بَعْدُ finit ici par **-u**.
+E السَّيِّدَةُ الْمُدِيرَةُ *الْمُحْتَرَمَةُ*، *تَحِيَّةً طَيِّبَةً وَبَعْدُ*، = Madame la Directrice, je vous adresse mes salutations les meilleures.
+E *أَكْتُبُ إِلَيْكُمْ* لِأَسْأَلَكُمْ عَنْ مَوَاعِيدِ دُرُوسِ الْمُوسِيقَى لِلْكِبَارِ. = Je vous écris pour vous demander les horaires des cours de musique pour adultes.
+E شُكْرًا لَكُمْ عَلَى وَقْتِكُمْ، *وَتَفَضَّلُوا بِقَبُولِ فَائِقِ الِاحْتِرَامِ*. = Merci pour votre temps ; veuillez agréer l'expression de ma haute considération.
+Q تَحِيَّةً ___ وَبَعْدُ، [طَيِّب] = Je vous adresse mes salutations les meilleures. > طَيِّبَةً / طَيِّبٌ / الطَّيِّبِينَ
+Q السَّيِّدُ الْوَزِيرُ ___، [مُحْتَرَم] = Monsieur le Ministre, > الْمُحْتَرَمُ / الْمُحْتَرَمَةُ / مُحْتَرَمِينَ
+Q أَكْتُبُ ___ لِأَطْلُبَ مَوْعِدًا. [إِلَى + vous] = Je vous écris pour demander un rendez-vous. > إِلَيْكُمْ / لَكُمْ / عَلَيْكُمْ
+Q مَعَ خَالِصِ ___. [تَحِيَّة, pluriel] = Avec mes sincères salutations. > التَّحِيَّاتِ~تَحِيَّاتِي / التَّحِيَّةُ / حَيَاتِي
+Q وَتَفَضَّلُوا ___ فَائِقِ الِاحْتِرَامِ. = Veuillez agréer l'expression de ma haute considération. > بِقَبُولِ / بِقِبَلِ / لِقَابِلِ
+Q السَّيِّدَةُ ___ الْمُحْتَرَمَةُ، [مُدِير] = Madame la Directrice, > الْمُدِيرَةُ / الْمُدِيرُ / الْإِدَارَةُ
+Q أَشْكُرُكُمْ ___ اهْتِمَامِكُمْ بِطَلَبِي. = Je vous remercie de l'intérêt porté à ma demande. > عَلَى / إِلَى / مِنِ
+Q أَكْتُبُ إِلَيْكُمْ ___ عَنْ رَأْيِي. [عَبَّرَ, pour que je] = Je vous écris pour exprimer mon avis. > لِأُعَبِّرَ / لِيُعَبِّرَ / عَبَّرْتُ
+##
+الْخَتْم[الْأَخْتَام] | le cachet, le tampon
+رَفَضُوا الْوَرَقَةَ لِأَنَّ *الْخَتْمَ* كَانَ أَزْرَقَ لَا أَحْمَرَ. | Ils ont refusé le papier parce que le *cachet* était bleu et non rouge.
+الْقُنْصُلِيَّة[الْقُنْصُلِيَّات] | le consulat
+تَفْتَحُ *الْقُنْصُلِيَّةُ* أَبْوَابَهَا سَاعَتَيْنِ فَقَطْ كُلَّ صَبَاحٍ. | Le *consulat* n'ouvre ses portes que deux heures chaque matin.
+O تَفْتَحُ الْقُنْصُلِيَّةُ أَبْوَابَهَا كُلَّ صَبَاحٍ سَاعَتَيْنِ فَقَطْ.
+O تَفْتَحُ الْقُنْصُلِيَّةُ أَبْوَابَهَا فَقَطْ سَاعَتَيْنِ كُلَّ صَبَاحٍ.
+O تَفْتَحُ الْقُنْصُلِيَّةُ أَبْوَابَهَا كُلَّ صَبَاحٍ فَقَطْ سَاعَتَيْنِ.
+O تَفْتَحُ الْقُنْصُلِيَّةُ كُلَّ صَبَاحٍ أَبْوَابَهَا سَاعَتَيْنِ فَقَطْ.
+شَهَادَةُ الْمِيلَاد[شَهَادَاتُ الْمِيلَادِ] | l'acte de naissance
+فِي *شَهَادَةِ مِيلَادِ~شَهَادَةِ وِلَادَةِ~عَقْدِ مِيلَادِ* جَدِّي تَارِيخٌ لَمْ يُصَدِّقْهُ هُوَ أَبَدًا. | Sur l'*acte de naissance* de mon grand-père figure une date à laquelle lui-même n'a jamais cru.
+اِسْتَخْرَجَ | se faire délivrer, extraire
+يَجِبُ أَنْ *تَسْتَخْرِجَ~تَسْتَصْدِرَ* جَوَازَ سَفَرٍ جَدِيدًا قَبْلَ الصَّيْفِ. | Tu dois *te faire délivrer* un nouveau passeport avant l'été.
+جَدَّدَ | renouveler
+نَسِيتُ أَنْ *أُجَدِّدَ* بِطَاقَةَ الْمَكْتَبَةِ وَعِنْدِي سَبْعَةُ كُتُبٍ. | J'ai oublié de *renouveler* ma carte de bibliothèque et j'ai sept livres chez moi.
+السِّجِلّ[السِّجِلَّات] | le registre
+بَحَثَ الْمُوَظَّفُ عَنِ اسْمِي فِي ثَلَاثَةِ *سِجِلَّاتٍ~دَفَاتِرَ* قَدِيمَةٍ. | L'employé a cherché mon nom dans trois vieux *registres*.
+صَدَّقَ عَلَى | certifier, valider
+يَجِبُ أَنْ *تُصَدِّقَ~تُصَادِقَ* الْبَلَدِيَّةُ عَلَى كُلِّ صُورَةٍ مِنَ الْوَثِيقَةِ. | La mairie doit *certifier* chaque copie du document.
+نِيَابَةً عَنْ | au nom de, à la place de
+وَقَّعَتْ أُخْتِي *نِيَابَةً عَنْ~بِاسْمِ~بِالنِّيَابَةِ عَنْ~بَدَلًا مِنْ~بَدَلَ* أَبِي لِأَنَّهُ كَانَ فِي الْمُسْتَشْفَى. | Ma sœur a signé *au nom de* mon père parce qu'il était à l'hôpital.
+الْمُتَرْجِمُ الْمُحَلَّف[الْمُتَرْجِمُونَ الْمُحَلَّفُونَ] | le traducteur assermenté
+لَا تَقْبَلُ الْإِدَارَةُ إِلَّا تَرْجَمَةً مِنْ *مُتَرْجِمٍ مُحَلَّفٍ~مُتَرْجِمٍ مُعْتَمَدٍ*. | L'administration n'accepte qu'une traduction faite par un *traducteur assermenté*.
+الصَّلَاحِيَة | la validité
+تَنْتَهِي *صَلَاحِيَةُ~مُدَّةُ صَلَاحِيَّةِ* جَوَازِي يَوْمَ السَّفَرِ نَفْسَهُ. | La *validité* de mon passeport se termine le jour même du voyage.
+O تَنْتَهِي يَوْمَ السَّفَرِ نَفْسَهُ صَلَاحِيَةُ جَوَازِي.
+### Je vous serais reconnaissant : أَكُونُ شَاكِرًا
+Une demande très polie se présente comme une hypothèse : « je serais reconnaissant si… ».
+T| Je vous serais reconnaissant de | **أَكُونُ شَاكِرًا لَكُمْ لَوْ** + passé | …لَوْ أَرْسَلْتُمْ لِي
+T| Une femme dit | أَكُونُ **شَاكِرَةً** لَكُمْ لَوْ…
+T| Je vous prie de | **أَرْجُو مِنْكُمْ أَنْ** + subjonctif | **أَرْجُو مِنْكُمْ إِرْسَالَ**
+T| Pourriez-vous | **هَلْ يُمْكِنُكُمْ** + nom ou أَنْ
+T| Veuillez (écrit officiel) | **يُرْجَى** + nom d'action | يُرْجَى إِحْضَارُ الْجَوَازِ
+! Après لَوْ, le verbe est au **passé**, même si la demande porte sur l'avenir : لَوْ **أَرْسَلْتُمْ**.
+E *أَكُونُ شَاكِرًا لَكُمْ لَوْ أَرْسَلْتُمْ* لِي نُسْخَةً مِنَ الْعَقْدِ. = Je vous serais reconnaissant de m'envoyer une copie du contrat.
+E *أَرْجُو مِنْكُمْ أَنْ تُؤَكِّدُوا* لِي مَوْعِدَ الْمُقَابَلَةِ قَبْلَ يَوْمِ الْخَمِيسِ. = Je vous prie de me confirmer la date de l'entretien avant jeudi.
+E *يُرْجَى إِحْضَارُ* صُورَتَيْنِ وَجَوَازِ السَّفَرِ يَوْمَ الْمَوْعِدِ. = Prière d'apporter deux photos et le passeport le jour du rendez-vous.
+O يُرْجَى يَوْمَ الْمَوْعِدِ إِحْضَارُ صُورَتَيْنِ وَجَوَازِ السَّفَرِ.
+Q أَكُونُ شَاكِرًا لَكُمْ لَوْ ___ عَلَى رِسَالَتِي. [رَدَّ, vous] = Je vous serais reconnaissant de répondre à ma lettre. > رَدَدْتُمْ / تَرُدُّونَ / سَتَرُدُّونَ
+Q أَكُونُ ___ لَكُمْ لَوْ سَاعَدْتُمُونِي. [شَاكِر, femme] = Je vous serais reconnaissante de m'aider. > شَاكِرَةً / شُكْرًا / شَاكِرِينَ
+Q أَرْجُو مِنْكُمْ أَنْ ___ لِي الشَّهَادَةَ. [أَرْسَلَ, vous] = Je vous prie de m'envoyer l'attestation. > تُرْسِلُوا / تُرْسِلُونَ / أَرْسَلْتُمْ
+Q هَلْ ___ أَنْ تُجَدِّدُوا الْبِطَاقَةَ؟ [أَمْكَنَ + vous] = Pourriez-vous renouveler la carte ? > يُمْكِنُكُمْ / يُمْكِنُنِي / تُمْكِنُونَ
+Q ___ عَدَمُ التَّدْخِينِ. [رَجَا, passif] = Prière de ne pas fumer. > يُرْجَى / تَرْجُو / يَرْجُونَ
+Q يُرْجَى ___ الْبَابِ. [أَغْلَقَ, nom d'action] = Prière de fermer la porte. > إِغْلَاقُ / أَغْلِقُوا / مُغْلَقُ
+Q نَكُونُ ___ لَكُمْ لَوْ أَجَبْتُمْ بِسُرْعَةٍ. [شَاكِر, nous] = Nous vous serions reconnaissants de répondre vite. > شَاكِرِينَ / شَاكِرُونَ / شَاكِرًا
+Q أَرْجُو ___ أَنْ تَنْتَظِرُوا هُنَا. = Je vous prie d'attendre ici. > مِنْكُمْ / إِلَيْكُمْ / عَلَيْكُمْ
+##
+الْمُبَرِّر[الْمُبَرِّرَات] | la justification, le motif valable
+طَلَبُوا مِنِّي *مُبَرِّرًا~سَبَبًا~عُذْرًا* لِغِيَابِي فَأَعْطَيْتُهُمْ صُورَةَ الْمَوْلُودِ. | Ils m'ont demandé un *motif* pour mon absence et je leur ai donné la photo du nouveau-né.
+O طَلَبُوا مُبَرِّرًا لِغِيَابِي مِنِّي فَأَعْطَيْتُهُمْ صُورَةَ الْمَوْلُودِ.
+الْإِعْفَاء[الْإِعْفَاءَات] | l'exonération, la dispense
+حَصَلَ الطُّلَّابُ عَلَى *إِعْفَاءٍ* مِنْ رُسُومِ السَّكَنِ هَذَا الْعَامَ. | Les étudiants ont obtenu cette année une *exonération* des frais de logement.
+الْوَضْع[الْأَوْضَاع] | la situation
+شَرَحْتُ *وَضْعِي~حَالَتِي* لِلْمُوَظَّفَةِ فَقَدَّمَتْ لِي الشَّايَ وَنَصِيحَةً ثَمِينَةً. | J'ai expliqué ma *situation* à l'employée et elle m'a offert du thé et un précieux conseil.
+اِسْتَوْفَى | remplir (des conditions)
+لَا يَحْصُلُ عَلَى الْمِنْحَةِ إِلَّا مَنِ *اسْتَوْفَى* كُلَّ الشُّرُوطِ. | N'obtient la bourse que celui qui *remplit* toutes les conditions.
+مُؤَقَّتٌ | temporaire
+أَعْطَتْنَا الْبَلَدِيَّةُ سَكَنًا *مُؤَقَّتًا* بَعْدَ الْفَيَضَانِ وَمَا زِلْنَا فِيهِ. | La mairie nous a donné un logement *temporaire* après l'inondation et nous y sommes toujours.
+الْأَوْلَوِيَّة[الْأَوْلَوِيَّات] | la priorité
+لِلنِّسَاءِ الْحَوَامِلِ *الْأَوْلَوِيَّةُ~الْأَسْبَقِيَّةُ* فِي كُلِّ مَكَاتِبِ الْبَلَدِيَّةِ. | Les femmes enceintes ont la *priorité* dans tous les bureaux de la mairie.
+O لِلنِّسَاءِ الْحَوَامِلِ فِي كُلِّ مَكَاتِبِ الْبَلَدِيَّةِ الْأَوْلَوِيَّةُ.
+كَشْفُ الْحِسَاب[كُشُوفُ الْحِسَابِ] | le relevé de compte
+طَلَبَ صَاحِبُ الشَّقَّةِ آخِرَ ثَلَاثَةِ *كُشُوفِ حِسَابٍ* قَبْلَ تَوْقِيعِ الْعَقْدِ. | Le propriétaire a demandé les trois derniers *relevés de compte* avant de signer le contrat.
+الْإِعَاقَة[الْإِعَاقَات] | le handicap
+لَا تَمْنَعُهُ *إِعَاقَتُهُ* مِنَ الْفَوْزِ عَلَيْنَا فِي كُرَةِ السَّلَّةِ. | Son *handicap* ne l'empêche pas de nous battre au basket.
+الْعَائِق[الْعَوَائِق] | l'obstacle, l'empêchement
+لَمْ يَعُدِ الْعُمْرُ *عَائِقًا~حَاجِزًا~عَقَبَةً~مَانِعًا* أَمَامَ مَنْ يُرِيدُ أَنْ يَدْرُسَ. | L'âge n'est plus un *obstacle* pour qui veut étudier.
+أَعَالَ | avoir à charge, faire vivre
+*تُعِيلُ* الِابْنَةُ الْكُبْرَى الْعَائِلَةَ كُلَّهَا مُنْذُ مَرَضِ الْأَبِ. | La fille aînée *fait vivre* toute la famille depuis la maladie du père.
+### En raison de, compte tenu de : نَظَرًا لِـ
+Ces expressions donnent la cause dans un style écrit. Elles sont suivies d'un nom, ou d'une phrase après **أَنَّ**.
+T| compte tenu de, vu | **نَظَرًا لِـ**, **نَظَرًا إِلَى** | نَظَرًا لِوَضْعِي
+T| à cause de, en raison de | **بِسَبَبِ** | بِسَبَبِ الْمَرَضِ
+T| grâce à | **بِفَضْلِ** | بِفَضْلِ مُسَاعَدَتِكُمْ
+T| étant donné que | **نَظَرًا لِأَنَّ**, **بِمَا أَنَّ** | نَظَرًا لِأَنَّ رَاتِبِي قَلِيلٌ
+T| par conséquent | **لِذَلِكَ**, **وَلِهَذَا السَّبَبِ**
+! Après ces mots, le nom est au **génitif**. Avant une phrase entière, il faut **أَنَّ** : بِمَا **أَنَّنِي** طَالِبٌ.
+E *نَظَرًا *لِغِيَابِ الطَّبِيبِ، أُلْغِيَتْ كُلُّ الْمَوَاعِيدِ حَتَّى يَوْمِ الِاثْنَيْنِ. = Compte tenu de l'absence du médecin, tous les rendez-vous sont annulés jusqu'à lundi.
+E *بِمَا أَنَّنِي* أَدْرُسُ وَأَعْمَلُ، أَطْلُبُ مِنْكُمْ تَغْيِيرَ مَوَاعِيدِ الدُّرُوسِ. = Étant donné que j'étudie et que je travaille, je vous demande de changer les horaires des cours.
+E *بِفَضْلِ* هَذِهِ الْمِنْحَةِ اسْتَطَاعَتِ ابْنَتِي أَنْ تُكْمِلَ دِرَاسَتَهَا. = Grâce à cette bourse, ma fille a pu terminer ses études.
+Q ___ لِوَضْعِي الْمَالِيِّ، أَطْلُبُ إِعْفَاءً. [compte tenu de] = Compte tenu de ma situation financière, je demande une exonération. > نَظَرًا / بِمَا / بِفَضْلِ
+Q تَأَخَّرَ الْقِطَارُ ___ الثَّلْجِ. [à cause de] = Le train est en retard à cause de la neige. > بِسَبَبِ~نَتِيجَةَ~جَرَّاءَ~مِنْ جَرَّاءِ / بِفَضْلِ / بِمَا
+Q نَجَحْتُ ___ أُسْتَاذَتِي. [grâce à] = J'ai réussi grâce à ma professeure. > بِفَضْلِ / رَغْمَ / نَظَرًا
+Q بِمَا ___ مَرِيضٌ، لَنْ أَحْضُرَ. [أَنَّ + je] = Étant donné que je suis malade, je ne viendrai pas. > أَنَّنِي~أَنِّي / أَنَّهُ / أَنَّكَ
+Q نَظَرًا ___ الْمَكْتَبَ مُغْلَقٌ، سَنَرْجِعُ غَدًا. = Vu que le bureau est fermé, nous reviendrons demain. > لِأَنَّ / إِلَى / بِسَبَبِ
+Q نَظَرًا إِلَى ___ الطَّرِيقِ، سَنُغَادِرُ بَاكِرًا. = Vu la longueur de la route, nous partirons tôt. > طُولِ / الطَّوِيلَةِ / أَطْوَلُ
+Q بِمَا أَنَّ ___ قَرِيبٌ، سَنَمْشِي. [فُنْدُق] = Puisque l'hôtel est proche, nous irons à pied. > الْفُنْدُقَ / فَنَادِقَ / لِلْفُنْدُقِ
+Q كُنْتُ مَرِيضًا، ___ لَمْ أَحْضُرْ. [par conséquent] = J'étais malade, c'est pourquoi je ne suis pas venu. > لِذَلِكَ~لِهَذَا~لِذَا~وَلِذَلِكَ~وَلِهَذَا~فَلِذَلِكَ~وَلِذَا / لِأَنَّ / بِسَبَبِ
+##
+الرُّسُوم | les frais, les droits à payer
+*رُسُومُ~مَصَارِيفُ* التَّسْجِيلِ أَرْخَصُ لِمَنْ يَدْفَعُ قَبْلَ شَهْرِ مَارِسَ. | Les *frais* d'inscription sont moins chers pour qui paie avant le mois de mars.
+بِالتَّفْصِيل | en détail
+طَلَبَتِ الشُّرْطِيَّةُ أَنْ أَصِفَ لَهَا الدَّرَّاجَةَ *بِالتَّفْصِيلِ~بِالتَّفَاصِيلِ~تَفْصِيلًا*. | La policière m'a demandé de lui décrire le vélo *en détail*.
+O طَلَبَتِ الشُّرْطِيَّةُ أَنْ أَصِفَ الدَّرَّاجَةَ لَهَا بِالتَّفْصِيلِ.
+O طَلَبَتِ الشُّرْطِيَّةُ أَنْ أَصِفَ لَهَا بِالتَّفْصِيلِ الدَّرَّاجَةَ.
+الِاسْتِلَام | la réception (d'un envoi)
+يَجِبُ أَنْ تَرُدَّ خِلَالَ أُسْبُوعَيْنِ مِنِ *اسْتِلَامِ~تَسَلُّمِ~وُصُولِ* هَذِهِ الرِّسَالَةِ. | Tu dois répondre dans les deux semaines suivant la *réception* de cette lettre.
+الْمَذْكُورُ أَعْلَاه | mentionné ci-dessus
+لَمْ أَسْكُنْ قَطُّ فِي الْعُنْوَانِ *الْمَذْكُورِ أَعْلَاهُ~الْمُشَارِ إِلَيْهِ أَعْلَاهُ*. | Je n'ai jamais habité à l'adresse *mentionnée ci-dessus*.
+O لَمْ أَسْكُنْ فِي الْعُنْوَانِ الْمَذْكُورِ أَعْلَاهُ قَطُّ.
+التَّوْضِيح[التَّوْضِيحَات] | l'éclaircissement, la précision
+اِتَّصَلْتُ بِالْمَكْتَبِ لِأَطْلُبَ *تَوْضِيحًا~تَفْسِيرًا~إِيضَاحًا~شَرْحًا* فَأَعْطَوْنِي ثَلَاثَةَ أَجْوِبَةٍ مُخْتَلِفَةٍ. | J'ai appelé le bureau pour demander un *éclaircissement* et on m'a donné trois réponses différentes.
+الِاسْتِدْعَاء[الِاسْتِدْعَاءَات] | la convocation
+وَصَلَنِي *اسْتِدْعَاءٌ* مِنَ الْمَحْكَمَةِ وَكَانَ لِجَارِي الَّذِي يَحْمِلُ اسْمِي. | J'ai reçu une *convocation* du tribunal ; elle était pour mon voisin, qui porte le même nom que moi.
+أَغْفَلَ | omettre, négliger
+*أَغْفَلَ~نَسِيَ* الْمُوَظَّفُ اسْمَ ابْنَتِي الثَّانِيَةِ فِي الْوَثِيقَةِ. | L'employé a *omis* le nom de ma deuxième fille dans le document.
+O أَغْفَلَ الْمُوَظَّفُ فِي الْوَثِيقَةِ اسْمَ ابْنَتِي الثَّانِيَةِ.
+O أَغْفَلَ اسْمَ ابْنَتِي الثَّانِيَةِ الْمُوَظَّفُ فِي الْوَثِيقَةِ.
+الْمُرَاسَلَة[الْمُرَاسَلَات] | la correspondance
+يُرْجَى ذِكْرُ رَقْمِ الْمِلَفِّ فِي كُلِّ *مُرَاسَلَةٍ*. | Prière de mentionner le numéro de dossier dans toute *correspondance*.
+O يُرْجَى فِي كُلِّ مُرَاسَلَةٍ ذِكْرُ رَقْمِ الْمِلَفِّ.
+الْبَلَاغ[الْبَلَاغَات] | l'avis officiel, la notification
+عَلَّقَتِ الْبَلَدِيَّةُ *بَلَاغًا~إِعْلَانًا~إِشْعَارًا* عَنْ قَطْعِ الْمَاءِ بَعْدَ أَنْ قَطَعَتْهُ. | La mairie a affiché un *avis* de coupure d'eau après l'avoir coupée.
+السُّلُطَات | les autorités
+أَغْلَقَتِ *السُّلُطَاتُ* الْمَطْعَمَ بَعْدَ أَنْ وَجَدَتْ فَأْرًا فِي الْحَسَاءِ. | Les *autorités* ont fermé le restaurant après avoir trouvé une souris dans la soupe.
+### Concernant, suite à : بِخُصُوصِ
+Dans une lettre, une expression fixe annonce de quoi l'on parle ou à quoi l'on répond.
+T| concernant, au sujet de | **بِخُصُوصِ**, **بِشَأْنِ**, **فِيمَا يَخُصُّ**
+T| suite à, en réponse à | **رَدًّا عَلَى** رِسَالَتِكُمْ
+T| suivant, conformément à | **وَفْقًا لِـ**, **حَسَبَ** الْقَانُونِ
+T| en référence à | **بِالْإِشَارَةِ إِلَى** مُكَالَمَتِنَا
+T| quant à | **أَمَّا**… **فَـ** | أَمَّا الرُّسُومُ **فَ**قَدْ دَفَعْتُهَا
+! أَمَّا est toujours suivi, plus loin, de **فَـ**. Le nom juste après أَمَّا est en général au nominatif.
+E *رَدًّا عَلَى* رِسَالَتِكُمْ، أُرْسِلُ إِلَيْكُمْ كُلَّ الْوَثَائِقِ الْمَطْلُوبَةِ. = En réponse à votre lettre, je vous envoie tous les documents demandés.
+E أَكْتُبُ إِلَيْكُمْ *بِخُصُوصِ* فَاتُورَةِ الْمَاءِ الَّتِي وَصَلَتْنِي أَمْسِ. = Je vous écris au sujet de la facture d'eau que j'ai reçue hier.
+E *أَمَّا* شَهَادَةُ الْمِيلَادِ *فَسَأُرْسِلُهَا* عِنْدَمَا تَصِلُنِي مِنَ الْقُنْصُلِيَّةِ. = Quant à l'acte de naissance, je l'enverrai quand le consulat me l'aura fait parvenir.
+Q رَدًّا ___ سُؤَالِكُمْ، الْمَكْتَبُ مُغْلَقٌ. = En réponse à votre question, le bureau est fermé. > عَلَى / إِلَى / مِنْ
+Q أَتَّصِلُ بِكُمْ ___ الْإِعْلَانِ. [concernant] = Je vous appelle au sujet de l'annonce. > بِخُصُوصِ~بِشَأْنِ~حَوْلَ / بِفَضْلِ / رَغْمَ
+Q أَمَّا الشَّقَّةُ ___ صَغِيرَةٌ. [فَـ + elle] = Quant à l'appartement, il est petit. > فَهِيَ / فَهُوَ / وَهِيَ
+Q ___ لِلْقَانُونِ، لِي الْحَقُّ فِي يَوْمِ عُطْلَةٍ. [conformément à] = Conformément à la loi, j'ai droit à un jour de congé. > وَفْقًا~طِبْقًا / أَمَّا / رَدًّا
+Q بِالْإِشَارَةِ ___ مُكَالَمَتِنَا أَمْسِ، أُؤَكِّدُ الْمَوْعِدَ. = En référence à notre conversation d'hier, je confirme le rendez-vous. > إِلَى / عَلَى / عَنْ
+Q ___ أَخِي فَلَا يُحِبُّ السَّمَكَ. [quant à] = Quant à mon frère, il n'aime pas le poisson. > أَمَّا / لَمَّا / بِمَا
+Q فِيمَا ___ الدَّفْعَ، لَا مُشْكِلَةَ. [خَصَّ, présent] = En ce qui concerne le paiement, pas de problème. > يَخُصُّ / تَخُصُّ / خَاصٌّ
+Q ___ الْقَانُونِ، الدُّخُولُ مَجَّانِيٌّ لِلْأَطْفَالِ. [selon] = Selon la loi, l'entrée est gratuite pour les enfants. > حَسَبَ~بِحَسَبِ~وَفْقَ~بِمُوجِبِ / نَظَرًا / بِخُصُوصِ
+##
+فَسَخَ | résilier, rompre (un contrat)
+لَا يَحِقُّ لِلْمَالِكِ أَنْ *يَفْسَخَ~يُلْغِيَ~يُنْهِيَ* الْعَقْدَ فِي الشِّتَاءِ. | Le propriétaire n'a pas le droit de *résilier* le contrat en hiver.
+الْبَرِيدُ الْمُسَجَّل | le courrier recommandé
+أَرْسَلْتُ الطَّلَبَ *بِالْبَرِيدِ الْمُسَجَّلِ~بِالْبَرِيدِ الْمَضْمُونِ* لِكَيْ يَكُونَ عِنْدِي دَلِيلٌ. | J'ai envoyé la demande en *recommandé* pour avoir une preuve.
+الْغَرَامَة[الْغَرَامَات] | l'amende, la pénalité
+دَفَعَ خَالِي *غَرَامَةً~مُخَالَفَةً* لِأَنَّ كَلْبَهُ رَكِبَ الْقِطَارَ بِلَا تَذْكِرَةٍ. | Mon oncle a payé une *amende* parce que son chien avait pris le train sans billet.
+الِالْتِزَام[الِالْتِزَامَات] | l'engagement, l'obligation
+قَالَ الْبَائِعُ إِنَّ التَّجْرِبَةَ مَجَّانِيَّةٌ وَبِدُونِ أَيِّ *الْتِزَامٍ*. | Le vendeur a dit que l'essai était gratuit et sans aucun *engagement*.
+الْمُزَوِّد[الْمُزَوِّدُونَ] | le fournisseur (d'accès, d'énergie)
+غَيَّرْنَا *مُزَوِّدَ* الْإِنْتَرْنِتِ فَبَقِينَا شَهْرًا كَامِلًا بِلَا أَفْلَامٍ. | Nous avons changé de *fournisseur* d'accès à Internet et nous sommes restés un mois entier sans films.
+تِلْقَائِيًّا | automatiquement
+يَتَجَدَّدُ الْعَقْدُ *تِلْقَائِيًّا~آلِيًّا~أُوتُومَاتِيكِيًّا~بِشَكْلٍ تِلْقَائِيٍّ* إِذَا لَمْ تَكْتُبْ إِلَيْهِمْ قَبْلَ شَهْرَيْنِ. | Le contrat se renouvelle *automatiquement* si tu ne leur écris pas deux mois avant.
+الْفَتْرَة[الْفَتَرَات] | la période
+كَانَتْ تِلْكَ أَصْعَبَ *فَتْرَةٍ~مَرْحَلَةٍ~مُدَّةٍ* فِي حَيَاتِي وَأَكْثَرَهَا فَائِدَةً. | Ce fut la *période* la plus difficile de ma vie, et la plus utile.
+وَفِيٌّ | fidèle
+أَنَا زَبُونَةٌ *وَفِيَّةٌ~مُخْلِصَةٌ* مُنْذُ عِشْرِينَ سَنَةً وَلَمْ يُهْدُونِي حَتَّى قَلَمًا. | Je suis une cliente *fidèle* depuis vingt ans et ils ne m'ont même pas offert un stylo.
+اِقْتَطَعَ | prélever
+*يَقْتَطِعُ~يَسْحَبُ~يَخْصِمُ* الْبَنْكُ ثَمَنَ التَّأْمِينِ مِنْ حِسَابِي كُلَّ شَهْرٍ. | La banque *prélève* le prix de l'assurance sur mon compte tous les mois.
+أَنْهَى | mettre fin à, terminer
+*أَنْهَتِ~فَسَخَتِ* الشَّرِكَةُ عَقْدَهُ بِرِسَالَةٍ مِنْ ثَلَاثِ كَلِمَاتٍ. | L'entreprise a *mis fin* à son contrat par un message de trois mots.
+O أَنْهَتْ عَقْدَهُ الشَّرِكَةُ بِرِسَالَةٍ مِنْ ثَلَاثِ كَلِمَاتٍ.
+O أَنْهَتِ الشَّرِكَةُ بِرِسَالَةٍ مِنْ ثَلَاثِ كَلِمَاتٍ عَقْدَهُ.
+### À compter de, au plus tard : اِبْتِدَاءً مِنْ
+Pour fixer un délai, on donne le début, la durée ou la limite, chacun avec son expression.
+T| à partir de, à compter de | **اِبْتِدَاءً مِنْ**, **بَدْءًا مِنْ** | اِبْتِدَاءً مِنَ الْأَوَّلِ مِنْ مَايُو
+T| jusqu'à | **حَتَّى**, **إِلَى غَايَةِ**
+T| dans un délai de | **خِلَالَ**, **فِي غُضُونِ** + durée
+T| au plus tard | **عَلَى أَبْعَدِ تَقْدِيرٍ**, **كَحَدٍّ أَقْصَى**
+T| avant la fin de | **قَبْلَ نِهَايَةِ** الشَّهْرِ
+! حَتَّى + nom : génitif (حَتَّى الْمَسَاء**ِ**). حَتَّى + verbe à venir : subjonctif (حَتَّى يَصِل**َ**).
+E أُرِيدُ إِنْهَاءَ الِاشْتِرَاكِ *ابْتِدَاءً مِنَ* الْأَوَّلِ مِنْ يُونْيُو الْقَادِمِ. = Je souhaite mettre fin à l'abonnement à compter du premier juin prochain.
+E سَيَصِلُكَ الْجَوَابُ *خِلَالَ* عَشَرَةِ أَيَّامٍ *كَحَدٍّ أَقْصَى*. = La réponse te parviendra dans un délai de dix jours au plus.
+O سَيَصِلُكَ الْجَوَابُ كَحَدٍّ أَقْصَى خِلَالَ عَشَرَةِ أَيَّامٍ.
+O سَيَصِلُكَ خِلَالَ عَشَرَةِ أَيَّامٍ كَحَدٍّ أَقْصَى الْجَوَابُ.
+O سَيَصِلُكَ خِلَالَ عَشَرَةِ أَيَّامٍ الْجَوَابُ كَحَدٍّ أَقْصَى.
+O سَيَصِلُكَ كَحَدٍّ أَقْصَى خِلَالَ عَشَرَةِ أَيَّامٍ الْجَوَابُ.
+E يَجِبُ أَنْ تُخْلُوا الْغُرْفَةَ *قَبْلَ* الظُّهْرِ *عَلَى أَبْعَدِ تَقْدِيرٍ*. = Vous devez libérer la chambre avant midi au plus tard.
+Q ___ مِنَ الْغَدِ، سَأَسْتَيْقِظُ بَاكِرًا. [à partir de] = À partir de demain, je me lèverai tôt. > اِبْتِدَاءً~بَدْءًا~اِعْتِبَارًا / نَظَرًا / رَدًّا
+Q سَأَرُدُّ عَلَيْكَ ___ أُسْبُوعٍ. [dans un délai de] = Je te répondrai dans un délai d'une semaine. > خِلَالَ~فِي غُضُونِ~فِي ظَرْفِ / مُنْذُ / حَوْلَ
+Q الْعَرْضُ صَالِحٌ حَتَّى ___ الشَّهْرِ. = L'offre est valable jusqu'à la fin du mois. > نِهَايَةِ / يَنْتَهِي / النِّهَائِيِّ
+Q اِتَّصِلْ بِي غَدًا عَلَى ___ تَقْدِيرٍ. [بَعِيد] = Appelle-moi demain au plus tard. > أَبْعَدِ / بَعْدَ / بَعِيدٍ
+Q اِنْتَظِرْ حَتَّى ___ الرِّسَالَةُ. [وَصَلَ] = Attends que la lettre arrive. > تَصِلَ~يَصِلَ / يَصِلُوا / الْوُصُولِ
+Q اِبْتِدَاءً ___ يَوْمِ السَّبْتِ، الْمَسْبَحُ مَفْتُوحٌ. = À compter de samedi, la piscine est ouverte. > مِنْ / إِلَى / عَلَى
+Q لَدَيْكَ أُسْبُوعَانِ كَحَدٍّ ___. = Tu as deux semaines au maximum. > أَقْصَى / أَكْثَرُ / نِهَائِيَّةٍ
+Q يَجِبُ أَنْ تَدْفَعَ ___ نِهَايَةِ مَارِسَ. [avant] = Tu dois payer avant la fin de mars. > قَبْلَ / بَعْدَمَا / مُنْذُ

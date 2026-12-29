@@ -1,0 +1,208 @@
+##
+ذَكَرَ | mentionner
+لَمْ *يَذْكُرِ* الْمُدِيرُ اسْمَكَ لَكِنَّ الْجَمِيعَ فَهِمُوا مَنْ يَقْصِدُ. | Le directeur n'a pas *mentionné* ton nom, mais tout le monde a compris de qui il parlait.
+صَرَّحَ | déclarer
+*صَرَّحَ~أَعْلَنَ* الْمُدَرِّبُ بِأَنَّهُ سَيَتْرُكُ الْفَرِيقَ فِي نِهَايَةِ الْمَوْسِمِ. | L'entraîneur a *déclaré* qu'il quitterait l'équipe à la fin de la saison.
+الْقَوْل[الْأَقْوَال] | les propos, la parole
+مَا زَالَ أَبِي يُكَرِّرُ *أَقْوَالَ~كَلَامَ~كَلِمَاتِ* جَدِّهِ فِي كُلِّ مُنَاسَبَةٍ. | Mon père répète encore les *paroles* de son grand-père à chaque occasion.
+حَرْفِيًّا | mot pour mot, littéralement
+لَا تُتَرْجِمْ هَذَا الْمَثَلَ *حَرْفِيًّا~كَلِمَةً كَلِمَةً~كَلِمَةً بِكَلِمَةٍ~تَرْجَمَةً حَرْفِيَّةً* وَإِلَّا فَلَنْ يَفْهَمَكَ أَحَدٌ. | Ne traduis pas ce proverbe *mot pour mot*, sinon personne ne te comprendra.
+ثَرْثَرَ | bavarder
+كَانَتِ الْجَارَاتُ *يُثَرْثِرْنَ~يُدَرْدِشْنَ~يَتَحَدَّثْنَ* مِنْ نَافِذَةٍ إِلَى أُخْرَى حَتَّى الظُّهْرِ. | Les voisines *bavardaient* d'une fenêtre à l'autre jusqu'à midi.
+أَفْشَى | divulguer
+لَنْ أَقُولَ لَهُ شَيْئًا فَهُوَ *يُفْشِي~يَكْشِفُ~يَفْضَحُ~يُذِيعُ* كُلَّ الْأَسْرَارِ. | Je ne lui dirai rien : il *divulgue* tous les secrets.
+أَشَارَ إِلَى | signaler, mentionner
+*أَشَارَ~نَبَّهَ* الْمُهَنْدِسُ إِلَى أَنَّ الْجِسْرَ قَدِيمٌ وَيَحْتَاجُ إِلَى إِصْلَاحٍ. | L'ingénieur a *signalé* que le pont était vieux et avait besoin de réparations.
+النَّمِيمَة | les commérages
+لَا شَيْءَ يَنْتَشِرُ أَسْرَعَ مِنَ *النَّمِيمَةِ~الْقِيلِ وَالْقَالِ~الْغِيبَةِ* فِي قَرْيَةٍ صَغِيرَةٍ. | Rien ne se répand plus vite que les *commérages* dans un petit village.
+لَمَّحَ إِلَى | insinuer, laisser entendre
+*لَمَّحَتْ* زَوْجَتِي إِلَى أَنَّ عِيدَ مِيلَادِهَا يَقْتَرِبُ. | Ma femme a *laissé entendre* que son anniversaire approchait.
+سَكَتَ | se taire
+*سَكَتَ~صَمَتَ* الْجَمِيعُ فَجْأَةً عِنْدَمَا دَخَلَ الْمُدِيرُ إِلَى الْقَاعَةِ. | Tout le monde s'est *tu* soudain quand le directeur est entré dans la salle.
+### Il a dit que : قَالَ إِنَّ
+Pour rapporter des paroles, on emploie **إِنَّ** après قَالَ et **أَنَّ** après la plupart des autres verbes.
+T| Après قَالَ | **إِنَّ** | قَالَ **إِنَّهُ** مَرِيضٌ | il a dit qu'il était malade
+T| Après les autres verbes | **أَنَّ** | ذَكَرَ **أَنَّهُ** مَرِيضٌ
+T| Paroles directes | **:** « » | قَالَ: «أَنَا مَرِيضٌ»
+T| Le temps ne change pas | قَالَ إِنَّهُ **سَيَأْتِي** | il a dit qu'il viendrait
+T| La personne change | قَالَ: «**أَنَا**» | قَالَ إِنَّ**هُ**
+! Contrairement au français, le verbe garde son temps d'origine : présent, passé ou futur avec سَـ.
+E *قَالَ* أَخِي *إِنَّهُ* لَا يُحِبُّ عَمَلَهُ وَيَبْحَثُ عَنْ غَيْرِهِ. = Mon frère a dit qu'il n'aimait pas son travail et qu'il en cherchait un autre.
+E *قَالَتْ* لِي سَلْمَى *إِنَّهَا* سَتُسَافِرُ إِلَى قَطَرَ بَعْدَ شَهْرَيْنِ. = Salma m'a dit qu'elle partirait au Qatar dans deux mois.
+E *أَخْبَرَنَا* الْجَارُ *أَنَّ* أَحَدًا قَدْ كَسَرَ بَابَ الْقَبْوِ لَيْلًا. = Le voisin nous a appris que quelqu'un avait cassé la porte de la cave pendant la nuit.
+Q قَالَ أَبِي ___ مُتْعَبٌ. [إِنَّ + il] = Mon père a dit qu'il était fatigué. > إِنَّهُ / إِنَّهَا / إِنَّ
+Q ذَكَرَ الطَّبِيبُ ___ الْمَرَضَ خَطِيرٌ. = Le médecin a mentionné que la maladie était grave. > أَنَّ / كَيِ / لَوِ
+Q قَالَتْ أُخْتِي إِنَّهَا ___ غَدًا. [اِتَّصَلَ, futur] = Ma sœur a dit qu'elle appellerait demain. > سَتَتَّصِلُ~سَوْفَ تَتَّصِلُ / اتَّصَلَتْ / سَيَتَّصِلُ
+Q قُلْتُ لَهُمْ ___ جَائِعٌ. [إِنَّ + je] = Je leur ai dit que j'avais faim. > إِنِّي~إِنَّنِي / إِنَّهُ / إِنَّكَ
+Q قَالَ الْأَوْلَادُ إِنَّهُمْ ___ أَسَدًا. [رَأَى, passé] = Les enfants ont dit qu'ils avaient vu un lion. > رَأَوْا / رَأَى / يَرَى
+Q أَخْبَرَتْنِي أَنَّهَا ___ مَشْغُولَةً الْأُسْبُوعَ الْمَاضِيَ. [كَانَ] = Elle m'a dit qu'elle était occupée la semaine dernière. > كَانَتْ / سَتَكُونُ / كَانَ
+Q قَالَ الْبَائِعُ إِنَّ ___ مُغْلَقٌ يَوْمَ الْأَحَدِ. = Le vendeur a dit que le magasin était fermé le dimanche. > الْمَحَلَّ / مَحَلٌّ / الْمَحَلَّاتِ
+Q قُلْتِ لِي ___ لَنْ تَتَأَخَّرِي. [إِنَّ + tu, femme] = Tu m'as dit que tu ne serais pas en retard. > إِنَّكِ / إِنَّهَا / إِنِّي
+##
+تَسَاءَلَ | se demander
+*أَتَسَاءَلُ~أَسْأَلُ نَفْسِي* أَحْيَانًا كَيْفَ عَاشَ جَدِّي بِلَا هَاتِفٍ وَلَا سَيَّارَةٍ. | Je me *demande* parfois comment mon grand-père a vécu sans téléphone ni voiture.
+اِسْتَجْوَبَ | interroger (police)
+*اِسْتَجْوَبَتِ~سَأَلَتِ* الشُّرْطَةُ كُلَّ مَنْ كَانَ فِي الْفُنْدُقِ تِلْكَ اللَّيْلَةَ. | La police a *interrogé* toutes les personnes présentes à l'hôtel cette nuit-là.
+التَّحْقِيق[التَّحْقِيقَات] | l'enquête
+اِسْتَمَرَّ *التَّحْقِيقُ* سَنَتَيْنِ وَلَمْ يُعْرَفْ حَتَّى الْآنَ مَنِ الْقَاتِلُ. | L'*enquête* a duré deux ans et on ne sait toujours pas qui est l'assassin.
+الْمُحَقِّق[الْمُحَقِّقُونَ] | l'enquêteur, le détective
+لَاحَظَ *الْمُحَقِّقُ* أَنَّ السَّاعَةَ عَلَى الْجِدَارِ كَانَتْ مُتَوَقِّفَةً. | L'*enquêteur* a remarqué que l'horloge au mur était arrêtée.
+الْفُضُول | la curiosité
+دَفَعَنِي *الْفُضُولُ~حُبُّ الِاسْتِطْلَاعِ* إِلَى فَتْحِ الرِّسَالَةِ وَلَمْ تَكُنْ لِي. | La *curiosité* m'a poussé à ouvrir la lettre, et elle n'était pas pour moi.
+تَهَرَّبَ مِنْ | esquiver, se dérober à
+*تَهَرَّبَ* الْوَزِيرُ مِنَ السُّؤَالِ وَتَكَلَّمَ عَنْ جَمَالِ الطَّقْسِ. | Le ministre a *esquivé* la question et a parlé du beau temps.
+الِاسْتِبْيَان[الِاسْتِبْيَانَات] | le questionnaire
+مَلَأَ أَلْفُ شَخْصٍ هَذَا *الِاسْتِبْيَانَ* عَنْ عَادَاتِهِمْ فِي الْأَكْلِ. | Mille personnes ont rempli ce *questionnaire* sur leurs habitudes alimentaires.
+رَدًّا عَلَى | en réponse à
+*رَدًّا عَلَى~جَوَابًا عَلَى~إِجَابَةً عَنْ~جَوَابًا عَنْ* سُؤَالِ الصَّحَفِيِّ قَالَتِ الْكَاتِبَةُ إِنَّهَا لَا تَقْرَأُ النُّقَّادَ. | *En réponse à* la question du journaliste, l'écrivaine a dit qu'elle ne lisait pas les critiques.
+غَامِضٌ | vague, mystérieux
+كَانَ جَوَابُهُ *غَامِضًا~غَيْرَ وَاضِحٍ~مُبْهَمًا* فَلَمْ نَعْرِفْ هَلْ وَافَقَ أَمْ رَفَضَ. | Sa réponse était *vague*, et nous n'avons pas su s'il acceptait ou refusait.
+اِحْتَارَ | être perplexe, hésiter
+*اِحْتَارَ~تَرَدَّدَ* الطِّفْلُ بَيْنَ الْكَعْكَةِ وَالْمُثَلَّجَاتِ ثُمَّ طَلَبَ الِاثْنَتَيْنِ. | L'enfant *hésitait* entre le gâteau et la glace, puis il a demandé les deux.
+### Il a demandé si : سَأَلَ إِنْ, سَأَلَ هَلْ
+Une question rapportée garde son mot interrogatif ; une question en « oui / non » est introduite par **إِنْ**, **إِذَا** ou **هَلْ**.
+T| Si (question) | سَأَلَنِي **إِنْ كُنْتُ** جَائِعًا | il m'a demandé si j'avais faim
+T| Même sens | سَأَلَنِي **هَلْ** أَنَا جَائِعٌ
+T| Même sens | سَأَلَنِي **إِذَا كُنْتُ** جَائِعًا
+T| Mot interrogatif | سَأَلَنِي **أَيْنَ** أَسْكُنُ | il m'a demandé où j'habitais
+T| Se demander | **تَسَاءَلَ** مَنْ كَتَبَهَا
+! Après **إِنْ** ou **إِذَا**, le verbe est au passé (إِنْ **كُنْتُ** أَعْرِفُهُ) ; après **هَلْ**, le temps ne change pas.
+E *سَأَلَنِي* الشُّرْطِيُّ *إِنْ كُنْتُ* قَدْ رَأَيْتُ رَجُلًا بِقُبَّعَةٍ حَمْرَاءَ. = Le policier m'a demandé si j'avais vu un homme avec un chapeau rouge.
+E *سَأَلَتِ* الْمُعَلِّمَةُ التَّلَامِيذَ *لِمَاذَا* لَمْ يَكْتُبُوا وَاجِبَاتِهِمْ هَذَا الْأُسْبُوعَ. = La maîtresse a demandé aux élèves pourquoi ils n'avaient pas fait leurs devoirs cette semaine.
+E *تَسَاءَلَ* الْجَمِيعُ *مَنْ* أَرْسَلَ هَذِهِ الْأَزْهَارَ إِلَى عَمَّتِي الْعَجُوزِ. = Tout le monde s'est demandé qui avait envoyé ces fleurs à ma vieille tante.
+Q سَأَلَنِي ___ كُنْتُ مُتَزَوِّجًا. [si] = Il m'a demandé si j'étais marié. > إِنْ~إِذَا~هَلْ~إِذَا مَا~مَا إِذَا / لِأَنَّ / كَيْ
+Q سَأَلُونِي ___ وُلِدْتُ. [où] = Ils m'ont demandé où j'étais né. > أَيْنَ / مَتَى / كَيْفَ
+Q سَأَلْتُهَا إِنْ ___ تُحِبُّ الْبَحْرَ. [كَانَ] = Je lui ai demandé si elle aimait la mer. > كَانَتْ / تَكُونُ / كَانَ
+Q سَأَلَ السَّائِحُ ___ يَفْتَحُ الْمَتْحَفُ. [quand] = Le touriste a demandé quand ouvrait le musée. > مَتَى / هَلْ / لِمَاذَا
+Q تَسَاءَلْتُ ___ يَسْكُنُ فِي هَذَا الْقَصْرِ. [qui] = Je me suis demandé qui habitait dans ce château. > مَنْ / مَا / أَيْنَ
+Q سَأَلَنَا الْجَارُ إِنْ ___ نَسْمَعُ الضَّجِيجَ. [كَانَ, nous] = Le voisin nous a demandé si nous entendions le bruit. > كُنَّا / نَكُونُ / كَانُوا
+Q لَا أَعْرِفُ ___ سَيَأْتِي أَمْ لَا. [si] = Je ne sais pas s'il viendra ou non. > هَلْ / لَنْ / أَنَّ
+Q سَأَلْنَاهُ كَمْ ___ مَعَهُ. [شَخْص] = Nous lui avons demandé combien de personnes étaient avec lui. > شَخْصًا / أَشْخَاصٍ / الشَّخْصِ
+##
+أَمَرَ | ordonner à
+*أَمَرَ* الْقَائِدُ جُنُودَهُ بِأَنْ يَنْتَظِرُوا حَتَّى الْفَجْرِ. | Le chef a *ordonné* à ses soldats d'attendre jusqu'à l'aube.
+O أَمَرَ جُنُودَهُ الْقَائِدُ بِأَنْ يَنْتَظِرُوا حَتَّى الْفَجْرِ.
+أَطَاعَ | obéir à
+كَلْبُنَا لَا *يُطِيعُ* أَحَدًا إِلَّا إِذَا كَانَ جَائِعًا. | Notre chien n'*obéit* à personne, sauf s'il a faim.
+حَذَّرَ مِنْ | mettre en garde contre
+*حَذَّرَنَا* الْمُرْشِدُ مِنَ السِّبَاحَةِ قُرْبَ الصُّخُورِ فِي هَذَا الْفَصْلِ. | Le guide nous a *mis en garde* contre la baignade près des rochers en cette saison.
+تَعَهَّدَ بِـ | s'engager à
+*تَعَهَّدَ~وَعَدَ~اِلْتَزَمَ* رَئِيسُ الْبَلَدِيَّةِ بِأَنْ يَفْتَحَ مَدْرَسَةً جَدِيدَةً خِلَالَ سَنَةٍ. | Le maire s'est *engagé* à ouvrir une nouvelle école dans l'année.
+نَبَّهَ إِلَى | attirer l'attention sur, avertir de
+*نَبَّهَتْنِي* زَمِيلَتِي إِلَى خَطَأٍ كَبِيرٍ فِي الصَّفْحَةِ الْأُولَى. | Ma collègue m'a *averti* d'une grosse erreur à la première page.
+ذَكَّرَ بِـ | rappeler (quelque chose à quelqu'un)
+*ذَكِّرْنِي~ذَكِّرِينِي* بِمَوْعِدِ الطَّبِيبِ غَدًا فَأَنَا أَنْسَى كُلَّ شَيْءٍ. | *Rappelle*-moi le rendez-vous chez le médecin demain, j'oublie tout.
+نَهَى عَنْ | interdire, défendre
+*نَهَانَا~مَنَعَنَا* أَبِي عَنِ اللَّعِبِ قُرْبَ الْبِئْرِ لَكِنَّنَا لَعِبْنَا هُنَاكَ. | Mon père nous a *défendu* de jouer près du puits, mais nous y avons joué.
+أَخْلَفَ | manquer à (sa promesse)
+*أَخْلَفَ~نَقَضَ~نَكَثَ* صَدِيقِي وَعْدَهُ مَرَّةً أُخْرَى وَلَمْ يَأْتِ لِيُسَاعِدَنِي. | Mon ami a encore *manqué* à sa promesse et n'est pas venu m'aider.
+عَصَى | désobéir à
+*عَصَتِ~خَالَفَتِ* الْأَمِيرَةُ أَبَاهَا وَتَزَوَّجَتِ الصَّيَّادَ الَّذِي أَحَبَّتْهُ. | La princesse a *désobéi* à son père et a épousé le pêcheur qu'elle aimait.
+O عَصَتِ أَبَاهَا الْأَمِيرَةُ وَتَزَوَّجَتِ الصَّيَّادَ الَّذِي أَحَبَّتْهُ.
+الْإِنْذَار[الْإِنْذَارَات] | l'avertissement, l'alarme
+رَنَّ جَرَسُ *الْإِنْذَارِ* فِي الْمَبْنَى فَخَرَجَ الْجَمِيعُ بِثِيَابِ النَّوْمِ. | La sonnerie d'*alarme* a retenti dans l'immeuble et tout le monde est sorti en pyjama.
+### Il lui a dit de : طَلَبَ مِنْهُ أَنْ
+Un ordre rapporté devient **أَنْ** + subjonctif, et un ordre négatif **أَلَّا** + subjonctif.
+T| Paroles directes | Paroles rapportées
+T| «اِنْتَظِرْ!» | طَلَبَ مِنِّي **أَنْ أَنْتَظِرَ** | il m'a demandé d'attendre
+T| «لَا تَنْتَظِرْ!» | طَلَبَ مِنِّي **أَلَّا أَنْتَظِرَ** | de ne pas attendre
+T| Un ordre | أَمَرَنِي **بِأَنْ** أَنْتَظِرَ | il m'a ordonné d'attendre
+T| Une promesse | وَعَدَنِي **بِأَنْ** يَأْتِيَ | il m'a promis de venir
+! « Il m'a dit de » ne se traduit pas mot à mot : on dit طَلَبَ مِنِّي أَنْ ou قَالَ لِي أَنْ, jamais قَالَ إِنَّ.
+E *طَلَبَتْ مِنِّي* أُمِّي *أَنْ أَشْتَرِيَ* الْخُبْزَ وَ*أَلَّا أَنْسَى* الْحَلِيبَ أَيْضًا. = Ma mère m'a demandé d'acheter le pain et de ne pas oublier non plus le lait.
+E *أَمَرَ* الشُّرْطِيُّ السَّائِقَ *بِأَنْ يُوقِفَ* سَيَّارَتَهُ وَيُطْفِئَ الْمُحَرِّكَ فَوْرًا. = Le policier a ordonné au conducteur d'arrêter sa voiture et d'éteindre le moteur immédiatement.
+E *وَعَدَنَا* الْمُدِيرُ *بِأَنْ يَزِيدَ* رَوَاتِبَنَا إِذَا نَجَحَ الْمَشْرُوعُ. = Le directeur nous a promis d'augmenter nos salaires si le projet réussissait.
+Q «اُخْرُجْ!» أَمَرَنِي بِأَنْ ___. [خَرَجَ] = « Sors ! » Il m'a ordonné de sortir. > أَخْرُجَ / خَرَجْتُ / يَخْرُجَ
+Q طَلَبَ مِنَّا أَلَّا ___ بِصَوْتٍ عَالٍ. [تَكَلَّمَ] = Il nous a demandé de ne pas parler fort. > نَتَكَلَّمَ / تَكَلَّمْنَا / يَتَكَلَّمَ
+Q وَعَدَتْنِي ابْنَتِي بِأَنْ ___ غُرْفَتَهَا. [رَتَّبَ] = Ma fille m'a promis de ranger sa chambre. > تُرَتِّبَ / يُرَتِّبَ / رَتَّبَتْ
+Q طَلَبْتُ ___ أَنْ يَنْتَظِرُوا. [مِنْ + eux] = Je leur ai demandé d'attendre. > مِنْهُمْ / لَهُمْ / مِنْهُ
+Q «لَا تَخَافِي!» طَلَبَ مِنْهَا ___ تَخَافَ. [أَنْ + لَا] = « N'aie pas peur ! » Il lui a demandé de ne pas avoir peur. > أَلَّا~أَنْ لَا / أَنَّ / لَمْ
+Q أَمَرَ الْمُعَلِّمُ التَّلَامِيذَ بِأَنْ ___. [جَلَسَ] = Le maître a ordonné aux élèves de s'asseoir. > يَجْلِسُوا / يَجْلِسُونَ / يَجْلِسَ
+Q وَعَدَ الْوَزِيرُ ___ مُسْتَشْفًى جَدِيدٍ. [بِـ + بَنَى, nom] = Le ministre a promis de construire un nouvel hôpital. > بِبِنَاءِ / الْبِنَاءِ / يَبْنِي
+Q طَلَبَ مِنِّي الطَّبِيبُ أَنْ ___ عَنِ التَّدْخِينِ. [تَوَقَّفَ] = Le médecin m'a demandé d'arrêter de fumer. > أَتَوَقَّفَ / يَتَوَقَّفَ / تَوَقَّفْتُ
+##
+الشَّاهِد[الشُّهُود] | le témoin
+وَصَفَ *الشَّاهِدُ* السَّارِقَ بِدِقَّةٍ لَكِنَّهُ أَخْطَأَ فِي لَوْنِ شَعْرِهِ. | Le *témoin* a décrit le voleur avec précision, mais il s'est trompé sur la couleur de ses cheveux.
+شَهِدَ | témoigner
+رَفَضَ الْجَارُ أَنْ *يَشْهَدَ~يُدْلِيَ بِشَهَادَتِهِ* فِي الْمَحْكَمَةِ خَوْفًا عَلَى عَائِلَتِهِ. | Le voisin a refusé de *témoigner* au tribunal, craignant pour sa famille.
+الْمُتَّهَم[الْمُتَّهَمُونَ] | l'accusé
+قَالَ *الْمُتَّهَمُ* إِنَّهُ كَانَ عِنْدَ أُمِّهِ لَيْلَةَ السَّرِقَةِ. | L'*accusé* a dit qu'il était chez sa mère la nuit du vol.
+بَرِيءٌ[أَبْرِيَاءُ] | innocent
+قَضَى رَجُلٌ *بَرِيءٌ* عِشْرِينَ سَنَةً فِي السِّجْنِ بِسَبَبِ شَاهِدٍ كَاذِبٍ. | Un homme *innocent* a passé vingt ans en prison à cause d'un faux témoin.
+مُذْنِبٌ | coupable
+نَظَرَ الْكَلْبُ إِلَيْنَا بِعَيْنَيْنِ حَزِينَتَيْنِ كَأَنَّهُ يَعْرِفُ أَنَّهُ *مُذْنِبٌ*. | Le chien nous a regardés avec des yeux tristes, comme s'il savait qu'il était *coupable*.
+تَطَابَقَ | concorder
+لَمْ *تَتَطَابَقْ~تَتَّفِقْ~تَتَوَافَقْ* أَقْوَالُ الشَّاهِدَيْنِ فَشَكَّ الْمُحَقِّقُ فِي الِاثْنَيْنِ. | Les propos des deux témoins ne *concordaient* pas, et l'enquêteur a douté des deux.
+الْجَرِيمَة[الْجَرَائِم] | le crime
+وَقَعَتِ *الْجَرِيمَةُ* فِي بَيْتٍ مَهْجُورٍ فِي آخِرِ الشَّارِعِ. | Le *crime* a eu lieu dans une maison abandonnée au bout de la rue.
+الْبَصْمَة[الْبَصَمَات] | l'empreinte
+وَجَدَتِ الشُّرْطَةُ *بَصْمَةً* وَاحِدَةً عَلَى كَأْسٍ فَارِغَةٍ فِي الْمَطْبَخِ. | La police a trouvé une seule *empreinte* sur un verre vide dans la cuisine.
+اِخْتَلَقَ | inventer (une histoire)
+*اِخْتَلَقَ~اِخْتَرَعَ~أَلَّفَ~لَفَّقَ* أَخِي قِصَّةً طَوِيلَةً لِيَشْرَحَ تَأَخُّرَهُ لِلْمُعَلِّمَةِ. | Mon frère a *inventé* une longue histoire pour expliquer son retard à la maîtresse.
+O اِخْتَلَقَ أَخِي قِصَّةً طَوِيلَةً لِيَشْرَحَ لِلْمُعَلِّمَةِ تَأَخُّرَهُ.
+O اِخْتَلَقَ قِصَّةً طَوِيلَةً أَخِي لِيَشْرَحَ تَأَخُّرَهُ لِلْمُعَلِّمَةِ.
+الْقَاضِي[الْقُضَاة] | le juge
+سَأَلَ *الْقَاضِي* الْمَرْأَةَ إِنْ كَانَتْ قَدْ رَأَتْ وَجْهَ الرَّجُلِ. | Le *juge* a demandé à la femme si elle avait vu le visage de l'homme.
+### Que, si seulement, comme si : إِنَّ et ses sœurs
+Ces mots se placent devant un nom ou un pronom et mettent ce nom à l'**accusatif**.
+T| certes ; que (après dire) | **إِنَّ** | قَالَ إِنَّ الرَّجُلَ بَرِيءٌ
+T| que | **أَنَّ** | أَعْرِفُ أَنَّ الرَّجُلَ بَرِيءٌ
+T| comme si | **كَأَنَّ** | كَأَنَّهُ يَعْرِفُ
+T| mais | **لَكِنَّ** | لَكِنَّ الشَّاهِدَ سَكَتَ
+T| peut-être ; si seulement | **لَعَلَّ**, **لَيْتَ**
+! Avec un nom sain au duel ou au pluriel, l'accusatif s'entend : إِنَّ الشَّاهِدَ**يْنِ** كَاذِبَانِ, إِنَّ الْمُحَقِّقِ**ينَ** مُتَأَكِّدُونَ.
+E نَظَرَ إِلَيَّ الرَّجُلُ *كَأَنَّهُ* لَمْ يَفْهَمْ كَلِمَةً مِمَّا قُلْتُ. = L'homme m'a regardé comme s'il n'avait pas compris un mot de ce que j'avais dit.
+E *إِنَّ الشُّهُودَ* مُتَأَكِّدُونَ مِنْ أَقْوَالِهِمْ *لَكِنَّ الصُّوَرَ* تُثْبِتُ الْعَكْسَ. = Les témoins sont sûrs de leurs propos, mais les photos prouvent le contraire.
+E يَعْتَقِدُ الْقَاضِي *أَنَّ الْمُتَّهَمِينَ* لَا يَقُولُونَ كُلَّ مَا يَعْرِفُونَ. = Le juge pense que les accusés ne disent pas tout ce qu'ils savent.
+Q إِنَّ ___ بَرِيءٌ. = L'accusé est innocent. > الْمُتَّهَمَ / مُتَّهَمٌ / الْمُتَّهَمِينَ
+Q قَالَ إِنَّ ___ يَكْذِبَانِ. [الشَّاهِدَانِ] = Il a dit que les deux témoins mentaient. > الشَّاهِدَيْنِ / الشَّاهِدَانِ / الشُّهُودَ
+Q يَمْشِي ___ مَلِكٌ. [كَأَنَّ + il] = Il marche comme s'il était roi. > كَأَنَّهُ / لِأَنَّهُ / كَأَنَّهَا
+Q أَعْرِفُ أَنَّ الْمُحَقِّقِينَ ___ عَلَى حَقٍّ. [لَيْسَ, ils] = Je sais que les enquêteurs n'ont pas raison. > لَيْسُوا / لَيْسَ / لَسْنَا
+Q لَكِنَّ ___ لَمْ يَنَمْ تِلْكَ اللَّيْلَةَ. [أَب + moi] = Mais mon père n'a pas dormi cette nuit-là. > أَبِي / الْأَبُ لِي / آبَائِي
+Q إِنَّ الْمُعَلِّمِينَ ___ الْيَوْمَ. [غَائِب] = Les professeurs sont absents aujourd'hui. > غَائِبُونَ / غَائِبِينَ / غَائِبٌ
+Q تَكَلَّمَ ___ لَا يَعْرِفُنِي. [comme si, il] = Il a parlé comme s'il ne me connaissait pas. > كَأَنَّهُ / لَكِنَّهُ / إِنَّهُ
+Q الشَّاهِدُ صَادِقٌ لَكِنَّ ___ ضَعِيفَةٌ. [ذَاكِرَة + il] = Le témoin est honnête, mais sa mémoire est faible. > ذَاكِرَتَهُ / ذَاكِرَتِي / الذِّكْرَيَاتِ
+##
+سُوءُ التَّفَاهُم | le malentendu
+كَانَ كُلُّ ذَلِكَ *سُوءَ تَفَاهُمٍ~سُوءَ فَهْمٍ* بِسَبَبِ رِسَالَةٍ بِلَا فَوَاصِلَ. | Tout cela n'était qu'un *malentendu*, à cause d'un message sans virgules.
+خَلَطَ بَيْنَ | confondre
+*يَخْلِطُ* النَّاسُ دَائِمًا بَيْنِي وَبَيْنَ أَخِي التَّوْأَمِ. | Les gens me *confondent* toujours avec mon frère jumeau.
+O يَخْلِطُ النَّاسُ بَيْنِي وَبَيْنَ أَخِي التَّوْأَمِ دَائِمًا.
+O يَخْلِطُ دَائِمًا النَّاسُ بَيْنِي وَبَيْنَ أَخِي التَّوْأَمِ.
+قَصَدَ | vouloir dire, faire exprès
+لَمْ *أَقْصِدْ~أَعْنِ~أُرِدْ أَنْ أَقُولَ* أَنَّ طَبْخَكِ سَيِّئٌ بَلْ أَنَّ الْمِلْحَ كَثِيرٌ. | Je ne *voulais* pas *dire* que ta cuisine était mauvaise, mais qu'il y avait trop de sel.
+أَسَاءَ الْفَهْم | mal comprendre
+أَظُنُّ أَنَّكَ *أَسَأْتَ الْفَهْمَ~فَهِمْتَ خَطَأً~فَهِمْتَنِي خَطَأً* فَأَنَا أَتَكَلَّمُ عَنْ قِطِّي. | Je crois que tu as *mal compris* : je parle de mon chat.
+الْمَعْنَى[الْمَعَانِي] | le sens, la signification
+لِهَذِهِ الْكَلِمَةِ *مَعْنًى* آخَرُ فِي اللَّهْجَةِ الْمَغْرِبِيَّةِ. | Ce mot a un autre *sens* en dialecte marocain.
+O لِهَذِهِ الْكَلِمَةِ فِي اللَّهْجَةِ الْمَغْرِبِيَّةِ مَعْنًى آخَرُ.
+حَرَّفَ | déformer
+*حَرَّفَ~شَوَّهَ* الصَّحَفِيُّ كَلَامِي وَلَمْ أَقُلْ أَيَّ شَيْءٍ مِنْ هَذَا. | Le journaliste a *déformé* mes paroles et je n'ai rien dit de tout cela.
+التَّفْسِير[التَّفْسِيرَات] | l'explication, l'interprétation
+لَمْ أَجِدْ أَيَّ *تَفْسِيرٍ~شَرْحٍ* لِغِيَابِهِ إِلَّا أَنَّهُ كَانَ غَاضِبًا مِنِّي. | Je n'ai trouvé aucune *explication* à son absence, sinon qu'il était fâché contre moi.
+بِالْخَطَأ | par erreur
+أَخَذْتُ مِعْطَفَهُ *بِالْخَطَأِ~خَطَأً~عَنْ طَرِيقِ الْخَطَإِ~بِالْغَلَطِ~سَهْوًا* وَوَجَدْتُ فِي الْجَيْبِ مَفَاتِيحَ بَيْتِهِ. | J'ai pris son manteau *par erreur* et j'ai trouvé dans la poche les clés de sa maison.
+السِّيَاق | le contexte
+لَا يُمْكِنُ فَهْمُ هَذِهِ الْجُمْلَةِ خَارِجَ *سِيَاقِهَا* أَبَدًا. | On ne peut absolument pas comprendre cette phrase hors de son *contexte*.
+عَنْ قَصْدٍ | exprès
+كَسَرَتِ الْبِنْتُ الْمِزْهَرِيَّةَ *عَنْ قَصْدٍ~عَمْدًا~قَصْدًا~مُتَعَمِّدَةً* لِأَنَّهَا كَانَتْ غَاضِبَةً. | La fille a cassé le vase *exprès*, parce qu'elle était en colère.
+### La veille, le lendemain : فِي الْيَوْمِ السَّابِقِ
+Quand on rapporte plus tard, les repères de temps changent.
+T| أَمْسِ | hier | **فِي الْيَوْمِ السَّابِقِ** | la veille
+T| الْيَوْمَ | aujourd'hui | **فِي ذَلِكَ الْيَوْمِ** | ce jour-là
+T| غَدًا | demain | **فِي الْيَوْمِ التَّالِي** | le lendemain
+T| الْآنَ | maintenant | **فِي تِلْكَ اللَّحْظَةِ** | à ce moment-là
+T| الْأُسْبُوعَ الْقَادِمَ | la semaine prochaine | **الْأُسْبُوعَ التَّالِيَ** | la semaine suivante
+T| هُنَا | ici | **هُنَاكَ** | là-bas
+! ذَلِكَ avec un nom masculin, تِلْكَ avec un nom féminin : ذَلِكَ الْيَوْمِ, تِلْكَ اللَّيْلَةِ.
+E قَالَتْ إِنَّهَا أَضَاعَتْ مَفَاتِيحَهَا *فِي الْيَوْمِ السَّابِقِ* فِي الْقِطَارِ. = Elle a dit qu'elle avait perdu ses clés la veille dans le train.
+E وَعَدَنِي بِأَنْ يَتَّصِلَ بِي *فِي الْيَوْمِ التَّالِي* وَلَمْ يَتَّصِلْ. = Il m'avait promis de m'appeler le lendemain et il n'a pas appelé.
+E *فِي تِلْكَ اللَّحْظَةِ* فَهِمْتُ أَنَّنَا نَتَكَلَّمُ عَنْ شَخْصَيْنِ مُخْتَلِفَيْنِ. = À ce moment-là, j'ai compris que nous parlions de deux personnes différentes.
+Q «رَأَيْتُهُ أَمْسِ.» قَالَ إِنَّهُ رَآهُ فِي الْيَوْمِ ___. = « Je l'ai vu hier. » Il a dit qu'il l'avait vu la veille. > السَّابِقِ / التَّالِي / الْأَخِيرِ
+Q «سَأُسَافِرُ غَدًا.» قَالَتْ إِنَّهَا سَتُسَافِرُ فِي الْيَوْمِ ___. = « Je pars demain. » Elle a dit qu'elle partirait le lendemain. > التَّالِي / السَّابِقِ / الْمَاضِي
+Q فِي ___ اللَّيْلَةِ لَمْ يَنَمْ أَحَدٌ. [cette … là] = Cette nuit-là, personne n'a dormi. > تِلْكَ / ذَلِكَ / هَؤُلَاءِ
+Q فِي ___ الْيَوْمِ كَانَ الطَّقْسُ جَمِيلًا. [ce … là] = Ce jour-là, il faisait beau. > ذَلِكَ / تِلْكَ / هَذِهِ
+Q «أَنَا هُنَا.» قَالَ إِنَّهُ كَانَ ___. = « Je suis ici. » Il a dit qu'il était là-bas. > هُنَاكَ / الْآنَ / أَيْنَ
+Q فِي ___ اللَّحْظَةِ رَنَّ الْهَاتِفُ. [cette … là] = À ce moment-là, le téléphone a sonné. > تِلْكَ / ذَلِكَ / أُولَئِكَ
+Q زَارَنَا الْأُسْبُوعَ ___. [suivant] = Il nous a rendu visite la semaine suivante. > التَّالِيَ~اللَّاحِقَ / السَّابِقَ / الثَّانِيَةَ
+Q سَافَرَ أَبِي فِي يَوْمِ الِاثْنَيْنِ وَرَجَعَ فِي الْيَوْمِ ___. [suivant] = Mon père est parti le lundi et est revenu le lendemain. > التَّالِي~اللَّاحِقِ / السَّابِقِ / الْأَوَّلِ

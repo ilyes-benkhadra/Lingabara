@@ -1,0 +1,223 @@
+##
+il mittente | l'expéditeur
+L'indirizzo del *mittente* va in alto a sinistra. | L'adresse de l'*expéditeur* se met en haut à gauche.
+l'intestazione | l'en-tête
+Il nome dell'azienda compare nell'*intestazione*. | Le nom de l'entreprise figure dans l'*en-tête*.
+egregio | cher (formule officielle)
+*Egregio~Gentile~Caro~Gentilissimo* dottor Bianchi, Le scrivo per una richiesta. | *Cher* docteur Bianchi, je vous écris pour une demande.
+in oggetto | en objet (d'un courrier)
+Scriva il numero della pratica *in oggetto*. | Écrivez le numéro du dossier *en objet*.
+O Scriva in oggetto il numero della pratica.
+il timbro | le tampon, le cachet
+Senza *timbro* il documento non vale niente. | Sans *tampon*, le document ne vaut rien.
+O Senza timbro non vale niente il documento.
+porgere | présenter, adresser (des salutations)
+Le *porgo~invio~mando* i miei più cordiali saluti. | Je vous *adresse* mes plus cordiales salutations.
+O Le porgo i miei saluti più cordiali.
+in calce | au bas (d'un document)
+La firma va messa *in calce~in fondo* alla lettera. | La signature se met *au bas* de la lettre.
+la raccomandata | la lettre recommandée
+Ho mandato la disdetta con una *raccomandata*. | J'ai envoyé la résiliation par *lettre recommandée*.
+O Ho mandato con una raccomandata la disdetta.
+la formula di saluto | la formule de politesse
+Scegli una *formula di saluto* adatta al destinatario. | Choisis une *formule de politesse* adaptée au destinataire.
+adatto a | adapté à
+Questo tono non è *adatto a~adeguato a~appropriato a* una lettera ufficiale. | Ce ton n'est pas *adapté à* une lettre officielle.
+### Écrire une lettre : formules d'ouverture et de clôture
+Dans une lettre officielle, on vouvoie avec **Lei** et on met souvent une majuscule aux pronoms : **La, Le, Suo**. On écrit à une entreprise avec **voi** : **Vi, Vostro**.
+T| ouverture | Egregio signor… | Gentile signora… | Spettabile ditta
+T| corps | Le scrivo in merito a… | Je vous écris au sujet de…
+T| clôture | Distinti saluti | Cordiali saluti
+! Après la formule d'ouverture, on met une **virgule**, puis on commence souvent par une minuscule à la ligne.
+E Le scrivo *in merito alla* Sua offerta. = Je vous écris au sujet de votre offre.
+E *In attesa di* una Sua risposta, porgo distinti saluti. = Dans l'attente de votre réponse, je vous adresse mes salutations distinguées.
+E *Resto a* Sua disposizione. = Je reste à votre disposition.
+O Resto a disposizione Sua.
+Q ___ ditta, vi scrivo per un ordine. [entreprise] = Madame, Monsieur, je vous écris pour une commande. > Spettabile / Cara / Ciao
+Q ___ scrivo in merito all'annuncio, dottore. [vous] = Je vous écris au sujet de l'annonce, docteur. > Le / La / Lei
+Q In attesa ___ una Sua risposta, La saluto. = Dans l'attente de votre réponse, je vous salue. > di / a / per
+Q ___ ringrazio per l'attenzione, signora. [vous] = Je vous remercie de votre attention, madame. > La / Le / Lei
+Q Resto a Sua ___ per ogni informazione. = Je reste à votre disposition pour toute information. > disposizione / disponibile / posizione
+Q Vi scrivo in ___ al vostro ordine. [au sujet de] = Je vous écris au sujet de votre commande. > merito~riferimento~relazione / medio / posto
+Q Distinti ___, Anna Neri = Salutations distinguées, Anna Neri > saluti / saluto / salute
+Q Ho letto con interesse la ___ lettera, signore. [votre] = J'ai lu votre lettre avec intérêt, monsieur. > Sua / tua / Loro
+##
+il certificato | le certificat, l'acte
+Mi serve un *certificato~atto* di nascita recente. | J'ai besoin d'un *acte* de naissance récent.
+O Mi serve un recente certificato di nascita.
+il permesso di soggiorno | le permis de séjour
+Rinnovo il *permesso di soggiorno* ogni due anni. | Je renouvelle mon *permis de séjour* tous les deux ans.
+rinnovare | renouveler
+Ho dimenticato di *rinnovare~rifare* il passaporto. | J'ai oublié de *renouveler* mon passeport.
+il duplicato | le duplicata
+Per avere un *duplicato* bisogna pagare dieci euro. | Pour avoir un *duplicata*, il faut payer dix euros.
+l'anagrafe | l'état civil
+L'ufficio *anagrafe* apre solo la mattina. | Le bureau de l'*état civil* n'ouvre que le matin.
+O L'ufficio anagrafe solo la mattina apre.
+rilasciare | délivrer (un document)
+Chi *rilascia* questo tipo di documento? | Qui *délivre* ce type de document ?
+il codice fiscale | le numéro fiscal
+Senza *codice fiscale* non puoi aprire un conto. | Sans *numéro fiscal*, tu ne peux pas ouvrir de compte.
+la marca da bollo | le timbre fiscal
+Serve una *marca da bollo* da sedici euro. | Il faut un *timbre fiscal* de seize euros.
+ritirare | retirer (un document)
+Può *ritirare~prendere~venire a prendere* il documento tra una settimana. | Vous pouvez *retirer* le document dans une semaine.
+O Può ritirare tra una settimana il documento.
+O Può tra una settimana ritirare il documento.
+tramite | par l'intermédiaire de, via
+Può fare la domanda *tramite~attraverso~con* il nostro sito. | Vous pouvez faire la demande *via* notre site.
+O Può fare tramite il nostro sito la domanda.
+### Demander très poliment : Le sarei grato se…
+Dans une lettre, on emploie le **conditionnel** + **se** + **subjonctif imparfait** : « je vous serais reconnaissant de… » se dit **Le sarei grato se** + verbe.
+T| homme | Le sarei grato se mi inviasse il modulo.
+T| femme | Le sarei grata se mi inviasse il modulo.
+T| autre formule | Vorrei sapere se fosse possibile…
+! « Grato » s'accorde avec **la personne qui écrit** ; à plusieurs : « Le **saremmo grati** ».
+E Le sarei grata *se* mi *rispondesse* presto. = Je vous serais reconnaissante de me répondre rapidement.
+O Le sarei grata se presto mi rispondesse.
+E Vi saremmo grati *se* ci *mandaste* una copia. = Nous vous serions reconnaissants de nous envoyer une copie.
+E *Avrei bisogno di* un certificato. = J'aurais besoin d'un certificat.
+Q Le sarei grato se mi ___ il documento. [inviare, Lei] = Je vous serais reconnaissant de m'envoyer le document. > inviasse / invierebbe / invia
+Q Gentile signore, Le ___ grata se potesse aiutarmi. [essere, io] = Monsieur, je vous serais reconnaissante de bien vouloir m'aider. > sarei / fossi / sarò
+Q Vi saremmo ___ se rispondeste entro lunedì. [grato] = Nous vous serions reconnaissants de répondre d'ici lundi. > grati / grato / gratis
+Q Le sarei grato se ___ spiegarmi la procedura. [potere, Lei] = Je vous serais reconnaissant de bien vouloir m'expliquer la procédure. > potesse / potrebbe / può
+Q ___ bisogno di un duplicato della patente. [avere, io, poli] = J'aurais besoin d'un duplicata de mon permis. > Avrei / Avessi / Avrò
+Q Vi sarei grato se mi ___ quando passare. [dire, voi] = Je vous serais reconnaissant de me dire quand passer. > diceste / direste / dite
+Q ___ possibile rinnovare il permesso online? [essere, poli] = Serait-il possible de renouveler le permis en ligne ? > Sarebbe / Fosse / Sia
+Q Le ___ grati se ci desse un appuntamento. [essere, noi] = Nous vous serions reconnaissants de nous donner un rendez-vous. > saremmo / fossimo / saremo
+##
+dovuto a | dû à
+Il ritardo è *dovuto a~causato da* problemi tecnici. | Le retard est *dû à* des problèmes techniques.
+per motivi di salute | pour raisons de santé
+Ha lasciato l'incarico *per motivi di salute~per ragioni di salute*. | Il a quitté son poste *pour raisons de santé*.
+O Ha lasciato per motivi di salute l'incarico.
+la proroga | la prolongation, le délai supplémentaire
+Ho chiesto una *proroga* di due settimane. | J'ai demandé un *délai supplémentaire* de deux semaines.
+il giustificativo | le justificatif
+Allego i *giustificativi* delle spese di viaggio. | Je joins les *justificatifs* des frais de voyage.
+in seguito a | à la suite de
+*In seguito a~A seguito di~Dopo* un incidente non posso lavorare. | *À la suite d'*un accident, je ne peux pas travailler.
+inevitabile | inévitable
+Il ritardo era purtroppo *inevitabile*. | Le retard était malheureusement *inévitable*.
+O Il ritardo purtroppo era inevitabile.
+O Il ritardo era inevitabile purtroppo.
+la circostanza | la circonstance
+Date le *circostanze*, vi chiedo di essere comprensivi. | Vu les *circonstances*, je vous demande d'être compréhensifs.
+comprensivo | compréhensif
+Il mio professore è stato molto *comprensivo~disponibile*. | Mon professeur a été très *compréhensif*.
+il trasferimento | la mutation
+Ha chiesto il *trasferimento* per stare vicino ai genitori. | Elle a demandé sa *mutation* pour être près de ses parents.
+la pratica urgente | le dossier urgent
+La mia è una *pratica urgente*, parto tra dieci giorni. | Le mien est un *dossier urgent*, je pars dans dix jours.
+### Donner la cause dans un style soigné : a causa di, dato, in seguito a
+À l'écrit, on préfère des tournures avec un **nom** : **a causa di, in seguito a, dato, per motivi di**.
+T| cause négative | a causa della malattia | à cause de la maladie
+T| cause positive | grazie al suo aiuto | grâce à son aide
+T| conséquence d'un fait | in seguito all'incidente | à la suite de l'accident
+! **Dato** s'accorde avec le nom qui suit : dat**o** il ritardo, dat**a** la situazione, dat**e** le circostanze.
+E *A causa della* neve il treno non parte. = À cause de la neige, le train ne part pas.
+E *Data* la situazione, chiediamo una proroga. = Vu la situation, nous demandons un délai supplémentaire.
+E È assente *per motivi* familiari. = Il est absent pour raisons familiales.
+Q Il volo è annullato a causa ___ nebbia. [de + la] = Le vol est annulé à cause du brouillard. > della / di / la
+Q ___ le difficoltà, non possiamo accettare. [vu] = Vu les difficultés, nous ne pouvons pas accepter. > Date~Viste~Considerate / Dato / Data
+Q In seguito ___ sciopero l'ufficio resterà chiuso. [à + le] = À la suite de la grève, le bureau restera fermé. > allo / lo / dello
+Q ___ la pioggia, la festa si terrà al chiuso. [vu] = Vu la pluie, la fête aura lieu à l'intérieur. > Data~Vista~Considerata / Date / Dato
+Q È partita per ___ di lavoro. = Elle est partie pour des raisons professionnelles. > motivi~ragioni / causa / colpa
+Q Grazie ___ sua testimonianza è stato liberato. [à + la] = Grâce à son témoignage, il a été libéré. > alla / della / la
+Q Il danno è ___ al maltempo. [dovere] = Les dégâts sont dus au mauvais temps. > dovuto / dovuta / dovere
+Q A causa ___ un errore ho pagato due volte. = À cause d'une erreur, j'ai payé deux fois. > di / da / a
+##
+la pubblica amministrazione | l'administration publique
+La *pubblica amministrazione* deve rispondere entro trenta giorni. | L'*administration publique* doit répondre sous trente jours.
+la multa | l'amende
+Ho ricevuto una *multa* per una macchina che non è mia. | J'ai reçu une *amende* pour une voiture qui n'est pas à moi.
+il ricorso | le recours
+Presenterò *ricorso* contro questa decisione. | Je ferai un *recours* contre cette décision.
+O Presenterò contro questa decisione ricorso.
+la decisione | la décision
+Quando verrà comunicata la *decisione* finale? | Quand la *décision* finale sera-t-elle communiquée ?
+O Quando la decisione finale verrà comunicata?
+O Quando verrà la decisione finale comunicata?
+il contribuente | le contribuable
+Ogni *contribuente* riceve una lettera a maggio. | Chaque *contribuable* reçoit une lettre en mai.
+O Ogni contribuente a maggio riceve una lettera.
+O Ogni contribuente riceve a maggio una lettera.
+la residenza | le domicile, la résidence
+Ho cambiato *residenza~domicilio* il mese scorso. | J'ai changé de *domicile* le mois dernier.
+O Ho cambiato il mese scorso residenza.
+la dichiarazione | la déclaration
+La *dichiarazione* va firmata su ogni pagina. | La *déclaration* doit être signée sur chaque page.
+O La dichiarazione va su ogni pagina firmata.
+in conformità con | conformément à
+*In conformità con* la legge, chiedo una copia. | *Conformément à* la loi, je demande une copie.
+la casella | la case (à cocher)
+Metta una croce nella *casella* giusta. | Mettez une croix dans la bonne *case*.
+O Metta nella casella giusta una croce.
+O Metta una croce nella giusta casella.
+O Metta nella giusta casella una croce.
+sollecitare | relancer, réclamer
+Vi scrivo per *sollecitare* una vostra risposta. | Je vous écris pour *réclamer* une réponse de votre part.
+O Vi scrivo per sollecitare una risposta vostra.
+### Le style administratif : il sottoscritto, con la presente
+Dans une demande officielle, on parle souvent de soi à la **troisième personne** : **il sottoscritto** (homme) ou **la sottoscritta** (femme), « le soussigné, la soussignée ».
+T| se présenter | La sottoscritta Anna Neri, nata a Bari… | Je soussignée Anna Neri, née à Bari…
+T| annoncer | Con la presente comunico che… | Par la présente, j'informe que…
+T| demander | chiede di… | demande à…
+! Après « il sottoscritto », le verbe est à la 3e personne : « Il sottoscritto **chiede** », et non « chiedo ».
+E *La sottoscritta* chiede un certificato di residenza. = Je soussignée demande un certificat de domicile.
+E *Con la presente* vi comunico il mio nuovo indirizzo. = Par la présente, je vous communique ma nouvelle adresse.
+E Il sottoscritto *dichiara* di essere celibe. = Je soussigné déclare être célibataire.
+Q Il sottoscritto Marco Rossi ___ di essere nato a Pisa. [dichiarare, présent] = Je soussigné Marco Rossi déclare être né à Pise. > dichiara / dichiaro / dichiarano
+Q La ___ Lina Haddad chiede un duplicato. [soussignée] = Je soussignée Lina Haddad demande un duplicata. > sottoscritta / sottoscritto / firmata
+Q Con la ___ vi informo del mio trasloco. = Par la présente, je vous informe de mon déménagement. > presente / regalo / attuale
+Q I sottoscritti ___ una proroga. [chiedere, présent] = Nous soussignés demandons un délai supplémentaire. > chiedono / chiediamo / chiede
+Q La sottoscritta, ___ a Tunisi nel 1990, chiede la cittadinanza. [nascere] = Je soussignée, née à Tunis en 1990, demande la nationalité. > nata / nato / nasce
+Q Vi comunico ___ ho cambiato indirizzo. = Je vous informe que j'ai changé d'adresse. > che / di / se
+Q Il sottoscritto chiede ___ essere ricevuto. = Je soussigné demande à être reçu. > di / a / per
+Q In ___, porgo distinti saluti. [foi] = Fait pour valoir ce que de droit, salutations distinguées. > fede / fiducia / verità
+##
+disdire | résilier, annuler
+Vorrei *disdire~annullare~rescindere* l'abbonamento alla palestra. | Je voudrais *résilier* mon abonnement à la salle de sport.
+O Vorrei disdire alla palestra l'abbonamento.
+l'abbonamento | l'abonnement
+L'*abbonamento* si rinnova ogni anno in automatico. | L'*abonnement* se renouvelle chaque année automatiquement.
+O L'abbonamento si rinnova in automatico ogni anno.
+O L'abbonamento ogni anno si rinnova in automatico.
+la disdetta | la résiliation
+La *disdetta* deve arrivare entro il trenta giugno. | La *résiliation* doit arriver avant le trente juin.
+il preavviso | le préavis
+Il contratto prevede tre mesi di *preavviso*. | Le contrat prévoit trois mois de *préavis*.
+il fornitore | le fournisseur
+Ho cambiato *fornitore* di gas e risparmio molto. | J'ai changé de *fournisseur* de gaz et j'économise beaucoup.
+il gas | le gaz
+Il contatore del *gas* è fuori dalla casa. | Le compteur de *gaz* est à l'extérieur de la maison.
+il contatore | le compteur
+Una volta all'anno qualcuno viene a leggere il *contatore*. | Une fois par an, quelqu'un vient relever le *compteur*.
+la decorrenza | la prise d'effet
+La disdetta ha *decorrenza* dal primo marzo. | La résiliation *prend effet* le premier mars.
+interrompersi | s'interrompre
+Il servizio *si interromperà~verrà interrotto~sarà interrotto~cesserà* alla fine del mese. | Le service *s'interrompra* à la fin du mois.
+O Il servizio alla fine del mese si interromperà.
+scritto a mano | écrit à la main
+Una lettera *scritta a mano~manoscritta* va bene lo stesso. | Une lettre *écrite à la main* convient aussi.
+### D'ici, avant, à partir de : entro, a partire da, oltre
+Pour les délais, chaque préposition a un sens précis.
+T| entro | entro il 30 giugno | au plus tard le 30 juin
+T| tra | tra un mese | dans un mois
+T| a partire da | a partire dal primo marzo | à partir du premier mars
+T| oltre | oltre la scadenza | au-delà de l'échéance
+! « **Entro** un mese » (dans un délai d'un mois, au maximum) ne veut pas dire « **tra** un mese » (dans un mois exactement).
+E Deve pagare *entro* venerdì. = Vous devez payer d'ici vendredi.
+O Deve entro venerdì pagare.
+E *A partire da* domani il numero cambia. = À partir de demain, le numéro change.
+O A partire da domani cambia il numero.
+E Il treno parte *tra* dieci minuti. = Le train part dans dix minutes.
+O Il treno tra dieci minuti parte.
+Q Risponda ___ la fine del mese, per favore. [au plus tard] = Répondez avant la fin du mois, s'il vous plaît. > entro~per / tra / da
+Q Il corso comincia ___ due settimane. [dans] = Le cours commence dans deux semaines. > tra~fra / entro / da
+Q A partire ___ lunedì l'ufficio è chiuso. = À partir de lundi, le bureau est fermé. > da / di / entro
+Q Non accettiamo domande ___ la scadenza. [au-delà de] = Nous n'acceptons pas de demandes au-delà de l'échéance. > oltre~dopo / entro / tra
+Q Il contratto è valido ___ due anni. [pendant] = Le contrat est valable deux ans. > per / da / tra
+Q Finirò il lavoro ___ stasera, promesso. [au plus tard] = Je finirai le travail d'ici ce soir, promis. > entro~per / fino / da
+Q Il nuovo prezzo vale ___ primo gennaio. [depuis, à partir de + le] = Le nouveau prix s'applique à partir du premier janvier. > dal / entro / tra il
+Q Sono abbonato ___ tre anni. [depuis] = Je suis abonné depuis trois ans. > da / tra / entro

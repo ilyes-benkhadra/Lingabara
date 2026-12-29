@@ -1,0 +1,6 @@
+// liste compacte des mots : npx tsx mots.ts <lang> <niveau> [gloses]
+import { buildCourse, takeErrors } from '/home/user/lingabara/scripts/parse';
+const [lang, level, g] = process.argv.slice(2);
+for (const u of buildCourse('/home/user/wip', level, lang as any).units)
+  console.log(u.id + ': ' + u.lessons.map((l: any) => l.words.map((w: any) => g ? `${w.t} (${w.b ?? w.g ?? ''})` : w.t).join(', ')).join(' / '));
+takeErrors();

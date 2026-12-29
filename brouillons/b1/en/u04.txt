@@ -1,0 +1,207 @@
+##
+faulty~defective | défectueux
+The heater was *faulty~defective~broken* when I bought it. | Le radiateur était *défectueux* quand je l'ai acheté.
+the scratch[the scratches] | la rayure
+There's a long *scratch* on the left side of the screen. | Il y a une longue *rayure* sur le côté gauche de l'écran.
+the zip~the zipper[the zips] | la fermeture éclair
+The *zip~zipper* on my jacket is stuck again. | La *fermeture éclair* de ma veste est encore coincée.
+leak | fuir (un liquide)
+The new washing machine *leaks* every time I use it. | La nouvelle machine à laver *fuit* à chaque utilisation.
+damaged | endommagé
+The parcel arrived late and badly *damaged*. | Le colis est arrivé en retard et bien *endommagé*.
+O The parcel arrived badly damaged and late.
+the parcel~the package[the parcels] | le colis
+A neighbour kindly took in the *parcel~package* for us. | Un voisin a gentiment pris le *colis* pour nous.
+constantly | sans arrêt
+My phone *constantly~always~continually~continuously* asks me to update something. | Mon téléphone me demande *sans arrêt* de mettre quelque chose à jour.
+overheat | surchauffer
+The laptop *overheats~gets too hot* after ten minutes. | L'ordinateur portable *surchauffe* au bout de dix minutes.
+switch off~turn off | éteindre
+Did you remember to *switch off~turn off* the heater? | As-tu pensé à *éteindre* le radiateur ?
+the manufacturer[the manufacturers] | le fabricant
+The shop told me to contact the *manufacturer~maker* directly. | Le magasin m'a dit de contacter directement le *fabricant*.
+### Faire faire quelque chose : have something done
+**Have** + objet + **participe passé** : quelqu'un d'autre fait le travail pour nous.
+T| présent | I have my car washed. | je fais laver ma voiture
+T| passé | I had my phone repaired. | j'ai fait réparer mon téléphone
+T| futur | I'll have it checked. | je vais le faire vérifier
+T| familier | I got my hair cut. | je me suis fait couper les cheveux
+! L'objet se place **entre** have et le participe : « have **my phone** repaired », pas « have repaired my phone ».
+E I need to *have* this zip *repaired*. = Il faut que je fasse réparer cette fermeture éclair.
+E Where did you *have* your hair *cut*? = Où t'es-tu fait couper les cheveux ?
+E We *had* the boiler *checked* last week. = Nous avons fait vérifier la chaudière la semaine dernière.
+Q I had my watch ___ in town. [repair] = J'ai fait réparer ma montre en ville. > repaired / repair / repairing
+Q You should ___ your eyes tested. [have] = Tu devrais te faire examiner les yeux. > have~get / do / make
+Q She's having her flat ___. [paint] = Elle fait repeindre son appartement. > painted / painting / paint
+Q We ___ the oven delivered yesterday. [have, passé] = Nous nous sommes fait livrer le four hier. > had / have / did
+Q Where can I have these photos ___? [print] = Où puis-je faire imprimer ces photos ? > printed / print / printing
+Q He's going to ___ his teeth checked. [have] = Il va se faire contrôler les dents. > have~get / make / be
+Q How often do you have your car ___? [service] = À quelle fréquence fais-tu réviser ta voiture ? > serviced / service / servicing
+Q I'll have the letter ___ by a professional. [translate] = Je ferai traduire la lettre par un professionnel. > translated / translate / translating
+##
+the customer service | le service client
+*Customer service~Customer services~Customer support* closes at six on weekdays. | Le *service client* ferme à dix-huit heures en semaine.
+O Customer service closes on weekdays at six.
+O Customer service on weekdays closes at six.
+the hotline[the hotlines] | l'assistance téléphonique
+The *hotline~helpline* is free, but nobody ever answers. | L'*assistance téléphonique* est gratuite, mais personne ne répond jamais.
+on hold | en attente (au téléphone)
+They kept me *on hold* for forty minutes. | Ils m'ont laissé *en attente* pendant quarante minutes.
+the reference number[the reference numbers] | le numéro de référence
+Please have your *reference number* ready. | Veuillez préparer votre *numéro de référence*.
+O Please have ready your reference number.
+transfer | transférer
+I'll *transfer~forward~redirect* your call to the technical department. | Je *transfère* votre appel au service technique.
+the patience | la patience
+Thank you for your *patience*, madam. | Merci de votre *patience*, madame.
+O Thank you, madam, for your patience.
+look into | se renseigner sur, examiner
+We're *looking into~examining~investigating* the problem right now. | Nous *examinons* le problème en ce moment même.
+O We're right now looking into the problem.
+O We're looking right now into the problem.
+the technician[the technicians] | le technicien
+A *technician* will come between eight and noon. | Un *technicien* passera entre huit heures et midi.
+the inconvenience | la gêne, le désagrément
+We're sorry for the *inconvenience~trouble*. | Nous sommes désolés pour la *gêne* occasionnée.
+under guarantee~under warranty | sous garantie
+Is your printer still *under guarantee~under warranty*? | Votre imprimante est-elle encore *sous garantie* ?
+O Is your printer under guarantee still?
+### À réparer : need + -ing, need to be done
+Pour dire qu'une chose a besoin d'une action, **need** + **-ing** a un sens passif.
+T| need + -ing | The car needs washing. | la voiture a besoin d'être lavée
+T| need to be + pp | The car needs to be washed. | même sens
+T| personne | I need to wash the car. | je dois laver la voiture
+! Avec une **chose** comme sujet, pas de « need to wash » : « The shirt **needs washing** ».
+E This screen *needs replacing*. = Cet écran doit être remplacé.
+E The battery *needs to be charged*. = Il faut recharger la batterie.
+E Does it *need repairing*? = Est-ce qu'il a besoin d'une réparation ?
+Q These windows need ___. [clean] = Ces fenêtres ont besoin d'être nettoyées. > cleaning~to be cleaned / clean / cleaned
+Q The printer needs to ___ checked. [be] = Il faut vérifier l'imprimante. > be / being / been
+Q You need ___ the instructions first. [read] = Tu dois d'abord lire les instructions. > to read / reading / read
+Q Your hair needs ___! [cut] = Tes cheveux ont besoin d'une coupe ! > cutting~to be cut / cuts / to cut
+Q ___ this shirt need ironing? [do] = Cette chemise a-t-elle besoin d'être repassée ? > Does / Do / Is
+Q The old pipes need to be ___. [replace] = Les vieux tuyaux doivent être remplacés. > replaced / replace / replacing
+Q The plants need ___. [water] = Les plantes ont besoin d'être arrosées. > watering~to be watered / watered / to water
+Q I ___ to speak to a technician. [need, présent] = J'ai besoin de parler à un technicien. > need / needs / needing
+##
+the consumer[the consumers] | le consommateur
+As a *consumer*, you have more rights than you think. | En tant que *consommateur*, vous avez plus de droits que vous ne le pensez.
+the right[the rights] | le droit
+You have the *right* to change your mind within fourteen days. | Vous avez le *droit* de changer d'avis dans les quatorze jours.
+legal | légal
+The *legal~statutory* guarantee lasts two years in Europe. | La garantie *légale* dure deux ans en Europe.
+the compensation | l'indemnisation, le dédommagement
+The airline offered us two hundred euros in *compensation*. | La compagnie aérienne nous a proposé deux cents euros de *dédommagement*.
+valid | valable
+This voucher is no longer *valid*. | Ce bon d'achat n'est plus *valable*.
+O This voucher no longer is valid.
+the voucher[the vouchers] | le bon d'achat
+Would you prefer a refund or a *voucher*? | Préférez-vous un remboursement ou un *bon d'achat* ?
+the proof of purchase | la preuve d'achat
+Without *proof of purchase*, we can't do anything. | Sans *preuve d'achat*, nous ne pouvons rien faire.
+expire | expirer
+My passport *expires~runs out* in three weeks! | Mon passeport *expire* dans trois semaines !
+the small print | les petits caractères
+Always read the *small print~fine print* before you sign. | Lisez toujours les *petits caractères* avant de signer.
+responsible (for) | responsable (de)
+The seller is *responsible~liable* for any damage. | Le vendeur est *responsable* de tout dommage.
+### Avoir droit à : be entitled to, be allowed to, have the right to
+Le français « avoir droit » a trois traductions selon ce qui suit, un nom ou un verbe, et selon l'origine du droit, une règle ou une permission.
+T| avoir droit à + nom | I'm entitled to a refund. | j'ai droit à un remboursement
+T| avoir le droit de + verbe | You're entitled to return it. | vous avez le droit de le rendre
+T| permission | We're not allowed to park here. | on n'a pas le droit de se garer ici
+T| passé | We were allowed to leave. | nous avons eu le droit de partir
+! « **Can** » n'a pas d'infinitif ni de futur : on dit « You **will be allowed to** … ».
+E Are we *entitled to* compensation? = Avons-nous droit à un dédommagement ?
+E Customers *aren't allowed to* open the box. = Les clients n'ont pas le droit d'ouvrir la boîte.
+E You*'ll be allowed to* exchange it. = Vous aurez le droit de l'échanger.
+Q You are entitled ___ a full refund. = Vous avez droit à un remboursement intégral. > to / for / at
+Q We're not ___ to take photos in here. [allow] = Nous n'avons pas le droit de prendre des photos ici. > allowed / allow / allowing
+Q Everyone ___ the right to complain. [have, présent] = Tout le monde a le droit de se plaindre. > has / have / is
+Q As a child, I wasn't allowed to ___ alone. [go out] = Enfant, je n'avais pas le droit de sortir seul. > go out / going out / went out
+Q Next year, you ___ be allowed to vote. = L'année prochaine, tu auras le droit de voter. > will / can / are
+Q ___ I entitled to a discount? [be, présent] = Ai-je droit à une réduction ? > Am / Do / Have
+Q Students are entitled to ___ for free. [travel] = Les étudiants ont le droit de voyager gratuitement. > travel / travelling / travelled
+Q Dogs are not allowed ___ the shop. = Les chiens ne sont pas admis dans le magasin. > in / at / on
+##
+dissatisfied (with)~unhappy (with) | mécontent (de)
+I am very *dissatisfied~unhappy~displeased* with the service I received. | Je suis très *mécontent* du service que j'ai reçu.
+the letter of complaint[the letters of complaint] | la lettre de réclamation
+It took me an hour to write this *letter of complaint~complaint letter*. | J'ai mis une heure à écrire cette *lettre de réclamation*.
+the amount[the amounts] | la somme, le montant
+Please refund the full *amount~sum* to my card. | Veuillez rembourser la *somme* totale sur ma carte.
+demand | exiger
+The passengers *demanded* an explanation. | Les passagers ont *exigé* une explication.
+the evidence | les preuves
+I have photos as *evidence~proof* of the damage. | J'ai des photos comme *preuves* des dégâts.
+promptly | rapidement
+I expect you to reply *promptly~quickly~soon~without delay*. | J'attends de vous une réponse *rapide*.
+O I expect you to promptly reply.
+unacceptable | inacceptable
+A delay of six weeks is totally *unacceptable*. | Un retard de six semaines est totalement *inacceptable*.
+in writing | par écrit
+Could you confirm that *in writing*, please? | Pourriez-vous confirmer cela *par écrit*, s'il vous plaît ?
+O Could you please confirm that in writing?
+the copy[the copies] | la copie, l'exemplaire
+Keep a *copy* of every letter you send. | Gardez une *copie* de chaque lettre envoyée.
+take legal action | engager des poursuites
+If I receive no answer, I will *take legal action~go to court~sue*. | Sans réponse de votre part, j'*engagerai des poursuites*.
+### Écrire poliment : I would be grateful if you could…
+Dans un courrier formel, on adoucit la demande avec le **conditionnel** et on évite les contractions.
+T| demande | I would be grateful if you could… | je vous serais reconnaissant de…
+T| plainte | I am writing to complain about… | je vous écris pour me plaindre de…
+T| attente | I look forward to hearing from you. | dans l'attente de votre réponse
+T| ouverture / fin | Dear Sir or Madam … Yours faithfully | Madame, Monsieur … cordialement
+! Après **look forward to** : verbe en **-ing** : « to **hearing** from you ».
+E I *would be grateful if you could* reply this week. = Je vous serais reconnaissant de répondre cette semaine.
+E I *am writing to complain about* my order. = Je vous écris pour me plaindre de ma commande.
+E I *look forward to hearing* from you. = Dans l'attente de votre réponse.
+Q I would be ___ if you could help me. [reconnaissant] = Je vous serais reconnaissant de m'aider. > grateful / greatly / gratitude
+Q I am writing to complain ___ the noise. = Je vous écris pour me plaindre du bruit. > about / for / from
+Q I look forward to ___ from you soon. [hear] = Dans l'attente d'une réponse rapide. > hearing / hear / heard
+Q I would be grateful if you ___ send me a copy. = Je vous serais reconnaissant de m'envoyer une copie. > could~would / are / do
+Q I ___ like to receive a refund. [conditionnel] = Je voudrais recevoir un remboursement. > would~should / will / do
+Q Dear Sir or ___, I am writing about my order. = Madame, Monsieur, je vous écris au sujet de ma commande. > Madam / Mrs / Woman
+Q I am still waiting ___ an answer. = J'attends toujours une réponse. > for / after / since
+Q Please find ___ a copy of the receipt. [attach] = Veuillez trouver ci-joint une copie du ticket. > attached / attaching / attach
+##
+the solution[the solutions] | la solution
+There's always a *solution* if both people listen. | Il y a toujours une *solution* si les deux personnes s'écoutent.
+the replacement[the replacements] | le remplacement, l'article de remplacement
+They sent me a *replacement* the very next day. | Ils m'ont envoyé un *article de remplacement* dès le lendemain.
+replace | remplacer
+We can *replace~change* the broken part for free. | Nous pouvons *remplacer* gratuitement la pièce cassée.
+the gesture of goodwill | le geste commercial
+As a *gesture of goodwill~goodwill gesture*, we'll pay for the postage. | En guise de *geste commercial*, nous paierons les frais d'envoi.
+the postage | les frais d'envoi
+Does the price include *postage~shipping~delivery*? | Le prix comprend-il les *frais d'envoi* ?
+settle | régler (un problème)
+Let's *settle~solve~resolve~sort out* this problem without shouting. | *Réglons* ce problème sans crier.
+the store credit | l'avoir (en magasin)
+I'd rather have my money back than a *store credit~credit note*. | Je préfère récupérer mon argent plutôt qu'un *avoir*.
+satisfied | satisfait
+I'm finally *satisfied~happy~pleased* with their answer. | Je suis enfin *satisfait* de leur réponse.
+O I'm satisfied with their answer finally.
+the estimate[the estimates] | le devis
+The garage gave me an *estimate* of four hundred pounds. | Le garage m'a fait un *devis* de quatre cents livres.
+get back to | recontacter, revenir vers
+Someone will *get back to~contact* you before Friday. | Quelqu'un vous *recontactera* avant vendredi.
+### Soit… soit : either… or, neither… nor
+Ces mots vont par deux et se placent juste devant les éléments que l'on compare.
+T| choix | You can have either tea or coffee. | soit du thé, soit du café
+T| double négation | It's neither new nor cheap. | ni neuf ni bon marché
+T| les deux | both the phone and the charger | le téléphone et le chargeur
+T| en tête | Either you pay, or I leave. | soit vous payez, soit je pars
+! **Neither … nor** est déjà négatif : pas de « not » : « It **is** neither new nor cheap ».
+E We can *either* repair it *or* replace it. = Nous pouvons soit le réparer, soit le remplacer.
+E The seller was *neither* polite *nor* helpful. = Le vendeur n'était ni poli ni serviable.
+O The seller was neither helpful nor polite.
+E *Both* the screen *and* the button are broken. = L'écran et le bouton sont tous les deux cassés.
+Q You can pay ___ in cash or by card. = Vous pouvez payer soit en espèces, soit par carte. > either / neither / both
+Q I like neither the colour ___ the shape. [ni] = Je n'aime ni la couleur ni la forme. > nor / or / and
+Q Either you call them ___ I will. [ou] = Soit tu les appelles, soit je le fais. > or / nor / and
+Q ___ my brother and my sister work here. [les deux] = Mon frère et ma sœur travaillent tous les deux ici. > Both / Either / Neither
+Q He neither apologised ___ explained. = Il ne s'est ni excusé ni expliqué. > nor / and / but
+Q This jacket is ___ warm nor waterproof. = Cette veste n'est ni chaude ni imperméable. > neither / either / both
+Q We're open both on Saturday ___ on Sunday. = Nous sommes ouverts le samedi comme le dimanche. > and / or / nor
+Q You must choose: ___ the red one or the blue one. = Il faut choisir : soit le rouge, soit le bleu. > either / neither / both

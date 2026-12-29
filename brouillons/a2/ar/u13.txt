@@ -1,0 +1,267 @@
+##
+الْمَزْرَعَة[الْمَزَارِع] | la ferme
+قَضَيْنَا أُسْبُوعًا فِي *مَزْرَعَةِ* خَالِي. | Nous avons passé une semaine à la *ferme* de mon oncle.
+O قَضَيْنَا فِي مَزْرَعَةِ خَالِي أُسْبُوعًا.
+الْبَقَرَة[الْأَبْقَار] | la vache
+تُعْطِي هَذِهِ *الْبَقَرَةُ* حَلِيبًا كَثِيرًا. | Cette *vache* donne beaucoup de lait.
+O تُعْطِي الْبَقَرَةُ هَذِهِ حَلِيبًا كَثِيرًا.
+O تُعْطِي حَلِيبًا كَثِيرًا هَذِهِ الْبَقَرَةُ.
+الْحِمَار[الْحَمِير] | l'âne
+رَكِبَ جُحَا *حِمَارَهُ* إِلَى السُّوقِ. | Djeha est allé au marché sur son *âne*.
+O رَكِبَ جُحَا إِلَى السُّوقِ حِمَارَهُ.
+O رَكِبَ حِمَارَهُ جُحَا إِلَى السُّوقِ.
+O رَكِبَ حِمَارَهُ إِلَى السُّوقِ جُحَا.
+O رَكِبَ إِلَى السُّوقِ جُحَا حِمَارَهُ.
+O رَكِبَ إِلَى السُّوقِ حِمَارَهُ جُحَا.
+الْخَرُوف[الْخِرَاف] | le mouton
+*الْخِرَافُ~الأغنام~الخرفان* تَأْكُلُ الْعُشْبَ فِي الْحَقْلِ. | Les *moutons* mangent l'herbe dans le champ.
+O الْخِرَافُ تَأْكُلُ فِي الْحَقْلِ الْعُشْبَ.
+O الْخِرَافُ فِي الْحَقْلِ تَأْكُلُ الْعُشْبَ.
+O الْخِرَافُ الْعُشْبَ تَأْكُلُ فِي الْحَقْلِ.
+O الْخِرَافُ الْعُشْبَ فِي الْحَقْلِ تَأْكُلُ.
+O الْخِرَافُ فِي الْحَقْلِ الْعُشْبَ تَأْكُلُ.
+الدَّجَاجَة | la poule
+عِنْدَ جَدَّتِي عَشْرُ *دَجَاجَاتٍ*. | Ma grand-mère a dix *poules*.
+الْخِنْزِير[الْخَنَازِير] | le cochon
+*الْخِنْزِيرُ* حَيَوَانٌ ذَكِيٌّ جِدًّا. | Le *cochon* est un animal très intelligent.
+الْعَنْزَة[الْمَاعِز] | la chèvre
+صَعِدَتِ *الْعَنْزَةُ~المعزة~المعزاة* فَوْقَ السَّيَّارَةِ. | La *chèvre* est montée sur la voiture.
+O صَعِدَتْ فَوْقَ السَّيَّارَةِ الْعَنْزَةُ.
+الْإِوَزَّة[الْإِوَزّ] | l'oie
+هُنَاكَ *إِوَزَّاتٌ~وزات* بَيْضَاءُ عَلَى الْبُحَيْرَةِ. | Il y a des *oies* blanches sur le lac.
+O هُنَاكَ عَلَى الْبُحَيْرَةِ إِوَزَّاتٌ بَيْضَاءُ.
+الْأَرْنَب[الْأَرَانِب] | le lapin
+يَأْكُلُ *الْأَرْنَبُ* جَزَرَةً كَبِيرَةً. | Le *lapin* mange une grosse carotte.
+O يَأْكُلُ جَزَرَةً كَبِيرَةً الْأَرْنَبُ.
+الدِّيك[الدُّيُوك] | le coq
+يُوقِظُنِي *الدِّيكُ* كُلَّ صَبَاحٍ. | Le *coq* me réveille chaque matin.
+O يُوقِظُنِي كُلَّ صَبَاحٍ الدِّيكُ.
+### Les pluriels irréguliers : كَلْبٌ, كِلَابٌ
+La plupart des noms changent de voyelles au pluriel. On les apprend avec le mot, mais des modèles reviennent.
+T| أَفْعَالٌ | قَلَمٌ, أَقْلَامٌ | وَلَدٌ, أَوْلَادٌ
+T| فُعُولٌ | بَيْتٌ, بُيُوتٌ | قَلْبٌ, قُلُوبٌ
+T| فِعَالٌ | كَلْبٌ, كِلَابٌ | جَبَلٌ, جِبَالٌ
+T| فُعُلٌ | كِتَابٌ, كُتُبٌ | مَدِينَةٌ, مُدُنٌ
+T| فُعَلٌ | غُرْفَةٌ, غُرَفٌ | صُورَةٌ, صُوَرٌ
+T| مَفَاعِلُ | مَدْرَسَةٌ, مَدَارِسُ | مَطْعَمٌ, مَطَاعِمُ
+! Le modèle مَفَاعِلُ ne prend jamais de -n final : مَدَارِسُ جَدِيدَةٌ.
+E فِي الْمَزْرَعَةِ خَمْسَةُ *كِلَابٍ*. = Il y a cinq chiens à la ferme.
+E هَذِهِ *الْجِبَالُ* عَالِيَةٌ. = Ces montagnes sont hautes.
+E زُرْنَا ثَلَاثَ *مُدُنٍ* فِي إِسْبَانِيَا. = Nous avons visité trois villes en Espagne.
+O زُرْنَا فِي إِسْبَانِيَا ثَلَاثَ مُدُنٍ.
+Q أَيْنَ ___؟ [كِتَاب, mes livres] = Où sont mes livres ? > كُتُبِي / كِتَابِي / كَاتِبِي
+Q فِي هَذَا الشَّارِعِ ___ قَدِيمَةٌ. [بَيْت, pluriel] = Il y a de vieilles maisons dans cette rue. > بُيُوتٌ / بَيْتٌ / بَيْتَانِ
+Q يَلْعَبُ ___ مَعَ الْكَلْبِ. [الْوَلَد, pluriel] = Les garçons jouent avec le chien. > الْأَوْلَادُ / الْوَلَدُ / الْوَالِدُ
+Q عِنْدِي ثَلَاثَةُ ___. [قَلَم, pluriel] = J'ai trois stylos. > أَقْلَامٍ / قَلَمٍ / قَلَمًا
+Q فِي الْبَيْتِ أَرْبَعُ ___. [غُرْفَة, pluriel] = Il y a quatre pièces dans la maison. > غُرَفٍ / غُرْفَةٍ / غُرُوفٍ
+Q هَذِهِ ___ جَمِيلَةٌ. [صُورَة, avec الـ, pluriel] = Ces photos sont belles. > الصُّوَرُ / الصُّورَةُ / الْمُصَوِّرُ
+Q أُحِبُّ ___ هَذَا الْحَيِّ. [مَطْعَم, pluriel] = J'aime les restaurants de ce quartier. > مَطَاعِمَ / مَطْعَمَ / طَعَامَ
+Q نُحِبُّ الْمَشْيَ فِي ___. [الْجَبَل, pluriel] = Nous aimons marcher en montagne. > الْجِبَالِ / الْجَبَلَيْنِ / الْجُبُولِ
+##
+الْأَسَد[الْأُسُود] | le lion
+يَنَامُ *الْأَسَدُ* عِشْرِينَ سَاعَةً فِي الْيَوْمِ. | Le *lion* dort vingt heures par jour.
+O يَنَامُ الْأَسَدُ فِي الْيَوْمِ عِشْرِينَ سَاعَةً.
+O يَنَامُ عِشْرِينَ سَاعَةً فِي الْيَوْمِ الْأَسَدُ.
+O يَنَامُ عِشْرِينَ سَاعَةً الْأَسَدُ فِي الْيَوْمِ.
+O يَنَامُ فِي الْيَوْمِ الْأَسَدُ عِشْرِينَ سَاعَةً.
+O يَنَامُ فِي الْيَوْمِ عِشْرِينَ سَاعَةً الْأَسَدُ.
+الزَّرَافَة | la girafe
+*الزَّرَافَةُ* أَطْوَلُ حَيَوَانٍ فِي الْعَالَمِ. | La *girafe* est l'animal le plus grand du monde.
+الْقِرْد[الْقُرُود] | le singe
+سَرَقَ *الْقِرْدُ* مَوْزَتِي! | Le *singe* m'a volé ma banane !
+الدُّبّ[الدِّبَبَة] | l'ours
+*الدِّبَبَةُ* تُحِبُّ الْعَسَلَ. | Les *ours* aiment le miel.
+الذِّئْب[الذِّئَاب] | le loup
+تَعِيشُ *الذِّئَابُ* فِي هَذِهِ الْغَابَةِ. | Des *loups* vivent dans cette forêt.
+O تَعِيشُ فِي هَذِهِ الْغَابَةِ الذِّئَابُ.
+O تَعِيشُ الذِّئَابُ فِي الْغَابَةِ هَذِهِ.
+الثُّعْبَان[الثَّعَابِين] | le serpent
+لَا تَقْتَرِبْ، هُنَاكَ *ثُعْبَانٌ~أفعى~حية*! | N'approche pas, il y a un *serpent* !
+الْعُصْفُور[الْعَصَافِير] | le petit oiseau, le moineau
+تُغَنِّي *الْعَصَافِيرُ~الطيور* عِنْدَ الْفَجْرِ. | Les *oiseaux* chantent à l'aube.
+O تُغَنِّي عِنْدَ الْفَجْرِ الْعَصَافِيرُ.
+الثَّعْلَب[الثَّعَالِب] | le renard
+دَخَلَ *ثَعْلَبٌ* إِلَى حَدِيقَتِنَا. | Un *renard* est entré dans notre jardin.
+O دَخَلَ إِلَى حَدِيقَتِنَا ثَعْلَبٌ.
+النَّمِر[النُّمُور] | le tigre
+*النَّمِرُ~الببر* يَسْبَحُ جَيِّدًا جِدًّا. | Le *tigre* nage très bien.
+بَرِّيٌّ | sauvage
+صَوَّرْنَا حَيَوَانَاتٍ *بَرِّيَّةً~متوحشة* فِي أَفْرِيقِيَا. | Nous avons photographié des animaux *sauvages* en Afrique.
+O صَوَّرْنَا فِي أَفْرِيقِيَا حَيَوَانَاتٍ بَرِّيَّةً.
+### L'un des plus… : مِنْ أَجْمَلِ
+T| أَجْمَلُ حَيَوَانٍ | le plus bel animal
+T| أَجْمَلُ الْحَيَوَانَاتِ | le plus beau des animaux
+T| مِنْ أَجْمَلِ الْحَيَوَانَاتِ | l'un des plus beaux animaux
+T| ثَانِي أَكْبَرِ مَدِينَةٍ | la deuxième plus grande ville
+Après أَجْمَل, le nom est au singulier sans article, ou au pluriel avec **الـ**. Avec « l'un des », c'est toujours le **pluriel**.
+Quelques superlatifs à connaître : أَهَمُّ (le plus important), أَشْهَرُ (le plus célèbre), أَقْوَى (le plus fort), أَسْرَعُ (le plus rapide).
+! La forme ne s'accorde pas : أَكْبَرُ مَدِينَةٍ et non كُبْرَى مَدِينَةٍ.
+E الْقِرْدُ *مِنْ أَذْكَى* الْحَيَوَانَاتِ. = Le singe est l'un des animaux les plus intelligents.
+E هَذَا *أَشْهَرُ* مَسْجِدٍ فِي الْبِلَادِ. = C'est la mosquée la plus célèbre du pays.
+E الْفَهْدُ *أَسْرَعُ* حَيَوَانٍ فِي الْعَالَمِ. = Le guépard est l'animal le plus rapide du monde.
+Q الْأَسَدُ مِنْ ___ الْحَيَوَانَاتِ. [قَوِيّ] = Le lion est l'un des animaux les plus forts. > أَقْوَى / قَوِيِّ / الْقَوِيَّةِ
+Q هَذِهِ أَجْمَلُ ___ فِي الْمَدِينَةِ. [حَدِيقَة] = C'est le plus beau jardin de la ville. > حَدِيقَةٍ / الْحَدِيقَةِ / حَدَائِقَ
+Q هَذِهِ مِنْ أَجْمَلِ ___ فِي الْمَدِينَةِ. [حَدِيقَة, pluriel] = C'est l'un des plus beaux jardins de la ville. > الْحَدَائِقِ / حَدِيقَةٍ / الْحَدِيقَةِ
+Q النِّيلُ مِنْ ___ الْأَنْهَارِ. [طَوِيل] = Le Nil est l'un des plus longs fleuves. > أَطْوَلِ / طَوِيلِ / الطَّوِيلَةِ
+Q مَنْ ___ لَاعِبٍ فِي الْفَرِيقِ؟ [سَرِيع] = Qui est le joueur le plus rapide de l'équipe ? > أَسْرَعُ / سَرِيعُ / بِسُرْعَةٍ
+Q هَذَا ___ كَاتِبٍ فِي بَلَدِي. [مَشْهُور] = C'est l'écrivain le plus célèbre de mon pays. > أَشْهَرُ / مَشْهُورُ / الْمَشْهُورُ
+Q الصِّحَّةُ ___ شَيْءٍ فِي الْحَيَاةِ. [مُهِمّ] = La santé est la chose la plus importante dans la vie. > أَهَمُّ / مُهِمُّ / مُهِمَّةُ
+Q الْإِسْكَنْدَرِيَّةُ ثَانِي ___ مَدِينَةٍ فِي مِصْرَ. [كَبِير] = Alexandrie est la deuxième plus grande ville d'Égypte. > أَكْبَرِ / كَبِيرَةِ / الْكَبِيرَةِ
+##
+الشَّلَّال | la cascade
+مَشَيْنَا سَاعَتَيْنِ إِلَى *الشَّلَّالِ*. | Nous avons marché deux heures jusqu'à la *cascade*.
+O مَشَيْنَا إِلَى الشَّلَّالِ سَاعَتَيْنِ.
+التَّلّ[التِّلَال] | la colline
+بَيْتُنَا عَلَى *تَلٍّ* صَغِيرٍ. | Notre maison est sur une petite *colline*.
+الزَّهْرَة[الْأَزْهَار] | la fleur
+قَطَفَتِ الْبِنْتُ *زَهْرَةً~وردة* لِأُمِّهَا. | La fille a cueilli une *fleur* pour sa mère.
+O قَطَفَتِ الْبِنْتُ لِأُمِّهَا زَهْرَةً.
+O قَطَفَتْ لِأُمِّهَا الْبِنْتُ زَهْرَةً.
+O قَطَفَتْ زَهْرَةً لِأُمِّهَا الْبِنْتُ.
+O قَطَفَتْ لِأُمِّهَا زَهْرَةً الْبِنْتُ.
+O قَطَفَتْ زَهْرَةً الْبِنْتُ لِأُمِّهَا.
+الْعُشْب | l'herbe
+هَيَّا نَجْلِسْ عَلَى *الْعُشْبِ~الحشيش*! | Asseyons-nous dans l'*herbe* !
+وَرَقَةُ الشَّجَر[أَوْرَاقُ الشَّجَرِ] | la feuille (d'arbre)
+تَسْقُطُ *أَوْرَاقُ الشَّجَرِ~الأوراق~أوراق الأشجار* فِي الْخَرِيفِ. | Les *feuilles* des arbres tombent en automne.
+O تَسْقُطُ فِي الْخَرِيفِ أَوْرَاقُ الشَّجَرِ.
+الْحَجَر[الْأَحْجَار] | la pierre
+بَنَوْا هَذَا الْبَيْتَ مِنَ *الْحَجَرِ~الحجارة*. | Ils ont construit cette maison en *pierre*.
+O بَنَوْا مِنَ الْحَجَرِ هَذَا الْبَيْتَ.
+O بَنَوُا الْبَيْتَ هَذَا مِنَ الْحَجَرِ.
+الْوَادِي[الْوِدْيَان] | la vallée
+هُنَاكَ قَرْيَةٌ فِي وَسَطِ *الْوَادِي*. | Il y a un village au milieu de la *vallée*.
+O هُنَاكَ فِي وَسَطِ الْوَادِي قَرْيَةٌ.
+الرَّمْل[الرِّمَال] | le sable
+يَلْعَبُ الْأَطْفَالُ بِالْمَاءِ *وَالرَّمْلِ~والرمال*. | Les enfants jouent avec l'eau et le *sable*.
+O يَلْعَبُ بِالْمَاءِ وَالرَّمْلِ الْأَطْفَالُ.
+التُّرَاب | la terre, la poussière
+سَقَطَ التُّفَّاحُ عَلَى *التُّرَابِ~الأرض*. | Les pommes sont tombées sur la *terre*.
+O سَقَطَ عَلَى التُّرَابِ التُّفَّاحُ.
+الْيَنْبُوع[الْيَنَابِيع] | la source
+شَرِبْنَا مِنْ مَاءِ *الْيَنْبُوعِ~النبع~العين*. | Nous avons bu l'eau de la *source*.
+### De l'arbre, un arbre : شَجَرٌ, شَجَرَةٌ
+Pour les plantes, les fruits et certains animaux, il y a un mot pour **l'espèce** et un mot, avec **ة**, pour **un seul**.
+T| شَجَرٌ | des arbres | شَجَرَةٌ | un arbre
+T| تُفَّاحٌ | des pommes | تُفَّاحَةٌ | une pomme
+T| وَرْدٌ | des roses | وَرْدَةٌ | une rose
+T| نَحْلٌ | des abeilles | نَحْلَةٌ | une abeille
+T| بَيْضٌ | des œufs | بَيْضَةٌ | un œuf
+Avec un nombre de 3 à 10, on emploie le pluriel de « un seul » : ثَلَاثُ **تُفَّاحَاتٍ**.
+! Le mot d'espèce est masculin singulier : التُّفَّاحُ **لَذِيذٌ** (les pommes sont délicieuses).
+E أُحِبُّ *التُّفَّاحَ* الْأَخْضَرَ. = J'aime les pommes vertes.
+E أَكَلْتُ *تُفَّاحَةً* وَاحِدَةً فَقَطْ. = J'ai mangé une seule pomme.
+O أَكَلْتُ فَقَطْ تُفَّاحَةً وَاحِدَةً.
+E زَرَعَ جَدِّي ثَلَاثَ *شَجَرَاتٍ*. = Mon grand-père a planté trois arbres.
+O زَرَعَ ثَلَاثَ شَجَرَاتٍ جَدِّي.
+Q أَهْدَانِي ___ حَمْرَاءَ. [وَرْد, une seule] = Il m'a offert une rose rouge. > وَرْدَةً / وَرْدًا / وُرُودًا
+Q هَلْ عِنْدَنَا ___؟ [بَيْض, en général] = Avons-nous des œufs ? > بَيْضٌ / بَيْضَةٌ / أَبْيَضُ
+Q اِشْتَرِ كِيلُو مِنَ ___. [تُفَّاح, en général] = Achète un kilo de pommes. > التُّفَّاحِ / التُّفَّاحَةِ / تُفَّاحَةٍ
+Q هُنَاكَ ___ عَلَى الزَّهْرَةِ. [نَحْل, une seule] = Il y a une abeille sur la fleur. > نَحْلَةٌ / نَحْلٌ / النَّحْلُ
+Q أَكَلَ الطِّفْلُ ثَلَاثَ ___. [مَوْز] = L'enfant a mangé trois bananes. > مَوْزَاتٍ / مَوْزٍ / مَوْزَةً
+Q نَجْلِسُ تَحْتَ ___ كَبِيرَةٍ. [شَجَر, un seul] = Nous sommes assis sous un grand arbre. > شَجَرَةٍ / شَجَرٍ / أَشْجَارًا
+Q الْبُرْتُقَالُ ___ فِي الشِّتَاءِ. [لَذِيذ] = Les oranges sont délicieuses en hiver. > لَذِيذٌ / لَذِيذَةٌ / لَذِيذُونَ
+Q أُرِيدُ عَصِيرَ ___. [بُرْتُقَال, en général] = Je voudrais un jus d'orange. > بُرْتُقَالٍ / بُرْتُقَالَةٍ / الْبُرْتُقَالَةِ
+##
+الْعَاصِفَة[الْعَوَاصِف] | la tempête
+أَسْقَطَتِ *الْعَاصِفَةُ* شَجَرَةً كَبِيرَةً. | La *tempête* a fait tomber un grand arbre.
+O أَسْقَطَتْ شَجَرَةً كَبِيرَةً الْعَاصِفَةُ.
+الْبَرْق | l'éclair, la foudre
+رَأَيْنَا *الْبَرْقَ* فَوْقَ الْبَحْرِ. | Nous avons vu des *éclairs* au-dessus de la mer.
+O رَأَيْنَا فَوْقَ الْبَحْرِ الْبَرْقَ.
+دَرَجَةُ الْحَرَارَة | la température
+سَتَنْخَفِضُ *دَرَجَةُ الْحَرَارَةِ~الحرارة* هَذَا الْمَسَاءَ. | La *température* va baisser ce soir.
+O سَتَنْخَفِضُ هَذَا الْمَسَاءَ دَرَجَةُ الْحَرَارَةِ.
+التَّلَوُّث | la pollution
+*التَّلَوُّثُ* مُشْكِلَةٌ فِي الْمُدُنِ الْكَبِيرَةِ. | La *pollution* est un problème dans les grandes villes.
+O التَّلَوُّثُ فِي الْمُدُنِ الْكَبِيرَةِ مُشْكِلَةٌ.
+الْبِيئَة | l'environnement
+يَجِبُ أَنْ نَحْمِيَ *الْبِيئَةَ*. | Nous devons protéger l'*environnement*.
+الْقُمَامَة~النُّفَايَات | les ordures
+أَخْرِجِ *الْقُمَامَةَ~النُّفَايَاتِ~الزبالة* مِنْ فَضْلِكَ. | Sors les *poubelles*, s'il te plaît.
+O أَخْرِجْ مِنْ فَضْلِكَ الْقُمَامَةَ.
+أَعَادَ تَدْوِيرَ | recycler
+*نُعِيدُ تَدْوِيرَ* الْوَرَقِ وَالزُّجَاجِ. | Nous *recyclons* le papier et le verre.
+النَّجْمَة[النُّجُوم] | l'étoile
+نَرَى *النُّجُومَ* جَيِّدًا فِي الصَّحْرَاءِ. | On voit bien les *étoiles* dans le désert.
+O نَرَى النُّجُومَ فِي الصَّحْرَاءِ جَيِّدًا.
+O نَرَى فِي الصَّحْرَاءِ النُّجُومَ جَيِّدًا.
+O نَرَى جَيِّدًا النُّجُومَ فِي الصَّحْرَاءِ.
+O نَرَى جَيِّدًا فِي الصَّحْرَاءِ النُّجُومَ.
+O نَرَى فِي الصَّحْرَاءِ جَيِّدًا النُّجُومَ.
+الْكَوْكَب[الْكَوَاكِب] | la planète
+الْأَرْضُ *كَوْكَبٌ* صَغِيرٌ. | La Terre est une petite *planète*.
+الْجَفَاف | la sécheresse
+يُعَانِي الْفَلَّاحُونَ مِنَ *الْجَفَافِ~القحط*. | Les agriculteurs souffrent de la *sécheresse*.
+O يُعَانِي مِنَ الْجَفَافِ الْفَلَّاحُونَ.
+### En courant, en pleurant : رَاكِضًا, وَهُوَ يَبْكِي
+Pour dire **comment** quelqu'un est pendant qu'il agit, il y a deux moyens.
+T| Le mot en â… i, terminé par -an | جَاءَ رَاكِضًا | il est venu en courant
+T| وَ + pronom + présent | خَرَجَ وَهُوَ يَضْحَكُ | il est sorti en riant
+Le mot s'accorde avec la personne : جَاءَتْ رَاكِض**َةً** (elle est venue en courant), جَاؤُوا رَاكِض**ِينَ** (ils sont venus en courant).
+! وَهُوَ change aussi : خَرَجَتْ **وَهِيَ** تَضْحَكُ, خَرَجُوا **وَهُمْ** يَضْحَكُونَ.
+E رَجَعْنَا إِلَى الْبَيْتِ *رَاكِضِينَ*. = Nous sommes rentrés à la maison en courant.
+O رَجَعْنَا رَاكِضِينَ إِلَى الْبَيْتِ.
+E يَسْمَعُ الْمُوسِيقَى *وَهُوَ* يَعْمَلُ. = Il écoute de la musique en travaillant.
+O يَسْمَعُ وَهُوَ يَعْمَلُ الْمُوسِيقَى.
+E دَخَلَتْ *مُبْتَسِمَةً*. = Elle est entrée en souriant.
+Q جَاءَ الْوَلَدُ ___. [رَكَضَ, en courant] = Le garçon est venu en courant. > رَاكِضًا / رَاكِضَةً / يَرْكُضُونَ
+Q خَرَجَتْ سَلْمَى ___ تَبْكِي. [et elle] = Salma est sortie en pleurant. > وَهِيَ / وَهُوَ / وَهُمْ
+Q لَا تَأْكُلْ ___ تَتَكَلَّمُ. [et toi, homme] = Ne mange pas en parlant. > وَأَنْتَ / وَهُوَ / وَأَنَا
+Q وَصَلُوا إِلَى الْمَدْرَسَةِ ___. [تَأَخَّرَ, en retard] = Ils sont arrivés à l'école en retard. > مُتَأَخِّرِينَ / مُتَأَخِّرًا / مُتَأَخِّرَةً
+Q أُغَنِّي ___ أَطْبُخُ. [et moi] = Je chante en cuisinant. > وَأَنَا / وَهِيَ / وَنَحْنُ
+Q رَجَعَتْ أُمِّي ___. [تَعِبَ, fatiguée] = Ma mère est rentrée fatiguée. > مُتْعَبَةً / مُتْعَبًا / تَعِبَ
+Q شَاهَدُوا الْفِيلْمَ ___ يَأْكُلُونَ. [et eux] = Ils ont regardé le film en mangeant. > وَهُمْ / وَهُوَ / وَأَنْتُمْ
+Q قَرَأَ الرِّسَالَةَ ___. [وَقَفَ, debout] = Il a lu la lettre debout. > وَاقِفًا / وَاقِفَةً / وُقُوفٌ
+##
+أَطْعَمَ | nourrir, donner à manger
+هَلْ *أَطْعَمْتَ* الْقِطَّ هَذَا الصَّبَاحَ؟ | As-tu *donné à manger* au chat ce matin ?
+O هَلْ أَطْعَمْتَ هَذَا الصَّبَاحَ الْقِطَّ؟
+الطَّبِيبُ الْبَيْطَرِيّ | le vétérinaire
+أَخَذْنَا الْكَلْبَ إِلَى *الطَّبِيبِ الْبَيْطَرِيِّ~البيطري*. | Nous avons emmené le chien chez le *vétérinaire*.
+O أَخَذْنَا إِلَى الطَّبِيبِ الْبَيْطَرِيِّ الْكَلْبَ.
+الْحَيَوَانُ الْأَلِيف[الْحَيَوَانَاتُ الْأَلِيفَةُ] | l'animal de compagnie
+هَلْ عِنْدَكَ *حَيَوَانٌ أَلِيفٌ~حيوان منزلي*؟ | As-tu un *animal de compagnie* ?
+زَرَعَ | planter
+*زَرَعْنَا~غرسنا* الطَّمَاطِمَ فِي الْحَدِيقَةِ. | Nous avons *planté* des tomates dans le jardin.
+O زَرَعْنَا فِي الْحَدِيقَةِ الطَّمَاطِمَ.
+سَقَى | arroser
+مَنْ *يَسْقِي~يروي* أَزْهَارَكَ فِي الصَّيْفِ؟ | Qui *arrose* tes fleurs en été ?
+O مَنْ يَسْقِي فِي الصَّيْفِ أَزْهَارَكَ؟
+عَضَّ | mordre
+*عَضَّنِي* كَلْبٌ عِنْدَمَا كُنْتُ صَغِيرًا. | Un chien m'a *mordu* quand j'étais petit.
+O عَضَّنِي عِنْدَمَا كُنْتُ صَغِيرًا كَلْبٌ.
+دَاعَبَ | caresser
+هَلْ يُمْكِنُنِي أَنْ *أُدَاعِبَ~ألاطف* قِطَّكَ؟ | Puis-je *caresser* ton chat ?
+طَارَ | voler (dans l'air)
+*يَطِيرُ~يحلق* الْعُصْفُورُ فَوْقَ الْبَيْتِ. | L'oiseau *vole* au-dessus de la maison.
+O يَطِيرُ فَوْقَ الْبَيْتِ الْعُصْفُورُ.
+النَّحْلَة[النَّحْل] | l'abeille
+*النَّحْلُ* يَصْنَعُ الْعَسَلَ. | Les *abeilles* font le miel.
+الْحَشَرَة[الْحَشَرَات] | l'insecte
+أَكْرَهُ *الْحَشَرَاتِ* فِي الْخَيْمَةِ. | Je déteste les *insectes* dans la tente.
+O أَكْرَهُ فِي الْخَيْمَةِ الْحَشَرَاتِ.
+### Il y avait, il y aura : كَانَ هُنَاكَ, سَيَكُونُ هُنَاكَ
+T| هُنَاكَ, يُوجَدُ | il y a
+T| كَانَ هُنَاكَ | il y avait, il y a eu
+T| سَيَكُونُ هُنَاكَ | il y aura
+T| لَيْسَ هُنَاكَ, لَا يُوجَدُ | il n'y a pas
+T| لَمْ يَكُنْ هُنَاكَ | il n'y avait pas
+T| لَنْ يَكُونَ هُنَاكَ | il n'y aura pas
+كَانَ s'accorde avec le nom qui suit : كَانَ هُنَاكَ **كَلْبٌ**, كَانَ**تْ** هُنَاكَ **بَقَرَةٌ**.
+! Ce nom garde -un, car il est le sujet : كَانَ هُنَاكَ كَلْبٌ.
+E *كَانَتْ هُنَاكَ* أَشْجَارٌ كَثِيرَةٌ فِي هَذَا الْحَيِّ. = Il y avait beaucoup d'arbres dans ce quartier.
+O كَانَتْ هُنَاكَ فِي هَذَا الْحَيِّ أَشْجَارٌ كَثِيرَةٌ.
+O كَانَتْ هُنَاكَ أَشْجَارٌ كَثِيرَةٌ فِي الْحَيِّ هَذَا.
+E *لَمْ يَكُنْ هُنَاكَ* مَاءٌ فِي النَّهْرِ. = Il n'y avait pas d'eau dans la rivière.
+O لَمْ يَكُنْ هُنَاكَ فِي النَّهْرِ مَاءٌ.
+E *سَتَكُونُ هُنَاكَ* عَاصِفَةٌ غَدًا. = Il y aura une tempête demain.
+O سَتَكُونُ هُنَاكَ غَدًا عَاصِفَةٌ.
+Q ___ هُنَاكَ خِرَافٌ فِي الْحَقْلِ. [كَانَ] = Il y avait des moutons dans le champ. > كَانَتْ~كَانَ / كَانُوا / كُنْتُ
+Q ___ هُنَاكَ حَفْلَةٌ يَوْمَ السَّبْتِ الْقَادِمِ. [كَانَ, futur] = Il y aura une fête samedi prochain. > سَتَكُونُ~سَيَكُونُ~سَوْفَ تَكُونُ~سَوْفَ يَكُونُ / كَانَتْ / سَنَكُونُ
+Q لَمْ ___ هُنَاكَ أَحَدٌ فِي الْبَيْتِ. [كَانَ] = Il n'y avait personne à la maison. > يَكُنْ / كَانَ / أَكُنْ
+Q ___ هُنَاكَ قَلْعَةٌ فَوْقَ التَّلِّ. [كَانَ] = Il y avait une citadelle sur la colline. > كَانَتْ~كَانَ / يَكُنْ / كَانُوا
+Q ___ يَكُونَ هُنَاكَ دَرْسٌ غَدًا. = Il n'y aura pas de cours demain. > لَنْ / لَمْ / لَيْسَ
+Q لَا ___ حَيَوَانَاتٌ هُنَا. [يُوجَدُ] = Il n'y a pas d'animaux ici. > تُوجَدُ~يُوجَدُ / يُوجَدُونَ / كَانَتْ
+Q ___ هُنَاكَ حَادِثٌ عَلَى الطَّرِيقِ أَمْسِ. [كَانَ] = Il y a eu un accident sur la route hier. > كَانَ / كَانُوا / سَيَكُونُ
+Q لَيْسَ ___ حَلِيبٌ فِي الثَّلَّاجَةِ. = Il n'y a pas de lait dans le réfrigérateur. > هُنَاكَ / هَكَذَا / ذَلِكَ

@@ -1,0 +1,222 @@
+##
+difettoso | défectueux
+Il tostapane che ho comprato ieri è *difettoso*. | Le grille-pain que j'ai acheté hier est *défectueux*.
+il graffio | la rayure
+C'è un lungo *graffio* sullo schermo nuovo. | Il y a une longue *rayure* sur l'écran neuf.
+O C'è un graffio lungo sullo schermo nuovo.
+O C'è sullo schermo nuovo un lungo graffio.
+O C'è sullo schermo nuovo un graffio lungo.
+la crepa | la fissure
+Il vaso è arrivato con una *crepa~fessura~spaccatura~incrinatura* sul fondo. | Le vase est arrivé avec une *fissure* au fond.
+l'elettrodomestico | l'appareil électroménager
+Vendono *elettrodomestici* a buon prezzo in fondo alla via. | On vend des *appareils électroménagers* à bon prix au bout de la rue.
+la lavastoviglie | le lave-vaisselle
+La *lavastoviglie* perde acqua da tutte le parti. | Le *lave-vaisselle* perd de l'eau de partout.
+l'imballaggio | l'emballage
+Conservi sempre l'*imballaggio~imballo* originale, signora. | Gardez toujours l'*emballage* d'origine, madame.
+O Conservi l'imballaggio originale sempre signora.
+O Conservi sempre signora l'imballaggio originale.
+O Conservi signora sempre l'imballaggio originale.
+incompleto | incomplet
+Il servizio da tè è *incompleto*: mancano due tazze. | Le service à thé est *incomplet* : il manque deux tasses.
+la tazza | la tasse
+Si è rotto il manico della mia *tazza* preferita. | L'anse de ma *tasse* préférée s'est cassée.
+smontare | démonter
+Ho *smontato* la lampada per capire il problema. | J'ai *démonté* la lampe pour comprendre le problème.
+rovinato | abîmé
+Le scarpe sono arrivate già *rovinate~danneggiate*. | Les chaussures sont arrivées déjà *abîmées*.
+O Le scarpe già rovinate sono arrivate.
+O Le scarpe sono già arrivate rovinate.
+### Les subjonctifs irréguliers : sia, abbia, vada, faccia
+Les verbes les plus courants ont un subjonctif irrégulier. Il se forme souvent sur la première personne du présent : vado, **vada** ; faccio, **faccia** ; vengo, **venga**.
+T| essere | sia, siamo, siate, siano
+T| avere | abbia, abbiamo, abbiate, abbiano
+T| andare, fare | vada, vadano | faccia, facciano
+T| potere, volere | possa, possano | voglia, vogliano
+! Quatre verbes sont à part : **stare** (stia), **dare** (dia), **sapere** (sappia), **dovere** (debba).
+E Credo che il motore *sia* rotto. = Je crois que le moteur est cassé.
+O Credo che sia rotto il motore.
+E Penso che *abbiano* ragione loro. = Je pense que ce sont eux qui ont raison.
+O Penso che loro abbiano ragione.
+E Non credo che la garanzia *vada* bene per questo. = Je ne crois pas que la garantie convienne pour cela.
+Q Credo che il negozio ___ ancora aperto. [essere] = Je crois que le magasin est encore ouvert. > sia / è / siano
+Q Penso che Lina ___ ragione. [avere] = Je pense que Lina a raison. > abbia / ha / abbiano
+Q Non credo che i tecnici ___ oggi. [venire, présent] = Je ne crois pas que les techniciens viennent aujourd'hui. > vengano / vengono / venga
+Q Credi che questa tazza ___ andare in forno? [potere] = Tu crois que cette tasse peut aller au four ? > possa / può / possano
+Q Non penso che il cliente ___ un altro modello. [volere] = Je ne pense pas que le client veuille un autre modèle. > voglia / vuole / vogliano
+Q Credo che loro ___ i compiti in cucina. [fare] = Je crois qu'ils font leurs devoirs dans la cuisine. > facciano / fanno / faccia
+Q Non credo che lui ___ usare questo apparecchio. [sapere] = Je ne crois pas qu'il sache utiliser cet appareil. > sappia / sa / sappiano
+Q Penso che tua madre ___ meglio oggi. [stare] = Je pense que ta mère va mieux aujourd'hui. > stia / sta / stiano
+##
+l'assistenza clienti~il servizio clienti | le service client
+Il *servizio clienti~servizio assistenza~servizio di assistenza* non risponde mai al telefono. | Le *service client* ne répond jamais au téléphone.
+il numero verde | le numéro gratuit
+Chiami il *numero verde~numero gratuito*, è attivo giorno e notte. | Appelez le *numéro gratuit*, il fonctionne jour et nuit.
+la pratica | le dossier (administratif)
+Può dirmi a che punto è la mia *pratica*? | Pouvez-vous me dire où en est mon *dossier* ?
+controllare~verificare | vérifier
+Un attimo, *controllo~verifico* subito i suoi dati. | Un instant, je *vérifie* tout de suite vos données.
+O Un attimo, controllo i suoi dati subito.
+i dati | les données
+I suoi *dati* sono già nel nostro sistema. | Vos *données* sont déjà dans notre système.
+la pazienza | la patience
+La ringrazio per la sua *pazienza*, signor Rossi. | Je vous remercie de votre *patience*, monsieur Rossi.
+restare in linea | rester en ligne
+*Resti in linea~Rimanga in linea~Resti al telefono~Attenda in linea*, la passo a un collega. | *Restez en ligne*, je vous passe un collègue.
+scortese | impoli, désagréable
+L'operatore è stato *scortese~maleducato~sgarbato* e ha riattaccato. | L'opérateur a été *impoli* et a raccroché.
+esaurito | épuisé (en rupture de stock)
+Mi dispiace, questo modello è *esaurito* da un mese. | Je regrette, ce modèle est *épuisé* depuis un mois.
+la filiale | la succursale
+Può ritirare il pacco in qualsiasi *filiale*. | Vous pouvez retirer le paquet dans n'importe quelle *succursale*.
+O Può ritirare in qualsiasi filiale il pacco.
+### Vouloir que : voglio che, preferisco che + subjonctif
+Quand on veut qu'une **autre** personne fasse quelque chose, on emploie **che** + subjonctif, comme en français. Si c'est la même personne, on garde l'infinitif.
+T| même personne | Voglio parlare con lui. | Je veux lui parler.
+T| autre personne | Voglio che tu parli con lui. | Je veux que tu lui parles.
+! Attention au sujet après « che » : pour « tu », « io » et « lui » la forme est la même, on précise donc souvent la personne.
+E *Voglio che* mi rimborsiate subito. = Je veux que vous me remboursiez tout de suite.
+O Voglio che subito mi rimborsiate.
+E Preferisco *che venga* un tecnico. = Je préfère qu'un technicien vienne.
+O Preferisco che un tecnico venga.
+E Non *vogliamo cambiare* modello. = Nous ne voulons pas changer de modèle.
+Q Voglio che tu ___ il direttore. [chiamare] = Je veux que tu appelles le directeur. > chiami / chiama / chiamare
+Q Preferisce che noi ___ domani. [tornare] = Il préfère que nous revenions demain. > torniamo / tornano / tornare
+Q Vuoi che io ti ___ una mano? [dare] = Tu veux que je te donne un coup de main ? > dia / do / dare
+Q Non voglio ___ un'altra settimana. [aspettare, moi-même] = Je ne veux pas attendre une semaine de plus. > aspettare / aspetti / che aspetto
+Q Mia madre vuole che i bambini ___ presto. [dormire] = Ma mère veut que les enfants dorment tôt. > dormano / dormono / dorma
+Q Il cliente vuole che voi ___ il prodotto. [sostituire] = Le client veut que vous remplaciez le produit. > sostituiate / sostituite / sostituiscano
+Q Preferisci che lui ___ adesso? [partire] = Tu préfères qu'il parte maintenant ? > parta / parte / parti
+Q Vogliono che la consegna ___ gratuita. [essere] = Ils veulent que la livraison soit gratuite. > sia / è / siano
+##
+il consumatore | le consommateur
+La legge protegge i *consumatori* da molti anni. | La loi protège les *consommateurs* depuis de nombreuses années.
+O La legge protegge da molti anni i consumatori.
+la legge | la loi
+Secondo la *legge*, la garanzia dura due anni. | Selon la *loi*, la garantie dure deux ans.
+avere diritto a | avoir droit à
+*Ha diritto a* un prodotto nuovo o ai suoi soldi. | *Vous avez droit à* un produit neuf ou à votre argent.
+entro | d'ici, dans un délai de
+Può restituire l'articolo *entro* quattordici giorni. | Vous pouvez rendre l'article *dans un délai de* quatorze jours.
+O Può restituire entro quattordici giorni l'articolo.
+scadere | expirer
+La garanzia del telefono è *scaduta* ieri. | La garantie du téléphone a *expiré* hier.
+O La garanzia del telefono ieri è scaduta.
+la prova d'acquisto | la preuve d'achat
+Senza *prova d'acquisto~scontrino~ricevuta* non possiamo fare niente. | Sans *preuve d'achat*, nous ne pouvons rien faire.
+valido | valable
+Questo buono è *valido* fino alla fine dell'anno. | Ce bon est *valable* jusqu'à la fin de l'année.
+il buono | le bon d'achat, l'avoir
+Mi hanno dato un *buono* da cinquanta euro. | On m'a donné un *bon d'achat* de cinquante euros.
+la truffa | l'arnaque
+Quel sito è una *truffa~fregatura~imbroglio*, non comprare niente. | Ce site est une *arnaque*, n'achète rien.
+ingannare | tromper
+La pubblicità ha *ingannato~truffato~imbrogliato* migliaia di persone. | La publicité a *trompé* des milliers de personnes.
+### Demander que : chiedo che + subjonctif
+Après **chiedere, pretendere, ordinare, proporre** + **che**, le verbe est au subjonctif. Pour demander à quelqu'un de faire, on dit aussi **chiedere a** + personne + **di** + infinitif.
+T| che + subjonctif | Chiedo che il prodotto sia sostituito. | Je demande que le produit soit remplacé.
+T| di + infinitif | Le chiedo di sostituire il prodotto. | Je vous demande de remplacer le produit.
+! « Domandare » et « chiedere » ont le même sens, mais on dit « **fare** una domanda » (poser une question).
+E Chiediamo *che* la consegna *arrivi* entro lunedì. = Nous demandons que la livraison arrive d'ici lundi.
+O Chiediamo che arrivi entro lunedì la consegna.
+O Chiediamo che arrivi la consegna entro lunedì.
+O Chiediamo che entro lunedì arrivi la consegna.
+O Chiediamo che entro lunedì la consegna arrivi.
+O Chiediamo che la consegna entro lunedì arrivi.
+E Le chiedo *di controllare* il conto. = Je vous demande de vérifier l'addition.
+E Propongo *che* tutti *votino*. = Je propose que tout le monde vote.
+O Propongo che votino tutti.
+Q Chiedo che la ditta mi ___ i soldi. [rendere] = Je demande que l'entreprise me rende l'argent. > renda / rende / rendi
+Q Ti chiedo ___ dirmi la verità. = Je te demande de me dire la vérité. > di / che / a
+Q Il cliente pretende che voi ___ subito. [venire] = Le client exige que vous veniez tout de suite. > veniate / venite / vengano
+Q Proponiamo che il negozio ___ alle otto. [chiudere] = Nous proposons que le magasin ferme à huit heures. > chiuda / chiude / chiudi
+Q Chiedono ___ i prezzi siano più chiari. = Ils demandent que les prix soient plus clairs. > che / di / a
+Q Il medico ordina che lui ___ a letto. [restare] = Le médecin ordonne qu'il reste au lit. > resti / resta / restino
+Q Posso ___ una domanda? [poser] = Puis-je poser une question ? > fare~farti~farle~porre~porti~porle~porvi~farvi~porgere / chiedere / domandare
+Q Chiedo a Karim ___ aiutarmi. = Je demande à Karim de m'aider. > di / che / a
+##
+spettabile | (formule de lettre à une entreprise)
+*Spettabile* ditta, vi scrivo per un reclamo. | *Madame, Monsieur*, je vous écris pour une réclamation.
+insoddisfatto | mécontent, insatisfait
+Sono molto *insoddisfatto~insoddisfatta~scontento~scontenta* del vostro servizio. | Je suis très *mécontent* de votre service.
+allegato | joint, ci-joint
+Trova la ricevuta *allegata* a questa lettera. | Vous trouverez le reçu *joint* à cette lettre.
+O Trova allegata a questa lettera la ricevuta.
+la ricevuta | le reçu
+Conservo ogni *ricevuta* in una scatola di metallo. | Je garde chaque *reçu* dans une boîte en métal.
+la fattura | la facture
+Il numero della *fattura* è scritto in alto. | Le numéro de la *facture* est écrit en haut.
+sostituire | remplacer
+Vi chiedo di *sostituire~cambiare* l'apparecchio al più presto. | Je vous demande de *remplacer* l'appareil au plus vite.
+l'apparecchio | l'appareil
+L'*apparecchio* ha smesso di funzionare dopo tre giorni. | L'*appareil* a cessé de fonctionner au bout de trois jours.
+il disagio | la gêne, le désagrément
+Ci scusiamo per il *disagio~disturbo*. | Nous nous excusons pour la *gêne* occasionnée.
+al più presto | au plus vite
+Le risponderemo *al più presto~il prima possibile~quanto prima~appena possibile*. | Nous vous répondrons *au plus vite*.
+distinti saluti | salutations distinguées
+Aspetto una vostra risposta. *Distinti saluti~Cordiali saluti*. | J'attends votre réponse. *Salutations distinguées*.
+### Les pronoms de politesse : La, Le, Glielo
+Pour vouvoyer une personne, on emploie les formes de **Lei** : **la** (complément direct) et **le** (complément indirect). Avec un deuxième pronom, **le** devient **glie-**.
+T| direct | La ringrazio. | Je vous remercie.
+T| indirect | Le mando la ricevuta. | Je vous envoie le reçu.
+T| double | Gliela mando domani. | Je vous l'envoie demain.
+! Même pour un homme, on dit « **La** ringrazio, signore » : ce « la » renvoie à « Lei ».
+E Signore, *La* chiamo domani mattina. = Monsieur, je vous appelle demain matin.
+O Signore, domani mattina La chiamo.
+E Signora, *Le* hanno dato la ricevuta? = Madame, vous a-t-on donné le reçu ?
+E La fattura? *Gliela* spedisco oggi. = La facture ? Je vous l'envoie aujourd'hui.
+O La fattura? Oggi gliela spedisco.
+Q Dottore, ___ ringrazio molto. [vous] = Docteur, je vous remercie beaucoup. > la / le / lo
+Q Signora, ___ piace questo modello? [à vous] = Madame, ce modèle vous plaît ? > le / la / gli
+Q Il contratto? ___ mando subito, signore. [à vous + le] = Le contrat ? Je vous l'envoie tout de suite, monsieur. > Glielo / Gliela / Lo
+Q Signor Rossi, ___ posso aiutare? [vous] = Monsieur Rossi, puis-je vous aider ? > la / le / lo
+Q Signora, ___ telefono stasera. [à vous] = Madame, je vous téléphone ce soir. > le / la / lei
+Q Le foto? ___ mostro volentieri, signora. [à vous + les] = Les photos ? Je vous les montre volontiers, madame. > Gliele / Glieli / Le
+Q Signore, mi scusi, non ___ ho sentito. [vous] = Monsieur, excusez-moi, je ne vous ai pas entendu. > l'~la / le / gli
+Q ___ consiglio di leggere bene il contratto, signora. [à vous] = Je vous conseille de bien lire le contrat, madame. > Le / La / Lei
+##
+la soluzione | la solution
+Dobbiamo trovare una *soluzione* che vada bene a tutti. | Nous devons trouver une *solution* qui convienne à tout le monde.
+rimborsare | rembourser
+Mi hanno *rimborsato~restituito~risarcito* solo la metà del prezzo. | On ne m'a *remboursé* que la moitié du prix.
+rimediare a | réparer, remédier à
+Come possiamo *rimediare a~riparare a~porre rimedio a* questo errore? | Comment pouvons-nous *remédier à* cette erreur ?
+soddisfatto | satisfait
+Alla fine il cliente se n'è andato *soddisfatto~contento*. | Finalement, le client est reparti *satisfait*.
+la riparazione | la réparation
+La *riparazione* costa più di un telefono nuovo. | La *réparation* coûte plus cher qu'un téléphone neuf.
+il tecnico | le technicien
+Il *tecnico* passa domani tra le nove e mezzogiorno. | Le *technicien* passe demain entre neuf heures et midi.
+di ricambio | de rechange
+Non trovo i pezzi *di ricambio* per questa macchina. | Je ne trouve pas les pièces *de rechange* pour cette voiture.
+gentilmente | aimablement
+Mi hanno spiegato tutto molto *gentilmente~cortesemente*. | On m'a tout expliqué très *aimablement*.
+O Mi hanno spiegato molto gentilmente tutto.
+O Mi hanno molto gentilmente spiegato tutto.
+insistere | insister
+Se *insisti*, di solito ottieni qualcosa. | Si tu *insistes*, en général tu obtiens quelque chose.
+O Se insisti, ottieni di solito qualcosa.
+O Se insisti, ottieni qualcosa di solito.
+O Se insisti di solito qualcosa ottieni.
+O Se insisti qualcosa di solito ottieni.
+rinunciare a | renoncer à
+Non voglio *rinunciare ai* miei diritti. | Je ne veux pas *renoncer à* mes droits.
+### Se faire rembourser : farsi + infinitif
+Pour « se faire » + infinitif, l'italien dit **farsi** + infinitif : **farsi rimborsare, farsi aiutare, farsi capire**. Au passé, on emploie **essere**.
+T| présent | Mi faccio aiutare. | Je me fais aider.
+T| passé | Mi sono fatto rimborsare. | Je me suis fait rembourser.
+T| avec un objet | Mi sono fatto tagliare i capelli. | Je me suis fait couper les cheveux.
+! La personne qui fait l'action est introduite par **da** : « Mi faccio aiutare **da** un amico ».
+E Lina *si è fatta rimborsare* il biglietto. = Lina s'est fait rembourser le billet.
+E Come *mi faccio capire* in Cina? = Comment est-ce que je me fais comprendre en Chine ?
+E *Ci facciamo spiegare* tutto dal tecnico. = Nous nous faisons tout expliquer par le technicien.
+O Ci facciamo spiegare dal tecnico tutto.
+Q Devo ___ rimborsare questo volo. [farsi, moi] = Je dois me faire rembourser ce vol. > farmi / farsi / fare
+Q Karim si ___ fatto tagliare la barba. [avere, essere] = Karim s'est fait couper la barbe. > è / ha / era avuto
+Q Mi faccio aiutare ___ mio padre. [par] = Je me fais aider par mon père. > da / di / con
+Q Le ragazze si sono ___ accompagnare alla stazione. [fare] = Les filles se sont fait accompagner à la gare. > fatte / fatto / fatta
+Q Fatti ___ il numero della pratica! [dare] = Fais-toi donner le numéro du dossier ! > dare / dato / dando
+Q Non ti ___ ingannare da quella pubblicità! [fare, tu] = Ne te laisse pas tromper par cette publicité ! > far~fare / fai / fa
+Q Ogni mese ci ___ mandare la fattura. [fare, noi] = Chaque mois, nous nous faisons envoyer la facture. > facciamo / fanno / faccio
+Q Come vi siete ___ capire? [fare, voi, des hommes] = Comment vous êtes-vous fait comprendre ? > fatti / fatte / fare
