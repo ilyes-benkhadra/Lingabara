@@ -26,13 +26,25 @@ const buzz: Partial<Record<Sound, () => Promise<void>>> = {
   level: () => Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success),
 };
 
+/** Volume des sons de l'app : sous la voix, qui est à pleine force. */
+const LOUD = 0.6;
+/** Volume auquel tombe un son encore en cours quand la voix commence : on l'entend finir sans qu'il la couvre. */
+const UNDER_VOICE = 0.08;
+
+/** La voix commence : le son de réussite ou d'erreur qui dure encore passe derrière elle. */
+export function quiet() {
+  for (const p of Object.values(players)) {
+    try { if (p.playing) p.volume = UNDER_VOICE; } catch { /* lecteur déjà libéré */ }
+  }
+}
+
 export function play(name: Sound) {
   const { settings } = getState();
   if (settings.haptics && Platform.OS !== 'web') buzz[name]?.().catch(() => {});
   if (!settings.sounds) return;
   try {
     const p = (players[name] ??= createAudioPlayer(FILES[name]));
-    p.volume = 0.6;
+    p.volume = LOUD;
     p.seekTo(0).catch(() => {});
     p.play();
   } catch {

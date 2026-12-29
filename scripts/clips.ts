@@ -4,15 +4,15 @@ import { LANGS, buildCourse, clipsOf, takeErrors, type Lang } from './parse';
 import { LEVEL_IDS } from '../src/content/types';
 const wanted = process.argv.slice(2);
 const seen = new Set<string>();
-const out: any[] = [];
+const out: object[] = [];
 for (const lang of LANGS.filter((l) => !wanted.length || wanted.includes(l)) as Lang[]) {
   for (const level of LEVEL_IDS.map((l) => l.toLowerCase())) {
     if (!fs.existsSync(`content/${level}/grammar/${lang}.txt`)) continue;
     const c = buildCourse('content', level, lang);
-    for (const u of c.units) for (const l of u.lessons) for (const k of clipsOf(lang, l)) {
-      if (seen.has(k.key)) continue;
+    for (const u of c.units) for (const l of u.lessons) for (const { hash, ...k } of clipsOf(lang, l)) {
+      if (seen.has(k.key)) continue; // une traduction est souvent aussi un mot du cours de cette langue
       seen.add(k.key);
-      out.push({ lang, level, lesson: l.id, ...k });
+      out.push({ level, lesson: l.id, ...k });
     }
   }
 }

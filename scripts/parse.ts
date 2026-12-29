@@ -3,8 +3,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 
-import { LANGS, baseOf, type Lang, type Word, type Grammar, type Lesson, type Unit, type Course, type LevelId } from '../src/content/types';
-import { fill, norm, splitArticle, splitMarked, spokenForm, tokens } from '../src/engine/text';
+import { LANGS, baseOf, clipHash, meaningClip, type Lang, type Word, type Grammar, type Lesson, type Unit, type Course, type LevelId } from '../src/content/types';
+import { fill, norm, splitArticle, splitMarked, spokenForm, spokenMeaning, tokens } from '../src/engine/text';
 export { LANGS, baseOf };
 export type { Lang, Word, Grammar, Lesson, Unit, Course };
 
@@ -95,7 +95,7 @@ function readGrammar(file: string): Grammar[] {
   for (const raw of fs.readFileSync(file, 'utf8').split('\n')) {
     const l = raw.trim();
     if (!l || l.startsWith('//')) continue;
-    if (l.startsWith('## ')) { out.push({ title: l.slice(3).trim(), text: [], ex: [], q: [] }); continue; }
+    if (l.startsWith('## ')) { out.push({ title: l.slice(3).trim(), recap: [], text: [], ex: [], q: [] }); continue; }
     const g = out[out.length - 1];
     if (!g) { fail(`${name}: ligne avant le premier titre`); continue; }
     if (l.startsWith('H|')) {
@@ -125,6 +125,48 @@ function readGrammar(file: string): Grammar[] {
     } else g.text.push(l);
   }
   return out;
+}
+
+/** La phrase d'une question une fois le trou rempli par la bonne réponse. */
+const answered = (q: { q: string; o: string[] }) => { const [a, b = ''] = q.q.split('___'); return plain(fill([a, b], q.o[0])); };
+
+/**
+ * Le récap de chaque leçon : « R règle en court. > phrase ». La phrase vient de la leçon, sinon du niveau, et garde sa traduction.
+ * Une phrase nouvelle porte la sienne : « > phrase = traduction ». Une ligne « T » montre aussi le tableau du cours.
+ */
+function addRecaps(lang: Lang, lessons: Lesson[], file: string) {
+  const known = (l: Lesson) => [
+    ...l.grammar.ex.map((e) => [plain(e.s), e.g]), ...l.grammar.q.map((q) => [answered(q), q.g]), ...l.words.map((w) => [plain(w.s), plain(w.sg)]),
+  ] as [string, string][];
+  const everywhere = new Map(lessons.flatMap(known).reverse());
+  const seen = new Set<string>();
+  let l: Lesson | undefined;
+  for (const raw of fs.existsSync(file) ? fs.readFileSync(file, 'utf8').split('\n') : []) {
+    const line = raw.trim();
+    if (!line || line.startsWith('//')) continue;
+    if (line.startsWith('## ')) {
+      const id = line.slice(3).trim();
+      l = lessons.find((x) => x.id === id);
+      if (!l || seen.has(id)) fail(`${lang} récap: leçon inconnue ou en double « ${id} »`);
+      seen.add(id);
+      continue;
+    }
+    if (!l) continue;
+    if (line === 'T') {
+      if (!l.grammar.table) fail(`${lang} ${l.id} récap: le cours n'a pas de tableau`);
+      l.grammar.recapTable = true;
+      continue;
+    }
+    const [t, example] = line.replace(/^R /, '').split(' > ');
+    if (!line.startsWith('R ') || !example) { fail(`${lang} ${l.id} récap: règle sans exemple « ${line} »`); continue; }
+    const [s, own] = example.split(' = ').map((x) => x.trim());
+    const g = own ?? new Map(known(l).reverse()).get(s) ?? everywhere.get(s);
+    if (!g) { fail(`${lang} ${l.id} récap: phrase absente du cours, à traduire « ${s} »`); continue; }
+    if (own && everywhere.has(s)) fail(`${lang} ${l.id} récap: phrase déjà traduite dans le cours « ${s} »`);
+    if (l.grammar.recap.some((r) => r.s === s)) fail(`${lang} ${l.id} récap: exemple en double « ${s} »`);
+    l.grammar.recap.push({ t: t.trim(), s, g });
+  }
+  for (const x of lessons) if (!x.grammar.recap.length) fail(`${lang} ${x.id}: récap manquant`);
 }
 
 /** Autres ordres corrects d'une phrase à remettre en ordre : « phrase = autre ordre = autre ordre ». */
@@ -198,6 +240,7 @@ export function buildCourse(root: string, level: string, lang: Lang): Course {
             ...(c.note ? { n: c.note } : {}),
             ...(row.letter ? { letter: 1 as const } : {}),
             ...(c.say ? { say: c.say } : {}),
+            ...(b.say ? { gsay: b.say } : {}),
           });
         }
         return { id: `${uid}l${li + 1}`, title: base === 'fr' ? l.fr : l.en, words, grammar: null as unknown as Grammar };
@@ -209,20 +252,34 @@ export function buildCourse(root: string, level: string, lang: Lang): Course {
   const lessons = units.flatMap((u) => u.lessons);
   if (gs.length !== lessons.length) fail(`${lang}: ${gs.length} points de grammaire pour ${lessons.length} leçons`);
   lessons.forEach((l, i) => { l.grammar = gs[i]; });
+  addRecaps(lang, lessons, path.join(dir, 'recap', `${lang}.txt`));
   addOrders(lang, lessons, path.join(dir, 'ordres', `${lang}.txt`));
   return { level: level.toUpperCase() as LevelId, lang, units };
 }
 
-/** Tous les textes à lire à voix haute dans une leçon : mots, formes utiles, phrases d'exemple, corrections. */
-export function clipsOf(lang: Lang, l: Lesson): { key: string; text: string; kind: 'word' | 'note' | 'sentence' }[] {
-  const seen = new Map<string, { key: string; text: string; kind: 'word' | 'note' | 'sentence' }>();
-  const add = (text: string, kind: 'word' | 'note' | 'sentence') => {
+export interface Clip { lang: Lang; key: string; hash: string; text: string; kind: 'word' | 'note' | 'sentence' }
+
+/**
+ * Tous les textes à lire à voix haute dans une leçon : mots, formes utiles, phrases d'exemple, corrections, récap,
+ * et la traduction de chaque mot, dite dans la langue des explications (`lang` est la langue de la voix).
+ */
+export function clipsOf(lang: Lang, l: Lesson): Clip[] {
+  const base = baseOf(lang);
+  const seen = new Map<string, Clip>();
+  const add = (text: string, kind: Clip['kind'], meaning = false) => {
     const t = plain(text).trim();
-    const key = clipKey(lang, t);
-    if (!seen.has(key)) seen.set(key, { key, text: t, kind });
+    const voice = meaning ? base : lang;
+    const hash = clipHash(meaning ? meaningClip(base, t) : t);
+    if (!seen.has(hash)) seen.set(hash, { lang: voice, key: clipKey(voice, t), hash, text: t, kind });
   };
-  for (const w of l.words) { add(w.say ?? w.t, 'word'); if (w.n && spokenForm(w.n)) add(spokenForm(w.n), 'note'); add(w.s, 'sentence'); }
+  for (const w of l.words) {
+    add(w.say ?? w.t, 'word');
+    add(spokenMeaning(w), 'word', true);
+    if (w.n && spokenForm(w.n)) add(spokenForm(w.n), 'note');
+    add(w.s, 'sentence');
+  }
   for (const e of l.grammar?.ex ?? []) add(e.s, 'sentence');
-  for (const q of l.grammar?.q ?? []) { const [a, b = ''] = q.q.split('___'); add(fill([a, b], q.o[0]), 'sentence'); } // lue à la correction
+  for (const q of l.grammar?.q ?? []) add(answered(q), 'sentence'); // lue à la correction
+  for (const r of l.grammar?.recap ?? []) add(r.s, 'sentence');
   return [...seen.values()];
 }

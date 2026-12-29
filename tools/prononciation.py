@@ -92,36 +92,8 @@ PASSAGES = {
 KEEP_LIVES = re.compile(r"\b(?:our|their|your|many|three|save|saved|nine|people's) lives\b")
 
 
-VOWELS = '\u064b-\u0650'  # tanwin et voyelles brèves
-
-
-def _arabic(text):
-    """L'arabe vocalisé est exact mais le moteur l'attend dans un autre ordre et bute sur quelques lettres muettes."""
-    text = re.sub(f'([{VOWELS}])\u0651', '\u0651\\1', text)  # chedda avant la voyelle : sinon la voyelle est sautée
-    text = re.sub(r'\u0629(?=[^\w\u064b-\u0652]|$)', '', text)  # ة en pause : « a », pas « at »
-    text = re.sub(r'\u0643(?=[^\w\u064b-\u0652]|$)', '\u0643\u0652', text)  # ك final sans voyelle : pas « ka »
-    for a, b in (('\u064c', '\u064f'), ('\u064d', '\u0650'), ('\u064b\u0627?', '\u064e')):  # كٌ : « koun », pas « kaoun »
-        text = re.sub('\u0643' + a, '\u0643' + b + '\u0646\u0652', text)
-    text = re.sub(r'\u064b\u0649|(?<=\u0623)\u064b', '\u064e\u0646\u0652', text)  # مُسْتَشْفًى et خَطَأً : « an »
-    text = re.sub(r'(\u0648[\u064f\u0652]?)\u0627(?=[^\w\u064b-\u0652]|$)', r'\1', text)  # alif muet de ـوا
-    text = re.sub(f'(^|[^\\w{VOWELS}\u0651\u0652])((?:[\u0648\u0641]\u064e)?(?:\u0628\u0650|\u0643\u064e)|[\u0648\u0641]\u064e)\u0627\u0644'
-                  f'(?:\u0652|(?=\\w\u0651))', _article, text)  # بِالْ : l'alif ne se dit pas
-    text = re.sub(r'\u0628\u0650\u0627\u0644\u0650\u0627(?=\w)', '\u0628\u0650\u0644\u0650', text)  # بِالِا : « bili »
-    text = re.sub(r'\u0644\u0650\u0644\u0650\u0627(?=\w)', '\u0644\u0650\u0644\u0650', text)  # لِلِا : « lili »
-    text = re.sub(r'\u0627\u0644\u0650\u0627(?=\w)', '\u0627\u064e\u0644\u0650', text)  # الِا : « ali »
-    text = re.sub(f'(^|[^\\w{VOWELS}\u0651\u0652])([\u0648\u0641\u0628\u0644\u0643][\u064e\u0650])\u0627(?=[^\\W\u0621\u0644]\u0652|\u062a\u0651)', r'\1\2', text)  # بِاسْمِ
-    # au début, alif d'appui sans voyelle écrite : « i »
-    return re.sub(r'(^|[.!?؟،:]\s+)\u0627(?=(?!\u0644)\w[\u0651\u0652])', '\\1\u0625\u0650', text)
-
-
-def _article(m):
-    return m[1] + m[2] + ('\u0644\u0652' if m[0].endswith('\u0652') else '')
-
-
 def spell(lang, text):
     """Ce que la voix doit lire à la place de `text`."""
-    if lang == 'ar':
-        return _arabic(text)
     for a, b in PASSAGES.get(lang, []):
         text = re.sub(a, b, text, flags=re.I if callable(b) else 0)
     words = WORDS.get(lang)
@@ -142,9 +114,6 @@ if __name__ == '__main__':
         ('en', 'We used to live here.', 'We yoost to liv here.'), ('en', "It's used to measure.", "It's used to measure."),
         ('en', "Did you use to play?", 'Did you yooce to play?'), ('en', 'Close the door.', 'cloze the door.'), ('en', 'close-knit', 'close-knit'),
         ('de', 'die Orange', 'die O-rangsche'), ('it', 'capita a tutti', 'càpita a tutti'), ('es', 'el pull', 'el pull'),
-        ('ar', 'مُعَل\u0650\u0651م', 'مُعَل\u0651\u0650م'), ('ar', 'سَارَة', 'سَارَ'), ('ar', 'سَنَةٌ', 'سَنَةٌ'), ('ar', 'السَّمَك', 'الس\u0651\u064eمَكْ'),
-        ('ar', 'وَصَلُوا مَعَهَا.', 'وَصَلُو مَعَهَا.'), ('ar', 'أَهْلًا وَسَهْلًا', 'أَهْلًا وَسَهْلًا'), ('ar', 'بِالْقَلَمِ', 'بِلْقَلَمِ'),
-        ('ar', 'ابْنِي', 'إِبْنِي'), ('ar', 'الْبَيْتُ', 'الْبَيْتُ'), ('ar', 'مَلِكٌ', 'مَلِكُنْ'),
     ]:
         assert spell(lang, text) == want, f'{spell(lang, text)!r} au lieu de {want!r}'
     print('prononciation : bon')

@@ -2,8 +2,8 @@
 // Un nouveau niveau = un nouveau dossier content/<niveau>/. Rien d'autre à changer dans l'app.
 import fs from 'node:fs';
 import path from 'node:path';
-import { LANGS, buildCourse, clipKey, clipsOf, takeErrors, type Lang } from './parse';
-import { LEVEL_IDS, clipHash, type LevelId, type PlannedLevel, type PlacementBank } from '../src/content/types';
+import { LANGS, buildCourse, clipsOf, takeErrors, type Lang } from './parse';
+import { LEVEL_IDS, type LevelId, type PlannedLevel, type PlacementBank } from '../src/content/types';
 
 const arg = (name: string, def: string) => {
   const i = process.argv.indexOf(`--${name}`);
@@ -79,14 +79,15 @@ for (const lang of LANGS) {
       const rel = `${level.toLowerCase()}/${lang}/${u.id}.pack`;
       for (const l of u.lessons) {
         for (const c of clipsOf(lang as Lang, l)) {
-          const h = clipHash(c.text);
+          const h = c.hash;
+          const what = `${c.lang}|${c.text}`;
           if (byHash.has(h)) {
-            if (byHash.get(h) !== c.text) throw new Error(`collision de clé : ${c.text}`);
+            if (byHash.get(h) !== what) throw new Error(`collision de clé : ${c.text}`);
             continue;
           }
-          const file = path.join(audioDir, lang, `${clipKey(lang, c.text)}.mp3`);
+          const file = path.join(audioDir, c.lang, `${c.key}.mp3`);
           if (!fs.existsSync(file)) { missing++; continue; }
-          byHash.set(h, c.text);
+          byHash.set(h, what);
           const buf = fs.readFileSync(file);
           chunks.push(buf);
           clips[h] = [packs.length, pos, buf.length];
