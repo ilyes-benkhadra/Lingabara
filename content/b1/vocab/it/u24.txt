@@ -13,7 +13,7 @@ Ho *evidenziato* in giallo le parole difficili. | J'ai *surligné* en jaune les 
 la frase chiave | la phrase clé
 La *frase chiave* è spesso la prima. | La *phrase clé* est souvent la première.
 dedurre | déduire
-Dal contesto si può *dedurre~capire~ricavare* il significato. | D'après le contexte, on peut *déduire* le sens.
+Dal contesto si può *dedurre~capire~ricavare~desumere* il significato. | D'après le contexte, on peut *déduire* le sens.
 il contesto | le contexte
 Senza *contesto* questa frase è incomprensibile. | Sans *contexte*, cette phrase est incompréhensible.
 in fondo alla pagina | en bas de la page
@@ -97,7 +97,7 @@ nel complesso | dans l'ensemble
 personalmente | personnellement
 *Personalmente~Per quanto mi riguarda~Da parte mia* non condivido questa conclusione. | *Personnellement*, je ne partage pas cette conclusion.
 a mio avviso | à mon avis (soutenu)
-Il finale, *a mio avviso~secondo me~a mio parere*, è poco credibile. | La fin, *à mon avis*, est peu crédible.
+Il finale, *a mio avviso~secondo me~a mio parere~a mio giudizio*, è poco credibile. | La fin, *à mon avis*, est peu crédible.
 la riflessione | la réflexion
 Il testo invita alla *riflessione*. | Le texte invite à la *réflexion*.
 tirare le somme | faire le bilan

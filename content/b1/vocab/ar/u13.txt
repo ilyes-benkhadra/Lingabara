@@ -103,4 +103,4 @@
 السِّيَاق | le contexte
 لَا يُمْكِنُ فَهْمُ هَذِهِ الْجُمْلَةِ خَارِجَ *سِيَاقِهَا* أَبَدًا. | On ne peut absolument pas comprendre cette phrase hors de son *contexte*.
 عَنْ قَصْدٍ | exprès
-كَسَرَتِ الْبِنْتُ الْمِزْهَرِيَّةَ *عَنْ قَصْدٍ~عَمْدًا~قَصْدًا~مُتَعَمِّدَةً* لِأَنَّهَا كَانَتْ غَاضِبَةً. | La fille a cassé le vase *exprès*, parce qu'elle était en colère.
+كَسَرَتِ الْبِنْتُ الْمِزْهَرِيَّةَ *عَنْ قَصْدٍ~عَمْدًا~قَصْدًا~مُتَعَمِّدَةً~عَنْ عَمْدٍ* لِأَنَّهَا كَانَتْ غَاضِبَةً. | La fille a cassé le vase *exprès*, parce qu'elle était en colère.

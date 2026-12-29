@@ -5,7 +5,7 @@ Il tostapane che ho comprato ieri è *difettoso*. | Le grille-pain que j'ai ache
 il graffio | la rayure
 C'è un lungo *graffio* sullo schermo nuovo. | Il y a une longue *rayure* sur l'écran neuf.
 la crepa | la fissure
-Il vaso è arrivato con una *crepa~fessura~spaccatura~incrinatura* sul fondo. | Le vase est arrivé avec une *fissure* au fond.
+Il vaso è arrivato con una *crepa~fessura~spaccatura* sul fondo. | Le vase est arrivé avec une *fissure* au fond.
 l'elettrodomestico | l'appareil électroménager
 Vendono *elettrodomestici* a buon prezzo in fondo alla via. | On vend des *appareils électroménagers* à bon prix au bout de la rue.
 la lavastoviglie | le lave-vaisselle
@@ -59,7 +59,7 @@ Questo buono è *valido* fino alla fine dell'anno. | Ce bon est *valable* jusqu'
 il buono | le bon d'achat, l'avoir
 Mi hanno dato un *buono* da cinquanta euro. | On m'a donné un *bon d'achat* de cinquante euros.
 la truffa | l'arnaque
-Quel sito è una *truffa~fregatura~imbroglio*, non comprare niente. | Ce site est une *arnaque*, n'achète rien.
+Quel sito è una *truffa~fregatura*, non comprare niente. | Ce site est une *arnaque*, n'achète rien.
 ingannare | tromper
 La pubblicità ha *ingannato~truffato~imbrogliato* migliaia di persone. | La publicité a *trompé* des milliers de personnes.
 ## Une réclamation écrite | A written complaint

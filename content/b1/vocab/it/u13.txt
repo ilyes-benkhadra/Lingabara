@@ -47,7 +47,7 @@ Il generale ha *ordinato~comandato~dato ordine* di fermarsi. | Le général a *o
 incaricare | charger (de faire)
 Mi ha *incaricato~incaricata* di portarvi questa lettera. | Il m'a *chargé* de vous apporter cette lettre.
 supplicare | supplier
-Mi ha *supplicato~implorato~pregato* di non dire niente a nessuno. | Il m'a *supplié* de ne rien dire à personne.
+Mi ha *supplicato~implorato~pregato~scongiurato* di non dire niente a nessuno. | Il m'a *supplié* de ne rien dire à personne.
 ubbidire | obéir
 Il cane *ubbidisce* solo a mia sorella. | Le chien n'*obéit* qu'à ma sœur.
 disubbidire | désobéir
@@ -82,7 +82,7 @@ Nel suo racconto c'è una *contraddizione* evidente. | Dans son récit, il y a u
 accusare | accuser
 Lo *accusano* di avere mentito alla polizia. | On l'*accuse* d'avoir menti à la police.
 coincidere | coïncider, concorder
-Le due versioni non *coincidono~concordano~corrispondono* affatto. | Les deux versions ne *concordent* pas du tout.
+Le due versioni non *coincidono~concordano~corrispondono~combaciano* affatto. | Les deux versions ne *concordent* pas du tout.
 ## Un malentendu | A misunderstanding
 l'equivoco | le quiproquo, le malentendu
 È stato solo un *equivoco~malinteso~fraintendimento*, nessuno voleva offenderti. | Ce n'était qu'un *quiproquo*, personne ne voulait te vexer.
@@ -91,7 +91,7 @@ Forse ho *frainteso~capito male* le tue parole. | J'ai peut-être *mal compris* 
 prendersela | se vexer, le prendre mal
 Non *te la prendere~prendertela~offenderti*, stavo scherzando! | Ne *le prends* pas *mal*, je plaisantais !
 di proposito | exprès
-Non l'ho fatto *di proposito~apposta*, te lo giuro. | Je ne l'ai pas fait *exprès*, je te le jure.
+Non l'ho fatto *di proposito~apposta~deliberatamente*, te lo giuro. | Je ne l'ai pas fait *exprès*, je te le jure.
 il tono | le ton
 Non mi piace il *tono* della tua lettera. | Je n'aime pas le *ton* de ta lettre.
 riferirsi a | faire allusion à, parler de
@@ -99,7 +99,7 @@ A chi *ti riferisci~alludi* quando dici «qualcuno»? | De qui *parles*-tu quand
 confondere | confondre
 Mi *confondono* sempre con mio fratello gemello. | On me *confond* toujours avec mon frère jumeau.
 chiarirsi | s'expliquer, mettre les choses au clair
-Ci siamo visti in un bar per *chiarirci~spiegarci*. | Nous nous sommes vus dans un café pour *mettre les choses au clair*.
+Ci siamo visti in un bar per *chiarirci~spiegarci~chiarire*. | Nous nous sommes vus dans un café pour *mettre les choses au clair*.
 letteralmente | littéralement
 Ha preso la mia battuta *letteralmente~alla lettera*. | Il a pris ma plaisanterie *au pied de la lettre*.
 il fraintendimento | la mauvaise interprétation, le malentendu

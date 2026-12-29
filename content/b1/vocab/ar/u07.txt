@@ -1,13 +1,13 @@
 # Donner mon avis et l'expliquer | Give and explain my opinion
 ## Être pour ou contre | For or against
 أَيَّدَ | soutenir, être favorable à
-*أُؤَيِّدُ~أَدْعَمُ* فِكْرَةَ إِغْلَاقِ وَسَطِ الْمَدِينَةِ أَمَامَ السَّيَّارَاتِ يَوْمَ الْأَحَدِ. | Je suis *favorable* à l'idée de fermer le centre-ville aux voitures le dimanche.
+*أُؤَيِّدُ~أَدْعَمُ~أُحَبِّذُ~أُسَانِدُ* فِكْرَةَ إِغْلَاقِ وَسَطِ الْمَدِينَةِ أَمَامَ السَّيَّارَاتِ يَوْمَ الْأَحَدِ. | Je suis *favorable* à l'idée de fermer le centre-ville aux voitures le dimanche.
 عَارَضَ | s'opposer à
 *يُعَارِضُ~يَرْفُضُ* سُكَّانُ الْقَرْيَةِ بِنَاءَ مَطَارٍ قُرْبَ حُقُولِهِمْ. | Les habitants du village s'*opposent* à la construction d'un aéroport près de leurs champs.
 ضِدَّ | contre
 أَنَا *ضِدَّ* هَذَا الْقَرَارِ لِأَنَّهُ يَظْلِمُ أَفْقَرَ النَّاسِ. | Je suis *contre* cette décision, car elle est injuste envers les plus pauvres.
 الْجَدَل | la polémique, le débat
-أَثَارَتْ كَلِمَاتُ الْوَزِيرِ *جَدَلًا~سِجَالًا* كَبِيرًا عَلَى مَوَاقِعِ التَّوَاصُلِ. | Les paroles du ministre ont provoqué une grande *polémique* sur les réseaux sociaux.
+أَثَارَتْ كَلِمَاتُ الْوَزِيرِ *جَدَلًا~سِجَالًا~جِدَالًا* كَبِيرًا عَلَى مَوَاقِعِ التَّوَاصُلِ. | Les paroles du ministre ont provoqué une grande *polémique* sur les réseaux sociaux.
 الْقَضِيَّة[الْقَضَايَا] | la question, l'affaire
 هَذِهِ *الْقَضِيَّةُ~الْمَسْأَلَةُ* حَسَّاسَةٌ وَلَا أُحِبُّ أَنْ أَتَكَلَّمَ عَنْهَا مَعَ عَمِّي. | Cette *question* est sensible et je n'aime pas en parler avec mon oncle.
 مُحَايِدٌ | neutre
@@ -24,7 +24,7 @@
 الْحُجَّة[الْحُجَج] | l'argument
 *حُجَّتُكَ* الْأُولَى جَيِّدَةٌ لَكِنَّ الثَّانِيَةَ لَا تُقْنِعُ حَتَّى طِفْلًا. | Ton premier *argument* est bon, mais le second ne convaincrait même pas un enfant.
 بَرَّرَ | justifier
-حَاوَلَ الْمُدِيرُ أَنْ *يُبَرِّرَ* الْقَرَارَ بِأَرْقَامٍ لَمْ يَفْهَمْهَا أَحَدٌ. | Le directeur a essayé de *justifier* la décision par des chiffres que personne n'a compris.
+حَاوَلَ الْمُدِيرُ أَنْ *يُبَرِّرَ~يُسَوِّغَ* الْقَرَارَ بِأَرْقَامٍ لَمْ يَفْهَمْهَا أَحَدٌ. | Le directeur a essayé de *justifier* la décision par des chiffres que personne n'a compris.
 أَدَّى إِلَى | conduire à, entraîner
 *أَدَّتْ* قِلَّةُ النَّوْمِ إِلَى أَخْطَاءٍ خَطِيرَةٍ فِي الْمُسْتَشْفَى. | Le manque de sommeil a *entraîné* de graves erreurs à l'hôpital.
 النَّتِيجَة[النَّتَائِج] | la conséquence, le résultat
@@ -68,7 +68,7 @@
 اِعْتَرَضَ | objecter, protester
 *اِعْتَرَضَ~اِحْتَجَّ* أَحَدُ الْحَاضِرِينَ وَقَالَ إِنَّ الْأَرْقَامَ غَيْرُ صَحِيحَةٍ. | L'un des participants a *objecté* que les chiffres n'étaient pas exacts.
 التَّنَاقُض[التَّنَاقُضَات] | la contradiction
-هُنَاكَ *تَنَاقُضٌ~تَعَارُضٌ* وَاضِحٌ بَيْنَ مَا يَقُولُهُ وَمَا يَفْعَلُهُ. | Il y a une *contradiction* évidente entre ce qu'il dit et ce qu'il fait.
+هُنَاكَ *تَنَاقُضٌ~تَعَارُضٌ~تَضَارُبٌ* وَاضِحٌ بَيْنَ مَا يَقُولُهُ وَمَا يَفْعَلُهُ. | Il y a une *contradiction* évidente entre ce qu'il dit et ce qu'il fait.
 سَاذَجٌ | naïf
 كُنْتُ *سَاذَجًا~سَاذَجَةً* حِينَ صَدَّقْتُ أَنَّهُ سَيُعِيدُ الْمَالَ بَعْدَ يَوْمَيْنِ. | J'étais *naïf* quand j'ai cru qu'il rendrait l'argent au bout de deux jours.
 سَخِيفٌ | absurde, ridicule

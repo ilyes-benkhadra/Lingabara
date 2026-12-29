@@ -7,7 +7,7 @@ Pedimos unas *tapas* para compartir. | Nous avons commandé quelques *tapas* à 
 merendar | goûter (l'après-midi)
 Los niños *meriendan* a las seis de la tarde. | Les enfants *goûtent* à six heures du soir.
 el guiso | le ragoût
-El *guiso~estofado~potaje* de lentejas está mejor al día siguiente. | Le *ragoût* de lentilles est meilleur le lendemain.
+El *guiso~estofado~potaje~guisado* de lentejas está mejor al día siguiente. | Le *ragoût* de lentilles est meilleur le lendemain.
 los mariscos~el marisco | les fruits de mer
 Soy alérgica a los *mariscos*. | Je suis allergique aux *fruits de mer*.
 el jamón | le jambon cru

@@ -70,7 +70,7 @@ El *técnico* vendrá entre las diez y las doce. | Le *technicien* viendra entre
 el cortocircuito | le court-circuit
 Un *cortocircuito* dejó la casa sin luz. | Un *court-circuit* a privé la maison d'électricité.
 desmontar | démonter
-*Desmonté* el reloj y ahora me sobra una pieza. | J'ai *démonté* l'horloge et maintenant il me reste une pièce.
+*Desmonté~Desarmé* el reloj y ahora me sobra una pieza. | J'ai *démonté* l'horloge et maintenant il me reste une pièce.
 montar | monter, assembler
 Tardamos una tarde en *montar* el armario. | Nous avons mis un après-midi à *monter* l'armoire.
 el manitas[la manitas] | le bricoleur

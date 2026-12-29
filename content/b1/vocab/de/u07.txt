@@ -45,7 +45,7 @@ Zu viel Werbung *schadet* den Kindern. | Trop de publicité *nuit* aux enfants.
 einerseits | d'un côté
 *Einerseits~Auf der einen Seite* verdiene ich mehr, andererseits habe ich weniger Zeit. | *D'un côté* je gagne plus, de l'autre j'ai moins de temps.
 andererseits | d'un autre côté
-Es ist teuer, *andererseits~auf der anderen Seite* hält es ein Leben lang. | C'est cher, *d'un autre côté* ça dure toute la vie.
+Es ist teuer, *andererseits~auf der anderen Seite~andrerseits~anderseits* hält es ein Leben lang. | C'est cher, *d'un autre côté* ça dure toute la vie.
 teilweise | en partie
 Der Direktor hat *teilweise~zum Teil* recht. | Le directeur a *en partie* raison.
 grundsätzlich | en principe

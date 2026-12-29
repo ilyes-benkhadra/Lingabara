@@ -72,7 +72,7 @@ El *desempleo~paro* ha bajado este trimestre. | Le *chômage* a baissé ce trime
 aumentar | augmenter
 El precio de la luz ha *aumentado~subido* otra vez. | Le prix de l'électricité a encore *augmenté*.
 disminuir | diminuer
-El número de turistas *disminuye~baja~desciende~se reduce* en otoño. | Le nombre de touristes *diminue* en automne.
+El número de turistas *disminuye~baja~desciende~se reduce~decrece* en otoño. | Le nombre de touristes *diminue* en automne.
 el sindicato | le syndicat
 Los *sindicatos* negocian con la dirección. | Les *syndicats* négocient avec la direction.
 la exportación | l'exportation

@@ -89,7 +89,7 @@
 زَائِفٌ | faux, truqué
 اِكْتَشَفَ الْمَتْحَفُ أَنَّ لَوْحَتَهُ الشَّهِيرَةَ *زَائِفَةٌ~مُزَيَّفَةٌ~مُزَوَّرَةٌ~غَيْرُ أَصْلِيَّةٍ* مُنْذُ الْبِدَايَةِ. | Le musée a découvert que son célèbre tableau était *faux* depuis le début.
 تَحَقَّقَ مِنْ | vérifier
-*تَحَقَّقْ~تَأَكَّدْ* مِنْ تَارِيخِ الصُّورَةِ قَبْلَ أَنْ تُرْسِلَهَا إِلَى أَصْدِقَائِكَ. | *Vérifie* la date de la photo avant de l'envoyer à tes amis.
+*تَحَقَّقْ~تَأَكَّدْ~تَثَبَّتْ* مِنْ تَارِيخِ الصُّورَةِ قَبْلَ أَنْ تُرْسِلَهَا إِلَى أَصْدِقَائِكَ. | *Vérifie* la date de la photo avant de l'envoyer à tes amis.
 اِدَّعَى | prétendre
 *يَدَّعِي~يَزْعُمُ* هَذَا الْمَوْقِعُ أَنَّ أَكْلَ الشُّوكُولَاتَةِ يَجْعَلُ النَّاسَ أَذْكِيَاءَ. | Ce site *prétend* que manger du chocolat rend les gens intelligents.
 نَفَى | démentir, nier
@@ -99,7 +99,7 @@
 اِنْتَشَرَ | se répandre
 *اِنْتَشَرَتِ~شَاعَتِ~سَرَتِ* الْإِشَاعَةُ فِي الْمَدِينَةِ أَسْرَعَ مِنَ النَّارِ فِي الْعُشْبِ. | La rumeur s'est *répandue* dans la ville plus vite que le feu dans l'herbe.
 مُضَلِّلٌ | trompeur
-الْعُنْوَانُ *مُضَلِّلٌ~خَادِعٌ* لِأَنَّ الْمَقَالَ يَقُولُ عَكْسَ ذَلِكَ تَمَامًا. | Le titre est *trompeur*, car l'article dit exactement le contraire.
+الْعُنْوَانُ *مُضَلِّلٌ~خَادِعٌ~مُخَادِعٌ* لِأَنَّ الْمَقَالَ يَقُولُ عَكْسَ ذَلِكَ تَمَامًا. | Le titre est *trompeur*, car l'article dit exactement le contraire.
 شَكَّكَ فِي | mettre en doute
 *شَكَّكَ~شَكَّ* الْعُلَمَاءُ فِي نَتَائِجِ الدِّرَاسَةِ وَطَلَبُوا تَجَارِبَ جَدِيدَةً. | Les savants ont *mis en doute* les résultats de l'étude et ont demandé de nouvelles expériences.
 مَجْهُولٌ | inconnu, anonyme

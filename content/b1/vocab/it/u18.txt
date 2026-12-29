@@ -17,7 +17,7 @@ Hai *saltato* un passaggio, per questo non funziona. | Tu as *sauté* une étape
 l'indicazione | l'indication
 Segui le *indicazioni~istruzioni* scritte sulla scatola. | Suis les *indications* écrites sur la boîte.
 al contrario | à l'envers, au contraire
-Hai messo la batteria *al contrario~alla rovescia~al rovescio*. | Tu as mis la batterie *à l'envers*.
+Hai messo la batteria *al contrario~alla rovescia~al rovescio~a rovescio*. | Tu as mis la batterie *à l'envers*.
 infine | enfin, pour finir
 *Infine~Alla fine~Per finire* si lascia riposare tutto per una notte. | *Pour finir*, on laisse tout reposer une nuit.
 ## Bricoler | Do-it-yourself
@@ -38,7 +38,7 @@ La *vernice~pittura* è ancora fresca, non toccare! | La *peinture* est encore f
 il pennello | le pinceau
 Lava subito il *pennello* con acqua calda. | Lave tout de suite le *pinceau* à l'eau chaude.
 fissare al muro | fixer au mur
-Bisogna *fissare al muro~attaccare al muro~fissare alla parete~attaccare alla parete* lo scaffale. | Il faut *fixer* l'étagère *au mur*.
+Bisogna *fissare al muro~attaccare al muro~fissare alla parete~attaccare alla parete~fissare a muro* lo scaffale. | Il faut *fixer* l'étagère *au mur*.
 la sega | la scie
 Con la *sega* ho tagliato i rami secchi. | Avec la *scie*, j'ai coupé les branches sèches.
 ## Consignes de sécurité | Safety instructions

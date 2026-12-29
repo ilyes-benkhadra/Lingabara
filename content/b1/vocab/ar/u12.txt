@@ -3,7 +3,7 @@
 الْخِلَاف[الْخِلَافَات] | le désaccord, le conflit
 بَدَأَ *الْخِلَافُ~النِّزَاعُ~الْخِصَامُ* بَيْنَ الْجَارَيْنِ بِسَبَبِ شَجَرَةِ تِينٍ صَغِيرَةٍ. | Le *désaccord* entre les deux voisins a commencé à cause d'un petit figuier.
 اِحْتَجَّ عَلَى | protester contre
-*اِحْتَجَّ* الطُّلَّابُ عَلَى ارْتِفَاعِ أَسْعَارِ الْمَطْعَمِ الْجَامِعِيِّ أَمَامَ الْوِزَارَةِ. | Les étudiants ont *protesté* devant le ministère contre la hausse des prix du restaurant universitaire.
+*اِحْتَجَّ~اِعْتَرَضَ* الطُّلَّابُ عَلَى ارْتِفَاعِ أَسْعَارِ الْمَطْعَمِ الْجَامِعِيِّ أَمَامَ الْوِزَارَةِ. | Les étudiants ont *protesté* devant le ministère contre la hausse des prix du restaurant universitaire.
 مُحِقٌّ | qui a raison
 كُنْتَ *مُحِقًّا~عَلَى حَقٍّ~عَلَى صَوَابٍ* مُنْذُ الْبِدَايَةِ وَكَانَ عَلَيَّ أَنْ أَسْمَعَكَ. | Tu avais *raison* depuis le début et j'aurais dû t'écouter.
 مُخْطِئٌ | qui a tort, qui se trompe
@@ -97,7 +97,7 @@
 بِالْإِجْمَاع | à l'unanimité
 اُنْتُخِبَتْ رَئِيسَةُ الْجَمْعِيَّةِ *بِالْإِجْمَاعِ* لِأَنَّ أَحَدًا غَيْرَهَا لَمْ يَتَقَدَّمْ. | La présidente de l'association a été élue *à l'unanimité*, car personne d'autre ne s'était présenté.
 حَسَمَ | trancher, décider
-*حَسَمَتْ~أَنْهَتْ* جَدَّتِي الْخِلَافَ بِكَلِمَةٍ وَاحِدَةٍ ثُمَّ عَادَتْ إِلَى مَطْبَخِهَا. | Ma grand-mère a *tranché* la querelle d'un seul mot, puis est retournée à sa cuisine.
+*حَسَمَتْ~أَنْهَتْ~حَلَّتْ* جَدَّتِي الْخِلَافَ بِكَلِمَةٍ وَاحِدَةٍ ثُمَّ عَادَتْ إِلَى مَطْبَخِهَا. | Ma grand-mère a *tranché* la querelle d'un seul mot, puis est retournée à sa cuisine.
 التَّسْوِيَة[التَّسْوِيَات] | l'arrangement, le règlement
 فَضَّلَ الْجَارَانِ *تَسْوِيَةً* وُدِّيَّةً عَلَى سَنَوَاتٍ طَوِيلَةٍ فِي الْمَحَاكِمِ. | Les deux voisins ont préféré un *arrangement* à l'amiable à de longues années de tribunaux.
 نَفَّذَ | exécuter, appliquer

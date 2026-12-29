@@ -91,7 +91,7 @@ Me *di de baja* del gimnasio en junio. | Je me suis *désinscrite* de la salle d
 la permanencia | la durée d'engagement
 Mi contrato tiene un año de *permanencia*. | Mon contrat a une *durée d'engagement* d'un an.
 el operador | l'opérateur
-He cambiado de *operador* para pagar menos. | J'ai changé d'*opérateur* pour payer moins.
+He cambiado de *operador~operadora* para pagar menos. | J'ai changé d'*opérateur* pour payer moins.
 el preaviso | le préavis
 El contrato exige un mes de *preaviso*. | Le contrat exige un mois de *préavis*.
 la penalización | la pénalité

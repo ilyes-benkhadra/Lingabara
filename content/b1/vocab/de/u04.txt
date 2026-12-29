@@ -80,7 +80,7 @@ Ich erwarte *umgehend~sofort~unverzüglich* eine schriftliche Antwort von Ihnen.
 schriftlich | par écrit
 Kündigen Sie den Vertrag lieber *schriftlich*. | Résiliez plutôt le contrat *par écrit*.
 die Lieferzeit[die Lieferzeiten] | le délai de livraison
-Die *Lieferzeit* war doppelt so lang wie versprochen. | Le *délai de livraison* a été deux fois plus long que promis.
+Die *Lieferzeit~Lieferfrist~Lieferdauer* war doppelt so lang wie versprochen. | Le *délai de livraison* a été deux fois plus long que promis.
 versichern | assurer, garantir (dire)
 Man hatte mir am Telefon das Gegenteil *versichert~zugesichert*. | On m'avait *assuré* le contraire au téléphone.
 ## Trouver une solution | Finding a solution

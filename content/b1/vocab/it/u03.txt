@@ -22,7 +22,7 @@ goloso | gourmand
 Mio nipote è troppo *goloso~ghiotto* di dolci. | Mon neveu est trop *gourmand* de sucreries.
 ## Saluer et recevoir | Greeting and hosting
 accogliere | accueillir
-Ci hanno *accolti~ricevuti* con un enorme piatto di frutta. | Ils nous ont *accueillis* avec une énorme assiette de fruits.
+Ci hanno *accolti~ricevuti~accolto* con un enorme piatto di frutta. | Ils nous ont *accueillis* avec une énorme assiette de fruits.
 il padrone di casa | le maître de maison
 Il *padrone di casa* serve sempre il tè agli ospiti. | Le *maître de maison* sert toujours le thé aux invités.
 l'ospitalità | l'hospitalité, l'accueil
@@ -89,7 +89,7 @@ In questo giardino è *vietato~proibito* giocare a pallone. | Dans ce jardin, il
 permesso | permis, autorisé
 Non è *permesso~consentito~autorizzato* fare foto all'interno. | Il n'est pas *permis* de prendre des photos à l'intérieur.
 la buona educazione | la politesse
-La *buona educazione~cortesia~educazione* si impara da piccoli. | La *politesse* s'apprend quand on est petit.
+La *buona educazione~cortesia* si impara da piccoli. | La *politesse* s'apprend quand on est petit.
 sputare | cracher
 È vietato *sputare* per terra. | Il est interdit de *cracher* par terre.
 offendersi | se vexer

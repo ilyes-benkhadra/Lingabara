@@ -43,7 +43,7 @@ the bucket[the buckets] | le seau
 Put a *bucket* under the hole in the roof. | Mets un *seau* sous le trou du toit.
 ## Consignes de sécurité | Safety instructions
 the safety | la sécurité
-For your own *safety*, keep the door closed. | Pour votre *sécurité*, gardez la porte fermée.
+For your own *safety~security*, keep the door closed. | Pour votre *sécurité*, gardez la porte fermée.
 the emergency exit[the emergency exits] | la sortie de secours
 The *emergency exit~fire exit* is behind the stage. | La *sortie de secours* est derrière la scène.
 the fire extinguisher[the fire extinguishers] | l'extincteur

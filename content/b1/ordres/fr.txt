@@ -63,7 +63,7 @@ As-tu bien mesuré avant de couper ? = As-tu avant de couper bien mesuré?
 Mon père passe ses week-ends à bricoler. = Mon père passe à bricoler ses week-ends.
 Insérez la carte dans le bon sens. = Insérez dans le bon sens la carte.
 Déballez soigneusement toutes les pièces. = Déballez toutes les pièces soigneusement.
-Lisez soigneusement les consignes avant de commencer. = Lisez les consignes soigneusement avant de commencer. = Lisez les consignes avant de commencer soigneusement.
+Lisez soigneusement les consignes avant de commencer. = Lisez les consignes soigneusement avant de commencer.
 Une charge complète dure environ deux heures. = Une charge complète dure deux heures environ.
 Chargez la batterie avant la première utilisation. = Chargez avant la première utilisation la batterie.
 Mon oncle est mort subitement l'hiver dernier. = Mon oncle est mort l'hiver dernier subitement. = Mon oncle est subitement mort l'hiver dernier.
@@ -96,7 +96,6 @@ Le coupable était assis parmi nous. = Le coupable était parmi nous assis.
 Qu'est-ce que ce mot veut dire exactement ? = Qu'est-ce que veut dire exactement ce mot ? = Qu'est-ce que veut dire ce mot exactement ? = Qu'est-ce que ce mot veut exactement dire ? = Qu'est-ce exactement que ce mot veut dire?
 Il a confondu mardi et mercredi. = Il a confondu mercredi et mardi.
 Je n'ai peut-être pas été assez clair. = Je n'ai pas été assez clair peut-être.
-Elle a promis de rappeler le lendemain. = Elle a promis le lendemain de rappeler.
 Il m'a fallu deux hivers pour m'acclimater. = Il m'a fallu pour m'acclimater deux hivers.
 Où vivrais-tu si tu pouvais choisir ? = Où si tu pouvais choisir vivrais-tu?
 Mon fils veut devenir chevalier ou pompier. = Mon fils veut devenir pompier ou chevalier.
@@ -125,7 +124,6 @@ Il faut écrire deux mois avant l'échéance. = Il faut deux mois avant l'éché
 J'ai rempli le dossier en une heure. = J'ai rempli en une heure le dossier.
 L'entraîneur ne crie jamais, il attend. = L'entraîneur attend, il ne crie jamais.
 N'oublie pas de t'étirer après la course. = N'oublie pas après la course de t'étirer.
-On s'échauffe dix minutes avant de courir. = On s'échauffe avant de courir dix minutes.
 Mieux vaut courir peu, mais régulièrement. = Mieux vaut peu courir mais régulièrement.
 Notre meilleure joueuse a seulement seize ans. = Notre meilleure joueuse a seize ans seulement.
 Lyon a battu Marseille deux à un. = Lyon a battu deux à un Marseille.
@@ -150,7 +148,7 @@ J'ai bêtement cru à son histoire. = J'ai cru bêtement à son histoire. = J'ai
 J'ai raté le poste d'un cheveu. = J'ai raté d'un cheveu le poste.
 Il a amèrement regretté son choix. = Il a regretté amèrement son choix. = Il a regretté son choix amèrement.
 Qu'aurais-tu fait à ma place ? = Qu'aurais-tu à ma place fait?
-Qu'est-ce que tu me reproches exactement ? = Qu'est-ce que exactement tu me reproches? = Qu'est-ce exactement que tu me reproches?
+Qu'est-ce que tu me reproches exactement ? = Qu'est-ce exactement que tu me reproches?
 Elle m'a trahi pour un peu d'argent. = Elle m'a pour un peu d'argent trahi.
 Il fait la tête depuis dimanche. = Il fait depuis dimanche la tête.
 Tu aurais pu au moins téléphoner ! = Tu aurais au moins pu téléphoner ! = Tu aurais pu téléphoner au moins !

@@ -72,9 +72,9 @@ Al prossimo *incrocio~crocevia* giri a destra. | Au prochain *carrefour*, tourne
 le strisce pedonali | le passage piéton
 Attraversa sulle *strisce pedonali*, è più sicuro. | Traverse au *passage piéton*, c'est plus sûr.
 parcheggiare | se garer
-In centro è impossibile *parcheggiare~trovare parcheggio~trovare posto* il sabato. | Dans le centre, il est impossible de *se garer* le samedi.
+In centro è impossibile *parcheggiare~trovare parcheggio~trovare posto~posteggiare* il sabato. | Dans le centre, il est impossible de *se garer* le samedi.
 il parcheggio | le parking
-Il *parcheggio* sotterraneo costa due euro all'ora. | Le *parking* souterrain coûte deux euros de l'heure.
+Il *parcheggio~posteggio* sotterraneo costa due euro all'ora. | Le *parking* souterrain coûte deux euros de l'heure.
 la pista ciclabile | la piste cyclable
 La *pista ciclabile* arriva fino al mare. | La *piste cyclable* va jusqu'à la mer.
 la corsa | la course

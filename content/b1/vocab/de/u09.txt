@@ -80,12 +80,12 @@ Am Sonntag kostet der *Klempner~Installateur* das Doppelte. | Le dimanche, le *p
 klemmen | coincer, être bloqué
 Die Schublade *klemmt*, du musst fest ziehen. | Le tiroir *coince*, il faut tirer fort.
 die Glühbirne[die Glühbirnen] | l'ampoule
-Im Flur muss man die *Glühbirne~Birne* wechseln. | Il faut changer l'*ampoule* dans le couloir.
+Im Flur muss man die *Glühbirne~Birne~Glühlampe* wechseln. | Il faut changer l'*ampoule* dans le couloir.
 auseinandernehmen | démonter
 Er hat das Radio *auseinandergenommen~zerlegt~auseinandergebaut* und nie wieder zusammengebaut. | Il a *démonté* la radio et ne l'a jamais remontée.
 ## Lire un mode d'emploi | Reading a user manual
 die Gebrauchsanweisung~die Bedienungsanleitung[die Gebrauchsanweisungen] | le mode d'emploi
-Niemand liest freiwillig eine *Gebrauchsanweisung~Bedienungsanleitung*. | Personne ne lit un *mode d'emploi* de son plein gré.
+Niemand liest freiwillig eine *Gebrauchsanweisung~Bedienungsanleitung~Gebrauchsanleitung*. | Personne ne lit un *mode d'emploi* de son plein gré.
 der Hinweis[die Hinweise] | l'indication, la remarque
 Beachten Sie die *Hinweise~Anweisungen* auf der ersten Seite. | Tenez compte des *indications* de la première page.
 beachten | respecter, tenir compte de

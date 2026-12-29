@@ -1137,7 +1137,7 @@ E Wir *könnten* die ganze Welt sehen. = Nous pourrions voir le monde entier.
 Q Mit einer Million ___ ich frei. [sein] = Avec un million, je serais libre. > wäre / würde / war
 Q Dann ___ wir einen Garten. [haben] = Alors nous aurions un jardin. > hätten / hatten / wären
 Q Was ___ du mit dem Geld machen? [werden] = Que ferais-tu de cet argent ? > würdest / wurdest / wirst
-Q Du ___ endlich nicht mehr arbeiten. [müssen] = Tu ne devrais enfin plus travailler. > müsstest / musstest / musst
+Q Du ___ endlich nicht mehr arbeiten. [müssen] = Tu n'aurais enfin plus besoin de travailler. > müsstest / musstest / musst
 Q Ich ___ jeden Tag ausschlafen. [können] = Je pourrais faire la grasse matinée tous les jours. > könnte / konnte / kann
 Q Ihr ___ sicher glücklich. [sein] = Vous seriez sûrement heureux. > wärt~wäret / wart / würdet
 Q Sie würde allen Armen ___. [helfen] = Elle aiderait tous les pauvres. > helfen / geholfen / hilft
@@ -1347,7 +1347,7 @@ E *Aufgrund eines Unfalls* konnte ich nicht kommen. = En raison d'un accident, j
 E *Dank Ihrer Hilfe* habe ich den Platz bekommen. = Grâce à votre aide, j'ai obtenu la place.
 E Das Amt ist *wegen Umbaus* geschlossen. = Le service est fermé pour cause de travaux.
 Q Aufgrund ___ Krankheit bitte ich um eine neue Frist. [meine] = En raison de ma maladie, je demande un nouveau délai. > meiner / meine / meines
-Q ___ eines Fehlers im Formular wurde der Antrag abgelehnt. [en raison de] = En raison d'une erreur dans le formulaire, la demande a été refusée. > Aufgrund~Wegen~Infolge / Weil / Dank
+Q ___ eines Fehlers im Formular wurde der Antrag abgelehnt. [en raison de] = En raison d'une erreur dans le formulaire, la demande a été refusée. > Aufgrund~Wegen~Infolge~Auf Grund / Weil / Dank
 Q ___ Ihrer Hilfe habe ich alles gefunden. [grâce à] = Grâce à votre aide, j'ai tout trouvé. > Dank / Trotz / Statt
 Q Aufgrund ___ Streiks kam die Post zu spät. [der] = En raison de la grève, le courrier est arrivé en retard. > des / der / dem
 Q Ich konnte nicht schreiben, ___ ich im Krankenhaus war. [parce que] = Je n'ai pas pu écrire parce que j'étais à l'hôpital. > weil~da / aufgrund / wegen
@@ -1851,7 +1851,7 @@ Q Was für ___ Hund möchtest du? [ein] = Quel genre de chien voudrais-tu ? > ei
 Q Was für ___ Augen! [schön] = Quels beaux yeux ! > schöne / schönen / schöner
 Q In was für ___ Haus wohnst du? [ein] = Dans quel genre de maison habites-tu ? > einem / ein / einen
 Q So ___ Zufall! [ein] = Quelle coïncidence ! > ein / eine / einen
-Q Was für ___ Bücher liest du gern? = Quel genre de livres aimes-tu lire ? > spannende / ein / eine
+Q Was für ___ Bücher liest du gern? = Quel genre de livres passionnants aimes-tu lire ? > spannende / ein / eine
 ## Même mot, autre article : der See, die See
 Quelques mots changent de sens avec l'article.
 T| der See | le lac | die See | la mer

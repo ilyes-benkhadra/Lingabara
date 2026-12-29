@@ -55,7 +55,7 @@ Kann man das Visum um drei Monate *verlängern*? | Peut-on *prolonger* le visa d
 der Umstand[die Umstände] | la circonstance
 Diese besonderen *Umstände* erklären meine Verspätung. | Ces *circonstances* particulières expliquent mon retard.
 die Kindertagesstätte~die Kita[die Kindertagesstätten] | la crèche, la garderie
-Wir haben noch keinen Platz in der *Kita~Kindertagesstätte*. | Nous n'avons pas encore de place à la *crèche*.
+Wir haben noch keinen Platz in der *Kita~Kindertagesstätte~Krippe*. | Nous n'avons pas encore de place à la *crèche*.
 alleinerziehend | qui élève seul ses enfants
 Als *alleinerziehende* Mutter hat sie Anspruch auf Hilfe. | En tant que mère *élevant seule ses enfants*, elle a droit à une aide.
 rechtzeitig | à temps
@@ -101,6 +101,6 @@ Ich möchte zum nächsten Ersten den Anbieter *wechseln*. | Je voudrais *changer
 die Bestätigung[die Bestätigungen] | la confirmation
 Senden Sie mir bitte eine *Bestätigung* der Kündigung. | Veuillez m'envoyer une *confirmation* de la résiliation.
 fristgerecht | dans les délais
-Ich kündige den Vertrag *fristgerecht~termingerecht~rechtzeitig* zum 31. Dezember. | Je résilie le contrat *dans les délais* au 31 décembre.
+Ich kündige den Vertrag *fristgerecht~termingerecht~rechtzeitig~fristgemäß* zum 31. Dezember. | Je résilie le contrat *dans les délais* au 31 décembre.
 die Klausel[die Klauseln] | la clause
 Diese *Klausel* habe ich beim Unterschreiben übersehen. | Cette *clause* m'a échappé au moment de signer.

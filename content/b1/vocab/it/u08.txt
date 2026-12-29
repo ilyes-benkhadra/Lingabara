@@ -47,7 +47,7 @@ Per *aprire un conto* basta un documento valido. | Pour *ouvrir un compte*, il s
 il bonifico | le virement
 Ti faccio un *bonifico* entro venerdì. | Je te fais un *virement* d'ici vendredi.
 il bancomat | le distributeur de billets
-Il *bancomat~sportello automatico* più vicino è dietro la posta. | Le *distributeur* le plus proche est derrière la poste.
+Il *bancomat* più vicino è dietro la posta. | Le *distributeur* le plus proche est derrière la poste.
 la commissione | la commission, les frais bancaires
 La banca prende una *commissione* di due euro. | La banque prend une *commission* de deux euros.
 gli interessi | les intérêts (argent)

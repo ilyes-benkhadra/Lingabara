@@ -15,7 +15,6 @@ Tutti partecipano alle decisioni importanti. = Tutti partecipano alle importanti
 I nuovi arrivati ricevono una piccola mappa. = I nuovi arrivati ricevono una mappa piccola.
 Con voi mi sento sempre a mio agio. = Con voi sempre mi sento a mio agio.
 Come ti trovi nella nuova scuola? = Come ti trovi nella scuola nuova?
-Siamo partiti all'alba per evitare il caldo. = Siamo partiti per evitare il caldo all'alba.
 Nella valle c'era un silenzio quasi totale. = Nella valle c'era un quasi totale silenzio.
 A quell'ora le strade erano deserte. = A quell'ora erano deserte le strade.
 Le stelle brillavano sopra la nostra tenda. = Le stelle sopra la nostra tenda brillavano.
@@ -63,7 +62,7 @@ Penso che lui si offenda facilmente. = Penso che si offenda facilmente lui. = Pe
 Credo che i bambini dormano già. = Credo che i bambini già dormano. = Credo che già dormano i bambini. = Credo che dormano già i bambini.
 C'è un lungo graffio sullo schermo nuovo. = C'è un graffio lungo sullo schermo nuovo. = C'è sullo schermo nuovo un lungo graffio. = C'è sullo schermo nuovo un graffio lungo.
 Conservi sempre l'imballaggio originale, signora. = Conservi l'imballaggio originale sempre signora. = Conservi sempre signora l'imballaggio originale. = Conservi signora sempre l'imballaggio originale.
-Le scarpe sono arrivate già rovinate. = Le scarpe già rovinate sono arrivate. = Le scarpe sono già arrivate rovinate.
+Le scarpe sono arrivate già rovinate. = Le scarpe sono già arrivate rovinate.
 Credo che il motore sia rotto. = Credo che sia rotto il motore.
 Penso che abbiano ragione loro. = Penso che loro abbiano ragione.
 Un attimo, controllo subito i suoi dati. = Un attimo, controllo i suoi dati subito.
@@ -95,7 +94,7 @@ Reagisce sempre con calma alla pressione. = Reagisce alla pressione sempre con c
 È una squadra giovane e dinamica. = È una squadra dinamica e giovane.
 Ha affrontato situazioni molto difficili da sola. = Ha affrontato da sola situazioni molto difficili.
 Quel lavoro mi ha arricchito molto. = Quel lavoro mi ha molto arricchito.
-Riesco a lavorare anche con il rumore. = Riesco anche con il rumore a lavorare. = Riesco anche a lavorare con il rumore.
+Riesco a lavorare anche con il rumore. = Riesco anche con il rumore a lavorare.
 Adam è bravo in matematica. = Adam in matematica è bravo.
 Dopo che avrò firmato, comincerò subito. = Dopo che avrò firmato subito comincerò.
 Vorrei chiarire un punto prima di firmare. = Vorrei prima di firmare chiarire un punto. = Vorrei chiarire prima di firmare un punto.
@@ -147,7 +146,7 @@ Alla fine ho cambiato idea grazie a te. = Alla fine grazie a te ho cambiato idea
 Non possiamo permetterci una macchina nuova. = Non possiamo permetterci una nuova macchina.
 A Milano il costo della vita è altissimo. = A Milano è altissimo il costo della vita.
 Metto da parte cinquanta euro al mese. = Metto da parte al mese cinquanta euro. = Metto cinquanta euro da parte al mese. = Metto cinquanta euro al mese da parte. = Metto al mese da parte cinquanta euro. = Metto al mese cinquanta euro da parte.
-Hai calcolato quanto costa davvero una macchina? = Hai calcolato quanto costa una macchina davvero? = Hai calcolato quanto davvero costa una macchina? = Hai davvero calcolato quanto costa una macchina?
+Hai calcolato quanto costa davvero una macchina? = Hai calcolato quanto costa una macchina davvero? = Hai calcolato quanto davvero costa una macchina?
 Spendiamo in media novanta euro alla settimana. = Spendiamo novanta euro alla settimana in media. = Spendiamo in media alla settimana novanta euro. = Spendiamo alla settimana in media novanta euro. = Spendiamo novanta euro in media alla settimana. = Spendiamo alla settimana novanta euro in media.
 Bisogna tenere qualcosa per gli imprevisti. = Bisogna tenere per gli imprevisti qualcosa.
 Ti faccio un bonifico entro venerdì. = Ti faccio entro venerdì un bonifico.
@@ -223,7 +222,7 @@ Può darsi che tu abbia ragione. = Può darsi che abbia ragione tu.
 Forse domani starà meglio. = Forse starà meglio domani.
 Durante l'ondata di caldo le scuole hanno chiuso. = Durante l'ondata di caldo hanno chiuso le scuole.
 In montagna l'aria è molto più pulita. = In montagna è molto più pulita l'aria.
-Gli scienziati prevedono estati ancora più calde. = Gli scienziati prevedono estati più calde ancora. = Gli scienziati prevedono ancora estati più calde.
+Gli scienziati prevedono estati ancora più calde. = Gli scienziati prevedono estati più calde ancora.
 Bisogna che il governo faccia qualcosa. = Bisogna che faccia qualcosa il governo.
 Occorre ridurre il traffico in centro. = Occorre ridurre in centro il traffico.
 Separiamo la carta dalla plastica da vent'anni. = Separiamo da vent'anni la carta dalla plastica.
@@ -235,7 +234,7 @@ Ogni anno scompaiono centinaia di specie. = Ogni anno centinaia di specie scompa
 Le nuove strade hanno distrutto l'habitat dell'orso. = Le strade nuove hanno distrutto l'habitat dell'orso.
 L'uomo minaccia molti animali senza saperlo. = L'uomo minaccia senza saperlo molti animali. = L'uomo senza saperlo minaccia molti animali.
 Gli orsi vivono liberi nella riserva naturale. = Gli orsi vivono nella riserva naturale liberi. = Gli orsi nella riserva naturale vivono liberi.
-Uso i trasporti pubblici anche quando piove. = Uso anche i trasporti pubblici quando piove. = Uso anche quando piove i trasporti pubblici.
+Uso i trasporti pubblici anche quando piove. = Uso anche quando piove i trasporti pubblici.
 Porto sempre la borraccia nello zaino. = Porto la borraccia sempre nello zaino.
 Spegnere la luce è un gesto semplice. = Spegnere la luce è un semplice gesto.
 Lava i piatti con un sapone ecologico. = Lava con un sapone ecologico i piatti.
@@ -255,7 +254,6 @@ Accetto, ma a una sola condizione. = Accetto, ma a una condizione sola.
 Prima di cominciare stabiliamo le regole insieme. = Prima di cominciare stabiliamo insieme le regole. = Prima di cominciare insieme stabiliamo le regole.
 Per noi l'accordo è abbastanza equilibrato. = Per noi è abbastanza equilibrato l'accordo.
 Le trattative continuano anche domani. = Le trattative anche domani continuano.
-Va bene tutto, purché costi poco. = Va tutto bene, purché costi poco.
 Non voglio avere ragione a ogni costo. = Non voglio a ogni costo avere ragione.
 Non puoi pretendere tutto senza dare niente. = Non puoi tutto pretendere senza dare niente. = Non puoi senza dare niente pretendere tutto.
 Per ora mi accontento di una stanza piccola. = Per ora mi accontento di una piccola stanza.
@@ -296,7 +294,7 @@ Al Sud il ritmo di vita è più lento. = Al Sud è più lento il ritmo di vita.
 A volte vorrei lasciare tutto e partire. = A volte vorrei partire e lasciare tutto.
 Ha trasformato la sua passione in un lavoro. = Ha trasformato in un lavoro la sua passione.
 Lasceresti un lavoro sicuro ma monotono? = Lasceresti un lavoro monotono ma sicuro?
-Voglio un lavoro in cui realizzarmi davvero. = Voglio davvero un lavoro in cui realizzarmi. = Voglio un lavoro in cui davvero realizzarmi.
+Voglio un lavoro in cui realizzarmi davvero. = Voglio un lavoro in cui davvero realizzarmi.
 Ha firmato, ma ora ha dei ripensamenti. = Ha firmato ma ha dei ripensamenti ora. = Ha firmato ma ha ora dei ripensamenti.
 Nel Medioevo la gente viaggiava pochissimo. = Nel Medioevo viaggiava pochissimo la gente.
 Se potessi, cancellerei la schiavitù dalla storia. = Se potessi cancellerei dalla storia la schiavitù.
@@ -438,7 +436,6 @@ Ho perso l'auricolare sinistro sul treno. = Ho perso sul treno l'auricolare sini
 Crea contenuti divertenti sulla vita in ufficio. = Crea divertenti contenuti sulla vita in ufficio. = Crea sulla vita in ufficio contenuti divertenti.
 Scrivi una didascalia breve sotto la foto. = Scrivi una breve didascalia sotto la foto. = Scrivi sotto la foto una didascalia breve. = Scrivi sotto la foto una breve didascalia.
 Contro l'odio online servono regole chiare. = Contro l'odio online servono chiare regole.
-Rifiuto sempre i cookie che non servono. = Rifiuto i cookie che non servono sempre.
 I messaggi sono criptati dal primo all'ultimo. = I messaggi dal primo all'ultimo sono criptati.
 Ho ricevuto un messaggio sospetto dalla posta. = Ho ricevuto dalla posta un messaggio sospetto. = Ho ricevuto un sospetto messaggio dalla posta.
 Mia nonna ci è cascata due volte. = Mia nonna due volte ci è cascata.

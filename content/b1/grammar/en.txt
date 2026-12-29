@@ -190,7 +190,7 @@ E I*'m not used to eating* with my hands. = Je n'ai pas l'habitude de manger ave
 E She quickly *got used to* the climate. = Elle s'est vite habituée au climat.
 E Are you *used to getting up* so early? = As-tu l'habitude de te lever si tôt ?
 Q I'm not used to ___ dinner at six. [have] = Je n'ai pas l'habitude de dîner à six heures. > having / have / had
-Q You'll soon ___ used to the noise. [devenir] = Tu t'habitueras vite au bruit. > get~become / do / have
+Q You'll soon ___ used to the noise. [devenir] = Tu t'habitueras vite au bruit. > get~become~grow / do / have
 Q They ___ used to cold weather. [be, présent] = Ils ont l'habitude du froid. > are / do / have
 Q He can't get used to ___ alone. [live] = Il n'arrive pas à s'habituer à vivre seul. > living / live / lived
 Q I ___ to eat meat, but I stopped. [habitude passée] = Avant, je mangeais de la viande, mais j'ai arrêté. > used / am used / get used
@@ -1596,12 +1596,12 @@ T| obligation | Helmets must be worn. | casque obligatoire
 E You *mustn't open* this door. = Il ne faut pas ouvrir cette porte.
 E You *don't have to* pay now. = Vous n'êtes pas obligé de payer maintenant.
 E *No parking* in front of the exit. = Interdiction de stationner devant la sortie.
-Q You ___ use the lift during a fire. [interdit] = Il ne faut pas utiliser l'ascenseur pendant un incendie. > mustn't~can't / don't have to / needn't
+Q You ___ use the lift during a fire. [interdit] = Il ne faut pas utiliser l'ascenseur pendant un incendie. > mustn't~can't~may not / don't have to / needn't
 Q It's Sunday, you ___ get up early. [pas nécessaire] = C'est dimanche, tu n'es pas obligé de te lever tôt. > don't have to~needn't~don't need to / mustn't / can't
 Q ___ smoking! [panneau] = Défense de fumer ! > No / Not / Don't
 Q Gloves must be ___ at all times. [wear] = Le port des gants est obligatoire en permanence. > worn / wore / wearing
 Q It is forbidden ___ the animals. [feed] = Il est interdit de nourrir les animaux. > to feed / feed / fed
-Q Children ___ play near the machines. [interdit] = Les enfants ne doivent pas jouer près des machines. > mustn't~can't / don't have to / needn't
+Q Children ___ play near the machines. [interdit] = Les enfants ne doivent pas jouer près des machines. > mustn't~can't~may not / don't have to / needn't
 Q Do we ___ to wear a helmet? [obligation] = Est-ce qu'on doit porter un casque ? > have~need / must / should
 Q Keep ___ the grass. [panneau] = Pelouse interdite. > off / out / away
 ## Par quel moyen : by + -ing, with, without
