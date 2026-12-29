@@ -16,14 +16,15 @@ import numpy as np
 import sherpa_onnx as so
 
 from nombres import spoken
-from prononciation import spell
+from prononciation import RELAY, spell
 from volume import write
 
 MODELS = os.environ.get('VOIX_MODELES', os.path.expanduser('~/dl/models')) + '/'
 THREADS = int(os.environ.get('VOIX_THREADS', '2'))
 HISS = 15  # millisecondes de sifflement : à partir de 25 environ, on entend un « s »
 VOICES = {'fr': [30], 'es': [28, 29], 'it': [35, 36], 'en': [3, 16], 'de': [0], 'ar': [0]}
-RELAIS = {'es': 2, 'it': 2}  # voix de l'arabe : elle dit les mots seuls très courts que la voix de la langue rate (« caro » entendu « caros »)
+# Voix de l'arabe, essayée d'abord pour les mots seuls : la voix de la langue y ajoute souvent un son au début ou à la fin (« trois » entendu « e-trois »).
+RELAIS = {'fr': 2, 'es': 2, 'it': 2, 'en': 2}
 K = {'fr': 'fr', 'es': 'es', 'it': 'it', 'en': 'en-us'}
 
 
@@ -301,8 +302,8 @@ def main(lang, check, redo=False, again=False):
         if short and check:  # en dernier recours, la deuxième voix de la langue
             tries = [(*t, sid) for t in tries] + [(*t, x) for x in v if x != sid for t in tries[:3]]
             if lang in RELAIS:
-                word = read.rstrip('.!?')
-                tries += [(word[0].upper() + word[1:] + '.', sp, False, None) for sp in (.9, .8)]
+                word = RELAY.get(lang, {}).get(text, read).rstrip('.!?')
+                tries = [(word[0].upper() + word[1:] + '.', sp, False, None) for sp in (.9, 1.0, .85)] + tries
         else:
             tries = [(*t, sid) for t in tries]
         for t, sp, middle, who in tries:
