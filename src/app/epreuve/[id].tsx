@@ -13,11 +13,20 @@ import { Mistakes } from '../../ui/Mistakes';
 import { Moka } from '../../ui/Moka';
 import { Quiz } from '../../ui/Quiz';
 import { T } from '../../ui/Text';
+import { VoiceGate } from '../../ui/VoiceGate';
 import { C } from '../../ui/theme';
 
 /** Test d'une unité (A1.u01) ou examen d'un niveau (A1). */
 export default function TestScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
+  const { lang, ix, cs } = useCourse();
+  const unit = ix.unitById.get(id);
+  const level = unit?.level ?? ix.levels.find((x) => x.id === id)?.id;
+  if (!level || !(unit ? testOpen(ix, cs, unit) : examOpen(ix, cs, level))) return <Redirect href="/parcours" />;
+  return <VoiceGate lang={lang} levels={[level]} kind="test"><Test id={id} /></VoiceGate>;
+}
+
+function Test({ id }: { id: string }) {
   const L = useL();
   const router = useRouter();
   const { lang, base, ix, cs } = useCourse();
@@ -30,8 +39,6 @@ export default function TestScreen() {
 
   const unit = ix.unitById.get(id);
   const level = ix.levels.find((x) => x.id === id);
-  const open = unit ? testOpen(ix, cs, unit) : level ? examOpen(ix, cs, level.id) : false;
-  if (!open) return <Redirect href="/parcours" />;
 
   const total = unit ? UNIT_QUESTIONS : EXAM_QUESTIONS;
   const need = Math.ceil(total * PASS);

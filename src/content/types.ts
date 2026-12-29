@@ -93,3 +93,8 @@ export function clipHash(text: string): string {
   h2 = Math.imul(h2 ^ (h2 >>> 16), 2246822507) ^ Math.imul(h1 ^ (h1 >>> 13), 3266489909);
   return (4294967296 * (2097151 & h2) + (h1 >>> 0)).toString(36);
 }
+
+/** Un paquet de voix : une unité dans une langue. Celui du premier niveau est dans l'app, les autres se téléchargent. */
+export type VoicePack = { id: string; lang: Lang; level: LevelId; size: number } & ({ module: number } | { file: string; md5: string });
+export type HostedPack = Extract<VoicePack, { file: string }>;
+export const isHosted = (p: VoicePack): p is HostedPack => 'file' in p;

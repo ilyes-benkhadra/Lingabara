@@ -1,30 +1,33 @@
 import { Asset } from 'expo-asset';
 import { createAudioPlayer, setAudioModeAsync, type AudioPlayer } from 'expo-audio';
-import { Directory, File, FileMode, Paths } from 'expo-file-system';
+import { File, FileMode } from 'expo-file-system';
 import * as Speech from 'expo-speech';
-import { baseOf, type Lang } from '../content/types';
+import { baseOf, isHosted, type Lang, type VoicePack } from '../content/types';
 import { quiet } from './sounds';
 import { findClip, SLOW, VOICE_LOCALE } from './clips';
+import { clipsFolder, packFile } from './packs';
 
 let player: AudioPlayer | null = null;
 let turn = 0;
-const files = new Map<string, string>();
 
 // La voix doit s'entendre même si l'iPhone est en mode silencieux : la personne vient d'appuyer pour écouter.
 setAudioModeAsync({ playsInSilentMode: true, interruptionMode: 'duckOthers' }).catch(() => {});
 
+async function sourceOf(pack: VoicePack): Promise<File> {
+  if (isHosted(pack)) return packFile(pack);
+  const asset = Asset.fromModule(pack.module);
+  if (!asset.localUri) await asset.downloadAsync();
+  return new File(asset.localUri ?? asset.uri);
+}
+
 async function clipFile(lang: Lang, text: string, meaning: boolean): Promise<string | null> {
   const clip = findClip(lang, text, meaning);
   if (!clip) return null;
-  const known = files.get(clip.key);
-  if (known) return known;
-  const dir = new Directory(Paths.cache, 'voix');
+  const dir = clipsFolder();
   if (!dir.exists) dir.create({ intermediates: true, idempotent: true });
   const out = new File(dir, `${clip.key}-${clip.length}.mp3`);
   if (!out.exists || out.size !== clip.length) {
-    const asset = Asset.fromModule(clip.pack.module);
-    if (!asset.localUri) await asset.downloadAsync();
-    const handle = new File(asset.localUri ?? asset.uri).open(FileMode.ReadOnly);
+    const handle = (await sourceOf(clip.pack)).open(FileMode.ReadOnly);
     try {
       handle.offset = clip.start;
       const bytes = await handle.readBytes(clip.length);
@@ -34,7 +37,6 @@ async function clipFile(lang: Lang, text: string, meaning: boolean): Promise<str
       handle.close();
     }
   }
-  files.set(clip.key, out.uri);
   return out.uri;
 }
 

@@ -117,15 +117,27 @@ Huit questions par niveau. Une seule réponse doit être possible.
 
 ```
 npm run contenu -- --sans-voix   vérifie tout et écrit src/content/generated/ (les voix absentes sont permises)
-npx tsx scripts/ressortir.ts     dans un dossier neuf : ressort les voix déjà livrées, pour ne rien refaire
+npx tsx scripts/voix.ts reprendre   dans un dossier neuf : reprend les voix déjà faites, pour ne rien refaire
 npx tsx scripts/clips.ts es it   liste les textes à lire dans build/clips.json (toutes les langues si rien n'est précisé)
 python tools/voix.py es it       fabrique les voix qui manquent (modèles à télécharger, voir tools/voix.py)
 python tools/voix.py ar --reprendre   redonne une chance aux sons arabes mal reconnus ou dits trop vite
+python tools/bords.py es it --refaire   refait les mots seuls qui ont un son en trop au début ou à la fin
 python tools/volume.py           met tous les sons au même volume (-16 LUFS), sans toucher à ceux qui y sont
-npm run contenu                  fabrique tout et range les voix dans assets/audio/
+npm run contenu                  fabrique tout et range les voix : le A1 dans assets/audio/, les autres niveaux dans build/voix/
 npm run verifier                 types et essais automatiques
 ```
 
 Un texte modifié change de voix tout seul : seul ce qui manque est refait. En attendant, l'app utilise la voix du téléphone.
 
 La traduction de chaque mot a aussi sa voix, en français (en anglais dans le cours de français). C'est le son du même mot dans le cours de cette langue ; il est recopié dans les paquets de la langue étudiée, pour qu'un niveau téléchargé soit complet.
+
+### Voix des niveaux après le A1
+
+Elles ne vont ni dans l'app ni dans le dépôt : l'app les télécharge à l'entrée du niveau, un paquet par unité et par langue. Elles sont rangées gratuitement dans les versions GitHub `voix-a2`, `voix-b1`… Pour les y mettre, une fois `npm run contenu` passé sans son manquant :
+
+```
+npx tsx scripts/voix.ts preparer
+cd build/depot && git init -b voix && git add -A && git commit -m "Voix" && git push -f https://github.com/ilyes-benkhadra/Lingabara.git voix
+```
+
+`.github/workflows/voix.yml` ajoute alors les paquets qui manquent. À faire avant de livrer une app qui en a besoin. Le nom d'un paquet change avec son contenu : une app installée garde les siens, et une nouvelle version ne reprend que les unités corrigées.

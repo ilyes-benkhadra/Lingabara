@@ -1,0 +1,22 @@
+# 5. Toujours sans internet : on supprime le niveau dans le profil. La leçon demande de nouveau ses voix, et le A1 reste ouvert.
+appId: app.lingabara.mobile
+---
+- launchApp: { clearState: false }
+- extendedWaitUntil: { visible: { id: "suite" }, timeout: 60000 }
+- tapOn: { text: ".*Profil.*" }
+- scrollUntilVisible: { element: { id: "supprimer-voix-es-A2" }, direction: DOWN, timeout: 60000 }
+- takeScreenshot: voix-8-profil
+- tapOn: { id: "supprimer-voix-es-A2" }
+- waitForAnimationToEnd: { timeout: 2000 }
+- takeScreenshot: voix-9-supprimer
+- tapOn: { id: "confirmer" }
+- assertNotVisible: { id: "supprimer-voix-es-A2" }
+- takeScreenshot: voix-10-supprime
+- stopApp
+- launchApp: { clearState: false }
+- extendedWaitUntil: { visible: { id: "suite" }, timeout: 60000 }
+- tapOn: { id: "essai-niveau" }
+- extendedWaitUntil: { visible: { id: "voix-telecharger" }, timeout: 60000 }
+- tapOn: { id: "voix-telecharger" }
+- extendedWaitUntil: { visible: { id: "voix-souci" }, timeout: 150000 }
+- takeScreenshot: voix-11-hors-ligne

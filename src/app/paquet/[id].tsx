@@ -2,6 +2,7 @@ import { Redirect, useLocalSearchParams, useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { View } from 'react-native';
 import { play } from '../../audio/sounds';
+import { levelsOf } from '../../engine/questions';
 import { DAY, newMemo, rate, type Memo } from '../../engine/srs';
 import { useL } from '../../i18n';
 import { getState, now, touchTime, updateCourse, useCourse } from '../../state/store';
@@ -11,15 +12,23 @@ import { Bar, Btn, IconBtn, Link, Screen } from '../../ui/kit';
 import { Moka } from '../../ui/Moka';
 import { T } from '../../ui/Text';
 import { C } from '../../ui/theme';
+import { VoiceGate } from '../../ui/VoiceGate';
 
-export default function Deck() {
+export default function DeckScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
+  const { lang, ix, cs } = useCourse();
+  const known = ['due', 'hard', 'all'].includes(id) || ix.unitById.has(id);
+  const [first] = useState(() => (known ? deckSession(ix, cs, id, now()) : []));
+  if (!known) return <Redirect href="/cartes" />;
+  return <VoiceGate lang={lang} levels={levelsOf(ix, first)} kind="review"><Deck id={id} first={first} /></VoiceGate>;
+}
+
+function Deck({ id, first }: { id: string; first: string[] }) {
   const L = useL();
   const router = useRouter();
   const { lang, ix, cs } = useCourse();
-  const known = ['due', 'hard', 'all'].includes(id) || ix.unitById.has(id);
-  const build = () => { const s = getState(); return known && s.lang ? deckSession(ix, s.courses[s.lang] ?? cs, id, now()) : []; };
-  const [queue, setQueue] = useState<string[]>(build);
+  const build = () => { const s = getState(); return s.lang ? deckSession(ix, s.courses[s.lang] ?? cs, id, now()) : []; };
+  const [queue, setQueue] = useState<string[]>(first);
   const [total, setTotal] = useState(queue.length);
   const [cleared, setCleared] = useState(0);
   const [missed, setMissed] = useState<string[]>([]);
@@ -50,7 +59,6 @@ export default function Deck() {
 
   useCardKeys(!!word, flipped, flip, answer);
 
-  if (!known) return <Redirect href="/cartes" />;
   const quit = () => (router.canGoBack() ? router.back() : router.replace('/cartes'));
 
   if (!word) {

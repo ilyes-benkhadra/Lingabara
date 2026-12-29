@@ -1,6 +1,7 @@
 import { useLocalSearchParams, useRouter, Redirect } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { Pressable, StyleSheet, View } from 'react-native';
+import { mutedLevels } from '../../audio/download';
 import { play } from '../../audio/sounds';
 import type { LessonRef } from '../../engine/course';
 import {
@@ -17,18 +18,19 @@ import { Mistakes } from '../../ui/Mistakes';
 import { Moka } from '../../ui/Moka';
 import { Quiz } from '../../ui/Quiz';
 import { Rich, T } from '../../ui/Text';
+import { VoiceGate } from '../../ui/VoiceGate';
 import { C, R } from '../../ui/theme';
 
 type View_ = 'plan' | 'vocab' | 'grammar' | 'exos' | 'score' | 'review' | 'end';
 
 export default function LessonScreen() {
   const { id, grammaire } = useLocalSearchParams<{ id: string; grammaire?: string }>();
-  const { ix, cs } = useCourse();
+  const { lang, ix, cs } = useCourse();
   const l = ix.lessonById.get(id);
   // Les essais automatiques ouvrent directement une page de grammaire. Absent de l'app livrée (la variable n'y est pas définie).
   const direct = !!process.env.EXPO_PUBLIC_ESSAIS && !!grammaire;
   if (!l || (!direct && !lessonOpen(ix, cs, l))) return <Redirect href="/parcours" />;
-  return <Lesson key={l.id} l={l} first={direct ? 'grammar' : 'plan'} />;
+  return <VoiceGate key={l.id} lang={lang} levels={[l.level]} kind="lesson"><Lesson l={l} first={direct ? 'grammar' : 'plan'} /></VoiceGate>;
 }
 
 function Lesson({ l, first }: { l: LessonRef; first: View_ }) {
@@ -54,14 +56,15 @@ function Lesson({ l, first }: { l: LessonRef; first: View_ }) {
     const c = course();
     const older = exerciseKeys(c, l, now());
     const used = [...older.flatMap((k) => c.cards[k].q ?? []), ...(c.lessons[l.id]?.used ?? [])];
-    setQuiz(lessonExercises(ix, l, used, missed, Math.random, older));
+    setQuiz(lessonExercises(ix, l, used, missed, Math.random, older, mutedLevels(lang)));
     setView('exos');
   };
   /** Révision des leçons d'avant : d'abord les fautes, puis ce qui est dû, puis le plus fragile. */
   const startReview = () => {
     const c = course();
+    const muted = mutedLevels(lang);
     const qs = lessonReviewKeys(c, l, now())
-      .map((k) => reviewQuestion(ix, k, c.cards[k].s, c.cards[k].q, Math.random)).filter((q): q is Question => !!q);
+      .map((k) => reviewQuestion(ix, k, c.cards[k].s, c.cards[k].q, Math.random, muted)).filter((q): q is Question => !!q);
     if (!qs.length) { finish(); return; }
     setQuiz(qs);
     setView('review');
