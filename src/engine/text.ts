@@ -21,6 +21,8 @@ export function spokenForm(n: string): string {
   });
   return said.join() === parts.join() ? all : said.join(', ');
 }
+/** Ce que la voix lit d'une traduction : sans les précisions entre parenthèses. */
+export const spokenMeaning = (w: { g: string; gsay?: string }): string => w.gsay ?? w.g.replace(/\s*\([^)]*\)/g, '').trim();
 export const isArabic = (s: string) => /[\u0600-\u06FF]/.test(s);
 
 const ARTICLES: Record<Lang, RegExp> = {

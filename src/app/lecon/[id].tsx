@@ -10,14 +10,14 @@ import { grammarKey, lessonExercises, LESSON_GRAMMAR, LESSON_QUESTIONS, LESSON_W
 import { useL } from '../../i18n';
 import { getState, now, touchTime, updateCourse, useApp, useCourse } from '../../state/store';
 import { ArabicKeyboard } from '../../ui/ArabicKeyboard';
-import { Icon } from '../../ui/Icon';
+import { Icon, type IconName } from '../../ui/Icon';
 import { Btn, IconBtn, Link, Screen } from '../../ui/kit';
 import { GrammarStage, VocabStage } from '../../ui/Lesson';
 import { Mistakes } from '../../ui/Mistakes';
 import { Moka } from '../../ui/Moka';
 import { Quiz } from '../../ui/Quiz';
 import { Rich, T } from '../../ui/Text';
-import { C } from '../../ui/theme';
+import { C, R } from '../../ui/theme';
 
 type View_ = 'plan' | 'vocab' | 'grammar' | 'exos' | 'score' | 'review' | 'end';
 
@@ -173,6 +173,10 @@ function Lesson({ l, first }: { l: LessonRef; first: View_ }) {
         <T look="title" style={{ fontSize: 31, lineHeight: 36 }}>{l.lesson.title}</T>
         <T color={C.soft}>{l.unit.unit.goal}</T>
       </View>
+      <View style={{ flexDirection: 'row', gap: 12 }}>
+        <Tool testID="flashcards" icon="cards" label={L('Flashcards', 'Flashcards')} onPress={() => router.push(`/flashcards/${l.id}`)} />
+        <Tool testID="recap" icon="tips" label={L('Récap grammaire', 'Grammar recap')} onPress={() => router.push(`/recap/${l.id}`)} />
+      </View>
       <View style={{ gap: 4 }}>
         {rows.map((r, i) => {
           const passed = i < at;
@@ -200,7 +204,18 @@ function Lesson({ l, first }: { l: LessonRef; first: View_ }) {
   );
 }
 
+/** Un raccourci de la page de leçon, ouvert à tout moment. */
+function Tool({ icon, label, onPress, testID }: { icon: IconName; label: string; onPress: () => void; testID: string }) {
+  return (
+    <Pressable testID={testID} accessibilityRole="button" onPress={() => { play('tap'); onPress(); }} style={({ pressed }) => [s.tool, pressed && { opacity: 0.6 }]}>
+      <Icon name={icon} size={28} color={C.deep} />
+      <T look="label" color={C.ink} center>{label}</T>
+    </Pressable>
+  );
+}
+
 const s = StyleSheet.create({
+  tool: { flex: 1, minHeight: 84, borderRadius: R.m, borderWidth: 2, borderBottomWidth: 5, borderColor: C.line, backgroundColor: C.white, alignItems: 'center', justifyContent: 'center', gap: 6, paddingHorizontal: 8, paddingVertical: 10 },
   row: { flexDirection: 'row', alignItems: 'center', gap: 16, minHeight: 76, paddingVertical: 8 },
   dot: { width: 52, height: 52, borderRadius: 26, borderWidth: 2, borderBottomWidth: 4, borderColor: C.line, backgroundColor: C.mist, alignItems: 'center', justifyContent: 'center' },
 });

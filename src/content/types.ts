@@ -30,6 +30,8 @@ export interface Word {
   letter?: 1;
   /** ce que la voix prononce quand ce n'est pas le texte affiché (nom d'une lettre) */
   say?: string;
+  /** la même chose pour la traduction : « b » se lit « comme le b français » */
+  gsay?: string;
 }
 
 export interface GQuestion {
@@ -42,8 +44,15 @@ export interface GQuestion {
   g: string;
 }
 
+/** Une règle en version courte et son exemple traduit. */
+export interface Rule { t: string; s: string; g: string }
+
 export interface Grammar {
   title: string;
+  /** le récap de la leçon : toutes ses règles, en court */
+  recap: Rule[];
+  /** le récap montre aussi le tableau du cours */
+  recapTable?: true;
   text: string[];
   table?: string[][];
   /** la première ligne du tableau porte les titres des colonnes */
@@ -67,6 +76,9 @@ export interface PlannedLevel {
 
 export interface PlacementItem { q: string; o: string[] }
 export type PlacementBank = Partial<Record<LevelId, PlacementItem[]>>;
+
+/** Texte d'une traduction, dans les voix de la langue étudiée : la langue des explications y est écrite devant. */
+export const meaningClip = (base: Base, text: string) => `${base}|${text}`;
 
 /** Clé courte d'un texte lu à voix haute (cyrb53). La même fonction sert à la fabrication et dans l'app. */
 export function clipHash(text: string): string {

@@ -1,12 +1,14 @@
 """Génère la voix de chaque mot et de chaque phrase (build/clips.json -> build/audio/<langue>/<clé>.mp3).
 
-Voix libres, sans coût à l'usage : Kokoro 82M (fr, es, it, en), Nabra 82M (ar) et Piper (de), via sherpa-onnx.
+Voix libres, sans coût à l'usage : Kokoro 82M (fr, es, it, en), Supertonic 3 (ar) et Piper (de), via sherpa-onnx 1.13.
 Les mots que la voix lit mal sont récrits dans prononciation.py ; une règle ajoutée là fait refaire les sons concernés.
 Avec --verifier, chaque mot isolé est relu par une reconnaissance vocale (Whisper) ; si elle ne le reconnaît pas,
 le script essaie d'autres débits et garde la meilleure prise. Les scores vont dans build/voix-<langue>.json.
 
 La voix ajoute parfois un « s » après une voyelle finale (« el amigo » devient « el amigos »). Chaque prise est mesurée : on en cherche une
 sans sifflement, sinon on coupe juste après la voyelle. Avec --sifflements, seuls les fichiers déjà faits qui ont ce défaut sont refaits.
+
+Avec --reprendre, chaque son arabe mal reconnu a droit à d'autres prises ; il n'est remplacé que par une prise mieux reconnue.
 """
 import glob, json, os, re, subprocess, sys, unicodedata, zlib
 from difflib import SequenceMatcher
@@ -15,19 +17,27 @@ import sherpa_onnx as so
 
 from nombres import spoken
 from prononciation import spell
+from volume import write
 
 MODELS = os.environ.get('VOIX_MODELES', os.path.expanduser('~/dl/models')) + '/'
 THREADS = int(os.environ.get('VOIX_THREADS', '2'))
 HISS = 15  # millisecondes de sifflement : à partir de 25 environ, on entend un « s »
 VOICES = {'fr': [30], 'es': [28, 29], 'it': [35, 36], 'en': [3, 16], 'de': [0], 'ar': [0]}
+RELAIS = {'es': 2, 'it': 2}  # voix de l'arabe : elle dit les mots seuls très courts que la voix de la langue rate (« caro » entendu « caros »)
 K = {'fr': 'fr', 'es': 'es', 'it': 'it', 'en': 'en-us'}
 
 
-def engine(lang):
-    if lang == 'ar':
-        d = MODELS + 'nabra-82m-arabic-int8/'
-        m = so.OfflineTtsModelConfig(num_threads=THREADS, kokoro=so.OfflineTtsKokoroModelConfig(
-            model=d + 'model.int8.onnx', voices=d + 'voices.bin', tokens=d + 'tokens.txt', data_dir=d + 'espeak-ng-data'))
+def engine(lang, relay=False):
+    """La fonction qui lit un texte : lire(texte, voix, vitesse) rend le son et sa fréquence."""
+    if tuple(map(int, so.__version__.split('.')[:2])) not in [(1, 13)]:  # avant, pas d'arabe ; la version 2 saute des mots dans les autres langues
+        raise SystemExit('Installer sherpa-onnx 1.13 (pip install "sherpa-onnx~=1.13.8")')
+    relay = relay or lang == 'ar'
+    if relay:
+        d = MODELS + 'sherpa-onnx-supertonic-3-tts-int8-2026-05-11/'
+        m = so.OfflineTtsModelConfig(num_threads=THREADS, supertonic=so.OfflineTtsSupertonicModelConfig(
+            duration_predictor=d + 'duration_predictor.int8.onnx', text_encoder=d + 'text_encoder.int8.onnx',
+            vector_estimator=d + 'vector_estimator.int8.onnx', vocoder=d + 'vocoder.int8.onnx', tts_json=d + 'tts.json',
+            unicode_indexer=d + 'unicode_indexer.bin', voice_style=d + 'voice.bin'))
     elif lang in K:
         d = MODELS + 'kokoro-multi-lang-v1_0/'
         m = so.OfflineTtsModelConfig(num_threads=THREADS, kokoro=so.OfflineTtsKokoroModelConfig(
@@ -38,10 +48,23 @@ def engine(lang):
         d = MODELS + f'vits-piper-{n}/'
         m = so.OfflineTtsModelConfig(num_threads=THREADS, vits=so.OfflineTtsVitsModelConfig(
             model=d + n + '.onnx', tokens=d + 'tokens.txt', data_dir=d + 'espeak-ng-data'))
-    return so.OfflineTts(so.OfflineTtsConfig(model=m))
+    tts = so.OfflineTts(so.OfflineTtsConfig(model=m))
+
+    def read(text, sid, speed):
+        if relay:
+            how = so.GenerationConfig()
+            how.sid, how.speed, how.num_steps, how.extra = sid, speed, 16, {'lang': lang}
+            a = tts.generate(text, how)
+        else:
+            a = tts.generate(text, sid=sid, speed=speed)
+        return np.asarray(a.samples, np.float32), a.sample_rate
+    return read
 
 
 def asr_engine(lang, size):
+    if size == 'omni':  # écrit ce qu'il entend lettre par lettre : en arabe, bien plus sûr que Whisper, qui saute des lettres d'un mot seul
+        d = MODELS + 'sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-int8-2025-11-12/'
+        return so.OfflineRecognizer.from_omnilingual_asr_ctc(model=d + 'model.int8.onnx', tokens=d + 'tokens.txt', num_threads=THREADS)
     d = MODELS + f'sherpa-onnx-whisper-{size}/{size}-'
     return so.OfflineRecognizer.from_whisper(encoder=d + 'encoder.int8.onnx', decoder=d + 'decoder.int8.onnx',
                                              tokens=d + 'tokens.txt', language=lang, num_threads=THREADS)
@@ -63,36 +86,9 @@ def clean(x, sr):
     i = np.flatnonzero(e)
     a, b = max(0, i[0] - int(.05 * sr)), min(len(x), i[-1] + int(.12 * sr))
     x = x[a:b].copy()
-    rms = np.sqrt((x ** 2).mean())
-    x *= min(0.11 / max(rms, 1e-6), 0.89 / max(np.abs(x).max(), 1e-6))
+    x *= .5 / max(np.abs(x).max(), 1e-6)  # le volume final est réglé à l'enregistrement (volume.py)
     f = int(.01 * sr)
     x[:f] *= np.linspace(0, 1, f); x[-3 * f:] *= np.linspace(1, 0, 3 * f)
-    return x
-
-
-def without_breath(x, sr):
-    """La voix arabe commence souvent par un souffle bref, puis un silence, puis le mot : on enlève ce souffle."""
-    w = int(sr * .01)
-    e = np.array([np.sqrt(np.mean(x[i:i + w] ** 2)) for i in range(0, len(x) - w, w)])
-    e = np.convolve(e, np.ones(3) / 3, 'same')
-    loud = e > .13 * e.max()
-    i = int(np.argmax(loud))
-    j = i
-    while j < len(loud) and loud[j]:
-        j += 1
-    k = j
-    while k < len(loud) and not loud[k]:
-        k += 1
-    if i < 20 and j - i <= 26 and e[i:j].max(initial=0) < .6 * e.max() and k - j >= 3 and len(loud) - k > 18:
-        return x[max(0, k - 3) * w:]
-    # Même chose pour un murmure très faible, suivi d'un vrai silence.
-    e = np.array([np.sqrt(np.mean(x[i:i + w] ** 2)) for i in range(0, len(x) - w, w)])
-    on = e > .05 * e.max()
-    i = int(np.argmax(on))
-    j = i + int(np.argmin(on[i:]))
-    k = j + int(np.argmax(on[j:]))
-    if 3 <= j - i <= 20 and k - j >= 3 and e[i:j].max() < .35 * e.max() and k < .6 * len(e) and len(e) - k > 18:
-        return x[max(0, k - 3) * w:]
     return x
 
 
@@ -123,6 +119,10 @@ OPEN = {
     'es': r'[aeiouáéíóúü]$', 'it': r"[aeiouàèéìòù]'?$", 'de': r'[aeiouäöü]$',
     'fr': r'([aéèêiouyâîôû]|ais|ait|ez|on|an|in|ien|un|ant|eux|ois|oix|ami|[^aeiou]et)$', 'en': r'([aio]|[^aeiou]y|[aeo]y|ow|ew|aw|ee)$',
 }
+
+
+# Whisper écrit « 3 » pour ثلاثة : c'est bien reconnu, mais seulement si le texte parle d'un nombre.
+NUMBER = re.compile('واحد|اثن|ثان|ثلاث|ثالث|اربع|رابع|خمس|خامس|ست|ساد|سبع|سابع|ثمان|ثامن|تسع|تاسع|عشر|مئ|الف|نصف|اول')
 
 
 def ends_open(lang, text):
@@ -161,7 +161,50 @@ def load(path):
 def save(x, sr, path):
     pcm = (x * 32767).astype('<i2').tobytes()
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 's16le', '-ar', str(sr), '-ac', '1', '-i', '-', '-ar', '24000',
-                    '-codec:a', 'libmp3lame', '-b:a', '32k', '-write_xing', '0', '-id3v2_version', '0', path], input=pcm, check=True)
+                    '-codec:a', 'libmp3lame', '-b:a', '40k', '-write_xing', '0', '-id3v2_version', '0', path], input=pcm, check=True)
+
+
+# Ce que Whisper peut écrire quand la dernière voyelle brève, ou le tanwin, s'entend bien.
+ENDINGS = {'\u064e': 'اه', '\u064f': 'و', '\u0650': 'ي', '\u064b': 'ن', '\u064c': 'ن', '\u064d': 'ن'}
+
+
+def spellings(text):
+    """Les écritures justes d'un texte arabe entendu : « امسي » pour أَمْسِ, « كبيرن » pour كَبِيرٌ, « سنتن » pour سَنَةٌ."""
+    a = norm(text, 'ar')
+    if re.search('[^\u064b]ى$', text):  # « سقا » s'entend comme سَقَى
+        return {a, a[:-1] + 'ا'}
+    if text.endswith('ـ'):  # « نصح بي » s'entend comme نَصَحَ بِـ
+        return {a, a + 'ي'}
+    last = re.search('([\u064b-\u0650])\u0651?[اى]?[^\\w]*$', text)
+    if not last:
+        return {a}
+    stem = {a, a[:-1] + 'ت'} if a.endswith('ه') else {a, re.sub('[اي]$', '', a)} if last[1] == '\u064b' else {a}
+    ends = ENDINGS[last[1]]
+    return {a} | {x + e for x in stem for e in ([ends, 'ا' + ends + 'ا', 'ا' + ends] if last[1] == '\u064b' else [ends, 'وا'] if last[1] == '\u064f' else ends)}
+
+
+def score(lang, want, got):
+    """À quel point le texte entendu est le bon, de 0 à 1."""
+    if re.search(r'\d', got) and not re.search(r'\d', want):
+        return .5 if lang == 'ar' and not NUMBER.search(norm(want, lang)) else 1.0
+    a, b = norm(want, lang), norm(got, lang)
+    if lang == 'ar':  # le mot exact, dit une ou plusieurs fois : « ذهبت » n'est pas « ذهب »
+        heard, size = re.split(r'[\s،,.!?؟]+', got), len(want.split())
+        said = {b, *(norm(''.join(heard[i:i + size]), lang) for i in range(len(heard) - size + 1))}
+        return max(SequenceMatcher(None, x, y).ratio() for x in spellings(want) for y in said)
+    if a and ends_open(lang, want) and re.search(a + 'e?s$', b):  # « llenos » pour « lleno » : la prise siffle, ou s'arrête trop net
+        return .9
+    if a and a in b:
+        return 1.0
+    return SequenceMatcher(None, a, b).ratio()
+
+
+def hurried(text, x, sr):
+    """Un mot arabe dit plus vite que le plus rapide des mots de l'extrait retenu : moins de 98 ms par lettre."""
+    w = int(sr * .01)
+    e = np.array([np.sqrt(np.mean(x[i:i + w] ** 2)) for i in range(0, len(x) - w, w)])
+    on = np.flatnonzero(e > .05 * e.max())
+    return (on[-1] - on[0]) * 10 < 98 * len(re.findall('[\u0621-\u064a]', text))
 
 
 def respelled(lang, text):
@@ -171,21 +214,41 @@ def respelled(lang, text):
     return None if read == base else read
 
 
-def main(lang, check, redo=False):
-    """check=False : une prise par texte, vite. check=True : relit les mots pas encore vérifiés et refait les moins clairs. redo=True : refait ceux qui sifflent."""
+def main(lang, check, redo=False, again=False):
+    """check=False : une prise par texte, vite. check=True : relit les mots pas encore vérifiés et refait les moins clairs. redo=True : refait ceux qui sifflent.
+    again=True : essaie de faire mieux pour ceux que la reconnaissance vocale comprend mal."""
     level = os.environ.get('VOIX_NIVEAU')  # « a2 » : seulement les sons de ce niveau
-    clips = [c for c in json.load(open('build/clips.json')) if c['lang'] == lang and level in (None, c['level'])]
+    clips = [c for c in json.load(open('build/clips.json')) if c['lang'] == lang and (level is None or c['level'] == level)]
     done = {}
     todo = []
     os.makedirs(f'build/audio/{lang}', exist_ok=True)
-    part, parts = map(int, os.environ.get('VOIX_PART', '0/1').split('/'))  # pour partager le travail entre plusieurs lancements
-    rep = f'build/voix-{lang}.json' if parts == 1 else f'build/voix-{lang}.{part}.json'
-    for f in sorted(glob.glob(f'build/voix-{lang}*.json')):
-        done.update(json.load(open(f)))
+    # VOIX_PART=0/4, 1/4… : partage le travail entre plusieurs lancements, chacun avec son fichier. Relancer ensuite sans VOIX_PART les réunit.
+    part, parts = map(int, os.environ.get('VOIX_PART', '0/1').split('/'))
+    whole = f'build/voix-{lang}.json'
+    pieces = sorted(glob.glob(f'build/voix-{lang}.*.json'))
+    rep = whole if parts == 1 else f'build/voix-{lang}.{part}.json'
+    if again and rep in pieces:
+        raise SystemExit(f'Relancer d\'abord sans VOIX_PART : python tools/voix.py {lang}')
+    for f in [whole, *pieces]:
+        if os.path.exists(f):
+            done.update(json.load(open(f)))
+    if parts == 1 and pieces:
+        json.dump(done, open(whole, 'w'), ensure_ascii=False)
+        for f in pieces:
+            os.remove(f)
+    mine = json.load(open(rep)) if rep in pieces and parts > 1 else {}
     for c in clips:
         p = f"build/audio/{lang}/{c['key']}.mp3"
         d = done.get(c['key'])
-        if redo:
+        if d is None and os.path.exists(p):  # un son livré, ressorti des paquets : il est bon tant que son texte ne change pas
+            d = done[c['key']] = {'t': c['text'], 'k': c['kind'], 's': 'livré', 'h': '', 'l': respelled(lang, c['text'])}
+        if again:
+            if not d or not isinstance(d['s'], (int, float)):
+                continue
+            word = c['kind'] != 'sentence'
+            if score(lang, c['text'], d['h']) >= (.99 if word else .9) and not (word and hurried(c['text'], load(p), 24000)):
+                continue
+        elif redo:
             if not (os.path.exists(p) and ends_open(lang, c['text']) and hiss(load(p), 24000)[0] >= HISS):
                 continue
         elif d and os.path.exists(p) and d.get('l') == respelled(lang, c['text']) and not (check and d['s'] is None and c['kind'] != 'sentence'):
@@ -193,32 +256,22 @@ def main(lang, check, redo=False):
         if c['key'] not in {t['key'] for t in todo}:
             todo.append(c)
     todo = todo[part::parts]
-    print(lang, len(todo), 'à refaire' if redo else 'à vérifier' if check else 'à faire', flush=True)
+    print(lang, len(todo), 'à reprendre' if again else 'à refaire' if redo else 'à vérifier' if check else 'à faire', flush=True)
     if not todo:
         return
-    tts = engine(lang)
+    say, relay = engine(lang), None
     if check:
-        quick, careful = asr_engine(lang, 'small'), asr_engine(lang, 'turbo')
+        quick, careful = asr_engine(lang, 'omni' if lang == 'ar' else 'small'), asr_engine(lang, 'turbo')
 
     def hear(x, sr, asr):
         st = asr.create_stream()
         z = np.zeros(int(.4 * sr), np.float32)
         parts = [z, x, z]
-        if lang == 'ar' and len(x) < 1.6 * sr:  # Whisper reconnaît mal un mot arabe seul : on le lui répète
+        if lang == 'ar' and asr is careful and len(x) < 1.6 * sr:  # Whisper reconnaît mal un mot arabe seul : on le lui répète
             parts = [z, x, z[:len(z) // 2], x, z[:len(z) // 2], x, z]
         st.accept_waveform(sr, np.concatenate(parts))
         asr.decode_stream(st)
         return st.result.text.strip()
-
-    def score(want, got):
-        a, b = norm(want, lang), norm(got, lang)
-        if re.search(r'\d', got) and not re.search(r'\d', want):
-            return 1.0
-        if a and a in b:
-            return 1.0
-        if lang == 'ar' and len(a) and len(b) > 1.5 * len(a):
-            return max(SequenceMatcher(None, a, b[i:i + len(a)]).ratio() for i in range(len(b) - len(a) + 1))
-        return SequenceMatcher(None, a, b).ratio()
 
     for n, c in enumerate(todo):
         text = spoken(lang, c['text'])
@@ -228,61 +281,77 @@ def main(lang, check, redo=False):
         sid = v[0] if short else v[zlib.crc32(c['key'].encode()) % len(v)]
         end = '' if re.search(r'[.!?؟…]$', text) else '.'
         tries = [(read + end, .88, False), (read, .8, False), (read + end, 1.0, False)] if short else [(read, .92, False), (read, .85, False)]
-        if lang == 'ar' and short:
-            tries = [(read + end, .75, False), (read + end, .9, False), (read, .75, False)]
-        if short:  # un mot très court sort mieux au milieu d'une répétition : on garde celui du milieu
-            again = read.rstrip('.!?')
-            comma = '،' if lang == 'ar' else ','
-            tries += [(f'{again}{comma} {again}{comma} {again}.', .85, True), (f'{again}. {again}. {again}.', .9, True)]
+        if lang == 'ar':  # une diction posée ; la voix ne fait jamais deux fois la même prise ; une consonne finale nue peut prendre un soukoun
+            bare = re.sub('(?<=[\u0621-\u0648])(\u0651?)$', '\\1\u0652', read) if short and not re.search('[اةىوي]$', read) else read
+            tries = [(read + end, .83, False), (bare + end, .83, False), (read + end, .77, False), (bare + end, .77, False)]
+        elif short:  # un mot très court sort mieux au milieu d'une répétition : on garde celui du milieu
+            word = read.rstrip('.!?')
+            tries += [(f'{word}, {word}, {word}.', .85, True), (f'{word}. {word}. {word}.', .9, True)]
         elif redo:
             tries += [(read, 1.0, False), (read, .8, False)]
+        if again:  # plus lent encore, et sans signe sur la consonne finale quand il ne change pas ce qu'on entend
+            plain = re.sub('[\u0651\u0652]+$', '', read)
+            tries = [(t + end, sp, False) for sp in (.77, .7, .63) for t in dict.fromkeys((plain, read))]
         opened = ends_open(lang, text)
-        best = (-1, None, 0, '')
+        old = done[c['key']] if again else None
+        best = (score(lang, text, old['h']) if again else -1, None, 0, '')
+        if again and short and hurried(text, load(f"build/audio/{lang}/{c['key']}.mp3"), 24000):
+            best = (min(best[0], .98), None, 0, '')
         spare = None  # une prise qui siffle, coupée après la voyelle, pour le cas où toutes siffleraient
         if short and check:  # en dernier recours, la deuxième voix de la langue
             tries = [(*t, sid) for t in tries] + [(*t, x) for x in v if x != sid for t in tries[:3]]
+            if lang in RELAIS:
+                word = read.rstrip('.!?')
+                tries += [(word[0].upper() + word[1:] + '.', sp, False, None) for sp in (.9, .8)]
         else:
             tries = [(*t, sid) for t in tries]
         for t, sp, middle, who in tries:
-            a = tts.generate(t, sid=who, speed=sp)
-            x = np.asarray(a.samples, np.float32)
-            if lang == 'ar':
-                x = without_breath(x, a.sample_rate)
+            if who is None:  # le relais n'est chargé que s'il sert
+                relay = relay or engine(lang, True)
+                x, sr = relay(t, RELAIS[lang], sp)
+            else:
+                x, sr = say(t, who, sp)
             if middle:
-                x = middle_of_three(x, a.sample_rate)
-            x = clean(x, a.sample_rate) if len(x) else x
+                x = middle_of_three(x, sr)
+            x = clean(x, sr)
             if not len(x):
                 continue
-            if opened and hiss(x, a.sample_rate)[0] >= HISS:
-                spare = spare or (None, cut_hiss(x, a.sample_rate), a.sample_rate, '')
+            if opened and hiss(x, sr)[0] >= HISS:
+                spare = spare or (None, cut_hiss(x, sr), sr, '')
                 continue
-            if not check or not short:
-                best = (None, x, a.sample_rate, ''); break
-            ok = .99 if short else .8
-            got = hear(x, a.sample_rate, quick)
-            s = score(text, got)
-            if s < ok:  # le petit modèle doute : on demande l'avis du grand
-                got2 = hear(x, a.sample_rate, careful)
-                s2 = score(text, got2)
+            if not check or not (short or lang == 'ar'):  # une phrase est claire d'elle-même, sauf en arabe
+                best = (None, x, sr, ''); break
+            ok = .99 if short else .9
+            got = hear(x, sr, quick)
+            s = score(lang, text, got)
+            if s < ok:  # le premier modèle doute : on demande l'avis du grand
+                got2 = hear(x, sr, careful)
+                s2 = score(lang, text, got2)
                 if s2 > s:
                     s, got = s2, got2
+            if lang == 'ar' and short and hurried(text, x, sr):  # bien reconnu mais trop vite : on cherche une prise plus posée
+                s = min(s, .98)
             if s > best[0]:
-                best = (s, x, a.sample_rate, got)
+                best = (s, x, sr, got)
             if s >= ok:
                 break
+        if again and best[1] is None:  # aucune prise n'est meilleure : on garde l'ancienne
+            continue
         if best[1] is None or (spare and best[0] is not None and best[0] < .8):
             best = spare
-        save(best[1], best[2], f"build/audio/{lang}/{c['key']}.mp3")
+        write(best[1], best[2], f"build/audio/{lang}/{c['key']}.mp3")
         done[c['key']] = {'t': c['text'], 'k': c['kind'], 's': None if best[0] is None else round(best[0], 2), 'h': best[3]}
         if read != text:
             done[c['key']]['l'] = read
-        if n % 50 == 49:
-            json.dump(done, open(rep, 'w'), ensure_ascii=False); print(lang, n + 1, '/', len(todo), flush=True)
-    json.dump(done, open(rep, 'w'), ensure_ascii=False)
+        mine[c['key']] = done[c['key']]
+        if n % 10 == 9:
+            json.dump(done if parts == 1 else mine, open(rep, 'w'), ensure_ascii=False); print(lang, n + 1, '/', len(todo), flush=True)
+    json.dump(done if parts == 1 else mine, open(rep, 'w'), ensure_ascii=False)
     print(lang, 'fini', flush=True)
 
 
 if __name__ == '__main__':
     langs = [a for a in sys.argv[1:] if not a.startswith('--')] or ['ar', 'de', 'fr', 'es', 'it', 'en']
     for l in langs:
-        main(l, '--verifier' in sys.argv, '--sifflements' in sys.argv)
+        again = '--reprendre' in sys.argv
+        main(l, again or '--verifier' in sys.argv, '--sifflements' in sys.argv, again)

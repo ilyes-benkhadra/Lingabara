@@ -2,7 +2,8 @@ import { Asset } from 'expo-asset';
 import { createAudioPlayer, setAudioModeAsync, type AudioPlayer } from 'expo-audio';
 import { Directory, File, FileMode, Paths } from 'expo-file-system';
 import * as Speech from 'expo-speech';
-import type { Lang } from '../content/types';
+import { baseOf, type Lang } from '../content/types';
+import { quiet } from './sounds';
 import { findClip, SLOW, VOICE_LOCALE } from './clips';
 
 let player: AudioPlayer | null = null;
@@ -12,8 +13,8 @@ const files = new Map<string, string>();
 // La voix doit s'entendre même si l'iPhone est en mode silencieux : la personne vient d'appuyer pour écouter.
 setAudioModeAsync({ playsInSilentMode: true, interruptionMode: 'duckOthers' }).catch(() => {});
 
-async function clipFile(lang: Lang, text: string): Promise<string | null> {
-  const clip = findClip(lang, text);
+async function clipFile(lang: Lang, text: string, meaning: boolean): Promise<string | null> {
+  const clip = findClip(lang, text, meaning);
   if (!clip) return null;
   const known = files.get(clip.key);
   if (known) return known;
@@ -43,20 +44,25 @@ export function stopVoice() {
   Speech.stop();
 }
 
-/** Lit un texte à voix haute. Utilise la voix fournie avec l'app, sinon celle du téléphone. */
-export async function speak(lang: Lang, text: string, slow = false): Promise<void> {
+/**
+ * Lit un texte à voix haute. Utilise la voix fournie avec l'app, sinon celle du téléphone.
+ * `meaning` : le texte est la traduction d'un mot de `lang`, à lire dans la langue des explications.
+ */
+export async function speak(lang: Lang, text: string, slow = false, meaning = false): Promise<void> {
   stopVoice();
   const mine = turn;
   let uri: string | null = null;
   try {
-    uri = await clipFile(lang, text);
+    uri = await clipFile(lang, text, meaning);
   } catch {
     uri = null;
   }
   if (mine !== turn) return;
+  const locale = VOICE_LOCALE[meaning ? baseOf(lang) : lang];
+  quiet();
   if (process.env.EXPO_PUBLIC_ESSAIS) console.log(`voix ${lang} ${uri ? 'fournie' : 'du téléphone'} : ${text}`);
   if (!uri) {
-    Speech.speak(text, { language: VOICE_LOCALE[lang], rate: slow ? 0.6 : 0.9 });
+    Speech.speak(text, { language: locale, rate: slow ? 0.6 : 0.9 });
     return;
   }
   if (player) player.replace({ uri });
@@ -68,5 +74,6 @@ export async function speak(lang: Lang, text: string, slow = false): Promise<voi
   }
   player.shouldCorrectPitch = true;
   player.setPlaybackRate(slow ? SLOW : 1, 'high');
+  player.volume = 1;
   player.play();
 }
