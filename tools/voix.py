@@ -23,14 +23,16 @@ MODELS = os.environ.get('VOIX_MODELES', os.path.expanduser('~/dl/models')) + '/'
 THREADS = int(os.environ.get('VOIX_THREADS', '2'))
 HISS = 15  # millisecondes de sifflement : à partir de 25 environ, on entend un « s »
 VOICES = {'fr': [30], 'es': [28, 29], 'it': [35, 36], 'en': [3, 16], 'de': [0], 'ar': [0]}
+RELAIS = {'es': 2, 'it': 2}  # voix de l'arabe : elle dit les mots seuls très courts que la voix de la langue rate (« caro » entendu « caros »)
 K = {'fr': 'fr', 'es': 'es', 'it': 'it', 'en': 'en-us'}
 
 
-def engine(lang):
+def engine(lang, relay=False):
     """La fonction qui lit un texte : lire(texte, voix, vitesse) rend le son et sa fréquence."""
     if tuple(map(int, so.__version__.split('.')[:2])) not in [(1, 13)]:  # avant, pas d'arabe ; la version 2 saute des mots dans les autres langues
         raise SystemExit('Installer sherpa-onnx 1.13 (pip install "sherpa-onnx~=1.13.8")')
-    if lang == 'ar':
+    relay = relay or lang == 'ar'
+    if relay:
         d = MODELS + 'sherpa-onnx-supertonic-3-tts-int8-2026-05-11/'
         m = so.OfflineTtsModelConfig(num_threads=THREADS, supertonic=so.OfflineTtsSupertonicModelConfig(
             duration_predictor=d + 'duration_predictor.int8.onnx', text_encoder=d + 'text_encoder.int8.onnx',
@@ -49,9 +51,9 @@ def engine(lang):
     tts = so.OfflineTts(so.OfflineTtsConfig(model=m))
 
     def read(text, sid, speed):
-        if lang == 'ar':
+        if relay:
             how = so.GenerationConfig()
-            how.sid, how.speed, how.num_steps, how.extra = sid, speed, 16, {'lang': 'ar'}
+            how.sid, how.speed, how.num_steps, how.extra = sid, speed, 16, {'lang': lang}
             a = tts.generate(text, how)
         else:
             a = tts.generate(text, sid=sid, speed=speed)
@@ -190,6 +192,8 @@ def score(lang, want, got):
         heard, size = re.split(r'[\s،,.!?؟]+', got), len(want.split())
         said = {b, *(norm(''.join(heard[i:i + size]), lang) for i in range(len(heard) - size + 1))}
         return max(SequenceMatcher(None, x, y).ratio() for x in spellings(want) for y in said)
+    if a and ends_open(lang, want) and re.search(a + 'e?s$', b):  # « llenos » pour « lleno » : la prise siffle, ou s'arrête trop net
+        return .9
     if a and a in b:
         return 1.0
     return SequenceMatcher(None, a, b).ratio()
@@ -255,7 +259,7 @@ def main(lang, check, redo=False, again=False):
     print(lang, len(todo), 'à reprendre' if again else 'à refaire' if redo else 'à vérifier' if check else 'à faire', flush=True)
     if not todo:
         return
-    say = engine(lang)
+    say, relay = engine(lang), None
     if check:
         quick, careful = asr_engine(lang, 'omni' if lang == 'ar' else 'small'), asr_engine(lang, 'turbo')
 
@@ -281,8 +285,8 @@ def main(lang, check, redo=False, again=False):
             bare = re.sub('(?<=[\u0621-\u0648])(\u0651?)$', '\\1\u0652', read) if short and not re.search('[اةىوي]$', read) else read
             tries = [(read + end, .83, False), (bare + end, .83, False), (read + end, .77, False), (bare + end, .77, False)]
         elif short:  # un mot très court sort mieux au milieu d'une répétition : on garde celui du milieu
-            again = read.rstrip('.!?')
-            tries += [(f'{again}, {again}, {again}.', .85, True), (f'{again}. {again}. {again}.', .9, True)]
+            word = read.rstrip('.!?')
+            tries += [(f'{word}, {word}, {word}.', .85, True), (f'{word}. {word}. {word}.', .9, True)]
         elif redo:
             tries += [(read, 1.0, False), (read, .8, False)]
         if again:  # plus lent encore, et sans signe sur la consonne finale quand il ne change pas ce qu'on entend
@@ -296,10 +300,17 @@ def main(lang, check, redo=False, again=False):
         spare = None  # une prise qui siffle, coupée après la voyelle, pour le cas où toutes siffleraient
         if short and check:  # en dernier recours, la deuxième voix de la langue
             tries = [(*t, sid) for t in tries] + [(*t, x) for x in v if x != sid for t in tries[:3]]
+            if lang in RELAIS:
+                word = read.rstrip('.!?')
+                tries += [(word[0].upper() + word[1:] + '.', sp, False, None) for sp in (.9, .8)]
         else:
             tries = [(*t, sid) for t in tries]
         for t, sp, middle, who in tries:
-            x, sr = say(t, who, sp)
+            if who is None:  # le relais n'est chargé que s'il sert
+                relay = relay or engine(lang, True)
+                x, sr = relay(t, RELAIS[lang], sp)
+            else:
+                x, sr = say(t, who, sp)
             if middle:
                 x = middle_of_three(x, sr)
             x = clean(x, sr)

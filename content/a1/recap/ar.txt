@@ -28,7 +28,7 @@ R « Il est à Paris » : rien non plus entre les deux. > هُوَ فِي بَا
 ## u01l2
 T
 R « Tu » : **أَنْتَ** à un homme, **أَنْتِ** à une femme. > أَنْتِ سَارَة.
-R Très poli : **حَضْرَتُكَ** à un homme, **حَضْرَتُكِ** à une femme. > نَحْنُ أَصْدِقَاءُ.
+R Très poli : **حَضْرَتُكَ** à un homme, **حَضْرَتُكِ** à une femme. > حَضْرَتُكَ آدَم؟ وَحَضْرَتُكِ لِينَا؟ = Vous êtes Adam ? Et vous, vous êtes Lina ?
 ## u01l3
 T
 R « Mon, ton, son » : une terminaison collée au nom. > اِسْمِي لِينَا.
@@ -79,6 +79,7 @@ R Avec un nom féminin, le nombre perd son **ة**. > عِنْدَهَا أَرْ
 R De 11 à 99, le nom est au singulier, en **-an**. > عِشْرُونَ يَوْمًا
 R Après 100 et 1000, il est au singulier, en **-in**. > مِئَةُ يَوْمٍ = cent jours
 R 21, 22… : l'unité d'abord. > خَمْسَةٌ وَعِشْرُونَ
+R Pour compter tout haut, 3 à 10 prennent **ة** ; **وَاحِدٌ** et **اِثْنَانِ** n'en ont pas. > وَاحِدٌ، اِثْنَانِ، ثَلَاثَةٌ، أَرْبَعَةٌ = un, deux, trois, quatre
 ## u03l3
 R « Jour de… » : **يَوْم** + le nom du jour. > الْيَوْمُ يَوْمُ الثُّلَاثَاءِ.
 R « Lundi » (quand ?) : **يَوْمَ**, avec -a. > أَعْمَلُ يَوْمَ السَّبْتِ.

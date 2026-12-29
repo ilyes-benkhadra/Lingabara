@@ -1,7 +1,7 @@
 ## u01l1
 T
 R Final consonants are usually silent. > Merci beaucoup.
-R The letter **h** on its own is silent. > Bonjour, Sara.
+R The letter **h** on its own is silent. > C'est un hôtel. = It's a hotel.
 ## u01l2
 T
 R The pronoun is compulsory. > Je suis Sara.
@@ -32,11 +32,12 @@ R Before a vowel or a silent h: **mon, ton, son**, even for a feminine word. > C
 ## u02l3
 T
 R Every noun is masculine or feminine: learn the article with the word. > C'est une femme.
-R Usually feminine: **-tion, -té, -ette**. Usually masculine: **-age, -ment, -eau**. > J'ai un chat.
+R Usually feminine: **-tion, -té, -ette**. Usually masculine: **-age, -ment, -eau**. > Je veux une baguette et un gâteau. = I want a baguette and a cake.
 R Before a vowel or a silent h: **l'**. > L'homme est grand.
 ## u02l4
 T
 R The adjective agrees: **-e** for the feminine, **-s** for the plural. > Les chats sont petits.
+R The final consonant is silent in **petit**, but you hear it in **petite**. > Mon frère est petit. Ma sœur est petite. = My brother is short. My sister is short.
 R If it already ends in -e, the feminine is the same. > Le garçon est jeune.
 R Irregular: beau, **belle** ; vieux, **vieille** ; gentil, **gentille** ; nouveau, **nouvelle**. > Elle est belle.
 ## u02l5
@@ -124,6 +125,7 @@ R Please: **s'il vous plaît**. > L'addition, s'il vous plaît.
 T
 R The second verb stays in the infinitive. > Je dois payer.
 R **Ne** and **pas** go around the first verb. > On ne peut pas entrer.
+R To ask politely: **Pouvez-vous…** or **Pourriez-vous…** > Pourriez-vous m'aider ?
 ## u06l3
 R Casual: just raise your voice. > Vous pouvez m'aider ?
 R Neutral: **est-ce que** + sentence. > Est-ce que c'est épicé ?
@@ -198,6 +200,7 @@ T
 R The small pronoun changes with the person. > Je me lève à sept heures.
 R Before a vowel: **m', t', s'**. > Elle s'habille.
 R Negative: ne + pronoun + verb + pas. > Je ne me lève pas tôt.
+R With a second verb, the pronoun still follows the person. > Je veux me reposer. = I want to rest.
 ## u09l2
 T
 R No article after **être** + job. > Je suis infirmier.

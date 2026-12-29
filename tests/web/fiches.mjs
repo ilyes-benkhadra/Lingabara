@@ -92,7 +92,7 @@ async function run(lang) {
     if (recapTable && !clean(await page.innerText('body')).includes(clean(table[1][0]))) throw new Error(`ÉCHEC : ${lang} ${l.id}, tableau absent du récap`);
     const h = await page.evaluate(() => Math.max(...[...document.querySelectorAll('*')].filter((e) => e.checkVisibility() && e.scrollHeight > e.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(e).overflowY)).map((e) => e.scrollHeight - e.clientHeight), 0));
     if (h > 844 * (SCREENS - 1)) long.push(`${l.id} (${(1 + h / 844).toFixed(2)})`);
-    if (i % 10 === 0) { await page.locator('[data-testid="regle"]:visible').first().getByRole('button').first().click(); await said(clean(recap[0].s), 'exemple du récap'); }
+    if (i % 10 === 0) { await page.locator('[data-testid="regle"]:visible').first().getByRole('button').first().click(); await said(recap[0].s.replaceAll('*', ''), 'exemple du récap'); }
     if ([5, 30, 55].includes(i)) await shot(`${lang}-recap-${l.id}`);
   }
   check(true, `${lang} : récap des ${lessons.length} leçons complet, exemples lus`);
