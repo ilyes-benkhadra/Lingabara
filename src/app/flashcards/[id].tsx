@@ -13,13 +13,14 @@ import { Bar, Btn, IconBtn, Screen } from '../../ui/kit';
 import { Moka } from '../../ui/Moka';
 import { T } from '../../ui/Text';
 import { C } from '../../ui/theme';
+import { VoiceGate } from '../../ui/VoiceGate';
 
 export default function LessonCards() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const { ix, cs } = useCourse();
+  const { lang, ix, cs } = useCourse();
   const l = ix.lessonById.get(id);
   if (!l || !lessonOpen(ix, cs, l)) return <Redirect href="/parcours" />;
-  return <Cards key={l.id} l={l} />;
+  return <VoiceGate key={l.id} lang={lang} levels={[l.level]} kind="lesson"><Cards l={l} /></VoiceGate>;
 }
 
 /** Tous les mots d'une leçon en cartes, autant de fois qu'on veut. Rien n'est noté : ni le score, ni les révisions ne changent. */

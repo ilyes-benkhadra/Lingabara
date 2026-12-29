@@ -33,7 +33,7 @@ Si le téléphone ne trouve pas le PC, lance `npx expo start --tunnel`.
 | `content/` | mots, grammaire, test de niveau, programme (voir [content/LISEZMOI.md](content/LISEZMOI.md)) |
 | `src/engine/` | progression, exercices, révision espacée, sans aucun écran |
 | `src/app/`, `src/ui/` | écrans et dessins, dont la mascotte |
-| `src/audio/`, `assets/` | voix et sons |
+| `src/audio/`, `assets/` | voix et sons ; les voix des niveaux après le A1 se téléchargent dans l'app (voir [content/LISEZMOI.md](content/LISEZMOI.md)) |
 | `src/sync/`, `supabase/` | comptes, amis, base de données |
 | `tests/` | essais : moteur, serveur, navigateur, téléphones |
 | `src/brand.ts` | nom de l'app et de la mascotte |

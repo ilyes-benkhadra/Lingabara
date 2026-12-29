@@ -1,9 +1,13 @@
 // Transforme content/ (texte) en données pour l'app : npx tsx scripts/build-content.ts
 // Un nouveau niveau = un nouveau dossier content/<niveau>/. Rien d'autre à changer dans l'app.
+//
+// Les voix du premier niveau vont dans l'app (assets/audio). Celles des autres niveaux vont dans build/voix, hors du dépôt :
+// l'app les télécharge depuis GitHub, où scripts/voix.ts les dépose.
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
-import { LANGS, buildCourse, clipsOf, takeErrors, type Lang } from './parse';
-import { LEVEL_IDS, type LevelId, type PlannedLevel, type PlacementBank } from '../src/content/types';
+import { LANGS, buildCourse, clipsOf, takeErrors, writtenLevels, type Lang } from './parse';
+import { type LevelId, type PlannedLevel, type PlacementBank } from '../src/content/types';
 
 const arg = (name: string, def: string) => {
   const i = process.argv.indexOf(`--${name}`);
@@ -13,8 +17,12 @@ const repo = path.resolve(import.meta.dirname, '..');
 const root = path.resolve(arg('content', path.join(repo, 'content')));
 const out = path.resolve(arg('out', path.join(repo, 'src/content/generated')));
 const packsDir = path.resolve(arg('packs', path.join(repo, 'assets/audio')));
+const hostedDir = path.resolve(arg('voix', path.join(repo, 'build/voix')));
 const audioDir = path.resolve(arg('audio', path.join(repo, 'build/audio')));
 const allowMissing = process.argv.includes('--sans-voix');
+
+/** Le niveau dont les voix sont dans l'app, pour commencer sans internet. */
+const BUNDLED: LevelId = 'A1';
 
 const problems: string[] = [];
 
@@ -47,7 +55,8 @@ fs.mkdirSync(out, { recursive: true });
 for (const f of fs.readdirSync(out)) fs.rmSync(path.join(out, f));
 
 const programme = readProgramme(path.join(root, 'programme.txt'));
-const levels = LEVEL_IDS.filter((l) => fs.existsSync(path.join(root, l.toLowerCase(), 'vocab')));
+const hostedNow = new Set<string>();
+const levels = writtenLevels(root);
 
 const courseLines: string[] = [];
 const placementLines: string[] = [];
@@ -56,9 +65,11 @@ let totalBytes = 0;
 let missing = 0;
 
 for (const lang of LANGS) {
-  const packs: { id: string; rel: string }[] = [];
-  const clips: Record<string, [number, number, number]> = {};
+  const packs: { id: string; level: LevelId; size: number; at: string }[] = [];
+  /** Où trouver chaque voix : [paquet, début, longueur], une fois par niveau qui en a besoin, pour qu'un niveau se suffise avec le premier. */
+  const clips: Record<string, number[]> = {};
   const byHash = new Map<string, string>();
+  const bundled = new Set<string>();
   const inner: string[] = [];
   for (const level of levels) {
     const course = buildCourse(root, level, lang as Lang);
@@ -73,33 +84,39 @@ for (const lang of LANGS) {
     fs.writeFileSync(path.join(out, `${level.toLowerCase()}.${lang}.json`), JSON.stringify(course));
     inner.push(`${level}: () => require('./${level.toLowerCase()}.${lang}.json')`);
 
+    const here = new Set(bundled);
     for (const u of course.units) {
       const chunks: Buffer[] = [];
       let pos = 0;
-      const rel = `${level.toLowerCase()}/${lang}/${u.id}.pack`;
       for (const l of u.lessons) {
         for (const c of clipsOf(lang as Lang, l)) {
           const h = c.hash;
           const what = `${c.lang}|${c.text}`;
-          if (byHash.has(h)) {
-            if (byHash.get(h) !== what) throw new Error(`collision de clé : ${c.text}`);
-            continue;
-          }
+          if ((byHash.get(h) ?? what) !== what) throw new Error(`collision de clé : ${c.text}`);
+          if (here.has(h)) continue;
           const file = path.join(audioDir, c.lang, `${c.key}.mp3`);
           if (!fs.existsSync(file)) { missing++; continue; }
           byHash.set(h, what);
+          here.add(h);
+          if (level === BUNDLED) bundled.add(h);
           const buf = fs.readFileSync(file);
           chunks.push(buf);
-          clips[h] = [packs.length, pos, buf.length];
+          (clips[h] ??= []).push(packs.length, pos, buf.length);
           pos += buf.length;
         }
       }
       if (!pos) continue;
-      const file = path.join(packsDir, rel);
-      fs.mkdirSync(path.dirname(file), { recursive: true });
       const data = Buffer.concat(chunks);
+      const md5 = crypto.createHash('md5').update(data).digest('hex');
+      const folder = level.toLowerCase();
+      // Le nom d'un paquet hébergé change avec son contenu : une app déjà installée retrouve toujours les siens.
+      const rel = level === BUNDLED ? `${folder}/${lang}/${u.id}.pack` : `${folder}/${lang}-${u.id}-${md5.slice(0, 10)}.pack`;
+      const file = path.join(level === BUNDLED ? packsDir : hostedDir, rel);
+      fs.mkdirSync(path.dirname(file), { recursive: true });
       if (!fs.existsSync(file) || !fs.readFileSync(file).equals(data)) fs.writeFileSync(file, data);
-      packs.push({ id: `${level.toLowerCase()}-${lang}-${u.id}`, rel });
+      if (level !== BUNDLED) hostedNow.add(file);
+      const up = path.relative(out, packsDir).split(path.sep).join('/');
+      packs.push({ id: `${folder}-${lang}-${u.id}`, level, size: pos, at: level === BUNDLED ? `module: require('${up}/${rel}')` : `file: '${path.basename(rel)}', md5: '${md5}'` });
       totalBytes += pos;
     }
   }
@@ -107,8 +124,7 @@ for (const lang of LANGS) {
   fs.writeFileSync(path.join(out, `placement.${lang}.json`), JSON.stringify(readPlacement(path.join(root, 'placement', `${lang}.txt`))));
   placementLines.push(`  ${lang}: () => require('./placement.${lang}.json'),`);
   fs.writeFileSync(path.join(out, `audio.${lang}.json`), JSON.stringify(clips));
-  const up = path.relative(out, packsDir).split(path.sep).join('/');
-  audioLines.push(`  ${lang}: {\n    clips: () => require('./audio.${lang}.json'),\n    packs: [${packs.map((p) => `\n      { id: '${p.id}', module: require('${up}/${p.rel}') },`).join('')}\n    ],\n  },`);
+  audioLines.push(`  ${lang}: {\n    clips: () => require('./audio.${lang}.json'),\n    packs: [${packs.map((p) => `\n      { id: '${p.id}', lang: '${lang}', level: '${p.level}', size: ${p.size}, ${p.at} },`).join('')}\n    ],\n  },`);
 }
 
 fs.writeFileSync(path.join(out, 'programme.json'), JSON.stringify(programme));
@@ -126,14 +142,19 @@ ${placementLines.join('\n')}
 export const PROGRAMME: PlannedLevel[] = require('./programme.json');
 `);
 fs.writeFileSync(path.join(out, 'audio.ts'), `// Fichier généré par scripts/build-content.ts. Ne pas modifier à la main.
-import type { Lang } from '../types';
+import type { Lang, VoicePack } from '../types';
 
-export const AUDIO: Record<Lang, { clips: () => Record<string, [number, number, number]>; packs: { id: string; module: number }[] }> = {
+export const AUDIO: Record<Lang, { clips: () => Record<string, number[]>; packs: VoicePack[] }> = {
 ${audioLines.join('\n')}
 };
 `);
 
-if (missing && !allowMissing) problems.push(`${missing} sons manquants (lancer tools/voix.py, ou ajouter --sans-voix)`);
+if (!missing) {
+  for (const level of fs.existsSync(hostedDir) ? fs.readdirSync(hostedDir) : []) {
+    for (const f of fs.readdirSync(path.join(hostedDir, level))) if (!hostedNow.has(path.join(hostedDir, level, f))) fs.rmSync(path.join(hostedDir, level, f));
+  }
+}
+if (missing && !allowMissing) problems.push(`${missing} sons manquants (voix déjà faites : npx tsx scripts/voix.ts reprendre ; nouvelles : tools/voix.py ; sans voix : --sans-voix)`);
 console.log(`${levels.join(', ')} · ${LANGS.length} langues · ${(totalBytes / 1e6).toFixed(1)} Mo de voix · ${missing} sons manquants`);
 if (problems.length) {
   console.error(problems.map((p) => `  - ${p}`).join('\n'));

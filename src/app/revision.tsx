@@ -1,9 +1,10 @@
 import { useRouter } from 'expo-router';
 import { useEffect, useState } from 'react';
 import { View } from 'react-native';
+import { mutedLevels } from '../audio/download';
 import { play } from '../audio/sounds';
 import { dueKeys, recordAnswer, reviewKeys, score, type Result } from '../engine/progress';
-import { reviewQuestion, type Question } from '../engine/questions';
+import { levelsOf, reviewQuestion, type Question } from '../engine/questions';
 import { useL } from '../i18n';
 import { getState, now, touchTime, updateCourse, useCourse } from '../state/store';
 import { Btn, IconBtn, Screen } from '../ui/kit';
@@ -11,11 +12,18 @@ import { Mistakes } from '../ui/Mistakes';
 import { Moka } from '../ui/Moka';
 import { Quiz } from '../ui/Quiz';
 import { T } from '../ui/Text';
+import { VoiceGate } from '../ui/VoiceGate';
 
 const ROUND = 12;
 
 /** Révision espacée : ce qui est dû aujourd'hui, mots et grammaire mélangés. */
-export default function Review() {
+export default function ReviewScreen() {
+  const { lang, ix, cs } = useCourse();
+  const [levels] = useState(() => levelsOf(ix, reviewKeys(cs, now(), ROUND)));
+  return <VoiceGate lang={lang} levels={levels} kind="review"><Review /></VoiceGate>;
+}
+
+function Review() {
   const L = useL();
   const router = useRouter();
   const { lang, ix, cs } = useCourse();
@@ -23,7 +31,8 @@ export default function Review() {
     const s = getState();
     const c = s.courses[s.lang!];
     if (!c) return [];
-    return reviewKeys(c, now(), ROUND).map((k) => reviewQuestion(ix, k, c.cards[k].s, c.cards[k].q, Math.random)).filter((q): q is Question => !!q);
+    const muted = mutedLevels(lang);
+    return reviewKeys(c, now(), ROUND).map((k) => reviewQuestion(ix, k, c.cards[k].s, c.cards[k].q, Math.random, muted)).filter((q): q is Question => !!q);
   };
   const [quiz, setQuiz] = useState(build);
   const [results, setResults] = useState<Result[] | null>(null);

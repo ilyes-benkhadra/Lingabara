@@ -2,6 +2,7 @@ import { Redirect, useLocalSearchParams, useRouter } from 'expo-router';
 import { useEffect } from 'react';
 import { StyleSheet, View } from 'react-native';
 import { stopVoice } from '../../audio/voice';
+import type { LessonRef } from '../../engine/course';
 import { lessonOpen } from '../../engine/progress';
 import { useL } from '../../i18n';
 import { touchTime, useCourse } from '../../state/store';
@@ -9,16 +10,22 @@ import { IconBtn, Screen, Speak } from '../../ui/kit';
 import { Table } from '../../ui/Lesson';
 import { Rich, T, Target } from '../../ui/Text';
 import { C, R } from '../../ui/theme';
+import { VoiceGate } from '../../ui/VoiceGate';
 
-/** Les règles de la leçon en court, chacune avec un exemple traduit. */
-export default function Recap() {
+export default function RecapScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
-  const L = useL();
-  const router = useRouter();
   const { lang, ix, cs } = useCourse();
   const l = ix.lessonById.get(id);
-  useEffect(() => { touchTime(true); return stopVoice; }, []);
   if (!l || !lessonOpen(ix, cs, l)) return <Redirect href="/parcours" />;
+  return <VoiceGate key={l.id} lang={lang} levels={[l.level]} kind="lesson"><Recap l={l} /></VoiceGate>;
+}
+
+/** Les règles de la leçon en court, chacune avec un exemple traduit. */
+function Recap({ l }: { l: LessonRef }) {
+  const L = useL();
+  const router = useRouter();
+  const { lang } = useCourse();
+  useEffect(() => { touchTime(true); return stopVoice; }, []);
   const g = l.lesson.grammar;
   const right = lang === 'ar' ? { textAlign: 'right' as const } : undefined;
   return (
