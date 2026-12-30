@@ -1,3 +1,4 @@
+
 ##
 il sopralluogo | la visite sur les lieux
 Durante il *sopralluogo* il commissario ha perso un bottone. | Pendant la *visite sur les lieux*, le commissaire a perdu un bouton.
@@ -53,7 +54,7 @@ Nessuno mi *intimidisce~spaventa*, tranne mia madre. | Personne ne m'*intimide*,
 balbettare | bégayer, balbutier
 Il fornaio *balbettava* e guardava le scarpe. | Le boulanger *balbutiait* et regardait ses chaussures.
 combaciare | concorder, coïncider
-Le due versioni non *combaciano~coincidono~concordano*. | Les deux versions ne *concordent* pas.
+Le due versioni non *combaciano~coincidono~concordano~corrispondono*. | Les deux versions ne *concordent* pas.
 l'esitazione | l'hésitation
 Dopo un attimo di *esitazione*, ha ammesso di russare. | Après un instant d'*hésitation*, il a avoué qu'il ronflait.
 vuotare il sacco | vider son sac, tout avouer
@@ -80,7 +81,7 @@ Q Marta avrà ___ l'autobus. [perdere] = Marta a dû rater le bus. > perso~perdu
 Q La voce? ___ stata quella della radio. [essere, futur] = La voix ? C'était sans doute celle de la radio. > Sarà / Avrà / Saranno
 ##
 il sospettato | le suspect
-Il *sospettato~indiziato* numero uno ha dodici anni. | Le *suspect* numéro un a douze ans.
+Il *sospettato~indiziato~sospetto* numero uno ha dodici anni. | Le *suspect* numéro un a douze ans.
 l'alibi | l'alibi
 Il suo *alibi* è un corso di ceramica. | Son *alibi*, c'est un cours de céramique.
 scagionare | innocenter, disculper

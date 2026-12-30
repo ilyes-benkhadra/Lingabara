@@ -1,3 +1,4 @@
+
 ##
 sradicato | déraciné
 All'inizio si sentiva *sradicata* come un albero in vaso. | Au début, elle se sentait *déracinée*, comme un arbre en pot.
@@ -43,7 +44,7 @@ Q ___, lasciami dormire! [andarsene, tu, impératif] = Va-t'en, laisse-moi dormi
 approdare | accoster, arriver (par mer)
 Dopo tre giorni *approdarono~sbarcarono* su un'isola. | Après trois jours, ils *accostèrent* sur une île.
 spaesato | dépaysé, perdu
-Nel supermercato mi sento *spaesato~disorientato*. | Au supermarché, je me sens *perdu*.
+Nel supermercato mi sento *spaesato~disorientato~sperduto*. | Au supermarché, je me sens *perdu*.
 la barriera linguistica | la barrière de la langue
 Con un pallone la *barriera linguistica* sparisce. | Avec un ballon, la *barrière de la langue* disparaît.
 O Con un pallone sparisce la barriera linguistica.
@@ -69,7 +70,6 @@ T| participe + adjectif | **Arrivata giovane**, è rimasta. | arrivée jeune, el
 T| a + âge | **A dieci anni** cambiò paese. | à dix ans, il changea de pays
 ! « **Da** piccolo » veut dire « quand j'étais petit » ; « **come** un piccolo » serait une comparaison.
 E *Da ragazza* mia nonna viveva a Tunisi. = Jeune fille, ma grand-mère vivait à Tunis.
-O Da ragazza a Tunisi viveva mia nonna.
 O Da ragazza viveva mia nonna a Tunisi.
 O Da ragazza viveva a Tunisi mia nonna.
 E *Essendo cresciuti* insieme, si capiscono subito. = Ayant grandi ensemble, ils se comprennent tout de suite.
@@ -96,7 +96,7 @@ Le canzoni *fanno da ponte* tra due rive. | Les chansons *servent de pont* entre
 l'identità | l'identité
 La mia *identità* ha due passaporti e un solo stomaco. | Mon *identité* a deux passeports et un seul estomac.
 a cavallo tra | à cheval entre
-Vive *a cavallo tra* due culture. | Il vit *à cheval entre* deux cultures.
+Vive *a cavallo tra~a metà tra* due culture. | Il vit *à cheval entre* deux cultures.
 padroneggiare | maîtriser
 *Padroneggia* cinque lingue, ma non il forno. | Il *maîtrise* cinq langues, mais pas le four.
 mantenere viva | garder vivant
@@ -113,6 +113,7 @@ T| metà… metà | **metà** siciliana, **metà** tedesca | moitié sicilienne,
 T| non solo… ma anche | **non solo** capisce, **ma** parla **anche** | non seulement…, mais aussi
 ! Le verbe est au pluriel quand **sia… sia** relie deux sujets : « Sia Ali sia Sara **parlano** curdo ».
 E Sogno *sia* in francese *che* in polacco. = Je rêve aussi bien en français qu'en polonais.
+O Sogno sia in polacco che in francese.
 E Mia figlia è *metà* greca e *metà* sarda. = Ma fille est moitié grecque, moitié sarde.
 E Si sente a casa *tanto* a Lima *quanto* a Pisa. = Elle se sent chez elle autant à Lima qu'à Pise.
 Q Sia mia madre ___ mio padre cucinano bene. = Ma mère comme mon père cuisinent bien. > che~sia / quanto / né
@@ -171,7 +172,7 @@ Della *terra d'origine~terra natale* conserva un sacchetto di sabbia. | De sa *t
 il senso di appartenenza | le sentiment d'appartenance
 Il *senso di appartenenza* nasce spesso a tavola. | Le *sentiment d'appartenance* naît souvent à table.
 rimpatriare | rentrer au pays, rapatrier
-Voleva *rimpatriare~tornare in patria*, ma ha comprato un cane. | Il voulait *rentrer au pays*, mais il a acheté un chien.
+Voleva *rimpatriare~tornare in patria~ritornare in patria*, ma ha comprato un cane. | Il voulait *rentrer au pays*, mais il a acheté un chien.
 la patria | la patrie
 «La mia *patria* è la cucina», dice la zia. | « Ma *patrie*, c'est la cuisine », dit ma tante.
 avere nostalgia di casa | avoir le mal du pays

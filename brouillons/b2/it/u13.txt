@@ -1,3 +1,4 @@
+
 ##
 l'autoritratto | l'autoportrait
 Nell'*autoritratto* si è dato più capelli. | Dans son *autoportrait*, il s'est donné plus de cheveux.
@@ -14,7 +15,7 @@ in lontananza | au loin
 la pennellata | le coup de pinceau
 Con tre *pennellate* ha dipinto il mare. | En trois *coups de pinceau*, il a peint la mer.
 raffigurare | représenter
-Il quadro *raffigura~rappresenta* una cena senza cibo. | Le tableau *représente* un dîner sans nourriture.
+Il quadro *raffigura~rappresenta~ritrae* una cena senza cibo. | Le tableau *représente* un dîner sans nourriture.
 i toni caldi | les tons chauds
 I *toni caldi~colori caldi* del quadro mettono appetito. | Les *tons chauds* du tableau ouvrent l'appétit.
 l'ombra | l'ombre

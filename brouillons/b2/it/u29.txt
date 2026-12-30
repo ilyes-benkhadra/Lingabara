@@ -1,3 +1,4 @@
+
 ##
 la previsione | la prévision
 La *previsione* di mia nonna: ginocchio che duole, pioggia. | La *prévision* de ma grand-mère : genou douloureux, pluie.
@@ -8,12 +9,12 @@ Una riunione *incombe* sul nostro venerdì. | Une réunion *menace* notre vendre
 all'orizzonte | à l'horizon
 *All'orizzonte* vedo una lunga lista di piatti. | *À l'horizon*, je vois une longue pile de vaisselle.
 il pronostico | le pronostic
-Contro ogni *pronostico* ha vinto la tartaruga. | Contre tout *pronostic*, la tortue a gagné.
+Contro ogni *pronostico~previsione* ha vinto la tartaruga. | Contre tout *pronostic*, la tortue a gagné.
 O Contro ogni pronostico la tartaruga ha vinto.
 imminente | imminent
 L'arrivo della suocera è *imminente*. | L'arrivée de la belle-mère est *imminente*.
 presagire | présager, laisser prévoir
-Quel silenzio non *presagisce~lascia presagire* niente di buono. | Ce silence ne *présage* rien de bon.
+Quel silenzio non *presagisce~lascia presagire~promette* niente di buono. | Ce silence ne *présage* rien de bon.
 l'oracolo | l'oracle
 Consulta l'*oracolo*, cioè il barista. | Il consulte l'*oracle*, c'est-à-dire le barman.
 roseo | rose, radieux (avenir)
@@ -99,7 +100,7 @@ Cercano un modello di sviluppo *sostenibile*. | On cherche un modèle de dévelo
 l'impronta ecologica | l'empreinte écologique
 La sua *impronta ecologica~impronta di carbonio* è più piccola del suo piede. | Son *empreinte écologique* est plus petite que son pied.
 rimboschire | reboiser
-Hanno *rimboschito* la collina bruciata. | On a *reboisé* la colline brûlée.
+Hanno *rimboschito~riforestato* la collina bruciata. | On a *reboisé* la colline brûlée.
 il punto di non ritorno | le point de non-retour
 Secondo alcuni siamo vicini al *punto di non ritorno*. | Selon certains, nous sommes près du *point de non-retour*.
 ### Quand ce sera fini : quando avrò finito
@@ -128,7 +129,6 @@ l'assistente virtuale | l'assistant virtuel
 L'*assistente virtuale* non capisce il mio accento. | L'*assistant virtuel* ne comprend pas mon accent.
 sorpassare | dépasser
 La macchina ci ha *sorpassati~superati* a scacchi. | La machine nous a *dépassés* aux échecs.
-O La macchina a scacchi ci ha sorpassati.
 il chip | la puce électronique
 Nel collare del gatto c'è un *chip~microchip*. | Dans le collier du chat, il y a une *puce*.
 l'umanoide | l'humanoïde
@@ -164,13 +164,13 @@ Q Anche se glielo ___, non ci crederebbe. [spiegare, tu, subjonctif imparfait] =
 Q Anche se il robot ___ perfetto, sbaglierebbe la pasta. [essere, subjonctif imparfait] = Même si le robot était parfait, il raterait les pâtes. > fosse / sarebbe / sarà
 ##
 a lungo raggio | à long terme, de grande portée
-È un progetto *a lungo raggio~di ampio respiro*. | C'est un projet *à long terme*.
+È un progetto *a lungo raggio~di ampio respiro~a lungo termine*. | C'est un projet *à long terme*.
 gettare le basi di | jeter les bases de
 Hanno *gettato le basi di~posto le basi di* un'orchestra di quartiere. | Ils ont *jeté les bases d'*un orchestre de quartier.
 la perseveranza | la persévérance
 Con *perseveranza* ha insegnato al gatto a sedersi. | Avec *persévérance*, il a appris au chat à s'asseoir.
 prefiggersi | se fixer (un but)
-*Si è prefisso~Si è posto* un solo scopo: dormire. | Il *s'est fixé* un seul but : dormir.
+*Si è prefisso~Si è posto~Si è prefissato* un solo scopo: dormire. | Il *s'est fixé* un seul but : dormir.
 il traguardo intermedio | l'étape intermédiaire
 Ogni *traguardo intermedio* si festeggia con un gelato. | Chaque *étape intermédiaire* se fête avec une glace.
 coltivare un sogno | caresser un rêve

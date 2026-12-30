@@ -1,3 +1,4 @@
+
 ##
 ricostruire | retracer, reconstituer
 La cliente *ricostruisce~ripercorre* i fatti ora per ora. | La cliente *retrace* les faits heure par heure.
@@ -93,7 +94,6 @@ il buono sconto | le bon de réduction
 Un *buono sconto* di un euro non mi consola. | Un *bon de réduction* d'un euro ne me console pas.
 accreditare | créditer, verser
 I soldi saranno *accreditati~versati* sul mio conto. | L'argent sera *versé* sur mon compte.
-O I soldi sul mio conto saranno accreditati.
 con effetto immediato | avec effet immédiat
 Disdico il contratto *con effetto immediato*. | Je résilie le contrat *avec effet immédiat*.
 O Disdico con effetto immediato il contratto.

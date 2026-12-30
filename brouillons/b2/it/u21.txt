@@ -1,3 +1,4 @@
+
 ##
 rompere le scatole | casser les pieds
 Smettila di *rompermi le scatole* con quel tamburo! | Arrête de me *casser les pieds* avec ce tambour !
@@ -162,7 +163,7 @@ chi dorme non piglia pesci | l'avenir appartient à ceux qui se lèvent tôt
 tra il dire e il fare c'è di mezzo il mare | entre dire et faire, il y a un monde
 Promette molto, ma *tra il dire e il fare c'è di mezzo il mare*. | Il promet beaucoup, mais *entre dire et faire, il y a un monde*.
 non è tutto oro quel che luccica | tout ce qui brille n'est pas or
-L'hotel aveva topi: *non è tutto oro quel che luccica~non è tutto oro quello che luccica*. | L'hôtel avait des souris : *tout ce qui brille n'est pas or*.
+L'hotel aveva topi: *non è tutto oro quel che luccica~non è tutto oro quello che luccica~non è tutto oro ciò che luccica*. | L'hôtel avait des souris : *tout ce qui brille n'est pas or*.
 meglio tardi che mai | mieux vaut tard que jamais
 Ha risposto dopo due anni: *meglio tardi che mai*. | Il a répondu après deux ans : *mieux vaut tard que jamais*.
 l'abito non fa il monaco | l'habit ne fait pas le moine

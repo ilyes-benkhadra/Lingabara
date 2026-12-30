@@ -1,3 +1,4 @@
+
 ##
 la trama | l'intrigue
 La *trama* è semplice: un uomo cerca un cappello. | L'*intrigue* est simple : un homme cherche un chapeau.
@@ -20,7 +21,7 @@ Il finale è *scontato~prevedibile*, il gatto no. | La fin est *convenue*, le ch
 la vicenda secondaria | l'intrigue secondaire
 La *vicenda secondaria~storia secondaria* è la più divertente. | L'*intrigue secondaire* est la plus drôle.
 ruotare intorno a | tourner autour de
-Tutto *ruota intorno a~gira intorno a* una ricetta segreta. | Tout *tourne autour d'*une recette secrète.
+Tutto *ruota intorno a~gira intorno a~ruota attorno a* una ricetta segreta. | Tout *tourne autour d'*une recette secrète.
 ### Résumer une histoire : si svolge, narra di, viene a sapere
 Pour raconter l'intrigue d'un livre ou d'un film, on emploie le **présent** et quelques verbes fixes.
 T| svolgersi a / in | La storia **si svolge a** Trieste. | l'histoire se déroule à Trieste
@@ -122,7 +123,7 @@ Q ___ il cattivo piange! [finale, adverbe] = Enfin, le méchant pleure ! > Final
 l'adattamento | l'adaptation
 L'*adattamento* cinematografico ha eliminato il nonno. | L'*adaptation* au cinéma a supprimé le grand-père.
 la sceneggiatura | le scénario
-Ha scritto la *sceneggiatura~copione* in treno. | Elle a écrit le *scénario* dans le train.
+Ha scritto la *sceneggiatura* in treno. | Elle a écrit le *scénario* dans le train.
 O Ha scritto in treno la sceneggiatura.
 il montatore | le monteur
 Il *montatore* ha salvato il film e il cane. | Le *monteur* a sauvé le film et le chien.

@@ -1,3 +1,4 @@
+
 ##
 il ritornello | le refrain
 Il *ritornello* mi perseguita sotto la doccia. | Le *refrain* me poursuit sous la douche.
@@ -60,7 +61,7 @@ O Paragona a un naufragio il suo divorzio.
 la rugiada | la rosée
 La *rugiada* bagna le scarpe del poeta. | La *rosée* mouille les chaussures du poète.
 svanire | s'évanouir, disparaître
-Il profumo *svanisce~scompare* all'alba. | Le parfum *s'évanouit* à l'aube.
+Il profumo *svanisce~scompare~sparisce* all'alba. | Le parfum *s'évanouit* à l'aube.
 O Il profumo all'alba svanisce.
 ### Les images : a mo' di, quasi fosse
 Pour créer une image, on compare avec **come**, **simile a**, **a mo' di** (« en guise de ») ou **quasi** + **subjonctif imparfait**.
@@ -126,7 +127,7 @@ Il testo è pieno di *sottintesi*, anche sul prete. | Le texte est plein de *sou
 celare | cacher, dissimuler
 La risata *cela~nasconde* una grande tristezza. | Le rire *cache* une grande tristesse.
 autobiografico | autobiographique
-La canzone è *autobiografica*, purtroppo per la ex moglie. | La chanson est *autobiographique*, hélas pour son ex-femme.
+La canzone è *autobiografica*, purtroppo per l'ex moglie. | La chanson est *autobiographique*, hélas pour son ex-femme.
 il messaggio in codice | le message codé
 Nel testo c'era un *messaggio in codice* per i partigiani. | Dans le texte, il y avait un *message codé* pour les partisans.
 velato | voilé

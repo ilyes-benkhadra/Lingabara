@@ -1,3 +1,4 @@
+
 ##
 il grembiule scolastico | la blouse d'écolier
 Il mio *grembiule scolastico~grembiule* aveva sempre una macchia blu. | Ma *blouse d'écolier* avait toujours une tache bleue.
@@ -68,9 +69,8 @@ T| gérondif | Si impara **sbagliando**. | on apprend en se trompant
 ! **Tramite** et **mediante** ne sont pas suivis d'un infinitif : pour un verbe, on emploie le gérondif.
 E Imparano la storia *attraverso* il teatro. = Ils apprennent l'histoire à travers le théâtre.
 O Imparano attraverso il teatro la storia.
-E Si iscrive *tramite* il sito. = On s'inscrit par le site.
+E Ci si iscrive *tramite* il sito. = On s'inscrit par le site.
 E *Giocando* si ricorda meglio. = En jouant, on retient mieux.
-O Giocando meglio si ricorda.
 Q Si impara molto ___ gli altri. [ascoltare] = On apprend beaucoup en écoutant les autres. > ascoltando / tramite ascoltare / ascoltato
 Q Il voto si calcola ___ una formula misteriosa. [« au moyen de », soutenu] = La note se calcule au moyen d'une formule mystérieuse. > mediante~tramite~con / durante / malgrado
 Q Ha trovato lavoro ___ un amico. [« par »] = Il a trouvé du travail par un ami. > tramite~grazie a~attraverso / durante / verso
@@ -117,7 +117,7 @@ Q Per ___ difficile sia, ci proverò. = Si difficile que ce soit, j'essaierai. >
 Q Benché ___ giovane, sa già leggere. [essere, subjonctif présent] = Bien qu'elle soit jeune, elle sait déjà lire. > sia / è / essere
 Q ___ ripetesse la lezione, la dimenticava. [« avoir beau »] = Il avait beau répéter la leçon, il l'oubliait. > Per quanto / Anche se / Per quale
 Q Anche se ___ poco, è promosso. [studiare, présent] = Même s'il étudie peu, il est admis. > studia / studi / studiare
-Q Sebbene ___, siamo usciti in cortile. [piovere, subjonctif imparfait] = Bien qu'il ait plu, nous sommes sortis dans la cour. > piovesse / pioveva / pioverebbe
+Q Sebbene ___, siamo usciti in cortile. [piovere, subjonctif imparfait] = Malgré la pluie, nous sommes sortis dans la cour. > piovesse / pioveva / pioverebbe
 Q Per quanto i genitori ___, lui dorme. [gridare, subjonctif présent] = Ses parents ont beau crier, il dort. > gridino / gridano / gridare
 Q Per quanto strano ___, era vero. [sembrare, subjonctif imparfait] = Si étrange que cela parût, c'était vrai. > sembrasse / sembrava / sembrerebbe
 ##
@@ -164,7 +164,7 @@ Q Lo ha fatto pur sapendo___ rischioso. [« le »] = Il l'a fait tout en le sach
 la formazione continua | la formation continue
 La *formazione continua* comincia dopo la laurea. | La *formation continue* commence après le diplôme.
 mantenere la mente attiva | garder l'esprit actif
-I cruciverba aiutano a *mantenere la mente attiva*. | Les mots croisés aident à *garder l'esprit actif*.
+I cruciverba aiutano a *mantenere la mente attiva~mantenere attiva la mente*. | Les mots croisés aident à *garder l'esprit actif*.
 rimettersi in gioco | se remettre en question, se lancer à nouveau
 A settant'anni *si è rimessa in gioco* con il judo. | À soixante-dix ans, elle *s'est lancée à nouveau*, dans le judo.
 il corso serale | le cours du soir

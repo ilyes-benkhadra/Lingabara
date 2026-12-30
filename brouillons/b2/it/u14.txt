@@ -1,3 +1,4 @@
+
 ##
 la seduta | la séance
 La *seduta~riunione* si apre con dieci minuti di ritardo. | La *séance* s'ouvre avec dix minutes de retard.
@@ -16,7 +17,7 @@ La *sala riunioni* odora di pizza fredda. | La *salle de réunion* sent la pizza
 preliminare | préliminaire
 Una domanda *preliminare*: chi ha i biscotti? | Une question *préliminaire* : qui a les biscuits ?
 procedere | procéder, avancer
-Se siete d'accordo, *procediamo~andiamo avanti*. | Si vous êtes d'accord, *avançons*.
+Se siete d'accordo, *procediamo~andiamo avanti~proseguiamo*. | Si vous êtes d'accord, *avançons*.
 moderare | modérer, animer
 Tocca a me *moderare~guidare* la discussione. | C'est à moi d'*animer* la discussion.
 ### Inviter à agir ensemble : sediamoci, parliamone
@@ -87,7 +88,7 @@ Vi *invito a* spegnere i telefoni. | Je vous *invite à* éteindre vos télépho
 accavallarsi | se chevaucher
 Le voci *si accavallano~si sovrappongono*: sembra un pollaio. | Les voix *se chevauchent* : on dirait un poulailler.
 stare zitto | se taire
-Se tutti *stanno zitti~tacciono*, decido io. | Si tout le monde *se tait*, c'est moi qui décide.
+Se tutti *stanno zitti~tacciono~stanno in silenzio*, decido io. | Si tout le monde *se tait*, c'est moi qui décide.
 togliere la parola a | retirer la parole à
 Hanno *tolto la parola al* direttore. | On a *retiré la parole au* directeur.
 O Hanno tolto al direttore la parola.
@@ -138,8 +139,8 @@ deliberare | délibérer, décider
 Il condominio ha *deliberato* fino a mezzanotte. | La copropriété a *délibéré* jusqu'à minuit.
 tirare a sorte | tirer au sort
 Hanno *tirato a sorte* chi doveva parlare col capo. | Ils ont *tiré au sort* celui qui devait parler au chef.
-la via libera | le feu vert
-Il direttore ha dato *via libera~l'ok* al progetto. | Le directeur a donné son *feu vert* au projet.
+il via libera | le feu vert
+Il direttore ha dato il *via libera* al progetto. | Le directeur a donné son *feu vert* au projet.
 ### Ne et ci dans la discussion : parlarne, pensarci
 **Ne** remplace un complément avec **di** ; **ci** remplace un complément avec **a**, **su** ou un lieu.
 T| ne = di + chose | parlare **di** → parlar**ne** | en parler
@@ -177,7 +178,7 @@ O Hanno archiviato sotto il caffè il documento.
 dare seguito a | donner suite à
 Nessuno ha *dato seguito alla* mia proposta. | Personne n'a *donné suite à* ma proposition.
 stendere | rédiger, établir (un document)
-Ha *steso* la relazione durante la partita. | Il a *rédigé* le rapport pendant le match.
+Ha *steso~scritto* la relazione durante la partita. | Il a *rédigé* le rapport pendant le match.
 O Ha steso durante la partita la relazione.
 la relazione annuale | le rapport annuel
 La *relazione annuale* pesa due chili. | Le *rapport annuel* pèse deux kilos.

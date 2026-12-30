@@ -1,10 +1,11 @@
+
 ##
 la concausa | la cause parmi d'autres
 La pioggia è solo una *concausa* dell'incidente. | La pluie n'est qu'une *cause parmi d'autres* de l'accident.
 il fattore | le facteur (la cause)
 Il *fattore* decisivo è stato il sonno. | Le *facteur* décisif a été le sommeil.
 scatenare | déclencher
-Una virgola ha *scatenato~provocato* una lite di famiglia. | Une virgule a *déclenché* une dispute de famille.
+Una virgola ha *scatenato~provocato~suscitato* una lite di famiglia. | Une virgule a *déclenché* une dispute de famille.
 all'origine di | à l'origine de
 *All'origine del* problema c'è un panino. | *À l'origine du* problème, il y a un sandwich.
 individuare | repérer, identifier

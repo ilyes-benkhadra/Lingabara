@@ -1,3 +1,4 @@
+
 ##
 il carovita | la vie chère
 Contro il *carovita* coltiva pomodori sul balcone. | Contre la *vie chère*, il cultive des tomates sur son balcon.
@@ -13,7 +14,7 @@ Il caffè *è rincarato~è aumentato* di nuovo. | Le café *a* encore *augmenté
 di prima necessità | de première nécessité
 Per lui la cioccolata è un bene *di prima necessità*. | Pour lui, le chocolat est un produit *de première nécessité*.
 accessibile | abordable
-Cerco un appartamento *accessibile*, o un miracolo. | Je cherche un appartement *abordable*, ou un miracle.
+Cerco un appartamento *accessibile~abbordabile*, o un miracolo. | Je cherche un appartement *abordable*, ou un miracle.
 il salario minimo | le salaire minimum
 Discutono del *salario minimo* davanti alle ostriche. | Ils discutent du *salaire minimum* devant des huîtres.
 O Discutono davanti alle ostriche del salario minimo.
@@ -47,7 +48,7 @@ Ha rotto il *salvadanaio* per una bicicletta. | Il a cassé sa *tirelire* pour u
 il conto corrente | le compte courant
 Sul *conto corrente* restano nove euro. | Sur le *compte courant*, il reste neuf euros.
 sperperare | dilapider, gaspiller
-Ha *sperperato~dilapidato* l'eredità in orologi. | Il a *dilapidé* son héritage en montres.
+Ha *sperperato~dilapidato~sprecato* l'eredità in orologi. | Il a *dilapidé* son héritage en montres.
 O Ha sperperato in orologi l'eredità.
 parsimonioso | économe
 Mia zia è *parsimoniosa~economa*: riusa le candeline. | Ma tante est *économe* : elle réutilise les bougies d'anniversaire.
@@ -174,7 +175,6 @@ risanare | redresser, assainir (des finances)
 Hanno *risanato* i conti vendendo il pianoforte. | Ils ont *redressé* les comptes en vendant le piano.
 la recessione | la récession
 Durante la *recessione* si vendono più rossetti. | Pendant la *récession*, il se vend plus de rouges à lèvres.
-O Durante la recessione più rossetti si vendono.
 l'usuraio | l'usurier
 L'*usuraio* presta soldi e toglie il sonno. | L'*usurier* prête de l'argent et ôte le sommeil.
 i titoli di Stato | les obligations d'État

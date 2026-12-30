@@ -1,3 +1,4 @@
+
 ##
 la tabella riassuntiva | le tableau récapitulatif
 La *tabella riassuntiva* sta su mezza pagina. | Le *tableau récapitulatif* tient sur une demi-page.
@@ -128,7 +129,7 @@ O A lungo termine è reale il risparmio.
 il motore della crescita | le moteur de la croissance
 Il turismo è il *motore della crescita*. | Le tourisme est le *moteur de la croissance*.
 invertire la rotta | inverser la tendance
-Il governo vuole *invertire la rotta~cambiare rotta*. | Le gouvernement veut *inverser la tendance*.
+Il governo vuole *invertire la rotta~cambiare rotta~invertire la tendenza*. | Le gouvernement veut *inverser la tendance*.
 il calo delle nascite | la baisse des naissances
 Il *calo delle nascite~calo demografico* svuota le scuole. | La *baisse des naissances* vide les écoles.
 prevedibile | prévisible
@@ -176,7 +177,7 @@ arrotondare | arrondir
 Ha *arrotondato* la sua età a quaranta. | Il a *arrondi* son âge à quarante.
 O Ha arrotondato a quaranta la sua età.
 prendere con le pinze | prendre avec des pincettes
-Sono dati da *prendere con le pinze*. | Ce sont des données à *prendre avec des pincettes*.
+Sono dati da *prendere con le pinze~prendere con le molle*. | Ce sont des données à *prendre avec des pincettes*.
 i conti non tornano | le compte n'y est pas
 Tre cuochi, zero pentole: *i conti non tornano*. | Trois cuisiniers, zéro casserole : *le compte n'y est pas*.
 approssimativo | approximatif

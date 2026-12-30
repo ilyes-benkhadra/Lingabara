@@ -1,3 +1,4 @@
+
 ##
 il sensore | le capteur
 Un *sensore* avvisa quando il bidone è pieno. | Un *capteur* prévient quand la poubelle est pleine.
@@ -92,13 +93,13 @@ Meno *cemento~calcestruzzo* e più alberi, chiedono. | Moins de *béton* et plus
 le fondamenta | les fondations
 Nelle *fondamenta* hanno trovato una villa romana. | Dans les *fondations*, on a trouvé une villa romaine.
 ristrutturare | rénover
-Stanno *ristrutturando~rinnovando* un vecchio mulino. | Ils *rénovent* un vieux moulin.
+Stanno *ristrutturando~rinnovando~restaurando* un vecchio mulino. | Ils *rénovent* un vieux moulin.
 il risparmio energetico | les économies d'énergie
 Per il *risparmio energetico* porta due maglioni. | Par *économie d'énergie*, il porte deux pulls.
 modulare | modulable, modulaire
 Una casa *modulare* si monta in tre giorni. | Une maison *modulaire* se monte en trois jours.
 demolire un edificio | démolir un bâtiment
-Hanno *demolito l'edificio~abbattuto l'edificio* con un solo colpo. | On a *démoli le bâtiment* d'un seul coup.
+Hanno *demolito l'edificio~abbattuto l'edificio~demolito il palazzo* con un solo colpo. | On a *démoli le bâtiment* d'un seul coup.
 O Hanno demolito con un solo colpo l'edificio.
 ### De façon à : in modo da, in modo che
 **In modo da** + infinitif garde le même sujet ; **in modo che** + subjonctif introduit un autre sujet et exprime un but.
@@ -174,7 +175,7 @@ Il terreno è *edificabile*, dicono i costruttori. | Le terrain est *constructib
 il piano regolatore | le plan d'urbanisme
 Il *piano regolatore* ignora le mucche. | Le *plan d'urbanisme* ignore les vaches.
 riqualificare | réhabiliter (un quartier)
-Hanno *riqualificato* la vecchia fabbrica di bottoni. | On a *réhabilité* l'ancienne usine de boutons.
+Hanno *riqualificato~risanato~recuperato~ristrutturato* la vecchia fabbrica di bottoni. | On a *réhabilité* l'ancienne usine de boutons.
 il degrado | la dégradation, le délabrement
 Contro il *degrado* piantano rose. | Contre la *dégradation*, ils plantent des roses.
 la vivibilità | la qualité de vie (d'un lieu)

@@ -1,3 +1,4 @@
+
 ##
 lo screening | le dépistage
 Lo *screening* gratuito salva molte vite. | Le *dépistage* gratuit sauve beaucoup de vies.
@@ -29,7 +30,6 @@ T| négation | Mi ha consigliato di **non** uscire. | il m'a conseillé de ne pa
 ! La personne est un complément avec **a** : « **le** hanno consigliato », « ha consigliato **ai** pazienti ».
 E Il medico *le ha consigliato di* camminare. = Le médecin lui a conseillé de marcher.
 E *Raccomandano che* i bambini *giochino* all'aperto. = On recommande que les enfants jouent dehors.
-O Raccomandano che i bambini all'aperto giochino.
 E *Ci hanno suggerito di* ridere di più. = On nous a suggéré de rire davantage.
 Q Il dentista mi ha consigliato ___ masticare piano. = Le dentiste m'a conseillé de mâcher lentement. > di / a / che
 Q Raccomandarono che tutti ___ le mani. [lavarsi, subjonctif imparfait] = On recommanda que tout le monde se lave les mains. > si lavassero / si lavino / si laverebbero
