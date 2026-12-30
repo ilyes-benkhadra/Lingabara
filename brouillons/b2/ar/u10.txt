@@ -1,3 +1,4 @@
+
 ##
 الْحِبْر | l'encre
 يَخْتَفِي هَذَا *الْحِبْرُ* حِينَ يُطَالِبُ الزَّبُونُ بِحَقِّهِ. | Cette *encre* disparaît quand le client réclame son droit.
@@ -17,8 +18,8 @@
 يُرْجَى مِنَ الزَّبُونِ أَنْ *يَطَّلِعَ~يَتَعَرَّفَ* عَلَى الشُّرُوطِ وَأَنْ يَجْلِسَ قَبْلَ ذَلِكَ. | Le client est prié de *prendre connaissance* des conditions, et de s'asseoir auparavant.
 بِحُرُوفٍ صَغِيرَة | en petits caractères
 كُتِبَ *بِحُرُوفٍ صَغِيرَةٍ~بِأَحْرُفٍ صَغِيرَةٍ~بِخَطٍّ صَغِيرٍ* أَنَّ الدَّرَّاجَةَ تُبَاعُ بِلَا عَجَلَاتٍ. | Il était écrit *en petits caractères* que le vélo était vendu sans roues.
-الْعَرْبُون | les arrhes, l'acompte
-دَفَعَ خَالِي *عَرْبُونًا~دُفْعَةً أُولَى* لِسَيَّارَةٍ فَوَصَلَهُ مِنْهَا الْبُوقُ فَقَطْ. | Mon oncle a versé des *arrhes* pour une voiture, et il n'en a reçu que le klaxon.
+الْعُرْبُون | les arrhes, l'acompte
+دَفَعَ خَالِي *عُرْبُونًا~دُفْعَةً أُولَى* لِسَيَّارَةٍ فَوَصَلَهُ مِنْهَا الْبُوقُ فَقَطْ. | Mon oncle a versé des *arrhes* pour une voiture, et il n'en a reçu que le klaxon.
 ### Que ce soit… ou… : سَوَاءٌ أَكَانَ… أَمْ
 Pour dire qu'une règle vaut **dans tous les cas**, on oppose deux possibilités avec **سَوَاءٌ أَ**… **أَمْ**.
 T| Que ce soit A ou B | **سَوَاءٌ أَكَانَ** A **أَمْ** B | سَوَاءٌ أَكَانَ غَنِيًّا أَمْ فَقِيرًا
@@ -29,7 +30,7 @@ T| Cela m'est égal | **سَوَاءٌ عَلَيَّ** | سَوَاءٌ عَل�
 E *سَوَاءٌ أَ*قَرَأْتُمُ الْعَقْدَ *أَمْ* أَكَلَهُ الْكَلْبُ فَالْمَبْلَغُ لَا يَتَغَيَّرُ. = Que vous ayez lu le contrat ou que le chien l'ait mangé, le montant ne change pas.
 E يَدْفَعُ الْمُسْتَأْجِرُ ثَمَنَ الْمَاءِ *سَوَاءٌ أَكَانَ* سَمَكَةً *أَمْ* جَمَلًا. = Le locataire paie l'eau, qu'il soit poisson ou chameau.
 E *سَوَاءٌ عَلَيَّ* أَأَخَذْتُ الْغُرْفَةَ الْكَبِيرَةَ *أَمِ* الصَّغِيرَةَ مَا دَامَ فِيهَا سَرِيرٌ. = Peu m'importe de prendre la grande chambre ou la petite, tant qu'il y a un lit.
-Q سَوَاءٌ أَكَانَ مُدِيرًا ___ عَامِلًا. = Qu'il soit directeur ou ouvrier. > أَمْ~أَوْ / ثُمَّ / بَلْ
+Q سَوَاءٌ أَكَانَ مُدِيرًا ___ عَامِلًا. = Qu'il soit directeur ou ouvrier. > أَمْ / ثُمَّ / بَلْ
 Q ___ أَرَضِيتَ أَمْ رَفَضْتَ. = Que tu acceptes ou que tu refuses. > سَوَاءٌ / كُلَّمَا / لَكِنْ
 Q سَوَاءٌ أَحَضَرْتُمْ أَمْ لَمْ ___. [حَضَرَ] = Que vous veniez ou non. > تَحْضُرُوا / تَحْضُرُونَ / حَضَرْتُمْ
 Q سَوَاءٌ أَكَانَ الْجَوُّ ___ أَمْ بَارِدًا. [حَارّ] = Que le temps soit chaud ou froid. > حَارًّا / الْحَارُّ / الْحَرَّ
@@ -79,8 +80,8 @@ Q لَا يَحِقُّ ___ أَنْ يَرْفُضُوا. [لِـ + eux] = Ils 
 ##
 مُنْتَهِي الصَّلَاحِيَّة[مُنْتَهِيَةُ الصَّلَاحِيَّة] | périmé
 وَجَدْنَا فِي الْخِزَانَةِ عُلْبَةَ سَرْدِينٍ *مُنْتَهِيَةَ الصَّلَاحِيَّةِ* مُنْذُ عُرْسِ جَدِّي. | Nous avons trouvé dans le placard une boîte de sardines *périmée* depuis le mariage de mon grand-père.
-الْحَسَاسِيَّة[الْحَسَاسِيَّات] | l'allergie, la sensibilité
-عِنْدَهُ *حَسَاسِيَّةٌ* مِنَ الْجَوْزِ وَمِنْ أَسْئِلَةِ حَمَاتِهِ. | Il a une *allergie* aux noix et aux questions de sa belle-mère.
+الْحَسَّاسِيَّة[الْحَسَّاسِيَّات] | l'allergie, la sensibilité
+عِنْدَهُ *حَسَّاسِيَّةٌ* مِنَ الْجَوْزِ وَمِنْ أَسْئِلَةِ حَمَاتِهِ. | Il a une *allergie* aux noix et aux questions de sa belle-mère.
 سَحَبَ مِنَ السُّوق | retirer du marché
 تَتَكَلَّمُ هَذِهِ الدُّمْيَةُ لَيْلًا وَلِذَلِكَ *سَحَبُوهَا مِنَ السُّوقِ~سَحَبُوهَا مِنَ الْأَسْوَاقِ* أَمْسِ. | Cette poupée parle la nuit, c'est pourquoi on l'a *retirée du marché* hier.
 الْمَادَّةُ الْحَافِظَة[الْمَوَادُّ الْحَافِظَة] | le conservateur
@@ -166,7 +167,7 @@ Q الشُّرْطَةُ صَدِيقَتُكُمْ، ___ إِلَيْهَا. [�
 حَقَّقَ نَصْرًا | remporter une victoire
 *حَقَّقْنَا نَصْرًا~حَقَّقْنَا انْتِصَارًا~أَحْرَزْنَا نَصْرًا~أَحْرَزْنَا انْتِصَارًا* كَبِيرًا فَقَدْ عَادَ الْخُبْزُ السَّاخِنُ إِلَى الْمَطْعَمِ. | Nous avons *remporté une* grande *victoire* : le pain chaud est de retour à la cantine.
 وَحَّدَ | unir, unifier
-*وَحَّدَ~جَمَعَ* الْمَصْعَدُ الْمُعَطَّلُ جِيرَانًا لَمْ يَتَكَلَّمُوا مُنْذُ عَشْرِ سَنَوَاتٍ. | L'ascenseur en panne a *uni* des voisins qui ne se parlaient plus depuis dix ans.
+*وَحَّدَ~جَمَعَ* الْمِصْعَدُ الْمُعَطَّلُ جِيرَانًا لَمْ يَتَكَلَّمُوا مُنْذُ عَشْرِ سَنَوَاتٍ. | L'ascenseur en panne a *uni* des voisins qui ne se parlaient plus depuis dix ans.
 اِسْتَجَابَ لِـ | répondre favorablement à, accéder à
 لَمْ *يَسْتَجِبِ* الْمُدِيرُ لِطَلَبَاتِنَا إِلَّا بَعْدَ أَنْ غَنَّيْنَا أَمَامَ مَكْتَبِهِ. | Le directeur n'a *accédé* à nos demandes qu'après que nous avons chanté devant son bureau.
 يَدًا بِيَد | main dans la main

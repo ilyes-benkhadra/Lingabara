@@ -1,3 +1,4 @@
+
 ##
 اِفْتَتَحَ | ouvrir, inaugurer (une séance)
 *اِفْتَتَحَتِ~بَدَأَتِ* الْمُدِيرَةُ الِاجْتِمَاعَ وَهِيَ تَبْحَثُ عَنْ حِذَائِهَا. | La directrice a *ouvert* la réunion en cherchant sa chaussure.
@@ -12,7 +13,7 @@
 عَرَّفَ بِنَفْسِهِ | se présenter
 طَلَبْنَا مِنْ كُلِّ وَاحِدٍ أَنْ *يُعَرِّفَ بِنَفْسِهِ~يُقَدِّمَ نَفْسَهُ* وَأَنْ يَقُولَ أَيَّ كَعْكٍ يُفَضِّلُ. | Nous avons demandé à chacun de *se présenter* et de dire quel gâteau il préfère.
 الْمِيكْرُوفُون[الْمِيكْرُوفُونَات] | le microphone
-بَقِيَ *الْمِيكْرُوفُونُ~الْمِذْيَاعُ* مَفْتُوحًا فَسَمِعَ الْجَمِيعُ بَطْنَ الْوَزِيرِ. | Le *microphone* est resté ouvert, et tout le monde a entendu le ventre du ministre.
+بَقِيَ *الْمِيكْرُوفُونُ* مَفْتُوحًا فَسَمِعَ الْجَمِيعُ بَطْنَ الْوَزِيرِ. | Le *microphone* est resté ouvert, et tout le monde a entendu le ventre du ministre.
 التَّأْجِيل | le report, l'ajournement
 طَلَبَ الْمُحَاسِبُ *التَّأْجِيلَ* لِأَنَّ كَلْبَهُ أَكَلَ الْأَرْقَامَ. | Le comptable a demandé le *report*, car son chien avait mangé les chiffres.
 مُقْتَضَبٌ | concis, bref
@@ -84,7 +85,7 @@ Q اِقْتَرَحَتْ أَنْ ___ الْقَاعَةَ. [غَيَّرَ, i
 عَقَّبَ عَلَى | commenter, réagir à
 أَوَدُّ أَنْ *أُعَقِّبَ~أُعَلِّقَ~أَرُدَّ* عَلَى كَلَامِ زَمِيلِي حِينَ يَنْتَهِي هَذَا الْأُسْبُوعُ. | J'aimerais *réagir* aux propos de mon collègue, quand cette semaine sera finie.
 اِحْتَكَرَ | monopoliser
-*اِحْتَكَرَ~اِسْتَأْثَرَ* رَجُلٌ وَاحِدٌ الْكَلَامَ حَتَّى نَبَتَتْ لِلنَّاسِ لِحًى. | Un seul homme a *monopolisé* la parole, au point que la barbe a poussé aux gens.
+*اِحْتَكَرَ* رَجُلٌ وَاحِدٌ الْكَلَامَ حَتَّى نَبَتَتْ لِلنَّاسِ لِحًى. | Un seul homme a *monopolisé* la parole, au point que la barbe a poussé aux gens.
 أَسْهَبَ | s'étendre (sur un sujet), être prolixe
 *أَسْهَبَ~أَطَالَ~اِسْتَرْسَلَ* فِي شَرْحِ فَوَائِدِ الِاخْتِصَارِ. | Il *s'est étendu* sur l'explication des avantages de la concision.
 خَرَجَ عَنِ الْمَوْضُوع | s'écarter du sujet
@@ -94,7 +95,7 @@ Q اِقْتَرَحَتْ أَنْ ___ الْقَاعَةَ. [غَيَّرَ, i
 الْمُتَدَخِّل[الْمُتَدَخِّلُونَ] | l'intervenant
 شَكَرَ الرَّئِيسُ *الْمُتَدَخِّلَ* الْأَخِيرَ وَنَسِيَ أَنْ يُوقِظَ الْقَاعَةَ. | Le président a remercié le dernier *intervenant* et a oublié de réveiller la salle.
 خَفَضَ صَوْتَهُ | baisser la voix
-*خَفَضَتْ صَوْتَهَا~أَخْفَضَتْ صَوْتَهَا* فَجْأَةً فَاقْتَرَبَتِ الْكَرَاسِيُّ كُلُّهَا مِنْهَا. | Elle a soudain *baissé la voix*, et toutes les chaises se sont rapprochées d'elle.
+*خَفَضَتْ صَوْتَهَا* فَجْأَةً فَاقْتَرَبَتِ الْكَرَاسِيُّ كُلُّهَا مِنْهَا. | Elle a soudain *baissé la voix*, et toutes les chaises se sont rapprochées d'elle.
 اِخْتَصَرَ | abréger, résumer
 طَلَبْنَا مِنَ الْمُحَاضِرِ أَنْ *يَخْتَصِرَ~يُوجِزَ* فَخَلَعَ مِعْطَفَهُ وَجَلَسَ. | Nous avons demandé au conférencier d'*abréger* ; il a enlevé son manteau et s'est assis.
 ### La parole est à vous : اَلْكَلِمَةُ لَكَ, فَلْيَتَفَضَّلْ
@@ -102,16 +103,16 @@ Pour diriger les échanges, on s'adresse à la salle avec des formules **fixes**
 T| La parole est à | **الْكَلِمَةُ لِـ** | الْكَلِمَةُ لِلسَّيِّدَةِ مَرْيَمَ
 T| Je vous en prie | **تَفَضَّلْ**, **تَفَضَّلِي**, **تَفَضَّلُوا** | تَفَضَّلِي، نَحْنُ نَسْمَعُكِ
 T| Que celui qui veut… | **مَنْ يُرِيدُ**… **فَلْيَتَفَضَّلْ** | مَنْ يُرِيدُ الْكَلَامَ فَلْيَتَفَضَّلْ
-T| Laissez-le finir | **دَعُوهُ** + présent | دَعُوهُ يُكْمِلُ
+T| Laissez-le finir | **دَعُوهُ** + apocopé | دَعُوهُ يُكْمِلْ
 ! تَفَضَّلْ s'accorde avec la personne à qui l'on parle ; فَلْيَتَفَضَّلْ parle d'un **tiers** et est à l'apocopé. Avec une dame : **فَلْتَتَفَضَّلْ**.
 E *الْكَلِمَةُ لِمَنْ* لَمْ يَقُلْ شَيْئًا مُنْذُ سَنَةٍ. = La parole est à celui qui n'a rien dit depuis un an.
 E مَنْ عِنْدَهُ حَلٌّ لِمُشْكِلَةِ الْفِئْرَانِ *فَلْيَتَفَضَّلْ* هُوَ وَقِطُّهُ. = Que celui qui a une solution au problème des souris prenne la parole, lui et son chat.
-E *دَعُوهَا تُكْمِلُ* جُمْلَتَهَا فَقَدْ بَدَأَتْهَا قَبْلَ الْغَدَاءِ. = Laissez-la finir sa phrase : elle l'a commencée avant le déjeuner.
+E *دَعُوهَا تُكْمِلْ* جُمْلَتَهَا فَقَدْ بَدَأَتْهَا قَبْلَ الْغَدَاءِ. = Laissez-la finir sa phrase : elle l'a commencée avant le déjeuner.
 Q ___ لَكُمُ الْآنَ. [la parole] = La parole est à vous maintenant. > الْكَلِمَةُ / الْكَلْبُ / تَكَلَّمَ
 Q ___ يَا سَيِّدَتِي، اِجْلِسِي هُنَا. [تَفَضَّلَ] = Je vous en prie, Madame, asseyez-vous ici. > تَفَضَّلِي / تَفَضَّلْ / تُفَضِّلِينَ
 Q الْكَلِمَةُ ___. [لِـ + مُدِيرَة, la] = La parole est à la directrice. > لِلْمُدِيرَةِ / إِلَى الْمُدِيرَةِ / بِالْمُدِيرَةِ
 Q مَنْ يُوَافِقُ ___ يَدَهُ. [فَلْـ + رَفَعَ] = Que celui qui est d'accord lève la main. > فَلْيَرْفَعْ / فَرَفَعُوا / لِرَفْعِ
-Q ___ يَتَكَلَّمُ، لَمْ يَنْتَهِ بَعْدُ. [laissez-le] = Laissez-le parler, il n'a pas encore fini. > دَعُوهُ~اُتْرُكُوهُ / دُعَاؤُهُ / دَعَانِي
+Q ___ يَتَكَلَّمْ، لَمْ يَنْتَهِ بَعْدُ. [laissez-le] = Laissez-le parler, il n'a pas encore fini. > دَعُوهُ~اُتْرُكُوهُ / دُعَاؤُهُ / دَعَانِي
 Q الْكَلِمَةُ الْآنَ ___، يَا لَيْلَى. [لِـ + toi] = La parole est maintenant à toi, Leïla. > لَكِ / إِلَيْكِ / عَلَيْكِ
 Q مَنْ تُرِيدُ أَنْ تَتَدَخَّلَ ___. [فَلْـ + تَفَضَّلَ, elle] = Que celle qui veut intervenir prenne la parole. > فَلْتَتَفَضَّلْ / فَتَفَضَّلَ / فَضَّلَتْ
 Q تَفَضَّلُوا، نَحْنُ ___. [سَمِعَ, présent + vous] = Allez-y, nous vous écoutons. > نَسْمَعُكُمْ / سَمِعُونَا / مَسْمُوعُونَ

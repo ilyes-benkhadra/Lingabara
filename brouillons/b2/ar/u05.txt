@@ -1,3 +1,4 @@
+
 ##
 الْخَلَل | le dysfonctionnement, le défaut
 بِسَبَبِ *خَلَلٍ~عُطْلٍ* فِي بَرْنَامَجِهَا تَغْسِلُ الْغَسَّالَةُ الْمَلَابِسَ مُنْذُ أُسْبُوعٍ. | À cause d'un *dysfonctionnement* de son programme, la machine lave le linge depuis une semaine.
@@ -36,7 +37,7 @@ Q ___ زَالَ الْمَاءُ يَتَسَرَّبُ. = L'eau fuit toujours.
 Q لَا تَزَالُ الشَّاشَةُ ___. [مُضِيء] = L'écran est toujours allumé. > مُضِيئَةً / مُضِيءٌ / مُضِيئُونَ
 Q لَا تَكُفُّ أُخْتِي عَنِ ___. [شَكَا, nom d'action] = Ma sœur n'arrête pas de se plaindre. > الشَّكْوَى / تَشْكُو / الشَّاكِيَةِ
 Q لَا يَنْفَكُّ الْمُحَرِّكُ ___. [تَوَقَّفَ] = Le moteur ne cesse de s'arrêter. > يَتَوَقَّفُ / تَوَقُّفًا / مُتَوَقِّفٌ
-Q مَا ___ السَّيَّارَةُ جَدِيدَةً. [toujours] = La voiture est toujours neuve. > زَالَتِ~تَزَالُ / كَانَتِ / صَارَتِ
+Q مَا ___ السَّيَّارَةُ جَدِيدَةً. [toujours] = La voiture est toujours neuve. > زَالَتِ~تَزَالُ~بَرِحَتِ~انْفَكَّتِ / كَانَتِ / صَارَتِ
 ##
 اِخْتَبَرَ | tester
 *اِخْتَبَرَ~جَرَّبَ* الْفَنِّيُّ الْجَرَسَ مِئَةَ مَرَّةٍ فَهَرَبَتِ الْقِطَّةُ مِنَ الْبَيْتِ. | Le technicien a *testé* la sonnette cent fois et la chatte s'est enfuie de la maison.

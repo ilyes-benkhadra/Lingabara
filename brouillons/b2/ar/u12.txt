@@ -1,3 +1,4 @@
+
 ##
 الْمُحَاكَمَة[الْمُحَاكَمَات] | le procès
 بَدَأَتِ *الْمُحَاكَمَةُ* مُتَأَخِّرَةً لِأَنَّ الْقَاضِيَ كَانَ يَبْحَثُ عَنْ نَظَّارَتِهِ. | Le *procès* a commencé en retard, car le juge cherchait ses lunettes.
@@ -35,7 +36,7 @@ Q ___ الشُّرْطَةُ فِي الْحَارِسِ. [اِشْتَبَهَ,
 Q اِتَّهَمَهَا ___ أَخَذَتِ الْمَالَ. [بِـ + أَنَّ + elle] = Il l'a accusée d'avoir pris l'argent. > بِأَنَّهَا / لِأَنَّهَا / كَأَنَّهَا
 Q أَخَذَ ___ صَمْتَهُمْ. [عَلَى + eux] = Il leur a reproché leur silence. > عَلَيْهِمْ / إِلَيْهِمْ / مِنْهُمْ
 Q لِمَاذَا ___ أَخَاكَ بِالْكَسَلِ؟ [اِتَّهَمَ, tu, homme, présent] = Pourquoi accuses-tu ton frère de paresse ? > تَتَّهِمُ / مُتَّهَمٌ / اتِّهَامٌ
-Q اِتُّهِمَ الطَّبَّاخُ ___ الْوَصْفَةِ. [نَسِيَ, nom d'action] = Le cuisinier a été accusé d'avoir oublié la recette. > بِنِسْيَانِ / لِنِسَاءِ / نَسِيَ
+Q اُتُّهِمَ الطَّبَّاخُ ___ الْوَصْفَةِ. [نَسِيَ, nom d'action] = Le cuisinier a été accusé d'avoir oublié la recette. > بِنِسْيَانِ / لِنِسَاءِ / نَسِيَ
 Q اِشْتَبَهُوا ___ رَجُلٍ بِقِنَاعٍ. = Ils ont soupçonné un homme masqué. > فِي~بِـ / عَلَى / إِلَى
 ##
 الْجُنْحَة[الْجُنَح] | le délit
@@ -124,7 +125,7 @@ Q لِمَاذَا حُكِمَ عَلَى السَّائِقِ ___ يَمْشِ
 لَبِسَ الْقَاضِي *رِدَاءَهُ~ثَوْبَهُ* فَوْقَ بِيجَامَا عَلَيْهَا بَطَارِيقُ. | Le juge a mis sa *robe* par-dessus un pyjama à pingouins.
 نَزِيهٌ | intègre, impartial
 كَانَ الْحَكَمُ *نَزِيهًا~مُحَايِدًا~مُنْصِفًا* فَغَضِبَ مِنْهُ الْفَرِيقَانِ بِالتَّسَاوِي. | L'arbitre était *impartial*, et les deux équipes lui en ont voulu à égalité.
-الْحَصَانَة | l'immunité
+الْحَصَانَة | l'immunité (devant la justice)
 عِنْدَ الْأَجْدَادِ *حَصَانَةٌ* كَامِلَةٌ حِينَ يُفْسِدُونَ أَحْفَادَهُمْ بِالْحَلْوَى. | Les grands-parents ont une *immunité* totale quand ils gâtent leurs petits-enfants de bonbons.
 اِسْتَدْعَى | convoquer, citer (à comparaître)
 *اِسْتَدْعَتِ~اِسْتَدْعَى* الْمَحْكَمَةُ سَاعِيَ الْبَرِيدِ لِأَنَّهُ يَعْرِفُ كُلَّ أَسْرَارِ الْحَيِّ. | Le tribunal a *convoqué* le facteur, car il connaît tous les secrets du quartier.

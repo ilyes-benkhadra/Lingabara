@@ -1,3 +1,4 @@
+
 ##
 اِنْطَلَقَ مِنْ | partir de (une idée, un fait)
 *اِنْطَلَقَ* الْمَقَالُ مِنْ قِصَّةِ بَقَرَةٍ وَاحِدَةٍ لِيَشْرَحَ الِاقْتِصَادَ الْعَالَمِيَّ. | L'article est *parti* de l'histoire d'une seule vache pour expliquer l'économie mondiale.
@@ -102,7 +103,7 @@ Pour **ajouter un argument** au précédent, l'arabe écrit emploie des locution
 T| Sans parler de, en plus de | **فَضْلًا عَنْ** + génitif | فَضْلًا عَنِ الثَّمَنِ
 T| En plus de | **عِلَاوَةً عَلَى** + génitif | عِلَاوَةً عَلَى ذَلِكَ
 T| Outre, à côté de | **إِلَى جَانِبِ** + génitif | إِلَى جَانِبِ عَمَلِهِ
-T| Outre que | **نَاهِيكَ عَنْ** + génitif | نَاهِيكَ عَنِ الضَّجِيجِ
+T| Sans compter, sans parler de | **نَاهِيكَ عَنْ** + génitif | نَاهِيكَ عَنِ الضَّجِيجِ
 ! La préposition ne change pas : فَضْلًا **عَنْ**, عِلَاوَةً **عَلَى**. Devant une phrase entière, on ajoute **أَنَّ** : فَضْلًا عَنْ **أَنَّهُ** غَالٍ.
 E هَذِهِ الْحُجَّةُ ضَعِيفَةٌ *فَضْلًا عَنْ أَنَّكَ* قَرَأْتَهَا عَلَى كِيسِ سُكَّرٍ. = Cet argument est faible, sans compter que tu l'as lu sur un sachet de sucre.
 E *عِلَاوَةً عَلَى* الْإِحْصَاءَاتِ أَحْضَرَتِ الْمُدِيرَةُ حَمَاتَهَا شَاهِدَةً. = En plus des statistiques, la directrice a amené sa belle-mère comme témoin.
@@ -143,7 +144,7 @@ T| Au passé | **أَلَمْ** + apocopé | أَلَمْ تَقُلْ ذَلِ�
 T| Au présent | **أَلَا** + présent | أَلَا تَرَى الْمُشْكِلَةَ؟
 T| N'est-il pas temps de | **أَمَا آنَ الْأَوَانُ لِـ** | أَمَا آنَ الْأَوَانُ لِلْعَمَلِ؟
 ! On répond « si » avec **بَلَى**, et « non » avec **نَعَمْ** : dans cette langue, نَعَمْ confirme la négation. أَلَسْتَ مُتْعَبًا؟ **بَلَى**, si, je le suis.
-E *أَلَيْسَ* مِنَ الْغَرِيبِ أَنْ نَدْفَعَ ثَمَنَ الْمَاءِ أَكْثَرَ مِنَ الْحَلِيبِ؟ = N'est-il pas étrange que nous payions l'eau plus cher que le lait ?
+E *أَلَيْسَ* مِنَ الْغَرِيبِ أَنْ يَكُونَ الْمَاءُ أَغْلَى مِنَ الْحَلِيبِ؟ = N'est-il pas étrange que l'eau soit plus chère que le lait ?
 E *أَلَمْ* نَحْلُمْ جَمِيعًا يَوْمًا بِأَنْ نَرْمِيَ الْمُنَبِّهَ مِنَ النَّافِذَةِ؟ *بَلَى* طَبْعًا. = N'avons-nous pas tous rêvé un jour de jeter le réveil par la fenêtre ? Si, bien sûr.
 E *أَلَا* تَسْتَحِقُّ الْبِطِّيخَةُ عِيدًا وَطَنِيًّا أَيُّهَا الْقُرَّاءُ الْأَعِزَّاءُ؟ = La pastèque ne mérite-t-elle pas une fête nationale, chers lecteurs ?
 Q ___ أَقُلْ لَكَ الْحَقِيقَةَ؟ [n'ai-je pas, passé] = Ne t'ai-je pas dit la vérité ? > أَلَمْ / أَلَا / أَلَيْسَ
@@ -152,7 +153,7 @@ Q أَلَمْ ___ أَمْسِ؟ [اِلْتَقَى, nous] = Ne nous sommes-no
 Q أَلَسْتَ جَائِعًا؟ ___، أَنَا جَائِعٌ جِدًّا. = Tu n'as pas faim ? Si, j'ai très faim. > بَلَى / نَعَمْ / لَا
 Q أَلَيْسَ هَذَا الْحَلُّ ___؟ [بَسِيط] = Cette solution n'est-elle pas simple ? > بَسِيطًا / بِبَسَاطَةٍ / الْبَسِيطُ
 Q ___ تَسْمَعُونَ هَذَا الضَّجِيجَ؟ [présent] = N'entendez-vous pas ce bruit ? > أَلَا~أَمَا / أَلَمْ / أَلَسْتُمْ
-Q ___ أَنْتِ مَنِ اتَّصَلَ بِي؟ = N'est-ce pas toi qui m'as appelé ? > أَلَسْتِ~أَلَيْسَ / أَلَسْنَا / أَلَمْ
+Q ___ أَنْتِ مَنِ اتَّصَلَ بِي؟ = N'est-ce pas toi qui m'as appelé ? > أَلَسْتِ / أَلَسْنَا / أَلَمْ
 Q أَلَمْ ___ الْمُدِيرَةُ بَعْدُ؟ [وَصَلَ] = La directrice n'est-elle pas encore arrivée ? > تَصِلِ / وَصَلَتِ / تَصِلُونَ
 ##
 خَلَصَ إِلَى | conclure que, arriver à la conclusion
@@ -187,7 +188,7 @@ E *لَيْتَ* الِاجْتِمَاعَاتِ كَانَتْ قَصِيرَ�
 E *لَوْ أَنَّ* الْكَلْبَ يَعْرِفُ الْقِرَاءَةَ *لَمَا* أَكَلَ هَذَا الْكِتَابَ الْمُمِلَّ. = Si le chien savait lire, il n'aurait pas mangé ce livre ennuyeux.
 Q ___ أَنَّ النَّاسَ يَفْهَمُونَ! = Si seulement les gens comprenaient ! > لَوْ~لَيْتَ / إِذَا / مَهْمَا
 Q لَوْ أَنَّ ___ أَطْوَلُ لَنِمْنَا أَكْثَرَ. [لَيْل, le] = Si la nuit était plus longue, nous dormirions davantage. > اللَّيْلَ / لِلَّيْلِ / لَيْلَةٌ
-Q لَوْ عَرَفْتُ ___ لَكَ. [قَالَ, passé] = Si j'avais su, je te l'aurais dit. > لَقُلْتُ / سَأَقُولُ / لَقَوْلُ
+Q لَوْ عَرَفْتُ ___ لَكَ. [قَالَ, passé] = Si j'avais su, je te l'aurais dit. > لَقُلْتُ~قُلْتُ / سَأَقُولُ / لَقَوْلُ
 Q لَوْ ___ كُنْتَ هُنَا لَفَهِمْتَ. [أَنَّ + toi] = Si tu étais ici, tu comprendrais. > أَنَّكَ / أَنَّهُ / كَأَنَّكَ
 Q لَوْ أَنَّهُ اعْتَذَرَ ___ لَهُ. [غَفَرَ, nous] = S'il s'était excusé, nous lui aurions pardonné. > لَغَفَرْنَا~غَفَرْنَا / سَنَغْفِرُ / فَنَغْفِرُ
 Q لَوْ كُنْتُ جَائِعًا ___ رَفَضْتُ الْحَسَاءَ. [négation] = Si j'avais faim, je ne refuserais pas la soupe. > لَمَا~مَا / لَمْ / لَنْ

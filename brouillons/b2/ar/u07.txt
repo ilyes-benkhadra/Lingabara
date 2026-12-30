@@ -1,3 +1,4 @@
+
 ##
 دَامِسٌ | très noir, épais (obscurité)
 فِي الظَّلَامِ *الدَّامِسِ~الْحَالِكِ* صَافَحْتُ يَدًا وَلَمْ تَكُنْ يَدَ أَخِي. | Dans l'obscurité *épaisse*, j'ai serré une main, et ce n'était pas celle de mon frère.
@@ -64,7 +65,7 @@ T| Et voilà que + nom | **فَإِذَا** + nominatif | فَإِذَا الْ�
 T| Même sens, avec بِـ | **وَإِذَا بِـ** + génitif | وَإِذَا بِرَجُلٍ يَدْخُلُ
 T| Soudain | **فَجْأَةً** | فَجْأَةً انْطَفَأَ الضَّوْءُ
 T| Quand soudain | **إِذْ** + passé, après بَيْنَمَا | بَيْنَمَا كُنَّا نَأْكُلُ إِذْ صَرَخَ
-! Après فَإِذَا de surprise vient un **nom** ou بِـ, jamais directement un verbe. Le إِذَا de condition, lui, est suivi d'un verbe : إِذَا **وَصَلَ**.
+! Après فَإِذَا de surprise vient un **nom**, un pronom ou une préposition, jamais directement un verbe. Le إِذَا de condition, lui, est suivi d'un verbe : إِذَا **وَصَلَ**.
 E فَتَحْتُ الصُّنْدُوقَ السِّرِّيَّ *فَإِذَا* فِيهِ وَصْفَةُ حَسَاءِ الْعَدَسِ. = J'ai ouvert la caisse secrète, et voilà qu'elle contenait une recette de soupe aux lentilles.
 E اِلْتَفَتَ الْمُحَقِّقُ *وَإِذَا بِالْبَبَّغَاءِ* يَلْبَسُ قُبَّعَتَهُ. = L'enquêteur s'est retourné, et voilà que le perroquet portait son chapeau.
 E بَيْنَمَا كَانَ الْجَمِيعُ يَنَامُونَ *إِذْ* سُمِعَ صَوْتُ مِلْعَقَةٍ فِي الْمَطْبَخِ. = Tandis que tout le monde dormait, on a soudain entendu un bruit de cuillère dans la cuisine.
@@ -152,11 +153,11 @@ Q لَمْ تَكَدْ ___ الْبَابَ حَتَّى صَرَخَتْ. [ف�
 Q مَا ___ الْمُغَنِّيَةُ تَبْدَأُ حَتَّى نِمْتُ. [كَادَ, passé] = La chanteuse avait à peine commencé que je me suis endormi. > كَادَتِ / كَادُوا / كَيْدُ
 Q لَمْ ___ الشَّمْسُ تَظْهَرُ حَتَّى نَزَلَ الثَّلْجُ. [كَادَ] = Le soleil était à peine apparu que la neige est tombée. > تَكَدِ~يَكَدِ / تَكَادُ / كَادَتِ
 Q لَمْ نَكَدْ ___ حَتَّى اتَّصَلُوا بِنَا. [خَرَجَ] = Nous étions à peine sortis qu'ils nous ont appelés. > نَخْرُجُ / خَرَجْنَا / خَارِجِينَ
-Q اِنْزَلَقَ الْبَطَلُ وَ___ يَسْقُطُ. [faillir] = Le héros a glissé et a failli tomber. > كَادَ~أَوْشَكَ / كَانَ / صَارَ
+Q اِنْزَلَقَ الْبَطَلُ وَ___ يَسْقُطُ. [faillir] = Le héros a glissé et a failli tomber. > كَادَ / كَانَ / صَارَ
 Q لَمْ يَكَادُوا ___ حَتَّى نَامُوا. [أَكَلَ] = Ils avaient à peine mangé qu'ils se sont endormis. > يَأْكُلُونَ / أَكَلُوا / الْأَكْلَ
 ##
 غَفَرَ | pardonner
-*غَفَرَتِ~سَامَحَتِ* السَّاحِرَةُ لِلْأَمِيرِ بَعْدَ أَنْ غَسَلَ كُلَّ الصُّحُونِ. | La sorcière a *pardonné* au prince après qu'il a lavé toute la vaisselle.
+*غَفَرَتِ* السَّاحِرَةُ لِلْأَمِيرِ بَعْدَ أَنْ غَسَلَ كُلَّ الصُّحُونِ. | La sorcière a *pardonné* au prince après qu'il a lavé toute la vaisselle.
 الْوَدَاع | l'adieu, les adieux
 طَالَ مَشْهَدُ *الْوَدَاعِ~التَّوْدِيعِ* حَتَّى إِنَّ الْقِطَارَ رَحَلَ وَحْدَهُ. | La scène des *adieux* a duré si longtemps que le train est parti tout seul.
 رَحَلَ | s'en aller, partir
@@ -182,7 +183,7 @@ T| Il n'allait pas, ce n'était pas son genre | **لَمْ يَكُنْ لِـ**
 T| Dans un récit, discours rapporté | passé + **سَـ** | عَرَفَ أَنَّهُ سَيَفُوزُ
 T| Le lendemain, plus tard | **فِي الْيَوْمِ التَّالِي**, **فِيمَا بَعْدُ** | سَنَلْتَقِي فِيمَا بَعْدُ
 ! كَانَ s'accorde avec le sujet, comme le second verbe : كُنْ**تُ** سَ**أَ**رْحَلُ, كَانُ**وا** سَيَرْحَلُ**ونَ**. Souvent, l'action ne s'est pas réalisée.
-E *كَانَ* الشِّرِّيرُ *سَيَعْتَرِفُ* بِكُلِّ شَيْءٍ لَوْلَا أَنَّ فَمَهُ مَلِيءٌ بِالْكَعْكِ. = Le méchant allait tout avouer, si seulement il n'avait pas eu la bouche pleine de gâteau.
+E *كَانَ* الشِّرِّيرُ *سَيَعْتَرِفُ* بِكُلِّ شَيْءٍ لَوْلَا أَنَّ فَمَهُ مَلِيءٌ بِالْكَعْكِ. = Le méchant allait tout avouer, mais il avait la bouche pleine de gâteau.
 E لَمْ تَعْرِفِ الْأَمِيرَةُ أَنَّهَا *سَتُصْبِحُ* فِيمَا بَعْدُ سَائِقَةَ شَاحِنَةٍ. = La princesse ne savait pas qu'elle deviendrait plus tard chauffeuse de camion.
 E *كُنْتُ سَأَبْكِي* فِي الْمَشْهَدِ الْأَخِيرِ لَكِنَّ جَارِي كَانَ يَأْكُلُ بِصَوْتٍ عَالٍ. = J'allais pleurer à la dernière scène, mais mon voisin mangeait bruyamment.
 Q كُنْتُ ___ بِكَ أَمْسِ. [اِتَّصَلَ] = J'allais t'appeler hier. > سَأَتَّصِلُ / اتَّصَلْتُ / الِاتِّصَالُ
@@ -190,6 +191,6 @@ Q كَانُوا ___ لَكِنَّ الْمَطَرَ نَزَلَ. [خَرَج
 Q ظَنَنْتُ أَنَّكِ ___ مُبَكِّرَةً. [وَصَلَ, futur] = Je pensais que tu arriverais tôt. > سَتَصِلِينَ~سَوْفَ تَصِلِينَ / سَتَصِلِي / سَأَصِلُ
 Q ___ سَتَقُولُ شَيْئًا ثُمَّ سَكَتَتْ. [كَانَ] = Elle allait dire quelque chose, puis elle s'est tue. > كَانَتْ / كَانَ / تَكُونَ
 Q لَمْ ___ لِيَكْذِبَ عَلَيْنَا. [كَانَ] = Il n'était pas homme à nous mentir. > يَكُنْ / يَكُونُ / كَانَ
-Q كُنَّا ___ لَوْلَا الثَّلْجُ. [سَافَرَ] = Nous allions partir en voyage, s'il n'y avait pas eu la neige. > سَنُسَافِرُ / سَافَرْنَا / سَيُسَافِرُ
+Q كُنَّا ___ لَوْلَا الثَّلْجُ. [سَافَرَ] = Nous allions partir en voyage, mais il y a eu la neige. > سَنُسَافِرُ / سَافَرْنَا / سَيُسَافِرُ
 Q وَعَدَنِي بِأَنَّهُ ___ غَدًا. [عَادَ, futur] = Il m'a promis qu'il reviendrait demain. > سَيَعُودُ~سَوْفَ يَعُودُ / عَادَ / سَتَعُودُ
 Q عَرَفْنَا الْحَقِيقَةَ فِيمَا ___. = Nous avons appris la vérité plus tard. > بَعْدُ / قَبْلُ / الْبَعِيدُ

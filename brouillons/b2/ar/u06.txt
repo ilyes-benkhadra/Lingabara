@@ -1,10 +1,11 @@
+
 ##
 الْمُعْلِن[الْمُعْلِنُونَ] | l'annonceur
 دَفَعَ *الْمُعْلِنُ* مِلْيُونًا لِيَظْهَرَ جُبْنُهُ لَحْظَةً وَاحِدَةً فِي الْفِيلْمِ. | L'*annonceur* a payé un million pour que son fromage apparaisse un seul instant dans le film.
 الدِّعَايَة | la publicité, la propagande
 لَا أَشْتَرِي شَيْئًا بِسَبَبِ *الدِّعَايَةِ~الْإِعْلَانِ~الْإِعْلَانَاتِ* إِلَّا الشُّوكُولَاتَةَ وَالصَّابُونَ وَهَذِهِ الْقُبَّعَةَ. | Je n'achète rien à cause de la *publicité*, sauf le chocolat, le savon et ce chapeau.
 رَنَّانٌ | retentissant, sonore
-اِخْتَارُوا لِلْمِكْنَسَةِ اسْمًا *رَنَّانًا* كَأَنَّهَا مَلِكَةٌ مِنَ الْعَصْرِ الْقَدِيمِ. | On a choisi pour l'aspirateur un nom *retentissant*, comme si c'était une reine de l'Antiquité.
+اِخْتَارُوا لِلْمِكْنَسَةِ اسْمًا *رَنَّانًا* كَأَنَّهَا مَلِكَةٌ مِنَ الْعَصْرِ الْقَدِيمِ. | On a choisi pour le balai un nom *retentissant*, comme si c'était une reine de l'Antiquité.
 عَلِقَ فِي الذِّهْن | rester en tête
 *عَلِقَتْ فِي ذِهْنِي~عَلِقَتْ بِذِهْنِي~عَلِقَتْ فِي رَأْسِي~بَقِيَتْ فِي ذِهْنِي~بَقِيَتْ فِي رَأْسِي* أُغْنِيَةُ مَعْجُونِ الْأَسْنَانِ حَتَّى إِنَّنِي غَنَّيْتُهَا فِي امْتِحَانِي. | La chanson du dentifrice m'est *restée en tête* au point que je l'ai chantée à mon examen.
 اللَّافِتَة[اللَّافِتَات] | la pancarte, le panneau
@@ -49,7 +50,7 @@ Q أُخْتِي أَكْثَرُ ___ مِنِّي. [تَفَاءَلَ, nom d'a
 نَافَسَ | concurrencer, rivaliser avec
 لَا يُمْكِنُ لِأَيِّ مَقْهًى أَنْ *يُنَافِسَ* شَايَ جَدَّتِي بِالنَّعْنَاعِ. | Aucun café ne peut *rivaliser* avec le thé à la menthe de ma grand-mère.
 اِسْتِطْلَاعُ الرَّأْي[اِسْتِطْلَاعَاتُ الرَّأْي] | le sondage d'opinion
-حَسَبَ *اسْتِطْلَاعِ الرَّأْيِ~اسْتِطْلَاعِ رَأْيٍ* يُفَضِّلُ الْجُمْهُورُ أَنْ لَا يُسْأَلَ عَنْ رَأْيِهِ. | Selon le *sondage d'opinion*, le public préfère qu'on ne lui demande pas son avis.
+حَسَبَ *اسْتِطْلَاعِ الرَّأْيِ~اسْتِطْلَاعِ رَأْيٍ* يُفَضِّلُ الْجُمْهُورُ أَلَّا يُسْأَلَ عَنْ رَأْيِهِ. | Selon le *sondage d'opinion*, le public préfère qu'on ne lui demande pas son avis.
 الْمُتَسَوِّق[الْمُتَسَوِّقُونَ] | l'acheteur, celui qui fait ses courses
 يَخْرُجُ كُلُّ *مُتَسَوِّقٍ~زَبُونٍ~مُشْتَرٍ* مِنْ هَذَا الْمَحَلِّ بِشَيْءٍ لَا يَحْتَاجُ إِلَيْهِ. | Chaque *acheteur* sort de ce magasin avec une chose dont il n'a pas besoin.
 الرَّغْبَة[الرَّغَبَات] | le désir, l'envie
@@ -130,7 +131,7 @@ Q حَقَّقُوا أَرْبَاحًا لَمْ يَسْبِقْ ___ مَثِ
 مَخْفِيٌّ | caché
 كَانَتِ الْمَعْلُومَةُ الْمُهِمَّةُ *مَخْفِيَّةً~مُخَبَّأَةً* تَحْتَ الْعُلْبَةِ بِحُرُوفٍ يَقْرَؤُهَا النَّمْلُ فَقَطْ. | L'information importante était *cachée* sous la boîte, en lettres que seules les fourmis peuvent lire.
 الْفَاعِلِيَّة | l'efficacité
-لَمْ تُثْبِتْ أَيُّ دِرَاسَةٍ *فَاعِلِيَّةَ~نَجَاعَةَ~فَعَّالِيَّةَ* الْكَرَاتِ ضِدَّ الصَّلَعِ. | Aucune étude n'a prouvé l'*efficacité* du poireau contre la calvitie.
+لَمْ تُثْبِتْ أَيُّ دِرَاسَةٍ *فَاعِلِيَّةَ~نَجَاعَةَ~فَعَّالِيَّةَ* الْكُرَّاثِ ضِدَّ الصَّلَعِ. | Aucune étude n'a prouvé l'*efficacité* du poireau contre la calvitie.
 الْهَيْئَة[الْهَيْئَات] | l'organisme, l'autorité (de contrôle)
 تَلَقَّتِ *الْهَيْئَةُ* أَلْفَ شَكْوَى بِسَبَبِ وِسَادَةٍ تَعِدُ بِأَحْلَامٍ ذَهَبِيَّةٍ. | L'*organisme* a reçu mille plaintes à cause d'un oreiller qui promettait des rêves dorés.
 السَّذَاجَة | la naïveté

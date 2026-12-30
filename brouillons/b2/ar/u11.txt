@@ -1,3 +1,4 @@
+
 ##
 الْفُصْحَى | l'arabe littéraire
 تَعَلَّمَ *الْفُصْحَى~الْعَرَبِيَّةَ الْفُصْحَى* مِنَ الرُّسُومِ الْمُتَحَرِّكَةِ فَصَارَ يَتَكَلَّمُ مِثْلَ الذِّئْبِ. | Il a appris l'*arabe littéraire* dans les dessins animés, et il s'est mis à parler comme le loup.
@@ -107,7 +108,7 @@ T| Verbe à quatre lettres | تِلِفُونٌ | **تَلْفَنَ**, téléph
 T| Équivalent arabe conseillé | كُمْبِيُوتَرٌ | **حَاسُوبٌ**
 ! Le pluriel en ـَات compte comme un **féminin singulier** pour l'accord, comme tous les objets : تِلِفُونَاتٌ جَدِيدَ**ةٌ**. L'emprunt et l'équivalent arabe coexistent souvent.
 E فِي هَذَا الشَّارِعِ خَمْسَةُ *بُنُوكٍ* وَلَا تُوجَدُ دَجَاجَةٌ وَاحِدَةٌ. = Il y a dans cette rue cinq banques et pas une seule poule.
-E *تَلْفَنَ* جَدِّي إِلَيَّ لِيَسْأَلَنِي كَيْفَ يُجِيبُ عَلَى التِّلِفُونِ. = Mon grand-père m'a téléphoné pour me demander comment on répond au téléphone.
+E *تَلْفَنَ* جَدِّي إِلَيَّ لِيَسْأَلَنِي كَيْفَ يَرُدُّ عَلَى التِّلِفُونِ. = Mon grand-père m'a téléphoné pour me demander comment on répond au téléphone.
 E أَجْمَلُ *الْأَفْلَامِ* هِيَ الَّتِي أَنَامُ قَبْلَ نِهَايَتِهَا الْحَزِينَةِ. = Les plus beaux films sont ceux où je m'endors avant la triste fin.
 Q شَاهَدْنَا ثَلَاثَةَ ___. [فِيلْم, pluriel] = Nous avons regardé trois films. > أَفْلَامٍ / أَقْلَامٍ / فِيلْمٍ
 Q تُغْلَقُ ___ يَوْمَ الْجُمُعَةِ. [بَنْك, pluriel, les] = Les banques ferment le vendredi. > الْبُنُوكُ / الْبَنَاتُ / الْبِنَايَاتُ

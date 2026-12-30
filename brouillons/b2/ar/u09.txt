@@ -1,3 +1,4 @@
+
 ##
 الدِّمَاغ[الْأَدْمِغَة] | le cerveau
 لَا يَنَامُ *الدِّمَاغُ~الْمُخُّ* أَبَدًا إِلَّا أَثْنَاءَ دَرْسِ الْمُحَاسَبَةِ. | Le *cerveau* ne dort jamais, sauf pendant le cours de comptabilité.
@@ -96,7 +97,7 @@ Q هَذِهِ الْمُشْكِلَةُ ___ كَبِيرَةٌ. [importance] =
 بِالصُّدْفَة | par hasard
 اِكْتَشَفَ الْوَصْفَةَ *بِالصُّدْفَةِ~صُدْفَةً~بِالْمُصَادَفَةِ~مُصَادَفَةً* حِينَ سَقَطَ الْجُبْنُ فِي الشَّايِ. | Il a découvert la recette *par hasard*, quand le fromage est tombé dans le thé.
 عَبْقَرِيٌّ | génial, de génie
-تَخْطُرُ لِأُخْتِي أَفْكَارٌ *عَبْقَرِيَّةٌ~نَابِغَةٌ* فَقَطْ حِينَ يَحِينُ وَقْتُ التَّنْظِيفِ. | Ma sœur n'a des idées *géniales* que lorsque vient l'heure du ménage.
+تَخْطُرُ لِأُخْتِي أَفْكَارٌ *عَبْقَرِيَّةٌ* فَقَطْ حِينَ يَحِينُ وَقْتُ التَّنْظِيفِ. | Ma sœur n'a des idées *géniales* que lorsque vient l'heure du ménage.
 ### Devenir, transformer en : تَحَوَّلَ إِلَى, صَارَ, حَوَّلَ
 Pour décrire une **transformation**, on choisit un verbe selon qu'elle se fait seule ou que quelqu'un la provoque.
 T| Se transformer en | **تَحَوَّلَ إِلَى** + génitif | تَحَوَّلَ الْمَاءُ إِلَى ثَلْجٍ
@@ -146,7 +147,7 @@ T| Là où (lieu précis) | **حَيْثُ** تَعِيشُ | là où elle vit
 E *أَيْنَمَا* تَخْتَبِئِ الْفَأْرَةُ تَجِدْ مَكَانًا أَدْفَأَ مِنْ غُرْفَتِنَا. = Où que la souris se cache, elle trouve un endroit plus chaud que notre chambre.
 E *حَيْثُمَا* يُوجَدِ الْعَسَلُ يُوجَدْ دُبٌّ يَدَّعِي أَنَّهُ يَتَنَزَّهُ. = Partout où il y a du miel, il y a un ours qui prétend se promener.
 E يَتْبَعُنِي هَذَا الْبَطُّ *أَيْنَمَا ذَهَبْتُ* حَتَّى إِلَى طَبِيبِ الْأَسْنَانِ. = Ces canards me suivent où que j'aille, même chez le dentiste.
-Q سَيَجِدُكَ الْكَلْبُ ___ كُنْتَ. = Le chien te trouvera où que tu sois. > أَيْنَمَا~حَيْثُمَا~أَيْنَ / كَيْفَ / عِنْدَمَا
+Q سَيَجِدُكَ الْكَلْبُ ___ كُنْتَ. = Le chien te trouvera où que tu sois. > أَيْنَمَا~حَيْثُمَا / كَيْفَ / عِنْدَمَا
 Q ___ ذَهَبْنَا، نَسْمَعُ الْمُوسِيقَى نَفْسَهَا. [où que] = Où que nous allions, nous entendons la même musique. > أَيْنَمَا~حَيْثُمَا / لِأَنَّنَا / بَيْنَمَا
 Q أَيْنَمَا ___، سَأَكْتُبُ لَكِ. [كَانَ, je] = Où que je sois, je t'écrirai. > كُنْتُ~أَكُنْ / كَائِنٌ / كَوْنِي
 Q تَعِيشُ الْحِيتَانُ ___ الْمَاءُ عَمِيقٌ. [là où] = Les baleines vivent là où l'eau est profonde. > حَيْثُ~حَيْثُمَا / هُنَا / مَتَى
