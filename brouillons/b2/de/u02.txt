@@ -1,3 +1,4 @@
+
 ##
 zwiespältig | mitigé, partagé
 Mein Verhältnis zum Wecker ist *zwiespältig~ambivalent*. | Mon rapport au réveil est *mitigé*.
@@ -34,7 +35,7 @@ E Groß heißt *nicht unbedingt* gemütlich. = Grand ne veut pas forcément dire
 Q Das ist ___ eine Frage als eine Antwort. [plutôt] = C'est plutôt une question qu'une réponse. > eher~mehr / lieber / früher
 Q Ich bin mehr oder ___ zufrieden. = Je suis plus ou moins satisfait. > weniger / wenig / mehr
 Q Teuer ist nicht ___ besser. [forcément] = Cher n'est pas forcément meilleur. > unbedingt~zwangsläufig~automatisch~notwendigerweise / bedingt / gewiss
-Q Trinkst du ___ Tee oder Kaffee? [préférence] = Tu préfères boire du thé ou du café ? > lieber / eher / gern
+Q Ich mag Tee, aber noch ___ trinke ich Kaffee. [préférence] = J'aime le thé, mais j'aime encore mieux boire du café. > lieber / eher / gern
 Q Er ist gewissermaßen ___ Vater für mich. [article] = Il est en quelque sorte un père pour moi. > ein / einen / eines
 Q Sie ist eher schüchtern ___ arrogant. = Elle est plutôt timide qu'arrogante. > als / wie / denn
 Q Komm bitte etwas ___, der Zug wartet nicht. [plus tôt] = Viens un peu plus tôt, s'il te plaît, le train n'attend pas. > früher~eher / später / lieber

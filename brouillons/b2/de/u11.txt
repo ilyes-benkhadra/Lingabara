@@ -1,3 +1,4 @@
+
 ##
 die Mundart[die Mundarten] | le parler local
 In unserer *Mundart* gibt es zwanzig Wörter für Regen. | Dans notre *parler local*, il y a vingt mots pour la pluie.
@@ -152,13 +153,13 @@ E Fass das *bloß* nicht an! = Surtout, ne touche pas à ça !
 O Fass bloß das nicht an!
 E Das wird *schon* klappen. = Ça va bien marcher, t'inquiète.
 Q Schriftlich: Ich gehe, weil ich müde ___. [sein, présent] = À l'écrit : je m'en vais parce que je suis fatigué. > bin / ist / sein
-Q Sag ___ nichts meiner Mutter! [« surtout »] = Surtout, ne dis rien à ma mère ! > bloß~ja~nur / schon / denn
+Q Sag meiner Mutter ___ nichts! [« surtout »] = Surtout, ne dis rien à ma mère ! > bloß~ja~nur / schon / denn
 Q Keine Angst, er kommt ___ noch. [« t'inquiète »] = N'aie pas peur, il va bien venir. > schon / bloß / denn
 Q Der Bus ist weg. Dann laufen wir ___. [« tant pis »] = Le bus est parti. Eh bien, on marchera. > eben~halt / bloß / denn
 Q Mündlich: Ich ess nix, weil … ich ___ keinen Hunger. [haben, présent, oral] = À l'oral : je mange rien, parce que j'ai pas faim. > hab~habe / hat / gehabt
 Q So ist das ___ im Leben. [« c'est ainsi »] = C'est comme ça, la vie. > eben~halt / bloß / denn
 Q Schriftlich: Er bleibt, weil er keine Lust ___. [haben, présent] = À l'écrit : il reste parce qu'il n'a pas envie. > hat / habe / haben
-Q Was hab ich ___ falsch gemacht? [« mais donc », souci] = Mais qu'est-ce que j'ai donc fait de mal ? > bloß~nur~denn / eben / schon
+Q Was hab ich ___ falsch gemacht? [« mais donc », souci] = Mais qu'est-ce que j'ai donc fait de mal ? > bloß~nur~denn / eben / halt
 ##
 sich verständigen | se faire comprendre, communiquer
 Mit dem Taxifahrer konnte ich mich *verständigen*, wir sangen einfach. | J'ai pu *me faire comprendre* du chauffeur de taxi, on a simplement chanté.
@@ -190,7 +191,7 @@ T| sozusagen, gewissermaßen | Er ist **sozusagen** der Chef. | il est pour ains
 E *Damit meine ich* nicht dich. = Je ne parle pas de toi en disant cela.
 O Damit meine ich dich nicht.
 E Sie ist *sozusagen* unsere Dolmetscherin. = Elle est pour ainsi dire notre interprète.
-E Er kommt später, *das heißt*, gegen neun. = Il arrive plus tard, c'est-à-dire vers neuf heures.
+E Er kommt später, *das heißt* gegen neun. = Il arrive plus tard, c'est-à-dire vers neuf heures.
 Q Was ___ du damit? [« vouloir dire »] = Que veux-tu dire par là ? > meinst / heißt / bedeutet
 Q Was ___ dieses Wort? [« vouloir dire »] = Que veut dire ce mot ? > bedeutet~heißt / meint / denkt
 Q Sie ist ___ meine zweite Mutter. [« pour ainsi dire »] = Elle est pour ainsi dire ma deuxième mère. > sozusagen~gewissermaßen~quasi / beziehungsweise / zumindest

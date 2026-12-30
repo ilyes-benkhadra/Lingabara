@@ -1,3 +1,4 @@
+
 ##
 voraussagen[sagt voraus, sagte voraus, hat vorausgesagt] | prédire
 Meine Oma kann das Wetter mit dem Knie *voraussagen~vorhersagen*. | Ma grand-mère peut *prédire* le temps avec son genou.

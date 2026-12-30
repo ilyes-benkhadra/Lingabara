@@ -1,3 +1,4 @@
+
 ##
 zugrunde liegen[liegt, lag, hat zugrunde gelegen] | être à la base de
 Ein vergessener Geburtstag scheint dem ganzen Streit *zugrunde zu liegen*. | Un anniversaire oublié semble *être à la base* de toute la dispute.
@@ -32,7 +33,7 @@ E *Woran liegt* es, dass nichts funktioniert? = À quoi est-ce dû que rien ne m
 Q Das Problem ist ___ schlechte Planung zurückzuführen. = Le problème est dû à une mauvaise planification. > auf / an / von
 Q Seine Theorie beruht auf ___ falschen Zahl. [ein] = Sa théorie repose sur un chiffre faux. > einer / eine / einem
 Q Es liegt ___ mir, nicht an dir. = Cela vient de moi, pas de toi. > an / auf / von
-Q Das kommt ___, dass keiner zugehört hat. = Cela vient de ce que personne n'a écouté. > daher / dafür / darum
+Q Das kommt ___, dass keiner zugehört hat. = Cela vient de ce que personne n'a écouté. > daher~davon / dafür / darum
 Q Die Krankheit ist auf ___ Virus zurückzuführen. [ein] = La maladie est due à un virus. > ein / einem / einer
 Q Der Erfolg ___ auf harter Arbeit. [beruhen, présent] = Le succès repose sur un dur travail. > beruht / beruhen / beruhigt
 Q ___ liegt es, dass du immer müde bist? = À quoi est-ce dû que tu sois toujours fatigué ? > Woran / Worauf / Wofür

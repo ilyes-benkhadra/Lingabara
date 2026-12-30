@@ -1,3 +1,4 @@
+
 ##
 die Spalte[die Spalten] | la colonne
 In der letzten *Spalte* steht, wie oft jemand Kaffee verschüttet hat. | Dans la dernière *colonne*, on voit combien de fois quelqu'un a renversé du café.
