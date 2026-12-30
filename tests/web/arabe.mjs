@@ -1,14 +1,14 @@
-// Les voyelles arabes des 65 pages de grammaire et des 65 récaps sont-elles entières ? Un téléphone coupe ce qui dépasse du cadre d'un texte,
+// Les voyelles arabes de toutes les pages de grammaire et de tous les récaps sont-elles entières ? Un téléphone coupe ce qui dépasse du cadre d'un texte,
 // pas un navigateur : on impose donc la même coupe au navigateur, et l'image ne doit pas changer.
-// Demande une version d'essai (EXPO_PUBLIC_ESSAIS=1) : node tests/web/arabe.mjs [u01l3 …]
+// Demande une version d'essai (EXPO_PUBLIC_ESSAIS=1) : node tests/web/arabe.mjs [u01l3 …]. Un autre niveau : NIVEAU=a2.
 import { readFileSync } from 'node:fs';
-import { BASE, launch } from './outils.mjs';
+import { LEVEL, launch, open } from './outils.mjs';
 
 const only = process.argv.slice(2);
-const { units } = JSON.parse(readFileSync('src/content/generated/a1.ar.json', 'utf8'));
-const lessons = units.flatMap((u) => u.lessons.map((l) => l.id.replace('A1.', ''))).filter((id) => !only.length || only.includes(id));
+const { units } = JSON.parse(readFileSync(`src/content/generated/${LEVEL.toLowerCase()}.ar.json`, 'utf8'));
+const lessons = units.flatMap((u) => u.lessons.map((l) => l.id)).filter((id) => !only.length || only.includes(id));
 const browser = await launch();
-const pages = lessons.flatMap((id) => [{ id, url: `lecon/A1.${id}?grammaire=1`, ready: 'grammaire-finie' }, { id: `${id} (récap)`, url: `recap/A1.${id}`, ready: 'regle' }]);
+const pages = lessons.flatMap((id) => [{ id, url: `lecon/${LEVEL}.${id}?grammaire=1`, ready: 'grammaire-finie' }, { id: `${id} (récap)`, url: `recap/${LEVEL}.${id}`, ready: 'regle' }]);
 const count = pages.length;
 let cut = 0;
 
@@ -19,8 +19,7 @@ async function worker() {
     courses: { ar: { started: 1, estimate: { level: 'C2', at: 1 }, open: 'C2', lessons: {}, tests: {}, cards: {} } },
   })));
   for (let x = pages.shift(); x; x = pages.shift()) {
-    await page.goto(`${BASE}/${x.url}`);
-    await page.locator(`[data-testid="${x.ready}"]:visible`).first().waitFor();
+    await open(page, x.url, x.ready, { without: true });
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(200);
     const texts = await page.evaluate(() => {

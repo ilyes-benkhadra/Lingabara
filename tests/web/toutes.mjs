@@ -1,16 +1,17 @@
-// Ouvre toutes les leçons d'une langue, répond aux exercices, lit les mots et la grammaire, passe les 12 tests et l'examen.
-// node tests/web/toutes.mjs es it
+// Ouvre toutes les leçons d'une langue, répond aux exercices, lit les mots et la grammaire, passe les tests d'unité et l'examen.
+// node tests/web/toutes.mjs es it. Un autre niveau : NIVEAU=a2, avec un export fait avec EXPO_PUBLIC_VOIX_URL=http://localhost:8083.
 import { readFileSync } from 'node:fs';
-import { BASE, launch, phone } from './outils.mjs';
+import { LEVEL, launch, open, phone, serveVoices } from './outils.mjs';
 
 const langs = process.argv.slice(2).filter((a) => !a.startsWith('--'));
 const mute = process.argv.includes('--sans-voix'); // tant que les voix ne sont pas toutes enregistrées
 const browser = await launch();
+const voices = LEVEL === 'A1' ? null : await serveVoices();
 let failed = 0;
 
 async function sweep(lang, units, part) {
   const p = await phone(browser, { width: 360, height: 740 });
-  const lessons = Object.fromEntries(units.flatMap((u) => u.lessons.map((l) => [`A1.${l.id}`, { st: 'done', at: 1 }])));
+  const lessons = Object.fromEntries(units.flatMap((u) => u.lessons.map((l) => [`${LEVEL}.${l.id}`, { st: 'done', at: 1 }])));
   await p.page.addInitScript(([lang, lessons]) => {
     if (sessionStorage.pret) return;
     sessionStorage.pret = '1';
@@ -28,8 +29,8 @@ async function sweep(lang, units, part) {
     if (p.errors.length) { failed++; console.log(`ÉCHEC ${lang} ${name} :`, [...new Set(p.errors)].slice(0, 3)); await p.shot(`echec-${lang}-${name}`); p.errors.length = 0; }
   };
   for (const u of units) {
-    for (const l of u.lessons) await step(`A1.${l.id}`, async () => {
-      await p.page.goto(`${BASE}/lecon/A1.${l.id}`);
+    for (const l of u.lessons) await step(`${LEVEL}.${l.id}`, async () => {
+      await open(p.page, `lecon/${LEVEL}.${l.id}`, 'etape-vocab');
       await p.id('etape-vocab').click();
       for (let words = 0; ;) {
         await p.page.locator('[data-testid="mot-suivant"]:visible, [data-testid="valider"]:visible, [data-testid="demarrer"]:visible').first().waitFor();
@@ -48,13 +49,13 @@ async function sweep(lang, units, part) {
       questions += (await p.quiz(24)).length;
     });
     await step(`test-${u.id}`, async () => {
-      await p.page.goto(`${BASE}/epreuve/A1.${u.id}`);
+      await open(p.page, `epreuve/${LEVEL}.${u.id}`, 'demarrer');
       await p.id('demarrer').click();
       questions += (await p.quiz(20)).length;
     });
   }
   if (part === 0) await step('examen', async () => {
-    await p.page.goto(`${BASE}/epreuve/A1`);
+    await open(p.page, `epreuve/${LEVEL}`, 'demarrer');
     await p.id('demarrer').click();
     await p.text(lang === 'fr' ? 'Start the exam' : "Commencer l'examen").click();
     questions += (await p.quiz(60)).length;
@@ -65,11 +66,12 @@ async function sweep(lang, units, part) {
 
 for (const lang of langs) {
   const t = Date.now();
-  const { units } = JSON.parse(readFileSync(`src/content/generated/a1.${lang}.json`, 'utf8'));
+  const { units } = JSON.parse(readFileSync(`src/content/generated/${LEVEL.toLowerCase()}.${lang}.json`, 'utf8'));
   const parts = [0, 1, 2].map((k) => units.filter((_, i) => i % 3 === k));
   const n = await Promise.all(parts.map((u, k) => sweep(lang, u, k)));
   console.log(`${lang} : ${units.flatMap((u) => u.lessons).length} leçons, ${units.length} tests, 1 examen, ${n.reduce((a, b) => a + b)} questions, ${Math.round((Date.now() - t) / 1000)} s`);
 }
 await browser.close();
+voices?.close();
 console.log(failed ? `${failed} échecs` : 'tout est passé');
 process.exit(failed ? 1 : 0);

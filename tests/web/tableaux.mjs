@@ -3,7 +3,7 @@
 // Demande un export d'essai (EXPO_PUBLIC_ESSAIS=1).
 // node tests/web/tableaux.mjs [langue …]
 import { existsSync, readFileSync } from 'node:fs';
-import { BASE, launch } from './outils.mjs';
+import { launch, open } from './outils.mjs';
 
 const langs = process.argv.length > 2 ? process.argv.slice(2) : ['fr', 'es', 'it', 'de', 'en', 'ar'];
 const todo = langs.flatMap((lang) => ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'].flatMap((level) => {
@@ -31,8 +31,7 @@ async function worker() {
     }));
   });
   for (let x = todo.shift(); x; x = todo.shift()) {
-    await page.goto(`${BASE}/${x.url}langue=${x.lang}`);
-    await page.locator('[data-testid="tableau"]').waitFor();
+    await open(page, `${x.url}langue=${x.lang}`, 'tableau', { without: true });
     await page.evaluate(() => document.fonts.ready);
     for (const width of [320, 360, 390]) {
       await page.setViewportSize({ width, height: 800 });

@@ -1,18 +1,22 @@
 // Flashcards et récap de grammaire, dans les six langues : tous les mots de la leçon, les voix des deux langues, toutes les règles, et rien de noté.
 // Demande un export d'essai (EXPO_PUBLIC_ESSAIS=1) : node tests/web/fiches.mjs [langue …]
+// --sans-voix : tant que les voix ne sont pas toutes enregistrées. Un autre niveau : NIVEAU=a2, avec un export fait aussi avec EXPO_PUBLIC_VOIX_URL=http://localhost:8083.
 import { readFileSync } from 'node:fs';
 import { clipHash } from '../../src/content/types.ts';
-import { BASE, check, launch, phone } from './outils.mjs';
+import { BASE, LEVEL, check, launch, open, phone, serveVoices } from './outils.mjs';
 
-const langs = process.argv.length > 2 ? process.argv.slice(2) : ['fr', 'es', 'it', 'de', 'en', 'ar'];
+const mute = process.argv.includes('--sans-voix');
+const asked = process.argv.slice(2).filter((a) => !a.startsWith('--'));
+const langs = asked.length ? asked : ['fr', 'es', 'it', 'de', 'en', 'ar'];
 const json = (f) => JSON.parse(readFileSync(`src/content/generated/${f}.json`, 'utf8'));
 const clean = (s) => s.replace(/[\u200D-\u200F\u2066-\u2069\uFEFF]/g, '').replace(/[\u00A0\u202F]/g, ' ').replace(/[*,،]/g, '').replace(/\s+/g, ' ').trim();
 const SCREENS = 1.35; // « un écran ou presque »
 const b = await launch();
+const voices = LEVEL === 'A1' || mute ? null : await serveVoices();
 
 async function run(lang) {
   const base = lang === 'fr' ? 'en' : 'fr';
-  const lessons = json(`a1.${lang}`).units.flatMap((u) => u.lessons);
+  const lessons = json(`${LEVEL.toLowerCase()}.${lang}`).units.flatMap((u) => u.lessons);
   const clips = json(`audio.${lang}`);
   const { page, id, shot, state, errors } = await phone(b, { locale: lang === 'fr' ? 'en-GB' : 'fr-FR' });
   await page.addInitScript(() => {
@@ -30,6 +34,7 @@ async function run(lang) {
   })), lang);
   const heard = async () => { const x = await page.evaluate(() => Promise.all(globalThis.joues)); return x[x.length - 1]; };
   const said = async (text, what) => {
+    if (mute) return true;
     const want = clips[clipHash(text)]?.[2];
     for (let i = 0; i < 40; i++) {
       const h = await heard();
@@ -41,8 +46,7 @@ async function run(lang) {
 
   // Les cartes de trois leçons, en entier : la première, une du milieu, la dernière.
   for (const l of [lessons[0], lessons[Math.floor(lessons.length / 2)], lessons[lessons.length - 1]]) {
-    await page.goto(`${BASE}/lecon/A1.${l.id}`);
-    await id('flashcards').waitFor();
+    await open(page, `lecon/${LEVEL}.${l.id}`, 'flashcards', { without: mute });
     if (l === lessons[0]) await shot(`${lang}-lecon-boutons`);
     const before = (await state()).courses[lang];
     await id('flashcards').click();
@@ -55,7 +59,8 @@ async function run(lang) {
       const w = l.words.find((x) => front.split(' ').join('').startsWith(clean(x.t).split(' ').join('')) && !(seen.includes(x.id) && x.id !== missed))
         ?? l.words.find((x) => front.includes(clean(x.t)));
       if (!w) throw new Error(`ÉCHEC : ${lang} ${l.id}, carte inconnue « ${front} »`);
-      if (front.includes(clean(w.g)) && clean(w.g).length > 2) throw new Error(`ÉCHEC : ${lang} ${l.id}, la traduction est visible devant : ${front}`);
+      // « sociable » s'écrit pareil dans les deux langues : ce n'est pas une traduction montrée.
+      if (front.includes(clean(w.g)) && !clean(w.t).includes(clean(w.g)) && clean(w.g).length > 2) throw new Error(`ÉCHEC : ${lang} ${l.id}, la traduction est visible devant : ${front}`);
       if (i < 3) await said(w.say ?? w.t, 'mot au recto');
       if (i === 1 && l !== lessons[0]) await shot(`${lang}-carte-devant`);
       await id('retourner').click();
@@ -81,7 +86,7 @@ async function run(lang) {
   // Le récap de toutes les leçons.
   const long = [];
   for (const [i, l] of lessons.entries()) {
-    await page.goto(`${BASE}/lecon/A1.${l.id}`);
+    await open(page, `lecon/${LEVEL}.${l.id}`, 'recap', { without: mute });
     await id('recap').click();
     await id('regle').waitFor();
     await page.evaluate(() => document.fonts.ready);
@@ -97,12 +102,14 @@ async function run(lang) {
   }
   check(true, `${lang} : récap des ${lessons.length} leçons complet, exemples lus`);
   check(!long.length, `${lang} : chaque récap tient en un écran ou presque${long.length ? `, sauf ${long.join(', ')}` : ''}`);
+  if (mute) errors.splice(0, 999, ...errors.filter((e) => !e.includes('voix absente')));
   check(!errors.length, `${lang} : aucune erreur${errors.length ? ` : ${errors.slice(0, 3).join(' | ')}` : ''}`);
   await page.context().close();
 }
 
 const results = await Promise.allSettled(langs.map(run));
 await b.close();
+voices?.close();
 const bad = results.filter((r) => r.status === 'rejected');
 for (const r of bad) console.error(r.reason.message);
 process.exit(bad.length ? 1 : 0);

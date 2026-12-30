@@ -1,7 +1,7 @@
 // Les mots les plus longs de chaque langue tiennent sur un petit téléphone, entiers : dans la leçon et sur les cartes.
 // Demande un export d'essai (EXPO_PUBLIC_ESSAIS=1) : node tests/web/mots.mjs [langue …]
 import { existsSync, readFileSync } from 'node:fs';
-import { BASE, launch } from './outils.mjs';
+import { BASE, launch, open } from './outils.mjs';
 
 const langs = process.argv.length > 2 ? process.argv.slice(2) : ['fr', 'es', 'it', 'de', 'en', 'ar'];
 const longest = (s) => Math.max(...s.replace(/[\u064B-\u0652\u0670*]/g, '').split(/[ -]/).map((w) => w.length));
@@ -53,12 +53,12 @@ for (const lang of langs) {
         cards: { [key]: { d: 1, s: 1, f: 5, r: 1, l: 0, t: 2, p: 0, i: 1, v: 1 } },
       } },
     })), [lang, w.lesson, w.n, `w:${w.id}`]);
-    await page.goto(`${BASE}/lecon/${w.lesson}`);
+    await open(page, `lecon/${w.lesson}`, 'demarrer', { without: true });
     await page.locator('[data-testid="demarrer"]').click();
     await page.locator('[data-testid="mot-suivant"]').waitFor();
     if (!(await page.innerText('body')).replace(/\u00A0/g, ' ').includes(w.t)) bad.push(`${lang} ${w.lesson} : « ${w.t} » n'est pas affiché`);
     await look(`leçon ${w.lesson}`);
-    await page.goto(`${BASE}/paquet/due`);
+    await open(page, 'paquet/due', 'retourner', { without: true });
     await page.locator('[data-testid="retourner"]').click();
     await page.locator('[data-testid="su"]').waitFor();
     await look(`carte ${w.lesson}`);

@@ -1,8 +1,34 @@
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+import http from 'node:http';
 import { chromium } from 'playwright-core';
 
 export const BASE = process.env.APP_URL ?? 'http://localhost:8081';
 const CHROME = ['/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser', '/opt/pw-browsers/chromium'].find(existsSync);
+
+/** Le niveau à essayer : NIVEAU=a2 node tests/web/fiches.mjs. Sans rien, le A1. */
+export const LEVEL = (process.env.NIVEAU ?? 'a1').toUpperCase();
+
+/** Donne à l'app les voix des niveaux à télécharger, prises dans build/voix. L'export doit être fait avec EXPO_PUBLIC_VOIX_URL=http://localhost:8083. */
+export function serveVoices() {
+  const server = http.createServer((req, res) => {
+    const [, level, file] = req.url.match(/^\/voix-(\w+)\/([\w.-]+)$/) ?? [];
+    const path = `build/voix/${level}/${file}`;
+    if (!file || !existsSync(path)) return res.writeHead(404, { 'access-control-allow-origin': '*' }).end();
+    res.writeHead(200, { 'access-control-allow-origin': '*' }).end(readFileSync(path));
+  });
+  return new Promise((ok) => server.listen(8083, () => ok(server)));
+}
+
+/** Ouvre une page d'un niveau. Si l'app propose ses voix, on les télécharge, ou on s'en passe. */
+export async function open(page, url, ready, { without = false } = {}) {
+  await page.goto(`${BASE}/${url}`);
+  const gate = page.locator('[data-testid="voix-telecharger"]:visible');
+  await page.locator(`[data-testid="${ready}"]:visible, [data-testid="voix-telecharger"]:visible`).first().waitFor();
+  if (!await gate.count()) return;
+  if (without) await page.getByText(/^(Continuer sans ces voix|Continue without these voices)$/).click();
+  else await gate.click();
+  await page.locator(`[data-testid="${ready}"]:visible`).first().waitFor({ timeout: 60_000 });
+}
 
 export const launch = () => chromium.launch({ executablePath: CHROME, args: ['--no-sandbox', '--autoplay-policy=no-user-gesture-required'] });
 
