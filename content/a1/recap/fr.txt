@@ -21,7 +21,7 @@ R Where? **Où ?** From where? **D'où ?** > Tu viens d'où ?
 T
 R Take off **-er** and add the ending. > Ils cherchent un mot.
 R **Je** becomes **j'** before a vowel or a silent h. > J'habite à Rome.
-R **Parle, parles** and **parlent** sound exactly the same. > Tu parles français, ils parlent arabe. = You speak French, they speak Arabic.
+R **Parle, parles** and **parlent** sound exactly the same. > Tu parles français, ils parlent français. = You speak French, they speak French.
 ## u02l1
 T
 R Age uses **avoir**, not être. > Mon père a quarante ans.
