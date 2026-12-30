@@ -147,9 +147,10 @@ def main(lang, redo):
             say = say or [voix.engine(lang, True), voix.engine(lang)]
             read, own = spoken(lang, text), voix.VOICES[lang][0]
             other, usual = RELAY.get(lang, {}).get(read, read), voix.respelled(lang, text) or read
+            other = voix.silent_r(other) if lang == 'fr' else other
             cap = lambda t, end: t[0].upper() + t[1:].rstrip('.!?…') + end
             # la voix de relais d'abord, puis la voix de la langue : sa dixième prise est souvent propre
-            takes = [(0, cap(t, '.'), voix.RELAIS[lang], v) for t, v in dict.fromkeys([(read, .9), (other, .9), (other, 1.0), (other, .85)])]
+            takes = [(0, cap(t, '.'), voix.RELAIS[lang], v) for t, v in dict.fromkeys([(read, .8), (read, .85), (read, .75)] if lang == 'de' else [(read, .9), (other, .9), (other, 1.0), (other, .85)])]
             takes += [(1, t, own, v) for v in (.9, 1.0, .8) for t in (usual + '.', usual, cap(usual, ' !'), usual + '…')]
             for who, t, sid, speed in takes:
                 x, sr = say[who](t, sid, speed)

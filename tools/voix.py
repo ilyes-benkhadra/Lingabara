@@ -10,7 +10,7 @@ sans sifflement, sinon on coupe juste après la voyelle. Avec --sifflements, seu
 
 Avec --reprendre, chaque son arabe mal reconnu a droit à d'autres prises ; il n'est remplacé que par une prise mieux reconnue.
 """
-import glob, json, os, re, subprocess, sys, unicodedata, zlib
+import functools, glob, json, os, re, shutil, subprocess, sys, unicodedata, zlib
 from difflib import SequenceMatcher
 import numpy as np
 import sherpa_onnx as so
@@ -24,7 +24,8 @@ THREADS = int(os.environ.get('VOIX_THREADS', '2'))
 HISS = 15  # millisecondes de sifflement : à partir de 25 environ, on entend un « s »
 VOICES = {'fr': [30], 'es': [28, 29], 'it': [35, 36], 'en': [3, 16], 'de': [0], 'ar': [0]}
 # Voix de l'arabe, essayée d'abord pour les mots seuls : la voix de la langue y ajoute souvent un son au début ou à la fin (« trois » entendu « e-trois »).
-RELAIS = {'fr': 2, 'es': 2, 'it': 2, 'en': 2}
+# En allemand, sa voix à elle dit les mots seuls trop vite (« ruhig » en 220 ms) : sur 30 mots courts, le grand logiciel en comprend 21, et les 30 avec celle-ci à 0,8.
+RELAIS = {'fr': 2, 'es': 2, 'it': 2, 'en': 2, 'de': 2}
 K = {'fr': 'fr', 'es': 'es', 'it': 'it', 'en': 'en-us'}
 
 
@@ -208,7 +209,11 @@ def spellings(text):
 def score(lang, want, got):
     """À quel point le texte entendu est le bon, de 0 à 1."""
     if re.search(r'\d', got) and not re.search(r'\d', want):
-        return .5 if lang == 'ar' and not NUMBER.search(norm(want, lang)) else 1.0
+        if lang == 'ar':
+            return 1.0 if NUMBER.search(norm(want, lang)) else .5
+        if len(want.split()) > 3 or not ipa(lang, want):
+            return 1.0
+        return SequenceMatcher(None, ipa(lang, want), ipa(lang, got)).ratio()  # « neu » entendu « 9 » : ce n'est pas le même son
     a, b = norm(want, lang), norm(got, lang)
     if lang == 'ar':  # le mot exact, dit une ou plusieurs fois : « ذهبت » n'est pas « ذهب »
         heard, size = re.split(r'[\s،,.!?؟]+', got), len(want.split())
@@ -218,7 +223,23 @@ def score(lang, want, got):
         return .9
     if a and a in b:
         return 1.0
+    if a != b and lang in 'fr en es it de'.split() and ipa(lang, want) == ipa(lang, got) != '':  # « fermé » pour « fermer » : le même son
+        return 1.0
     return SequenceMatcher(None, a, b).ratio()
+
+
+@functools.lru_cache(None)
+def ipa(lang, text):
+    """Les sons d'un texte selon espeak-ng, sans accent ni pause ; vide si espeak-ng n'est pas installé."""
+    if not shutil.which('espeak-ng'):
+        return ''
+    out = subprocess.run(['espeak-ng', '-v', 'en-us' if lang == 'en' else lang, '-q', '--ipa', '--', re.sub(r'[?!¿¡….()]', '', text)], capture_output=True, text=True).stdout
+    return re.sub(r'\([a-z-]+\)|[\sˈˌː‿-]', '', out)
+
+
+def silent_r(text):
+    """« fermer » donné comme « fermé » à la voix de relais, qui lit parfois le r. Seulement si les deux s'entendent pareil : pas « la mer »."""
+    return re.sub(r"(?<!\b(?:le|un|du) )\b(?!amer|supporter$|supporter,)(\w{2,})er\b(?!\s+[aeiouyhàâéèêëîïôûœæ])", lambda m: m[1] + 'é' if ipa('fr', m[0]) == ipa('fr', m[1] + 'é') != '' else m[0], text)
 
 
 def hurried(text, x, sr):
@@ -277,7 +298,8 @@ def main(lang, check, redo=False, again=False):
             continue
         if c['key'] not in {t['key'] for t in todo}:
             todo.append(c)
-    todo = todo[part::parts]
+    todo = [c for c in todo if int(c['key'], 16) % parts == part]  # un partage stable : une part peut être arrêtée et relancée seule
+    todo = todo[:int(os.environ.get('VOIX_LOT', len(todo)))]  # VOIX_LOT=150 : s'arrête après 150 sons, pour rendre la mémoire ; relancer jusqu'à « fini » sans rien à faire
     print(lang, len(todo), 'à reprendre' if again else 'à refaire' if redo else 'à vérifier' if check else 'à faire', flush=True)
     if not todo:
         return
@@ -309,6 +331,8 @@ def main(lang, check, redo=False, again=False):
         elif short:  # un mot très court sort mieux au milieu d'une répétition : on garde celui du milieu
             word = read.rstrip('.!?')
             tries += [(f'{word}, {word}, {word}.', .85, True), (f'{word}. {word}. {word}.', .9, True)]
+            if lang == 'de':
+                tries = [(t, round(sp * .8, 2), middle) for t, sp, middle in tries]
         elif redo:
             tries += [(read, 1.0, False), (read, .8, False)]
         if again:  # plus lent encore, et sans signe sur la consonne finale quand il ne change pas ce qu'on entend
@@ -324,7 +348,8 @@ def main(lang, check, redo=False, again=False):
             tries = [(*t, sid) for t in tries] + [(*t, x) for x in v if x != sid for t in tries[:3]]
             if lang in RELAIS:
                 word = RELAY.get(lang, {}).get(text, read).rstrip('.!?')
-                tries = [(word[0].upper() + word[1:] + '.', sp, False, None) for sp in (.9, 1.0, .85)] + tries
+                word = silent_r(word) if lang == 'fr' else word
+                tries = [(word[0].upper() + word[1:] + '.', sp, False, None) for sp in ((.8, .9, .7) if lang == 'de' else (.9, 1.0, .85))] + tries
         else:
             tries = [(*t, sid) for t in tries]
         for t, sp, middle, who in tries:
