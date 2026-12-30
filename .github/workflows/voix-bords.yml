@@ -1,0 +1,54 @@
+# Après voix-fabrique : reprend les mots seuls dont la voix a un son en trop au début ou à la fin (tools/bords.py), lot par lot,
+# et dépose le lot corrigé à côté de l'ancien (« <niveau>f-<langue>-<lot>.tar »). Se lance quand ce fichier change. Le français, l'espagnol, l'italien et l'anglais seulement.
+name: voix-bords
+on:
+  push:
+    branches: [claude/project-thread-728evy]
+    paths: [.github/workflows/voix-bords.yml]
+permissions:
+  contents: write
+env:
+  NIVEAU: b2
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+jobs:
+  bords:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        langue: [it] # LANGUES
+        lot: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng > /dev/null
+          pip install -q "sherpa-onnx~=1.13.8" onnxruntime numpy scipy huggingface_hub
+          npm ci --silent --no-audit --no-fund
+          python - <<'P'
+          import os, shutil
+          from huggingface_hub import hf_hub_download, snapshot_download
+          home = os.path.expanduser('~/dl/models/')
+          snapshot_download('csukuangfj2/sherpa-onnx-supertonic-3-tts-int8-2026-05-11', local_dir=home + 'sherpa-onnx-supertonic-3-tts-int8-2026-05-11')
+          os.makedirs(home + 'phonemes')
+          for f, g in [('onnx/model_quantized.onnx', 'model.onnx'), ('vocab.json', 'vocab.json')]:
+              shutil.copy(hf_hub_download('onnx-community/wav2vec2-lv-60-espeak-cv-ft-ONNX', f), home + 'phonemes/' + g)
+          P
+      - name: Bords
+        run: |
+          for n in $(ls content | grep -E '^[abc][12]$'); do [ "$n" = a1 ] || [ "$n" = "$NIVEAU" ] || rm -rf "content/$n"; done
+          npx tsx scripts/clips.ts
+          gh release download "fabrique-$NIVEAU" -p "$NIVEAU-${{ matrix.langue }}-${{ matrix.lot }}.tar"
+          tar xf "$NIVEAU-${{ matrix.langue }}-${{ matrix.lot }}.tar" -C build
+          pids=
+          for i in 0 1 2 3; do VOIX_PART=$i/4 VOIX_THREADS=1 VOIX_NIVEAU=$NIVEAU python tools/bords.py ${{ matrix.langue }} --refaire > "journal.$i.txt" 2>&1 & pids="$pids $!"; done
+          for p in $pids; do wait "$p" || { tail -n 5 journal.*.txt; exit 1; }; done
+          tail -n 3 journal.*.txt
+          for i in 0 1 2 3; do mv "build/bords-${{ matrix.langue }}.$i.json" "build/bords-${{ matrix.langue }}.${{ matrix.lot }}.$i.json"; done
+          tar cf "${NIVEAU}f-${{ matrix.langue }}-${{ matrix.lot }}.tar" -C build "audio/${{ matrix.langue }}" $(cd build && ls voix-${{ matrix.langue }}.*.json bords-${{ matrix.langue }}.*.json)
+          gh release upload "fabrique-$NIVEAU" "${NIVEAU}f-${{ matrix.langue }}-${{ matrix.lot }}.tar" --clobber
