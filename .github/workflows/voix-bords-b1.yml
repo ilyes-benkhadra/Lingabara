@@ -1,0 +1,63 @@
+# Deuxième passage sur les mots seuls du B1, lot par lot : sons en trop aux bords et consonnes perdues (tools/bords.py), puis relecture (tools/relire.py).
+# Se lance quand ce fichier change. Prend « b1-<langue>-<lot>.tar » dans le brouillon et y dépose « b1f-<langue>-<lot>.tar ».
+name: voix-bords-b1
+on:
+  push:
+    branches: [claude/project-thread-i84sv7]
+    paths: [.github/workflows/voix-bords-b1.yml]
+permissions:
+  contents: write
+env:
+  NIVEAU: b1
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+jobs:
+  fabrique:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        tache: ['fr 0 12', 'fr 1 12', 'fr 2 12', 'fr 6 12', 'fr 7 12', 'fr 8 12', 'fr 9 12', 'fr 10 12', 'fr 11 12', 'en 0 6', 'en 1 6', 'en 2 6', 'en 3 6', 'en 4 6', 'en 5 6', 'de 0 6', 'de 1 6', 'de 2 6', 'de 3 6', 'de 4 6', 'de 5 6', 'es 0 3', 'es 1 3', 'es 2 3', 'it 0 3', 'it 1 3', 'it 2 3']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          set -- ${{ matrix.tache }}; echo "L=$1" >> "$GITHUB_ENV"; echo "LOT=$2" >> "$GITHUB_ENV"; echo "LOTS=$3" >> "$GITHUB_ENV"
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng > /dev/null
+          pip install -q "sherpa-onnx~=1.13.8" onnxruntime numpy scipy huggingface_hub
+          npm ci --silent --no-audit --no-fund
+      - name: Modèles
+        run: |
+          python - <<'P'
+          import os, shutil
+          from huggingface_hub import hf_hub_download, snapshot_download as get
+          l, home = os.environ['L'], os.path.expanduser('~/dl/models/')
+          want = {'csukuangfj2/sherpa-onnx-supertonic-3-tts-int8-2026-05-11': None, 'csukuangfj/sherpa-onnx-whisper-turbo': ['*.int8.onnx', '*tokens.txt']}
+          want['csukuangfj/sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-int8-2025-11-12' if l == 'ar' else 'csukuangfj/sherpa-onnx-whisper-small'] = None if l == 'ar' else ['*.int8.onnx', '*tokens.txt']
+          if l != 'ar':
+              want['csukuangfj/vits-piper-de_DE-thorsten-high' if l == 'de' else 'csukuangfj/kokoro-multi-lang-v1_0'] = None
+              os.makedirs(home + 'phonemes')
+              for f, g in [('onnx/model_quantized.onnx', 'model.onnx'), ('vocab.json', 'vocab.json')]:
+                  shutil.copy(hf_hub_download('onnx-community/wav2vec2-lv-60-espeak-cv-ft-ONNX', f), home + 'phonemes/' + g)
+          for repo, only in want.items():
+              get(repo, local_dir=home + repo.split('/')[1], allow_patterns=only)
+          P
+      - name: Bords
+        run: |
+          export VOIX_THREADS=1 VOIX_NIVEAU=$NIVEAU
+          npx tsx scripts/clips.ts
+          gh release download "fabrique-$NIVEAU" -p "$NIVEAU-$L-$LOT.tar"
+          tar xf "$NIVEAU-$L-$LOT.tar" -C build && rm -f build/bords-*.json && cp -r "build/audio/$L" avant
+          pids=
+          for i in 0 1 2 3; do VOIX_PART=$i/4 python tools/bords.py "$L" --refaire > "journal.$i.txt" 2>&1 & pids="$pids $!"; done
+          for p in $pids; do wait "$p" || { tail -n 8 journal.*.txt; exit 1; }; done
+          tail -qn 1 journal.*.txt
+          VOIX_THREADS=4 python tools/relire.py "$L" avant 2> /dev/null
+          rm -f "build/voix-$L".?.json
+          tar cf "${NIVEAU}f-$L-$LOT.tar" -C build "audio/$L" "voix-$L.json" $(cd build && ls "bords-$L".?.json)
+          gh release upload "fabrique-$NIVEAU" "${NIVEAU}f-$L-$LOT.tar" --clobber
