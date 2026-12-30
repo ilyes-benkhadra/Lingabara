@@ -10,7 +10,7 @@ sans sifflement, sinon on coupe juste après la voyelle. Avec --sifflements, seu
 
 Avec --reprendre, chaque son arabe mal reconnu a droit à d'autres prises ; il n'est remplacé que par une prise mieux reconnue.
 """
-import glob, json, os, re, subprocess, sys, unicodedata, zlib
+import functools, glob, json, os, re, shutil, subprocess, sys, unicodedata, zlib
 from difflib import SequenceMatcher
 import numpy as np
 import sherpa_onnx as so
@@ -197,7 +197,23 @@ def score(lang, want, got):
         return .9
     if a and a in b:
         return 1.0
+    if a != b and lang in 'fr en es it'.split() and ipa(lang, want) == ipa(lang, got) != '':  # « fermé » pour « fermer » : le même son
+        return 1.0
     return SequenceMatcher(None, a, b).ratio()
+
+
+@functools.lru_cache(None)
+def ipa(lang, text):
+    """Les sons d'un texte selon espeak-ng, sans accent ni pause ; vide si espeak-ng n'est pas installé."""
+    if not shutil.which('espeak-ng'):
+        return ''
+    out = subprocess.run(['espeak-ng', '-v', 'en-us' if lang == 'en' else lang, '-q', '--ipa', '--', re.sub(r'[?!¿¡….()]', '', text)], capture_output=True, text=True).stdout
+    return re.sub(r'\([a-z-]+\)|[\sˈˌː‿-]', '', out)
+
+
+def silent_r(text):
+    """« fermer » donné comme « fermé » à la voix de relais, qui lit parfois le r. Seulement si les deux s'entendent pareil : pas « la mer »."""
+    return re.sub(r"(?<!\b(?:le|un|du) )\b(?!amer|supporter$|supporter,)(\w{2,})er\b(?!\s+[aeiouyhàâéèêëîïôûœæ])", lambda m: m[1] + 'é' if ipa('fr', m[0]) == ipa('fr', m[1] + 'é') != '' else m[0], text)
 
 
 def hurried(text, x, sr):
@@ -256,7 +272,7 @@ def main(lang, check, redo=False, again=False):
             continue
         if c['key'] not in {t['key'] for t in todo}:
             todo.append(c)
-    todo = todo[part::parts]
+    todo = [c for c in todo if int(c['key'], 16) % parts == part]  # un partage stable : une part peut être arrêtée et relancée seule
     print(lang, len(todo), 'à reprendre' if again else 'à refaire' if redo else 'à vérifier' if check else 'à faire', flush=True)
     if not todo:
         return
@@ -303,6 +319,7 @@ def main(lang, check, redo=False, again=False):
             tries = [(*t, sid) for t in tries] + [(*t, x) for x in v if x != sid for t in tries[:3]]
             if lang in RELAIS:
                 word = RELAY.get(lang, {}).get(text, read).rstrip('.!?')
+                word = silent_r(word) if lang == 'fr' else word
                 tries = [(word[0].upper() + word[1:] + '.', sp, False, None) for sp in (.9, 1.0, .85)] + tries
         else:
             tries = [(*t, sid) for t in tries]

@@ -20,9 +20,9 @@ cp dj.sh filt.py mots_l.py /tmp/; cp bat.sh /home/user/b2src/
 - B1 et B2 : `LV=b1 /home/user/a2tools/b1.sh <langue>` écrit dans `/home/user/wip/b1`, à copier dans `content/b1` (de même pour le B2).
 - Ensuite `npm run contenu`, puis les tests.
 
-`content/a2` et `content/b1` correspondent exactement aux sources d'ici (comparé le 29 décembre 2026).
+`content/a2` correspondait exactement aux sources d'ici le 29 décembre 2026. **Pour le B1, `content/b1` fait foi** : corrections, synonymes, ordres de mots et récaps y ont été faits directement (30 décembre 2026). Ne pas relancer la conversion du B1, elle effacerait ce travail.
 
 ## État
 - **A2** (80 leçons par langue) : textes corrigés après le deuxième contrôle. Voix refaites sauf l'arabe, refait à moitié avec l'ancienne voix.
-- **B1** (120 leçons par langue) : textes corrigés pour le quatrième contrôle (commit `f3e28ff`). Voix hors de git : 20 242 sons sur 24 401, il manque les 4 159 sons arabes. Reprise des sons qui sifflent finie en anglais, italien et allemand, arrêtée vers 100 sur 220 en espagnol, pas commencée en français.
+- **B1** (120 leçons par langue) : textes corrigés, récaps écrits. Voix hors de git : voir `/mnt/project-files/voix/b1/LISEZ-MOI.md`.
 - **B2** (150 leçons par langue) : voir `b2/REPRISE.md`.
