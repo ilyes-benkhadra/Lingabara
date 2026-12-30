@@ -69,6 +69,10 @@ Repeat while id: score is not visible (up to 30 times)...
     Take screenshot ${LANGUE}-correction... COMPLETED
     Tap on id: continuer... COMPLETED
   Run repondre.yaml when id: valider is visible... COMPLETED
+      Repeat while id: valider, disabled is visible (up to 9 times)...
+        Tap on (Optional) id: etiquette, Index: 0... COMPLETED
+      Repeat while id: valider, disabled is visible (up to 9 times)... COMPLETED
+      Take screenshot ${LANGUE}-ordre... COMPLETED
       Take screenshot ${LANGUE}-ecrire... COMPLETED
       Tap on id: saisie... COMPLETED
       Take screenshot ${LANGUE}-ecrire-touche... COMPLETED
