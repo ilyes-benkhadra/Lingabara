@@ -62,6 +62,7 @@ def de_text(s):
 
 
 def spoken(lang, s):
+    s = re.sub(r'(?<=\S)\s*\([^)]*\)', '', s)  # une précision entre parenthèses se lit à l'écran, pas à voix haute : « l'enjeu (masculin) », « s'indigner (de) »
     return {'en': en_text, 'de': de_text}.get(lang, lambda x: x)(s)
 
 
@@ -84,6 +85,8 @@ if __name__ == '__main__':
         ('de', 'Im 12. Jahrhundert, zum 31. Dezember.', 'Im zwölften Jahrhundert, zum einunddreißigsten Dezember.'),
         ('de', 'Sie ist 2010 gekommen.', 'Sie ist 2010 gekommen.'),
         ('es', 'En 1969.', 'En 1969.'),
+        ('fr', "l'enjeu (masculin)", "l'enjeu"),
+        ('en', 'splash out (on)', 'splash out'),
     ]:
         assert spoken(lang, text) == want, f'{spoken(lang, text)!r} au lieu de {want!r}'
     print('nombres : bon')

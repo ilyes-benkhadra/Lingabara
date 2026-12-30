@@ -33,6 +33,7 @@ def sounds(s):
 
 def expected(lang, text):
     v = 'en-us' if lang == 'en' else lang
+    text = spoken(lang, text)
     out = subprocess.run(['espeak-ng', '-v', v, '-q', '--ipa', re.sub(r'[?!¿¡….]', '', text)], capture_output=True, text=True, check=True).stdout
     return sounds(re.sub(r'\([a-z-]+\)', '', out).replace('\n', ' '))
 
