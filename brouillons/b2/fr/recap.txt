@@ -687,3 +687,176 @@ R **près de** + number: nearly, just under. > Il a répondu à près de vingt q
 R **-aine** + **de**: dizaine, vingtaine, centaine. > Une centaine de pigeons occupent la place.
 R **quelque** + number: about; it never takes -s. > Quelque cinq cents clients ont répondu.
 R **quelques** + noun: a few. > Quelques centaines d'électeurs ont changé d'avis.
+## u25l1
+R **il s'agit de** + noun: it's about; the subject is always **il**. > Il s'agit d'une famille qui perd son nom.
+R **dans ce livre, il s'agit de**, never "ce livre s'agit de". > Dans ce livre, il s'agit d'un trésor.
+R **raconter** + noun, **parler de** + noun: to tell, to be about. > Ce film raconte la vie d'une fourmi.
+R **se passer**, **se dérouler** + place or time: to be set. > L'histoire se passe dans un phare.
+R **avoir lieu**: to take place. > Le duel a lieu à l'aube.
+## u25l2
+R Real subject + être + adjective + **à** + infinitive. > Ce personnage est impossible à oublier.
+R **Il est** + adjective + **de** + infinitive + object. > Il est impossible d'oublier ce personnage.
+R **C'est** + adjective + **à**: something already mentioned. > C'est bon à savoir.
+R Adjective of feeling + **de** + infinitive. > Elle est heureuse de retrouver son cheval.
+R With **à**, the infinitive has **no object**. > Les motifs du crime sont faciles à comprendre.
+## u25l3
+R **bien**, **mal**, **mieux** + participle. > Les personnages sont mal dessinés.
+R **Feminine** adjective + **-ment**. > Des vers superbement traduits par sa fille.
+R **-ant** gives **-amment**; **-ent** gives **-emment**. > Un roman brillamment construit.
+R Some take **-ément**: profondément, précisément. > Un héros profondément humain.
+R The adverb usually goes just **before** the participle. > Un dialogue finement observé.
+## u25l4
+R The participle follows the noun and **agrees** with it. > C'est une pièce adaptée d'un roman russe.
+R The source takes **de**: adapté de, tiré de, inspiré de. > Une histoire inspirée de faits réels.
+R The person who acts takes **par**: écrit par, joué par. > Un scénario écrit par deux cousins.
+R **intitulé** + title: entitled. > Une comédie intitulée « Le Dernier Fromage ».
+## u25l5
+R Noun + **à** + infinitive: to be done. > C'est une pièce à voir en famille.
+R Negative: **à ne pas** + infinitive. > Une série à ne pas manquer !
+R **rien**, **quelque chose** + **à** + infinitive. > Je n'ai rien à ajouter.
+R **rien**, **quelque chose** + **de** + masculine adjective. > J'ai lu quelque chose de très drôle.
+R Both together: rien **de** … **à** … > Je n'ai rien de mieux à proposer.
+## u26l1
+R **ne**… **guère**: hardly; **de** before a noun. > Les salaires n'ont guère augmenté.
+R **à peine**: barely; no **ne**. > J'ai à peine de quoi payer le bus.
+R **ne**… **presque plus de**: almost no… left. > Il ne reste presque plus de pain.
+R **pour ainsi dire rien**, with ne: practically nothing. > On n'a pour ainsi dire rien mangé. = We ate practically nothing.
+## u26l2
+R **autant** + infinitive: might as well; no subject, no que. > Il pleut : autant rester ici.
+R **autant**… **que de**: better to… than. > Autant garder son argent que de le jeter par les fenêtres.
+R **autant dire**: in other words, as good as. > Deux euros ? Autant dire rien.
+R **d'autant**, alone: by the same amount. > On a payé moins, et le service a baissé d'autant.
+## u26l3
+R **le seul**, **le premier**, **le dernier qui** + subjunctive. > C'est le seul voisin qui sache cuisiner.
+R **rien**, **personne**, **aucun**… **qui** + subjunctive. > Je ne connais personne qui veuille de ce garage.
+R **chercher**, **vouloir** + something that may not exist + subjunctive. > Elle cherche une chambre où l'on puisse jouer du tambour.
+R If it really exists: the **indicative**. > J'habite une maison qui est rouge.
+## u26l4
+R **chacun son**, **sa**, **ses** + noun. > Chacun son tour, il y en aura pour tout le monde.
+R **chacun le sien**, **la sienne**: each has their own. > Partager un vélo ? Non, chacun le sien !
+R **chacun de**, **chacune des**: each of; it agrees. > Chacune des maisons a son outil.
+R **chacun pour soi**: every man for himself. > En cas de crise, c'est chacun pour soi.
+R **chaque** + noun: an adjective, never alone. > Chaque objet a une histoire.
+R Both take a **singular** verb. > Chacun apporte ce qu'il veut.
+## u26l5
+R **au détriment de**: to the detriment of. > On a réduit les effectifs au détriment de la qualité.
+R **au profit de**: to the benefit of, or in aid of. > Un loto au profit de l'école.
+R **aux dépens de**; with a pronoun, à **mes** dépens. > Il a ri à mes dépens.
+R **dans l'intérêt de**: in the interest of. > Cette loi est votée dans l'intérêt de tous.
+R **en faveur de**: in favour of. > Le tribunal s'est prononcé en faveur des locataires.
+## u27l1
+R **Supposons que** + subjunctive: let's suppose. > Supposons que tout le monde dise oui.
+R **Admettons que**, **mettons que** + subjunctive: let's accept, let's say. > Admettons que ce soit vrai.
+R **Imaginez que** + subjunctive or indicative: imagine that. > Imaginez qu'un robot vienne à votre place.
+R **Imaginez** + noun: imagine. > Imaginez un monde sans lundi.
+R **J'imagine que** + indicative: I expect. > J'imagine que vous êtes fatigués.
+## u27l2
+R **On pourrait objecter que** + indicative: one could object that. > On pourrait m'objecter que rien n'est prouvé.
+R **Certains diront que** + indicative: some will say that. > Certains diront que j'exagère.
+R **me direz-vous**, between commas, with inversion. > C'est impossible, me direz-vous. Regardez pourtant !
+R **À cela, je répondrai**, then your answer. > À cela, je répondrai par trois chiffres.
+R The answer often opens with **mais**, **or** or **pourtant**. > Vous me direz que c'est risqué. Or, tout est risqué !
+## u27l3
+R **Si je comprends bien**, **si j'ai bien compris**. > Si j'ai bien compris, personne ne veut du poste.
+R **Si je vous suis**: if I follow you. > Si je vous suis, il faudrait tout recommencer.
+R **Vous voulez dire que**: do you mean that. > Vous voulez dire que nous avons tort ?
+R **Ce qui**, **ce que**… **c'est**: what… is. > Ce qui vous inquiète, c'est le délai.
+R **Autrement dit**: in other words. > Autrement dit, vous préférez attendre ?
+R **bien** goes between the auxiliary and the participle. > Si je vous ai bien compris, vous êtes contre.
+## u27l4
+R **quitte à** + infinitive: even if it means; it never changes. > Je dirai la vérité, quitte à déplaire.
+R **à condition de** + infinitive, same subject. > Je signe à condition de garder mon bureau.
+R **à condition que** + **subjunctive**, with a subject. > J'accepte, à condition qu'on écrive tout.
+R **moyennant** + noun: in return for. > Il vous aidera moyennant un gâteau.
+## u27l5
+R **il va de soi que** + indicative: it goes without saying. > Il va de soi que les enfants entrent gratuitement.
+R **cela va sans dire**: needless to say. > Nous vous remercions, cela va sans dire.
+R **il est clair que**, **il est évident que** + indicative. > Il est clair que nous avons besoin de vous.
+R **de toute évidence**: obviously. > De toute évidence, le public est conquis.
+R In the **negative**: the subjunctive. > Il n'est pas certain que tout le monde soit convaincu.
+## u28l1
+T
+R Informal speech: no **ne**, and **t'** for tu before a vowel. > T'as deux minutes ?
+R Formal: **vous**, inversion, conditional. > Pourriez-vous m'indiquer la sortie ?
+R Formal words: **ignorer**, **ouvrage**, **automobile**. > « Je l'ignore » est plus soutenu que « je ne sais pas ».
+R In writing, keep **ne** and don't mix the levels. > Dans une lettre officielle : « Je ne sais pas ».
+## u28l2
+R **Imperfect**: je voulais, je venais. > Je venais vous annoncer une nouvelle délicate.
+R **Conditional**: j'aimerais, auriez-vous. > Aurais-tu une minute à m'accorder ?
+R **Past conditional**: j'aurais voulu, j'aurais aimé. > J'aurais voulu vous en parler plus tôt.
+R **si** + imperfect: if you didn't mind. > Si cela ne vous dérangeait pas, je préférerais attendre.
+R The meaning is **present**. > Je voulais juste savoir si vous étiez libre.
+## u28l3
+R **ne**… **pas** + opposite adjective: a soft judgement. > Votre texte n'est pas inintéressant.
+R **ne**… **pas toujours**, **pas très**: a mild criticism. > Le plan n'est pas toujours très clair.
+R **un peu**, **légèrement** + adjective. > La fin est un peu rapide.
+R **on pourrait** + infinitive: a suggestion. > On pourrait peut-être changer le titre.
+R **pas terrible**: not great. > Franchement, ce restaurant n'est pas terrible : j'ai vu mieux.
+R **pas mal**: a real compliment. > « Pas mal ! » dit-il, l'air content.
+## u28l4
+R **soi-disant**: so-called; it never agrees. > Ses soi-disant amis ont disparu.
+R **prétendument** + adjective: allegedly. > Une crème prétendument miraculeuse.
+R **prétendu** + noun: so-called; it agrees. > Ses prétendus exploits font rire tout le monde.
+R **à l'en croire**, **à les en croire**: if you believe them. > À l'en croire, elle aurait chanté pour le pape.
+R **bravo**, **merci**, **génial** can mean the opposite. > Trois heures de retard ? Génial…
+## u28l5
+R **être au regret de** + infinitive: to regret to; formal. > Nous sommes au regret de ne pouvoir accepter.
+R **ne pas être en mesure de** + infinitive: to be unable to. > Je ne serai pas en mesure d'assister à la fête.
+R **malheureusement**, **hélas**: unfortunately. > Malheureusement, toutes les places sont prises.
+R **ç'aurait été avec plaisir, mais**: I'd have loved to, but. > Ç'aurait été avec plaisir, mais je travaille.
+## u29l1
+R **devoir** in the present: due to, expected to. > Le colis doit arriver mardi.
+R **il est probable que** + **indicative**. > Il est probable qu'elle viendra.
+R **il y a de fortes chances que** + **subjunctive**. > Il y a de fortes chances que nous gagnions.
+R **risquer de** + infinitive: may well, for something unwelcome. > On risque de manquer de chaises.
+R **il est peu probable que** + **subjunctive**. > Il est peu probable que les prix baissent.
+## u29l2
+R Past condition, present result: **pluperfect**, then **conditional**. > Si tu avais dormi, tu serais en forme maintenant.
+R Past condition, past result: pluperfect, then **past conditional**. > Si tu m'avais prévenu, je serais resté.
+R Permanent condition: **imperfect**, then past conditional. > Si elle était moins têtue, elle aurait accepté.
+R **si seulement** + pluperfect: if only. > Si seulement nous avions pris une carte !
+R Never a conditional after **si**. > Si j'avais étudié le piano, je serais célèbre aujourd'hui.
+## u29l3
+R **avoir** in the future + participle: finished before another action. > Quand nous aurons planté ces arbres, il fera moins chaud.
+R With être verbs: **être** in the future + participle, which agrees. > Dès que la pluie sera revenue, la rivière coulera.
+R After **quand**, **dès que**, **une fois que**, never the perfect. > Une fois que la glace aura fondu, il sera trop tard.
+R **d'ici** + time + future perfect: will have. > D'ici là, les prix auront doublé.
+## u29l4
+R **quand bien même** + **conditional**, in both clauses: even if. > Quand bien même la machine penserait, elle ne rirait pas.
+R **même si** + present or imperfect, never the conditional. > Même si le robot est rapide, il oublie le sel.
+R **quand même**, at the end: all the same. > Il fait froid, sortons quand même.
+R Spoken: conditional + **que** + conditional. > Il le ferait qu'on ne le croirait pas. = Even if he did it, we wouldn't believe him.
+## u29l5
+R **songer à**, **penser à** + infinitive: to be thinking of. > Il songe à changer de vie.
+R **envisager de** + infinitive: to consider. > Nous envisageons d'ouvrir une auberge.
+R **compter** + infinitive, with no preposition: to intend. > Il compte traverser l'Europe à pied.
+R **avoir l'intention de** + infinitive: to intend. > Elle a l'intention de tout vendre.
+R **être décidé à**: determined to; it agrees. > Elles sont décidées à réussir.
+R **décider de** + infinitive: to decide. > J'ai décidé de ne plus rien décider.
+## u30l1
+R **de même**, **de la même façon**: likewise. > Le tableau montre une baisse. De même, l'article parle de crise.
+R **à l'inverse**, **au contraire** open a new sentence: conversely. > L'auteur loue le train ; à l'inverse, la journaliste défend l'avion.
+R **tandis que**, **alors que** + indicative, in one sentence: whereas. > Le premier texte est drôle, tandis que le second est triste.
+R **le premier**… **le second**: the former, the latter. > Le premier auteur doute, le second affirme.
+## u30l2
+R **celui-ci**, **celle-ci**: the noun just mentioned; it agrees. > Elle cite deux études, mais celles-ci datent.
+R **ce dernier**, **cette dernière**: the last one named. > Le maire a reçu l'architecte ; ce dernier souriait.
+R **le premier**… **le second**: two items in order. > Deux textes : le premier est long, le second est court.
+R **celui de**, **celle de** + noun: the one belonging to. > Son avis diffère de celui de l'auteur.
+## u30l3
+R **en outre**, **de plus**: moreover. > En outre, ce projet coûte cher.
+R **par ailleurs**: besides, for a different point. > Par ailleurs, l'auteur évoque les écoles.
+R **d'une part**… **d'autre part**: two compatible points. > D'une part, il fait froid ; d'autre part, j'ai faim.
+R **d'un côté**… **de l'autre**: two opposed views. > D'un côté, c'est rapide ; de l'autre, c'est dangereux.
+R **d'abord**, **ensuite**, **enfin**: the steps; enfin ends the list. > Enfin, voici la conclusion !
+## u30l4
+R **il convient de** + infinitive: one should. > Il convient de distinguer deux questions.
+R **on constate que**, **on remarque que** + indicative. > On remarque que les sources divergent.
+R **force est de constater que** + indicative: it must be admitted. > Force est de constater que rien n'a changé.
+R The text or the **author** as subject: souligner, estimer. > Le texte souligne l'importance du sommeil.
+R **affirmer** is neutral; **prétendre** suggests doubt. > Le verbe neutre est « affirmer », pas « prétendre ».
+## u30l5
+R **en résumé**, **en somme**: in short. > En résumé, les deux auteurs s'entendent.
+R **au bout du compte**, **tout compte fait**: all things considered. > Tout compte fait, l'expérience est positive.
+R **somme toute**, **dans l'ensemble**: on the whole. > Somme toute, c'était un bon niveau.
+R **reste à savoir si** + indicative: it remains to be seen whether. > Reste à savoir si les lecteurs suivront.
