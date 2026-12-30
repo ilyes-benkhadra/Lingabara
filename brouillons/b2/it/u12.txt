@@ -1,3 +1,4 @@
+
 ##
 l'udienza | l'audience
 L'*udienza* è sospesa: il giudice ha il singhiozzo. | L'*audience* est suspendue : le juge a le hoquet.
@@ -56,7 +57,7 @@ Ha *falsificato~contraffatto* la firma del nonno. | Il a *falsifié* la signatur
 la fedina penale | le casier judiciaire
 La sua *fedina penale* è più pulita della cucina. | Son *casier judiciaire* est plus propre que sa cuisine.
 aggredire | agresser
-Un cigno ha *aggredito~attaccato* due turisti. | Un cygne a *agressé* deux touristes.
+Un cigno ha *aggredito~attaccato~assalito* due turisti. | Un cygne a *agressé* deux touristes.
 il teppista | le voyou
 Il *teppista~delinquente* aveva ottant'anni. | Le *voyou* avait quatre-vingts ans.
 ### Nier, douter, prouver : negare che, dimostrare che
@@ -139,7 +140,7 @@ O Ha patrocinato cento famiglie gratis.
 i precedenti | les antécédents
 Ha dei *precedenti*: due multe e un divorzio. | Il a des *antécédents* : deux amendes et un divorce.
 il teste a sorpresa | le témoin surprise
-Il *teste a sorpresa* era il postino. | Le *témoin surprise*, c'était le facteur.
+Il *teste a sorpresa~testimone a sorpresa* era il postino. | Le *témoin surprise*, c'était le facteur.
 ### « Au cas où », langue du droit : qualora, in caso di
 **Qualora** est le mot soutenu pour « au cas où » ; il est suivi du **subjonctif**. Devant un nom, on dit **in caso di**.
 T| qualora + subjonctif présent | qualora il testimone **manchi** | au cas où le témoin manquerait

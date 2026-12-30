@@ -1,3 +1,4 @@
+
 ##
 l'assunzione | l'embauche
 Festeggia la sua *assunzione* con tutto il palazzo. | Il fête son *embauche* avec tout l'immeuble.
@@ -14,7 +15,7 @@ Il direttore *ha fatto la gavetta* come lavapiatti. | Le directeur *a commencé 
 la busta paga | la fiche de paie
 La sua *busta paga* sta tutta su un francobollo. | Sa *fiche de paie* tient tout entière sur un timbre.
 subentrare a | remplacer, succéder à
-Mia sorella *subentra a* un collega che va in pensione. | Ma sœur *succède à* un collègue qui part à la retraite.
+Mia sorella *subentra a~succede a* un collega che va in pensione. | Ma sœur *succède à* un collègue qui part à la retraite.
 la manodopera | la main-d'œuvre
 Alla raccolta delle olive manca *manodopera*. | Pour la récolte des olives, il manque de la *main-d'œuvre*.
 essere sovraqualificato | être surqualifié
@@ -51,11 +52,11 @@ La *produttività* cala quando il gatto si siede sulla tastiera. | La *productiv
 staccare | décrocher, déconnecter (du travail)
 Non riesce a *staccare* nemmeno in spiaggia. | Il n'arrive pas à *décrocher*, même à la plage.
 reperibile | joignable
-Dopo le sei non sono più *reperibile~raggiungibile*. | Après six heures, je ne suis plus *joignable*.
+Dopo le sei non sono più *reperibile~raggiungibile~rintracciabile*. | Après six heures, je ne suis plus *joignable*.
 la sfera privata | la sphère privée
 La *sfera privata~vita privata* comincia dietro quella porta. | La *sphère privée* commence derrière cette porte.
 l'isolamento | l'isolement
-Contro l'*isolamento~la solitudine* si è iscritta a un coro. | Contre l'*isolement*, elle s'est inscrite à une chorale.
+Contro l'*isolamento* si è iscritta a un coro. | Contre l'*isolement*, elle s'est inscrite à une chorale.
 il pendolare | le navetteur, celui qui fait la navette
 I *pendolari* conoscono ogni fessura di quel treno. | Ceux qui *font la navette* connaissent chaque fissure de ce train.
 ### « Sauf si » : a meno che non
@@ -166,7 +167,7 @@ Sono così *sovraccarica~oberata* che pranzo alle cinque. | Je suis tellement *s
 crollare | s'effondrer
 Venerdì sera *crolla* sul divano, con le scarpe. | Le vendredi soir, il *s'effondre* sur le canapé, avec ses chaussures.
 sfinito | épuisé
-Torna a casa *sfinita~esausta~stremata* e dorme in piedi. | Elle rentre chez elle *épuisée* et dort debout.
+Torna a casa *sfinita~esausta~stremata~spossata* e dorme in piedi. | Elle rentre chez elle *épuisée* et dort debout.
 l'insonnia | l'insomnie
 Per l'*insonnia* legge il regolamento del condominio. | Contre l'*insomnie*, il lit le règlement de copropriété.
 tirare il fiato | souffler, reprendre haleine

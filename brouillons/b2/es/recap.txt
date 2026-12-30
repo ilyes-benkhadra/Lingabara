@@ -424,7 +424,7 @@ R **Tal y como** + indicatif : exactement comme. > Lo escribí tal y como lo so�
 T
 R Goût, odeur, impression : **saber a**, **oler a**, **sonar a** + nom sans article. > La guitarra huele a tabaco.
 R **Me suena** : ça me dit quelque chose. > Esa canción me suena.
-R **Oler** prend un **h** devant **ue** : **huele**, mais **olía**. > En la cocina olía a gas. = Ça sentait le gaz dans la cuisine.
+R **Oler** prend un **h** devant **ue** : **huele**, mais **olía**. > En la cocina olía a gas.
 ## u18l4
 T
 R **Dar a entender que** + indicatif : laisser entendre. > La letra da a entender que se conocían.

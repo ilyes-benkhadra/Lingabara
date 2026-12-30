@@ -1,3 +1,4 @@
+
 ##
 la cadenza | l'accent, l'intonation régionale
 Ha una leggera *cadenza* veneta quando si arrabbia. | Il a un léger *accent* vénitien quand il se fâche.
@@ -88,7 +89,6 @@ il prestito linguistico | l'emprunt (mot venu d'une autre langue)
 «Computer» è un *prestito linguistico~prestito~forestierismo*. | « Computer » est un *emprunt*.
 il dialetto | le dialecte
 Mia nonna sogna in *dialetto*. | Ma grand-mère rêve en *dialecte*.
-O Mia nonna in dialetto sogna.
 equivalente | équivalent
 «Magari» non ha un *equivalente~corrispondente* in francese. | « Magari » n'a pas d'*équivalent* en français.
 la focaccia | la fougasse, la focaccia
@@ -115,25 +115,25 @@ Q Ha un ___ senso dell'umorismo. [buono] = Il a un bon sens de l'humour. > buon 
 Q Ti faccio un ___ sconto. [« bon »] = Je te fais une bonne remise. > buono / buon / buona
 Q La festa di ___ Giuseppe è a marzo. [santo] = La fête de saint Joseph est en mars. > san / santo / santa
 Q C'era un ___ silenzio. [grande, forme courte] = Il y avait un grand silence. > gran / grandi / granda
-Q È un ___ uomo, ma si vede troppo. [bello] = C'est un bel homme, mais il le sait trop. > bell' / bel / bello
+Q È un ___ uomo, ma lo sa troppo bene. [bello] = C'est un bel homme, mais il le sait trop bien. > bell' / bel / bello
 Q Che ___ occhi ha quel gatto! [bello] = Quels beaux yeux a ce chat ! > begli / bei / belli
 ##
 il gergo | le jargon, l'argot
 Nel *gergo* dei medici, il raffreddore ha un nome terribile. | Dans le *jargon* des médecins, le rhume a un nom terrible.
 figo | cool, génial (familier)
-«Che *figo~forte*!», ha detto mio nonno al museo. | « Trop *cool* ! », a dit mon grand-père au musée.
+«Che *figo~forte~fico*!», ha detto mio nonno al museo. | « Trop *cool* ! », a dit mon grand-père au musée.
 sfigato | malchanceux, loser (familier)
 Povero Gino, è proprio *sfigato~sfortunato*. | Pauvre Gino, il est vraiment *malchanceux*.
 sgamare | griller, prendre sur le fait (familier)
 Mia madre mi ha *sgamato~beccato* alle tre di notte. | Ma mère m'a *grillé* à trois heures du matin.
 i soldi spicci | la petite monnaie
-Pago con i *soldi spicci~spiccioli*, abbia pazienza. | Je paie avec la *petite monnaie*, soyez patient.
+Pago con i *soldi spicci*, abbia pazienza. | Je paie avec la *petite monnaie*, soyez patient.
 bigiare~marinare la scuola | sécher les cours
 A quindici anni *bigiava~marinava la scuola* per pescare. | À quinze ans, il *séchait les cours* pour pêcher.
 scocciare | embêter, casser les pieds
 Smettila di *scocciare~rompere~dare fastidio*! | Arrête d'*embêter* le monde !
 un sacco di | un tas de
-C'era *un sacco di~un mucchio di* gente. | Il y avait *un tas de* gens.
+C'era *un sacco di~un mucchio di~un casino di~una marea di* gente. | Il y avait *un tas de* gens.
 fregarsene | s'en ficher
 Il gatto *se ne frega~se ne infischia* delle regole. | Le chat *se fiche* des règles.
 la parolaccia | le gros mot

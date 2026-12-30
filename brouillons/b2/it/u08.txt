@@ -1,3 +1,4 @@
+
 ##
 l'editoriale | l'éditorial
 L'*editoriale* di oggi critica tutti, giornale compreso. | L'*éditorial* d'aujourd'hui critique tout le monde, y compris le journal.
@@ -19,6 +20,7 @@ circoscrivere | délimiter, circonscrire
 *Circoscrivi~Delimita~Restringi* il tema: «la vita» è troppo. | *Délimite* le sujet : « la vie », c'est trop.
 l'imprudenza | l'imprudence
 Scrivere di calcio qui è un'*imprudenza*. | Écrire sur le football ici, c'est une *imprudence*.
+O Scrivere qui di calcio è un'imprudenza.
 ### Mettre un nom à la place d'un verbe
 Dans un article, on condense souvent une phrase en transformant le verbe en **nom**, suivi de **di**.
 T| chiudere → la chiusura | **la chiusura** del teatro | la fermeture du théâtre
@@ -45,7 +47,7 @@ L'*occhiello* spiega ciò che il titolo nasconde. | Le *surtitre* explique ce qu
 a caratteri cubitali | en caractères énormes
 Il nome del pasticciere era scritto *a caratteri cubitali*. | Le nom du pâtissier était écrit *en caractères énormes*.
 sensazionalistico | à sensation, sensationnaliste
-È un giornale *sensazionalistico~scandalistico*, ma le ricette sono buone. | C'est un journal *à sensation*, mais les recettes sont bonnes.
+È un giornale *sensazionalistico~scandalistico~sensazionalista*, ma le ricette sono buone. | C'est un journal *à sensation*, mais les recettes sont bonnes.
 la parola chiave | le mot-clé
 La *parola chiave* del testo è «forse». | Le *mot-clé* du texte est « peut-être ».
 acchiappaclic | racoleur, « piège à clics »
@@ -78,7 +80,7 @@ Q Ti rendi conto di ___ sia ridicolo? [« combien »] = Tu te rends compte à qu
 Q Mi chiedevo chi ___ quella signora. [essere, subjonctif imparfait] = Je me demandais qui était cette dame. > fosse / sia / sarà
 ##
 avvalorare | étayer, appuyer
-Tre studi *avvalorano~confermano~rafforzano* questa ipotesi. | Trois études *étayent* cette hypothèse.
+Tre studi *avvalorano~confermano~rafforzano~avallano* questa ipotesi. | Trois études *étayent* cette hypothèse.
 a riprova di | comme preuve de
 Mostra le mani, *a riprova del* suo lavoro. | Il montre ses mains, *comme preuve de* son travail.
 schiacciante | accablant, écrasant

@@ -1,3 +1,4 @@
+
 ##
 la penombra | la pénombre
 Nella *penombra* ha salutato l'attaccapanni. | Dans la *pénombre*, il a salué le portemanteau.
@@ -12,7 +13,7 @@ Una *sagoma* enorme attraversa il corridoio: è la zia. | Une *silhouette* énor
 trattenere il respiro | retenir sa respiration
 *Trattiene il respiro~Trattiene il fiato* e apre la porta. | Il *retient sa respiration* et ouvre la porte.
 in punta di piedi | sur la pointe des pieds
-È rientrato *in punta di piedi* alle quattro. | Il est rentré *sur la pointe des pieds* à quatre heures.
+È rientrato *in punta di piedi~in punta dei piedi* alle quattro. | Il est rentré *sur la pointe des pieds* à quatre heures.
 l'ululato | le hurlement (d'un loup, du vent)
 L'*ululato* era la sveglia di mio cugino. | Le *hurlement* était le réveil de mon cousin.
 sinistro | sinistre, inquiétant
@@ -188,6 +189,7 @@ T| nouvelle non confirmée | Il conte **sarebbe fuggito**. | le comte se serait 
 ! En français, le futur dans le passé se dit au conditionnel **présent** (« qu'il reviendrait ») ; en italien, au conditionnel **passé**.
 E Al tuo posto *avrei chiamato* la polizia. = À ta place, j'aurais appelé la police.
 E Disse che *sarebbe tornato* il giorno dopo. = Il dit qu'il reviendrait le lendemain.
+O Disse che il giorno dopo sarebbe tornato.
 E *Avremmo dovuto* guardare sotto il tappeto. = Nous aurions dû regarder sous le tapis.
 Q Nessuno immaginava che cosa ___ successo. [essere, conditionnel] = Personne n'imaginait ce qui se passerait. > sarebbe / sarà / fosse
 Q Io non ___ aperto quella porta. [avere, conditionnel] = Moi, je n'aurais pas ouvert cette porte. > avrei / avessi / avrò

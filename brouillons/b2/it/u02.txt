@@ -1,3 +1,4 @@
+
 ##
 l'ambivalenza | l'ambivalence
 Capisco l'*ambivalenza* dei tuoi sentimenti per il lunedì. | Je comprends l'*ambivalence* de tes sentiments pour le lundi.
@@ -35,7 +36,7 @@ Q Non è pigro, è più che ___ distratto. = Il n'est pas paresseux, il est surt
 Q ___ che arrabbiata, la direi delusa. = Je la dirais déçue plutôt que fâchée. > Più / Piuttosto / Meglio
 Q È un libro ___ lungo, ma si legge bene. [« assez »] = C'est un livre assez long, mais il se lit bien. > piuttosto~abbastanza / soprattutto / tuttavia
 Q È ___ una scusa che una ragione. = C'est plus une excuse qu'une raison. > più / tanto / così
-Q In ___ modo ce la faremo. [« d'une manière ou d'une autre »] = Nous y arriverons d'une manière ou d'une autre. > qualche~un / certo / alcun
+Q In ___ modo ce la faremo. [« d'une manière ou d'une autre »] = Nous y arriverons d'une manière ou d'une autre. > qualche / certo / alcun
 Q Più che un ristorante, lo ___ una mensa. [definire, io, conditionnel présent] = Je le définirais comme une cantine plutôt que comme un restaurant. > definirei / definirebbe / definissi
 ##
 la probabilità | la probabilité
@@ -43,7 +44,7 @@ Le *probabilità* di vincere alla lotteria sono minime. | Les *probabilités* de
 presumere | présumer
 *Presumo~Suppongo~Immagino* che il cane sia suo, signora. | Je *présume* que le chien est à vous, madame.
 azzardare | hasarder, risquer
-Nessuno ha *azzardato* una previsione. | Personne n'a *hasardé* de prévision.
+Nessuno ha *azzardato~arrischiato* una previsione. | Personne n'a *hasardé* de prévision.
 a occhio e croce | à vue de nez
 *A occhio e croce*, ci vorranno tre ore. | *À vue de nez*, il faudra trois heures.
 plausibile | plausible
@@ -84,7 +85,7 @@ Bisogna *dare atto a* Carla di aver trovato la soluzione. | Il faut *reconnaîtr
 fondato | fondé
 I tuoi dubbi sono *fondati*: manca un pilota. | Tes doutes sont *fondés* : il manque un pilote.
 legittimo | légitime
-È una domanda *legittima*, ma non è il momento. | C'est une question *légitime*, mais ce n'est pas le moment.
+È una domanda *legittima~lecita*, ma non è il momento. | C'est une question *légitime*, mais ce n'est pas le moment.
 a onor del vero | à vrai dire
 *A onor del vero~A dire il vero~A dir la verità*, la cena non era male. | *À vrai dire*, le dîner n'était pas mauvais.
 beninteso | bien entendu

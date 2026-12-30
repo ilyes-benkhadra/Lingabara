@@ -1,3 +1,4 @@
+
 ##
 il cervello | le cerveau
 Il *cervello* pesa circa un chilo e quattrocento grammi. | Le *cerveau* pèse environ un kilo quatre cents.
@@ -72,7 +73,7 @@ E *L'esplorazione* di Marte è appena cominciata. = L'exploration de Mars vient 
 E *Il funzionamento* del razzo è un segreto. = Le fonctionnement de la fusée est un secret.
 E *Le due pianiste* odiano lo stesso pianoforte. = Les deux pianistes [femmes] détestent le même piano.
 Q L'___ del pianeta richiederà anni. [osservare] = L'observation de la planète demandera des années. > osservazione / osservamento / osservata
-Q Il ___ del ghiaccio è rapido. [spostare] = Le déplacement de la glace est rapide. > spostamento / spostazione / spostato
+Q Lo ___ del ghiaccio è rapido. [spostare] = Le déplacement de la glace est rapide. > spostamento / spostazione / spostato
 Q Suo figlio fa il ___. [piano] = Son fils est pianiste. > pianista / pianisto / piano
 Q L'___ ha salvato la squadra. [ottimista] = L'optimisme a sauvé l'équipe. > ottimismo / ottimisto / ottimista
 Q La ___ del satellite è costata molto. [costruire] = La construction du satellite a coûté cher. > costruzione / costruimento / costruito
@@ -172,7 +173,7 @@ Senza il *consenso* del paziente non si fa niente. | Sans le *consentement* du p
 la sperimentazione sugli animali | l'expérimentation animale
 Molti rifiutano la *sperimentazione sugli animali~sperimentazione animale*. | Beaucoup refusent l'*expérimentation animale*.
 lecito | licite, permis
-Fino a che punto è *lecito~permesso~ammissibile* modificare un gene? | Jusqu'à quel point est-il *permis* de modifier un gène ?
+Fino a che punto è *lecito~permesso~ammissibile~legittimo* modificare un gene? | Jusqu'à quel point est-il *permis* de modifier un gène ?
 la cavia | le cobaye
 Mia sorella fa da *cavia* per le mie torte. | Ma sœur sert de *cobaye* pour mes gâteaux.
 immorale | immoral

@@ -1,3 +1,4 @@
+
 ##
 il reportage | le reportage
 Ha girato un *reportage* sui pescatori di notte. | Il a tourné un *reportage* sur les pêcheurs de nuit.
@@ -52,7 +53,7 @@ di prima mano | de première main
 Sono informazioni *di prima mano*: me le ha date il ladro. | Ce sont des informations *de première main* : c'est le voleur qui me les a données.
 fare il nome di | donner le nom de
 La testimone non ha voluto *fare il nome del* colpevole. | Le témoin n'a pas voulu *donner le nom du* coupable.
-accaduto | ce qui s'est passé
+l'accaduto | ce qui s'est passé
 Racconti l'*accaduto* con parole sue, signora. | Racontez *ce qui s'est passé* avec vos mots, madame.
 la voce tremante | la voix tremblante
 Ha risposto con *voce tremante*. | Il a répondu d'une *voix tremblante*.
@@ -79,7 +80,7 @@ Q «Venite», ci ___ la guida. [dire, passé simple] = « Venez », nous dit la 
 Q «E il conto?», ___ i camerieri. [chiedere, passé simple] = « Et l'addition ? », demandèrent les serveurs. > chiesero / chiese / chiedono
 ##
 la ripresa | la prise de vue
-Hanno fatto le *riprese~scene* all'alba, senza caffè. | Ils ont fait les *prises de vue* à l'aube, sans café.
+Hanno fatto le *riprese* all'alba, senza caffè. | Ils ont fait les *prises de vue* à l'aube, sans café.
 in primo piano | au premier plan
 *In primo piano*, un bambino mangia un'arancia. | *Au premier plan*, un enfant mange une orange.
 la telecamera | la caméra

@@ -1,3 +1,4 @@
+
 ##
 la clausola vessatoria | la clause abusive
 Il contratto contiene una *clausola vessatoria~clausola abusiva*. | Le contrat contient une *clause abusive*.
@@ -17,7 +18,7 @@ la lente d'ingrandimento | la loupe
 Firma i contratti con la *lente d'ingrandimento~lente*. | Il signe les contrats avec une *loupe*.
 O Firma con la lente d'ingrandimento i contratti.
 sottoscrivere | signer, souscrire
-Ha *sottoscritto~firmato* un'assicurazione per il suo pappagallo. | Il a *souscrit* une assurance pour son perroquet.
+Ha *sottoscritto~firmato~stipulato* un'assicurazione per il suo pappagallo. | Il a *souscrit* une assurance pour son perroquet.
 il cavillo | l'argutie, le détail juridique
 Si attacca a un *cavillo* per non pagare. | Il s'accroche à une *argutie* pour ne pas payer.
 ### Quoi qu'il arrive : qualsiasi cosa succeda, comunque sia
@@ -26,7 +27,7 @@ T| qualsiasi cosa + subj. | qualsiasi cosa **succeda** | quoi qu'il arrive
 T| comunque + subj. | comunque **vada** | quelle que soit l'issue
 T| quale che + subj. | quale che **sia** il motivo | quel que soit le motif
 T| per quanto + subj. | per quanto **ne sappia** | autant que je sache
-! **Comunque** suivi d'une virgule ou en début de phrase veut dire « de toute façon » et garde l'indicatif.
+! Suivi d'une virgule, **comunque** veut dire « de toute façon » et le verbe reste à l'indicatif.
 E *Comunque vada*, noi non firmiamo. = Quelle que soit l'issue, nous ne signons pas.
 E *Qualsiasi cosa dicano*, legga tutto. = Quoi qu'ils disent, lisez tout.
 E *Quale che sia* il prezzo, voglio una ricevuta. = Quel que soit le prix, je veux un reçu.
@@ -48,7 +49,7 @@ il vizio di fabbricazione | le défaut de fabrication
 l'usura | l'usure
 La garanzia non copre l'*usura* normale. | La garantie ne couvre pas l'*usure* normale.
 comprovare | attester, prouver
-Uno scontrino *comprova~dimostra~attesta* la data. | Un ticket *atteste* la date.
+Uno scontrino *comprova~dimostra~attesta~conferma~certifica* la data. | Un ticket *atteste* la date.
 gratuitamente | gratuitement
 Devono ripararlo *gratuitamente~gratis~senza spese*. | Ils doivent le réparer *gratuitement*.
 il danno | le dégât, le dommage
@@ -97,7 +98,7 @@ La nuova *norma* vieta i coltelli rosa per bambini. | La nouvelle *norme* interd
 l'etichetta | l'étiquette
 L'*etichetta* dice «non mangiare»: era necessario. | L'*étiquette* dit « ne pas manger » : c'était nécessaire.
 maneggiare | manipuler
-È un prodotto da *maneggiare* con cautela. | C'est un produit à *manipuler* avec précaution.
+È un prodotto da *maneggiare~manipolare* con cautela. | C'est un produit à *manipuler* avec précaution.
 ### Condenser au passé : pagato il conto, una volta aperto
 Le participe passé employé seul, sans auxiliaire, remplace une phrase entière : « une fois… ». Il s'accorde avec le nom qui le suit.
 T| participe + nom | **Finita la cena**, uscì. | le dîner fini, il sortit
@@ -120,7 +121,7 @@ Q ___ il problema, tutti si sono abbracciati. [risolvere] = Le problème résolu
 la mediazione | la médiation
 La *mediazione* costa meno di un processo. | La *médiation* coûte moins cher qu'un procès.
 neutrale | neutre
-Il mediatore resta *neutrale*, anche davanti ai pasticcini. | Le médiateur reste *neutre*, même devant les petits gâteaux.
+Il mediatore resta *neutrale~neutro*, anche davanti ai pasticcini. | Le médiateur reste *neutre*, même devant les petits gâteaux.
 le parti | les parties (d'un litige)
 Le *parti* si siedono ai due lati del tavolo. | Les *parties* s'assoient des deux côtés de la table.
 in via amichevole | à l'amiable
@@ -132,7 +133,7 @@ La mediazione garantisce la *riservatezza*. | La médiation garantit la *confide
 esporre | exposer
 Ognuno *espone~presenta* i fatti con calma, più o meno. | Chacun *expose* les faits calmement, plus ou moins.
 infruttuoso | infructueux
-Il primo incontro è stato *infruttuoso~inutile*. | La première rencontre a été *infructueuse*.
+Il primo incontro è stato *infruttuoso~inutile~inconcludente*. | La première rencontre a été *infructueuse*.
 intentare causa a | intenter un procès à
 Voleva *intentare causa~fare causa* al pasticciere per una ciliegina. | Il voulait *intenter un procès* au pâtissier pour une cerise.
 la proposta conciliativa | la proposition de conciliation
@@ -157,7 +158,7 @@ Q La mediazione? ___ ricorriamo volentieri. = La médiation ? Nous y avons volon
 Q Conosci quell'avvocata? Mi sono rivolto ___. = Tu connais cette avocate ? Je me suis adressé à elle. > a lei / ci / la
 ##
 l'azione collettiva | l'action collective
-In tremila hanno firmato l'*azione collettiva~class action*. | Ils sont trois mille à avoir signé l'*action collective*.
+In tremila hanno firmato l'*azione collettiva*. | Ils sont trois mille à avoir signé l'*action collective*.
 la petizione | la pétition
 La *petizione* contro il gallo ha due firme. | La *pétition* contre le coq a deux signatures.
 aderire a | adhérer à

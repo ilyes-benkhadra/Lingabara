@@ -1,3 +1,4 @@
+
 ##
 lo slogan | le slogan
 Lo *slogan* è così brutto che nessuno lo dimentica. | Le *slogan* est si mauvais que personne ne l'oublie.
@@ -68,7 +69,6 @@ T| quelli che, langue courante | quelli che **viaggiano** | ceux qui voyagent
 ! **Rivolto** s'accorde : « una campagna rivolt**a** ai giovani ».
 E Lo spot è *rivolto a coloro che* dormono poco. = Le spot s'adresse à ceux qui dorment peu.
 E *Chi* compra oggi paga la metà. = Celui qui achète aujourd'hui paie la moitié.
-O Chi compra paga la metà oggi.
 E È una rivista *rivolta agli* insegnanti. = C'est une revue destinée aux enseignants.
 Q La campagna è ___ ai giovani. [rivolgere] = La campagne s'adresse aux jeunes. > rivolta / rivolto / rivolgendo
 Q Coloro ___ hanno un cane capiranno. = Ceux qui ont un chien comprendront. > che / chi / i quali

@@ -1,5 +1,6 @@
+
 ##
-fare cilecca | avoir des ratés, tomber en rade
+fare cilecca | tomber en rade, rater son coup
 Lo scooter *fa cilecca* solo quando piove. | Le scooter ne *tombe en rade* que quand il pleut.
 O Lo scooter solo quando piove fa cilecca.
 surriscaldarsi | surchauffer
@@ -57,7 +58,7 @@ Il tecnico *procede per esclusione~va per esclusione*. | Le technicien *procède
 l'allacciamento | le branchement, le raccordement
 L'*allacciamento* alla rete costa più della lavatrice. | Le *raccordement* au réseau coûte plus cher que le lave-linge.
 otturato | bouché
-Il lavandino è *otturato~intasato*: c'era un calzino. | L'évier est *bouché* : il y avait une chaussette.
+Il lavandino è *otturato~intasato~ostruito*: c'era un calzino. | L'évier est *bouché* : il y avait une chaussette.
 il componente | le composant, la pièce
 Manca un *componente~pezzo*, il più piccolo, naturalmente. | Il manque un *composant*, le plus petit, naturellement.
 la fuga di gas | la fuite de gaz
@@ -101,11 +102,11 @@ aggiornato | à jour
 Il programma non è *aggiornato* dal 2015. | Le programme n'est pas *à jour* depuis 2015.
 O Il programma dal 2015 non è aggiornato.
 l'inconveniente | le contretemps, l'inconvénient
-Abbiamo risolto l'*inconveniente~problema* in cinque minuti. | Nous avons résolu le *contretemps* en cinq minutes.
+Abbiamo risolto l'*inconveniente~intoppo* in cinque minuti. | Nous avons résolu le *contretemps* en cinq minutes.
 O Abbiamo risolto in cinque minuti l'inconveniente.
 ### Guider quelqu'un avec Lei : lo spenga, non lo tocchi
 Pour guider poliment une personne, on emploie le **subjonctif présent** ; les pronoms se placent **devant** le verbe.
-T| verbes en -are | spegnere → **spenga**, staccare → **stacchi**, premere → **prema** | éteignez, débranchez, appuyez
+T| impératif avec Lei | spegnere → **spenga**, staccare → **stacchi**, premere → **prema** | éteignez, débranchez, appuyez
 T| avec un pronom | **Lo** spenga. **Me lo** legga. | éteignez-le, lisez-le-moi
 T| forme négative | Non **lo** tocchi. | n'y touchez pas
 T| verbes réfléchis | **Si** sieda. | asseyez-vous
@@ -128,14 +129,12 @@ la caldaia | la chaudière
 La *caldaia* si rompe sempre a gennaio. | La *chaudière* tombe toujours en panne en janvier.
 O La caldaia si rompe a gennaio sempre.
 O La caldaia a gennaio si rompe sempre.
-O La caldaia sempre si rompe a gennaio.
-O La caldaia sempre a gennaio si rompe.
 il collaudo | le test, l'essai (d'une machine)
 Al *collaudo*, il robot ha salutato e poi è caduto. | Au moment des *essais*, le robot a salué puis il est tombé.
 di scorta | de secours, de rechange
 Tiene un ombrello *di scorta* anche in ufficio. | Il garde un parapluie *de rechange* même au bureau.
 la copia di sicurezza | la copie de sauvegarde
-Fai una *copia di sicurezza~copia di riserva*, un giorno mi ringrazierai. | Fais une *copie de sauvegarde*, un jour tu me remercieras.
+Fai una *copia di sicurezza~copia di riserva~copia di backup*, un giorno mi ringrazierai. | Fais une *copie de sauvegarde*, un jour tu me remercieras.
 lubrificare | graisser, lubrifier
 Bisogna *lubrificare~oliare* la catena della bici. | Il faut *graisser* la chaîne du vélo.
 la polvere | la poussière
@@ -181,7 +180,6 @@ Ho montato la mensola *capovolta~al contrario~sottosopra*. | J'ai monté l'étag
 O Ho montato capovolta la mensola.
 il bullone | le boulon
 Alla fine avanza sempre un *bullone*. | À la fin, il reste toujours un *boulon*.
-O Alla fine sempre avanza un bullone.
 la chiave inglese | la clé à molette
 Cerca la *chiave inglese* da quarant'anni. | Il cherche la *clé à molette* depuis quarante ans.
 O Cerca da quarant'anni la chiave inglese.

@@ -82,7 +82,7 @@ Q Peut-être ___-tu raison. [avoir, present] = Perhaps you are right. > as / a /
 Q Il est ___ qu'il viendra. [« certain », sûr] = It's certain that he'll come. > sûr~certain / sûre / sûrement
 ##
 admettre[admis] | to admit, to accept
-J'*admets~avoue~reconnais*, à regret, que ton gâteau est meilleur. | I *admit*, reluctantly, that your cake is better.
+J'*admets~avoue*, à regret, que ton gâteau est meilleur. | I *admit*, reluctantly, that your cake is better.
 donner raison (à)[donné raison] | to agree (with), to prove right
 La pluie a *donné raison* à ma grand-mère et à son parapluie. | The rain *proved* my grandmother and her umbrella *right*.
 le mérite[les mérites] | the merit
