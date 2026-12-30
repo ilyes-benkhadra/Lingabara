@@ -4,8 +4,7 @@ Launch app "app.lingabara.mobile"... COMPLETED
 Assert that id: suite is visible... COMPLETED
 Tap on id: essai-u01l3... COMPLETED
 Assert that id: grammaire-A1.u01l3 is visible... COMPLETED
-Wait for animation to end within 2000 ms...WARNING: GL pipe is running in software mode (Renderer ID=0x1020400)
- COMPLETED
+Wait for animation to end within 2000 ms... COMPLETED
 Take screenshot ar-grammaire-u01l3... COMPLETED
 Tap on id: quitter-grammaire... COMPLETED
 Assert that id: suite is visible... COMPLETED

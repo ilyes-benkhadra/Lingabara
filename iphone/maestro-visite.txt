@@ -17,11 +17,11 @@ Tap on id: su... COMPLETED
 Launch app "app.lingabara.mobile"... COMPLETED
 Assert that id: suite is visible... COMPLETED
 Tap on ".*Conseils.*"... COMPLETED
-Wait for animation to end within 2000 ms... COMPLETED
-Take screenshot visite-4-conseils... COMPLETED
-Tap on ".*Amis.*"... COMPLETED
 Wait for animation to end within 2000 ms...WARNING: GL pipe is running in software mode (Renderer ID=0x1020400)
  COMPLETED
+Take screenshot visite-4-conseils... COMPLETED
+Tap on ".*Amis.*"... COMPLETED
+Wait for animation to end within 2000 ms... COMPLETED
 Take screenshot visite-5-amis... COMPLETED
 Tap on ".*Profil.*"... COMPLETED
 Wait for animation to end within 2000 ms... COMPLETED
