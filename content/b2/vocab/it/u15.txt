@@ -26,13 +26,13 @@ autodidatta | autodidacte
 sperimentare | expérimenter
 A scuola *sperimentano~provano* lezioni sotto gli alberi. | À l'école, on *expérimente* des cours sous les arbres.
 il metodo di studio | la méthode de travail
-Il suo *metodo di studio* prevede molti biscotti. | Sa *méthode de travail* prévoit beaucoup de biscuits.
+Il suo *metodo di studio~metodo di lavoro* prevede molti biscotti. | Sa *méthode de travail* prévoit beaucoup de biscuits.
 interattivo | interactif
 La lavagna *interattiva* funziona solo con le mani calde. | Le tableau *interactif* ne marche qu'avec les mains chaudes.
 stimolante | stimulant
 Trova la chimica più *stimolante* del caffè. | Elle trouve la chimie plus *stimulante* que le café.
 per tentativi | par essais et erreurs
-Ho imparato a cucinare *per tentativi*, e per incendi. | J'ai appris à cuisiner *par essais et erreurs*, et par incendies.
+Ho imparato a cucinare *per tentativi~per tentativi ed errori~per prove ed errori*, e per incendi. | J'ai appris à cuisiner *par essais et erreurs*, et par incendies.
 l'apprendimento | l'apprentissage
 L'*apprendimento* continua anche dopo la campanella. | L'*apprentissage* continue même après la sonnerie.
 la didattica a distanza | l'enseignement à distance
@@ -72,11 +72,11 @@ In *facoltà* il bar è l'aula più frequentata. | À la *faculté*, le bar est 
 la dispensa | le polycopié
 La *dispensa* di diritto pesa più di me. | Le *polycopié* de droit pèse plus que moi.
 fuori sede | qui étudie loin de chez soi
-Uno studente *fuori sede* vive di pasta e tonno. | Un étudiant *loin de chez lui* vit de pâtes et de thon.
+Uno studente *fuori sede~fuorisede~=fuorisede* vive di pasta e tonno. | Un étudiant *loin de chez lui* vit de pâtes et de thon.
 dare un esame | passer un examen
 Ha *dato l'esame~sostenuto l'esame* con la giacca del padre. | Il a *passé l'examen* avec la veste de son père.
 la sessione d'esami | la session d'examens
-Durante la *sessione d'esami* la casa è pulitissima. | Pendant la *session d'examens*, la maison est très propre.
+Durante la *sessione d'esami~sessione di esami~sessione d'esame* la casa è pulitissima. | Pendant la *session d'examens*, la maison est très propre.
 la mensa | la cantine, le restaurant universitaire
 In *mensa* il pesce ha forma quadrata. | À la *cantine*, le poisson est de forme carrée.
 la tesi di laurea | le mémoire de fin d'études
@@ -85,7 +85,7 @@ laurearsi con lode | obtenir son diplôme avec les félicitations
 Si è *laureata con lode* e ha dormito tre giorni. | Elle a *obtenu son diplôme avec les félicitations* et a dormi trois jours.
 ## Apprendre toute la vie | Lifelong learning
 la formazione continua | la formation continue
-La *formazione continua* comincia dopo la laurea. | La *formation continue* commence après le diplôme.
+La *formazione continua~formazione permanente* comincia dopo la laurea. | La *formation continue* commence après le diplôme.
 mantenere la mente attiva | garder l'esprit actif
 I cruciverba aiutano a *mantenere la mente attiva~mantenere attiva la mente*. | Les mots croisés aident à *garder l'esprit actif*.
 rimettersi in gioco | se remettre en question, se lancer à nouveau
@@ -103,4 +103,4 @@ I viaggi arricchiscono il *bagaglio culturale*. | Les voyages enrichissent le *b
 apprendere | apprendre
 Si può *apprendere~imparare* anche da un bambino di sei anni. | On peut *apprendre* même d'un enfant de six ans.
 tenersi al passo | se tenir à jour, suivre le rythme
-Mia nonna *si tiene al passo* con i videogiochi. | Ma grand-mère *se tient à jour* en matière de jeux vidéo.
+Mia nonna *si tiene al passo~si tiene aggiornata* con i videogiochi. | Ma grand-mère *se tient à jour* en matière de jeux vidéo.

@@ -9,7 +9,7 @@ Zwischen Foto und Pizza besteht eine *Diskrepanz~Kluft*. | Il y a un *décalage*
 abweichen von[weicht ab, wich ab, ist abgewichen] | s'écarter de, différer de
 Seine Version ist von der Wahrheit leicht *abgewichen*. | Sa version *s'est* légèrement *écartée* de la vérité.
 die Kernaussage[die Kernaussagen] | l'idée essentielle
-Die *Kernaussage* seines Vortrags war: Mittagspause. | L'*idée essentielle* de son exposé était : pause déjeuner.
+Die *Kernaussage~Kernbotschaft~Kernthese* seines Vortrags war: Mittagspause. | L'*idée essentielle* de son exposé était : pause déjeuner.
 übereinstimmend | concordant, de manière concordante
 Drei Zeugen berichten *übereinstimmend* von einem fliegenden Schuh. | Trois témoins parlent *de manière concordante* d'une chaussure volante.
 die Gegenüberstellung[die Gegenüberstellungen] | la mise en parallèle, la confrontation
@@ -28,7 +28,7 @@ Er kam sofort zum *Wesentlichen~Wichtigsten*: dem Dessert. | Il en vint tout de 
 nebensächlich | secondaire, accessoire
 Ob der Hai Hunger hat, ist nicht *nebensächlich~unwichtig*. | Savoir si le requin a faim n'est pas *secondaire*.
 herausfiltern | extraire, filtrer
-Aus zwei Stunden Rede konnte ich einen Satz *herausfiltern*. | De deux heures de discours, j'ai pu *extraire* une phrase.
+Aus zwei Stunden Rede konnte ich einen Satz *herausfiltern~herausholen~herausziehen*. | De deux heures de discours, j'ai pu *extraire* une phrase.
 unterstreichen[unterstrich, hat unterstrichen] | souligner
 Er hat das ganze Buch *unterstrichen*, auch die Seitenzahlen. | Il a *souligné* tout le livre, même les numéros de page.
 die Spreu vom Weizen trennen | séparer le bon grain de l'ivraie
@@ -36,7 +36,7 @@ Beim Müsli will mein Sohn *die Spreu vom Weizen trennen*. | Dans le muesli, mon
 sich verzetteln | s'éparpiller, se disperser
 Mit zwölf Hobbys kann man sich leicht *verzetteln*. | Avec douze passe-temps, on peut facilement *s'éparpiller*.
 einordnen[ordnet ein, ordnete ein, hat eingeordnet] | classer, situer
-Den Pinguin hat er unter «Kellner» *eingeordnet*. | Il a *classé* le pingouin dans « serveurs ».
+Den Pinguin hat er unter «Kellner» *eingeordnet~einsortiert*. | Il a *classé* le pingouin dans « serveurs ».
 zusammentragen[trägt zusammen, trug zusammen, hat zusammengetragen] | rassembler, réunir
 Die Schüler haben Fakten und viele Krümel *zusammengetragen~zusammengestellt*. | Les élèves ont *rassemblé* des faits et beaucoup de miettes.
 verwerfen[verwirft, verwarf, hat verworfen] | écarter, rejeter (une idée)
@@ -64,7 +64,7 @@ untergliedern in | subdiviser en
 Den Vortrag habe ich in drei Pausen *untergliedert~unterteilt*. | J'ai *subdivisé* l'exposé en trois pauses.
 ## Rester neutre | Staying neutral
 wertfrei | sans jugement de valeur
-Bitte berichte *wertfrei* über meinen Tanz! | Parle de ma danse *sans jugement de valeur*, s'il te plaît !
+Bitte berichte *wertfrei~wertneutral* über meinen Tanz! | Parle de ma danse *sans jugement de valeur*, s'il te plaît !
 voreingenommen | plein de préjugés, de parti pris
 Ich bin nicht *voreingenommen~parteiisch*, mein Kind singt eben am besten. | Je ne suis pas *de parti pris*, c'est juste que mon enfant chante le mieux.
 die Wertung[die Wertungen] | le jugement, l'appréciation
@@ -74,7 +74,7 @@ Rein *subjektiv* betrachtet bin ich ein Genie. | D'un point de vue purement *sub
 Partei ergreifen für | prendre parti pour
 Im Streit um den Balkon wollte sie für keinen *Partei ergreifen*. | Dans la dispute au sujet du balcon, elle ne voulait *prendre parti* pour personne.
 sich zurücknehmen[nimmt sich zurück, nahm sich zurück, hat sich zurückgenommen] | se mettre en retrait
-Beim Buffet kann er sich leider nicht *zurücknehmen*. | Devant le buffet, il ne sait malheureusement pas *se mettre en retrait*.
+Beim Buffet kann er sich leider nicht *zurücknehmen~zurückhalten*. | Devant le buffet, il ne sait malheureusement pas *se mettre en retrait*.
 einfließen lassen | glisser, intégrer (discrètement)
 Sie wollte ihre Meinung nicht in den Text *einfließen lassen*. | Elle ne voulait pas *glisser* son opinion dans le texte.
 die Sachlichkeit | l'objectivité, le ton factuel
@@ -82,7 +82,7 @@ Mit großer *Sachlichkeit~Nüchternheit* beschrieb er den Brand seiner Hose. | A
 das Zünglein an der Waage | celui qui fait pencher la balance
 Bei zwei gegen zwei ist der Hund *das Zünglein an der Waage*. | À deux contre deux, le chien est *celui qui fait pencher la balance*.
 gleichermaßen | de la même façon, également
-Beide Suppen schmecken *gleichermaßen* nach Wasser. | Les deux soupes ont *de la même façon* un goût d'eau.
+Beide Suppen schmecken *gleichermaßen~gleicherweise* nach Wasser. | Les deux soupes ont *de la même façon* un goût d'eau.
 ## La synthèse finale | The final summary
 die Endfassung[die Endfassungen] | la version finale
 Die *Endfassung~Endversion* heißt jetzt «endgültig, neu, wirklich fertig». | La *version finale* s'appelle maintenant « définitif, nouveau, vraiment fini ».

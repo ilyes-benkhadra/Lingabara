@@ -1,7 +1,7 @@
 # Parler de migrations et d'identité | Talk about migration and identity
 ## Partir | Leaving
 the homeland[the homelands] | la patrie, le pays natal
-She keeps a jar of soil from her *homeland*. | Elle garde un bocal de terre de son *pays natal*.
+She keeps a jar of soil from her *homeland~home country*. | Elle garde un bocal de terre de son *pays natal*.
 the exile | l'exil
 In *exile*, he finally learnt to cook. | En *exil*, il a enfin appris à cuisiner.
 flee[fled, fled] | fuir
@@ -32,7 +32,7 @@ The real *culture shock* was dinner at six. | Le vrai *choc culturel*, c'était 
 unpack | déballer, défaire ses bagages
 It took her a year to *unpack*. | Il lui a fallu un an pour *défaire ses bagages*.
 unfamiliar | inconnu, peu familier
-Everything was *unfamiliar~strange~new*, even the pigeons. | Tout était *inconnu*, même les pigeons.
+Everything was *unfamiliar~strange~new~unknown*, even the pigeons. | Tout était *inconnu*, même les pigeons.
 the first impression[the first impressions] | la première impression
 My *first impression* of the city was horizontal rain. | Ma *première impression* de la ville : une pluie horizontale.
 settle in | s'installer, prendre ses marques
@@ -64,13 +64,13 @@ the stammer | le bégaiement
 His *stammer~stutter* disappears when he speaks Italian. | Son *bégaiement* disparaît quand il parle italien.
 ## Papiers et frontières | Papers and borders
 the residence permit[the residence permits] | le titre de séjour
-His *residence permit* has a photo of someone else. | Son *titre de séjour* porte la photo de quelqu'un d'autre.
+His *residence permit~residency permit* has a photo of someone else. | Son *titre de séjour* porte la photo de quelqu'un d'autre.
 the citizenship | la citoyenneté
 The *citizenship~nationality* test included a question about tea. | L'examen de *citoyenneté* comportait une question sur le thé.
 the asylum | l'asile (politique)
 They sought *asylum* in the smallest country in Europe. | Ils ont demandé l'*asile* dans le plus petit pays d'Europe.
 the customs officer[the customs officers] | le douanier
-The *customs officer* cried over my onions. | Le *douanier* a pleuré sur mes oignons.
+The *customs officer~customs official~customs agent* cried over my onions. | Le *douanier* a pleuré sur mes oignons.
 the embassy[the embassies] | l'ambassade
 The *embassy* opens one hour a week. | L'*ambassade* ouvre une heure par semaine.
 undocumented | sans papiers
@@ -93,7 +93,7 @@ After ten years, we've *put down roots* here. | Après dix ans, nous avons *pris
 the melting pot | le creuset, le brassage
 Our football team is a real *melting pot*. | Notre équipe de foot est un vrai *creuset*.
 the identity[the identities] | l'identité
-His *identity* card says Dutch; his cooking says Naples. | Sa carte d'*identité* dit néerlandais ; sa cuisine dit Naples.
+His *identity~ID* card says Dutch; his cooking says Naples. | Sa carte d'*identité* dit néerlandais ; sa cuisine dit Naples.
 blend in | se fondre dans le décor
 I tried to *blend in~fit in* and wore a kilt. | J'ai voulu me *fondre dans le décor* et j'ai mis un kilt.
 the childhood home[the childhood homes] | la maison d'enfance

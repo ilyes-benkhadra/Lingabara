@@ -1,15 +1,15 @@
 
 ##
 the hot topic[the hot topics] | le sujet brûlant
-The *hot topic~burning issue* at breakfast was who ate the last pancake. | Le *sujet brûlant* du petit-déjeuner était de savoir qui avait mangé la dernière crêpe.
+The *hot topic~burning issue~hot issue* at breakfast was who ate the last pancake. | Le *sujet brûlant* du petit-déjeuner était de savoir qui avait mangé la dernière crêpe.
 the controversy[the controversies] | la polémique
 Pineapple on pizza still causes *controversy*. | L'ananas sur la pizza fait encore *polémique*.
 spark | déclencher, provoquer
-One careless joke *sparked~triggered* a three-hour argument. | Une seule blague maladroite a *déclenché* une dispute de trois heures.
+One careless joke *sparked~triggered~started~set off* a three-hour argument. | Une seule blague maladroite a *déclenché* une dispute de trois heures.
 the outrage | l'indignation, le scandale
 There was *outrage~uproar* when the café stopped selling scones. | Ce fut l'*indignation* quand le café arrêta de vendre des scones.
 debatable | discutable
-Whether that's really art is *debatable~questionable~arguable*. | Que ce soit vraiment de l'art, c'est *discutable*.
+Whether that's really art is *debatable~questionable~arguable~disputable*. | Que ce soit vraiment de l'art, c'est *discutable*.
 O Whether that's art really is debatable.
 heated | animé, houleux
 They had a *heated* discussion about the thermostat. | Ils ont eu une discussion *animée* au sujet du thermostat.
@@ -18,7 +18,7 @@ Marmite is the most *divisive* food in Britain. | La Marmite est l'aliment qui *
 at stake | en jeu
 There's a lot *at stake*: the winner gets the sofa. | Il y a beaucoup *en jeu* : le gagnant a droit au canapé.
 tackle | s'attaquer à (un problème)
-Tonight we'll *tackle~address* a serious question: cats or dogs? | Ce soir, nous allons nous *attaquer* à une question sérieuse : chats ou chiens ?
+Tonight we'll *tackle~address~take on* a serious question: cats or dogs? | Ce soir, nous allons nous *attaquer* à une question sérieuse : chats ou chiens ?
 the elephant in the room | le sujet que tout le monde évite
 Nobody mentioned *the elephant in the room*: her new haircut. | Personne ne parla *du sujet que tout le monde évitait* : sa nouvelle coupe de cheveux.
 ### En ce qui concerne : as far as… is concerned, when it comes to
@@ -43,17 +43,17 @@ Q When it comes to ___ early, I need three alarms. [get up] = Quand il s'agit de
 take the floor[took the floor, taken the floor] | prendre la parole
 Grandma *took the floor* and nobody spoke for an hour. | Grand-mère *prit la parole* et personne ne parla pendant une heure.
 chime in | ajouter son mot, intervenir
-"Me too!" *chimed in* the parrot. | « Moi aussi ! » *ajouta* le perroquet.
+"Me too!" *chimed in~chipped in* the parrot. | « Moi aussi ! » *ajouta* le perroquet.
 butt in | s'immiscer, couper la parole
-Sorry to *butt in*, but your trousers are on fire. | Désolé de vous *couper la parole*, mais votre pantalon brûle.
+Sorry to *butt in~break in*, but your trousers are on fire. | Désolé de vous *couper la parole*, mais votre pantalon brûle.
 the chair[the chairs] | le président, la présidente (de séance)
-The *chair~chairperson* asked everyone to stop throwing biscuits. | *La présidente de séance* demanda à tous d'arrêter de lancer des biscuits.
+The *chair~chairperson~chairwoman* asked everyone to stop throwing biscuits. | *La présidente de séance* demanda à tous d'arrêter de lancer des biscuits.
 the panel[the panels] | le groupe d'invités, le jury
 There are four experts and a baker on the *panel*. | Il y a quatre experts et un boulanger dans le *groupe d'invités*.
 speak up[spoke up, spoken up] | parler plus fort
-Could you *speak up*? The fridge is louder than you. | Pourriez-vous *parler plus fort* ? Le frigo fait plus de bruit que vous.
+Could you *speak up~speak louder*? The fridge is louder than you. | Pourriez-vous *parler plus fort* ? Le frigo fait plus de bruit que vous.
 get a word in edgeways[got] | placer un mot
-With my three aunts, I can't *get a word in edgeways~get a word in*. | Avec mes trois tantes, je n'arrive pas à *placer un mot*.
+With my three aunts, I can't *get a word in edgeways~get a word in~get a word in edgewise*. | Avec mes trois tantes, je n'arrive pas à *placer un mot*.
 elaborate (on) | développer, donner des détails
 "It's complicated," he said, and refused to *elaborate*. | « C'est compliqué », dit-il, et il refusa de *développer*.
 outspoken | qui a son franc-parler
@@ -99,7 +99,7 @@ She *clings* to the idea that Monday is optional. | Elle *s'accroche* à l'idée
 budge | céder, bouger d'un pouce
 I offered him cake, but he wouldn't *budge~back down*. | Je lui ai offert du gâteau, mais il n'a pas voulu *céder*.
 reiterate | réitérer, répéter
-Let me *reiterate~repeat*: the lift is not a bedroom. | Je le *répète* : l'ascenseur n'est pas une chambre.
+Let me *reiterate~repeat~restate*: the lift is not a bedroom. | Je le *répète* : l'ascenseur n'est pas une chambre.
 ### Mettre en relief : what I mean is, what matters is
 On **détache** l'idée importante avec **what** + sujet + verbe + **is**.
 T| what I mean is (that) | **What I mean is** that we need time. | ce que je veux dire, c'est que
@@ -122,9 +122,9 @@ Q ___ I want is some peace and quiet. [« tout ce que »] = Tout ce que je veux,
 flawed | qui a des failles, bancal
 His theory is *flawed~faulty*, and so is his spelling. | Sa théorie *a des failles*, et son orthographe aussi.
 far-fetched | tiré par les cheveux
-His excuse about the crocodile was a bit *far-fetched~farfetched*. | Son excuse avec le crocodile était un peu *tirée par les cheveux*.
+His excuse about the crocodile was a bit *far-fetched~farfetched~=farfetched*. | Son excuse avec le crocodile était un peu *tirée par les cheveux*.
 hold water[held water] | tenir la route (argument)
-That argument doesn't *hold water*, and neither does my umbrella. | Cet argument ne *tient pas la route*, et mon parapluie prend l'eau.
+That argument doesn't *hold water~hold up*, and neither does my umbrella. | Cet argument ne *tient pas la route*, et mon parapluie prend l'eau.
 debunk | démystifier, réfuter (une idée reçue)
 Scientists have *debunked~disproved~dispelled* the myth about carrots and night vision. | Les scientifiques ont *démystifié* le mythe des carottes et de la vision nocturne.
 the fallacy[the fallacies] | l'idée fausse, le raisonnement faux

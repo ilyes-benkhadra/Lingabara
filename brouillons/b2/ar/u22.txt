@@ -3,7 +3,7 @@
 مَسْرَحُ الْجَرِيمَة | la scène du crime
 وَصَلَ الْمُحَقِّقُ إِلَى *مَسْرَحِ الْجَرِيمَةِ~مَكَانِ الْجَرِيمَةِ* فَوَجَدَ عُلْبَةَ بِسْكُوِيتٍ فَارِغَةً. | L'enquêteur est arrivé sur la *scène du crime* et y a trouvé une boîte de biscuits vide.
 آثَارُ الْأَقْدَام[أَثَرُ الْقَدَم] | les traces de pas
-قَادَتْنَا *آثَارُ الْأَقْدَامِ* إِلَى الثَّلَّاجَةِ ثُمَّ إِلَى سَرِيرِ جَدِّي. | Les *traces de pas* nous ont menés au réfrigérateur, puis au lit de mon grand-père.
+قَادَتْنَا *آثَارُ الْأَقْدَامِ~آثَارُ أَقْدَامٍ* إِلَى الثَّلَّاجَةِ ثُمَّ إِلَى سَرِيرِ جَدِّي. | Les *traces de pas* nous ont menés au réfrigérateur, puis au lit de mon grand-père.
 طَوَّقَ | encercler, boucler (un lieu)
 *طَوَّقَتِ~حَاصَرَتِ* الشُّرْطَةُ الْمَبْنَى وَطَلَبَتِ الْبِيتْزَا لِلْجَمِيعِ. | La police a *encerclé* le bâtiment et commandé des pizzas pour tout le monde.
 O طَوَّقَتِ الْمَبْنَى الشُّرْطَةُ وَطَلَبَتِ الْبِيتْزَا لِلْجَمِيعِ.
@@ -21,7 +21,7 @@ O طَوَّقَتِ الشُّرْطَةُ الْمَبْنَى وَطَلَب�
 O عَايَنَ الْأَرِيكَةَ الْمُفَتِّشُ وَنَامَ عَلَيْهَا سَاعَةً كَامِلَةً.
 O عَايَنَ الْمُفَتِّشُ الْأَرِيكَةَ وَنَامَ سَاعَةً كَامِلَةً عَلَيْهَا.
 الْمُفَتِّش[الْمُفَتِّشُونَ] | l'inspecteur
-يَحِلُّ *الْمُفَتِّشُ* كُلَّ الْأَلْغَازِ إِلَّا لُغْزَ جَوَارِبِهِ الضَّائِعَةِ. | L'*inspecteur* résout toutes les énigmes, sauf celle de ses chaussettes perdues.
+يَحِلُّ *الْمُفَتِّشُ~الْمُحَقِّقُ* كُلَّ الْأَلْغَازِ إِلَّا لُغْزَ جَوَارِبِهِ الضَّائِعَةِ. | L'*inspecteur* résout toutes les énigmes, sauf celle de ses chaussettes perdues.
 رَفَعَ الْبَصَمَاتِ | relever les empreintes
 الشُّرْطِيَّةُ الَّتِي *رَفَعَتِ الْبَصَمَاتِ~أَخَذَتِ الْبَصَمَاتِ* عَنِ الْكَعْكَةِ أَكَلَتْهَا بَعْدَ ذَلِكَ. | La policière qui a *relevé les empreintes* sur le gâteau l'a mangé ensuite.
 ### Il a dû entrer par là : لَا بُدَّ أَنَّهُ دَخَلَ
@@ -54,7 +54,7 @@ Q لَا بُدَّ أَنَّهُ كَانَ ___ عَنِ الْمَالِ. [ب
 الْأَوْصَاف | le signalement
 كَانَتِ *الْأَوْصَافُ~الْمُوَاصَفَاتُ* تَنْطَبِقُ عَلَى أَبِي وَعَلَى نِصْفِ الْمَدِينَةِ. | Le *signalement* correspondait à mon père et à la moitié de la ville.
 الرَّسْمُ التَّقْرِيبِيّ | le portrait-robot
-كَانَ *الرَّسْمُ التَّقْرِيبِيُّ* أَجْمَلَ مِنَ السَّارِقِ فَأَخَذَ مِنْهُ نُسْخَةً. | Le *portrait-robot* était plus beau que le voleur, qui en a pris une copie.
+كَانَ *الرَّسْمُ التَّقْرِيبِيُّ~الرَّسْمُ التَّشْبِيهِيُّ* أَجْمَلَ مِنَ السَّارِقِ فَأَخَذَ مِنْهُ نُسْخَةً. | Le *portrait-robot* était plus beau que le voleur, qui en a pris une copie.
 مُلَثَّمٌ | au visage couvert, masqué
 دَخَلَ رَجُلٌ *مُلَثَّمٌ~مُقَنَّعٌ* إِلَى الْمَصْرِفِ وَكَانَ مُصَابًا بِالزُّكَامِ فَقَطْ. | Un homme *au visage couvert* est entré dans la banque ; il était simplement enrhumé.
 لَاذَ بِالْفِرَارِ | prendre la fuite
@@ -96,7 +96,7 @@ O أَكَّدَ بَرَاءَتَهُ الْقِطُّ وَالْكَرِيم�
 تَعَقَّبَ | filer, pister
 *تَعَقَّبَ~لَاحَقَ~تَتَبَّعَ* الشُّرْطِيُّ الْمُشْتَبَهَ بِهِ حَتَّى مَحَلِّ الْمُثَلَّجَاتِ وَطَلَبَ مِثْلَهُ. | Le policier a *filé* le suspect jusque chez le glacier et a commandé la même chose que lui.
 نَصَبَ فَخًّا لِـ | tendre un piège à
-*نَصَبْنَا فَخًّا* لِلسَّارِقِ بِقِطْعَةِ جُبْنٍ فَأَمْسَكْنَا بِعَمِّي. | Nous avons *tendu un piège* au voleur avec un morceau de fromage, et nous avons attrapé mon oncle.
+*نَصَبْنَا فَخًّا~نَصَبْنَا كَمِينًا~نَصَبْنَا شَرَكًا* لِلسَّارِقِ بِقِطْعَةِ جُبْنٍ فَأَمْسَكْنَا بِعَمِّي. | Nous avons *tendu un piège* au voleur avec un morceau de fromage, et nous avons attrapé mon oncle.
 O نَصَبْنَا لِلسَّارِقِ فَخًّا بِقِطْعَةِ جُبْنٍ فَأَمْسَكْنَا بِعَمِّي.
 O نَصَبْنَا فَخًّا بِقِطْعَةِ جُبْنٍ لِلسَّارِقِ فَأَمْسَكْنَا بِعَمِّي.
 الْمُخَادِع[الْمُخَادِعُونَ] | le tricheur, le fourbe
@@ -141,7 +141,7 @@ Q يَسْتَحِيلُ أَنْ ___ بِهَذِهِ السُّرْعَةِ. [
 O اِخْتَلَسَ مَالَ الْقَهْوَةِ الْمُحَاسِبُ وَاشْتَرَى بِهِ شَايًا.
 O اِخْتَلَسَ الْمُحَاسِبُ مَالَ الْقَهْوَةِ وَاشْتَرَى شَايًا بِهِ.
 التَّزْوِير | la falsification
-كُشِفَ *التَّزْوِيرُ* لِأَنَّ الْعُمْلَةَ كَانَتْ تَحْمِلُ صُورَةَ السَّارِقِ. | La *falsification* a été découverte parce que les billets portaient le portrait du voleur.
+كُشِفَ *التَّزْوِيرُ~التَّزْيِيفُ* لِأَنَّ الْعُمْلَةَ كَانَتْ تَحْمِلُ صُورَةَ السَّارِقِ. | La *falsification* a été découverte parce que les billets portaient le portrait du voleur.
 مُزَيَّفٌ | faux, contrefait
 كَانَتِ اللَّوْحَةُ *مُزَيَّفَةً~مُقَلَّدَةً~مُزَوَّرَةً* لِأَنَّ الْمَلِكَ كَانَ يَحْمِلُ هَاتِفًا. | Le tableau était *faux* : le roi y tenait un téléphone.
 الْمُخْبِر[الْمُخْبِرُونَ] | l'indicateur, l'informateur
@@ -168,7 +168,7 @@ Q تَبَيَّنَ لِي ___ أَخْطَأْتُ. [que + moi] = Je me suis r
 أَلْقَى الْقَبْضَ عَلَى | arrêter, appréhender
 بَيْنَمَا كَانَ السَّارِقُ يَشْتَرِي كِتَابًا عَنِ الْهُرُوبِ *أُلْقِيَ الْقَبْضُ* عَلَيْهِ. | Le voleur a été *arrêté* alors qu'il achetait un livre sur l'évasion.
 الْأَصْفَاد | les menottes
-نَسِيَ الشُّرْطِيُّ مِفْتَاحَ *الْأَصْفَادِ~الْقُيُودِ* فَتَعَشَّيَا مَعًا. | Le policier avait oublié la clé des *menottes*, et ils ont dîné ensemble.
+نَسِيَ الشُّرْطِيُّ مِفْتَاحَ *الْأَصْفَادِ~الْقُيُودِ~الْأَغْلَالِ* فَتَعَشَّيَا مَعًا. | Le policier avait oublié la clé des *menottes*, et ils ont dîné ensemble.
 O نَسِيَ مِفْتَاحَ الْأَصْفَادِ الشُّرْطِيُّ فَتَعَشَّيَا مَعًا.
 الْفَاعِل[الْفَاعِلُونَ] | l'auteur (du méfait), le coupable
 كَانَ *الْفَاعِلُ~الْمُذْنِبُ~الْجَانِي* يَجْلِسُ بَيْنَنَا وَيَأْكُلُ الدَّلِيلَ. | Le *coupable* était assis parmi nous et mangeait la pièce à conviction.

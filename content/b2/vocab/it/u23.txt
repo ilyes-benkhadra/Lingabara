@@ -43,7 +43,7 @@ il portatore sano | le porteur sain
 Mio cugino è un *portatore sano* di confusione. | Mon cousin est un *porteur sain* de désordre.
 ## L'hôpital sous pression | Hospitals under pressure
 le liste d'attesa | les listes d'attente
-Le *liste d'attesa* sono più lunghe della malattia. | Les *listes d'attente* sont plus longues que la maladie.
+Le *liste d'attesa~liste di attesa~=liste di attesa* sono più lunghe della malattia. | Les *listes d'attente* sont plus longues que la maladie.
 il pronto soccorso | les urgences
 Al *pronto soccorso* ha incontrato tutta la squadra. | Aux *urgences*, il a croisé toute l'équipe.
 la barella | le brancard
@@ -61,12 +61,12 @@ Il *primario* corre più dell'ambulanza. | Le *chef de service* court plus vite 
 i tagli alla sanità | les coupes dans la santé
 I medici protestano contro i *tagli alla sanità*. | Les médecins protestent contre les *coupes dans la santé*.
 fare i doppi turni | enchaîner deux services
-Le infermiere *fanno i doppi turni* da un mese. | Les infirmières *enchaînent deux services* depuis un mois.
+Le infermiere *fanno i doppi turni~fanno doppi turni* da un mese. | Les infirmières *enchaînent deux services* depuis un mois.
 ## La santé mentale | Mental health
 l'ansia | l'anxiété, l'angoisse
 Prima degli esami l'*ansia* gli toglie il sonno. | Avant les examens, l'*anxiété* lui ôte le sommeil.
 la seduta di psicoterapia | la séance de psychothérapie
-Durante la *seduta di psicoterapia~seduta* parla solo del pesce rosso. | Pendant sa *séance de psychothérapie*, il ne parle que de son poisson rouge.
+Durante la *seduta di psicoterapia~seduta~seduta di terapia* parla solo del pesce rosso. | Pendant sa *séance de psychothérapie*, il ne parle que de son poisson rouge.
 lo psicologo | le psychologue
 Lo *psicologo* ascolta e annaffia le piante. | Le *psychologue* écoute et arrose ses plantes.
 la depressione | la dépression
@@ -76,7 +76,7 @@ In ascensore ha avuto un *attacco di panico*. | Dans l'ascenseur, il a eu une *c
 lo stato d'animo | l'état d'esprit, l'humeur
 Il suo *stato d'animo* cambia con il vento. | Son *état d'esprit* change avec le vent.
 chiudersi in sé stesso | se replier sur soi-même
-Dopo il trasloco *si è chiuso in sé stesso~si è chiuso in se stesso*. | Après le déménagement, il *s'est replié sur lui-même*.
+Dopo il trasloco *si è chiuso in sé stesso~si è chiuso in se stesso~si è ripiegato su sé stesso~si è ripiegato su se stesso*. | Après le déménagement, il *s'est replié sur lui-même*.
 l'autostima | l'estime de soi
 Il coro ha rafforzato la sua *autostima~fiducia in sé*. | La chorale a renforcé son *estime de soi*.
 chiedere aiuto | demander de l'aide
@@ -87,7 +87,7 @@ Lo *stigma* impedisce a molti di curarsi. | La *stigmatisation* empêche beaucou
 invecchiare | vieillir
 Il formaggio *invecchia* meglio di me. | Le fromage *vieillit* mieux que moi.
 la casa di riposo | la maison de retraite
-Alla *casa di riposo* fanno gare di scacchi. | À la *maison de retraite*, on fait des tournois d'échecs.
+Alla *casa di riposo~casa per anziani* fanno gare di scacchi. | À la *maison de retraite*, on fait des tournois d'échecs.
 la ruga | la ride
 Ogni *ruga* ha la sua storia. | Chaque *ride* a son histoire.
 arzillo | alerte, plein de vitalité

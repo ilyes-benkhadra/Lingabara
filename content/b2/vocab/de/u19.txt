@@ -7,9 +7,9 @@ Darf ich auf Ihren Brief mit den Kaffeeflecken *Bezug nehmen*? | Puis-je *faire 
 mehrfach | à plusieurs reprises
 Ich habe *mehrfach~mehrmals* angerufen und kenne jetzt Ihre Wartemusik auswendig. | J'ai appelé *à plusieurs reprises* et je connais maintenant votre musique d'attente par cœur.
 vergeblich | en vain
-Seit März warte ich *vergeblich~umsonst* auf die zweite Hälfte des Tisches. | Depuis mars, j'attends *en vain* la deuxième moitié de la table.
+Seit März warte ich *vergeblich~umsonst~vergebens* auf die zweite Hälfte des Tisches. | Depuis mars, j'attends *en vain* la deuxième moitié de la table.
 zusichern[sichert zu, sicherte zu, hat zugesichert] | assurer, garantir (une promesse)
-Man hat mir eine schnelle Lösung *zugesichert~versprochen*, das war im Winter. | On m'a *assuré* une solution rapide, c'était en hiver.
+Man hat mir eine schnelle Lösung *zugesichert~versprochen~zugesagt*, das war im Winter. | On m'a *assuré* une solution rapide, c'était en hiver.
 unbeantwortet | sans réponse
 Meine sieben Mails blieben *unbeantwortet*, meine Postkarte auch. | Mes sept mails sont restés *sans réponse*, ma carte postale aussi.
 unvollständig | incomplet
@@ -38,7 +38,7 @@ Wer seine Rechte *geltend machen* will, braucht einen langen Atem. | Qui veut *f
 die Geschäftsbedingungen[au pluriel] | les conditions générales de vente
 Die *Geschäftsbedingungen~AGB* sind länger als «Krieg und Frieden». | Les *conditions générales* sont plus longues que « Guerre et Paix ».
 unzulässig | irrecevable, non autorisé
-Diese Gebühr ist *unzulässig~nicht erlaubt*, schreibt mein Anwalt mit Freude. | Ces frais sont *non autorisés*, écrit mon avocat avec joie.
+Diese Gebühr ist *unzulässig~nicht erlaubt~unerlaubt*, schreibt mein Anwalt mit Freude. | Ces frais sont *non autorisés*, écrit mon avocat avec joie.
 der Rechtsanspruch[die Rechtsansprüche] | le droit (reconnu par la loi)
 Auf ein Lächeln besteht leider kein *Rechtsanspruch*. | Malheureusement, il n'existe aucun *droit légal* à un sourire.
 ## Exiger une réparation | Demanding compensation
@@ -53,7 +53,7 @@ Für den Kratzer gibt es einen *Preisnachlass~Rabatt* von zehn Prozent. | Pour l
 einfordern[fordert ein, forderte ein, hat eingefordert] | réclamer (son dû)
 Er hat von mir sogar die geliehene Büroklammer *eingefordert*. | Il m'a même *réclamé* le trombone que je lui avais emprunté.
 die Unannehmlichkeiten[au pluriel] | les désagréments
-Wir entschuldigen uns für die *Unannehmlichkeiten* und den Geruch. | Nous nous excusons pour les *désagréments* et l'odeur.
+Wir entschuldigen uns für die *Unannehmlichkeiten~Umstände* und den Geruch. | Nous nous excusons pour les *désagréments* et l'odeur.
 der Aufwand | l'effort, les frais engagés
 Der *Aufwand* war größer als der Wert der Socke. | L'*effort* était plus grand que la valeur de la chaussette.
 aufkommen für[kommt auf, kam auf, ist aufgekommen] | prendre en charge (des frais)
@@ -68,7 +68,7 @@ Dem Klempner musste ich *eine Frist setzen*, der Keller war ein Schwimmbad. | J'
 binnen | dans un délai de
 Bitte antworten Sie *binnen~innerhalb* einer Woche, am besten freundlich. | Veuillez répondre *dans un délai* d'une semaine, si possible aimablement.
 in Verzug geraten | prendre du retard (de paiement, de livraison)
-Der Verlag ist mit dem Buch über Pünktlichkeit *in Verzug geraten*. | L'éditeur a *pris du retard* avec le livre sur la ponctualité.
+Der Verlag ist mit dem Buch über Pünktlichkeit *in Verzug geraten~in Rückstand geraten*. | L'éditeur a *pris du retard* avec le livre sur la ponctualité.
 verstreichen[verstreicht, verstrich, ist verstrichen] | s'écouler, expirer (un délai)
 Die Frist ist *verstrichen~abgelaufen*, das Fahrrad steht noch immer bei euch. | Le délai a *expiré*, le vélo est toujours chez vous.
 hinauszögern[zögert hinaus, zögerte hinaus, hat hinausgezögert] | faire traîner, retarder

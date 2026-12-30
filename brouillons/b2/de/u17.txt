@@ -81,7 +81,7 @@ Q Der Lärm stört mich ___ mehr, als ich nachts arbeite. [« d'autant »] = Le 
 das Fertighaus[die Fertighäuser] | la maison préfabriquée
 Das *Fertighaus* stand in zwei Tagen, nur die Tür fehlte. | La *maison préfabriquée* était debout en deux jours, il ne manquait que la porte.
 die Wärmedämmung | l'isolation thermique
-Seit der *Wärmedämmung~Dämmung~Isolierung* streiten wir uns im T-Shirt. | Depuis l'*isolation thermique*, nous nous disputons en tee-shirt.
+Seit der *Wärmedämmung~Dämmung~Isolierung~Wärmeisolierung~Wärmeisolation* streiten wir uns im T-Shirt. | Depuis l'*isolation thermique*, nous nous disputons en tee-shirt.
 begrünen | végétaliser
 Die Schule hat ihr Dach *begrünt*, jetzt wohnt dort ein Schaf. | L'école a *végétalisé* son toit, un mouton y habite maintenant.
 der Baustoff[die Baustoffe] | le matériau de construction
@@ -89,7 +89,7 @@ Lehm ist ein uralter *Baustoff* und bei Kindern sehr beliebt. | La terre crue es
 das Grundstück[die Grundstücke] | le terrain (à bâtir)
 Auf dem *Grundstück* stehen ein Baum und sieben Verbotsschilder. | Sur le *terrain*, il y a un arbre et sept panneaux d'interdiction.
 bezugsfertig | prêt à être habité
-Die Wohnung ist *bezugsfertig*, man braucht nur noch Fenster. | L'appartement est *prêt à être habité*, il ne manque plus que les fenêtres.
+Die Wohnung ist *bezugsfertig~bezugsbereit*, man braucht nur noch Fenster. | L'appartement est *prêt à être habité*, il ne manque plus que les fenêtres.
 der Altbau[die Altbauten] | l'immeuble ancien
 Im *Altbau* sind die Decken hoch und die Heizkosten auch. | Dans l'*immeuble ancien*, les plafonds sont hauts et les frais de chauffage aussi.
 energieeffizient | économe en énergie
@@ -134,7 +134,7 @@ der Antrieb[die Antriebe] | la propulsion, le moteur
 Mein *Antrieb* am Morgen heißt eindeutig Kaffee. | Le matin, mon *moteur* s'appelle clairement café.
 O Mein Antrieb heißt am Morgen eindeutig Kaffee.
 selbstfahrend | autonome (véhicule)
-Der *selbstfahrende* Bus hielt höflich vor jeder Ente. | Le bus *autonome* s'arrêtait poliment devant chaque canard.
+Der *selbstfahrende~selbst fahrende~=selbst fahrende* Bus hielt höflich vor jeder Ente. | Le bus *autonome* s'arrêtait poliment devant chaque canard.
 die Mitfahrgelegenheit[die Mitfahrgelegenheiten] | le covoiturage
 Die *Mitfahrgelegenheit* nach Köln kostete zehn Euro und viele Nerven. | Le *covoiturage* pour Cologne a coûté dix euros et beaucoup de patience.
 überfüllt | bondé
@@ -161,7 +161,7 @@ Q Wir bleiben hier, es ___ denn, du hast eine bessere Idee. [sein, subjonctif I]
 der Stadtrat[die Stadträte] | le conseil municipal
 Der *Stadtrat~Gemeinderat* beriet vier Stunden über einen Papierkorb. | Le *conseil municipal* a délibéré quatre heures au sujet d'une corbeille à papier.
 mitbestimmen[bestimmt mit, bestimmte mit, hat mitbestimmt] | participer aux décisions
-Bei der Farbe der Bänke durften sogar Kinder *mitbestimmen~mitreden*. | Même les enfants ont pu *participer à la décision* sur la couleur des bancs.
+Bei der Farbe der Bänke durften sogar Kinder *mitbestimmen~mitreden~mitentscheiden*. | Même les enfants ont pu *participer à la décision* sur la couleur des bancs.
 die Bürgerinitiative[die Bürgerinitiativen] | le collectif de citoyens
 Die *Bürgerinitiative* rettete eine Eiche und zwölf Eichhörnchen. | Le *collectif de citoyens* a sauvé un chêne et douze écureuils.
 das Bauamt[die Bauämter] | le service de l'urbanisme

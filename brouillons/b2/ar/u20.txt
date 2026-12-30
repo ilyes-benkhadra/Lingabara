@@ -9,7 +9,7 @@
 أَبْحَرَ | prendre la mer
 *أَبْحَرَ* جَدِّي فِي عَاصِفَةٍ وَلَمْ يَخَفْ إِلَّا مِنَ الْأَسْمَاكِ. | Mon grand-père a *pris la mer* en pleine tempête et n'a eu peur que des poissons.
 الْمُؤُونَة[الْمُؤَن] | les provisions
-أَكَلْنَا *الْمُؤُونَةَ* كُلَّهَا قَبْلَ أَنْ نَخْرُجَ مِنَ الْمَدِينَةِ. | Nous avons mangé toutes les *provisions* avant même de sortir de la ville.
+أَكَلْنَا *الْمُؤُونَةَ~الْمُؤَنَ* كُلَّهَا قَبْلَ أَنْ نَخْرُجَ مِنَ الْمَدِينَةِ. | Nous avons mangé toutes les *provisions* avant même de sortir de la ville.
 الْقَارِب[الْقَوَارِب] | la barque
 رَسَمَ أَخِي الصَّغِيرُ *قَارِبًا~زَوْرَقًا* وَوَضَعَ فِيهِ عَائِلَتَنَا وَالْبَقَرَةَ. | Mon petit frère a dessiné une *barque* et y a mis notre famille et la vache.
 اِقْتَلَعَ | arracher, déraciner
@@ -57,9 +57,9 @@ Q نَحْنُ ___ إِلَى بَلَدٍ جَدِيدٍ. [سَافَرَ, part
 الْمُضِيف[الْمُضِيفُونَ] | l'hôte (qui reçoit)
 أَصَرَّ *الْمُضِيفُ~صَاحِبُ الْبَيْتِ* عَلَى أَنْ آكُلَ مَرَّةً رَابِعَةً. | L'*hôte* a insisté pour que je me resserve une quatrième fois.
 الْبَرْدُ الْقَارِس | le froid glacial
-اِسْتَقْبَلَنِي *الْبَرْدُ الْقَارِسُ~الْبَرْدُ الشَّدِيدُ* فَلَبِسْتُ الْحَقِيبَةَ كُلَّهَا دَفْعَةً وَاحِدَةً. | Un *froid glacial* m'a accueilli, alors j'ai enfilé toute la valise d'un seul coup.
+اِسْتَقْبَلَنِي *الْبَرْدُ الْقَارِسُ~الْبَرْدُ الشَّدِيدُ~الْبَرْدُ الْقَارِصُ* فَلَبِسْتُ الْحَقِيبَةَ كُلَّهَا دَفْعَةً وَاحِدَةً. | Un *froid glacial* m'a accueilli, alors j'ai enfilé toute la valise d'un seul coup.
 حَطَّ رِحَالَهُ | poser ses valises, s'installer
-*حَطَّ رِحَالَهُ~اِسْتَقَرَّ* ابْنُ عَمِّي فِي مَدِينَةٍ بِلَا بَحْرٍ وَاشْتَرَى زَعَانِفَ. | Mon cousin a *posé ses valises* dans une ville sans mer et s'est acheté des palmes.
+*حَطَّ رِحَالَهُ~اِسْتَقَرَّ~حَطَّ الرِّحَالَ* ابْنُ عَمِّي فِي مَدِينَةٍ بِلَا بَحْرٍ وَاشْتَرَى زَعَانِفَ. | Mon cousin a *posé ses valises* dans une ville sans mer et s'est acheté des palmes.
 اِنْبَهَرَ بِـ | être émerveillé par
 *اِنْبَهَرَ~أُعْجِبَ* أَخِي بِالثَّلْجِ حَتَّى إِنَّهُ وَضَعَهُ فِي الثَّلَّاجَةِ. | Mon frère a été si *émerveillé* par la neige qu'il l'a mise au réfrigérateur.
 ### Portant sa valise, les mains vides : حَامِلًا حَقِيبَتَهُ, خَالِيَ الْيَدَيْنِ
@@ -94,12 +94,12 @@ O حَفِظَ جَدِّي بِأَسْمَاءِ الْخُضَارِ الْأ
 اِلْتَبَسَ عَلَى | prêter à confusion pour, s'embrouiller dans l'esprit de
 *اِلْتَبَسَ~اِخْتَلَطَ* الْأَمْرُ عَلَى أَبِي فَطَلَبَ مِنَ الْخَبَّازِ عَرُوسًا. | Tout *s'est embrouillé* dans l'esprit de mon père, et il a demandé une mariée au boulanger.
 لَاشُعُورِيًّا | inconsciemment
-أَعُدُّ *لَاشُعُورِيًّا~بِلَا شُعُورٍ* بِلُغَةِ أُمِّي حِينَ أَلْعَبُ الْوَرَقَ. | Quand je joue aux cartes, je compte *inconsciemment* dans la langue de ma mère.
+أَعُدُّ *لَاشُعُورِيًّا~بِلَا شُعُورٍ~لَا شُعُورِيًّا~=لَا شُعُورِيًّا* بِلُغَةِ أُمِّي حِينَ أَلْعَبُ الْوَرَقَ. | Quand je joue aux cartes, je compte *inconsciemment* dans la langue de ma mère.
 O أَعُدُّ بِلُغَةِ أُمِّي لَاشُعُورِيًّا حِينَ أَلْعَبُ الْوَرَقَ.
 هَجِينٌ | hybride
 اِخْتَرَعَتْ عَائِلَتُنَا لُغَةً *هَجِينَةً* لَا يَفْهَمُهَا سِوَى الْكَلْبِ. | Notre famille a inventé une langue *hybride* que seul le chien comprend.
 التَّعَدُّدُ اللُّغَوِيّ | le plurilinguisme
-بِفَضْلِ *التَّعَدُّدِ اللُّغَوِيِّ* تَسْتَطِيعُ أُخْتِي أَنْ تَغْضَبَ بِأَرْبَعِ لُغَاتٍ. | Grâce au *plurilinguisme*, ma sœur peut se mettre en colère en quatre langues.
+بِفَضْلِ *التَّعَدُّدِ اللُّغَوِيِّ~تَعَدُّدِ اللُّغَاتِ* تَسْتَطِيعُ أُخْتِي أَنْ تَغْضَبَ بِأَرْبَعِ لُغَاتٍ. | Grâce au *plurilinguisme*, ma sœur peut se mettre en colère en quatre langues.
 التُّرْجُمَان[التَّرَاجِمَة] | le truchement, l'interprète d'autrefois
 كُنْتُ *تُرْجُمَانَ~مُتَرْجِمَ* الْعَائِلَةِ وَعُمْرِي سِتُّ سَنَوَاتٍ وَكَانَ أَجْرِي بِسْكُوِيتًا. | À six ans, j'étais l'*interprète* de la famille, et j'étais payé en biscuits.
 رَطَنَ | baragouiner, parler un jargon incompréhensible
@@ -130,7 +130,7 @@ Q نَعِيشُ ___ بَلَدَيْنِ. = Nous vivons entre deux pays. > بَ
 اللُّجُوء | l'asile
 حَصَلَتِ الصِّحَافِيَّةُ عَلَى حَقِّ *اللُّجُوءِ* وَعَلَى جِيرَانٍ لُطَفَاءَ جِدًّا. | La journaliste a obtenu le droit d'*asile* et des voisins très gentils.
 الْمَعْبَر[الْمَعَابِر] | le point de passage
-يُغْلِقُ *الْمَعْبَرُ* فِي السَّادِسَةِ وَلَا يَفْتَحُ حَتَّى لِلْبَطِّ. | Le *point de passage* ferme à six heures et n'ouvre même pas pour les canards.
+يُغْلِقُ *الْمَعْبَرُ~الْمَنْفَذُ* فِي السَّادِسَةِ وَلَا يَفْتَحُ حَتَّى لِلْبَطِّ. | Le *point de passage* ferme à six heures et n'ouvre même pas pour les canards.
 رُخْصَةُ الْعَمَل[رُخَصُ الْعَمَل] | le permis de travail
 حَصَلَ أَخِي عَلَى *رُخْصَةِ الْعَمَلِ~تَصْرِيحِ الْعَمَلِ* وَلَمْ يَحْصُلْ بَعْدُ عَلَى الرَّغْبَةِ. | Mon frère a obtenu son *permis de travail*, mais pas encore l'envie.
 السِّفَارَة[السِّفَارَات] | l'ambassade
@@ -180,11 +180,11 @@ Q نَزُورُ الْمَدِينَةَ ___ التَّعَرُّفِ عَلَ�
 الْمَوَدَّة | l'affection
 بَيْنَ الْحَلَّاقِ وَجَدِّي *مَوَدَّةٌ~مَحَبَّةٌ* قَدِيمَةٌ وَشَعْرٌ قَلِيلٌ. | Entre le coiffeur et mon grand-père, il y a une vieille *affection* et peu de cheveux.
 تَرَعْرَعَ | grandir (passer son enfance)
-*تَرَعْرَعْتُ~نَشَأْتُ~كَبِرْتُ* فِي حَيٍّ يَعْرِفُ فِيهِ الْجَمِيعُ اسْمَ دَجَاجَتِي. | J'ai *grandi* dans un quartier où tout le monde connaît le nom de ma poule.
+*تَرَعْرَعْتُ~نَشَأْتُ~كَبِرْتُ~تَرَبَّيْتُ* فِي حَيٍّ يَعْرِفُ فِيهِ الْجَمِيعُ اسْمَ دَجَاجَتِي. | J'ai *grandi* dans un quartier où tout le monde connaît le nom de ma poule.
 الْجِيرَة | le voisinage
 حَقُّ *الْجِيرَةِ~الْجِوَارِ* أَنْ تُعْطِيَ جَارَكَ الْبَصَلَ وَتَسْمَعَ أَخْبَارَهُ. | Le devoir de bon *voisinage*, c'est de donner des oignons à ton voisin et d'écouter ses nouvelles.
 الْأَحْبَاب[الْحَبِيب] | les êtres chers
-الْبَيْتُ حَيْثُ يَجْلِسُ *الْأَحْبَابُ~الْأَحِبَّةُ* وَحَيْثُ لَا يَطْرُقُ أَحَدٌ بَابَ الثَّلَّاجَةِ. | La maison, c'est là où s'assoient les *êtres chers* et où personne ne frappe à la porte du réfrigérateur.
+الْبَيْتُ حَيْثُ يَجْلِسُ *الْأَحْبَابُ~الْأَحِبَّةُ~الْأَحِبَّاءُ* وَحَيْثُ لَا يَطْرُقُ أَحَدٌ بَابَ الثَّلَّاجَةِ. | La maison, c'est là où s'assoient les *êtres chers* et où personne ne frappe à la porte du réfrigérateur.
 اِسْتَوْطَنَ | s'établir dans, coloniser
 *اِسْتَوْطَنَتِ~سَكَنَتِ* الْعَصَافِيرُ شُرْفَتَنَا وَلَمْ تَدْفَعِ الْإِيجَارَ قَطُّ. | Les moineaux *se sont établis* sur notre balcon et n'ont jamais payé le loyer.
 O اِسْتَوْطَنَتِ شُرْفَتَنَا الْعَصَافِيرُ وَلَمْ تَدْفَعِ الْإِيجَارَ قَطُّ.

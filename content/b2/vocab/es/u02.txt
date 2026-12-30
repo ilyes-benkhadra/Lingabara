@@ -19,12 +19,12 @@ Con mi suegro hay que *andarse con pies de plomo*. | Avec mon beau-père, il fau
 posicionarse | prendre position
 El partido prefiere no *posicionarse~pronunciarse* sobre ese tema. | Le parti préfère ne pas *prendre position* sur ce sujet.
 la reticencia | la réticence
-Mi abuelo acepta el móvil, pero con *reticencia*. | Mon grand-père accepte le portable, mais avec *réticence*.
+Mi abuelo acepta el móvil, pero con *reticencia~reparos~reservas*. | Mon grand-père accepte le portable, mais avec *réticence*.
 ## Plus ou moins sûr | More or less certain
 la certeza | la certitude
 Solo tengo una *certeza*: mañana es lunes. | Je n'ai qu'une *certitude* : demain, c'est lundi.
 por lo visto | apparemment
-*Por lo visto~Al parecer~Según parece*, el ascensor lleva un mes roto. | *Apparemment*, l'ascenseur est cassé depuis un mois.
+*Por lo visto~Al parecer~Según parece~Por lo que parece*, el ascensor lleva un mes roto. | *Apparemment*, l'ascenseur est cassé depuis un mois.
 intuir | pressentir, deviner
 Mi perra *intuye~presiente~adivina* cuándo vamos al veterinario. | Ma chienne *devine* quand nous allons chez le vétérinaire.
 la sospecha | le soupçon
@@ -45,9 +45,9 @@ Tuve un mal *presentimiento* al ver la maleta vacía. | J'ai eu un mauvais *pres
 pese a | malgré
 *Pese a~A pesar de* la lluvia, la boda fue en el jardín. | *Malgré* la pluie, le mariage a eu lieu dans le jardin.
 indudable | incontestable, indubitable
-Su talento es *indudable~innegable~indiscutible~incuestionable*; su puntualidad, no. | Son talent est *incontestable* ; sa ponctualité, non.
+Su talento es *indudable~innegable~indiscutible~incuestionable~incontestable~irrefutable*; su puntualidad, no. | Son talent est *incontestable* ; sa ponctualité, non.
 innegable | indéniable
-Es *innegable~indiscutible~incuestionable~incontestable~indudable* que el barrio ha mejorado. | Il est *indéniable* que le quartier s'est amélioré.
+Es *innegable~indiscutible~incuestionable~incontestable~indudable~irrefutable* que el barrio ha mejorado. | Il est *indéniable* que le quartier s'est amélioré.
 acertado | judicieux, juste
 Fue una decisión *acertada~atinada*, aunque nos costó aceptarla. | C'était une décision *judicieuse*, même si nous avons eu du mal à l'accepter.
 la pega | l'inconvénient, le hic
@@ -89,9 +89,9 @@ Mi padre no ha *cambiado de opinión~cambiado de idea~cambiado de parecer* desde
 recapacitar | réfléchir, se raviser
 Le di una noche para *recapacitar~pensarlo~reflexionar~recapacitarlo*. | Je lui ai donné une nuit pour *réfléchir*.
 reconsiderar | reconsidérer
-¿Podrían ustedes *reconsiderar~replantearse* su decisión? | Pourriez-vous *reconsidérer* votre décision ?
+¿Podrían ustedes *reconsiderar~replantearse~repensar~revisar* su decisión? | Pourriez-vous *reconsidérer* votre décision ?
 retractarse | se rétracter
-El actor *se retractó* de sus palabras al día siguiente. | L'acteur *s'est rétracté* dès le lendemain.
+El actor *se retractó~se desdijo* de sus palabras al día siguiente. | L'acteur *s'est rétracté* dès le lendemain.
 escéptico | sceptique
 Yo era muy *escéptica* con el yoga, hasta que lo probé. | J'étais très *sceptique* à propos du yoga, jusqu'à ce que je l'essaie.
 abrir los ojos | ouvrir les yeux

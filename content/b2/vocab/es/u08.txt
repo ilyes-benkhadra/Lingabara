@@ -3,7 +3,7 @@
 el editorial | l'éditorial
 El *editorial* de hoy critica a todos, incluido el periódico. | L'*éditorial* d'aujourd'hui critique tout le monde, y compris le journal.
 el columnista | le chroniqueur
-El *columnista~articulista* escribe cada domingo sobre su suegra. | Le *chroniqueur* écrit chaque dimanche sur sa belle-mère.
+El *columnista~articulista~cronista* escribe cada domingo sobre su suegra. | Le *chroniqueur* écrit chaque dimanche sur sa belle-mère.
 la cabecera | le titre (nom du journal)
 Es la *cabecera* más antigua del país. | C'est le *titre* le plus ancien du pays.
 la tribuna | la tribune (article)
@@ -43,7 +43,7 @@ en mayúsculas | en majuscules
 Escribir todo *en mayúsculas~con mayúsculas* es como gritar. | Tout écrire *en majuscules*, c'est comme crier.
 ## Étayer ses arguments | Backing up your arguments
 respaldar | étayer, soutenir
-Tres estudios *respaldan~apoyan~confirman* su teoría. | Trois études *étayent* sa théorie.
+Tres estudios *respaldan~apoyan~confirman~refuerzan* su teoría. | Trois études *étayent* sa théorie.
 el argumento de peso | l'argument de poids
 «Tengo hambre» es un *argumento de peso*. | « J'ai faim » est un *argument de poids*.
 ilustrar | illustrer

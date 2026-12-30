@@ -38,12 +38,12 @@ Vous avez l'*obligation* de réparer ce que vous avez vendu. | You have an *obli
 de bonne foi | in good faith
 J'étais *de bonne foi* : l'étiquette disait « incassable ». | I was acting *in good faith*: the label said "unbreakable".
 illégal[illégale, illégaux] | illegal
-Vendre l'air du parc est probablement *illégal~interdit*. | Selling air from the park is probably *illegal*.
+Vendre l'air du parc est probablement *illégal~interdit~illicite*. | Selling air from the park is probably *illegal*.
 léser | to wrong, to disadvantage
 Les clients *lésés* ont formé une longue file et une chorale. | The *wronged* customers formed a long queue and a choir.
 ## Exiger une réparation | Demanding compensation
 l'indemnisation (féminin)[les indemnisations] | the compensation
-Pour toute *indemnisation*, on lui a offert un stylo. | As his only *compensation*, he was offered a pen.
+Pour toute *indemnisation~indemnité*, on lui a offert un stylo. | As his only *compensation*, he was offered a pen.
 indemniser | to compensate
 L'assurance *indemnise~dédommage* les victimes de la crème périmée. | The insurance company *compensates* the victims of the out-of-date cream.
 intégral[intégrale, intégraux] | full, complete
@@ -66,7 +66,7 @@ La réponse doit être *proportionnée* : un chat n'est pas un tigre. | The resp
 la mise en demeure[les mises en demeure] | the formal notice
 Après la *mise en demeure*, ils ont enfin trouvé mon dossier. | After the *formal notice*, they finally found my file.
 dans les plus brefs délais | as soon as possible
-Merci de retirer votre vache *dans les plus brefs délais~au plus vite*. | Please remove your cow *as soon as possible*.
+Merci de retirer votre vache *dans les plus brefs délais~au plus vite~dès que possible~le plus vite possible*. | Please remove your cow *as soon as possible*.
 au plus tard | at the latest
 Répondez vendredi *au plus tard*, avant que je change d'humeur. | Reply by Friday *at the latest*, before my mood changes.
 à compter de | as from, starting from
@@ -82,7 +82,7 @@ La réponse arrive en cinq *jours ouvrés*, donc jamais en août. | The answer c
 imminent | imminent
 La livraison est *imminente* depuis le mois de mars. | Delivery has been *imminent* since March.
 accélérer | to speed up
-Pour *accélérer* les choses, elle a apporté un gâteau. | To *speed* things *up*, she brought a cake.
+Pour *accélérer~activer* les choses, elle a apporté un gâteau. | To *speed* things *up*, she brought a cake.
 ## Aller plus loin | Taking it further
 engager des poursuites | to take legal action
 Elle menace d'*engager des poursuites* contre le coq du voisin. | She is threatening to *take legal action* against the neighbour's cockerel.
@@ -91,7 +91,7 @@ en dernier recours | as a last resort
 renoncer (à) | to give up
 Je ne *renoncerai* jamais à mes trois euros cinquante. | I will never *give up* my three euros fifty.
 se résigner (à) | to resign oneself (to)
-Il *s'est résigné* à garder le tapis à pois. | He *resigned himself* to keeping the spotted rug.
+Il *s'est résigné~s'est résolu* à garder le tapis à pois. | He *resigned himself* to keeping the spotted rug.
 faire pression (sur) | to put pressure (on)
 Les clients *font pression* avec une chorale devant la vitrine. | The customers are *putting on pressure* with a choir outside the window.
 la menace[les menaces] | the threat

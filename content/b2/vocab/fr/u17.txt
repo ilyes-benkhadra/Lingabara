@@ -7,13 +7,13 @@ Mon frigo *connecté~intelligent* a commandé quarante yaourts. | My *smart* fri
 en temps réel | in real time
 On suit les pigeons *en temps réel* sur une carte. | You can follow the pigeons *in real time* on a map.
 fluidifier | to ease, to make flow better
-Ce rond-point devait *fluidifier* la circulation ; il l'a figée. | This roundabout was supposed to *ease* the traffic; it froze it.
+Ce rond-point devait *fluidifier~faciliter* la circulation ; il l'a figée. | This roundabout was supposed to *ease* the traffic; it froze it.
 optimiser | to optimise
 Il *optimise* ses trajets au point de ne plus sortir. | He *optimises* his journeys to the point of no longer going out.
 le lampadaire[les lampadaires] | the street lamp
 Le *lampadaire~réverbère* s'éteint quand personne ne passe. | The *street lamp* goes off when nobody walks by.
 automatisé | automated
-Le café *automatisé* ne connaît pas encore le mot « bonjour ». | The *automated* café doesn't yet know the word "hello".
+Le café *automatisé~automatique* ne connaît pas encore le mot « bonjour ». | The *automated* café doesn't yet know the word "hello".
 la surveillance | the surveillance, the monitoring
 La *surveillance* du parc est confiée à trois canards. | *Monitoring* the park has been entrusted to three ducks.
 futuriste | futuristic
@@ -36,7 +36,7 @@ Il *klaxonne* même dans son garage. | He *hoots* even in his garage.
 circuler | to get around, to run (transport)
 Depuis dimanche, on *circule~se déplace* à cheval. | Since Sunday, people have been *getting around* on horseback.
 désencombrer | to clear, to unclutter
-Il faut *désencombrer~dégager* les rues, et d'abord mon entrée. | We need to *clear* the streets, and first of all my hallway.
+Il faut *désencombrer~dégager~décongestionner~déblayer* les rues, et d'abord mon entrée. | We need to *clear* the streets, and first of all my hallway.
 le vélo cargo[les vélos cargos] | the cargo bike
 Son *vélo cargo* transporte deux enfants, un chien et un piano. | Her *cargo bike* carries two children, a dog and a piano.
 la voie[les voies] | the lane, the track
@@ -55,7 +55,7 @@ Dans cet *écoquartier*, les poules ont leur propre jardin. | In this *eco-distr
 énergivore | energy-hungry
 Cet immeuble est si *énergivore* qu'il chauffe la rue entière. | This building is so *energy-hungry* that it heats the whole street.
 rénover | to renovate
-On *rénove~restaure~réhabilite* la gare en gardant son horloge folle. | They are *renovating* the station while keeping its crazy clock.
+On *rénove~restaure~réhabilite~refait~retape* la gare en gardant son horloge folle. | They are *renovating* the station while keeping its crazy clock.
 bâtir | to build
 Les castors *bâtissent~construisent* sans permis depuis toujours. | Beavers have always *built* without a permit.
 la toiture[les toitures] | the roof, the roofing
@@ -97,7 +97,7 @@ Le *promoteur* a vendu la vue avant de bâtir la fenêtre. | The *property devel
 aménager | to develop, to fit out
 On va *aménager* les quais pour les joueurs de pétanque. | They are going to *develop* the riverside for boules players.
 réclamer | to demand, to call for
-Les enfants *réclament~demandent~exigent* un toboggan devant la banque. | The children are *demanding* a slide in front of the bank.
+Les enfants *réclament~demandent~exigent~revendiquent* un toboggan devant la banque. | The children are *demanding* a slide in front of the bank.
 la subvention[les subventions] | the subsidy, the grant
 La *subvention* a payé la fontaine, mais pas l'eau. | The *grant* paid for the fountain, but not for the water.
 les pouvoirs publics (masculin) | the authorities

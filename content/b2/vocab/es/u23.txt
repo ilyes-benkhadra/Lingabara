@@ -5,7 +5,7 @@ La *prevención* cuesta menos que el hospital. | La *prévention* coûte moins c
 el sedentarismo | la sédentarité
 Contra el *sedentarismo*, escondió el mando a distancia. | Contre la *sédentarité*, elle a caché la télécommande.
 la detección precoz | le dépistage précoce
-La *detección precoz* le salvó la vida. | Le *dépistage précoce* lui a sauvé la vie.
+La *detección precoz~detección temprana* le salvó la vida. | Le *dépistage précoce* lui a sauvé la vie.
 insalubre | insalubre
 Trabajan en un local *insalubre* sin ventanas. | Ils travaillent dans un local *insalubre* sans fenêtres.
 el tabaquismo | le tabagisme
@@ -15,18 +15,18 @@ Hay que reducir la *ingesta~ingestión* de sal. | Il faut réduire la *consommat
 la obesidad | l'obésité
 La *obesidad* infantil preocupa a los pediatras. | L'*obésité* infantile inquiète les pédiatres.
 la revisión médica | la visite médicale, le bilan de santé
-Aplaza la *revisión médica* desde 2015. | Il repousse sa *visite médicale* depuis 2015.
+Aplaza la *revisión médica~revisión* desde 2015. | Il repousse sa *visite médicale* depuis 2015.
 el colesterol | le cholestérol
 Su *colesterol* baja cuando él sube escaleras. | Son *cholestérol* baisse quand il monte des escaliers.
 prevenir | prévenir (éviter)
 Reír no *previene* la gripe, pero ayuda a pasarla. | Rire ne *prévient* pas la grippe, mais aide à la supporter.
 ## Vaccins et épidémies | Vaccines and epidemics
 la dosis de refuerzo | la dose de rappel
-La *dosis de refuerzo* duele menos que la espera. | La *dose de rappel* fait moins mal que l'attente.
+La *dosis de refuerzo~dosis de recuerdo* duele menos que la espera. | La *dose de rappel* fait moins mal que l'attente.
 el brote | le foyer (de maladie), la flambée
 Hubo un *brote* de varicela en el parlamento. | Il y a eu un *foyer* de varicelle au parlement.
 transmisible | transmissible
-El bostezo es *transmisible~contagioso~trasmisible*, haga la prueba. | Le bâillement est *transmissible*, faites le test.
+El bostezo es *transmisible~contagioso~trasmisible~=trasmisible*, haga la prueba. | Le bâillement est *transmissible*, faites le test.
 la cuarentena | la quarantaine
 Pasó la *cuarentena* con un acordeón. | Il a passé la *quarantaine* avec un accordéon.
 el confinamiento | le confinement
@@ -53,13 +53,13 @@ Lleva dos años en *lista de espera* para la rodilla. | Il est depuis deux ans s
 la guardia | la garde (médicale)
 Tras una *guardia* de veinticuatro horas, saludó a una planta. | Après une *garde* de vingt-quatre heures, elle a salué une plante.
 la sanidad pública | la santé publique, le système public de santé
-Defienden la *sanidad pública* con batas blancas. | Ils défendent la *santé publique* en blouse blanche.
+Defienden la *sanidad pública~salud pública* con batas blancas. | Ils défendent la *santé publique* en blouse blanche.
 el traslado | le transfert
-El *traslado* en helicóptero duró seis minutos. | Le *transfert* en hélicoptère a duré six minutes.
+El *traslado~transporte* en helicóptero duró seis minutos. | Le *transfert* en hélicoptère a duré six minutes.
 el celador | le brancardier
 El *celador~camillero* conoce todos los pasillos y todos los chistes. | Le *brancardier* connaît tous les couloirs et toutes les blagues.
 dar el alta | autoriser la sortie (de l'hôpital)
-Le *dieron el alta* y se fue sin las muletas. | On l'a *autorisé à sortir* et il est parti sans ses béquilles.
+Le *dieron el alta~dieron de alta* y se fue sin las muletas. | On l'a *autorisé à sortir* et il est parti sans ses béquilles.
 la bata blanca | la blouse blanche
 Detrás de cada *bata blanca* hay alguien sin dormir. | Derrière chaque *blouse blanche*, il y a quelqu'un qui n'a pas dormi.
 ## La santé mentale | Mental health
@@ -78,7 +78,7 @@ Tuvo un *bajón* en pleno agosto. | Il a eu un *coup de blues* en plein mois d'a
 la terapia | la thérapie
 En *terapia* aprendió a decir que no. | En *thérapie*, il a appris à dire non.
 sobrellevar | supporter, faire face à
-*Sobrelleva~Lleva* el duelo con humor y con sopa. | Elle *supporte* le deuil avec de l'humour et de la soupe.
+*Sobrelleva~Lleva~Soporta* el duelo con humor y con sopa. | Elle *supporte* le deuil avec de l'humour et de la soupe.
 pedir ayuda | demander de l'aide
 *Pedir ayuda~Buscar ayuda* también es de valientes. | *Demander de l'aide*, c'est aussi du courage.
 la autoestima | l'estime de soi
@@ -95,7 +95,7 @@ La música despierta recuerdos en personas con *demencia*. | La musique réveill
 la agilidad | l'agilité
 Conserva la *agilidad* de un gato, de un gato viejo. | Elle garde l'*agilité* d'un chat, d'un vieux chat.
 valerse por sí mismo | être autonome, se débrouiller seul
-A los noventa *se vale por sí misma*. | À quatre-vingt-dix ans, elle est *autonome*.
+A los noventa *se vale por sí misma~se vale por sí sola~se vale sola*. | À quatre-vingt-dix ans, elle est *autonome*.
 el cuidador | l'aidant, l'auxiliaire de vie
 El *cuidador* también necesita que lo cuiden. | L'*aidant* aussi a besoin qu'on prenne soin de lui.
 longevo | qui vit longtemps, d'une grande longévité

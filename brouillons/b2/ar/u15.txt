@@ -75,7 +75,7 @@ E يَتَعَلَّمُ الْأَوْلَادُ الْحِسَابَ *عَنْ
 E فَهِمْتُ التَّارِيخَ *مِنْ خِلَالِ* قِصَصِ جَدَّتِي الَّتِي تَعْرِفُ كُلَّ الْمُلُوكِ شَخْصِيًّا. = J'ai compris l'histoire à travers les récits de ma grand-mère, qui connaît personnellement tous les rois.
 E أَرْسَلَ التِّلْمِيذُ وَاجِبَهُ *بِوَاسِطَةِ* حَمَامَةٍ لِأَنَّ الشَّبَكَةَ مَقْطُوعَةٌ. = L'élève a envoyé son devoir au moyen d'un pigeon, car le réseau était coupé.
 Q نَتَعَلَّمُ عَنْ ___ اللَّعِبِ. = Nous apprenons par le jeu. > طَرِيقِ / طَرِيقَةٍ / طُرُقَاتٍ
-Q فُتِحَ الْبَابُ ___ مِفْتَاحٍ. [au moyen de] = La porte a été ouverte au moyen d'une clé. > بِوَاسِطَةِ / بِمُنَاسَبَةِ / بِدَايَةَ
+Q فُتِحَ الْبَابُ ___ مِفْتَاحٍ. [au moyen de] = La porte a été ouverte au moyen d'une clé. > بِوَاسِطَةِ~بِاسْتِخْدَامِ~بِاسْتِعْمَالِ / بِمُنَاسَبَةِ / بِدَايَةَ
 Q فَهِمْنَا الدَّرْسَ مِنْ ___ الصُّوَرِ. [à travers] = Nous avons compris la leçon à travers les images. > خِلَالِ / أَجْلِ / قِبَلِ
 Q تَعَلَّمَتِ السِّبَاحَةَ ___. [بِـ + مُمَارَسَة, la] = Elle a appris à nager par la pratique. > بِالْمُمَارَسَةِ / لِلْمُمَارَسَةِ / مُمَارِسَةً
 Q تَوَاصَلْنَا بِوَاسِطَةِ ___. [هَاتِف, le] = Nous avons communiqué au moyen du téléphone. > الْهَاتِفِ / بِالْهَاتِفِ / هَوَاتِفُ
@@ -86,7 +86,7 @@ Q أَوْصَلُوا الرِّسَالَةَ ___ وَسِيطٍ. [par le biai
 الرُّسُوب | l'échec (à un examen)
 اِحْتَفَلَ جَدِّي *بِرُسُوبِي~بِفَشَلِي* لِأَنَّ الْعَائِلَةَ كُلَّهَا رَسَبَتْ قَبْلِي. | Mon grand-père a fêté mon *échec*, car toute la famille avait échoué avant moi.
 الِانْقِطَاعُ عَنِ الدِّرَاسَة | le décrochage scolaire
-يَبْدَأُ *الِانْقِطَاعُ عَنِ الدِّرَاسَةِ~التَّسَرُّبُ الْمَدْرَسِيُّ* أَحْيَانًا بِحَافِلَةٍ لَا تَصِلُ أَبَدًا. | Le *décrochage scolaire* commence parfois par un bus qui n'arrive jamais.
+يَبْدَأُ *الِانْقِطَاعُ عَنِ الدِّرَاسَةِ~التَّسَرُّبُ الْمَدْرَسِيُّ~الِانْقِطَاعُ الْمَدْرَسِيُّ* أَحْيَانًا بِحَافِلَةٍ لَا تَصِلُ أَبَدًا. | Le *décrochage scolaire* commence parfois par un bus qui n'arrive jamais.
 عُسْرُ الْقِرَاءَة | la dyslexie
 لَمْ يَمْنَعْهُ *عُسْرُ الْقِرَاءَةِ* مِنْ أَنْ يُصْبِحَ كَاتِبًا مَشْهُورًا. | La *dyslexie* ne l'a pas empêché de devenir un écrivain célèbre.
 دُرُوسُ الدَّعْم | les cours de soutien
@@ -129,11 +129,11 @@ Q الدَّرْسُ مُفِيدٌ ___ كَانَ طَوِيلًا. [quoique] =
 السَّكَنُ الْجَامِعِيّ | la résidence universitaire
 فِي *السَّكَنِ الْجَامِعِيِّ~السَّكَنِ الطُّلَّابِيِّ* مَطْبَخٌ وَاحِدٌ لِخَمْسِينَ طَالِبًا وَأَلْفِ نَمْلَةٍ. | Dans la *résidence universitaire*, il y a une seule cuisine pour cinquante étudiants et mille fourmis.
 الْمَاجِسْتِير | le master
-كَتَبَ رِسَالَةَ *الْمَاجِسْتِيرِ* عَنِ النَّوْمِ وَأَجْرَى التَّجَارِبَ بِنَفْسِهِ. | Il a écrit son mémoire de *master* sur le sommeil et a mené lui-même les expériences.
+كَتَبَ رِسَالَةَ *الْمَاجِسْتِيرِ~الْمَاسْتَرِ* عَنِ النَّوْمِ وَأَجْرَى التَّجَارِبَ بِنَفْسِهِ. | Il a écrit son mémoire de *master* sur le sommeil et a mené lui-même les expériences.
 الْأُطْرُوحَة[الْأُطْرُوحَات] | la thèse
 قَرَأَتْ أُمِّي *أُطْرُوحَتِي~رِسَالَتِي* كُلَّهَا وَوَجَدَتْهَا جَمِيلَةً لَكِنْ بِلَا قِصَّةِ حُبٍّ. | Ma mère a lu toute ma *thèse* et l'a trouvée belle, mais sans histoire d'amour.
 الْفَصْلُ الدِّرَاسِيّ[الْفُصُولُ الدِّرَاسِيَّة] | le semestre
-يَعِيشُ الطَّالِبُ عَلَى الْمَعْكَرُونَةِ مُنْذُ بِدَايَةِ *الْفَصْلِ الدِّرَاسِيِّ~السُّدَاسِيِّ*. | L'étudiant vit de pâtes depuis le début du *semestre*.
+يَعِيشُ الطَّالِبُ عَلَى الْمَعْكَرُونَةِ مُنْذُ بِدَايَةِ *الْفَصْلِ الدِّرَاسِيِّ~السُّدَاسِيِّ~الْفَصْلِ*. | L'étudiant vit de pâtes depuis le début du *semestre*.
 الْكُلِّيَّة[الْكُلِّيَّات] | la faculté
 ضَاعَ أَخِي فِي مَمَرَّاتِ *الْكُلِّيَّةِ* وَعَادَ مِنْهَا بِشَهَادَةٍ فِي الْحُقُوقِ. | Mon frère s'est perdu dans les couloirs de la *faculté* et en est revenu avec un diplôme de droit.
 الْحَرَمُ الْجَامِعِيّ | le campus
@@ -164,7 +164,7 @@ Q سَجَّلَ أَرْبَعَةُ آلَافِ ___. = Quatre mille étudiant
 مَدَى الْحَيَاة | tout au long de la vie, à vie
 التَّعَلُّمُ *مَدَى الْحَيَاةِ~طَوَالَ الْحَيَاةِ* يَعْنِي أَنَّ الْوَاجِبَاتِ لَا تَنْتَهِي أَبَدًا. | L'apprentissage *tout au long de la vie* signifie que les devoirs ne finissent jamais.
 إِعَادَةُ التَّأْهِيل | la reconversion, la réadaptation
-بَعْدَ *إِعَادَةِ التَّأْهِيلِ* أَصْبَحَ الْجَزَّارُ مُعَلِّمَ رَقْصٍ لِلنَّبَاتِيِّينَ. | Après sa *reconversion*, le boucher est devenu professeur de danse pour végétariens.
+بَعْدَ *إِعَادَةِ التَّأْهِيلِ~إِعَادَةِ تَأْهِيلِهِ* أَصْبَحَ الْجَزَّارُ مُعَلِّمَ رَقْصٍ لِلنَّبَاتِيِّينَ. | Après sa *reconversion*, le boucher est devenu professeur de danse pour végétariens.
 الْمُتَقَاعِد[الْمُتَقَاعِدُونَ] | le retraité
 يَقُولُ *الْمُتَقَاعِدُ* إِنَّهُ مَشْغُولٌ أَكْثَرَ مِنْ وَزِيرٍ مُنْذُ أَنْ تَرَكَ الْعَمَلَ. | Le *retraité* dit être plus occupé qu'un ministre depuis qu'il a quitté le travail.
 مَحْوُ الْأُمِّيَّة | l'alphabétisation
@@ -174,12 +174,12 @@ Q سَجَّلَ أَرْبَعَةُ آلَافِ ___. = Quatre mille étudiant
 تَقَدَّمَ فِي السِّنّ | prendre de l'âge
 كُلَّمَا *تَقَدَّمْتُ فِي السِّنِّ~تَقَدَّمْتُ فِي الْعُمْرِ~كَبِرْتُ* عَرَفْتُ أَنَّنِي لَا أَعْرِفُ شَيْئًا. | Plus je *prends de l'âge*, plus je sais que je ne sais rien.
 غَيَّرَ مِهْنَتَهُ | changer de métier
-*غَيَّرَ مِهْنَتَهُ~غَيَّرَ عَمَلَهُ* فِي السِّتِّينَ وَأَصْبَحَ مُهَرِّجًا مُحْتَرِفًا. | Il a *changé de métier* à soixante ans et est devenu clown professionnel.
+*غَيَّرَ مِهْنَتَهُ~غَيَّرَ عَمَلَهُ~غَيَّرَ وَظِيفَتَهُ~غَيَّرَ حِرْفَتَهُ* فِي السِّتِّينَ وَأَصْبَحَ مُهَرِّجًا مُحْتَرِفًا. | Il a *changé de métier* à soixante ans et est devenu clown professionnel.
 O غَيَّرَ فِي السِّتِّينَ مِهْنَتَهُ وَأَصْبَحَ مُهَرِّجًا مُحْتَرِفًا.
 الِاسْتِثْمَار[الِاسْتِثْمَارَات] | l'investissement
 دَرْسُ الطَّبْخِ أَفْضَلُ *اسْتِثْمَارٍ* قَامَ بِهِ زَوْجِي فِي حَيَاتِي. | Le cours de cuisine est le meilleur *investissement* que mon mari ait fait dans ma vie.
 صَقَلَ | polir, perfectionner (un talent)
-*يَصْقُلُ~يُحَسِّنُ* خَالِي مَوْهِبَتَهُ فِي الْغِنَاءِ وَيَصْقُلُ الْجِيرَانُ صَبْرَهُمْ. | Mon oncle *perfectionne* son talent de chanteur, et les voisins, leur patience.
+*يَصْقُلُ~يُحَسِّنُ~يُطَوِّرُ~يُنَمِّي* خَالِي مَوْهِبَتَهُ فِي الْغِنَاءِ وَيَصْقُلُ الْجِيرَانُ صَبْرَهُمْ. | Mon oncle *perfectionne* son talent de chanteur, et les voisins, leur patience.
 اِلْتَحَقَ بِـ | s'inscrire à, rejoindre
 *اِلْتَحَقَتْ* عَمَّتِي بِدَوْرَةِ بُسْتَنَةٍ وَصَارَتِ الْفَرَاوِلَةُ تَخَافُ مِنْهَا. | Ma tante *s'est inscrite* à un cours de jardinage, et les fraises ont maintenant peur d'elle.
 ### Depuis que, il est trop tard : مُنْذُ أَنْ, فَاتَ الْأَوَانُ

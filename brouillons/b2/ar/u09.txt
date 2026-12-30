@@ -14,11 +14,11 @@ O يُغَيِّرُ إِدْرَاكَنَا لِلْوَقْتِ وَلِحَ�
 حَفَّزَ | stimuler, motiver
 *يُحَفِّزُ~يُنَشِّطُ* الْمَشْيُ الذَّاكِرَةَ وَلَا سِيَّمَا الْمَشْيِ نَحْوَ الْمَخْبَزِ. | La marche *stimule* la mémoire, surtout la marche vers la boulangerie.
 الِاضْطِرَاب[الِاضْطِرَابَات] | le trouble (de santé)
-يُعَانِي مِنَ *اضْطِرَابٍ* نَادِرٍ فَهُوَ يَضْحَكُ حِينَ يَدْفَعُ الضَّرَائِبَ. | Il souffre d'un *trouble* rare : il rit quand il paie ses impôts.
+يُعَانِي مِنَ *اضْطِرَابٍ~اخْتِلَالٍ* نَادِرٍ فَهُوَ يَضْحَكُ حِينَ يَدْفَعُ الضَّرَائِبَ. | Il souffre d'un *trouble* rare : il rit quand il paie ses impôts.
 الِانْتِبَاه | l'attention
-يَقُولُ الْبَاحِثُ إِنَّ *الِانْتِبَاهَ~التَّرْكِيزَ~الِاهْتِمَامَ* قَصِيرٌ وَلَكِنْ لَمْ يَسْمَعْهُ أَحَدٌ. | Le chercheur dit que l'*attention* est courte, mais personne ne l'a écouté.
+يَقُولُ الْبَاحِثُ إِنَّ *الِانْتِبَاهَ~التَّرْكِيزَ* قَصِيرٌ وَلَكِنْ لَمْ يَسْمَعْهُ أَحَدٌ. | Le chercheur dit que l'*attention* est courte, mais personne ne l'a écouté.
 الْخُدْعَةُ الْبَصَرِيَّة[الْخُدَعُ الْبَصَرِيَّة] | l'illusion d'optique
-ظَنَنَّاهَا *خُدْعَةً بَصَرِيَّةً* لَكِنَّ الْأَرْنَبَ كَانَ كَبِيرًا جِدًّا حَقًّا. | Nous croyions à une *illusion d'optique*, mais le lapin était vraiment énorme.
+ظَنَنَّاهَا *خُدْعَةً بَصَرِيَّةً~خِدَاعًا بَصَرِيًّا* لَكِنَّ الْأَرْنَبَ كَانَ كَبِيرًا جِدًّا حَقًّا. | Nous croyions à une *illusion d'optique*, mais le lapin était vraiment énorme.
 الْحَاسَّة[الْحَوَاسّ] | le sens (la vue, l'ouïe…)
 عِنْدَ أُمِّي *حَاسَّةٌ* سَادِسَةٌ تُخْبِرُهَا أَنَّنِي لَمْ أُرَتِّبْ غُرْفَتِي. | Ma mère a un sixième *sens* qui lui dit que je n'ai pas rangé ma chambre.
 ### On pense que, il est prouvé que : يُعْتَقَدُ أَنَّ, ثَبَتَ أَنَّ
@@ -45,7 +45,7 @@ Q ___ أَنَّ هَذَا الْقَصْرَ مَهْجُورٌ. [اِفْتَ
 الصَّارُوخ[الصَّوَارِيخ] | la fusée
 تَأَخَّرَ إِطْلَاقُ *الصَّارُوخِ* لِأَنَّ حَمَامَةً بَنَتْ بَيْتَهَا فَوْقَهُ. | Le lancement de la *fusée* a été retardé, car un pigeon avait fait son nid dessus.
 الْمَدَار[الْمَدَارَات] | l'orbite
-يَدُورُ أَخِي حَوْلَ الثَّلَّاجَةِ كَأَنَّهُ فِي *مَدَارِهَا*. | Mon frère tourne autour du réfrigérateur comme s'il était en *orbite*.
+يَدُورُ أَخِي حَوْلَ الثَّلَّاجَةِ كَأَنَّهُ فِي *مَدَارِهَا~مَدَارٍ*. | Mon frère tourne autour du réfrigérateur comme s'il était en *orbite*.
 O يَدُورُ حَوْلَ الثَّلَّاجَةِ أَخِي كَأَنَّهُ فِي مَدَارِهَا.
 الْقَمَرُ الصِّنَاعِيّ[الْأَقْمَارُ الصِّنَاعِيَّة] | le satellite (artificiel)
 يَرَى *الْقَمَرُ الصِّنَاعِيُّ~الْقَمَرُ الِاصْطِنَاعِيُّ* كُلَّ شَيْءٍ إِلَّا مَفَاتِيحَ أَبِي. | Le *satellite* voit tout, sauf les clés de mon père.
@@ -120,7 +120,7 @@ Q ___ الْآلَةُ الْقَمْحَ إِلَى خُبْزٍ. [حَوَّل
 Q صَارُوا ___ بَعْدَ الِاخْتِرَاعِ. [غَنِيّ, pluriel] = Ils sont devenus riches après l'invention. > أَغْنِيَاءَ / غَنِيًّا / الْغِنَى
 ##
 الْغَرِيزَة[الْغَرَائِز] | l'instinct
-تَعُودُ الْقِطَّةُ إِلَى الْمَطْبَخِ *بِالْغَرِيزَةِ* كُلَّمَا فُتِحَتْ عُلْبَةٌ. | La chatte revient à la cuisine par *instinct* chaque fois qu'une boîte est ouverte.
+تَعُودُ الْقِطَّةُ إِلَى الْمَطْبَخِ *بِالْغَرِيزَةِ~بِغَرِيزَتِهَا~بِدَافِعِ الْغَرِيزَةِ* كُلَّمَا فُتِحَتْ عُلْبَةٌ. | La chatte revient à la cuisine par *instinct* chaque fois qu'une boîte est ouverte.
 الْفَرِيسَة[الْفَرَائِس] | la proie
 رَاقَبَ الْأَسَدُ *فَرِيسَتَهُ~الْفَرِيسَةَ* سَاعَةً ثُمَّ نَامَ مِنَ الْمَلَلِ. | Le lion a observé sa *proie* pendant une heure, puis il s'est endormi d'ennui.
 الْمُفْتَرِس[الْمُفْتَرِسَات] | le prédateur

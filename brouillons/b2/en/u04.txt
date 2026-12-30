@@ -19,7 +19,7 @@ With three degrees, he's *overqualified* to feed the penguins. | Avec trois dipl
 poach | débaucher (un salarié)
 A rival bakery *poached* our best croissant maker. | Une boulangerie rivale a *débauché* notre meilleur faiseur de croissants.
 the headhunter[the headhunters] | le chasseur de têtes
-A *headhunter* called me, but he wanted my sister. | Un *chasseur de têtes* m'a appelé, mais il voulait ma sœur.
+A *headhunter~head-hunter~=head-hunter* called me, but he wanted my sister. | Un *chasseur de têtes* m'a appelé, mais il voulait ma sœur.
 ### Un passif plus oral : get fired, get paid
 À l'oral, **get** remplace souvent **be** au passif, surtout pour un événement **soudain** ou **subi**.
 T| get + participe passé | He **got fired**. | il s'est fait virer
@@ -56,7 +56,7 @@ At home, the fridge is my biggest *distraction*. | À la maison, le frigo est ma
 the work-life balance | l'équilibre entre vie pro et vie privée
 Her *work-life balance* improved when the wifi broke. | Son *équilibre entre travail et vie privée* s'améliora quand le wifi tomba en panne.
 the video call[the video calls] | l'appel vidéo, la visio
-Every *video call* starts with "Can you hear me?" | Chaque *appel vidéo* commence par « Vous m'entendez ? ».
+Every *video call~video chat~video conference~videoconference* starts with "Can you hear me?" | Chaque *appel vidéo* commence par « Vous m'entendez ? ».
 clock off | finir sa journée, pointer (à la sortie)
 The cat *clocks off~clocks out* at noon, I finish at six. | Le chat *finit sa journée* à midi, moi à six heures.
 ### Au cas où ou si : in case, if
@@ -98,7 +98,7 @@ Smiling to me and shouting to them: how *two-faced~hypocritical*! | Me sourire e
 walk on eggshells | marcher sur des œufs
 Before her first coffee, we all *walk on eggshells*. | Avant son premier café, nous *marchons* tous *sur des œufs*.
 get on someone's nerves[got on someone's nerves] | taper sur les nerfs de quelqu'un
-His whistling really *gets on my nerves~annoys me~irritates me*. | Ses sifflements me *tapent* vraiment *sur les nerfs*.
+His whistling really *gets on my nerves~annoys me~irritates me~gets under my skin*. | Ses sifflements me *tapent* vraiment *sur les nerfs*.
 ### Faire faire à quelqu'un : get someone to, have someone do
 **Get** suppose qu'on **persuade** la personne, **have** qu'on le lui **demande** simplement.
 T| get + personne + to + verbe | I **got** him **to apologise**. | j'ai réussi à le faire s'excuser
@@ -119,7 +119,7 @@ Q Can you get the children ___ quiet? [be] = Peux-tu obtenir des enfants qu'ils 
 Q He had his secretary ___ the flight. [book] = Il a fait réserver le vol par sa secrétaire. > book / to book / books
 ##
 the trade union[the trade unions] | le syndicat
-The *trade union~union* demanded softer chairs and harder biscuits. | Le *syndicat* exigea des chaises plus molles et des biscuits plus durs.
+The *trade union~union~trades union* demanded softer chairs and harder biscuits. | Le *syndicat* exigea des chaises plus molles et des biscuits plus durs.
 the minimum wage | le salaire minimum
 Even Santa's elves deserve the *minimum wage*. | Même les lutins du Père Noël méritent le *salaire minimum*.
 the sick leave | le congé maladie
@@ -127,13 +127,13 @@ He was on *sick leave*, but everyone saw him surfing. | Il était en *congé mal
 the maternity leave | le congé maternité
 She read forty novels during her *maternity leave*, all of them for babies. | Elle a lu quarante romans pendant son *congé maternité*, tous pour bébés.
 the grievance[the grievances] | la doléance, la réclamation (d'un salarié)
-His main *grievance~complaint* was the colour of the carpet. | Sa principale *doléance* était la couleur de la moquette.
+His main *grievance~complaint~gripe* was the colour of the carpet. | Sa principale *doléance* était la couleur de la moquette.
 the payslip[the payslips] | la fiche de paie
-I keep my *payslips* in the drawer marked "Comedy". | Je garde mes *fiches de paie* dans le tiroir « Comédie ».
+I keep my *payslips~pay slips~=pay slips~pay stubs* in the drawer marked "Comedy". | Je garde mes *fiches de paie* dans le tiroir « Comédie ».
 the workload | la charge de travail
 My *workload* doubled when the goat joined the team. | Ma *charge de travail* a doublé quand la chèvre a rejoint l'équipe.
 the perk[the perks] | l'avantage (en nature)
-The only *perk~benefit* of this job is the free soup. | Le seul *avantage* de ce travail, c'est la soupe gratuite.
+The only *perk~benefit~plus* of this job is the free soup. | Le seul *avantage* de ce travail, c'est la soupe gratuite.
 the unfair dismissal | le licenciement abusif
 He won his case for *unfair dismissal* and a new hat. | Il a gagné son procès pour *licenciement abusif* et un nouveau chapeau.
 the picket line[the picket lines] | le piquet de grève
@@ -158,7 +158,7 @@ Q The new law is due to ___ in April. [« commencer », start] = La nouvelle loi
 Q The delay is due ___ the snow. [cause] = Le retard est dû à la neige. > to / for / of
 ##
 the burnout | l'épuisement professionnel
-Even the photocopier is suffering from *burnout*. | Même la photocopieuse souffre d'*épuisement professionnel*.
+Even the photocopier is suffering from *burnout~burn-out~=burn-out*. | Même la photocopieuse souffre d'*épuisement professionnel*.
 overwhelmed | dépassé, submergé
 I feel *overwhelmed* by my emails and my laundry. | Je me sens *dépassé* par mes mails et mon linge.
 the breaking point | le point de rupture
@@ -174,7 +174,7 @@ I *wind down~relax~unwind* by watching other people clean. | Je *me détends* en
 snowed under (with) | débordé (de travail)
 We're *snowed under~swamped* with orders for tiny hats. | Nous sommes *débordés* de commandes de tout petits chapeaux.
 take its toll (on)[took its toll] | laisser des traces, peser (sur)
-Years of night shifts have *taken their toll*. | Des années de travail de nuit ont *laissé des traces*.
+Years of night shifts have *taken their toll~taken a toll*. | Des années de travail de nuit ont *laissé des traces*.
 bottle up | refouler, garder pour soi
 Don't *bottle up* your feelings, tell the dog. | Ne *refoule* pas tes sentiments, raconte-les au chien.
 ### Être sur le point de : about to, on the verge of, on the point of

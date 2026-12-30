@@ -386,7 +386,7 @@ E *Il fatto è che* nessuno ha letto le istruzioni. = Le fait est que personne n
 E La spina è staccata: *è per questo che* non va. = La prise est débranchée : c'est pour ça que ça ne marche pas.
 E C'era una patata nel tubo: *ecco perché* non partiva. = Il y avait une pomme de terre dans le tuyau : voilà pourquoi elle ne démarrait pas.
 Q Il fatto ___ che il filo è tagliato. = Le fait est que le fil est coupé. > è / sia / che
-Q È per ___ che il motore fuma. [« ça »] = C'est pour ça que le moteur fume. > questo~ciò / cosa / che
+Q È per ___ che il motore fuma. [« ça »] = C'est pour ça que le moteur fume. > questo~ciò~quello / cosa / che
 Q Il problema è ___ la pila è scarica. = Le problème, c'est que la pile est déchargée. > che / di / per
 Q Ecco ___ la porta non si chiude. = Voilà pourquoi la porte ne se ferme pas. > perché / per che / quando
 Q Il fatto è che noi non ___ gli attrezzi giusti. [avere, présent] = Le fait est que nous n'avons pas les bons outils. > abbiamo / avessimo / avere
@@ -769,7 +769,7 @@ Q Si ___ tardi, chiudiamo il laboratorio. [fare, présent] = Il se fait tard, fe
 Q Senza accorgersene, ___ diventato un esperto. [essere, présent] = Sans s'en apercevoir, il est devenu un expert. > è / ha / sta
 Q Il successo l'ha ___ insopportabile. [rendere, Marco] = Le succès l'a rendu insupportable. > reso / diventato / fatto diventare a
 Q Le bozze si sono ___ in un libro. [trasformare] = Les brouillons se sont transformés en un livre. > trasformate / trasformati / trasformato
-Q Da piccola voleva ___ inventrice. = Petite, elle voulait devenir inventrice. > diventare / rendere / farsi in
+Q Da piccola voleva ___ inventrice. = Petite, elle voulait devenir inventrice. > diventare~divenire / rendere / farsi in
 Q Questo rumore mi ___ nervosa. [rendere, présent] = Ce bruit me rend nerveuse. > rende / rendono / rendo
 ## Chaque fois que : ogni volta che, ogniqualvolta
 Pour une action qui se répète avec une autre, on emploie **ogni volta che** + indicatif ; **ogniqualvolta** est soutenu et prend volontiers le subjonctif.
@@ -1130,7 +1130,7 @@ Q Ho incontrato Paolo ___ di casa: avevo le chiavi in mano. [uscire, c'est moi q
 Q Una donna intenta ___ cucire guarda la finestra. = Une femme occupée à coudre regarde la fenêtre. > a / di / per
 Q Un bambino ___ le mani sporche ride. = Un enfant aux mains sales rit. > con / di / da
 Q Nell'angolo c'è un gatto che ___. [dormire] = Dans le coin, il y a un chat qui dort. > dorme / dormendo / dormire
-Q Sono due pescatori ___ a riparare una rete. [« occupés »] = Ce sont deux pêcheurs occupés à réparer un filet. > intenti / intento / intenta
+Q Sono due pescatori ___ a riparare una rete. [« occupés »] = Ce sont deux pêcheurs occupés à réparer un filet. > intenti~impegnati~indaffarati / intento / intenta
 Q È una signora con il cappello in ___. = C'est une dame, le chapeau sur la tête. > testa / mente / cima
 ## Mettre en relief : fu Giotto a dipingere
 Pour insister sur une personne, on dit **essere** + nom + **a** + infinitif ; pour une date ou un lieu, **è… che**.
@@ -1341,7 +1341,7 @@ E Non è mai *troppo tardi per* imparare. = Il n'est jamais trop tard pour appre
 E È *abbastanza grande per* decidere da solo. = Il est assez grand pour décider tout seul.
 E Il testo è *troppo difficile perché* i bambini lo *capiscano*. = Le texte est trop difficile pour que les enfants le comprennent.
 Q È troppo presto ___ mangiare. = Il est trop tôt pour manger. > per / di / che
-Q Sei abbastanza ___ per capire. [adulto, Anna] = Tu es assez adulte pour comprendre, Anna. > adulta / adulto / adulte
+Q Anna, sei abbastanza ___ per capire. [adulto] = Anna, tu es assez adulte pour comprendre. > adulta / adulto / adulte
 Q È troppo caldo perché i cani ___. [uscire, subjonctif présent] = Il fait trop chaud pour que les chiens sortent. > escano / escono / uscire
 Q Era così stanco ___ dormire in piedi. = Il était si fatigué qu'il dormait debout. > da / di / che
 Q Non è mai troppo ___ per ballare. [« tard »] = Il n'est jamais trop tard pour danser. > tardi / tardo / tarda
@@ -1376,7 +1376,7 @@ T| dare origine a | Ha dato **origine a** una lite. | cela a donné lieu à une 
 E Il caldo *ha causato* molti danni. = La chaleur a causé beaucoup de dégâts.
 E Questo errore *ci porta a* rifare tutto. = Cette erreur nous amène à tout refaire.
 E La neve *ha fatto sì che* la scuola *chiudesse*. = À cause de la neige, l'école a fermé.
-Q Il fumo ha ___ l'allarme. [« déclenché »] = La fumée a déclenché l'alarme. > fatto scattare~innescato~provocato / portato a / dato origine
+Q Il fumo ha ___ l'allarme. [« déclenché »] = La fumée a déclenché l'alarme. > fatto scattare~innescato~provocato~fatto partire / portato a / dato origine
 Q Tutto ciò porta ___ una conclusione. = Tout cela mène à une conclusion. > a / in / da
 Q Il temporale ha fatto sì ___ il concerto finisse prima. = À cause de l'orage, le concert a fini plus tôt. > che / di / da
 Q La sua frase ha dato ___ a un equivoco. = Sa phrase a donné lieu à un malentendu. > origine~luogo / causa / motivo
@@ -1507,7 +1507,7 @@ Q Ammesso che ___ vero, chi paga? [essere, subjonctif présent] = En admettant q
 Q Usciamo, sempre che voi ___ pronti. [essere, subjonctif présent] = Nous sortons, si toutefois vous êtes prêts. > siate / siete / essere
 Q Salgo solo se ___ tu. [guidare, présent] = Je ne monte que si c'est toi qui conduis. > guidi / guida / guidare
 Q Puoi salire, a ___ che ti allacci la cintura. = Tu peux monter, à condition d'attacher ta ceinture. > patto~condizione / caso / modo
-Q ___ che i freni tengano, siamo salvi. [« en admettant »] = En admettant que les freins tiennent, nous sommes sauvés. > Ammesso / Ammessa / Ammettere
+Q ___ che i freni tengano, siamo salvi. [« en admettant »] = En admettant que les freins tiennent, nous sommes sauvés. > Ammesso~Ammettendo / Ammessa / Ammettere
 Q Ci vediamo lì, sempre che io lo ___. [trovare, subjonctif présent] = On se voit là-bas, si toutefois je trouve l'endroit. > trovi / trovo / trovare
 Q Va bene l'autobus, ___ sia puntuale. [« pourvu que »] = Le bus me va, pourvu qu'il soit à l'heure. > purché / perciò / poiché
 ## Conseiller à la collectivité : converrebbe, sarebbe opportuno
@@ -2007,11 +2007,11 @@ T| fino a quando | **fino a quando** non passa | jusqu'à ce que ça passe
 E *Finché* c'è il sole, usciamo. = Tant qu'il y a du soleil, sortons.
 E Non ti muovere *finché non* lo dico io. = Ne bouge pas jusqu'à ce que je le dise.
 E Puoi visitarlo *purché tu porti* la mascherina. = Tu peux lui rendre visite, pourvu que tu portes un masque.
-Q Resta a letto ___ hai la tosse. [« tant que »] = Reste au lit tant que tu tousses. > finché / purché / affinché
+Q Resta a letto ___ hai la tosse. [« tant que »] = Reste au lit tant que tu tousses. > finché~fintanto che~fintantoché / purché / affinché
 Q Puoi uscire, ___ tu non corra. [« pourvu que »] = Tu peux sortir, pourvu que tu ne coures pas. > purché / finché / perciò
 Q Aspettiamo finché ___ arriva il medico. = Attendons jusqu'à ce que le médecin arrive. > non / né / mai
 Q Va bene, purché voi ___ tutti d'accordo. [essere, subjonctif présent] = C'est bon, pourvu que vous soyez tous d'accord. > siate / siete / essere
-Q ___ ho vissuto lì, non mi sono mai ammalato. [« tant que »] = Tant que j'ai vécu là-bas, je ne suis jamais tombé malade. > Finché / Purché / Appena
+Q ___ ho vissuto lì, non mi sono mai ammalato. [« tant que »] = Tant que j'ai vécu là-bas, je ne suis jamais tombé malade. > Finché~Fintanto che~Fintantoché / Purché / Appena
 Q Fino a ___ dura il contagio? = Jusqu'à quand dure la contagion ? > quando / quanto / che
 Q Finché ___ in quarantena, mi scrivevano tutti. [essere, io, imparfait] = Tant que j'étais en quarantaine, tout le monde m'écrivait. > ero / fossi / sarò
 Q Accetto il vaccino, purché l'ago ___ piccolo. [essere, subjonctif présent] = J'accepte le vaccin, pourvu que l'aiguille soit petite. > sia / è / essere

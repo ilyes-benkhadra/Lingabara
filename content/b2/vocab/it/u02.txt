@@ -22,17 +22,17 @@ nella misura in cui | dans la mesure où
 Ti aiuto *nella misura in cui* posso. | Je t'aide *dans la mesure où* je peux.
 ## Plus ou moins sûr | More or less certain
 la probabilità | la probabilité
-Le *probabilità* di vincere alla lotteria sono minime. | Les *probabilités* de gagner à la loterie sont minimes.
+Le *probabilità~possibilità* di vincere alla lotteria sono minime. | Les *probabilités* de gagner à la loterie sont minimes.
 presumere | présumer
 *Presumo~Suppongo~Immagino* che il cane sia suo, signora. | Je *présume* que le chien est à vous, madame.
 azzardare | hasarder, risquer
 Nessuno ha *azzardato~arrischiato* una previsione. | Personne n'a *hasardé* de prévision.
 a occhio e croce | à vue de nez
-*A occhio e croce*, ci vorranno tre ore. | *À vue de nez*, il faudra trois heures.
+*A occhio e croce~A occhio*, ci vorranno tre ore. | *À vue de nez*, il faudra trois heures.
 plausibile | plausible
 La tua scusa è *plausibile~verosimile*, ma un po' lunga. | Ton excuse est *plausible*, mais un peu longue.
 immancabilmente | immanquablement
-Quando lavo la macchina, piove *immancabilmente~inevitabilmente*. | Quand je lave la voiture, il pleut *immanquablement*.
+Quando lavo la macchina, piove *immancabilmente~inevitabilmente~invariabilmente*. | Quand je lave la voiture, il pleut *immanquablement*.
 la certezza | la certitude
 Ho una sola *certezza*: il lunedì torna sempre. | Je n'ai qu'une *certitude* : le lundi revient toujours.
 ipotetico | hypothétique
@@ -43,7 +43,7 @@ incerto | incertain
 Il futuro della squadra è *incerto*. | L'avenir de l'équipe est *incertain*.
 ## Concéder un point | Conceding a point
 indubbiamente | indubitablement
-Il castello è *indubbiamente~senz'altro~senza dubbio* bello, ma si gela. | Le château est *indubitablement* beau, mais on y gèle.
+Il castello è *indubbiamente~senz'altro~senza dubbio~innegabilmente~indiscutibilmente* bello, ma si gela. | Le château est *indubitablement* beau, mais on y gèle.
 dare atto a | reconnaître à (quelqu'un un mérite)
 Bisogna *dare atto a* Carla di aver trovato la soluzione. | Il faut *reconnaître à* Carla d'avoir trouvé la solution.
 fondato | fondé
@@ -85,15 +85,15 @@ la schematizzazione | la schématisation
 Ogni mappa è una *schematizzazione~semplificazione* della città. | Toute carte est une *schématisation* de la ville.
 ## Changer d'avis | Changing your mind
 ricredersi | revenir sur son opinion
-Pensavo che fosse antipatico, ma *mi sono ricreduta~ho cambiato idea*. | Je pensais qu'il était antipathique, mais je *suis revenue sur mon opinion*.
+Pensavo che fosse antipatico, ma *mi sono ricreduta~ho cambiato idea~mi sono dovuta ricredere~ho cambiato opinione*. | Je pensais qu'il était antipathique, mais je *suis revenue sur mon opinion*.
 aprire gli occhi | ouvrir les yeux
 Quel documentario mi *ha aperto gli occhi*. | Ce documentaire m'*a ouvert les yeux*.
 la rivelazione | la révélation
 Il secondo capitolo è stato una *rivelazione*. | Le deuxième chapitre a été une *révélation*.
 rivedere | revoir, réviser (une position)
-Ho *rivisto~riconsiderato* la mia posizione dopo il terzo bicchiere d'acqua. | J'ai *revu* ma position après le troisième verre d'eau.
+Ho *rivisto~riconsiderato~riesaminato* la mia posizione dopo il terzo bicchiere d'acqua. | J'ai *revu* ma position après le troisième verre d'eau.
 inizialmente | initialement
-*Inizialmente~All'inizio~In un primo momento* nessuno credeva al progetto. | *Initialement*, personne ne croyait au projet.
+*Inizialmente~All'inizio~In un primo momento~In principio* nessuno credeva al progetto. | *Initialement*, personne ne croyait au projet.
 il preconcetto | l'idée préconçue
 È partita piena di *preconcetti~pregiudizi* ed è tornata con un marito. | Elle est partie pleine d'*idées préconçues* et elle est revenue avec un mari.
 illudersi | se faire des illusions

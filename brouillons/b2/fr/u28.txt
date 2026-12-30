@@ -18,7 +18,7 @@ O Ses tongs à l'opéra détonnent un peu.
 courtois | courteous
 Un voleur *courtois~poli* laisse toujours un mot de remerciement. | A *courteous* thief always leaves a thank-you note.
 inapproprié | inappropriate
-« Salut, ma poule ! » est *inapproprié~inconvenant* devant un juge. | "Hiya, love!" is *inappropriate* in front of a judge.
+« Salut, ma poule ! » est *inapproprié~inconvenant~inadapté* devant un juge. | "Hiya, love!" is *inappropriate* in front of a judge.
 irrespectueux[irrespectueuse] | disrespectful
 Bâiller aussi fort est *irrespectueux* et contagieux. | Yawning that loudly is *disrespectful* and contagious.
 O Bâiller aussi fort est contagieux et irrespectueux.
@@ -88,7 +88,7 @@ Votre lasagne est *perfectible*, dit-il en appelant les pompiers. | Your lasagne
 laisser à désirer | to leave something to be desired
 Le service *laisse à désirer* : le serveur mange mes frites. | The service *leaves something to be desired*: the waiter is eating my chips.
 atténuer | to soften, to lessen
-Pour *atténuer~adoucir* le choc, il a offert des fleurs avant la facture. | To *soften* the blow, he gave flowers before the bill.
+Pour *atténuer~adoucir~amortir* le choc, il a offert des fleurs avant la facture. | To *soften* the blow, he gave flowers before the bill.
 l'euphémisme (masculin)[les euphémismes] | the euphemism, the understatement
 Dire que l'eau est « fraîche » est un *euphémisme*. | Saying the water is "cool" is an *understatement*.
 le compliment[les compliments] | the compliment

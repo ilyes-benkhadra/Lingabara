@@ -9,7 +9,7 @@ The wind *howled*, and so did my little brother. | Le vent *hurlait*, et mon pet
 the moonlight | le clair de lune
 In the *moonlight*, the scarecrow looked almost handsome. | Au *clair de lune*, l'épouvantail avait l'air presque beau.
 pitch-black | noir comme dans un four
-It was *pitch-black*, and I walked straight into a cow. | Il faisait *noir comme dans un four*, et j'ai foncé droit dans une vache.
+It was *pitch-black~pitch-dark*, and I walked straight into a cow. | Il faisait *noir comme dans un four*, et j'ai foncé droit dans une vache.
 shiver | frissonner, grelotter
 She *shivered~trembled~shuddered* and pulled the tablecloth around her shoulders. | Elle *frissonna* et tira la nappe autour de ses épaules.
 tiptoe | marcher sur la pointe des pieds
@@ -26,7 +26,7 @@ The *footprints* stopped in the middle of the snow. | Les *empreintes de pas* s'
 the scrap[the scraps] | le bout, le morceau (de papier, de tissu)
 He found a *scrap~piece* of paper in the soup. | Il trouva un *bout* de papier dans la soupe.
 decipher | déchiffrer
-Nobody can *decipher* the doctor's shopping list. | Personne n'arrive à *déchiffrer* la liste de courses du médecin.
+Nobody can *decipher~decode* the doctor's shopping list. | Personne n'arrive à *déchiffrer* la liste de courses du médecin.
 piece together | reconstituer
 They *pieced together* the letter and the broken teapot. | Ils *reconstituèrent* la lettre et la théière cassée.
 the red herring[the red herrings] | la fausse piste
@@ -34,7 +34,7 @@ The muddy boots were only a *red herring*. | Les bottes boueuses n'étaient qu'u
 cryptic | énigmatique
 Her note was *cryptic*: "Beware of the third potato." | Son mot était *énigmatique* : « Méfie-toi de la troisième pomme de terre. »
 the smudge[the smudges] | la trace, la tache (floue)
-There was a *smudge* of lipstick on the skeleton. | Il y avait une *trace* de rouge à lèvres sur le squelette.
+There was a *smudge~smear* of lipstick on the skeleton. | Il y avait une *trace* de rouge à lèvres sur le squelette.
 torn | déchiré
 A *torn~ripped* glove hung from the chandelier. | Un gant *déchiré* pendait au lustre.
 the initials | les initiales
@@ -68,11 +68,11 @@ The *plot twist* is that the narrator is a parrot. | Le *retournement de situati
 unmask | démasquer
 At the end, they *unmasked* the thief: it was the vicar. | À la fin, ils *démasquèrent* le voleur : c'était le pasteur.
 the impostor[the impostors] | l'imposteur
-The *impostor~imposter* didn't even know how to hold a fork. | L'*imposteur* ne savait même pas tenir une fourchette.
+The *impostor~imposter~=imposter* didn't even know how to hold a fork. | L'*imposteur* ne savait même pas tenir une fourchette.
 the betrayal[the betrayals] | la trahison
 Eating my yoghurt was the worst *betrayal*. | Manger mon yaourt fut la pire des *trahisons*.
 out of the blue | sans crier gare, à l'improviste
-*Out of the blue*, she told him she was a spy. | *Sans crier gare*, elle lui dit qu'elle était espionne.
+*Out of the blue~Out of nowhere*, she told him she was a spy. | *Sans crier gare*, elle lui dit qu'elle était espionne.
 the double life | la double vie
 Our quiet accountant led a *double life* as a magician. | Notre discret comptable menait une *double vie* de magicien.
 the accomplice[the accomplices] | le complice
@@ -80,12 +80,12 @@ Her *accomplice* was a very small horse. | Son *complice* était un tout petit c
 long-lost | perdu de vue depuis longtemps
 A *long-lost* uncle appears in every bad novel. | Un oncle *perdu de vue depuis longtemps* apparaît dans tout mauvais roman.
 all along | depuis le début
-The keys were in my pocket *all along~the whole time*. | Les clés étaient dans ma poche *depuis le début*.
+The keys were in my pocket *all along~the whole time~all the time~all this time*. | Les clés étaient dans ma poche *depuis le début*.
 the heir[the heirs] | l'héritier
 The true *heir* to the castle was the gardener. | Le véritable *héritier* du château était le jardinier.
 ## La fin de l'histoire | The end of the story
 the epilogue[the epilogues] | l'épilogue
-In the *epilogue*, the dog marries the postman. | Dans l'*épilogue*, le chien épouse le facteur.
+In the *epilogue~epilog~=epilog*, the dog marries the postman. | Dans l'*épilogue*, le chien épouse le facteur.
 the aftermath | les lendemains, les suites (d'un événement grave)
 In the *aftermath* of the party, we found a stranger in the bath. | Au *lendemain* de la fête, nous avons trouvé un inconnu dans la baignoire.
 the loose ends | les questions en suspens, les détails non réglés
@@ -95,7 +95,7 @@ The ending is *bittersweet*: he finds love but loses his sandwich. | La fin est 
 the sequel[the sequels] | la suite (d'un film, d'un livre)
 The *sequel* has more explosions and fewer ideas. | La *suite* contient plus d'explosions et moins d'idées.
 the cliffhanger[the cliffhangers] | la fin en suspens
-The episode ends on a *cliffhanger*, literally on a cliff. | L'épisode s'achève sur une *fin en suspens*, littéralement au bord d'une falaise.
+The episode ends on a *cliffhanger~cliff-hanger~=cliff-hanger*, literally on a cliff. | L'épisode s'achève sur une *fin en suspens*, littéralement au bord d'une falaise.
 reunite | réunir, se retrouver
 The twins were *reunited* in a queue for ice cream. | Les jumeaux furent *réunis* dans une file d'attente pour des glaces.
 vow | jurer, faire le serment

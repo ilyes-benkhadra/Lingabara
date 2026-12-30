@@ -21,9 +21,7 @@ Der Kameramann stolpert, aber er filmt weiter. = Der Kameramann stolpert er film
 Er lachte laut, worüber sich alle wunderten. = Er lachte laut worüber alle sich wunderten.
 Man kann meine Katze mit Thunfisch bestechen. = Man kann mit Thunfisch meine Katze bestechen.
 Der Brief muss noch heute abgeschickt werden. = Der Brief muss heute noch abgeschickt werden.
-Er hat den Vertrag zerrissen und gelacht. = Er hat gelacht und den Vertrag zerrissen.
 Sie hat das Konzept allein erarbeitet. = Sie hat allein das Konzept erarbeitet.
-Sie arbeitet ortsunabhängig, heute aus der Badewanne. = Sie arbeitet heute ortsunabhängig aus der Badewanne.
 Er schikaniert die Praktikanten mit Tabellen. = Er schikaniert mit Tabellen die Praktikanten.
 Eine Sitzung am Sonntag kommt nicht infrage. = Eine Sitzung kommt am Sonntag nicht infrage.
 Ich teile meinen Bildschirminhalt, bitte nicht lachen. = Ich teile meinen Bildschirminhalt nicht lachen bitte.
@@ -85,7 +83,6 @@ Viele junge Leute ziehen hier weg. = Viele junge Leute hier ziehen weg.
 In Kairo aufgewachsen, friert er hier immer. = In Kairo aufgewachsen friert er immer hier.
 Teils spricht sie Polnisch, teils Deutsch. = Teils spricht sie Deutsch teils Polnisch.
 Ein eigener Kaffeebecher im Büro schafft Zugehörigkeit. = Ein eigener Kaffeebecher schafft im Büro Zugehörigkeit. = Ein eigener Kaffeebecher schafft Zugehörigkeit im Büro.
-Haben Sie das Hemd auch in Grün? = Haben Sie auch das Hemd in Grün?
 Leider hat sich Omas Wetterregel wieder bewahrheitet. = Leider hat Omas Wetterregel sich wieder bewahrheitet. = Leider hat sich wieder Omas Wetterregel bewahrheitet.
 Die Spurensicherung fotografierte zuerst den Kuchen. = Die Spurensicherung fotografierte den Kuchen zuerst.
 Aus Eifersucht versteckte sie alle seine Krawatten. = Aus Eifersucht versteckte sie seine Krawatten alle.
@@ -98,7 +95,6 @@ Sie hält sich mit Schwimmen fit. = Sie hält sich fit mit Schwimmen.
 Im Balkendiagramm ist Schokolade der höchste Turm. = Im Balkendiagramm ist der höchste Turm Schokolade.
 Man kann Äpfel und Birnen durchaus gegenüberstellen. = Man kann Birnen und Äpfel durchaus gegenüberstellen. = Man kann durchaus Äpfel und Birnen gegenüberstellen. = Man kann durchaus Birnen und Äpfel gegenüberstellen.
 Sein Hund hat maßgeblich zum Erfolg beigetragen. = Sein Hund hat zum Erfolg maßgeblich beigetragen.
-Eine Umfrage unter Katzen ist wenig aussagekräftig. = Eine Umfrage ist unter Katzen wenig aussagekräftig.
 Der Klappentext verrät leider schon den Mörder. = Der Klappentext verrät den Mörder leider schon.
 Der Bösewicht liebt Orchideen und hasst Geräusche. = Der Bösewicht hasst Geräusche und liebt Orchideen.
 Ihr schnörkelloser Stil passt gut zu Rechnungen. = Ihr schnörkelloser Stil passt zu Rechnungen gut.

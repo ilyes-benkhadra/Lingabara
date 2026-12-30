@@ -1,7 +1,7 @@
 # Faire une présentation chiffrée | Give a presentation with figures
 ## Lire un tableau | Reading a table
 la tabella riassuntiva | le tableau récapitulatif
-La *tabella riassuntiva* sta su mezza pagina. | Le *tableau récapitulatif* tient sur une demi-page.
+La *tabella riassuntiva~tabella riepilogativa* sta su mezza pagina. | Le *tableau récapitulatif* tient sur une demi-page.
 la colonna | la colonne
 La terza *colonna* riguarda i gelati venduti. | La troisième *colonne* concerne les glaces vendues.
 il campione | l'échantillon (de personnes)
@@ -11,7 +11,7 @@ La *media* è di due caffè al giorno. | La *moyenne* est de deux cafés par jou
 pro capite | par habitant
 Il consumo *pro capite~per abitante* di pasta è enorme. | La consommation de pâtes *par habitant* est énorme.
 la fetta di popolazione | la part de la population
-Una *fetta di popolazione~parte della popolazione* non cena mai. | Une *part de la population* ne dîne jamais.
+Una *fetta di popolazione~parte della popolazione~fetta della popolazione* non cena mai. | Une *part de la population* ne dîne jamais.
 i dati aggiornati | les données à jour
 I *dati aggiornati* arrivano sempre dopo la riunione. | Les *données à jour* arrivent toujours après la réunion.
 l'intervistato | la personne interrogée
@@ -22,7 +22,7 @@ l'infografica | l'infographie
 L'*infografica* ha più colori che numeri. | L'*infographie* a plus de couleurs que de chiffres.
 ## Hausses et baisses | Rises and falls
 impennarsi | flamber, monter en flèche
-Ad agosto il prezzo delle sdraio *si impenna~schizza alle stelle*. | En août, le prix des transats *flambe*.
+Ad agosto il prezzo delle sdraio *si impenna~schizza alle stelle~s'impenna~=s'impenna*. | En août, le prix des transats *flambe*.
 il picco | le pic
 Il *picco* delle vendite cade a Natale. | Le *pic* des ventes tombe à Noël.
 il tracollo | l'effondrement
@@ -72,7 +72,7 @@ Il turismo è il *motore della crescita*. | Le tourisme est le *moteur de la cro
 invertire la rotta | inverser la tendance
 Il governo vuole *invertire la rotta~cambiare rotta~invertire la tendenza*. | Le gouvernement veut *inverser la tendance*.
 il calo delle nascite | la baisse des naissances
-Il *calo delle nascite~calo demografico* svuota le scuole. | La *baisse des naissances* vide les écoles.
+Il *calo delle nascite~calo demografico~calo della natalità* svuota le scuole. | La *baisse des naissances* vide les écoles.
 prevedibile | prévisible
 Il risultato era *prevedibile~scontato*: ha vinto il cioccolato. | Le résultat était *prévisible* : le chocolat a gagné.
 ricondurre a | attribuer à, ramener à
@@ -85,13 +85,13 @@ stabilizzarsi | se stabiliser
 I prezzi *si sono stabilizzati*, purtroppo in alto. | Les prix *se sont stabilisés*, malheureusement très haut.
 ## Des chiffres trompeurs | Misleading figures
 gonfiare le cifre | gonfler les chiffres
-Per l'intervista *ha gonfiato le cifre*. | Pour l'interview, il *a gonflé les chiffres*.
+Per l'intervista *ha gonfiato le cifre~ha gonfiato i numeri~ha gonfiato i dati*. | Pour l'interview, il *a gonflé les chiffres*.
 la correlazione | la corrélation
 *Correlazione* non vuol dire causa. | *Corrélation* ne veut pas dire cause.
 fuori contesto | hors contexte
-Quel numero, preso *fuori contesto*, fa paura. | Ce chiffre, pris *hors contexte*, fait peur.
+Quel numero, preso *fuori contesto~fuori dal contesto*, fa paura. | Ce chiffre, pris *hors contexte*, fait peur.
 il margine di errore | la marge d'erreur
-Il *margine di errore* è più grande della differenza. | La *marge d'erreur* est plus grande que la différence.
+Il *margine di errore~margine d'errore~=margine d'errore* è più grande della differenza. | La *marge d'erreur* est plus grande que la différence.
 troncare | tronquer
 Hanno *troncato~tagliato* l'asse del grafico. | On a *tronqué* l'axe du graphique.
 rappresentativo | représentatif
@@ -101,6 +101,6 @@ Ha *arrotondato* la sua età a quaranta. | Il a *arrondi* son âge à quarante.
 prendere con le pinze | prendre avec des pincettes
 Sono dati da *prendere con le pinze~prendere con le molle*. | Ce sont des données à *prendre avec des pincettes*.
 i conti non tornano | le compte n'y est pas
-Tre cuochi, zero pentole: *i conti non tornano*. | Trois cuisiniers, zéro casserole : *le compte n'y est pas*.
+Tre cuochi, zero pentole: *i conti non tornano~il conto non torna*. | Trois cuisiniers, zéro casserole : *le compte n'y est pas*.
 approssimativo | approximatif
-La stima è *approssimativa*, ma ottimista. | L'estimation est *approximative*, mais optimiste.
+La stima è *approssimativa~approssimata*, ma ottimista. | L'estimation est *approximative*, mais optimiste.

@@ -3,7 +3,7 @@
 die Debatte[die Debatten] | le débat
 Die *Debatte~Diskussion* über den Hund im Büro dauert schon drei Wochen. | Le *débat* sur le chien au bureau dure déjà depuis trois semaines.
 brisant | brûlant, explosif (sujet)
-Beim Familienessen meiden wir *brisante~heikle* Themen. | Au repas de famille, nous évitons les sujets *brûlants*.
+Beim Familienessen meiden wir *brisante~heikle~brennende~brenzlige* Themen. | Au repas de famille, nous évitons les sujets *brûlants*.
 die Kontroverse[die Kontroversen] | la controverse
 Der Radweg hat eine heftige *Kontroverse* ausgelöst. | La piste cyclable a déclenché une vive *controverse*.
 der Anhänger[die Anhänger] | le partisan
@@ -54,7 +54,7 @@ Wer *dazwischenredet~dazwischenruft*, spült heute ab. | Celui qui *coupe la par
 anknüpfen an | rebondir sur, enchaîner sur
 Darf ich an Ihren letzten Satz *anknüpfen*? | Puis-je *rebondir* sur votre dernière phrase ?
 ausschweifend | prolixe, trop long
-Seine Reden sind so *ausschweifend*, dass die Blumen welken. | Ses discours sont si *longs* que les fleurs se fanent.
+Seine Reden sind so *ausschweifend~ausführlich~ausufernd*, dass die Blumen welken. | Ses discours sont si *longs* que les fleurs se fanent.
 der Redner[die Redner] | l'orateur
 Ein guter *Redner* weiß auch, wann er schweigt. | Un bon *orateur* sait aussi quand se taire.
 die Redezeit[die Redezeiten] | le temps de parole
@@ -85,7 +85,7 @@ Q Wir müssen endlich eine Entscheidung ___. = Nous devons enfin prendre une dé
 beharren auf | s'obstiner à, ne pas démordre de
 Er *beharrt~besteht* auf seiner Version, obwohl es ein Video gibt. | Il ne *démord* pas de sa version, bien qu'il existe une vidéo.
 standhaft | ferme, inébranlable
-Sie blieb *standhaft~unerschütterlich* und aß kein einziges Stück. | Elle est restée *ferme* et n'a pas mangé un seul morceau.
+Sie blieb *standhaft~unerschütterlich~standfest* und aß kein einziges Stück. | Elle est restée *ferme* et n'a pas mangé un seul morceau.
 vertreten[vertritt, vertrat, hat vertreten] | défendre (une opinion)
 Welche Meinung *vertreten* Sie zum Thema Ananas auf Pizza? | Quelle opinion *défendez*-vous au sujet de l'ananas sur la pizza ?
 unmissverständlich | sans équivoque
@@ -172,7 +172,7 @@ O Wir haben gegen den Spinat einmütig gestimmt.
 die Kluft | le fossé, l'abîme
 Zwischen Tee- und Kaffeetrinkern liegt eine tiefe *Kluft*. | Il y a un *fossé* profond entre les buveurs de thé et de café.
 gutheißen[heißt gut, hieß gut, hat gutgeheißen] | approuver
-Ich kann das nicht *gutheißen~billigen~genehmigen*, aber es war lustig. | Je ne peux pas *approuver*, mais c'était drôle.
+Ich kann das nicht *gutheißen~billigen*, aber es war lustig. | Je ne peux pas *approuver*, mais c'était drôle.
 überbrücken | combler (un fossé, une différence)
 Humor kann fast jeden Graben *überbrücken~überwinden*. | L'humour peut *combler* presque tous les fossés.
 der Konsens | le consensus

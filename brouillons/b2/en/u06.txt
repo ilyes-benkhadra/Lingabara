@@ -13,7 +13,7 @@ A *witty* advert makes you laugh and forget the product. | Une publicité *spiri
 the hype | le battage médiatique
 After all the *hype*, it was only a yoghurt. | Après tout ce *battage médiatique*, ce n'était qu'un yaourt.
 mouth-watering | appétissant, qui met l'eau à la bouche
-The *mouth-watering~mouthwatering* burger in the picture was made of plastic. | Le hamburger *appétissant* de la photo était en plastique.
+The *mouth-watering~mouthwatering~=mouthwatering* burger in the picture was made of plastic. | Le hamburger *appétissant* de la photo était en plastique.
 brand-new | tout neuf, flambant neuf
 He fell into the pond in his *brand-new* suit. | Il est tombé dans la mare avec son costume *tout neuf*.
 cutting-edge | de pointe
@@ -41,17 +41,17 @@ Q He was the very ___ customer of the day. [« premier »] = Il fut le tout prem
 Q That was easily ___ joke of the evening. [bad] = C'était de loin la pire blague de la soirée. > the worst / the worse / worst
 ##
 the target audience[the target audiences] | le public cible
-The *target audience* for this toy is tired parents. | Le *public cible* de ce jouet, ce sont les parents fatigués.
+The *target audience~target group~target market* for this toy is tired parents. | Le *public cible* de ce jouet, ce sont les parents fatigués.
 the market research | l'étude de marché
-According to our *market research*, cats don't like hats. | D'après notre *étude de marché*, les chats n'aiment pas les chapeaux.
+According to our *market research~market study~market survey*, cats don't like hats. | D'après notre *étude de marché*, les chats n'aiment pas les chapeaux.
 the niche[the niches] | le créneau, la niche (marché)
 They found a *niche*: umbrellas for dogs. | Ils ont trouvé un *créneau* : les parapluies pour chiens.
 the age group[the age groups] | la tranche d'âge
-This game is popular with every *age group*, except teenagers. | Ce jeu plaît à toutes les *tranches d'âge*, sauf aux adolescents.
+This game is popular with every *age group~age bracket~age range*, except teenagers. | Ce jeu plaît à toutes les *tranches d'âge*, sauf aux adolescents.
 cater for | s'adresser à, répondre aux besoins de
 The hotel *caters for~caters to* families, honeymooners and one vampire. | L'hôtel *s'adresse aux* familles, aux jeunes mariés et à un vampire.
 tailor-made | sur mesure
-We offer *tailor-made~customised~bespoke* holidays for people who hate holidays. | Nous proposons des vacances *sur mesure* aux gens qui détestent les vacances.
+We offer *tailor-made~customised~bespoke~tailored* holidays for people who hate holidays. | Nous proposons des vacances *sur mesure* aux gens qui détestent les vacances.
 high-end | haut de gamme
 It's a *high-end* shop: even the bags have bags. | C'est un magasin *haut de gamme* : même les sacs ont des sacs.
 mainstream | grand public, dominant
@@ -90,7 +90,7 @@ The *eye-catching~striking* poster caused six bicycle accidents. | L'affiche *qu
 the charm[the charms] | le charme
 The house has great *charm* and very little roof. | La maison a beaucoup de *charme* et très peu de toit.
 glamorous | glamour, chic
-Working in fashion isn't *glamorous*: I carry coat hangers. | Travailler dans la mode n'a rien de *glamour* : je porte des cintres.
+Working in fashion isn't *glamorous~glamourous~=glamourous*: I carry coat hangers. | Travailler dans la mode n'a rien de *glamour* : je porte des cintres.
 the celebrity[the celebrities] | la célébrité, la vedette
 The *celebrity~star* in the advert has never used the shampoo: he's bald. | La *célébrité* de la publicité n'a jamais utilisé ce shampoing : elle est chauve.
 the free sample[the free samples] | l'échantillon gratuit
@@ -150,11 +150,11 @@ E I *misread* the label and drank the shampoo. = J'ai mal lu l'étiquette et j'a
 E They *overcharged* us for the soup. = Ils nous ont fait payer la soupe trop cher.
 E Never *underestimate* a woman with a plan. = Ne sous-estime jamais une femme qui a un plan.
 Q You ___ me: I said "seven", not "eleven". [« mal entendre », passé] = Tu m'as mal compris : j'ai dit « sept », pas « onze ». > misheard / overheard / unheard
-Q Be careful not to ___ the pasta. [« trop cuire »] = Fais attention à ne pas trop cuire les pâtes. > overcook / undercook / cook
+Q Be careful not to ___ the pasta. [« trop cuire »] = Fais attention à ne pas trop cuire les pâtes. > overcook~overboil / undercook / cook
 Q The label is ___: there's no fruit in it. [« trompeur »] = L'étiquette est trompeuse : il n'y a pas de fruits dedans. > misleading~deceptive / misled / mislead
 Q They ___ the cost, and now they're broke. [« sous-estimer », passé] = Ils ont sous-estimé le coût, et maintenant ils sont fauchés. > underestimated / overestimated / misunderstood
 Q Sorry I'm late, I ___. [« ne pas se réveiller à l'heure », passé] = Désolé d'être en retard, je ne me suis pas réveillé à l'heure. > overslept / oversleep / overtook
-Q The chicken was ___, so we sent it back. [« pas assez cuit »] = Le poulet n'était pas assez cuit, alors nous l'avons renvoyé. > undercooked / overcooked / undercook
+Q The chicken was ___, so we sent it back. [« pas assez cuit »] = Le poulet n'était pas assez cuit, alors nous l'avons renvoyé. > undercooked~underdone / overcooked / undercook
 Q She ___ the instructions and built a boat. [« mal comprendre », passé] = Elle comprit mal les instructions et construisit un bateau. > misunderstood / misunderstand / understood
 Q His name is often ___. [« mal prononcer »] = Son nom est souvent mal prononcé. > mispronounced / mispronounce / mispronouncing
 ##
@@ -165,13 +165,13 @@ In our village, a big tractor is a *status symbol*. | Dans notre village, un gro
 counterfeit | de contrefaçon, contrefait
 He was arrested with nine hundred *counterfeit~fake* handbags. | Il a été arrêté avec neuf cents sacs à main *de contrefaçon*.
 the flagship store[the flagship stores] | le magasin phare, le magasin principal (d'une marque)
-Their *flagship store* has a lake and one shoe. | Leur *magasin phare* possède un lac et une seule chaussure.
+Their *flagship store~flagship shop* has a lake and one shoe. | Leur *magasin phare* possède un lac et une seule chaussure.
 own-brand | de la marque du magasin
 The *own-brand* biscuits taste of cardboard and savings. | Les biscuits *de la marque du magasin* ont un goût de carton et d'économies.
 the household name[the household names] | le nom connu de tous
 His soup made him a *household name*. | Sa soupe a fait de lui un *nom connu de tous*.
 the trademark[the trademarks] | la marque déposée
-You can't register "the" as a *trademark*. | On ne peut pas enregistrer « le » comme *marque déposée*.
+You can't register "the" as a *trademark~trade mark~=trade mark*. | On ne peut pas enregistrer « le » comme *marque déposée*.
 sought-after | recherché, prisé
 This ugly lamp is highly *sought-after* by collectors. | Cette lampe hideuse est très *recherchée* des collectionneurs.
 splash out (on) | faire une folie, se faire plaisir (dépense)

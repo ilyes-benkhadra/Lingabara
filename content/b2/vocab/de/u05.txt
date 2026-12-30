@@ -38,7 +38,7 @@ Die Lampe hat einen *Wackelkontakt*, sehr romantisch. | La lampe a un *faux cont
 eingrenzen[grenzt ein] | cerner, délimiter
 Wir haben das Problem *eingegrenzt*: Es sitzt vor dem Bildschirm. | Nous avons *cerné* le problème : il est assis devant l'écran.
 der Dichtungsring[die Dichtungsringe] | le joint (rond)
-Ein *Dichtungsring* für zwei Euro hätte die Küche gerettet. | Un *joint* à deux euros aurait sauvé la cuisine.
+Ein *Dichtungsring~Dichtring* für zwei Euro hätte die Küche gerettet. | Un *joint* à deux euros aurait sauvé la cuisine.
 systematisch | systématique
 Sie geht *systematisch~methodisch* vor und schüttelt alles einmal. | Elle procède *systématiquement* et secoue chaque chose une fois.
 ## Dépanner à distance | Fixing things remotely
@@ -61,14 +61,14 @@ Wir *gehen* jetzt alle Schritte noch einmal durch. | Nous allons maintenant *rep
 beheben[behebt, behob, hat behoben] | réparer, éliminer (un défaut)
 Er hat die Störung *behoben~beseitigt*, indem er den Stecker einsteckte. | Il a *réparé* la panne en branchant la prise.
 der Bildschirminhalt[die Bildschirminhalte] | le contenu de l'écran
-Ich teile meinen *Bildschirminhalt*, bitte nicht lachen. | Je partage le *contenu de mon écran*, ne riez pas, s'il vous plaît.
+Ich teile meinen *Bildschirminhalt~Bildschirm*, bitte nicht lachen. | Je partage le *contenu de mon écran*, ne riez pas, s'il vous plaît.
 ## Prévenir les pannes | Preventing breakdowns
 die Wartung[die Wartungen] | l'entretien (technique)
 Nach der *Wartung~Inspektion* fuhr das Auto besser und das Konto schlechter. | Après l'*entretien*, la voiture allait mieux et le compte en banque plus mal.
 ölen | huiler, graisser
 Man sollte die Tür *ölen~schmieren*, die Nachbarn kennen unseren Tagesablauf. | Il faudrait *huiler* la porte, les voisins connaissent nos horaires.
 die Sicherungskopie[die Sicherungskopien] | la copie de sauvegarde
-Ohne *Sicherungskopie~Backup* war der Roman nach einer Tasse Tee weg. | Sans *copie de sauvegarde*, le roman a disparu après une tasse de thé.
+Ohne *Sicherungskopie~Backup~Sicherung* war der Roman nach einer Tasse Tee weg. | Sans *copie de sauvegarde*, le roman a disparu après une tasse de thé.
 der Verschleiß | l'usure
 Sofas zeigen bei uns schnell *Verschleiß~Abnutzung*. | Chez nous, les canapés montrent vite des signes d'*usure*.
 entkalken | détartrer
@@ -87,7 +87,7 @@ Die *Lebensdauer* meiner Kopfhörer beträgt drei Wochen. | La *durée de vie* d
 der Pfeil[die Pfeile] | la flèche
 Der *Pfeil* auf der Zeichnung zeigt ins Nichts. | La *flèche* du dessin ne montre rien.
 zusammenbauen[baut zusammen] | assembler, monter
-Wir haben das Regal *zusammengebaut~montiert~aufgebaut*, jetzt sind wir geschieden. | Nous avons *monté* l'étagère, maintenant nous sommes divorcés.
+Wir haben das Regal *zusammengebaut~montiert~aufgebaut~zusammengesetzt~zusammengeschraubt*, jetzt sind wir geschieden. | Nous avons *monté* l'étagère, maintenant nous sommes divorcés.
 der Dübel[die Dübel] | la cheville (de fixation)
 Ohne *Dübel* hält das Bild genau eine Nacht. | Sans *cheville*, le tableau tient exactement une nuit.
 die Bauanleitung[die Bauanleitungen] | la notice de montage
@@ -95,7 +95,7 @@ Die *Bauanleitung~Montageanleitung~Anleitung* ist auf Schwedisch, die Tränen si
 der Schraubenschlüssel[die Schraubenschlüssel] | la clé (outil)
 Er sucht den *Schraubenschlüssel~Schlüssel*, auf dem er sitzt. | Il cherche la *clé* sur laquelle il est assis.
 festziehen[zieht fest, zog fest, hat festgezogen] | serrer
-Bitte die Schrauben nicht zu stark *festziehen~anziehen*. | Prière de ne pas trop *serrer* les vis.
+Bitte die Schrauben nicht zu stark *festziehen~anziehen~festdrehen~festschrauben*. | Prière de ne pas trop *serrer* les vis.
 im Uhrzeigersinn | dans le sens des aiguilles d'une montre
 Man dreht den Deckel *im Uhrzeigersinn*, sonst fliegt die Suppe. | On tourne le couvercle *dans le sens des aiguilles d'une montre*, sinon la soupe s'envole.
 das Zubehör | les accessoires

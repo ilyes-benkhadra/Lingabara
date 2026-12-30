@@ -52,11 +52,11 @@ Vi prego di *attenervi al* tema. | Je vous prie de *vous en tenir au* sujet.
 divagare | s'écarter du sujet
 Appena si parla di soldi, *divaga*. | Dès qu'on parle d'argent, il *s'écarte du sujet*.
 il punto cruciale | le point crucial
-Il *punto cruciale~punto chiave* è uno: chi paga? | Le *point crucial* est simple : qui paie ?
+Il *punto cruciale~punto chiave~punto centrale* è uno: chi paga? | Le *point crucial* est simple : qui paie ?
 la durata | la durée
 La *durata* prevista è di un'ora, quella reale di tre. | La *durée* prévue est d'une heure, la durée réelle de trois.
 marginale | marginal, secondaire
-Il prezzo è un dettaglio *marginale~secondario*, dice lui. | Le prix est un détail *secondaire*, dit-il.
+Il prezzo è un dettaglio *marginale~secondario~minore*, dice lui. | Le prix est un détail *secondaire*, dit-il.
 passare in rassegna | passer en revue
 *Passiamo in rassegna~Esaminiamo* tutti i punti. | *Passons en revue* tous les points.
 O Passiamo tutti i punti in rassegna.
@@ -123,7 +123,6 @@ la votazione | le vote, le scrutin
 La *votazione* è segreta, ma tutti guardano Gianni. | Le *vote* est secret, mais tout le monde regarde Gianni.
 all'unanimità | à l'unanimité
 Hanno deciso *all'unanimità* di andare a pranzo. | Ils ont décidé *à l'unanimité* d'aller déjeuner.
-O Hanno deciso di andare a pranzo all'unanimità.
 astenersi | s'abstenir
 Due *si sono astenuti* e uno dormiva. | Deux *se sont abstenus* et un dormait.
 il parere contrario | l'avis contraire
@@ -132,7 +131,7 @@ prevalere | l'emporter, prévaloir
 Alla fine ha *prevalso~vinto* il buon senso. | À la fin, le bon sens l'*a emporté*.
 O Alla fine il buon senso ha prevalso.
 all'ultimo minuto | à la dernière minute
-Ha cambiato voto *all'ultimo minuto~all'ultimo momento*. | Il a changé son vote *à la dernière minute*.
+Ha cambiato voto *all'ultimo minuto~all'ultimo momento~all'ultimo istante*. | Il a changé son vote *à la dernière minute*.
 scartare | écarter, éliminer
 Abbiamo *scartato~escluso* l'idea del cavallo. | Nous avons *écarté* l'idée du cheval.
 deliberare | délibérer, décider

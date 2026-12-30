@@ -82,14 +82,14 @@ Hicimos *escala* en un aeropuerto sin nombre. | Nous avons fait *escale* dans un
 la turbulencia | la turbulence
 Con la primera *turbulencia*, se hizo creyente. | À la première *turbulence*, il est devenu croyant.
 el abono de transporte | l'abonnement de transport
-Mi *abono de transporte* caduca hoy a medianoche. | Mon *abonnement de transport* expire aujourd'hui à minuit.
+Mi *abono de transporte~abono de transportes* caduca hoy a medianoche. | Mon *abonnement de transport* expire aujourd'hui à minuit.
 ## Qui décide de la ville ? | Who decides about the city?
 el urbanismo | l'urbanisme
 El *urbanismo* decide dónde nos enamoramos. | L'*urbanisme* décide où nous tombons amoureux.
 la junta vecinal | le conseil de quartier
-La *junta vecinal* se opuso al centro comercial. | Le *conseil de quartier* s'est opposé au centre commercial.
+La *junta vecinal~junta de vecinos* se opuso al centro comercial. | Le *conseil de quartier* s'est opposé au centre commercial.
 la consulta ciudadana | la consultation citoyenne
-A la *consulta ciudadana* fueron siete personas y un perro. | Sept personnes et un chien sont allés à la *consultation citoyenne*.
+A la *consulta ciudadana~consulta popular* fueron siete personas y un perro. | Sept personnes et un chien sont allés à la *consultation citoyenne*.
 el presupuesto participativo | le budget participatif
 Con el *presupuesto participativo* pondrán columpios. | Avec le *budget participatif*, on installera des balançoires.
 el pleno | la séance plénière (du conseil municipal)
@@ -101,6 +101,6 @@ La *especulación* vació el casco antiguo. | La *spéculation* a vidé la vieil
 el concejal | le conseiller municipal
 La *concejala* cambió el banco de sitio. | La *conseillère municipale* a changé le banc de place.
 la licencia de obras | le permis de construire
-Construyó la piscina sin *licencia de obras~permiso de obras*. | Il a construit la piscine sans *permis de construire*.
+Construyó la piscina sin *licencia de obras~permiso de obras~licencia de construcción~licencia de edificación*. | Il a construit la piscine sans *permis de construire*.
 restaurar | restaurer (un bâtiment)
 *Restauraron~Rehabilitaron* el mercado sin tocar su reloj. | On a *restauré* le marché sans toucher à son horloge.

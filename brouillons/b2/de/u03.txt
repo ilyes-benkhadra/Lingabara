@@ -82,7 +82,7 @@ Q Der Bäcker sagt, er sei um drei ___. [aufstehen] = Le boulanger dit qu'il s'e
 Q Das Kind behauptet, der Hund ___ das Heft gefressen. [haben, Konjunktiv I] = L'enfant prétend que le chien a mangé le cahier. > habe / sei / haben
 ##
 die Aufnahme[die Aufnahmen] | l'enregistrement, la prise de vue
-Auf der *Aufnahme* hört man nur den Kameramann essen. | Sur l'*enregistrement*, on n'entend que le caméraman manger.
+Auf der *Aufnahme~Aufzeichnung* hört man nur den Kameramann essen. | Sur l'*enregistrement*, on n'entend que le caméraman manger.
 das Filmmaterial | les images, les rushes
 Von zehn Stunden *Filmmaterial* bleiben zwei Minuten. | De dix heures d'*images*, il reste deux minutes.
 im Vordergrund | au premier plan
@@ -179,11 +179,11 @@ O Man kann mit Thunfisch meine Katze bestechen.
 der Missstand[die Missstände] | le dysfonctionnement, l'abus
 Sie berichtet über *Missstände* in der Schulküche. | Elle fait un reportage sur les *dysfonctionnements* de la cantine scolaire.
 unbequem | dérangeant (question) ; inconfortable
-*Unbequeme* Fragen stellt man am besten nach dem Essen. | Les questions *dérangeantes*, mieux vaut les poser après le repas.
+*Unbequeme~Unangenehme* Fragen stellt man am besten nach dem Essen. | Les questions *dérangeantes*, mieux vaut les poser après le repas.
 die Enthüllung[die Enthüllungen] | la révélation
 Nach der *Enthüllung* trat sogar der Hausmeister zurück. | Après cette *révélation*, même le concierge a démissionné.
 in Verruf geraten | tomber en discrédit
-Das Restaurant ist wegen der Suppe *in Verruf geraten*. | Le restaurant est *tombé en discrédit* à cause de la soupe.
+Das Restaurant ist wegen der Suppe *in Verruf geraten~in Misskredit geraten*. | Le restaurant est *tombé en discrédit* à cause de la soupe.
 ### Le passif avec un verbe de mode : muss gelöscht werden
 Pour dire ce qui doit, peut ou devait être fait, on combine le verbe de mode avec participe + **werden**.
 T| présent | Das **muss** heute **gemacht werden**. | cela doit être fait aujourd'hui

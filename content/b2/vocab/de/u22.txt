@@ -5,7 +5,7 @@ Am *Tatort* fand man nichts außer einem halben Croissant. | Sur la *scène de c
 die Spurensicherung | la police scientifique
 Die *Spurensicherung* fotografierte zuerst den Kuchen. | La *police scientifique* photographia d'abord le gâteau.
 absperren[sperrt ab, sperrte ab, hat abgesperrt] | boucler, interdire l'accès à
-Man hat die ganze Straße *abgesperrt*, sogar für Ameisen. | On a *bouclé* toute la rue, même pour les fourmis.
+Man hat die ganze Straße *abgesperrt~abgeriegelt*, sogar für Ameisen. | On a *bouclé* toute la rue, même pour les fourmis.
 die Leiche[die Leichen] | le cadavre
 Die *Leiche* im Keller war zum Glück nur eine Puppe. | Le *cadavre* dans la cave n'était heureusement qu'un mannequin.
 durchwühlen | fouiller, mettre sens dessus dessous
@@ -15,7 +15,7 @@ Das wichtigste *Beweismittel~Beweisstück* war ein Schnurrbart aus Papier. | La 
 die Tatwaffe[die Tatwaffen] | l'arme du crime
 Die *Tatwaffe* war eine gefrorene Forelle. | L'*arme du crime* était une truite congelée.
 aufbrechen[bricht auf, brach auf, hat aufgebrochen] | forcer (une serrure)
-Der Dieb hat den Tresor mit einem Löffel *aufgebrochen*. | Le voleur a *forcé* le coffre avec une cuillère.
+Der Dieb hat den Tresor mit einem Löffel *aufgebrochen~aufgeknackt*. | Le voleur a *forcé* le coffre avec une cuillère.
 der Tresor[die Tresore] | le coffre-fort
 Im *Tresor~Safe* lag nur Omas Marmeladenrezept. | Dans le *coffre-fort*, il n'y avait que la recette de confiture de mamie.
 spurlos | sans laisser de traces
@@ -36,7 +36,7 @@ Der *maskierte* Mann stahl nur Taschentücher. | L'homme *masqué* ne vola que d
 lückenhaft | lacunaire, plein de trous
 Seine Erinnerung ist *lückenhaft*, besonders ab dem dritten Glas. | Son souvenir est *lacunaire*, surtout à partir du troisième verre.
 stottern | bégayer
-Vor Aufregung begann der Zeuge zu *stottern*. | Sous l'effet de l'émotion, le témoin commença à *bégayer*.
+Vor Aufregung begann der Zeuge zu *stottern~stammeln*. | Sous l'effet de l'émotion, le témoin commença à *bégayer*.
 das Kennzeichen[die Kennzeichen] | la plaque d'immatriculation
 Sie merkte sich das *Kennzeichen~Nummernschild* mithilfe eines Liedes. | Elle retint la *plaque d'immatriculation* à l'aide d'une chanson.
 bezeugen | attester, témoigner de
@@ -49,7 +49,7 @@ Der *Hauptverdächtige* lächelt und bestellt noch einen Tee. | Le *principal su
 die Eifersucht | la jalousie
 Aus *Eifersucht* versteckte sie alle seine Krawatten. | Par *jalousie*, elle a caché toutes ses cravates.
 die Habgier | la cupidité
-Ihn trieb nicht die *Habgier~Gier*, sondern der Hunger. | Ce n'est pas la *cupidité* qui l'a poussé, mais la faim.
+Ihn trieb nicht die *Habgier~Gier~Habsucht*, sondern der Hunger. | Ce n'est pas la *cupidité* qui l'a poussé, mais la faim.
 festnehmen[nimmt fest, nahm fest, hat festgenommen] | arrêter (une personne)
 Man hat ihn beim Friseur *festgenommen~verhaftet*, halb fertig. | On l'a *arrêté* chez le coiffeur, à moitié coiffé.
 untertauchen[taucht unter, tauchte unter, ist untergetaucht] | disparaître dans la nature, se cacher
@@ -70,11 +70,11 @@ Ein Kaugummi hat den Täter *überführt*. | Un chewing-gum a *confondu* le coup
 erdrückend | accablant
 Die Beweise sind *erdrückend*: Er hat Schokolade bis zu den Ohren. | Les preuves sont *accablantes* : il a du chocolat jusqu'aux oreilles.
 das Puzzleteil[die Puzzleteile] | la pièce du puzzle
-Das letzte *Puzzleteil* lag unter dem Kater. | La dernière *pièce du puzzle* était sous le matou.
+Das letzte *Puzzleteil~Puzzlestück* lag unter dem Kater. | La dernière *pièce du puzzle* était sous le matou.
 unter die Lupe nehmen | passer au crible, examiner de près
 Wir müssen seine Rechnungen *unter die Lupe nehmen~genau prüfen*. | Nous devons *passer* ses factures *au crible*.
 zweifelsfrei | sans aucun doute, de façon certaine
-Die Schrift stammt *zweifelsfrei~zweifellos* von einem Arzt. | L'écriture est *sans aucun doute* celle d'un médecin.
+Die Schrift stammt *zweifelsfrei~zweifellos~zweifelsohne* von einem Arzt. | L'écriture est *sans aucun doute* celle d'un médecin.
 rekonstruieren | reconstituer
 Mit Playmobil *rekonstruierte* der Kommissar den Abend. | Avec des Playmobil, le commissaire *reconstitua* la soirée.
 der Fund[die Funde] | la découverte, la trouvaille
@@ -91,15 +91,15 @@ Ein Kind hat den falschen Zauberer *entlarvt~enttarnt*. | Un enfant a *démasqu�
 der Drahtzieher[die Drahtzieher] | celui qui tire les ficelles, le cerveau
 Der *Drahtzieher* der Bande war die nette Bibliothekarin. | Le *cerveau* de la bande était la gentille bibliothécaire.
 auf frischer Tat ertappen | prendre en flagrant délit
-Wir haben ihn mit dem Löffel im Nutella *auf frischer Tat ertappt*. | Nous l'avons *pris en flagrant délit*, la cuillère dans le Nutella.
+Wir haben ihn mit dem Löffel im Nutella *auf frischer Tat ertappt~auf frischer Tat erwischt*. | Nous l'avons *pris en flagrant délit*, la cuillère dans le Nutella.
 zu den Akten legen | classer (une affaire)
 Den Fall des verschwundenen Regenschirms kann man *zu den Akten legen*. | On peut *classer* l'affaire du parapluie disparu.
 hinter Gittern | derrière les barreaux
-Er sitzt jetzt *hinter Gittern~im Gefängnis* und schreibt einen Krimi. | Il est maintenant *derrière les barreaux* et écrit un polar.
+Er sitzt jetzt *hinter Gittern~im Gefängnis~hinter Schloss und Riegel* und schreibt einen Krimi. | Il est maintenant *derrière les barreaux* et écrit un polar.
 der Spürsinn | le flair
 Ihr *Spürsinn* findet jede Keksdose im Haus. | Son *flair* trouve toutes les boîtes à biscuits de la maison.
 überlisten | déjouer, duper
-Den schlauen Dieb konnte nur ein Hamster *überlisten~austricksen*. | Seul un hamster a pu *duper* le voleur rusé.
+Den schlauen Dieb konnte nur ein Hamster *überlisten~austricksen~übertölpeln*. | Seul un hamster a pu *duper* le voleur rusé.
 die Genugtuung | la satisfaction (de voir justice faite)
 Mit *Genugtuung* aß der Kommissar endlich seine kalte Suppe. | Avec *satisfaction*, le commissaire mangea enfin sa soupe froide.
 ein für alle Mal | une bonne fois pour toutes

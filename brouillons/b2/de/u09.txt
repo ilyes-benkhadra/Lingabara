@@ -3,7 +3,7 @@
 das Gehirn[die Gehirne] | le cerveau
 Mein *Gehirn~Hirn* merkt sich Lieder, aber keine Geburtstage. | Mon *cerveau* retient les chansons, mais pas les anniversaires.
 die Nervenzelle[die Nervenzellen] | la cellule nerveuse, le neurone
-Milliarden *Nervenzellen* arbeiten daran, dass ich meinen Schlüssel finde. | Des milliards de *neurones* travaillent pour que je retrouve ma clé.
+Milliarden *Nervenzellen~Neuronen~Neurone* arbeiten daran, dass ich meinen Schlüssel finde. | Des milliards de *neurones* travaillent pour que je retrouve ma clé.
 der Reiz[die Reize] | le stimulus, l'attrait
 Auf den *Reiz* «Kekse» reagiert unser Hund sofort. | Au *stimulus* « biscuits », notre chien réagit tout de suite.
 verarbeiten | traiter, assimiler
@@ -196,4 +196,4 @@ Q Es wäre besser, eine Kommission ___ fragen. = Il vaudrait mieux interroger un
 Q Wäre es gerecht, nur Reichen ___? [helfen] = Serait-il juste de n'aider que les riches ? > zu helfen / helfen / geholfen
 Q Es ___ mutig, Nein zu sagen. [sein, subjonctif II] = Il serait courageux de dire non. > wäre / war / würde
 Q Es wäre unmoralisch, die Risiken ___. [verschweigen] = Il serait immoral de taire les risques. > zu verschweigen / verschweigen / verschwiegen
-Q Ist dieser Versuch ethisch ___? [« défendable »] = Cette expérience est-elle éthiquement défendable ? > vertretbar / vertreten / Vertreter
+Q Ist dieser Versuch ethisch ___? [« défendable »] = Cette expérience est-elle éthiquement défendable ? > vertretbar~verantwortbar / vertreten / Vertreter

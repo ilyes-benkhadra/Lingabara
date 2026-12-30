@@ -255,6 +255,8 @@ T
 R On écrit la **fusha** ; on parle un **dialecte**, différent selon le pays. > نَكْتُبُ الْجَرَائِدَ بِالْفُصْحَى لَا بِالْعَامِّيَّةِ.
 R Le même mot change d'un pays à l'autre. > يَقُولُ السُّورِيُّ شُو وَيَقُولُ الْكَاتِبُ مَاذَا.
 R La voyelle finale disparaît dans les dialectes. > تَخْتَفِي الْحَرَكَةُ الْأَخِيرَةُ فِي الْعَامِّيَّةِ.
+R Au Caire, **ق** devient souvent une hamza. > يَقُولُ أَهْلُ الْقَاهِرَةِ أَهْوَة بَدَلًا مِنْ قَهْوَة. = Les Cairotes disent « ahwa » au lieu de « qahwa » (café).
+R Au Caire, **ج** se dit « g ». > يَنْطِقُ أَهْلُ الْقَاهِرَةِ الْجِيمَ فِي اسْمِ جَمَالٍ نُطْقًا آخَرَ. = Les Cairotes prononcent autrement le jîm du prénom Jamal : « Gamal ».
 ## u11l2
 R On s'arrête : la voyelle finale tombe. > تُحْذَفُ الْحَرَكَةُ الْأَخِيرَةُ عِنْدَ الْوَقْفِ.
 R On enchaîne : on la prononce, avec le « n » du tanwin. > نَنْطِقُ التَّنْوِينَ عِنْدَ الْوَصْلِ.

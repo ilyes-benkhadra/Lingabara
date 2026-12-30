@@ -13,7 +13,7 @@ My computer is *sluggish~slow* before ten, just like me. | Mon ordinateur est *l
 play up | faire des siennes
 The washing machine is *playing up* again: it only washes socks. | La machine à laver *fait* encore *des siennes* : elle ne lave que les chaussettes.
 cut out[cut out] | s'arrêter net, caler (moteur)
-The engine *cut out* in the middle of the wedding procession. | Le moteur s'est *arrêté net* au milieu du cortège du mariage.
+The engine *cut out~conked out* in the middle of the wedding procession. | Le moteur s'est *arrêté net* au milieu du cortège du mariage.
 buzz | bourdonner
 The radio *buzzes* when the neighbour uses his electric toothbrush. | La radio *bourdonne* quand le voisin utilise sa brosse à dents électrique.
 unresponsive | qui ne répond pas
@@ -46,7 +46,7 @@ We can't *pinpoint* where the smell of cheese comes from. | Nous n'arrivons pas 
 the root cause[the root causes] | la cause profonde
 The *root cause* of the problem was a hungry squirrel. | La *cause profonde* du problème était un écureuil affamé.
 narrow down | réduire, restreindre (des possibilités)
-We *narrowed down* the list to two suspects: the cat and Dad. | Nous avons *réduit* la liste à deux suspects : le chat et papa.
+We *narrowed down~narrowed* the list to two suspects: the cat and Dad. | Nous avons *réduit* la liste à deux suspects : le chat et papa.
 the fuse[the fuses] | le fusible
 The *fuse* blew when I made toast for forty people. | Le *fusible* a sauté quand j'ai grillé du pain pour quarante personnes.
 the wiring | le câblage, l'installation électrique
@@ -79,7 +79,7 @@ Q ___ turns out that the ghost was the heating. = Il s'avère que le fantôme, c
 Q The machine seems ___ perfectly now. [work, présent] = La machine semble marcher parfaitement maintenant. > to work~to be working / work / working
 ##
 the helpline[the helplines] | l'assistance téléphonique
-The *helpline* played flute music for an hour. | L'*assistance téléphonique* a passé de la flûte pendant une heure.
+The *helpline~hotline* played flute music for an hour. | L'*assistance téléphonique* a passé de la flûte pendant une heure.
 reboot | redémarrer (un appareil)
 Have you tried *rebooting~restarting* the toaster? | Avez-vous essayé de *redémarrer* le grille-pain ?
 reset[reset] | réinitialiser
@@ -127,7 +127,7 @@ You can't get *spare parts* for a knee, sadly. | On ne trouve pas de *pièces de
 prolong | prolonger
 A little oil will *prolong~extend* the life of your sewing machine. | Un peu d'huile *prolongera* la vie de votre machine à coudre.
 the lifespan[the lifespans] | la durée de vie
-The *lifespan* of a biscuit in this house is ten minutes. | La *durée de vie* d'un biscuit dans cette maison est de dix minutes.
+The *lifespan~life span~=life span~lifetime~life expectancy* of a biscuit in this house is ten minutes. | La *durée de vie* d'un biscuit dans cette maison est de dix minutes.
 the filter[the filters] | le filtre
 Clean the *filter* once a month, not once a century. | Nettoyez le *filtre* une fois par mois, pas une fois par siècle.
 the precaution[the precautions] | la précaution
@@ -176,7 +176,7 @@ detach | détacher, retirer
 firmly | fermement
 Hold the hammer *firmly*, and keep your thumb elsewhere. | Tenez le marteau *fermement*, et gardez votre pouce ailleurs.
 foolproof | infaillible, à toute épreuve
-These instructions are *foolproof*, but they haven't met my uncle. | Ces instructions sont *infaillibles*, mais elles n'ont pas rencontré mon oncle.
+These instructions are *foolproof~fail-safe~failsafe*, but they haven't met my uncle. | Ces instructions sont *infaillibles*, mais elles n'ont pas rencontré mon oncle.
 ### Le style des consignes : is to be, should be kept, must not be
 Les notices emploient l'**impératif**, le **passif avec should / must** et, dans un style officiel, **be to** + verbe.
 T| should be + participe | It **should be kept** dry. | à conserver au sec

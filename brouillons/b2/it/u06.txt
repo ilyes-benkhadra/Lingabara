@@ -18,7 +18,7 @@ Il pesce che canta è una *trovata* geniale. | Le poisson qui chante est une *tr
 il logo | le logo
 Il nuovo *logo* sembra una patata felice. | Le nouveau *logo* ressemble à une pomme de terre heureuse.
 fare colpo | faire de l'effet, impressionner
-Lo spot vuole *fare colpo* sui giovani. | Le spot veut *faire de l'effet* auprès des jeunes.
+Lo spot vuole *fare colpo~fare effetto~fare presa* sui giovani. | Le spot veut *faire de l'effet* auprès des jeunes.
 il tormentone | la rengaine, le refrain à la mode
 Quella frase è il *tormentone* dell'estate. | Cette phrase est la *rengaine* de l'été.
 ### Superlatifs expressifs : straricco, arcinoto, superleggero
@@ -49,7 +49,7 @@ La *ricerca di mercato* dice che nessuno lo vuole. | L'*étude de marché* dit q
 su misura | sur mesure
 Un messaggio *su misura* per i nonni. | Un message *sur mesure* pour les grands-parents.
 la nicchia | la niche
-Vende ombrelli per cani: è una *nicchia*. | Il vend des parapluies pour chiens : c'est une *niche*.
+Vende ombrelli per cani: è una *nicchia~nicchia di mercato*. | Il vend des parapluies pour chiens : c'est une *niche*.
 il potere d'acquisto | le pouvoir d'achat
 Gli studenti hanno un *potere d'acquisto* ridotto. | Les étudiants ont un *pouvoir d'achat* réduit.
 influenzabile | influençable
@@ -80,9 +80,9 @@ Q ___ che si annoiano possono uscire. [soutenu, pluriel] = Ceux qui s'ennuient p
 Q Il corso è rivolto a ___ non ha mai cucinato. = Le cours s'adresse à celui qui n'a jamais cuisiné. > chi / che / cui
 ##
 allettante | alléchant
-L'offerta è *allettante~attraente*, ma il divano è viola. | L'offre est *alléchante*, mais le canapé est violet.
+L'offerta è *allettante~attraente~appetibile*, ma il divano è viola. | L'offre est *alléchante*, mais le canapé est violet.
 invogliare | donner envie, inciter
-L'odore del pane *invoglia~spinge* a entrare. | L'odeur du pain *donne envie* d'entrer.
+L'odore del pane *invoglia~spinge~invita* a entrare. | L'odeur du pain *donne envie* d'entrer.
 la seduzione | la séduction
 La *seduzione* comincia dal nome del profumo. | La *séduction* commence par le nom du parfum.
 il testimonial | la célébrité qui prête son image
@@ -96,7 +96,7 @@ Ha arredato il bagno con i *campioni omaggio~campioni gratuiti*. | Il a équipé
 a portata di mano | à portée de main
 La felicità è *a portata di mano*, reparto surgelati. | Le bonheur est *à portée de main*, rayon surgelés.
 lo spot | le spot publicitaire
-Lo *spot* dura trenta secondi e una vita. | Le *spot publicitaire* dure trente secondes et une vie.
+Lo *spot~spot pubblicitario* dura trenta secondi e una vita. | Le *spot publicitaire* dure trente secondes et une vie.
 irresistibile | irrésistible
 Un prezzo *irresistibile* per un oggetto inutile. | Un prix *irrésistible* pour un objet inutile.
 ### Comparer pour vanter : come non mai, come nessun altro
@@ -135,7 +135,7 @@ Mi offre il caffè senza *secondi fini*, dice. | Il m'offre un café sans *arri�
 illusorio | illusoire
 Il risparmio è *illusorio*: la spedizione costa il doppio. | L'économie est *illusoire* : l'envoi coûte le double.
 abboccare | mordre à l'hameçon, se faire avoir
-Mio zio *abbocca~ci casca* ogni volta. | Mon oncle *mord à l'hameçon* à chaque fois.
+Mio zio *abbocca~ci casca~abbocca all'amo* ogni volta. | Mon oncle *mord à l'hameçon* à chaque fois.
 O Mio zio ogni volta abbocca.
 il garante | le garant, l'autorité de contrôle
 Il *garante* ha multato la marca. | L'*autorité de contrôle* a infligé une amende à la marque.
@@ -163,7 +163,7 @@ Compra solo scarpe *di marca~firmate*, anche per il cane. | Il n'achète que des
 fedele a | fidèle à
 È *fedele alla* stessa colla da trent'anni. | Il est *fidèle à* la même colle depuis trente ans.
 taroccato | faux, contrefait
-Gli occhiali erano *taroccati~falsi~contraffatti*: si sono sciolti al sole. | Les lunettes étaient *contrefaites* : elles ont fondu au soleil.
+Gli occhiali erano *taroccati~falsi~contraffatti~tarocchi*: si sono sciolti al sole. | Les lunettes étaient *contrefaites* : elles ont fondu au soleil.
 lo status symbol | le signe extérieur de richesse
 Per lui il trattore è uno *status symbol*. | Pour lui, le tracteur est un *signe extérieur de richesse*.
 il prestigio | le prestige

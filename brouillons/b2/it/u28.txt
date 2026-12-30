@@ -13,13 +13,13 @@ Il cappello da clown era *fuori luogo~inopportuno*. | Le chapeau de clown était
 l'appellativo | le titre, la façon d'appeler (quelqu'un)
 Usa l'*appellativo* «dottore» anche per il gatto. | Il donne le *titre* de « docteur » même au chat.
 darsi delle arie | se donner de grands airs
-*Si dà delle arie* perché conosce tre parole di latino. | Il *se donne de grands airs* parce qu'il connaît trois mots de latin.
+*Si dà delle arie~Si dà arie* perché conosce tre parole di latino. | Il *se donne de grands airs* parce qu'il connaît trois mots de latin.
 altezzoso | hautain
 Il cameriere *altezzoso~arrogante* mi ha portato l'acqua. | Le serveur *hautain* m'a apporté l'eau.
 sciolto | à l'aise, décontracté
 Con i bambini è più *sciolto~disinvolto~spigliato*. | Avec les enfants, il est plus *décontracté*.
 prendersi delle confidenze | se permettre des familiarités
-Non *si prenda delle confidenze~prenda confidenze* con mia nonna. | Ne *vous permettez* pas *de familiarités* avec ma grand-mère.
+Non *si prenda delle confidenze~prenda confidenze~si prenda confidenze~si prenda delle libertà~si prenda libertà* con mia nonna. | Ne *vous permettez* pas *de familiarités* avec ma grand-mère.
 ### Tutoyer ou vouvoyer : dare del tu, dare del Lei
 **Dare del tu / del Lei a qualcuno** veut dire tutoyer / vouvoyer ; avec **Lei**, tout s'accorde à la 3e personne du singulier.
 T| tu | **Hai** il **tuo** numero? | as-tu ton numéro ?
@@ -42,14 +42,14 @@ Q Direttore, ___ posso offrire un caffè? [vous] = Monsieur le directeur, puis-j
 la cautela | la prudence, la précaution
 Con molta *cautela~prudenza* gli ha parlato dell'alito. | Avec beaucoup de *précaution*, elle lui a parlé de son haleine.
 indorare la pillola | dorer la pilule
-*Ha indorato la pillola* con un tiramisù. | Il *a doré la pilule* avec un tiramisu.
+*Ha indorato la pillola~Ha addolcito la pillola* con un tiramisù. | Il *a doré la pilule* avec un tiramisu.
 O Ha indorato con un tiramisù la pillola.
 urtare la sensibilità di | heurter la sensibilité de
 Non voglio *urtare la sensibilità dei* vegetariani. | Je ne veux pas *heurter la sensibilité des* végétariens.
 il tatto | le tact
 Con il *tatto* di un elefante ha chiesto la sua età. | Avec le *tact* d'un éléphant, il lui a demandé son âge.
 fare presente | faire remarquer, signaler
-Vorrei *farLe presente~segnalarLe* che ha un ragno in testa. | Je voudrais *vous signaler* que vous avez une araignée sur la tête.
+Vorrei *farLe presente~segnalarLe~farLe notare* che ha un ragno in testa. | Je voudrais *vous signaler* que vous avez une araignée sur la tête.
 la discrezione | la discrétion
 Conto sulla Sua *discrezione~riservatezza*. | Je compte sur votre *discrétion*.
 sbilanciarsi | se mouiller, s'engager (dans un avis)
@@ -59,7 +59,7 @@ Devo darLe una notizia *spiacevole~sgradevole*: è finito il caffè. | Je dois v
 sottovoce | à voix basse
 Me l'ha detto *sottovoce~a bassa voce*, in ascensore. | Il me l'a dit *à voix basse*, dans l'ascenseur.
 cogliere l'occasione per | profiter de l'occasion pour
-*Colgo l'occasione per~Approfitto dell'occasione per* salutarLa. | Je *profite de l'occasion pour* vous saluer.
+*Colgo l'occasione per~Approfitto dell'occasione per~Colgo l'opportunità per* salutarLa. | Je *profite de l'occasion pour* vous saluer.
 ### Demander avec douceur : volevo chiederLe, avrei bisogno
 L'**imparfait** et le **conditionnel** éloignent la demande et la rendent plus polie que le présent.
 T| imparfait | **Volevo** chiederLe un favore. | je voulais vous demander un service
@@ -125,7 +125,7 @@ Era una *presa in giro*, ma nessuno ha riso. | C'était une *moquerie*, mais per
 beffardo | moqueur, narquois
 Ha un sorriso *beffardo~ironico* quando perdo. | Il a un sourire *narquois* quand je perds.
 tra le righe | entre les lignes
-*Tra le righe* mi dice di dimagrire. | *Entre les lignes*, il me dit de maigrir.
+*Tra le righe~Fra le righe* mi dice di dimagrire. | *Entre les lignes*, il me dit de maigrir.
 a doppio taglio | à double tranchant
 Un complimento *a doppio taglio*: «Sembri sveglio oggi». | Un compliment *à double tranchant* : « Tu as l'air éveillé aujourd'hui ».
 velatamente | à mots couverts
@@ -134,7 +134,7 @@ O Mi ha dato dell'avaro velatamente.
 permaloso | susceptible
 Mio fratello è *permaloso~suscettibile*: non dirgli «pelato». | Mon frère est *susceptible* : ne lui dis pas « déplumé ».
 capire l'antifona | comprendre le message
-Ha sbadigliato tre volte e *ho capito l'antifona*. | Il a bâillé trois fois et j'*ai compris le message*.
+Ha sbadigliato tre volte e *ho capito l'antifona~ho capito il messaggio*. | Il a bâillé trois fois et j'*ai compris le message*.
 sornione | sournois et malicieux, l'air de rien
 Mi guarda *sornione*, come il gatto davanti al pesce. | Il me regarde *l'air de rien*, comme le chat devant le poisson.
 la stoccata | la pique, le coup de griffe
@@ -162,9 +162,9 @@ declinare | décliner
 Ha *declinato~rifiutato* l'invito con una poesia. | Il a *décliné* l'invitation avec un poème.
 O Ha declinato con una poesia l'invito.
 con mio rammarico | à mon grand regret
-*Con mio rammarico~Con mio grande rammarico~Con rammarico*, devo saltare il karaoke. | *À mon grand regret*, je dois rater le karaoké.
+*Con mio rammarico~Con mio grande rammarico~Con rammarico~Con mio grande dispiacere~Con mio dispiacere~Con grande rammarico~Con grande dispiacere*, devo saltare il karaoke. | *À mon grand regret*, je dois rater le karaoké.
 essere impossibilitato a | être dans l'impossibilité de
-*Sono impossibilitata a* venire: sono in Perù. | Je *suis dans l'impossibilité de* venir : je suis au Pérou.
+*Sono impossibilitata a~Sono impossibilitato a~Sono nell'impossibilità di* venire: sono in Perù. | Je *suis dans l'impossibilité de* venir : je suis au Pérou.
 il contrattempo | l'empêchement, le contretemps
 Per un *contrattempo~imprevisto* non potrò esserci. | À cause d'un *empêchement*, je ne pourrai pas être là.
 rinnovare l'invito | renouveler l'invitation

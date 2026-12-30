@@ -34,7 +34,7 @@
 مُرَبَّعٌ | carré
 أَحْضَرَ الْخَبَّازُ بِيتْزَا مُسْتَدِيرَةً فِي عُلْبَةٍ *مُرَبَّعَةٍ* وَلَمْ يَشْرَحْ لَنَا السَّبَبَ. | Le boulanger a apporté une pizza ronde dans une boîte *carrée* et ne nous en a pas expliqué la raison.
 مُنْحَنٍ[مُنْحَنِيَةٌ] | courbe, incliné
-بُنِيَ الْجِدَارُ *مُنْحَنِيًا~مَائِلًا* لِأَنَّ الْمُهَنْدِسَ عَطَسَ أَثْنَاءَ الرَّسْمِ. | Le mur a été construit *courbe*, car l'ingénieur a éternué en dessinant.
+بُنِيَ الْجِدَارُ *مُنْحَنِيًا~مَائِلًا~مُقَوَّسًا* لِأَنَّ الْمُهَنْدِسَ عَطَسَ أَثْنَاءَ الرَّسْمِ. | Le mur a été construit *courbe*, car l'ingénieur a éternué en dessinant.
 أَجْوَفُ[جَوْفَاءُ] | creux
 التِّمْثَالُ *أَجْوَفُ~مُجَوَّفٌ~فَارِغٌ* وَفِي دَاخِلِهِ يُخْفِي الْحَارِسُ غَدَاءَهُ. | La statue est *creuse*, et le gardien cache son déjeuner à l'intérieur.
 الْمَلْمَس | le toucher, la texture
@@ -45,7 +45,7 @@
 خَلَّدَ | immortaliser
 *خَلَّدَ* الْمُصَوِّرُ لَحْظَةَ سُقُوطِ الْعَرُوسِ فِي الْكَعْكَةِ. | Le photographe a *immortalisé* le moment où la mariée est tombée dans le gâteau.
 الْوَضْعِيَّة[الْوَضْعِيَّات] | la pose, la position
-بَقِيَ جَدِّي فِي *الْوَضْعِيَّةِ* نَفْسِهَا سَاعَةً لِأَنَّ ظَهْرَهُ عَلِقَ. | Mon grand-père est resté une heure dans la même *pose*, car son dos s'était bloqué.
+بَقِيَ جَدِّي فِي *الْوَضْعِيَّةِ~الْوَقْفَةِ* نَفْسِهَا سَاعَةً لِأَنَّ ظَهْرَهُ عَلِقَ. | Mon grand-père est resté une heure dans la même *pose*, car son dos s'était bloqué.
 التَّأْطِير | le cadrage
 كَانَ *التَّأْطِيرُ* سَيِّئًا فَلَمْ يَظْهَرْ مِنَ الْعَائِلَةِ إِلَّا الْأَقْدَامُ. | Le *cadrage* était mauvais : on ne voyait de la famille que les pieds.
 قَرَّبَ | rapprocher, zoomer
@@ -57,7 +57,7 @@
 بِالْأَبْيَضِ وَالْأَسْوَد | en noir et blanc
 تَبْدُو الصُّورَةُ أَعْمَقَ *بِالْأَبْيَضِ وَالْأَسْوَدِ~بِالْأَسْوَدِ وَالْأَبْيَضِ* حَتَّى صُورَةُ شَطِيرَةٍ. | La photo a l'air plus profonde *en noir et blanc*, même celle d'un sandwich.
 اللَّقْطَةُ الْمُقَرَّبَة[اللَّقَطَاتُ الْمُقَرَّبَة] | le gros plan
-فِي *اللَّقْطَةِ الْمُقَرَّبَةِ~لَقْطَةٍ مُقَرَّبَةٍ* نَرَى السَّبَانِخَ بَيْنَ أَسْنَانِ الْبَطَلِ. | Dans le *gros plan*, on voit les épinards entre les dents du héros.
+فِي *اللَّقْطَةِ الْمُقَرَّبَةِ~لَقْطَةٍ مُقَرَّبَةٍ~اللَّقْطَةِ الْقَرِيبَةِ* نَرَى السَّبَانِخَ بَيْنَ أَسْنَانِ الْبَطَلِ. | Dans le *gros plan*, on voit les épinards entre les dents du héros.
 أَلْبُومُ الصُّوَر[أَلْبُومَاتُ الصُّوَر] | l'album photo
 لَا يَخَافُ خَطِيبِي مِنْ أُمِّي بَلْ مِنْ *أَلْبُومِ الصُّوَرِ~أَلْبُومِ صُوَرِهَا*. | Mon fiancé n'a pas peur de ma mère, mais de l'*album photo*.
 مُتَعَمَّدٌ | intentionnel, voulu
@@ -66,7 +66,7 @@
 الِانْطِبَاعِيَّة | l'impressionnisme
 نَزَعَ خَالِي نَظَّارَتَهُ وَقَالَ إِنَّهُ يَفْهَمُ *الِانْطِبَاعِيَّةَ* أَخِيرًا. | Mon oncle a enlevé ses lunettes et a dit qu'il comprenait enfin l'*impressionnisme*.
 السُّرْيَالِيَّة | le surréalisme
-بَعْدَ الْعَشَاءِ الْعَائِلِيِّ لَمْ تَعُدِ *السُّرْيَالِيَّةُ* تُدْهِشُنِي. | Après le dîner de famille, le *surréalisme* ne m'étonne plus.
+بَعْدَ الْعَشَاءِ الْعَائِلِيِّ لَمْ تَعُدِ *السُّرْيَالِيَّةُ~السُّورْيَالِيَّةُ* تُدْهِشُنِي. | Après le dîner de famille, le *surréalisme* ne m'étonne plus.
 عَصْرُ النَّهْضَة | la Renaissance
 فِي *عَصْرِ النَّهْضَةِ* كَانَ الرَّسَّامُونَ عَبَاقِرَةً وَكَانَتِ الْكَرَاسِيُّ مُؤْلِمَةً. | À la *Renaissance*, les peintres étaient des génies et les chaises faisaient mal.
 الْوَاقِعِيَّة | le réalisme

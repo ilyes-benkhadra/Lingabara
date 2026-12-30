@@ -34,7 +34,7 @@ Ha *scolpito* una mela gigante. | Il a *sculpté* une pomme géante.
 opaco | mat, opaque
 Preferisco i colori *opachi* a quelli brillanti. | Je préfère les couleurs *mates* aux couleurs brillantes.
 levigato | poli, lisse
-La pietra è *levigata* dal mare. | La pierre est *polie* par la mer.
+La pietra è *levigata~lisciata* dal mare. | La pierre est *polie* par la mer.
 massiccio | massif
 Un leone *massiccio* sorveglia la porta. | Un lion *massif* surveille la porte.
 il bronzo | le bronze
@@ -78,7 +78,7 @@ Questo *capolavoro* sta in un garage di Prato. | Ce *chef-d'œuvre* se trouve da
 la corrente artistica | le courant artistique
 Ogni *corrente artistica~movimento artistico* ha i suoi nemici. | Chaque *courant artistique* a ses ennemis.
 l'allievo | l'élève, le disciple
-L'*allievo* ha superato il maestro, che si è offeso. | L'*élève* a dépassé le maître, qui s'est vexé.
+L'*allievo~alunno* ha superato il maestro, che si è offeso. | L'*élève* a dépassé le maître, qui s'est vexé.
 la bottega | l'atelier (d'un artiste)
 Leonardo entrò nella *bottega* di Verrocchio da ragazzo. | Léonard entra dans l'*atelier* de Verrocchio quand il était jeune.
 ispirare | inspirer
@@ -87,9 +87,9 @@ Quel paesaggio ha *ispirato* dieci pittori e un formaggio. | Ce paysage a *inspi
 commuovere | émouvoir
 Quel piccolo quadro mi *commuove~emoziona* ogni volta. | Ce petit tableau m'*émeut* à chaque fois.
 la malinconia | la mélancolie
-C'è *malinconia* anche nel cane. | Il y a de la *mélancolie* même chez le chien.
+C'è *malinconia~melanconia* anche nel cane. | Il y a de la *mélancolie* même chez le chien.
 lasciare indifferente | laisser indifférent
-Quel cubo grigio mi *lascia indifferente*. | Ce cube gris me *laisse indifférent*.
+Quel cubo grigio mi *lascia indifferente~lascia freddo*. | Ce cube gris me *laisse indifférent*.
 suggestivo | évocateur, envoûtant
 Di notte il cortile è *suggestivo*. | La nuit, la cour est *envoûtante*.
 l'inquietudine | l'inquiétude, le trouble

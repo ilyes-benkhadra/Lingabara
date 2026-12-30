@@ -55,7 +55,7 @@ Der *Einwanderer~Immigrant* eröffnete das beste Café der Stadt. | L'*immigré*
 die Gepflogenheit[die Gepflogenheiten] | l'usage, la coutume
 Es dauert, bis man alle *Gepflogenheiten~Gebräuche* der Sauna versteht. | Il faut du temps pour comprendre tous les *usages* du sauna.
 gastfreundlich | hospitalier
-Die *gastfreundliche* Familie fütterte uns wie Gänse. | La famille *hospitalière* nous a gavés comme des oies.
+Die *gastfreundliche~gastliche* Familie fütterte uns wie Gänse. | La famille *hospitalière* nous a gavés comme des oies.
 Fuß fassen | prendre pied, s'implanter
 Beruflich konnte er schnell *Fuß fassen*, sprachlich nicht. | Professionnellement, il a vite pu *prendre pied*, mais pas dans la langue.
 behelfsmäßig | de fortune, provisoire
@@ -89,7 +89,7 @@ Unser Hund ist *einsprachig*, er versteht nur Türkisch. | Notre chien est *mono
 akzentfrei | sans accent
 Nach vierzig Jahren flucht er endlich *akzentfrei~ohne Akzent*. | Après quarante ans, il jure enfin *sans accent*.
 verlernen | désapprendre, oublier
-Radfahren *verlernt* man nicht, den Dativ schon. | On n'*oublie* pas comment faire du vélo, mais le datif, si.
+Radfahren *verlernt~vergisst* man nicht, den Dativ schon. | On n'*oublie* pas comment faire du vélo, mais le datif, si.
 die Sprachbarriere[die Sprachbarrieren] | la barrière de la langue
 Die *Sprachbarriere* fiel mit dem ersten gemeinsamen Lachen. | La *barrière de la langue* tomba avec le premier rire partagé.
 radebrechen | baragouiner
@@ -99,7 +99,7 @@ Mit gutem *Sprachgefühl* hört man, dass etwas falsch ist. | Avec un bon *sens 
 der Versprecher[die Versprecher] | le lapsus
 Aus einem *Versprecher* wurde der Name ihres Restaurants. | Un *lapsus* a donné son nom à leur restaurant.
 zwischen den Stühlen sitzen | être assis entre deux chaises
-Mit zwei Pässen kann man leicht *zwischen den Stühlen sitzen*. | Avec deux passeports, on peut facilement *être assis entre deux chaises*.
+Mit zwei Pässen kann man leicht *zwischen den Stühlen sitzen~zwischen zwei Stühlen sitzen*. | Avec deux passeports, on peut facilement *être assis entre deux chaises*.
 ### Partagé entre deux : teils … teils, einerseits … andererseits
 Pour dire qu'on est partagé, on répète ou on oppose deux parties de phrase.
 T| teils …, teils … | **Teils** lacht er, **teils** weint er. | tantôt il rit, tantôt il pleure
@@ -137,9 +137,9 @@ Das Visum ist *unbefristet*, der Drucker im Amt nicht. | Le visa est *à durée 
 die Ausländerbehörde[die Ausländerbehörden] | le service des étrangers
 Vor der *Ausländerbehörde* kennt man sich schon beim Vornamen. | Devant le *service des étrangers*, on s'appelle déjà par son prénom.
 abschieben[schiebt ab, schob ab, hat abgeschoben] | expulser (du pays)
-Man wollte den Schüler *abschieben*, da protestierte die ganze Klasse. | On voulait *expulser* l'élève, alors toute la classe a protesté.
+Man wollte den Schüler *abschieben~ausweisen*, da protestierte die ganze Klasse. | On voulait *expulser* l'élève, alors toute la classe a protesté.
 der Wohnsitz[die Wohnsitze] | le domicile
-Als *Wohnsitz* gab er «Bus Nummer sieben» an. | Comme *domicile*, il indiqua « bus numéro sept ».
+Als *Wohnsitz~Wohnort* gab er «Bus Nummer sieben» an. | Comme *domicile*, il indiqua « bus numéro sept ».
 ### Pour l'amour de : um … willen, zugunsten, zum Wohl
 Pour dire **au nom de quoi** ou pour qui on agit, l'allemand a des tournures avec le **génitif**.
 T| um + génitif + willen | **um** des Friedens **willen** | pour l'amour de la paix
@@ -166,7 +166,7 @@ Der Geruch von Zimt bedeutet für sie *Geborgenheit*. | Pour elle, l'odeur de la
 Wurzeln schlagen | prendre racine
 Wenn der Bus nicht bald kommt, werden wir hier *Wurzeln schlagen*. | Si le bus n'arrive pas bientôt, nous allons *prendre racine* ici.
 die Zugehörigkeit | l'appartenance
-Ein eigener Kaffeebecher im Büro schafft *Zugehörigkeit*. | Une tasse à soi au bureau crée un sentiment d'*appartenance*.
+Ein eigener Kaffeebecher im Büro schafft *Zugehörigkeit~Zugehörigkeitsgefühl*. | Une tasse à soi au bureau crée un sentiment d'*appartenance*.
 O Ein eigener Kaffeebecher schafft im Büro Zugehörigkeit.
 O Ein eigener Kaffeebecher schafft Zugehörigkeit im Büro.
 die Wahlheimat | la patrie d'adoption

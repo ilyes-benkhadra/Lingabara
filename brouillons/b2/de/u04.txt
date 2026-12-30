@@ -19,7 +19,7 @@ Mit drei Doktortiteln ist sie für den Eisstand *überqualifiziert*. | Avec troi
 die Festanstellung[die Festanstellungen] | l'emploi en CDI
 Nach zehn Praktika bekam er eine *Festanstellung~feste Stelle*. | Après dix stages, il a obtenu un *CDI*.
 ausscheiden[scheidet aus, schied aus, ist ausgeschieden] | quitter (une entreprise, une compétition)
-Er ist nach vierzig Jahren aus der Firma *ausgeschieden*. | Il a *quitté* l'entreprise après quarante ans.
+Er ist nach vierzig Jahren aus der Firma *ausgeschieden~ausgetreten*. | Il a *quitté* l'entreprise après quarante ans.
 ### Les préfixes inséparables : ent-, er-, zer-, ver-
 Ces préfixes ne se séparent jamais du verbe, et le participe passé ne prend pas **ge-**.
 T| ent- : retirer, commencer | **ent**lassen, **ent**kommen | licencier, échapper
@@ -28,7 +28,6 @@ T| zer- : mettre en morceaux | **zer**reißen, **zer**schneiden | déchirer, dé
 T| ver- : changement, erreur | **ver**längern, sich **ver**fahren | prolonger, se tromper de route
 ! L'accent est sur le verbe, pas sur le préfixe : er**ar**beiten, ver**län**gern.
 E Er hat den Vertrag *zerrissen* und gelacht. = Il a déchiré le contrat et il a ri.
-O Er hat gelacht und den Vertrag zerrissen.
 E Wir *haben* uns im Parkhaus *verfahren*. = Nous nous sommes perdus en voiture dans le parking.
 E Sie *hat* das Konzept allein *erarbeitet*. = Elle a élaboré le projet toute seule.
 O Sie hat allein das Konzept erarbeitet.
@@ -51,7 +50,6 @@ die Gleitzeit | les horaires flexibles
 Dank *Gleitzeit* frühstückt er bis elf. | Grâce aux *horaires flexibles*, il petit-déjeune jusqu'à onze heures.
 ortsunabhängig | à distance, sans lieu fixe
 Sie arbeitet *ortsunabhängig*, heute aus der Badewanne. | Elle travaille *sans lieu fixe*, aujourd'hui depuis la baignoire.
-O Sie arbeitet heute ortsunabhängig aus der Badewanne.
 die Bandbreite | le débit (internet)
 Wegen der geringen *Bandbreite* sehe ich nur dein Kinn. | À cause du faible *débit*, je ne vois que ton menton.
 stummschalten[schaltet stumm] | couper le micro
@@ -93,7 +91,7 @@ In der Küche wird über alle *gelästert*, die nicht da sind. | Dans la cuisine
 der Konkurrenzkampf[die Konkurrenzkämpfe] | la rivalité
 Der *Konkurrenzkampf* um den Fensterplatz ist hart. | La *rivalité* pour la place près de la fenêtre est rude.
 jemandem auf die Nerven gehen | taper sur les nerfs de quelqu'un
-Dein Pfeifen wird mir bald *auf die Nerven gehen*. | Tes sifflements vont bientôt me *taper sur les nerfs*.
+Dein Pfeifen wird mir bald *auf die Nerven gehen~auf den Geist gehen~auf den Wecker gehen~auf die Nerven fallen*. | Tes sifflements vont bientôt me *taper sur les nerfs*.
 sich zusammenreißen[reißt sich zusammen] | se maîtriser, se ressaisir
 *Reiß* dich zusammen, es war nur ein Bleistift! | *Ressaisis*-toi, ce n'était qu'un crayon !
 herablassend | condescendant
@@ -164,7 +162,7 @@ Q Jeder hat das Recht ___ einen Anwalt. = Chacun a droit à un avocat. > auf / z
 der Burnout[die Burnouts] | le burn-out
 Vor dem *Burnout* konnte er nicht einmal mehr über Katzenvideos lachen. | Avant son *burn-out*, il ne riait même plus devant des vidéos de chats.
 die Überlastung | la surcharge
-Wegen *Überlastung* spricht der Drucker nur noch Englisch. | Pour cause de *surcharge*, l'imprimante ne parle plus qu'anglais.
+Wegen *Überlastung~Überbelastung* spricht der Drucker nur noch Englisch. | Pour cause de *surcharge*, l'imprimante ne parle plus qu'anglais.
 ausgebrannt | à bout, vidé
 Nach dem Umzug fühlte ich mich völlig *ausgebrannt~erschöpft~ausgelaugt*. | Après le déménagement, je me sentais complètement *vidé*.
 die Schlaflosigkeit | l'insomnie

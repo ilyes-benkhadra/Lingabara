@@ -40,7 +40,7 @@ Se garer sur une fleur est une *infraction* dans mon jardin. | Parking on a flow
 dérober | to steal
 On a *dérobé~volé* le réveil du gardien. | Someone *stole* the guard's alarm clock.
 le faussaire[la faussaire] | the forger
-Le *faussaire* avait écrit « Mona Louisa » sous le tableau. | The *forger* had written "Mona Louisa" under the painting.
+Le *faussaire~falsificateur* avait écrit « Mona Louisa » sous le tableau. | The *forger* had written "Mona Louisa" under the painting.
 ## Les peines | Sentences
 le détenu[la détenue] | the prisoner, the inmate
 Les *détenus~prisonniers* ont gagné le concours de pâtisserie. | The *prisoners* won the baking competition.
@@ -55,7 +55,7 @@ Condamné à des *travaux d'intérêt général*, il repeint son propre graffiti
 acquitter | to acquit
 Le tribunal a *acquitté* le chat, faute de preuves. | The court *acquitted* the cat, for lack of evidence.
 la réinsertion | the rehabilitation
-Le théâtre aide à la *réinsertion~réintégration* des prisonniers. | Drama helps with the *rehabilitation* of prisoners.
+Le théâtre aide à la *réinsertion~réintégration~réadaptation~rééducation* des prisonniers. | Drama helps with the *rehabilitation* of prisoners.
 clément | lenient, merciful
 La juge s'est montrée *clémente~indulgente*, c'était son anniversaire. | The judge was *lenient*, it was her birthday.
 dissuasif[dissuasive] | dissuasive, deterrent

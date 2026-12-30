@@ -3,7 +3,7 @@
 الْجَدْوَل[الْجَدَاوِل] | le tableau (de données)
 قَرَأَ جَدِّي *الْجَدْوَلَ* مِنَ الْيَمِينِ إِلَى الْيَسَارِ فَصَارَ غَنِيًّا. | Mon grand-père a lu le *tableau* de droite à gauche et il est devenu riche.
 الِاسْتِطْلَاع[الِاسْتِطْلَاعَات] | le sondage
-حَسَبَ *اسْتِطْلَاعٍ* فِي مَطْبَخِنَا يُفَضِّلُ الْجَمِيعُ الْحَلْوَى عَلَى السَّبَانِخِ. | Selon un *sondage* réalisé dans notre cuisine, tout le monde préfère les gâteaux aux épinards.
+حَسَبَ *اسْتِطْلَاعٍ~اسْتِطْلَاعِ رَأْيٍ* فِي مَطْبَخِنَا يُفَضِّلُ الْجَمِيعُ الْحَلْوَى عَلَى السَّبَانِخِ. | Selon un *sondage* réalisé dans notre cuisine, tout le monde préfère les gâteaux aux épinards.
 الْمُنْحَنَى[الْمُنْحَنَيَات] | la courbe
 رَسَمَ ابْنِي *مُنْحَنَى* جُوعِهِ عَلَى الْجِدَارِ وَوَصَلَ إِلَى السَّقْفِ. | Mon fils a dessiné la *courbe* de sa faim sur le mur, et elle est arrivée au plafond.
 الْفِئَةُ الْعُمْرِيَّة[الْفِئَاتُ الْعُمْرِيَّة] | la tranche d'âge
@@ -55,7 +55,7 @@ Q نَجَحَتْ سَبْعُ بَنَاتٍ مِنْ أَصْلِ ___. [huit]
 مُطَّرِدٌ | constant, continu (évolution)
 مِعْدَةُ جَدِّي فِي نُمُوٍّ *مُطَّرِدٍ~مُسْتَمِرٍّ~مُتَوَاصِلٍ* مُنْذُ أَنْ تَقَاعَدَ. | L'estomac de mon grand-père est en croissance *constante* depuis sa retraite.
 الْحَضِيض | le point le plus bas
-وَصَلَ رَصِيدِي إِلَى *الْحَضِيضِ~الْقَاعِ* فَوَجَدَ هُنَاكَ رَصِيدَ أَخِي. | Mon solde est tombé au *plus bas* et y a retrouvé celui de mon frère.
+وَصَلَ رَصِيدِي إِلَى *الْحَضِيضِ~الْقَاعِ~الْحَدِّ الْأَدْنَى* فَوَجَدَ هُنَاكَ رَصِيدَ أَخِي. | Mon solde est tombé au *plus bas* et y a retrouvé celui de mon frère.
 تَقَلَّصَ | se réduire, rétrécir
 *تَقَلَّصَ~اِنْكَمَشَ* قَمِيصِي فِي الْغَسَّالَةِ فَصَارَ يُنَاسِبُ الْقِطَّ. | Ma chemise a *rétréci* dans la machine à laver et va maintenant au chat.
 O تَقَلَّصَ فِي الْغَسَّالَةِ قَمِيصِي فَصَارَ يُنَاسِبُ الْقِطَّ.
@@ -83,28 +83,27 @@ Q لَمْ ___ عَدَدُهُمُ الْعَشَرَةَ. [تَجَاوَزَ,
 Q كَمْ ___ الْمَجْمُوعُ؟ [بَلَغَ, présent] = À combien s'élève le total ? > يَبْلُغُ / بُلُوغُ / نَبْلُغُ
 ##
 سَاوَى | égaler, valoir
-لَا شَيْءَ *يُسَاوِي~يُعَادِلُ* كَأْسَ شَايٍ مَعَ جَارَةٍ تَعْرِفُ كُلَّ شَيْءٍ. | Rien ne *vaut* un verre de thé avec une voisine qui sait tout.
+لَا شَيْءَ *يُسَاوِي~يُعَادِلُ~يُضَاهِي~يَعْدِلُ* كَأْسَ شَايٍ مَعَ جَارَةٍ تَعْرِفُ كُلَّ شَيْءٍ. | Rien ne *vaut* un verre de thé avec une voisine qui sait tout.
 مُمَاثِلٌ | similaire, identique
-يَلْبَسُ التَّوْأَمَانِ مَلَابِسَ *مُمَاثِلَةً~مُتَشَابِهَةً~مُتَمَاثِلَةً* وَيَأْكُلَانِ حِصَّتِي بِالسُّرْعَةِ نَفْسِهَا. | Les jumeaux portent des vêtements *similaires* et mangent ma part à la même vitesse.
+يَلْبَسُ التَّوْأَمَانِ مَلَابِسَ *مُمَاثِلَةً~مُتَشَابِهَةً~مُتَمَاثِلَةً~مُشَابِهَةً* وَيَأْكُلَانِ حِصَّتِي بِالسُّرْعَةِ نَفْسِهَا. | Les jumeaux portent des vêtements *similaires* et mangent ma part à la même vitesse.
 تَفَوَّقَ عَلَى | surpasser
-*تَفَوَّقَتِ~تَقَدَّمَتِ* السُّلَحْفَاةُ عَلَى أَخِي فِي سِبَاقِ الذَّهَابِ إِلَى الْمَدْرَسَةِ. | La tortue a *surpassé* mon frère dans la course pour aller à l'école.
+*تَفَوَّقَتِ~تَقَدَّمَتِ~تَغَلَّبَتِ* السُّلَحْفَاةُ عَلَى أَخِي فِي سِبَاقِ الذَّهَابِ إِلَى الْمَدْرَسَةِ. | La tortue a *surpassé* mon frère dans la course pour aller à l'école.
 شَاسِعٌ | immense
 بَيْنَ وَعْدِ السَّبَّاكِ وَوُصُولِهِ فَرْقٌ *شَاسِعٌ~كَبِيرٌ~هَائِلٌ*. | Entre la promesse du plombier et son arrivée, il y a un écart *immense*.
 ضَئِيلٌ | infime, dérisoire
-رَبِحَ الْحِمَارُ السِّبَاقَ بِفَارِقٍ *ضَئِيلٍ~بَسِيطٍ~طَفِيفٍ* هُوَ طُولُ أُذُنَيْهِ. | L'âne a gagné la course avec une avance *infime* : la longueur de ses oreilles.
+رَبِحَ الْحِمَارُ السِّبَاقَ بِفَارِقٍ *ضَئِيلٍ~بَسِيطٍ~طَفِيفٍ~ضَيِّقٍ* هُوَ طُولُ أُذُنَيْهِ. | L'âne a gagné la course avec une avance *infime* : la longueur de ses oreilles.
 مُتَقَارِبٌ | proche, voisin (résultat)
 كَانَتِ النَّتَائِجُ *مُتَقَارِبَةً~قَرِيبَةً* جِدًّا فَأَعَدْنَا عَدَّ الزَّيْتُونِ. | Les résultats étaient si *proches* que nous avons recompté les olives.
 O كَانَتِ مُتَقَارِبَةً جِدًّا النَّتَائِجُ فَأَعَدْنَا عَدَّ الزَّيْتُونِ.
 الصَّدَارَة | la première place, la tête (du classement)
 تَحْتَلُّ جَدَّتِي *الصَّدَارَةَ* فِي بُطُولَةِ الدُّومِينُو مُنْذُ أَرْبَعِينَ سَنَةً. | Ma grand-mère occupe la *première place* du championnat de dominos depuis quarante ans.
 عَلَى التَّوَالِي | respectivement
-يَأْكُلُ أَخَوَايَ أَرْبَعَ بَيْضَاتٍ وَسِتًّا *عَلَى التَّوَالِي* وَتَبْكِي الدَّجَاجَةُ. | Mes deux frères mangent *respectivement* quatre et six œufs, et la poule pleure.
+يَأْكُلُ أَخَوَايَ أَرْبَعَ بَيْضَاتٍ وَسِتًّا *عَلَى التَّوَالِي~عَلَى التَّرْتِيبِ* وَتَبْكِي الدَّجَاجَةُ. | Mes deux frères mangent *respectivement* quatre et six œufs, et la poule pleure.
 الْكَثَافَة | la densité
 *كَثَافَةُ* السُّكَّانِ فِي غُرْفَتِي عَالِيَةٌ بِسَبَبِ الدُّمَى. | La *densité* de population de ma chambre est élevée à cause des peluches.
 O كَثَافَةُ السُّكَّانِ عَالِيَةٌ فِي غُرْفَتِي بِسَبَبِ الدُّمَى.
-O كَثَافَةُ السُّكَّانِ عَالِيَةٌ بِسَبَبِ الدُّمَى فِي غُرْفَتِي.
 نَصِيبُ الْفَرْدِ | la part par personne
-كَانَ *نَصِيبُ الْفَرْدِ~نَصِيبُ الشَّخْصِ* مِنَ الْبِيتْزَا قِطْعَةً وَنِصْفَ زَيْتُونَةٍ. | La *part par personne* était d'un morceau de pizza et une demi-olive.
+كَانَ *نَصِيبُ الْفَرْدِ~نَصِيبُ الشَّخْصِ~نَصِيبُ كُلِّ شَخْصٍ~نَصِيبُ كُلِّ فَرْدٍ~نَصِيبُ الْفَرْدِ الْوَاحِدِ~نَصِيبُ كُلِّ وَاحِدٍ* مِنَ الْبِيتْزَا قِطْعَةً وَنِصْفَ زَيْتُونَةٍ. | La *part par personne* était d'un morceau de pizza et une demi-olive.
 ### Trois fois plus : ثَلَاثَةُ أَضْعَافِ, مُقَارَنَةً بِـ
 Pour **comparer** deux quantités, on emploie ضِعْفُ et son pluriel **أَضْعَافٌ**.
 T| Le double de | **ضِعْفُ** + génitif | ضِعْفُ الْعَدَدِ
@@ -141,7 +140,7 @@ Q ___ الْمَبِيعَاتُ مَرَّتَيْنِ. [تَضَاعَفَ, pa
 عَلَى الْمَدَى الطَّوِيلِ | à long terme
 *عَلَى الْمَدَى الطَّوِيلِ~عَلَى الْمَدَى الْبَعِيدِ* سَأَصِيرُ رِيَاضِيًّا وَالْيَوْمَ سَآكُلُ كَعْكَةً. | *À long terme*, je deviendrai sportif ; aujourd'hui, je mangerai un gâteau.
 تَرَسَّخَ | s'ancrer, s'enraciner
-*تَرَسَّخَتْ* عَادَةُ الشَّايِ عِنْدَنَا حَتَّى إِنَّ السَّمَكَ يَنْتَظِرُ الرَّابِعَةَ. | L'habitude du thé s'est si bien *ancrée* chez nous que même les poissons attendent quatre heures.
+*تَرَسَّخَتْ~تَأَصَّلَتْ~تَجَذَّرَتْ* عَادَةُ الشَّايِ عِنْدَنَا حَتَّى إِنَّ السَّمَكَ يَنْتَظِرُ الرَّابِعَةَ. | L'habitude du thé s'est si bien *ancrée* chez nous que même les poissons attendent quatre heures.
 بِنْيَوِيٌّ | structurel
 قَالَ الْمُهَنْدِسُ إِنَّ الْمُشْكِلَةَ *بِنْيَوِيَّةٌ* لِأَنَّ الْبُرْجَ مِنْ بِسْكُوِيتٍ. | L'ingénieur a dit que le problème était *structurel*, car la tour était en biscuits.
 ### En hausse constante : فِي تَزَايُدٍ, آخِذٌ فِي
@@ -154,13 +153,13 @@ T| D'année en année | **سَنَةً بَعْدَ سَنَةٍ** | يَوْم�
 E عَدَدُ الْقِطَطِ فِي حَيِّنَا *فِي تَزَايُدٍ* وَعَدَدُ السَّمَكِ فِي تَرَاجُعٍ. = Le nombre de chats dans notre quartier est en hausse, et celui des poissons en baisse.
 E شَعْرُ أَبِي *آخِذٌ فِي* الِاخْتِفَاءِ وَأُذُنَاهُ آخِذَتَانِ فِي الظُّهُورِ. = Les cheveux de mon père sont en train de disparaître, et ses oreilles d'apparaître.
 E *تَزْدَادُ* جَدَّتِي *ذَكَاءً* سَنَةً بَعْدَ سَنَةٍ وَأَزْدَادُ أَنَا وَزْنًا. = Ma grand-mère devient plus intelligente d'année en année, et moi, plus gros.
-Q الْأَسْعَارُ فِي ___ مُسْتَمِرٍّ. [« hausse »] = Les prix sont en hausse continue. > تَزَايُدٍ~ارْتِفَاعٍ~ازْدِيَادٍ~صُعُودٍ / تَزَايَدَتْ / زَائِدَةٍ
+Q الْأَسْعَارُ فِي ___ مُسْتَمِرٍّ. [« hausse »] = Les prix sont en hausse continue. > تَزَايُدٍ~ارْتِفَاعٍ~ازْدِيَادٍ~صُعُودٍ~تَصَاعُدٍ / تَزَايَدَتْ / زَائِدَةٍ
 Q الْمُشْكِلَةُ ___ فِي الِاخْتِفَاءِ. [آخِذ] = Le problème est en train de disparaître. > آخِذَةٌ / آخِذٌ / الْأَخْذُ
 Q يَزْدَادُ الِامْتِحَانُ ___. [صَعْب, nom : la difficulté] = L'examen devient de plus en plus difficile. > صُعُوبَةً / أَصْعَبُ / الصَّعْبَ
 Q ___ اللَّيَالِي بَرْدًا. [اِزْدَادَ, présent] = Les nuits deviennent de plus en plus froides. > تَزْدَادُ / الِازْدِيَادُ / مُزْدَادٌ
 Q يَكْبُرُ يَوْمًا ___ يَوْمٍ. = Il grandit de jour en jour. > بَعْدَ / قَبْلَ / مِنْ
 Q الْمِيَاهُ آخِذَةٌ ___ الِارْتِفَاعِ. = Les eaux sont en train de monter. > فِي / عَلَى / إِلَى
-Q عَدَدُ الْقُرَّاءِ فِي ___. [« recul, baisse »] = Le nombre de lecteurs est en recul. > تَرَاجُعٍ~انْخِفَاضٍ~تَنَاقُصٍ~هُبُوطٍ / الْمُرَاجَعَةِ / تَتَرَاجَعُ
+Q عَدَدُ الْقُرَّاءِ فِي ___. [« recul, baisse »] = Le nombre de lecteurs est en recul. > تَرَاجُعٍ~انْخِفَاضٍ~تَنَاقُصٍ~هُبُوطٍ~تَقَلُّصٍ / الْمُرَاجَعَةِ / تَتَرَاجَعُ
 Q أَزْدَادُ ___ كُلَّمَا قَرَأْتُ. = Plus je lis, plus je suis perplexe. > حَيْرَةً / حَائِرٌ / الْحَيْرَةُ
 ##
 التَّضْلِيل | la désinformation, le fait d'induire en erreur

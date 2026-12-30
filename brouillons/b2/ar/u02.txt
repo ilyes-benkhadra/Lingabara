@@ -1,11 +1,11 @@
 
 ##
 الِالْتِبَاس | l'ambiguïté, la confusion
-لِتَجَنُّبِ أَيِّ *الْتِبَاسٍ~غُمُوضٍ~لُبْسٍ* كَتَبَتْ أُمِّي اسْمَهَا عَلَى كُلِّ قِطْعَةِ كَعْكٍ. | Pour éviter toute *ambiguïté*, ma mère a écrit son nom sur chaque part de gâteau.
+لِتَجَنُّبِ أَيِّ *الْتِبَاسٍ~غُمُوضٍ~لُبْسٍ~إِبْهَامٍ* كَتَبَتْ أُمِّي اسْمَهَا عَلَى كُلِّ قِطْعَةِ كَعْكٍ. | Pour éviter toute *ambiguïté*, ma mère a écrit son nom sur chaque part de gâteau.
 الْحَيْرَة | la perplexité, l'embarras
 وَقَفَ فِي *حَيْرَةٍ* أَمَامَ قَائِمَةٍ فِيهَا مِئَةُ نَوْعٍ مِنَ الْجُبْنِ. | Il est resté dans la *perplexité* devant un menu où il y avait cent sortes de fromage.
 مُتَفَاوِتٌ | inégal, variable
-نَتَائِجُ الْفَرِيقِ *مُتَفَاوِتَةٌ~مُتَقَلِّبَةٌ* فَهُوَ يَرْبَحُ يَوْمَ الْأَحَدِ وَيَخْسَرُ بَاقِيَ الْأُسْبُوعِ. | Les résultats de l'équipe sont *inégaux* : elle gagne le dimanche et perd le reste de la semaine.
+نَتَائِجُ الْفَرِيقِ *مُتَفَاوِتَةٌ~مُتَقَلِّبَةٌ~مُتَبَايِنَةٌ* فَهُوَ يَرْبَحُ يَوْمَ الْأَحَدِ وَيَخْسَرُ بَاقِيَ الْأُسْبُوعِ. | Les résultats de l'équipe sont *inégaux* : elle gagne le dimanche et perd le reste de la semaine.
 مَبْدَئِيًّا | en principe
 *مَبْدَئِيًّا~مِنْ حَيْثُ الْمَبْدَأُ* أَنَا مُوَافِقَةٌ وَلَكِنْ يَجِبُ أَنْ أَسْأَلَ ابْنَتِي أَوَّلًا. | *En principe*, je suis d'accord, mais je dois d'abord demander à ma fille.
 جُزْئِيًّا | en partie, partiellement
@@ -37,12 +37,12 @@ Q سَنَصِلُ بِشَكْلٍ أَوْ ___. = Nous arriverons d'une façon
 Q الْقِصَّةُ حَزِينَةٌ ___ مَا. [نَوْع] = L'histoire est plutôt triste. > نَوْعًا / أَنْوَاعًا / بِالنَّوْعِ
 Q تَغَيَّرَ رَأْيِي ___ الشَّيْءِ. = Mon avis a quelque peu changé. > بَعْضَ / كُلَّ / نَفْسَ
 Q هَلِ الدَّرْسُ صَعْبٌ ___ هَذَا الْحَدِّ؟ = La leçon est-elle si difficile que cela ? > إِلَى / عَنْ / مِنْ
-Q هَذَا السُّؤَالُ ___ نَوْعًا مَا. = Cette question est plutôt gênante. > مُحْرِجٌ / مُحْرِجَةٌ / إِحْرَاجًا
+Q هَذَا السُّؤَالُ ___ نَوْعًا مَا. = Cette question est plutôt gênante. > مُحْرِجٌ~مُزْعِجٌ / مُحْرِجَةٌ / إِحْرَاجًا
 ##
 الْيَقِين | la certitude
 قَالَ لِي الْمُنَجِّمُ بِكُلِّ *يَقِينٍ~تَأْكِيدٍ* إِنَّنِي سَآكُلُ بَيْضًا غَدًا. | L'astrologue m'a dit avec une totale *certitude* que je mangerais des œufs demain.
 اِفْتَرَضَ | supposer
-*أَفْتَرِضُ* أَنَّ أَحَدًا مِنْكُمْ قَدْ أَطْعَمَ السَّمَكَةَ هَذَا الصَّبَاحَ. | Je *suppose* que l'un d'entre vous a nourri le poisson ce matin.
+*أَفْتَرِضُ~أَظُنُّ~أُخَمِّنُ* أَنَّ أَحَدًا مِنْكُمْ قَدْ أَطْعَمَ السَّمَكَةَ هَذَا الصَّبَاحَ. | Je *suppose* que l'un d'entre vous a nourri le poisson ce matin.
 مُسْتَبْعَدٌ | peu probable
 مِنَ *الْمُسْتَبْعَدِ~غَيْرِ الْمُحْتَمَلِ~غَيْرِ الْمُرَجَّحِ* أَنْ يَصِلَ الْقِطَارُ الْيَوْمَ فَالسَّائِقُ يَلْعَبُ الْوَرَقَ مَعَنَا. | Il est *peu probable* que le train arrive aujourd'hui : le conducteur joue aux cartes avec nous.
 حَتْمًا | à coup sûr, inévitablement
@@ -87,7 +87,7 @@ Q مِنَ الْوَاضِحِ أَنَّ ___ لَمْ يَبْدَأْ. [فِ�
 أَنْصَفَ | rendre justice à
 لَمْ *يُنْصِفِ* النَّاقِدُ الْمُمَثِّلَةَ الَّتِي لَعِبَتْ دَوْرَ الشَّجَرَةِ. | Le critique n'a pas *rendu justice* à l'actrice qui jouait le rôle de l'arbre.
 أَخَذَ بِعَيْنِ الِاعْتِبَار | prendre en compte
-يَجِبُ أَنْ *نَأْخُذَ بِعَيْنِ الِاعْتِبَارِ~نَأْخُذَ فِي الِاعْتِبَارِ~نُرَاعِيَ* رَأْيَ مَنْ سَيَغْسِلُ الصُّحُونَ. | Nous devons *prendre en compte* l'avis de celui qui lavera la vaisselle.
+يَجِبُ أَنْ *نَأْخُذَ بِعَيْنِ الِاعْتِبَارِ~نَأْخُذَ فِي الِاعْتِبَارِ~نُرَاعِيَ~نَضَعَ فِي الِاعْتِبَارِ~نَأْخُذَ بِالِاعْتِبَارِ~نَأْخُذَ فِي الْحُسْبَانِ~نَضَعَ فِي الْحُسْبَانِ* رَأْيَ مَنْ سَيَغْسِلُ الصُّحُونَ. | Nous devons *prendre en compte* l'avis de celui qui lavera la vaisselle.
 جَدِيرٌ بِالِاهْتِمَام | digne d'intérêt
 قَدَّمَ الطَّالِبُ بَحْثًا *جَدِيرًا بِالِاهْتِمَامِ* عَنْ لُغَةِ الدَّجَاجِ. | L'étudiant a présenté une recherche *digne d'intérêt* sur la langue des poules.
 السَّلْبِيَّات | les inconvénients, les points négatifs
@@ -136,7 +136,7 @@ Q وَافَقَ الْأَبُ، ___ أَنَّ الْأُمَّ رَفَضَت
 سَائِدٌ | dominant, répandu
 الرَّأْيُ *السَّائِدُ~الشَّائِعُ~الْمُنْتَشِرُ* فِي الْقَرْيَةِ أَنَّ الْبِئْرَ تَتَكَلَّمُ لَيْلًا. | L'opinion *dominante* dans le village est que le puits parle la nuit.
 الْحَالَةُ الْفَرْدِيَّة[الْحَالَاتُ الْفَرْدِيَّة] | le cas isolé
-قَالَ الْمُدِيرُ إِنَّهَا *حَالَةٌ فَرْدِيَّةٌ~حَالَةٌ مُنْفَرِدَةٌ~حَالَةٌ مَعْزُولَةٌ* مَعَ أَنَّ كُلَّ الْمَصَاعِدِ مُعَطَّلَةٌ. | Le directeur a dit que c'était un *cas isolé*, alors que tous les ascenseurs sont en panne.
+قَالَ الْمُدِيرُ إِنَّهَا *حَالَةٌ فَرْدِيَّةٌ~حَالَةٌ مُنْفَرِدَةٌ~حَالَةٌ مَعْزُولَةٌ~حَالَةٌ مُنْعَزِلَةٌ* مَعَ أَنَّ كُلَّ الْمَصَاعِدِ مُعَطَّلَةٌ. | Le directeur a dit que c'était un *cas isolé*, alors que tous les ascenseurs sont en panne.
 ### Le fait d'être : كَوْنٌ
 **كَوْنٌ** est le nom d'action de كَانَ : il transforme « il est » en « le fait d'être ».
 T| Avec un pronom | **كَوْنُهُ** + accusatif | كَوْنُهُ غَنِيًّا
@@ -175,7 +175,7 @@ Q كَوْنُ ___ صَغِيرَةً لَا يُزْعِجُنِي. [غُرْف
 تَشَبَّثَ بِـ | se cramponner à, s'accrocher à
 *تَشَبَّثَ~تَمَسَّكَ~تَعَلَّقَ* الطِّفْلُ بِبَالُونِهِ كَأَنَّهُ آخِرُ بَالُونٍ فِي الْعَالَمِ. | L'enfant s'est *cramponné* à son ballon comme si c'était le dernier ballon du monde.
 اِسْتَوْعَبَ | assimiler, saisir
-اِحْتَجْتُ إِلَى لَيْلَةٍ كَامِلَةٍ حَتَّى *أَسْتَوْعِبَ~أَفْهَمَ* مَا قَالَهُ لِي. | Il m'a fallu une nuit entière pour *assimiler* ce qu'il m'avait dit.
+اِحْتَجْتُ إِلَى لَيْلَةٍ كَامِلَةٍ حَتَّى *أَسْتَوْعِبَ~أَفْهَمَ~أَهْضِمَ* مَا قَالَهُ لِي. | Il m'a fallu une nuit entière pour *assimiler* ce qu'il m'avait dit.
 ### Je croyais que… mais : كُنْتُ أَظُنُّ أَنَّ
 Pour raconter un changement d'avis, on oppose ce qu'on **pensait** avant à ce qu'on **voit** maintenant.
 T| Je croyais que | **كُنْتُ أَظُنُّ أَنَّ** | كُنْتُ أَظُنُّ أَنَّهُ سَهْلٌ

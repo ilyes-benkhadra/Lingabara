@@ -125,7 +125,7 @@ Der Vorschlag «früher gehen» wurde *einstimmig* angenommen. | La proposition 
 die Enthaltung[die Enthaltungen] | l'abstention
 Bei zwei *Enthaltungen* und einem Schläfer gewann die Pizza. | Avec deux *abstentions* et un dormeur, la pizza l'a emporté.
 das Handzeichen[die Handzeichen] | le vote à main levée, le signe de la main
-Wir stimmen per *Handzeichen* ab, Kratzen zählt nicht. | Nous votons à *main levée*, se gratter ne compte pas.
+Wir stimmen per *Handzeichen~Handheben~Handaufheben* ab, Kratzen zählt nicht. | Nous votons à *main levée*, se gratter ne compte pas.
 die Gegenstimme[die Gegenstimmen] | la voix contre
 Die einzige *Gegenstimme* kam vom Hund unter dem Tisch. | La seule *voix contre* est venue du chien sous la table.
 der Beschluss[die Beschlüsse] | la décision (votée), la résolution
@@ -173,9 +173,9 @@ Hier eine *Richtigstellung*: Herr Huber ist nicht «senil», sondern «sensibel�
 rundschicken[schickt rund, schickte rund, hat rundgeschickt] | envoyer à tout le monde
 Aus Versehen hat sie ihre Einkaufsliste *rundgeschickt*. | Par erreur, elle a *envoyé à tout le monde* sa liste de courses.
 genehmigen | approuver, autoriser
-Das Protokoll wurde ohne Lektüre *genehmigt~gebilligt*. | Le compte rendu a été *approuvé* sans avoir été lu.
+Das Protokoll wurde ohne Lektüre *genehmigt~gebilligt~gutgeheißen*. | Le compte rendu a été *approuvé* sans avoir été lu.
 wortwörtlich | mot pour mot
-Er schrieb *wortwörtlich~wörtlich* mit, sogar jedes «Ähm». | Il nota tout *mot pour mot*, même chaque « euh ».
+Er schrieb *wortwörtlich~wörtlich~Wort für Wort* mit, sogar jedes «Ähm». | Il nota tout *mot pour mot*, même chaque « euh ».
 O Er schrieb sogar jedes Ähm wortwörtlich mit.
 O Er schrieb wortwörtlich sogar jedes Ähm mit.
 der Wortlaut | le libellé, les termes exacts

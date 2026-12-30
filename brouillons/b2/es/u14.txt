@@ -169,9 +169,9 @@ Quiero que *conste~aparezca~figure* mi desacuerdo. | Je veux que mon désaccord 
 redactar | rédiger
 La *redactó~escribió* en el tren, y se nota. | Elle l'a *rédigée* dans le train, et ça se voit.
 recoger | consigner, reprendre
-El documento *recoge~incluye* todas las opiniones. | Le document *reprend* toutes les opinions.
+El documento *recoge~incluye~refleja~reúne* todas las opiniones. | Le document *reprend* toutes les opinions.
 fielmente | fidèlement
-Resume *fielmente* lo que nadie escuchó. | Il résume *fidèlement* ce que personne n'a écouté.
+Resume *fielmente~fidedignamente* lo que nadie escuchó. | Il résume *fidèlement* ce que personne n'a écouté.
 dar fe | attester
 El secretario *da fe* de que hubo gritos. | Le secrétaire *atteste* qu'il y a eu des cris.
 firmar el acta | signer le procès-verbal

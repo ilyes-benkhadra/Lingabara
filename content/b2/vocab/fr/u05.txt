@@ -19,14 +19,14 @@ Le robinet *fuit~goutte* au rythme de ma chanson préférée. | The tap *leaks* 
 le bourdonnement[les bourdonnements] | the humming, the buzzing
 Ce *bourdonnement* vient du frigo ou de mon oncle. | That *humming* is coming from the fridge or from my uncle.
 hors service | out of order
-L'ascenseur est *hors service~en panne* et j'habite au dixième. | The lift is *out of order* and I live on the tenth floor.
+L'ascenseur est *hors service~en panne~hors d'usage* et j'habite au dixième. | The lift is *out of order* and I live on the tenth floor.
 ## Chercher la cause | Looking for the cause
 diagnostiquer | to diagnose
 Le mécanicien a *diagnostiqué* un sandwich dans le moteur. | The mechanic *diagnosed* a sandwich in the engine.
 desserré | loose (not tight)
 Une vis *desserrée* fait trembler toute la maison. | One *loose* screw makes the whole house shake.
 bouché | blocked
-Le tuyau est *bouché~obstrué* : on y a trouvé un canard. | The pipe is *blocked*: we found a duck in it.
+Le tuyau est *bouché~obstrué~bloqué* : on y a trouvé un canard. | The pipe is *blocked*: we found a duck in it.
 l'usure (féminin) | wear and tear
 À cause de l'*usure*, mon canapé a la forme de mon père. | Because of *wear and tear*, my sofa is the shape of my father.
 tâtonner | to proceed by trial and error, to grope about
@@ -47,7 +47,7 @@ J'ai *réinitialisé* le routeur, puis mes espoirs. | I *reset* the router, then
 le curseur[les curseurs] | the cursor
 Le bébé essaie d'attraper le *curseur* avec les dents. | The baby is trying to catch the *cursor* with his teeth.
 la manipulation[les manipulations] | the procedure, the operation
-Répétez la *manipulation* trois fois, puis faites un vœu. | Repeat the *procedure* three times, then make a wish.
+Répétez la *manipulation~manœuvre* trois fois, puis faites un vœu. | Repeat the *procedure* three times, then make a wish.
 pas à pas | step by step
 Je vous guide *pas à pas~étape par étape* : d'abord, enlevez le chat. | I'll guide you *step by step*: first, remove the cat.
 l'onglet (masculin)[les onglets] | the tab (in a browser)
@@ -57,9 +57,9 @@ Fermez le *navigateur*, puis les yeux, et respirez. | Close the *browser*, then 
 rebrancher | to plug back in
 *Rebranche~Rebranchez* le frigo avant de réveiller les glaçons. | *Plug* the fridge *back in* before you wake the ice cubes.
 le service après-vente | after-sales service, customer support
-Le *service après-vente* m'a chanté une chanson pendant une heure. | *Customer support* sang me a song for an hour.
+Le *service après-vente~SAV* m'a chanté une chanson pendant une heure. | *Customer support* sang me a song for an hour.
 maintenir enfoncé[maintenu enfoncé] | to hold down (a button)
-Il faut *maintenir enfoncé* le bouton et retenir son souffle. | You have to *hold down* the button and hold your breath.
+Il faut *maintenir enfoncé~maintenir appuyé* le bouton et retenir son souffle. | You have to *hold down* the button and hold your breath.
 à tâtons | by feel, gropingly
 Dans le noir, il a réparé la lampe *à tâtons*. | In the dark, he fixed the lamp *by feel*.
 ## Prévenir les pannes | Preventing breakdowns
@@ -91,11 +91,11 @@ dévisser | to unscrew
 emboîter | to fit together
 Il suffit d'*emboîter~assembler* les pièces, comme un château de sable. | You just have to *fit* the pieces *together*, like a sandcastle.
 au préalable | beforehand
-*Au préalable~Avant tout*, éloignez les enfants et les maris. | *Beforehand*, keep children and husbands away.
+*Au préalable~Avant tout~Avant toute chose~Auparavant*, éloignez les enfants et les maris. | *Beforehand*, keep children and husbands away.
 manier | to handle, to wield
-Il *manie* le tournevis comme une épée. | He *wields* the screwdriver like a sword.
+Il *manie~manipule* le tournevis comme une épée. | He *wields* the screwdriver like a sword.
 l'avertissement (masculin)[les avertissements] | the warning
-Dernier *avertissement* : ce jouet n'est pas un repas. | Final *warning*: this toy is not a meal.
+Dernier *avertissement~avis* : ce jouet n'est pas un repas. | Final *warning*: this toy is not a meal.
 le récipient[les récipients] | the container
 Versez le tout dans un *récipient* propre, donc pas celui-là. | Pour everything into a clean *container*, so not that one.
 retirer | to remove, to take out

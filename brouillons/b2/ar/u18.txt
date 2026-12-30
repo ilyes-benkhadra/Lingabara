@@ -97,7 +97,7 @@ Q كَلَامُهُ أَشْبَهُ ___. [بِـ + شِعْر, le] = Ses parol
 الدُّفّ[الدُّفُوف] | le tambourin, le daf
 ضَرَبَتِ الْعَرُوسُ *الدُّفَّ* بِحَمَاسَةٍ فَطَارَتْ مِنْ يَدِهَا الْخَوَاتِمُ. | La mariée a frappé le *tambourin* avec un tel enthousiasme que ses bagues se sont envolées.
 قَائِدُ الْأُورْكِسْتْرَا[قَادَةُ الْأُورْكِسْتْرَا] | le chef d'orchestre
-رَفَعَ *قَائِدُ الْأُورْكِسْتْرَا~الْمَايِسْتْرُو* عَصَاهُ فَجَلَسَ كَلْبُهُ وَأَعْطَاهُ يَدَهُ. | Le *chef d'orchestre* a levé sa baguette ; son chien s'est assis et lui a donné la patte.
+رَفَعَ *قَائِدُ الْأُورْكِسْتْرَا~الْمَايِسْتْرُو~قَائِدُ الْفِرْقَةِ* عَصَاهُ فَجَلَسَ كَلْبُهُ وَأَعْطَاهُ يَدَهُ. | Le *chef d'orchestre* a levé sa baguette ; son chien s'est assis et lui a donné la patte.
 الْعَازِف[الْعَازِفُونَ] | le musicien, l'instrumentiste
 كَانَ *الْعَازِفُ~الْمُوسِيقِيُّ* مُتْعَبًا فَعَزَفَ الْقِطْعَةَ كُلَّهَا وَهُوَ نَائِمٌ. | Le *musicien* était fatigué et a joué tout le morceau en dormant.
 الْعَزْفُ الْمُنْفَرِد | le solo
@@ -105,7 +105,7 @@ Q كَلَامُهُ أَشْبَهُ ___. [بِـ + شِعْر, le] = Ses parol
 مَبْحُوحٌ | rauque, enroué
 صَوْتُهُ *مَبْحُوحٌ~أَجَشُّ* وَجَمِيلٌ لِأَنَّهُ صَرَخَ فِي الْمَلْعَبِ أَمْسِ. | Sa voix est *rauque* et belle, car il a crié au stade hier.
 النُّوتَة[النُّوتَات] | la note (de musique), la partition
-لَا يَقْرَأُ خَالِي *النُّوتَةَ~النُّوتَاتِ* بَلْ يَنْظُرُ إِلَى وَجْهِ الْجُمْهُورِ. | Mon oncle ne lit pas les *notes*, il regarde la tête du public.
+لَا يَقْرَأُ خَالِي *النُّوتَةَ~النُّوتَاتِ~النُّوتَةَ الْمُوسِيقِيَّةَ* بَلْ يَنْظُرُ إِلَى وَجْهِ الْجُمْهُورِ. | Mon oncle ne lit pas les *notes*, il regarde la tête du public.
 ### Ô nuit, ô mes yeux : النِّدَاءُ
 Après يَا, la forme du nom dépend de **ce qui le suit**.
 T| Nom seul que l'on appelle | nominatif sans tanwin | يَا **لَيْلُ**, يَا **وَلَدُ**
@@ -141,11 +141,11 @@ O تَحَايَلَ عَلَى الرَّقِيبِ الشَّاعِرُ وَس
 الْمَرَارَة | l'amertume
 غَنَّتْ *بِمَرَارَةٍ* عَنْ حُبٍّ ضَاعَ مَعَ مَفَاتِيحِ السَّيَّارَةِ. | Elle a chanté avec *amertume* un amour perdu en même temps que les clés de la voiture.
 فَكَّ رُمُوزَ | décoder, déchiffrer
-بَعْدَ أَنْ *فَكَّ رُمُوزَ~حَلَّ رُمُوزَ* الْأُغْنِيَةِ اكْتَشَفَ أَنَّهَا وَصْفَةُ مُرَبًّى. | Après avoir *décodé* la chanson, il a découvert que c'était une recette de confiture.
+بَعْدَ أَنْ *فَكَّ رُمُوزَ~حَلَّ رُمُوزَ~فَكَّ شَفْرَةَ~فَكَّ شِيفْرَةَ* الْأُغْنِيَةِ اكْتَشَفَ أَنَّهَا وَصْفَةُ مُرَبًّى. | Après avoir *décodé* la chanson, il a découvert que c'était une recette de confiture.
 الْإِيحَاء[الْإِيحَاءَات] | la suggestion, l'évocation
 يُفَضِّلُ الْكَاتِبُ *الْإِيحَاءَ~التَّلْمِيحَ* عَلَى الْوُضُوحِ وَتُفَضِّلُ زَوْجَتُهُ الْعَكْسَ. | L'écrivain préfère la *suggestion* à la clarté, et sa femme, le contraire.
 اِزْدِوَاجِيَّةُ الْمَعْنَى | le double sens
-بِسَبَبِ *ازْدِوَاجِيَّةِ الْمَعْنَى* ظَنَّ الرَّقِيبُ أَنَّهَا أُغْنِيَةٌ عَنِ الْفُولِ. | À cause du *double sens*, le censeur a cru que c'était une chanson sur les fèves.
+بِسَبَبِ *ازْدِوَاجِيَّةِ الْمَعْنَى~ازْدِوَاجِ الْمَعْنَى* ظَنَّ الرَّقِيبُ أَنَّهَا أُغْنِيَةٌ عَنِ الْفُولِ. | À cause du *double sens*, le censeur a cru que c'était une chanson sur les fèves.
 ### Symboliser, faire allusion à : يَرْمُزُ إِلَى, لَمَّحَ إِلَى
 Pour dégager un **sens caché**, on relie l'image à ce qu'elle désigne par un verbe et sa préposition.
 T| Symboliser | **يَرْمُزُ إِلَى** ou **لِـ** | تَرْمُزُ الْحَمَامَةُ إِلَى السَّلَامِ

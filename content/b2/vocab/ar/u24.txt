@@ -3,7 +3,7 @@
 الْجَدْوَل[الْجَدَاوِل] | le tableau (de données)
 قَرَأَ جَدِّي *الْجَدْوَلَ* مِنَ الْيَمِينِ إِلَى الْيَسَارِ فَصَارَ غَنِيًّا. | Mon grand-père a lu le *tableau* de droite à gauche et il est devenu riche.
 الِاسْتِطْلَاع[الِاسْتِطْلَاعَات] | le sondage
-حَسَبَ *اسْتِطْلَاعٍ* فِي مَطْبَخِنَا يُفَضِّلُ الْجَمِيعُ الْحَلْوَى عَلَى السَّبَانِخِ. | Selon un *sondage* réalisé dans notre cuisine, tout le monde préfère les gâteaux aux épinards.
+حَسَبَ *اسْتِطْلَاعٍ~اسْتِطْلَاعِ رَأْيٍ* فِي مَطْبَخِنَا يُفَضِّلُ الْجَمِيعُ الْحَلْوَى عَلَى السَّبَانِخِ. | Selon un *sondage* réalisé dans notre cuisine, tout le monde préfère les gâteaux aux épinards.
 الْمُنْحَنَى[الْمُنْحَنَيَات] | la courbe
 رَسَمَ ابْنِي *مُنْحَنَى* جُوعِهِ عَلَى الْجِدَارِ وَوَصَلَ إِلَى السَّقْفِ. | Mon fils a dessiné la *courbe* de sa faim sur le mur, et elle est arrivée au plafond.
 الْفِئَةُ الْعُمْرِيَّة[الْفِئَاتُ الْعُمْرِيَّة] | la tranche d'âge
@@ -34,7 +34,7 @@
 مُطَّرِدٌ | constant, continu (évolution)
 مِعْدَةُ جَدِّي فِي نُمُوٍّ *مُطَّرِدٍ~مُسْتَمِرٍّ~مُتَوَاصِلٍ* مُنْذُ أَنْ تَقَاعَدَ. | L'estomac de mon grand-père est en croissance *constante* depuis sa retraite.
 الْحَضِيض | le point le plus bas
-وَصَلَ رَصِيدِي إِلَى *الْحَضِيضِ~الْقَاعِ* فَوَجَدَ هُنَاكَ رَصِيدَ أَخِي. | Mon solde est tombé au *plus bas* et y a retrouvé celui de mon frère.
+وَصَلَ رَصِيدِي إِلَى *الْحَضِيضِ~الْقَاعِ~الْحَدِّ الْأَدْنَى* فَوَجَدَ هُنَاكَ رَصِيدَ أَخِي. | Mon solde est tombé au *plus bas* et y a retrouvé celui de mon frère.
 تَقَلَّصَ | se réduire, rétrécir
 *تَقَلَّصَ~اِنْكَمَشَ* قَمِيصِي فِي الْغَسَّالَةِ فَصَارَ يُنَاسِبُ الْقِطَّ. | Ma chemise a *rétréci* dans la machine à laver et va maintenant au chat.
 تَبَاطَأَ | ralentir (d'une évolution)
@@ -43,25 +43,25 @@
 *تَسَارَعَتِ* الْمَبِيعَاتُ قَبْلَ الْعِيدِ وَتَسَارَعَتْ دَقَّاتُ قَلْبِ أَبِي. | Les ventes se sont *accélérées* avant la fête, et les battements de cœur de mon père aussi.
 ## Comparer des données | Comparing data
 سَاوَى | égaler, valoir
-لَا شَيْءَ *يُسَاوِي~يُعَادِلُ* كَأْسَ شَايٍ مَعَ جَارَةٍ تَعْرِفُ كُلَّ شَيْءٍ. | Rien ne *vaut* un verre de thé avec une voisine qui sait tout.
+لَا شَيْءَ *يُسَاوِي~يُعَادِلُ~يُضَاهِي~يَعْدِلُ* كَأْسَ شَايٍ مَعَ جَارَةٍ تَعْرِفُ كُلَّ شَيْءٍ. | Rien ne *vaut* un verre de thé avec une voisine qui sait tout.
 مُمَاثِلٌ | similaire, identique
-يَلْبَسُ التَّوْأَمَانِ مَلَابِسَ *مُمَاثِلَةً~مُتَشَابِهَةً~مُتَمَاثِلَةً* وَيَأْكُلَانِ حِصَّتِي بِالسُّرْعَةِ نَفْسِهَا. | Les jumeaux portent des vêtements *similaires* et mangent ma part à la même vitesse.
+يَلْبَسُ التَّوْأَمَانِ مَلَابِسَ *مُمَاثِلَةً~مُتَشَابِهَةً~مُتَمَاثِلَةً~مُشَابِهَةً* وَيَأْكُلَانِ حِصَّتِي بِالسُّرْعَةِ نَفْسِهَا. | Les jumeaux portent des vêtements *similaires* et mangent ma part à la même vitesse.
 تَفَوَّقَ عَلَى | surpasser
-*تَفَوَّقَتِ~تَقَدَّمَتِ* السُّلَحْفَاةُ عَلَى أَخِي فِي سِبَاقِ الذَّهَابِ إِلَى الْمَدْرَسَةِ. | La tortue a *surpassé* mon frère dans la course pour aller à l'école.
+*تَفَوَّقَتِ~تَقَدَّمَتِ~تَغَلَّبَتِ* السُّلَحْفَاةُ عَلَى أَخِي فِي سِبَاقِ الذَّهَابِ إِلَى الْمَدْرَسَةِ. | La tortue a *surpassé* mon frère dans la course pour aller à l'école.
 شَاسِعٌ | immense
 بَيْنَ وَعْدِ السَّبَّاكِ وَوُصُولِهِ فَرْقٌ *شَاسِعٌ~كَبِيرٌ~هَائِلٌ*. | Entre la promesse du plombier et son arrivée, il y a un écart *immense*.
 ضَئِيلٌ | infime, dérisoire
-رَبِحَ الْحِمَارُ السِّبَاقَ بِفَارِقٍ *ضَئِيلٍ~بَسِيطٍ~طَفِيفٍ* هُوَ طُولُ أُذُنَيْهِ. | L'âne a gagné la course avec une avance *infime* : la longueur de ses oreilles.
+رَبِحَ الْحِمَارُ السِّبَاقَ بِفَارِقٍ *ضَئِيلٍ~بَسِيطٍ~طَفِيفٍ~ضَيِّقٍ* هُوَ طُولُ أُذُنَيْهِ. | L'âne a gagné la course avec une avance *infime* : la longueur de ses oreilles.
 مُتَقَارِبٌ | proche, voisin (résultat)
 كَانَتِ النَّتَائِجُ *مُتَقَارِبَةً~قَرِيبَةً* جِدًّا فَأَعَدْنَا عَدَّ الزَّيْتُونِ. | Les résultats étaient si *proches* que nous avons recompté les olives.
 الصَّدَارَة | la première place, la tête (du classement)
 تَحْتَلُّ جَدَّتِي *الصَّدَارَةَ* فِي بُطُولَةِ الدُّومِينُو مُنْذُ أَرْبَعِينَ سَنَةً. | Ma grand-mère occupe la *première place* du championnat de dominos depuis quarante ans.
 عَلَى التَّوَالِي | respectivement
-يَأْكُلُ أَخَوَايَ أَرْبَعَ بَيْضَاتٍ وَسِتًّا *عَلَى التَّوَالِي* وَتَبْكِي الدَّجَاجَةُ. | Mes deux frères mangent *respectivement* quatre et six œufs, et la poule pleure.
+يَأْكُلُ أَخَوَايَ أَرْبَعَ بَيْضَاتٍ وَسِتًّا *عَلَى التَّوَالِي~عَلَى التَّرْتِيبِ* وَتَبْكِي الدَّجَاجَةُ. | Mes deux frères mangent *respectivement* quatre et six œufs, et la poule pleure.
 الْكَثَافَة | la densité
 *كَثَافَةُ* السُّكَّانِ فِي غُرْفَتِي عَالِيَةٌ بِسَبَبِ الدُّمَى. | La *densité* de population de ma chambre est élevée à cause des peluches.
 نَصِيبُ الْفَرْدِ | la part par personne
-كَانَ *نَصِيبُ الْفَرْدِ~نَصِيبُ الشَّخْصِ* مِنَ الْبِيتْزَا قِطْعَةً وَنِصْفَ زَيْتُونَةٍ. | La *part par personne* était d'un morceau de pizza et une demi-olive.
+كَانَ *نَصِيبُ الْفَرْدِ~نَصِيبُ الشَّخْصِ~نَصِيبُ كُلِّ شَخْصٍ~نَصِيبُ كُلِّ فَرْدٍ~نَصِيبُ الْفَرْدِ الْوَاحِدِ~نَصِيبُ كُلِّ وَاحِدٍ* مِنَ الْبِيتْزَا قِطْعَةً وَنِصْفَ زَيْتُونَةٍ. | La *part par personne* était d'un morceau de pizza et une demi-olive.
 ## Expliquer une tendance | Explaining a trend
 عَزَا إِلَى | attribuer à
 *يَعْزُو~يُرْجِعُ~يَنْسُبُ* الْخُبَرَاءُ ارْتِفَاعَ الضَّجِيجِ إِلَى وُصُولِ ابْنِ أَخِي. | Les experts *attribuent* la hausse du bruit à l'arrivée de mon neveu.
@@ -80,7 +80,7 @@
 عَلَى الْمَدَى الطَّوِيلِ | à long terme
 *عَلَى الْمَدَى الطَّوِيلِ~عَلَى الْمَدَى الْبَعِيدِ* سَأَصِيرُ رِيَاضِيًّا وَالْيَوْمَ سَآكُلُ كَعْكَةً. | *À long terme*, je deviendrai sportif ; aujourd'hui, je mangerai un gâteau.
 تَرَسَّخَ | s'ancrer, s'enraciner
-*تَرَسَّخَتْ* عَادَةُ الشَّايِ عِنْدَنَا حَتَّى إِنَّ السَّمَكَ يَنْتَظِرُ الرَّابِعَةَ. | L'habitude du thé s'est si bien *ancrée* chez nous que même les poissons attendent quatre heures.
+*تَرَسَّخَتْ~تَأَصَّلَتْ~تَجَذَّرَتْ* عَادَةُ الشَّايِ عِنْدَنَا حَتَّى إِنَّ السَّمَكَ يَنْتَظِرُ الرَّابِعَةَ. | L'habitude du thé s'est si bien *ancrée* chez nous que même les poissons attendent quatre heures.
 بِنْيَوِيٌّ | structurel
 قَالَ الْمُهَنْدِسُ إِنَّ الْمُشْكِلَةَ *بِنْيَوِيَّةٌ* لِأَنَّ الْبُرْجَ مِنْ بِسْكُوِيتٍ. | L'ingénieur a dit que le problème était *structurel*, car la tour était en biscuits.
 ## Des chiffres trompeurs | Misleading figures

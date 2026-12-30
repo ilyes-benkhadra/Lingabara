@@ -1,9 +1,9 @@
 # Employer les expressions courantes | Use everyday idioms
 ## Le corps en images | The body in idioms
 kalte Füße bekommen | avoir la trouille, se dégonfler
-Kurz vor der Hochzeit hat der Bräutigam *kalte Füße bekommen*. | Juste avant le mariage, le marié *s'est dégonflé*.
+Kurz vor der Hochzeit hat der Bräutigam *kalte Füße bekommen~kalte Füße gekriegt*. | Juste avant le mariage, le marié *s'est dégonflé*.
 auf den Arm nehmen | faire marcher quelqu'un, se moquer de
-Ein sprechender Fisch? Willst du mich *auf den Arm nehmen~veräppeln*? | Un poisson qui parle ? Tu veux me *faire marcher* ?
+Ein sprechender Fisch? Willst du mich *auf den Arm nehmen~veräppeln~auf die Schippe nehmen~an der Nase herumführen*? | Un poisson qui parle ? Tu veux me *faire marcher* ?
 ein Auge zudrücken | fermer les yeux (sur une faute)
 Bei seinem Enkel kann der strenge Richter *ein Auge zudrücken*. | Quand il s'agit de son petit-fils, le juge sévère sait *fermer les yeux*.
 Hand und Fuß haben | tenir debout, être bien pensé
@@ -19,7 +19,7 @@ Die Wäsche ist mir diese Woche *über den Kopf gewachsen*. | Cette semaine, le 
 Hals- und Beinbruch | bonne chance ! (avant une épreuve)
 «*Hals- und Beinbruch~Viel Glück~Toi, toi, toi*!», rief sie dem Skifahrer nach. | « *Bonne chance* ! », lança-t-elle au skieur.
 im übertragenen Sinn | au sens figuré
-Er meinte «Schwein» nur *im übertragenen Sinn*, zum Glück. | Il voulait dire « cochon » seulement *au sens figuré*, heureusement.
+Er meinte «Schwein» nur *im übertragenen Sinn~im übertragenen Sinne*, zum Glück. | Il voulait dire « cochon » seulement *au sens figuré*, heureusement.
 ## Les animaux en images | Animals in idioms
 der Bärenhunger | une faim de loup
 Nach dem Yoga habe ich immer einen *Bärenhunger~Riesenhunger*. | Après le yoga, j'ai toujours une *faim de loup*.
@@ -55,7 +55,7 @@ Musst du immer noch *Öl ins Feuer gießen*? | Faut-il toujours que tu *jettes d
 abwarten und Tee trinken | attendre et voir venir
 Beim Finanzamt hilft nur eins: *abwarten und Tee trinken*. | Avec le fisc, une seule chose à faire : *attendre et voir venir*.
 über den Tellerrand schauen | élargir son horizon
-Wer *über den Tellerrand schauen* will, sollte erst aufessen. | Qui veut *élargir son horizon* devrait d'abord finir son assiette.
+Wer *über den Tellerrand schauen~über den Tellerrand blicken~über den Tellerrand hinausschauen~über den Tellerrand hinausblicken~über den Tellerrand sehen* will, sollte erst aufessen. | Qui veut *élargir son horizon* devrait d'abord finir son assiette.
 die Extrawurst[die Extrawürste] | le traitement de faveur
 Für den Prinzen gibt es hier keine *Extrawurst*. | Ici, le prince n'a droit à aucun *traitement de faveur*.
 in den sauren Apfel beißen | avaler la pilule, s'y résoudre
@@ -76,7 +76,7 @@ In seiner Rede fehlte *der rote Faden* und am Ende auch das Publikum. | Il manqu
 mit einem blauen Auge davonkommen | s'en tirer à bon compte
 Der Radfahrer ist *mit einem blauen Auge davongekommen*. | Le cycliste *s'en est tiré à bon compte*.
 die rosarote Brille | les lunettes roses (l'optimisme naïf)
-Frisch Verliebte tragen *die rosarote Brille*, manchmal jahrelang. | Les jeunes amoureux voient la vie *en rose*, parfois pendant des années.
+Frisch Verliebte tragen *die rosarote Brille~die rosa Brille*, manchmal jahrelang. | Les jeunes amoureux voient la vie *en rose*, parfois pendant des années.
 Trübsal blasen | broyer du noir
 Hör auf, *Trübsal zu blasen*, es gibt Waffeln! | Arrête de *broyer du noir*, il y a des gaufres !
 kreidebleich | blanc comme un linge

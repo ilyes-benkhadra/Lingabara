@@ -5,7 +5,7 @@ La *trama* è semplice: un uomo cerca un cappello. | L'*intrigue* est simple : u
 il colpo di fulmine | le coup de foudre
 Al secondo capitolo c'è il *colpo di fulmine*. | Au deuxième chapitre, il y a le *coup de foudre*.
 intrecciarsi | s'entrecroiser
-Le storie di tre sorelle *si intrecciano~s'intrecciano*. | Les histoires de trois sœurs *s'entrecroisent*.
+Le storie di tre sorelle *si intrecciano~s'intrecciano~=s'intrecciano*. | Les histoires de trois sœurs *s'entrecroisent*.
 la suspense | le suspense
 La *suspense* dura fino all'ultima pagina. | Le *suspense* dure jusqu'à la dernière page.
 l'antefatto | ce qui s'est passé avant (l'histoire)
@@ -21,7 +21,7 @@ Il finale è *scontato~prevedibile*, il gatto no. | La fin est *convenue*, le ch
 la vicenda secondaria | l'intrigue secondaire
 La *vicenda secondaria~storia secondaria* è la più divertente. | L'*intrigue secondaire* est la plus drôle.
 ruotare intorno a | tourner autour de
-Tutto *ruota intorno a~gira intorno a~ruota attorno a* una ricetta segreta. | Tout *tourne autour d'*une recette secrète.
+Tutto *ruota intorno a~gira intorno a~ruota attorno a~gira attorno a* una ricetta segreta. | Tout *tourne autour d'*une recette secrète.
 ### Résumer une histoire : si svolge, narra di, viene a sapere
 Pour raconter l'intrigue d'un livre ou d'un film, on emploie le **présent** et quelques verbes fixes.
 T| svolgersi a / in | La storia **si svolge a** Trieste. | l'histoire se déroule à Trieste
@@ -44,7 +44,7 @@ Q Alla fine il ladro ___ a sapere tutto. [venire, présent] = À la fin, le vole
 il protagonista | le personnage principal, le héros
 Il *protagonista~personaggio principale* odia la pioggia. | Le *personnage principal* déteste la pluie.
 l'antagonista | l'adversaire (du héros)
-L'*antagonista* ha una bellissima voce. | L'*adversaire du héros* a une très belle voix.
+L'*antagonista~avversario~avversario dell'eroe* ha una bellissima voce. | L'*adversaire du héros* a une très belle voix.
 sfaccettato | à multiples facettes
 È un personaggio *sfaccettato~complesso*: ladro e poeta. | C'est un personnage *à multiples facettes* : voleur et poète.
 la fragilità | la fragilité
@@ -54,11 +54,11 @@ I vicini sono un po' *stereotipati*. | Les voisins sont un peu *stéréotypés*.
 l'evoluzione | l'évolution
 L'*evoluzione* del cuoco sorprende tutti. | L'*évolution* du cuisinier surprend tout le monde.
 vigliacco | lâche
-Il capitano è *vigliacco~codardo*, il mozzo no. | Le capitaine est *lâche*, le mousse non.
+Il capitano è *vigliacco~codardo~vile*, il mozzo no. | Le capitaine est *lâche*, le mousse non.
 spietato | impitoyable
-Una regina *spietata~crudele* governa il condominio. | Une reine *impitoyable* gouverne la copropriété.
+Una regina *spietata~crudele~senza pietà* governa il condominio. | Une reine *impitoyable* gouverne la copropriété.
 immedesimarsi in | se mettre dans la peau de, s'identifier à
-*Mi immedesimo~Mi identifico* nella zia che dorme sempre. | Je *me mets dans la peau* de la tante qui dort toujours.
+*Mi immedesimo~Mi identifico~M'immedesimo~=M'immedesimo* nella zia che dorme sempre. | Je *me mets dans la peau* de la tante qui dort toujours.
 il tormento | le tourment
 Il suo *tormento* è una lettera mai spedita. | Son *tourment*, c'est une lettre jamais envoyée.
 ### Facile à, difficile à : facile da capire, facile capire
@@ -174,13 +174,13 @@ Le immagini sono *mozzafiato~spettacolari*. | Les images sont *à couper le souf
 stroncare | éreinter, démolir (une œuvre)
 Il critico ha *stroncato* anche il sipario. | Le critique a *éreinté* même le rideau.
 tutto d'un fiato | d'une traite
-L'ho letto *tutto d'un fiato~d'un fiato*. | Je l'ai lu *d'une traite*.
+L'ho letto *tutto d'un fiato~d'un fiato~tutto di un fiato~=tutto di un fiato*. | Je l'ai lu *d'une traite*.
 lasciare a desiderare | laisser à désirer
 La recitazione *lascia a desiderare*. | Le jeu des acteurs *laisse à désirer*.
 la pietra miliare | le jalon, l'œuvre marquante
 È una *pietra miliare* del cinema italiano. | C'est une *œuvre marquante* du cinéma italien.
 il palato fine | l'amateur exigeant, le palais délicat
-Un film per *palati fini*, e per chi ha sonno. | Un film pour *amateurs exigeants*, et pour ceux qui ont sommeil.
+Un film per *palati fini~palati raffinati~palati esigenti*, e per chi ha sonno. | Un film pour *amateurs exigeants*, et pour ceux qui ont sommeil.
 ### Recommander : vale la pena, merita di essere
 Pour conseiller une œuvre, on emploie **vale la pena (di)** + infinitif, **meritare di** + infinitif ou **meritare** + nom.
 T| vale la pena di + inf. | Vale la pena **di** vederlo. | ça vaut la peine de le voir

@@ -43,7 +43,7 @@ Q Le perdite sono ___ al gelo. [dovere] = Les fuites sont dues au gel. > dovute 
 la reazione a catena | la réaction en chaîne
 Uno starnuto ha provocato una *reazione a catena*. | Un éternuement a provoqué une *réaction en chaîne*.
 l'effetto collaterale | l'effet secondaire
-L'*effetto collaterale* della dieta è il cattivo umore. | L'*effet secondaire* du régime est la mauvaise humeur.
+L'*effetto collaterale~effetto secondario* della dieta è il cattivo umore. | L'*effet secondaire* du régime est la mauvaise humeur.
 comportare | entraîner, impliquer
 Un cane *comporta* molte passeggiate. | Un chien *implique* beaucoup de promenades.
 la valanga | l'avalanche
@@ -71,7 +71,7 @@ T| dare origine a | Ha dato **origine a** una lite. | cela a donné lieu à une 
 E Il caldo *ha causato* molti danni. = La chaleur a causé beaucoup de dégâts.
 E Questo errore *ci porta a* rifare tutto. = Cette erreur nous amène à tout refaire.
 E La neve *ha fatto sì che* la scuola *chiudesse*. = À cause de la neige, l'école a fermé.
-Q Il fumo ha ___ l'allarme. [« déclenché »] = La fumée a déclenché l'alarme. > fatto scattare~innescato~provocato / portato a / dato origine
+Q Il fumo ha ___ l'allarme. [« déclenché »] = La fumée a déclenché l'alarme. > fatto scattare~innescato~provocato~fatto partire / portato a / dato origine
 Q Tutto ciò porta ___ una conclusione. = Tout cela mène à une conclusion. > a / in / da
 Q Il temporale ha fatto sì ___ il concerto finisse prima. = À cause de l'orage, le concert a fini plus tôt. > che / di / da
 Q La sua frase ha dato ___ a un equivoco. = Sa phrase a donné lieu à un malentendu. > origine~luogo / causa / motivo
@@ -131,7 +131,7 @@ La festa ci è *sfuggita di mano*. | La fête nous a *échappé*.
 paradossale | paradoxal
 È *paradossale*: il bagnino non sa nuotare. | C'est *paradoxal* : le maître nageur ne sait pas nager.
 ritorcersi contro | se retourner contre
-La bugia *si è ritorta contro* di lui. | Le mensonge *s'est retourné contre* lui.
+La bugia *si è ritorta contro~si è rivoltata contro~si è rivolta contro* di lui. | Le mensonge *s'est retourné contre* lui.
 l'effetto boomerang | l'effet boomerang
 La multa ha avuto un *effetto boomerang*. | L'amende a eu un *effet boomerang*.
 prendere una brutta piega | mal tourner
@@ -139,7 +139,7 @@ La serata ha *preso una brutta piega* al dolce. | La soirée a *mal tourné* au 
 inaudito | inouï
 È successa una cosa *inaudita~incredibile*: il treno è partito in anticipo. | Il s'est passé une chose *inouïe* : le train est parti en avance.
 rivelarsi utile | se révéler utile
-Il vecchio ombrello *si è rivelato utile*, come remo. | Le vieux parapluie *s'est révélé utile*, comme rame.
+Il vecchio ombrello *si è rivelato utile~si è dimostrato utile*, come remo. | Le vieux parapluie *s'est révélé utile*, comme rame.
 ripercuotersi | se répercuter
 Lo sciopero *si ripercuote su~ha effetti su* tutta la città. | La grève *se répercute sur* toute la ville.
 ### « Si bien que » : cosicché, tanto che, al punto che
@@ -164,7 +164,7 @@ Q Il ghiaccio era spesso, al punto che ci ___ le auto. [passare, imparfait] = La
 fare tesoro di | tirer profit de
 *Fate tesoro dei* miei errori, sono gratis. | *Tirez profit de* mes erreurs, elles sont gratuites.
 sbagliando s'impara | c'est en se trompant qu'on apprend
-*Sbagliando s'impara*, ma la torta non si mangia. | *C'est en se trompant qu'on apprend*, mais le gâteau est immangeable.
+*Sbagliando s'impara~Sbagliando si impara~=Sbagliando si impara*, ma la torta non si mangia. | *C'est en se trompant qu'on apprend*, mais le gâteau est immangeable.
 trarre una lezione da | tirer une leçon de
 Ha *tratto una lezione dal~imparato una lezione dal* fallimento. | Il a *tiré une leçon de* son échec.
 O Ha tratto dal fallimento una lezione.

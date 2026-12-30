@@ -15,7 +15,7 @@
 مُتَخَفِّيًا | incognito
 دَخَلَ الْمَلِكُ السُّوقَ *مُتَخَفِّيًا~مُتَنَكِّرًا* لَكِنَّ تَاجَهُ كَشَفَهُ بِسُرْعَةٍ. | Le roi est entré au marché *incognito*, mais sa couronne l'a vite trahi.
 الْمُجَازَفَة[الْمُجَازَفَات] | la prise de risque
-عُبُورُ هَذَا النَّهْرِ سِبَاحَةً *مُجَازَفَةٌ~مُخَاطَرَةٌ* لَا يَقْبَلُهَا حَتَّى الْبَطُّ. | Traverser ce fleuve à la nage est une *prise de risque* que même les canards n'acceptent pas.
+عُبُورُ هَذَا النَّهْرِ سِبَاحَةً *مُجَازَفَةٌ~مُخَاطَرَةٌ~مُغَامَرَةٌ* لَا يَقْبَلُهَا حَتَّى الْبَطُّ. | Traverser ce fleuve à la nage est une *prise de risque* que même les canards n'acceptent pas.
 فِي عَيْنِ الْمَكَان | sur place, sur les lieux
 كَانَتِ الطَّبِيبَةُ مَوْجُودَةً *فِي عَيْنِ الْمَكَانِ~بِعَيْنِ الْمَكَانِ~فِي الْمَكَانِ~فِي الْمَكَانِ نَفْسِهِ~هُنَاكَ* عِنْدَمَا سَقَطَ الْعُمْدَةُ فِي النَّافُورَةِ. | La médecin était *sur place* quand le maire est tombé dans la fontaine.
 دَوَّنَ | noter, consigner par écrit
@@ -31,7 +31,7 @@ E عَادَ الْمُرَاسِلُ مِنَ الْغَابَةِ *وَقَد�
 E وَصَلْنَا إِلَى الْقَرْيَةِ *وَقَدْ غَابَتِ* الشَّمْسُ وَأَغْلَقَتْ كُلُّ الْمَطَاعِمِ أَبْوَابَهَا. = Nous sommes arrivés au village alors que le soleil s'était couché et que tous les restaurants avaient fermé leurs portes.
 E غَادَرَ الْوَفْدُ الْقَاعَةَ *وَلَمْ يَقُلْ* كَلِمَةً وَاحِدَةً لِلصَّحَفِيِّينَ. = La délégation a quitté la salle sans dire un seul mot aux journalistes.
 Q رَجَعَ ___ نَسِيَ حَقِيبَتَهُ. = Il est rentré, mais il avait oublié sa valise. > وَقَدْ / وَلَمْ / وَلَنْ
-Q وَصَلْتُ وَقَدِ ___ الِاجْتِمَاعُ. = Je suis arrivé alors que la réunion était déjà finie. > انْتَهَى / يَنْتَهِي / انْتِهَاءُ
+Q وَصَلْتُ وَقَدِ ___ الِاجْتِمَاعُ. = Je suis arrivé alors que la réunion était déjà finie. > انْتَهَى~انْقَضَى / يَنْتَهِي / انْتِهَاءُ
 Q خَرَجَتْ وَلَمْ ___ الْبَابَ. [أَغْلَقَ] = Elle est sortie sans fermer la porte. > تُغْلِقِ / أَغْلَقَتِ / يُغْلِقِ
 Q دَخَلَ الْمُدِيرُ ___ يَضْحَكُ. = Le directeur est entré en riant. > وَهُوَ / وَقَدْ / وَهِيَ
 Q عَادَ الْأَوْلَادُ وَقَدِ ___ ثِيَابُهُمْ. [« se salir », passé] = Les enfants sont rentrés alors que leurs vêtements s'étaient salis. > اتَّسَخَتْ~اتَّسَخَ / تَتَّسِخُ / اتِّسَاخُ
@@ -52,13 +52,13 @@ Q سَافَرَتْ وَلَمْ ___ بِأَحَدٍ. [اِتَّصَلَ] = E
 الدُّمُوع | les larmes
 مَسَحَ الشَّاهِدُ *دُمُوعَهُ* وَطَلَبَ كُوبًا مِنَ الشَّايِ قَبْلَ أَنْ يُكْمِلَ. | Le témoin a essuyé ses *larmes* et a demandé une tasse de thé avant de continuer.
 بِصَوْتٍ خَافِت | à voix basse
-تَكَلَّمَ *بِصَوْتٍ خَافِتٍ~بِصَوْتٍ مُنْخَفِضٍ~هَمْسًا* كَيْ لَا يَسْمَعَهُ الْبَبَّغَاءُ الَّذِي يُعِيدُ كُلَّ شَيْءٍ. | Il a parlé *à voix basse* pour que le perroquet, qui répète tout, ne l'entende pas.
+تَكَلَّمَ *بِصَوْتٍ خَافِتٍ~بِصَوْتٍ مُنْخَفِضٍ~هَمْسًا~بِهَمْسٍ* كَيْ لَا يَسْمَعَهُ الْبَبَّغَاءُ الَّذِي يُعِيدُ كُلَّ شَيْءٍ. | Il a parlé *à voix basse* pour que le perroquet, qui répète tout, ne l'entende pas.
 عَانَى مِنْ | souffrir de
 *عَانَتِ* الْقَرْيَةُ مِنَ الْعَطَشِ قَبْلَ أَنْ يَحْفِرَ أَهْلُهَا بِئْرًا. | Le village a *souffert* de la soif avant que ses habitants creusent un puits.
 الْكَابُوس[الْكَوَابِيس] | le cauchemar
 مَا زَالَ يَرَى *الْكَابُوسَ* نَفْسَهُ وَهُوَ فَأْرٌ ضَخْمٌ يُصَحِّحُ امْتِحَانَهُ. | Il fait toujours le même *cauchemar* : une souris géante corrige son examen.
 الِاسْمُ الْمُسْتَعَار[الْأَسْمَاءُ الْمُسْتَعَارَة] | le pseudonyme
-اِخْتَارَتِ الشَّاهِدَةُ *اسْمًا مُسْتَعَارًا* لِأَنَّ الْقَرْيَةَ صَغِيرَةٌ وَالْأَلْسِنَةَ طَوِيلَةٌ. | La femme témoin a choisi un *pseudonyme*, car le village est petit et les langues sont bien pendues.
+اِخْتَارَتِ الشَّاهِدَةُ *اسْمًا مُسْتَعَارًا~اسْمًا وَهْمِيًّا* لِأَنَّ الْقَرْيَةَ صَغِيرَةٌ وَالْأَلْسِنَةَ طَوِيلَةٌ. | La femme témoin a choisi un *pseudonyme*, car le village est petit et les langues sont bien pendues.
 ### Un homme qui raconte : après un nom indéfini
 Après un nom **indéfini**, « qui » et « que » ne se traduisent pas : la suite vient directement.
 T| Nom défini | الرَّجُلُ **الَّذِي** يَحْكِي | l'homme qui raconte
@@ -126,11 +126,11 @@ Q أَحْسَسْتُ بِالْأَرْضِ ___. [اِهْتَزَّ] = J'ai s
 النَّشْرَة[النَّشَرَات] | le bulletin, le journal (télévisé)
 يَنَامُ جَدِّي كُلَّ مَسَاءٍ عَلَى الْأَرِيكَةِ قَبْلَ نِهَايَةِ *النَّشْرَةِ~نَشْرَةِ الْأَخْبَارِ~الْأَخْبَارِ*. | Mon grand-père s'endort chaque soir sur le canapé avant la fin du *journal*.
 الْحِيَاد | la neutralité
-يَصْعُبُ *الْحِيَادُ* عَلَى صَحَفِيٍّ يَلْعَبُ أَخُوهُ فِي الْمُنْتَخَبِ. | La *neutralité* est difficile pour un journaliste dont le frère joue en équipe nationale.
+يَصْعُبُ *الْحِيَادُ~الْحِيَادِيَّةُ* عَلَى صَحَفِيٍّ يَلْعَبُ أَخُوهُ فِي الْمُنْتَخَبِ. | La *neutralité* est difficile pour un journaliste dont le frère joue en équipe nationale.
 الْمِصْدَاقِيَّة | la crédibilité
 فَقَدَتِ الْجَرِيدَةُ *مِصْدَاقِيَّتَهَا* حِينَ أَعْلَنَتْ زَوَاجَ الْقَمَرِ بِالشَّمْسِ. | Le journal a perdu sa *crédibilité* quand il a annoncé le mariage de la Lune et du Soleil.
 تَحَرَّى | vérifier, chercher à établir
-عَلَى الصَّحَفِيِّ أَنْ *يَتَحَرَّى~يَتَحَقَّقَ مِنْ~يَتَأَكَّدَ مِنْ* صِحَّةَ الْخَبَرِ قَبْلَ أَنْ يَنْشُرَهُ. | Le journaliste doit *vérifier* l'exactitude de l'information avant de la publier.
+عَلَى الصَّحَفِيِّ أَنْ *يَتَحَرَّى~يَتَحَقَّقَ مِنْ~يَتَأَكَّدَ مِنْ~يَتَثَبَّتَ مِنْ* صِحَّةَ الْخَبَرِ قَبْلَ أَنْ يَنْشُرَهُ. | Le journaliste doit *vérifier* l'exactitude de l'information avant de la publier.
 التَّصْرِيح[التَّصْرِيحَات] | la déclaration
 أَثَارَ *تَصْرِيحُ* الْوَزِيرِ عَنْ ثَمَنِ الْخُبْزِ ضَحِكَ الْخَبَّازِينَ. | La *déclaration* du ministre sur le prix du pain a provoqué le rire des boulangers.
 مُنْحَازٌ | partial, de parti pris
@@ -163,7 +163,7 @@ Q أَيْنَ الْمِفْتَاحَانِ ___ كَانَا هُنَا؟ = O�
 كَشَفَ عَنْ | révéler, dévoiler
 *كَشَفَتِ* الْجَرِيدَةُ عَنْ أَسْمَاءِ مَنْ حَصَلُوا عَلَى بُيُوتٍ مَجَّانًا. | Le journal a *révélé* les noms de ceux qui ont obtenu des maisons gratuitement.
 كَتَمَ | garder secret, taire
-لَا يَعْرِفُ عَمِّي كَيْفَ *يَكْتُمُ~يُخْفِي~يَحْفَظُ* سِرًّا أَكْثَرَ مِنْ خَمْسِ دَقَائِقَ. | Mon oncle ne sait pas *garder* un secret plus de cinq minutes.
+لَا يَعْرِفُ عَمِّي كَيْفَ *يَكْتُمُ~يُخْفِي~يَحْفَظُ~يَصُونُ* سِرًّا أَكْثَرَ مِنْ خَمْسِ دَقَائِقَ. | Mon oncle ne sait pas *garder* un secret plus de cinq minutes.
 جَرِيءٌ | audacieux, hardi
 طَرَحَتِ الطَّالِبَةُ سُؤَالًا *جَرِيئًا* عَلَى الرَّئِيسِ فَاحْمَرَّ وَجْهُهُ. | L'étudiante a posé une question *audacieuse* au président, et celui-ci a rougi.
 نَدَّدَ بِـ | dénoncer, condamner

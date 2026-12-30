@@ -9,7 +9,7 @@ El *retrato* no se parece, pero el perro está perfecto. | Le *portrait* n'est p
 la pincelada | le coup de pinceau
 Cada *pincelada* parece dada con prisa y no lo está. | Chaque *coup de pinceau* semble donné à la hâte et ne l'est pas.
 en primer plano | au premier plan
-*En primer plano* hay una mujer que pela una naranja. | *Au premier plan*, il y a une femme qui pèle une orange.
+*En primer plano~En primer término* hay una mujer que pela una naranja. | *Au premier plan*, il y a une femme qui pèle une orange.
 el bodegón | la nature morte
 Es un *bodegón* con pescado, limones y una mosca. | C'est une *nature morte* avec du poisson, des citrons et une mouche.
 el lienzo | la toile
@@ -36,7 +36,7 @@ Q Compró un ___ para no mancharse. [neuf, jamais porté] = Il a acheté un mant
 Q Goya fue un ___. [remarquable] = Goya fut un grand peintre. > gran pintor / pintor grande / grande pintor
 Q Es la ___ que se conserva de él. [la seule] = C'est la seule œuvre de lui qu'on conserve. > única obra / obra única / obra sola
 Q En la pared hay un ___. [abstrait] = Au mur, il y a un tableau abstrait. > cuadro abstracto / abstracto cuadro / cuadro abstracta
-Q Mi abuelo es un ___, tiene noventa y dos años. [âgé] = Mon grand-père est un homme âgé, il a quatre-vingt-douze ans. > hombre viejo~hombre mayor / mayor hombre / hombres viejos
+Q Mi abuelo es un ___, tiene noventa y dos años. [âgé] = Mon grand-père est un homme âgé, il a quatre-vingt-douze ans. > hombre viejo~hombre mayor~hombre anciano / mayor hombre / hombres viejos
 Q Este año expone en una ___. [une autre] = Cette année, elle expose dans une nouvelle galerie. > nueva galería / galería nuevo / nueva galerías
 Q Necesitamos una pared ___ para ese mural. [grand, taille] = Il nous faut un grand mur pour cette fresque. > grande / gran / grandes
 ##
@@ -57,7 +57,7 @@ tallar | tailler, sculpter (le bois, la pierre)
 macizo | massif
 El caballo es de oro *macizo*, dice el cartel. | Le cheval est en or *massif*, dit la pancarte.
 translúcido | translucide
-El vidrio *translúcido~traslúcido* deja pasar la luz, no las miradas. | Le verre *translucide* laisse passer la lumière, pas les regards.
+El vidrio *translúcido~traslúcido~=traslúcido* deja pasar la luz, no las miradas. | Le verre *translucide* laisse passer la lumière, pas les regards.
 el relieve | le relief
 Con la sombra da *relieve~volumen* a una hoja plana. | Avec l'ombre, elle donne du *relief* à une feuille plate.
 ### -oso, -izo, -udo, -ado : fabriquer un adjectif
@@ -82,7 +82,7 @@ Q La costa es ___ en esta zona. [roca] = La côte est rocheuse dans cette zone. 
 el encuadre | le cadrage
 El *encuadre~plano* corta la cabeza a mi padre, como siempre. | Le *cadrage* coupe la tête de mon père, comme toujours.
 sobreexpuesto | surexposé
-Salió *sobreexpuesto~sobrexpuesto*, como un fantasma. | Il est sorti *surexposé*, comme un fantôme.
+Salió *sobreexpuesto~sobrexpuesto~=sobrexpuesto*, como un fantasma. | Il est sorti *surexposé*, comme un fantôme.
 a contraluz | à contre-jour
 *A contraluz*, los pescadores parecen sombras chinas. | *À contre-jour*, les pêcheurs ressemblent à des ombres chinoises.
 O A contraluz, parecen los pescadores sombras chinas.
@@ -95,7 +95,7 @@ revelar | développer (une photo)
 el negativo | le négatif
 Encontraron los *negativos* en una caja de zapatos. | On a retrouvé les *négatifs* dans une boîte à chaussures.
 captar el instante | saisir l'instant
-Esperó horas para *captar el instante~capturar el instante* justo. | Elle a attendu des heures pour *saisir* le bon *instant*.
+Esperó horas para *captar el instante~capturar el instante~captar el momento~capturar el momento* justo. | Elle a attendu des heures pour *saisir* le bon *instant*.
 el flash | le flash
 El *flash* asustó a los novios y al caballo. | Le *flash* a fait peur aux mariés et au cheval.
 la exposición | l'exposition
@@ -139,7 +139,7 @@ El *mecenas* exigía salir en todos los cuadros. | Le *mécène* exigeait de fig
 contemporáneo | contemporain
 En el museo de arte *contemporáneo*, admiré un extintor. | Au musée d'art *contemporain*, j'ai admiré un extincteur.
 perdurar | perdurer
-Su fama *perdura~permanece~sigue viva* cuatro siglos después. | Sa renommée *perdure* quatre siècles plus tard.
+Su fama *perdura~permanece~sigue viva~persiste* cuatro siglos después. | Sa renommée *perdure* quatre siècles plus tard.
 O Su fama cuatro siglos después perdura.
 ### Fue en 1930 cuando… : mettre une date en valeur
 Pour insister sur un élément, on l'encadre par **ser** et un relatif. L'espagnol choisit le relatif selon l'élément, là où le français dit toujours « que ».

@@ -11,7 +11,7 @@ La portiera ha *deposto~testimoniato* per due ore. | La concierge a *témoigné*
 l'accusa | l'accusation
 L'*accusa* si basa su un'impronta di cioccolato. | L'*accusation* se fonde sur une empreinte de chocolat.
 la giuria popolare | le jury (de citoyens)
-La *giuria popolare* si è ritirata a discutere. | Le *jury* s'est retiré pour délibérer.
+La *giuria popolare~giuria* si è ritirata a discutere. | Le *jury* s'est retiré pour délibérer.
 il verdetto | le verdict
 Tutti aspettano il *verdetto*, anche i venditori di gelato. | Tout le monde attend le *verdict*, même les vendeurs de glaces.
 a porte chiuse | à huis clos
@@ -26,9 +26,9 @@ L'*omicidio~assassinio* è avvenuto tra l'antipasto e il primo. | Le *meurtre* a
 il ricatto | le chantage
 Mio figlio pratica il *ricatto*: o gelato, o urla. | Mon fils pratique le *chantage* : une glace ou des cris.
 il sequestro di persona | l'enlèvement
-Per *sequestro di persona~rapimento* rischia vent'anni. | Pour *enlèvement*, il risque vingt ans.
+Per *sequestro di persona~rapimento~sequestro* rischia vent'anni. | Pour *enlèvement*, il risque vingt ans.
 lo spaccio | le trafic de drogue (au détail)
-È stato arrestato per *spaccio*, non per il farmaco della nonna. | Il a été arrêté pour *trafic de drogue*, pas pour le médicament de sa grand-mère.
+È stato arrestato per *spaccio~spaccio di droga*, non per il farmaco della nonna. | Il a été arrêté pour *trafic de drogue*, pas pour le médicament de sa grand-mère.
 il reato | le délit, l'infraction
 Rubare un cartello stradale è un *reato*. | Voler un panneau routier est un *délit*.
 cogliere in flagrante | prendre en flagrant délit
@@ -47,7 +47,7 @@ La *pena~condanna* è di tre anni. | La *peine* est de trois ans.
 l'ergastolo | la perpétuité
 Per lui il matrimonio è un *ergastolo~carcere a vita*. | Pour lui, le mariage est une *condamnation à perpétuité*.
 i lavori socialmente utili | le travail d'intérêt général
-Fa *lavori socialmente utili* allo zoo. | Il fait un *travail d'intérêt général* au zoo.
+Fa *lavori socialmente utili~lavori di pubblica utilità* allo zoo. | Il fait un *travail d'intérêt général* au zoo.
 la libertà vigilata | la liberté surveillée
 È in *libertà vigilata* e saluta sempre la telecamera. | Il est en *liberté surveillée* et salue toujours la caméra.
 gli arresti domiciliari | l'assignation à résidence
@@ -61,7 +61,7 @@ Volevano *evadere~scappare~fuggire* con un cucchiaino. | Ils voulaient *s'évade
 l'indulto | la remise de peine (collective)
 Il parlamento discute l'*indulto*. | Le parlement débat de la *remise de peine*.
 reinserire | réinsérer
-Il teatro aiuta a *reinserire* i detenuti. | Le théâtre aide à *réinsérer* les détenus.
+Il teatro aiuta a *reinserire~reintegrare* i detenuti. | Le théâtre aide à *réinsérer* les détenus.
 ## Avocats et juges | Lawyers and judges
 l'arringa | la plaidoirie
 La sua *arringa* ha fatto piangere anche le guardie. | Sa *plaidoirie* a fait pleurer même les gardes.
@@ -80,7 +80,7 @@ Il *notaio* ha letto il testamento sbadigliando. | Le *notaire* a lu le testamen
 patrocinare | défendre, représenter en justice
 Ha *patrocinato~difeso* gratis cento famiglie. | Il a *défendu* gratuitement cent familles.
 i precedenti | les antécédents
-Ha dei *precedenti*: due multe e un divorzio. | Il a des *antécédents* : deux amendes et un divorce.
+Ha dei *precedenti~precedenti penali*: due multe e un divorzio. | Il a des *antécédents* : deux amendes et un divorce.
 il teste a sorpresa | le témoin surprise
 Il *teste a sorpresa~testimone a sorpresa* era il postino. | Le *témoin surprise*, c'était le facteur.
 ## Des lois qui changent | Changing laws

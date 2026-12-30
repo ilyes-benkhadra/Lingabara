@@ -24,7 +24,7 @@ El dueño quedó *ileso~indemne*; el jarrón, no. | Le propriétaire est resté 
 sonsacar | soutirer (des informations)
 Le *sonsacó~sacó* la verdad con dos croquetas. | Elle lui a *soutiré* la vérité avec deux croquettes.
 prestar declaración | faire une déposition
-*Prestó declaración~Declaró* disfrazado de pirata. | Il a *fait sa déposition* déguisé en pirate.
+*Prestó declaración~Declaró~Prestó testimonio* disfrazado de pirata. | Il a *fait sa déposition* déguisé en pirate.
 el testigo ocular | le témoin oculaire
 La *testigo ocular~testigo presencial* es miope. | La *témoin oculaire* est myope.
 recordar vagamente | se souvenir vaguement
@@ -43,7 +43,7 @@ bajo juramento | sous serment
 Mentir *bajo juramento* sale caro. | Mentir *sous serment* coûte cher.
 ## Suspects et alibis | Suspects and alibis
 los antecedentes | les antécédents, le casier judiciaire
-No tiene *antecedentes*, solo mala fama. | Il n'a pas de *casier judiciaire*, juste une mauvaise réputation.
+No tiene *antecedentes~antecedentes penales*, solo mala fama. | Il n'a pas de *casier judiciaire*, juste une mauvaise réputation.
 la hipótesis de trabajo | l'hypothèse de travail
 La *hipótesis de trabajo* cambió con el postre. | L'*hypothèse de travail* a changé au dessert.
 el móvil del crimen | le mobile du crime
@@ -53,13 +53,13 @@ Su *compinche~cómplice* confesó por un bocadillo. | Son *acolyte* a avoué pou
 infiltrarse | s'infiltrer
 Una agente se *infiltró* en el coro. | Une agente s'est *infiltrée* dans la chorale.
 el cabecilla | le meneur, le chef (d'une bande)
-El *cabecilla~jefe* de la banda tiene nueve años. | Le *chef* de la bande a neuf ans.
+El *cabecilla~jefe~capo* de la banda tiene nueve años. | Le *chef* de la bande a neuf ans.
 hacerse el sueco | faire la sourde oreille, faire l'innocent
-Se *hizo el sueco~hizo el tonto* cuando mencioné las joyas. | Il a *fait l'innocent* quand j'ai mentionné les bijoux.
+Se *hizo el sueco~hizo el tonto~hizo el loco~hizo el inocente~hizo el despistado* cuando mencioné las joyas. | Il a *fait l'innocent* quand j'ai mentionné les bijoux.
 seguirle la pista | suivre la trace de
-Le *siguen la pista~siguen el rastro* desde Oporto. | On *suit sa trace* depuis Porto.
+Le *siguen la pista~siguen el rastro~siguen los pasos* desde Oporto. | On *suit sa trace* depuis Porto.
 la cámara de seguridad | la caméra de surveillance
-La *cámara de seguridad* solo grabó palomas. | La *caméra de surveillance* n'a filmé que des pigeons.
+La *cámara de seguridad~cámara de vigilancia* solo grabó palomas. | La *caméra de surveillance* n'a filmé que des pigeons.
 el encapuchado | l'homme encapuchonné
 El *encapuchado* cojeaba del pie izquierdo. | L'*homme encapuchonné* boitait du pied gauche.
 ## La preuve décisive | The decisive evidence
@@ -76,13 +76,13 @@ Lo *pillaron in fraganti~pillaron con las manos en la masa* con la caja fuerte. 
 el laboratorio | le laboratoire
 El *laboratorio* tarda; el asesino, no. | Le *laboratoire* prend son temps ; l'assassin, non.
 cotejar | comparer (des données, des versions)
-*Cotejaron~Compararon* la letra con la de la carta. | On a *comparé* l'écriture avec celle de la lettre.
+*Cotejaron~Compararon~Contrastaron~Confrontaron* la letra con la de la carta. | On a *comparé* l'écriture avec celle de la lettre.
 la mancha de sangre | la tache de sang
 La *mancha de sangre* era zumo de granada. | La *tache de sang* était du jus de grenade.
 delatar | trahir, dénoncer
 Lo *delató~traicionó* su perfume. | Son parfum l'a *trahi*.
 irrefutable | irréfutable
-La prueba parecía *irrefutable~indiscutible~irrebatible~incontestable*, hasta que habló el gato. | La preuve semblait *irréfutable*, jusqu'à ce que le chat parle.
+La prueba parecía *irrefutable~indiscutible~irrebatible~incontestable~incuestionable~innegable*, hasta que habló el gato. | La preuve semblait *irréfutable*, jusqu'à ce que le chat parle.
 ## L'affaire est close | Case closed
 dar la cara | assumer, se montrer
 *Dio la cara* después de cenar. | Il s'est *montré* après le dîner.

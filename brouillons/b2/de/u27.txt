@@ -69,7 +69,7 @@ T| dennoch, trotzdem | **Dennoch** bin ich dafür. | malgré cela, je suis pour
 E *Man könnte einwenden, dass* die Zeit fehlt. = On pourrait objecter que le temps manque.
 E *Zugegeben*, der Weg ist lang, *aber* schön. = Certes, le chemin est long, mais beau.
 E *Es mag sein, dass* ich mich irre. = Il se peut que je me trompe.
-Q Man könnte ___, dass niemand das bezahlt. [« objecter »] = On pourrait objecter que personne ne paiera cela. > einwenden / einwendet / Einwand
+Q Man könnte ___, dass niemand das bezahlt. [« objecter »] = On pourrait objecter que personne ne paiera cela. > einwenden~einwerfen / einwendet / Einwand
 Q ___, das klingt verrückt, aber es funktioniert. [« certes »] = Certes, cela paraît fou, mais ça marche. > Zugegeben~Sicher~Gewiss / Zugabe / Zugleich
 Q Es ___ sein, dass er recht hat, aber er schreit. [mögen, présent] = Il se peut qu'il ait raison, mais il crie. > mag / mögen / magst
 Q Was haben Sie ___ einzuwenden? = Qu'avez-vous à y objecter ? > dagegen / dafür / darüber
@@ -96,7 +96,7 @@ Der *wohlwollende* Blick des Prüfers galt leider seinem Sandwich. | Le regard *
 die Unklarheit[die Unklarheiten] | le point obscur, le flou
 Bei *Unklarheiten* fragen Sie den Hausmeister, er weiß alles. | En cas de *point obscur*, demandez au concierge, il sait tout.
 hineininterpretieren[interpretiert hinein, hat hineininterpretiert] | prêter (une intention) à, voir dans
-In ein «Hm» kann man viel *hineininterpretieren~hineinlesen*. | On peut *voir* beaucoup de choses dans un « hum ».
+In ein «Hm» kann man viel *hineininterpretieren~hineinlesen~hineindeuten*. | On peut *voir* beaucoup de choses dans un « hum ».
 das Gesagte | ce qui a été dit
 Er fasste das *Gesagte* so zusammen: «Also, nein.» | Il résuma ainsi *ce qui avait été dit* : « Bref, non. »
 ### Redire autrement : anders gesagt, sprich, wenn ich Sie richtig verstehe
@@ -123,11 +123,11 @@ Beim Preis habe ich *Spielraum*, bei meiner Mittagspause nicht. | Sur le prix, j
 nachgiebig | conciliant, qui cède facilement
 Gegen Abend wird der strenge Vater *nachgiebiger*. | Vers le soir, le père sévère devient plus *conciliant*.
 einlenken[lenkt ein, lenkte ein, hat eingelenkt] | faire marche arrière, se montrer conciliant
-Nach drei Tagen ohne Kaffee musste der Chef *einlenken*. | Après trois jours sans café, le chef a dû *céder*.
+Nach drei Tagen ohne Kaffee musste der Chef *einlenken~einknicken*. | Après trois jours sans café, le chef a dû *céder*.
 die Schmerzgrenze[die Schmerzgrenzen] | la limite à ne pas dépasser
 Bei zwei Stunden Oper liegt meine *Schmerzgrenze*. | Ma *limite*, c'est deux heures d'opéra.
 abrücken von[rückt ab, rückte ab, ist abgerückt] | renoncer à (une position), s'écarter de
-Keiner will von seiner Position *abrücken*, auch nicht auf dem Sofa. | Personne ne veut *renoncer* à sa position, pas même sur le canapé.
+Keiner will von seiner Position *abrücken~abweichen~abgehen*, auch nicht auf dem Sofa. | Personne ne veut *renoncer* à sa position, pas même sur le canapé.
 kompromissbereit | prêt au compromis
 Die Zwillinge sind *kompromissbereit*, solange beide gewinnen. | Les jumeaux sont *prêts au compromis* tant que tous deux gagnent.
 das Tauziehen | le bras de fer, le tir à la corde
@@ -137,7 +137,7 @@ Nach dem Streit haben sich die Musiker wieder *zusammengerauft*. | Après la dis
 sich annähern[nähert sich an, näherte sich an, hat sich angenähert] | se rapprocher (de positions)
 Langsam haben sich die Zahlen und die Stühle *angenähert*. | Lentement, les chiffres et les chaises *se sont rapprochés*.
 in beiderseitigem Einvernehmen | d'un commun accord
-Sie trennten sich *in beiderseitigem Einvernehmen~im beiderseitigen Einvernehmen* und behielten beide den Kater. | Ils se séparèrent *d'un commun accord* et gardèrent tous deux le chat.
+Sie trennten sich *in beiderseitigem Einvernehmen~im beiderseitigen Einvernehmen~in gegenseitigem Einvernehmen~im gegenseitigen Einvernehmen~in gegenseitigem Einverständnis~im gegenseitigen Einverständnis~in beiderseitigem Einverständnis~im beiderseitigen Einverständnis* und behielten beide den Kater. | Ils se séparèrent *d'un commun accord* et gardèrent tous deux le chat.
 ### Négocier : ich wäre bereit, im Gegenzug, dafür
 Un compromis se dit en deux temps : ce que je **donne** et ce que je **demande**.
 T| ich wäre bereit, zu | **Ich wäre bereit**, **zu** warten. | je serais prêt à attendre
@@ -188,7 +188,7 @@ E Das ist *zweifellos* die beste Lösung. = C'est sans aucun doute la meilleure 
 O Das ist die zweifellos beste Lösung.
 E Weiterzustreiten wäre *zwecklos*. = Continuer à se disputer serait inutile.
 E *Fest steht, dass* wir handeln müssen. = Ce qui est sûr, c'est que nous devons agir.
-Q Sie hat ___ recht. [« sans aucun doute »] = Elle a sans aucun doute raison. > zweifellos~zweifelsohne / zweifelhaft / verzweifelt
+Q Sie hat ___ recht. [« sans aucun doute »] = Elle a sans aucun doute raison. > zweifellos~zweifelsohne~zweifelsfrei / zweifelhaft / verzweifelt
 Q Fest ___, dass niemand verlieren will. [stehen, présent] = Ce qui est sûr, c'est que personne ne veut perdre. > steht / stehen / stellt
 Q Der Eintritt ist ___. [Kosten + -los] = L'entrée est gratuite. > kostenlos / kostbar / kostspielig
 Q Ohne ___ Zweifel ist das ein Fortschritt. [jeder] = Sans le moindre doute, c'est un progrès. > jeden / jeder / jedem

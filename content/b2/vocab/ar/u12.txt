@@ -9,7 +9,7 @@
 بَرَّأَ | acquitter, innocenter
 *بَرَّأَ* الْقَاضِي الْحِمَارَ لِأَنَّ أَحَدًا لَمْ يَفْهَمْ أَقْوَالَهُ. | Le juge a *acquitté* l'âne, car personne n'avait compris ses déclarations.
 الْقَفَص[الْأَقْفَاص] | la cage, le box (des accusés)
-نَامَ الْمُتَّهَمُ فِي *الْقَفَصِ* وَأَيْقَظَهُ شَخِيرُ مُحَامِيهِ. | L'accusé s'est endormi dans le *box*, et les ronflements de son avocat l'ont réveillé.
+نَامَ الْمُتَّهَمُ فِي *الْقَفَصِ~قَفَصِ الِاتِّهَامِ* وَأَيْقَظَهُ شَخِيرُ مُحَامِيهِ. | L'accusé s'est endormi dans le *box*, et les ronflements de son avocat l'ont réveillé.
 الْمُدَّعِي الْعَامّ[الْمُدَّعُونَ الْعَامُّونَ] | le procureur
 تَكَلَّمَ *الْمُدَّعِي الْعَامُّ~النَّائِبُ الْعَامُّ~وَكِيلُ النِّيَابَةِ* ثَلَاثَ سَاعَاتٍ عَنْ جُبْنَةٍ مَفْقُودَةٍ. | Le *procureur* a parlé trois heures d'un fromage disparu.
 الْيَمِين | le serment
@@ -24,7 +24,7 @@
 الْجُنْحَة[الْجُنَح] | le délit
 لَيْسَ النَّوْمُ فِي الْمَكْتَبَةِ *جُنْحَةً* مَا دُمْتَ لَا تَشْخِرُ. | Dormir à la bibliothèque n'est pas un *délit*, tant que tu ne ronfles pas.
 زَوَّرَ | falsifier, contrefaire
-*زَوَّرَ~قَلَّدَ* التِّلْمِيذُ تَوْقِيعَ أُمِّهِ وَكَتَبَهُ بِخَطَأٍ إِمْلَائِيٍّ. | L'élève a *falsifié* la signature de sa mère et l'a écrite avec une faute d'orthographe.
+*زَوَّرَ~قَلَّدَ~زَيَّفَ* التِّلْمِيذُ تَوْقِيعَ أُمِّهِ وَكَتَبَهُ بِخَطَأٍ إِمْلَائِيٍّ. | L'élève a *falsifié* la signature de sa mère et l'a écrite avec une faute d'orthographe.
 الرِّشْوَة[الرَّشَاوَى] | le pot-de-vin, la corruption
 رَفَضَ الشُّرْطِيُّ *الرِّشْوَةَ~رِشْوَةً* لِأَنَّ الشُّوكُولَاتَةَ كَانَتْ بِالْحَلِيبِ. | Le policier a refusé le *pot-de-vin*, car le chocolat était au lait.
 اِرْتَكَبَ | commettre
@@ -91,7 +91,7 @@
 الدُّسْتُور[الدَّسَاتِير] | la constitution
 لَا يَذْكُرُ *الدُّسْتُورُ* مَنْ يَجِبُ أَنْ يُخْرِجَ الْكَلْبَ حِينَ تُمْطِرُ. | La *constitution* ne dit pas qui doit sortir le chien quand il pleut.
 دَخَلَ حَيِّزَ التَّنْفِيذ | entrer en vigueur
-هَذَا الْقَانُونُ *يَدْخُلُ حَيِّزَ التَّنْفِيذِ~يَدْخُلُ حَيِّزَ التَّطْبِيقِ~يَسْرِي* غَدًا فَكُلُوا الْحَلْوَى اللَّيْلَةَ. | Cette loi *entre en vigueur* demain : mangez les sucreries ce soir.
+هَذَا الْقَانُونُ *يَدْخُلُ حَيِّزَ التَّنْفِيذِ~يَدْخُلُ حَيِّزَ التَّطْبِيقِ~يَسْرِي~يَدْخُلُ حَيِّزَ النَّفَاذِ* غَدًا فَكُلُوا الْحَلْوَى اللَّيْلَةَ. | Cette loi *entre en vigueur* demain : mangez les sucreries ce soir.
 الْمَرْسُوم[الْمَرَاسِيم] | le décret
 أَصْدَرَ الْمَلِكُ *مَرْسُومًا* يَمْنَعُ الْمَطَرَ يَوْمَ عِيدِ مِيلَادِهِ. | Le roi a pris un *décret* interdisant la pluie le jour de son anniversaire.
 الْجَرِيدَةُ الرَّسْمِيَّة | le journal officiel
@@ -101,6 +101,6 @@
 عَفَا عَلَيْهِ الزَّمَن | être dépassé, obsolète
 هَذَا قَانُونٌ *عَفَا عَلَيْهِ الزَّمَنُ* فَهُوَ يَمْنَعُ الْإِبِلَ مِنَ الرَّقْصِ فِي السُّوقِ. | C'est une loi *dépassée* : elle interdit aux chameaux de danser au marché.
 بِالْأَغْلَبِيَّة | à la majorité
-تَقَرَّرَ *بِالْأَغْلَبِيَّةِ~بِالْأَكْثَرِيَّةِ* أَنْ يَدْفَعَ الْغَائِبُ ثَمَنَ الْعَشَاءِ. | Il a été décidé *à la majorité* que l'absent paierait le dîner.
+تَقَرَّرَ *بِالْأَغْلَبِيَّةِ~بِالْأَكْثَرِيَّةِ~بِأَغْلَبِيَّةِ الْأَصْوَاتِ* أَنْ يَدْفَعَ الْغَائِبُ ثَمَنَ الْعَشَاءِ. | Il a été décidé *à la majorité* que l'absent paierait le dîner.
 التَّعْدِيل[التَّعْدِيلَات] | l'amendement, la modification
 اِقْتَرَحَتْ نَائِبَةٌ *تَعْدِيلًا~تَغْيِيرًا* بَسِيطًا وَهُوَ حَذْفُ كُلِّ الْمَوَادِّ. | Une députée a proposé un *amendement* simple : supprimer tous les articles.

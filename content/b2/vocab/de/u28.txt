@@ -34,7 +34,7 @@ Komme ich *ungelegen*, oder tragen Sie immer eine Badehose? | J'arrive *au mauva
 sich durchringen zu[ringt sich durch, rang sich durch, hat sich durchgerungen] | se résoudre à
 Nach Jahren hat er sich zu einer Entschuldigung *durchgerungen*. | Après des années, il *s'est résolu* à présenter des excuses.
 herumdrucksen[druckst herum, druckste herum, hat herumgedruckst] | tourner autour du pot, hésiter à dire
-Hör auf *herumzudrucksen* und sag, wie viel du brauchst! | Arrête de *tourner autour du pot* et dis combien il te faut !
+Hör auf *herumzudrucksen~herumzureden* und sag, wie viel du brauchst! | Arrête de *tourner autour du pot* et dis combien il te faut !
 vertraulich | confidentiel
 Diese Mail ist *vertraulich*, sie ging nur an alle. | Ce mail est *confidentiel*, il n'a été envoyé qu'à tout le monde.
 die Diskretion | la discrétion
@@ -47,7 +47,7 @@ Sein Französisch ist *ausbaufähig*: Er kennt «Croissant». | Son français es
 der Verbesserungsvorschlag[die Verbesserungsvorschläge] | la suggestion d'amélioration
 Mein *Verbesserungsvorschlag* für die Kantine: kochen. | Ma *suggestion d'amélioration* pour la cantine : cuisiner.
 abschwächen[schwächt ab, schwächte ab, hat abgeschwächt] | atténuer
-Ein Lächeln kann jede Kritik *abschwächen~mildern*. | Un sourire peut *atténuer* n'importe quelle critique.
+Ein Lächeln kann jede Kritik *abschwächen~mildern~abmildern*. | Un sourire peut *atténuer* n'importe quelle critique.
 kränken | blesser, vexer
 Mit dem Wort «interessant» hat er die Köchin *gekränkt~verletzt*. | Avec le mot « intéressant », il a *vexé* la cuisinière.
 durchwachsen | mitigé, en demi-teinte
@@ -59,7 +59,7 @@ Der Rat war *gut gemeint*, die Frisur ist trotzdem weg. | Le conseil *partait d'
 nörgeln | râler, chercher la petite bête
 Er *nörgelt~meckert* über alles, sogar über den Sonnenschein. | Il *râle* pour tout, même pour le soleil.
 zu wünschen übrig lassen | laisser à désirer
-Der Service soll dort leider *zu wünschen übrig lassen*. | Il paraît que le service y *laisse à désirer*, malheureusement.
+Der Service soll dort leider *zu wünschen übrig lassen~=zu wünschen übriglassen*. | Il paraît que le service y *laisse à désirer*, malheureusement.
 schonungslos | sans ménagement
 *Schonungslos~Gnadenlos* sagte der Spiegel die Wahrheit. | Le miroir dit la vérité *sans ménagement*.
 ## Les sous-entendus | Reading between the lines
@@ -68,7 +68,7 @@ Die leere Tasse vor meiner Nase war ein *Wink mit dem Zaunpfahl*. | La tasse vid
 durch die Blume | à demi-mot, de façon voilée
 Man sagte ihm *durch die Blume*, dass er stinkt. | On lui dit *à demi-mot* qu'il sentait mauvais.
 vielsagend | qui en dit long
-Mit einem *vielsagenden~bedeutungsvollen* Blick zeigte sie auf die Uhr. | Avec un regard *qui en disait long*, elle montra l'horloge.
+Mit einem *vielsagenden~bedeutungsvollen~=viel sagenden* Blick zeigte sie auf die Uhr. | Avec un regard *qui en disait long*, elle montra l'horloge.
 sarkastisch | sarcastique
 «Toll geparkt», sagte er *sarkastisch~spöttisch*, das Auto lag im See. | « Bien garé », dit-il d'un ton *sarcastique*, la voiture était dans le lac.
 die Stirn runzeln | froncer les sourcils
@@ -101,6 +101,6 @@ Ohne *triftigen~guten* Grund darf hier keiner das Buffet verlassen. | Sans raiso
 sich entziehen[entzieht sich, entzog sich, hat sich entzogen] | se soustraire à, échapper à
 Der Abwaschpflicht kann sich niemand *entziehen*. | Personne ne peut *se soustraire* à la corvée de vaisselle.
 eine Grenze ziehen | fixer une limite
-Bei Karaoke um drei Uhr muss man *eine Grenze ziehen*. | Pour le karaoké à trois heures du matin, il faut *fixer une limite*.
+Bei Karaoke um drei Uhr muss man *eine Grenze ziehen~eine Grenze setzen*. | Pour le karaoké à trois heures du matin, il faut *fixer une limite*.
 abgeneigt | opposé, réticent
 Einem zweiten Frühstück bin ich nicht *abgeneigt*. | Je ne suis pas *opposé* à un deuxième petit-déjeuner.

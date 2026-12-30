@@ -40,7 +40,7 @@ Paragona il suo divorzio a un *naufragio*. | Il compare son divorce à un *naufr
 la rugiada | la rosée
 La *rugiada* bagna le scarpe del poeta. | La *rosée* mouille les chaussures du poète.
 svanire | s'évanouir, disparaître
-Il profumo *svanisce~scompare~sparisce* all'alba. | Le parfum *s'évanouit* à l'aube.
+Il profumo *svanisce~scompare~sparisce~si dissolve* all'alba. | Le parfum *s'évanouit* à l'aube.
 ## Voix et instruments | Voices and instruments
 rauco | rauque
 Una voce *rauca~roca* esce dalla radio. | Une voix *rauque* sort de la radio.
@@ -70,11 +70,11 @@ La risata *cela~nasconde* una grande tristezza. | Le rire *cache* une grande tri
 autobiografico | autobiographique
 La canzone è *autobiografica*, purtroppo per l'ex moglie. | La chanson est *autobiographique*, hélas pour son ex-femme.
 il messaggio in codice | le message codé
-Nel testo c'era un *messaggio in codice* per i partigiani. | Dans le texte, il y avait un *message codé* pour les partisans.
+Nel testo c'era un *messaggio in codice~messaggio cifrato~messaggio codificato* per i partigiani. | Dans le texte, il y avait un *message codé* pour les partisans.
 velato | voilé
 È una critica *velata* al suocero. | C'est une critique *voilée* de son beau-père.
 leggere tra le righe | lire entre les lignes
-Bisogna *leggere tra le righe*: parla di suo padre. | Il faut *lire entre les lignes* : il parle de son père.
+Bisogna *leggere tra le righe~leggere fra le righe*: parla di suo padre. | Il faut *lire entre les lignes* : il parle de son père.
 svelare | dévoiler, révéler
 Il cantante ha *svelato~rivelato* il senso dopo trent'anni. | Le chanteur a *dévoilé* le sens au bout de trente ans.
 ambiguo | ambigu

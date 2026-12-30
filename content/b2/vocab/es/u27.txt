@@ -1,7 +1,7 @@
 # Convaincre et répondre aux objections | Persuade and answer objections
 ## Capter l'attention | Grabbing attention
 la frase inicial | la phrase d'ouverture
-Una buena *frase inicial* no lleva subordinadas. | Une bonne *phrase d'ouverture* ne contient pas de subordonnées.
+Una buena *frase inicial~frase de apertura~frase introductoria* no lleva subordinadas. | Une bonne *phrase d'ouverture* ne contient pas de subordonnées.
 captar la atención | capter l'attention
 *Captó la atención~Atrajo la atención* rompiendo un plato. | Elle a *capté l'attention* en cassant une assiette.
 el mensaje central | le message central
@@ -11,7 +11,7 @@ cautivar | captiver
 elocuente | éloquent
 Su silencio fue más *elocuente~expresivo* que el discurso. | Son silence a été plus *éloquent* que le discours.
 ir al meollo | aller au cœur du sujet
-*Fue al meollo~Fue al grano* antes de sentarse. | Elle est *allée au cœur du sujet* avant de s'asseoir.
+*Fue al meollo~Fue al grano~Fue a lo esencial* antes de sentarse. | Elle est *allée au cœur du sujet* avant de s'asseoir.
 poner el acento en | mettre l'accent sur
 *Puso el acento en~Puso el énfasis en~Hizo hincapié en* el precio. | Il a *mis l'accent sur* le prix.
 persuasivo | persuasif
@@ -24,9 +24,9 @@ improvisar | improviser
 poner pegas | trouver à redire
 Siempre *pone pegas~pone peros*, incluso a los regalos. | Il *trouve* toujours *à redire*, même aux cadeaux.
 echar por tierra | réduire à néant
-*Echó por tierra~Tiró por tierra* el argumento sin gritar. | Elle a *réduit à néant* l'argument sans crier.
+*Echó por tierra~Tiró por tierra~Echó abajo* el argumento sin gritar. | Elle a *réduit à néant* l'argument sans crier.
 reticente | réticent
-Los más *reticentes~reacios* se sentaron al fondo. | Les plus *réticents* se sont assis au fond.
+Los más *reticentes~reacios~renuentes* se sentaron al fondo. | Les plus *réticents* se sont assis au fond.
 el contraargumento | le contre-argument
 Tenía un *contraargumento* para cada bostezo. | Il avait un *contre-argument* pour chaque bâillement.
 adelantarse a | devancer
@@ -53,13 +53,13 @@ El plan consiste *esencialmente~básicamente* en esperar. | Le plan consiste *es
 retorcer | tordre, déformer
 No *retuerza~tergiverse~deforme* mis palabras. | Ne *déformez* pas mes propos.
 ir por partes | procéder par étapes
-*Vamos por partes*: primero, el postre. | *Procédons par étapes* : d'abord, le dessert.
+*Vamos por partes~Vayamos por partes*: primero, el postre. | *Procédons par étapes* : d'abord, le dessert.
 subyacer | être sous-jacent
 Bajo la pregunta *subyace* un viejo miedo. | Sous la question *se cache* une vieille peur.
 la inquietud | l'inquiétude
 Entiendo su *inquietud~preocupación*, y la comparto. | Je comprends votre *inquiétude*, et je la partage.
 despejar | dissiper (un doute)
-Permítanme *despejar~aclarar~resolver* esa duda. | Permettez-moi de *dissiper* ce doute.
+Permítanme *despejar~aclarar~resolver~disipar* esa duda. | Permettez-moi de *dissiper* ce doute.
 de buena fe | de bonne foi
 Pregunta *de buena fe*, eso asusta más. | Elle demande *de bonne foi*, c'est encore plus effrayant.
 ## Trouver un compromis | Finding a compromise
@@ -70,11 +70,11 @@ Todos *hicieron un esfuerzo*, menos el que paga. | Tout le monde a *fait un effo
 ni tanto ni tan poco | ni trop ni trop peu
 *Ni tanto ni tan poco*, decía mi abuela con la sal. | *Ni trop ni trop peu*, disait ma grand-mère pour le sel.
 equitativo | équitable
-El reparto parece *equitativo~justo*, visto de lejos. | Le partage semble *équitable*, vu de loin.
+El reparto parece *equitativo~justo~ecuánime*, visto de lejos. | Le partage semble *équitable*, vu de loin.
 trato hecho | marché conclu
 *Trato hecho*: tú cocinas, yo elogio. | *Marché conclu* : tu cuisines, je complimente.
 repartir equitativamente | répartir équitablement
-*Repartieron equitativamente* las culpas y el postre. | Ils ont *réparti équitablement* les torts et le dessert.
+*Repartieron equitativamente~Repartieron con equidad* las culpas y el postre. | Ils ont *réparti équitablement* les torts et le dessert.
 sellar la paz | sceller la paix
 *Sellaron la paz~Firmaron la paz* con una tortilla. | Ils ont *scellé la paix* avec une omelette.
 amoldarse a | s'adapter à, se plier à
@@ -85,9 +85,9 @@ limar asperezas | arrondir les angles
 Un café ayudó a *limar asperezas~suavizar las cosas*. | Un café a aidé à *arrondir les angles*.
 ## Emporter l'adhésion | Winning people over
 inapelable | sans appel
-Fue un argumento *inapelable~definitivo~irrefutable*: la hora de comer. | C'était un argument *sans appel* : l'heure du déjeuner.
+Fue un argumento *inapelable~definitivo~irrefutable~incontestable~indiscutible~irrebatible*: la hora de comer. | C'était un argument *sans appel* : l'heure du déjeuner.
 el broche final | la touche finale, le clou
-De *broche final~colofón*, repartió caramelos. | En guise de *touche finale*, elle a distribué des bonbons.
+De *broche final~colofón~broche de oro*, repartió caramelos. | En guise de *touche finale*, elle a distribué des bonbons.
 la ovación | l'ovation
 La *ovación* despertó al vigilante. | L'*ovation* a réveillé le gardien.
 la arenga | la harangue

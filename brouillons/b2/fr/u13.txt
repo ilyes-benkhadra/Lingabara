@@ -49,7 +49,7 @@ Avec un peu d'*argile*, elle a fait un éléphant sans oreilles. | With a little
 le bronze[les bronzes] | bronze
 Le lion en *bronze* a le nez usé par les caresses. | The *bronze* lion's nose is worn from being stroked.
 rugueux[rugueuse] | rough
-La surface est *rugueuse~râpeuse* comme la barbe de mon oncle. | The surface is *rough*, like my uncle's beard.
+La surface est *rugueuse~râpeuse~rêche* comme la barbe de mon oncle. | The surface is *rough*, like my uncle's beard.
 la texture[les textures] | the texture
 J'aime la *texture* du bois, pas celle du béton. | I like the *texture* of wood, not that of concrete.
 sculpter | to sculpt, to carve
@@ -97,7 +97,7 @@ Elle a *immortalisé* le moment où la crêpe est tombée. | She *immortalised* 
 la pose[les poses] | the pose
 Après une heure de *pose*, le bébé s'est endormi. | After an hour of *posing*, the baby fell asleep.
 le contre-jour | backlighting
-À cause du *contre-jour*, nous ressemblons à des fantômes. | Because of the *backlighting*, we look like ghosts.
+À cause du *contre-jour~contrejour~=contrejour*, nous ressemblons à des fantômes. | Because of the *backlighting*, we look like ghosts.
 retoucher | to retouch, to touch up
 Il *retouche* ses photos de vacances pour enlever la pluie. | He *retouches* his holiday photos to remove the rain.
 ### Une femme tenant un chat: the present participle in descriptions
@@ -167,7 +167,7 @@ Un tableau *dérangeant~troublant~perturbant* : le poisson a mes yeux. | An *uns
 laisser de marbre | to leave cold
 Ce concert m'a *laissé de marbre~laissée de marbre~laissé froid~laissée froide*, même les cymbales. | The concert *left me cold*, even the cymbals.
 déconcertant | disconcerting
-Il répond avec une simplicité *déconcertante*. | He answers with *disconcerting* simplicity.
+Il répond avec une simplicité *déconcertante~déroutante*. | He answers with *disconcerting* simplicity.
 O Il répond avec une déconcertante simplicité.
 la sérénité | serenity
 La *sérénité* de la salle a duré jusqu'à l'arrivée des enfants. | The *serenity* of the room lasted until the children arrived.

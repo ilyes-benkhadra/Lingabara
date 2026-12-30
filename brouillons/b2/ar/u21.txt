@@ -1,7 +1,7 @@
 
 ##
 عَضَّ أَصَابِعَهُ نَدَمًا | se mordre les doigts (de regret)
-بَاعَ الْبَقَرَةَ بِتَذْكِرَةِ يَانَصِيبٍ وَهُوَ الْآنَ *يَعَضُّ أَصَابِعَهُ نَدَمًا*. | Il a vendu la vache contre un billet de loterie, et maintenant il s'en *mord les doigts*.
+بَاعَ الْبَقَرَةَ بِتَذْكِرَةِ يَانَصِيبٍ وَهُوَ الْآنَ *يَعَضُّ أَصَابِعَهُ نَدَمًا~يَعَضُّ أَصَابِعَ النَّدَمِ~يَعَضُّ أَصَابِعَهُ مِنَ النَّدَمِ~يَعَضُّ أَنَامِلَهُ نَدَمًا~يَعَضُّ أَصَابِعَهُ*. | Il a vendu la vache contre un billet de loterie, et maintenant il s'en *mord les doigts*.
 عَلَى الرَّأْسِ وَالْعَيْنِ | avec le plus grand plaisir
 طَلَبْتُ مِنْهُ صَحْنًا ثَالِثًا فَقَالَ *عَلَى الرَّأْسِ وَالْعَيْنِ~عَلَى رَأْسِي وَعَيْنِي~عَلَى عَيْنِي وَرَأْسِي* وَأَخْفَى الْقِدْرَ. | Je lui ai demandé une troisième assiette ; il a dit « *avec le plus grand plaisir* » et a caché la marmite.
 قُرَّةُ الْعَيْنِ | la prunelle des yeux, l'être le plus cher
@@ -9,7 +9,7 @@
 طَوِيلُ اللِّسَانِ | insolent, qui a la langue trop longue
 بَبَّغَاءُ جَارَتِي *طَوِيلُ اللِّسَانِ~سَلِيطُ اللِّسَانِ* وَيَعْرِفُ أَسْرَارَ الْحَيِّ كُلِّهَا. | Le perroquet de ma voisine est *insolent* et connaît tous les secrets du quartier.
 بِيَدٍ مِنْ حَدِيدٍ | d'une main de fer
-تُدِيرُ جَدَّتِي الْمَطْبَخَ *بِيَدٍ مِنْ حَدِيدٍ* وَبِمِلْعَقَةٍ مِنْ خَشَبٍ. | Ma grand-mère dirige la cuisine *d'une main de fer* et avec une cuillère en bois.
+تُدِيرُ جَدَّتِي الْمَطْبَخَ *بِيَدٍ مِنْ حَدِيدٍ~بِقَبْضَةٍ مِنْ حَدِيدٍ~بِقَبْضَةٍ حَدِيدِيَّةٍ~بِيَدٍ حَدِيدِيَّةٍ* وَبِمِلْعَقَةٍ مِنْ خَشَبٍ. | Ma grand-mère dirige la cuisine *d'une main de fer* et avec une cuillère en bois.
 أَدَارَ ظَهْرَهُ لِـ | tourner le dos à
 اِشْتَرَيْنَا طَعَامًا رَخِيصًا لِلْقِطِّ *فَأَدَارَ ظَهْرَهُ* لَنَا يَوْمَيْنِ. | Nous avons acheté au chat de la nourriture bon marché, et il nous a *tourné le dos* pendant deux jours.
 هَزَّ كَتِفَيْهِ | hausser les épaules
@@ -20,7 +20,7 @@ O عَقَدَ حَاجِبَيْهِ وَقَرَأَ أَمَامَ الْجَ
 O عَقَدَ حَاجِبَيْهِ وَقَرَأَ الرِّسَالَةَ أَمَامَ الْجَمِيعِ بِالْمَقْلُوبِ.
 O عَقَدَ حَاجِبَيْهِ وَقَرَأَ بِالْمَقْلُوبِ الرِّسَالَةَ أَمَامَ الْجَمِيعِ.
 بِصَدْرٍ رَحْبٍ | de bonne grâce, avec bienveillance
-قَبِلَ الطَّبَّاخُ مُلَاحَظَاتِي *بِصَدْرٍ رَحْبٍ~بِرَحَابَةِ صَدْرٍ* ثُمَّ أَخَذَ صَحْنِي. | Le cuisinier a accepté mes remarques *de bonne grâce*, puis il a pris mon assiette.
+قَبِلَ الطَّبَّاخُ مُلَاحَظَاتِي *بِصَدْرٍ رَحْبٍ~بِرَحَابَةِ صَدْرٍ~بِطِيبِ خَاطِرٍ* ثُمَّ أَخَذَ صَحْنِي. | Le cuisinier a accepté mes remarques *de bonne grâce*, puis il a pris mon assiette.
 مَكْتُوفُ الْيَدَيْنِ | les bras croisés, sans rien faire
 لَنْ نَبْقَى *مَكْتُوفِي الْأَيْدِي~مَكْتُوفِي الْيَدَيْنِ* أَمَامَ هَذَا الْكَعْكِ. | Nous n'allons pas rester *les bras croisés* devant ces gâteaux.
 O لَنْ نَبْقَى أَمَامَ هَذَا الْكَعْكِ مَكْتُوفِي الْأَيْدِي.
@@ -88,19 +88,19 @@ Q كَانَ الطِّفْلُ وَدِيعًا ___. [كَـ + حَمَل, un] 
 Q خَدَّاهُ أَشَدُّ ___ مِنَ الطَّمَاطِمِ. [أَحْمَر, nom : la rougeur] = Ses joues sont plus rouges que les tomates. > حُمْرَةً~احْمِرَارًا / أَحْمَرُ / حَمْرَاءُ
 ##
 زَادَ الطِّينَ بِلَّةً | envenimer les choses, aggraver la situation
-اِعْتَذَرَ إِلَى الْجَارَةِ عَنْ لَوْنِ شَعْرِهَا *فَزَادَ الطِّينَ بِلَّةً*. | Il s'est excusé auprès de la voisine pour la couleur de ses cheveux, ce qui a *aggravé la situation*.
+اِعْتَذَرَ إِلَى الْجَارَةِ عَنْ لَوْنِ شَعْرِهَا *فَزَادَ الطِّينَ بِلَّةً~فَزَادَ الْأَمْرَ سُوءًا~فَزَادَ الْوَضْعَ سُوءًا*. | Il s'est excusé auprès de la voisine pour la couleur de ses cheveux, ce qui a *aggravé la situation*.
 زُبْدَةُ الْكَلَامِ | l'essentiel du propos
-تَكَلَّمَ سَاعَةً وَكَانَتْ *زُبْدَةُ الْكَلَامِ~خُلَاصَةُ الْكَلَامِ* أَنَّهُ جَائِعٌ. | Il a parlé une heure, et l'*essentiel du propos* était qu'il avait faim.
+تَكَلَّمَ سَاعَةً وَكَانَتْ *زُبْدَةُ الْكَلَامِ~خُلَاصَةُ الْكَلَامِ~زُبْدَةُ الْقَوْلِ~زُبْدَةُ الْحَدِيثِ* أَنَّهُ جَائِعٌ. | Il a parlé une heure, et l'*essentiel du propos* était qu'il avait faim.
 لُقْمَةُ الْعَيْشِ | le gagne-pain
 يَخْبِزُ عَمِّي الْكَعْكَ لِيَكْسِبَ *لُقْمَةَ الْعَيْشِ~لُقْمَةَ عَيْشِهِ* ثُمَّ يَأْكُلُهَا. | Mon oncle fait des gâteaux pour gagner son *pain*, puis il le mange.
 سَالَ لُعَابُهُ | avoir l'eau à la bouche
 *سَالَ لُعَابُ* الْقَاضِي حِينَ وَصَفَ الشَّاهِدُ الْفَطِيرَةَ الْمَسْرُوقَةَ. | Le juge a eu l'*eau à la bouche* quand le témoin a décrit la tarte volée.
 دَسَّ السُّمَّ فِي الْعَسَلِ | cacher le poison dans le miel, flatter pour nuire
-كَانَ مَدِيحُهَا *يَدُسُّ السُّمَّ فِي الْعَسَلِ* فَقَدْ قَالَتْ إِنَّ قُبَّعَتِي شُجَاعَةٌ. | Son compliment *cachait le poison dans le miel* : elle a dit que mon chapeau était courageux.
+كَانَ مَدِيحُهَا *يَدُسُّ السُّمَّ فِي الْعَسَلِ~يَدُسُّ السُّمَّ فِي الدَّسَمِ* فَقَدْ قَالَتْ إِنَّ قُبَّعَتِي شُجَاعَةٌ. | Son compliment *cachait le poison dans le miel* : elle a dit que mon chapeau était courageux.
 عَلَى نَارٍ هَادِئَةٍ | à feu doux, sans se presser
 يُجَهِّزُ أَخِي بَحْثَهُ *عَلَى نَارٍ هَادِئَةٍ* مُنْذُ سَبْعِ سَنَوَاتٍ. | Mon frère prépare son mémoire *à feu doux* depuis sept ans.
 مِنْ طِينَةٍ وَاحِدَةٍ | de la même pâte, du même acabit
-أَنَا وَحَمَاتِي *مِنْ طِينَةٍ وَاحِدَةٍ~مِنَ الطِّينَةِ نَفْسِهَا* فَلَا أَحَدَ مِنَّا يَعْتَذِرُ. | Ma belle-mère et moi sommes *de la même pâte* : aucun de nous deux ne s'excuse.
+أَنَا وَحَمَاتِي *مِنْ طِينَةٍ وَاحِدَةٍ~مِنَ الطِّينَةِ نَفْسِهَا~مِنْ نَفْسِ الطِّينَةِ~مِنْ عَجِينَةٍ وَاحِدَةٍ* فَلَا أَحَدَ مِنَّا يَعْتَذِرُ. | Ma belle-mère et moi sommes *de la même pâte* : aucun de nous deux ne s'excuse.
 الْفُتَات | les miettes
 لَمْ يَتْرُكْ لَنَا الضُّيُوفُ إِلَّا *الْفُتَاتَ* وَنَصِيحَةً عَنِ الْمِلْحِ. | Les invités ne nous ont laissé que les *miettes* et un conseil sur le sel.
 هَضَمَ | digérer
@@ -172,7 +172,7 @@ Q ___ السَّمَاءُ قَبْلَ الْعَاصِفَةِ. [أَسْوَ�
 النَّدَامَة | le repentir, le regret
 يَقُولُ الْمَثَلُ إِنَّ فِي الْعَجَلَةِ *النَّدَامَةَ~النَّدَمَ* فَأَكَلْتُ بِبُطْءٍ وَلَمْ يَبْقَ شَيْءٌ. | Le proverbe dit que la hâte mène au *regret* ; j'ai donc mangé lentement, et il n'est rien resté.
 حَصَدَ | récolter, moissonner
-زَرَعَ جَارِي الرِّيحَ *فَحَصَدَ* الْعَاصِفَةَ وَزَرَعْتُ أَنَا الْفُجْلَ. | Mon voisin a semé le vent et *récolté* la tempête ; moi, j'ai semé des radis.
+زَرَعَ جَارِي الرِّيحَ *فَحَصَدَ~فَجَنَى* الْعَاصِفَةَ وَزَرَعْتُ أَنَا الْفُجْلَ. | Mon voisin a semé le vent et *récolté* la tempête ; moi, j'ai semé des radis.
 نَالَ | obtenir, atteindre
 *نَالَ~حَقَّقَ* الْكَسُولُ مَا تَمَنَّى فَقَدْ كَانَ يَتَمَنَّى النَّوْمَ. | Le paresseux a *obtenu* ce qu'il souhaitait : il souhaitait dormir.
 الطَّمَع | la cupidité

@@ -1,7 +1,7 @@
 # Mener une réunion | Run a meeting
 ## Ouvrir la séance | Opening the meeting
 اِفْتَتَحَ | ouvrir, inaugurer (une séance)
-*اِفْتَتَحَتِ~بَدَأَتِ* الْمُدِيرَةُ الِاجْتِمَاعَ وَهِيَ تَبْحَثُ عَنْ حِذَائِهَا. | La directrice a *ouvert* la réunion en cherchant sa chaussure.
+*اِفْتَتَحَتِ~بَدَأَتِ~اسْتَهَلَّتِ~ابْتَدَأَتِ* الْمُدِيرَةُ الِاجْتِمَاعَ وَهِيَ تَبْحَثُ عَنْ حِذَائِهَا. | La directrice a *ouvert* la réunion en cherchant sa chaussure.
 التَّرْحِيب | l'accueil, les mots de bienvenue
 دَامَ *التَّرْحِيبُ* نِصْفَ سَاعَةٍ وَدَامَ الْعَمَلُ خَمْسَ دَقَائِقَ. | Les *mots de bienvenue* ont duré une demi-heure et le travail, cinq minutes.
 الْغَائِب[الْغَائِبُونَ] | l'absent
@@ -9,7 +9,7 @@
 الْمُنَسِّق[الْمُنَسِّقُونَ] | le coordinateur
 أَحْضَرَتِ *الْمُنَسِّقَةُ* خَمْسِينَ قَلَمًا وَنَسِيَتِ الْأَوْرَاقَ فِي الْحَافِلَةِ. | La *coordinatrice* a apporté cinquante stylos et oublié les feuilles dans le bus.
 النِّصَاب | le quorum
-لِكَيْ يَكْتَمِلَ *النِّصَابُ* أَجْلَسُوا قِطَّةَ الْحَارِسِ عَلَى كُرْسِيٍّ. | Pour que le *quorum* soit atteint, on a installé la chatte du gardien sur une chaise.
+لِكَيْ يَكْتَمِلَ *النِّصَابُ~النِّصَابُ الْقَانُونِيُّ* أَجْلَسُوا قِطَّةَ الْحَارِسِ عَلَى كُرْسِيٍّ. | Pour que le *quorum* soit atteint, on a installé la chatte du gardien sur une chaise.
 عَرَّفَ بِنَفْسِهِ | se présenter
 طَلَبْنَا مِنْ كُلِّ وَاحِدٍ أَنْ *يُعَرِّفَ بِنَفْسِهِ~يُقَدِّمَ نَفْسَهُ* وَأَنْ يَقُولَ أَيَّ كَعْكٍ يُفَضِّلُ. | Nous avons demandé à chacun de *se présenter* et de dire quel gâteau il préfère.
 الْمِيكْرُوفُون[الْمِيكْرُوفُونَات] | le microphone
@@ -17,7 +17,7 @@
 التَّأْجِيل | le report, l'ajournement
 طَلَبَ الْمُحَاسِبُ *التَّأْجِيلَ* لِأَنَّ كَلْبَهُ أَكَلَ الْأَرْقَامَ. | Le comptable a demandé le *report*, car son chien avait mangé les chiffres.
 مُقْتَضَبٌ | concis, bref
-كَانَتْ كَلِمَتُهَا *مُقْتَضَبَةً~مُخْتَصَرَةً~قَصِيرَةً* جِدًّا فَقَدْ قَالَتْ صَبَاحَ الْخَيْرِ وَخَرَجَتْ. | Son discours a été très *bref* : elle a dit bonjour et elle est sortie.
+كَانَتْ كَلِمَتُهَا *مُقْتَضَبَةً~مُخْتَصَرَةً~قَصِيرَةً~مُوجَزَةً* جِدًّا فَقَدْ قَالَتْ صَبَاحَ الْخَيْرِ وَخَرَجَتْ. | Son discours a été très *bref* : elle a dit bonjour et elle est sortie.
 تَنَحْنَحَ | se racler la gorge
 *تَنَحْنَحَ* الرَّئِيسُ ثَلَاثَ مَرَّاتٍ فَأَحْضَرُوا لَهُ دَوَاءً بَدَلًا مِنَ الصَّمْتِ. | Le président *s'est raclé la gorge* trois fois, et on lui a apporté un médicament au lieu du silence.
 ## L'ordre du jour | The agenda
@@ -38,7 +38,7 @@
 فَرْعِيٌّ | secondaire, annexe
 ضِعْنَا فِي سُؤَالٍ *فَرْعِيٍّ~ثَانَوِيٍّ* صَغِيرٍ وَلَمْ نَرْجِعْ مِنْهُ إِلَّا مَسَاءً. | Nous nous sommes perdus dans une petite question *secondaire* et n'en sommes revenus que le soir.
 الْجَانِبُ الْمَالِيّ | l'aspect financier
-قَبْلَ أَنْ نُنَاقِشَ *الْجَانِبَ الْمَالِيَّ~الْأُمُورَ الْمَالِيَّةَ* اخْتَفَى أَمِينُ الصُّنْدُوقِ وَدَرَّاجَتُهُ. | Avant que nous discutions de l'*aspect financier*, le trésorier avait disparu avec son vélo.
+قَبْلَ أَنْ نُنَاقِشَ *الْجَانِبَ الْمَالِيَّ~الْأُمُورَ الْمَالِيَّةَ~الْجَوَانِبَ الْمَالِيَّةَ* اخْتَفَى أَمِينُ الصُّنْدُوقِ وَدَرَّاجَتُهُ. | Avant que nous discutions de l'*aspect financier*, le trésorier avait disparu avec son vélo.
 تَخَطَّى | sauter (un point), passer outre
 *تَخَطَّى~تَجَاوَزَ* الرَّئِيسُ النُّقْطَةَ الثَّالِثَةَ لِأَنَّهَا كَانَتْ عَنْهُ. | Le président a *sauté* le troisième point, car il le concernait.
 ## Donner la parole | Giving others the floor
@@ -53,11 +53,11 @@
 أَسْهَبَ | s'étendre (sur un sujet), être prolixe
 *أَسْهَبَ~أَطَالَ~اِسْتَرْسَلَ* فِي شَرْحِ فَوَائِدِ الِاخْتِصَارِ. | Il *s'est étendu* sur l'explication des avantages de la concision.
 خَرَجَ عَنِ الْمَوْضُوع | s'écarter du sujet
-أَنَا آسِفٌ عَلَى أَنَّنِي *خَرَجْتُ عَنِ الْمَوْضُوعِ~ابْتَعَدْتُ عَنِ الْمَوْضُوعِ* لَكِنَّ قِصَّةَ الْبَطَّةِ مُهِمَّةٌ. | Je suis désolé de m'être *écarté du sujet*, mais l'histoire du canard est importante.
+أَنَا آسِفٌ عَلَى أَنَّنِي *خَرَجْتُ عَنِ الْمَوْضُوعِ~ابْتَعَدْتُ عَنِ الْمَوْضُوعِ~حِدْتُ عَنِ الْمَوْضُوعِ* لَكِنَّ قِصَّةَ الْبَطَّةِ مُهِمَّةٌ. | Je suis désolé de m'être *écarté du sujet*, mais l'histoire du canard est importante.
 أَنْصَتَ | prêter l'oreille, écouter en silence
 *أَنْصَتَ~أَصْغَى~اِسْتَمَعَ* الْحَاضِرُونَ إِلَى الْمُدِيرَةِ لِأَنَّهَا كَانَتْ تَحْمِلُ الْكَعْكَ. | Les présents ont *prêté l'oreille* à la directrice, car elle portait les gâteaux.
 الْمُتَدَخِّل[الْمُتَدَخِّلُونَ] | l'intervenant
-شَكَرَ الرَّئِيسُ *الْمُتَدَخِّلَ* الْأَخِيرَ وَنَسِيَ أَنْ يُوقِظَ الْقَاعَةَ. | Le président a remercié le dernier *intervenant* et a oublié de réveiller la salle.
+شَكَرَ الرَّئِيسُ *الْمُتَدَخِّلَ~الْمُتَحَدِّثَ~الْمُتَكَلِّمَ* الْأَخِيرَ وَنَسِيَ أَنْ يُوقِظَ الْقَاعَةَ. | Le président a remercié le dernier *intervenant* et a oublié de réveiller la salle.
 خَفَضَ صَوْتَهُ | baisser la voix
 *خَفَضَتْ صَوْتَهَا* فَجْأَةً فَاقْتَرَبَتِ الْكَرَاسِيُّ كُلُّهَا مِنْهَا. | Elle a soudain *baissé la voix*, et toutes les chaises se sont rapprochées d'elle.
 اِخْتَصَرَ | abréger, résumer
@@ -80,7 +80,7 @@
 حَظِيَ بِـ | bénéficier de, obtenir
 *حَظِيَتْ* فِكْرَةُ الْعَجُوزِ بِتَأْيِيدِ الْجَمِيعِ لِأَنَّهَا كَانَتْ آخِرَ فِكْرَةٍ. | L'idée de la vieille dame a *obtenu* le soutien de tous, car c'était la dernière.
 رَفَعَ الْجَلْسَة | lever la séance
-قَرَّرَ الرَّئِيسُ أَنْ *يَرْفَعَ الْجَلْسَةَ* حِينَ شَمَّ رَائِحَةَ الْكُنَافَةِ. | Le président a décidé de *lever la séance* quand il a senti l'odeur de la knafeh.
+قَرَّرَ الرَّئِيسُ أَنْ *يَرْفَعَ الْجَلْسَةَ~يُنْهِيَ الْجَلْسَةَ* حِينَ شَمَّ رَائِحَةَ الْكُنَافَةِ. | Le président a décidé de *lever la séance* quand il a senti l'odeur de la knafeh.
 حَقُّ النَّقْض | le droit de veto
 لِلْجَدَّةِ وَحْدَهَا *حَقُّ النَّقْضِ~حَقُّ الْفِيتُو* فِي كُلِّ مَا يَخُصُّ الطَّعَامَ. | Seule la grand-mère a le *droit de veto* pour tout ce qui touche à la nourriture.
 ## Le compte rendu | The minutes
@@ -95,12 +95,12 @@
 الصِّيغَةُ النِّهَائِيَّة | la version finale
 هَذِهِ هِيَ *الصِّيغَةُ النِّهَائِيَّةُ~النُّسْخَةُ النِّهَائِيَّةُ* السَّابِعَةُ لِلتَّقْرِيرِ وَلَيْسَتِ الْأَخِيرَةَ. | Voici la septième *version finale* du rapport, et ce n'est pas la dernière.
 أَسْنَدَ إِلَى | confier à, attribuer à
-*أَسْنَدُوا* إِلَى زَمِيلِي مُهِمَّةً صَعْبَةً وَهِيَ إِيقَاظُ الْمُدِيرِ. | On a *confié* à mon collègue une tâche difficile : réveiller le directeur.
+*أَسْنَدُوا~أَوْكَلُوا* إِلَى زَمِيلِي مُهِمَّةً صَعْبَةً وَهِيَ إِيقَاظُ الْمُدِيرِ. | On a *confié* à mon collègue une tâche difficile : réveiller le directeur.
 سَهْوًا | par inadvertance, par oubli
 ذُكِرَ الْقِطُّ فِي التَّقْرِيرِ *سَهْوًا~خَطَأً* وَصَارَ الْآنَ نَائِبَ الرَّئِيسِ. | Le chat a été mentionné *par inadvertance* dans le rapport, et il est maintenant vice-président.
 الْحَاضِرُونَ | les personnes présentes
 شَكَرَتِ الْمُدِيرَةُ *الْحَاضِرِينَ~الْمَوْجُودِينَ~الْحُضُورَ* وَطَلَبَتْ مِنْهُمْ أَنْ يُعِيدُوا الْمَلَاعِقَ. | La directrice a remercié les *personnes présentes* et leur a demandé de rendre les cuillères.
 التَّصْحِيح[التَّصْحِيحَات] | la correction
-أَرْسَلَ الْمُحَاسِبُ *تَصْحِيحًا~تَعْدِيلًا* قَصِيرًا يَقُولُ إِنَّ الْمَلَايِينَ آلَافٌ. | Le comptable a envoyé une courte *correction* disant que les millions étaient des milliers.
+أَرْسَلَ الْمُحَاسِبُ *تَصْحِيحًا~تَعْدِيلًا~تَصْوِيبًا* قَصِيرًا يَقُولُ إِنَّ الْمَلَايِينَ آلَافٌ. | Le comptable a envoyé une courte *correction* disant que les millions étaient des milliers.
 التَّدْوِين | la prise de notes, la transcription
-نَامَ الْمُكَلَّفُ *بِالتَّدْوِينِ~بِالتَّسْجِيلِ* وَكَتَبَ قَلَمُهُ وَحْدَهُ خَطًّا طَوِيلًا. | Celui qui était chargé de la *prise de notes* s'est endormi, et son stylo a tracé tout seul une longue ligne.
+نَامَ الْمُكَلَّفُ *بِالتَّدْوِينِ~بِالتَّسْجِيلِ~بِتَدْوِينِ الْمُلَاحَظَاتِ~بِأَخْذِ الْمُلَاحَظَاتِ* وَكَتَبَ قَلَمُهُ وَحْدَهُ خَطًّا طَوِيلًا. | Celui qui était chargé de la *prise de notes* s'est endormi, et son stylo a tracé tout seul une longue ligne.

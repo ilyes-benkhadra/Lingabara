@@ -47,7 +47,7 @@ In *hindsight~retrospect*, the volcano was a bad campsite. | Avec le *recul*, le
 the magic wand[the magic wands] | la baguette magique
 I'd use my *magic wand* to do the ironing. | J'utiliserais ma *baguette magique* pour faire le repassage.
 the desert island[the desert islands] | l'île déserte
-On a *desert island*, I'd miss the traffic news. | Sur une *île déserte*, les infos trafic me manqueraient.
+On a *desert island~deserted island*, I'd miss the traffic news. | Sur une *île déserte*, les infos trafic me manqueraient.
 the superpower[the superpowers] | le superpouvoir
 My *superpower* is falling asleep in meetings. | Mon *superpouvoir*, c'est de m'endormir en réunion.
 the butterfly effect | l'effet papillon
@@ -102,7 +102,7 @@ O Wildfires start earlier in the year now.
 scorching | caniculaire, brûlant
 It was so *scorching~hot~sweltering* that the snowman emigrated. | Il faisait si *chaud* que le bonhomme de neige a émigré.
 dwindle | diminuer, se réduire peu à peu
-Our supply of ice cream is *dwindling~shrinking*. | Notre réserve de glace *diminue*.
+Our supply of ice cream is *dwindling~shrinking~diminishing~decreasing*. | Notre réserve de glace *diminue*.
 the crop[the crops] | la culture, la récolte
 This year's best *crop* was the scarecrow. | La meilleure *récolte* de l'année, c'était l'épouvantail.
 ### Le futur accompli dans une subordonnée : once we have cut emissions
@@ -129,16 +129,16 @@ The *algorithm* thinks I'm a retired sailor. | L'*algorithme* me prend pour un m
 the automation | l'automatisation
 *Automation* arrived, but the printer still needs a kick. | L'*automatisation* est arrivée, mais il faut encore donner un coup de pied à l'imprimante.
 the chatbot[the chatbots] | l'agent conversationnel
-I argued with a *chatbot* about yoghurt, and lost. | Je me suis disputé avec un *agent conversationnel* à propos de yaourt, et j'ai perdu.
+I argued with a *chatbot~chat bot~=chat bot* about yoghurt, and lost. | Je me suis disputé avec un *agent conversationnel* à propos de yaourt, et j'ai perdu.
 outsmart | être plus malin que, déjouer
-My vacuum cleaner has *outsmarted* me again. | Mon aspirateur a encore été *plus malin que* moi.
+My vacuum cleaner has *outsmarted~outwitted* me again. | Mon aspirateur a encore été *plus malin que* moi.
 O My vacuum cleaner has again outsmarted me.
 the gadget[the gadgets] | le gadget
 This *gadget~device* peels bananas in only ten minutes. | Ce *gadget* épluche les bananes en seulement dix minutes.
 self-driving | autonome (véhicule)
 Our *self-driving~driverless* car keeps going to the bakery. | Notre voiture *autonome* va toujours à la boulangerie.
 lifelike | très réaliste, plus vrai que nature
-The robot was so *lifelike~realistic* that it called in sick. | Le robot était si *réaliste* qu'il s'est fait porter malade.
+The robot was so *lifelike~realistic~life-like~=life-like* that it called in sick. | Le robot était si *réaliste* qu'il s'est fait porter malade.
 the surveillance | la surveillance
 The hens are under camera *surveillance*. | Les poules sont sous *surveillance* vidéo.
 the creativity | la créativité
@@ -165,7 +165,7 @@ Q ___ though it was expensive, we bought two. = Bien que ce soit cher, nous en a
 Q We wouldn't replace him even if we ___. [can] = Nous ne le remplacerions pas, même si nous le pouvions. > could / can / can't
 ##
 the ambition[the ambitions] | l'ambition
-Her *ambition* is to retire at nineteen. | Son *ambition* est de prendre sa retraite à dix-neuf ans.
+Her *ambition~aspiration* is to retire at nineteen. | Son *ambition* est de prendre sa retraite à dix-neuf ans.
 the bucket list[the bucket lists] | la liste de choses à faire avant de mourir
 "Hug a penguin" is top of my *bucket list*. | « Serrer un pingouin dans mes bras » est en tête de ma *liste de rêves*.
 long-term | à long terme

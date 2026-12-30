@@ -53,7 +53,7 @@ Ha *scolpito* una mela gigante. | Il a *sculpté* une pomme géante.
 opaco | mat, opaque
 Preferisco i colori *opachi* a quelli brillanti. | Je préfère les couleurs *mates* aux couleurs brillantes.
 levigato | poli, lisse
-La pietra è *levigata* dal mare. | La pierre est *polie* par la mer.
+La pietra è *levigata~lisciata* dal mare. | La pierre est *polie* par la mer.
 massiccio | massif
 Un leone *massiccio* sorveglia la porta. | Un lion *massif* surveille la porte.
 il bronzo | le bronze
@@ -116,7 +116,7 @@ Q Ho incontrato Paolo ___ di casa: avevo le chiavi in mano. [uscire, c'est moi q
 Q Una donna intenta ___ cucire guarda la finestra. = Une femme occupée à coudre regarde la fenêtre. > a / di / per
 Q Un bambino ___ le mani sporche ride. = Un enfant aux mains sales rit. > con / di / da
 Q Nell'angolo c'è un gatto che ___. [dormire] = Dans le coin, il y a un chat qui dort. > dorme / dormendo / dormire
-Q Sono due pescatori ___ a riparare una rete. [« occupés »] = Ce sont deux pêcheurs occupés à réparer un filet. > intenti / intento / intenta
+Q Sono due pescatori ___ a riparare una rete. [« occupés »] = Ce sont deux pêcheurs occupés à réparer un filet. > intenti~impegnati~indaffarati / intento / intenta
 Q È una signora con il cappello in ___. = C'est une dame, le chapeau sur la tête. > testa / mente / cima
 ##
 il Rinascimento | la Renaissance
@@ -134,7 +134,7 @@ Questo *capolavoro* sta in un garage di Prato. | Ce *chef-d'œuvre* se trouve da
 la corrente artistica | le courant artistique
 Ogni *corrente artistica~movimento artistico* ha i suoi nemici. | Chaque *courant artistique* a ses ennemis.
 l'allievo | l'élève, le disciple
-L'*allievo* ha superato il maestro, che si è offeso. | L'*élève* a dépassé le maître, qui s'est vexé.
+L'*allievo~alunno* ha superato il maestro, che si è offeso. | L'*élève* a dépassé le maître, qui s'est vexé.
 la bottega | l'atelier (d'un artiste)
 Leonardo entrò nella *bottega* di Verrocchio da ragazzo. | Léonard entra dans l'*atelier* de Verrocchio quand il était jeune.
 ispirare | inspirer
@@ -162,9 +162,9 @@ commuovere | émouvoir
 Quel piccolo quadro mi *commuove~emoziona* ogni volta. | Ce petit tableau m'*émeut* à chaque fois.
 O Quel piccolo quadro ogni volta mi commuove.
 la malinconia | la mélancolie
-C'è *malinconia* anche nel cane. | Il y a de la *mélancolie* même chez le chien.
+C'è *malinconia~melanconia* anche nel cane. | Il y a de la *mélancolie* même chez le chien.
 lasciare indifferente | laisser indifférent
-Quel cubo grigio mi *lascia indifferente*. | Ce cube gris me *laisse indifférent*.
+Quel cubo grigio mi *lascia indifferente~lascia freddo*. | Ce cube gris me *laisse indifférent*.
 suggestivo | évocateur, envoûtant
 Di notte il cortile è *suggestivo*. | La nuit, la cour est *envoûtante*.
 O Di notte è suggestivo il cortile.

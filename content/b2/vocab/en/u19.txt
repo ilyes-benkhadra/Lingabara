@@ -17,7 +17,7 @@ The *addressee~recipient* had moved to Peru. | Le *destinataire* avait déménag
 duly | dûment
 The form was *duly* signed, then eaten by the dog. | Le formulaire a été *dûment* signé, puis mangé par le chien.
 the recorded delivery | l'envoi en recommandé
-I sent the mouldy cake by *recorded delivery~registered post*. | J'ai envoyé le gâteau moisi en *recommandé*.
+I sent the mouldy cake by *recorded delivery~registered post~registered mail*. | J'ai envoyé le gâteau moisi en *recommandé*.
 the sequence[the sequences] | l'enchaînement, la suite
 Let me explain the strange *sequence~series~succession* of events. | Laissez-moi vous expliquer cet étrange *enchaînement* de faits.
 ## S'appuyer sur la loi | Relying on the law
@@ -45,7 +45,7 @@ Calling this puddle a pool is *misrepresentation*. | Appeler cette flaque une pi
 compensate | dédommager, indemniser
 They *compensated* me with a lifetime supply of beans. | On m'a *dédommagé* avec des haricots à vie.
 reimburse | rembourser (des frais)
-Please *reimburse~refund* me for the taxi. | Merci de me *rembourser* le taxi.
+Please *reimburse~refund~repay* me for the taxi. | Merci de me *rembourser* le taxi.
 the damages | les dommages et intérêts
 She received *damages~compensation* for the ruined haircut. | Elle a reçu des *dommages et intérêts* pour la coupe ratée.
 in full | intégralement
@@ -59,18 +59,18 @@ Who will pay the *shortfall~difference*? | Qui va payer la *somme manquante* ?
 claim back | demander le remboursement de
 You can *claim back* the cost of the lost sock. | Vous pouvez *demander le remboursement* de la chaussette perdue.
 the redress | la réparation (d'un tort)
-He is seeking *redress~compensation* for his bitten hat. | Il demande *réparation* pour son chapeau mordu.
+He is seeking *redress~compensation~reparation* for his bitten hat. | Il demande *réparation* pour son chapeau mordu.
 out of pocket | de sa poche (perte d'argent)
 The strike left me ninety pounds *out of pocket*. | À cause de la grève, j'en suis *de ma poche* de quatre-vingt-dix livres.
 ## Fixer un délai | Setting a deadline
 no later than | au plus tard
-Reply *no later than* Monday, or meet my aunt. | Répondez lundi *au plus tard*, ou vous aurez affaire à ma tante.
+Reply *no later than~not later than* Monday, or meet my aunt. | Répondez lundi *au plus tard*, ou vous aurez affaire à ma tante.
 the working day[the working days] | le jour ouvrable
-Ten *working days~business days* is a long time without a fridge. | Dix *jours ouvrables*, c'est long sans frigo.
+Ten *working days~business days~workdays* is a long time without a fridge. | Dix *jours ouvrables*, c'est long sans frigo.
 without delay | sans tarder
 Please remove the crocodile *without delay~immediately*. | Veuillez retirer le crocodile *sans tarder*.
 the final notice[the final notices] | le dernier avertissement
-This *final notice* is my fifteenth. | Ce *dernier avertissement* est mon quinzième.
+This *final notice~final warning~final reminder* is my fifteenth. | Ce *dernier avertissement* est mon quinzième.
 the ultimatum[the ultimatums] | l'ultimatum
 Her *ultimatum* was clear: the drums or the marriage. | Son *ultimatum* était clair : la batterie ou le mariage.
 pending | en suspens, en attente
@@ -80,7 +80,7 @@ After a short *grace period*, they cut off the water. | Après un court *délai 
 swift | rapide, prompt
 We thank you for your *swift~quick~prompt~speedy~rapid* reply, two years later. | Nous vous remercions de votre *prompte* réponse, deux ans après.
 at your earliest convenience | dès que possible (lettre)
-Please return our piano *at your earliest convenience*. | Merci de nous rendre notre piano *dès que possible*.
+Please return our piano *at your earliest convenience~as soon as possible*. | Merci de nous rendre notre piano *dès que possible*.
 hitherto | jusqu'ici (soutenu)
 A *hitherto* friendly neighbour has built a wall. | Un voisin *jusqu'ici* aimable a construit un mur.
 ## Aller plus loin | Taking it further
@@ -101,6 +101,6 @@ They *referred* my case to another department, again. | Ils ont encore *transmis
 as a last resort | en dernier recours
 *As a last resort*, I sent them a poem. | *En dernier recours*, je leur ai envoyé un poème.
 drop the case | abandonner les poursuites
-She *dropped the case~dropped the charges* in exchange for a puppy. | Elle a *abandonné les poursuites* en échange d'un chiot.
+She *dropped the case~dropped the charges~dropped the lawsuit* in exchange for a puppy. | Elle a *abandonné les poursuites* en échange d'un chiot.
 settle out of court | régler l'affaire à l'amiable
 The two clowns *settled out of court*. | Les deux clowns ont *réglé l'affaire à l'amiable*.

@@ -56,7 +56,7 @@ La testimone non ha voluto *fare il nome del* colpevole. | Le témoin n'a pas vo
 l'accaduto | ce qui s'est passé
 Racconti l'*accaduto* con parole sue, signora. | Racontez *ce qui s'est passé* avec vos mots, madame.
 la voce tremante | la voix tremblante
-Ha risposto con *voce tremante*. | Il a répondu d'une *voix tremblante*.
+Ha risposto con *voce tremante~voce tremolante~voce tremula*. | Il a répondu d'une *voix tremblante*.
 assistere | assister (à)
 Hanno *assistito* alla scena dal balcone, con i popcorn. | Ils ont *assisté* à la scène depuis le balcon, avec du pop-corn.
 ### Rapporter à l'écrit : disse, rispose, aggiunse
@@ -90,11 +90,11 @@ Il fotografo ha *inquadrato* la torre e tagliato la zia. | Le photographe a *cad
 il filmato | la séquence filmée
 Il *filmato~video* dura dodici secondi. | La *séquence filmée* dure douze secondes.
 al rallentatore | au ralenti
-Mio padre si alza dal letto *al rallentatore*. | Mon père se lève du lit *au ralenti*.
+Mio padre si alza dal letto *al rallentatore~al ralenti*. | Mon père se lève du lit *au ralenti*.
 nitido | net
 La foto è *nitida*, purtroppo si vede tutto. | La photo est *nette*, malheureusement on voit tout.
 sfocato | flou
-Il fantasma è *sfocato~mosso*, come in tutte le foto. | Le fantôme est *flou*, comme sur toutes les photos.
+Il fantasma è *sfocato~mosso~sfuocato*, come in tutte le foto. | Le fantôme est *flou*, comme sur toutes les photos.
 immortalare | immortaliser
 Ha *immortalato* il suo primo piatto di gnocchi. | Il a *immortalisé* sa première assiette de gnocchis.
 la moltitudine | la multitude
@@ -126,7 +126,7 @@ In *redazione* il telefono squilla anche a Natale. | À la *rédaction*, le tél
 il montaggio | le montage
 Al *montaggio* hanno tagliato la parte migliore. | Au *montage*, ils ont coupé la meilleure partie.
 la voce fuori campo | la voix off
-La *voce fuori campo* spiega che cosa pensano i pinguini. | La *voix off* explique ce que pensent les pingouins.
+La *voce fuori campo~voce fuoricampo~=voce fuoricampo* spiega che cosa pensano i pinguini. | La *voix off* explique ce que pensent les pingouins.
 il conduttore | le présentateur
 Il *conduttore~presentatore* ha riso durante le previsioni del tempo. | Le *présentateur* a ri pendant la météo.
 il palinsesto | la grille des programmes
@@ -140,7 +140,7 @@ La *libertà di stampa* si difende ogni giorno. | La *liberté de la presse* se 
 fare luce su | faire la lumière sur
 L'articolo *fa luce su* un vecchio furto di biciclette. | L'article *fait la lumière sur* un vieux vol de bicyclettes.
 andare in onda | être diffusé
-L'intervista *va in onda* stasera alle nove. | L'interview *est diffusée* ce soir à neuf heures.
+L'intervista *va in onda~viene trasmessa* stasera alle nove. | L'interview *est diffusée* ce soir à neuf heures.
 ### Le relatif de lieu et de cause : in cui, da cui, per cui
 **Cui** suit une préposition et ne change pas ; pour un lieu, **dove** remplace souvent **in cui**.
 T| in cui = dove | la casa **in cui** vivo | la maison où je vis

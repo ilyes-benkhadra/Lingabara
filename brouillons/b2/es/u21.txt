@@ -17,9 +17,9 @@ Tiene la *lengua larga* y la memoria corta. | Il a la *langue bien pendue* et la
 hincar los codos | bûcher, potasser
 En mayo toca *hincar los codos*. | En mai, il faut *bûcher*.
 poner los pelos de punta | donner la chair de poule, faire dresser les cheveux
-Esa puerta me *pone los pelos de punta~pone la piel de gallina*. | Cette porte me *donne la chair de poule*.
+Esa puerta me *pone los pelos de punta~pone la piel de gallina~pone el vello de punta~pone la carne de gallina*. | Cette porte me *donne la chair de poule*.
 no pegar ojo | ne pas fermer l'œil
-*No pegué ojo~No he pegado ojo* por culpa del gallo. | Je n'ai *pas fermé l'œil* à cause du coq.
+*No pegué ojo~No he pegado ojo~No pude pegar ojo~No pegué un ojo* por culpa del gallo. | Je n'ai *pas fermé l'œil* à cause du coq.
 ### Me duele, se me cayó el alma : le corps et le pronom
 Avec le corps, l'espagnol emploie l'**article** et un pronom qui indique la personne, là où le français met souvent un possessif.
 T| action sur soi | **Me** lavé **las** manos. | je me suis lavé les mains
@@ -50,14 +50,14 @@ Tiene malas *pulgas* antes del café. | Il est de mauvais *poil* avant son café
 aburrirse como una ostra | s'ennuyer comme un rat mort
 Se *aburrió como una ostra* en la ópera. | Il s'est *ennuyé comme un rat mort* à l'opéra.
 el lirón | le loir
-Dormimos como *lirones~troncos* hasta las once. | Nous avons dormi comme des *loirs* jusqu'à onze heures.
+Dormimos como *lirones~troncos~leños* hasta las once. | Nous avons dormi comme des *loirs* jusqu'à onze heures.
 O Dormimos hasta las once como lirones.
 la mosca | la mouche
 ¿Qué *mosca* le ha picado? | Quelle *mouche* l'a piqué ?
 el pez gordo | le gros bonnet
 Detuvieron a un *pez gordo* y a su chófer. | On a arrêté un *gros bonnet* et son chauffeur.
 estar como una cabra | être complètement fou, avoir un grain
-Mi vecino *está como una cabra~está loco~está como una regadera~está como un cencerro* y es el más feliz del barrio. | Mon voisin *est complètement fou*, et c'est le plus heureux du quartier.
+Mi vecino *está como una cabra~está loco~está como una regadera~está como un cencerro~está chiflado~está como una chota~está loco de remate~está completamente loco* y es el más feliz del barrio. | Mon voisin *est complètement fou*, et c'est le plus heureux du quartier.
 matar dos pájaros de un tiro | faire d'une pierre deux coups
 Así *matamos dos pájaros de un tiro*. | Comme ça, nous *faisons d'une pierre deux coups*.
 ### Es un lince, está como una cabra : ser ou estar ?
@@ -76,19 +76,19 @@ Q Estoy ___ pez en el agua. = Je suis comme un poisson dans l'eau. > como / que 
 Q No seas ___, sube al tren fantasma. [lâche] = Ne sois pas une poule mouillée, monte dans le train fantôme. > gallina / gallo / pollo
 Q ___ memoria de elefante. [avoir, elle, présent] = Elle a une mémoire d'éléphant. > Tiene / Es / Está
 Q El metro ___ lleno como una lata de sardinas. [ser ou estar, imparfait] = Le métro était plein comme une boîte de sardines. > estaba / era / había
-Q Es más ___ que un burro. [« têtu »] = Il est plus têtu qu'un âne. > terco / terca / tercos
+Q Es más ___ que un burro. [« têtu »] = Il est plus têtu qu'un âne. > terco~tozudo~testarudo / terca / tercos
 Q Cuando no come, ___ hecho una fiera. [ser ou estar, présent] = Quand il ne mange pas, il est d'une humeur de chien. > está / es / ha
 ##
 estar hecho un flan | trembler comme une feuille
-Antes del examen *estaba hecho un flan~temblaba como un flan*. | Avant l'examen, il *tremblait comme une feuille*.
+Antes del examen *estaba hecho un flan~temblaba como un flan~estaba como un flan~estaba hecho un manojo de nervios*. | Avant l'examen, il *tremblait comme une feuille*.
 el pan comido | un jeu d'enfant, du gâteau
 Para ella, el examen fue *pan comido*. | Pour elle, l'examen a été *du gâteau*.
 ser del año de la pera | dater de Mathusalem
-Su abrigo *es del año de la pera~es del año de la polca*. | Son manteau *date de Mathusalem*.
+Su abrigo *es del año de la pera~es del año de la polca~es del año de la nana*. | Son manteau *date de Mathusalem*.
 dar calabazas | éconduire, poser un râteau
 Le *dieron calabazas* tres veces en una noche. | On l'a *éconduit* trois fois en une soirée.
 importar un pepino | s'en moquer complètement
-Me *importa un pepino~importa un rábano~importa un comino~importa un bledo~importa un pimiento* su opinión. | Je me *moque complètement* de son avis.
+Me *importa un pepino~importa un rábano~importa un comino~importa un bledo~importa un pimiento~importa un pito* su opinión. | Je me *moque complètement* de son avis.
 O Me importa su opinión un pepino.
 estar en el ajo | être dans le coup
 El portero también *está en el ajo*. | Le gardien aussi *est dans le coup*.
@@ -124,9 +124,9 @@ Q Nos ___ arreglamos con dos sillas. = Nous nous débrouillons avec deux chaises
 Q No me las ___ de sabio. [dar, je, présent] = Je ne joue pas les savants. > doy / da / dé
 ##
 estar sin un duro | être sans le sou
-*Estoy sin un duro~No tengo un duro~Estoy sin blanca*, pero invito yo. | Je *suis sans le sou*, mais c'est moi qui invite.
+*Estoy sin un duro~No tengo un duro~Estoy sin blanca~Estoy sin un céntimo*, pero invito yo. | Je *suis sans le sou*, mais c'est moi qui invite.
 ponerse morado | se goinfrer
-Se *puso morado* de gambas en la boda. | Il s'est *goinfré* de crevettes au mariage.
+Se *puso morado~puso tibio~puso ciego* de gambas en la boda. | Il s'est *goinfré* de crevettes au mariage.
 los números rojos | le découvert (à la banque)
 Estoy en *números rojos* desde el día tres. | Je suis à *découvert* depuis le trois du mois.
 el príncipe azul | le prince charmant
@@ -139,7 +139,7 @@ el chiste verde | la blague grivoise
 Contó un *chiste verde* delante del obispo. | Il a raconté une *blague grivoise* devant l'évêque.
 O Contó delante del obispo un chiste verde.
 pasar la noche en blanco | passer une nuit blanche
-*Pasó la noche en blanco* contando ovejas. | Elle a *passé une nuit blanche* à compter les moutons.
+*Pasó la noche en blanco~Pasó la noche en vela* contando ovejas. | Elle a *passé une nuit blanche* à compter les moutons.
 O Pasó en blanco la noche contando ovejas.
 pálido | pâle
 Se quedó *pálido~blanco* al ver la cuenta. | Il est devenu *pâle* en voyant l'addition.
@@ -169,7 +169,7 @@ Soltó el *consabido* «ya te lo dije». | Il a lâché son *habituel* « je te 
 madrugar | se lever tôt
 A quien *madruga*, Dios le ayuda; a mí, la siesta. | L'avenir appartient à ceux qui se *lèvent tôt* ; à moi, la sieste.
 perro ladrador, poco mordedor | chien qui aboie ne mord pas
-Tranquilo: *perro ladrador, poco mordedor*. | Du calme : *chien qui aboie ne mord pas*.
+Tranquilo: *perro ladrador, poco mordedor~perro que ladra no muerde*. | Du calme : *chien qui aboie ne mord pas*.
 el hábito | l'habit (religieux)
 El *hábito* no hace al monje. | L'*habit* ne fait pas le moine.
 el herrero | le forgeron
@@ -181,7 +181,7 @@ Nadie protestó, y *el que calla, otorga~quien calla, otorga*. | Personne n'a pr
 la apariencia | l'apparence
 Las *apariencias* engañan, sobre todo en internet. | Les *apparences* sont trompeuses, surtout sur internet.
 a buen entendedor, pocas palabras bastan | à bon entendeur, salut
-Ya lo sabes: *a buen entendedor, pocas palabras bastan*. | Te voilà prévenu : *à bon entendeur, salut*.
+Ya lo sabes: *a buen entendedor, pocas palabras bastan~a buen entendedor, pocas palabras~a buen entendedor, con pocas palabras basta*. | Te voilà prévenu : *à bon entendeur, salut*.
 más vale tarde que nunca | mieux vaut tard que jamais
 Llegó en marzo, pero *más vale tarde que nunca~mejor tarde que nunca*. | Il est arrivé en mars, mais *mieux vaut tard que jamais*.
 ### Quien mucho abarca… : la grammaire des proverbes

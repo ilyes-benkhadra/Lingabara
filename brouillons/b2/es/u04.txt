@@ -162,7 +162,7 @@ Q Pidió que le ___ el sueldo. [subir, ellos] = Elle a demandé qu'on lui augmen
 el agotamiento | l'épuisement
 El *agotamiento~cansancio* le hizo olvidar su propio cumpleaños. | L'*épuisement* lui a fait oublier son propre anniversaire.
 la ansiedad | l'anxiété
-La *ansiedad* le quitaba el sueño y el apetito. | L'*anxiété* lui coupait le sommeil et l'appétit.
+La *ansiedad~angustia* le quitaba el sueño y el apetito. | L'*anxiété* lui coupait le sommeil et l'appétit.
 quemado | à bout, grillé (au travail)
 Dejó la enseñanza porque estaba *quemada*. | Elle a quitté l'enseignement parce qu'elle était *à bout*.
 desbordado | débordé

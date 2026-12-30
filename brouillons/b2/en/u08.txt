@@ -49,13 +49,13 @@ Be *concise~brief*: the readers are having breakfast. | Sois *concis* : les lect
 the tabloid[the tabloids] | le tabloïd, le journal à scandale
 A *tabloid* claims that the mayor is three children in a coat. | Un *tabloïd* affirme que le maire est en fait trois enfants dans un manteau.
 the subheading[the subheadings] | l'intertitre, le sous-titre
-Each *subheading* is longer than its paragraph. | Chaque *intertitre* est plus long que son paragraphe.
+Each *subheading~sub-heading~=sub-heading~subhead* is longer than its paragraph. | Chaque *intertitre* est plus long que son paragraphe.
 bold | gras (caractères)
 Important words are in *bold*, like "free" and "cake". | Les mots importants sont en *gras*, comme « gratuit » et « gâteau ».
 the font[the fonts] | la police (de caractères)
 He chose a *font~typeface* that nobody over thirty can read. | Il a choisi une *police* que personne de plus de trente ans ne peut lire.
 the exclamation mark[the exclamation marks] | le point d'exclamation
-One *exclamation mark* is enough, Gerald! | Un *point d'exclamation* suffit, Gérald !
+One *exclamation mark~exclamation point* is enough, Gerald! | Un *point d'exclamation* suffit, Gérald !
 O One exclamation mark Gerald is enough!
 tone down | atténuer, modérer
 We had to *tone down* the title for his grandmother. | Nous avons dû *atténuer* le titre pour sa grand-mère.
@@ -139,7 +139,7 @@ He *pondered* the question until his tea was cold. | Il *réfléchit à* la ques
 touch a nerve | toucher un point sensible
 The article about lazy husbands *touched a nerve*. | L'article sur les maris paresseux a *touché un point sensible*.
 patronising | condescendant
-The tone is *patronising~condescending~patronizing*, as if we were five. | Le ton est *condescendant*, comme si nous avions cinq ans.
+The tone is *patronising~condescending~patronizing~=patronizing*, as if we were five. | Le ton est *condescendant*, comme si nous avions cinq ans.
 ### Interpeller par une question : Who wouldn't…? Why bother…?
 Une **question rhétorique** n'attend pas de réponse : elle affirme une évidence. Certaines tournures n'ont pas de sujet.
 T| who wouldn't + verbe | **Who wouldn't** want that? | qui n'en voudrait pas ?
@@ -172,13 +172,13 @@ the word count | le nombre de mots
 redundant | redondant ; licencié
 In "free gift", the word "free" is *redundant~unnecessary*. | Dans « cadeau gratuit », le mot « gratuit » est *redondant*.
 the anticlimax | la chute décevante
-After such suspense, the ending was an *anticlimax*. | Après un tel suspense, la fin fut une *chute décevante*.
+After such suspense, the ending was an *anticlimax~anti-climax~=anti-climax*. | Après un tel suspense, la fin fut une *chute décevante*.
 linger | s'attarder, persister
 The smell of fish *lingered* long after the speech. | L'odeur de poisson *persista* longtemps après le discours.
 food for thought | matière à réflexion
 Your idea of marrying a tree is *food for thought*. | Ton idée d'épouser un arbre donne *matière à réflexion*.
 the typo[the typos] | la faute de frappe
-Because of a *typo*, we invited a hundred "geese". | À cause d'une *faute de frappe*, nous avons invité cent « oies ».
+Because of a *typo~typing error~typing mistake*, we invited a hundred "geese". | À cause d'une *faute de frappe*, nous avons invité cent « oies ».
 ### Regretter le passé : I wish I had, if only I had
 Pour un regret sur un fait **passé**, on emploie **I wish** ou **if only** + **past perfect**.
 T| I wish + past perfect | **I wish I had read** it. | je regrette de ne pas l'avoir lu

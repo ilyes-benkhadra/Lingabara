@@ -3,7 +3,7 @@
 the synonym[the synonyms] | le synonyme
 There's no *synonym* for my grandmother's soup. | Il n'y a pas de *synonyme* pour la soupe de ma grand-mère.
 the idiom[the idioms] | l'expression idiomatique
-He collects *idioms* the way others collect stamps. | Il collectionne les *expressions idiomatiques* comme d'autres les timbres.
+He collects *idioms~idiomatic expressions* the way others collect stamps. | Il collectionne les *expressions idiomatiques* comme d'autres les timbres.
 idiomatic | idiomatique
 Her English is so *idiomatic* that nobody understands her. | Son anglais est si *idiomatique* que personne ne la comprend.
 the jargon | le jargon
@@ -28,11 +28,11 @@ It takes a *diplomatic~tactful* neighbour to praise our drums. | Il faut un vois
 the euphemism[the euphemisms] | l'euphémisme
 "Rustic" is a *euphemism* for "without a toilet". | « Rustique » est un *euphémisme* pour « sans toilettes ».
 sugar-coat | enrober, édulcorer
-Don't *sugar-coat~sugarcoat* it: is my parrot a pigeon? | N'*édulcore* pas les choses : mon perroquet est un pigeon ?
+Don't *sugar-coat~sugarcoat~=sugarcoat* it: is my parrot a pigeon? | N'*édulcore* pas les choses : mon perroquet est un pigeon ?
 blurt out | lâcher (sans réfléchir)
 He *blurted out* the surprise during the starter. | Il a *lâché* la surprise pendant l'entrée.
 considerate | prévenant, attentionné
-How *considerate~thoughtful~kind*: he snores in another room. | Comme c'est *prévenant* : il ronfle dans une autre pièce.
+How *considerate~thoughtful~kind~caring*: he snores in another room. | Comme c'est *prévenant* : il ronfle dans une autre pièce.
 the blow[the blows] | le coup dur
 Losing the quiz was a terrible *blow* to Grandpa. | Perdre le quiz a été un *coup dur* pour papi.
 soften | adoucir, atténuer
@@ -47,9 +47,9 @@ That's a bit *harsh~severe~hard*: the soup is only grey. | C'est un peu *dur* : 
 constructive | constructif
 "Burn it" isn't *constructive~helpful* advice. | « Brûle-le » n'est pas un conseil *constructif*.
 the room for improvement | la marge de progression
-There's *room for improvement*, said the dentist, fainting. | Il y a une *marge de progression*, a dit le dentiste en s'évanouissant.
+There's *room for improvement~room to improve*, said the dentist, fainting. | Il y a une *marge de progression*, a dit le dentiste en s'évanouissant.
 take offence[took offence, taken offence] | se vexer, s'offusquer
-The cat *took offence~took offense* and moved next door. | Le chat s'est *vexé* et a déménagé chez les voisins.
+The cat *took offence~took offense~=took offense* and moved next door. | Le chat s'est *vexé* et a déménagé chez les voisins.
 mediocre | médiocre
 A *mediocre~second-rate* pianist, but what a hat! | Un pianiste *médiocre*, mais quel chapeau !
 hurtful | blessant
@@ -70,7 +70,7 @@ read between the lines[read between the lines] | lire entre les lignes
 the allusion[the allusions] | l'allusion
 Nobody understood his *allusion* to the turnip. | Personne n'a compris son *allusion* au navet.
 unspoken | tacite, non dit
-It's an *unspoken* rule: never touch Dad's chair. | C'est une règle *tacite* : ne jamais toucher au fauteuil de papa.
+It's an *unspoken~unwritten* rule: never touch Dad's chair. | C'est une règle *tacite* : ne jamais toucher au fauteuil de papa.
 the undertone[the undertones] | le ton sous-jacent, la nuance cachée
 His "well done" had a worrying *undertone*. | Il y avait dans son « bravo » une *nuance* inquiétante.
 evasive | évasif
@@ -97,7 +97,7 @@ She *has a lot on her plate~is very busy*: nine cats and a thesis. | Elle a *bea
 pushy | insistant, qui force la main
 The *pushy* salesman sold me my own umbrella. | Le vendeur *insistant* m'a vendu mon propre parapluie.
 the pretext[the pretexts] | le prétexte
-Under the *pretext~excuse* of helping, he ate the filling. | Sous *prétexte* d'aider, il a mangé la garniture.
+Under the *pretext~excuse~pretence~pretense* of helping, he ate the filling. | Sous *prétexte* d'aider, il a mangé la garniture.
 reluctantly | à contrecœur
 He *reluctantly~unwillingly* shared his last chip. | Il a partagé sa dernière frite *à contrecœur*.
 bow out | se retirer (avec élégance)

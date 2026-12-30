@@ -9,9 +9,9 @@ At the *checkpoint*, a soldier asked for our autographs. | Au *poste de contrôl
 remote | isolé, reculé
 They filmed in a *remote* village without phones or shoes. | Ils ont filmé dans un village *reculé*, sans téléphones ni chaussures.
 first-hand | de première main, directement
-She saw the volcano *first-hand~firsthand* and lost her eyebrows. | Elle a vu le volcan *de ses propres yeux* et y a perdu ses sourcils.
+She saw the volcano *first-hand~firsthand~=firsthand* and lost her eyebrows. | Elle a vu le volcan *de ses propres yeux* et y a perdu ses sourcils.
 rugged | accidenté, sauvage (terrain)
-The *rugged* landscape was beautiful but bad for high heels. | Le paysage *accidenté* était beau, mais mauvais pour les talons hauts.
+The *rugged~rough* landscape was beautiful but bad for high heels. | Le paysage *accidenté* était beau, mais mauvais pour les talons hauts.
 unfold | se dérouler, se jouer
 We watched the drama *unfold~develop* from behind a tree. | Nous avons regardé le drame *se dérouler*, cachés derrière un arbre.
 the gear | le matériel, l'équipement
@@ -30,7 +30,7 @@ I can't *recall~remember* his face, only his enormous hat. | Je ne *me rappelle*
 vivid | vif, très net (souvenir)
 She has *vivid* memories of the night the circus escaped. | Elle garde un souvenir *très net* de la nuit où le cirque s'est échappé.
 stunned | stupéfait, abasourdi
-We were *stunned~astounded* to see a horse in the lift. | Nous étions *stupéfaits* de voir un cheval dans l'ascenseur.
+We were *stunned~astounded~shocked~stupefied~staggered* to see a horse in the lift. | Nous étions *stupéfaits* de voir un cheval dans l'ascenseur.
 overhear[overheard] | entendre par hasard, surprendre (une conversation)
 I *overheard* two nuns planning a barbecue. | J'ai *surpris* la conversation de deux religieuses qui préparaient un barbecue.
 come forward[came forward, come forward] | se présenter, se manifester
@@ -64,7 +64,7 @@ doctored | truqué, trafiqué
 The photo was *doctored~altered*: he doesn't have a six-pack. | La photo était *truquée* : il n'a pas de tablettes de chocolat.
 ## La voix du journaliste | The journalist's voice
 the voice-over[the voice-overs] | la voix off
-The *voice-over~voiceover* made my cat video sound like history. | La *voix off* donnait à la vidéo de mon chat un air de grande histoire.
+The *voice-over~voiceover~=voiceover* made my cat video sound like history. | La *voix off* donnait à la vidéo de mon chat un air de grande histoire.
 the commentary | le commentaire (en direct)
 Grandad provides a loud *commentary* on every film. | Papi fait un *commentaire* bruyant sur chaque film.
 impartial | impartial
@@ -78,24 +78,24 @@ When he's nervous, the *pitch* of his voice rises. | Quand il est nerveux, la *h
 hoarse | enroué, rauque
 She was *hoarse* after shouting at the television all evening. | Elle était *enrouée* après avoir crié toute la soirée devant la télévision.
 monotonous | monotone
-His *monotonous* reading of the menu lasted twenty minutes. | Sa lecture *monotone* du menu dura vingt minutes.
+His *monotonous~monotone* reading of the menu lasted twenty minutes. | Sa lecture *monotone* du menu dura vingt minutes.
 mumble | marmonner
 Stop *mumbling~muttering* and tell me who broke it! | Arrête de *marmonner* et dis-moi qui l'a cassé !
 matter-of-fact | neutre, terre à terre
 "The roof has gone," she said in a *matter-of-fact* tone. | « Le toit est parti », dit-elle d'un ton *neutre*.
 ## Un sujet qui dérange | An awkward subject
 unsettling | troublant, dérangeant
-The doll's smile was deeply *unsettling~disturbing*. | Le sourire de la poupée était profondément *troublant*.
+The doll's smile was deeply *unsettling~disturbing~unnerving*. | Le sourire de la poupée était profondément *troublant*.
 the cover-up[the cover-ups] | la dissimulation, l'étouffement (d'une affaire)
 The missing biscuits led to a family *cover-up*. | La disparition des biscuits a mené à une *dissimulation* en famille.
 expose | révéler, dénoncer (un scandale)
 The reporter *exposed~revealed* a gang of fake dentists. | Le journaliste a *dénoncé* une bande de faux dentistes.
 the whistleblower[the whistleblowers] | le lanceur d'alerte
-The *whistleblower* sent the files inside a birthday cake. | Le *lanceur d'alerte* envoya les dossiers dans un gâteau d'anniversaire.
+The *whistleblower~whistle-blower~=whistle-blower* sent the files inside a birthday cake. | Le *lanceur d'alerte* envoya les dossiers dans un gâteau d'anniversaire.
 shed light on[shed light on] | faire la lumière sur
 The report *sheds light on* the mystery of the empty fridge. | Le rapport *fait la lumière sur* le mystère du frigo vide.
 touchy | délicat ; susceptible
-Football is a *touchy~sensitive~delicate* subject in this family. | Le football est un sujet *délicat* dans cette famille.
+Football is a *touchy~sensitive~delicate~tricky* subject in this family. | Le football est un sujet *délicat* dans cette famille.
 the bribe[the bribes] | le pot-de-vin
 The judge refused the *bribe*, but kept the chocolates. | Le juge refusa le *pot-de-vin*, mais garda les chocolats.
 turn a blind eye (to) | fermer les yeux (sur)

@@ -1,7 +1,7 @@
 # Exprimer la cause et la conséquence | Express cause and effect
 ## À l'origine du problème | At the root of the problem
 zugrunde liegen[liegt, lag, hat zugrunde gelegen] | être à la base de
-Ein vergessener Geburtstag scheint dem ganzen Streit *zugrunde zu liegen~zu Grunde zu liegen*. | Un anniversaire oublié semble *être à la base* de toute la dispute.
+Ein vergessener Geburtstag scheint dem ganzen Streit *zugrunde zu liegen~zu Grunde zu liegen~=zu Grunde zu liegen*. | Un anniversaire oublié semble *être à la base* de toute la dispute.
 ausschlaggebend | déterminant, décisif
 Für den Umzug war der Balkon *ausschlaggebend~entscheidend*. | Pour le déménagement, c'est le balcon qui a été *déterminant*.
 hervorrufen[ruft hervor, rief hervor, hat hervorgerufen] | provoquer, susciter
@@ -13,7 +13,7 @@ Aus reiner *Nachlässigkeit* blieb die Tür zum Hühnerstall offen. | Par pure *
 schleichend | insidieux, progressif
 Der Verfall des Kuchens war *schleichend*, dann war er weg. | La disparition du gâteau fut *insidieuse*, et puis il n'y en eut plus.
 tief verwurzelt | profondément enraciné
-Die Angst vor kaltem Wasser ist bei uns *tief verwurzelt*. | Chez nous, la peur de l'eau froide est *profondément enracinée*.
+Die Angst vor kaltem Wasser ist bei uns *tief verwurzelt~tief verankert*. | Chez nous, la peur de l'eau froide est *profondément enracinée*.
 ergründen | chercher à comprendre, sonder
 Seit Jahren will er *ergründen~herausfinden*, wohin die Socken verschwinden. | Depuis des années, il *cherche à comprendre* où disparaissent les chaussettes.
 der Faktor[die Faktoren] | le facteur
@@ -30,11 +30,11 @@ Der Vollmond kann sich auf meine Tante *auswirken*. | La pleine lune peut *avoir
 der Schneeballeffekt[die Schneeballeffekte] | l'effet boule de neige
 Dank *Schneeballeffekt* kannte bald die ganze Stadt mein Kuchenrezept. | Par *effet boule de neige*, toute la ville a bientôt connu ma recette de gâteau.
 weitreichend | de grande portée, lourd
-Ein kleiner Tippfehler hatte *weitreichende~weit reichende* Folgen: tausend Pizzas. | Une petite faute de frappe eut des conséquences *de grande portée* : mille pizzas.
+Ein kleiner Tippfehler hatte *weitreichende~weit reichende~=weit reichende* Folgen: tausend Pizzas. | Une petite faute de frappe eut des conséquences *de grande portée* : mille pizzas.
 der Engpass[die Engpässe] | la pénurie, le goulot d'étranglement
 Beim Klopapier gab es damals einen *Engpass*. | À l'époque, il y a eu une *pénurie* de papier toilette.
 eskalieren | dégénérer, s'envenimer
-Die Diskussion über Ananas auf Pizza ist völlig *eskaliert*. | La discussion sur l'ananas sur la pizza a complètement *dégénéré*.
+Die Diskussion über Ananas auf Pizza ist völlig *eskaliert~entgleist*. | La discussion sur l'ananas sur la pizza a complètement *dégénéré*.
 verheerend | dévastateur
 Der Sturm war *verheerend*, vor allem für meine Frisur. | La tempête fut *dévastatrice*, surtout pour ma coiffure.
 gravierend | grave, lourd
@@ -53,7 +53,7 @@ Nach zehn *Schuldzuweisungen* war der Reis immer noch verbrannt. | Après dix *a
 abwälzen auf[wälzt ab, wälzte ab, hat abgewälzt] | rejeter sur (une charge, une faute)
 Man kann nicht alles auf den Praktikanten *abwälzen~abschieben*. | On ne peut pas tout *rejeter* sur le stagiaire.
 zur Rechenschaft ziehen | demander des comptes à
-Für den leeren Kühlschrank wird niemand *zur Rechenschaft gezogen*. | Pour le frigo vide, on ne *demandera de comptes* à personne.
+Für den leeren Kühlschrank wird niemand *zur Rechenschaft gezogen~zur Verantwortung gezogen*. | Pour le frigo vide, on ne *demandera de comptes* à personne.
 sich etwas eingestehen[gesteht sich ein, gestand sich ein, hat sich eingestanden] | s'avouer quelque chose
 Endlich hat er sich *eingestanden*, dass er schnarcht. | Il *s'est* enfin *avoué* qu'il ronflait.
 mitschuldig | coresponsable, en partie coupable
@@ -85,7 +85,7 @@ der Nebeneffekt[die Nebeneffekte] | l'effet secondaire (inattendu)
 Ein schöner *Nebeneffekt* der Diät: Ich kenne alle Bäcker beim Namen. | Un bel *effet secondaire* du régime : je connais tous les boulangers par leur nom.
 ## Tirer des leçons | Learning lessons
 die Lehre ziehen aus | tirer la leçon de
-Aus diesem Urlaub sollten wir *die Lehre ziehen*: nie ohne Landkarte. | De ces vacances, nous devrions *tirer la leçon* : jamais sans carte.
+Aus diesem Urlaub sollten wir *die Lehre ziehen~die Lehren ziehen*: nie ohne Landkarte. | De ces vacances, nous devrions *tirer la leçon* : jamais sans carte.
 vorbeugen[beugt vor, beugte vor, hat vorgebeugt] | prévenir (un problème)
 Um dem Streit *vorzubeugen*, kauften sie zwei Fernseher. | Pour *prévenir* la dispute, ils achetèrent deux téléviseurs.
 das Lehrgeld | le prix de l'expérience

@@ -3,7 +3,7 @@
 الْحَبْكَة[الْحَبَكَات] | l'intrigue
 كَانَتِ *الْحَبْكَةُ~الْعُقْدَةُ* مُعَقَّدَةً حَتَّى إِنَّ الْكَاتِبَ نَفْسَهُ لَمْ يَعْرِفِ الْقَاتِلَ. | L'*intrigue* était si compliquée que l'auteur lui-même ne connaissait pas l'assassin.
 تَوَالَى | se succéder
-*تَوَالَتِ~تَعَاقَبَتِ~تَتَابَعَتِ* الْمَصَائِبُ عَلَى الْبَطَلِ وَفَقَدَ حَتَّى فُرْشَاةَ أَسْنَانِهِ. | Les malheurs *se sont succédé* pour le héros, qui a même perdu sa brosse à dents.
+*تَوَالَتِ~تَعَاقَبَتِ~تَتَابَعَتِ~تَلَاحَقَتِ* الْمَصَائِبُ عَلَى الْبَطَلِ وَفَقَدَ حَتَّى فُرْشَاةَ أَسْنَانِهِ. | Les malheurs *se sont succédé* pour le héros, qui a même perdu sa brosse à dents.
 الِاسْتِرْجَاع | le retour en arrière, le flash-back
 فِي *الِاسْتِرْجَاعِ~الْفِلَاشْ بَاكْ* نَفْهَمُ لِمَاذَا يَكْرَهُ الْبَطَلُ الْجَزَرَ. | Dans le *retour en arrière*, on comprend pourquoi le héros déteste les carottes.
 O فِي الِاسْتِرْجَاعِ نَفْهَمُ لِمَاذَا يَكْرَهُ الْجَزَرَ الْبَطَلُ.
@@ -12,9 +12,9 @@ O فِي الِاسْتِرْجَاعِ نَفْهَمُ لِمَاذَا يَك
 نَسَجَ | tisser
 *نَسَجَتِ~حَاكَتِ* الْكَاتِبَةُ خُيُوطَ الْقِصَّةِ وَنَسَجَتْ جَدَّتِي كَنْزَةً لِلْبَطَلِ. | L'écrivaine a *tissé* les fils de l'histoire, et ma grand-mère a tricoté un pull pour le héros.
 رَتِيبٌ | monotone
-كَانَتْ حَيَاةُ الْبَطَلِ *رَتِيبَةً~مُمِلَّةً* إِلَى أَنْ وَجَدَ بِطْرِيقًا فِي الْحَمَّامِ. | La vie du héros était *monotone* jusqu'à ce qu'il trouve un manchot dans la salle de bains.
+كَانَتْ حَيَاةُ الْبَطَلِ *رَتِيبَةً~مُمِلَّةً~رُوتِينِيَّةً* إِلَى أَنْ وَجَدَ بِطْرِيقًا فِي الْحَمَّامِ. | La vie du héros était *monotone* jusqu'à ce qu'il trouve un manchot dans la salle de bains.
 التَّتِمَّة[التَّتِمَّات] | la suite (d'une œuvre)
-يَنْتَظِرُ الْقُرَّاءُ *التَّتِمَّةَ~الْجُزْءَ الثَّانِيَ* مُنْذُ عَشْرِ سَنَوَاتٍ وَشَابَ الْبَطَلُ أَيْضًا. | Les lecteurs attendent la *suite* depuis dix ans, et le héros aussi a les cheveux blancs.
+يَنْتَظِرُ الْقُرَّاءُ *التَّتِمَّةَ~الْجُزْءَ الثَّانِيَ~التَّكْمِلَةَ* مُنْذُ عَشْرِ سَنَوَاتٍ وَشَابَ الْبَطَلُ أَيْضًا. | Les lecteurs attendent la *suite* depuis dix ans, et le héros aussi a les cheveux blancs.
 الْمَخْطُوط[الْمَخْطُوطَات] | le manuscrit
 نَسِيَ الْكَاتِبُ *الْمَخْطُوطَ* فِي الْقِطَارِ فَأَضَافَ إِلَيْهِ مُسَافِرٌ فَصْلًا. | L'écrivain a oublié le *manuscrit* dans le train, et un voyageur y a ajouté un chapitre.
 النِّهَايَةُ الْمَفْتُوحَة[النِّهَايَاتُ الْمَفْتُوحَة] | la fin ouverte
@@ -42,17 +42,17 @@ Q تَنْتَهِي الْمَسْرَحِيَّةُ ___ مُفَاجِئٍ. [�
 Q تَدُورُ الْأَحْدَاثُ ___ سَفِينَةٍ. [sur le bord de] = L'action se passe à bord d'un bateau. > عَلَى مَتْنِ~عَلَى ظَهْرِ / مِنْ أَجْلِ / بِوَاسِطَةِ
 ##
 مَغْرُورٌ | vaniteux, prétentieux
-الْأَمِيرُ *مَغْرُورٌ~مُتَكَبِّرٌ~مُتَعَجْرِفٌ* فَقَدْ طَلَبَ مِنَ الْمِرْآةِ أَنْ تُصَفِّقَ لَهُ. | Le prince est *vaniteux* : il a demandé au miroir de l'applaudir.
+الْأَمِيرُ *مَغْرُورٌ~مُتَكَبِّرٌ~مُتَعَجْرِفٌ~مُعْجَبٌ بِنَفْسِهِ~مَزْهُوٌّ بِنَفْسِهِ* فَقَدْ طَلَبَ مِنَ الْمِرْآةِ أَنْ تُصَفِّقَ لَهُ. | Le prince est *vaniteux* : il a demandé au miroir de l'applaudir.
 جَبَانٌ | lâche, peureux
 الْفَارِسُ *جَبَانٌ* لَكِنَّ حِصَانَهُ شُجَاعٌ وَيُقَاتِلُ وَحْدَهُ. | Le chevalier est *lâche*, mais son cheval est courageux et combat tout seul.
 تَمَاهَى مَعَ | s'identifier à
 *تَمَاهَيْتُ* مَعَ الشِّرِّيرِ لِأَنَّهُ هُوَ أَيْضًا يَكْرَهُ الِاسْتِيقَاظَ. | Je me suis *identifié* au méchant, car lui aussi déteste se lever.
 الدَّهَاء | la ruse, l'habileté
-هَزَمَتِ الْخَادِمَةُ الْقَرَاصِنَةَ *بِالدَّهَاءِ~بِالْمَكْرِ~بِالْحِيلَةِ* وَبِقِدْرِ حَسَاءٍ. | La servante a vaincu les pirates par la *ruse* et avec une marmite de soupe.
+هَزَمَتِ الْخَادِمَةُ الْقَرَاصِنَةَ *بِالدَّهَاءِ~بِالْمَكْرِ~بِالْحِيلَةِ~بِالْخُدْعَةِ* وَبِقِدْرِ حَسَاءٍ. | La servante a vaincu les pirates par la *ruse* et avec une marmite de soupe.
 O هَزَمَتِ الْقَرَاصِنَةَ الْخَادِمَةُ بِالدَّهَاءِ وَبِقِدْرِ حَسَاءٍ.
 O هَزَمَتِ الْخَادِمَةُ بِالدَّهَاءِ وَبِقِدْرِ حَسَاءٍ الْقَرَاصِنَةَ.
 مُتَقَلِّبٌ | versatile, changeant
-الْمَلِكَةُ *مُتَقَلِّبَةٌ* فَهِيَ تُحِبُّ الشَّاعِرَ صَبَاحًا وَتَطْرُدُهُ مَسَاءً. | La reine est *versatile* : elle aime le poète le matin et le chasse le soir.
+الْمَلِكَةُ *مُتَقَلِّبَةٌ~مُتَقَلِّبَةُ الْمِزَاجِ~مِزَاجِيَّةٌ* فَهِيَ تُحِبُّ الشَّاعِرَ صَبَاحًا وَتَطْرُدُهُ مَسَاءً. | La reine est *versatile* : elle aime le poète le matin et le chasse le soir.
 مِحْوَرِيٌّ | central, essentiel
 لِلْحِمَارِ دَوْرٌ *مِحْوَرِيٌّ~أَسَاسِيٌّ~رَئِيسِيٌّ~مَرْكَزِيٌّ* فَهُوَ الْوَحِيدُ الَّذِي يَعْرِفُ الطَّرِيقَ. | L'âne a un rôle *central* : il est le seul à connaître le chemin.
 النَّزْوَة[النَّزَوَات] | le caprice, la lubie
@@ -62,7 +62,7 @@ O هَزَمَتِ الْخَادِمَةُ بِالدَّهَاءِ وَبِق�
 النُّبْل | la noblesse (de cœur)
 أَعْطَى اللِّصُّ الْفَقِيرَ مِعْطَفَهُ *بِنُبْلٍ~بِشَهَامَةٍ* وَكَانَ الْمِعْطَفُ لِأَبِي. | Le voleur a donné avec *noblesse* son manteau au pauvre, et c'était le manteau de mon père.
 مُتَنَاقِضٌ | contradictoire
-مَشَاعِرُ الْبَطَلَةِ *مُتَنَاقِضَةٌ~مُتَضَارِبَةٌ* فَهِيَ تُرِيدُ الْحُرِّيَّةَ وَغَسَّالَةَ صُحُونٍ. | Les sentiments de l'héroïne sont *contradictoires* : elle veut la liberté et un lave-vaisselle.
+مَشَاعِرُ الْبَطَلَةِ *مُتَنَاقِضَةٌ~مُتَضَارِبَةٌ~مُتَعَارِضَةٌ* فَهِيَ تُرِيدُ الْحُرِّيَّةَ وَغَسَّالَةَ صُحُونٍ. | Les sentiments de l'héroïne sont *contradictoires* : elle veut la liberté et un lave-vaisselle.
 ### Trop fier pour s'excuser : أَكْبَرُ مِنْ أَنْ
 « Trop… pour » se dit avec un **comparatif** suivi de **مِنْ أَنْ** et du subjonctif.
 T| Trop… pour | **أَفْعَلُ مِنْ أَنْ** + subjonctif | أَذْكَى مِنْ أَنْ يُخْدَعَ
@@ -89,13 +89,13 @@ Q أَنْتَ مُجِدٌّ بِمَا يَكْفِي ___. [لِـ + نَجَ�
 الْإِيجَاز | la concision
 كَتَبَ أَخِي عَنِ *الْإِيجَازِ~الِاخْتِصَارِ* كِتَابًا مِنْ أَلْفِ صَفْحَةٍ. | Mon frère a écrit sur la *concision* un livre de mille pages.
 الْإِطْنَاب | la prolixité, le verbiage
-بِسَبَبِ *الْإِطْنَابِ~الْإِسْهَابِ* لَمْ يَخْرُجِ الْبَطَلُ مِنْ سَرِيرِهِ قَبْلَ الصَّفْحَةِ الْمِئَةِ. | À cause du *verbiage*, le héros ne sort pas de son lit avant la page cent.
+بِسَبَبِ *الْإِطْنَابِ~الْإِسْهَابِ~الْإِطَالَةِ* لَمْ يَخْرُجِ الْبَطَلُ مِنْ سَرِيرِهِ قَبْلَ الصَّفْحَةِ الْمِئَةِ. | À cause du *verbiage*, le héros ne sort pas de son lit avant la page cent.
 رَكِيكٌ | maladroit, lourd (style)
 كَانَ أُسْلُوبُ الرِّسَالَةِ *رَكِيكًا~ضَعِيفًا* لَكِنَّ الْبُقْعَةَ عَلَيْهَا كَانَتْ أَنِيقَةً. | Le style de la lettre était *lourd*, mais la tache qui s'y trouvait était élégante.
 الْبَرَاعَة | la virtuosité
 يَصِفُ الْكَاتِبُ الْجُبْنَ *بِبَرَاعَةٍ~بِمَهَارَةٍ* حَتَّى إِنَّ الْكِتَابَ تَفُوحُ رَائِحَتُهُ. | L'écrivain décrit le fromage avec une telle *virtuosité* que le livre sent.
 ضَمِيرُ الْمُتَكَلِّمِ | la première personne
-تُرْوَى الْقِصَّةُ *بِضَمِيرِ الْمُتَكَلِّمِ* وَالْمُتَكَلِّمُ هُنَا مِلْعَقَةٌ. | L'histoire est racontée à la *première personne*, et celui qui parle ici est une cuillère.
+تُرْوَى الْقِصَّةُ *بِضَمِيرِ الْمُتَكَلِّمِ~بِصِيغَةِ الْمُتَكَلِّمِ* وَالْمُتَكَلِّمُ هُنَا مِلْعَقَةٌ. | L'histoire est racontée à la *première personne*, et celui qui parle ici est une cuillère.
 O تُرْوَى بِضَمِيرِ الْمُتَكَلِّمِ الْقِصَّةُ وَالْمُتَكَلِّمُ هُنَا مِلْعَقَةٌ.
 مُتَكَلَّفٌ | affecté, artificiel
 يَبْدُو الْحِوَارُ *مُتَكَلَّفًا~مُصْطَنَعًا* فَلَا أَحَدَ يَشْكُرُ الْبَابَ. | Le dialogue semble *artificiel* : personne ne remercie une porte.
@@ -114,7 +114,7 @@ T| D'une manière, soutenu | **عَلَى نَحْوٍ** + adjectif masculin | �
 E يَكْتُبُ عَنِ الْمَوْتِ *بِأُسْلُوبٍ مَرِحٍ* وَعَنِ السَّلَطَةِ بِأُسْلُوبٍ حَزِينٍ. = Il parle de la mort dans un style enjoué, et de la salade dans un style triste.
 E تَبْدَأُ كُلُّ جُمْلَةٍ *بِطَرِيقَةٍ عَادِيَّةٍ* ثُمَّ يَدْخُلُ دِينَاصُورٌ. = Chaque phrase commence de façon ordinaire, puis un dinosaure entre.
 E يَصِفُ الْمَطْبَخَ *عَلَى نَحْوٍ دَقِيقٍ* حَتَّى إِنَّنِي شَعَرْتُ بِالْجُوعِ. = Il décrit la cuisine d'une manière si précise que j'ai eu faim.
-Q تَكْتُبُ بِأُسْلُوبٍ ___. = Elle écrit dans un style poétique. > شَاعِرِيٍّ / شَاعِرِيَّةٍ / الشُّعَرَاءِ
+Q تَكْتُبُ بِأُسْلُوبٍ ___. = Elle écrit dans un style poétique. > شَاعِرِيٍّ~شِعْرِيٍّ / شَاعِرِيَّةٍ / الشُّعَرَاءِ
 Q يَحْكِي الْقِصَّةَ بِطَرِيقَةٍ ___. [مُضْحِك] = Il raconte l'histoire de façon amusante. > مُضْحِكَةٍ / مُضْحِكٍ / الضَّحِكِ
 Q تَغَيَّرَ الْبَطَلُ ___ مُفَاجِئٍ. [بِـ + شَكْل] = Le héros a changé de manière soudaine. > بِشَكْلٍ / شَكْلًا / عَلَى الشَّكْلِ
 Q يَنْتَهِي الْفَصْلُ عَلَى ___ غَامِضٍ. [manière, soutenu] = Le chapitre se termine d'une manière mystérieuse. > نَحْوٍ / نَحْوِيٍّ / نَاحِيَةٍ
@@ -126,11 +126,11 @@ Q تَطَوَّرَتِ الشَّخْصِيَّةُ بِشَكْلٍ ___. = Le
 السِّينَارْيُو[السِّينَارْيُوهَات] | le scénario
 كَتَبَ عَمِّي *سِينَارْيُو* مِنْ خَمْسِمِئَةِ صَفْحَةٍ عَنْ بَائِعِ مَفَاتِيحَ. | Mon oncle a écrit un *scénario* de cinq cents pages sur un marchand de clés.
 الْعَرْضُ الْأَوَّل[الْعُرُوضُ الْأُولَى] | la première, l'avant-première
-فِي *الْعَرْضِ الْأَوَّلِ* صَفَّقَ الْمُخْرِجُ لِنَفْسِهِ لِأَنَّ الْقَاعَةَ كَانَتْ فَارِغَةً. | À la *première*, le réalisateur s'est applaudi lui-même, car la salle était vide.
+فِي *الْعَرْضِ الْأَوَّلِ~الْعَرْضِ الِافْتِتَاحِيِّ* صَفَّقَ الْمُخْرِجُ لِنَفْسِهِ لِأَنَّ الْقَاعَةَ كَانَتْ فَارِغَةً. | À la *première*, le réalisateur s'est applaudi lui-même, car la salle était vide.
 شُبَّاكُ التَّذَاكِر | le box-office, le guichet
 حَطَّمَ الْفِيلْمُ أَرْقَامَ *شُبَّاكِ التَّذَاكِرِ* فِي قَرْيَتِنَا بِسَبْعِ تَذَاكِرَ. | Le film a battu les records du *box-office* dans notre village, avec sept billets.
 الدَّبْلَجَة | le doublage
-بَعْدَ *الدَّبْلَجَةِ* صَارَ لِلْعِمْلَاقِ صَوْتُ خَالَتِي. | Après le *doublage*, le géant avait la voix de ma tante.
+بَعْدَ *الدَّبْلَجَةِ~الدُّوبْلَاجِ* صَارَ لِلْعِمْلَاقِ صَوْتُ خَالَتِي. | Après le *doublage*, le géant avait la voix de ma tante.
 O بَعْدَ الدَّبْلَجَةِ صَارَ صَوْتُ خَالَتِي لِلْعِمْلَاقِ.
 جَسَّدَ | incarner
 *جَسَّدَ~مَثَّلَ~أَدَّى* أَخِي دَوْرَ شَجَرَةٍ وَلَمْ يَتَحَرَّكْ يَوْمَيْنِ. | Mon frère a *incarné* un arbre et n'a pas bougé pendant deux jours.
@@ -143,7 +143,7 @@ O مَدَحَ أَدَاءَ الْكَلْبِ النُّقَّادُ وَلَ
 الْكَوَالِيس | les coulisses
 وَرَاءَ *الْكَوَالِيسِ* كَانَ مَصَّاصُ الدِّمَاءِ يَأْكُلُ شَطِيرَةَ جُبْنٍ. | Dans les *coulisses*, le vampire mangeait un sandwich au fromage.
 الْمَقْطَعُ الدِّعَائِيّ[الْمَقَاطِعُ الدِّعَائِيَّة] | la bande-annonce
-كَانَ *الْمَقْطَعُ الدِّعَائِيُّ~الْإِعْلَانُ التَّرْوِيجِيُّ* أَفْضَلَ مِنَ الْفِيلْمِ وَأَقْصَرَ مِنْهُ لِحُسْنِ الْحَظِّ. | La *bande-annonce* était meilleure que le film, et plus courte, heureusement.
+كَانَ *الْمَقْطَعُ الدِّعَائِيُّ~الْإِعْلَانُ التَّرْوِيجِيُّ~الْمَقْطَعُ التَّرْوِيجِيُّ~الْمَقْطَعُ الْإِعْلَانِيُّ* أَفْضَلَ مِنَ الْفِيلْمِ وَأَقْصَرَ مِنْهُ لِحُسْنِ الْحَظِّ. | La *bande-annonce* était meilleure que le film, et plus courte, heureusement.
 الْمُوسِيقَى التَّصْوِيرِيَّة | la musique de film
 حِينَ تَبْدَأُ *الْمُوسِيقَى التَّصْوِيرِيَّةُ* الْحَزِينَةُ يَبْحَثُ أَبِي عَنِ الْمَنَادِيلِ. | Quand commence la *musique* triste *du film*, mon père cherche les mouchoirs.
 ### Adapté de, inspiré de : مُقْتَبَسٌ مِنْ, مُسْتَوْحًى مِنْ
@@ -163,12 +163,12 @@ Q الْفِيلْمُ مُسْتَنِدٌ ___ أَحْدَاثٍ حَقِيق�
 Q الْأُغْنِيَةُ مُسْتَوْحَاةٌ ___ قِصَّةِ حُبٍّ. = La chanson est inspirée d'une histoire d'amour. > مِنْ / إِلَى / عَلَى
 Q الرِّوَايَةُ ___ إِلَى رَسَائِلَ قَدِيمَةٍ. [مُسْتَنِد] = Le roman est fondé sur d'anciennes lettres. > مُسْتَنِدَةٌ / مُسْتَنِدٌ / الِاسْتِنَادُ
 Q هَذِهِ أَفْلَامٌ ___ مِنْ كُتُبٍ لِلْأَطْفَالِ. [مُقْتَبَس] = Ce sont des films adaptés de livres pour enfants. > مُقْتَبَسَةٌ / مُقْتَبَسٌ / مُقْتَبَسُونَ
-Q الْمَشْهَدُ ___ مِنْ لَوْحَةٍ. = La scène est inspirée d'un tableau. > مُسْتَوْحًى / مُسْتَوْحَاةٌ / يَسْتَوْحُونَ
+Q الْمَشْهَدُ ___ مِنْ لَوْحَةٍ. = La scène est inspirée d'un tableau. > مُسْتَوْحًى~مُسْتَلْهَمٌ / مُسْتَوْحَاةٌ / يَسْتَوْحُونَ
 ##
 التُّحْفَةُ الْفَنِّيَّة[التُّحَفُ الْفَنِّيَّة] | le chef-d'œuvre
-هَذَا الْكِتَابُ *تُحْفَةٌ فَنِّيَّةٌ* وَثَقِيلٌ بِمَا يَكْفِي لِإِغْلَاقِ الْبَابِ. | Ce livre est un *chef-d'œuvre*, et assez lourd pour tenir la porte fermée.
+هَذَا الْكِتَابُ *تُحْفَةٌ فَنِّيَّةٌ~تُحْفَةٌ~تُحْفَةٌ أَدَبِيَّةٌ* وَثَقِيلٌ بِمَا يَكْفِي لِإِغْلَاقِ الْبَابِ. | Ce livre est un *chef-d'œuvre*, et assez lourd pour tenir la porte fermée.
 فَوَّتَ | manquer, rater (une occasion)
-لَا *تُفَوِّتُوا~تُفَوِّتْ~تُفَوِّتِي* هَذِهِ الْمَسْرَحِيَّةَ فَالْكَرَاسِيُّ مُرِيحَةٌ جِدًّا. | Ne *manquez* pas cette pièce : les fauteuils sont très confortables.
+لَا *تُفَوِّتُوا~تُفَوِّتْ~تُفَوِّتِي~تُضَيِّعُوا~تُضَيِّعْ~تُضَيِّعِي* هَذِهِ الْمَسْرَحِيَّةَ فَالْكَرَاسِيُّ مُرِيحَةٌ جِدًّا. | Ne *manquez* pas cette pièce : les fauteuils sont très confortables.
 أَثْنَى عَلَى | faire l'éloge de
 *أَثْنَى* النَّاقِدُ عَلَى الْغِلَافِ وَعَلَى تَرْقِيمِ الصَّفَحَاتِ فَقَطْ. | Le critique n'a *fait l'éloge* que de la couverture et de la numérotation des pages.
 الطَّبْعَة[الطَّبَعَات] | l'édition
@@ -176,7 +176,7 @@ Q الْمَشْهَدُ ___ مِنْ لَوْحَةٍ. = La scène est inspiré
 مَضْيَعَةٌ لِلْوَقْتِ | une perte de temps
 قَالَ إِنَّ الرِّوَايَاتِ *مَضْيَعَةٌ لِلْوَقْتِ~هَدْرٌ لِلْوَقْتِ~تَضْيِيعٌ لِلْوَقْتِ* ثُمَّ سَأَلَ مَنِ الْقَاتِلُ. | Il a dit que les romans étaient une *perte de temps*, puis il a demandé qui était l'assassin.
 مَوْضُوعِيٌّ | objectif
-حَاوَلْتُ أَنْ أَكُونَ *مَوْضُوعِيًّا~حِيَادِيًّا* لَكِنَّ الْبَطَلَ يُشْبِهُ مُدِيرِي. | J'ai essayé d'être *objectif*, mais le héros ressemble à mon directeur.
+حَاوَلْتُ أَنْ أَكُونَ *مَوْضُوعِيًّا~حِيَادِيًّا~مُحَايِدًا* لَكِنَّ الْبَطَلَ يُشْبِهُ مُدِيرِي. | J'ai essayé d'être *objectif*, mais le héros ressemble à mon directeur.
 ذَاتِيٌّ | subjectif
 رَأْيِي *ذَاتِيٌّ~شَخْصِيٌّ* فَالْكَاتِبُ أَعَارَنِي سَيَّارَتَهُ. | Mon avis est *subjectif* : l'auteur m'a prêté sa voiture.
 مُدْهِشٌ | étonnant, stupéfiant
@@ -185,7 +185,7 @@ Q الْمَشْهَدُ ___ مِنْ لَوْحَةٍ. = La scène est inspiré
 هَذَا الْفِيلْمُ *مُلَائِمٌ~مُنَاسِبٌ* لِلْأَطْفَالِ وَمُخِيفٌ جِدًّا لِأَبِي. | Ce film est *adapté* aux enfants et fait très peur à mon père.
 O هَذَا الْفِيلْمُ مُلَائِمٌ لِلْأَطْفَالِ وَمُخِيفٌ لِأَبِي جِدًّا.
 مُخَيِّبٌ لِلْآمَالِ | décevant
-كَانَ الْفَصْلُ الْأَخِيرُ *مُخَيِّبًا لِلْآمَالِ* فَقَدْ كَانَ إِعْلَانًا عَنْ مِكْنَسَةٍ. | Le dernier chapitre était *décevant* : c'était une publicité pour un balai.
+كَانَ الْفَصْلُ الْأَخِيرُ *مُخَيِّبًا لِلْآمَالِ~مُخَيِّبًا لِلْأَمَلِ~مُحْبِطًا* فَقَدْ كَانَ إِعْلَانًا عَنْ مِكْنَسَةٍ. | Le dernier chapitre était *décevant* : c'était une publicité pour un balai.
 ### Digne d'être lu, qui vaut la peine : جَدِيرٌ بِـ, يَسْتَحِقُّ
 Pour **recommander**, on dit que l'œuvre « est digne de » ou « mérite » quelque chose.
 T| Digne de | **جَدِيرٌ بِـ** + nom | كِتَابٌ جَدِيرٌ بِالْقِرَاءَةِ

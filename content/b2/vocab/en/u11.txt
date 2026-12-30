@@ -19,7 +19,7 @@ Even *native speakers* argue about how to say "scone". | Même les *locuteurs na
 the drawl[the drawls] | l'accent traînant
 He has such a slow *drawl* that dinner gets cold. | Il a un *accent* si *traînant* que le dîner refroidit.
 roll one's r's | rouler les r
-She can *roll her r's* like a sleeping cat. | Elle sait *rouler les r* comme un chat endormi.
+She can *roll her r's~roll her rs~=roll her rs* like a sleeping cat. | Elle sait *rouler les r* comme un chat endormi.
 ## Quand on parle vite | When people speak fast
 slur | mal articuler, manger ses mots
 After the dentist, she *slurred* every word. | Après le dentiste, elle *articulait mal* tous les mots.
@@ -28,7 +28,7 @@ I got the *gist* of it: someone lost a leg. | J'ai compris l'*essentiel* : quelq
 keep up (with)[kept up] | suivre (le rythme)
 Grandpa talks so fast that nobody can *keep up*. | Papi parle si vite que personne n'arrive à *suivre*.
 rattle off | débiter, réciter à toute vitesse
-The waiter *rattled off* a list of thirty soups. | Le serveur *débita* une liste de trente soupes.
+The waiter *rattled off~reeled off* a list of thirty soups. | Le serveur *débita* une liste de trente soupes.
 garbled | confus, brouillé (message)
 I got a *garbled* message about ham and the police. | J'ai reçu un message *confus* parlant de jambon et de la police.
 unintelligible | inintelligible
@@ -36,14 +36,14 @@ The station announcement was *unintelligible~incomprehensible*, as usual. | L'an
 colloquial | familier (langage)
 "Yep" is *colloquial~informal*, so don't write it to the king. | « Ouais » est *familier*, alors ne l'écrivez pas au roi.
 the filler[the fillers] | le mot de remplissage
-"Um" is my favourite *filler*, um, I think. | « Euh » est mon *mot de remplissage* préféré, euh, je crois.
+"Um" is my favourite *filler~filler word*, um, I think. | « Euh » est mon *mot de remplissage* préféré, euh, je crois.
 stumble over | buter sur (un mot)
-He *stumbled over* the word "love" for ten minutes. | Il *buta sur* le mot « amour » pendant dix minutes.
+He *stumbled over~stumbled on* the word "love" for ten minutes. | Il *buta sur* le mot « amour » pendant dix minutes.
 lose the thread[lost the thread] | perdre le fil
-I *lost the thread* when she mentioned the llama. | J'ai *perdu le fil* quand elle a parlé du lama.
+I *lost the thread~lost track* when she mentioned the llama. | J'ai *perdu le fil* quand elle a parlé du lama.
 ## Mots d'ici et d'ailleurs | Words from here and elsewhere
 the loanword[the loanwords] | l'emprunt (linguistique)
-"Croissant" is a tasty *loanword* from French. | « Croissant » est un délicieux *emprunt* au français.
+"Croissant" is a tasty *loanword~loan word~=loan word~loan* from French. | « Croissant » est un délicieux *emprunt* au français.
 the false friend[the false friends] | le faux ami
 "Library" is a *false friend*: you can't buy books there. | « Library » est un *faux ami* : on ne peut pas y acheter de livres.
 the counterpart[the counterparts] | l'équivalent, l'homologue
@@ -55,7 +55,7 @@ There are fifty *regional* names for a bread roll. | Il y a cinquante noms *rég
 widespread | répandu
 Tea is a *widespread~common* cure for sadness here. | Le thé est ici un remède *répandu* contre la tristesse.
 archaic | archaïque
-He uses *archaic~outdated* words like "forsooth" at the supermarket. | Il emploie des mots *archaïques* comme « forsooth » au supermarché.
+He uses *archaic~outdated~antiquated* words like "forsooth" at the supermarket. | Il emploie des mots *archaïques* comme « forsooth » au supermarché.
 the etymology | l'étymologie
 The *etymology* of "muscle" is "little mouse". | L'*étymologie* de « muscle » est « petite souris ».
 the fortnight | la quinzaine (de jours), deux semaines
@@ -101,6 +101,6 @@ The word "cheap" has a negative *connotation*, unlike "bargain". | Le mot « che
 crystal clear | clair comme de l'eau de roche
 My instructions were *crystal clear*, and yet he painted the dog. | Mes consignes étaient *claires comme de l'eau de roche*, et pourtant il a peint le chien.
 spell out | expliquer clairement, détailler
-The sign *spells out~explains* the rules, but the ducks can't read. | Le panneau *détaille* les règles, mais les canards ne savent pas lire.
+The sign *spells out~explains~sets out~specifies* the rules, but the ducks can't read. | Le panneau *détaille* les règles, mais les canards ne savent pas lire.
 the phrasebook[the phrasebooks] | le guide de conversation
-My *phrasebook* only teaches "My horse is ill". | Mon *guide de conversation* n'apprend à dire que « Mon cheval est malade ».
+My *phrasebook~phrase book~=phrase book* only teaches "My horse is ill". | Mon *guide de conversation* n'apprend à dire que « Mon cheval est malade ».

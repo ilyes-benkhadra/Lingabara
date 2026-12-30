@@ -1,9 +1,9 @@
 
 ##
 das Mondlicht | le clair de lune
-Im *Mondlicht* sah der Kleiderständer aus wie ein Mann. | Au *clair de lune*, le portemanteau ressemblait à un homme.
+Im *Mondlicht~Mondschein* sah der Kleiderständer aus wie ein Mann. | Au *clair de lune*, le portemanteau ressemblait à un homme.
 knarren | grincer, craquer
-Die Treppe *knarrte*, obwohl niemand im Haus war. | L'escalier *craquait*, alors que personne n'était dans la maison.
+Die Treppe *knarrte~knarzte*, obwohl niemand im Haus war. | L'escalier *craquait*, alors que personne n'était dans la maison.
 der Dachboden[die Dachböden] | le grenier
 Vom *Dachboden~Speicher* kam jede Nacht leise Klaviermusik. | Chaque nuit, une douce musique de piano venait du *grenier*.
 die Gänsehaut | la chair de poule
@@ -128,7 +128,7 @@ Unter der *Maske* steckte ausgerechnet der Bürgermeister. | Sous le *masque* se
 die Wendung[die Wendungen] | le retournement, la tournure
 Mit dieser *Wendung* hatte nicht einmal der Autor gerechnet. | Même l'auteur ne s'attendait pas à ce *retournement*.
 stutzig | méfiant, intrigué
-Dass der Blinde den Fernseher einschaltete, machte mich *stutzig~misstrauisch*. | Que l'aveugle allume la télévision, cela m'a rendu *méfiant*.
+Dass der Blinde den Fernseher einschaltete, machte mich *stutzig~misstrauisch~skeptisch*. | Que l'aveugle allume la télévision, cela m'a rendu *méfiant*.
 verkleidet | déguisé
 Der Detektiv war als Weihnachtsmann *verkleidet*, und zwar im Juli. | Le détective était *déguisé* en père Noël, et ce en juillet.
 der Verräter[die Verräter] | le traître
@@ -159,13 +159,13 @@ Q Auf einmal ___ nichts mehr. [wir, sehen, prétérit] = Tout à coup, nous ne v
 Q Plötzlich ___ die Tür von selbst. [sich öffnen, prétérit] = Soudain, la porte s'ouvrit toute seule. > öffnete sich / sich öffnete / geöffnet sich
 ##
 das Happy End[die Happy Ends] | la fin heureuse
-Der Film hat ein *Happy End*, aber nur für den Hund. | Le film a une *fin heureuse*, mais seulement pour le chien.
+Der Film hat ein *Happy End~Happyend~=Happyend*, aber nur für den Hund. | Le film a une *fin heureuse*, mais seulement pour le chien.
 auflösen[löst auf, löste auf, hat aufgelöst] | dénouer, résoudre
 Auf der letzten Seite wird das Rätsel *aufgelöst~gelöst*, leider fehlt sie. | À la dernière page, l'énigme est *résolue*, malheureusement la page manque.
 der Mörder[die Mörder] | le meurtrier
 Wer der *Mörder* ist, verrät schon der Titel. | Le titre révèle déjà qui est le *meurtrier*.
 überleben | survivre
-Nur der Kaktus hat den Urlaub *überlebt*. | Seul le cactus a *survécu* aux vacances.
+Nur der Kaktus hat den Urlaub *überlebt~überstanden*. | Seul le cactus a *survécu* aux vacances.
 gestehen[gesteht, gestand, hat gestanden] | avouer
 Am Ende *gestand* der Butler, er war gar kein Butler. | À la fin, le majordome *avoua* : il n'était pas du tout majordome.
 das Motiv[die Motive] | le mobile, le motif

@@ -43,7 +43,7 @@ fahrlässig | par négligence
 Wer im Bett raucht, handelt *fahrlässig*. | Celui qui fume au lit agit *par négligence*.
 ## Les peines | Sentences
 die Geldstrafe[die Geldstrafen] | l'amende (pénale)
-Die *Geldstrafe* war höher als der Wert des Fahrrads. | L'*amende* était plus élevée que la valeur du vélo.
+Die *Geldstrafe~Geldbuße* war höher als der Wert des Fahrrads. | L'*amende* était plus élevée que la valeur du vélo.
 die Haft | la détention
 Nach zwei Jahren *Haft~Gefängnis* schmeckt sogar Mensaessen. | Après deux ans de *détention*, même la nourriture de la cantine est bonne.
 die Bewährung | le sursis
@@ -53,7 +53,7 @@ lebenslänglich | à perpétuité
 verurteilen | condamner
 Man *verurteilte* ihn zu hundert Stunden Müllsammeln. | On le *condamna* à ramasser des ordures pendant cent heures.
 mildernde Umstände[au pluriel] | les circonstances atténuantes
-Hunger gilt vor Gericht selten als *mildernde Umstände*. | Devant la justice, la faim compte rarement comme *circonstances atténuantes*.
+Hunger gilt vor Gericht selten als *mildernde Umstände~mildernder Umstand*. | Devant la justice, la faim compte rarement comme *circonstances atténuantes*.
 vorbestraft | qui a un casier judiciaire
 Ihr sanfter Yogalehrer ist *vorbestraft*, ausgerechnet wegen Lärms. | Son doux professeur de yoga *a un casier judiciaire*, et justement pour tapage.
 der Häftling[die Häftlinge] | le détenu
@@ -66,7 +66,7 @@ Das Bild auf dem Schild wirkt wirklich *abschreckend*. | L'image sur le panneau 
 der Verteidiger[die Verteidiger] | l'avocat de la défense
 Der *Verteidiger* weinte überzeugender als sein Mandant. | L'*avocat de la défense* pleurait de façon plus convaincante que son client.
 das Urteil[die Urteile] | le jugement, le verdict
-Nach dem *Urteil* atmete der ganze Saal auf. | Après le *verdict*, toute la salle respira.
+Nach dem *Urteil~Urteilsspruch* atmete der ganze Saal auf. | Après le *verdict*, toute la salle respira.
 in Berufung gehen | faire appel
 Gegen das Dessertverbot will meine Tochter *in Berufung gehen*. | Ma fille veut *faire appel* contre l'interdiction de dessert.
 der Mandant[die Mandanten] | le client (d'un avocat)
@@ -76,7 +76,7 @@ Als Schwiegermutter des Angeklagten ist sie wohl *befangen~parteiisch*. | En tan
 die Schweigepflicht | le secret professionnel
 Friseure haben keine *Schweigepflicht*, das weiß die ganze Stadt. | Les coiffeurs n'ont pas de *secret professionnel*, toute la ville le sait.
 der Paragraf[die Paragrafen] | l'article (de loi)
-Sie kennt jeden *Paragrafen~Paragraphen*, aber nicht die Namen ihrer Kinder. | Elle connaît chaque *article de loi*, mais pas les prénoms de ses enfants.
+Sie kennt jeden *Paragrafen~Paragraphen~=Paragraphen*, aber nicht die Namen ihrer Kinder. | Elle connaît chaque *article de loi*, mais pas les prénoms de ses enfants.
 die Kanzlei[die Kanzleien] | le cabinet (d'avocats)
 In der *Kanzlei* riecht es nach Leder und Angst. | Dans le *cabinet*, ça sent le cuir et la peur.
 das Kreuzverhör[die Kreuzverhöre] | le contre-interrogatoire

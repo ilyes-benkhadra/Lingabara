@@ -5,7 +5,7 @@ Un cane in sala *cattura l'attenzione~attira l'attenzione* di tutti. | Un chien 
 l'esordio | l'entrée en matière
 Il suo *esordio* era un lungo silenzio. | Son *entrée en matière* était un long silence.
 il contatto visivo | le contact visuel
-Mantiene il *contatto visivo~contatto con gli occhi* con la pianta. | Il garde le *contact visuel* avec la plante.
+Mantiene il *contatto visivo~contatto con gli occhi~contatto oculare* con la pianta. | Il garde le *contact visuel* avec la plante.
 carismatico | charismatique
 È un oratore *carismatico* con i calzini diversi. | C'est un orateur *charismatique* aux chaussettes dépareillées.
 incantare | envoûter, captiver
@@ -13,7 +13,7 @@ Ha *incantato* la platea con una storia di pesca. | Il a *envoûté* la salle av
 la gestualità | la gestuelle
 La sua *gestualità* rovescia bicchieri. | Sa *gestuelle* renverse des verres.
 risvegliare l'interesse | réveiller l'intérêt
-Per *risvegliare l'interesse* ha spento la luce. | Pour *réveiller l'intérêt*, il a éteint la lumière.
+Per *risvegliare l'interesse~ravvivare l'interesse* ha spento la luce. | Pour *réveiller l'intérêt*, il a éteint la lumière.
 pendere dalle labbra di | être suspendu aux lèvres de
 Tutti *pendevano dalle labbra del* cuoco. | Tout le monde *était suspendu aux lèvres du* cuisinier.
 il colpo d'occhio | le coup d'œil
@@ -57,7 +57,7 @@ O L'argomento tra i nonni ha fatto breccia.
 ostinarsi a | s'obstiner à
 *Si ostina a* parlare latino al cane. | Il *s'obstine à* parler latin au chien.
 spiazzare | désarçonner, déstabiliser
-La domanda della bambina lo ha *spiazzato*. | La question de la petite fille l'a *désarçonné*.
+La domanda della bambina lo ha *spiazzato~sconcertato*. | La question de la petite fille l'a *désarçonné*.
 la contromossa | la parade, la riposte
 La sua *contromossa* è un sorriso. | Sa *parade*, c'est un sourire.
 ### Prévoir l'objection : si potrebbe obiettare che
@@ -84,7 +84,7 @@ in altre parole | en d'autres termes
 se ho capito bene | si j'ai bien compris
 *Se ho capito bene*, vuoi vendere la nonna? | *Si j'ai bien compris*, tu veux vendre grand-mère ?
 il nocciolo della questione | le cœur du problème
-Il *nocciolo della questione* è il gelato. | Le *cœur du problème*, c'est la glace.
+Il *nocciolo della questione~nocciolo del problema* è il gelato. | Le *cœur du problème*, c'est la glace.
 l'ascolto attivo | l'écoute active
 Pratica l'*ascolto attivo* con la suocera. | Il pratique l'*écoute active* avec sa belle-mère.
 assentire | acquiescer, approuver
@@ -164,7 +164,7 @@ Q I due soci si ___ accordati ieri. [auxiliaire, présent] = Les deux associés 
 conquistare la fiducia di | gagner la confiance de
 Ha *conquistato la fiducia del~guadagnato la fiducia del* cane con un osso. | Il a *gagné la confiance du* chien avec un os.
 toccare le corde giuste | toucher la corde sensible
-Il discorso ha *toccato le corde giuste*. | Le discours a *touché la corde sensible*.
+Il discorso ha *toccato le corde giuste~toccato la corda giusta~toccato il tasto giusto*. | Le discours a *touché la corde sensible*.
 incisivo | incisif, percutant
 Una frase *incisiva~efficace* vale dieci diapositive. | Une phrase *percutante* vaut dix diapositives.
 l'appello finale | l'appel final
@@ -174,9 +174,9 @@ L'entusiasmo del nonno *trascina* tutti in pista. | L'enthousiasme du grand-pèr
 la standing ovation | l'ovation debout
 Ha avuto una *standing ovation* dal pubblico, cioè da mamma. | Il a eu une *ovation debout* du public, c'est-à-dire de maman.
 schiarirsi la voce | s'éclaircir la voix
-*Si schiarisce la voce* e comincia a cantare. | Il *s'éclaircit la voix* et commence à chanter.
+*Si schiarisce la voce~Si schiarisce la gola* e comincia a cantare. | Il *s'éclaircit la voix* et commence à chanter.
 contagiare | contaminer, gagner (par l'enthousiasme)
-La sua allegria ha *contagiato* la giuria. | Sa gaieté a *gagné* le jury.
+La sua allegria ha *contagiato~conquistato* la giuria. | Sa gaieté a *gagné* le jury.
 fare centro | taper dans le mille
 Con quell'esempio ha *fatto centro~colto nel segno*. | Avec cet exemple, il a *tapé dans le mille*.
 a fior di labbra | du bout des lèvres

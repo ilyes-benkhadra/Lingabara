@@ -26,7 +26,7 @@ El *forastero* saludó a todos, incluso a la estatua. | L'*étranger* a salué t
 la acogida | l'accueil
 La *acogida* fue fría, pero la sopa, no. | L'*accueil* a été froid, mais pas la soupe.
 adaptarse | s'adapter
-Tardó un año en *adaptarse~acostumbrarse* a cenar a las seis. | Elle a mis un an à s'*adapter* aux dîners à six heures.
+Tardó un año en *adaptarse~acostumbrarse~aclimatarse* a cenar a las seis. | Elle a mis un an à s'*adapter* aux dîners à six heures.
 el choque cultural | le choc culturel
 El *choque cultural* empezó en la panadería. | Le *choc culturel* a commencé à la boulangerie.
 chapurrear | baragouiner
@@ -36,14 +36,14 @@ La *diáspora* se reúne cada domingo en el parque. | La *diaspora* se réunit c
 hospitalario | hospitalier, accueillant
 Es un pueblo *hospitalario~acogedor*: te invitan antes de conocerte. | C'est un village *accueillant* : on t'invite avant de te connaître.
 desubicado | désorienté, pas à sa place
-Los primeros meses estuvo *desubicada~perdida~desorientada*. | Les premiers mois, elle était *désorientée*.
+Los primeros meses estuvo *desubicada~perdida~desorientada~descolocada~despistada*. | Les premiers mois, elle était *désorientée*.
 arropar | entourer, soutenir
 Los vecinos la *arroparon~apoyaron* desde el primer día. | Les voisins l'ont *entourée* dès le premier jour.
 tender la mano | tendre la main
 Le *tendieron la mano* y una olla de lentejas. | On lui a *tendu la main* et une marmite de lentilles.
 ## Entre deux langues | Between two languages
 políglota | polyglotte
-El loro es *políglota* y maleducado. | Le perroquet est *polyglotte* et mal élevé.
+El loro es *políglota~plurilingüe* y maleducado. | Le perroquet est *polyglotte* et mal élevé.
 la lengua de acogida | la langue du pays d'accueil
 Sueña en la *lengua de acogida*, cuenta en la otra. | Elle rêve dans la *langue du pays d'accueil*, elle compte dans l'autre.
 alternar | alterner
@@ -89,7 +89,7 @@ Me *siento en casa~siento como en casa* donde me regañan. | Je me *sens chez mo
 la pertenencia | l'appartenance
 La *pertenencia* no se demuestra con un sello. | L'*appartenance* ne se prouve pas avec un tampon.
 hallar su sitio | trouver sa place
-Tardó diez años en *hallar su sitio~encontrar su sitio*. | Il a mis dix ans à *trouver sa place*.
+Tardó diez años en *hallar su sitio~encontrar su sitio~hallar su lugar~encontrar su lugar*. | Il a mis dix ans à *trouver sa place*.
 la patria | la patrie
 Su *patria* es la cocina de su madre. | Sa *patrie*, c'est la cuisine de sa mère.
 el apego | l'attachement

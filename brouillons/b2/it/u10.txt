@@ -9,7 +9,7 @@ Hai quattordici giorni per il *recesso~ripensamento*. | Tu as quatorze jours pou
 il rinnovo automatico | le renouvellement automatique
 Il *rinnovo automatico~rinnovo tacito* mi ha regalato due anni di yoga. | Le *renouvellement automatique* m'a offert deux ans de yoga.
 recedere | se rétracter, se désengager
-Chi ha firmato in un negozio non può sempre *recedere*. | Celui qui a signé en magasin ne peut pas toujours *se rétracter*.
+Chi ha firmato in un negozio non può sempre *recedere~ritirarsi~ripensarci*. | Celui qui a signé en magasin ne peut pas toujours *se rétracter*.
 la postilla | la note en bas de contrat
 Una *postilla* minuscola cambia tutto. | Une *note* minuscule change tout.
 minuscolo | minuscule
@@ -84,7 +84,7 @@ La vernice del giocattolo è *nociva~tossica~dannosa*. | La peinture du jouet es
 il richiamo | le rappel (d'un produit)
 Il *richiamo~ritiro* riguarda diecimila tostapane. | Le *rappel* concerne dix mille grille-pain.
 soffocare | s'étouffer
-Un bambino può *soffocare* con un bottone. | Un enfant peut *s'étouffer* avec un bouton.
+Un bambino può *soffocare~strozzarsi~soffocarsi* con un bottone. | Un enfant peut *s'étouffer* avec un bouton.
 conforme a | conforme à
 Il casco non è *conforme alle* norme. | Le casque n'est pas *conforme aux* normes.
 l'ustione | la brûlure
@@ -94,7 +94,7 @@ L'associazione *mette in guardia* i genitori. | L'association *met en garde* les
 il fabbricante | le fabricant
 Il *fabbricante~produttore* dice che il problema è l'acqua. | Le *fabricant* dit que le problème, c'est l'eau.
 la norma | la norme
-La nuova *norma* vieta i coltelli rosa per bambini. | La nouvelle *norme* interdit les couteaux roses pour enfants.
+La nuova *norma~normativa* vieta i coltelli rosa per bambini. | La nouvelle *norme* interdit les couteaux roses pour enfants.
 l'etichetta | l'étiquette
 L'*etichetta* dice «non mangiare»: era necessario. | L'*étiquette* dit « ne pas manger » : c'était nécessaire.
 maneggiare | manipuler
@@ -135,7 +135,7 @@ Ognuno *espone~presenta* i fatti con calma, più o meno. | Chacun *expose* les f
 infruttuoso | infructueux
 Il primo incontro è stato *infruttuoso~inutile~inconcludente*. | La première rencontre a été *infructueuse*.
 intentare causa a | intenter un procès à
-Voleva *intentare causa~fare causa* al pasticciere per una ciliegina. | Il voulait *intenter un procès* au pâtissier pour une cerise.
+Voleva *intentare causa~fare causa~intentare un processo~intentare un'azione legale* al pasticciere per una ciliegina. | Il voulait *intenter un procès* au pâtissier pour une cerise.
 la proposta conciliativa | la proposition de conciliation
 La *proposta conciliativa~proposta di conciliazione* sta in una pagina. | La *proposition de conciliation* tient en une page.
 ### Demander de l'aide : ricorrere a, rivolgersi a

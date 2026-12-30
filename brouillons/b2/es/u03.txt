@@ -41,11 +41,11 @@ Q Habiendo ___ las entradas, no podían echarse atrás. [comprar] = Ayant achet�
 Q No ___ dormido, el cámara temblaba. [haber] = N'ayant pas dormi, le cameraman tremblait. > habiendo / siendo / teniendo
 ##
 relatar | raconter, relater
-La anciana *relató~contó~narró* cómo cruzó la frontera a pie. | La vieille dame a *raconté* comment elle a franchi la frontière à pied.
+La anciana *relató~contó~narró~refirió* cómo cruzó la frontera a pie. | La vieille dame a *raconté* comment elle a franchi la frontière à pied.
 conmovedor | émouvant, bouleversant
 Su carta era tan *conmovedora~emotiva* que lloró hasta el cartero. | Sa lettre était si *émouvante* que même le facteur a pleuré.
 estremecedor | qui donne le frisson, terrible
-Los supervivientes dieron un testimonio *estremecedor~escalofriante*. | Les survivants ont livré un témoignage *qui donne le frisson*.
+Los supervivientes dieron un testimonio *estremecedor~escalofriante~espeluznante*. | Les survivants ont livré un témoignage *qui donne le frisson*.
 O Los supervivientes dieron un estremecedor testimonio.
 sobrevivir a | survivre à
 Mi bisabuelo *sobrevivió* a dos guerras y a siete hijos. | Mon arrière-grand-père a *survécu* à deux guerres et à sept enfants.
@@ -85,7 +85,7 @@ Q Sabía que no me ___. [creer, vosotros] = Je savais que vous ne me croiriez pa
 el plano | le plan (de caméra)
 En el primer *plano* se ve una mano que tiembla. | Au premier *plan*, on voit une main qui tremble.
 enfocar | faire la mise au point sur, cadrer
-La cámara *enfoca* la puerta, pero nadie entra. | La caméra *cadre* la porte, mais personne n'entre.
+La cámara *enfoca~encuadra* la puerta, pero nadie entra. | La caméra *cadre* la porte, mais personne n'entre.
 impactante | frappant, choquant
 Las imágenes del incendio son *impactantes~impresionantes*. | Les images de l'incendie sont *frappantes*.
 la secuencia | la séquence
@@ -165,7 +165,7 @@ Q Es la escuela en ___ que aprendí a leer. = C'est l'école où j'ai appris à 
 silenciar | passer sous silence, faire taire
 El informe se *silenció~ocultó* durante años. | Le rapport a été *passé sous silence* pendant des années.
 destapar | révéler (une affaire)
-Dos becarias *destaparon~revelaron~sacaron a la luz* el fraude. | Deux stagiaires ont *révélé* la fraude.
+Dos becarias *destaparon~revelaron~sacaron a la luz~desvelaron~descubrieron* el fraude. | Deux stagiaires ont *révélé* la fraude.
 encubrir | couvrir (un coupable), dissimuler
 Todo el pueblo *encubrió~protegió~escondió* al culpable. | Tout le village a *couvert* le coupable.
 incómodo | embarrassant, inconfortable

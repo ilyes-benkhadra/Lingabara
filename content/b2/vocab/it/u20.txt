@@ -7,17 +7,17 @@ Il nonno partì con una *valigia di cartone*. | Mon grand-père partit avec une 
 la miseria | la misère
 Fuggivano la *miseria~povertà*, non il sole. | Ils fuyaient la *misère*, pas le soleil.
 imbarcarsi | s'embarquer
-*Si imbarcò* a Genova con un formaggio e un fratello. | Il *s'embarqua* à Gênes avec un fromage et un frère.
+*Si imbarcò~S'imbarcò~=S'imbarcò* a Genova con un formaggio e un fratello. | Il *s'embarqua* à Gênes avec un fromage et un frère.
 la terra promessa | la terre promise
 L'America sembrava la *terra promessa*. | L'Amérique semblait la *terre promise*.
 la traversata | la traversée
 La *traversata* durò ventisei giorni. | La *traversée* dura vingt-six jours.
 la fuga di cervelli | la fuite des cerveaux
-La *fuga di cervelli* comincia all'università. | La *fuite des cerveaux* commence à l'université.
+La *fuga di cervelli~fuga dei cervelli* comincia all'università. | La *fuite des cerveaux* commence à l'université.
 l'addio | l'adieu
 L'*addio* alla stazione è durato tre treni. | Les *adieux* à la gare ont duré trois trains.
 lasciarsi alle spalle | laisser derrière soi
-Si è *lasciato alle spalle* una casa e due gatti. | Il a *laissé derrière lui* une maison et deux chats.
+Si è *lasciato alle spalle~lasciato dietro* una casa e due gatti. | Il a *laissé derrière lui* une maison et deux chats.
 l'ondata migratoria | la vague migratoire
 La prima grande *ondata migratoria* cominciò verso il 1880. | La première grande *vague migratoire* commença vers 1880.
 ## Arriver | Arriving
@@ -43,9 +43,9 @@ arrangiarsi | se débrouiller
 All'inizio *mi arrangiavo~me la cavavo* con i gesti. | Au début, je *me débrouillais* avec des gestes.
 ## Entre deux langues | Between two languages
 la lingua d'origine | la langue d'origine
-Litigano nella *lingua d'origine*. | Ils se disputent dans leur *langue d'origine*.
+Litigano nella *lingua d'origine~lingua di origine~=lingua di origine*. | Ils se disputent dans leur *langue d'origine*.
 mescolare le lingue | mélanger les langues
-I miei figli *mescolano le lingue* come la macedonia. | Mes enfants *mélangent les langues* comme une salade de fruits.
+I miei figli *mescolano le lingue~mischiano le lingue* come la macedonia. | Mes enfants *mélangent les langues* comme une salade de fruits.
 la seconda generazione | la deuxième génération
 La *seconda generazione* traduce per i nonni. | La *deuxième génération* traduit pour les grands-parents.
 l'interprete | l'interprète
@@ -55,11 +55,11 @@ Le canzoni *fanno da ponte* tra due rive. | Les chansons *servent de pont* entre
 l'identità | l'identité
 La mia *identità* ha due passaporti e un solo stomaco. | Mon *identité* a deux passeports et un seul estomac.
 a cavallo tra | à cheval entre
-Vive *a cavallo tra~a metà tra* due culture. | Il vit *à cheval entre* deux cultures.
+Vive *a cavallo tra~a metà tra~a cavallo fra~a metà fra* due culture. | Il vit *à cheval entre* deux cultures.
 padroneggiare | maîtriser
 *Padroneggia* cinque lingue, ma non il forno. | Il *maîtrise* cinq langues, mais pas le four.
 mantenere viva | garder vivant
-Vogliono *mantenere viva~conservare* la lingua dei nonni. | Ils veulent *garder vivante* la langue des grands-parents.
+Vogliono *mantenere viva~conservare~mantenere in vita* la lingua dei nonni. | Ils veulent *garder vivante* la langue des grands-parents.
 smarrire | égarer, perdre
 Tra due lingue *smarrisco~perdo* sempre un aggettivo. | Entre deux langues, j'*égare* toujours un adjectif.
 ## Papiers et frontières | Papers and borders
@@ -68,7 +68,7 @@ Il *richiedente asilo* aspetta una risposta da un anno. | Le *demandeur d'asile*
 le impronte digitali | les empreintes digitales
 Gli hanno preso le *impronte digitali* due volte. | On lui a pris ses *empreintes digitales* deux fois.
 varcare il confine | franchir la frontière
-*Varcarono il confine~Passarono il confine~Attraversarono il confine* di notte. | Ils *franchirent la frontière* de nuit.
+*Varcarono il confine~Passarono il confine~Attraversarono il confine~Varcarono la frontiera~Passarono la frontiera~Attraversarono la frontiera* di notte. | Ils *franchirent la frontière* de nuit.
 clandestino | clandestin
 Un passeggero *clandestino*: una gallina. | Un passager *clandestin* : une poule.
 respingere | refouler, repousser
@@ -87,9 +87,9 @@ Rischiano di *espellere* un'intera famiglia. | On risque d'*expulser* toute une 
 mettere radici | prendre racine, s'enraciner
 Ha *messo radici~messo le radici* tra due campi di riso. | Il a *pris racine* entre deux rizières.
 la terra d'origine | la terre natale
-Della *terra d'origine~terra natale* conserva un sacchetto di sabbia. | De sa *terre natale*, il garde un petit sac de sable.
+Della *terra d'origine~terra natale~terra di origine~=terra di origine~terra natia* conserva un sacchetto di sabbia. | De sa *terre natale*, il garde un petit sac de sable.
 il senso di appartenenza | le sentiment d'appartenance
-Il *senso di appartenenza* nasce spesso a tavola. | Le *sentiment d'appartenance* naît souvent à table.
+Il *senso di appartenenza~senso d'appartenenza~=senso d'appartenenza* nasce spesso a tavola. | Le *sentiment d'appartenance* naît souvent à table.
 rimpatriare | rentrer au pays, rapatrier
 Voleva *rimpatriare~tornare in patria~ritornare in patria*, ma ha comprato un cane. | Il voulait *rentrer au pays*, mais il a acheté un chien.
 la patria | la patrie
@@ -99,7 +99,7 @@ Quando piove *ho nostalgia di casa*. | Quand il pleut, j'*ai le mal du pays*.
 l'esule | l'exilé
 L'*esule~esiliato* scrive ogni sera allo stesso albero. | L'*exilé* écrit chaque soir au même arbre.
 sentirsi estraneo | se sentir étranger
-A volte *mi sento estranea* in tutti e due i paesi. | Parfois, je *me sens étrangère* dans les deux pays.
+A volte *mi sento estranea~mi sento straniera* in tutti e due i paesi. | Parfois, je *me sens étrangère* dans les deux pays.
 il focolare | le foyer
 Ha portato con sé il *focolare*: una pentola. | Elle a emporté son *foyer* avec elle : une marmite.
 fare ritorno | retourner, revenir

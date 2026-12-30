@@ -113,7 +113,7 @@ E Das ist unhöflich, *ja sogar* verboten. = C'est impoli, voire interdit.
 Q Der Plan ist teuer. ___ hinaus ist er gefährlich. = Le plan est cher. De plus, il est dangereux. > Darüber / Davon / Damit
 Q Hinzu ___, dass der Bus nicht fährt. [kommen, présent] = À cela s'ajoute que le bus ne roule pas. > kommt / kommen / komme
 Q Es ist schwierig, ja ___ unmöglich. = C'est difficile, voire impossible. > sogar / selbst wenn / noch
-Q ___ ist das Angebot kostenlos. [« de plus »] = De plus, l'offre est gratuite. > Zudem~Außerdem~Darüber hinaus / Dagegen / Dennoch
+Q ___ ist das Angebot kostenlos. [« de plus »] = De plus, l'offre est gratuite. > Zudem~Außerdem~Darüber hinaus~Zusätzlich / Dagegen / Dennoch
 Q Hinzu kommt, dass die Leser müde ___. [sein, présent] = S'ajoute à cela que les lecteurs sont fatigués. > sind / sein / ist
 Q Er blieb, nicht ___ wegen des Essens. = Il est resté, notamment à cause du repas. > zuletzt / letztens / letzte
 Q Darüber hinaus ___ noch eine andere Frage. [es, geben, présent] = En outre, il y a encore une autre question. > gibt es / es gibt / es geben
@@ -167,7 +167,7 @@ Ein Witz über Tauben hat den Artikel *abgerundet*. | Une blague sur les pigeons
 der Paukenschlag[die Paukenschläge] | le coup d'éclat
 Der Artikel endet mit einem *Paukenschlag*: Der Autor kündigt. | L'article se termine par un *coup d'éclat* : l'auteur démissionne.
 nachwirken[wirkt nach, wirkte nach, hat nachgewirkt] | laisser une impression durable
-Gute Worte sollen lange *nachwirken*, Zwiebelsuppe lieber nicht. | Les belles paroles doivent *laisser une impression durable*, la soupe à l'oignon, plutôt pas.
+Gute Worte sollen lange *nachwirken~nachklingen~nachhallen*, Zwiebelsuppe lieber nicht. | Les belles paroles doivent *laisser une impression durable*, la soupe à l'oignon, plutôt pas.
 das Resümee[die Resümees] | le bilan, la conclusion
 Ihr *Resümee* nach zehn Jahren Diät: Es lebe der Käse! | Son *bilan* après dix ans de régime : vive le fromage !
 die Moral | la morale

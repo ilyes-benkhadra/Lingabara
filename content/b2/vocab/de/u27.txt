@@ -59,7 +59,7 @@ Der *wohlwollende* Blick des Prüfers galt leider seinem Sandwich. | Le regard *
 die Unklarheit[die Unklarheiten] | le point obscur, le flou
 Bei *Unklarheiten* fragen Sie den Hausmeister, er weiß alles. | En cas de *point obscur*, demandez au concierge, il sait tout.
 hineininterpretieren[interpretiert hinein, hat hineininterpretiert] | prêter (une intention) à, voir dans
-In ein «Hm» kann man viel *hineininterpretieren~hineinlesen*. | On peut *voir* beaucoup de choses dans un « hum ».
+In ein «Hm» kann man viel *hineininterpretieren~hineinlesen~hineindeuten*. | On peut *voir* beaucoup de choses dans un « hum ».
 das Gesagte | ce qui a été dit
 Er fasste das *Gesagte* so zusammen: «Also, nein.» | Il résuma ainsi *ce qui avait été dit* : « Bref, non. »
 ## Trouver un compromis | Finding a compromise
@@ -68,11 +68,11 @@ Beim Preis habe ich *Spielraum*, bei meiner Mittagspause nicht. | Sur le prix, j
 nachgiebig | conciliant, qui cède facilement
 Gegen Abend wird der strenge Vater *nachgiebiger*. | Vers le soir, le père sévère devient plus *conciliant*.
 einlenken[lenkt ein, lenkte ein, hat eingelenkt] | faire marche arrière, se montrer conciliant
-Nach drei Tagen ohne Kaffee musste der Chef *einlenken*. | Après trois jours sans café, le chef a dû *céder*.
+Nach drei Tagen ohne Kaffee musste der Chef *einlenken~einknicken*. | Après trois jours sans café, le chef a dû *céder*.
 die Schmerzgrenze[die Schmerzgrenzen] | la limite à ne pas dépasser
 Bei zwei Stunden Oper liegt meine *Schmerzgrenze*. | Ma *limite*, c'est deux heures d'opéra.
 abrücken von[rückt ab, rückte ab, ist abgerückt] | renoncer à (une position), s'écarter de
-Keiner will von seiner Position *abrücken*, auch nicht auf dem Sofa. | Personne ne veut *renoncer* à sa position, pas même sur le canapé.
+Keiner will von seiner Position *abrücken~abweichen~abgehen*, auch nicht auf dem Sofa. | Personne ne veut *renoncer* à sa position, pas même sur le canapé.
 kompromissbereit | prêt au compromis
 Die Zwillinge sind *kompromissbereit*, solange beide gewinnen. | Les jumeaux sont *prêts au compromis* tant que tous deux gagnent.
 das Tauziehen | le bras de fer, le tir à la corde
@@ -82,7 +82,7 @@ Nach dem Streit haben sich die Musiker wieder *zusammengerauft*. | Après la dis
 sich annähern[nähert sich an, näherte sich an, hat sich angenähert] | se rapprocher (de positions)
 Langsam haben sich die Zahlen und die Stühle *angenähert*. | Lentement, les chiffres et les chaises *se sont rapprochés*.
 in beiderseitigem Einvernehmen | d'un commun accord
-Sie trennten sich *in beiderseitigem Einvernehmen~im beiderseitigen Einvernehmen* und behielten beide den Kater. | Ils se séparèrent *d'un commun accord* et gardèrent tous deux le chat.
+Sie trennten sich *in beiderseitigem Einvernehmen~im beiderseitigen Einvernehmen~in gegenseitigem Einvernehmen~im gegenseitigen Einvernehmen~in gegenseitigem Einverständnis~im gegenseitigen Einverständnis~in beiderseitigem Einverständnis~im beiderseitigen Einverständnis* und behielten beide den Kater. | Ils se séparèrent *d'un commun accord* et gardèrent tous deux le chat.
 ## Emporter l'adhésion | Winning people over
 die Überzeugungskraft | la force de persuasion
 Ihre *Überzeugungskraft* reicht sogar für Katzen und Beamte. | Sa *force de persuasion* marche même sur les chats et les fonctionnaires.

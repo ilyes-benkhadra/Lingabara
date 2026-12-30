@@ -50,7 +50,7 @@ Voller *Sehnsucht* blickt der Hund auf mein Schnitzel. | Plein d'un *ardent dés
 der Vers[die Verse] | le vers
 In jedem *Vers* kommt der Mond vor, manchmal zweimal. | Dans chaque *vers*, il y a la lune, parfois deux fois.
 bildhaft | imagé
-Ihre Sprache ist so *bildhaft~anschaulich~bildlich*, dass man das Meer riecht. | Sa langue est si *imagée* qu'on sent la mer.
+Ihre Sprache ist so *bildhaft~anschaulich~bildlich~bilderreich*, dass man das Meer riecht. | Sa langue est si *imagée* qu'on sent la mer.
 die Wehmut | la mélancolie, la nostalgie douce
 Mit *Wehmut* denkt er an seine erste Gitarre und seine Haare. | Il pense avec *mélancolie* à sa première guitare et à ses cheveux.
 das Morgengrauen | l'aube
@@ -178,7 +178,7 @@ Der Rapper will die Lügen der Mächtigen *anprangern*. | Le rappeur veut *déno
 verstummen | se taire, devenir muet
 Als der Alte zu singen begann, *verstummte* der ganze Platz. | Quand le vieux se mit à chanter, toute la place *se tut*.
 der Aufstand[die Aufstände] | le soulèvement
-Ohne Nachtisch droht in der Kantine ein *Aufstand*. | Sans dessert, un *soulèvement* menace à la cantine.
+Ohne Nachtisch droht in der Kantine ein *Aufstand~Aufruhr*. | Sans dessert, un *soulèvement* menace à la cantine.
 kämpferisch | combatif
 Ihre Lieder sind *kämpferisch*, ihre Hausschuhe rosa. | Ses chansons sont *combatives*, ses pantoufles roses.
 ### Slogans : nie wieder, Schluss mit, her mit, weg mit

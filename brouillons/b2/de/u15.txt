@@ -79,11 +79,11 @@ Q Mithilfe ___ Bildern versteht man alles. = À l'aide d'images, on comprend tou
 Q Er lernt ___, dass er Fehler macht. [« par le fait »] = Il apprend en faisant des erreurs. > dadurch / dafür / davor
 Q Indem man anderen etwas ___, lernt man selbst. [erklären, présent] = En expliquant quelque chose aux autres, on apprend soi-même. > erklärt / erklären / zu erklären
 Q Die Klasse forscht mithilfe ___ Internets. [das, génitif] = La classe fait des recherches à l'aide d'Internet. > des / dem / das
-Q ___ eines Tricks löste sie die Aufgabe. [« au moyen de »] = Elle résolut l'exercice au moyen d'une astuce. > Mittels~Mithilfe / Mitten / Mitsamt
+Q ___ eines Tricks löste sie die Aufgabe. [« au moyen de »] = Elle résolut l'exercice au moyen d'une astuce. > Mittels~Mithilfe~Mit Hilfe / Mitten / Mitsamt
 Q Man wird besser, indem ___ übt. [on] = On s'améliore en s'exerçant. > man / sich / Mann
 ##
 sitzen bleiben[bleibt sitzen, blieb sitzen, ist sitzen geblieben] | redoubler (une classe)
-Einstein ist übrigens nie *sitzen geblieben~sitzengeblieben*. | Au fait, Einstein n'a jamais *redoublé*.
+Einstein ist übrigens nie *sitzen geblieben~sitzengeblieben~=sitzengeblieben*. | Au fait, Einstein n'a jamais *redoublé*.
 der Schulabbrecher[die Schulabbrecher] | le décrocheur scolaire
 Der reichste Mann im Dorf ist ein *Schulabbrecher*. | L'homme le plus riche du village est un *décrocheur scolaire*.
 überfordert | dépassé, débordé
@@ -165,7 +165,7 @@ An der *Volkshochschule* lernt mein Opa jetzt Programmieren. | À l'*université
 das Zertifikat[die Zertifikate] | le certificat
 Für zehn Stunden Jodeln gibt es sogar ein *Zertifikat*. | Pour dix heures de yodel, on reçoit même un *certificat*.
 auffrischen[frischt auf, frischte auf, hat aufgefrischt] | rafraîchir (ses connaissances)
-Vor der Reise will er sein Italienisch *auffrischen*. | Avant le voyage, il veut *rafraîchir* son italien.
+Vor der Reise will er sein Italienisch *auffrischen~aufpolieren*. | Avant le voyage, il veut *rafraîchir* son italien.
 die Vorkenntnisse[au pluriel] | les connaissances préalables
 Der Tanzkurs verlangt keine *Vorkenntnisse*, nur zwei Füße. | Le cours de danse n'exige aucune *connaissance préalable*, seulement deux pieds.
 nachholen[holt nach, holte nach, hat nachgeholt] | rattraper, faire plus tard

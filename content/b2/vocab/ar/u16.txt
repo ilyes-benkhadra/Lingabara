@@ -3,7 +3,7 @@
 الْمَنْشَأ | l'origine, la source
 *مَنْشَأُ~أَصْلُ~مَصْدَرُ* الْخِلَافِ بَيْنَ الْقَرْيَتَيْنِ عَنْزَةٌ تُدْعَى سُعَادَ. | L'*origine* du différend entre les deux villages est une chèvre nommée Souad.
 السَّبَبُ الرَّئِيسِيّ[الْأَسْبَابُ الرَّئِيسِيَّة] | la cause principale
-*السَّبَبُ الرَّئِيسِيُّ~السَّبَبُ الْأَسَاسِيُّ~السَّبَبُ الْأَوَّلُ* لِتَأَخُّرِي هُوَ السَّرِيرُ وَلَيْسَ الْقِطَارَ. | La *cause principale* de mon retard, c'est le lit et non le train.
+*السَّبَبُ الرَّئِيسِيُّ~السَّبَبُ الْأَسَاسِيُّ~السَّبَبُ الْأَوَّلُ~السَّبَبُ الرَّئِيسُ* لِتَأَخُّرِي هُوَ السَّرِيرُ وَلَيْسَ الْقِطَارَ. | La *cause principale* de mon retard, c'est le lit et non le train.
 نَبَعَ مِنْ | provenir de, découler de
 *يَنْبُعُ~يَنْشَأُ~يَنْتُجُ* مُعْظَمُ مَشَاكِلِنَا مِنْ أَنَّ أَحَدًا لَا يَقْرَأُ التَّعْلِيمَاتِ. | La plupart de nos problèmes *proviennent* du fait que personne ne lit les instructions.
 مُتَشَابِكٌ | enchevêtré, imbriqué
@@ -11,11 +11,11 @@
 التَّعْقِيد[التَّعْقِيدَات] | la complexité, la complication
 لِشِدَّةِ *تَعْقِيدِ~صُعُوبَةِ* الْمَسْأَلَةِ اسْتَشَارَ الْوَزِيرُ مَنْ يَقْرَأُ الْفِنْجَانَ. | Vu la grande *complexité* de la question, le ministre a consulté une diseuse de bonne aventure.
 مُتَجَذِّرٌ | enraciné, bien ancré
-الْخَوْفُ مِنَ الْعَنَاكِبِ *مُتَجَذِّرٌ~مُتَأَصِّلٌ~رَاسِخٌ* فِي عَائِلَتِنَا وَخَاصَّةً فِي أَبِي. | La peur des araignées est bien *ancrée* dans notre famille, surtout chez mon père.
+الْخَوْفُ مِنَ الْعَنَاكِبِ *مُتَجَذِّرٌ~مُتَأَصِّلٌ~رَاسِخٌ~مُتَرَسِّخٌ* فِي عَائِلَتِنَا وَخَاصَّةً فِي أَبِي. | La peur des araignées est bien *ancrée* dans notre famille, surtout chez mon père.
 اِسْتَفْحَلَ | prendre de l'ampleur, s'aggraver
 *اِسْتَفْحَلَتِ~تَفَاقَمَتِ~اِشْتَدَّتِ* الْمُشْكِلَةُ وَصَارَ عِنْدَنَا فِئْرَانٌ أَكْثَرُ مِنَ الْمُوَظَّفِينَ. | Le problème *s'est aggravé*, et nous avons maintenant plus de souris que d'employés.
 اِزْدَادَ سُوءًا | empirer, s'aggraver
-أَرَادَ خَالِي أَنْ يُصَلِّحَ الْوَضْعَ بِالْعِلْكَةِ *فَازْدَادَ سُوءًا~فَأَصْبَحَ أَسْوَأَ~فَصَارَ أَسْوَأَ*. | Mon oncle a voulu réparer la situation avec du chewing-gum, et elle a *empiré*.
+أَرَادَ خَالِي أَنْ يُصَلِّحَ الْوَضْعَ بِالْعِلْكَةِ *فَازْدَادَ سُوءًا~فَأَصْبَحَ أَسْوَأَ~فَصَارَ أَسْوَأَ~فَتَفَاقَمَ~فَسَاءَ*. | Mon oncle a voulu réparer la situation avec du chewing-gum, et elle a *empiré*.
 الْحَلْقَةُ الْمُفْرَغَة | le cercle vicieux
 آكُلُ لِأَنَّنِي حَزِينٌ وَأَحْزَنُ لِأَنَّنِي آكُلُ إِنَّهَا *حَلْقَةٌ مُفْرَغَةٌ* لَذِيذَةٌ. | Je mange parce que je suis triste, et je suis triste parce que je mange : c'est un délicieux *cercle vicieux*.
 جَذْرِيٌّ | radical
@@ -43,17 +43,17 @@
 كَانَتِ *الْخَسَائِرُ~الْأَضْرَارُ* قَلِيلَةً وَهِيَ مِزْهَرِيَّتَانِ وَكَرَامَةُ أَبِي. | Les *pertes* ont été légères : deux vases et la dignité de mon père.
 ## La faute à qui ? | Whose fault is it?
 أَلْقَى اللَّوْمَ عَلَى | rejeter la faute sur
-اِحْتَرَقَ الْأُرْزُ فَغَضِبَ أَبِي *وَأَلْقَى اللَّوْمَ~وَأَلْقَى بِاللَّوْمِ~وَأَلْقَى الذَّنْبَ* عَلَى الْمِلْعَقَةِ. | Le riz a brûlé ; mon père s'est fâché et a *rejeté la faute* sur la cuillère.
+اِحْتَرَقَ الْأُرْزُ فَغَضِبَ أَبِي *وَأَلْقَى اللَّوْمَ~وَأَلْقَى بِاللَّوْمِ~وَأَلْقَى الذَّنْبَ~وَأَلْقَى الْمَسْؤُولِيَّةَ~وَأَلْقَى بِالْمَسْؤُولِيَّةِ* عَلَى الْمِلْعَقَةِ. | Le riz a brûlé ; mon père s'est fâché et a *rejeté la faute* sur la cuillère.
 كَبْشُ الْفِدَاء[أَكْبَاشُ الْفِدَاء] | le bouc émissaire
-يَبْحَثُ الْمُدِيرُ عَنْ *كَبْشِ فِدَاءٍ* وَلِذَلِكَ اخْتَبَأَ الْمُتَدَرِّبُ فِي الْخِزَانَةِ. | Le directeur cherche un *bouc émissaire* ; c'est pourquoi le stagiaire s'est caché dans l'armoire.
+يَبْحَثُ الْمُدِيرُ عَنْ *كَبْشِ فِدَاءٍ~كَبْشِ مَحْرَقَةٍ* وَلِذَلِكَ اخْتَبَأَ الْمُتَدَرِّبُ فِي الْخِزَانَةِ. | Le directeur cherche un *bouc émissaire* ; c'est pourquoi le stagiaire s'est caché dans l'armoire.
 تَحَمَّلَ الْمَسْؤُولِيَّة | assumer la responsabilité
 *تَحَمَّلَ الْمَسْؤُولِيَّةَ~حَمَلَ الْمَسْؤُولِيَّةَ* كَامِلَةً لِأَنَّ وَجْهَهُ كَانَ مُغَطًّى بِالشُّوكُولَاتَةِ. | Il a *assumé* l'entière *responsabilité*, car son visage était couvert de chocolat.
 التَّبْرِير[التَّبْرِيرَات] | la justification
 كَتَبَ التِّلْمِيذُ *تَبْرِيرًا~عُذْرًا* فِيهِ دِينَاصُورٌ وَحَافِلَةٌ وَجَدَّةٌ مَرِيضَةٌ. | L'élève a écrit une *justification* avec un dinosaure, un bus et une grand-mère malade.
 سُوءُ الْحَظّ | la malchance
-أَلَيْسَ مِنْ *سُوءِ الْحَظِّ~سُوءِ حَظِّي* أَنْ أَلْتَقِيَ بِطَبِيبِ أَسْنَانِي فِي مَحَلِّ الْحَلْوَى؟ | N'est-ce pas de la *malchance* que de rencontrer mon dentiste à la pâtisserie ?
+أَلَيْسَ مِنْ *سُوءِ الْحَظِّ~سُوءِ حَظِّي~سُوءِ الطَّالِعِ* أَنْ أَلْتَقِيَ بِطَبِيبِ أَسْنَانِي فِي مَحَلِّ الْحَلْوَى؟ | N'est-ce pas de la *malchance* que de rencontrer mon dentiste à la pâtisserie ?
 الْمُتَسَبِّب[الْمُتَسَبِّبُونَ] | le responsable (d'un dommage)
-عَثَرَتِ الشُّرْطَةُ عَلَى *الْمُتَسَبِّبِ~الْمَسْؤُولِ~الْجَانِي* فِي الْحَرِيقِ وَهُوَ يَشْوِي السَّمَكَ. | La police a trouvé le *responsable* de l'incendie en train de griller du poisson.
+عَثَرَتِ الشُّرْطَةُ عَلَى *الْمُتَسَبِّبِ* فِي الْحَرِيقِ وَهُوَ يَشْوِي السَّمَكَ. | La police a trouvé le *responsable* de l'incendie en train de griller du poisson.
 التَّقْصِير | le manquement, la négligence
 اِعْتَرَفَ الْحَارِسُ *بِالتَّقْصِيرِ~بِتَقْصِيرِهِ~بِالْإِهْمَالِ* فَقَدْ نَامَ فِي سَرِيرِ الْمَلِكِ. | Le gardien a reconnu son *manquement* : il avait dormi dans le lit du roi.
 الْجَانِي[الْجُنَاة] | le coupable, le responsable
@@ -85,7 +85,7 @@
 يَا لَهَا مِنْ *مُصَادَفَةٍ~صُدْفَةٍ* فَطَبِيبِي وَخَبَّازِي وَقَاضِيَّ إِخْوَةٌ. | Quelle *coïncidence* ! Mon médecin, mon boulanger et mon juge sont frères.
 ## Tirer des leçons | Learning lessons
 تَرَيَّثَ | prendre son temps, attendre avant d'agir
-*تَرَيَّثْ~تَمَهَّلْ~اِنْتَظِرْ* قَبْلَ أَنْ تُجِيبَ وَعُدَّ إِلَى الْعَشَرَةِ أَوْ إِلَى الْأَلْفِ. | *Prends ton temps* avant de répondre et compte jusqu'à dix, ou jusqu'à mille.
+*تَرَيَّثْ~تَمَهَّلْ~اِنْتَظِرْ~تَأَنَّ* قَبْلَ أَنْ تُجِيبَ وَعُدَّ إِلَى الْعَشَرَةِ أَوْ إِلَى الْأَلْفِ. | *Prends ton temps* avant de répondre et compte jusqu'à dix, ou jusqu'à mille.
 الْحِيطَة | la prudence, la précaution
 مِنْ بَابِ *الْحِيطَةِ~الِاحْتِيَاطِ~الْحَذَرِ* اشْتَرَتْ حَمَاتِي خِزَانَةً حَدِيدِيَّةً وَوَضَعَتْ فِيهَا الْمُرَبَّى. | Par *précaution*, ma belle-mère a acheté un coffre-fort et y a rangé la confiture.
 الْخُطَّةُ الْبَدِيلَة[الْخُطَطُ الْبَدِيلَة] | le plan B, la solution de rechange
@@ -99,8 +99,8 @@
 بَعْدَ فَوَاتِ الْأَوَان | trop tard, après coup
 فَهِمَ أَنَّ الْمَاءَ سَاخِنٌ *بَعْدَ فَوَاتِ الْأَوَانِ~مُتَأَخِّرًا* وَسَمِعَهُ الْحَيُّ كُلُّهُ. | Il a compris *trop tard* que l'eau était chaude, et tout le quartier l'a entendu.
 مِنَ الْآنَ فَصَاعِدًا | dorénavant, désormais
-*مِنَ الْآنَ فَصَاعِدًا~مُنْذُ الْآنَ~بَعْدَ الْيَوْمِ* سَأَقْرَأُ اسْمَ الْمُرْسَلِ إِلَيْهِ قَبْلَ أَنْ أَضْغَطَ. | *Dorénavant*, je lirai le nom du destinataire avant d'appuyer.
+*مِنَ الْآنَ فَصَاعِدًا~مُنْذُ الْآنَ~بَعْدَ الْيَوْمِ~مِنَ الْيَوْمِ فَصَاعِدًا~مِنَ الْآنِ وَصَاعِدًا* سَأَقْرَأُ اسْمَ الْمُرْسَلِ إِلَيْهِ قَبْلَ أَنْ أَضْغَطَ. | *Dorénavant*, je lirai le nom du destinataire avant d'appuyer.
 الْبَصِيرَة | la clairvoyance, le discernement
 لَوْ كَانَتْ عِنْدَهُ *بَصِيرَةٌ~حِكْمَةٌ* لَمَا رَكِبَ الْجَمَلَ بَعْدَ الْغَدَاءِ. | S'il avait eu du *discernement*, il ne serait pas monté sur le chameau après le déjeuner.
 اِتَّعَظَ | tirer la leçon, en prendre de la graine
-وَقَعَ فِي الْحُفْرَةِ نَفْسِهَا مَرَّتَيْنِ وَلَمْ *يَتَّعِظْ~يَعْتَبِرْ* فَسَمَّيْنَاهَا بِاسْمِهِ. | Il est tombé deux fois dans le même trou sans *en tirer la leçon*, alors nous lui avons donné son nom.
+وَقَعَ فِي الْحُفْرَةِ نَفْسِهَا مَرَّتَيْنِ وَلَمْ *يَتَّعِظْ~يَعْتَبِرْ~يَتَعَلَّمْ* فَسَمَّيْنَاهَا بِاسْمِهِ. | Il est tombé deux fois dans le même trou sans *en tirer la leçon*, alors nous lui avons donné son nom.

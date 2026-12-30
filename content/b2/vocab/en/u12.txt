@@ -19,7 +19,7 @@ The judge *adjourned* the trial to feed her cat. | La juge a *ajourné* le proc�
 the prosecution | l'accusation, le ministère public
 The *prosecution* showed the jury a half-eaten pie. | L'*accusation* montra au jury une tourte à moitié mangée.
 the courtroom[the courtrooms] | la salle d'audience
-A pigeon flew into the *courtroom* and sat next to the lawyer. | Un pigeon entra dans la *salle d'audience* et se posa à côté de l'avocat.
+A pigeon flew into the *courtroom~court~court room~=court room* and sat next to the lawyer. | Un pigeon entra dans la *salle d'audience* et se posa à côté de l'avocat.
 ## Crimes et délits | Crimes and offences
 the theft[the thefts] | le vol
 He reported the *theft* of his false teeth. | Il a signalé le *vol* de son dentier.
@@ -36,7 +36,7 @@ He was arrested for *fraud* after selling the Eiffel Tower. | Il a été arrêt�
 the shoplifter[the shoplifters] | le voleur à l'étalage
 The *shoplifter* walked out with a turkey under his hat. | Le *voleur à l'étalage* est sorti avec une dinde sous son chapeau.
 the offence[the offences] | l'infraction, le délit
-Wearing socks with sandals is not yet an *offence~offense*. | Porter des chaussettes avec des sandales n'est pas encore un *délit*.
+Wearing socks with sandals is not yet an *offence~offense~=offense*. | Porter des chaussettes avec des sandales n'est pas encore un *délit*.
 the ransom | la rançon
 They demanded a *ransom* of two million biscuits. | Ils exigèrent une *rançon* de deux millions de biscuits.
 the criminal record[the criminal records] | le casier judiciaire
@@ -57,7 +57,7 @@ The judge was *lenient*, because it was her birthday. | La juge fut *clémente*,
 the deterrent[the deterrents] | le moyen de dissuasion
 My aunt's singing is an excellent *deterrent* against burglars. | Le chant de ma tante est un excellent *moyen de dissuasion* contre les cambrioleurs.
 the rehabilitation | la réinsertion
-The prison's *rehabilitation* programme includes a yoga class with goats. | Le programme de *réinsertion* de la prison comprend un cours de yoga avec des chèvres.
+The prison's *rehabilitation~reintegration* programme includes a yoga class with goats. | Le programme de *réinsertion* de la prison comprend un cours de yoga avec des chèvres.
 the parole | la liberté conditionnelle
 He got *parole* for good behaviour and great pancakes. | Il a obtenu la *liberté conditionnelle* pour bonne conduite et crêpes délicieuses.
 the curfew[the curfews] | le couvre-feu
@@ -93,13 +93,13 @@ They should *outlaw~ban~prohibit* meetings after lunch. | On devrait *interdire*
 enforce | faire respecter, appliquer (une loi)
 Nobody dares to *enforce* the rule about Grandma's drums. | Personne n'ose *faire respecter* la règle sur la batterie de mamie.
 repeal | abroger
-They finally *repealed~abolished* the tax on beards. | On a enfin *abrogé* l'impôt sur les barbes.
+They finally *repealed~abolished~rescinded~revoked* the tax on beards. | On a enfin *abrogé* l'impôt sur les barbes.
 comply with | se conformer à, respecter
-Your hat doesn't *comply with* the regulations. | Votre chapeau n'est pas *conforme au* règlement.
+Your hat doesn't *comply with~conform to~conform with* the regulations. | Votre chapeau n'est pas *conforme au* règlement.
 the legislation | la législation
 The new *legislation* protects bees and shy people. | La nouvelle *législation* protège les abeilles et les timides.
 exempt (from) | exempté, dispensé
-Babies are *exempt* from tax, but not from baths. | Les bébés sont *exemptés* d'impôt, mais pas de bain.
+Babies are *exempt~exempted* from tax, but not from baths. | Les bébés sont *exemptés* d'impôt, mais pas de bain.
 crack down on | sévir contre
 The police are *cracking down on~clamping down on* illegal lemonade stands. | La police *sévit contre* les stands de limonade illégaux.
 the member of parliament[the members of parliament] | le député

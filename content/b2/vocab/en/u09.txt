@@ -1,7 +1,7 @@
 # Parler de science et de découvertes | Talk about science and discoveries
 ## Les mystères du cerveau | The mysteries of the brain
 the neuron[the neurons] | le neurone
-I lost several *neurons* during that meeting. | J'ai perdu plusieurs *neurones* pendant cette réunion.
+I lost several *neurons~neurones~=neurones* during that meeting. | J'ai perdu plusieurs *neurones* pendant cette réunion.
 cognitive | cognitif
 Finding my glasses is a daily *cognitive* test. | Retrouver mes lunettes est un test *cognitif* quotidien.
 stimulate | stimuler
@@ -51,7 +51,7 @@ The *inventor* of this chair clearly never sat down. | L'*inventeur* de cette ch
 ingenious | ingénieux
 It's an *ingenious* system of ropes, buckets and cousins. | C'est un système *ingénieux* de cordes, de seaux et de cousins.
 groundbreaking | révolutionnaire, novateur
-Their *groundbreaking~revolutionary~innovative* spoon doubles as a hat. | Leur cuillère *révolutionnaire* sert aussi de chapeau.
+Their *groundbreaking~revolutionary~innovative~ground-breaking~=ground-breaking* spoon doubles as a hat. | Leur cuillère *révolutionnaire* sert aussi de chapeau.
 the pioneer[the pioneers] | le pionnier
 She was a *pioneer* of underwater knitting. | Elle fut une *pionnière* du tricot sous l'eau.
 come up with[came up with, come up with] | trouver, imaginer (une idée)
@@ -80,7 +80,7 @@ The geese *migrate* south, and my aunt follows them. | Les oies *migrent* vers l
 the claw[the claws] | la griffe
 The kitten sharpened its *claws* on the violin. | Le chaton a aiguisé ses *griffes* sur le violon.
 the beak[the beaks] | le bec
-The parrot opened the biscuit tin with its *beak*. | Le perroquet a ouvert la boîte à biscuits avec son *bec*.
+The parrot opened the biscuit tin with its *beak~bill*. | Le perroquet a ouvert la boîte à biscuits avec son *bec*.
 venomous | venimeux
 The snake isn't *venomous~poisonous*, only rude. | Le serpent n'est pas *venimeux*, seulement mal élevé.
 ## Questions d'éthique | Ethical questions
@@ -89,11 +89,11 @@ The *ethics* of eating the last slice are complicated. | L'*éthique* de la dern
 the dilemma[the dilemmas] | le dilemme
 I face a serious *dilemma*: tart or ice cream? | Je suis devant un grave *dilemme* : tarte ou glace ?
 animal testing | les tests sur les animaux
-This lipstick was made without *animal testing*, only aunt testing. | Ce rouge à lèvres a été fait sans *tests sur les animaux*, seulement sur des tantes.
+This lipstick was made without *animal testing~animal tests~animal experiments~animal experimentation*, only aunt testing. | Ce rouge à lèvres a été fait sans *tests sur les animaux*, seulement sur des tantes.
 the cloning | le clonage
 Thanks to *cloning*, there are now two of my boss. | Grâce au *clonage*, il y a maintenant deux exemplaires de mon chef.
 the gene[the genes] | le gène
-She blames her *genes* for her love of cheese. | Elle attribue à ses *gènes* son amour du fromage.
+She blames her *genes~genetics* for her love of cheese. | Elle attribue à ses *gènes* son amour du fromage.
 tamper with | trafiquer, manipuler
 Someone has *tampered with~interfered with* the results. | Quelqu'un a *trafiqué* les résultats.
 the consent | le consentement

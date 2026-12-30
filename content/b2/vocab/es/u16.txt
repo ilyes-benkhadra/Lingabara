@@ -1,7 +1,7 @@
 # Exprimer la cause et la conséquence | Express cause and effect
 ## À l'origine du problème | At the root of the problem
 dar origen a | donner naissance à
-Una tostada *dio origen al* incendio. | Une tranche de pain grillé a *été à l'origine de* l'incendie.
+Una tostada *dio origen al~dio lugar al* incendio. | Une tranche de pain grillé a *été à l'origine de* l'incendie.
 propiciar | favoriser (un événement)
 El silencio *propició~favoreció* los rumores. | Le silence a *favorisé* les rumeurs.
 el factor | le facteur
@@ -11,7 +11,7 @@ Una broma *desencadenó~provocó~desató* la huelga. | Une plaisanterie a *décl
 latente | latent
 Había un conflicto *latente* desde la Navidad de 1998. | Il y avait un conflit *latent* depuis Noël 1998.
 el detonante | l'élément déclencheur
-El *detonante* fue la última croqueta. | L'*élément déclencheur* a été la dernière croquette.
+El *detonante~desencadenante* fue la última croqueta. | L'*élément déclencheur* a été la dernière croquette.
 achacar | imputer, attribuer
 *Achacan~Atribuyen* el retraso al mal tiempo. | Ils *imputent* le retard au mauvais temps.
 subyacente | sous-jacent
@@ -43,15 +43,15 @@ irreversible | irréversible
 Los daños son *irreversibles*, según el informe. | Les dégâts sont *irréversibles*, d'après le rapport.
 ## La faute à qui ? | Whose fault is it?
 cargar con la culpa | porter le chapeau, endosser la faute
-El becario *cargó con la culpa*. | Le stagiaire a *porté le chapeau*.
+El becario *cargó con la culpa~cargó con el muerto~cargó con las culpas*. | Le stagiaire a *porté le chapeau*.
 el chivo expiatorio | le bouc émissaire
-El becario fue el *chivo expiatorio* perfecto. | Le stagiaire a été le *bouc émissaire* parfait.
+El becario fue el *chivo expiatorio~cabeza de turco* perfecto. | Le stagiaire a été le *bouc émissaire* parfait.
 imprudente | imprudent
 Fue *imprudente~temerario~insensato* salir con esa tormenta. | C'était *imprudent* de sortir par cette tempête.
 lavarse las manos | s'en laver les mains
 El alcalde se *lava las manos* desde hace años. | Le maire s'en *lave les mains* depuis des années.
 tener la culpa | être responsable, être fautif
-Nadie *tiene la culpa* de que llueva. | Personne n'est *responsable* de la pluie.
+Nadie *tiene la culpa~tiene culpa* de que llueva. | Personne n'est *responsable* de la pluie.
 el descuido | l'étourderie, l'inattention
 Un *descuido~despiste* costó tres millones. | Une *inattention* a coûté trois millions.
 recaer en | retomber sur, incomber à
@@ -66,13 +66,13 @@ Mintió *a sabiendas~con conocimiento de causa*. | Il a menti *sciemment*.
 insospechado | insoupçonné
 La reforma tuvo un efecto *insospechado~imprevisto~inesperado*: más gatos. | La réforme a eu un effet *insoupçonné* : plus de chats.
 el efecto secundario | l'effet secondaire
-El *efecto secundario* del teletrabajo son las zapatillas. | L'*effet secondaire* du télétravail, ce sont les pantoufles.
+El *efecto secundario~efecto colateral* del teletrabajo son las zapatillas. | L'*effet secondaire* du télétravail, ce sont les pantoufles.
 contraproducente | contre-productif
 Prohibirlo sería *contraproducente*. | L'interdire serait *contre-productif*.
 salir el tiro por la culata | se retourner contre soi
 Quiso asustarlos y le *salió el tiro por la culata*. | Il a voulu leur faire peur et ça s'est *retourné contre lui*.
 la carambola | le coup de chance, le ricochet
-Ganaron las elecciones por *carambola*. | Ils ont gagné les élections par un *coup de chance*.
+Ganaron las elecciones por *carambola~casualidad~chiripa*. | Ils ont gagné les élections par un *coup de chance*.
 a la larga | à la longue, à long terme
 *A la larga~A largo plazo*, lo barato sale caro. | *À la longue*, le bon marché revient cher.
 la magnitud | l'ampleur
@@ -103,4 +103,4 @@ pecar de | être trop, pécher par excès de
 la autocrítica | l'autocritique
 Su *autocrítica* duró tres segundos. | Son *autocritique* a duré trois secondes.
 extraer una lección | tirer un enseignement
-De todo *extrae una lección~saca una lección*, hasta del fútbol. | Il *tire un enseignement* de tout, même du football.
+De todo *extrae una lección~saca una lección~extrae una enseñanza~extrae enseñanzas*, hasta del fútbol. | Il *tire un enseignement* de tout, même du football.

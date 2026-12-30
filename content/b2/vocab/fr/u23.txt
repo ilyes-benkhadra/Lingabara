@@ -59,7 +59,7 @@ Son *hospitalisation* a été plus courte que nos adieux. | His *hospital stay* 
 le désert médical[les déserts médicaux] | the area with too few doctors
 Dans ce *désert médical*, on consulte le vétérinaire. | In this *area with too few doctors*, people see the vet.
 surchargé | overloaded
-Les infirmiers sont *surchargés~débordés* de travail et de chocolats. | The nurses are *overloaded* with work and chocolates.
+Les infirmiers sont *surchargés~débordés~submergés* de travail et de chocolats. | The nurses are *overloaded* with work and chocolates.
 l'épuisement (masculin) | exhaustion
 Son *épuisement* était tel qu'elle a dit « maman » au directeur. | Her *exhaustion* was such that she called the manager "mum".
 ## La santé mentale | Mental health
@@ -80,7 +80,7 @@ Avant les examens, il a les nerfs *à fleur de peau*. | Before exams, his nerves
 vulnérable | vulnerable
 On se sent *vulnérable~fragile* en pyjama à l'hôpital. | You feel *vulnerable* in pyjamas in hospital.
 ressasser | to keep going over, to dwell on
-Arrête de *ressasser~ruminer* cette phrase dite en deux mille douze. | Stop *going over* that sentence from twenty twelve.
+Arrête de *ressasser~ruminer~remâcher* cette phrase dite en deux mille douze. | Stop *going over* that sentence from twenty twelve.
 le bien-être | well-being
 Le *bien-être* passe par une bonne couette et des amis. | *Well-being* comes from a good duvet and friends.
 ## Bien vieillir | Ageing well

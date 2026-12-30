@@ -874,7 +874,7 @@ E *Me limité a* leerles el artículo de la ley. = Je me suis contenté de leur 
 Q Tuvimos que acudir ___ un experto. = Nous avons dû faire appel à un expert. > a / de / en
 Q El vendedor se ___ a cambiarme el abrigo. [negar, présent] = Le vendeur refuse de m'échanger le manteau. > niega / nega / niegue
 Q No renuncies ___ tu dinero. = Ne renonce pas à ton argent. > a / de / con
-Q Han ___ mi propuesta. [refuser] = Ils ont refusé ma proposition. > rechazado / negado / renunciado
+Q Han ___ mi propuesta. [refuser] = Ils ont refusé ma proposition. > rechazado~rehusado / negado / renunciado
 Q Se limitaron a ___ perdón. [pedir] = Ils se sont contentés de demander pardon. > pedir / pidiendo / pidieron
 Q Yo me ___ a pagar dos veces. [negar, présent] = Je refuse de payer deux fois. > niego / nego / negó
 Q Antes de recurrir ___ juez, hablad. [préposition + article] = Avant d'aller devant le juge, parlez-vous. > al / el / del
@@ -1094,7 +1094,7 @@ Q Compró un ___ para no mancharse. [neuf, jamais porté] = Il a acheté un mant
 Q Goya fue un ___. [remarquable] = Goya fut un grand peintre. > gran pintor / pintor grande / grande pintor
 Q Es la ___ que se conserva de él. [la seule] = C'est la seule œuvre de lui qu'on conserve. > única obra / obra única / obra sola
 Q En la pared hay un ___. [abstrait] = Au mur, il y a un tableau abstrait. > cuadro abstracto / abstracto cuadro / cuadro abstracta
-Q Mi abuelo es un ___, tiene noventa y dos años. [âgé] = Mon grand-père est un homme âgé, il a quatre-vingt-douze ans. > hombre viejo~hombre mayor / mayor hombre / hombres viejos
+Q Mi abuelo es un ___, tiene noventa y dos años. [âgé] = Mon grand-père est un homme âgé, il a quatre-vingt-douze ans. > hombre viejo~hombre mayor~hombre anciano / mayor hombre / hombres viejos
 Q Este año expone en una ___. [une autre] = Cette année, elle expose dans une nouvelle galerie. > nueva galería / galería nuevo / nueva galerías
 Q Necesitamos una pared ___ para ese mural. [grand, taille] = Il nous faut un grand mur pour cette fresque. > grande / gran / grandes
 ## -oso, -izo, -udo, -ado : fabriquer un adjectif
@@ -1702,7 +1702,7 @@ E *Me veo obligado a* acudir a la justicia. = Je me vois obligé de saisir la ju
 E *No tuvo más remedio que* aceptar. = Elle n'a pas eu d'autre choix que d'accepter.
 E La empresa *se reserva el derecho de* admisión. = L'entreprise se réserve le droit d'admission.
 Q Nos vemos ___ a cancelar el contrato. [obligar, nous, masculin] = Nous nous voyons obligés de résilier le contrat. > obligados / obligado / obligando
-Q No tengo más ___ que denunciarlos. = Je n'ai pas d'autre choix que de porter plainte contre eux. > remedio~opción / remedios / medio
+Q No tengo más ___ que denunciarlos. = Je n'ai pas d'autre choix que de porter plainte contre eux. > remedio~opción~recurso / remedios / medio
 Q La señora se vio obligada ___ esperar fuera. = La dame s'est vue obligée d'attendre dehors. > a / de / que
 Q No tuvieron más remedio ___ pagar. = Ils n'ont pas eu d'autre choix que de payer. > que / de / a
 Q No nos ___ otra que esperar. [quedar, présent] = Nous n'avons plus qu'à attendre. > queda / quedan / quedamos
@@ -1833,7 +1833,7 @@ Q Estoy ___ pez en el agua. = Je suis comme un poisson dans l'eau. > como / que 
 Q No seas ___, sube al tren fantasma. [lâche] = Ne sois pas une poule mouillée, monte dans le train fantôme. > gallina / gallo / pollo
 Q ___ memoria de elefante. [avoir, elle, présent] = Elle a une mémoire d'éléphant. > Tiene / Es / Está
 Q El metro ___ lleno como una lata de sardinas. [ser ou estar, imparfait] = Le métro était plein comme une boîte de sardines. > estaba / era / había
-Q Es más ___ que un burro. [« têtu »] = Il est plus têtu qu'un âne. > terco / terca / tercos
+Q Es más ___ que un burro. [« têtu »] = Il est plus têtu qu'un âne. > terco~tozudo~testarudo / terca / tercos
 Q Cuando no come, ___ hecho una fiera. [ser ou estar, présent] = Quand il ne mange pas, il est d'une humeur de chien. > está / es / ha
 ## Arreglárselas, pasarlo bien : les verbes à pronom figé
 Certains verbes ont un pronom **la, las** ou **lo** qui ne remplace rien de précis : il fait partie de l'expression.

@@ -13,7 +13,7 @@ Die *Wahrsagerin* fragte mich, warum ich gekommen sei. | La *voyante* me demanda
 danebenliegen[liegt daneben, lag daneben, hat danebengelegen] | se tromper, être à côté de la plaque
 Mit seiner Prognose hat er völlig *danebengelegen*. | Avec son pronostic, il a été complètement *à côté de la plaque*.
 eintreffen[trifft ein, traf ein, ist eingetroffen] | se réaliser (prévision)
-Der Weltuntergang ist wieder nicht *eingetroffen*. | La fin du monde ne *s'est* encore pas *réalisée*.
+Der Weltuntergang ist wieder nicht *eingetroffen~eingetreten*. | La fin du monde ne *s'est* encore pas *réalisée*.
 vorausschauend | prévoyant
 Sehr *vorausschauend* kaufte sie die Badehose im Januar. | Très *prévoyante*, elle acheta le maillot de bain en janvier.
 das Bauchgefühl | l'intuition, le flair
@@ -26,7 +26,7 @@ Er steht am *Scheideweg*: Pizza oder Pasta? | Il est à la *croisée des chemins
 die Weichen stellen | poser les jalons, préparer la suite
 Beim Frühstück muss man *die Weichen stellen*, sagte der Vater zum Müsli. | Au petit-déjeuner, il faut *poser les jalons*, dit le père au muesli.
 das Gedankenspiel[die Gedankenspiele] | l'hypothèse, le jeu de l'esprit
-Ein *Gedankenspiel*: Was wäre, wenn Kühe fliegen könnten? | Un *jeu de l'esprit* : que se passerait-il si les vaches pouvaient voler ?
+Ein *Gedankenspiel~Gedankenexperiment*: Was wäre, wenn Kühe fliegen könnten? | Un *jeu de l'esprit* : que se passerait-il si les vaches pouvaient voler ?
 ungeschehen machen | défaire, annuler (le passé)
 Diesen Haarschnitt kann man leider nicht *ungeschehen machen*. | Cette coupe de cheveux, on ne peut malheureusement pas l'*annuler*.
 nachtrauern[trauert nach, trauerte nach, hat nachgetrauert] | regretter (avec nostalgie)
@@ -87,7 +87,7 @@ Die *Spracherkennung* versteht meinen Hund besser als mich. | La *reconnaissance
 der Lebenstraum[die Lebensträume] | le rêve d'une vie
 Ihr *Lebenstraum* ist ein Haus am Meer mit Lift ins Wasser. | Le *rêve de sa vie* est une maison au bord de la mer avec un ascenseur pour l'eau.
 langfristig | à long terme
-*Langfristig* möchte er weniger planen, das steht im Plan. | *À long terme*, il aimerait moins planifier, c'est écrit dans le plan.
+*Langfristig~Längerfristig* möchte er weniger planen, das steht im Plan. | *À long terme*, il aimerait moins planifier, c'est écrit dans le plan.
 der Meilenstein[die Meilensteine] | l'étape décisive, le jalon
 Der erste gekochte Reis war ein *Meilenstein*. | Le premier riz cuit fut une *étape décisive*.
 anstreben[strebt an, strebte an, hat angestrebt] | viser, aspirer à

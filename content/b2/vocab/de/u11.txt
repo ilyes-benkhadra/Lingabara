@@ -22,7 +22,7 @@ verräterisch | qui trahit, révélateur
 Ihr «Grüß Gott» am Telefon war *verräterisch*. | Son « Grüß Gott » au téléphone l'a *trahie*.
 ## Quand on parle vite | When people speak fast
 der Redefluss | le flot de paroles
-Nur ein Niesen konnte ihren *Redefluss* stoppen. | Seul un éternuement pouvait arrêter son *flot de paroles*.
+Nur ein Niesen konnte ihren *Redefluss~Redeschwall* stoppen. | Seul un éternuement pouvait arrêter son *flot de paroles*.
 undeutlich | indistinct, peu clair
 Die Durchsage am Bahnhof ist absichtlich *undeutlich~unverständlich*. | L'annonce à la gare est exprès *peu claire*.
 sich verhaspeln | s'emmêler en parlant
@@ -30,7 +30,7 @@ Vor lauter Aufregung hat der Bräutigam sich *verhaspelt~verheddert*. | Sous le 
 umgangssprachlich | familier, de la langue parlée
 «Kriegen» ist *umgangssprachlich*, aber alle sagen es. | « Kriegen » est *familier*, mais tout le monde le dit.
 ohne Punkt und Komma | sans s'arrêter, comme un moulin
-Meine Friseurin redet *ohne Punkt und Komma*. | Ma coiffeuse parle *sans s'arrêter*.
+Meine Friseurin redet *ohne Punkt und Komma~ohne Pause~ohne Unterbrechung~ohne Unterlass~ohne aufzuhören*. | Ma coiffeuse parle *sans s'arrêter*.
 das Füllwort[die Füllwörter] | le mot de remplissage, le tic de langage
 Sein liebstes *Füllwort* ist «quasi», quasi in jedem Satz. | Son *tic de langage* préféré est « quasi », quasiment à chaque phrase.
 abgehackt | saccadé, haché
@@ -76,9 +76,9 @@ Ihre *Klamotten* passen alle in eine einzige Plastiktüte. | Ses *fringues* tien
 labern | jacasser, raconter n'importe quoi
 Die beiden *labern* schon seit drei Haltestellen. | Ces deux-là *jacassent* depuis déjà trois arrêts.
 bescheuert | débile, idiot (familier)
-Das ist die *bescheuertste* Idee des Jahres, ich mache mit. | C'est l'idée la plus *débile* de l'année, j'en suis.
+Das ist die *bescheuertste~blödeste~bekloppteste* Idee des Jahres, ich mache mit. | C'est l'idée la plus *débile* de l'année, j'en suis.
 ausrasten[rastet aus, rastete aus, ist ausgerastet] | péter les plombs
-Mein Vater ist wegen einer Socke *ausgerastet~durchgedreht*. | Mon père a *pété les plombs* à cause d'une chaussette.
+Mein Vater ist wegen einer Socke *ausgerastet~durchgedreht~ausgeflippt*. | Mon père a *pété les plombs* à cause d'une chaussette.
 kapieren | piger
 Den Witz hat er erst am nächsten Tag *kapiert~verstanden*. | Il n'a *pigé* la blague que le lendemain.
 das Kaff[die Kaffs] | le bled, le trou
@@ -103,4 +103,4 @@ In der *Gebärdensprache* kann man auch mit vollem Mund reden. | En *langue des 
 auf den Punkt bringen | résumer parfaitement
 Mit einem Wort hat er alles *auf den Punkt gebracht*: langweilig! | En un mot, il a tout *parfaitement résumé* : ennuyeux !
 stocken | s'interrompre, buter (en parlant)
-Mitten im Satz *stockte* er, das Wort war weg. | Au milieu de la phrase, il *s'interrompit*, le mot avait disparu.
+Mitten im Satz *stockte~stoppte* er, das Wort war weg. | Au milieu de la phrase, il *s'interrompit*, le mot avait disparu.

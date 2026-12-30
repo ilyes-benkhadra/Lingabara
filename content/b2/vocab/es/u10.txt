@@ -15,7 +15,7 @@ Aceptaste de forma *tácita~implícita* al respirar. | Tu as accepté de façon 
 la renovación automática | le renouvellement automatique
 La *renovación automática* también se renueva. | Le *renouvellement automatique* se renouvelle aussi.
 sin compromiso | sans engagement
-La oferta es *sin compromiso~sin obligación*, según ellos. | L'offre est *sans engagement*, d'après eux.
+La oferta es *sin compromiso~sin obligación~sin permanencia*, según ellos. | L'offre est *sans engagement*, d'après eux.
 dar gato por liebre | rouler dans la farine
 En ese mercado te *dan gato por liebre~engañan* si no miras. | Sur ce marché, on te *roule dans la farine* si tu ne regardes pas.
 a ojos cerrados | les yeux fermés
@@ -38,7 +38,7 @@ Los *gastos de envío* cuestan más que el libro. | Les *frais de port* coûtent
 a portes debidos | en port dû
 Lo mandaron *a portes debidos*, encima. | On l'a envoyé *en port dû*, par-dessus le marché.
 desentenderse de | se désintéresser de, se laver les mains de
-La tienda se *desentiende del* problema. | Le magasin se *désintéresse du* problème.
+La tienda se *desentiende del~desinteresa del* problema. | Le magasin se *désintéresse du* problème.
 dar largas | faire traîner (pour ne pas répondre)
 En la tienda me *dan largas* desde abril. | Au magasin, on me *fait traîner* depuis avril.
 ## Des produits dangereux | Dangerous products
@@ -51,7 +51,7 @@ Anunciaron la *retirada* de diez mil tostadoras. | Ils ont annoncé le *retrait*
 el defecto de fábrica | le défaut de fabrication
 Es un *defecto de fábrica~defecto de fabricación*, como mi primo. | C'est un *défaut de fabrication*, comme mon cousin.
 atragantarse | s'étrangler, avaler de travers
-Un niño puede *atragantarse~ahogarse* con una pieza tan pequeña. | Un enfant peut *s'étrangler* avec une pièce aussi petite.
+Un niño puede *atragantarse~ahogarse~asfixiarse* con una pieza tan pequeña. | Un enfant peut *s'étrangler* avec une pièce aussi petite.
 la inspección | l'inspection, le contrôle
 La *inspección* llegó el día en que todo estaba limpio. | L'*inspection* est arrivée le jour où tout était propre.
 la quemadura | la brûlure
@@ -61,7 +61,7 @@ El producto es *nocivo~dañino~perjudicial* para los peces. | Le produit est *no
 homologado | homologué, aux normes
 Compra solo cascos *homologados~certificados*. | N'achète que des casques *homologués*.
 bajo su propia responsabilidad | à ses risques et périls
-Quien lo use lo hará *bajo su propia responsabilidad~por su cuenta y riesgo*. | Celui qui l'utilisera le fera *à ses risques et périls*.
+Quien lo use lo hará *bajo su propia responsabilidad~por su cuenta y riesgo~bajo su responsabilidad*. | Celui qui l'utilisera le fera *à ses risques et périls*.
 ## Faire appel à un médiateur | Calling in a mediator
 la buena voluntad | la bonne volonté
 Con *buena voluntad* y un café, se arregló todo. | Avec de la *bonne volonté* et un café, tout s'est arrangé.

@@ -13,7 +13,7 @@ Il a *brisé la glace~rompu la glace* avec une histoire de pingouin. | He *broke
 l'entrée en matière (féminin)[les entrées en matière] | the opening, the introduction
 Drôle d'*entrée en matière* : elle a commencé par bâiller. | A strange *opening*: she started by yawning.
 d'emblée | right from the start, straight away
-*D'emblée~Tout de suite~Dès le début*, il annonce qu'il a oublié ses notes. | *Right from the start*, he announces that he's forgotten his notes.
+*D'emblée~Tout de suite~Dès le début~D'entrée de jeu~D'entrée*, il annonce qu'il a oublié ses notes. | *Right from the start*, he announces that he's forgotten his notes.
 improviser | to improvise
 Quand le micro est mort, elle a dû *improviser* une danse. | When the microphone died, she had to *improvise* a dance.
 la gestuelle | the body language, the gestures
@@ -54,7 +54,7 @@ Elle a *riposté~répliqué~rétorqué* avec un proverbe et une tarte. | She *hi
 discutable | debatable, questionable
 C'est un choix *discutable~contestable* : un tapis dans la douche. | It's a *questionable* choice: a carpet in the shower.
 pris au dépourvu[prise au dépourvu] | caught off guard
-*Pris au dépourvu~Pris de court*, le ministre a répondu à une plante. | *Caught off guard*, the minister answered a plant.
+*Pris au dépourvu~Pris de court~Pris par surprise*, le ministre a répondu à une plante. | *Caught off guard*, the minister answered a plant.
 prendre les devants[pris les devants] | to act first, to pre-empt
 Elle a *pris les devants* et répondu avant la question. | She *acted first* and answered before the question.
 fondé | justified, well-founded
@@ -92,7 +92,7 @@ Il reste un détail, *à savoir~c'est-à-dire* l'argent. | One detail remains, *
 attentif[attentive] | attentive
 Un public *attentif*, malgré l'odeur des frites. | An *attentive* audience, despite the smell of chips.
 l'ambiguïté (féminin)[les ambiguïtés] | the ambiguity
-Pour éviter toute *ambiguïté~ambigüité*, elle a dit non en six langues. | To avoid any *ambiguity*, she said no in six languages.
+Pour éviter toute *ambiguïté~ambigüité~=ambigüité*, elle a dit non en six langues. | To avoid any *ambiguity*, she said no in six languages.
 acquiescer | to nod in agreement, to agree
 Il *acquiesce~approuve* toujours quand il n'a pas écouté. | He always *nods in agreement* when he hasn't been listening.
 l'inquiétude (féminin)[les inquiétudes] | the concern, the worry
@@ -123,12 +123,12 @@ Q ___ vos mots, c'est « presque oui » ? [« according to »] = In your words, 
 faire un pas | to take a step (towards)
 Que chacun *fasse un pas*, et attention à la marche ! | Let everyone *take a step*, and mind the step!
 la contrepartie[les contreparties] | the compensation, the thing in return
-En *contrepartie~échange*, il promet d'arrêter la batterie. | *In return*, he promises to give up the drums.
+En *contrepartie~échange~compensation*, il promet d'arrêter la batterie. | *In return*, he promises to give up the drums.
 donnant-donnant | give and take, fair exchange
 C'est *donnant-donnant* : ton dessert contre mon silence. | It's *give and take*: your dessert for my silence.
 O C'est donnant-donnant mon silence contre ton dessert.
 conciliant | conciliatory, accommodating
-Très *conciliante*, elle accepte les deux dates à la fois. | Being very *accommodating*, she accepts both dates at once.
+Très *conciliante~complaisante*, elle accepte les deux dates à la fois. | Being very *accommodating*, she accepts both dates at once.
 lâcher du lest | to make concessions
 Le patron a *lâché du lest* : les chaussettes seront libres. | The boss *made concessions*: socks will be a matter of choice.
 la marge de manœuvre[les marges de manœuvre] | the room for manoeuvre

@@ -9,7 +9,7 @@
 ضَغْطُ الدَّم | la tension artérielle
 يَرْتَفِعُ *ضَغْطُ دَمِ~ضَغْطُ* أَبِي كُلَّمَا لَعِبَ فَرِيقُهُ. | La *tension* de mon père monte chaque fois que son équipe joue.
 الْخُمُول | la sédentarité, l'inertie
-أَحْسَنُ عِلَاجٍ *لِلْخُمُولِ* كَلْبٌ يَسْرِقُ حِذَاءَكَ كُلَّ صَبَاحٍ. | Le meilleur remède contre la *sédentarité*, c'est un chien qui vole ta chaussure chaque matin.
+أَحْسَنُ عِلَاجٍ *لِلْخُمُولِ~لِقِلَّةِ الْحَرَكَةِ* كَلْبٌ يَسْرِقُ حِذَاءَكَ كُلَّ صَبَاحٍ. | Le meilleur remède contre la *sédentarité*, c'est un chien qui vole ta chaussure chaque matin.
 التَّوْعِيَة | la sensibilisation
 نَظَّمَتِ الْمَدْرَسَةُ حَمْلَةَ *تَوْعِيَةٍ* عَنِ الْأَسْنَانِ وَوَزَّعَتْ سَكَاكِرَ. | L'école a organisé une campagne de *sensibilisation* sur les dents et distribué des bonbons.
 الْإِفْرَاط | l'excès, l'abus
@@ -45,11 +45,11 @@
 الطَّاقَمُ الطِّبِّيّ[الطَّوَاقِمُ الطِّبِّيَّة] | le personnel médical, l'équipe médicale
 شَكَرَ جَدِّي *الطَّاقَمَ الطِّبِّيَّ~الْفَرِيقَ الطِّبِّيَّ* وَطَلَبَ وَصْفَةَ الْحَسَاءِ. | Mon grand-père a remercié le *personnel médical* et demandé la recette de la soupe.
 غُرْفَةُ الْعَمَلِيَّات[غُرَفُ الْعَمَلِيَّات] | le bloc opératoire
-فِي *غُرْفَةِ الْعَمَلِيَّاتِ* يَسْمَعُ الْجَرَّاحُ مُوسِيقَى هَادِئَةً وَالْمَرِيضُ لَا يَعْتَرِضُ. | Au *bloc opératoire*, le chirurgien écoute de la musique douce, et le patient ne proteste pas.
+فِي *غُرْفَةِ الْعَمَلِيَّاتِ~غُرْفَةِ الْجِرَاحَةِ* يَسْمَعُ الْجَرَّاحُ مُوسِيقَى هَادِئَةً وَالْمَرِيضُ لَا يَعْتَرِضُ. | Au *bloc opératoire*, le chirurgien écoute de la musique douce, et le patient ne proteste pas.
 الِاكْتِظَاظ | l'encombrement, la surpopulation
 بِسَبَبِ *الِاكْتِظَاظِ~الِازْدِحَامِ* تَقَاسَمَ أَبِي غُرْفَتَهُ مَعَ فِرْقَةِ مُوسِيقَى. | À cause de l'*encombrement*, mon père a partagé sa chambre avec un groupe de musique.
 الْعِنَايَةُ الْمُرَكَّزَة | les soins intensifs
-خَرَجَتْ خَالَتِي مِنَ *الْعِنَايَةِ الْمُرَكَّزَةِ* وَسَأَلَتْ أَوَّلًا عَنْ نَبَاتَاتِهَا. | Ma tante est sortie des *soins intensifs* et a d'abord demandé des nouvelles de ses plantes.
+خَرَجَتْ خَالَتِي مِنَ *الْعِنَايَةِ الْمُرَكَّزَةِ~الْعِنَايَةِ الْمُشَدَّدَةِ~الْعِنَايَةِ الْفَائِقَةِ* وَسَأَلَتْ أَوَّلًا عَنْ نَبَاتَاتِهَا. | Ma tante est sortie des *soins intensifs* et a d'abord demandé des nouvelles de ses plantes.
 الْمُنَاوَبَة[الْمُنَاوَبَات] | la garde (à l'hôpital)
 بَعْدَ *مُنَاوَبَةٍ~نَوْبَةٍ* طَوِيلَةٍ وَضَعَتِ الْمُمَرِّضَةُ مَفَاتِيحَهَا فِي الْفُرْنِ. | Après une longue *garde*, l'infirmière a mis ses clés dans le four.
 الْمُعَدَّات | l'équipement, le matériel
@@ -57,24 +57,24 @@
 قَائِمَةُ الِانْتِظَار[قَوَائِمُ الِانْتِظَار] | la liste d'attente
 *قَائِمَةُ الِانْتِظَارِ~لَائِحَةُ الِانْتِظَارِ* طَوِيلَةٌ فَسَجَّلْتُ اسْمَ ابْنِي قَبْلَ وِلَادَتِهِ. | La *liste d'attente* est longue : j'ai inscrit mon fils avant sa naissance.
 الْمُسْعِف[الْمُسْعِفُونَ] | le secouriste
-وَصَلَ *الْمُسْعِفُ~رَجُلُ الْإِسْعَافِ* فِي دَقِيقَتَيْنِ وَفَرَغَ صَبْرُ جَدِّي فِي دَقِيقَةٍ. | Le *secouriste* est arrivé en deux minutes ; mon grand-père avait perdu patience en une.
+وَصَلَ *الْمُسْعِفُ~رَجُلُ الْإِسْعَافِ~الْمُنْقِذُ* فِي دَقِيقَتَيْنِ وَفَرَغَ صَبْرُ جَدِّي فِي دَقِيقَةٍ. | Le *secouriste* est arrivé en deux minutes ; mon grand-père avait perdu patience en une.
 الْمُسْتَلْزَمَات | les fournitures
 نَفِدَتِ *الْمُسْتَلْزَمَاتُ~اللَّوَازِمُ* فَرَبَطَتِ الْمُمَرِّضَةُ ذِرَاعِي بِوِشَاحِهَا الْأَحْمَرِ. | Les *fournitures* étaient épuisées, et l'infirmière m'a bandé le bras avec son écharpe rouge.
 النَّقْص | le manque, la pénurie
 سَبَّبَ *نَقْصُ* الْقَهْوَةِ أَزْمَةً أَخْطَرَ مِنْ أَزْمَةِ الْأَسِرَّةِ. | La *pénurie* de café a provoqué une crise plus grave que celle des lits.
 ## La santé mentale | Mental health
 الصِّحَّةُ النَّفْسِيَّة | la santé mentale
-*الصِّحَّةُ النَّفْسِيَّةُ* مُهِمَّةٌ كَالْأَسْنَانِ وَلَا أَحَدَ يَفْحَصُهَا مَرَّتَيْنِ فِي السَّنَةِ. | La *santé mentale* est aussi importante que les dents, et personne ne la contrôle deux fois par an.
+*الصِّحَّةُ النَّفْسِيَّةُ~الصِّحَّةُ الْعَقْلِيَّةُ* مُهِمَّةٌ كَالْأَسْنَانِ وَلَا أَحَدَ يَفْحَصُهَا مَرَّتَيْنِ فِي السَّنَةِ. | La *santé mentale* est aussi importante que les dents, et personne ne la contrôle deux fois par an.
 الِاكْتِئَاب | la dépression
 سَاعَدَ الْأَصْدِقَاءُ جَارَتَنَا عَلَى الْخُرُوجِ مِنَ *الِاكْتِئَابِ* بِالصَّبْرِ وَالْحَسَاءِ. | Les amis ont aidé notre voisine à sortir de la *dépression*, avec de la patience et de la soupe.
 نَوْبَةُ الْهَلَع[نَوْبَاتُ الْهَلَع] | la crise de panique
 حِينَ أَصَابَتْنِي *نَوْبَةُ هَلَعٍ~نَوْبَةُ ذُعْرٍ* عَدَّ مَعِي أَخِي حَتَّى الْمِئَةِ. | Quand j'ai eu une *crise de panique*, mon frère a compté avec moi jusqu'à cent.
 الْوَصْمَة | la stigmatisation, le tabou
-نَتَحَدَّثُ عَنِ الْقَلَقِ لِنَكْسِرَ *الْوَصْمَةَ* وَنَضْحَكَ مَعًا أَيْضًا. | Nous parlons de l'anxiété pour briser la *stigmatisation*, et aussi pour rire ensemble.
+نَتَحَدَّثُ عَنِ الْقَلَقِ لِنَكْسِرَ *الْوَصْمَةَ~الْوَصْمَ* وَنَضْحَكَ مَعًا أَيْضًا. | Nous parlons de l'anxiété pour briser la *stigmatisation*, et aussi pour rire ensemble.
 كَبَتَ | refouler, réprimer (une émotion)
 *كَبَتَ~كَتَمَ* أَبِي دُمُوعَهُ فِي الْفِيلْمِ وَقَالَ إِنَّهُ الْبَصَلُ. | Mon père a *refoulé* ses larmes pendant le film et dit que c'étaient les oignons.
 الْمُهَدِّئ[الْمُهَدِّئَات] | le calmant
-أَفْضَلُ *مُهَدِّئٍ* لِجَدَّتِي هُوَ كُرَةُ صُوفٍ وَجَارَةٌ تَسْمَعُ. | Le meilleur *calmant* pour ma grand-mère, c'est une pelote de laine et une voisine qui écoute.
+أَفْضَلُ *مُهَدِّئٍ~مُسَكِّنٍ* لِجَدَّتِي هُوَ كُرَةُ صُوفٍ وَجَارَةٌ تَسْمَعُ. | Le meilleur *calmant* pour ma grand-mère, c'est une pelote de laine et une voisine qui écoute.
 هَشٌّ | fragile
 كُلُّنَا *هَشُّونَ~ضُعَفَاءُ* فِي يَوْمِ الِاثْنَيْنِ قَبْلَ الْقَهْوَةِ. | Nous sommes tous *fragiles* le lundi avant le café.
 الْيَأْس | le désespoir
@@ -82,7 +82,7 @@
 الِاسْتِرْخَاء | la détente, la relaxation
 كَانَ دَرْسُ *الِاسْتِرْخَاءِ* مُزْدَحِمًا وَصَرَخَتِ الْمُدَرِّبَةُ: اِهْدَؤُوا! | Le cours de *relaxation* était bondé, et la monitrice a crié : « Calmez-vous ! »
 الْإِنْصَات | l'écoute attentive
-يُجِيدُ الْكَلْبُ *الْإِنْصَاتَ~الِاسْتِمَاعَ* وَلَا يُقَاطِعُ أَحَدًا إِلَّا عِنْدَ الْعَشَاءِ. | Le chien pratique bien l'*écoute* et n'interrompt personne, sauf à l'heure du dîner.
+يُجِيدُ الْكَلْبُ *الْإِنْصَاتَ~الِاسْتِمَاعَ~الْإِصْغَاءَ* وَلَا يُقَاطِعُ أَحَدًا إِلَّا عِنْدَ الْعَشَاءِ. | Le chien pratique bien l'*écoute* et n'interrompt personne, sauf à l'heure du dîner.
 ## Bien vieillir | Ageing well
 التَّجَاعِيد | les rides
 كُلُّ خَطٍّ مِنْ *تَجَاعِيدِ* جَدَّتِي ضَحْكَةٌ سَبَّبَهَا جَدِّي. | Chacune des *rides* de ma grand-mère est un rire dont mon grand-père est responsable.
@@ -95,7 +95,7 @@
 الْكَلِمَاتُ الْمُتَقَاطِعَة | les mots croisés
 يَحِلُّ جَدِّي *الْكَلِمَاتِ الْمُتَقَاطِعَةَ* وَيَخْتَرِعُ الْكَلِمَةَ الَّتِي لَا يَجِدُهَا. | Mon grand-père fait des *mots croisés* et invente le mot qu'il ne trouve pas.
 مُتَوَسِّطُ الْعُمْر | l'espérance de vie, l'âge moyen
-اِرْتَفَعَ *مُتَوَسِّطُ الْعُمْرِ~مُعَدَّلُ الْعُمْرِ* فِي الْقَرْيَةِ مُنْذُ أَنْ أُغْلِقَ طَرِيقُ الْمَدِينَةِ. | L'*espérance de vie* a augmenté au village depuis que la route de la ville est fermée.
+اِرْتَفَعَ *مُتَوَسِّطُ الْعُمْرِ~مُعَدَّلُ الْعُمْرِ~مُتَوَسِّطُ الْعُمُرِ الْمُتَوَقَّعِ* فِي الْقَرْيَةِ مُنْذُ أَنْ أُغْلِقَ طَرِيقُ الْمَدِينَةِ. | L'*espérance de vie* a augmenté au village depuis que la route de la ville est fermée.
 الْمُعَمَّر[الْمُعَمَّرُونَ] | la personne très âgée, le centenaire
 يَقُولُ *الْمُعَمَّرُ* إِنَّ سِرَّهُ زَيْتُ الزَّيْتُونِ وَالْكَذِبُ فِي عُمْرِهِ. | Le *centenaire* dit que son secret, c'est l'huile d'olive et mentir sur son âge.
 الْبَصَر | la vue

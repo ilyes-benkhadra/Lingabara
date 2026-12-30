@@ -43,7 +43,7 @@ Q He must have been ___ when we knocked. [sleep] = Il devait dormir quand nous a
 interrogate | interroger (un suspect)
 They *interrogated~questioned* the parrot for three hours. | Ils ont *interrogé* le perroquet pendant trois heures.
 the passer-by[the passers-by] | le passant
-A *passer-by~passerby* had filmed everything except the thief. | Un *passant* avait tout filmé, sauf le voleur.
+A *passer-by~passerby~=passerby* had filmed everything except the thief. | Un *passant* avait tout filmé, sauf le voleur.
 the testimony[the testimonies] | le témoignage
 Her *testimony~evidence* changed every ten minutes. | Son *témoignage* changeait toutes les dix minutes.
 the sketch[the sketches] | le croquis, le portrait-robot
@@ -54,11 +54,11 @@ anonymous | anonyme
 An *anonymous* letter arrived, signed "Not Robert". | Une lettre *anonyme* est arrivée, signée « Pas Robert ».
 O An anonymous letter signed Not Robert arrived.
 the tip-off[the tip-offs] | le tuyau, le renseignement confidentiel
-Thanks to a *tip-off*, they searched the bakery. | Grâce à un *tuyau*, ils ont fouillé la boulangerie.
+Thanks to a *tip-off~tip~tipoff~=tipoff*, they searched the bakery. | Grâce à un *tuyau*, ils ont fouillé la boulangerie.
 the questioning | l'interrogatoire
 During the *questioning~interrogation*, he ate all the inspector's mints. | Pendant l'*interrogatoire*, il a mangé tous les bonbons à la menthe de l'inspecteur.
 the informant[the informants] | l'indicateur, l'informateur
-Our *informant* only talks after pudding. | Notre *informateur* ne parle qu'après le dessert.
+Our *informant~informer* only talks after pudding. | Notre *informateur* ne parle qu'après le dessert.
 O Our informant talks only after pudding.
 shifty | fuyant, louche
 The cat had a *shifty* look and feathers on its nose. | Le chat avait un regard *fuyant* et des plumes sur le nez.
@@ -92,7 +92,7 @@ His *disguise* fooled everyone but his mother. | Son *déguisement* a trompé to
 the gang[the gangs] | la bande (de malfaiteurs)
 The *gang* met every Tuesday at the library. | La *bande* se réunissait tous les mardis à la bibliothèque.
 the hideout[the hideouts] | la planque, la cachette
-Their *hideout~hiding place* had a lovely sea view. | Leur *planque* avait une belle vue sur la mer.
+Their *hideout~hiding place~hide-out~=hide-out* had a lovely sea view. | Leur *planque* avait une belle vue sur la mer.
 on the run | en cavale
 He spent two years *on the run* with a tuba. | Il a passé deux ans *en cavale* avec un tuba.
 the handcuffs | les menottes

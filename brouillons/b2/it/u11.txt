@@ -11,9 +11,9 @@ A Firenze *aspirano* la «c»: «la hasa». | À Florence, on *aspire* le « c �
 marcato | marqué, prononcé
 Mio suocero ha un accento *marcato~forte*. | Mon beau-père a un accent *prononcé*.
 il timbro di voce | le timbre de voix
-Riconosco il suo *timbro di voce* tra mille. | Je reconnais son *timbre de voix* entre mille.
+Riconosco il suo *timbro di voce~timbro vocale~timbro* tra mille. | Je reconnais son *timbre de voix* entre mille.
 arrotare la erre | rouler les r
-Non riesce ad *arrotare la erre*, nemmeno in francese. | Il n'arrive pas à *rouler les r*, même en français.
+Non riesce ad *arrotare la erre~arrotare la r~=arrotare la r~arrotolare la erre~arrotolare la r*, nemmeno in francese. | Il n'arrive pas à *rouler les r*, même en français.
 strascicare | traîner (les mots)
 *Strascica* le parole come le ciabatte. | Il *traîne* les mots comme ses pantoufles.
 la parlata | le parler
@@ -48,7 +48,7 @@ Ha *farfugliato~borbottato~balbettato* qualcosa sul traffico. | Il a *bredouill�
 incomprensibile | incompréhensible
 L'annuncio in stazione è *incomprensibile~inintelligibile*. | L'annonce à la gare est *incompréhensible*.
 tendere l'orecchio | tendre l'oreille
-*Tendo l'orecchio*, ma sento solo il frigo. | Je *tends l'oreille*, mais je n'entends que le frigo.
+*Tendo l'orecchio~Tendo le orecchie*, ma sento solo il frigo. | Je *tends l'oreille*, mais je n'entends que le frigo.
 afferrare al volo | saisir au vol
 Ha *afferrato al volo~colto al volo* il doppio senso. | Il a *saisi* le double sens *au vol*.
 O Ha afferrato il doppio senso al volo.
@@ -80,9 +80,9 @@ Q «C'hai ragione» si scrive «___ ragione». [avere, tu] = « C'hai ragione »
 Q «C'avete tempo?» si scrive «___ tempo?». = « C'avete tempo ? » est la forme parlée de « vous avez le temps ? ». > avete / siete / avere
 ##
 l'anguria | la pastèque (Nord)
-A Milano dicono «*anguria*», a Roma «cocomero». | À Milan, on dit *« anguria »*, à Rome « cocomero ».
+A Milano dicono «*anguria*», a Roma «cocomero». | À Milan, la *pastèque* porte ce nom, à Rome on dit « cocomero ».
 il babbo | le papa (Toscane)
-A Firenze il papà si chiama «*babbo*». | À Florence, le papa s'appelle *« babbo »*.
+A Firenze il papà si chiama «*babbo*». | À Florence, on a un autre mot pour dire *papa*.
 il toponimo | le nom de lieu
 Molti *toponimi~nomi di luogo* hanno origine latina. | Beaucoup de *noms de lieux* ont une origine latine.
 il prestito linguistico | l'emprunt (mot venu d'une autre langue)
@@ -123,15 +123,15 @@ Nel *gergo* dei medici, il raffreddore ha un nome terribile. | Dans le *jargon* 
 figo | cool, génial (familier)
 «Che *figo~forte~fico*!», ha detto mio nonno al museo. | « Trop *cool* ! », a dit mon grand-père au musée.
 sfigato | malchanceux, loser (familier)
-Povero Gino, è proprio *sfigato~sfortunato*. | Pauvre Gino, il est vraiment *malchanceux*.
+Povero Gino, è proprio *sfigato~sfortunato~scalognato*. | Pauvre Gino, il est vraiment *malchanceux*.
 sgamare | griller, prendre sur le fait (familier)
-Mia madre mi ha *sgamato~beccato* alle tre di notte. | Ma mère m'a *grillé* à trois heures du matin.
+Mia madre mi ha *sgamato~beccato~scoperto* alle tre di notte. | Ma mère m'a *grillé* à trois heures du matin.
 i soldi spicci | la petite monnaie
-Pago con i *soldi spicci*, abbia pazienza. | Je paie avec la *petite monnaie*, soyez patient.
+Pago con i *soldi spicci~soldi spiccioli*, abbia pazienza. | Je paie avec la *petite monnaie*, soyez patient.
 bigiare~marinare la scuola | sécher les cours
 A quindici anni *bigiava~marinava la scuola~bigiava la scuola* per pescare. | À quinze ans, il *séchait les cours* pour pêcher.
 scocciare | embêter, casser les pieds
-Smettila di *scocciare~rompere~dare fastidio*! | Arrête d'*embêter* le monde !
+Smettila di *scocciare~rompere~dare fastidio~seccare~stressare*! | Arrête d'*embêter* le monde !
 un sacco di | un tas de
 C'era *un sacco di~un mucchio di~un casino di~una marea di* gente. | Il y avait *un tas de* gens.
 fregarsene | s'en ficher
@@ -176,7 +176,7 @@ Il mio *interlocutore* parla solo di bulloni. | Mon *interlocuteur* ne parle que
 andare a tentoni | avancer à tâtons
 Con il tedesco *vado a tentoni~procedo a tentoni*. | En allemand, j'*avance à tâtons*.
 cogliere una sfumatura | saisir une nuance
-Dopo dieci anni *coglie ogni sfumatura~afferra ogni sfumatura*. | Au bout de dix ans, il *saisit chaque nuance*.
+Dopo dieci anni *coglie ogni sfumatura~afferra ogni sfumatura~coglie tutte le sfumature*. | Au bout de dix ans, il *saisit chaque nuance*.
 fluente | courant, fluide
 Il suo arabo è *fluente*, il suo italiano meno. | Son arabe est *courant*, son italien moins.
 ### Reformuler : nel senso che, vale a dire

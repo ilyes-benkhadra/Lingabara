@@ -19,7 +19,7 @@ Suche *erschwingliche~bezahlbare* Wohnung mit Dach, Fenster wären schön. | Che
 der Wohlstand | la prospérité, l'aisance
 *Wohlstand* heißt für ihn: zwei Sorten Käse im Kühlschrank. | La *prospérité*, pour lui : deux sortes de fromage dans le frigo.
 die Preiserhöhung[die Preiserhöhungen] | la hausse de prix
-Die *Preiserhöhung~Preissteigerung* wurde in ganz kleiner Schrift angekündigt. | La *hausse de prix* a été annoncée en tout petits caractères.
+Die *Preiserhöhung~Preissteigerung~Preisanhebung* wurde in ganz kleiner Schrift angekündigt. | La *hausse de prix* a été annoncée en tout petits caractères.
 ## Épargner ou dépenser | Saving or spending
 das Sparschwein[die Sparschweine] | la tirelire
 Das *Sparschwein* schaut mich an, als wüsste es alles. | La *tirelire* me regarde comme si elle savait tout.
@@ -32,18 +32,18 @@ Er hat sein Geld in Käse *angelegt~investiert*, der reift wenigstens. | Il a *p
 die Aktie[die Aktien] | l'action (en Bourse)
 Seine *Aktien* fallen immer genau dann, wenn er hinschaut. | Ses *actions* baissent toujours juste au moment où il regarde.
 auf die hohe Kante legen | mettre de côté
-Jeden Monat will sie fünfzig Euro *auf die hohe Kante legen~sparen~zurücklegen*. | Chaque mois, elle veut *mettre* cinquante euros *de côté*.
+Jeden Monat will sie fünfzig Euro *auf die hohe Kante legen~sparen~zurücklegen~auf die Seite legen*. | Chaque mois, elle veut *mettre* cinquante euros *de côté*.
 der Ratenkauf[die Ratenkäufe] | l'achat à crédit, en plusieurs fois
 Den Fernseher nahm er per *Ratenkauf*, die Fernbedienung auch. | Il a pris le téléviseur *en plusieurs fois*, la télécommande aussi.
 die Altersvorsorge | l'épargne retraite
-Fünf Kinder sind keine sichere *Altersvorsorge*. | Cinq enfants ne sont pas une *épargne retraite* fiable.
+Fünf Kinder sind keine sichere *Altersvorsorge~Altersversorgung~Altersabsicherung*. | Cinq enfants ne sont pas une *épargne retraite* fiable.
 verprassen | dilapider
 In einer Nacht *verprasste~verschwendete~vergeudete* der Graf das Schloss und das Pferd. | En une nuit, le comte *dilapida* le château et le cheval.
 sich verkalkulieren | se tromper dans ses calculs
 Der Bäcker hat sich *verkalkuliert~verrechnet* und verschenkt jetzt Torten. | Le boulanger *s'est trompé dans ses calculs* et offre maintenant des gâteaux.
 ## Se loger | Finding a home
 die Wohnungsnot | la crise du logement
-Wegen der *Wohnungsnot~Wohnungsknappheit* teilt er sein Zimmer mit einer Harfe. | À cause de la *crise du logement*, il partage sa chambre avec une harpe.
+Wegen der *Wohnungsnot~Wohnungsknappheit~Wohnungskrise~Wohnraumknappheit* teilt er sein Zimmer mit einer Harfe. | À cause de la *crise du logement*, il partage sa chambre avec une harpe.
 die Kaltmiete[die Kaltmieten] | le loyer hors charges
 Die *Kaltmiete* ist niedrig, die Wohnung aber auch. | Le *loyer hors charges* est bas, mais l'appartement aussi.
 die Wohnungsbesichtigung[die Wohnungsbesichtigungen] | la visite d'appartement
@@ -78,9 +78,9 @@ Vor dem Umzug *verschenkte* sie alles, was nicht wegrannte. | Avant le déménag
 die Leihgabe[die Leihgaben] | l'objet prêté
 Der Hammer ist eine *Leihgabe* aus dem letzten Jahrhundert. | Le marteau est un *prêt* du siècle dernier.
 aussortieren[sortiert aus, sortierte aus, hat aussortiert] | écarter, mettre de côté (au tri)
-Von seinen vierzig T-Shirts hat er eins *aussortiert*. | De ses quarante tee-shirts, il en a *écarté* un.
+Von seinen vierzig T-Shirts hat er eins *aussortiert~ausrangiert~ausgemustert~ausgesondert*. | De ses quarante tee-shirts, il en a *écarté* un.
 der Tauschhandel | le troc
-Der *Tauschhandel* «Suppe gegen Hausaufgaben» lief gut. | Le *troc* « soupe contre devoirs » marchait bien.
+Der *Tauschhandel~Tausch* «Suppe gegen Hausaufgaben» lief gut. | Le *troc* « soupe contre devoirs » marchait bien.
 die Provision[die Provisionen] | la commission
 Die App nimmt *Provision*, sogar auf Umarmungen. | L'appli prend une *commission*, même sur les câlins.
 ## Crises et dettes | Crises and debts

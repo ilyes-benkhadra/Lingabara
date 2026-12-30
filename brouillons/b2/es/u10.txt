@@ -16,7 +16,7 @@ Aceptaste de forma *tácita~implícita* al respirar. | Tu as accepté de façon 
 la renovación automática | le renouvellement automatique
 La *renovación automática* también se renueva. | Le *renouvellement automatique* se renouvelle aussi.
 sin compromiso | sans engagement
-La oferta es *sin compromiso~sin obligación*, según ellos. | L'offre est *sans engagement*, d'après eux.
+La oferta es *sin compromiso~sin obligación~sin permanencia*, según ellos. | L'offre est *sans engagement*, d'après eux.
 dar gato por liebre | rouler dans la farine
 En ese mercado te *dan gato por liebre~engañan* si no miras. | Sur ce marché, on te *roule dans la farine* si tu ne regardes pas.
 a ojos cerrados | les yeux fermés
@@ -57,7 +57,7 @@ Los *gastos de envío* cuestan más que el libro. | Les *frais de port* coûtent
 a portes debidos | en port dû
 Lo mandaron *a portes debidos*, encima. | On l'a envoyé *en port dû*, par-dessus le marché.
 desentenderse de | se désintéresser de, se laver les mains de
-La tienda se *desentiende del* problema. | Le magasin se *désintéresse du* problème.
+La tienda se *desentiende del~desinteresa del* problema. | Le magasin se *désintéresse du* problème.
 dar largas | faire traîner (pour ne pas répondre)
 En la tienda me *dan largas* desde abril. | Au magasin, on me *fait traîner* depuis avril.
 ### Tener derecho a que + subjonctif
@@ -88,7 +88,7 @@ Anunciaron la *retirada* de diez mil tostadoras. | Ils ont annoncé le *retrait*
 el defecto de fábrica | le défaut de fabrication
 Es un *defecto de fábrica~defecto de fabricación*, como mi primo. | C'est un *défaut de fabrication*, comme mon cousin.
 atragantarse | s'étrangler, avaler de travers
-Un niño puede *atragantarse~ahogarse* con una pieza tan pequeña. | Un enfant peut *s'étrangler* avec une pièce aussi petite.
+Un niño puede *atragantarse~ahogarse~asfixiarse* con una pieza tan pequeña. | Un enfant peut *s'étrangler* avec une pièce aussi petite.
 la inspección | l'inspection, le contrôle
 La *inspección* llegó el día en que todo estaba limpio. | L'*inspection* est arrivée le jour où tout était propre.
 la quemadura | la brûlure
@@ -98,7 +98,7 @@ El producto es *nocivo~dañino~perjudicial* para los peces. | Le produit est *no
 homologado | homologué, aux normes
 Compra solo cascos *homologados~certificados*. | N'achète que des casques *homologués*.
 bajo su propia responsabilidad | à ses risques et périls
-Quien lo use lo hará *bajo su propia responsabilidad~por su cuenta y riesgo*. | Celui qui l'utilisera le fera *à ses risques et périls*.
+Quien lo use lo hará *bajo su propia responsabilidad~por su cuenta y riesgo~bajo su responsabilidad*. | Celui qui l'utilisera le fera *à ses risques et périls*.
 ### Impreso ou imprimido : les verbes à deux participes
 Quelques verbes ont un participe régulier et un participe irrégulier. Les deux servent aux temps composés ; comme adjectif, on emploie surtout l'irrégulier.
 T| imprimir | he **impreso** / he **imprimido** | un texto **impreso**
@@ -152,7 +152,7 @@ E *Me limité a* leerles el artículo de la ley. = Je me suis contenté de leur 
 Q Tuvimos que acudir ___ un experto. = Nous avons dû faire appel à un expert. > a / de / en
 Q El vendedor se ___ a cambiarme el abrigo. [negar, présent] = Le vendeur refuse de m'échanger le manteau. > niega / nega / niegue
 Q No renuncies ___ tu dinero. = Ne renonce pas à ton argent. > a / de / con
-Q Han ___ mi propuesta. [refuser] = Ils ont refusé ma proposition. > rechazado / negado / renunciado
+Q Han ___ mi propuesta. [refuser] = Ils ont refusé ma proposition. > rechazado~rehusado / negado / renunciado
 Q Se limitaron a ___ perdón. [pedir] = Ils se sont contentés de demander pardon. > pedir / pidiendo / pidieron
 Q Yo me ___ a pagar dos veces. [negar, présent] = Je refuse de payer deux fois. > niego / nego / negó
 Q Antes de recurrir ___ juez, hablad. [préposition + article] = Avant d'aller devant le juge, parlez-vous. > al / el / del

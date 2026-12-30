@@ -82,7 +82,7 @@ Q Le magasin ferme demain : autant en ___ aujourd'hui. [profiter] = The shop clo
 le bail[les baux] | the lease
 Le *bail* interdit les chiens, mais pas les crocodiles. | The *lease* forbids dogs, but not crocodiles.
 exigu[exiguë] | cramped, tiny
-La cuisine est si *exiguë~petite~exigüe* qu'on épluche les légumes un par un. | The kitchen is so *cramped* that you peel vegetables one at a time.
+La cuisine est si *exiguë~petite~exigüe~=exigüe* qu'on épluche les légumes un par un. | The kitchen is so *cramped* that you peel vegetables one at a time.
 spacieux[spacieuse] | spacious
 « Appartement *spacieux* » : on peut y ouvrir les deux bras. | "*Spacious* flat": you can stretch out both arms.
 insalubre | unfit for habitation, squalid
@@ -122,7 +122,7 @@ Q Y a-t-il quelqu'un qui ___ réparer ce mur ? [savoir] = Is there anyone who kn
 le troc | bartering
 Par *troc*, il a eu une chèvre contre sa guitare. | By *bartering*, he got a goat in exchange for his guitar.
 la plateforme[les plateformes] | the platform
-Sur cette *plateforme*, on loue même des grands-mères pour Noël. | On this *platform*, you can even rent grandmothers for Christmas.
+Sur cette *plateforme~plate-forme~=plate-forme*, on loue même des grands-mères pour Noël. | On this *platform*, you can even rent grandmothers for Christmas.
 collaboratif[collaborative] | collaborative
 Le jardin *collaboratif* produit des tomates et des disputes. | The *collaborative* garden produces tomatoes and arguments.
 entre particuliers | between private individuals

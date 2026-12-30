@@ -1,11 +1,11 @@
 # Parler d'économie au quotidien | Talk about everyday economics
 ## Le pouvoir d'achat | Purchasing power
 il carovita | la vie chère
-Contro il *carovita* coltiva pomodori sul balcone. | Contre la *vie chère*, il cultive des tomates sur son balcon.
+Contro il *carovita~caro vita~=caro vita* coltiva pomodori sul balcone. | Contre la *vie chère*, il cultive des tomates sur son balcon.
 tirare avanti | s'en sortir, joindre les deux bouts
 Con quello stipendio *tirano avanti* a fatica. | Avec ce salaire, ils *s'en sortent* difficilement.
 stringere la cinghia | se serrer la ceinture
-A fine mese *stringiamo la cinghia~tiriamo la cinghia*. | En fin de mois, nous *nous serrons la ceinture*.
+A fine mese *stringiamo la cinghia~tiriamo la cinghia~stringiamo la cintura*. | En fin de mois, nous *nous serrons la ceinture*.
 il ceto medio | la classe moyenne
 Il *ceto medio* compra meno carne e più ceci. | La *classe moyenne* achète moins de viande et plus de pois chiches.
 rincarare | augmenter (prix)
@@ -40,10 +40,10 @@ Il trampolino è stato un *acquisto d'impulso~acquisto impulsivo*. | Le trampoli
 fruttare | rapporter (de l'argent)
 I risparmi non *fruttano~rendono* quasi niente. | L'épargne ne *rapporte* presque rien.
 togliersi uno sfizio | s'offrir un petit plaisir
-Ogni tanto *mi tolgo uno sfizio*: ostriche e patatine. | De temps en temps, je *m'offre un petit plaisir* : huîtres et frites.
+Ogni tanto *mi tolgo uno sfizio~mi concedo uno sfizio~mi tolgo un capriccio~mi concedo un piccolo lusso~mi concedo un capriccio*: ostriche e patatine. | De temps en temps, je *m'offre un petit plaisir* : huîtres et frites.
 ## Se loger | Finding a home
 il canone d'affitto | le loyer
-Il *canone d'affitto* comprende anche il fantasma. | Le *loyer* comprend aussi le fantôme.
+Il *canone d'affitto~canone di affitto~=canone di affitto~canone~canone di locazione* comprende anche il fantasma. | Le *loyer* comprend aussi le fantôme.
 lo sfratto | l'expulsion (d'un logement)
 Dopo lo *sfratto* vive in camper. | Après son *expulsion*, il vit dans un camping-car.
 la caparra | l'acompte, les arrhes
@@ -53,7 +53,7 @@ L'*agente immobiliare* chiama «luminoso» un seminterrato. | L'*agent immobilie
 il monolocale | le studio
 Nel *monolocale* cucino dal letto. | Dans mon *studio*, je cuisine depuis mon lit.
 le spese condominiali | les charges de copropriété
-Le *spese condominiali* comprendono una fontana rotta. | Les *charges de copropriété* comprennent une fontaine cassée.
+Le *spese condominiali~spese di condominio* comprendono una fontana rotta. | Les *charges de copropriété* comprennent une fontaine cassée.
 acquistare a rate | acheter à crédit, en plusieurs fois
 Hanno *acquistato a rate~comprato a rate* anche il campanello. | Ils ont *acheté à crédit* même la sonnette.
 l'alloggio popolare | le logement social
@@ -72,7 +72,7 @@ Ho *barattato~scambiato* un divano con lezioni di arabo. | J'ai *troqué* un can
 la commissione nascosta | les frais cachés
 Attento alla *commissione nascosta*! | Attention aux *frais cachés* !
 il noleggio | la location (d'objets)
-Il *noleggio* di uno smoking costa quanto una cena. | La *location* d'un smoking coûte autant qu'un dîner.
+Il *noleggio~nolo* di uno smoking costa quanto una cena. | La *location* d'un smoking coûte autant qu'un dîner.
 dare in affitto | mettre en location
 *Dà in affitto~Affitta* la cuccia del cane. | Il *met en location* la niche du chien.
 l'economia circolare | l'économie circulaire
@@ -103,4 +103,4 @@ La moneta *si è svalutata* in una notte. | La monnaie *s'est dévaluée* en une
 insolvente | insolvable
 Il conte è *insolvente*, ma elegantissimo. | Le comte est *insolvable*, mais très élégant.
 estinguere un debito | rembourser entièrement une dette
-Ha *estinto il debito~saldato il debito* dopo vent'anni. | Il a *remboursé sa dette* au bout de vingt ans.
+Ha *estinto il debito~saldato il debito~estinto il suo debito~saldato il suo debito* dopo vent'anni. | Il a *remboursé sa dette* au bout de vingt ans.

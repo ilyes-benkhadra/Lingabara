@@ -7,9 +7,9 @@ Darf ich auf Ihren Brief mit den Kaffeeflecken *Bezug nehmen*? | Puis-je *faire 
 mehrfach | à plusieurs reprises
 Ich habe *mehrfach~mehrmals* angerufen und kenne jetzt Ihre Wartemusik auswendig. | J'ai appelé *à plusieurs reprises* et je connais maintenant votre musique d'attente par cœur.
 vergeblich | en vain
-Seit März warte ich *vergeblich~umsonst* auf die zweite Hälfte des Tisches. | Depuis mars, j'attends *en vain* la deuxième moitié de la table.
+Seit März warte ich *vergeblich~umsonst~vergebens* auf die zweite Hälfte des Tisches. | Depuis mars, j'attends *en vain* la deuxième moitié de la table.
 zusichern[sichert zu, sicherte zu, hat zugesichert] | assurer, garantir (une promesse)
-Man hat mir eine schnelle Lösung *zugesichert~versprochen*, das war im Winter. | On m'a *assuré* une solution rapide, c'était en hiver.
+Man hat mir eine schnelle Lösung *zugesichert~versprochen~zugesagt*, das war im Winter. | On m'a *assuré* une solution rapide, c'était en hiver.
 unbeantwortet | sans réponse
 Meine sieben Mails blieben *unbeantwortet*, meine Postkarte auch. | Mes sept mails sont restés *sans réponse*, ma carte postale aussi.
 unvollständig | incomplet
@@ -32,11 +32,11 @@ E *Seither* funktioniert das Gerät nicht. = Depuis, l'appareil ne marche pas.
 E *Inzwischen* sind drei Monate vergangen. = Entre-temps, trois mois ont passé.
 Q Ich schrieb eine Mail. ___ bekam ich einen Anruf. [« à la suite de cela »] = J'écrivis un mail. À la suite de cela, je reçus un appel. > Daraufhin~Danach~Darauf / Dadurch / Davor
 Q Im Mai kam der Techniker, ___ ist Ruhe. [« depuis »] = Le technicien est venu en mai, depuis, c'est calme. > seither~seitdem / seit / bisher
-Q ___ habe ich das Gerät selbst repariert. [« entre-temps »] = Entre-temps, j'ai réparé l'appareil moi-même. > Inzwischen~Mittlerweile~Zwischenzeitlich / Zwischen / Während
+Q ___ habe ich das Gerät selbst repariert. [« entre-temps »] = Entre-temps, j'ai réparé l'appareil moi-même. > Inzwischen~Mittlerweile~Zwischenzeitlich~In der Zwischenzeit / Zwischen / Während
 Q Eine Woche ___ war der Fehler wieder da. [« plus tard »] = Une semaine plus tard, le défaut était de nouveau là. > später~danach / spät / nach
 Q ___ sind schon zwei Monate vergangen. [« depuis »] = Depuis, deux mois ont déjà passé. > Seitdem~Seither / Seit / Bis
 Q Er entschuldigte sich, ___ verzieh sie ihm. [« en réaction »] = Il s'excusa, sur quoi elle lui pardonna. > daraufhin~darauf / vorher / inzwischen
-Q ___ hatte die Firma ihren Namen geändert. [« entre-temps »] = Entre-temps, l'entreprise avait changé de nom. > Inzwischen~Mittlerweile / Seitdem / Danach
+Q ___ hatte die Firma ihren Namen geändert. [« entre-temps »] = Entre-temps, l'entreprise avait changé de nom. > Inzwischen~Mittlerweile~In der Zwischenzeit / Seitdem / Danach
 Q Am dritten März ___ das Paket endlich an. [kommen, prétérit] = Le 3 mars, le colis arriva enfin. > kam / kamen / gekommen
 ##
 sich berufen auf[beruft sich, berief sich, hat sich berufen] | invoquer, se réclamer de
@@ -56,7 +56,7 @@ Wer seine Rechte *geltend machen* will, braucht einen langen Atem. | Qui veut *f
 die Geschäftsbedingungen[au pluriel] | les conditions générales de vente
 Die *Geschäftsbedingungen~AGB* sind länger als «Krieg und Frieden». | Les *conditions générales* sont plus longues que « Guerre et Paix ».
 unzulässig | irrecevable, non autorisé
-Diese Gebühr ist *unzulässig~nicht erlaubt*, schreibt mein Anwalt mit Freude. | Ces frais sont *non autorisés*, écrit mon avocat avec joie.
+Diese Gebühr ist *unzulässig~nicht erlaubt~unerlaubt*, schreibt mein Anwalt mit Freude. | Ces frais sont *non autorisés*, écrit mon avocat avec joie.
 der Rechtsanspruch[die Rechtsansprüche] | le droit (reconnu par la loi)
 Auf ein Lächeln besteht leider kein *Rechtsanspruch*. | Malheureusement, il n'existe aucun *droit légal* à un sourire.
 ### Selon la loi : gemäß, laut, nach
@@ -89,7 +89,7 @@ Für den Kratzer gibt es einen *Preisnachlass~Rabatt* von zehn Prozent. | Pour l
 einfordern[fordert ein, forderte ein, hat eingefordert] | réclamer (son dû)
 Er hat von mir sogar die geliehene Büroklammer *eingefordert*. | Il m'a même *réclamé* le trombone que je lui avais emprunté.
 die Unannehmlichkeiten[au pluriel] | les désagréments
-Wir entschuldigen uns für die *Unannehmlichkeiten* und den Geruch. | Nous nous excusons pour les *désagréments* et l'odeur.
+Wir entschuldigen uns für die *Unannehmlichkeiten~Umstände* und den Geruch. | Nous nous excusons pour les *désagréments* et l'odeur.
 der Aufwand | l'effort, les frais engagés
 Der *Aufwand* war größer als der Wert der Socke. | L'*effort* était plus grand que la valeur de la chaussette.
 aufkommen für[kommt auf, kam auf, ist aufgekommen] | prendre en charge (des frais)
@@ -123,7 +123,7 @@ Dem Klempner musste ich *eine Frist setzen*, der Keller war ein Schwimmbad. | J'
 binnen | dans un délai de
 Bitte antworten Sie *binnen~innerhalb* einer Woche, am besten freundlich. | Veuillez répondre *dans un délai* d'une semaine, si possible aimablement.
 in Verzug geraten | prendre du retard (de paiement, de livraison)
-Der Verlag ist mit dem Buch über Pünktlichkeit *in Verzug geraten*. | L'éditeur a *pris du retard* avec le livre sur la ponctualité.
+Der Verlag ist mit dem Buch über Pünktlichkeit *in Verzug geraten~in Rückstand geraten*. | L'éditeur a *pris du retard* avec le livre sur la ponctualité.
 verstreichen[verstreicht, verstrich, ist verstrichen] | s'écouler, expirer (un délai)
 Die Frist ist *verstrichen~abgelaufen*, das Fahrrad steht noch immer bei euch. | Le délai a *expiré*, le vélo est toujours chez vous.
 hinauszögern[zögert hinaus, zögerte hinaus, hat hinausgezögert] | faire traîner, retarder
@@ -151,7 +151,7 @@ O Zahlen Sie bitte spätestens bis Montag.
 O Zahlen Sie spätestens bis Montag bitte.
 E Antworten Sie, *andernfalls* kündige ich. = Répondez, sinon je résilie.
 E Ich erwarte *innerhalb von* zehn Tagen eine Antwort. = J'attends une réponse sous dix jours.
-Q Schicken Sie mir das Geld, ___ nehme ich einen Anwalt. [« sinon »] = Envoyez-moi l'argent, sinon je prends un avocat. > andernfalls~sonst~ansonsten / sondern / falls
+Q Schicken Sie mir das Geld, ___ nehme ich einen Anwalt. [« sinon »] = Envoyez-moi l'argent, sinon je prends un avocat. > andernfalls~sonst~ansonsten~anderenfalls / sondern / falls
 Q Ich brauche die Papiere bis ___ Mittwoch. [« au plus tard »] = J'ai besoin des papiers mercredi au plus tard. > spätestens / später / am spätesten
 Q Innerhalb ___ fünf Tagen war alles erledigt. = En cinq jours, tout était réglé. > von / in / bis
 Q ___ Sie nicht zahlen, folgen weitere Schritte. [sollen, subjonctif II] = Si vous ne payez pas, d'autres démarches suivront. > Sollten / Sollen / Sollte

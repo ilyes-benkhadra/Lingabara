@@ -105,7 +105,7 @@ Q سَنَصِلُ بِشَكْلٍ أَوْ ___. = Nous arriverons d'une façon
 Q الْقِصَّةُ حَزِينَةٌ ___ مَا. [نَوْع] = L'histoire est plutôt triste. > نَوْعًا / أَنْوَاعًا / بِالنَّوْعِ
 Q تَغَيَّرَ رَأْيِي ___ الشَّيْءِ. = Mon avis a quelque peu changé. > بَعْضَ / كُلَّ / نَفْسَ
 Q هَلِ الدَّرْسُ صَعْبٌ ___ هَذَا الْحَدِّ؟ = La leçon est-elle si difficile que cela ? > إِلَى / عَنْ / مِنْ
-Q هَذَا السُّؤَالُ ___ نَوْعًا مَا. = Cette question est plutôt gênante. > مُحْرِجٌ / مُحْرِجَةٌ / إِحْرَاجًا
+Q هَذَا السُّؤَالُ ___ نَوْعًا مَا. = Cette question est plutôt gênante. > مُحْرِجٌ~مُزْعِجٌ / مُحْرِجَةٌ / إِحْرَاجًا
 ## Probable ou peu probable : مِنَ الْمُرَجَّحِ أَنْ
 Avec **مِنَ الـ**…, on dit si un fait est sûr (**أَنَّ** + nom) ou seulement possible (**أَنْ** + subjonctif).
 T| Il est évident que | **مِنَ الْوَاضِحِ أَنَّ** | مِنَ الْوَاضِحِ أَنَّهُ غَاضِبٌ
@@ -189,7 +189,7 @@ E عَادَ الْمُرَاسِلُ مِنَ الْغَابَةِ *وَقَد�
 E وَصَلْنَا إِلَى الْقَرْيَةِ *وَقَدْ غَابَتِ* الشَّمْسُ وَأَغْلَقَتْ كُلُّ الْمَطَاعِمِ أَبْوَابَهَا. = Nous sommes arrivés au village alors que le soleil s'était couché et que tous les restaurants avaient fermé leurs portes.
 E غَادَرَ الْوَفْدُ الْقَاعَةَ *وَلَمْ يَقُلْ* كَلِمَةً وَاحِدَةً لِلصَّحَفِيِّينَ. = La délégation a quitté la salle sans dire un seul mot aux journalistes.
 Q رَجَعَ ___ نَسِيَ حَقِيبَتَهُ. = Il est rentré, mais il avait oublié sa valise. > وَقَدْ / وَلَمْ / وَلَنْ
-Q وَصَلْتُ وَقَدِ ___ الِاجْتِمَاعُ. = Je suis arrivé alors que la réunion était déjà finie. > انْتَهَى / يَنْتَهِي / انْتِهَاءُ
+Q وَصَلْتُ وَقَدِ ___ الِاجْتِمَاعُ. = Je suis arrivé alors que la réunion était déjà finie. > انْتَهَى~انْقَضَى / يَنْتَهِي / انْتِهَاءُ
 Q خَرَجَتْ وَلَمْ ___ الْبَابَ. [أَغْلَقَ] = Elle est sortie sans fermer la porte. > تُغْلِقِ / أَغْلَقَتِ / يُغْلِقِ
 Q دَخَلَ الْمُدِيرُ ___ يَضْحَكُ. = Le directeur est entré en riant. > وَهُوَ / وَقَدْ / وَهِيَ
 Q عَادَ الْأَوْلَادُ وَقَدِ ___ ثِيَابُهُمْ. [« se salir », passé] = Les enfants sont rentrés alors que leurs vêtements s'étaient salis. > اتَّسَخَتْ~اتَّسَخَ / تَتَّسِخُ / اتِّسَاخُ
@@ -858,7 +858,7 @@ E هَذَا الْمِقَصُّ *خَطِيرٌ* عَلَى الْأَطْفَ
 E لَا تُصَدِّقُوا هَذَا الْبَائِعَ *الْكَذَّابَ* وَلَوْ أَقْسَمَ بِحِصَانِهِ. = Ne croyez pas ce menteur de vendeur, même s'il jure sur son cheval.
 E يَقُولُ *النَّجَّارُ* إِنَّ الْكُرْسِيَّ سَلِيمٌ وَإِنَّ الْعَيْبَ فِي الْجَالِسِ. = Le menuisier dit que la chaise est en bon état et que le défaut vient de celui qui s'y assied.
 Q يَصْنَعُ ___ الْخُبْزَ لَيْلًا. [خُبْز, métier, le] = Le boulanger fait le pain la nuit. > الْخَبَّازُ / الْخَابِزَةُ / الْمَخْبُوزُ
-Q لَا تُصَدِّقْهُ، إِنَّهُ ___. [كَذَبَ, très souvent] = Ne le crois pas, c'est un menteur. > كَذَّابٌ / كَذِبٌ / مُكَذَّبٌ
+Q لَا تُصَدِّقْهُ، إِنَّهُ ___. [كَذَبَ, très souvent] = Ne le crois pas, c'est un menteur. > كَذَّابٌ~كَذُوبٌ / كَذِبٌ / مُكَذَّبٌ
 Q نَضَعُ الْحَلِيبَ فِي ___. [ثَلْج, appareil, le] = Nous mettons le lait dans le réfrigérateur. > الثَّلَّاجَةِ / الثَّلْجِ / الثُّلُوجِ
 Q هَذِهِ الطَّرِيقُ ___ جِدًّا. [خَطَر, qualité] = Cette route est très dangereuse. > خَطِيرَةٌ~خَطِرَةٌ / مُخَاطِرَةٌ / خَطِيرَاتٌ
 Q تَعَطَّلَتِ ___ مَرَّةً أُخْرَى. [غَسَلَ, appareil, le] = La machine à laver est encore tombée en panne. > الْغَسَّالَةُ / الْمَغْسَلَةُ / الْغَسِيلُ
@@ -953,9 +953,9 @@ Q شَاهَدْنَا ثَلَاثَةَ ___. [فِيلْم, pluriel] = Nous av
 Q تُغْلَقُ ___ يَوْمَ الْجُمُعَةِ. [بَنْك, pluriel, les] = Les banques ferment le vendredi. > الْبُنُوكُ / الْبَنَاتُ / الْبِنَايَاتُ
 Q اِشْتَرَى تِلِفُونَاتٍ ___. [جَدِيد] = Il a acheté de nouveaux téléphones. > جَدِيدَةً~جُدُدًا / جَدِيدًا / جَدِيدِينَ
 Q ___ إِلَيْهِ أَمْسِ. [تَلْفَنَ, je] = Je lui ai téléphoné hier. > تَلْفَنْتُ / تَلْفَنَ / أُتَلْفِنُ
-Q الْمُقَابِلُ الْعَرَبِيُّ لِكُمْبِيُوتَرَ هُوَ ___. = L'équivalent arabe de « computer » est « ordinateur ». > حَاسُوبٌ / هَاتِفٌ / تِلْفَازٌ
+Q الْمُقَابِلُ الْعَرَبِيُّ لِكُمْبِيُوتَرَ هُوَ ___. = L'équivalent arabe de « computer » est « ordinateur ». > حَاسُوبٌ~حَاسِبٌ~حَاسِبٌ آلِيٌّ / هَاتِفٌ / تِلْفَازٌ
 Q رَكِبْنَا أَرْبَعَةَ ___ فِي يَوْمٍ وَاحِدٍ. [أُوتُوبِيس, pluriel] = Nous avons pris quatre bus en une journée. > أُوتُوبِيسَاتٍ / أُوتُوبِيسٍ / أُوتُوبِيسِينَ
-Q نَقُولُ هَاتِفٌ بَدَلًا مِنْ ___. = On dit « hatif » au lieu de « téléphone ». > تِلِفُونٍ / كُمْبِيُوتَرٍ / فِيلْمٍ
+Q نَقُولُ هَاتِفٌ بَدَلًا مِنْ ___. = On dit « hatif » au lieu de « téléphone ». > تِلِفُونٍ~تِلِيفُونٍ / كُمْبِيُوتَرٍ / فِيلْمٍ
 Q فِي الْمَدِينَةِ خَمْسُ ___ لِلْأَطْفَالِ. [سِينِمَا, pluriel] = Il y a dans la ville cinq cinémas pour enfants. > سِينِمَاتٍ / سِينِمَائِيٍّ / سِينِمَا
 ## Les petits mots de la conversation : يَعْنِي, طَيِّبٌ
 À l'oral, de petits mots servent à **réagir**, à **gagner du temps** ou à **changer de sujet**. Ils n'ont presque pas de sens propre.
@@ -1151,7 +1151,7 @@ Q وُلِدَ الرَّسَّامُ فِي ___ الْقَرْنِ. [طَلَع
 Q سَافَرَتْ فِي ___ الثَّمَانِينِيَّاتِ. [آخِر, pluriel] = Elle a voyagé à la fin des années quatre-vingt. > أَوَاخِرِ / الْآخِرِ / مُؤَخَّرًا
 Q ظَهَرَ هَذَا التَّيَّارُ فِي ___ الْقَرْنِ الْمَاضِي. [نِصْف, milieu] = Ce courant est apparu au milieu du siècle dernier. > مُنْتَصَفِ / نِصْفًا / إِنْصَافِ
 Q عَلَى ___ السِّنِينَ أَصْبَحَ مَشْهُورًا. [au fil de] = Au fil des ans, il est devenu célèbre. > مَرِّ / مَرَّةٍ / الْمُرُورِ
-Q اِشْتَهَرَتْ فِي ___. [عِشْرُونَ, décennie] = Elle est devenue célèbre dans les années vingt. > الْعِشْرِينِيَّاتِ / الْعِشْرِينَ / الْعُشْرِ
+Q اِشْتَهَرَتْ فِي ___. [عِشْرُونَ, décennie] = Elle est devenue célèbre dans les années vingt. > الْعِشْرِينِيَّاتِ~الْعِشْرِينَاتِ / الْعِشْرِينَ / الْعُشْرِ
 Q نَعِيشُ فِي الْقَرْنِ ___ وَالْعِشْرِينَ. [وَاحِد, ordinal] = Nous vivons au vingt et unième siècle. > الْحَادِي / الْوَحِيدِ / أَحَدَ
 Q فِي ___ الشَّهْرِ يَكُونُ الْمُتْحَفُ مَجَّانِيًّا. [أَوَّل, pluriel] = Au début du mois, le musée est gratuit. > أَوَائِلِ / الْأَوَّلِ / أَوَّلًا
 Q تَغَيَّرَتِ الْمَدِينَةُ فِي أَوَاخِرِ الْقَرْنِ ___ عَشَرَ. [تِسْعَة, ordinal] = La ville a changé à la fin du dix-neuvième siècle. > التَّاسِعَ / تِسْعَةَ / التِّسْعِينَ
@@ -1292,7 +1292,7 @@ E يَتَعَلَّمُ الْأَوْلَادُ الْحِسَابَ *عَنْ
 E فَهِمْتُ التَّارِيخَ *مِنْ خِلَالِ* قِصَصِ جَدَّتِي الَّتِي تَعْرِفُ كُلَّ الْمُلُوكِ شَخْصِيًّا. = J'ai compris l'histoire à travers les récits de ma grand-mère, qui connaît personnellement tous les rois.
 E أَرْسَلَ التِّلْمِيذُ وَاجِبَهُ *بِوَاسِطَةِ* حَمَامَةٍ لِأَنَّ الشَّبَكَةَ مَقْطُوعَةٌ. = L'élève a envoyé son devoir au moyen d'un pigeon, car le réseau était coupé.
 Q نَتَعَلَّمُ عَنْ ___ اللَّعِبِ. = Nous apprenons par le jeu. > طَرِيقِ / طَرِيقَةٍ / طُرُقَاتٍ
-Q فُتِحَ الْبَابُ ___ مِفْتَاحٍ. [au moyen de] = La porte a été ouverte au moyen d'une clé. > بِوَاسِطَةِ / بِمُنَاسَبَةِ / بِدَايَةَ
+Q فُتِحَ الْبَابُ ___ مِفْتَاحٍ. [au moyen de] = La porte a été ouverte au moyen d'une clé. > بِوَاسِطَةِ~بِاسْتِخْدَامِ~بِاسْتِعْمَالِ / بِمُنَاسَبَةِ / بِدَايَةَ
 Q فَهِمْنَا الدَّرْسَ مِنْ ___ الصُّوَرِ. [à travers] = Nous avons compris la leçon à travers les images. > خِلَالِ / أَجْلِ / قِبَلِ
 Q تَعَلَّمَتِ السِّبَاحَةَ ___. [بِـ + مُمَارَسَة, la] = Elle a appris à nager par la pratique. > بِالْمُمَارَسَةِ / لِلْمُمَارَسَةِ / مُمَارِسَةً
 Q تَوَاصَلْنَا بِوَاسِطَةِ ___. [هَاتِف, le] = Nous avons communiqué au moyen du téléphone. > الْهَاتِفِ / بِالْهَاتِفِ / هَوَاتِفُ
@@ -2140,13 +2140,13 @@ T| D'année en année | **سَنَةً بَعْدَ سَنَةٍ** | يَوْم�
 E عَدَدُ الْقِطَطِ فِي حَيِّنَا *فِي تَزَايُدٍ* وَعَدَدُ السَّمَكِ فِي تَرَاجُعٍ. = Le nombre de chats dans notre quartier est en hausse, et celui des poissons en baisse.
 E شَعْرُ أَبِي *آخِذٌ فِي* الِاخْتِفَاءِ وَأُذُنَاهُ آخِذَتَانِ فِي الظُّهُورِ. = Les cheveux de mon père sont en train de disparaître, et ses oreilles d'apparaître.
 E *تَزْدَادُ* جَدَّتِي *ذَكَاءً* سَنَةً بَعْدَ سَنَةٍ وَأَزْدَادُ أَنَا وَزْنًا. = Ma grand-mère devient plus intelligente d'année en année, et moi, plus gros.
-Q الْأَسْعَارُ فِي ___ مُسْتَمِرٍّ. [« hausse »] = Les prix sont en hausse continue. > تَزَايُدٍ~ارْتِفَاعٍ~ازْدِيَادٍ~صُعُودٍ / تَزَايَدَتْ / زَائِدَةٍ
+Q الْأَسْعَارُ فِي ___ مُسْتَمِرٍّ. [« hausse »] = Les prix sont en hausse continue. > تَزَايُدٍ~ارْتِفَاعٍ~ازْدِيَادٍ~صُعُودٍ~تَصَاعُدٍ / تَزَايَدَتْ / زَائِدَةٍ
 Q الْمُشْكِلَةُ ___ فِي الِاخْتِفَاءِ. [آخِذ] = Le problème est en train de disparaître. > آخِذَةٌ / آخِذٌ / الْأَخْذُ
 Q يَزْدَادُ الِامْتِحَانُ ___. [صَعْب, nom : la difficulté] = L'examen devient de plus en plus difficile. > صُعُوبَةً / أَصْعَبُ / الصَّعْبَ
 Q ___ اللَّيَالِي بَرْدًا. [اِزْدَادَ, présent] = Les nuits deviennent de plus en plus froides. > تَزْدَادُ / الِازْدِيَادُ / مُزْدَادٌ
 Q يَكْبُرُ يَوْمًا ___ يَوْمٍ. = Il grandit de jour en jour. > بَعْدَ / قَبْلَ / مِنْ
 Q الْمِيَاهُ آخِذَةٌ ___ الِارْتِفَاعِ. = Les eaux sont en train de monter. > فِي / عَلَى / إِلَى
-Q عَدَدُ الْقُرَّاءِ فِي ___. [« recul, baisse »] = Le nombre de lecteurs est en recul. > تَرَاجُعٍ~انْخِفَاضٍ~تَنَاقُصٍ~هُبُوطٍ / الْمُرَاجَعَةِ / تَتَرَاجَعُ
+Q عَدَدُ الْقُرَّاءِ فِي ___. [« recul, baisse »] = Le nombre de lecteurs est en recul. > تَرَاجُعٍ~انْخِفَاضٍ~تَنَاقُصٍ~هُبُوطٍ~تَقَلُّصٍ / الْمُرَاجَعَةِ / تَتَرَاجَعُ
 Q أَزْدَادُ ___ كُلَّمَا قَرَأْتُ. = Plus je lis, plus je suis perplexe. > حَيْرَةً / حَائِرٌ / الْحَيْرَةُ
 ## Environ, quelques, près de : نَحْوَ, بِضْعَةُ, مَا يُقَارِبُ
 Quand un chiffre n'est **pas exact**, il faut le dire.
@@ -2212,7 +2212,7 @@ T| D'une manière, soutenu | **عَلَى نَحْوٍ** + adjectif masculin | �
 E يَكْتُبُ عَنِ الْمَوْتِ *بِأُسْلُوبٍ مَرِحٍ* وَعَنِ السَّلَطَةِ بِأُسْلُوبٍ حَزِينٍ. = Il parle de la mort dans un style enjoué, et de la salade dans un style triste.
 E تَبْدَأُ كُلُّ جُمْلَةٍ *بِطَرِيقَةٍ عَادِيَّةٍ* ثُمَّ يَدْخُلُ دِينَاصُورٌ. = Chaque phrase commence de façon ordinaire, puis un dinosaure entre.
 E يَصِفُ الْمَطْبَخَ *عَلَى نَحْوٍ دَقِيقٍ* حَتَّى إِنَّنِي شَعَرْتُ بِالْجُوعِ. = Il décrit la cuisine d'une manière si précise que j'ai eu faim.
-Q تَكْتُبُ بِأُسْلُوبٍ ___. = Elle écrit dans un style poétique. > شَاعِرِيٍّ / شَاعِرِيَّةٍ / الشُّعَرَاءِ
+Q تَكْتُبُ بِأُسْلُوبٍ ___. = Elle écrit dans un style poétique. > شَاعِرِيٍّ~شِعْرِيٍّ / شَاعِرِيَّةٍ / الشُّعَرَاءِ
 Q يَحْكِي الْقِصَّةَ بِطَرِيقَةٍ ___. [مُضْحِك] = Il raconte l'histoire de façon amusante. > مُضْحِكَةٍ / مُضْحِكٍ / الضَّحِكِ
 Q تَغَيَّرَ الْبَطَلُ ___ مُفَاجِئٍ. [بِـ + شَكْل] = Le héros a changé de manière soudaine. > بِشَكْلٍ / شَكْلًا / عَلَى الشَّكْلِ
 Q يَنْتَهِي الْفَصْلُ عَلَى ___ غَامِضٍ. [manière, soutenu] = Le chapitre se termine d'une manière mystérieuse. > نَحْوٍ / نَحْوِيٍّ / نَاحِيَةٍ
@@ -2237,7 +2237,7 @@ Q الْفِيلْمُ مُسْتَنِدٌ ___ أَحْدَاثٍ حَقِيق�
 Q الْأُغْنِيَةُ مُسْتَوْحَاةٌ ___ قِصَّةِ حُبٍّ. = La chanson est inspirée d'une histoire d'amour. > مِنْ / إِلَى / عَلَى
 Q الرِّوَايَةُ ___ إِلَى رَسَائِلَ قَدِيمَةٍ. [مُسْتَنِد] = Le roman est fondé sur d'anciennes lettres. > مُسْتَنِدَةٌ / مُسْتَنِدٌ / الِاسْتِنَادُ
 Q هَذِهِ أَفْلَامٌ ___ مِنْ كُتُبٍ لِلْأَطْفَالِ. [مُقْتَبَس] = Ce sont des films adaptés de livres pour enfants. > مُقْتَبَسَةٌ / مُقْتَبَسٌ / مُقْتَبَسُونَ
-Q الْمَشْهَدُ ___ مِنْ لَوْحَةٍ. = La scène est inspirée d'un tableau. > مُسْتَوْحًى / مُسْتَوْحَاةٌ / يَسْتَوْحُونَ
+Q الْمَشْهَدُ ___ مِنْ لَوْحَةٍ. = La scène est inspirée d'un tableau. > مُسْتَوْحًى~مُسْتَلْهَمٌ / مُسْتَوْحَاةٌ / يَسْتَوْحُونَ
 ## Digne d'être lu, qui vaut la peine : جَدِيرٌ بِـ, يَسْتَحِقُّ
 Pour **recommander**, on dit que l'œuvre « est digne de » ou « mérite » quelque chose.
 T| Digne de | **جَدِيرٌ بِـ** + nom | كِتَابٌ جَدِيرٌ بِالْقِرَاءَةِ
@@ -2339,12 +2339,12 @@ E نَجَحَ الْمَصْرِفُ *عَلَى حِسَابِ* زَبَائِ
 E تَنَازَلَ جَدِّي عَنِ الْكُرْسِيِّ الْمُرِيحِ *لِصَالِحِ* الْقِطَّةِ. = Mon grand-père a renoncé au fauteuil confortable au profit de la chatte.
 E ذَابَتْ مُدَّخَرَاتُنَا *بِفِعْلِ* التَّضَخُّمِ وَذَابَتِ الْبُوظَةُ بِفِعْلِ الشَّمْسِ. = Nos économies ont fondu sous l'effet de l'inflation, et la glace sous l'effet du soleil.
 Q اِغْتَنَى عَلَى ___ الْفُقَرَاءِ. [aux dépens de] = Il s'est enrichi aux dépens des pauvres. > حِسَابِ / أَسَاسِ / سَبِيلِ
-Q صَوَّتُوا ___ الْمَشْرُوعِ. [en faveur de] = Ils ont voté en faveur du projet. > لِصَالِحِ / مُصَالَحَةِ / صَالِحَةً
+Q صَوَّتُوا ___ الْمَشْرُوعِ. [en faveur de] = Ils ont voté en faveur du projet. > لِصَالِحِ~لِمَصْلَحَةِ / مُصَالَحَةِ / صَالِحَةً
 Q التَّكْلِفَةُ عَلَى ___. [عَاتِق + eux] = Le coût est à leur charge. > عَاتِقِهِمْ / عِتَابِهِمْ / الْعُنُقِ
 Q اِنْهَارَ السُّوقُ ___ الْخَوْفِ. [sous l'effet de] = Le marché s'est effondré sous l'effet de la peur. > بِفِعْلِ~بِسَبَبِ~مِنْ شِدَّةِ / فَاعِلِ / بِالْفِعْلِ
 Q الْقَهْوَةُ الْيَوْمَ عَلَى ___. [حِسَاب + moi] = Aujourd'hui, c'est moi qui paie le café. > حِسَابِي / حَاسُوبِي / الْحِسَابَاتِ
 Q لَا تَنْجَحْ عَلَى حِسَابِ ___. [غَيْر + toi, homme] = Ne réussis pas aux dépens des autres. > غَيْرِكَ / عَنْكَ / الْغَيْرَةِ
-Q كَانَ الْقَرَارُ ___ الشَّرِكَاتِ الْكُبْرَى. [au profit de] = La décision était au profit des grandes entreprises. > لِصَالِحِ / صَلَاحُ / عَلَى صَالِحِ
+Q كَانَ الْقَرَارُ ___ الشَّرِكَاتِ الْكُبْرَى. [au profit de] = La décision était au profit des grandes entreprises. > لِصَالِحِ~لِمَصْلَحَةِ / صَلَاحُ / عَلَى صَالِحِ
 Q فَقَدَ عَمَلَهُ ___ الْكَسَادِ. [sous l'effet de] = Il a perdu son travail sous l'effet de la récession. > بِفِعْلِ~بِسَبَبِ / يَفْعَلُ / مَفْعُولُ
 ## Supposons que, imaginez : لِنَفْتَرِضْ أَنَّ, تَخَيَّلُوا
 Pour **captiver** un auditoire, on l'invite à entrer dans une situation imaginaire.

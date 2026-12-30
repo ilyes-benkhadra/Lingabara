@@ -251,7 +251,8 @@ R Un pronom se colle à la fin du participe. > Apertala, trovò un topo. = L'aya
 ## u10l4
 R **Rivolgersi a** une personne : s'adresser à. > Se non rispondono, rivolgiti a un'associazione.
 R **Ricorrere a** un moyen : recourir à. > Non vorrei ricorrere alla forza.
-R **Opporsi a** + nom, **rifiutarsi di** + infinitif. > Si rifiuta di firmare.
+R **Opporsi a** + nom : s'opposer à. > Ci opponiamo a questa decisione.
+R **Rifiutarsi di** + infinitif : refuser de. > Si rifiuta di firmare.
 R Pour une chose, **a** + nom devient **ci**. > La mediazione? Ci ricorriamo volentieri.
 R Pour une personne : **a lui**, **a lei**. > Conosci quell'avvocata? Mi sono rivolto a lei.
 ## u10l5
@@ -287,7 +288,8 @@ R **Cioè** : c'est-à-dire. > Vengo dopo, cioè verso le nove.
 R **Figurati**, avec Lei **si figuri** : je t'en prie, je vous en prie. > — Grazie del passaggio. — Si figuri, signora.
 ## u11l5
 R **Nel senso che** + **indicatif** : en ce sens que. > È una casa viva, nel senso che ci sono i topi.
-R **Vale a dire** : c'est-à-dire ; **voglio dire** : je veux dire. > Parte fra tre giorni, vale a dire domenica.
+R **Vale a dire** : c'est-à-dire. > Parte fra tre giorni, vale a dire domenica.
+R **Voglio dire** : je veux dire. > Arrivo, voglio dire, non subito. = J'arrive, je veux dire, pas tout de suite.
 R **Intendere per** : entendre par. > Che cosa intendi per «quasi pronto»?
 R **Insomma**, seul en réponse : comme ci, comme ça. > — Come stai? — Insomma, così così.
 ## u12l1
@@ -399,7 +401,7 @@ R Le gérondif seul dit le moment ou la manière. > Ripassa camminando in corrid
 R Autre sujet : **benché** + subjonctif. > Benché io studi, Leo suona il tamburo.
 ## u15l5
 R **Troppo** + adjectif + **per** + infinitif : trop… pour. > Non è mai troppo tardi per imparare.
-R **Abbastanza** + adjectif + **per** + infinitif : assez… pour. > Sei abbastanza adulta per capire.
+R **Abbastanza** + adjectif + **per** + infinitif : assez… pour. > Anna, sei abbastanza adulta per capire.
 R **Così** + adjectif + **da** + infinitif : si… que. > Era così stanco da dormire in piedi.
 R Autre sujet : **perché** + subjonctif. > È troppo caldo perché i cani escano.
 ## u16l1
@@ -427,7 +429,8 @@ R **Ragion per cui** : raison pour laquelle. > È allergica ai gatti, ragion per
 ## u16l5
 R **Talmente**, **così** + adjectif + **che** : si… que. > Parlava così piano che nessuno sentiva.
 R **Così** + adjectif + **da** + infinitif : même sujet. > È così alto da toccare la lampada.
-R Nom + **tale da** + infinitif, ou **tale che** + indicatif. > Fa un rumore tale da svegliare i morti.
+R Nom + **tale da** + infinitif : même sujet. > Fa un rumore tale da svegliare i morti.
+R Nom + **tale che** + indicatif : tel que. > Ha una fame tale che mangia in piedi. = Il a une telle faim qu'il mange debout.
 R Verbe + **tanto che** : tellement que. > Ho mangiato tanto che non riesco ad alzarmi.
 ## u17l1
 T
@@ -826,7 +829,8 @@ R Changer de sujet : **quanto a**, **per quanto riguarda**. > Quanto a me, resto
 R Terminer : **infine** ; **finalmente** dit le soulagement. > Finalmente sei tornata, ti aspetto da ore!
 ## u30l4
 R **Va** + participe : il faut ; le participe s'accorde. > Vanno sottolineati due aspetti.
-R **Occorre** + infinitif, **occorre che** + **subjonctif**. > Occorre che voi leggiate il documento.
+R **Occorre** + infinitif : il faut. > Occorre trovare una soluzione.
+R **Occorre che** + **subjonctif** : il faut que. > Occorre che voi leggiate il documento.
 R Avec un nom, **occorrere** s'accorde. > Occorrono prove, non parole.
 R **Si tratta di** + nom ou infinitif, impersonnel. > Si tratta di una vecchia storia.
 ## u30l5

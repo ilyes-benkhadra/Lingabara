@@ -9,7 +9,7 @@ Au *grenier*, quelqu'un jouait de l'accordéon. | In the *attic*, someone was pl
 la silhouette[les silhouettes] | the figure, the outline
 Une *silhouette* en pantoufles traversa le jardin. | A *figure* in slippers crossed the garden.
 surgir[surgi] | to appear suddenly
-Un chat noir *surgit~jaillit* de la machine à laver. | A black cat *sprang* out of the washing machine.
+Un chat noir *surgit~jaillit~sauta* de la machine à laver. | A black cat *sprang* out of the washing machine.
 l'obscurité (féminin) | the darkness
 Dans l'*obscurité~ombre*, tous les gâteaux sont délicieux. | In the *dark*, all cakes are delicious.
 hanté | haunted
@@ -64,23 +64,23 @@ la panique | panic
 La *panique* s'empara du poulailler. | *Panic* took hold of the henhouse.
 ## Coup de théâtre | A dramatic twist
 stupéfait | astounded
-Le facteur, *stupéfait~abasourdi*, lâcha tous ses colis. | The postman, *astounded*, dropped all his parcels.
+Le facteur, *stupéfait~abasourdi~sidéré*, lâcha tous ses colis. | The postman, *astounded*, dropped all his parcels.
 démasquer | to unmask
 On *démasqua* le voleur : il sentait la vanille. | The thief was *unmasked*: he smelled of vanilla.
 la trahison[les trahisons] | the betrayal
-Manger ma glace sans moi, quelle *trahison* ! | Eating my ice cream without me, what a *betrayal*!
+Manger ma glace sans moi, quelle *trahison~traîtrise* ! | Eating my ice cream without me, what a *betrayal*!
 le complice[la complice] | the accomplice
-Son *complice* était un très petit cheval. | His *accomplice* was a very small horse.
+Son *complice~comparse* était un très petit cheval. | His *accomplice* was a very small horse.
 se venger[vengé] | to take one's revenge
 Pour se *venger*, elle changea le sucre en sel. | To *take her revenge*, she swapped the sugar for salt.
 le rebondissement[les rebondissements] | the twist, the new development
-Encore un *rebondissement~coup de théâtre* : le mort demanda un café. | Another *twist*: the dead man asked for a coffee.
+Encore un *rebondissement~coup de théâtre~retournement de situation~retournement* : le mort demanda un café. | Another *twist*: the dead man asked for a coffee.
 bouche bée | open-mouthed
 Ils restèrent *bouche bée*, et une mouche en profita. | They stood *open-mouthed*, and a fly took advantage.
 le sosie[les sosies] | the double, the lookalike
 Le roi avait un *sosie* pour les repas ennuyeux. | The king had a *double* for boring meals.
 la stupeur | the amazement, the stupor
-À la *stupeur~surprise* générale, le robot demanda des vacances. | To everyone's *amazement*, the robot asked for a holiday.
+À la *stupeur~surprise~stupéfaction* générale, le robot demanda des vacances. | To everyone's *amazement*, the robot asked for a holiday.
 le masque[les masques] | the mask
 Sous le *masque*, il portait un autre masque. | Under the *mask*, he was wearing another mask.
 ## La fin de l'histoire | The end of the story

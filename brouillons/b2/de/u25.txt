@@ -5,7 +5,7 @@ Die *Handlung* ist einfach: Mann sucht Hut, Hut findet Mann. | L'*intrigue* est 
 der Ich-Erzähler[die Ich-Erzähler] | le narrateur à la première personne
 Der *Ich-Erzähler* ist diesmal eine Kuckucksuhr. | Cette fois, le *narrateur à la première personne* est un coucou suisse.
 der Handlungsstrang[die Handlungsstränge] | le fil de l'intrigue
-Ein *Handlungsstrang* wird einfach vergessen, wie der Hund im Zug. | Un *fil de l'intrigue* est tout simplement oublié, comme le chien dans le train.
+Ein *Handlungsstrang~Handlungsfaden* wird einfach vergessen, wie der Hund im Zug. | Un *fil de l'intrigue* est tout simplement oublié, comme le chien dans le train.
 der Klappentext[die Klappentexte] | la quatrième de couverture
 Der *Klappentext* verrät leider schon den Mörder. | La *quatrième de couverture* révèle hélas déjà le meurtrier.
 O Der Klappentext verrät den Mörder leider schon.
@@ -48,7 +48,7 @@ O Der Bösewicht hasst Geräusche und liebt Orchideen.
 der Charakterzug[die Charakterzüge] | le trait de caractère
 Sein bester *Charakterzug*: Er teilt seine Pommes. | Son meilleur *trait de caractère* : il partage ses frites.
 sich hineinversetzen in[versetzt sich hinein, hat sich hineinversetzt] | se mettre à la place de
-Ich kann mich gut in den Drachen *hineinversetzen*, er will nur schlafen. | Je peux bien *me mettre à la place* du dragon, il veut juste dormir.
+Ich kann mich gut in den Drachen *hineinversetzen~hineinfühlen~hineindenken*, er will nur schlafen. | Je peux bien *me mettre à la place* du dragon, il veut juste dormir.
 glaubhaft | crédible, convaincant
 Dass sie jeden Morgen singt, ist wenig *glaubhaft~überzeugend~glaubwürdig*. | Qu'elle chante chaque matin, c'est peu *crédible*.
 der Beweggrund[die Beweggründe] | la motivation, le motif
@@ -81,7 +81,7 @@ Q Sein Humor ist nicht leicht zu ___. [verstehen] = Son humour n'est pas facile 
 Q Ihm fällt es ___, Freunde zu finden. [« facile »] = Il se fait facilement des amis. > leicht / leichtes / Leichtigkeit
 ##
 schnörkellos | sans fioritures
-Ihr *schnörkelloser* Stil passt gut zu Rechnungen. | Son style *sans fioritures* convient bien aux factures.
+Ihr *schnörkelloser~schlichter* Stil passt gut zu Rechnungen. | Son style *sans fioritures* convient bien aux factures.
 O Ihr schnörkelloser Stil passt zu Rechnungen gut.
 die Wortwahl | le choix des mots
 Seine *Wortwahl* ist mutig: Er nennt die Suppe «Gegner». | Son *choix des mots* est audacieux : il appelle la soupe « l'adversaire ».
@@ -92,7 +92,7 @@ In *nüchternem~sachlichem* Ton beschreibt sie die Explosion der Torte. | D'un t
 langatmig | interminable, qui traîne en longueur
 Das dritte Kapitel ist *langatmig*, ich habe dabei gestrickt. | Le troisième chapitre *traîne en longueur*, j'ai tricoté en le lisant.
 holprig | maladroit, cahoteux
-Die Übersetzung ist *holprig* wie ein Feldweg. | La traduction est *cahoteuse* comme un chemin de terre.
+Die Übersetzung ist *holprig~holperig* wie ein Feldweg. | La traduction est *cahoteuse* comme un chemin de terre.
 altertümlich | archaïque, vieilli
 Der Autor schreibt so *altertümlich*, dass man den Staub riecht. | L'auteur écrit de façon si *archaïque* qu'on sent la poussière.
 verschachtelt | emboîté, alambiqué

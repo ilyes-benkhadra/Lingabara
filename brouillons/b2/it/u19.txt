@@ -46,7 +46,7 @@ ai sensi di | aux termes de, en vertu de
 il codice del consumo | le code de la consommation
 Mio zio cita il *codice del consumo* a tavola. | Mon oncle cite le *code de la consommation* à table.
 il comma | l'alinéa
-Tutto sta nel secondo *comma*. | Tout est dans le deuxième *alinéa*.
+Tutto sta nel secondo *comma~capoverso*. | Tout est dans le deuxième *alinéa*.
 sancire | consacrer, établir (par la loi)
 La legge *sancisce~stabilisce* il diritto al rimborso. | La loi *établit* le droit au remboursement.
 nullo | nul
@@ -83,11 +83,11 @@ Q Secondo ___, chi ha ragione? [« toi »] = Selon toi, qui a raison ? > te / tu
 reclamare | réclamer
 *Reclamo~Esigo~Pretendo* la sostituzione del divano. | Je *réclame* le remplacement du canapé.
 il rimborso integrale | le remboursement intégral
-Chiedo il *rimborso integrale~rimborso totale* del biglietto. | Je demande le *remboursement intégral* du billet.
+Chiedo il *rimborso integrale~rimborso totale~rimborso completo* del biglietto. | Je demande le *remboursement intégral* du billet.
 il danno morale | le préjudice moral
 Per il *danno morale*, vorrei una torta. | Pour le *préjudice moral*, je voudrais un gâteau.
 a titolo di risarcimento | à titre de dédommagement
-Mi hanno dato una penna *a titolo di risarcimento*. | On m'a donné un stylo *à titre de dédommagement*.
+Mi hanno dato una penna *a titolo di risarcimento~a titolo di indennizzo~a titolo d'indennizzo~a titolo di compensazione*. | On m'a donné un stylo *à titre de dédommagement*.
 porre rimedio a | remédier à
 Vi chiedo di *porre rimedio al~rimediare al* problema. | Je vous demande de *remédier au* problème.
 il buono sconto | le bon de réduction
@@ -121,7 +121,7 @@ Q Chiedo che la porta ___ riparata. [essere, subjonctif présent] = Je demande q
 Q Vi ___ a darmi una data precisa. [invitare, io] = Je vous invite à me donner une date précise. > invito / invita / invitare
 ##
 entro e non oltre | au plus tard, dernier délai
-Rispondete *entro e non oltre* il primo marzo. | Répondez le premier mars *au plus tard*.
+Rispondete *entro e non oltre~entro* il primo marzo. | Répondez le premier mars *au plus tard*.
 la diffida | la mise en demeure
 La *diffida* è scritta con una penna rosa. | La *mise en demeure* est écrite au stylo rose.
 decorrere | courir (délai)
@@ -136,7 +136,7 @@ In quel *lasso di tempo~periodo* ho finito un puzzle. | Pendant ce *laps de temp
 tempestivo | rapide, en temps utile
 Grazie per la risposta *tempestiva~rapida*: solo otto mesi. | Merci pour votre réponse *rapide* : huit mois seulement.
 il giorno lavorativo | le jour ouvrable
-Il rimborso arriva in dieci *giorni lavorativi*. | Le remboursement arrive sous dix *jours ouvrables*.
+Il rimborso arriva in dieci *giorni lavorativi~giorni feriali*. | Le remboursement arrive sous dix *jours ouvrables*.
 trascorso | écoulé, passé
 *Trascorso~Passato* un mese, ho scritto di nuovo. | Un mois *écoulé*, j'ai écrit à nouveau.
 la dilazione | le report, le délai supplémentaire
@@ -165,7 +165,7 @@ Se non rispondono, procedo *per vie legali*. | S'ils ne répondent pas, j'agis *
 la vertenza | le litige, le différend
 La *vertenza* riguarda una doccia. | Le *litige* concerne une douche.
 l'organo competente | l'organisme compétent
-L'*organo competente* apre il martedì, dalle dieci alle undici. | L'*organisme compétent* ouvre le mardi, de dix heures à onze heures.
+L'*organo competente~organismo competente* apre il martedì, dalle dieci alle undici. | L'*organisme compétent* ouvre le mardi, de dix heures à onze heures.
 in ultima istanza | en dernier recours
 *In ultima istanza~Come ultima risorsa* scriverò al papa. | *En dernier recours*, j'écrirai au pape.
 O In ultima istanza al papa scriverò.
@@ -177,9 +177,9 @@ O Secondo la perizia pende la torre.
 il giudice di pace | le juge de proximité
 Il *giudice di pace* ha ascoltato anche il cane. | Le *juge de proximité* a écouté même le chien.
 le spese legali | les frais de justice
-Le *spese legali* superano il prezzo della bici. | Les *frais de justice* dépassent le prix du vélo.
+Le *spese legali~spese giudiziarie~spese processuali* superano il prezzo della bici. | Les *frais de justice* dépassent le prix du vélo.
 la copia autenticata | la copie certifiée conforme
-Serve una *copia autenticata~copia conforme* del contratto. | Il faut une *copie certifiée conforme* du contrat.
+Serve una *copia autenticata~copia conforme~copia certificata* del contratto. | Il faut une *copie certifiée conforme* du contrat.
 impugnare | contester (en justice)
 Vuole *impugnare~contestare* la decisione. | Il veut *contester* la décision.
 ### Contrainte et réserve : vedersi costretto a, riservarsi di

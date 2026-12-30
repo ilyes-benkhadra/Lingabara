@@ -53,9 +53,9 @@ They were *evicted* for keeping bees in the bath. | On les a *expulsés* parce q
 the viewing[the viewings] | la visite (d'un logement)
 At the *viewing*, forty people admired one cupboard. | Pendant la *visite*, quarante personnes ont admiré un placard.
 the damp | l'humidité (d'un mur)
-The *damp* has drawn a map of Italy on the wall. | L'*humidité* a dessiné une carte de l'Italie sur le mur.
+The *damp~dampness* has drawn a map of Italy on the wall. | L'*humidité* a dessiné une carte de l'Italie sur le mur.
 draughty | plein de courants d'air
-The bathroom is so *draughty~drafty* that the towels wave. | La salle de bains est si *pleine de courants d'air* que les serviettes font signe.
+The bathroom is so *draughty~drafty~=drafty* that the towels wave. | La salle de bains est si *pleine de courants d'air* que les serviettes font signe.
 the attic[the attics] | le grenier
 Something in the *attic~loft* plays the accordion at night. | Quelque chose au *grenier* joue de l'accordéon la nuit.
 the lodger[the lodgers] | le locataire (d'une chambre chez l'habitant)
@@ -66,21 +66,21 @@ City flats are now *unaffordable*, even for ghosts. | Les appartements en ville 
 hire out | louer (à quelqu'un), mettre en location
 She *hires out~rents out* her husband for gardening. | Elle *loue* son mari pour le jardinage.
 the barter | le troc
-In our village, *barter* works: eggs for piano lessons. | Dans notre village, le *troc* marche : des œufs contre des leçons de piano.
+In our village, *barter~bartering* works: eggs for piano lessons. | Dans notre village, le *troc* marche : des œufs contre des leçons de piano.
 the crowdfunding | le financement participatif
-Through *crowdfunding*, they bought the donkey a coat. | Grâce au *financement participatif*, ils ont acheté un manteau à l'âne.
+Through *crowdfunding~crowd-funding~=crowd-funding*, they bought the donkey a coat. | Grâce au *financement participatif*, ils ont acheté un manteau à l'âne.
 the middleman[the middlemen] | l'intermédiaire
-Without a *middleman*, honey costs half as much. | Sans *intermédiaire*, le miel coûte deux fois moins cher.
+Without a *middleman~middle man~=middle man*, honey costs half as much. | Sans *intermédiaire*, le miel coûte deux fois moins cher.
 the freelancer[the freelancers] | le travailleur indépendant
-A *freelancer* never knows if it's Sunday. | Un *travailleur indépendant* ne sait jamais si c'est dimanche.
+A *freelancer~freelance* never knows if it's Sunday. | Un *travailleur indépendant* ne sait jamais si c'est dimanche.
 precarious | précaire
 His job is as *precarious* as his tower of cups. | Son emploi est aussi *précaire* que sa tour de tasses.
 the rating[the ratings] | la note, l'évaluation
 My driver has a better *rating~score* than my school. | Mon chauffeur a une meilleure *note* que mon école.
 the spare room[the spare rooms] | la chambre d'amis
-Our *spare room~guest room* comes with a free goose. | Notre *chambre d'amis* est livrée avec une oie gratuite.
+Our *spare room~guest room~spare bedroom* comes with a free goose. | Notre *chambre d'amis* est livrée avec une oie gratuite.
 the community garden[the community gardens] | le jardin partagé
-In the *community garden*, everyone grows courgettes. | Dans le *jardin partagé*, tout le monde cultive des courgettes.
+In the *community garden~communal garden*, everyone grows courgettes. | Dans le *jardin partagé*, tout le monde cultive des courgettes.
 the ownership | la propriété (fait de posséder)
 Shared *ownership* of a tandem requires patience. | La *propriété* partagée d'un tandem demande de la patience.
 ## Crises et dettes | Crises and debts
@@ -91,7 +91,7 @@ You still *owe* me for half a melon. | Tu me *dois* encore la moitié d'un melon
 the creditor[the creditors] | le créancier
 His *creditors* sing carols at his door every month. | Ses *créanciers* chantent devant sa porte tous les mois.
 the instalment[the instalments] | le versement, la mensualité
-I'm paying for my sofa in ninety *instalments~installments*. | Je paie mon canapé en quatre-vingt-dix *versements*.
+I'm paying for my sofa in ninety *instalments~installments~=installments*. | Je paie mon canapé en quatre-vingt-dix *versements*.
 write off[wrote off, written off] | annuler, effacer (une dette)
 The bank won't *write off~cancel* the cost of my llama. | La banque ne veut pas *effacer* le prix de mon lama.
 the taxpayer[the taxpayers] | le contribuable
@@ -99,7 +99,7 @@ the taxpayer[the taxpayers] | le contribuable
 the austerity | l'austérité, la rigueur
 In times of *austerity*, the king cycles. | En période d'*austérité*, le roi se déplace à vélo.
 the cutback[the cutbacks] | la réduction (budgétaire)
-Because of *cutbacks~cuts*, the zoo has one shared tiger. | À cause des *réductions budgétaires*, le zoo partage un seul tigre.
+Because of *cutbacks~cuts~cost-cutting*, the zoo has one shared tiger. | À cause des *réductions budgétaires*, le zoo partage un seul tigre.
 the downturn[the downturns] | le ralentissement (économique)
 In an economic *downturn~slowdown~recession*, people buy more lipstick. | En période de *ralentissement* économique, les gens achètent plus de rouge à lèvres.
 thrive | prospérer

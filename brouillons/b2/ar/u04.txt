@@ -13,13 +13,13 @@
 عَيَّنَ | nommer (à un poste)
 *عَيَّنَ* الْمَجْلِسُ امْرَأَةً لِأَوَّلِ مَرَّةٍ عَلَى رَأْسِ هَذَا الْمُسْتَشْفَى. | Pour la première fois, le conseil a *nommé* une femme à la tête de cet hôpital.
 الْمُتَقَدِّم[الْمُتَقَدِّمُونَ] | le candidat (à un emploi)
-اِعْتَرَفَ أَحَدُ *الْمُتَقَدِّمِينَ~الْمُرَشَّحِينَ* بِأَنَّهُ دَخَلَ إِلَى الْمَبْنَى بِالْخَطَإِ. | L'un des *candidats* a reconnu qu'il était entré dans le bâtiment par erreur.
+اِعْتَرَفَ أَحَدُ *الْمُتَقَدِّمِينَ~الْمُرَشَّحِينَ~الْمُتَرَشِّحِينَ* بِأَنَّهُ دَخَلَ إِلَى الْمَبْنَى بِالْخَطَإِ. | L'un des *candidats* a reconnu qu'il était entré dans le bâtiment par erreur.
 قَلَّصَ | réduire
 *قَلَّصَتِ~خَفَّضَتِ~قَلَّلَتِ* الْإِدَارَةُ عَدَدَ الِاجْتِمَاعَاتِ فَزَادَ الْإِنْتَاجُ فِي شَهْرٍ وَاحِدٍ. | La direction a *réduit* le nombre de réunions, et la production a augmenté en un seul mois.
 الْأَقْدَمِيَّة | l'ancienneté
 حَسَبَ *الْأَقْدَمِيَّةِ* يَجِبُ أَنْ تُصْبِحَ النَّبْتَةُ مُدِيرَةً فَهِيَ هُنَا مُنْذُ الِافْتِتَاحِ. | Selon l'*ancienneté*, la plante devrait devenir directrice : elle est ici depuis l'ouverture.
 كُفْءٌ | compétent
-نُرِيدُ مُحَاسِبًا *كُفْئًا~مَاهِرًا~مُؤَهَّلًا~قَدِيرًا* يَعُدُّ حَتَّى الْعَشَرَةِ دُونَ أَصَابِعِهِ. | Nous voulons un comptable *compétent*, qui compte jusqu'à dix sans ses doigts.
+نُرِيدُ مُحَاسِبًا *كُفْئًا~مَاهِرًا~مُؤَهَّلًا~قَدِيرًا~كُفُؤًا* يَعُدُّ حَتَّى الْعَشَرَةِ دُونَ أَصَابِعِهِ. | Nous voulons un comptable *compétent*, qui compte jusqu'à dix sans ses doigts.
 ### Demander, trouver : la forme اِسْتَفْعَلَ
 La forme X ajoute **اِسْتَـ** à la racine ; elle veut souvent dire « **demander** » ou « **trouver** que c'est ainsi ».
 T| Demander | **اِسْتَأْذَنَ**, **اِسْتَشَارَ** | demander la permission, consulter
@@ -41,7 +41,7 @@ Q ___ الزُّمَلَاءُ الْفِكْرَةَ. [trouver bon, passé] = L
 Q كَيْفَ ___ الْمَعْدِنَ مِنَ الصَّخْرِ؟ [اِسْتَخْرَجَ, nous] = Comment extrayons-nous le métal de la roche ? > نَسْتَخْرِجُ / نَخْرُجُ / اسْتِخْرَاجُ
 ##
 الِاتِّصَالُ الْمَرْئِيّ[الِاتِّصَالَاتُ الْمَرْئِيَّة] | l'appel vidéo, la visioconférence
-نَسِيَ أَنَّهُ فِي *اتِّصَالٍ مَرْئِيٍّ~مُكَالَمَةٍ مَرْئِيَّةٍ~مُكَالَمَةِ فِيدِيُو* وَبَدَأَ يَرْقُصُ أَمَامَ زُمَلَائِهِ. | Il a oublié qu'il était en *visioconférence* et s'est mis à danser devant ses collègues.
+نَسِيَ أَنَّهُ فِي *اتِّصَالٍ مَرْئِيٍّ~مُكَالَمَةٍ مَرْئِيَّةٍ~مُكَالَمَةِ فِيدِيُو~اتِّصَالٍ بِالْفِيدْيُو~اجْتِمَاعٍ مَرْئِيٍّ* وَبَدَأَ يَرْقُصُ أَمَامَ زُمَلَائِهِ. | Il a oublié qu'il était en *visioconférence* et s'est mis à danser devant ses collègues.
 سَاعَاتُ الدَّوَام | les heures de travail
 لَا أُجِيبُ عَنِ الرَّسَائِلِ خَارِجَ *سَاعَاتِ الدَّوَامِ~سَاعَاتِ الْعَمَلِ~أَوْقَاتِ الْعَمَلِ~أَوْقَاتِ الدَّوَامِ* إِلَّا إِذَا كَانَتْ مِنْ أُمِّي. | Je ne réponds pas aux messages en dehors des *heures de travail*, sauf s'ils viennent de ma mère.
 الْإِنْتَاجِيَّة | la productivité
@@ -127,9 +127,9 @@ Q أُفَضِّلُ ___ عَلَى الشِّجَارِ. [تَفَاوَضَ, n
 النِّقَابَة[النِّقَابَات] | le syndicat
 دَعَتِ *النِّقَابَةُ* إِلَى إِضْرَابٍ عَنِ الِابْتِسَامِ يَوْمَ الِاثْنَيْنِ. | Le *syndicat* a appelé à une grève du sourire le lundi.
 الْحَدُّ الْأَدْنَى لِلْأُجُور | le salaire minimum
-سَيَرْتَفِعُ *الْحَدُّ الْأَدْنَى لِلْأُجُورِ* فِي بِدَايَةِ السَّنَةِ بِثَمَنِ قَهْوَةٍ وَاحِدَةٍ. | Le *salaire minimum* augmentera au début de l'année du prix d'un seul café.
+سَيَرْتَفِعُ *الْحَدُّ الْأَدْنَى لِلْأُجُورِ~الْحَدُّ الْأَدْنَى لِلْأَجْرِ~الْحَدُّ الْأَدْنَى لِلرَّوَاتِبِ* فِي بِدَايَةِ السَّنَةِ بِثَمَنِ قَهْوَةٍ وَاحِدَةٍ. | Le *salaire minimum* augmentera au début de l'année du prix d'un seul café.
 الْإِجَازَةُ الْمَدْفُوعَة[الْإِجَازَاتُ الْمَدْفُوعَة] | les congés payés
-لَنَا الْحَقُّ فِي خَمْسَةِ أَسَابِيعَ مِنَ *الْإِجَازَةِ الْمَدْفُوعَةِ~الْعُطْلَةِ الْمَدْفُوعَةِ* كُلَّ سَنَةٍ. | Nous avons droit à cinq semaines de *congés payés* par an.
+لَنَا الْحَقُّ فِي خَمْسَةِ أَسَابِيعَ مِنَ *الْإِجَازَةِ الْمَدْفُوعَةِ~الْعُطْلَةِ الْمَدْفُوعَةِ~الْإِجَازَةِ الْمَدْفُوعَةِ الْأَجْرِ~الْإِجَازَاتِ الْمَدْفُوعَةِ* كُلَّ سَنَةٍ. | Nous avons droit à cinq semaines de *congés payés* par an.
 التَّمْيِيز | la discrimination
 يَمْنَعُ الْقَانُونُ *التَّمْيِيزَ* بَيْنَ الرِّجَالِ وَالنِّسَاءِ فِي الْأَجْرِ. | La loi interdit la *discrimination* entre les hommes et les femmes en matière de salaire.
 اِنْتَهَكَ | enfreindre, violer (une règle)
@@ -139,7 +139,7 @@ Q أُفَضِّلُ ___ عَلَى الشِّجَارِ. [تَفَاوَضَ, n
 رَبُّ الْعَمَل[أَرْبَابُ الْعَمَل] | l'employeur, le patron
 وَعَدَ *رَبُّ الْعَمَلِ~صَاحِبُ الْعَمَلِ~الْمُشَغِّلُ* بِزِيَادَةِ الْأُجُورِ ثُمَّ زَادَ عَدَدَ الْكَرَاسِيِّ. | L'*employeur* a promis d'augmenter les salaires, puis il a augmenté le nombre de chaises.
 الْمَنْدُوب[الْمَنْدُوبُونَ] | le délégué
-اِنْتَخَبَ الْعُمَّالُ *مَنْدُوبًا* لَا يَخَافُ أَحَدًا إِلَّا زَوْجَتَهُ. | Les ouvriers ont élu un *délégué* qui ne craint personne, sauf sa femme.
+اِنْتَخَبَ الْعُمَّالُ *مَنْدُوبًا~مُمَثِّلًا* لَا يَخَافُ أَحَدًا إِلَّا زَوْجَتَهُ. | Les ouvriers ont élu un *délégué* qui ne craint personne, sauf sa femme.
 كَشْفُ الرَّاتِب[كُشُوفُ الرَّوَاتِب] | la fiche de paie
 فَتَحَ عُمَرُ *كَشْفَ الرَّاتِبِ~كَشْفَ رَاتِبِهِ~قَسِيمَةَ الرَّاتِبِ* وَبَحَثَ طَوِيلًا عَنِ الصِّفْرِ النَّاقِصِ. | Omar a ouvert sa *fiche de paie* et a cherché longtemps le zéro qui manquait.
 تَعَسُّفِيٌّ | abusif, arbitraire
@@ -177,9 +177,9 @@ O تَرَاكَمَتْ عَلَى مَكْتَبِهِ الْمِلَفَّا�
 اِسْتَنْزَفَ | épuiser, vider (de ses forces)
 *اِسْتَنْزَفَ~أَنْهَكَ~اِسْتَهْلَكَ~اِسْتَنْفَدَ* هَذَا الْمَشْرُوعُ كُلَّ طَاقَتِنَا وَنِصْفَ مَخْزُونِ الْقَهْوَةِ. | Ce projet a *épuisé* toute notre énergie et la moitié du stock de café.
 دَقَّ نَاقُوسَ الْخَطَر | tirer la sonnette d'alarme
-طَبِيبَةُ الشَّرِكَةِ هِيَ أَوَّلُ مَنْ *دَقَّ نَاقُوسَ الْخَطَرِ* حِينَ وَجَدَتِ الْجَمِيعَ نَائِمِينَ. | La médecin de l'entreprise a été la première à *tirer la sonnette d'alarme*, quand elle a trouvé tout le monde endormi.
+طَبِيبَةُ الشَّرِكَةِ هِيَ أَوَّلُ مَنْ *دَقَّ نَاقُوسَ الْخَطَرِ~دَقَّ جَرَسَ الْإِنْذَارِ~دَقَّ جَرَسَ الْخَطَرِ* حِينَ وَجَدَتِ الْجَمِيعَ نَائِمِينَ. | La médecin de l'entreprise a été la première à *tirer la sonnette d'alarme*, quand elle a trouvé tout le monde endormi.
 اِلْتَقَطَ أَنْفَاسَهُ | reprendre son souffle
-دَعُونِي *أَلْتَقِطْ أَنْفَاسِي* قَلِيلًا قَبْلَ الطَّابَقِ الثَّلَاثِينَ مِنْ هَذَا الْبُرْجِ. | Laissez-moi *reprendre mon souffle* un peu avant le trentième étage de cette tour.
+دَعُونِي *أَلْتَقِطْ أَنْفَاسِي~أَسْتَعِيدُ أَنْفَاسِي~أَسْتَرِدُّ أَنْفَاسِي* قَلِيلًا قَبْلَ الطَّابَقِ الثَّلَاثِينَ مِنْ هَذَا الْبُرْجِ. | Laissez-moi *reprendre mon souffle* un peu avant le trentième étage de cette tour.
 أَفْرَطَ فِي | abuser de, faire à l'excès
 مَنْ *يُفْرِطْ~يُبَالِغْ* فِي الْعَمَلِ يَنْسَ طَعْمَ الْغَدَاءِ مَعَ أَوْلَادِهِ. | Celui qui *abuse* du travail oublie le goût du déjeuner avec ses enfants.
 الْوَتِيرَة | le rythme, la cadence

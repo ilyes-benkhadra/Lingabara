@@ -3,7 +3,7 @@
 تَعَارَضَ | être en contradiction
 *تَتَعَارَضُ~تَتَنَاقَضُ* رِوَايَةُ الْقِطِّ مَعَ رِوَايَةِ السَّمَكَةِ الَّتِي لَمْ تَعُدْ مَوْجُودَةً. | La version du chat *est en contradiction* avec celle du poisson, qui n'est plus là.
 الْبَيَان | le communiqué
-أَصْدَرَتْ أُمِّي *بَيَانًا* مِنْ سَطْرٍ وَاحِدٍ: لَا عَشَاءَ قَبْلَ غَسْلِ الْأَيْدِي. | Ma mère a publié un *communiqué* d'une ligne : pas de dîner avant de se laver les mains.
+أَصْدَرَتْ أُمِّي *بَيَانًا~بَلَاغًا* مِنْ سَطْرٍ وَاحِدٍ: لَا عَشَاءَ قَبْلَ غَسْلِ الْأَيْدِي. | Ma mère a publié un *communiqué* d'une ligne : pas de dîner avant de se laver les mains.
 مُتَطَابِقٌ | identique
 كَانَتِ الشَّهَادَتَانِ *مُتَطَابِقَتَيْنِ~مُتَمَاثِلَتَيْنِ* فِي كُلِّ شَيْءٍ حَتَّى فِي الْأَخْطَاءِ الْإِمْلَائِيَّةِ. | Les deux témoignages étaient *identiques* en tout, jusque dans les fautes d'orthographe.
 وَكَالَةُ الْأَنْبَاء[وَكَالَاتُ الْأَنْبَاء] | l'agence de presse
@@ -19,7 +19,7 @@
 اِنْفَرَدَ بِـ | être le seul à
 *اِنْفَرَدَتْ* جَرِيدَتُنَا بِنَشْرِ هَذَا الْخَبَرِ لِأَنَّهُ لَمْ يَحْدُثْ. | Notre journal *a été le seul à* publier cette nouvelle, parce qu'elle n'a pas eu lieu.
 الْعَنَاوِينُ الْكُبْرَى | les gros titres
-قَرَأْتُ *الْعَنَاوِينَ الْكُبْرَى~الْعَنَاوِينَ الرَّئِيسِيَّةَ* فَقَطْ وَمَعَ ذَلِكَ نَاقَشْتُ الْمَوْضُوعَ سَاعَتَيْنِ. | Je n'ai lu que les *gros titres*, et j'ai pourtant débattu du sujet pendant deux heures.
+قَرَأْتُ *الْعَنَاوِينَ الْكُبْرَى~الْعَنَاوِينَ الرَّئِيسِيَّةَ~الْعَنَاوِينَ الْعَرِيضَةَ~الْعَنَاوِينَ الْبَارِزَةَ* فَقَطْ وَمَعَ ذَلِكَ نَاقَشْتُ الْمَوْضُوعَ سَاعَتَيْنِ. | Je n'ai lu que les *gros titres*, et j'ai pourtant débattu du sujet pendant deux heures.
 ## Trier l'information | Sorting information
 غَرْبَلَ | passer au crible
 *غَرْبَلْتُ~فَرَزْتُ* خَمْسِينَ مَقَالًا وَبَقِيَتْ لِي جُمْلَةٌ وَاحِدَةٌ وَصُدَاعٌ. | J'ai *passé au crible* cinquante articles, et il m'est resté une phrase et un mal de tête.
@@ -28,7 +28,7 @@
 صَنَّفَ | classer
 *صَنَّفَتْ~رَتَّبَتْ* أُخْتِي الْأَخْبَارَ فِي ثَلَاثَةِ مِلَفَّاتٍ: حُزْنٌ وَضَحِكٌ وَطَعَامٌ. | Ma sœur a *classé* les nouvelles en trois dossiers : tristesse, rire et nourriture.
 مُكَرَّرٌ | redondant, répété
-حَذَفْتُ الْجُمَلَ *الْمُكَرَّرَةَ* فَلَمْ يَبْقَ مِنَ الْخِطَابِ إِلَّا التَّحِيَّةُ. | J'ai supprimé les phrases *redondantes*, et il n'est resté du discours que la salutation.
+حَذَفْتُ الْجُمَلَ *الْمُكَرَّرَةَ~الْمُتَكَرِّرَةَ* فَلَمْ يَبْقَ مِنَ الْخِطَابِ إِلَّا التَّحِيَّةُ. | J'ai supprimé les phrases *redondantes*, et il n'est resté du discours que la salutation.
 الْفَائِض | le surplus, l'excédent
 عِنْدَنَا هَذَا الصَّبَاحَ *فَائِضٌ* مِنَ الْمَعْلُومَاتِ وَنَقْصٌ فِي الْقَهْوَةِ. | Nous avons ce matin un *surplus* d'informations et un manque de café.
 هَامِشِيٌّ | marginal, secondaire
@@ -38,7 +38,7 @@
 السَّيْل[السُّيُول] | le flot, le torrent
 غَرِقْتُ فِي *سَيْلٍ* مِنَ الرَّسَائِلِ لِأَنَّ جَدِّي اكْتَشَفَ الصُّوَرَ الْمُضْحِكَةَ. | J'ai été noyé sous un *flot* de messages, parce que mon grand-père a découvert les images drôles.
 الْكَوْمَة[الْأَكْوَام] | le tas, la pile
-وَجَدْنَا الْمَعْلُومَةَ تَحْتَ *كَوْمَةٍ* مِنَ الْأَوْرَاقِ وَوَجَدْنَا أَبِي أَيْضًا. | Nous avons trouvé l'information sous un *tas* de papiers, et nous y avons trouvé aussi mon père.
+وَجَدْنَا الْمَعْلُومَةَ تَحْتَ *كَوْمَةٍ~كَوْمٍ* مِنَ الْأَوْرَاقِ وَوَجَدْنَا أَبِي أَيْضًا. | Nous avons trouvé l'information sous un *tas* de papiers, et nous y avons trouvé aussi mon père.
 الِانْتِقَاء | la sélection
 يَحْتَاجُ *انْتِقَاءُ~اخْتِيَارُ* الْمَصَادِرِ إِلَى صَبْرٍ وَإِلَى كُرْسِيٍّ مُرِيحٍ. | La *sélection* des sources demande de la patience et une chaise confortable.
 ## Organiser ses idées | Organising your ideas
@@ -53,20 +53,20 @@
 الْعَصْفُ الذِّهْنِيّ | le remue-méninges
 بَعْدَ سَاعَةٍ مِنَ *الْعَصْفِ الذِّهْنِيِّ* اتَّفَقْنَا عَلَى طَلَبِ الْبِيتْزَا. | Après une heure de *remue-méninges*, nous nous sommes mis d'accord pour commander une pizza.
 الْخَرِيطَةُ الذِّهْنِيَّة[الْخَرَائِطُ الذِّهْنِيَّة] | la carte mentale
-رَسَمَتِ ابْنَتِي *خَرِيطَةً ذِهْنِيَّةً* لِدُرُوسِهَا وَفِي وَسَطِهَا قِطَّةٌ نَائِمَةٌ. | Ma fille a dessiné une *carte mentale* de ses leçons, avec une chatte endormie au milieu.
+رَسَمَتِ ابْنَتِي *خَرِيطَةً ذِهْنِيَّةً~خَارِطَةً ذِهْنِيَّةً* لِدُرُوسِهَا وَفِي وَسَطِهَا قِطَّةٌ نَائِمَةٌ. | Ma fille a dessiné une *carte mentale* de ses leçons, avec une chatte endormie au milieu.
 التَّدَرُّج | la progression, la gradation
 يَعْتَمِدُ النَّصُّ عَلَى *التَّدَرُّجِ* مِنَ الْفِكْرَةِ الْبَسِيطَةِ إِلَى الصُّدَاعِ. | Le texte repose sur la *progression* de l'idée simple au mal de tête.
 تَعَمَّقَ فِي | approfondir
 كُلَّمَا *تَعَمَّقْتُ* فِي هَذَا الْمَوْضُوعِ نَسِيتُ لِمَاذَا بَدَأْتُ. | Plus j'*approfondis* ce sujet, plus j'oublie pourquoi j'ai commencé.
 اِخْتَزَلَ | condenser, réduire
-*اِخْتَزَلَ~لَخَّصَ* الْمُعَلِّمُ قَرْنًا كَامِلًا فِي جُمْلَةٍ ثُمَّ ذَهَبَ لِيَشْرَبَ الشَّايَ. | Le professeur a *condensé* un siècle entier en une phrase, puis il est allé boire le thé.
+*اِخْتَزَلَ~لَخَّصَ~اخْتَصَرَ* الْمُعَلِّمُ قَرْنًا كَامِلًا فِي جُمْلَةٍ ثُمَّ ذَهَبَ لِيَشْرَبَ الشَّايَ. | Le professeur a *condensé* un siècle entier en une phrase, puis il est allé boire le thé.
 الْفِكْرَةُ الرَّئِيسِيَّة[الْأَفْكَارُ الرَّئِيسِيَّة] | l'idée principale
 *الْفِكْرَةُ الرَّئِيسِيَّةُ~الْفِكْرَةُ الرَّئِيسَةُ~الْفِكْرَةُ الْأَسَاسِيَّةُ* فِي هَذِهِ الْفِقْرَةِ مُخْتَبِئَةٌ خَلْفَ ثَلَاثِ فَوَاصِلَ. | L'*idée principale* de ce paragraphe est cachée derrière trois virgules.
 ## Rester neutre | Staying neutral
 صِيغَةُ الْمَجْهُول | la voix passive
-كَتَبَ التَّقْرِيرَ *بِصِيغَةِ الْمَجْهُولِ* حَتَّى لَا نَعْرِفَ مَنْ كَسَرَ الْآلَةَ. | Il a écrit le rapport à la *voix passive* pour que nous ne sachions pas qui a cassé la machine.
+كَتَبَ التَّقْرِيرَ *بِصِيغَةِ الْمَجْهُولِ~بِصِيغَةِ الْمَبْنِيِّ لِلْمَجْهُولِ~بِالْمَبْنِيِّ لِلْمَجْهُولِ* حَتَّى لَا نَعْرِفَ مَنْ كَسَرَ الْآلَةَ. | Il a écrit le rapport à la *voix passive* pour que nous ne sachions pas qui a cassé la machine.
 النَّزَاهَة | l'intégrité
-يُعْرَفُ هَذَا الْحَكَمُ *بِنَزَاهَتِهِ* فَقَدْ طَرَدَ أَخَاهُ مِنَ الْمَلْعَبِ. | Cet arbitre est connu pour son *intégrité* : il a expulsé son frère du terrain.
+يُعْرَفُ هَذَا الْحَكَمُ *بِنَزَاهَتِهِ~بِاسْتِقَامَتِهِ* فَقَدْ طَرَدَ أَخَاهُ مِنَ الْمَلْعَبِ. | Cet arbitre est connu pour son *intégrité* : il a expulsé son frère du terrain.
 الْكِفَّة[الْكِفَف] | le plateau de la balance
 وَضَعَ الْحُجَجَ فِي *كِفَّةٍ* وَالْكَعْكَةَ فِي الْأُخْرَى فَفَازَتِ الْكَعْكَةُ. | Il a mis les arguments sur un *plateau de la balance* et le gâteau sur l'autre, et le gâteau a gagné.
 مُتَّزِنٌ | équilibré, pondéré
@@ -74,7 +74,7 @@
 التَّجَرُّد | le détachement, l'impartialité
 حَكَمَتْ جَدَّتِي *بِتَجَرُّدٍ* بَيْنَ الطَّبَقَيْنِ ثُمَّ فَضَّلَتْ طَبَقَهَا. | Ma grand-mère a jugé avec *détachement* les deux plats, puis elle a préféré le sien.
 اِسْتَنْكَرَ | dénoncer, réprouver
-*اِسْتَنْكَرَ~أَدَانَ* الْكَاتِبُ الضَّجِيجَ فِي مَقَالٍ مَلِيءٍ بِعَلَامَاتِ التَّعَجُّبِ. | L'auteur a *dénoncé* le bruit dans un article plein de points d'exclamation.
+*اِسْتَنْكَرَ~أَدَانَ~اسْتَهْجَنَ* الْكَاتِبُ الضَّجِيجَ فِي مَقَالٍ مَلِيءٍ بِعَلَامَاتِ التَّعَجُّبِ. | L'auteur a *dénoncé* le bruit dans un article plein de points d'exclamation.
 طَرَفٌ ثَالِثٌ | un tiers, une tierce personne
 اِحْتَجْنَا إِلَى *طَرَفٍ ثَالِثٍ~شَخْصٍ ثَالِثٍ* لِنَعْرِفَ مَنْ مِنَّا يَشْخِرُ. | Nous avons eu besoin d'un *tiers* pour savoir lequel de nous ronfle.
 وَازَنَ بَيْنَ | mettre en balance
@@ -85,9 +85,9 @@
 قَرَأَ الْمُذِيعُ نَتِيجَةَ فَرِيقِهِ دُونَ *انْفِعَالٍ* ثُمَّ بَكَى فِي الْمِصْعَدِ. | Le présentateur a lu le résultat de son équipe sans *vive émotion*, puis il a pleuré dans l'ascenseur.
 ## La synthèse finale | The final summary
 التَّوْلِيف | la synthèse
-*التَّوْلِيفُ* الْجَيِّدُ مِثْلُ الْحَسَاءِ: كَثِيرٌ مِنَ الْمُكَوِّنَاتِ وَطَعْمٌ وَاحِدٌ. | Une bonne *synthèse* est comme une soupe : beaucoup d'ingrédients et un seul goût.
+*التَّوْلِيفُ~التَّرْكِيبُ* الْجَيِّدُ مِثْلُ الْحَسَاءِ: كَثِيرٌ مِنَ الْمُكَوِّنَاتِ وَطَعْمٌ وَاحِدٌ. | Une bonne *synthèse* est comme une soupe : beaucoup d'ingrédients et un seul goût.
 الْمِشْوَار[الْمَشَاوِير] | le parcours, le chemin
-بَدَأَ *مِشْوَارُهَا* الْفَنِّيُّ فِي الْحَمَّامِ أَمَامَ جُمْهُورٍ مِنَ الْمَنَاشِفِ. | Son *parcours* artistique a commencé dans la salle de bains, devant un public de serviettes.
+بَدَأَ *مِشْوَارُهَا~مَسَارُهَا* الْفَنِّيُّ فِي الْحَمَّامِ أَمَامَ جُمْهُورٍ مِنَ الْمَنَاشِفِ. | Son *parcours* artistique a commencé dans la salle de bains, devant un public de serviettes.
 الْمُكْتَسَبَات | les acquis
 رَاجِعُوا *مُكْتَسَبَاتِكُمْ* كُلَّ أُسْبُوعٍ وَإِلَّا فَسَتَهْرُبُ مِثْلَ قِطَّتِنَا. | Révisez vos *acquis* chaque semaine, sinon ils s'enfuiront comme notre chatte.
 أَتَمَّ | achever, mener à bien
@@ -99,7 +99,7 @@
 مُكَثَّفٌ | intensif
 بَعْدَ دَوْرَةٍ *مُكَثَّفَةٍ* صَارَ الْبَبَّغَاءُ يُصَحِّحُ أَخْطَاءَنَا النَّحْوِيَّةَ. | Après un cours *intensif*, le perroquet s'est mis à corriger nos fautes de grammaire.
 جَنَى ثِمَارَ | récolter les fruits de
-بَعْدَ سَنَوَاتٍ مِنَ الْعَمَلِ *جَنَى ثِمَارَ~حَصَدَ ثِمَارَ* صَبْرِهِ وَأَكَلَهَا وَحْدَهُ. | Après des années de travail, il a *récolté les fruits de* sa patience et les a mangés tout seul.
+بَعْدَ سَنَوَاتٍ مِنَ الْعَمَلِ *جَنَى ثِمَارَ~حَصَدَ ثِمَارَ~جَنَى ثَمَرَةَ* صَبْرِهِ وَأَكَلَهَا وَحْدَهُ. | Après des années de travail, il a *récolté les fruits de* sa patience et les a mangés tout seul.
 مُتَمَكِّنٌ مِنْ | qui maîtrise bien
 صَارَتْ *مُتَمَكِّنَةً* مِنَ اللُّغَةِ إِلَى دَرَجَةِ أَنَّهَا تَغْضَبُ دُونَ أَخْطَاءٍ. | Elle *maîtrise* désormais si bien la langue qu'elle se fâche sans fautes.
 الِانْطِلَاقَة | le départ, le nouvel élan

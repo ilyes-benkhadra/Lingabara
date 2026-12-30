@@ -15,7 +15,7 @@ La *vista~audiencia* se celebrará en marzo. | L'*audience* aura lieu en mars.
 a puerta cerrada | à huis clos
 Lo juzgaron *a puerta cerrada*, por el calor. | On l'a jugé *à huis clos*, à cause de la chaleur.
 la imputación | la mise en cause, l'inculpation
-La *imputación~acusación* le llegó por correo ordinario. | Son *inculpation* lui est arrivée par courrier ordinaire.
+La *imputación~acusación~inculpación* le llegó por correo ordinario. | Son *inculpation* lui est arrivée par courrier ordinaire.
 el interrogatorio | l'interrogatoire
 Durante el *interrogatorio* cambió cuatro veces de versión. | Pendant l'*interrogatoire*, il a changé quatre fois de version.
 comparecer | comparaître
@@ -47,7 +47,7 @@ La *condena* fue leve: cien horas limpiando playas. | La *peine* a été légèr
 la cárcel~la prisión | la prison
 Escribió su mejor novela en la *cárcel~prisión*. | Il a écrit son meilleur roman en *prison*.
 el preso | le prisonnier, le détenu
-Los *presos~reclusos* cultivan un huerto detrás del muro. | Les *détenus* cultivent un potager derrière le mur.
+Los *presos~reclusos~prisioneros* cultivan un huerto detrás del muro. | Les *détenus* cultivent un potager derrière le mur.
 la cadena perpetua | la réclusion à perpétuité
 En este país no existe la *cadena perpetua*. | Dans ce pays, la *réclusion à perpétuité* n'existe pas.
 en libertad condicional | en liberté conditionnelle
@@ -57,7 +57,7 @@ cumplir condena | purger sa peine
 la pena de muerte | la peine de mort
 Abolieron la *pena de muerte~pena capital* en 1978. | On a aboli la *peine de mort* en 1978.
 la reinserción | la réinsertion
-La lectura ayuda a la *reinserción* de los presos. | La lecture aide à la *réinsertion* des détenus.
+La lectura ayuda a la *reinserción~reintegración~rehabilitación* de los presos. | La lecture aide à la *réinsertion* des détenus.
 severo | sévère
 La jueza tiene fama de *severa~dura~estricta*, pero escucha. | La juge a la réputation d'être *sévère*, mais elle écoute.
 servir de escarmiento | servir de leçon
@@ -72,7 +72,7 @@ La *defensa* presentó un vídeo sorprendente. | La *défense* a présenté une 
 el tribunal | le tribunal
 El *tribunal* no creyó lo del sonambulismo. | Le *tribunal* n'a pas cru à l'histoire de somnambulisme.
 alegar | alléguer, invoquer
-*Alegó~Invocó* problemas de memoria, pero recordaba su PIN. | Il a *invoqué* des problèmes de mémoire, mais il se souvenait de son code.
+*Alegó~Invocó~Adujo* problemas de memoria, pero recordaba su PIN. | Il a *invoqué* des problèmes de mémoire, mais il se souvenait de son code.
 apelar | faire appel
 Van a *apelar~recurrir* la sentencia. | Ils vont *faire appel* du jugement.
 la sentencia | le jugement, la sentence

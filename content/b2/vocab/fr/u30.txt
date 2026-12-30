@@ -3,7 +3,7 @@
 diverger | to differ, to diverge
 Les deux articles *divergent~diffèrent* sur un point : la couleur de l'éléphant. | The two articles *differ* on one point: the colour of the elephant.
 converger | to converge, to agree
-Toutes les études *convergent* : le chocolat rend heureux. | All the studies *agree*: chocolate makes you happy.
+Toutes les études *convergent~concordent~coïncident* : le chocolat rend heureux. | All the studies *agree*: chocolate makes you happy.
 confronter | to compare, to bring face to face
 Il faut *confronter~comparer* les deux sources avant de crier au scandale. | You must *compare* the two sources before crying scandal.
 similaire | similar
@@ -49,7 +49,7 @@ Elle *structure~organise* ses idées avec des pinces à linge. | She *structures
 la problématique[les problématiques] | the central question, the issue
 La *problématique* tient en une phrase et trois migraines. | The *central question* consists of one sentence and three headaches.
 décousu | disjointed, rambling
-Un exposé *décousu*, avec un beau passage sur les pingouins. | A *rambling* talk, with a nice passage about penguins.
+Un exposé *décousu~désordonné*, avec un beau passage sur les pingouins. | A *rambling* talk, with a nice passage about penguins.
 l'ébauche (féminin)[les ébauches] | the rough draft, the outline
 Ce n'est qu'une *ébauche~esquisse*, dit-il devant ses quatre cents pages. | It's only a *rough draft*, he said, looking at his four hundred pages.
 le connecteur[les connecteurs] | the linking word
@@ -87,7 +87,7 @@ La *formulation* est prudente : « Le gâteau semble cuit. » | The *wording* is
 la synthèse[les synthèses] | the summary, the synthesis
 Sa *synthèse* est plus courte que son titre. | His *summary* is shorter than its title.
 en définitive | in the final analysis
-*En définitive~Finalement~En fin de compte*, tout le monde voulait la même chose : partir. | *In the final analysis*, everyone wanted the same thing: to leave.
+*En définitive~Finalement~En fin de compte~En dernière analyse~En conclusion~En somme*, tout le monde voulait la même chose : partir. | *In the final analysis*, everyone wanted the same thing: to leave.
 dresser un bilan | to take stock
 Il *dresse~fait* un bilan de l'année sur un post-it. | He is *taking stock* of the year on a sticky note.
 la portée | the significance, the scope

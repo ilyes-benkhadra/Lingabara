@@ -21,7 +21,7 @@ O كَانَ غَاضِبًا الْمُشْتَكِي لَكِنَّهُ أَح
 تَلِفَ | être abîmé, s'abîmer
 *تَلِفَتِ~فَسَدَتِ* الْبِضَاعَةُ فِي الطَّرِيقِ لِأَنَّ السَّائِقَ جَلَسَ عَلَيْهَا. | La marchandise *a été abîmée* en route, car le chauffeur s'est assis dessus.
 مِرَارًا | à maintes reprises
-اِتَّصَلْتُ بِهِمْ *مِرَارًا~تَكْرَارًا~مِرَارًا وَتَكْرَارًا* حَتَّى حَفِظْتُ مُوسِيقَى الِانْتِظَارِ. | Je les ai appelés *à maintes reprises*, jusqu'à connaître par cœur la musique d'attente.
+اِتَّصَلْتُ بِهِمْ *مِرَارًا~تَكْرَارًا~مِرَارًا وَتَكْرَارًا~مَرَّاتٍ عَدِيدَةً~مَرَّاتٍ كَثِيرَةً~مَرَّاتٍ عِدَّةً* حَتَّى حَفِظْتُ مُوسِيقَى الِانْتِظَارِ. | Je les ai appelés *à maintes reprises*, jusqu'à connaître par cœur la musique d'attente.
 O اِتَّصَلْتُ مِرَارًا بِهِمْ حَتَّى حَفِظْتُ مُوسِيقَى الِانْتِظَارِ.
 اِلْتَزَمَ الصَّمْتَ | garder le silence
 سَأَلْتُ الْبَائِعَ عَنِ الْعَيْبِ *فَالْتَزَمَ الصَّمْتَ* وَأَكَلَ تُفَّاحَةً. | J'ai interrogé le vendeur sur le défaut ; il a *gardé le silence* et mangé une pomme.
@@ -62,7 +62,7 @@ O يَكْفُلُ حُرِّيَّةَ الرَّأْيِ الدُّسْتُو�
 التَّقَادُم | la prescription (d'une affaire)
 سَرَقْتُ الْكَعْكَ قَبْلَ عِشْرِينَ سَنَةً يَا أُمِّي وَسَقَطَتِ الْقَضِيَّةُ *بِالتَّقَادُمِ*. | J'ai volé les gâteaux il y a vingt ans, maman : il y a *prescription*.
 الْجِهَةُ الْمُخْتَصَّة[الْجِهَاتُ الْمُخْتَصَّة] | le service compétent
-قَالَ لِي كُلُّ مُوَظَّفٍ إِنَّ *الْجِهَةَ الْمُخْتَصَّةَ* هِيَ الْمَكْتَبُ الْمُجَاوِرُ. | Chaque employé m'a dit que le *service compétent* était le bureau d'à côté.
+قَالَ لِي كُلُّ مُوَظَّفٍ إِنَّ *الْجِهَةَ الْمُخْتَصَّةَ~الْجِهَةَ الْمَعْنِيَّةَ* هِيَ الْمَكْتَبُ الْمُجَاوِرُ. | Chaque employé m'a dit que le *service compétent* était le bureau d'à côté.
 الْمُشَرِّع[الْمُشَرِّعُونَ] | le législateur
 لَمْ يُفَكِّرِ *الْمُشَرِّعُ* فِي حَالَةِ الْجَارِ الَّذِي يُرَبِّي دِيكًا. | Le *législateur* n'a pas pensé au cas du voisin qui élève un coq.
 ### En me fondant sur, en application de : اِسْتِنَادًا إِلَى, عَمَلًا بِـ
@@ -90,7 +90,7 @@ Q ___ الْقَانُونِ، هَذَا الشَّرْطُ مُجْحِفٌ. [
 رَفَضَتِ الشَّرِكَةُ *مُطَالَبَتِي* لِأَنَّنِي كَتَبْتُهَا شِعْرًا. | L'entreprise a rejeté ma *réclamation* parce que je l'avais écrite en vers.
 O رَفَضَتِ مُطَالَبَتِي الشَّرِكَةُ لِأَنَّنِي كَتَبْتُهَا شِعْرًا.
 اِسْتِرْدَادُ الْمَبْلَغ | le remboursement
-أُرِيدُ *اسْتِرْدَادَ الْمَبْلَغِ~اسْتِرْجَاعَ الْمَبْلَغِ~رَدَّ الْمَبْلَغِ* لِأَنَّ الْمِظَلَّةَ تَخَافُ مِنَ الْمَطَرِ. | Je veux le *remboursement*, car le parapluie a peur de la pluie.
+أُرِيدُ *اسْتِرْدَادَ الْمَبْلَغِ~اسْتِرْجَاعَ الْمَبْلَغِ~رَدَّ الْمَبْلَغِ~اسْتِعَادَةَ الْمَبْلَغِ~اسْتِرْدَادَ الْمَالِ~اسْتِرْجَاعَ الْمَالِ~اسْتِعَادَةَ الْمَالِ~اسْتِرْدَادَ الثَّمَنِ* لِأَنَّ الْمِظَلَّةَ تَخَافُ مِنَ الْمَطَرِ. | Je veux le *remboursement*, car le parapluie a peur de la pluie.
 كَامِلًا | intégralement
 أَعَادُوا إِلَيَّ الثَّمَنَ *كَامِلًا~بِالْكَامِلِ* وَاحْتَفَظُوا بِابْتِسَامَتِي. | Ils m'ont rendu *intégralement* le prix et ont gardé mon sourire.
 O أَعَادُوا الثَّمَنَ كَامِلًا إِلَيَّ وَاحْتَفَظُوا بِابْتِسَامَتِي.
@@ -128,7 +128,7 @@ Q لَا ___ لَكُمْ أَنْ تَحْتَفِظُوا بِالْمَالِ
 Q طَالَبَتْنِي الْجَارَةُ ___ الْكُرَةِ. [بِـ + ثَمَن] = La voisine m'a réclamé le prix du ballon. > بِثَمَنِ / ثَمَانِي / لِثَمَنِ
 ##
 أَمْهَلَ | accorder un délai à
-*أَمْهَلْتُ* ابْنِي سَاعَةً لِيُرَتِّبَ غُرْفَتَهُ فَطَلَبَ شَهْرًا. | J'ai *accordé* une heure à mon fils pour ranger sa chambre, et il a demandé un mois.
+*أَمْهَلْتُ~أَعْطَيْتُ* ابْنِي سَاعَةً لِيُرَتِّبَ غُرْفَتَهُ فَطَلَبَ شَهْرًا. | J'ai *accordé* une heure à mon fils pour ranger sa chambre, et il a demandé un mois.
 التَّمْدِيد[التَّمْدِيدَات] | la prolongation
 طَلَبْتُ *تَمْدِيدَ* الْمُهْلَةِ ثُمَّ تَمْدِيدَ التَّمْدِيدِ. | J'ai demandé une *prolongation* du délai, puis une prolongation de la prolongation.
 اِنْقَضَى | s'écouler, expirer
@@ -143,9 +143,9 @@ O وَعَدُونِي مُنْذُ ثَلَاثَةِ أَشْهُرٍ بِحَ
 الْمُمَاطَلَة | les manœuvres dilatoires, l'atermoiement
 يُتْقِنُ أَخِي فَنَّ *الْمُمَاطَلَةِ~التَّسْوِيفِ* عِنْدَمَا يَحِينُ وَقْتُ غَسْلِ الصُّحُونِ. | Mon frère maîtrise l'art de l'*atermoiement* quand vient l'heure de la vaisselle.
 الْعَدُّ التَّنَازُلِيّ | le compte à rebours
-بَدَأَ *الْعَدُّ التَّنَازُلِيُّ* وَلَمْ يَجِدِ الرَّائِدُ حِذَاءَهُ بَعْدُ. | Le *compte à rebours* a commencé, et l'astronaute n'a pas encore trouvé ses chaussures.
+بَدَأَ *الْعَدُّ التَّنَازُلِيُّ~الْعَدُّ الْعَكْسِيُّ* وَلَمْ يَجِدِ الرَّائِدُ حِذَاءَهُ بَعْدُ. | Le *compte à rebours* a commencé, et l'astronaute n'a pas encore trouvé ses chaussures.
 عَلَى أَبْعَدِ تَقْدِيرٍ | au plus tard
-سَيَصِلُ السَّبَّاكُ يَوْمَ الْخَمِيسِ *عَلَى أَبْعَدِ تَقْدِيرٍ~عَلَى أَقْصَى تَقْدِيرٍ* وَلَمْ يَقُلْ أَيَّ خَمِيسٍ. | Le plombier arrivera jeudi *au plus tard*, mais il n'a pas dit quel jeudi.
+سَيَصِلُ السَّبَّاكُ يَوْمَ الْخَمِيسِ *عَلَى أَبْعَدِ تَقْدِيرٍ~عَلَى أَقْصَى تَقْدِيرٍ~عَلَى أَكْثَرِ تَقْدِيرٍ* وَلَمْ يَقُلْ أَيَّ خَمِيسٍ. | Le plombier arrivera jeudi *au plus tard*, mais il n'a pas dit quel jeudi.
 بَادَرَ إِلَى | s'empresser de, prendre l'initiative de
 *بَادَرَتِ~سَارَعَتِ* الشَّرِكَةُ إِلَى الْجَوَابِ حِينَ رَأَتْ جَدَّتِي أَمَامَ الْبَابِ. | L'entreprise *s'est empressée* de répondre quand elle a vu ma grand-mère devant la porte.
 ### Sinon, au plus tard le : وَإِلَّا, فِي مَوْعِدٍ أَقْصَاهُ
@@ -168,7 +168,7 @@ Q أَغْلِقِ الْبَابَ وَإِلَّا ___ الْقِطَّةُ. [
 Q سَلِّمِ الْمِلَفَّ فِي ___ أَقْصَاهُ السَّبْتُ. = Remets le dossier au plus tard samedi. > مَوْعِدٍ / الْمَوَاعِيدِ / مَوْعُودًا
 ##
 رَفَعَ دَعْوَى | intenter un procès
-*رَفَعَ دَعْوَى~أَقَامَ دَعْوَى* عَلَى الْأَرْصَادِ الْجَوِّيَّةِ لِأَنَّ الشَّمْسَ لَمْ تَحْضُرْ حَفْلَةَ زَوَاجِهِ. | Il a *intenté un procès* à la météo parce que le soleil n'était pas venu à son mariage.
+*رَفَعَ دَعْوَى~أَقَامَ دَعْوَى~رَفَعَ قَضِيَّةً* عَلَى الْأَرْصَادِ الْجَوِّيَّةِ لِأَنَّ الشَّمْسَ لَمْ تَحْضُرْ حَفْلَةَ زَوَاجِهِ. | Il a *intenté un procès* à la météo parce que le soleil n'était pas venu à son mariage.
 وَكَّلَ | mandater, charger (un avocat)
 *وَكَّلْتُ~كَلَّفْتُ* مُحَامِيًا لَا يَخْسَرُ أَبَدًا إِلَّا مَفَاتِيحَهُ. | J'ai *mandaté* un avocat qui ne perd jamais, à part ses clés.
 التَّظَلُّم[التَّظَلُّمَات] | le recours, la réclamation (officielle)
@@ -176,7 +176,7 @@ Q سَلِّمِ الْمِلَفَّ فِي ___ أَقْصَاهُ السَّب
 التَّصْعِيد | l'escalade
 حَاوَلْنَا تَجَنُّبَ *التَّصْعِيدِ* فَأَرْسَلْنَا إِلَيْهِمْ رِسَالَةً مَعَ زَهْرَةٍ. | Nous avons essayé d'éviter l'*escalade* en leur envoyant une lettre avec une fleur.
 التَّسْوِيَةُ الْوُدِّيَّة[التَّسْوِيَاتُ الْوُدِّيَّة] | le règlement à l'amiable
-اِنْتَهَى الْخِلَافُ حَوْلَ السِّيَاجِ *بِتَسْوِيَةٍ وُدِّيَّةٍ* وَصَحْنِ كُسْكُسٍ. | Le différend sur la clôture s'est terminé par un *règlement à l'amiable* et un plat de couscous.
+اِنْتَهَى الْخِلَافُ حَوْلَ السِّيَاجِ *بِتَسْوِيَةٍ وُدِّيَّةٍ~بِحَلٍّ وُدِّيٍّ* وَصَحْنِ كُسْكُسٍ. | Le différend sur la clôture s'est terminé par un *règlement à l'amiable* et un plat de couscous.
 التَّهْدِيد[التَّهْدِيدَات] | la menace
 كَانَ *تَهْدِيدُهُ~وَعِيدُهُ* مُخِيفًا لَوْلَا أَنَّهُ كَانَ يَلْبَسُ بِيجَامَا بِأَرَانِبَ. | Sa *menace* aurait été effrayante s'il n'avait pas porté un pyjama à lapins.
 فَضَحَ | dénoncer publiquement, démasquer

@@ -9,13 +9,13 @@ Sans lettre de votre part, la *reconduction* est automatique. | Without a letter
 les conditions générales (féminin) | the terms and conditions
 Personne n'a jamais lu les *conditions générales* jusqu'au bout. | Nobody has ever read the *terms and conditions* to the end.
 stipuler | to stipulate, to state
-Le contrat *stipule~précise* que le chat paie moitié prix. | The contract *states* that the cat pays half price.
+Le contrat *stipule~précise~spécifie* que le chat paie moitié prix. | The contract *states* that the cat pays half price.
 illisible | illegible, unreadable
-Cette ligne est *illisible* sans microscope. | This line is *unreadable* without a microscope.
+Cette ligne est *illisible~indéchiffrable* sans microscope. | This line is *unreadable* without a microscope.
 se rétracter | to change one's mind, to withdraw
 Vous avez quatorze jours pour *vous rétracter~changer d'avis*. | You have fourteen days to *change your mind*.
 parapher | to initial
-Il faut *parapher~parafer* chaque page, même la page blanche. | You must *initial* every page, even the blank one.
+Il faut *parapher~parafer~=parafer* chaque page, même la page blanche. | You must *initial* every page, even the blank one.
 caduc[caduque] | null and void, lapsed
 L'offre est devenue *caduque* hier à minuit. | The offer became *null and void* at midnight yesterday.
 en vigueur | in force
@@ -32,7 +32,7 @@ Le *ticket de caisse* a disparu dans le lave-linge. | The *till receipt* disappe
 la pièce détachée[les pièces détachées] | the spare part
 La *pièce détachée~pièce de rechange* coûte plus cher que l'appareil entier. | The *spare part* costs more than the whole appliance.
 faire valoir | to assert, to put forward
-Elle a su *faire valoir* ses droits sans élever la voix. | She managed to *assert* her rights without raising her voice.
+Elle a su *faire valoir~faire respecter* ses droits sans élever la voix. | She managed to *assert* her rights without raising her voice.
 irréparable | beyond repair
 Selon le technicien, mon grille-pain est *irréparable*. | According to the technician, my toaster is *beyond repair*.
 l'annulation (féminin)[les annulations] | the cancellation
@@ -40,7 +40,7 @@ L'*annulation* de la commande prend trois clics et deux heures. | *Cancelling* t
 l'acquéreur (masculin)[les acquéreurs] | the buyer, the purchaser
 L'*acquéreur~acheteur* du piano n'avait pas mesuré l'escalier. | The *buyer* of the piano hadn't measured the stairs.
 rapporter | to take back
-J'ai *rapporté~rendu* la lampe : elle éclairait trop la poussière. | I *took* the lamp *back*: it showed up the dust too much.
+J'ai *rapporté~rendu~ramené~retourné* la lampe : elle éclairait trop la poussière. | I *took* the lamp *back*: it showed up the dust too much.
 ## Des produits dangereux | Dangerous products
 le rappel[les rappels] | the recall
 Le fabricant organise le *rappel* de dix mille poussettes. | The manufacturer is organising the *recall* of ten thousand pushchairs.
@@ -103,4 +103,4 @@ Tout le village *se mobilise* pour sauver sa boulangerie. | The whole village is
 le tract[les tracts] | the leaflet
 Elle distribue des *tracts* et mange des croissants. | She hands out *leaflets* and eats croissants.
 faire plier | to make (someone) give in
-Seules les grand-mères ont *fait plier~fait céder* la direction. | Only the grandmothers *made* the management *give in*.
+Seules les grand-mères ont *fait plier~fait céder~fait fléchir* la direction. | Only the grandmothers *made* the management *give in*.

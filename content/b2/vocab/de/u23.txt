@@ -7,7 +7,7 @@ Gähnen ist *ansteckend*, sogar bei Hunden. | Le bâillement est *contagieux*, m
 die Früherkennung | le dépistage précoce
 Dank *Früherkennung* war die Krankheit schnell besiegt. | Grâce au *dépistage précoce*, la maladie a vite été vaincue.
 die Abwehrkräfte[au pluriel] | les défenses immunitaires
-Kalte Duschen stärken die *Abwehrkräfte* und die Stimme. | Les douches froides renforcent les *défenses immunitaires* et la voix.
+Kalte Duschen stärken die *Abwehrkräfte~Abwehr* und die Stimme. | Les douches froides renforcent les *défenses immunitaires* et la voix.
 sich etwas abgewöhnen[gewöhnt sich ab, gewöhnte sich ab, hat sich abgewöhnt] | perdre l'habitude de, arrêter (de fumer)
 Das Rauchen hat sie sich in den Ferien *abgewöhnt*. | Elle *a arrêté* de fumer pendant les vacances.
 ausgewogen | équilibré
@@ -15,7 +15,7 @@ Eine *ausgewogene* Mahlzeit braucht zwei Hände: Brot und Käse. | Un repas *éq
 der Bewegungsmangel | le manque d'exercice
 Gegen *Bewegungsmangel* versteckt sie die Fernbedienung im Keller. | Contre le *manque d'exercice*, elle cache la télécommande à la cave.
 der Herzinfarkt[die Herzinfarkte] | la crise cardiaque
-Nach dem *Herzinfarkt* verkaufte er die Firma und kaufte ein Boot. | Après sa *crise cardiaque*, il vendit l'entreprise et acheta un bateau.
+Nach dem *Herzinfarkt~Herzanfall* verkaufte er die Firma und kaufte ein Boot. | Après sa *crise cardiaque*, il vendit l'entreprise et acheta un bateau.
 das Übergewicht | le surpoids
 Unser Kater hat *Übergewicht* und kein schlechtes Gewissen. | Notre matou est en *surpoids* et n'a pas mauvaise conscience.
 chronisch | chronique
@@ -40,18 +40,18 @@ Die Pocken wurden *ausgerottet*, der Schnupfen leider nicht. | La variole a ét�
 der Ausbruch[die Ausbrüche] | l'apparition (d'une épidémie), l'éruption
 Beim *Ausbruch* der Grippe waren gerade alle Ärzte krank. | Au moment de l'*apparition* de la grippe, tous les médecins étaient justement malades.
 unbedenklich | sans danger
-Das Mittel ist *unbedenklich~harmlos*, schmeckt aber nach Schuh. | Le produit est *sans danger*, mais il a un goût de chaussure.
+Das Mittel ist *unbedenklich~harmlos~ungefährlich~unschädlich*, schmeckt aber nach Schuh. | Le produit est *sans danger*, mais il a un goût de chaussure.
 ## L'hôpital sous pression | Hospitals under pressure
 die Notaufnahme[die Notaufnahmen] | les urgences (à l'hôpital)
-In der *Notaufnahme* saß ein Clown neben einem Ritter. | Aux *urgences*, un clown était assis à côté d'un chevalier.
+In der *Notaufnahme~Notfallaufnahme* saß ein Clown neben einem Ritter. | Aux *urgences*, un clown était assis à côté d'un chevalier.
 die Pflegekraft[die Pflegekräfte] | le soignant
-Eine *Pflegekraft* kümmert sich nachts um dreißig Betten. | La nuit, un seul *soignant* s'occupe de trente lits.
+Eine *Pflegekraft~Pflegefachkraft~Pflegerin* kümmert sich nachts um dreißig Betten. | La nuit, un seul *soignant* s'occupe de trente lits.
 der Pflegenotstand | la pénurie de soignants
-Der *Pflegenotstand* zeigt sich zuerst in der Nacht. | La *pénurie de soignants* se voit d'abord la nuit.
+Der *Pflegenotstand~Pflegekräftemangel~Pflegemangel* zeigt sich zuerst in der Nacht. | La *pénurie de soignants* se voit d'abord la nuit.
 unterbesetzt | en sous-effectif
 Die Station ist *unterbesetzt*, sogar der Pförtner misst Fieber. | Le service est *en sous-effectif*, même le portier prend la température.
 einliefern[liefert ein, lieferte ein, hat eingeliefert] | hospitaliser, amener (à l'hôpital)
-Man hat ihn mit einem Löffel in der Nase *eingeliefert*. | On l'a *amené à l'hôpital* avec une cuillère dans le nez.
+Man hat ihn mit einem Löffel in der Nase *eingeliefert~eingewiesen*. | On l'a *amené à l'hôpital* avec une cuillère dans le nez.
 die Intensivstation[die Intensivstationen] | les soins intensifs
 Auf der *Intensivstation* piept jede Maschine in einer anderen Tonart. | En *soins intensifs*, chaque machine bipe dans un ton différent.
 die Narkose[die Narkosen] | l'anesthésie générale
@@ -61,7 +61,7 @@ Der *Chirurg* hört beim Operieren am liebsten Heavy Metal. | En opérant, le *c
 ambulant | en consultation externe, sans hospitalisation
 Die Operation war *ambulant*, abends tanzte sie schon wieder. | L'opération s'est faite *sans hospitalisation*, le soir, elle dansait déjà.
 die Genesung | la guérison, la convalescence
-Zur schnellen *Genesung~Besserung* schickte man ihm acht Kuchen. | Pour hâter sa *guérison*, on lui envoya huit gâteaux.
+Zur schnellen *Genesung~Besserung~Gesundung* schickte man ihm acht Kuchen. | Pour hâter sa *guérison*, on lui envoya huit gâteaux.
 ## La santé mentale | Mental health
 niedergeschlagen | abattu, démoralisé
 Nach dem Spiel war sogar das Maskottchen *niedergeschlagen~deprimiert*. | Après le match, même la mascotte était *abattue*.

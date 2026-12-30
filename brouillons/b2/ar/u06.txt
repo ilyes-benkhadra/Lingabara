@@ -48,7 +48,7 @@ Q أُخْتِي أَكْثَرُ ___ مِنِّي. [تَفَاءَلَ, nom d'a
 الْمَبِيعَات | les ventes
 تَرْتَفِعُ *مَبِيعَاتُ* الْمِظَلَّاتِ كُلَّمَا قَالَ أَبِي إِنَّ الْجَوَّ جَمِيلٌ. | Les *ventes* de parapluies augmentent chaque fois que mon père dit qu'il fait beau.
 نَافَسَ | concurrencer, rivaliser avec
-لَا يُمْكِنُ لِأَيِّ مَقْهًى أَنْ *يُنَافِسَ* شَايَ جَدَّتِي بِالنَّعْنَاعِ. | Aucun café ne peut *rivaliser* avec le thé à la menthe de ma grand-mère.
+لَا يُمْكِنُ لِأَيِّ مَقْهًى أَنْ *يُنَافِسَ~يُضَاهِيَ~يُجَارِيَ* شَايَ جَدَّتِي بِالنَّعْنَاعِ. | Aucun café ne peut *rivaliser* avec le thé à la menthe de ma grand-mère.
 اِسْتِطْلَاعُ الرَّأْي[اِسْتِطْلَاعَاتُ الرَّأْي] | le sondage d'opinion
 حَسَبَ *اسْتِطْلَاعِ الرَّأْيِ~اسْتِطْلَاعِ رَأْيٍ* يُفَضِّلُ الْجُمْهُورُ أَلَّا يُسْأَلَ عَنْ رَأْيِهِ. | Selon le *sondage d'opinion*, le public préfère qu'on ne lui demande pas son avis.
 الْمُتَسَوِّق[الْمُتَسَوِّقُونَ] | l'acheteur, celui qui fait ses courses
@@ -82,7 +82,7 @@ Q ___ هُمْ مَنْ يَدْفَعُونَ. [اِسْتَهْلَكَ, ceux 
 الْإِغْرَاء[الْإِغْرَاءَات] | la tentation, la séduction
 قَاوَمْتُ *الْإِغْرَاءَ* عَشْرَ دَقَائِقَ كَامِلَةً ثُمَّ اشْتَرَيْتُ الْكَعْكَةَ كُلَّهَا. | J'ai résisté à la *tentation* dix minutes entières, puis j'ai acheté tout le gâteau.
 التَّخْفِيض[التَّخْفِيضَات] | la réduction, la remise
-اِشْتَرَى جَدِّي عِشْرِينَ مِطْرَقَةً لِأَنَّ عَلَيْهَا *تَخْفِيضًا~خَصْمًا~حَسْمًا* كَبِيرًا. | Mon grand-père a acheté vingt marteaux parce qu'il y avait une grosse *réduction* dessus.
+اِشْتَرَى جَدِّي عِشْرِينَ مِطْرَقَةً لِأَنَّ عَلَيْهَا *تَخْفِيضًا~خَصْمًا~حَسْمًا~تَنْزِيلًا* كَبِيرًا. | Mon grand-père a acheté vingt marteaux parce qu'il y avait une grosse *réduction* dessus.
 مَحْدُودٌ | limité
 عَدَدُ الْمَقَاعِدِ *مَحْدُودٌ* لِذَلِكَ وَصَلَ بَعْضُهُمْ مَعَ كُرْسِيِّهِ. | Le nombre de places est *limité* ; c'est pourquoi certains sont venus avec leur chaise.
 فَاخِرٌ | luxueux, de luxe
@@ -123,7 +123,7 @@ Q حَقَّقُوا أَرْبَاحًا لَمْ يَسْبِقْ ___ مَثِ
 الْمُبَالَغَة[الْمُبَالَغَات] | l'exagération
 قَالَ دُونَ *مُبَالَغَةٍ* إِنَّ كُرَةَ قَدَمِهِ تَعْرِفُ اسْمَهُ. | Il a dit sans *exagération* que son ballon de football connaissait son nom.
 أَوْهَمَ | faire croire
-*أَوْهَمَنَا* الْمُعْلِنُ بِأَنَّ هَذَا الْحِذَاءَ يَجْعَلُنَا أَسْرَعَ مِنَ الْغَزَالِ. | L'annonceur nous a *fait croire* que ces chaussures nous rendaient plus rapides que la gazelle.
+*أَوْهَمَنَا~أَقْنَعَنَا* الْمُعْلِنُ بِأَنَّ هَذَا الْحِذَاءَ يَجْعَلُنَا أَسْرَعَ مِنَ الْغَزَالِ. | L'annonceur nous a *fait croire* que ces chaussures nous rendaient plus rapides que la gazelle.
 الْوَهْم[الْأَوْهَام] | l'illusion
 بَاعُوا لَهُ *الْوَهْمَ* فِي زُجَاجَةٍ جَمِيلَةٍ رَائِحَتُهَا رَائِحَةُ الْبَصَلِ. | On lui a vendu de l'*illusion* dans une jolie bouteille qui sentait l'oignon.
 الْخِدَاع | la tromperie
@@ -160,7 +160,7 @@ Q كَذَّبُوا كُلَّ مَا ___ الْبَائِعَةُ. [زَعَم
 الْوَلَاء | la fidélité, la loyauté
 تُكَافِئُ الشَّرِكَةُ *وَلَاءَ~وَفَاءَ* زَبَائِنِهَا بِكُوبٍ لَا يُرِيدُهُ أَحَدٌ. | L'entreprise récompense la *fidélité* de ses clients par une tasse dont personne ne veut.
 الْمَكَانَة | la position sociale, le rang
-يَظُنُّ أَنَّ السَّاعَةَ الْغَالِيَةَ تُعْطِيهِ *مَكَانَةً~مَنْزِلَةً* لَكِنَّهُ يَصِلُ مُتَأَخِّرًا دَائِمًا. | Il croit que sa montre chère lui donne un *rang*, mais il arrive toujours en retard.
+يَظُنُّ أَنَّ السَّاعَةَ الْغَالِيَةَ تُعْطِيهِ *مَكَانَةً~مَنْزِلَةً~مَقَامًا* لَكِنَّهُ يَصِلُ مُتَأَخِّرًا دَائِمًا. | Il croit que sa montre chère lui donne un *rang*, mais il arrive toujours en retard.
 الْأَصْلِيّ | original, authentique
 كَيْفَ نَعْرِفُ الْحَقِيبَةَ *الْأَصْلِيَّةَ~الْحَقِيقِيَّةَ* مِنَ الْمُقَلَّدَةِ؟ مِنْ دُمُوعِ مَنْ دَفَعَ ثَمَنَهَا. | Comment reconnaître le sac *authentique* de l'imitation ? Aux larmes de celui qui l'a payé.
 تَبَاهَى بِـ | se vanter de, exhiber
@@ -174,7 +174,7 @@ Q كَذَّبُوا كُلَّ مَا ___ الْبَائِعَةُ. [زَعَم
 الْبَسَاطَة | la simplicité
 يَدْفَعُ الْأَغْنِيَاءُ كَثِيرًا مِنَ الْمَالِ لِيَعِيشُوا فِي *بَسَاطَةٍ* تَامَّةٍ. | Les riches paient beaucoup d'argent pour vivre dans une totale *simplicité*.
 مَهْوُوسٌ بِـ | obsédé par, fou de
-أَخِي *مَهْوُوسٌ~مُولَعٌ~مَجْنُونٌ* بِالْأَحْذِيَةِ الرِّيَاضِيَّةِ وَلَا يُمَارِسُ أَيَّ رِيَاضَةٍ. | Mon frère est *fou* de chaussures de sport et ne pratique aucun sport.
+أَخِي *مَهْوُوسٌ~مُولَعٌ~مَجْنُونٌ~مُغْرَمٌ~مَفْتُونٌ* بِالْأَحْذِيَةِ الرِّيَاضِيَّةِ وَلَا يُمَارِسُ أَيَّ رِيَاضَةٍ. | Mon frère est *fou* de chaussures de sport et ne pratique aucun sport.
 اللَّامُبَالَاة | l'indifférence
 نَظَرَتِ الْقِطَّةُ إِلَى اللُّعْبَةِ الْغَالِيَةِ *بِلَامُبَالَاةٍ~بِعَدَمِ اهْتِمَامٍ~دُونَ اهْتِمَامٍ* وَنَامَتْ فِي عُلْبَتِهَا. | La chatte a regardé le jouet coûteux avec *indifférence* et s'est endormie dans sa boîte.
 ### Quoi que, quel que soit : مَهْمَا, أَيًّا كَانَ

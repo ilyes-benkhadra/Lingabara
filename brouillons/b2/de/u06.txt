@@ -3,7 +3,7 @@
 der Werbespruch[die Werbesprüche] | le slogan publicitaire
 Der *Werbespruch~Slogan* für das Bett lautet: «Bleiben Sie liegen!» | Le *slogan* pour le lit est : « Restez couchés ! »
 einprägsam | facile à retenir, qui marque
-Der Name ist *einprägsam*, die Telefonnummer auch: sechsmal die Eins. | Le nom est *facile à retenir*, le numéro de téléphone aussi : six fois le un.
+Der Name ist *einprägsam~eingängig*, die Telefonnummer auch: sechsmal die Eins. | Le nom est *facile à retenir*, le numéro de téléphone aussi : six fois le un.
 das Plakat[die Plakate] | l'affiche
 Auf dem *Plakat~Poster* lächelt ein Huhn neben einem Grillrezept. | Sur l'*affiche*, une poule sourit à côté d'une recette de barbecue.
 die Reklame | la réclame, la publicité
@@ -45,7 +45,7 @@ Die *Zielgruppe* für diese Hosen ist mein Großvater. | Le *public cible* de ce
 die Kaufkraft | le pouvoir d'achat
 Die *Kaufkraft* der Fünfjährigen liegt bei drei Bonbons. | Le *pouvoir d'achat* des enfants de cinq ans est de trois bonbons.
 die Marktlücke[die Marktlücken] | le créneau, la niche
-Regenschirme für Hunde sind eine echte *Marktlücke~Nische*. | Les parapluies pour chiens sont un vrai *créneau*.
+Regenschirme für Hunde sind eine echte *Marktlücke~Nische~Marktnische*. | Les parapluies pour chiens sont un vrai *créneau*.
 maßgeschneidert | sur mesure
 Wir bieten *maßgeschneiderte~individuelle* Lösungen für kalte Füße. | Nous proposons des solutions *sur mesure* pour les pieds froids.
 die Kundschaft | la clientèle
@@ -74,7 +74,7 @@ E Bei Problemen *wenden* Sie *sich an* den Nachbarn. = En cas de problème, adre
 E Der Stuhl *ist* nur *für* Gäste *gedacht*. = La chaise est destinée uniquement aux invités.
 Q Die Kampagne richtet sich ___ Rentner. = La campagne s'adresse aux retraités. > an / auf / nach
 Q ___ Sie sich bitte an die Information. [demander un renseignement] = Adressez-vous à l'accueil, s'il vous plaît. > Wenden / Richten / Drehen
-Q Dieses Spiel ist für Erwachsene ___. = Ce jeu est destiné aux adultes. > gedacht / gerichtet / gewendet
+Q Dieses Spiel ist für Erwachsene ___. = Ce jeu est destiné aux adultes. > gedacht~gemacht / gerichtet / gewendet
 Q Die Werbung zielt ___ Hundebesitzer. = La publicité vise les propriétaires de chiens. > auf / nach / zu
 Q Wir richten uns ganz ___ Ihnen. = Nous nous réglons entièrement sur vous. > nach / an / auf
 Q An ___ kann ich mich wenden? [wer] = À qui puis-je m'adresser ? > wen / wem / wer
@@ -101,7 +101,7 @@ die Hülle[die Hüllen] | l'enveloppe, la housse
 Sie kaufte das Handy wegen der *Hülle*. | Elle a acheté le portable à cause de la *coque*.
 O Sie kaufte wegen der Hülle das Handy.
 verführen | séduire
-Der Katalog *verführt* mich jeden Herbst zu neuen Schuhen. | Chaque automne, le catalogue me *séduit* et j'achète de nouvelles chaussures.
+Der Katalog *verführt~verleitet* mich jeden Herbst zu neuen Schuhen. | Chaque automne, le catalogue me *séduit* et j'achète de nouvelles chaussures.
 wecken | éveiller, réveiller
 Das Plakat *weckt* Erinnerungen an den letzten Sommer. | L'affiche *éveille* des souvenirs de l'été dernier.
 ### Sans, riche en, pauvre en : -frei, -reich, -arm, -los
@@ -130,7 +130,7 @@ der Etikettenschwindel | la tromperie sur l'étiquette
 das Kleingedruckte | ce qui est écrit en petits caractères
 Im *Kleingedruckten* steht, dass der Preis nur montags gilt. | Dans les *petits caractères*, il est écrit que le prix n'est valable que le lundi.
 täuschen | tromper
-Der große Karton *täuscht*: Es sind nur vier Kekse drin. | Le grand carton *trompe* : il n'y a que quatre biscuits dedans.
+Der große Karton *täuscht~trügt*: Es sind nur vier Kekse drin. | Le grand carton *trompe* : il n'y a que quatre biscuits dedans.
 die Mogelpackung[die Mogelpackungen] | l'emballage trompeur
 Diese Chipstüte ist eine *Mogelpackung* voller Luft. | Ce sachet de chips est un *emballage trompeur* rempli d'air.
 beschönigen | enjoliver
@@ -173,12 +173,12 @@ Eine Uhr für das *Prestige~Ansehen*, das Handy für die Uhrzeit. | Une montre p
 die Billigmarke[die Billigmarken] | la marque premier prix
 Die *Billigmarke* kommt aus derselben Fabrik. | La *marque premier prix* sort de la même usine.
 angesagt | à la mode, tendance
-Gerade sind Socken in Sandalen wieder *angesagt~in~modern~in Mode*. | En ce moment, les chaussettes dans les sandales sont de nouveau *tendance*.
+Gerade sind Socken in Sandalen wieder *angesagt~in~modern~in Mode~aktuell*. | En ce moment, les chaussettes dans les sandales sont de nouveau *tendance*.
 O Gerade sind wieder Socken in Sandalen angesagt.
 sich identifizieren mit | s'identifier à
 Mein Mann *identifiziert* sich mit seinem Grill. | Mon mari *s'identifie* à son barbecue.
 der Luxusartikel[die Luxusartikel] | l'article de luxe
-Butter wird langsam zum *Luxusartikel*. | Le beurre devient peu à peu un *article de luxe*.
+Butter wird langsam zum *Luxusartikel~Luxusgut~Luxusprodukt*. | Le beurre devient peu à peu un *article de luxe*.
 die Reizüberflutung | la surcharge de stimulations
 Bei so viel *Reizüberflutung* kaufe ich nur noch Brot. | Avec une telle *surcharge de stimulations*, je n'achète plus que du pain.
 allgegenwärtig | omniprésent

@@ -3,11 +3,11 @@
 il sopralluogo | la visite sur les lieux
 Durante il *sopralluogo* il commissario ha perso un bottone. | Pendant la *visite sur les lieux*, le commissaire a perdu un bouton.
 la scena del crimine | la scène de crime
-Sulla *scena del crimine* c'era una lasagna intatta. | Sur la *scène de crime*, il y avait des lasagnes intactes.
+Sulla *scena del crimine~scena del delitto* c'era una lasagna intatta. | Sur la *scène de crime*, il y avait des lasagnes intactes.
 l'impronta | l'empreinte
 Un'*impronta* di stivale, numero quarantasei. | Une *empreinte* de botte, pointure quarante-six.
 il cadavere | le cadavre
-Il *cadavere* era in biblioteca, come al solito. | Le *cadavre* était dans la bibliothèque, comme d'habitude.
+Il *cadavere~corpo* era in biblioteca, come al solito. | Le *cadavre* était dans la bibliothèque, comme d'habitude.
 transennare | barrer, boucler (une zone)
 La polizia ha *transennato* la via e il gelataio. | La police a *bouclé* la rue et le glacier.
 il commissario | le commissaire
@@ -28,7 +28,7 @@ Ha firmato la *deposizione~testimonianza* con una macchia di sugo. | Il a signé
 ritrattare | se rétracter
 La vicina ha *ritrattato*: era un altro giovedì. | La voisine s'est *rétractée* : c'était un autre jeudi.
 essere al di sopra di ogni sospetto | être au-dessus de tout soupçon
-Il parroco *è al di sopra di ogni sospetto*, dice. | Le curé *est au-dessus de tout soupçon*, dit-il.
+Il parroco *è al di sopra di ogni sospetto~è al di sopra di qualsiasi sospetto*, dice. | Le curé *est au-dessus de tout soupçon*, dit-il.
 intimidire | intimider
 Nessuno mi *intimidisce~spaventa*, tranne mia madre. | Personne ne m'*intimide*, sauf ma mère.
 balbettare | bégayer, balbutier
@@ -51,7 +51,7 @@ Una foto l'ha *scagionato~discolpato*. | Une photo l'a *innocenté*.
 pedinare | filer, prendre en filature
 Lo *pedinano* da tre giorni con un gelato in mano. | On le *prend en filature* depuis trois jours, une glace à la main.
 di spalle | de dos
-L'ho visto solo *di spalle~da dietro*. | Je ne l'ai vu que *de dos*.
+L'ho visto solo *di spalle~da dietro~di schiena*. | Je ne l'ai vu que *de dos*.
 il mandante | le commanditaire
 Il *mandante* del furto era la nonna. | La *commanditaire* du vol était la grand-mère.
 la latitanza | la cavale
@@ -64,13 +64,13 @@ la refurtiva | le butin (volé)
 La *refurtiva~merce rubata* era sotto il letto. | Le *butin* était sous le lit.
 ## La preuve décisive | The decisive evidence
 il laboratorio della scientifica | le laboratoire de la police scientifique
-Il *laboratorio della scientifica* analizza un biscotto. | Le *laboratoire de la police scientifique* analyse un biscuit.
+Il *laboratorio della scientifica~laboratorio della polizia scientifica* analizza un biscotto. | Le *laboratoire de la police scientifique* analyse un biscuit.
 il capello | le cheveu
 Un solo *capello* rosso ha risolto il caso. | Un seul *cheveu* roux a résolu l'affaire.
 incriminare | incriminer, accabler
-Il messaggio vocale lo *incrimina~accusa*. | Le message vocal l'*incrimine*.
+Il messaggio vocale lo *incrimina~accusa~inchioda*. | Le message vocal l'*incrimine*.
 la pista giusta | la bonne piste
-La puzza di pesce era la *pista giusta*. | L'odeur de poisson était la *bonne piste*.
+La puzza di pesce era la *pista giusta~pista buona*. | L'odeur de poisson était la *bonne piste*.
 il tassello mancante | la pièce manquante
 Il *tassello mancante~pezzo mancante* era sotto il tappeto. | La *pièce manquante* était sous le tapis.
 venire alla luce | apparaître au grand jour
@@ -78,7 +78,7 @@ Dopo un mese *è venuta alla luce~è emersa* la verità. | Après un mois, la v�
 a prova di bomba | en béton, à toute épreuve
 Un alibi *a prova di bomba~di ferro*, fino a ieri. | Un alibi *en béton*, jusqu'à hier.
 l'intuito | l'intuition, le flair
-Il suo *intuito~fiuto* funziona solo a stomaco pieno. | Son *flair* ne fonctionne que l'estomac plein.
+Il suo *intuito~fiuto~istinto* funziona solo a stomaco pieno. | Son *flair* ne fonctionne que l'estomac plein.
 fare due più due | faire le rapprochement
 La portiera ha *fatto due più due~capito tutto*. | La concierge a *fait le rapprochement*.
 tradire un'emozione | trahir une émotion

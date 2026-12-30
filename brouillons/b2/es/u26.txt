@@ -11,9 +11,9 @@ Los precios *suben como la espuma~suben mucho*. | Les prix *montent en flèche*.
 apretarse el cinturón | se serrer la ceinture
 Nos *apretamos el cinturón* hasta el último agujero. | Nous nous *serrons la ceinture* jusqu'au dernier trou.
 ir justo de dinero | être un peu juste (financièrement)
-Este mes *voy justo de dinero~ando justo de dinero*. | Ce mois-ci, je *suis un peu juste*.
+Este mes *voy justo de dinero~ando justo de dinero~voy justa de dinero~ando justa de dinero~voy corto de dinero~voy corta de dinero*. | Ce mois-ci, je *suis un peu juste*.
 asequible | abordable (prix)
-Busco un piso *asequible~barato*, o un milagro. | Je cherche un appartement *abordable*, ou un miracle.
+Busco un piso *asequible~barato~accesible*, o un milagro. | Je cherche un appartement *abordable*, ou un miracle.
 el sueldo neto | le salaire net
 El *sueldo neto~salario neto* es la parte triste del contrato. | Le *salaire net* est la partie triste du contrat.
 la cesta de la compra | le panier de la ménagère
@@ -42,9 +42,9 @@ Q ___ se conocen y ya comparten cuenta. = Ils se connaissent à peine et ils par
 la hucha | la tirelire
 Rompió la *hucha* y encontró botones. | Il a cassé sa *tirelire* et y a trouvé des boutons.
 el derroche | le gaspillage, la dépense inutile
-Tres impresoras son un *derroche~despilfarro*. | Trois imprimantes, c'est du *gaspillage*.
+Tres impresoras son un *derroche~despilfarro~desperdicio~dispendio*. | Trois imprimantes, c'est du *gaspillage*.
 rácano | pingre
-Es tan *rácano~tacaño~agarrado* que apaga la luz para pensar. | Il est si *pingre* qu'il éteint la lumière pour réfléchir.
+Es tan *rácano~tacaño~agarrado~roñoso* que apaga la luz para pensar. | Il est si *pingre* qu'il éteint la lumière pour réfléchir.
 la inversión | l'investissement
 Su mejor *inversión* fue un colchón. | Son meilleur *investissement* a été un matelas.
 a lo grande | en grande pompe, en grand
@@ -90,9 +90,9 @@ Los vecinos impidieron el *desahucio*. | Les voisins ont empêché l'*expulsion*
 el aval bancario | la caution bancaire
 Piden un *aval bancario* y el grupo sanguíneo. | On demande une *caution bancaire* et le groupe sanguin.
 sin amueblar | non meublé, vide
-El piso *sin amueblar~vacío* incluye un piano. | L'appartement *non meublé* comprend un piano.
+El piso *sin amueblar~vacío~sin muebles* incluye un piano. | L'appartement *non meublé* comprend un piano.
 los gastos de comunidad | les charges de copropriété
-Los *gastos de comunidad* incluyen un ascensor averiado. | Les *charges de copropriété* comprennent un ascenseur en panne.
+Los *gastos de comunidad~gastos de la comunidad~gastos comunes* incluyen un ascensor averiado. | Les *charges de copropriété* comprennent un ascenseur en panne.
 el agente inmobiliario | l'agent immobilier
 El *agente inmobiliario* llama «luminoso» a un agujero. | L'*agent immobilier* appelle « lumineux » un trou.
 diminuto | minuscule
@@ -119,7 +119,7 @@ Q Nunca he visto una casa que ___ tan bien. [oler] = Je n'ai jamais vu une maiso
 Q Tengo un amigo que ___ el truco. [conocer] = J'ai un ami qui connaît l'astuce. > conoce / conozca / conociera
 ##
 compartir gastos | partager les frais
-*Compartimos gastos*, sofá y resfriados. | Nous *partageons les frais*, le canapé et les rhumes.
+*Compartimos gastos~Compartimos los gastos*, sofá y resfriados. | Nous *partageons les frais*, le canapé et les rhumes.
 el trueque | le troc
 Con un *trueque* cambié clases de piano por tomates. | Par un *troc*, j'ai échangé des leçons de piano contre des tomates.
 el trastero | le débarras
@@ -133,7 +133,7 @@ La *plataforma* se queda con el veinte por ciento. | La *plateforme* garde vingt
 poner en común | mettre en commun
 *Pusimos en común* el taladro, la escalera y las penas. | Nous avons *mis en commun* la perceuse, l'échelle et les chagrins.
 la confianza mutua | la confiance mutuelle
-Sin *confianza mutua* no hay coche compartido. | Sans *confiance mutuelle*, pas de covoiturage.
+Sin *confianza mutua~confianza recíproca* no hay coche compartido. | Sans *confiance mutuelle*, pas de covoiturage.
 sin ánimo de lucro | à but non lucratif
 Es una asociación *sin ánimo de lucro~sin fines de lucro* y con mucho ánimo. | C'est une association *à but non lucratif* et pleine d'énergie.
 el ahorro | l'économie (le fait d'économiser)
@@ -163,7 +163,7 @@ La *recesión* empezó mientras hablábamos de fútbol. | La *récession* a comm
 declararse en quiebra | se déclarer en faillite
 El banco se *declaró en quiebra~declaró en bancarrota* un viernes. | La banque s'est *déclarée en faillite* un vendredi.
 hasta el cuello | jusqu'au cou
-Está de deudas *hasta el cuello~hasta las cejas*. | Il est endetté *jusqu'au cou*.
+Está de deudas *hasta el cuello~hasta las cejas~hasta las orejas*. | Il est endetté *jusqu'au cou*.
 el acreedor | le créancier
 El *acreedor* llama a la hora de la cena. | Le *créancier* appelle à l'heure du dîner.
 los recortes | les coupes budgétaires

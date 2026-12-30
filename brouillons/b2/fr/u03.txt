@@ -11,15 +11,15 @@ Ce *hameau* compte douze habitants et trois cents oies. | This *hamlet* has twel
 braver | to brave, to defy
 Le journaliste a *bravé~affronté* la tempête en sandales. | The journalist *braved* the storm in sandals.
 s'infiltrer | to infiltrate, to slip in
-Elle s'est *infiltrée* dans un club de tricot très secret. | She *infiltrated* a very secret knitting club.
+Elle s'est *infiltrée~introduite~immiscée* dans un club de tricot très secret. | She *infiltrated* a very secret knitting club.
 se débrouiller | to manage, to get by
-Sans carte ni téléphone, on s'est bien *débrouillés~débrouillées*. | With no map or phone, we *managed* quite well.
+Sans carte ni téléphone, on s'est bien *débrouillés~débrouillées~débrouillé~débrouillée*. | With no map or phone, we *managed* quite well.
 l'interprète (masculin ou féminin)[les interprètes] | the interpreter
 L'*interprète* a rougi, puis a refusé de traduire. | The *interpreter* blushed, then refused to translate.
 la rédaction[les rédactions] | the newsroom, the editorial team
 Toute la *rédaction* attend l'article et les croissants. | The whole *newsroom* is waiting for the article and the croissants.
 le micro-trottoir[les micros-trottoirs] | the vox pop, the street interview
-Pendant le *micro-trottoir~microtrottoir*, un pigeon a volé le micro. | During the *vox pop*, a pigeon stole the microphone.
+Pendant le *micro-trottoir~microtrottoir~=microtrottoir*, un pigeon a volé le micro. | During the *vox pop*, a pigeon stole the microphone.
 ### Ayant vu, étant arrivé: having done something
 The compound participle shows that one action was **finished before** the main one, often as its **cause**.
 T| ayant + past participle | **Ayant perdu** sa clé, il a sonné. | having lost his key
@@ -46,9 +46,9 @@ Son récit est *bouleversant~émouvant*, surtout la partie sur la soupe. | Her s
 indemne | unharmed
 Le conducteur est sorti *indemne~sain et sauf* ; le gâteau, non. | The driver came out *unharmed*; the cake didn't.
 le riverain[la riveraine] | the local resident
-Les *riverains~habitants* se plaignent du coq et de son réveil. | The *local residents* are complaining about the cockerel and its alarm clock.
+Les *riverains~habitants~résidents* se plaignent du coq et de son réveil. | The *local residents* are complaining about the cockerel and its alarm clock.
 relater | to relate, to recount
-Il *relate~raconte~rapporte* l'incident comme un match de football. | He *recounts* the incident like a football match.
+Il *relate~raconte~rapporte~retrace* l'incident comme un match de football. | He *recounts* the incident like a football match.
 poignant | poignant, deeply moving
 Elle a lu une lettre *poignante~émouvante* à son ancien vélo. | She read a *poignant* letter to her old bike.
 le badaud[les badauds] | the onlooker
@@ -94,7 +94,7 @@ Le suspense est *insoutenable~insupportable~intenable* : qui a mangé la mousse 
 l'extrait (masculin)[les extraits] | the extract, the clip
 Dans cet *extrait*, le ministre danse avec un balai. | In this *clip*, the minister is dancing with a broom.
 saisissant | striking, startling
-La ressemblance avec son caniche est *saisissante~frappante*. | The resemblance to his poodle is *striking*.
+La ressemblance avec son caniche est *saisissante~frappante~stupéfiante*. | The resemblance to his poodle is *striking*.
 dévoiler | to reveal, to unveil
 La caméra a *dévoilé~révélé* le contenu du sandwich. | The camera *revealed* what was in the sandwich.
 le montage[les montages] | the editing (of a film)
@@ -134,7 +134,7 @@ C'est un journal *engagé* contre les réunions du lundi. | It's a newspaper *co
 le chroniqueur[la chroniqueuse] | the columnist
 La *chroniqueuse* déteste tout, sauf les chroniqueuses. | The *columnist* hates everything except columnists.
 solennel[solennelle] | solemn
-D'un ton *solennel~grave*, il a ouvert une boîte de thon. | In a *solemn* tone, he opened a tin of tuna.
+D'un ton *solennel~grave~sérieux*, il a ouvert une boîte de thon. | In a *solemn* tone, he opened a tin of tuna.
 la rigueur | rigour, thoroughness
 Elle vérifie chaque virgule avec une *rigueur* admirable. | She checks every comma with admirable *rigour*.
 articuler | to articulate, to speak clearly
@@ -164,7 +164,7 @@ Q Le livre ___ je parle est épuisé. = The book I'm talking about is out of pri
 Q Les conseils ___ je tiens viennent de ma mère. [à + lequel] = The advice I value comes from my mother. > auxquels / desquels / auxquelles
 ##
 dénoncer | to denounce, to expose
-Le reportage *dénonce~révèle* le trafic de faux saucissons. | The report *exposes* the trade in fake sausages.
+Le reportage *dénonce~révèle~dévoile* le trafic de faux saucissons. | The report *exposes* the trade in fake sausages.
 la censure | censorship
 La *censure* a supprimé le mot « courgette ». | *Censorship* removed the word "courgette".
 étouffer | to hush up, to smother
@@ -172,7 +172,7 @@ Le maire a voulu *étouffer~cacher* l'affaire des chaises volées. | The mayor t
 le lanceur d'alerte[la lanceuse d'alerte] | the whistle-blower
 Grâce au *lanceur d'alerte*, on connaît la vraie recette. | Thanks to the *whistle-blower*, we know the real recipe.
 briser le silence[brisé le silence] | to break the silence
-Après vingt ans, elle *brise le silence~rompt le silence* : le chat parlait. | After twenty years, she *breaks her silence*: the cat could talk.
+Après vingt ans, elle *brise le silence~rompt le silence~brise son silence~rompt son silence* : le chat parlait. | After twenty years, she *breaks her silence*: the cat could talk.
 accablant | damning, overwhelming
 Les preuves sont *accablantes* : il a de la confiture partout. | The evidence is *damning*: he has jam everywhere.
 le pot-de-vin[les pots-de-vin] | the bribe

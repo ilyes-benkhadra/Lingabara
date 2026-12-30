@@ -15,7 +15,7 @@
 الْمُرَاقَبَة | la surveillance
 أَحْسَنُ نِظَامِ *مُرَاقَبَةٍ~حِرَاسَةٍ* فِي الشَّارِعِ هُوَ السَّيِّدَةُ فَاطِمَةُ وَنَافِذَتُهَا. | Le meilleur système de *surveillance* de la rue, c'est madame Fatima et sa fenêtre.
 الْبِنْيَةُ التَّحْتِيَّة | les infrastructures
-اِسْتَثْمَرَتِ الْمَدِينَةُ فِي *الْبِنْيَةِ التَّحْتِيَّةِ* وَنَسِيَتِ الْحُفْرَةَ أَمَامَ بَيْتِنَا. | La ville a investi dans les *infrastructures* et a oublié le trou devant chez nous.
+اِسْتَثْمَرَتِ الْمَدِينَةُ فِي *الْبِنْيَةِ التَّحْتِيَّةِ~الْبُنَى التَّحْتِيَّةِ* وَنَسِيَتِ الْحُفْرَةَ أَمَامَ بَيْتِنَا. | La ville a investi dans les *infrastructures* et a oublié le trou devant chez nous.
 حَرَكَةُ الْمُرُور | la circulation
 يُنَظِّمُ الْحَاسُوبُ *حَرَكَةَ الْمُرُورِ~حَرَكَةَ السَّيْرِ* إِلَى أَنْ يَصِلَ مَوْكِبُ الْإِوَزِّ. | L'ordinateur règle la *circulation* jusqu'à l'arrivée du cortège d'oies.
 آلِيٌّ | automatique, automatisé
@@ -24,13 +24,13 @@
 مِنْطَقَةُ الْمُشَاة[مَنَاطِقُ الْمُشَاة] | la zone piétonne
 مُنْذُ أَنْ أَصْبَحَ شَارِعُنَا *مِنْطَقَةَ مُشَاةٍ~مِنْطَقَةً لِلْمُشَاةِ* صَارَ الْعُمْدَةُ يَرْقُصُ فِيهِ. | Depuis que notre rue est devenue une *zone piétonne*, le maire y danse.
 النَّقْلُ الْعَامّ | les transports en commun
-فِي *النَّقْلِ الْعَامِّ~النَّقْلِ الْعُمُومِيِّ~الْمُوَاصَلَاتِ الْعَامَّةِ* نَعْرِفُ عِطْرَ الْجَمِيعِ وَمَشَاكِلَهُمْ. | Dans les *transports en commun*, on connaît le parfum et les problèmes de tout le monde.
+فِي *النَّقْلِ الْعَامِّ~النَّقْلِ الْعُمُومِيِّ~الْمُوَاصَلَاتِ الْعَامَّةِ~النَّقْلِ الْجَمَاعِيِّ* نَعْرِفُ عِطْرَ الْجَمِيعِ وَمَشَاكِلَهُمْ. | Dans les *transports en commun*, on connaît le parfum et les problèmes de tout le monde.
 خَنَقَ | étouffer
 كَانَ الدُّخَانُ *يَخْنُقُ* الْمَدِينَةَ حَتَّى إِنَّ الْعَصَافِيرَ تَسْعُلُ. | La fumée *étouffait* tellement la ville que les moineaux toussaient.
 نَقِيٌّ | pur
 كَانَ الْهَوَاءُ *نَقِيًّا~نَظِيفًا~صَافِيًا* جِدًّا فَأَصَابَنَا الدُّوَارُ. | L'air était si *pur* que nous avons eu le vertige.
 أَفْسَحَ الْمَجَال | laisser la place, faire place
-*أَفْسَحَتِ الْمَجَالَ~تَرَكَتِ الْمَكَانَ* السَّيَّارَاتُ لِلدَّرَّاجَاتِ وَلِلسَّلَاحِفِ الْمُسْتَعْجِلَةِ. | Les voitures ont *laissé la place* aux vélos et aux tortues pressées.
+*أَفْسَحَتِ الْمَجَالَ~تَرَكَتِ الْمَكَانَ~أَفْسَحَتِ الْمَكَانَ~أَفْسَحَتِ الطَّرِيقَ~أَخْلَتِ الْمَكَانَ* السَّيَّارَاتُ لِلدَّرَّاجَاتِ وَلِلسَّلَاحِفِ الْمُسْتَعْجِلَةِ. | Les voitures ont *laissé la place* aux vélos et aux tortues pressées.
 الْمَارَّة | les passants
 يَبْتَسِمُ *الْمَارَّةُ* بَعْضُهُمْ لِبَعْضٍ مُنْذُ أَنْ سَكَتَتِ السَّيَّارَاتُ. | Les *passants* se sourient depuis que les voitures se sont tues.
 التَّحْوِيلَة[التَّحْوِيلَات] | la déviation
@@ -51,7 +51,7 @@
 الرَّافِعَة[الرَّافِعَات] | la grue
 رَفَعَتِ *الرَّافِعَةُ* الْبِيَانُو إِلَى الطَّابَقِ الْعَاشِرِ ثُمَّ نَزَلَ بِسُرْعَةٍ أَكْبَرَ. | La *grue* a monté le piano au dixième étage, et il est redescendu plus vite.
 الْأَسَاسَات | les fondations
-وَجَدَ الْعُمَّالُ تَحْتَ *الْأَسَاسَاتِ~أَسَاسَاتِ الْبَيْتِ* قَصْرًا رُومَانِيًّا وَمِفْتَاحَ سَيَّارَةٍ. | Les ouvriers ont trouvé sous les *fondations* un palais romain et une clé de voiture.
+وَجَدَ الْعُمَّالُ تَحْتَ *الْأَسَاسَاتِ~أَسَاسَاتِ الْبَيْتِ~الْأُسُسِ* قَصْرًا رُومَانِيًّا وَمِفْتَاحَ سَيَّارَةٍ. | Les ouvriers ont trouvé sous les *fondations* un palais romain et une clé de voiture.
 الْقَشّ | la paille
 بَيْتُ *الْقَشِّ~التِّبْنِ* دَافِئٌ جِدًّا لَكِنَّ الْبَقَرَةَ بَدَأَتْ تَأْكُلُ غُرْفَتِي. | La maison en *paille* est très chaude, mais la vache a commencé à manger ma chambre.
 التَّرْمِيم[التَّرْمِيمَات] | la restauration (d'un bâtiment)
@@ -59,16 +59,16 @@
 وَرْشَةُ الْبِنَاء[وِرَشُ الْبِنَاء] | le chantier
 يَجْلِسُ الْأَجْدَادُ كُلَّ صَبَاحٍ أَمَامَ *وَرْشَةِ الْبِنَاءِ~مَوْقِعِ الْبِنَاءِ* وَيَنْتَقِدُونَ الْعُمَّالَ. | Les grands-pères s'installent chaque matin devant le *chantier* et critiquent les ouvriers.
 قَابِلٌ لِلتَّحَلُّل | biodégradable
-هَذِهِ الْأَطْبَاقُ *قَابِلَةٌ لِلتَّحَلُّلِ* وَقَدْ بَدَأَتْ تَتَحَلَّلُ أَثْنَاءَ الْحَسَاءِ. | Ces assiettes sont *biodégradables*, et elles ont commencé à se dégrader pendant la soupe.
+هَذِهِ الْأَطْبَاقُ *قَابِلَةٌ لِلتَّحَلُّلِ~قَابِلَةٌ لِلتَّحَلُّلِ الْحَيَوِيِّ* وَقَدْ بَدَأَتْ تَتَحَلَّلُ أَثْنَاءَ الْحَسَاءِ. | Ces assiettes sont *biodégradables*, et elles ont commencé à se dégrader pendant la soupe.
 مُتَعَدِّدُ الطَّوَابِق | à plusieurs étages
-صَمَّمَتِ ابْنَتِي بَيْتًا *مُتَعَدِّدَ الطَّوَابِقِ* لِدُبٍّ وَاحِدٍ مِنَ الْقُمَاشِ. | Ma fille a conçu une maison *à plusieurs étages* pour un seul ours en peluche.
+صَمَّمَتِ ابْنَتِي بَيْتًا *مُتَعَدِّدَ الطَّوَابِقِ~مُتَعَدِّدَ الْأَدْوَارِ~مِنْ عِدَّةِ طَوَابِقَ* لِدُبٍّ وَاحِدٍ مِنَ الْقُمَاشِ. | Ma fille a conçu une maison *à plusieurs étages* pour un seul ours en peluche.
 ## Voyager demain | Tomorrow's travel
 ذَاتِيُّ الْقِيَادَة | autonome (véhicule), sans conducteur
 رَكِبَ جَدِّي سَيَّارَةً *ذَاتِيَّةَ الْقِيَادَةِ~بِلَا سَائِقٍ~بِدُونِ سَائِقٍ* وَنَاقَشَهَا طَوَالَ الطَّرِيقِ. | Mon grand-père est monté dans une voiture *autonome* et a discuté avec elle tout le trajet.
 فَائِقُ السُّرْعَة | à grande vitesse
 الْقِطَارُ *فَائِقُ السُّرْعَةِ* وَلِذَلِكَ وَصَلْنَا قَبْلَ حَقَائِبِنَا بِيَوْمَيْنِ. | Le train est *à grande vitesse* ; c'est pourquoi nous sommes arrivés deux jours avant nos valises.
 الطَّائِرَةُ الْمُسَيَّرَة[الطَّائِرَاتُ الْمُسَيَّرَة] | le drone
-أَوْصَلَتِ *الطَّائِرَةُ الْمُسَيَّرَةُ~الْمُسَيَّرَةُ* الْبِيتْزَا إِلَى نَسْرٍ جَائِعٍ. | Le *drone* a livré la pizza à un aigle affamé.
+أَوْصَلَتِ *الطَّائِرَةُ الْمُسَيَّرَةُ~الْمُسَيَّرَةُ~الطَّائِرَةُ بِدُونِ طَيَّارٍ~الطَّائِرَةُ بِلَا طَيَّارٍ* الْبِيتْزَا إِلَى نَسْرٍ جَائِعٍ. | Le *drone* a livré la pizza à un aigle affamé.
 الْهِيدْرُوجِين | l'hydrogène
 يَسِيرُ هَذَا الْبَاصُ *بِالْهِيدْرُوجِينِ* وَيَسِيرُ سَائِقُهُ بِالْقَهْوَةِ. | Ce bus roule à l'*hydrogène*, et son chauffeur au café.
 الْكَبْسُولَة[الْكَبْسُولَات] | la capsule

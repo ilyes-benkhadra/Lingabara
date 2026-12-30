@@ -58,7 +58,7 @@ La *navetta* passa ogni ora, più o meno. | La *navette* passe toutes les heures
 decongestionare | désengorger
 Il nuovo ponte dovrebbe *decongestionare* la zona. | Le nouveau pont devrait *désengorger* le secteur.
 il car sharing | l'autopartage
-Con il *car sharing~servizio di auto condivise* ho guidato un'auto rosa. | Avec l'*autopartage*, j'ai conduit une voiture rose.
+Con il *car sharing~servizio di auto condivise~carsharing~=carsharing* ho guidato un'auto rosa. | Avec l'*autopartage*, j'ai conduit une voiture rose.
 ### Plus… plus, moins… moins : più guidi, meno cammini
 Pour deux grandeurs qui varient ensemble, on place **più** ou **meno** en tête de chaque partie.
 T| più…, più… | **Più** cammino, **più** sto bene. | plus je marche, mieux je me sens
@@ -95,7 +95,7 @@ Nelle *fondamenta* hanno trovato una villa romana. | Dans les *fondations*, on a
 ristrutturare | rénover
 Stanno *ristrutturando~rinnovando~restaurando* un vecchio mulino. | Ils *rénovent* un vieux moulin.
 il risparmio energetico | les économies d'énergie
-Per il *risparmio energetico* porta due maglioni. | Par *économie d'énergie*, il porte deux pulls.
+Per il *risparmio energetico~risparmio di energia* porta due maglioni. | Par *économie d'énergie*, il porte deux pulls.
 modulare | modulable, modulaire
 Una casa *modulare* si monta in tre giorni. | Une maison *modulaire* se monte en trois jours.
 demolire un edificio | démolir un bâtiment
@@ -155,7 +155,7 @@ Q Ammesso che ___ vero, chi paga? [essere, subjonctif présent] = En admettant q
 Q Usciamo, sempre che voi ___ pronti. [essere, subjonctif présent] = Nous sortons, si toutefois vous êtes prêts. > siate / siete / essere
 Q Salgo solo se ___ tu. [guidare, présent] = Je ne monte que si c'est toi qui conduis. > guidi / guida / guidare
 Q Puoi salire, a ___ che ti allacci la cintura. = Tu peux monter, à condition d'attacher ta ceinture. > patto~condizione / caso / modo
-Q ___ che i freni tengano, siamo salvi. [« en admettant »] = En admettant que les freins tiennent, nous sommes sauvés. > Ammesso / Ammessa / Ammettere
+Q ___ che i freni tengano, siamo salvi. [« en admettant »] = En admettant que les freins tiennent, nous sommes sauvés. > Ammesso~Ammettendo / Ammessa / Ammettere
 Q Ci vediamo lì, sempre che io lo ___. [trovare, subjonctif présent] = On se voit là-bas, si toutefois je trouve l'endroit. > trovi / trovo / trovare
 Q Va bene l'autobus, ___ sia puntuale. [« pourvu que »] = Le bus me va, pourvu qu'il soit à l'heure. > purché / perciò / poiché
 ##
@@ -173,7 +173,7 @@ O Vogliono trasformare in parcheggio lo spazio verde.
 edificabile | constructible
 Il terreno è *edificabile*, dicono i costruttori. | Le terrain est *constructible*, disent les promoteurs.
 il piano regolatore | le plan d'urbanisme
-Il *piano regolatore* ignora le mucche. | Le *plan d'urbanisme* ignore les vaches.
+Il *piano regolatore~piano urbanistico* ignora le mucche. | Le *plan d'urbanisme* ignore les vaches.
 riqualificare | réhabiliter (un quartier)
 Hanno *riqualificato~risanato~recuperato~ristrutturato* la vecchia fabbrica di bottoni. | On a *réhabilité* l'ancienne usine de boutons.
 il degrado | la dégradation, le délabrement

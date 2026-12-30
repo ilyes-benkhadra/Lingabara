@@ -5,7 +5,7 @@ La *previsión~predicción* anunciaba sol; traje el paraguas. | La *prévision* 
 el vidente | le voyant
 La *vidente* no vio venir la inspección. | La *voyante* n'a pas vu venir l'inspection.
 tener pinta de | avoir l'air de
-*Tiene pinta de* mentir, es su estilo. | Il *a l'air de* mentir, c'est son style.
+*Tiene pinta de~Tiene aspecto de~Tiene cara de* mentir, es su estilo. | Il *a l'air de* mentir, c'est son style.
 incierto | incertain
 El futuro es *incierto*, el pasado también. | L'avenir est *incertain*, le passé aussi.
 la incertidumbre | l'incertitude
@@ -52,7 +52,7 @@ el rumbo | le cap, la direction
 Cambió de *rumbo* a los sesenta. | Il a changé de *cap* à soixante ans.
 O Cambió a los sesenta de rumbo.
 otro gallo cantaría | ce serait une autre histoire
-Si lo hubiera sabido, *otro gallo cantaría*. | Si je l'avais su, *ce serait une autre histoire*.
+Si lo hubiera sabido, *otro gallo cantaría~otro gallo me cantaría*. | Si je l'avais su, *ce serait une autre histoire*.
 hipotético | hypothétique
 En ese caso *hipotético*, yo también gritaría. | Dans ce cas *hypothétique*, moi aussi je crierais.
 desperdiciar | gâcher, laisser passer
@@ -60,7 +60,6 @@ No *desperdicies~desaproveches* esta oportunidad por orgullo. | Ne *gâche* pas 
 O No desperdicies por orgullo esta oportunidad.
 la ocasión perdida | l'occasion manquée
 Toda *ocasión perdida* parece mejor de noche. | Toute *occasion manquée* semble plus belle la nuit.
-O Toda ocasión perdida de noche parece mejor.
 O Toda ocasión perdida parece de noche mejor.
 si acaso | à la rigueur, au cas où
 No tengo hambre; *si acaso~como mucho*, un postre. | Je n'ai pas faim ; *à la rigueur*, un dessert.
@@ -130,7 +129,7 @@ La *automatización* cambió la fábrica y el bar de enfrente. | L'*automatisati
 el algoritmo | l'algorithme
 El *algoritmo* cree que tengo ochenta años. | L'*algorithme* croit que j'ai quatre-vingts ans.
 reemplazar | remplacer
-Una máquina *reemplazará~sustituirá~remplazará* al jefe, quizá mejor. | Une machine *remplacera* le chef, peut-être en mieux.
+Una máquina *reemplazará~sustituirá~remplazará~=remplazará* al jefe, quizá mejor. | Une machine *remplacera* le chef, peut-être en mieux.
 el asistente virtual | l'assistant virtuel
 El *asistente virtual* se ríe sin motivo de madrugada. | L'*assistant virtuel* rit sans raison au petit matin.
 obsoleto | obsolète
@@ -175,15 +174,15 @@ cumplir un sueño | réaliser un rêve
 dar el primer paso | faire le premier pas
 *Dio el primer paso*: comprar un cuaderno bonito. | Il a *fait le premier pas* : acheter un joli cahier.
 asentarse | s'installer, se fixer
-Quieren *asentarse~establecerse* en un pueblo con río. | Ils veulent se *fixer* dans un village avec une rivière.
+Quieren *asentarse~establecerse~afincarse* en un pueblo con río. | Ils veulent se *fixer* dans un village avec une rivière.
 el porvenir | l'avenir
 Le leyeron el *porvenir~futuro* en un café descafeinado. | On lui a lu l'*avenir* dans un café décaféiné.
 aspirar a | aspirer à
 *Aspira a* una vida tranquila con tres trompetas. | Il *aspire à* une vie tranquille avec trois trompettes.
 fijarse un objetivo | se fixer un objectif
-Se *fijó un objetivo~marcó un objetivo* y se durmió. | Elle s'est *fixé un objectif* et s'est endormie.
+Se *fijó un objetivo~marcó un objetivo~fijó una meta* y se durmió. | Elle s'est *fixé un objectif* et s'est endormie.
 echarse atrás | faire machine arrière
-Es tarde para *echarse atrás~dar marcha atrás*. | Il est trop tard pour *faire machine arrière*.
+Es tarde para *echarse atrás~dar marcha atrás~echar marcha atrás~echarse para atrás*. | Il est trop tard pour *faire machine arrière*.
 ### Tener previsto, estar dispuesto a, con vistas a
 Pour présenter un projet, ces tournures vont du plan précis à la simple disposition.
 T| plan arrêté | **Tengo previsto** mudarme en abril. | j'ai prévu de déménager en avril

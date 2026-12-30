@@ -32,9 +32,9 @@ La *ruggine* ha mangiato metà della portiera. | La *rouille* a mangé la moiti�
 usurato | usé (pièce)
 I freni sono *usurati~consumati~logori*. | Les freins sont *usés*.
 procedere per esclusione | procéder par élimination
-Il tecnico *procede per esclusione~va per esclusione*. | Le technicien *procède par élimination*.
+Il tecnico *procede per esclusione~va per esclusione~procede per eliminazione~va per eliminazione*. | Le technicien *procède par élimination*.
 l'allacciamento | le branchement, le raccordement
-L'*allacciamento* alla rete costa più della lavatrice. | Le *raccordement* au réseau coûte plus cher que le lave-linge.
+L'*allacciamento~allaccio* alla rete costa più della lavatrice. | Le *raccordement* au réseau coûte plus cher que le lave-linge.
 otturato | bouché
 Il lavandino è *otturato~intasato~ostruito*: c'era un calzino. | L'évier est *bouché* : il y avait une chaussette.
 il componente | le composant, la pièce
@@ -43,7 +43,7 @@ la fuga di gas | la fuite de gaz
 Per una *fuga di gas* hanno chiuso la via. | À cause d'une *fuite de gaz*, on a fermé la rue.
 ## Dépanner à distance | Fixing things remotely
 l'assistenza remota | l'assistance à distance
-Con l'*assistenza remota* il tecnico ha visto tutte le mie foto. | Avec l'*assistance à distance*, le technicien a vu toutes mes photos.
+Con l'*assistenza remota~assistenza a distanza~assistenza da remoto* il tecnico ha visto tutte le mie foto. | Avec l'*assistance à distance*, le technicien a vu toutes mes photos.
 riavviare | redémarrer
 Prima di piangere, prova a *riavviare*. | Avant de pleurer, essaie de *redémarrer*.
 il cursore | le curseur
@@ -51,17 +51,17 @@ Il *cursore* si muove da solo: ho paura. | Le *curseur* bouge tout seul : j'ai p
 la schermata | l'écran affiché, la capture d'écran
 Mandami una *schermata*, non un disegno. | Envoie-moi une *capture d'écran*, pas un dessin.
 il codice di errore | le code d'erreur
-Il *codice di errore* è lungo come un romanzo. | Le *code d'erreur* est long comme un roman.
+Il *codice di errore~codice d'errore* è lungo come un romanzo. | Le *code d'erreur* est long comme un roman.
 digitare | saisir, taper (au clavier)
 *Digiti~Scriva~Inserisca* la password, signora, senza dirmela. | *Saisissez* votre mot de passe, madame, sans me le dire.
 lampeggiare | clignoter
 Se la spia *lampeggia*, stacchi tutto. | Si le voyant *clignote*, débranchez tout.
 il cavo di alimentazione | le câble d'alimentation
-Il coniglio ha mangiato il *cavo di alimentazione*. | Le lapin a mangé le *câble d'alimentation*.
+Il coniglio ha mangiato il *cavo di alimentazione~cavo d'alimentazione*. | Le lapin a mangé le *câble d'alimentation*.
 aggiornato | à jour
 Il programma non è *aggiornato* dal 2015. | Le programme n'est pas *à jour* depuis 2015.
 l'inconveniente | le contretemps, l'inconvénient
-Abbiamo risolto l'*inconveniente~intoppo* in cinque minuti. | Nous avons résolu le *contretemps* en cinq minutes.
+Abbiamo risolto l'*inconveniente~intoppo~imprevisto~intralcio* in cinque minuti. | Nous avons résolu le *contretemps* en cinq minutes.
 ## Prévenir les pannes | Preventing breakdowns
 la manutenzione | l'entretien, la maintenance
 Con una buona *manutenzione*, la caldaia vivrà più di me. | Avec un bon *entretien*, la chaudière vivra plus longtemps que moi.
@@ -72,7 +72,7 @@ Al *collaudo*, il robot ha salutato e poi è caduto. | Au moment des *essais*, l
 di scorta | de secours, de rechange
 Tiene un ombrello *di scorta~di riserva~di ricambio* anche in ufficio. | Il garde un parapluie *de rechange* même au bureau.
 la copia di sicurezza | la copie de sauvegarde
-Fai una *copia di sicurezza~copia di riserva~copia di backup*, un giorno mi ringrazierai. | Fais une *copie de sauvegarde*, un jour tu me remercieras.
+Fai una *copia di sicurezza~copia di riserva~copia di backup~copia di salvataggio*, un giorno mi ringrazierai. | Fais une *copie de sauvegarde*, un jour tu me remercieras.
 lubrificare | graisser, lubrifier
 Bisogna *lubrificare~oliare* la catena della bici. | Il faut *graisser* la chaîne du vélo.
 la polvere | la poussière
@@ -85,11 +85,11 @@ il filtro | le filtre
 Il *filtro* andava cambiato tre anni fa. | Le *filtre* aurait dû être changé il y a trois ans.
 ## Un mode d'emploi clair | A clear user guide
 il manuale d'uso | le mode d'emploi
-Il *manuale d'uso~libretto di istruzioni* è tradotto dal cinese allo strano. | Le *mode d'emploi* est traduit du chinois vers le bizarre.
+Il *manuale d'uso~libretto di istruzioni~manuale di istruzioni~manuale d'istruzioni* è tradotto dal cinese allo strano. | Le *mode d'emploi* est traduit du chinois vers le bizarre.
 la legenda | la légende (d'un schéma)
 Nella *legenda*, la lettera B indica il coperchio. | Dans la *légende*, la lettre B indique le couvercle.
 incastrare | emboîter, encastrer
-*Incastra~Infila* il pezzo A nel pezzo B e spera. | *Emboîte* la pièce A dans la pièce B et espère.
+*Incastra~Infila~Inserisci* il pezzo A nel pezzo B e spera. | *Emboîte* la pièce A dans la pièce B et espère.
 allineare | aligner
 Bisogna *allineare* le due frecce. | Il faut *aligner* les deux flèches.
 capovolto | à l'envers
@@ -99,7 +99,7 @@ Alla fine avanza sempre un *bullone*. | À la fin, il reste toujours un *boulon*
 la chiave inglese | la clé à molette
 Cerca la *chiave inglese* da quarant'anni. | Il cherche la *clé à molette* depuis quarante ans.
 stringere | serrer
-Non *stringa~avviti* troppo le viti, signore. | Ne *serrez* pas trop les vis, monsieur.
+Non *stringa~avviti~serri* troppo le viti, signore. | Ne *serrez* pas trop les vis, monsieur.
 scollegare | débrancher
 *Scolleghi~Stacchi* l'apparecchio prima di pulirlo. | *Débranchez* l'appareil avant de le nettoyer.
 sottostante | situé en dessous

@@ -32,7 +32,7 @@
 أَدْلَى بِرَأْيِهِ | donner son avis
 لَمْ *يُدْلِ بِرَأْيِهِ~يُبْدِ رَأْيَهُ~يَقُلْ رَأْيَهُ~يُعْطِ رَأْيَهُ* أَحَدٌ قَبْلَ أَنْ تَتَكَلَّمَ الْجَدَّةُ. | Personne n'a *donné son avis* avant que la grand-mère parle.
 الْمُتَحَدِّث[الْمُتَحَدِّثُونَ] | l'orateur, l'intervenant
-كَانَ *الْمُتَحَدِّثُ~الْخَطِيبُ* الثَّالِثُ مُمِلًّا حَتَّى إِنَّ الْمِيكْرُوفُونَ نَامَ. | Le troisième *orateur* était si ennuyeux que même le micro s'est endormi.
+كَانَ *الْمُتَحَدِّثُ~الْخَطِيبُ~الْمُتَكَلِّمُ* الثَّالِثُ مُمِلًّا حَتَّى إِنَّ الْمِيكْرُوفُونَ نَامَ. | Le troisième *orateur* était si ennuyeux que même le micro s'est endormi.
 وَاثِقٌ مِنْ نَفْسِهِ[وَاثِقَةٌ مِنْ نَفْسِهَا] | sûr de soi
 دَخَلَتِ الْمُرَشَّحَةُ *وَاثِقَةً مِنْ نَفْسِهَا* رَغْمَ أَنَّ فَرْدَتَيْ حِذَائِهَا مُخْتَلِفَتَانِ. | La candidate est entrée *sûre d'elle*, bien que ses deux chaussures soient différentes.
 اِسْتَرْسَلَ | parler sans s'arrêter, s'étendre
@@ -57,16 +57,16 @@
 الْإِصْرَار | la détermination, l'insistance
 بِفَضْلِ *إِصْرَارِهَا~عَزِيمَتِهَا~تَصْمِيمِهَا* حَصَلَتْ لَيْلَى عَلَى مَلْعَبٍ جَدِيدٍ لِلْقَرْيَةِ. | Grâce à sa *détermination*, Layla a obtenu un nouveau terrain de sport pour le village.
 رَضَخَ لِـ | céder à
-لَنْ *أَرْضَخَ~أَخْضَعَ~أَسْتَسْلِمَ* لِدُمُوعِ هَذَا الْكَلْبِ الَّذِي يُرِيدُ عَشَاءً ثَانِيًا. | Je ne *céderai* pas aux larmes de ce chien qui veut un deuxième dîner.
+لَنْ *أَرْضَخَ~أَخْضَعَ~أَسْتَسْلِمَ~أُذْعِنَ* لِدُمُوعِ هَذَا الْكَلْبِ الَّذِي يُرِيدُ عَشَاءً ثَانِيًا. | Je ne *céderai* pas aux larmes de ce chien qui veut un deuxième dîner.
 تَزَعْزَعَ | vaciller, être ébranlé
 لَمْ *يَتَزَعْزَعْ~يَهْتَزَّ* إِيمَانُ جَدَّتِي بِالنَّعْنَاعِ رَغْمَ رَأْيِ ثَلَاثَةِ أَطِبَّاءَ. | La foi de ma grand-mère en la menthe n'a pas *vacillé*, malgré l'avis de trois médecins.
 مُقْتَنِعٌ بِـ | convaincu de
-أَنَا *مُقْتَنِعٌ~مُقْتَنِعَةٌ~عَلَى قَنَاعَةٍ* بِأَنَّ الْحَلَّ مَوْجُودٌ لَكِنَّنِي لَا أَعْرِفُ أَيْنَ هُوَ. | Je suis *convaincu* que la solution existe, mais je ne sais pas où elle est.
+أَنَا *مُقْتَنِعٌ~مُقْتَنِعَةٌ~عَلَى قَنَاعَةٍ~مُوقِنٌ~مُوقِنَةٌ* بِأَنَّ الْحَلَّ مَوْجُودٌ لَكِنَّنِي لَا أَعْرِفُ أَيْنَ هُوَ. | Je suis *convaincu* que la solution existe, mais je ne sais pas où elle est.
 ## Démonter un argument | Taking an argument apart
 دَحَضَ | réfuter
 *دَحَضَتِ~فَنَّدَتِ* الْمُحَامِيَةُ كُلَّ الِاتِّهَامَاتِ وَاحِدًا بَعْدَ الْآخَرِ بِابْتِسَامَةٍ هَادِئَةٍ. | L'avocate a *réfuté* toutes les accusations l'une après l'autre avec un sourire calme.
 الْبُرْهَان[الْبَرَاهِين] | la preuve, la démonstration
-يُرِيدُ ابْنِي *بُرْهَانًا~دَلِيلًا~إِثْبَاتًا* عَلَى أَنَّ السَّبَانِخَ يَجْعَلُ الْإِنْسَانَ قَوِيًّا. | Mon fils veut une *preuve* que les épinards rendent fort.
+يُرِيدُ ابْنِي *بُرْهَانًا~دَلِيلًا~إِثْبَاتًا~بَيِّنَةً* عَلَى أَنَّ السَّبَانِخَ يَجْعَلُ الْإِنْسَانَ قَوِيًّا. | Mon fils veut une *preuve* que les épinards rendent fort.
 الثَّغْرَة[الثَّغَرَات] | la faille
 وَجَدَ الْخَصْمُ *ثَغْرَةً* فِي الْحُجَّةِ وَدَخَلَ مِنْهَا كَأَنَّهَا بَابٌ مَفْتُوحٌ. | L'adversaire a trouvé une *faille* dans l'argument et y est entré comme par une porte ouverte.
 الِادِّعَاء[الِادِّعَاءَات] | l'allégation, l'affirmation sans preuve
@@ -87,13 +87,13 @@
 الْقَاسِمُ الْمُشْتَرَك | le point commun
 *الْقَاسِمُ الْمُشْتَرَكُ* الْوَحِيدُ بَيْنَ أَخَوَيَّ هُوَ كُرْهُهُمَا لِلْبَاذِنْجَانِ. | Le seul *point commun* entre mes deux frères est leur haine de l'aubergine.
 التَّوَافُق | le consensus, l'entente
-حَصَلَ *تَوَافُقٌ~اتِّفَاقٌ~إِجْمَاعٌ* بَيْنَ الْجِيرَانِ عَلَى لَوْنِ الْبَابِ بَعْدَ سَبْعَةِ اجْتِمَاعَاتٍ. | Un *consensus* a été trouvé entre les voisins sur la couleur de la porte après sept réunions.
+حَصَلَ *تَوَافُقٌ~اتِّفَاقٌ~إِجْمَاعٌ~تَفَاهُمٌ* بَيْنَ الْجِيرَانِ عَلَى لَوْنِ الْبَابِ بَعْدَ سَبْعَةِ اجْتِمَاعَاتٍ. | Un *consensus* a été trouvé entre les voisins sur la couleur de la porte après sept réunions.
 الْأَرْضِيَّةُ الْمُشْتَرَكَة | le terrain d'entente
 هُوَ يُرِيدُ كَلْبًا وَهِيَ تُرِيدُ قِطَّةً *وَالْأَرْضِيَّةُ الْمُشْتَرَكَةُ* هِيَ أَرْنَبٌ كَبِيرٌ. | Lui veut un chien, elle veut une chatte, et le *terrain d'entente* est un gros lapin.
 وُدِّيٌّ | amical, à l'amiable
 حَلَّا الْخِلَافَ بِشَكْلٍ *وُدِّيٍّ~أَخَوِيٍّ* وَتَقَاسَمَا آخِرَ قِطْعَةٍ مِنَ الْبَقْلَاوَةِ. | Ils ont réglé tous deux leur différend de façon *amicale* et se sont partagé le dernier morceau de baklava.
 سَدَّ الْفَجْوَة | combler le fossé
-تُحَاوِلُ الْجَمْعِيَّةُ أَنْ *تَسُدَّ الْفَجْوَةَ* بَيْنَ الشَّبَابِ وَالْمُسِنِّينَ بِدُرُوسِ الرَّقْصِ. | L'association essaie de *combler le fossé* entre les jeunes et les personnes âgées avec des cours de danse.
+تُحَاوِلُ الْجَمْعِيَّةُ أَنْ *تَسُدَّ الْفَجْوَةَ~تَسُدَّ الْهُوَّةَ~تَرْدِمَ الْهُوَّةَ~تَرْدِمَ الْفَجْوَةَ* بَيْنَ الشَّبَابِ وَالْمُسِنِّينَ بِدُرُوسِ الرَّقْصِ. | L'association essaie de *combler le fossé* entre les jeunes et les personnes âgées avec des cours de danse.
 الِاخْتِلَاف[الِاخْتِلَافَات] | la différence, la divergence
 رَغْمَ *اخْتِلَافِ~تَبَايُنِ~تَعَارُضِ* آرَائِنَا نَتَعَشَّى مَعًا كُلَّ يَوْمِ خَمِيسٍ. | Malgré la *divergence* de nos opinions, nous dînons ensemble tous les jeudis.
 مُتَّفَقٌ عَلَيْه | convenu
@@ -103,4 +103,4 @@
 التَّقَارُب | le rapprochement
 بَدَأَ *التَّقَارُبُ* بَيْنَ الْعَائِلَتَيْنِ حِينَ اكْتَشَفَتَا أَنَّ لَهُمَا وَصْفَةَ الْكُسْكُسِ نَفْسَهَا. | Le *rapprochement* entre les deux familles a commencé lorsqu'elles ont découvert qu'elles avaient la même recette de couscous.
 لِصَالِح | en faveur de, au profit de
-تَنَازَلَتْ سُعَادُ عَنِ الْمَقْعَدِ *لِصَالِحِ* رَجُلٍ يَحْمِلُ كَعْكَةً مِنْ ثَلَاثَةِ طَوَابِقَ. | Souad a renoncé au siège *en faveur* d'un homme qui portait un gâteau à trois étages.
+تَنَازَلَتْ سُعَادُ عَنِ الْمَقْعَدِ *لِصَالِحِ~لِمَصْلَحَةِ~لِفَائِدَةِ* رَجُلٍ يَحْمِلُ كَعْكَةً مِنْ ثَلَاثَةِ طَوَابِقَ. | Souad a renoncé au siège *en faveur* d'un homme qui portait un gâteau à trois étages.

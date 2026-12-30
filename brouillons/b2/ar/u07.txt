@@ -10,7 +10,7 @@ O سَمِعْنَا عَلَى السَّطْحِ خُطًى وَلَيْسَ �
 تَسَلَّلَ | se glisser, s'introduire en douce
 *تَسَلَّلَ* ظِلٌّ إِلَى الْمَطْبَخِ وَاخْتَفَى مَعَهُ آخِرُ طَبَقِ حَلْوَى. | Une ombre *s'est glissée* dans la cuisine, et le dernier plat de dessert a disparu avec elle.
 مَذْعُورٌ | terrifié, pris de panique
-اِسْتَيْقَظَ *مَذْعُورًا~مَرْعُوبًا~خَائِفًا* لِأَنَّ أَحَدًا كَانَ يَشْخِرُ تَحْتَ سَرِيرِهِ. | Il s'est réveillé *terrifié*, car quelqu'un ronflait sous son lit.
+اِسْتَيْقَظَ *مَذْعُورًا~مَرْعُوبًا~خَائِفًا~مَفْزُوعًا* لِأَنَّ أَحَدًا كَانَ يَشْخِرُ تَحْتَ سَرِيرِهِ. | Il s'est réveillé *terrifié*, car quelqu'un ronflait sous son lit.
 الرَّعْد | le tonnerre
 كُلَّمَا دَوَّى *الرَّعْدُ* انْطَفَأَتْ شَمْعَةٌ وَضَحِكَ أَحَدٌ فِي الْقَبْوِ. | Chaque fois que le *tonnerre* grondait, une bougie s'éteignait et quelqu'un riait dans la cave.
 الْقُشَعْرِيرَة | le frisson
@@ -59,9 +59,9 @@ Q ___ خُرُوجِكُمْ، أَغْلِقُوا النَّوَافِذَ. [d
 الْمَخْبَأ[الْمَخَابِئ] | la cachette
 اِخْتَارَ اللِّصُّ أَسْوَأَ *مَخْبَأٍ* فِي الْمَدِينَةِ وَهُوَ خِزَانَةُ الشُّرْطِيِّ. | Le voleur a choisi la pire *cachette* de la ville : l'armoire du policier.
 عَنْ غَيْرِ قَصْد | involontairement, sans le vouloir
-أَكَلْتُ الرِّسَالَةَ السِّرِّيَّةَ *عَنْ غَيْرِ قَصْدٍ~بِغَيْرِ قَصْدٍ~دُونَ قَصْدٍ~بِدُونِ قَصْدٍ* لِأَنَّهَا كَانَتْ دَاخِلَ الْفَطِيرَةِ. | J'ai mangé le message secret *sans le vouloir*, car il était à l'intérieur de la tarte.
+أَكَلْتُ الرِّسَالَةَ السِّرِّيَّةَ *عَنْ غَيْرِ قَصْدٍ~بِغَيْرِ قَصْدٍ~دُونَ قَصْدٍ~بِدُونِ قَصْدٍ~عَنْ غَيْرِ عَمْدٍ* لِأَنَّهَا كَانَتْ دَاخِلَ الْفَطِيرَةِ. | J'ai mangé le message secret *sans le vouloir*, car il était à l'intérieur de la tarte.
 اِسْتَنْتَجَ | déduire, conclure
-*اِسْتَنْتَجَتِ~اِسْتَخْلَصَتِ* الْجَدَّةُ مِنْ أَثَرِ الشُّوكُولَاتَةِ أَنَّ الْمُجْرِمَ فِي الرَّابِعَةِ مِنْ عُمْرِهِ. | La grand-mère a *déduit* de la trace de chocolat que le coupable avait quatre ans.
+*اِسْتَنْتَجَتِ~اِسْتَخْلَصَتِ~اسْتَنْبَطَتِ* الْجَدَّةُ مِنْ أَثَرِ الشُّوكُولَاتَةِ أَنَّ الْمُجْرِمَ فِي الرَّابِعَةِ مِنْ عُمْرِهِ. | La grand-mère a *déduit* de la trace de chocolat que le coupable avait quatre ans.
 ### Et voilà que… : إِذَا الْفُجَائِيَّةُ
 Pour une **surprise** dans un récit, on emploie **فَإِذَا** ou **وَإِذَا بِـ**. Ce إِذَا ne veut pas dire « si » : il annonce ce qu'on découvre.
 T| Et voilà que + nom | **فَإِذَا** + nominatif | فَإِذَا الْبَابُ مَفْتُوحٌ
@@ -82,7 +82,7 @@ Q رَفَعْنَا الْغِطَاءَ وَإِذَا ___ يَنْظُرُ إ
 Q نَزَلْنَا إِلَى الْقَبْوِ فَإِذَا ___ مَكْسُورٌ. [بَاب, le] = Nous sommes descendus à la cave, et voilà que la porte était cassée. > الْبَابُ~بِالْبَابِ / الْأَبْوَابُ / الْبَوَّابَةُ
 ##
 تَصَاعَدَ | monter, s'intensifier
-*يَتَصَاعَدُ~يَتَزَايَدُ~يَشْتَدُّ* التَّوَتُّرُ مُنْذُ أَنْ بَقِيَتْ قِطْعَةُ بِيتْزَا وَاحِدَةٌ. | La tension *monte* depuis qu'il ne reste qu'une part de pizza.
+*يَتَصَاعَدُ~يَتَزَايَدُ~يَشْتَدُّ~يَرْتَفِعُ~يَزْدَادُ* التَّوَتُّرُ مُنْذُ أَنْ بَقِيَتْ قِطْعَةُ بِيتْزَا وَاحِدَةٌ. | La tension *monte* depuis qu'il ne reste qu'une part de pizza.
 التَّرَقُّب | l'attente fébrile, le suspense
 اِنْتَهَتِ الْحَلْقَةُ وَتَرَكَتْنَا فِي *تَرَقُّبٍ* فَأَكَلْتُ أَظَافِرِي وَأَظَافِرَ أَخِي. | L'épisode s'est terminé en nous laissant en plein *suspense*, et j'ai rongé mes ongles et ceux de mon frère.
 طَارَدَ | poursuivre, pourchasser
@@ -121,7 +121,7 @@ Q ___ الْكِلَابُ تَنْبَحُ. [رَاحَ] = Les chiens se sont m
 Q بَدَأْتُ ___ الْقِصَّةَ. [فَهِمَ] = J'ai commencé à comprendre l'histoire. > أَفْهَمُ / فَهِمْتُ / فَاهِمٌ
 ##
 اِنْكَشَفَ | se révéler, être découvert
-*اِنْكَشَفَتِ~ظَهَرَتِ* الْحَقِيقَةُ عِنْدَمَا عَطَسَ الْمَيِّتُ أَثْنَاءَ التَّحْقِيقِ. | La vérité *s'est révélée* quand le mort a éternué pendant l'enquête.
+*اِنْكَشَفَتِ~ظَهَرَتِ~اتَّضَحَتِ~انْجَلَتِ* الْحَقِيقَةُ عِنْدَمَا عَطَسَ الْمَيِّتُ أَثْنَاءَ التَّحْقِيقِ. | La vérité *s'est révélée* quand le mort a éternué pendant l'enquête.
 O اِنْكَشَفَتِ الْحَقِيقَةُ عِنْدَمَا عَطَسَ أَثْنَاءَ التَّحْقِيقِ الْمَيِّتُ.
 O اِنْكَشَفَتِ الْحَقِيقَةُ أَثْنَاءَ التَّحْقِيقِ عِنْدَمَا عَطَسَ الْمَيِّتُ.
 الْقِنَاع[الْأَقْنِعَة] | le masque
@@ -134,7 +134,7 @@ O بَقِيَ مَذْهُولًا الْجُمْهُورُ حِينَ تَزَ
 O بَقِيَ الْجُمْهُورُ مَذْهُولًا حِينَ تَزَوَّجَتِ التِّنِّينَ الْأَمِيرَةُ.
 O بَقِيَ الْجُمْهُورُ حِينَ تَزَوَّجَتِ الْأَمِيرَةُ التِّنِّينَ مَذْهُولًا.
 فِي غَمْضَةِ عَيْن | en un clin d'œil
-اِخْتَفَى الْكَنْزُ *فِي غَمْضَةِ عَيْنٍ~فِي لَمْحِ الْبَصَرِ~فِي طَرْفَةِ عَيْنٍ* وَبَقِيَتْ مَكَانَهُ فَاتُورَةٌ. | Le trésor a disparu *en un clin d'œil*, et une facture est restée à sa place.
+اِخْتَفَى الْكَنْزُ *فِي غَمْضَةِ عَيْنٍ~فِي لَمْحِ الْبَصَرِ~فِي طَرْفَةِ عَيْنٍ~فِي لَمْحَةِ بَصَرٍ* وَبَقِيَتْ مَكَانَهُ فَاتُورَةٌ. | Le trésor a disparu *en un clin d'œil*, et une facture est restée à sa place.
 عَلَى حِينِ غِرَّة | à l'improviste, par surprise
 دَخَلَتِ الْعَمَّةُ *عَلَى حِينِ غِرَّةٍ~فَجْأَةً~بَغْتَةً* وَفِي يَدِهَا وَصِيَّةٌ ثَالِثَةٌ. | La tante est entrée *à l'improviste*, un troisième testament à la main.
 الْوَرِيث[الْوَرَثَة] | l'héritier
@@ -142,7 +142,7 @@ O بَقِيَ الْجُمْهُورُ حِينَ تَزَوَّجَتِ الْ
 الْمَكِيدَة[الْمَكَائِد] | la machination, le complot
 كَشَفَتِ الطَّبَّاخَةُ *الْمَكِيدَةَ~الْمُؤَامَرَةَ* لِأَنَّ السُّمَّ كَانَ بِطَعْمِ الْفَرَاوِلَةِ. | La cuisinière a découvert la *machination*, car le poison avait un goût de fraise.
 تَوَاطَأَ مَعَ | être de mèche avec, être complice de
-*تَوَاطَأَ* الْكَلْبُ مَعَ اللِّصِّ مُقَابِلَ عَظْمَةٍ وَاحِدَةٍ. | Le chien *a été de mèche* avec le voleur en échange d'un seul os.
+*تَوَاطَأَ~تَآمَرَ* الْكَلْبُ مَعَ اللِّصِّ مُقَابِلَ عَظْمَةٍ وَاحِدَةٍ. | Le chien *a été de mèche* avec le voleur en échange d'un seul os.
 O تَوَاطَأَ الْكَلْبُ مُقَابِلَ عَظْمَةٍ وَاحِدَةٍ مَعَ اللِّصِّ.
 O تَوَاطَأَ مَعَ اللِّصِّ الْكَلْبُ مُقَابِلَ عَظْمَةٍ وَاحِدَةٍ.
 الْعُقْدَة[الْعُقَد] | le nœud (de l'intrigue)
@@ -173,15 +173,15 @@ Q لَمْ يَكَادُوا ___ حَتَّى نَامُوا. [أَكَلَ] = 
 رَحَلَ | s'en aller, partir
 *رَحَلَ~ذَهَبَ* الْفَارِسُ عِنْدَ الْغُرُوبِ ثُمَّ رَجَعَ لِأَنَّهُ نَسِيَ حِصَانَهُ. | Le chevalier *s'en est allé* au coucher du soleil, puis il est revenu, car il avait oublié son cheval.
 تَرَكَ أَثَرًا | laisser une trace, marquer
-هَذَا الْكِتَابُ *تَرَكَ أَثَرًا~تَرَكَ أَثَرَهُ* فِي قَلْبِي وَعَلَى قَدَمِي حِينَ سَقَطَ. | Ce livre a *laissé une trace* dans mon cœur, et sur mon pied quand il est tombé.
+هَذَا الْكِتَابُ *تَرَكَ أَثَرًا~تَرَكَ أَثَرَهُ~تَرَكَ بَصْمَةً* فِي قَلْبِي وَعَلَى قَدَمِي حِينَ سَقَطَ. | Ce livre a *laissé une trace* dans mon cœur, et sur mon pied quand il est tombé.
 الْعِقَاب | la punition, le châtiment
 كَانَ *عِقَابُ* الشِّرِّيرِ أَنْ يَحْضُرَ كُلَّ أَعْرَاسِ الْعَائِلَةِ. | La *punition* du méchant était d'assister à tous les mariages de la famille.
 فِي نِهَايَةِ الْمَطَاف | en fin de compte, au bout du compte
-*فِي نِهَايَةِ الْمَطَافِ~فِي النِّهَايَةِ~فِي آخِرِ الْمَطَافِ~أَخِيرًا* لَمْ يَكُنِ الْكَنْزُ إِلَّا بَيْضَةً مَسْلُوقَةً. | *En fin de compte*, le trésor n'était qu'un œuf dur.
+*فِي نِهَايَةِ الْمَطَافِ~فِي النِّهَايَةِ~فِي آخِرِ الْمَطَافِ~أَخِيرًا~فِي نِهَايَةِ الْأَمْرِ* لَمْ يَكُنِ الْكَنْزُ إِلَّا بَيْضَةً مَسْلُوقَةً. | *En fin de compte*, le trésor n'était qu'un œuf dur.
 الِانْتِقَام | la vengeance
 اِنْتَظَرَ *الِانْتِقَامَ~الثَّأْرَ* عِشْرِينَ سَنَةً ثُمَّ نَسِيَ مِمَّنْ كَانَ غَاضِبًا. | Il a attendu la *vengeance* pendant vingt ans, puis il a oublié contre qui il était en colère.
 نَالَ جَزَاءَهُ | recevoir ce qu'on mérite
-لَمْ يَبْقَ شِرِّيرٌ وَاحِدٌ إِلَّا *نَالَ جَزَاءَهُ* بِالْمِكْنَسَةِ أَوْ بِالْقَانُونِ. | Il n'est pas resté un seul méchant qui n'ait *reçu ce qu'il méritait*, par le balai ou par la loi.
+لَمْ يَبْقَ شِرِّيرٌ وَاحِدٌ إِلَّا *نَالَ جَزَاءَهُ~نَالَ مَا يَسْتَحِقُّ~نَالَ مَا يَسْتَحِقُّهُ~نَالَ عِقَابَهُ* بِالْمِكْنَسَةِ أَوْ بِالْقَانُونِ. | Il n'est pas resté un seul méchant qui n'ait *reçu ce qu'il méritait*, par le balai ou par la loi.
 السِّتَار | le rideau (de scène)
 نَزَلَ *السِّتَارُ* عَلَى رَأْسِ الْمُمَثِّلِ الَّذِي كَانَ يُحَيِّي الْجُمْهُورَ. | Le *rideau* est tombé sur la tête de l'acteur qui saluait le public.
 لَمُّ الشَّمْل | les retrouvailles, la réunion (de proches séparés)

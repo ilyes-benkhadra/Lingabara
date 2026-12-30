@@ -9,7 +9,7 @@ El *retrato* no se parece, pero el perro está perfecto. | Le *portrait* n'est p
 la pincelada | le coup de pinceau
 Cada *pincelada* parece dada con prisa y no lo está. | Chaque *coup de pinceau* semble donné à la hâte et ne l'est pas.
 en primer plano | au premier plan
-*En primer plano* hay una mujer que pela una naranja. | *Au premier plan*, il y a une femme qui pèle une orange.
+*En primer plano~En primer término* hay una mujer que pela una naranja. | *Au premier plan*, il y a une femme qui pèle une orange.
 el bodegón | la nature morte
 Es un *bodegón* con pescado, limones y una mosca. | C'est une *nature morte* avec du poisson, des citrons et une mouche.
 el lienzo | la toile
@@ -38,14 +38,14 @@ tallar | tailler, sculpter (le bois, la pierre)
 macizo | massif
 El caballo es de oro *macizo*, dice el cartel. | Le cheval est en or *massif*, dit la pancarte.
 translúcido | translucide
-El vidrio *translúcido~traslúcido* deja pasar la luz, no las miradas. | Le verre *translucide* laisse passer la lumière, pas les regards.
+El vidrio *translúcido~traslúcido~=traslúcido* deja pasar la luz, no las miradas. | Le verre *translucide* laisse passer la lumière, pas les regards.
 el relieve | le relief
 Con la sombra da *relieve~volumen* a una hoja plana. | Avec l'ombre, elle donne du *relief* à une feuille plate.
 ## L'art de la photo | The art of photography
 el encuadre | le cadrage
 El *encuadre~plano* corta la cabeza a mi padre, como siempre. | Le *cadrage* coupe la tête de mon père, comme toujours.
 sobreexpuesto | surexposé
-Salió *sobreexpuesto~sobrexpuesto*, como un fantasma. | Il est sorti *surexposé*, comme un fantôme.
+Salió *sobreexpuesto~sobrexpuesto~=sobrexpuesto*, como un fantasma. | Il est sorti *surexposé*, comme un fantôme.
 a contraluz | à contre-jour
 *A contraluz*, los pescadores parecen sombras chinas. | *À contre-jour*, les pêcheurs ressemblent à des ombres chinoises.
 la instantánea | l'instantané (photo)
@@ -57,7 +57,7 @@ revelar | développer (une photo)
 el negativo | le négatif
 Encontraron los *negativos* en una caja de zapatos. | On a retrouvé les *négatifs* dans une boîte à chaussures.
 captar el instante | saisir l'instant
-Esperó horas para *captar el instante~capturar el instante* justo. | Elle a attendu des heures pour *saisir* le bon *instant*.
+Esperó horas para *captar el instante~capturar el instante~captar el momento~capturar el momento* justo. | Elle a attendu des heures pour *saisir* le bon *instant*.
 el flash | le flash
 El *flash* asustó a los novios y al caballo. | Le *flash* a fait peur aux mariés et au cheval.
 la exposición | l'exposition
@@ -82,7 +82,7 @@ El *mecenas* exigía salir en todos los cuadros. | Le *mécène* exigeait de fig
 contemporáneo | contemporain
 En el museo de arte *contemporáneo*, admiré un extintor. | Au musée d'art *contemporain*, j'ai admiré un extincteur.
 perdurar | perdurer
-Su fama *perdura~permanece~sigue viva* cuatro siglos después. | Sa renommée *perdure* quatre siècles plus tard.
+Su fama *perdura~permanece~sigue viva~persiste* cuatro siglos después. | Sa renommée *perdure* quatre siècles plus tard.
 ## Ce que l'œuvre me dit | What the work says to me
 conmover | émouvoir
 Me *conmueve~emociona* más el marco vacío que la pintura. | Le cadre vide m'*émeut* plus que la peinture.

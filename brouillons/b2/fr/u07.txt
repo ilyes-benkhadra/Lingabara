@@ -12,7 +12,7 @@ la silhouette[les silhouettes] | the figure, the outline
 Une *silhouette* en pantoufles traversa le jardin. | A *figure* in slippers crossed the garden.
 O Une silhouette traversa le jardin en pantoufles.
 surgir[surgi] | to appear suddenly
-Un chat noir *surgit~jaillit* de la machine à laver. | A black cat *sprang* out of the washing machine.
+Un chat noir *surgit~jaillit~sauta* de la machine à laver. | A black cat *sprang* out of the washing machine.
 l'obscurité (féminin) | the darkness
 Dans l'*obscurité~ombre*, tous les gâteaux sont délicieux. | In the *dark*, all cakes are delicious.
 hanté | haunted
@@ -122,27 +122,27 @@ Q Au fil ___ années, la maison se vida. = Over the years, the house emptied. > 
 Q ___ à petit, le puzzle prend forme. = Bit by bit, the jigsaw is taking shape. > Petit / Peu / Petite
 ##
 stupéfait | astounded
-Le facteur, *stupéfait~abasourdi*, lâcha tous ses colis. | The postman, *astounded*, dropped all his parcels.
+Le facteur, *stupéfait~abasourdi~sidéré*, lâcha tous ses colis. | The postman, *astounded*, dropped all his parcels.
 O Le facteur lâcha stupéfait tous ses colis.
 O Le facteur lâcha tous ses colis stupéfait.
 démasquer | to unmask
 On *démasqua* le voleur : il sentait la vanille. | The thief was *unmasked*: he smelled of vanilla.
 la trahison[les trahisons] | the betrayal
-Manger ma glace sans moi, quelle *trahison* ! | Eating my ice cream without me, what a *betrayal*!
+Manger ma glace sans moi, quelle *trahison~traîtrise* ! | Eating my ice cream without me, what a *betrayal*!
 O Manger sans moi ma glace quelle trahison!
 le complice[la complice] | the accomplice
-Son *complice* était un très petit cheval. | His *accomplice* was a very small horse.
+Son *complice~comparse* était un très petit cheval. | His *accomplice* was a very small horse.
 O Son complice était un cheval très petit.
 se venger[vengé] | to take one's revenge
 Pour se *venger*, elle changea le sucre en sel. | To *take her revenge*, she swapped the sugar for salt.
 le rebondissement[les rebondissements] | the twist, the new development
-Encore un *rebondissement~coup de théâtre* : le mort demanda un café. | Another *twist*: the dead man asked for a coffee.
+Encore un *rebondissement~coup de théâtre~retournement de situation~retournement* : le mort demanda un café. | Another *twist*: the dead man asked for a coffee.
 bouche bée | open-mouthed
 Ils restèrent *bouche bée*, et une mouche en profita. | They stood *open-mouthed*, and a fly took advantage.
 le sosie[les sosies] | the double, the lookalike
 Le roi avait un *sosie* pour les repas ennuyeux. | The king had a *double* for boring meals.
 la stupeur | the amazement, the stupor
-À la *stupeur~surprise* générale, le robot demanda des vacances. | To everyone's *amazement*, the robot asked for a holiday.
+À la *stupeur~surprise~stupéfaction* générale, le robot demanda des vacances. | To everyone's *amazement*, the robot asked for a holiday.
 le masque[les masques] | the mask
 Sous le *masque*, il portait un autre masque. | Under the *mask*, he was wearing another mask.
 ### The passé simple (2): il fut, il eut, il vint, il prit

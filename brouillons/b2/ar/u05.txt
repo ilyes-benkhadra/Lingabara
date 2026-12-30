@@ -44,7 +44,7 @@ Q مَا ___ السَّيَّارَةُ جَدِيدَةً. [toujours] = La voit
 الصِّمَام[الصِّمَامَات] | la valve
 وَجَدْتُ *الصِّمَامَ* الْمَفْقُودَ دَاخِلَ لُعْبَةِ ابْنِي بَعْدَ يَوْمَيْنِ. | J'ai retrouvé deux jours plus tard la *valve* perdue à l'intérieur du jouet de mon fils.
 مَعْطُوبٌ | défectueux, endommagé
-هَذِهِ الْبَطَّارِيَّةُ *مَعْطُوبَةٌ~تَالِفَةٌ* لَكِنَّهَا تَصْلُحُ لِإِغْلَاقِ الْبَابِ. | Cette batterie est *défectueuse*, mais elle convient pour bloquer la porte.
+هَذِهِ الْبَطَّارِيَّةُ *مَعْطُوبَةٌ~تَالِفَةٌ~مَعِيبَةٌ~مُعَطَّلَةٌ* لَكِنَّهَا تَصْلُحُ لِإِغْلَاقِ الْبَابِ. | Cette batterie est *défectueuse*, mais elle convient pour bloquer la porte.
 الْكَمَّاشَة[الْكَمَّاشَات] | la pince, les tenailles
 أَخْرَجَ جَدِّي الْمِسْمَارَ *بِكَمَّاشَةٍ* أَقْدَمَ مِنَ الْبَيْتِ نَفْسِهِ. | Mon grand-père a arraché le clou avec une *pince* plus vieille que la maison elle-même.
 الْفَنِّيّ[الْفَنِّيُّونَ] | le technicien
@@ -134,7 +134,7 @@ Q مَاذَا لَوْ ___ لَهُ رِسَالَةً؟ [أَرْسَلَ, tu,
 الرُّطُوبَة | l'humidité
 مِنْ شِدَّةِ *الرُّطُوبَةِ~الْبَلَلِ* نَبَتَ فُطْرٌ جَمِيلٌ وَرَاءَ الْخِزَانَةِ. | L'*humidité* est si forte qu'un joli champignon a poussé derrière l'armoire.
 تَفَقَّدَ | inspecter, vérifier
-*تَفَقَّدِ~اِفْحَصِ* الْعَجَلَاتِ قَبْلَ السَّفَرِ وَلَا تَنْسَ أَنْ تَعُدَّ الْأَوْلَادَ. | *Inspecte* les roues avant le voyage, et n'oublie pas de compter les enfants.
+*تَفَقَّدِ~اِفْحَصِ~تَحَقَّقْ مِنَ* الْعَجَلَاتِ قَبْلَ السَّفَرِ وَلَا تَنْسَ أَنْ تَعُدَّ الْأَوْلَادَ. | *Inspecte* les roues avant le voyage, et n'oublie pas de compter les enfants.
 أَفْرَغَ | vider
 *أَفْرَغَ* الْعَامِلُ الْخَزَّانَ فَوَجَدَ فِيهِ سَمَكَةً وَخَاتَمَ زَوَاجٍ. | L'ouvrier a *vidé* le réservoir et y a trouvé un poisson et une alliance.
 مَتِينٌ | solide, résistant
@@ -177,7 +177,7 @@ Q اِخْتَبَأَ ___ مِنْ أَنْ يَرَاهُ أَحَدٌ. [خَ�
 زَوَّدَ بِـ | équiper de, fournir
 *زَوَّدَتْنَا~جَهَّزَتْنَا* الشَّرِكَةُ بِخُوذَةٍ وَحِذَاءٍ وَكَثِيرٍ مِنَ النَّصَائِحِ. | L'entreprise nous a *fourni* un casque, des chaussures et beaucoup de conseils.
 قَبْلَ كُلِّ شَيْء | avant tout
-*قَبْلَ كُلِّ شَيْءٍ~أَوَّلًا* تَأَكَّدْ أَنَّ الْعُلْبَةَ لَا تَحْتَوِي عَلَى ثُعْبَانٍ. | *Avant tout*, assure-toi que la boîte ne contient pas de serpent.
+*قَبْلَ كُلِّ شَيْءٍ~أَوَّلًا~قَبْلَ أَيِّ شَيْءٍ* تَأَكَّدْ أَنَّ الْعُلْبَةَ لَا تَحْتَوِي عَلَى ثُعْبَانٍ. | *Avant tout*, assure-toi que la boîte ne contient pas de serpent.
 ### Il faut, prière de, il est conseillé de : يَتَعَيَّنُ, يُرْجَى
 Dans un mode d'emploi, on écrit souvent au **passif** ou à la 3e personne, sans dire « vous ».
 T| Il faut que (soutenu) | **يَتَعَيَّنُ عَلَى** + personne + **أَنْ** | يَتَعَيَّنُ عَلَيْكَ أَنْ تَنْتَظِرَ

@@ -3,7 +3,7 @@
 mitigé | mixed, lukewarm (of a reaction)
 Les critiques sont *mitigées~partagées* : le chat a adoré, pas nous. | The reviews are *mixed*: the cat loved it, we didn't.
 indécis | indecisive, undecided
-Cet homme *indécis~hésitant* possède deux portes d'entrée. | This *indecisive* man has two front doors.
+Cet homme *indécis~hésitant~irrésolu* possède deux portes d'entrée. | This *indecisive* man has two front doors.
 nuancer | to qualify, to add shades of meaning to
 Je vais *nuancer~tempérer* mon propos : ce plat est presque mangeable. | Let me *qualify* what I said: this dish is almost edible.
 perplexe | puzzled, perplexed
@@ -19,7 +19,7 @@ L'accueil était aussi *tiède* que le café. | The welcome was as *lukewarm* as
 ni chaud ni froid | (it doesn't) bother one either way
 Le football ne me fait *ni chaud ni froid*. | Football *doesn't do anything for me either way*.
 modéré | moderate
-Il boit du café de façon *modérée~raisonnable* : douze tasses. | He drinks coffee in *moderation*: twelve cups.
+Il boit du café de façon *modérée~raisonnable~mesurée* : douze tasses. | He drinks coffee in *moderation*: twelve cups.
 ### Toning down: plutôt, en quelque sorte, pour ainsi dire
 These words make a statement **less absolute**.
 T| plutôt + adj. | C'est **plutôt** bon. | it's rather good
@@ -59,7 +59,7 @@ On peut *éventuellement* dormir dans la baignoire. | We could *possibly* sleep 
 O On peut dormir éventuellement dans la baignoire.
 O On peut dormir dans la baignoire éventuellement.
 indéniable | undeniable
-Son talent pour la sieste est *indéniable~incontestable~indiscutable*. | His talent for napping is *undeniable*.
+Son talent pour la sieste est *indéniable~incontestable~indiscutable~indubitable~irréfutable~incontesté*. | His talent for napping is *undeniable*.
 le pressentiment[les pressentiments] | the premonition, the foreboding
 J'avais un mauvais *pressentiment*, puis le plafond est tombé. | I had a bad *feeling*, then the ceiling fell in.
 ### Degrees of certainty: sans doute, sûrement, peut-être que
@@ -127,7 +127,7 @@ Je ne veux pas *généraliser*, mais mes cousins ronflent tous. | I don't want t
 le stéréotype[les stéréotypes] | the stereotype
 Avec son béret et sa baguette, il est un *stéréotype~cliché* vivant. | With his beret and his baguette, he's a living *stereotype*.
 l'idée reçue (féminin)[les idées reçues] | the common misconception
-Encore une *idée reçue* : les poissons rouges n'ont aucune mémoire. | Another *misconception*: goldfish have no memory.
+Encore une *idée reçue~idée fausse* : les poissons rouges n'ont aucune mémoire. | Another *misconception*: goldfish have no memory.
 mettre dans le même panier[mis dans le même panier] | to lump together
 Arrête de *mettre dans le même panier~mettre dans le même sac* dentistes et vampires. | Stop *lumping* dentists and vampires *together*.
 caricatural[caricaturale, caricaturaux] | caricatured, exaggerated
@@ -165,7 +165,7 @@ Q ___ fait de crier n'arrange rien. = Shouting doesn't solve anything. > Le / Du
 se raviser[ravisé] | to change one's mind, to think better of it
 Il allait plonger, puis il s'est *ravisé* : l'eau était gelée. | He was about to dive in, then he *thought better of it*: the water was frozen.
 le revirement[les revirements] | the U-turn, the sudden change of mind
-Quel *revirement* : hier il détestait les chats, il en a trois. | What a *U-turn*: yesterday he hated cats, now he has three.
+Quel *revirement~retournement* : hier il détestait les chats, il en a trois. | What a *U-turn*: yesterday he hated cats, now he has three.
 la girouette[les girouettes] | the weathercock, a person who keeps changing their mind
 Mon oncle est une *girouette* : il vote selon la météo. | My uncle is a *weathercock*: he votes according to the weather.
 dissuader (de) | to dissuade, to talk out of
@@ -177,7 +177,7 @@ Ce livre *remet en question~remet en cause* tout ce que je sais sur la soupe. | 
 le déclic[les déclics] | the moment when it clicks, the trigger
 Le *déclic* est venu dans la baignoire, comme pour Archimède. | It *clicked* in the bath, as it did for Archimedes.
 faire marche arrière[fait marche arrière] | to back down, to reverse
-Le gouvernement a *fait marche arrière~reculé* sur la taxe du chocolat. | The government *backed down* on the chocolate tax.
+Le gouvernement a *fait marche arrière~reculé~fait machine arrière* sur la taxe du chocolat. | The government *backed down* on the chocolate tax.
 se rendre à l'évidence[rendu à l'évidence] | to face the facts
 Il faut se *rendre à l'évidence* : le gâteau est cru. | We have to *face the facts*: the cake is raw.
 mûrir[mûri] | to mature, to ripen

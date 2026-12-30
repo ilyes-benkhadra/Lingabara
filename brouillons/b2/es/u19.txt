@@ -17,7 +17,7 @@ Mándelo con *acuse de recibo* y con paciencia. | Envoyez-le avec *accusé de r�
 poner en conocimiento de | porter à la connaissance de
 *Pongo en conocimiento de* ustedes lo siguiente. | Je *porte à* votre *connaissance* ce qui suit.
 con fecha de | en date du
-Recibí su carta *con fecha de~de fecha* 3 de mayo. | J'ai reçu votre lettre *en date du* 3 mai.
+Recibí su carta *con fecha de~de fecha~con fecha* 3 de mayo. | J'ai reçu votre lettre *en date du* 3 mai.
 extraviado | égaré
 El paquete *extraviado~perdido* apareció en Tokio. | Le colis *égaré* est réapparu à Tokyo.
 acontecer | se produire, advenir
@@ -56,7 +56,7 @@ vulnerar | violer, bafouer (un droit)
 invocar | invoquer
 *Invocó* un derecho que nadie conocía. | Elle a *invoqué* un droit que personne ne connaissait.
 la normativa | la réglementation
-La *normativa~reglamentación* prohíbe tender ropa en el balcón. | La *réglementation* interdit d'étendre du linge au balcon.
+La *normativa~reglamentación~norma* prohíbe tender ropa en el balcón. | La *réglementation* interdit d'étendre du linge au balcon.
 infringir | enfreindre
 La empresa *infringe~incumple~viola* sus propias reglas. | L'entreprise *enfreint* ses propres règles.
 el plazo legal | le délai légal
@@ -85,9 +85,9 @@ El *perjuicio~daño* se calcula en cucarachas. | Le *préjudice* se calcule en c
 los daños y perjuicios | les dommages et intérêts
 Reclama *daños y perjuicios* por un corte de pelo. | Il réclame des *dommages et intérêts* pour une coupe de cheveux.
 el reembolso íntegro | le remboursement intégral
-Exijo el *reembolso íntegro~reembolso total~reembolso completo~rembolso íntegro* del billete. | J'exige le *remboursement intégral* du billet.
+Exijo el *reembolso íntegro~reembolso total~reembolso completo~rembolso íntegro~=rembolso íntegro* del billete. | J'exige le *remboursement intégral* du billet.
 subsanar | remédier à, corriger
-Deben *subsanar~corregir* el error antes del viernes. | Vous devez *corriger* l'erreur avant vendredi.
+Deben *subsanar~corregir~solventar~solucionar* el error antes del viernes. | Vous devez *corriger* l'erreur avant vendredi.
 O Deben subsanar antes del viernes el error.
 indignado | indigné
 Un cliente *indignado~furioso* se lo cuenta a diez amigos. | Un client *indigné* le raconte à dix amis.
@@ -95,11 +95,11 @@ la molestia | le désagrément
 Nos ofrecen un bolígrafo por las *molestias*. | On nous offre un stylo pour les *désagréments*.
 O Nos ofrecen por las molestias un bolígrafo.
 intolerable | intolérable
-Es *intolerable~inaceptable~inadmisible* que me llamen a medianoche. | Il est *intolérable* qu'on m'appelle à minuit.
+Es *intolerable~inaceptable~inadmisible~insoportable* que me llamen a medianoche. | Il est *intolérable* qu'on m'appelle à minuit.
 el desembolso | la dépense, le débours
 El *desembolso~gasto* no incluye mis nervios. | La *dépense* n'inclut pas mes nerfs.
 irrisorio | dérisoire
-Nos ofrecen una cantidad *irrisoria~ridícula*. | On nous offre une somme *dérisoire*.
+Nos ofrecen una cantidad *irrisoria~ridícula~insignificante~ínfima*. | On nous offre une somme *dérisoire*.
 la nota de crédito | l'avoir
 No quiero una *nota de crédito*, quiero dinero. | Je ne veux pas un *avoir*, je veux de l'argent.
 ### Exijo que, le ruego que, le agradecería que
@@ -126,7 +126,7 @@ Les di un *ultimátum* y se rieron. | Je leur ai donné un *ultimatum* et ils on
 en un plazo de | dans un délai de
 Contesten *en un plazo de~en el plazo de* diez días. | Répondez *dans un délai de* dix jours.
 a más tardar | au plus tard
-Lo necesito el lunes *a más tardar~como muy tarde*. | J'en ai besoin lundi *au plus tard*.
+Lo necesito el lunes *a más tardar~como muy tarde~a mucho tardar*. | J'en ai besoin lundi *au plus tard*.
 improrrogable | non prolongeable
 La fecha es *improrrogable*, salvo para ellos. | La date n'est *pas prolongeable*, sauf pour eux.
 la demora | le retard
@@ -168,7 +168,7 @@ la demanda colectiva | l'action collective
 Somos dos mil en la *demanda colectiva*. | Nous sommes deux mille dans l'*action collective*.
 O Somos en la demanda colectiva dos mil.
 en última instancia | en dernier recours
-*En última instancia~Como último recurso*, iremos a la tele. | *En dernier recours*, nous irons à la télé.
+*En última instancia~Como último recurso~En último extremo~En último caso*, iremos a la tele. | *En dernier recours*, nous irons à la télé.
 el defensor del pueblo | le défenseur des droits
 Escribió al *defensor del pueblo* en verso. | Il a écrit au *défenseur des droits* en vers.
 O Escribió en verso al defensor del pueblo.
@@ -181,9 +181,9 @@ la prueba documental | la preuve écrite
 Guardo los recibos como *prueba documental*. | Je garde les reçus comme *preuve écrite*.
 O Guardo como prueba documental los recibos.
 desistir | renoncer
-No pienso *desistir~rendirme~renunciar*, tengo mucho tiempo libre. | Je n'ai pas l'intention de *renoncer*, j'ai beaucoup de temps libre.
+No pienso *desistir~rendirme~renunciar~darme por vencido~darme por vencida*, tengo mucho tiempo libre. | Je n'ai pas l'intention de *renoncer*, j'ai beaucoup de temps libre.
 fallar a favor de | se prononcer en faveur de
-El juez *falló a favor de* los pasajeros. | Le juge s'est *prononcé en faveur des* passagers.
+El juez *falló a favor de~falló en favor de* los pasajeros. | Le juge s'est *prononcé en faveur des* passagers.
 ### Verse obligado a, no tener más remedio que
 Ces tournures présentent une décision comme imposée par la situation. Elles sont suivies de l'**infinitif**.
 T| verse obligado a | **Me veo obligada a** denunciar. | je me vois obligée de porter plainte
@@ -195,7 +195,7 @@ E *Me veo obligado a* acudir a la justicia. = Je me vois obligé de saisir la ju
 E *No tuvo más remedio que* aceptar. = Elle n'a pas eu d'autre choix que d'accepter.
 E La empresa *se reserva el derecho de* admisión. = L'entreprise se réserve le droit d'admission.
 Q Nos vemos ___ a cancelar el contrato. [obligar, nous, masculin] = Nous nous voyons obligés de résilier le contrat. > obligados / obligado / obligando
-Q No tengo más ___ que denunciarlos. = Je n'ai pas d'autre choix que de porter plainte contre eux. > remedio~opción / remedios / medio
+Q No tengo más ___ que denunciarlos. = Je n'ai pas d'autre choix que de porter plainte contre eux. > remedio~opción~recurso / remedios / medio
 Q La señora se vio obligada ___ esperar fuera. = La dame s'est vue obligée d'attendre dehors. > a / de / que
 Q No tuvieron más remedio ___ pagar. = Ils n'ont pas eu d'autre choix que de payer. > que / de / a
 Q No nos ___ otra que esperar. [quedar, présent] = Nous n'avons plus qu'à attendre. > queda / quedan / quedamos

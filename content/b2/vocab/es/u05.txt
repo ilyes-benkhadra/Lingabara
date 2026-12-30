@@ -5,9 +5,9 @@ Hubo un *chispazo* y olor a pelo quemado. | Il y a eu une *étincelle* et une od
 parpadear | clignoter
 La luz roja *parpadea* cada vez que abro la nevera. | Le voyant rouge *clignote* chaque fois que j'ouvre le frigo.
 chirriar | grincer
-La puerta *chirría~rechina* como en las películas de miedo. | La porte *grince* comme dans les films d'horreur.
+La puerta *chirría~rechina~cruje* como en las películas de miedo. | La porte *grince* comme dans les films d'horreur.
 el pitido | le bip, le sifflement
-¿De dónde sale ese *pitido*? Lleva así toda la noche. | D'où vient ce *bip* ? Ça dure depuis toute la nuit.
+¿De dónde sale ese *pitido*? Lleva así toda la noche. | D'où vient ce *bip* ? Ça dure toute la nuit.
 sobrecalentarse | surchauffer
 El portátil *se sobrecalienta~se calienta demasiado* si lo pones en la cama. | L'ordinateur portable *surchauffe* si tu le poses sur le lit.
 el traqueteo | le bruit de ferraille, le cahot
@@ -19,10 +19,10 @@ Hay un cable *suelto* detrás del televisor. | Il y a un câble *mal fixé* derr
 quedarse colgado | planter, se bloquer
 El ordenador se *quedó colgado~colgó~bloqueó* en plena reunión. | L'ordinateur a *planté* en pleine réunion.
 a trompicones | par à-coups
-El motor arranca *a trompicones~a tirones*. | Le moteur démarre *par à-coups*.
+El motor arranca *a trompicones~a tirones~a sacudidas*. | Le moteur démarre *par à-coups*.
 ## Chercher la cause | Looking for the cause
 dar con | trouver (en cherchant)
-*Dio con~Encontró* el fallo en el último cajón. | Elle a *trouvé* la panne dans le dernier tiroir.
+*Dio con~Encontró~Descubrió* el fallo en el último cajón. | Elle a *trouvé* la panne dans le dernier tiroir.
 descartar | écarter, exclure
 El técnico *descartó* un fallo eléctrico. | Le technicien a *écarté* une panne électrique.
 la correa | la courroie, la sangle
@@ -34,7 +34,7 @@ Encontraron la *fuga~filtración* detrás de la bañera. | Ils ont trouvé la *f
 desgastado | usé
 Los neumáticos están *desgastados~gastados* y resbalan. | Les pneus sont *usés* et glissent.
 el polvillo | la fine poussière
-Hay un *polvillo* blanco junto al motor. | Il y a une *fine poussière* blanche près du moteur.
+Hay un *polvillo~polvo* blanco junto al motor. | Il y a une *fine poussière* blanche près du moteur.
 el desajuste | le dérèglement
 Un pequeño *desajuste~desarreglo* basta para parar la máquina. | Un petit *dérèglement* suffit à arrêter la machine.
 la raíz del problema | la racine du problème

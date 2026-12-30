@@ -7,7 +7,7 @@ My old *classmates* still call me "Sausage". | Mes anciens *camarades de classe*
 the chalk | la craie
 The teacher threw *chalk* with great accuracy. | Le professeur lançait la *craie* avec une grande précision.
 the headteacher[the headteachers] | le directeur, la directrice (d'école)
-The *headteacher~principal~headmaster* had eyes in the back of his head. | Le *directeur* avait des yeux derrière la tête.
+The *headteacher~principal~headmaster~head teacher~=head teacher* had eyes in the back of his head. | Le *directeur* avait des yeux derrière la tête.
 the caretaker[the caretakers] | le concierge, le gardien
 Only the *caretaker~janitor* knew where the balls were. | Seul le *concierge* savait où étaient les ballons.
 play truant | faire l'école buissonnière
@@ -15,7 +15,7 @@ We *played truant~skipped school* to watch a duck race. | Nous avons *fait l'éc
 the teacher's pet | le chouchou du prof
 Lucy was the *teacher's pet*, and brought him apples daily. | Lucy était la *chouchoute du prof* et lui apportait des pommes tous les jours.
 the prank[the pranks] | la farce, la blague
-Our best *prank* involved a goat and the staff room. | Notre meilleure *farce* mettait en scène une chèvre et la salle des profs.
+Our best *prank~practical joke* involved a goat and the staff room. | Notre meilleure *farce* mettait en scène une chèvre et la salle des profs.
 learn by heart | apprendre par cœur
 We had to *learn by heart~memorise* the names of forty rivers. | Nous devions *apprendre par cœur* le nom de quarante fleuves.
 look back on | repenser à (un moment passé)
@@ -49,28 +49,28 @@ He *resat~retook* his driving test eleven times. | Il a *repassé* onze fois son
 the dyslexia | la dyslexie
 With help, *dyslexia* didn't stop her from writing novels. | Avec de l'aide, la *dyslexie* ne l'a pas empêchée d'écrire des romans.
 the self-esteem | l'estime de soi
-The cat has no problem with *self-esteem~self-confidence*. | Le chat n'a aucun problème d'*estime de soi*.
+The cat has no problem with *self-esteem~self-confidence~self-worth~self-respect*. | Le chat n'a aucun problème d'*estime de soi*.
 the setback[the setbacks] | le revers, l'échec passager
 Failing one exam is a *setback*, not a tragedy. | Rater un examen est un *revers*, pas une tragédie.
 expel | renvoyer, exclure (d'une école)
-They *expelled* him for selling the teacher's bicycle. | On l'a *renvoyé* parce qu'il avait vendu le vélo du professeur.
+They *expelled~excluded* him for selling the teacher's bicycle. | On l'a *renvoyé* parce qu'il avait vendu le vélo du professeur.
 persevere | persévérer
 If you *persevere~persist*, one day the violin will stop crying. | Si tu *persévères*, un jour le violon cessera de pleurer.
 the late bloomer[the late bloomers] | la personne qui s'épanouit sur le tard
-Grandma is a *late bloomer*: she took up boxing at eighty. | Mamie *s'épanouit sur le tard* : elle s'est mise à la boxe à quatre-vingts ans.
+Grandma is a *late bloomer~late developer*: she took up boxing at eighty. | Mamie *s'épanouit sur le tard* : elle s'est mise à la boxe à quatre-vingts ans.
 disadvantaged | défavorisé
 The charity gives books to *disadvantaged~underprivileged~deprived* children. | L'association donne des livres aux enfants *défavorisés*.
 scrape through | réussir de justesse
-I *scraped through* the exam with one lucky guess. | J'ai *réussi* l'examen *de justesse* grâce à un coup de chance.
+I *scraped through~squeaked through* the exam with one lucky guess. | J'ai *réussi* l'examen *de justesse* grâce à un coup de chance.
 ## La vie étudiante | Student life
 the lecture[the lectures] | le cours magistral, la conférence
 The *lecture* on sleep was a great success: everyone slept. | Le *cours magistral* sur le sommeil a eu un franc succès : tout le monde a dormi.
 the tuition fees | les frais de scolarité
-To pay his *tuition fees*, he sold his drums. | Pour payer ses *frais de scolarité*, il a vendu sa batterie.
+To pay his *tuition fees~tuition*, he sold his drums. | Pour payer ses *frais de scolarité*, il a vendu sa batterie.
 the dissertation[the dissertations] | le mémoire (universitaire)
 Her *dissertation~thesis* on toast is two hundred pages long. | Son *mémoire* sur le pain grillé fait deux cents pages.
 the undergraduate[the undergraduates] | l'étudiant de licence
-Two *undergraduates* have been living on noodles since May. | Deux *étudiants de licence* vivent de nouilles depuis mai.
+Two *undergraduates~undergrads* have been living on noodles since May. | Deux *étudiants de licence* vivent de nouilles depuis mai.
 the plagiarism | le plagiat
 Copying your own diary isn't *plagiarism*. | Recopier son propre journal intime n'est pas du *plagiat*.
 the hall of residence[the halls of residence] | la résidence universitaire
@@ -85,7 +85,7 @@ the alumni | les anciens élèves
 The *alumni* dinner was full of bald strangers. | Le dîner des *anciens élèves* était plein d'inconnus chauves.
 ## Apprendre toute la vie | Lifelong learning
 the evening class[the evening classes] | le cours du soir
-At my *evening class*, the youngest pupil is seventy. | À mon *cours du soir*, le plus jeune élève a soixante-dix ans.
+At my *evening class~evening course*, the youngest pupil is seventy. | À mon *cours du soir*, le plus jeune élève a soixante-dix ans.
 retrain (as) | se reconvertir, se recycler
 The hangman *retrained* as a hairdresser. | Le bourreau s'est *reconverti* en coiffeur.
 broaden | élargir

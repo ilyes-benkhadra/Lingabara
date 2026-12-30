@@ -9,17 +9,17 @@ Me sacaron a la *pizarra* y olvidé hasta mi nombre. | On m'a envoyée au *table
 la chuleta | l'antisèche
 Escribió la *chuleta* tan bien que se la aprendió. | Il a si bien écrit son *antisèche* qu'il l'a apprise.
 hacer novillos | faire l'école buissonnière
-*Hicimos novillos~Hicimos pellas* para ver el mar. | Nous avons *séché les cours* pour voir la mer.
+*Hicimos novillos~Hicimos pellas~Hicimos campana* para ver el mar. | Nous avons *séché les cours* pour voir la mer.
 la regañina | la réprimande
-La *regañina~bronca~reprimenda* duró más que la clase. | La *réprimande* a duré plus longtemps que le cours.
+La *regañina~bronca~reprimenda~riña* duró más que la clase. | La *réprimande* a duré plus longtemps que le cours.
 travieso | espiègle, turbulent
-Era un niño *travieso~inquieto* con cara de ángel. | C'était un enfant *turbulent* avec un visage d'ange.
+Era un niño *travieso~inquieto~turbulento* con cara de ángel. | C'était un enfant *turbulent* avec un visage d'ange.
 el maestro | le maître, l'instituteur
 Mi *maestra~profesora* escribía con las dos manos. | Mon *institutrice* écrivait des deux mains.
 aprender de memoria | apprendre par cœur
 *Aprendimos de memoria~Nos aprendimos de memoria* ríos que nunca vimos. | Nous avons *appris par cœur* des fleuves que nous n'avons jamais vus.
 el compañero de clase | le camarade de classe
-Un antiguo *compañero de clase* es hoy mi dentista. | Un ancien *camarade de classe* est aujourd'hui mon dentiste.
+Un antiguo *compañero de clase~compañero de curso* es hoy mi dentista. | Un ancien *camarade de classe* est aujourd'hui mon dentiste.
 ### Recuerdo haber roto… : l'infinitif composé
 Pour dire qu'une action est **antérieure**, on emploie **haber** + participe après certains verbes et prépositions.
 T| souvenir | **Recuerdo haber roto** un cristal. | je me souviens d'avoir cassé une vitre
@@ -51,13 +51,13 @@ a su ritmo | à son rythme
 Cada alumno avanza *a su ritmo~a su propio ritmo*. | Chaque élève avance *à son rythme*.
 O Cada alumno a su ritmo avanza.
 la herramienta pedagógica | l'outil pédagogique
-La cocina es una excelente *herramienta pedagógica*. | La cuisine est un excellent *outil pédagogique*.
+La cocina es una excelente *herramienta pedagógica~herramienta didáctica~herramienta educativa*. | La cuisine est un excellent *outil pédagogique*.
 el aprendizaje | l'apprentissage
 El *aprendizaje* empieza cuando se apaga la pantalla. | L'*apprentissage* commence quand l'écran s'éteint.
 memorizar | mémoriser
 *Memoriza~Retiene* mejor cuando camina. | Il *mémorise* mieux quand il marche.
 poner en práctica | mettre en pratique
-Hay que *poner en práctica~aplicar* lo aprendido. | Il faut *mettre en pratique* ce qu'on a appris.
+Hay que *poner en práctica~aplicar~practicar* lo aprendido. | Il faut *mettre en pratique* ce qu'on a appris.
 desarrollar | développer
 El teatro ayuda a *desarrollar* la confianza. | Le théâtre aide à *développer* la confiance.
 ### Mediante, a base de, a través de : par quel moyen ?
@@ -82,15 +82,15 @@ Q Se comunican por medio ___ dibujos. = Ils communiquent au moyen de dessins. > 
 el fracaso escolar | l'échec scolaire
 El *fracaso escolar* no es una enfermedad. | L'*échec scolaire* n'est pas une maladie.
 repetir curso | redoubler
-*Repitió curso~Repitió el curso* y conoció a su mejor amigo. | Il a *redoublé* et il a rencontré son meilleur ami.
+*Repitió curso~Repitió el curso~Repitió año~Repitió* y conoció a su mejor amigo. | Il a *redoublé* et il a rencontré son meilleur ami.
 el absentismo | l'absentéisme
-El *absentismo* aumenta cuando hace sol. | L'*absentéisme* augmente quand il fait beau.
+El *absentismo~ausentismo* aumenta cuando hace sol. | L'*absentéisme* augmente quand il fait beau.
 abandonar los estudios | abandonner ses études
-Quiso *abandonar los estudios~dejar los estudios* a los quince años. | Elle a voulu *abandonner ses études* à quinze ans.
+Quiso *abandonar los estudios~dejar los estudios~abandonar sus estudios* a los quince años. | Elle a voulu *abandonner ses études* à quinze ans.
 desmotivado | démotivé
 Un alumno *desmotivado* no es un alumno vago. | Un élève *démotivé* n'est pas un élève paresseux.
 el refuerzo | le soutien scolaire
-Las clases de *refuerzo~apoyo* cambiaron su año. | Les cours de *soutien* ont changé son année.
+Las clases de *refuerzo~apoyo~recuperación~repaso* cambiaron su año. | Les cours de *soutien* ont changé son année.
 el pasotismo | le je-m'en-foutisme
 Su *pasotismo* esconde mucho miedo. | Son *je-m'en-foutisme* cache beaucoup de peur.
 la carencia | la lacune, le manque
@@ -121,11 +121,11 @@ Q ___ más que busco, no encuentro mi cuaderno. = J'ai beau chercher, je ne trou
 la matrícula | les frais d'inscription
 La *matrícula* cuesta más que mi moto. | Les *frais d'inscription* coûtent plus que ma moto.
 el novato | le nouveau, le bizut
-A los *novatos* les venden un plano falso. | On vend un faux plan aux *nouveaux*.
+A los *novatos~nuevos* les venden un plano falso. | On vend un faux plan aux *nouveaux*.
 el aula magna | le grand amphithéâtre
 En el *aula magna* caben trescientas personas dormidas. | Le *grand amphithéâtre* peut contenir trois cents personnes endormies.
 la residencia universitaria | la résidence universitaire
-En la *residencia universitaria* cocinamos pasta a cualquier hora. | À la *résidence universitaire*, nous cuisinons des pâtes à toute heure.
+En la *residencia universitaria~residencia de estudiantes~residencia estudiantil* cocinamos pasta a cualquier hora. | À la *résidence universitaire*, nous cuisinons des pâtes à toute heure.
 el tribunal examinador | le jury (d'examen)
 El *tribunal examinador* bostezó al unísono. | Le *jury* a bâillé à l'unisson.
 los apuntes | les notes de cours
@@ -138,7 +138,7 @@ la convocatoria | la session d'examen
 Me queda una *convocatoria* en septiembre. | Il me reste une *session d'examen* en septembre.
 O Me queda en septiembre una convocatoria.
 quemarse las pestañas | travailler jusque tard dans la nuit
-Se *quemó las pestañas* para aprobar latín. | Il a *travaillé jusque tard dans la nuit* pour avoir son examen de latin.
+Se *quemó las pestañas~quemó las cejas* para aprobar latín. | Il a *travaillé jusque tard dans la nuit* pour avoir son examen de latin.
 ### Sin haber, a la vez que : absence et simultanéité
 **Sin haber** + participe nie une action antérieure ; **a la vez que** présente deux actions simultanées.
 T| action absente | Fue al examen **sin haber dormido**. | sans avoir dormi
@@ -159,11 +159,11 @@ Q Se fue sin ___ nadie lo invitara a quedarse. = Il est parti sans que personne 
 Q Aprobó sin haber ___ nada. [comprender] = Elle a été reçue sans avoir rien compris. > comprendido / comprender / comprendiendo
 ##
 la formación continua | la formation continue
-La empresa paga la *formación continua* de los empleados. | L'entreprise paie la *formation continue* des employés.
+La empresa paga la *formación continua~formación permanente~formación continuada* de los empleados. | L'entreprise paie la *formation continue* des employés.
 jubilado | retraité
 Un *jubilado* se sentó en primera fila y ganó a todos. | Un *retraité* s'est assis au premier rang et a battu tout le monde.
 reinventarse | se réinventer
-Se *reinventó* como apicultora a los cincuenta. | Elle s'est *réinventée* en apicultrice à cinquante ans.
+Se *reinventó~recicló* como apicultora a los cincuenta. | Elle s'est *réinventée* en apicultrice à cinquante ans.
 O Se reinventó a los cincuenta como apicultora.
 la mente abierta | l'esprit ouvert
 Con la *mente abierta* y las gafas limpias, todo entra. | L'*esprit ouvert* et les lunettes propres, tout rentre.
@@ -174,7 +174,7 @@ Las *ganas de aprender* no se jubilan. | L'*envie d'apprendre* ne prend pas sa r
 refrescar la memoria | rafraîchir la mémoire
 Las fotos me *refrescan la memoria* y me avergüenzan. | Les photos me *rafraîchissent la mémoire* et me font honte.
 las horas lectivas | les heures de cours
-Son treinta *horas lectivas* y una de siesta. | Il y a trente *heures de cours* et une de sieste.
+Son treinta *horas lectivas~horas de clase* y una de siesta. | Il y a trente *heures de cours* et une de sieste.
 semipresencial | mi-présentiel, mi-distance
 Es un curso *semipresencial*: el cuerpo aquí, la mente fuera. | C'est un cours *à moitié en présentiel* : le corps ici, l'esprit ailleurs.
 enriquecedor | enrichissant

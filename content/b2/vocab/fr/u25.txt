@@ -5,7 +5,7 @@ J'ai jeté le livre à cause de sa *fin ouverte*, puis je l'ai ramassé. | I thr
 le suspense | the suspense
 Le *suspense* est total : va-t-elle ouvrir la boîte de thon ? | The *suspense* is unbearable: will she open the tin of tuna?
 le fil conducteur[les fils conducteurs] | the common thread
-Le *fil conducteur* du roman est un parapluie perdu. | The *common thread* of the novel is a lost umbrella.
+Le *fil conducteur~fil rouge* du roman est un parapluie perdu. | The *common thread* of the novel is a lost umbrella.
 captivant | captivating, gripping
 Une histoire si *captivante~passionnante* que j'ai raté mon arrêt. | A story so *gripping* that I missed my stop.
 le retour en arrière[les retours en arrière] | the flashback
@@ -22,7 +22,7 @@ invraisemblable | implausible, unlikely
 Scène *invraisemblable~incroyable~improbable* : ils trouvent une place pour se garer. | An *implausible* scene: they find a parking space.
 ## Des personnages complexes | Complex characters
 attachant | endearing, likeable
-Le voleur est *attachant* : il rend toujours les photos. | The thief is *endearing*: he always gives the photos back.
+Le voleur est *attachant~attendrissant* : il rend toujours les photos. | The thief is *endearing*: he always gives the photos back.
 le traître[la traîtresse] | the traitor
 Le *traître* était le pâtissier depuis le premier chapitre. | The *traitor* had been the pastry chef since the first chapter.
 cruel[cruelle] | cruel
@@ -85,7 +85,7 @@ le cinéaste[la cinéaste] | the film-maker
 La *cinéaste~réalisatrice* a tourné la bataille dans son salon. | The *film-maker* shot the battle in her living room.
 ## Recommander ou non | To recommend or not
 valoir le détour[valu le détour] | to be well worth a look
-Ce musée du bouton *vaut le détour~vaut la peine*, vraiment. | This button museum *is well worth a look*, honestly.
+Ce musée du bouton *vaut le détour~vaut la peine~vaut le coup~vaut le coup d'œil*, vraiment. | This button museum *is well worth a look*, honestly.
 dévorer | to devour
 Elle a *dévoré* la trilogie en une nuit et trois paquets de chips. | She *devoured* the trilogy in one night and three packets of crisps.
 d'une traite | in one go

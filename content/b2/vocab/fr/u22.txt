@@ -40,7 +40,7 @@ Un appel *anonyme* a dénoncé les canards. | An *anonymous* call informed on th
 trapu | stocky
 Un homme *trapu~costaud*, avec une valise plus grande que lui. | A *stocky* man, with a suitcase bigger than him.
 concorder | to tally, to match
-Les deux récits *concordent~correspondent*, sauf la couleur du cheval. | The two accounts *tally*, except for the colour of the horse.
+Les deux récits *concordent~correspondent~coïncident*, sauf la couleur du cheval. | The two accounts *tally*, except for the colour of the horse.
 ## Suspects et alibis | Suspects and alibis
 clamer | to proclaim, to protest
 Il *clame~crie* son innocence, la bouche pleine de preuves. | He *proclaims* his innocence, his mouth full of evidence.
@@ -76,7 +76,7 @@ Le test est *concluant* : cette perruque est à lui. | The test is *conclusive*:
 décisif[décisive] | decisive, conclusive
 Un cheveu bleu a joué un rôle *décisif~déterminant~crucial*. | A blue hair played a *decisive* role.
 correspondre à | to match, to correspond to
-La pointure *correspond à* celle du pâtissier. | The shoe size *matches* the pastry chef's.
+La pointure *correspond à~concorde avec~coïncide avec* celle du pâtissier. | The shoe size *matches* the pastry chef's.
 compromettant[compromettante] | incriminating, compromising
 Une photo *compromettante* le montre avec le nain de jardin. | An *incriminating* photo shows him with the garden gnome.
 mettre la main sur[mis la main sur] | to get one's hands on, to find

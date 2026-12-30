@@ -3,12 +3,12 @@
 الْفُصْحَى | l'arabe littéraire
 تَعَلَّمَ *الْفُصْحَى~الْعَرَبِيَّةَ الْفُصْحَى* مِنَ الرُّسُومِ الْمُتَحَرِّكَةِ فَصَارَ يَتَكَلَّمُ مِثْلَ الذِّئْبِ. | Il a appris l'*arabe littéraire* dans les dessins animés, et il s'est mis à parler comme le loup.
 الْعَامِّيَّة | la langue familière, le dialecte
-طَلَبْتُ الْخُبْزَ بِالْفُصْحَى فَأَجَابَنِي الْبَائِعُ *بِالْعَامِّيَّةِ~بِالدَّارِجَةِ* وَضَحِكَ. | J'ai demandé du pain en arabe littéraire ; le vendeur m'a répondu en *dialecte* et a ri.
+طَلَبْتُ الْخُبْزَ بِالْفُصْحَى فَأَجَابَنِي الْبَائِعُ *بِالْعَامِّيَّةِ~بِالدَّارِجَةِ~بِاللَّهْجَةِ الْعَامِّيَّةِ~بِاللَّهْجَةِ الدَّارِجَةِ* وَضَحِكَ. | J'ai demandé du pain en arabe littéraire ; le vendeur m'a répondu en *dialecte* et a ri.
 O طَلَبْتُ بِالْفُصْحَى الْخُبْزَ فَأَجَابَنِي الْبَائِعُ بِالْعَامِّيَّةِ وَضَحِكَ.
 O طَلَبْتُ الْخُبْزَ بِالْفُصْحَى فَأَجَابَنِي بِالْعَامِّيَّةِ الْبَائِعُ وَضَحِكَ.
 O طَلَبْتُ بِالْفُصْحَى الْخُبْزَ فَأَجَابَنِي بِالْعَامِّيَّةِ الْبَائِعُ وَضَحِكَ.
 اللَّكْنَة | l'accent (étranger, régional)
-لِلْبَبَّغَاءِ *لَكْنَةٌ* إِيطَالِيَّةٌ لِأَنَّ صَاحِبَهُ الْأَوَّلَ كَانَ طَبَّاخًا. | Le perroquet a un *accent* italien, car son premier maître était cuisinier.
+لِلْبَبَّغَاءِ *لَكْنَةٌ~لَهْجَةٌ* إِيطَالِيَّةٌ لِأَنَّ صَاحِبَهُ الْأَوَّلَ كَانَ طَبَّاخًا. | Le perroquet a un *accent* italien, car son premier maître était cuisinier.
 نَاطِقٌ بِـ | qui parle (une langue), locuteur de
 يَبْحَثُ الْمَتْجَرُ عَنْ بَائِعٍ *نَاطِقٍ~مُتَحَدِّثٍ~مُتَكَلِّمٍ* بِالْأَلْمَانِيَّةِ وَيُحِبُّ السُّجُقَ. | Le magasin cherche un vendeur *qui parle* allemand et aime les saucisses.
 السَّاكِن | la consonne sans voyelle
@@ -44,13 +44,13 @@ Q يَقُولُ السُّورِيُّ شُو وَيَقُولُ الْكَات
 Q تَخْتَفِي الْحَرَكَةُ ___ فِي الْعَامِّيَّةِ. [آخِر, adjectif] = La voyelle finale disparaît dans le dialecte. > الْأَخِيرَةُ / الْمُتَأَخِّرَةُ / الْأُخْرَى
 ##
 الْوَقْف | la pause (dans la lecture)
-نَسِيَتِ الْمُذِيعَةُ *الْوَقْفَ~الْوُقُوفَ* فَتَزَوَّجَ الْوَزِيرُ الْفَيَضَانَ فِي النَّشْرَةِ. | La présentatrice a oublié la *pause*, et le ministre a épousé l'inondation au journal.
+نَسِيَتِ الْمُذِيعَةُ *الْوَقْفَ~الْوُقُوفَ~الْوَقْفَةَ* فَتَزَوَّجَ الْوَزِيرُ الْفَيَضَانَ فِي النَّشْرَةِ. | La présentatrice a oublié la *pause*, et le ministre a épousé l'inondation au journal.
 التَّنْوِين | le tanwin, le « n » final
 أَحَبَّ الشَّاعِرُ *التَّنْوِينَ* حَتَّى إِنَّهُ وَضَعَهُ عَلَى اسْمِ كَلْبِهِ. | Le poète aimait tant le *tanwin* qu'il l'a mis au nom de son chien.
 أَدْغَمَ | fusionner (deux sons), assimiler
-حِينَ يُسْرِعُ أَخِي فِي الْكَلَامِ *يُدْغِمُ* الْكَلِمَاتِ كُلَّهَا فِي كَلِمَةٍ وَاحِدَةٍ. | Quand mon frère parle vite, il *fusionne* tous les mots en un seul.
+حِينَ يُسْرِعُ أَخِي فِي الْكَلَامِ *يُدْغِمُ~يُدْمِجُ* الْكَلِمَاتِ كُلَّهَا فِي كَلِمَةٍ وَاحِدَةٍ. | Quand mon frère parle vite, il *fusionne* tous les mots en un seul.
 بَلَعَ | avaler
-*يَبْلَعُ~يَأْكُلُ* جَارُنَا نِصْفَ الْكَلِمَاتِ لِأَنَّهُ دَائِمًا جَائِعٌ. | Notre voisin *avale* la moitié des mots, car il a toujours faim.
+*يَبْلَعُ~يَأْكُلُ~يَبْتَلِعُ* جَارُنَا نِصْفَ الْكَلِمَاتِ لِأَنَّهُ دَائِمًا جَائِعٌ. | Notre voisin *avale* la moitié des mots, car il a toujours faim.
 O يَبْلَعُ جَارُنَا نِصْفَ الْكَلِمَاتِ لِأَنَّهُ جَائِعٌ دَائِمًا.
 O يَبْلَعُ نِصْفَ الْكَلِمَاتِ جَارُنَا لِأَنَّهُ دَائِمًا جَائِعٌ.
 O يَبْلَعُ نِصْفَ الْكَلِمَاتِ جَارُنَا لِأَنَّهُ جَائِعٌ دَائِمًا.
@@ -65,9 +65,9 @@ O تَمْتَمَ السَّاحِرُ شَيْئًا فَتَحَوَّلَ إ
 مَسْمُوعٌ | audible
 كَانَ صَوْتُ الْعَرِيسِ غَيْرَ *مَسْمُوعٍ* حِينَ سُئِلَ هَلْ يُوَافِقُ. | La voix du marié n'était pas *audible* quand on lui a demandé s'il consentait.
 تَدَفَّقَ | couler à flots, jaillir
-*تَتَدَفَّقُ~تَنْهَمِرُ* الْكَلِمَاتُ مِنْ فَمِ خَالَتِي مِثْلَ شَلَّالٍ فِي الرَّبِيعِ. | Les mots *coulent à flots* de la bouche de ma tante comme une cascade au printemps.
+*تَتَدَفَّقُ~تَنْهَمِرُ~تَنْسَابُ* الْكَلِمَاتُ مِنْ فَمِ خَالَتِي مِثْلَ شَلَّالٍ فِي الرَّبِيعِ. | Les mots *coulent à flots* de la bouche de ma tante comme une cascade au printemps.
 الطَّلَاقَة | l'aisance, la fluidité (à l'oral)
-يَتَكَلَّمُ أَبِي الْيَابَانِيَّةَ *بِطَلَاقَةٍ~بِسُهُولَةٍ* وَلَا يَفْهَمُهُ أَيُّ يَابَانِيٍّ. | Mon père parle japonais avec *aisance*, et aucun Japonais ne le comprend.
+يَتَكَلَّمُ أَبِي الْيَابَانِيَّةَ *بِطَلَاقَةٍ~بِسُهُولَةٍ~بِيُسْرٍ* وَلَا يَفْهَمُهُ أَيُّ يَابَانِيٍّ. | Mon père parle japonais avec *aisance*, et aucun Japonais ne le comprend.
 ### S'arrêter ou enchaîner : الْوَقْفُ وَالْوَصْلُ
 À l'oral, la fin d'un mot dépend de ce qui suit. Si l'on **s'arrête**, la voyelle finale tombe ; si l'on **enchaîne**, on la prononce.
 H| Fin du mot | À la pause | En enchaînant
@@ -97,11 +97,11 @@ Q لَا نَقُولُ مَدْرَسَتُنْ فِي ___ الْجُمْلَة
 الْمُعْجَم[الْمَعَاجِم] | le dictionnaire
 تَجْلِسُ أُخْتِي الصَّغِيرَةُ عَلَى *الْمُعْجَمِ~الْقَامُوسِ* لِتَصِلَ إِلَى الطَّاوِلَةِ. | Ma petite sœur s'assied sur le *dictionnaire* pour atteindre la table.
 الْمُقَابِل[الْمُقَابِلَات] | l'équivalent (dans une autre langue)
-لَمْ أَجِدْ *مُقَابِلًا~مُرَادِفًا* عَرَبِيًّا لِاسْمِ هَذَا الْجُبْنِ فَاكْتَفَيْتُ بِالْإِشَارَةِ. | Je n'ai pas trouvé d'*équivalent* arabe au nom de ce fromage, alors je me suis contenté de le montrer du doigt.
+لَمْ أَجِدْ *مُقَابِلًا~مُرَادِفًا~مُعَادِلًا* عَرَبِيًّا لِاسْمِ هَذَا الْجُبْنِ فَاكْتَفَيْتُ بِالْإِشَارَةِ. | Je n'ai pas trouvé d'*équivalent* arabe au nom de ce fromage, alors je me suis contenté de le montrer du doigt.
 عَرَّبَ | arabiser
 *عَرَّبَ* الْعُلَمَاءُ أَلْفَ كَلِمَةٍ وَبَقِيَ النَّاسُ يَقُولُونَ سَنْدَوِيشَ. | Les savants ont *arabisé* mille mots, et les gens ont continué à dire « sandwich ».
 مَجْمَعُ اللُّغَة | l'académie de la langue
-نَاقَشَ *مَجْمَعُ اللُّغَةِ* كَلِمَةَ التِّلِفُونِ حَتَّى ظَهَرَ الْهَاتِفُ الْمَحْمُولُ. | L'*académie de la langue* a débattu du mot « téléphone » jusqu'à l'apparition du portable.
+نَاقَشَ *مَجْمَعُ اللُّغَةِ~مَجْمَعُ اللُّغَةِ الْعَرَبِيَّةِ* كَلِمَةَ التِّلِفُونِ حَتَّى ظَهَرَ الْهَاتِفُ الْمَحْمُولُ. | L'*académie de la langue* a débattu du mot « téléphone » jusqu'à l'apparition du portable.
 مُسْتَوْرَدٌ | importé
 الْجِينْزُ *مُسْتَوْرَدٌ* وَاسْمُهُ مُسْتَوْرَدٌ أَيْضًا لَكِنَّ الثُّقُوبَ صِنَاعَةٌ مَحَلِّيَّةٌ. | Le jean est *importé*, son nom aussi, mais les trous sont de fabrication locale.
 اِخْتَلَطَ | se mélanger
@@ -122,9 +122,9 @@ Q شَاهَدْنَا ثَلَاثَةَ ___. [فِيلْم, pluriel] = Nous av
 Q تُغْلَقُ ___ يَوْمَ الْجُمُعَةِ. [بَنْك, pluriel, les] = Les banques ferment le vendredi. > الْبُنُوكُ / الْبَنَاتُ / الْبِنَايَاتُ
 Q اِشْتَرَى تِلِفُونَاتٍ ___. [جَدِيد] = Il a acheté de nouveaux téléphones. > جَدِيدَةً~جُدُدًا / جَدِيدًا / جَدِيدِينَ
 Q ___ إِلَيْهِ أَمْسِ. [تَلْفَنَ, je] = Je lui ai téléphoné hier. > تَلْفَنْتُ / تَلْفَنَ / أُتَلْفِنُ
-Q الْمُقَابِلُ الْعَرَبِيُّ لِكُمْبِيُوتَرَ هُوَ ___. = L'équivalent arabe de « computer » est « ordinateur ». > حَاسُوبٌ / هَاتِفٌ / تِلْفَازٌ
+Q الْمُقَابِلُ الْعَرَبِيُّ لِكُمْبِيُوتَرَ هُوَ ___. = L'équivalent arabe de « computer » est « ordinateur ». > حَاسُوبٌ~حَاسِبٌ~حَاسِبٌ آلِيٌّ / هَاتِفٌ / تِلْفَازٌ
 Q رَكِبْنَا أَرْبَعَةَ ___ فِي يَوْمٍ وَاحِدٍ. [أُوتُوبِيس, pluriel] = Nous avons pris quatre bus en une journée. > أُوتُوبِيسَاتٍ / أُوتُوبِيسٍ / أُوتُوبِيسِينَ
-Q نَقُولُ هَاتِفٌ بَدَلًا مِنْ ___. = On dit « hatif » au lieu de « téléphone ». > تِلِفُونٍ / كُمْبِيُوتَرٍ / فِيلْمٍ
+Q نَقُولُ هَاتِفٌ بَدَلًا مِنْ ___. = On dit « hatif » au lieu de « téléphone ». > تِلِفُونٍ~تِلِيفُونٍ / كُمْبِيُوتَرٍ / فِيلْمٍ
 Q فِي الْمَدِينَةِ خَمْسُ ___ لِلْأَطْفَالِ. [سِينِمَا, pluriel] = Il y a dans la ville cinq cinémas pour enfants. > سِينِمَاتٍ / سِينِمَائِيٍّ / سِينِمَا
 ##
 الْعِبَارَة[الْعِبَارَات] | l'expression, la formule
@@ -184,9 +184,9 @@ O عَطَسَ الرَّئِيسُ فَاحْتَارَ فِي تَرْجَمَ
 اِتَّضَحَ | s'éclaircir, s'avérer
 *اِتَّضَحَ~تَبَيَّنَ* لِي مُتَأَخِّرًا أَنَّهَا كَانَتْ تَطْلُبُ الْمِلْحَ لَا يَدِي. | Il *s'est avéré* trop tard qu'elle me demandait le sel et non ma main.
 مُلْتَبِسٌ | ambigu, équivoque
-كَانَتِ الرِّسَالَةُ *مُلْتَبِسَةً~غَامِضَةً* فَأَحْضَرَ عِشْرِينَ بَيْضَةً بَدَلَ عِشْرِينَ كُرْسِيًّا. | Le message était *ambigu*, et il a apporté vingt œufs au lieu de vingt chaises.
+كَانَتِ الرِّسَالَةُ *مُلْتَبِسَةً~غَامِضَةً~مُبْهَمَةً* فَأَحْضَرَ عِشْرِينَ بَيْضَةً بَدَلَ عِشْرِينَ كُرْسِيًّا. | Le message était *ambigu*, et il a apporté vingt œufs au lieu de vingt chaises.
 لُغَةُ الْإِشَارَة | la langue des signes
-تَعَلَّمْنَا *لُغَةَ الْإِشَارَةِ* فَصِرْنَا نَتَحَدَّثُ وَأَفْوَاهُنَا مَلِيئَةٌ. | Nous avons appris la *langue des signes*, et maintenant nous parlons la bouche pleine.
+تَعَلَّمْنَا *لُغَةَ الْإِشَارَةِ~لُغَةَ الْإِشَارَاتِ* فَصِرْنَا نَتَحَدَّثُ وَأَفْوَاهُنَا مَلِيئَةٌ. | Nous avons appris la *langue des signes*, et maintenant nous parlons la bouche pleine.
 اِسْتَوْضَحَ عَنْ | demander des éclaircissements sur
 *اِسْتَوْضَحَ~اِسْتَفْسَرَ~سَأَلَ* الزَّبُونُ عَنْ طَبَقِ الْيَوْمِ فَأَجَابَهُ النَّادِلُ بِدَمْعَةٍ. | Le client a *demandé des éclaircissements* sur le plat du jour, et le serveur lui a répondu par une larme.
 ### Au sens où, je veux dire : بِمَعْنَى أَنَّ, أَقْصِدُ

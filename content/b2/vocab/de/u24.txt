@@ -34,11 +34,11 @@ Die Zahl der Tauben wächst *stetig~kontinuierlich~ständig*. | Le nombre de pig
 halbieren | réduire de moitié
 Er wollte seinen Zucker *halbieren* und isst jetzt halbe Torten. | Il voulait *réduire* son sucre *de moitié* et mange maintenant des moitiés de gâteaux.
 rapide | très rapide, fulgurant
-Mein Interesse an Statistik sinkt *rapide~rasant*. | Mon intérêt pour les statistiques baisse *très vite*.
+Mein Interesse an Statistik sinkt *rapide~rasant~rapid~rasch*. | Mon intérêt pour les statistiques baisse *très vite*.
 stagnieren | stagner
 Mein Klavierspiel *stagniert* seit der zweiten Stunde. | Mon niveau au piano *stagne* depuis la deuxième leçon.
 in die Höhe schnellen | monter en flèche
-Vor Weihnachten lässt der Kerzenverkauf die Umsätze *in die Höhe schnellen*. | Avant Noël, la vente de bougies fait *monter* le chiffre d'affaires *en flèche*.
+Vor Weihnachten lässt der Kerzenverkauf die Umsätze *in die Höhe schnellen~in die Höhe schießen*. | Avant Noël, la vente de bougies fait *monter* le chiffre d'affaires *en flèche*.
 das Wachstum | la croissance
 Das *Wachstum* der Firma und des Chefbauchs verlief parallel. | La *croissance* de l'entreprise et celle du ventre du patron furent parallèles.
 ## Comparer des données | Comparing data
@@ -57,22 +57,22 @@ Vom Rezept sollte man nur mit gutem Grund *abweichen*. | On ne devrait *s'écart
 das Gefälle | l'écart, la disparité
 Zwischen Stadt und Land gibt es ein *Gefälle* beim Internet und beim Brot. | Entre la ville et la campagne, il y a un *écart* pour Internet et pour le pain.
 pro Kopf | par habitant, par personne
-Die Deutschen essen *pro Kopf* etwa zehn Kilo Schokolade im Jahr. | Les Allemands mangent environ dix kilos de chocolat par an et *par personne*.
+Die Deutschen essen *pro Kopf~pro Person* etwa zehn Kilo Schokolade im Jahr. | Les Allemands mangent environ dix kilos de chocolat par an et *par personne*.
 übertreffen[übertrifft, übertraf, hat übertroffen] | dépasser, surpasser
 Der Kuchen hat alle Erwartungen *übertroffen*, er war sogar gar. | Le gâteau a *dépassé* toutes les attentes, il était même cuit.
 hinterherhinken[hinkt hinterher, hinkte hinterher, ist hinterhergehinkt] | être à la traîne
 Beim Ausbau der Radwege darf die Stadt nicht *hinterherhinken*. | Pour les pistes cyclables, la ville ne doit pas *être à la traîne*.
 ## Expliquer une tendance | Explaining a trend
 sich abzeichnen[zeichnet sich ab, zeichnete sich ab, hat sich abgezeichnet] | se dessiner, s'annoncer
-Beim Wort «Erbe» begann sich ein Streit *abzuzeichnen*. | Au mot « héritage », une dispute commença à *se dessiner*.
+Beim Wort «Erbe» begann sich ein Streit *abzuzeichnen~anzubahnen*. | Au mot « héritage », une dispute commença à *se dessiner*.
 die Prognose[die Prognosen] | la prévision, le pronostic
 Die *Prognose~Vorhersage* war perfekt, nur das Jahr stimmte nicht. | La *prévision* était parfaite, seule l'année était fausse.
 tendenziell | plutôt, à tendance
 Montags sind die Leute *tendenziell* unfreundlicher. | Le lundi, les gens sont *plutôt* moins aimables.
 die Geburtenrate[die Geburtenraten] | le taux de natalité
-Die *Geburtenrate* steigt neun Monate nach jedem Stromausfall. | Le *taux de natalité* augmente neuf mois après chaque coupure de courant.
+Die *Geburtenrate~Geburtenziffer* steigt neun Monate nach jedem Stromausfall. | Le *taux de natalité* augmente neuf mois après chaque coupure de courant.
 der demografische Wandel | l'évolution démographique
-Wegen des *demografischen Wandels~demographischen Wandels* verkauft der Spielzeugladen Rollatoren. | En raison de l'*évolution démographique*, le magasin de jouets vend des déambulateurs.
+Wegen des *demografischen Wandels~demographischen Wandels~=demographischen Wandels* verkauft der Spielzeugladen Rollatoren. | En raison de l'*évolution démographique*, le magasin de jouets vend des déambulateurs.
 begünstigen | favoriser
 Schlechtes Wetter *begünstigt~fördert* den Verkauf von Suppe. | Le mauvais temps *favorise* la vente de soupe.
 anhaltend | persistant, durable
@@ -85,15 +85,15 @@ die Verlagerung[die Verlagerungen] | le déplacement, le transfert
 Die *Verlagerung* der Produktion begann mit einem leeren Parkplatz. | Le *transfert* de la production commença par un parking vide.
 ## Des chiffres trompeurs | Misleading figures
 verzerren | déformer, fausser
-Die Grafik *verzerrt~verfälscht* die Wahrheit, genau wie der Spiegel im Zirkus. | Le graphique *déforme* la vérité, exactement comme le miroir du cirque.
+Die Grafik *verzerrt~verfälscht~verdreht* die Wahrheit, genau wie der Spiegel im Zirkus. | Le graphique *déforme* la vérité, exactement comme le miroir du cirque.
 aus dem Zusammenhang gerissen | sorti de son contexte
-Das Zitat ist *aus dem Zusammenhang gerissen*, er sprach von seinem Hund. | La citation est *sortie de son contexte*, il parlait de son chien.
+Das Zitat ist *aus dem Zusammenhang gerissen~aus dem Kontext gerissen*, er sprach von seinem Hund. | La citation est *sortie de son contexte*, il parlait de son chien.
 der Ausreißer[die Ausreißer] | la valeur aberrante, l'exception
 Der Tag mit elf Kaffees ist ein *Ausreißer*, hoffe ich. | Le jour aux onze cafés est une *exception*, j'espère.
 die Milchmädchenrechnung[die Milchmädchenrechnungen] | le calcul naïf, simpliste
 Gratis essen und dann abnehmen, das ist eine *Milchmädchenrechnung*. | Manger gratis puis maigrir, c'est un *calcul simpliste*.
 schönreden[redet schön, redete schön, hat schöngeredet] | enjoliver, présenter sous un beau jour
-Er wollte die Niederlage *schönreden~beschönigen*: «Wir sind Zweite!» | Il voulait *enjoliver* la défaite : « Nous sommes deuxièmes ! »
+Er wollte die Niederlage *schönreden~beschönigen~schönfärben*: «Wir sind Zweite!» | Il voulait *enjoliver* la défaite : « Nous sommes deuxièmes ! »
 die Skala[die Skalen] | l'échelle (de mesure)
 Auf einer *Skala* von eins bis zehn bin ich müde. | Sur une *échelle* de un à dix, je suis fatigué.
 die Schätzung[die Schätzungen] | l'estimation

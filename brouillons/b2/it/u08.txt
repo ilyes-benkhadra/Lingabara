@@ -41,7 +41,7 @@ Q Festeggiano la ___ dei prezzi. [diminuire] = Ils fêtent la baisse des prix. >
 Q La ___ delle chiavi gli è costata cara. [perdere] = La perte de ses clés lui a coûté cher. > perdita / perduta / perdente
 ##
 accattivante | accrocheur
-Un titolo *accattivante* e poi il nulla. | Un titre *accrocheur*, et puis plus rien.
+Un titolo *accattivante~ad effetto~a effetto* e poi il nulla. | Un titre *accrocheur*, et puis plus rien.
 l'occhiello | le surtitre (d'un article)
 L'*occhiello* spiega ciò che il titolo nasconde. | Le *surtitre* explique ce que le titre cache.
 a caratteri cubitali | en caractères énormes
@@ -51,7 +51,7 @@ sensazionalistico | à sensation, sensationnaliste
 la parola chiave | le mot-clé
 La *parola chiave* del testo è «forse». | Le *mot-clé* du texte est « peut-être ».
 acchiappaclic | racoleur, « piège à clics »
-«Non crederai ai tuoi occhi» è un titolo *acchiappaclic*. | « Tu n'en croiras pas tes yeux » est un titre *« piège à clics »*.
+«Non crederai ai tuoi occhi» è un titolo *acchiappaclic~acchiappaclick~=acchiappaclick*. | « Tu n'en croiras pas tes yeux » est un titre *« piège à clics »*.
 all'apparenza | en apparence
 Una notizia *all'apparenza~apparentemente* noiosa: un tombino. | Une nouvelle *en apparence* ennuyeuse : une plaque d'égout.
 stuzzicare | piquer, titiller
@@ -95,9 +95,9 @@ per esteso | en entier, en toutes lettres
 Scrivi il numero *per esteso~per intero*. | Écris le nombre *en toutes lettres*.
 O Scrivi per esteso il numero.
 la premessa indispensabile | le préalable indispensable
-Una *premessa indispensabile*: io odio il caffè. | Un *préalable indispensable* : je déteste le café.
+Una *premessa indispensabile~premessa necessaria~premessa doverosa*: io odio il caffè. | Un *préalable indispensable* : je déteste le café.
 inoppugnabile | irréfutable
-La sua logica è *inoppugnabile~inattaccabile~inconfutabile*, ma triste. | Sa logique est *irréfutable*, mais triste.
+La sua logica è *inoppugnabile~inattaccabile~inconfutabile~irrefutabile~incontestabile*, ma triste. | Sa logique est *irréfutable*, mais triste.
 soffermarsi su | s'attarder sur
 L'autrice *si sofferma su* un particolare curioso. | L'autrice *s'attarde sur* un détail curieux.
 ### Ajouter un argument plus fort : per di più, oltretutto
@@ -127,7 +127,7 @@ chiamare in causa | mettre en cause, impliquer
 L'articolo *chiama in causa* ognuno di noi. | L'article *met en cause* chacun de nous.
 O L'articolo chiama ognuno di noi in causa.
 scuotere le coscienze | secouer les consciences
-Vuole *scuotere le coscienze*, ma pubblica ad agosto. | Il veut *secouer les consciences*, mais il publie en août.
+Vuole *scuotere le coscienze~smuovere le coscienze*, ma pubblica ad agosto. | Il veut *secouer les consciences*, mais il publie en août.
 la schiettezza | la franchise
 La *schiettezza~sincerità~franchezza* di mia zia è leggendaria. | La *franchise* de ma tante est légendaire.
 rivolgersi direttamente a | s'adresser directement à
@@ -169,9 +169,9 @@ E, *dulcis in fundo*, il sindaco ha cantato. | Et, *cerise sur le gâteau*, le m
 lapidario | lapidaire
 La risposta fu *lapidaria*: «Boh». | La réponse fut *lapidaire* : « Aucune idée ».
 lasciare il segno | laisser une trace, marquer
-L'ultima riga deve *lasciare il segno~lasciare un segno*. | La dernière ligne doit *laisser une trace*.
+L'ultima riga deve *lasciare il segno~lasciare un segno~lasciare una traccia~lasciare traccia~lasciare un'impronta*. | La dernière ligne doit *laisser une trace*.
 l'augurio | le vœu
-Chiudo con un *augurio*: dormite di più. | Je termine par un *vœu* : dormez davantage.
+Chiudo con un *augurio~auspicio*: dormite di più. | Je termine par un *vœu* : dormez davantage.
 rimandare a | renvoyer à
 La fine *rimanda all'*inizio, come un cane che si morde la coda. | La fin *renvoie au* début, comme un chien qui se mord la queue.
 a buon intenditor poche parole | à bon entendeur, salut

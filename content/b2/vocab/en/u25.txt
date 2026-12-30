@@ -17,7 +17,7 @@ The *pace* picks up when the grandmother steals a tank. | Le *rythme* s'accélè
 the quest[the quests] | la quête
 His *quest* for the perfect croissant lasts nine volumes. | Sa *quête* du croissant parfait dure neuf tomes.
 the subplot[the subplots] | l'intrigue secondaire
-A *subplot* follows the baker's jealous donkey. | Une *intrigue secondaire* suit l'âne jaloux du boulanger.
+A *subplot~sub-plot~=sub-plot~side plot~secondary plot* follows the baker's jealous donkey. | Une *intrigue secondaire* suit l'âne jaloux du boulanger.
 convoluted | alambiqué, tortueux
 The story is so *convoluted~complicated* that the author got lost. | L'histoire est si *alambiquée* que l'auteur s'est perdu.
 ## Des personnages complexes | Complex characters
@@ -30,7 +30,7 @@ There's something *endearing~lovable* about this clumsy dragon. | Ce dragon mala
 cunning | rusé
 The *cunning~crafty~sly* fox sells insurance to chickens. | Le renard *rusé* vend des assurances aux poules.
 greedy | avide, cupide
-The *greedy* count counts his coins in his sleep. | Le comte *cupide* compte ses pièces en dormant.
+The *greedy~grasping* count counts his coins in his sleep. | Le comte *cupide* compte ses pièces en dormant.
 loyal | loyal, fidèle
 His *loyal~faithful* servant eats all the poisoned cakes. | Son *fidèle* serviteur mange tous les gâteaux empoisonnés.
 embody | incarner
@@ -45,7 +45,7 @@ His main *trait~characteristic* is arriving late to his own scenes. | Son princi
 the prose | la prose
 Her *prose* is as smooth as warm butter. | Sa *prose* est onctueuse comme du beurre tiède.
 the dialogue[the dialogues] | le dialogue
-The *dialogue* between the two snails is brilliant. | Le *dialogue* entre les deux escargots est génial.
+The *dialogue~dialog~=dialog* between the two snails is brilliant. | Le *dialogue* entre les deux escargots est génial.
 descriptive | descriptif
 One *descriptive* passage covers eleven pages of fog. | Un passage *descriptif* consacre onze pages au brouillard.
 convey | faire passer, transmettre
@@ -59,7 +59,7 @@ The translator missed a *nuance*, and a whole chapter. | Le traducteur a raté u
 pompous | pompeux, prétentieux
 In a *pompous~pretentious* style, he describes his breakfast. | Dans un style *pompeux*, il décrit son petit déjeuner.
 the wordplay | les jeux de mots
-Her *wordplay* made even the dictionary laugh. | Ses *jeux de mots* ont fait rire même le dictionnaire.
+Her *wordplay~word play~=word play* made even the dictionary laugh. | Ses *jeux de mots* ont fait rire même le dictionnaire.
 wordy | verbeux
 The preface is a little *wordy~long-winded*: four hundred pages. | La préface est un peu *verbeuse* : quatre cents pages.
 ## Du livre à l'écran | From page to screen
@@ -89,11 +89,11 @@ Her book on napping is a *must-read*, preferably in bed. | Son livre sur la sies
 underrated | sous-estimé
 Silence is an *underrated~undervalued~underestimated* musical instrument. | Le silence est un instrument de musique *sous-estimé*.
 tedious | fastidieux, assommant
-It's so *tedious~boring~dull* that the bookmark ran away. | C'est si *assommant* que le marque-page s'est enfui.
+It's so *tedious~boring~dull~tiresome* that the bookmark ran away. | C'est si *assommant* que le marque-page s'est enfui.
 the bestseller[the bestsellers] | le best-seller
-His *bestseller* about sleep keeps everyone awake. | Son *best-seller* sur le sommeil empêche tout le monde de dormir.
+His *bestseller~best-seller~=best-seller* about sleep keeps everyone awake. | Son *best-seller* sur le sommeil empêche tout le monde de dormir.
 heart-warming | réconfortant, qui réchauffe le cœur
-A *heart-warming~heartwarming* story about two lonely umbrellas. | Une histoire *réconfortante* sur deux parapluies solitaires.
+A *heart-warming~heartwarming~=heartwarming* story about two lonely umbrellas. | Une histoire *réconfortante* sur deux parapluies solitaires.
 harrowing | éprouvant, bouleversant
 It's the *harrowing* tale of a sock without its twin. | C'est le récit *éprouvant* d'une chaussette sans sa jumelle.
 unmissable | à ne pas manquer
@@ -101,6 +101,6 @@ An *unmissable* novel, even if you drop it on your foot. | Un roman *à ne pas m
 hooked | accro, captivé
 I was *hooked~addicted* from the first comma. | J'étais *accro* dès la première virgule.
 the paperback[the paperbacks] | le livre de poche
-Buy the *paperback*: it hurts less when you fall asleep. | Achète le *livre de poche* : il fait moins mal quand on s'endort dessous.
+Buy the *paperback~pocket edition*: it hurts less when you fall asleep. | Achète le *livre de poche* : il fait moins mal quand on s'endort dessous.
 flick through | feuilleter
-He only *flicked through~leafed through~skimmed through* it, then wrote a review. | Il l'a seulement *feuilleté*, puis il a écrit une critique.
+He only *flicked through~leafed through~skimmed through~flipped through* it, then wrote a review. | Il l'a seulement *feuilleté*, puis il a écrit une critique.

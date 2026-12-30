@@ -9,7 +9,7 @@ Quella voce mi dà i *brividi*. | Cette voix me donne des *frissons*.
 spettrale | spectral, fantomatique
 Una luce *spettrale* usciva dal frigorifero. | Une lumière *spectrale* sortait du réfrigérateur.
 la sagoma | la silhouette
-Una *sagoma* enorme attraversa il corridoio: è la zia. | Une *silhouette* énorme traverse le couloir : c'est ma tante.
+Una *sagoma~silhouette* enorme attraversa il corridoio: è la zia. | Une *silhouette* énorme traverse le couloir : c'est ma tante.
 trattenere il respiro | retenir sa respiration
 *Trattiene il respiro~Trattiene il fiato* e apre la porta. | Il *retient sa respiration* et ouvre la porte.
 in punta di piedi | sur la pointe des pieds
@@ -128,9 +128,9 @@ Una frase *ribalta~capovolge~rovescia* tutta la storia. | Une phrase *renverse* 
 di punto in bianco | de but en blanc, tout à coup
 *Di punto in bianco~All'improvviso~Improvvisamente~D'un tratto~D'improvviso* ha venduto la casa. | *Tout à coup*, il a vendu la maison.
 sbucare | surgir, déboucher
-Un cinghiale *è sbucato~è spuntato* dal bosco. | Un sanglier *a surgi* du bois.
+Un cinghiale *è sbucato~è spuntato~è saltato fuori* dal bosco. | Un sanglier *a surgi* du bois.
 rimanere di sasso | rester pétrifié
-Quando l'ho visto, *sono rimasta di sasso~sono rimasta di stucco*. | Quand je l'ai vu, *je suis restée pétrifiée*.
+Quando l'ho visto, *sono rimasta di sasso~sono rimasta di stucco~sono rimasta pietrificata~sono rimasta impietrita~sono rimasta di pietra*. | Quand je l'ai vu, *je suis restée pétrifiée*.
 il complice | le complice
 Il suo *complice* era il pappagallo. | Son *complice*, c'était le perroquet.
 smascherato | démasqué
@@ -174,11 +174,11 @@ Il conte *è finito in galera~è finito in prigione~è finito in carcere*, con l
 la resa dei conti | le règlement de comptes
 La *resa dei conti* avviene in cantina. | Le *règlement de comptes* a lieu à la cave.
 incompiuto | inachevé
-Il romanzo è rimasto *incompiuto*: l'autore voleva una pizza. | Le roman est resté *inachevé* : l'auteur voulait une pizza.
+Il romanzo è rimasto *incompiuto~incompleto*: l'autore voleva una pizza. | Le roman est resté *inachevé* : l'auteur voulait une pizza.
 la vendetta | la vengeance
 La *vendetta* è un piatto che va servito freddo. | La *vengeance* est un plat qui se mange froid.
 tornare a galla | refaire surface
-Dopo vent'anni la verità *torna a galla~viene a galla*. | Après vingt ans, la vérité *refait surface*.
+Dopo vent'anni la verità *torna a galla~viene a galla~torna in superficie~torna alla luce~viene alla luce*. | Après vingt ans, la vérité *refait surface*.
 O Dopo vent'anni torna a galla la verità.
 ### Ce qui n'a pas eu lieu : sarebbe successo
 Le **conditionnel passé** (sarei / avrei + participe) parle d'un fait qui ne s'est pas produit ou d'un futur vu depuis le passé.

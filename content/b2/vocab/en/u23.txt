@@ -19,18 +19,18 @@ Avoid *fatty* food, says the doctor behind his burger. | Évitez les aliments *g
 the heart attack[the heart attacks] | la crise cardiaque
 The electricity bill nearly gave me a *heart attack*. | La facture d'électricité a failli me donner une *crise cardiaque*.
 the sunscreen | la crème solaire
-The snowman refused to wear *sunscreen~sun cream*. | Le bonhomme de neige a refusé de mettre de la *crème solaire*.
+The snowman refused to wear *sunscreen~sun cream~sunblock~suncream~suntan lotion*. | Le bonhomme de neige a refusé de mettre de la *crème solaire*.
 ## Vaccins et épidémies | Vaccines and epidemics
 the epidemic[the epidemics] | l'épidémie
 There's an *epidemic* of yawning in this class. | Il y a une *épidémie* de bâillements dans cette classe.
 contagious | contagieux
-Her laugh is more *contagious~infectious* than the flu. | Son rire est plus *contagieux* que la grippe.
+Her laugh is more *contagious~infectious~catching* than the flu. | Son rire est plus *contagieux* que la grippe.
 the immunity | l'immunité
 I've developed *immunity* to my son's trumpet. | J'ai développé une *immunité* à la trompette de mon fils.
 vaccinate | vacciner
 The vet *vaccinated~immunised~immunized* the dog and, by mistake, me. | Le vétérinaire a *vacciné* le chien et, par erreur, moi aussi.
 the booster[the boosters] | le rappel (de vaccin)
-After my *booster*, I got a sticker. | Après mon *rappel*, j'ai eu un autocollant.
+After my *booster~booster shot~booster jab*, I got a sticker. | Après mon *rappel*, j'ai eu un autocollant.
 the quarantine | la quarantaine (isolement)
 During *quarantine~isolation*, he learnt to talk to his plants. | Pendant la *quarantaine*, il a appris à parler à ses plantes.
 the germ[the germs] | le microbe
@@ -59,7 +59,7 @@ Visitors to *intensive care* must whisper, even clowns. | Les visiteurs des *soi
 the operating theatre[the operating theatres] | le bloc opératoire
 The surgeon plays jazz in the *operating theatre~operating room*. | Le chirurgien passe du jazz au *bloc opératoire*.
 the funding | le financement, les crédits
-With more *funding~money*, they could repair the roof. | Avec plus de *crédits*, ils pourraient réparer le toit.
+With more *funding~money~funds*, they could repair the roof. | Avec plus de *crédits*, ils pourraient réparer le toit.
 the scan[the scans] | l'examen (scanner, échographie)
 The *scan* showed a perfectly healthy banana. | L'*examen* a montré une banane en parfaite santé.
 ## La santé mentale | Mental health
@@ -68,7 +68,7 @@ Her *anxiety* disappears when she feeds the ducks. | Son *anxiété* disparaît 
 the therapist[the therapists] | le thérapeute
 My *therapist* takes notes; I think they're drawings. | Mon *thérapeute* prend des notes ; je crois que ce sont des dessins.
 the stigma | la stigmatisation, le tabou social
-Talking openly helps to fight the *stigma*. | En parler ouvertement aide à combattre la *stigmatisation*.
+Talking openly helps to fight the *stigma~stigmatisation~stigmatization*. | En parler ouvertement aide à combattre la *stigmatisation*.
 the panic attack[the panic attacks] | la crise de panique
 He had a *panic attack* in front of the salad bar. | Il a eu une *crise de panique* devant le buffet de salades.
 the insomnia | l'insomnie
@@ -76,7 +76,7 @@ With his *insomnia*, he has knitted forty scarves. | Avec son *insomnie*, il a t
 confide in | se confier à
 She *confides in* her horse, who never interrupts. | Elle se *confie à* son cheval, qui ne l'interrompt jamais.
 the support group[the support groups] | le groupe de parole
-Our *support group* meets around a very large cake. | Notre *groupe de parole* se réunit autour d'un très gros gâteau.
+Our *support group~self-help group* meets around a very large cake. | Notre *groupe de parole* se réunit autour d'un très gros gâteau.
 vulnerable | vulnérable
 Tired people are more *vulnerable* to stress. | Les gens fatigués sont plus *vulnérables* au stress.
 the loneliness | la solitude (subie)
@@ -85,11 +85,11 @@ resilient | résilient, qui rebondit
 Children are *resilient*; their teachers, less so. | Les enfants sont *résilients* ; leurs professeurs, un peu moins.
 ## Bien vieillir | Ageing well
 the carer[the carers] | l'aidant, l'aide à domicile
-His *carer~caregiver* cheats at cards even better than he does. | Son *aide à domicile* triche aux cartes encore mieux que lui.
+His *carer~caregiver~care worker* cheats at cards even better than he does. | Son *aide à domicile* triche aux cartes encore mieux que lui.
 the wrinkle[the wrinkles] | la ride
 Every *wrinkle~line* on her face has its own joke. | Chaque *ride* de son visage a sa propre blague.
 the life expectancy | l'espérance de vie
-The *life expectancy* of a biscuit here is one minute. | L'*espérance de vie* d'un biscuit ici est d'une minute.
+The *life expectancy~lifespan~life span* of a biscuit here is one minute. | L'*espérance de vie* d'un biscuit ici est d'une minute.
 the walking stick[the walking sticks] | la canne
 He uses his *walking stick~cane* mainly to stop taxis. | Il se sert surtout de sa *canne* pour arrêter les taxis.
 the hearing aid[the hearing aids] | l'appareil auditif
@@ -101,6 +101,6 @@ The *centenarian* blew out all the candles himself. | Le *centenaire* a soufflé
 the memory loss | les pertes de mémoire
 Against *memory loss*, she learns poems about fish. | Contre les *pertes de mémoire*, elle apprend des poèmes sur les poissons.
 sprightly | alerte, fringant (âgé)
-A *sprightly* great-grandmother beat us all at tennis. | Une arrière-grand-mère *alerte* nous a tous battus au tennis.
+A *sprightly~spry* great-grandmother beat us all at tennis. | Une arrière-grand-mère *alerte* nous a tous battus au tennis.
 outlive | survivre à, vivre plus longtemps que
 The tortoise has *outlived~survived* three owners. | La tortue a *survécu à* trois propriétaires.

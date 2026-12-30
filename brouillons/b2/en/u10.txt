@@ -46,9 +46,9 @@ The *retailer~seller* swears that the kettle can swim. | Le *détaillant* jure q
 the tag[the tags] | l'étiquette (de prix, de vêtement)
 He left the *tag~label* on his hat to return it later. | Il a laissé l'*étiquette* sur son chapeau pour le rendre plus tard.
 in working order | en état de marche
-They sold me a submarine *in working order*, almost. | Ils m'ont vendu un sous-marin *en état de marche*, ou presque.
+They sold me a submarine *in working order~in good working order~in working condition*, almost. | Ils m'ont vendu un sous-marin *en état de marche*, ou presque.
 the claim[the claims] | la réclamation, la demande (d'indemnisation)
-She filed a *claim* for one missing raisin. | Elle a déposé une *réclamation* pour un raisin sec manquant.
+She filed a *claim~complaint* for one missing raisin. | Elle a déposé une *réclamation* pour un raisin sec manquant.
 in good faith | de bonne foi
 He sold me the leaking boat *in good faith*. | Il m'a vendu le bateau qui prenait l'eau *de bonne foi*.
 honour | honorer, respecter (un engagement)
@@ -56,7 +56,7 @@ The company refused to *honour* its promise of eternal socks. | L'entreprise a r
 the goods | les marchandises
 The *goods* arrived in one hundred pieces. | Les *marchandises* sont arrivées en cent morceaux.
 the credit note[the credit notes] | l'avoir (document), la note de crédit
-I don't want a *credit note*, I want my chair back. | Je ne veux pas d'*avoir*, je veux récupérer ma chaise.
+I don't want a *credit note~credit voucher*, I want my chair back. | Je ne veux pas d'*avoir*, je veux récupérer ma chaise.
 statutory | légal, prévu par la loi
 You have a *statutory~legal* right to return the ugly lamp. | Vous avez un droit *légal* de rendre cette lampe affreuse.
 ### Obligations juridiques : be required to, be liable for, be subject to
@@ -89,7 +89,7 @@ The soup was *contaminated* by a floating moustache. | La soupe était *contamin
 out of reach | hors de portée
 Keep the biscuits *out of reach* of children and husbands. | Gardez les biscuits *hors de portée* des enfants et des maris.
 substandard | de mauvaise qualité, non conforme
-The *substandard* ladder had only one step. | L'échelle *de mauvaise qualité* n'avait qu'un barreau.
+The *substandard~sub-standard~=sub-standard* ladder had only one step. | L'échelle *de mauvaise qualité* n'avait qu'un barreau.
 O The substandard ladder only had one step.
 life-threatening | potentiellement mortel
 The spider bite wasn't *life-threatening*, but the scream was. | La morsure d'araignée n'était pas *mortelle*, mais le cri, si.
@@ -100,7 +100,7 @@ The *fumes* from his socks set off the alarm. | Les *émanations* de ses chausse
 the asbestos | l'amiante
 They found *asbestos* in the roof and a badger in the kitchen. | On a trouvé de l'*amiante* dans le toit et un blaireau dans la cuisine.
 the expiry date[the expiry dates] | la date de péremption
-The *expiry date* on this yoghurt is older than my son. | La *date de péremption* de ce yaourt est plus vieille que mon fils.
+The *expiry date~expiration date* on this yoghurt is older than my son. | La *date de péremption* de ce yaourt est plus vieille que mon fils.
 ### Adjectifs composés utiles : waterproof, sugar-free, heat-resistant
 Un **nom** suivi de **-proof, -free, -resistant, -friendly** forme un adjectif précis et court.
 T| -proof : à l'épreuve de | **waterproof**, **childproof**, **soundproof** | imperméable, à l'épreuve des enfants, insonorisé
@@ -167,7 +167,7 @@ Please sign our *petition* for longer weekends. | Signez notre *pétition* pour 
 join forces (with) | unir ses forces, s'allier
 Cats and dogs *joined forces* against the vacuum cleaner. | Chats et chiens ont *uni leurs forces* contre l'aspirateur.
 the spokesperson[the spokespeople] | le porte-parole
-Our *spokesperson* is shy, so she speaks by letter. | Notre *porte-parole* est timide, alors elle s'exprime par courrier.
+Our *spokesperson~spokeswoman* is shy, so she speaks by letter. | Notre *porte-parole* est timide, alors elle s'exprime par courrier.
 the leaflet[the leaflets] | le tract, le dépliant
 He handed me a *leaflet~flyer* about the dangers of leaflets. | Il me tendit un *tract* sur les dangers des tracts.
 stand up to[stood up to] | tenir tête à

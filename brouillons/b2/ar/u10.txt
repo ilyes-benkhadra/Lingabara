@@ -53,7 +53,7 @@ O رَدَّ السِّلْعَةَ الزَّبُونُ وَمَعَهَا رِ
 شَهَادَةُ الضَّمَان[شَهَادَاتُ الضَّمَان] | le certificat de garantie
 اِلْتَهَمَ الْحِمَارُ *شَهَادَةَ الضَّمَانِ* فَهَلْ يَشْمَلُ الضَّمَانُ الْحِمَارَ؟ | L'âne a dévoré le *certificat de garantie* ; la garantie couvre-t-elle l'âne ?
 اِنْتَهَتْ صَلَاحِيَّتُهُ | être périmé, expiré
-*اِنْتَهَتْ صَلَاحِيَّةُ* الْجُبْنِ قَبْلَ أَنْ أُولَدَ لَكِنَّ أَبِي مُتَفَائِلٌ. | Le fromage est *périmé* depuis avant ma naissance, mais mon père est optimiste.
+*اِنْتَهَتْ صَلَاحِيَّةُ~انْتَهَى تَارِيخُ صَلَاحِيَةِ~انْتَهَتْ مُدَّةُ صَلَاحِيَةِ* الْجُبْنِ قَبْلَ أَنْ أُولَدَ لَكِنَّ أَبِي مُتَفَائِلٌ. | Le fromage est *périmé* depuis avant ma naissance, mais mon père est optimiste.
 التَّسْلِيم | la livraison
 وُعِدْنَا *بِالتَّسْلِيمِ~بِالتَّوْصِيلِ* خِلَالَ يَوْمَيْنِ وَلَمْ يُقَلْ لَنَا فِي أَيِّ سَنَةٍ. | On nous a promis la *livraison* en deux jours, sans nous dire de quelle année.
 التَّغْلِيف | l'emballage
@@ -93,7 +93,7 @@ O عِنْدَهُ مِنَ الْجَوْزِ وَمِنْ أَسْئِلَةِ
 الِاخْتِنَاق | l'étouffement, la suffocation
 لَا تُعْطِ الطِّفْلَ قِطَعًا صَغِيرَةً حَتَّى لَا يَتَعَرَّضَ لِخَطَرِ *الِاخْتِنَاقِ*. | Ne donne pas de petites pièces à l'enfant, pour qu'il ne risque pas l'*étouffement*.
 الْمِعْيَار[الْمَعَايِير] | la norme, le critère
-لَا تَحْتَرِمُ هَذِهِ اللُّعْبَةُ أَيَّ *مِعْيَارٍ* وَلَا حَتَّى الذَّوْقَ. | Ce jouet ne respecte aucune *norme*, pas même le bon goût.
+لَا تَحْتَرِمُ هَذِهِ اللُّعْبَةُ أَيَّ *مِعْيَارٍ~مِقْيَاسٍ* وَلَا حَتَّى الذَّوْقَ. | Ce jouet ne respecte aucune *norme*, pas même le bon goût.
 التَّسَمُّم | l'intoxication, l'empoisonnement
 أُصِيبَ الضُّيُوفُ *بِتَسَمُّمٍ* لَكِنَّهُمْ مَدَحُوا الْحَسَاءَ مِنْ بَابِ الْأَدَبِ. | Les invités ont eu une *intoxication*, mais ils ont loué la soupe par politesse.
 اِسْتَنْشَقَ | inhaler, respirer (un produit)
@@ -114,7 +114,7 @@ E هَذَا الْمِقَصُّ *خَطِيرٌ* عَلَى الْأَطْفَ
 E لَا تُصَدِّقُوا هَذَا الْبَائِعَ *الْكَذَّابَ* وَلَوْ أَقْسَمَ بِحِصَانِهِ. = Ne croyez pas ce menteur de vendeur, même s'il jure sur son cheval.
 E يَقُولُ *النَّجَّارُ* إِنَّ الْكُرْسِيَّ سَلِيمٌ وَإِنَّ الْعَيْبَ فِي الْجَالِسِ. = Le menuisier dit que la chaise est en bon état et que le défaut vient de celui qui s'y assied.
 Q يَصْنَعُ ___ الْخُبْزَ لَيْلًا. [خُبْز, métier, le] = Le boulanger fait le pain la nuit. > الْخَبَّازُ / الْخَابِزَةُ / الْمَخْبُوزُ
-Q لَا تُصَدِّقْهُ، إِنَّهُ ___. [كَذَبَ, très souvent] = Ne le crois pas, c'est un menteur. > كَذَّابٌ / كَذِبٌ / مُكَذَّبٌ
+Q لَا تُصَدِّقْهُ، إِنَّهُ ___. [كَذَبَ, très souvent] = Ne le crois pas, c'est un menteur. > كَذَّابٌ~كَذُوبٌ / كَذِبٌ / مُكَذَّبٌ
 Q نَضَعُ الْحَلِيبَ فِي ___. [ثَلْج, appareil, le] = Nous mettons le lait dans le réfrigérateur. > الثَّلَّاجَةِ / الثَّلْجِ / الثُّلُوجِ
 Q هَذِهِ الطَّرِيقُ ___ جِدًّا. [خَطَر, qualité] = Cette route est très dangereuse. > خَطِيرَةٌ~خَطِرَةٌ / مُخَاطِرَةٌ / خَطِيرَاتٌ
 Q تَعَطَّلَتِ ___ مَرَّةً أُخْرَى. [غَسَلَ, appareil, le] = La machine à laver est encore tombée en panne. > الْغَسَّالَةُ / الْمَغْسَلَةُ / الْغَسِيلُ
@@ -131,7 +131,7 @@ Q يَدُهُ ___ دَائِمًا. [نَظَافَة, qualité] = Sa main est 
 الِاعْتِرَاض[الِاعْتِرَاضَات] | l'objection, la réclamation
 قَدَّمَ *اعْتِرَاضًا* مَكْتُوبًا عَلَى سِعْرِ الْقَهْوَةِ وَطَلَبَ فِنْجَانًا آخَرَ. | Il a présenté une *réclamation* écrite sur le prix du café et a commandé une autre tasse.
 رَفَعَ شَكْوَى | porter plainte
-سَمِعْتُ أَنَّ دَجَاجَةً *رَفَعَتْ شَكْوَى~قَدَّمَتْ شَكْوَى~تَقَدَّمَتْ بِشَكْوَى* ضِدَّ مُحِبِّي الْبَيْضِ. | J'ai entendu dire qu'une poule avait *porté plainte* contre les amateurs d'œufs.
+سَمِعْتُ أَنَّ دَجَاجَةً *رَفَعَتْ شَكْوَى~قَدَّمَتْ شَكْوَى~تَقَدَّمَتْ بِشَكْوَى~رَفَعَتْ دَعْوَى* ضِدَّ مُحِبِّي الْبَيْضِ. | J'ai entendu dire qu'une poule avait *porté plainte* contre les amateurs d'œufs.
 حُسْنُ النِّيَّة | la bonne foi
 أَثْبَتَ التَّاجِرُ *حُسْنَ نِيَّتِهِ~حُسْنَ النِّيَّةِ* بِأَنْ أَعَادَ لَنَا نِصْفَ الدَّجَاجَةِ. | Le commerçant a prouvé sa *bonne foi* en nous rendant la moitié du poulet.
 مَاطَلَ | faire traîner, tergiverser
@@ -170,7 +170,7 @@ Q الشُّرْطَةُ صَدِيقَتُكُمْ، ___ إِلَيْهَا. [�
 الْمُتَضَرِّر[الْمُتَضَرِّرُونَ] | la personne lésée, la victime (d'un dommage)
 اِجْتَمَعَ *الْمُتَضَرِّرُونَ~الضَّحَايَا* مِنَ الْمِظَلَّةِ السَّيِّئَةِ فِي يَوْمٍ مُمْطِرٍ. | Les *victimes* du mauvais parapluie se sont réunies un jour de pluie.
 حَقَّقَ نَصْرًا | remporter une victoire
-*حَقَّقْنَا نَصْرًا~حَقَّقْنَا انْتِصَارًا~أَحْرَزْنَا نَصْرًا~أَحْرَزْنَا انْتِصَارًا* كَبِيرًا فَقَدْ عَادَ الْخُبْزُ السَّاخِنُ إِلَى الْمَطْعَمِ. | Nous avons *remporté une* grande *victoire* : le pain chaud est de retour à la cantine.
+*حَقَّقْنَا نَصْرًا~حَقَّقْنَا انْتِصَارًا~أَحْرَزْنَا نَصْرًا~أَحْرَزْنَا انْتِصَارًا~حَقَّقْنَا فَوْزًا* كَبِيرًا فَقَدْ عَادَ الْخُبْزُ السَّاخِنُ إِلَى الْمَطْعَمِ. | Nous avons *remporté une* grande *victoire* : le pain chaud est de retour à la cantine.
 وَحَّدَ | unir, unifier
 *وَحَّدَ~جَمَعَ* الْمِصْعَدُ الْمُعَطَّلُ جِيرَانًا لَمْ يَتَكَلَّمُوا مُنْذُ عَشْرِ سَنَوَاتٍ. | L'ascenseur en panne a *uni* des voisins qui ne se parlaient plus depuis dix ans.
 اِسْتَجَابَ لِـ | répondre favorablement à, accéder à

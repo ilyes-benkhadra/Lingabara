@@ -13,7 +13,7 @@ The *vibrant~vivid* colours woke the museum guard. | Les couleurs *éclatantes* 
 the hue[the hues] | la teinte, la nuance
 The sky has the exact *hue~shade* of my aunt's hair. | Le ciel a exactement la *teinte* des cheveux de ma tante.
 the watercolour[the watercolours] | l'aquarelle
-Rain turned his drawing into a *watercolour~watercolor*. | La pluie a transformé son dessin en *aquarelle*.
+Rain turned his drawing into a *watercolour~watercolor~=watercolor*. | La pluie a transformé son dessin en *aquarelle*.
 the curator[the curators] | le conservateur (de musée)
 The *curator* noticed that the portrait had winked. | Le *conservateur* a remarqué que le portrait avait fait un clin d'œil.
 priceless | inestimable
@@ -43,23 +43,23 @@ the stained glass | le vitrail
 The sun shone through the *stained glass* onto a sleeping monk. | Le soleil brillait à travers le *vitrail* sur un moine endormi.
 ## L'art de la photo | The art of photography
 the exposure | l'exposition, le temps de pose
-With a long *exposure*, moving people disappear. | Avec un long *temps de pose*, les gens qui bougent disparaissent.
+With a long *exposure~exposure time*, moving people disappear. | Avec un long *temps de pose*, les gens qui bougent disparaissent.
 the lens[the lenses] | l'objectif, la lentille
 There was a fingerprint on the *lens*, not a ghost. | Il y avait une trace de doigt sur l'*objectif*, pas un fantôme.
 the tripod[the tripods] | le trépied
 The *tripod* is the only one standing still. | Le *trépied* est le seul à ne pas bouger.
 the snapshot[the snapshots] | l'instantané, la photo prise sur le vif
-In this *snapshot*, Grandpa is falling into the lake. | Sur cet *instantané*, papi est en train de tomber dans le lac.
+In this *snapshot~snap*, Grandpa is falling into the lake. | Sur cet *instantané*, papi est en train de tomber dans le lac.
 candid | spontané, pris sur le vif ; franc
 The best *candid* photo shows the bride eating a burger. | La meilleure photo *prise sur le vif* montre la mariée en train de manger un burger.
 photogenic | photogénique
 My cat is more *photogenic* than my whole family. | Mon chat est plus *photogénique* que toute ma famille.
 overexposed | surexposé
-The picture is so *overexposed* that we look like ghosts. | La photo est si *surexposée* que nous avons l'air de fantômes.
+The picture is so *overexposed~over-exposed~=over-exposed* that we look like ghosts. | La photo est si *surexposée* que nous avons l'air de fantômes.
 blink | cligner des yeux
 Somebody always *blinks* in group photos, usually me. | Quelqu'un *cligne* toujours *des yeux* sur les photos de groupe, en général moi.
 capture | saisir, capturer
-She *captured* the exact moment when the cake fell. | Elle a *saisi* l'instant précis où le gâteau est tombé.
+She *captured~caught* the exact moment when the cake fell. | Elle a *saisi* l'instant précis où le gâteau est tombé.
 the daylight | la lumière du jour
 In *daylight*, the monster was only a coat. | À la *lumière du jour*, le monstre n'était qu'un manteau.
 ## Courants et époques | Movements and periods
@@ -72,7 +72,7 @@ In *contemporary* art, my broken umbrella could be worth millions. | Dans l'art 
 the patron[the patrons] | le mécène
 His only *patron* was a lonely butcher. | Son seul *mécène* était un boucher solitaire.
 the revival | le renouveau, le regain
-There's a *revival* of interest in very bad wigs. | On assiste à un *regain* d'intérêt pour les très mauvaises perruques.
+There's a *revival~resurgence~renewal* of interest in very bad wigs. | On assiste à un *regain* d'intérêt pour les très mauvaises perruques.
 ornate | très orné, chargé
 The frame is so *ornate* that nobody sees the picture. | Le cadre est si *chargé* que personne ne voit le tableau.
 the upheaval[the upheavals] | le bouleversement
@@ -80,9 +80,9 @@ Moving the sofa was a major *upheaval* for Dad. | Déplacer le canapé fut un gr
 the forerunner[the forerunners] | le précurseur
 The cave drawing is a *forerunner~precursor* of the comic strip. | Le dessin rupestre est un *précurseur* de la bande dessinée.
 break with[broke with, broken with] | rompre avec
-He *broke with* tradition and painted the queen smiling. | Il *rompit avec* la tradition et peignit la reine en train de sourire.
+He *broke with~broke away from* tradition and painted the queen smiling. | Il *rompit avec* la tradition et peignit la reine en train de sourire.
 medieval | médiéval
-*Medieval* painters had clearly never seen a lion. | Les peintres *médiévaux* n'avaient visiblement jamais vu de lion.
+*Medieval~Mediaeval~=Mediaeval* painters had clearly never seen a lion. | Les peintres *médiévaux* n'avaient visiblement jamais vu de lion.
 ## Ce que l'œuvre me dit | What the work says to me
 evoke | évoquer, faire naître
 The smell of the paint *evokes* memories of school toilets. | L'odeur de la peinture *évoque* des souvenirs de toilettes d'école.
@@ -95,7 +95,7 @@ The landscape is as *bleak~gloomy* as our canteen. | Le paysage est aussi *lugub
 uplifting | exaltant, qui redonne le moral
 After three hours of tragedy, we needed something *uplifting*. | Après trois heures de tragédie, il nous fallait quelque chose qui *redonne le moral*.
 pretentious | prétentieux
-The title is more *pretentious* than the blue dot itself. | Le titre est plus *prétentieux* que le point bleu lui-même.
+The title is more *pretentious~pompous* than the blue dot itself. | Le titre est plus *prétentieux* que le point bleu lui-même.
 overrated | surestimé, surfait
 Sunsets are *overrated*: you can't even eat them. | Les couchers de soleil sont *surfaits* : ça ne se mange même pas.
 leave someone cold[left someone cold] | laisser quelqu'un froid

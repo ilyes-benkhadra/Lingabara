@@ -3,7 +3,7 @@
 the column[the columns] | la colonne
 The last *column* shows how many cakes went missing. | La dernière *colonne* indique combien de gâteaux ont disparu.
 the bar chart[the bar charts] | le diagramme en barres
-This *bar chart* compares the noise of my neighbours. | Ce *diagramme en barres* compare le bruit de mes voisins.
+This *bar chart~bar graph* compares the noise of my neighbours. | Ce *diagramme en barres* compare le bruit de mes voisins.
 the pie chart[the pie charts] | le camembert (graphique)
 He drew a *pie chart* with a real pie. | Il a fait un *camembert* avec une vraie tarte.
 the spreadsheet[the spreadsheets] | le tableur, la feuille de calcul
@@ -19,7 +19,7 @@ My cat won in the "laziest" *category*. | Mon chat a gagné dans la *catégorie*
 the ratio[the ratios] | le rapport, le ratio
 The ideal *ratio* is two biscuits per cup of tea. | Le *rapport* idéal est de deux biscuits par tasse de thé.
 round up | arrondir (au chiffre supérieur)
-I *rounded up* my age to impress my nephew. | J'ai *arrondi* mon âge pour impressionner mon neveu.
+I *rounded up~rounded* my age to impress my nephew. | J'ai *arrondi* mon âge pour impressionner mon neveu.
 ### Dire une proportion et accorder le verbe : one in ten, the majority of
 Dans un commentaire de tableau, le verbe s'accorde surtout avec le **nom qui suit of**.
 T| one in + nombre | **One in ten** people **is** left-handed. | une personne sur dix
@@ -44,15 +44,15 @@ Umbrella sales *soared~rocketed~skyrocketed~shot up* after his weather forecast.
 plummet | chuter, s'effondrer (chiffres)
 My popularity *plummeted~plunged~collapsed* after the karaoke. | Ma popularité a *chuté* après le karaoké.
 level off | se stabiliser, plafonner
-His height *levelled off~leveled off* at the age of nine. | Sa taille s'est *stabilisée* à l'âge de neuf ans.
+His height *levelled off~leveled off~=leveled off* at the age of nine. | Sa taille s'est *stabilisée* à l'âge de neuf ans.
 fluctuate | fluctuer
 Her mood *fluctuates~varies* with the price of butter. | Son humeur *fluctue* avec le prix du beurre.
 the surge[the surges] | la forte hausse, l'afflux
-There was a *surge* in yoga after the exam results. | Il y a eu une *forte hausse* du yoga après les résultats d'examen.
+There was a *surge~spike~sharp rise~sharp increase* in yoga after the exam results. | Il y a eu une *forte hausse* du yoga après les résultats d'examen.
 the slump[the slumps] | la forte baisse, le marasme
-The *slump* in ice cream sales coincided with snow. | La *forte baisse* des ventes de glaces a coïncidé avec la neige.
+The *slump~sharp drop~sharp fall~sharp decline* in ice cream sales coincided with snow. | La *forte baisse* des ventes de glaces a coïncidé avec la neige.
 sharply | fortement, brusquement
-The cost of silence has risen *sharply~steeply~dramatically~strongly*. | Le coût du silence a *fortement* augmenté.
+The cost of silence has risen *sharply~steeply~dramatically~strongly~significantly*. | Le coût du silence a *fortement* augmenté.
 O The cost of silence has sharply risen.
 gradual | progressif, graduel
 The *gradual~slow~steady* disappearance of my pens is a mystery. | La disparition *progressive* de mes stylos est un mystère.
@@ -86,7 +86,7 @@ In our street, cats *outnumber* people. | Dans notre rue, les chats *sont plus n
 exceed | dépasser, excéder
 The queue *exceeded~surpassed* the length of the parade. | La file d'attente a *dépassé* la longueur du défilé.
 the discrepancy[the discrepancies] | l'écart, la divergence
-There's a *discrepancy* between his diet and his plate. | Il y a une *divergence* entre son régime et son assiette.
+There's a *discrepancy~disparity~difference* between his diet and his plate. | Il y a une *divergence* entre son régime et son assiette.
 the disparity[the disparities] | la disparité, l'inégalité
 The *disparity~inequality~gap* between rich and poor pigeons is shocking. | L'*inégalité* entre pigeons riches et pauvres est choquante.
 disproportionate | disproportionné
@@ -161,7 +161,7 @@ Q Sales have been going ___ since May. [« baisser »] = Les ventes baissent dep
 Q The trend is likely ___. [continue] = La tendance va probablement se poursuivre. > to continue / continuing / continued
 ##
 biased | partial, biaisé
-The survey was *biased*: only bakers replied. | Le sondage était *biaisé* : seuls des boulangers ont répondu.
+The survey was *biased~biassed~=biassed*: only bakers replied. | Le sondage était *biaisé* : seuls des boulangers ont répondu.
 distort | déformer, fausser
 A tiny scale can *distort* the whole picture. | Une échelle minuscule peut *déformer* toute la réalité.
 the margin of error | la marge d'erreur
@@ -171,11 +171,11 @@ They *cherry-picked* the only sunny day for the brochure. | Ils ont *sélectionn
 out of context | hors contexte
 *Out of context*, my love letter sounds like a recipe. | *Hors contexte*, ma lettre d'amour ressemble à une recette.
 inaccurate | inexact
-The map was so *inaccurate~wrong~incorrect* that we ended up at sea. | La carte était si *inexacte* que nous nous sommes retrouvés en mer.
+The map was so *inaccurate~wrong~incorrect~inexact* that we ended up at sea. | La carte était si *inexacte* que nous nous sommes retrouvés en mer.
 the misconception[the misconceptions] | l'idée fausse
 It's a common *misconception~myth* that bats are blind. | C'est une *idée fausse* répandue que les chauves-souris sont aveugles.
 sceptical | sceptique
-I'm *sceptical~skeptical~doubtful*: nine out of ten cats can't answer surveys. | Je suis *sceptique* : neuf chats sur dix ne savent pas répondre aux sondages.
+I'm *sceptical~skeptical~doubtful~=skeptical*: nine out of ten cats can't answer surveys. | Je suis *sceptique* : neuf chats sur dix ne savent pas répondre aux sondages.
 deceive | tromper, induire en erreur
 Don't let the smile *deceive~fool~mislead* you: he's furious. | Ne te laisse pas *tromper* par son sourire : il est furieux.
 double-check | revérifier

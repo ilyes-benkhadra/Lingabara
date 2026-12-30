@@ -5,7 +5,7 @@ J'ai jeté le livre à cause de sa *fin ouverte*, puis je l'ai ramassé. | I thr
 le suspense | the suspense
 Le *suspense* est total : va-t-elle ouvrir la boîte de thon ? | The *suspense* is unbearable: will she open the tin of tuna?
 le fil conducteur[les fils conducteurs] | the common thread
-Le *fil conducteur* du roman est un parapluie perdu. | The *common thread* of the novel is a lost umbrella.
+Le *fil conducteur~fil rouge* du roman est un parapluie perdu. | The *common thread* of the novel is a lost umbrella.
 captivant | captivating, gripping
 Une histoire si *captivante~passionnante* que j'ai raté mon arrêt. | A story so *gripping* that I missed my stop.
 le retour en arrière[les retours en arrière] | the flashback
@@ -40,7 +40,7 @@ Q Où se ___ la première scène ? [passer, present] = Where is the first scene 
 Q Ce conte parle ___ un roi sans dents. = This tale is about a king with no teeth. > d' / à / sur
 ##
 attachant | endearing, likeable
-Le voleur est *attachant* : il rend toujours les photos. | The thief is *endearing*: he always gives the photos back.
+Le voleur est *attachant~attendrissant* : il rend toujours les photos. | The thief is *endearing*: he always gives the photos back.
 le traître[la traîtresse] | the traitor
 Le *traître* était le pâtissier depuis le premier chapitre. | The *traitor* had been the pastry chef since the first chapter.
 cruel[cruelle] | cruel
@@ -160,7 +160,7 @@ Q Les costumes, ___ par ma tante, sont trop petits. [coudre] = The costumes, sew
 Q Une scène ___ à l'originale. [ajouter] = A scene added to the original one. > ajoutée / ajouté / ajouter
 ##
 valoir le détour[valu le détour] | to be well worth a look
-Ce musée du bouton *vaut le détour~vaut la peine*, vraiment. | This button museum *is well worth a look*, honestly.
+Ce musée du bouton *vaut le détour~vaut la peine~vaut le coup~vaut le coup d'œil*, vraiment. | This button museum *is well worth a look*, honestly.
 dévorer | to devour
 Elle a *dévoré* la trilogie en une nuit et trois paquets de chips. | She *devoured* the trilogy in one night and three packets of crisps.
 d'une traite | in one go

@@ -478,7 +478,7 @@ E Bei Problemen *wenden* Sie *sich an* den Nachbarn. = En cas de problème, adre
 E Der Stuhl *ist* nur *für* Gäste *gedacht*. = La chaise est destinée uniquement aux invités.
 Q Die Kampagne richtet sich ___ Rentner. = La campagne s'adresse aux retraités. > an / auf / nach
 Q ___ Sie sich bitte an die Information. [demander un renseignement] = Adressez-vous à l'accueil, s'il vous plaît. > Wenden / Richten / Drehen
-Q Dieses Spiel ist für Erwachsene ___. = Ce jeu est destiné aux adultes. > gedacht / gerichtet / gewendet
+Q Dieses Spiel ist für Erwachsene ___. = Ce jeu est destiné aux adultes. > gedacht~gemacht / gerichtet / gewendet
 Q Die Werbung zielt ___ Hundebesitzer. = La publicité vise les propriétaires de chiens. > auf / nach / zu
 Q Wir richten uns ganz ___ Ihnen. = Nous nous réglons entièrement sur vous. > nach / an / auf
 Q An ___ kann ich mich wenden? [wer] = À qui puis-je m'adresser ? > wen / wem / wer
@@ -677,7 +677,7 @@ E Das ist unhöflich, *ja sogar* verboten. = C'est impoli, voire interdit.
 Q Der Plan ist teuer. ___ hinaus ist er gefährlich. = Le plan est cher. De plus, il est dangereux. > Darüber / Davon / Damit
 Q Hinzu ___, dass der Bus nicht fährt. [kommen, présent] = À cela s'ajoute que le bus ne roule pas. > kommt / kommen / komme
 Q Es ist schwierig, ja ___ unmöglich. = C'est difficile, voire impossible. > sogar / selbst wenn / noch
-Q ___ ist das Angebot kostenlos. [« de plus »] = De plus, l'offre est gratuite. > Zudem~Außerdem~Darüber hinaus / Dagegen / Dennoch
+Q ___ ist das Angebot kostenlos. [« de plus »] = De plus, l'offre est gratuite. > Zudem~Außerdem~Darüber hinaus~Zusätzlich / Dagegen / Dennoch
 Q Hinzu kommt, dass die Leser müde ___. [sein, présent] = S'ajoute à cela que les lecteurs sont fatigués. > sind / sein / ist
 Q Er blieb, nicht ___ wegen des Essens. = Il est resté, notamment à cause du repas. > zuletzt / letztens / letzte
 Q Darüber hinaus ___ noch eine andere Frage. [es, geben, présent] = En outre, il y a encore une autre question. > gibt es / es gibt / es geben
@@ -807,7 +807,7 @@ Q Es wäre besser, eine Kommission ___ fragen. = Il vaudrait mieux interroger un
 Q Wäre es gerecht, nur Reichen ___? [helfen] = Serait-il juste de n'aider que les riches ? > zu helfen / helfen / geholfen
 Q Es ___ mutig, Nein zu sagen. [sein, subjonctif II] = Il serait courageux de dire non. > wäre / war / würde
 Q Es wäre unmoralisch, die Risiken ___. [verschweigen] = Il serait immoral de taire les risques. > zu verschweigen / verschweigen / verschwiegen
-Q Ist dieser Versuch ethisch ___? [« défendable »] = Cette expérience est-elle éthiquement défendable ? > vertretbar / vertreten / Vertreter
+Q Ist dieser Versuch ethisch ___? [« défendable »] = Cette expérience est-elle éthiquement défendable ? > vertretbar~verantwortbar / vertreten / Vertreter
 ## Peu importe : ganz gleich ob, wie dem auch sei
 Ces tournures disent que la condition ne change rien au résultat ; après **ob** et **wie**, le verbe va à la fin.
 T| ganz gleich, ob | **Ganz gleich, ob** es regnet, wir gehen. | qu'il pleuve ou non, on y va
@@ -987,7 +987,7 @@ Q Der Film ist kurz, das ___, er dauert eine Stunde. = Le film est court, c'est-
 Q ___ meine ich die Nachbarn, nicht euch. = Je parle des voisins, pas de vous. > Damit / Darum / Dafür
 Q Was wollen Sie damit ___? [« dire »] = Que voulez-vous dire par là ? > sagen / gesagt / sagt
 Q Mit «bald» ___ sie: in drei Jahren. [« vouloir dire »] = Par « bientôt », elle veut dire : dans trois ans. > meint / heißt / bedeutet
-Q Wir treffen uns heute ___ morgen früh. [« ou plutôt »] = Nous nous voyons aujourd'hui, ou plutôt demain matin. > beziehungsweise / sozusagen / sowohl
+Q Wir treffen uns heute ___ morgen früh. [« ou plutôt »] = Nous nous voyons aujourd'hui, ou plutôt demain matin. > beziehungsweise~besser gesagt / sozusagen / sowohl
 ## Accusé d'avoir fait : infinitif passé avec zu
 Quand l'action est **antérieure**, on emploie : participe + **zu** + **haben** ou **sein**.
 T| infinitif présent | Er behauptet, sie **zu kennen**. | il affirme la connaître
@@ -1292,7 +1292,7 @@ Q Mithilfe ___ Bildern versteht man alles. = À l'aide d'images, on comprend tou
 Q Er lernt ___, dass er Fehler macht. [« par le fait »] = Il apprend en faisant des erreurs. > dadurch / dafür / davor
 Q Indem man anderen etwas ___, lernt man selbst. [erklären, présent] = En expliquant quelque chose aux autres, on apprend soi-même. > erklärt / erklären / zu erklären
 Q Die Klasse forscht mithilfe ___ Internets. [das, génitif] = La classe fait des recherches à l'aide d'Internet. > des / dem / das
-Q ___ eines Tricks löste sie die Aufgabe. [« au moyen de »] = Elle résolut l'exercice au moyen d'une astuce. > Mittels~Mithilfe / Mitten / Mitsamt
+Q ___ eines Tricks löste sie die Aufgabe. [« au moyen de »] = Elle résolut l'exercice au moyen d'une astuce. > Mittels~Mithilfe~Mit Hilfe / Mitten / Mitsamt
 Q Man wird besser, indem ___ übt. [on] = On s'améliore en s'exerçant. > man / sich / Mann
 ## Bien que… : so sehr … auch, trotz allem, zwar … aber
 Pour dire qu'un effort ne suffit pas, l'allemand a plusieurs tournures de **concession**.
@@ -1630,11 +1630,11 @@ E *Seither* funktioniert das Gerät nicht. = Depuis, l'appareil ne marche pas.
 E *Inzwischen* sind drei Monate vergangen. = Entre-temps, trois mois ont passé.
 Q Ich schrieb eine Mail. ___ bekam ich einen Anruf. [« à la suite de cela »] = J'écrivis un mail. À la suite de cela, je reçus un appel. > Daraufhin~Danach~Darauf / Dadurch / Davor
 Q Im Mai kam der Techniker, ___ ist Ruhe. [« depuis »] = Le technicien est venu en mai, depuis, c'est calme. > seither~seitdem / seit / bisher
-Q ___ habe ich das Gerät selbst repariert. [« entre-temps »] = Entre-temps, j'ai réparé l'appareil moi-même. > Inzwischen~Mittlerweile~Zwischenzeitlich / Zwischen / Während
+Q ___ habe ich das Gerät selbst repariert. [« entre-temps »] = Entre-temps, j'ai réparé l'appareil moi-même. > Inzwischen~Mittlerweile~Zwischenzeitlich~In der Zwischenzeit / Zwischen / Während
 Q Eine Woche ___ war der Fehler wieder da. [« plus tard »] = Une semaine plus tard, le défaut était de nouveau là. > später~danach / spät / nach
 Q ___ sind schon zwei Monate vergangen. [« depuis »] = Depuis, deux mois ont déjà passé. > Seitdem~Seither / Seit / Bis
 Q Er entschuldigte sich, ___ verzieh sie ihm. [« en réaction »] = Il s'excusa, sur quoi elle lui pardonna. > daraufhin~darauf / vorher / inzwischen
-Q ___ hatte die Firma ihren Namen geändert. [« entre-temps »] = Entre-temps, l'entreprise avait changé de nom. > Inzwischen~Mittlerweile / Seitdem / Danach
+Q ___ hatte die Firma ihren Namen geändert. [« entre-temps »] = Entre-temps, l'entreprise avait changé de nom. > Inzwischen~Mittlerweile~In der Zwischenzeit / Seitdem / Danach
 Q Am dritten März ___ das Paket endlich an. [kommen, prétérit] = Le 3 mars, le colis arriva enfin. > kam / kamen / gekommen
 ## Selon la loi : gemäß, laut, nach
 Pour citer sa source, l'allemand emploie des prépositions courtes et précises.
@@ -1682,7 +1682,7 @@ T| sollte … nicht | **Sollten** Sie **nicht** antworten, … | si vous ne rép
 E Zahlen Sie bitte *bis spätestens* Montag. = Veuillez payer lundi au plus tard.
 E Antworten Sie, *andernfalls* kündige ich. = Répondez, sinon je résilie.
 E Ich erwarte *innerhalb von* zehn Tagen eine Antwort. = J'attends une réponse sous dix jours.
-Q Schicken Sie mir das Geld, ___ nehme ich einen Anwalt. [« sinon »] = Envoyez-moi l'argent, sinon je prends un avocat. > andernfalls~sonst~ansonsten / sondern / falls
+Q Schicken Sie mir das Geld, ___ nehme ich einen Anwalt. [« sinon »] = Envoyez-moi l'argent, sinon je prends un avocat. > andernfalls~sonst~ansonsten~anderenfalls / sondern / falls
 Q Ich brauche die Papiere bis ___ Mittwoch. [« au plus tard »] = J'ai besoin des papiers mercredi au plus tard. > spätestens / später / am spätesten
 Q Innerhalb ___ fünf Tagen war alles erledigt. = En cinq jours, tout était réglé. > von / in / bis
 Q ___ Sie nicht zahlen, folgen weitere Schritte. [sollen, subjonctif II] = Si vous ne payez pas, d'autres démarches suivront. > Sollten / Sollen / Sollte
@@ -1826,7 +1826,7 @@ T| comparaison équivalente | schnell **wie ein** Blitz | rapide comme un éclai
 E Nach der Reise war sie *hundemüde*. = Après le voyage, elle était crevée.
 E Die Prüfung war *kinderleicht*. = L'examen était simple comme bonjour.
 E Der alte Onkel ist *steinreich*. = Le vieil oncle est richissime.
-Q Der Dieb war ___ wieder weg. [« rapide comme l'éclair »] = Le voleur était reparti en un éclair. > blitzschnell / blitzblank / steinhart
+Q Der Dieb war ___ wieder weg. [« rapide comme l'éclair »] = Le voleur était reparti en un éclair. > blitzschnell~blitzartig / blitzblank / steinhart
 Q Das Wasser im See ist ___. [« glacé »] = L'eau du lac est glacée. > eiskalt~eisig / eisern / kinderleicht
 Q Der Koffer ist federleicht, ich trage ihn mit einem ___. [« doigt »] = La valise est légère comme une plume, je la porte avec un doigt. > Finger / Fingern / Fingers
 Q Nach zwölf Stunden Arbeit bin ich ___. [« crevé »] = Après douze heures de travail, je suis crevé. > hundemüde~todmüde / bärenstark / hungrig
@@ -2366,7 +2366,7 @@ T| dennoch, trotzdem | **Dennoch** bin ich dafür. | malgré cela, je suis pour
 E *Man könnte einwenden, dass* die Zeit fehlt. = On pourrait objecter que le temps manque.
 E *Zugegeben*, der Weg ist lang, *aber* schön. = Certes, le chemin est long, mais beau.
 E *Es mag sein, dass* ich mich irre. = Il se peut que je me trompe.
-Q Man könnte ___, dass niemand das bezahlt. [« objecter »] = On pourrait objecter que personne ne paiera cela. > einwenden / einwendet / Einwand
+Q Man könnte ___, dass niemand das bezahlt. [« objecter »] = On pourrait objecter que personne ne paiera cela. > einwenden~einwerfen / einwendet / Einwand
 Q ___, das klingt verrückt, aber es funktioniert. [« certes »] = Certes, cela paraît fou, mais ça marche. > Zugegeben~Sicher~Gewiss / Zugabe / Zugleich
 Q Es ___ sein, dass er recht hat, aber er schreit. [mögen, présent] = Il se peut qu'il ait raison, mais il crie. > mag / mögen / magst
 Q Was haben Sie ___ einzuwenden? = Qu'avez-vous à y objecter ? > dagegen / dafür / darüber
@@ -2420,7 +2420,7 @@ T| je l'affirme | **Fest steht, dass** … | ce qui est sûr, c'est que …
 E Das ist *zweifellos* die beste Lösung. = C'est sans aucun doute la meilleure solution.
 E Weiterzustreiten wäre *zwecklos*. = Continuer à se disputer serait inutile.
 E *Fest steht, dass* wir handeln müssen. = Ce qui est sûr, c'est que nous devons agir.
-Q Sie hat ___ recht. [« sans aucun doute »] = Elle a sans aucun doute raison. > zweifellos~zweifelsohne / zweifelhaft / verzweifelt
+Q Sie hat ___ recht. [« sans aucun doute »] = Elle a sans aucun doute raison. > zweifellos~zweifelsohne~zweifelsfrei / zweifelhaft / verzweifelt
 Q Fest ___, dass niemand verlieren will. [stehen, présent] = Ce qui est sûr, c'est que personne ne veut perdre. > steht / stehen / stellt
 Q Der Eintritt ist ___. [Kosten + -los] = L'entrée est gratuite. > kostenlos / kostbar / kostspielig
 Q Ohne ___ Zweifel ist das ein Fortschritt. [jeder] = Sans le moindre doute, c'est un progrès. > jeden / jeder / jedem
@@ -2680,7 +2680,7 @@ E *Es lässt sich feststellen*, dass beide Autoren zweifeln. = On peut constater
 E *Es wird angenommen*, dass die Kosten steigen. = On suppose que les coûts augmenteront.
 E *Dem Verfasser zufolge* ist die Lage ernst. = D'après l'auteur, la situation est sérieuse.
 Q Es ___ sich feststellen, dass die Zahl sinkt. [lassen, présent] = On peut constater que le nombre baisse. > lässt / lasst / lassen
-Q Das lässt sich leicht ___. [« prouver »] = Cela se prouve facilement. > beweisen / zu beweisen / bewiesen
+Q Das lässt sich leicht ___. [« prouver »] = Cela se prouve facilement. > beweisen~belegen / zu beweisen / bewiesen
 Q Es ist ___, dass beide Seiten recht haben. [festhalten, avec « zu »] = Il faut retenir que les deux camps ont raison. > festzuhalten / zu festhalten / festhalten
 Q Es ___ oft behauptet, dass Katzen egoistisch sind. [werden, présent] = On affirme souvent que les chats sont égoïstes. > wird / werden / wurden
 Q Dem Bericht ___ ist die Luft sauberer geworden. [« selon »] = Selon le rapport, l'air est devenu plus propre. > zufolge~nach / infolge / folgend

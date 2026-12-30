@@ -13,7 +13,7 @@ He opened with a *striking* fact about slugs. | Il a commencé par un fait *frap
 clear your throat | se racler la gorge
 He *cleared his throat* for four whole minutes. | Il s'est *raclé la gorge* pendant quatre bonnes minutes.
 the catchphrase[the catchphrases] | la formule fétiche, le slogan personnel
-His *catchphrase* is "Any questions? No? Good." | Sa *formule fétiche*, c'est : « Des questions ? Non ? Bien. »
+His *catchphrase~catch phrase~=catch phrase* is "Any questions? No? Good." | Sa *formule fétiche*, c'est : « Des questions ? Non ? Bien. »
 the bombshell[the bombshells] | la nouvelle fracassante
 Then she dropped a *bombshell*: there was no coffee. | Puis elle a lâché une *nouvelle fracassante* : il n'y avait pas de café.
 memorable | mémorable
@@ -22,11 +22,11 @@ startle | faire sursauter
 A sudden sneeze *startled~surprised* the front row. | Un éternuement soudain a *fait sursauter* le premier rang.
 ## Prévoir les objections | Anticipating objections
 the counterargument[the counterarguments] | le contre-argument
-My only *counterargument~counter-argument* was a loud "no". | Mon seul *contre-argument* était un « non » sonore.
+My only *counterargument~counter-argument~=counter-argument* was a loud "no". | Mon seul *contre-argument* était un « non » sonore.
 anticipate | anticiper, prévoir
 She *anticipates~foresees* every question, even the silly ones. | Elle *anticipe* toutes les questions, même les idiotes.
 dismiss | écarter, rejeter (une idée)
-Don't *dismiss~reject* my idea: the goats would love it. | N'*écarte* pas mon idée : les chèvres adoreraient.
+Don't *dismiss~reject~discard* my idea: the goats would love it. | N'*écarte* pas mon idée : les chèvres adoreraient.
 unfounded | infondé
 Your fear of beige is *unfounded~groundless*. | Ta peur du beige est *infondée*.
 legitimate | légitime
@@ -47,7 +47,7 @@ I need *clarification* about the dress code: a cape? | J'ai besoin d'un *éclair
 reword | reformuler (changer les mots)
 Could you *reword~rephrase* your question without shouting? | Pourriez-vous *reformuler* votre question sans crier ?
 put words in someone's mouth[put words in someone's mouth] | faire dire à quelqu'un ce qu'il n'a pas dit
-You're *putting words in my mouth*: I only said "hello". | Tu me *fais dire ce que je n'ai pas dit* : j'ai seulement dit « bonjour ».
+You're *putting words in my mouth~putting words into my mouth*: I only said "hello". | Tu me *fais dire ce que je n'ai pas dit* : j'ai seulement dit « bonjour ».
 nod | hocher la tête
 He *nods* at everything, even in his sleep. | Il *hoche la tête* à tout, même en dormant.
 grasp | saisir, comprendre
@@ -55,9 +55,9 @@ It took me an hour to *grasp~understand~get* the joke. | Il m'a fallu une heure 
 blunt | brutal, direct (dans ses propos)
 To be *blunt*, your cake could stop a door. | Pour être *direct*, ton gâteau pourrait bloquer une porte.
 beat about the bush[beat about the bush, beaten about the bush] | tourner autour du pot
-Stop *beating about the bush~beating around the bush* and tell me who won. | Arrête de *tourner autour du pot* et dis-moi qui a gagné.
+Stop *beating about the bush~beating around the bush~beating round the bush* and tell me who won. | Arrête de *tourner autour du pot* et dis-moi qui a gagné.
 on the same wavelength | sur la même longueur d'onde
-My parrot and I are *on the same wavelength*. | Mon perroquet et moi sommes *sur la même longueur d'onde*.
+My parrot and I are *on the same wavelength~on the same page*. | Mon perroquet et moi sommes *sur la même longueur d'onde*.
 muddled | confus, embrouillé
 His explanation was so *muddled~confused* that he asked himself questions. | Son explication était si *confuse* qu'il se posait des questions à lui-même.
 the empathy | l'empathie
@@ -70,7 +70,7 @@ Let's *split the difference~meet halfway* and adopt half a dog. | *Coupons la po
 the stalemate[the stalemates] | l'impasse
 After ten hours of *stalemate~deadlock*, someone ordered pizza. | Après dix heures d'*impasse*, quelqu'un a commandé des pizzas.
 stand firm[stood firm] | tenir bon, rester ferme
-She *stood firm~held firm*: no accordion before breakfast. | Elle a *tenu bon* : pas d'accordéon avant le petit déjeuner.
+She *stood firm~held firm~stood her ground*: no accordion before breakfast. | Elle a *tenu bon* : pas d'accordéon avant le petit déjeuner.
 the sticking point[the sticking points] | le point de désaccord
 The *sticking point* was who would wash the elephant. | Le *point de désaccord*, c'était de savoir qui laverait l'éléphant.
 iron out | aplanir (un problème)
@@ -78,7 +78,7 @@ We still have to *iron out~sort out~resolve* a few details, like the roof. | Il 
 bury the hatchet[buried the hatchet] | enterrer la hache de guerre
 They *buried the hatchet~made peace* and planted tomatoes on top. | Ils ont *enterré la hache de guerre* et planté des tomates par-dessus.
 the trade-off[the trade-offs] | le compromis (gagner et perdre)
-Living by the sea is a *trade-off~compromise*: fish, but seagulls. | Vivre au bord de la mer est un *compromis* : du poisson, mais des mouettes.
+Living by the sea is a *trade-off~compromise~tradeoff~=tradeoff*: fish, but seagulls. | Vivre au bord de la mer est un *compromis* : du poisson, mais des mouettes.
 win-win | gagnant-gagnant
 It's a *win-win* deal: I cook, you do the talking. | C'est un accord *gagnant-gagnant* : je cuisine, tu fais la conversation.
 the handshake[the handshakes] | la poignée de main
@@ -89,7 +89,7 @@ She *won over~persuaded~convinced* the jury with homemade jam. | Elle a *conquis
 the enthusiasm | l'enthousiasme
 His *enthusiasm* for staplers is contagious. | Son *enthousiasme* pour les agrafeuses est contagieux.
 the incentive[the incentives] | l'incitation, la motivation
-Free cake is a powerful *incentive*. | Du gâteau gratuit est une puissante *motivation*.
+Free cake is a powerful *incentive~inducement*. | Du gâteau gratuit est une puissante *motivation*.
 the standing ovation[the standing ovations] | l'ovation debout
 He got a *standing ovation*; there were no chairs. | Il a eu droit à une *ovation debout* ; il n'y avait pas de chaises.
 the momentum | l'élan, la dynamique
@@ -101,6 +101,6 @@ Her *call to action* was simple: "Get up!" | Son *appel à l'action* était simp
 drive home[drove home, driven home] | bien faire comprendre, enfoncer (le clou)
 To *drive home* his point, he ate the contract. | Pour *bien faire comprendre* son argument, il a mangé le contrat.
 wholeheartedly | de tout cœur
-I *wholeheartedly~fully~completely* agree with your moustache. | J'approuve *de tout cœur* ta moustache.
+I *wholeheartedly~fully~completely~whole-heartedly~=whole-heartedly* agree with your moustache. | J'approuve *de tout cœur* ta moustache.
 the supporter[the supporters] | le partisan
 Her most loyal *supporter* is a poodle. | Son plus fidèle *partisan* est un caniche.

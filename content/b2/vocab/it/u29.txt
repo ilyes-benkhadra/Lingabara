@@ -19,7 +19,7 @@ Consulta l'*oracolo*, cioè il barista. | Il consulte l'*oracle*, c'est-à-dire 
 roseo | rose, radieux (avenir)
 Le previsioni non sono *rosee*, ma nemmeno grigie. | Les prévisions ne sont pas *roses*, mais pas grises non plus.
 il futuro prossimo | le futur proche
-Nel *futuro prossimo* vedo una pizza. | Dans un *futur proche*, je vois une pizza.
+Nel *futuro prossimo~futuro vicino* vedo una pizza. | Dans un *futur proche*, je vois une pizza.
 ## Et si… ? | What if…?
 l'ipotesi | l'hypothèse
 Nella peggiore delle *ipotesi* mangeremo i fiori. | Dans la pire des *hypothèses*, nous mangerons les fleurs.
@@ -30,20 +30,20 @@ fantasticare | rêvasser, imaginer
 a seconda di | selon, en fonction de
 *A seconda del~In base al* vento, vado o resto. | *Selon le* vent, je pars ou je reste.
 se fossi in te | si j'étais toi
-*Se fossi in te~Al posto tuo~Al tuo posto*, non toccherei quel filo. | *Si j'étais toi*, je ne toucherais pas à ce fil.
+*Se fossi in te~Al posto tuo~Al tuo posto~Se fossi te*, non toccherei quel filo. | *Si j'étais toi*, je ne toucherais pas à ce fil.
 il piano B | le plan B
 Il *piano B~piano di riserva* prevede un trattore. | Le *plan B* prévoit un tracteur.
 il caso limite | le cas limite
 È un *caso limite~caso estremo*: è allergico all'acqua. | C'est un *cas limite* : il est allergique à l'eau.
 verificarsi | se produire
-Se *si verificasse~succedesse* un incendio, salverei il formaggio. | Si un incendie *se produisait*, je sauverais le fromage.
+Se *si verificasse~succedesse~scoppiasse* un incendio, salverei il formaggio. | Si un incendie *se produisait*, je sauverais le fromage.
 realizzabile | réalisable
 Il sogno è *realizzabile~fattibile*, il parcheggio no. | Le rêve est *réalisable*, pas le parking.
 nella migliore delle ipotesi | dans le meilleur des cas
 *Nella migliore delle ipotesi~Nel migliore dei casi* finiremo a Natale. | *Dans le meilleur des cas*, nous finirons à Noël.
 ## Le climat de demain | Tomorrow's climate
 l'innalzamento del mare | la montée du niveau de la mer
-L'*innalzamento del mare* minaccia Venezia. | La *montée du niveau de la mer* menace Venise.
+L'*innalzamento del mare~innalzamento del livello del mare* minaccia Venezia. | La *montée du niveau de la mer* menace Venise.
 le emissioni | les émissions
 Vogliono dimezzare le *emissioni* entro dieci anni. | On veut réduire les *émissions* de moitié d'ici dix ans.
 l'effetto serra | l'effet de serre
@@ -80,7 +80,7 @@ Quel film è una *distopia* con ottimi costumi. | Ce film est une *dystopie* aux
 la riconversione | la reconversion
 La *riconversione* dei tassisti è cominciata. | La *reconversion* des chauffeurs de taxi a commencé.
 addestrare | entraîner, dresser
-Hanno *addestrato* il programma con mille ricette. | On a *entraîné* le programme avec mille recettes.
+Hanno *addestrato~allenato* il programma con mille ricette. | On a *entraîné* le programme avec mille recettes.
 spersonalizzare | déshumaniser
 Troppi schermi *spersonalizzano~disumanizzano* la cura. | Trop d'écrans *déshumanisent* les soins.
 ## Projets à long terme | Long-term plans
@@ -91,7 +91,7 @@ Hanno *gettato le basi di~posto le basi di* un'orchestra di quartiere. | Ils ont
 la perseveranza | la persévérance
 Con *perseveranza* ha insegnato al gatto a sedersi. | Avec *persévérance*, il a appris au chat à s'asseoir.
 prefiggersi | se fixer (un but)
-*Si è prefisso~Si è posto~Si è prefissato* un solo scopo: dormire. | Il *s'est fixé* un seul but : dormir.
+*Si è prefisso~Si è posto~Si è prefissato~Si è fissato~Si è dato* un solo scopo: dormire. | Il *s'est fixé* un seul but : dormir.
 il traguardo intermedio | l'étape intermédiaire
 Ogni *traguardo intermedio* si festeggia con un gelato. | Chaque *étape intermédiaire* se fête avec une glace.
 coltivare un sogno | caresser un rêve
@@ -103,4 +103,4 @@ fare castelli in aria | bâtir des châteaux en Espagne
 strada facendo | chemin faisant
 Impareremo *strada facendo~man mano*. | Nous apprendrons *chemin faisant*.
 portare a compimento | mener à bien, achever
-Ha *portato a compimento~portato a termine* la torre di stuzzicadenti. | Il a *achevé* sa tour en cure-dents.
+Ha *portato a compimento~portato a termine~portato a conclusione* la torre di stuzzicadenti. | Il a *achevé* sa tour en cure-dents.

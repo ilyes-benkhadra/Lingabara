@@ -15,20 +15,20 @@ They promised a *seamless~smooth* journey; I got stuck twice. | Ils promettaient
 tailor | adapter (sur mesure)
 The bus *tailors* its music to the weather. | Le bus *adapte* sa musique à la météo.
 the charging point[the charging points] | la borne de recharge
-The only *charging point* is inside the fish market. | L'unique *borne de recharge* est dans le marché aux poissons.
+The only *charging point~charging station~charge point* is inside the fish market. | L'unique *borne de recharge* est dans le marché aux poissons.
 automate | automatiser
 They *automated* everything except the apologies. | Ils ont tout *automatisé*, sauf les excuses.
 intrusive | intrusif, indiscret
-A fridge that counts my snacks is too *intrusive*. | Un frigo qui compte mes en-cas, c'est trop *intrusif*.
+A fridge that counts my snacks is too *intrusive~invasive*. | Un frigo qui compte mes en-cas, c'est trop *intrusif*.
 ## Une ville sans voitures | A car-free city
 pedestrianise | rendre piéton
-They *pedestrianised~pedestrianized* the square, and the ducks moved in. | On a *rendu* la place *piétonne*, et les canards s'y sont installés.
+They *pedestrianised~pedestrianized~=pedestrianized* the square, and the ducks moved in. | On a *rendu* la place *piétonne*, et les canards s'y sont installés.
 the cycle lane[the cycle lanes] | la piste cyclable
-The *cycle lane~bike lane~cycle path~bike path* ends in a pond. | La *piste cyclable* se termine dans un étang.
+The *cycle lane~bike lane~cycle path~bike path~cycle track~cycleway* ends in a pond. | La *piste cyclable* se termine dans un étang.
 the congestion | les embouteillages, l'encombrement
 To reduce *congestion~traffic*, the mayor sold her car. | Pour réduire les *embouteillages*, la maire a vendu sa voiture.
 the bypass[the bypasses] | la rocade, le contournement
-Since the *bypass* opened, only lost drivers visit us. | Depuis l'ouverture de la *rocade*, seuls des conducteurs perdus nous rendent visite.
+Since the *bypass~by-pass~=by-pass* opened, only lost drivers visit us. | Depuis l'ouverture de la *rocade*, seuls des conducteurs perdus nous rendent visite.
 the toll[the tolls] | le péage
 He pays the *toll* with a bag of coins. | Il paie le *péage* avec un sac de pièces.
 the commuter[the commuters] | le banlieusard, la personne qui fait la navette
@@ -36,7 +36,7 @@ Every morning, sleepy *commuters* fill the ferry. | Chaque matin, des *banlieusa
 the scooter[the scooters] | la trottinette, le scooter
 My grandmother overtook me on a *scooter*. | Ma grand-mère m'a doublé en *trottinette*.
 the parking space[the parking spaces] | la place de parking
-I found love while looking for a *parking space~parking spot*. | J'ai trouvé l'amour en cherchant une *place de parking*.
+I found love while looking for a *parking space~parking spot~parking place*. | J'ai trouvé l'amour en cherchant une *place de parking*.
 reclaim | se réapproprier, reconquérir
 Children have *reclaimed~taken back* the streets with chalk. | Les enfants se sont *réapproprié* les rues avec de la craie.
 the bench[the benches] | le banc
@@ -72,22 +72,22 @@ The *high-speed train* waited an hour for a cow. | Le *train à grande vitesse* 
 the drone[the drones] | le drone
 A *drone* delivered my pizza to the neighbour's dog. | Un *drone* a livré ma pizza au chien du voisin.
 the cable car[the cable cars] | le téléphérique
-The *cable car* goes over the traffic jams. | Le *téléphérique* passe au-dessus des embouteillages.
+The *cable car~cableway* goes over the traffic jams. | Le *téléphérique* passe au-dessus des embouteillages.
 the range | l'autonomie (d'un véhicule), la portée
 With a *range* of six miles, stay close to home. | Avec une *autonomie* de dix kilomètres, reste près de chez toi.
 the sleeper train[the sleeper trains] | le train de nuit
-Nobody ever sleeps on the *sleeper train~night train*. | Personne ne dort jamais dans le *train de nuit*.
+Nobody ever sleeps on the *sleeper train~night train~sleeper*. | Personne ne dort jamais dans le *train de nuit*.
 the emission[the emissions] | l'émission (de gaz)
 Bicycles produce no *emissions*, except bad language. | Les vélos ne produisent aucune *émission*, à part des gros mots.
 the seat belt[the seat belts] | la ceinture de sécurité
-Fasten your *seat belt~seatbelt~safety belt*: my niece is driving. | Attache ta *ceinture de sécurité* : c'est ma nièce qui conduit.
+Fasten your *seat belt~seatbelt~safety belt~=seatbelt*: my niece is driving. | Attache ta *ceinture de sécurité* : c'est ma nièce qui conduit.
 the electric bike[the electric bikes] | le vélo électrique
-On his *electric bike~e-bike*, he feels like a champion. | Sur son *vélo électrique*, il se prend pour un champion.
+On his *electric bike~e-bike~electric bicycle~ebike*, he feels like a champion. | Sur son *vélo électrique*, il se prend pour un champion.
 ## Qui décide de la ville ? | Who decides about the city?
 the town council[the town councils] | le conseil municipal
 The *town council~city council~council* debated the colour of the bins. | Le *conseil municipal* a débattu de la couleur des poubelles.
 the councillor[the councillors] | le conseiller municipal
-One *councillor~councilor* fell asleep on the budget. | Un *conseiller municipal* s'est endormi sur le budget.
+One *councillor~councilor~=councilor* fell asleep on the budget. | Un *conseiller municipal* s'est endormi sur le budget.
 the referendum[the referendums] | le référendum
 They held a *referendum* about the clock's name. | Ils ont organisé un *référendum* sur le nom de l'horloge.
 the resident[the residents] | l'habitant, le riverain
@@ -97,7 +97,7 @@ After a long *consultation*, nothing changed. | Après une longue *consultation*
 the planning permission | le permis de construire
 You need *planning permission* for a castle, even a small one. | Il faut un *permis de construire* pour un château, même petit.
 have a say[had a say] | avoir son mot à dire
-Even the cats want to *have a say*. | Même les chats veulent *avoir leur mot à dire*.
+Even the cats want to *have a say~have their say*. | Même les chats veulent *avoir leur mot à dire*.
 the ballot box[the ballot boxes] | l'urne
 Someone had put a sandwich in the *ballot box*. | Quelqu'un avait mis un sandwich dans l'*urne*.
 oversee[oversaw, overseen] | superviser

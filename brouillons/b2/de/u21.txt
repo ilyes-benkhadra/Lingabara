@@ -1,9 +1,9 @@
 
 ##
 kalte Füße bekommen | avoir la trouille, se dégonfler
-Kurz vor der Hochzeit hat der Bräutigam *kalte Füße bekommen*. | Juste avant le mariage, le marié *s'est dégonflé*.
+Kurz vor der Hochzeit hat der Bräutigam *kalte Füße bekommen~kalte Füße gekriegt*. | Juste avant le mariage, le marié *s'est dégonflé*.
 auf den Arm nehmen | faire marcher quelqu'un, se moquer de
-Ein sprechender Fisch? Willst du mich *auf den Arm nehmen~veräppeln*? | Un poisson qui parle ? Tu veux me *faire marcher* ?
+Ein sprechender Fisch? Willst du mich *auf den Arm nehmen~veräppeln~auf die Schippe nehmen~an der Nase herumführen*? | Un poisson qui parle ? Tu veux me *faire marcher* ?
 ein Auge zudrücken | fermer les yeux (sur une faute)
 Bei seinem Enkel kann der strenge Richter *ein Auge zudrücken*. | Quand il s'agit de son petit-fils, le juge sévère sait *fermer les yeux*.
 Hand und Fuß haben | tenir debout, être bien pensé
@@ -19,7 +19,7 @@ Die Wäsche ist mir diese Woche *über den Kopf gewachsen*. | Cette semaine, le 
 Hals- und Beinbruch | bonne chance ! (avant une épreuve)
 «*Hals- und Beinbruch~Viel Glück~Toi, toi, toi*!», rief sie dem Skifahrer nach. | « *Bonne chance* ! », lança-t-elle au skieur.
 im übertragenen Sinn | au sens figuré
-Er meinte «Schwein» nur *im übertragenen Sinn*, zum Glück. | Il voulait dire « cochon » seulement *au sens figuré*, heureusement.
+Er meinte «Schwein» nur *im übertragenen Sinn~im übertragenen Sinne*, zum Glück. | Il voulait dire « cochon » seulement *au sens figuré*, heureusement.
 ### Le corps et le datif : er sah ihr in die Augen
 Avec une partie du corps, l'allemand préfère l'**article** et met la personne au **datif**, au lieu du possessif.
 T| + accusatif | Er küsste **ihr die** Hand. | il lui baisa la main
@@ -69,7 +69,7 @@ T| comparaison équivalente | schnell **wie ein** Blitz | rapide comme un éclai
 E Nach der Reise war sie *hundemüde*. = Après le voyage, elle était crevée.
 E Die Prüfung war *kinderleicht*. = L'examen était simple comme bonjour.
 E Der alte Onkel ist *steinreich*. = Le vieil oncle est richissime.
-Q Der Dieb war ___ wieder weg. [« rapide comme l'éclair »] = Le voleur était reparti en un éclair. > blitzschnell / blitzblank / steinhart
+Q Der Dieb war ___ wieder weg. [« rapide comme l'éclair »] = Le voleur était reparti en un éclair. > blitzschnell~blitzartig / blitzblank / steinhart
 Q Das Wasser im See ist ___. [« glacé »] = L'eau du lac est glacée. > eiskalt~eisig / eisern / kinderleicht
 Q Der Koffer ist federleicht, ich trage ihn mit einem ___. [« doigt »] = La valise est légère comme une plume, je la porte avec un doigt. > Finger / Fingern / Fingers
 Q Nach zwölf Stunden Arbeit bin ich ___. [« crevé »] = Après douze heures de travail, je suis crevé. > hundemüde~todmüde / bärenstark / hungrig
@@ -91,7 +91,7 @@ Musst du immer noch *Öl ins Feuer gießen*? | Faut-il toujours que tu *jettes d
 abwarten und Tee trinken | attendre et voir venir
 Beim Finanzamt hilft nur eins: *abwarten und Tee trinken*. | Avec le fisc, une seule chose à faire : *attendre et voir venir*.
 über den Tellerrand schauen | élargir son horizon
-Wer *über den Tellerrand schauen* will, sollte erst aufessen. | Qui veut *élargir son horizon* devrait d'abord finir son assiette.
+Wer *über den Tellerrand schauen~über den Tellerrand blicken~über den Tellerrand hinausschauen~über den Tellerrand hinausblicken~über den Tellerrand sehen* will, sollte erst aufessen. | Qui veut *élargir son horizon* devrait d'abord finir son assiette.
 die Extrawurst[die Extrawürste] | le traitement de faveur
 Für den Prinzen gibt es hier keine *Extrawurst*. | Ici, le prince n'a droit à aucun *traitement de faveur*.
 in den sauren Apfel beißen | avaler la pilule, s'y résoudre
@@ -130,7 +130,7 @@ In seiner Rede fehlte *der rote Faden* und am Ende auch das Publikum. | Il manqu
 mit einem blauen Auge davonkommen | s'en tirer à bon compte
 Der Radfahrer ist *mit einem blauen Auge davongekommen*. | Le cycliste *s'en est tiré à bon compte*.
 die rosarote Brille | les lunettes roses (l'optimisme naïf)
-Frisch Verliebte tragen *die rosarote Brille*, manchmal jahrelang. | Les jeunes amoureux voient la vie *en rose*, parfois pendant des années.
+Frisch Verliebte tragen *die rosarote Brille~die rosa Brille*, manchmal jahrelang. | Les jeunes amoureux voient la vie *en rose*, parfois pendant des années.
 Trübsal blasen | broyer du noir
 Hör auf, *Trübsal zu blasen*, es gibt Waffeln! | Arrête de *broyer du noir*, il y a des gaufres !
 kreidebleich | blanc comme un linge
@@ -145,7 +145,6 @@ T| nuance | **hellblau**, **dunkelrot**, **bläulich** | bleu clair, rouge fonc�
 T| invariables | ein **rosa** Hemd, eine **lila** Bluse | une chemise rose, un chemisier mauve
 ! Après **in** ou **etwas**, on met la **majuscule** : « in **Rot** », « etwas **Grünes** ».
 E Haben Sie das Hemd auch *in Grün*? = Avez-vous aussi cette chemise en vert ?
-O Haben Sie auch das Hemd in Grün?
 E Sie trägt eine *dunkelrote* Jacke. = Elle porte une veste rouge foncé.
 E Das *Gelb* der Blumen macht fröhlich. = Le jaune des fleurs rend gai.
 Q Ich suche ein Sofa in ___. [« bleu »] = Je cherche un canapé en bleu. > Blau / blaues / Bläue

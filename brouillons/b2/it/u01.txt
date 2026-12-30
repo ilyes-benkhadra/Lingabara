@@ -3,7 +3,7 @@
 la polemica~la controversia | la polémique
 La nuova legge ha scatenato una *polemica~controversia* infinita. | La nouvelle loi a déclenché une *polémique* sans fin.
 suscitare | susciter
-Le sue parole hanno *suscitato~provocato~scatenato* reazioni molto diverse. | Ses paroles ont *suscité* des réactions très diverses.
+Le sue parole hanno *suscitato~provocato~scatenato~sollevato* reazioni molto diverse. | Ses paroles ont *suscité* des réactions très diverses.
 scottante | brûlant (sujet)
 Il prezzo degli affitti è un tema *scottante~spinoso*. | Le prix des loyers est un sujet *brûlant*.
 il sostenitore | le partisan
@@ -13,7 +13,7 @@ Il ponte ha tanti amici quanti *oppositori~avversari~detrattori*. | Le pont a au
 il retroscena | les dessous (d'une affaire)
 Per capire questa lite bisogna conoscere il *retroscena*. | Pour comprendre cette dispute, il faut en connaître les *dessous*.
 di primo acchito | au premier abord
-*Di primo acchito~A prima vista~Sulle prime*, l'idea mi è sembrata una follia. | *Au premier abord*, l'idée m'a paru une folie.
+*Di primo acchito~A prima vista~Sulle prime~Di primo impatto~Di prim'acchito*, l'idea mi è sembrata una follia. | *Au premier abord*, l'idée m'a paru une folie.
 la ripercussione | la répercussion
 Il prezzo del grano ha *ripercussioni~conseguenze~ricadute* anche sulla pizza. | Le prix du blé a des *répercussions* même sur la pizza.
 l'approccio | l'approche
@@ -46,9 +46,9 @@ Il *moderatore* ha tolto il microfono al ministro. | Le *modérateur* a retiré 
 intervenire | intervenir
 Qualcun altro vuole *intervenire~parlare~prendere la parola* prima del voto? | Quelqu'un d'autre veut-il *intervenir* avant le vote ?
 andare al sodo~venire al sodo | aller droit au but
-*Vai al sodo~Va' al sodo~Vieni al sodo*, il treno parte fra dieci minuti. | *Va droit au but*, le train part dans dix minutes.
+*Vai al sodo~Va' al sodo~Vieni al sodo~Vai al punto~Vieni al punto~Va' al punto~Vai dritto al punto*, il treno parte fra dieci minuti. | *Va droit au but*, le train part dans dix minutes.
 dilungarsi | s'étendre, être long
-Come sempre, il sindaco *si è dilungato* sulle fontane. | Comme toujours, le maire *s'est étendu* sur les fontaines.
+Come sempre, il sindaco *si è dilungato~si è soffermato* sulle fontane. | Comme toujours, le maire *s'est étendu* sur les fontaines.
 l'oratore | l'orateur
 I grandi *oratori* sanno anche tacere. | Les grands *orateurs* savent aussi se taire.
 la platea | l'auditoire, la salle
@@ -83,7 +83,7 @@ La sua *presa di posizione* ha sorpreso anche la moglie. | Sa *prise de position
 la tesi | la thèse
 La sua *tesi* è chiara: il gatto è il vero padrone di casa. | Sa *thèse* est claire : le chat est le vrai maître de maison.
 tenere duro | tenir bon
-Hanno *tenuto duro~resistito* fino all'ultima domanda. | Ils ont *tenu bon* jusqu'à la dernière question.
+Hanno *tenuto duro~resistito~tenuto botta* fino all'ultima domanda. | Ils ont *tenu bon* jusqu'à la dernière question.
 fare marcia indietro | faire marche arrière
 Dopo le proteste, il comune *ha fatto marcia indietro~ha fatto un passo indietro~ha fatto dietrofront*. | Après les protestations, la mairie *a fait marche arrière*.
 irremovibile | inébranlable
@@ -122,7 +122,7 @@ Ha *demolito~smontato~distrutto* la mia teoria in due minuti. | Il a *démoli* m
 confutare | réfuter
 Nessuno è riuscito a *confutare~smentire* i suoi calcoli. | Personne n'a réussi à *réfuter* ses calculs.
 incoerente | incohérent
-Il suo discorso è *incoerente*: vuole pagare meno e avere di più. | Son discours est *incohérent* : il veut payer moins et avoir plus.
+Il suo discorso è *incoerente~incongruente*: vuole pagare meno e avere di più. | Son discours est *incohérent* : il veut payer moins et avoir plus.
 campato in aria | sans fondement
 Sono accuse *campate in aria~senza fondamento~infondate*. | Ce sont des accusations *sans fondement*.
 contraddittorio | contradictoire
@@ -156,7 +156,7 @@ Q ___ che non ti voglia aiutare, è che non so come fare. = Ce n'est pas que je 
 Q Ti telefono non perché mi ___, ma perché mi manchi. [annoiarsi, io, présent] = Je t'appelle non parce que je m'ennuie, mais parce que tu me manques. > annoi / annoio / annoiarmi
 ##
 il terreno comune | le terrain d'entente
-Cane e gatto hanno trovato un *terreno comune*: il divano. | Le chien et le chat ont trouvé un *terrain d'entente* : le canapé.
+Cane e gatto hanno trovato un *terreno comune~terreno d'intesa*: il divano. | Le chien et le chat ont trouvé un *terrain d'entente* : le canapé.
 convergere | converger
 Su questo punto le nostre idee *convergono~coincidono~concordano*. | Sur ce point, nos idées *convergent*.
 conciliare | concilier
@@ -164,7 +164,7 @@ conciliare | concilier
 la via di mezzo | le juste milieu
 Tra il mare e la montagna, il lago è una buona *via di mezzo*. | Entre la mer et la montagne, le lac est un bon *juste milieu*.
 smorzare i toni | calmer le jeu
-Una fetta di torta ha *smorzato i toni~calmato le acque*. | Une part de gâteau a *calmé le jeu*.
+Una fetta di torta ha *smorzato i toni~calmato le acque~smorzato la tensione~stemperato i toni~stemperato la tensione*. | Une part de gâteau a *calmé le jeu*.
 la divergenza | la divergence
 Malgrado le *divergenze~differenze*, hanno firmato insieme. | Malgré les *divergences*, ils ont signé ensemble.
 appianare | aplanir

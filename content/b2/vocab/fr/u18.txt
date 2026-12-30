@@ -13,7 +13,7 @@ Mon voisin *siffle* le même air depuis mil neuf cent quatre-vingts. | My neighb
 reprendre en chœur[repris en chœur] | to join in singing
 Tout le public veut *reprendre en chœur* le refrain. | The whole audience wants to *join in singing* the chorus.
 entraînant | catchy, lively
-Un air si *entraînant~rythmé* que même le facteur danse. | A tune so *lively* that even the postman is dancing.
+Un air si *entraînant~rythmé~endiablé~enjoué* que même le facteur danse. | A tune so *lively* that even the postman is dancing.
 la berceuse[les berceuses] | the lullaby
 La *berceuse* a endormi le père avant le bébé. | The *lullaby* sent the father to sleep before the baby.
 à tue-tête | at the top of one's voice
@@ -43,7 +43,7 @@ dépeindre[dépeint] | to portray, to depict
 L'auteur *dépeint~décrit* la ville comme une baleine endormie. | The author *portrays* the city as a sleeping whale.
 ## Voix et instruments | Voices and instruments
 aigu[aiguë] | high-pitched
-Sa voix *aiguë~aigüe* a brisé un verre et une amitié. | Her *high-pitched* voice broke a glass and a friendship.
+Sa voix *aiguë~aigüe~=aigüe* a brisé un verre et une amitié. | Her *high-pitched* voice broke a glass and a friendship.
 rauque | husky, hoarse
 Le chanteur à la voix *rauque* boit surtout du lait. | The singer with the *husky* voice mostly drinks milk.
 la basse[les basses] | the bass

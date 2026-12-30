@@ -48,7 +48,7 @@ Un cycliste tombe, puis vingt : c'est l'*effet domino*. | One cyclist falls, the
 la répercussion[les répercussions] | the repercussion
 La grève des boulangers a des *répercussions~conséquences~retombées* sur mon humeur. | The bakers' strike has *repercussions* on my mood.
 en cascade | in quick succession, one after another
-Les pannes *en cascade* ont fini par nous faire rire. | The breakdowns, coming *one after another*, ended up making us laugh.
+Les pannes *en cascade~en série* ont fini par nous faire rire. | The breakdowns, coming *one after another*, ended up making us laugh.
 l'impact (masculin)[les impacts] | the impact
 L'*impact* du café sur la productivité reste à étudier. | The *impact* of coffee on productivity remains to be studied.
 aggraver | to make worse
@@ -83,7 +83,7 @@ Q Le sport ___ le sommeil. [« promotes », positive] = Sport promotes sleep. > 
 rejeter la faute sur | to put the blame on
 C'est facile de *rejeter la faute sur* le chien ! | It's easy to *put the blame on* the dog!
 se dédouaner | to clear oneself of blame
-Pour *se dédouaner*, elle a montré son ticket de cinéma. | To *clear herself*, she showed her cinema ticket.
+Pour *se dédouaner~se disculper*, elle a montré son ticket de cinéma. | To *clear herself*, she showed her cinema ticket.
 blâmer | to blame
 Je ne te *blâme* pas : ce gâteau était irrésistible. | I don't *blame* you: that cake was irresistible.
 la culpabilité | guilt
@@ -95,7 +95,7 @@ La vidéo a *innocenté~disculpé* le chat et accusé grand-père. | The video *
 pointer du doigt | to point the finger at
 Tout le monde *pointe du doigt~montre du doigt* le stagiaire, qui était absent. | Everyone is *pointing the finger at* the intern, who was away.
 se défiler | to dodge, to wriggle out of it
-Quand il faut ranger, mon frère *se défile*. | When it's time to tidy up, my brother *wriggles out of it*.
+Quand il faut ranger, mon frère *se défile~se dérobe*. | When it's time to tidy up, my brother *wriggles out of it*.
 à mon insu | without my knowledge
 On m'a photographié *à mon insu*, la bouche pleine. | I was photographed *without my knowledge*, with my mouth full.
 fautif[fautive] | at fault
@@ -120,14 +120,14 @@ Q Faute d'___ réservé, ils dorment dans la voiture. = Because they hadn't book
 Q Sans carte, nous ___ perdus maintenant. [être] = Without a map, we would be lost now. > serions / sommes / étions
 ##
 l'effet secondaire (masculin)[les effets secondaires] | the side effect
-*Effet secondaire* de ce sirop : on parle en vers. | *Side effect* of this syrup: you speak in verse.
+*Effet secondaire~Effet indésirable* de ce sirop : on parle en vers. | *Side effect* of this syrup: you speak in verse.
 imprévisible | unpredictable
 Ma grand-mère au volant est totalement *imprévisible*. | My grandmother behind the wheel is totally *unpredictable*.
 O Ma grand-mère est totalement imprévisible au volant.
 contre toute attente | against all expectations
 *Contre toute attente*, la tortue a gagné la course. | *Against all expectations*, the tortoise won the race.
 prendre de court[pris de court] | to catch unprepared
-Sa question m'a *pris de court~prise de court* : je dormais. | Her question *caught me unprepared*: I was asleep.
+Sa question m'a *pris de court~prise de court~pris au dépourvu~prise au dépourvu* : je dormais. | Her question *caught me unprepared*: I was asleep.
 se retourner contre | to backfire on
 Sa blague *s'est retournée contre* lui, avec toute la crème. | His joke *backfired on* him, cream and all.
 paradoxal[paradoxale, paradoxaux] | paradoxical
@@ -165,7 +165,7 @@ avec le recul | with hindsight
 désormais | from now on
 *Désormais~Dorénavant~À partir de maintenant*, je lirai la recette avant de commencer. | *From now on*, I'll read the recipe before starting.
 reproduire[reproduit] | to repeat, to reproduce
-Ne *reproduisez~répétez* pas cette expérience chez vous. | Do not *repeat* this experiment at home.
+Ne *reproduisez~répétez~refaites* pas cette expérience chez vous. | Do not *repeat* this experiment at home.
 O Ne reproduisez pas chez vous cette expérience.
 lucide | clear-sighted, lucid
 Il reste *lucide* : son soufflé est une crêpe. | He remains *clear-sighted*: his soufflé is a pancake.

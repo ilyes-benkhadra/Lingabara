@@ -1,22 +1,22 @@
 
 ##
 el gráfico circular | le camembert (graphique)
-El *gráfico circular* da hambre. | Le *camembert* donne faim.
+El *gráfico circular~gráfico de sectores~gráfico de tarta~gráfico de torta* da hambre. | Le *camembert* donne faim.
 la barra | la barre (d'un graphique)
 La *barra* más alta es la de las excusas. | La *barre* la plus haute est celle des excuses.
 el promedio | la moyenne
 El *promedio* es de dos hijos y medio gato. | La *moyenne* est de deux enfants et d'un demi-chat.
 ínfimo | infime
-Una parte *ínfima~mínima* lee las condiciones. | Une part *infime* lit les conditions.
+Una parte *ínfima~mínima~insignificante* lee las condiciones. | Une part *infime* lit les conditions.
 la nota al pie | la note de bas de page
-La *nota al pie~nota a pie de página* lo explica todo. | La *note de bas de page* explique tout.
+La *nota al pie~nota a pie de página~nota al pie de página* lo explica todo. | La *note de bas de page* explique tout.
 desglosar | détailler, décomposer
-El informe *desglosa~detalla* los gastos por mes. | Le rapport *décompose* les dépenses par mois.
+El informe *desglosa~detalla~descompone* los gastos por mes. | Le rapport *décompose* les dépenses par mois.
 O El informe desglosa por mes los gastos.
 el total | le total
 El *total* aparece en rojo. | Le *total* apparaît en rouge.
 la encuesta de población | l'enquête démographique
-La *encuesta de población* se hace cada diez años. | L'*enquête démographique* se fait tous les dix ans.
+La *encuesta de población~encuesta demográfica* se hace cada diez años. | L'*enquête démographique* se fait tous les dix ans.
 corresponder a | correspondre à
 La barra azul *corresponde a* los que mienten. | La barre bleue *correspond à* ceux qui mentent.
 la leyenda | la légende
@@ -43,14 +43,14 @@ Q La ___ de los encuestados duda. [1/2] = La moitié des personnes interrogées 
 el alza | la hausse
 El *alza* fue mínima, pero la celebraron. | La *hausse* a été minime, mais ils l'ont fêtée.
 el descenso | la baisse
-El *descenso* de la natalidad vacía las escuelas. | La *baisse* de la natalité vide les écoles.
+El *descenso~declive* de la natalidad vacía las escuelas. | La *baisse* de la natalité vide les écoles.
 estancarse | stagner
 Las ventas se *estancaron* en verano. | Les ventes ont *stagné* en été.
 O Las ventas en verano se estancaron.
 dispararse | s'envoler, exploser
 Los precios se *dispararon* de la noche a la mañana. | Les prix se sont *envolés* du jour au lendemain.
 en picado | en piqué, en chute libre
-Las ventas cayeron *en picado* tras el anuncio. | Les ventes sont tombées *en chute libre* après l'annonce.
+Las ventas cayeron *en picado~en picada~en barrena* tras el anuncio. | Les ventes sont tombées *en chute libre* après l'annonce.
 desplomarse | s'effondrer
 La bolsa se *desplomó~hundió~derrumbó* un lunes negro. | La Bourse s'est *effondrée* un lundi noir.
 O La bolsa un lunes negro se desplomó.
@@ -58,7 +58,7 @@ duplicar | doubler
 *Duplicaron~Doblaron* los beneficios vendiendo humo. | Ils ont *doublé* leurs bénéfices en vendant du vent.
 O Duplicaron vendiendo humo los beneficios.
 repuntar | remonter, repartir à la hausse
-El turismo *repuntó* gracias a una serie. | Le tourisme est *reparti à la hausse* grâce à une série.
+El turismo *repuntó~remontó* gracias a una serie. | Le tourisme est *reparti à la hausse* grâce à une série.
 O El turismo gracias a una serie repuntó.
 la tasa | le taux
 La *tasa* de paro bajó dos puntos. | Le *taux* de chômage a baissé de deux points.
@@ -92,7 +92,7 @@ Esa mansión *equivale a* mil años de mi sueldo. | Ce manoir *équivaut à* mil
 abismal | abyssal
 La diferencia es *abismal~enorme*, como la cuenta. | La différence est *abyssale*, comme l'addition.
 en comparación con | en comparaison de, par rapport à
-*En comparación con~Comparado con* 2010, dormimos una hora menos. | *Par rapport à* 2010, nous dormons une heure de moins.
+*En comparación con~Comparado con~En comparación a~En relación con~En relación a* 2010, dormimos una hora menos. | *Par rapport à* 2010, nous dormons une heure de moins.
 inferior | inférieur
 La nota es *inferior* a la media, como la mía. | La note est *inférieure* à la moyenne, comme la mienne.
 rebasar | dépasser (une limite)
@@ -100,7 +100,7 @@ rebasar | dépasser (une limite)
 la muestra | l'échantillon
 La *muestra* es de doce personas, todas primas. | L'*échantillon* est de douze personnes, toutes cousines.
 equiparable | comparable, équivalent
-Su sueldo es *equiparable~comparable* al de un ministro. | Son salaire est *comparable* à celui d'un ministre.
+Su sueldo es *equiparable~comparable~equivalente* al de un ministro. | Son salaire est *comparable* à celui d'un ministre.
 el máximo histórico | le record historique
 La luz alcanzó un *máximo histórico~récord histórico*. | L'électricité a atteint un *record historique*.
 el ranking | le classement
@@ -130,7 +130,7 @@ La *tendencia* es clara: compramos menos y pagamos más. | La *tendance* est cla
 la natalidad | la natalité
 La *natalidad* baja y las guarderías cierran. | La *natalité* baisse et les crèches ferment.
 a escala mundial | à l'échelle mondiale
-El fenómeno existe *a escala mundial~a nivel mundial*. | Le phénomène existe *à l'échelle mondiale*.
+El fenómeno existe *a escala mundial~a nivel mundial~a escala global~a escala planetaria*. | Le phénomène existe *à l'échelle mondiale*.
 O El fenómeno a escala mundial existe.
 coyuntural | conjoncturel
 El problema no es *coyuntural*, viene de lejos. | Le problème n'est pas *conjoncturel*, il vient de loin.
@@ -139,7 +139,7 @@ El turismo es el *motor* de la región. | Le tourisme est le *moteur* de la rég
 la demanda | la demande
 La *demanda* de helados cayó en enero, qué sorpresa. | La *demande* de glaces a chuté en janvier, quelle surprise.
 consolidarse | se consolider, se confirmer
-El cambio se *consolida~afianza* año tras año. | Le changement se *confirme* d'année en année.
+El cambio se *consolida~afianza~confirma* año tras año. | Le changement se *confirme* d'année en année.
 O El cambio año tras año se consolida.
 el punto de inflexión | le tournant
 Aquel verano fue un *punto de inflexión*. | Cet été-là a été un *tournant*.
@@ -169,7 +169,7 @@ Q Nosotros ___ a olvidar lo malo. [tender, présent] = Nous avons tendance à ou
 el espejismo | le mirage
 El crecimiento es un *espejismo*. | La croissance est un *mirage*.
 maquillar | maquiller
-*Maquillaron~Falsearon* las cuentas antes de la fiesta. | Ils ont *maquillé* les comptes avant la fête.
+*Maquillaron~Falsearon~Manipularon* las cuentas antes de la fiesta. | Ils ont *maquillé* les comptes avant la fête.
 O Maquillaron antes de la fiesta las cuentas.
 el sesgo | le biais
 El *sesgo* está en la pregunta. | Le *biais* est dans la question.

@@ -52,7 +52,7 @@ Er kommt *womöglich~vielleicht~möglicherweise~eventuell* schon heute. | Il vie
 O Er kommt heute womöglich schon.
 O Er kommt womöglich heute schon.
 mit Sicherheit | avec certitude, à coup sûr
-Morgen regnet es *mit Sicherheit~garantiert~bestimmt~sicher*, ich habe Fenster geputzt. | Demain il pleuvra *à coup sûr*, j'ai lavé les vitres.
+Morgen regnet es *mit Sicherheit~garantiert~bestimmt~sicher~mit Gewissheit*, ich habe Fenster geputzt. | Demain il pleuvra *à coup sûr*, j'ai lavé les vitres.
 ungewiss | incertain
 Die Zukunft unseres Sofas ist *ungewiss~unsicher~offen~unklar*. | L'avenir de notre canapé est *incertain*.
 der Anschein | l'apparence
@@ -88,7 +88,7 @@ Er *räumt ein~gibt zu*, dass der Fisch noch lebt. | Il *concède* que le poisso
 das Eingeständnis[die Eingeständnisse] | le fait de reconnaître, l'aveu (d'une faiblesse)
 Das *Eingeständnis* kam erst nach dem dritten Bier. | L'*aveu* n'est venu qu'après la troisième bière.
 zugegebenermaßen | il faut l'avouer
-Die Idee war *zugegebenermaßen* nicht meine beste. | L'idée n'était pas, *il faut l'avouer*, ma meilleure.
+Die Idee war *zugegebenermaßen~zugegeben* nicht meine beste. | L'idée n'était pas, *il faut l'avouer*, ma meilleure.
 gewiss | certes, assurément
 *Gewiss~Sicher~Natürlich*, das Hotel ist billig, aber es hat kein Dach. | *Certes*, l'hôtel n'est pas cher, mais il n'a pas de toit.
 nichtsdestotrotz | malgré tout, néanmoins
@@ -101,9 +101,9 @@ O Ich sage mit einer kleinen Einschränkung Ja.
 widerwillig | à contrecœur
 *Widerwillig~Ungern~Widerstrebend* teilt er seine Pommes. | Il partage ses frites *à contrecœur*.
 insofern | dans cette mesure, en ce sens
-Er kocht nie, *insofern* ist seine Küche immer sauber. | Il ne cuisine jamais ; *dans cette mesure*, sa cuisine est toujours propre.
+Er kocht nie, *insofern~insoweit* ist seine Küche immer sauber. | Il ne cuisine jamais ; *dans cette mesure*, sa cuisine est toujours propre.
 recht behalten[behält recht, behielt recht, hat recht behalten] | avoir raison en fin de compte
-Oma hat wie immer *recht behalten*: Es schneit. | Mamie a eu *raison*, comme toujours : il neige.
+Oma hat wie immer *recht behalten~recht gehabt*: Es schneit. | Mamie a eu *raison*, comme toujours : il neige.
 ### Concéder : allerdings, immerhin, wenn auch
 Ces petits mots limitent ce qu'on vient de dire ou en sauvent une partie.
 T| allerdings | Das Zimmer ist schön, **allerdings** laut. | belle, mais bruyante cependant

@@ -11,13 +11,13 @@ A lift *malfunction~fault~failure* trapped the magician for hours. | Un *dysfonc
 the culprit[the culprits] | le coupable
 The *culprit~offender~guilty party* had chocolate all over his face. | Le *coupable* avait du chocolat partout sur le visage.
 trace back to | faire remonter à
-The smell was *traced back to* a forgotten sandwich. | On a *fait remonter* l'odeur *à* un sandwich oublié.
+The smell was *traced back to~traced to* a forgotten sandwich. | On a *fait remonter* l'odeur *à* un sandwich oublié.
 negligence | la négligence
-The fire was caused by *negligence~carelessness*, not by dragons. | L'incendie a été causé par la *négligence*, pas par des dragons.
+The fire was caused by *negligence~carelessness~neglect*, not by dragons. | L'incendie a été causé par la *négligence*, pas par des dragons.
 originate | prendre naissance, provenir
 The rumour *originated~started~began~arose* in the school canteen. | La rumeur *est née* à la cantine de l'école.
 the oversight[the oversights] | l'inadvertance, l'oubli
-Forgetting the bride was a small *oversight*. | Oublier la mariée était une petite *inadvertance*.
+Forgetting the bride was a small *oversight~omission*. | Oublier la mariée était une petite *inadvertance*.
 the bug[the bugs] | le bogue (informatique)
 A *bug~glitch* made the robot sing all night. | Un *bogue* a fait chanter le robot toute la nuit.
 ### Remonter à la cause : stem from, result from, be down to
@@ -98,7 +98,7 @@ It was *reckless~rash~careless~irresponsible* to juggle with the eggs. | C'étai
 the liability | la responsabilité (juridique)
 The company accepts no *liability~responsibility* for lost socks. | L'entreprise décline toute *responsabilité* pour les chaussettes perdues.
 the reprimand[the reprimands] | le blâme, la réprimande
-He received a *reprimand~warning* for whistling at the trial. | Il a reçu un *blâme* pour avoir sifflé pendant le procès.
+He received a *reprimand~warning~rebuke* for whistling at the trial. | Il a reçu un *blâme* pour avoir sifflé pendant le procès.
 ### La faute à qui : blame for, blame on, if it weren't for
 **Blame** se construit de deux façons : la **personne** puis **for**, ou la **chose** puis **on**.
 T| blame + personne + for | They **blamed** me **for** the delay. | ils m'ont reproché le retard
@@ -129,15 +129,15 @@ Missing that flight was a *blessing in disguise*. | Rater cet avion a été un *
 the silver lining | le bon côté (d'un malheur)
 The *silver lining~bright side~upside~good side* is that we saw the sunrise. | Le *bon côté*, c'est que nous avons vu le lever du soleil.
 ironic | ironique
-It's *ironic* that the fire station burnt down. | Il est *ironique* que la caserne de pompiers ait brûlé.
+It's *ironic~ironical* that the fire station burnt down. | Il est *ironique* que la caserne de pompiers ait brûlé.
 the spin-off[the spin-offs] | le produit dérivé, l'application inattendue
-This frying pan is a *spin-off~by-product* of space research. | Cette poêle est un *produit dérivé* de la recherche spatiale.
+This frying pan is a *spin-off~by-product~spinoff~=spinoff* of space research. | Cette poêle est un *produit dérivé* de la recherche spatiale.
 the windfall[the windfalls] | la rentrée d'argent inattendue, l'aubaine
 She spent her *windfall* on forty hats. | Elle a dépensé son *aubaine* en achetant quarante chapeaux.
 the fallout | les retombées (négatives)
 He's still dealing with the *fallout~consequences~repercussions~aftermath* from his joke. | Il subit encore les *retombées* de sa blague.
 counterproductive | contre-productif
-Shouting at plants is *counterproductive*. | Crier sur les plantes est *contre-productif*.
+Shouting at plants is *counterproductive~counter-productive~=counter-productive*. | Crier sur les plantes est *contre-productif*.
 ### La conséquence en style soigné : hence, thereby, thus
 À l'écrit, on remplace souvent **so** par un mot plus précis.
 T| hence + nom | It's handmade, **hence** the price. | c'est fait main, d'où le prix
@@ -164,7 +164,7 @@ A small lock *prevents~stops~keeps* raccoons from cooking. | Un petit verrou *em
 the safeguard[the safeguards] | le garde-fou, la protection
 This rule is a *safeguard~protection* against midnight karaoke. | Cette règle est un *garde-fou* contre le karaoké de minuit.
 the checklist[the checklists] | la liste de contrôle
-Pilots use a *checklist*; my uncle uses luck. | Les pilotes utilisent une *liste de contrôle* ; mon oncle utilise la chance.
+Pilots use a *checklist~check-list~=check-list*; my uncle uses luck. | Les pilotes utilisent une *liste de contrôle* ; mon oncle utilise la chance.
 rethink[rethought, rethought] | repenser, revoir
 After the flood, we *rethought~reconsidered* the indoor fountain. | Après l'inondation, nous avons *repensé* la fontaine d'intérieur.
 wise | sage, avisé
@@ -174,10 +174,10 @@ They *amended~changed~modified~altered~revised* the rules to allow dancing. | Il
 foresee[foresaw, foreseen] | prévoir
 Nobody *foresaw~predicted~anticipated~expected* the success of square melons. | Personne n'avait *prévu* le succès des melons carrés.
 the warning sign[the warning signs] | le signe avant-coureur
-Smoke is usually a *warning sign*. | La fumée est en général un *signe avant-coureur*.
+Smoke is usually a *warning sign~warning signal*. | La fumée est en général un *signe avant-coureur*.
 O Smoke usually is a warning sign.
 take on board[took on board, taken on board] | tenir compte de (une remarque)
-My remarks were finally *taken on board~taken into account*. | On a enfin *tenu compte de* mes remarques.
+My remarks were finally *taken on board~taken into account~taken into consideration*. | On a enfin *tenu compte de* mes remarques.
 O My remarks finally were taken on board.
 O My remarks were taken on board finally.
 ### À tel point que : so much so that, to such an extent that

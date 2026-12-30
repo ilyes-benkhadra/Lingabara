@@ -1,7 +1,7 @@
 # Parler du monde du travail | Talk about the world of work
 ## Embaucher et licencier | Hiring and firing
 le licenciement[les licenciements] | the dismissal, the redundancy
-Après son *licenciement*, le clown a enfin souri. | After his *dismissal*, the clown finally smiled.
+Après son *licenciement~limogeage*, le clown a enfin souri. | After his *dismissal*, the clown finally smiled.
 recruter | to recruit
 On *recrute~embauche~engage* un gardien de nuit qui n'a pas peur du noir. | We're *recruiting* a night watchman who isn't afraid of the dark.
 le stagiaire[la stagiaire] | the intern, the trainee
@@ -9,7 +9,7 @@ La *stagiaire* a réparé la machine que personne ne comprenait. | The *intern* 
 le piston | string-pulling, friends in high places
 Il a eu ce poste par *piston* : le patron est son hamster. | He got this job through *friends in high places*: the boss is his hamster.
 rémunéré | paid
-C'est un travail bien *rémunéré~payé* pour quelqu'un qui dort. | It's a well-*paid* job for someone who sleeps.
+C'est un travail bien *rémunéré~payé~rétribué* pour quelqu'un qui dort. | It's a well-*paid* job for someone who sleeps.
 la main-d'œuvre | labour, the workforce
 La *main-d'œuvre* manque : même le chat fait la plonge. | There's a shortage of *labour*: even the cat is doing the washing-up.
 les effectifs (masculin) | staff numbers
@@ -19,10 +19,10 @@ Trois doctorats : il est *surqualifié* pour vendre des glaces. | Three PhDs: he
 faire l'affaire[fait l'affaire] | to do the job, to be suitable
 Il ne sait pas compter, mais il *fera l'affaire~conviendra*. | He can't count, but he'll *do*.
 mettre à la porte[mis à la porte] | to sack, to throw out
-On l'a *mis à la porte~licencié~renvoyé~viré* pour avoir chanté en réunion. | They *sacked* him for singing in a meeting.
+On l'a *mis à la porte~licencié~renvoyé~viré~mis dehors* pour avoir chanté en réunion. | They *sacked* him for singing in a meeting.
 ## Travailler à distance | Working remotely
 la visioconférence[les visioconférences] | the video conference
-En *visioconférence*, on n'a pas besoin de pantalon. | On a *video conference*, you don't need trousers.
+En *visioconférence~vidéoconférence~visio*, on n'a pas besoin de pantalon. | On a *video conference*, you don't need trousers.
 joignable | reachable
 Je suis *joignable~disponible* de neuf heures à neuf heures cinq. | I can be *reached* from nine to five past nine.
 l'isolement (masculin) | isolation
@@ -47,7 +47,7 @@ La *rivalité~concurrence* entre les deux boulangers profite à tous. | The *riv
 envenimer | to poison, to make worse
 Ton commentaire a *envenimé~aggravé* la discussion sur le thermostat. | Your comment *inflamed* the discussion about the thermostat.
 les ragots (masculin) | gossip
-Les *ragots~commérages~potins* circulent plus vite que les courriels. | *Gossip* travels faster than emails.
+Les *ragots~commérages~potins~racontars~rumeurs* circulent plus vite que les courriels. | *Gossip* travels faster than emails.
 hypocrite | hypocritical
 Quel sourire *hypocrite~faux* : il a volé ma chaise ! | What a *hypocritical* smile: he stole my chair!
 le favoritisme | favouritism
@@ -59,18 +59,18 @@ Ils se *chamaillent~disputent* pour la dernière capsule de café. | They're *bi
 tendu | tense
 L'ambiance est *tendue* depuis l'affaire du yaourt. | The atmosphere has been *tense* since the yoghurt affair.
 râler | to moan, to grumble
-Il *râle~grogne~rouspète~se plaint* en dormant, c'est un professionnel. | He *moans* in his sleep, he's a professional.
+Il *râle~grogne~rouspète~se plaint~ronchonne* en dormant, c'est un professionnel. | He *moans* in his sleep, he's a professional.
 la jalousie | jealousy
 Par *jalousie~envie*, elle a caché mon agrafeuse. | Out of *jealousy*, she hid my stapler.
 ## Les droits des salariés | Workers' rights
 le syndicat[les syndicats] | the trade union
 Le *syndicat* exige des chaises qui ne grincent pas. | The *union* demands chairs that don't squeak.
 les congés payés (masculin) | paid holiday
-Il a passé ses *congés payés~vacances* à dormir au bureau. | He spent his *paid holiday* sleeping at the office.
+Il a passé ses *congés payés~vacances~congés* à dormir au bureau. | He spent his *paid holiday* sleeping at the office.
 la fiche de paie[les fiches de paie] | the payslip
-Ma *fiche de paie~fiche de paye* est plus courte que ma liste de courses. | My *payslip* is shorter than my shopping list.
+Ma *fiche de paie~fiche de paye~feuille de paie~feuille de paye* est plus courte que ma liste de courses. | My *payslip* is shorter than my shopping list.
 la revendication[les revendications] | the demand, the claim
-Première *revendication~exigence~demande* : du papier dans les toilettes. | First *demand*: paper in the toilets.
+Première *revendication~exigence~demande~réclamation* : du papier dans les toilettes. | First *demand*: paper in the toilets.
 la négociation[les négociations] | the negotiation
 Les *négociations* reprennent après la sieste. | *Negotiations* will resume after the nap.
 le délégué[la déléguée] | the representative

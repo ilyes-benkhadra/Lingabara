@@ -3,7 +3,7 @@
 la craie[les craies] | the chalk
 Le bruit de la *craie* faisait fuir même les mouches. | The sound of the *chalk* drove away even the flies.
 la cour de récréation[les cours de récréation] | the playground
-Dans la *cour de récréation*, une bille valait de l'or. | In the *playground*, a marble was worth its weight in gold.
+Dans la *cour de récréation~cour~cour de récré*, une bille valait de l'or. | In the *playground*, a marble was worth its weight in gold.
 le cancre[les cancres] | the dunce
 Le *cancre* de la classe est devenu ministre. | The class *dunce* became a minister.
 sécher (les cours) | to skip (lessons)
@@ -13,7 +13,7 @@ Vingt fautes en une *dictée* de dix lignes : un record. | Twenty mistakes in a 
 le bulletin (scolaire)[les bulletins] | the school report
 Elle a caché son *bulletin* dans le four. | She hid her *school report* in the oven.
 la récréation[les récréations] | the break, the playtime
-À la *récréation*, je vendais des dessins de dragons. | At *break*, I used to sell drawings of dragons.
+À la *récréation~récré*, je vendais des dessins de dragons. | At *break*, I used to sell drawings of dragons.
 le cartable[les cartables] | the schoolbag
 Mon *cartable* pesait plus lourd que ma sœur. | My *schoolbag* weighed more than my sister.
 redoubler | to repeat a year
@@ -64,7 +64,7 @@ rattraper | to catch up on, to make up for
 Pour *rattraper* les maths, il a demandé de l'aide à sa voisine. | To *catch up on* maths, he asked his neighbour for help.
 ## La vie étudiante | Student life
 l'amphithéâtre (masculin)[les amphithéâtres] | the lecture hall
-Il s'est trompé d'*amphithéâtre* et étudie maintenant le droit. | He went to the wrong *lecture hall* and is now studying law.
+Il s'est trompé d'*amphithéâtre~amphi* et étudie maintenant le droit. | He went to the wrong *lecture hall* and is now studying law.
 la résidence universitaire[les résidences universitaires] | the hall of residence
 Dans ma *résidence universitaire*, on cuisine tous des pâtes. | In my *hall of residence*, we all cook pasta.
 les partiels (masculin) | the end-of-term exams
@@ -97,7 +97,7 @@ Ce test vérifie vos *acquis*, pas votre coiffure. | This test checks your *prio
 épanouissant | fulfilling
 Il trouve la poterie plus *épanouissante* que la comptabilité. | He finds pottery more *fulfilling* than accounting.
 s'initier à | to take up, to learn the basics of
-À soixante-dix ans, elle *s'initie au* skateboard. | At seventy, she is *taking up* skateboarding.
+À soixante-dix ans, elle *s'initie au~se met au* skateboard. | At seventy, she is *taking up* skateboarding.
 se remettre à[remis] | to take up again
 Il *s'est remis au* violon ; les voisins déménagent. | He has *taken up* the violin *again*; the neighbours are moving out.
 sur le tas | on the job
