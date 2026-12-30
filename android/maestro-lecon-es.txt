@@ -12,6 +12,23 @@ Assert that id: suite is visible... COMPLETED
 Take screenshot ${LANGUE}-02-parcours... COMPLETED
 Tap on id: suite... COMPLETED
 Take screenshot ${LANGUE}-03-lecon... COMPLETED
+Tap on id: flashcards... COMPLETED
+Assert that id: retourner is visible... COMPLETED
+Wait for animation to end within 2000 ms... COMPLETED
+Take screenshot ${LANGUE}-03-flashcard-devant... COMPLETED
+Tap on id: retourner... COMPLETED
+Assert that id: lire-traduction is visible... COMPLETED
+Tap on id: lire-traduction... COMPLETED
+Wait for animation to end within 2000 ms... COMPLETED
+Take screenshot ${LANGUE}-03-flashcard-dos... COMPLETED
+Tap on id: su... COMPLETED
+Assert that id: retourner is visible... COMPLETED
+Tap on id: quitter-flashcards... COMPLETED
+Tap on id: recap... COMPLETED
+Assert that id: regle is visible... COMPLETED
+Wait for animation to end within 2000 ms... COMPLETED
+Take screenshot ${LANGUE}-03-recap... COMPLETED
+Tap on id: quitter-recap... COMPLETED
 Tap on id: demarrer... COMPLETED
 Assert that id: mot-suivant is visible... COMPLETED
 Wait for animation to end within 2500 ms... COMPLETED
@@ -52,10 +69,6 @@ Repeat while id: score is not visible (up to 30 times)...
     Take screenshot ${LANGUE}-correction... COMPLETED
     Tap on id: continuer... COMPLETED
   Run repondre.yaml when id: valider is visible... COMPLETED
-      Repeat while id: valider, disabled is visible (up to 9 times)...
-        Tap on (Optional) id: etiquette, Index: 0... COMPLETED
-      Repeat while id: valider, disabled is visible (up to 9 times)... COMPLETED
-      Take screenshot ${LANGUE}-ordre... COMPLETED
       Take screenshot ${LANGUE}-ecrire... COMPLETED
       Tap on id: saisie... COMPLETED
       Take screenshot ${LANGUE}-ecrire-touche... COMPLETED
