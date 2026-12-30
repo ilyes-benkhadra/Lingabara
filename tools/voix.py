@@ -273,6 +273,7 @@ def main(lang, check, redo=False, again=False):
         if c['key'] not in {t['key'] for t in todo}:
             todo.append(c)
     todo = [c for c in todo if int(c['key'], 16) % parts == part]  # un partage stable : une part peut être arrêtée et relancée seule
+    todo = todo[:int(os.environ.get('VOIX_LOT', len(todo)))]  # VOIX_LOT=150 : s'arrête après 150 sons, pour rendre la mémoire ; relancer jusqu'à « fini » sans rien à faire
     print(lang, len(todo), 'à reprendre' if again else 'à refaire' if redo else 'à vérifier' if check else 'à faire', flush=True)
     if not todo:
         return
