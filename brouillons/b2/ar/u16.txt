@@ -1,3 +1,4 @@
+
 ##
 الْمَنْشَأ | l'origine, la source
 *مَنْشَأُ~أَصْلُ~مَصْدَرُ* الْخِلَافِ بَيْنَ الْقَرْيَتَيْنِ عَنْزَةٌ تُدْعَى سُعَادَ. | L'*origine* du différend entre les deux villages est une chèvre nommée Souad.
@@ -53,7 +54,7 @@ Q لَمْ ___ عَنِ الْحَادِثِ أَيُّ جَرْحَى. [نَت�
 أَرْبَكَ | perturber, déconcerter
 *أَرْبَكَ~شَوَّشَ* إِضْرَابُ الْخَبَّازِينَ فَطُورَ الْبَلَدِ كُلِّهِ. | La grève des boulangers a *perturbé* le petit déjeuner de tout le pays.
 كُرَةُ الثَّلْج[كُرَاتُ الثَّلْج] | la boule de neige
-كَبِرَتِ الْكِذْبَةُ مِثْلَ *كُرَةِ ثَلْجٍ~كُرَةِ الثَّلْجِ* وَنَحْنُ فِي شَهْرِ يُولْيُو. | Le mensonge a grossi comme une *boule de neige*, alors qu'on était en juillet.
+كَبُرَتِ الْكِذْبَةُ مِثْلَ *كُرَةِ ثَلْجٍ~كُرَةِ الثَّلْجِ* وَنَحْنُ فِي شَهْرِ يُولْيُو. | Le mensonge a grossi comme une *boule de neige*, alors qu'on était en juillet.
 الْهَزَّة[الْهَزَّات] | la secousse
 لَمْ تَكُنْ *هَزَّةً~رَجَّةً* أَرْضِيَّةً بَلْ كَانَ جَارُنَا يَقْفِزُ عَلَى الْحَبْلِ. | Ce n'était pas une *secousse* sismique, mais notre voisin qui sautait à la corde.
 الْخَسَائِر | les pertes, les dégâts
@@ -181,7 +182,7 @@ T| Au point que | **لِدَرَجَةِ أَنَّ**, **إِلَى حَدِّ �
 T| À force de, tant… | **مِنْ شِدَّةِ** + nom | نَامَ مِنْ شِدَّةِ التَّعَبِ
 T| À force de (quantité) | **مِنْ كَثْرَةِ** + nom | تَعِبَ مِنْ كَثْرَةِ الْكَلَامِ
 T| Tellement… que | **مِنَ** + nom **بِحَيْثُ** | كَانَ مِنَ الْبُطْءِ بِحَيْثُ سَبَقَتْهُ سُلَحْفَاةٌ
-! شِدَّة mesure l'**intensité** (مِنْ شِدَّةِ الْبَرْدِ), كَثْرَة la **quantité** ou la répétition (مِنْ كَثْرَةِ الْأَسْئِلَةِ). Les deux noms suivants sont au génitif.
+! شِدَّة mesure l'**intensité** (مِنْ شِدَّةِ الْبَرْدِ), كَثْرَة la **quantité** ou la répétition (مِنْ كَثْرَةِ الْأَسْئِلَةِ). Le nom qui suit est au génitif.
 E خَافَ مِنَ الْفِيلْمِ *لِدَرَجَةِ أَنَّهُ* طَلَبَ مِنْ قِطَّتِهِ أَنْ تُرَافِقَهُ إِلَى الْحَمَّامِ. = Il a eu si peur du film qu'il a demandé à sa chatte de l'accompagner aux toilettes.
 E *مِنْ كَثْرَةِ* الِاجْتِمَاعَاتِ نَسِيَ الْمُوَظَّفُونَ مَاذَا تَبِيعُ الشَّرِكَةُ. = À force de réunions, les employés ont oublié ce que vend l'entreprise.
 E رَقَصَتِ الْجَدَّةُ عَلَى الطَّاوِلَةِ *مِنْ شِدَّةِ* الْفَرَحِ بِالنَّتِيجَةِ. = La grand-mère a dansé sur la table, tant elle était heureuse du résultat.

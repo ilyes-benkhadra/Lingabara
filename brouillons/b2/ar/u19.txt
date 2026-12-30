@@ -1,10 +1,11 @@
+
 ##
 الْوَقَائِع | les faits
 تَبْدَأُ *الْوَقَائِعُ~الْأَحْدَاثُ* بِثَلَّاجَةٍ جَدِيدَةٍ وَتَنْتَهِي بِسَمَكَةٍ حَزِينَةٍ. | Les *faits* commencent par un réfrigérateur neuf et finissent par un poisson triste.
 التَّسَلْسُلُ الزَّمَنِيّ | l'ordre chronologique
 سَأَحْكِي مَا حَدَثَ حَسَبَ *التَّسَلْسُلِ الزَّمَنِيِّ~التَّرْتِيبِ الزَّمَنِيِّ* مِنَ الْفَرَحِ إِلَى الْبُكَاءِ. | Je vais raconter ce qui s'est passé dans l'*ordre chronologique*, de la joie aux larmes.
 الْمُسْتَنَد[الْمُسْتَنَدَات] | le document justificatif
-أَكَلَ الْكَلْبُ *الْمُسْتَنَدَ~الْوَثِيقَةَ* الْوَحِيدَ الَّذِي يُثْبِتُ أَنَّهُ يَأْكُلُ الْأَوْرَاقَ. | Le chien a mangé le seul *document justificatif* qui prouve qu'il mange les papiers.
+أَكَلَ الْكَلْبُ *الْمُسْتَنَدَ* الْوَحِيدَ الَّذِي يُثْبِتُ أَنَّهُ يَأْكُلُ الْأَوْرَاقَ. | Le chien a mangé le seul *document justificatif* qui prouve qu'il mange les papiers.
 الطَّلَبِيَّة[الطَّلَبِيَّات] | la commande
 وَصَلَتِ *الطَّلَبِيَّةُ* إِلَى جَارِي وَهُوَ الْآنَ يَلْبَسُ مِعْطَفِي. | La *commande* est arrivée chez mon voisin, et maintenant il porte mon manteau.
 أَحَاطَ عِلْمًا بِـ | informer officiellement de

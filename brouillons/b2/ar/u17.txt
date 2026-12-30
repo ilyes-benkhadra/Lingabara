@@ -1,3 +1,4 @@
+
 ##
 الْمُسْتَشْعِر[الْمُسْتَشْعِرَات] | le capteur
 يَعْرِفُ *الْمُسْتَشْعِرُ~الْحَسَّاسُ* أَنَّ الْمَقْعَدَ مُبْتَلٌّ لَكِنَّهُ لَا يَقُولُ شَيْئًا. | Le *capteur* sait que le banc est mouillé, mais il ne dit rien.
@@ -84,7 +85,7 @@ Q نَدْفَعُ بِقَدْرِ ___ نَسْتَهْلِكُ. = Nous payons 
 الْخَرَسَانَة | le béton
 تَرَكَ الْقِطُّ آثَارَهُ فِي *الْخَرَسَانَةِ~الْإِسْمَنْتِ* فَصَارَ مَشْهُورًا مِثْلَ نُجُومِ السِّينِمَا. | Le chat a laissé ses empreintes dans le *béton*, et il est devenu célèbre comme les stars de cinéma.
 الرَّافِعَة[الرَّافِعَات] | la grue
-رَفَعَتِ *الرَّافِعَةُ~الْوِنْشُ* الْبِيَانُو إِلَى الطَّابَقِ الْعَاشِرِ ثُمَّ نَزَلَ بِسُرْعَةٍ أَكْبَرَ. | La *grue* a monté le piano au dixième étage, et il est redescendu plus vite.
+رَفَعَتِ *الرَّافِعَةُ* الْبِيَانُو إِلَى الطَّابَقِ الْعَاشِرِ ثُمَّ نَزَلَ بِسُرْعَةٍ أَكْبَرَ. | La *grue* a monté le piano au dixième étage, et il est redescendu plus vite.
 الْأَسَاسَات | les fondations
 وَجَدَ الْعُمَّالُ تَحْتَ *الْأَسَاسَاتِ~أَسَاسَاتِ الْبَيْتِ* قَصْرًا رُومَانِيًّا وَمِفْتَاحَ سَيَّارَةٍ. | Les ouvriers ont trouvé sous les *fondations* un palais romain et une clé de voiture.
 الْقَشّ | la paille
@@ -179,7 +180,7 @@ Q نَبْدَأُ ___ وُصُولِ الضُّيُوفِ. [dès] = Nous commen
 Pour évaluer un projet, on dit ce qu'il **peut produire** ou ce qu'il **conviendrait** de faire.
 T| Être de nature à | **مِنْ شَأْنِهِ أَنْ** + subj. | قَرَارٌ مِنْ شَأْنِهِ أَنْ يُسَاعِدَنَا
 T| Il convient à X de | **يَجْدُرُ بِـ** X **أَنْ** | يَجْدُرُ بِنَا أَنْ نَسْأَلَ
-T| Il appartient à X de | **مِنْ حَقِّ** X **أَنْ** | مِنْ حَقِّ السُّكَّانِ أَنْ يَعْرِفُوا
+T| X a le droit de | **مِنْ حَقِّ** X **أَنْ** | مِنْ حَقِّ السُّكَّانِ أَنْ يَعْرِفُوا
 T| Il incombe à X de | **عَلَى عَاتِقِ** X | تَقَعُ عَلَى عَاتِقِ الدَّوْلَةِ
 ! Le pronom de شَأْن s'accorde avec le nom qui précède : مَشْرُوعٌ مِنْ شَأْنِ**هِ**, فِكْرَةٌ مِنْ شَأْنِ**هَا**. Ce n'est pas une certitude, mais un effet attendu.
 E هَذِهِ ضَرِيبَةٌ *مِنْ شَأْنِهَا أَنْ* تُغْضِبَ حَتَّى الْحَمَامَ. = C'est un impôt de nature à fâcher même les pigeons.

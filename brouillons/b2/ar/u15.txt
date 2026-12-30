@@ -76,7 +76,7 @@ Q تَعَلَّمَتِ السِّبَاحَةَ ___. [بِـ + مُمَارَ�
 Q تَوَاصَلْنَا بِوَاسِطَةِ ___. [هَاتِف, le] = Nous avons communiqué au moyen du téléphone. > الْهَاتِفِ / بِالْهَاتِفِ / هَوَاتِفُ
 Q نَجَحَ ___ طَرِيقِ التَّجْرِيبِ. = Il a réussi par l'expérimentation. > عَنْ~مِنْ / إِلَى / حَتَّى
 Q يَتَعَلَّمُ الطِّفْلُ ___ الْآخَرِينَ. [بِـ + قَلَّدَ, nom d'action] = L'enfant apprend en imitant les autres. > بِتَقْلِيدِ / تَقْلِيدًا / بِمُقَلِّدِ
-Q أَوْصَلُوا الرِّسَالَةَ ___ وَسِيطٍ. [par le biais de] = Ils ont transmis le message par le biais d'un intermédiaire. > عَبْرَ~بِوَاسِطَةِ~عَنْ طَرِيقِ / بِسَبَبِ / بَعِيدًا عَنْ
+Q أَوْصَلُوا الرِّسَالَةَ ___ وَسِيطٍ. [par le biais de] = Ils ont transmis le message par le biais d'un intermédiaire. > عَبْرَ~بِوَاسِطَةِ~عَنْ طَرِيقِ~مِنْ خِلَالِ / بِسَبَبِ / بَعِيدًا عَنْ
 ##
 الرُّسُوب | l'échec (à un examen)
 اِحْتَفَلَ جَدِّي *بِرُسُوبِي~بِفَشَلِي* لِأَنَّ الْعَائِلَةَ كُلَّهَا رَسَبَتْ قَبْلِي. | Mon grand-père a fêté mon *échec*, car toute la famille avait échoué avant moi.

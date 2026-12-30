@@ -73,10 +73,10 @@ Q دَعْنِي ___ لَكَ السَّبَبَ. [شَرَحَ, je] = Laisse-mo
 Q ___ نَبْدَأْ يَا أَصْدِقَاءُ. [دَعْ, vous + nous] = Laissez-nous commencer, mes amis. > دَعُونَا / دَعْهُ / دَعُوهُمْ
 Q اِسْمَحْ لِي ___ أُضِيفَ شَيْئًا. = Permets-moi d'ajouter quelque chose. > أَنْ~بِأَنْ / مِنْ / لَمْ
 Q اِسْمَحُوا لِي ___. [سُؤَال] = Permettez-moi une question. > بِسُؤَالٍ / سُؤَالٌ / لِسُؤَالٍ
-Q دَعُونَا ___ إِلَى الْمَوْضُوعِ. [عَادَ, nous] = Revenons au sujet. > نَعُدْ / نَعُودُ / عُدْنَا
+Q دَعُونَا ___ إِلَى الْمَوْضُوعِ. [عَادَ, nous] = Revenons au sujet. > نَعُدْ / نَعُودَ / عُدْنَا
 Q يَا سَلْمَى، ___ أُسَاعِدْكِ. [دَعْ + moi] = Salma, laisse-moi t'aider. > دَعِينِي / دَعُونِي / دَعْنَا
 Q اِسْمَحْ لَنَا ___ نَخْتَلِفَ مَعَكَ. = Permets-nous de ne pas être de ton avis. > أَنْ~بِأَنْ / عَنْ / إِذَا
-Q دَعْنِي ___ الْحَقِيقَةَ. [قَالَ, je] = Laisse-moi dire la vérité. > أَقُلِ / أَقُولُ / قُلْتُ
+Q دَعْنِي ___ الْحَقِيقَةَ. [قَالَ, je] = Laisse-moi dire la vérité. > أَقُلِ / أَقُولَ / قُلْتُ
 ##
 حَازِمٌ | ferme (qui ne cède pas)
 كَانَتِ الْمُدِيرَةُ *حَازِمَةً~صَارِمَةً* فَلَا كَعْكَ قَبْلَ نِهَايَةِ الِاجْتِمَاعِ. | La directrice a été *ferme* : pas de gâteau avant la fin de la réunion.

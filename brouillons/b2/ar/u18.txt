@@ -1,3 +1,4 @@
+
 ##
 اللَّازِمَة[اللَّازِمَات] | le refrain
 نَسِيَ الْمُغَنِّي الْكَلِمَاتِ فَكَرَّرَ *اللَّازِمَةَ* عِشْرِينَ مَرَّةً وَفَازَ بِجَائِزَةٍ. | Le chanteur avait oublié les paroles, alors il a répété le *refrain* vingt fois et a gagné un prix.
@@ -84,7 +85,7 @@ Q كَلَامُهُ أَشْبَهُ ___. [بِـ + شِعْر, le] = Ses parol
 الْكَمَان | le violon
 لِلْأَسَفِ يُشْبِهُ *كَمَانُ* ابْنَتِي قِطَّةً تَبْحَثُ عَنْ أُمِّهَا. | Malheureusement, le *violon* de ma fille ressemble à une chatte qui cherche sa mère.
 الْوَتَر[الْأَوْتَار] | la corde (d'un instrument)
-اِنْقَطَعَ *وَتَرُ~سِلْكُ* الْعُودِ أَثْنَاءَ الْحَفْلَةِ فَاسْتَعْمَلَ الْعَازِفُ خَيْطًا مِنَ الْمَعْكَرُونَةِ. | La *corde* du oud a cassé pendant le concert, et le musicien a utilisé un fil de pâte.
+اِنْقَطَعَ *وَتَرُ* الْعُودِ أَثْنَاءَ الْحَفْلَةِ فَاسْتَعْمَلَ الْعَازِفُ خَيْطًا مِنَ الْمَعْكَرُونَةِ. | La *corde* du oud a cassé pendant le concert, et le musicien a utilisé un fil de pâte.
 الدُّفّ[الدُّفُوف] | le tambourin, le daf
 ضَرَبَتِ الْعَرُوسُ *الدُّفَّ* بِحَمَاسَةٍ فَطَارَتْ مِنْ يَدِهَا الْخَوَاتِمُ. | La mariée a frappé le *tambourin* avec un tel enthousiasme que ses bagues se sont envolées.
 قَائِدُ الْأُورْكِسْتْرَا[قَادَةُ الْأُورْكِسْتْرَا] | le chef d'orchestre
@@ -174,7 +175,7 @@ Q لَمْ ___ إِلَى اسْمِهِ أَحَدٌ. [لَمَّحَ] = Person
 الْأَيْقُونَة[الْأَيْقُونَات] | l'icône
 صَارَتِ الْمُغَنِّيَةُ *أَيْقُونَةً~رَمْزًا* لِلْحُرِّيَّةِ وَلِلْقُبَّعَاتِ الْكَبِيرَةِ. | La chanteuse est devenue une *icône* de la liberté et des grands chapeaux.
 الرَّايَة[الرَّايَات] | le drapeau, l'étendard
-رَفَعَ الْمُتَظَاهِرُونَ *رَايَةً~عَلَمًا~لِوَاءً* بَيْضَاءَ وَكَانَتْ مِفْرَشَ خَالَتِي. | Les manifestants ont levé un *drapeau* blanc : c'était la nappe de ma tante.
+رَفَعَ الْمُتَظَاهِرُونَ *رَايَةً* بَيْضَاءَ وَكَانَتْ مِفْرَشَ خَالَتِي. | Les manifestants ont levé un *drapeau* blanc : c'était la nappe de ma tante.
 ### Point de, aucun : لَا النَّافِيَةُ لِلْجِنْسِ
 Pour nier **toute** existence d'une chose, on place لَا devant un nom **indéfini** à l'accusatif **sans tanwin**.
 T| Il n'y a pas de | **لَا** + ـَ sans tanwin | لَا **حُرِّيَّةَ** بِلَا عَدْلٍ

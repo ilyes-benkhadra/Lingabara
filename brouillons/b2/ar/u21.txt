@@ -1,3 +1,4 @@
+
 ##
 عَضَّ أَصَابِعَهُ نَدَمًا | se mordre les doigts (de regret)
 بَاعَ الْبَقَرَةَ بِتَذْكِرَةِ يَانَصِيبٍ وَهُوَ الْآنَ *يَعَضُّ أَصَابِعَهُ نَدَمًا*. | Il a vendu la vache contre un billet de loterie, et maintenant il s'en *mord les doigts*.
@@ -63,7 +64,7 @@ Q ___ تُؤْلِمَانِنِي. [رُكْبَة, duel + moi] = Mes genoux me
 L'arabe aime comparer les gens aux **animaux**, avec le comparatif ou avec كَـ.
 T| Plus… que | **أَفْعَلُ مِنْ** + animal | أَمْكَرُ مِنْ ثَعْلَبٍ
 T| Comme | **كَالـ** + animal | يَعْمَلُ كَالنَّحْلَةِ
-T| Comparatif d'un verbe | **أَسْرَعُ**, **أَصْبَرُ**, **أَجْبَنُ** | أَصْبَرُ مِنْ جَمَلٍ
+T| Plus rapide, plus patient, plus lâche | **أَسْرَعُ**, **أَصْبَرُ**, **أَجْبَنُ** | أَصْبَرُ مِنْ جَمَلٍ
 T| Forme longue | **أَكْثَرُ**, **أَشَدُّ** + nom | أَشَدُّ عِنَادًا مِنْ بَغْلٍ
 ! Pour les adjectifs qui n'ont pas de forme أَفْعَلُ usuelle, on emploie **أَشَدُّ** ou **أَكْثَرُ** suivi d'un nom à l'**accusatif** : أَشَدُّ **حُمْرَةً**, plus rouge.
 E جَارُنَا *أَمْكَرُ مِنْ ثَعْلَبٍ* وَلَكِنَّ دَجَاجَاتِهِ أَمْكَرُ مِنْهُ. = Notre voisin est plus rusé qu'un renard, mais ses poules sont plus rusées que lui.
@@ -83,7 +84,7 @@ Q خَدَّاهُ أَشَدُّ ___ مِنَ الطَّمَاطِمِ. [أَح
 زُبْدَةُ الْكَلَامِ | l'essentiel du propos
 تَكَلَّمَ سَاعَةً وَكَانَتْ *زُبْدَةُ الْكَلَامِ~خُلَاصَةُ الْكَلَامِ* أَنَّهُ جَائِعٌ. | Il a parlé une heure, et l'*essentiel du propos* était qu'il avait faim.
 لُقْمَةُ الْعَيْشِ | le gagne-pain
-يَخْبِزُ عَمِّي الْكَعْكَ لِيَكْسِبَ *لُقْمَةَ الْعَيْشِ~لُقْمَةَ عَيْشِهِ~رِزْقَهُ* ثُمَّ يَأْكُلُهَا. | Mon oncle fait des gâteaux pour gagner son *pain*, puis il le mange.
+يَخْبِزُ عَمِّي الْكَعْكَ لِيَكْسِبَ *لُقْمَةَ الْعَيْشِ~لُقْمَةَ عَيْشِهِ* ثُمَّ يَأْكُلُهَا. | Mon oncle fait des gâteaux pour gagner son *pain*, puis il le mange.
 سَالَ لُعَابُهُ | avoir l'eau à la bouche
 *سَالَ لُعَابُ* الْقَاضِي حِينَ وَصَفَ الشَّاهِدُ الْفَطِيرَةَ الْمَسْرُوقَةَ. | Le juge a eu l'*eau à la bouche* quand le témoin a décrit la tarte volée.
 دَسَّ السُّمَّ فِي الْعَسَلِ | cacher le poison dans le miel, flatter pour nuire
