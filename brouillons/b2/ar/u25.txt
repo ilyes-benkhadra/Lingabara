@@ -1,3 +1,4 @@
+
 ##
 الْحَبْكَة[الْحَبَكَات] | l'intrigue
 كَانَتِ *الْحَبْكَةُ~الْعُقْدَةُ* مُعَقَّدَةً حَتَّى إِنَّ الْكَاتِبَ نَفْسَهُ لَمْ يَعْرِفِ الْقَاتِلَ. | L'*intrigue* était si compliquée que l'auteur lui-même ne connaissait pas l'assassin.
@@ -14,7 +15,7 @@
 التَّتِمَّة[التَّتِمَّات] | la suite (d'une œuvre)
 يَنْتَظِرُ الْقُرَّاءُ *التَّتِمَّةَ~الْجُزْءَ الثَّانِيَ* مُنْذُ عَشْرِ سَنَوَاتٍ وَشَابَ الْبَطَلُ أَيْضًا. | Les lecteurs attendent la *suite* depuis dix ans, et le héros aussi a les cheveux blancs.
 الْمَخْطُوط[الْمَخْطُوطَات] | le manuscrit
-نَسِيَ الْكَاتِبُ *الْمَخْطُوطَ~الْمَخْطُوطَةَ* فِي الْقِطَارِ فَأَضَافَ إِلَيْهِ مُسَافِرٌ فَصْلًا. | L'écrivain a oublié le *manuscrit* dans le train, et un voyageur y a ajouté un chapitre.
+نَسِيَ الْكَاتِبُ *الْمَخْطُوطَ* فِي الْقِطَارِ فَأَضَافَ إِلَيْهِ مُسَافِرٌ فَصْلًا. | L'écrivain a oublié le *manuscrit* dans le train, et un voyageur y a ajouté un chapitre.
 النِّهَايَةُ الْمَفْتُوحَة[النِّهَايَاتُ الْمَفْتُوحَة] | la fin ouverte
 لِلرِّوَايَةِ *نِهَايَةٌ مَفْتُوحَةٌ~خَاتِمَةٌ مَفْتُوحَةٌ* لِأَنَّ الْكَاتِبَ ذَهَبَ فِي إِجَازَةٍ. | Le roman a une *fin ouverte*, car l'auteur est parti en vacances.
 الِاسْتِبَاق | l'anticipation
@@ -63,7 +64,7 @@ Q تَدُورُ الْأَحْدَاثُ ___ سَفِينَةٍ. [sur le bord d
 T| Trop… pour | **أَفْعَلُ مِنْ أَنْ** + subjonctif | أَذْكَى مِنْ أَنْ يُخْدَعَ
 T| Forme longue | **أَكْثَرُ** + nom + **مِنْ أَنْ** | أَكْثَرُ غُرُورًا مِنْ أَنْ يَعْتَذِرَ
 T| Assez… pour | **بِمَا يَكْفِي لِـ** + subjonctif | شُجَاعٌ بِمَا يَكْفِي لِيَعْتَرِفَ
-T| Trop, sans suite | **أَكْثَرُ مِنَ اللَّازِمِ** | مُعَقَّدٌ أَكْثَرُ مِنَ اللَّازِمِ
+T| Trop, sans suite | **أَكْثَرَ مِنَ اللَّازِمِ** | مُعَقَّدٌ أَكْثَرَ مِنَ اللَّازِمِ
 ! L'idée est **négative**, sans négation dans la phrase : أَذْكَى مِنْ أَنْ **يَكْذِبَ** veut dire qu'il **ne** ment **pas**. Le comparatif reste invariable : هِيَ **أَذْكَى**.
 E الْبَطَلُ *أَكْبَرُ مِنْ أَنْ* يَبْكِيَ وَأَصْغَرُ مِنْ أَنْ يَصِلَ إِلَى الْمُرَبَّى. = Le héros est trop grand pour pleurer et trop petit pour atteindre la confiture.
 E كَانَتِ الْمَلِكَةُ *أَكْثَرَ غُرُورًا مِنْ أَنْ* تَسْأَلَ عَنِ الطَّرِيقِ. = La reine était trop vaniteuse pour demander son chemin.
