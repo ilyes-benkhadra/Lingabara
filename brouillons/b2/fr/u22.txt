@@ -6,7 +6,7 @@ L'*enquêtrice* prend des notes sur un ticket de pressing. | The *investigator* 
 les empreintes digitales (féminin) | the fingerprints
 Toutes les *empreintes digitales* sont au chocolat. | All the *fingerprints* are in chocolate.
 le prélèvement[les prélèvements] | the sample
-Le *prélèvement~échantillon* est clair : c'est de la moutarde. | The *sample* is clear: it's mustard.
+Le *prélèvement* est clair : c'est de la moutarde. | The *sample* is clear: it's mustard.
 passer au peigne fin | to go through with a fine-tooth comb
 On a *passé au peigne fin* la cave et la niche. | They *went through* the cellar and the kennel *with a fine-tooth comb*.
 fracturer | to break open

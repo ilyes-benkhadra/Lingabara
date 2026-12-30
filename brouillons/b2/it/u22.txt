@@ -81,7 +81,7 @@ Q Marta avrà ___ l'autobus. [perdere] = Marta a dû rater le bus. > perso~perdu
 Q La voce? ___ stata quella della radio. [essere, futur] = La voix ? C'était sans doute celle de la radio. > Sarà / Avrà / Saranno
 ##
 il sospettato | le suspect
-Il *sospettato~indiziato~sospetto* numero uno ha dodici anni. | Le *suspect* numéro un a douze ans.
+Il *sospettato~sospetto* numero uno ha dodici anni. | Le *suspect* numéro un a douze ans.
 l'alibi | l'alibi
 Il suo *alibi* è un corso di ceramica. | Son *alibi*, c'est un cours de céramique.
 scagionare | innocenter, disculper

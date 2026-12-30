@@ -14,7 +14,7 @@ Vogliono *lanciare un prodotto* contro la noia. | Ils veulent *lancer un produit
 memorabile | mémorable
 Cerca una frase *memorabile* per vendere calzini. | Il cherche une phrase *mémorable* pour vendre des chaussettes.
 la trovata | la trouvaille
-Il pesce che canta è una *trovata~idea* geniale. | Le poisson qui chante est une *trouvaille* géniale.
+Il pesce che canta è una *trovata* geniale. | Le poisson qui chante est une *trouvaille* géniale.
 il logo | le logo
 Il nuovo *logo* sembra una patata felice. | Le nouveau *logo* ressemble à une pomme de terre heureuse.
 fare colpo | faire de l'effet, impressionner
@@ -45,7 +45,7 @@ Il nostro *pubblico di riferimento~pubblico target~target* ha sette anni. | Notr
 la fascia d'età | la tranche d'âge
 A quale *fascia d'età* è rivolto questo gioco? | À quelle *tranche d'âge* ce jeu est-il destiné ?
 la ricerca di mercato | l'étude de marché
-La *ricerca di mercato~indagine di mercato* dice che nessuno lo vuole. | L'*étude de marché* dit que personne n'en veut.
+La *ricerca di mercato* dice che nessuno lo vuole. | L'*étude de marché* dit que personne n'en veut.
 su misura | sur mesure
 Un messaggio *su misura* per i nonni. | Un message *sur mesure* pour les grands-parents.
 la nicchia | la niche
