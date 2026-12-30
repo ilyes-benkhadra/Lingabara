@@ -21,17 +21,18 @@ R Where? **Où ?** From where? **D'où ?** > Tu viens d'où ?
 T
 R Take off **-er** and add the ending. > Ils cherchent un mot.
 R **Je** becomes **j'** before a vowel or a silent h. > J'habite à Rome.
+R **Parle, parles** and **parlent** sound exactly the same. > Tu parles français, ils parlent arabe. = You speak French, they speak Arabic.
 ## u02l1
 T
 R Age uses **avoir**, not être. > Mon père a quarante ans.
-R **Ils ont** (they have, "z" sound), **ils sont** (they are, "s" sound). > Mes parents ont un chien.
+R **Ils ont** (they have, "z" sound), **ils sont** (they are, "s" sound). > Ils ont un chien, ils sont contents. = They have a dog, they are happy.
 ## u02l2
 T
-R The word matches the **thing owned**, not the owner. > Karim aime sa femme.
+R The word matches the **thing owned**: **son frère** is "his brother" or "her brother". > Lina aime son frère. = Lina loves her brother.
 R Before a vowel or a silent h: **mon, ton, son**, even for a feminine word. > C'est mon amie.
 ## u02l3
 T
-R Every noun is masculine or feminine: learn the article with the word. > C'est une femme.
+R Every noun, even a thing, is masculine or feminine: learn the article with the word. > Le livre est sur la table.
 R Usually feminine: **-tion, -té, -ette**. Usually masculine: **-age, -ment, -eau**. > Je veux une baguette et un gâteau. = I want a baguette and a cake.
 R Before a vowel or a silent h: **l'**. > L'homme est grand.
 ## u02l4
@@ -42,8 +43,9 @@ R If it already ends in -e, the feminine is the same. > Le garçon est jeune.
 R Irregular: beau, **belle** ; vieux, **vieille** ; gentil, **gentille** ; nouveau, **nouvelle**. > Elle est belle.
 ## u02l5
 T
-R Hungry, thirsty, cold: **avoir** + noun. > J'ai faim.
+R Hungry, thirsty, cold: **avoir** + noun, never "je suis faim". > J'ai faim.
 R With an adjective: **être**. > Elle est fatiguée.
+R I'm hot: **j'ai chaud**, never "je suis chaud". > J'ai chaud. = I'm hot.
 ## u03l1
 R Add **-s**. You don't hear it: listen to the article. > Les enfants jouent.
 R **Un, une** become **des**. > J'ai des amis.
@@ -53,8 +55,8 @@ R Words in -s, -x, -z don't change. > J'ai deux fils. = I have two sons.
 ## u03l2
 T
 R After 60, French does sums: 75 is "sixty-fifteen". > 75 : soixante-quinze.
-R 80 is "four twenties". > Il a quatre-vingts ans.
-R In Belgium and Switzerland: **septante** (70), **nonante** (90). > Ça coûte soixante-dix euros.
+R 80 is "four twenties" and 95 is "four-twenty-fifteen". > Il a quatre-vingts ans.
+R In Belgium and Switzerland: **septante** (70), **nonante** (90). > Ça coûte septante euros. = It costs seventy euros.
 ## u03l3
 R One time: the day alone, with no word for "on". > Je travaille lundi.
 R Every week: **le** + day. > Le dimanche, je dors.
@@ -72,8 +74,9 @@ R In a month or a year: **en**. > La fête est en juin.
 R In summer: **en été**. In spring: **au printemps**. > En été, je vais à la mer.
 ## u04l1
 R **Il y a** never changes, for one thing or for many. > Il y a deux fenêtres.
-R There isn't: **il n'y a pas de**. > Il n'y a pas de lampe.
+R There isn't: **il n'y a pas**. After it, **un, une, des** become **de** or **d'**. > Il n'y a pas de lampe.
 R Is there? **Est-ce qu'il y a… ?** > Est-ce qu'il y a un miroir ?
+R In conversation, you will hear **y a**. > Y a un problème. = There's a problem.
 ## u04l2
 T
 R **De + le** becomes **du**, **de + les** becomes **des**. > La lampe est à côté du lit.
@@ -87,11 +90,14 @@ R **Orange** and **marron** never change. > J'ai des chaussures marron.
 T
 R Before a masculine word with a vowel: **cet**. > Cet appartement est grand.
 R To introduce: **c'est** (one), **ce sont** (several). > Ce sont mes livres.
+R The same word means "this" and "that". > Cette maison est belle.
+R **Cet** and **cette** sound the same. **Ce** and **ces** don't. > Cet homme et cette femme sont ici. = This man and this woman are here.
 ## u04l5
 T
 R Like finir: choisir, remplir, grandir. > Je choisis la table blanche.
 R Like attendre: vendre, descendre, entendre, répondre. > Ils vendent leur maison.
 R **Ouvrir** works like an -er verb. > Il ouvre la fenêtre.
+R Some common verbs don't follow them: partir, venir, prendre. > Nous prenons un taxi.
 ## u05l1
 T
 R **Prendre** is also used for meals and drinks you order. > Tu prends un café ?
@@ -106,11 +112,13 @@ R Things in general: **le, la, les** + noun. > J'aime les fruits.
 R An activity: the infinitive. > Elle adore cuisiner.
 R From love to hate: **j'adore, j'aime beaucoup, j'aime bien, je n'aime pas, je déteste**. > Elle déteste les œufs.
 R I prefer: **je préfère**. > Je préfère le thé.
+R **Je t'aime**: I love you. **Je t'aime bien**: I like you. > Je t'aime bien. = I like you.
 ## u05l4
 R **Ne** before the verb, **pas** after it. > Je ne mange pas de viande.
 R **Ne** becomes **n'** before a vowel. > Elle n'aime pas le fromage.
 R After a negative, **du, de la, des, un, une** become **de** or **d'**. > Nous n'avons pas de lait.
 R But not after être. Le, la, les never change. > Ce n'est pas un problème. = It's not a problem.
+R In conversation, people often drop **ne**. Write it, though. > Je sais pas. = I don't know.
 ## u05l5
 R **Très** + adjective: very. > Le café est très chaud.
 R **Trop** + adjective: too. > La soupe est trop salée.
@@ -121,6 +129,7 @@ R Polite: **je voudrais**. "Je veux" sounds blunt. > Je voudrais une table pour 
 R I'll have: **je vais prendre**. > Je vais prendre le poisson.
 R **Vouloir**: je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent. > Vous voulez un dessert ?
 R Please: **s'il vous plaît**. > L'addition, s'il vous plaît.
+R Can I? **Est-ce que je peux … ?** > Est-ce que je peux payer par carte ? = Can I pay by card?
 ## u06l2
 T
 R The second verb stays in the infinitive. > Je dois payer.
@@ -183,6 +192,7 @@ R **En** + bus, train, voiture, avion, métro, with no article. > Je vais au tra
 R **À pied**, **à vélo**. > Elle vient à vélo.
 R There: **y**, before the verb. > Nous y allons à pied.
 R **Partir**: je pars, tu pars, il part, nous partons, vous partez, ils partent. > Le train part à huit heures.
+R To take: **prendre le train**, with the article. > Je prends le métro tous les jours.
 ## u08l4
 R First: **premier, première**. Then number + **-ième**. > Prenez la deuxième rue à gauche.
 R Spelling: quatrième, cin**qu**ième, neu**v**ième. > C'est la cinquième rue. = It's the fifth street.
@@ -191,7 +201,7 @@ R **Prochain** (next): before the noun… > Le prochain train est en retard.
 R … but after it in "next week". > La semaine prochaine, je pars.
 ## u08l5
 R **Il faut** + infinitive: you have to. It never changes. > Il faut tourner à droite.
-R **Il ne faut pas**: you must not. > Il ne faut pas fumer ici.
+R **Il ne faut pas**: you must not, never "you don't have to". **C'est interdit**: it's forbidden. > Il ne faut pas fumer ici.
 R **Il faut** + noun: you need. > Il faut un billet. = You need a ticket.
 R Personal version: **devoir**. > Je dois prendre un taxi.
 R You can: **on peut**. > On peut passer par là ?
@@ -207,18 +217,18 @@ R No article after **être** + job. > Je suis infirmier.
 R With **c'est**, the article comes back. > C'est un médecin.
 R **Faire**: je fais, tu fais, il fait, nous faisons, vous faites, ils font. > Qu'est-ce que vous faites dans la vie ?
 ## u09l3
-R **Savoir**: to know a fact, or how to do something. > Elle sait lire.
+R **Savoir**: to know a fact, or how to do something. "I can swim" is "je **sais** nager". > Je sais nager. = I can swim.
 R Je sais, tu sais, il sait, nous savons, vous savez, ils savent. > Ils savent cuisiner.
 R **Connaître**: to know a person, a place, a thing. > Tu connais mon professeur ?
 R Je connais, tu connais, il connaît, nous connaissons, vous connaissez, ils connaissent. > Nous connaissons bien Paris.
 ## u09l4
 R **Toujours** (always), **souvent** (often): right after the verb. > Je suis toujours occupé.
-R **Parfois** (sometimes) can also open the sentence. > Parfois, je travaille le soir.
+R **Parfois** (sometimes) and longer phrases can also open the sentence. > Parfois, je travaille le soir.
 R **Ne … jamais**: never. Jamais replaces pas. > Elle ne boit jamais de café.
 R Every day: **tous les jours**. > J'étudie tous les jours.
 R Once a week: **une fois par semaine**. > Je nage une fois par semaine.
 ## u09l5
-R No "-ing" tense: the present covers "I work" and "I'm working". > Je travaille maintenant.
+R No "-ing" tense: the present covers "I work" and "I'm working". Never "je suis travaille". > Je travaille maintenant.
 R Right now: **être en train de** + infinitive. > Je suis en train de lire.
 R I've just…: **venir de** + infinitive. > Elle vient de partir.
 R Still: **encore**. > Je suis encore au bureau. = I'm still at the office.
@@ -236,15 +246,16 @@ T
 R To someone: the pronoun goes before the verb. > Tu lui réponds ?
 R In an order, it goes after. > Appelle-moi !
 R Verbs with **à**: parler, téléphoner, répondre, envoyer. > Mes parents ? Je leur téléphone.
+R **Lui** is for both a man and a woman. > Sara est ici. Je lui parle.
 ## u10l4
 R I think: **je pense que**. Que is compulsory. > Je pense que c'est intéressant.
 R I find it…: **je trouve ça**. In my opinion: **à mon avis**. > À mon avis, c'est vrai.
-R **Pourquoi** asks, **parce que** answers. > J'aime ce film parce qu'il est drôle.
+R **Pourquoi** asks, **parce que** answers. Before a vowel: **qu'**. > J'aime ce film parce qu'il est drôle.
 R So: **donc**. > Je suis fatigué, donc je reste ici.
 R I agree: **je suis d'accord**. > Je suis d'accord avec toi.
 ## u10l5
 T
-R **Partir** and **dormir** work like sortir. > Nous sortons samedi.
+R **Partir** and **dormir** work like sortir. > Nous partons à la montagne.
 R **Visiter** is only for places. People: **aller voir**, **rendre visite à**. > Je vais voir ma grand-mère.
 ## u11l1
 R **Avoir mal à** + the part of the body, with le, la, les. > J'ai mal à la tête.
@@ -262,16 +273,19 @@ R **Bien** describes an action. > Je ne dors pas bien.
 R Better: **meilleur** (adjective), **mieux** (adverb). > Je vais mieux.
 R **Mauvais** (bad), **mal** (badly). > Je dors mal.
 R Feminine + **-ment** makes an adverb. > Respirez lentement.
+R I'm well: **je vais bien**, never "je suis bon". > Je vais bien, merci. = I'm well, thank you.
 ## u11l4
 R Can you? **Pouvez-vous … ?** More polite: **Pourriez-vous … ?** > Pourriez-vous appeler un médecin ?
 R The pronoun goes before the infinitive. > Pouvez-vous m'aider ?
 R But after an order. > Aidez-moi, s'il vous plaît !
 R To a friend: **Tu peux … ?** > Tu peux m'aider ?
 R I need: **j'ai besoin de**. > J'ai besoin d'aide.
+R May I? **Est-ce que je peux … ?** > Est-ce que je peux entrer ?
+R In an emergency: **Au secours !** > Appelez une ambulance !
 ## u11l5
 R **Depuis** + present: it is still going on. > Je suis malade depuis deux jours.
 R **Pendant**: for, a finished length. > Restez au lit pendant deux jours.
-R **Il y a** + time: ago. > C'était il y a une semaine.
+R **Il y a** + time: ago. Without a time, it means "there is". > C'était il y a une semaine.
 R How long? **Depuis quand ?** or **Depuis combien de temps ?** > Depuis quand avez-vous mal ?
 ## u12l1
 R **Il fait** + beau, froid, chaud, degrees. > Aujourd'hui, il fait froid.
@@ -279,6 +293,7 @@ R **Il y a** + du soleil, du vent, des nuages. > Il y a du vent.
 R **Il pleut**: it's raining. **Il neige**: it's snowing. > Il neige en hiver.
 R **En** été, automne, hiver, but **au** printemps. > Il fait beau au printemps.
 R The weather: il fait. A person: **avoir**. > J'ai froid. = I'm cold.
+R To ask: **Quel temps fait-il ?** > Quel temps fait-il ?
 ## u12l2
 R The most: **le, la, les plus** + adjective. > C'est la plus belle plage.
 R The least: **le, la, les moins**. > C'est le voyage le moins cher.
@@ -291,13 +306,17 @@ R Masculine country: **au**. > Il habite au Japon.
 R Plural country: **aux**. City: **à**. > Nous allons aux États-Unis.
 R The sea, the mountains, the countryside, the beach: **à la**. > J'aime aller à la mer.
 R From: **d'**Italie, **du** Maroc, **des** États-Unis. > Il vient du Maroc.
+R The same words mean "to" and "in". > Je suis en Italie. = I'm in Italy.
+R Countries in **-e** are feminine, except a few such as **le Mexique**. > Il habite au Mexique. = He lives in Mexico.
 ## u12l4
-R **Avoir** in the present + past participle. > J'ai visité Paris.
+R **Avoir** in the present + past participle. It means "I visited" and "I have visited". > J'ai visité Paris.
 R **-er** gives **-é**, **-ir** gives **-i**, **-re** gives **-u**. > Tu as mangé une glace ?
 R Irregular: **fait, vu, pris, bu, eu, été, lu**. > Nous avons vu la mer.
 R **Ne** and **pas** go around avoir. > Je n'ai pas dormi.
+R Question: **est-ce que** + sentence. > Est-ce que tu as visité le musée ? = Did you visit the museum?
 ## u12l5
 R Movement or change: **être** + past participle. > Je suis allé à la mer.
 R Aller, venir, partir, arriver, rester, tomber… The participle agrees with the subject. > Elle est partie hier.
 R Reflexive verbs use être too. > Je me suis levé tôt. = I got up early.
 R To describe: **c'était**, **il y avait**. > C'était incroyable !
+R You don't hear the extra **-e** and **-s**, but you must write them. > Elles sont arrivées hier. = They arrived yesterday.

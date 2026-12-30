@@ -63,19 +63,22 @@ R « À » + heure : **at**. > The lesson starts at nine.
 R On peut lire les chiffres. Le matin : **a.m.** L'après-midi et le soir : **p.m.** > It's three thirty. = Il est trois heures trente.
 ## u03l5
 T
-R Après une dizaine, on retrouve first, second, third : twenty-**first**. > Today is the first of July.
+R Nombres ordinaux : first, second, third, puis **-th**. Pareil après une dizaine : twenty-**first**. > Today is the first of July.
 R **On** pour une date ou un jour. > The party is on the third of May.
 R **In** pour un mois ou une année. > My birthday is in June.
+R On écrit « 4 May » ou « May 4 », on dit « the fourth of May » ou « May fourth ». > The lesson is on 5 May.
 ## u04l1
 R **There is** (there's) + singulier, ou ce qui ne se compte pas. > There is a table.
 R **There are** + pluriel. > There are two windows.
 R Négation : **there isn't**, **there aren't**. > There aren't any chairs.
 R Question : **is there**, **are there**. > Is there a bathroom?
+R Pour « il y a », toujours **there**. « It has a garden » veut dire « ça a un jardin ». > There is a garden. = Il y a un jardin.
 ## u04l2
 T
 R Près de moi : **this**, et **these** au pluriel. > These chairs are old.
 R Loin : **that**, et **those** au pluriel. > That house is beautiful.
 R **This is** présente aussi. > This is my bedroom.
+R « This » a un **i** court, « these » a un **i** long. > This is my sister and these are my brothers. = Voici ma sœur et voici mes frères.
 ## u04l3
 T
 R Un lieu en général : **at** home, **at** school, **at** work. > I'm at home.
@@ -95,6 +98,7 @@ R **Some** : phrase positive. > I want some water.
 R **Any** : négation et question. > We don't have any eggs.
 R Offre polie : **some**. > Would you like some coffee?
 R Water, bread, milk, money : ni « a », ni pluriel. Un morceau : **a piece of**. > I'd like a piece of cake.
+R **Some** et **any** marchent aussi avec les pluriels : some apples, any eggs. > I have some apples.
 ## u05l2
 R **Like** (aimer), **love** (adorer), **prefer** (préférer) + nom, sans « the » en général. > I like fruit.
 R Devant un verbe : **-ing**, ou **to** + verbe. > We love cooking.
@@ -111,17 +115,19 @@ R Sujet + verbe + complément, puis le lieu, puis le moment. > I eat bread in th
 R On ne sépare jamais le verbe et son complément. > I like fruit a lot.
 R **Always, often, never** : avant le verbe. > He always eats an apple.
 R Mais après **be**. > I'm always hungry. = J'ai toujours faim.
+R Le moment peut aussi passer en tête. > In the evening I read.
 ## u05l5
 R **Want**, **need** + nom, sans « of ». > We need eggs.
 R Devant un verbe, on ajoute **to**. > I want to eat.
 R Avec he, she, it : **-s**. > She wants to cook.
 R Négation : **don't** ou **doesn't**. > I don't want to eat.
-R Même modèle : **try to**, **learn to**, **would like to**. > They need to buy bread.
+R Même modèle : **try to**, **learn to**, **would like to**. > I'm learning to cook. = J'apprends à cuisiner.
 ## u06l1
 R **I'd like** : je voudrais. **I want** est sec. > I'd like the soup, please.
 R Devant un verbe : **I'd like to**. > I'd like to pay.
 R **Can I have … ?** : je peux avoir ? > Can I have the menu?
 R **Would you like … ?** : voulez-vous ? > Would you like a drink?
+R Au café, « a coffee » ou « a tea » veut dire une tasse. > I'd like a coffee, please.
 ## u06l2
 R **Can** ne change jamais. Le verbe qui suit n'a ni -s ni « to ». > She can cook.
 R Négation : **can't**. > I can't eat this.
@@ -181,12 +187,13 @@ R Allons-y : **let's** + verbe. > Let's walk!
 R **By** + transport, sans article. > I go to work by bus.
 R À pied : **on foot**, ou le verbe **walk**. > He walks to work.
 R La durée : **it takes**. > It takes twenty minutes.
-R Bus, train : **get on**, **get off**. Voiture, taxi : **get in**, **get out**. > Get off at the next stop.
+R Bus, train : **take**, **get on**, **get off**. Voiture, taxi : **get in**, **get out**. > Get off at the next stop.
 ## u08l4
 R Où est … ? **Where is … ?** > Excuse me, where is the museum?
 R Comment aller à … ? **How do I get to … ?** > How do I get to the airport?
 R À gauche, à droite : **on the left**, **on the right**. En face de : **opposite**. > It's on the left.
 R **First, next, last** se placent devant le nom. « Next week » : sans « the ». > The next train is late.
+R C'est loin ? **Is it far?** C'est près d'ici ? **Is it near here?** > Is it far from here?
 ## u08l5
 R **Must** + verbe : je dois. Il ne change jamais. > You must wait here.
 R **Have to**, **has to** : je dois, il faut. > She has to take a taxi.
@@ -202,16 +209,19 @@ R Devant un métier au singulier : **a** ou **an**. > She is an engineer.
 R Au pluriel, pas d'article. > They are teachers.
 R Demander le métier : **What do you do?** > What do you do?
 R **Work as** + métier, **work in** + lieu, **work for** + entreprise. > He works as a nurse.
+R Le même mot sert presque toujours pour un homme et une femme. > She is a doctor. = Elle est médecin.
 ## u09l3
 R **Know** : savoir une information, connaître une personne ou un lieu. > Do you know Karim?
 R **Can** : savoir faire. > She can read.
 R **Know how to** : savoir comment faire. > Do you know how to cook?
 R Je ne sais pas : **I don't know**. > I don't know.
+R Le **k** de « know » et le **w** de « write » ne se prononcent pas. > Can you write your name?
 ## u09l4
 R **Always, often, sometimes, never** : avant le verbe. > I always drink tea.
 R Mais après **be**. > She is never late.
 R **Never** suffit pour la négation. > They never eat meat.
 R **Every day**, **once**, **twice a week** : en fin de phrase. > We swim twice a week.
+R **Sometimes** et **often** vont aussi en fin de phrase, et **sometimes** au début. > Sometimes I work on Saturday.
 ## u09l5
 R En ce moment : **be** + verbe en **-ing**. > I'm working now.
 R Négation : on ajoute **not** à be. > She isn't listening.
@@ -244,7 +254,7 @@ R **So** : donc. > I'm tired, so I'm staying home.
 R **At** : un point précis, une heure. > The film starts at nine.
 R **In** : à l'intérieur, une période. > She is in the park. = Elle est au parc.
 R **On** : une surface, un jour. > We're meeting on Saturday.
-R **With** : avec. **For** : pour. **About** : au sujet de. > This present is for you.
+R **With** : avec. **Without** : sans. **For** : pour. **About** : au sujet de. > This present is for you.
 R À retenir : listen **to**, look **at**, wait **for**. > I'm listening to music.
 ## u11l1
 R **Hurts** au singulier. > My back hurts.
@@ -255,7 +265,7 @@ R Pour le corps, on met le possessif. > She washes her hands.
 R **Should** + verbe : un conseil. Il ne change jamais. > You should sleep more.
 R Négation : **shouldn't**. > She shouldn't work today.
 R Question : **should** en tête. > Should I call the doctor?
-R **Must** est une obligation, **should** est un conseil. > What should I do?
+R **Must** est une obligation, **should** est un conseil. > You must take this medicine, and you should rest. = Tu dois prendre ce médicament, et tu devrais te reposer.
 ## u11l3
 R L'adjectif décrit une chose. > It's a good idea.
 R L'adverbe décrit une action, souvent avec **-ly**. > Breathe slowly.
@@ -263,18 +273,18 @@ R **Good** devient **well**. > I don't sleep well.
 R **Fast** et **hard** ne changent pas. > She walks fast.
 R Après **be** et **feel** : l'adjectif. > I feel better today.
 ## u11l4
-R **Can** : je peux ? > Can I sit down?
+R **Can** : je peux ? Réponse : **Yes, of course.** > Can I sit down?
 R **Could** : plus poli. > Could you call a doctor?
 R **May** : plus formel. > May I come in?
 R Avoir le droit : **be allowed to**. > You're not allowed to smoke here.
 R En urgence : **Help!** et **Call…** > Call an ambulance!
 ## u11l5
-R Situation qui dure encore : **have been**, **has been**. Jamais le présent. > She has been here since Friday.
+R Situation qui dure encore : **have been** ('ve been), **has been** ('s been). Jamais le présent. > She has been here since Friday.
 R **For** + une durée. > I've been ill for three days.
 R **Since** + un point de départ. > He has been here since May.
 R Durée + **ago** : il y a. > The accident was a week ago.
 ## u12l1
-R Le temps : **it's** + adjectif. > It's cold today.
+R Le temps : **it's** + adjectif ou degrés, jamais « it does » ni « it makes ». > It's cold today.
 R En ce moment : **it's raining**, **it's snowing**. > It's raining.
 R En général : **it rains**, **it snows**. > It rains a lot in April.
 R Quel temps fait-il ? > What's the weather like?

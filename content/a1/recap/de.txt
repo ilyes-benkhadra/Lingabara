@@ -32,6 +32,7 @@ T
 R Chaque nom a un genre : on apprend l'article avec le mot. > Der Mann ist groß.
 R Souvent féminins : **-ung, -heit, -keit, -ion, -e**. > Die Katze ist schwarz.
 R Toujours neutre : **-chen**. > Das Mädchen ist nett.
+R Le genre change souvent par rapport au français : **die** Sonne (le soleil). > Heute scheint die Sonne.
 ## u02l4
 R Après **sein**, l'adjectif ne change pas, même au féminin et au pluriel. > Die Hunde sind klein.
 R Pour nier : **nicht** devant l'adjectif. > Er ist nicht nett.
@@ -65,15 +66,17 @@ T
 R **-te** jusqu'à 19, **-ste** à partir de 20. À part : erste, dritte, siebte, achte. > Heute ist der vierte April.
 R **Am** pour un jour, avec un **-n** à la fin. > Ich habe am zehnten Juli Geburtstag.
 R **Im** pour un mois. > Die Party ist im Juni.
+R On écrit un point après le chiffre : am 3**.** Mai. > Die Party ist am 12. August.
 ## u04l1
 R **Es gibt** ne change jamais, au singulier comme au pluriel. > Es gibt drei Zimmer.
 R Un masculin y devient **einen**. > Es gibt einen Tisch.
-R Il n'y a pas : **es gibt kein**. > Es gibt kein Fenster.
+R Il n'y a pas : **es gibt kein**, jamais « nicht ein ». > Es gibt kein Fenster.
 R Pour dire où est une chose : **sein**. > Der Schlüssel ist hier.
 ## u04l2
 T
 R Complément direct : seul le masculin change, **den**, **einen**. > Ich kaufe einen Stuhl.
 R Pareil pour **meinen, deinen, keinen**. > Ich suche meinen Schlüssel.
+R On utilise cette forme après haben, kaufen, suchen, sehen, brauchen, möchten. > Ich möchte einen Kaffee.
 ## u04l3
 T
 R Où se trouve une chose : in, an, auf, unter, über, vor, hinter, neben, zwischen + **datif**. > Die Katze ist unter dem Tisch.
@@ -112,10 +115,12 @@ R **Viel** + singulier : beaucoup de. > Ich trinke viel Wasser.
 R **Viele** + pluriel : beaucoup de. > Es gibt viele Äpfel.
 R « J'aime beaucoup » : **Ich mag … sehr**. > Ich mag dich sehr.
 R « Un peu » : **ein bisschen**, **ein wenig**. > Das ist ein bisschen salzig.
+R Verbe + **viel** : beaucoup. > Er isst viel.
 ## u06l1
 T
 R **Ich möchte** = je voudrais. **Ich hätte gern** est poli aussi, « ich will » est sec. > Ich möchte einen Kaffee, bitte.
 R L'infinitif va à la fin. > Was möchten Sie trinken?
+R Une chose commandée est un complément direct : **einen** Kaffee, **eine** Suppe, **ein** Wasser. > Ich möchte eine Suppe.
 ## u06l2
 T
 R Le deuxième verbe reste à l'infinitif et va à la fin. > Wir wollen hier essen.
@@ -160,7 +165,7 @@ R **Flasche, Packung, Paket** prennent le pluriel. > Zwei Flaschen Milch.
 R Un demi-kilo : **ein halbes Kilo**. Une demi-heure : **eine halbe Stunde**. > Ein halbes Kilo Käse.
 ## u08l1
 T
-R **Gehen** : à pied, ou en général. **Fahren** : en véhicule. > Wir fahren nach Berlin.
+R **Gehen** : à pied, ou en général. **Fahren** : en véhicule (du fährst, er fährt). > Wir fahren nach Berlin.
 R Où l'on va : « in » + accusatif. > Ich gehe in den Park.
 R Où l'on est : « in » + datif. > Wir sind im Park.
 R À la maison : **nach Hause** (j'y vais), **zu Hause** (j'y suis). > Ich gehe jetzt nach Hause.
@@ -216,12 +221,14 @@ R **Spielen**, sans article, pour un sport ou un instrument. > Ich spiele Gitarr
 R Aimer faire : verbe + **gern**. > Sie spielen gern Fußball.
 R Ne pas aimer faire : **nicht gern**. > Ich tanze nicht gern.
 R Faire du vélo : **Rad fahren**. > Fährst du gern Rad?
+R Faire de la musique, du sport : **machen**. > Machst du Sport?
 ## u10l2
 R Pour le futur proche, le présent suffit, avec un mot de temps. > Morgen gehen wir ins Theater.
 R Promesse, prévision, projet lointain : **werden** + infinitif. > Ich werde morgen kommen.
 R Proposer : **Wollen wir … ?** > Wollen wir einen Film sehen?
-R Proposer aussi : verbe + **wir**. > Gehen wir tanzen!
+R Proposer aussi : verbe + **wir**, ou **Hast du Lust?** > Gehen wir tanzen!
 R « Je vais manger » (futur) ne se dit pas avec gehen. > Ich esse gleich. = Je vais manger tout de suite.
+R Répondre : **Ich komme gern** ou **Ich kann leider nicht**. > Ich kann leider nicht kommen.
 ## u10l3
 R La personne (datif) vient avant la chose (accusatif). > Ich schicke dir ein Foto.
 R Si la chose est un petit pronom, elle passe devant. > Ich gebe es dir. = Je te le donne.
@@ -231,7 +238,8 @@ R **Anrufen** et **fragen** + accusatif. > Ich rufe dich morgen an.
 R Un avis : **ich finde**, **ich denke**, **meiner Meinung nach**. > Meiner Meinung nach ist das falsch.
 R **Denn** (car) : l'ordre ne change pas. > Ich lerne, denn es ist wichtig.
 R **Weil** (parce que) : le verbe va à la fin. > Ich komme nicht, weil ich müde bin.
-R **Dass** (que) : le verbe va à la fin. Sans « dass », une virgule suffit. > Ich finde, der Film ist langweilig.
+R **Dass** (que) : le verbe va à la fin. > Ich finde, dass der Film gut ist. = Je trouve que le film est bon.
+R Sans « dass », une virgule suffit. > Ich finde, der Film ist langweilig.
 ## u10l5
 T
 R **Mit, von, zu, bei** + datif. > Kommst du mit mir?
@@ -250,11 +258,12 @@ R L'impératif : un conseil direct. > Nehmen Sie das Medikament.
 R **Gut** veut dire « bon » et aussi « bien ». > Ich schlafe sehr gut.
 R Comment on va : **es geht** + la personne au datif. > Mir geht es nicht gut.
 R Mieux : **besser**. > Ich fühle mich besser.
-R Jamais « ich gehe gut » pour « je vais bien ». > Ihm geht es gut.
+R Jamais « ich gehe gut » pour « je vais bien ». > Mir geht es sehr gut.
 ## u11l4
-R **Können Sie … ?** : pouvez-vous. **Könnten Sie … ?** : pourriez-vous. > Könnten Sie den Arzt rufen?
+R **Können Sie … ?** : pouvez-vous. **Könnten Sie … ?** : pourriez-vous. À un ami : **Kannst du … ?** > Könnten Sie den Arzt rufen?
 R **Helfen** est suivi du datif. > Wir müssen ihm helfen.
 R **Helfen** change de voyelle : du hilfst, er hilft, **hilf!** > Hilf mir, bitte!
+R En urgence : **Hilfe!** > Rufen Sie einen Krankenwagen!
 ## u11l5
 T
 R Pour une action qui continue : le présent + **seit** + datif. > Ich habe seit zwei Tagen Fieber.
@@ -280,6 +289,7 @@ R **Haben** au présent + participe à la fin. > Ich habe das Museum besucht.
 R Régulier : **ge-** + racine + **-t** : gemacht, gekauft, gearbeitet. > Was hast du gemacht?
 R Irréguliers : gegessen, gesehen, getrunken, geschrieben, genommen. > Wir haben gut gegessen.
 R Pas de **ge-** pour les verbes en be-, ver-, er- et en -ieren. > Ich habe meine Oma besucht.
+R Verbe à particule : **ge-** se met au milieu, ein**ge**kauft. > Ich habe heute eingekauft. = J'ai fait les courses aujourd'hui.
 ## u12l5
 R Déplacement ou changement, **bleiben** et **sein** : le passé se fait avec **sein**. > Ich bin nach Berlin gefahren.
 R Participes : gegangen, gefahren, gekommen, geflogen, geblieben, aufgestanden. > Wir sind zu Hause geblieben.

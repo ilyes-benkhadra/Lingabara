@@ -1,4 +1,5 @@
 ## u01l1
+R Presque toutes les lettres se prononcent, et presque toujours de la même façon. > Buenas noches, Sara. = Bonne nuit, Sara.
 R **ñ** se dit « gn ». > Hasta mañana.
 R **j** est un « r » soufflé. > El jardín está detrás.
 R **ll** se dit « y ». > Me llamo Lina.
@@ -68,13 +69,14 @@ R **el** + nombre + **de** + mois, sans majuscule au mois. > Mi cumpleaños es e
 R Après « hoy es », pas de **el**. > Hoy es 20 de enero.
 R L'année suit avec **de**. > Hoy es 1 de enero de 2027.
 R Le premier du mois : **el uno** ou **el primero**. > Es el primero de mayo. = C'est le premier mai.
+R Pour demander : **¿Qué día es hoy?** ou **¿Cuándo es…?** > ¿Cuándo es la fiesta?
 ## u04l1
 R **Hay** = il y a : avec un, una, un nombre ou un nom seul, jamais avec el ou la. > Hay un jardín.
 R **Está**, **están** = où se trouve une chose précise, avec el, la, mi… > El jardín está detrás.
 ## u04l2
 T
 R « Des » ne se traduit souvent pas ; **unos, unas** veut plutôt dire « quelques ». > Compro unas sillas.
-R Au singulier, **el** devant un nom féminin qui commence par un **a** prononcé fort. > El agua está fría.
+R Au singulier, **el** devant un nom féminin qui commence par un **a** prononcé fort. Au pluriel : **las aguas**. > El agua está fría.
 ## u04l3
 T
 R Beaucoup de mots de lieu se construisent avec **de**. > El gato está debajo de la cama.
@@ -147,12 +149,13 @@ R Devant un nom : **qué**. > ¿Qué talla tienes?
 T
 R **más… que**, **menos… que** : plus, moins que. > Este abrigo es más caro que el otro.
 R **tan… como** : aussi que. > Mi casa es tan grande como la tuya.
-R Irréguliers : mejor (meilleur), peor (pire), mayor (plus âgé), menor (plus jeune). > Este café es mejor.
+R Irréguliers : mejor (meilleur, jamais « más bueno »), peor (pire), mayor (plus âgé), menor (plus jeune). > Este café es mejor.
 ## u07l4
 T
 R Le pronom remplace le nom et se place devant le verbe conjugué. > ¿Las llaves? No las encuentro.
 R Avec un infinitif, il peut se coller à la fin. > Quiero verla.
 R Dans un ordre sans « no », il se colle toujours. > ¡Cómpralo! = Achète-le !
+R Dans un magasin, « je le prends » : **me lo llevo**. > Me lo llevo. = Je le prends.
 ## u07l5
 R Mesure ou récipient + **de** + nom sans article. > Quiero medio kilo de carne.
 R L'article revient pour une partie d'une chose précise. > Quiero la mitad del pan. = Je veux la moitié du pain.
@@ -207,7 +210,7 @@ T
 R Un sport ou un jeu : **jugar a** (a + el = al). > Juego al fútbol los sábados.
 R Un instrument : **tocar**. > Lina toca la guitarra.
 ## u10l2
-R Ce qu'on va faire : **ir** au présent + **a** + infinitif. > Voy a ver una película.
+R Ce qu'on va faire : **ir** (voy, vas, va, vamos, vais, van) + **a** + infinitif. > Voy a ver una película.
 R N'oublie pas le **a**. > ¿Vas a salir esta noche?
 ## u10l3
 T
