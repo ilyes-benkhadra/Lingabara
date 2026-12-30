@@ -9,6 +9,7 @@ permissions:
   contents: write
 env:
   NIVEAU: b2
+  VOIX_GENRE: mots # « mots » : seulement les mots seuls, déposés sous « <niveau>m-… » ; vide : tout
   GH_TOKEN: ${{ github.token }}
   GH_REPO: ${{ github.repository }}
 jobs:
@@ -24,7 +25,7 @@ jobs:
       fail-fast: false
       max-parallel: 18
       matrix:
-        langue: [fr, en, de, ar] # LANGUES
+        langue: [de] # LANGUES
         lot: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     steps:
       - uses: actions/checkout@v4
@@ -61,6 +62,6 @@ jobs:
           [ "$(cat journal.*.txt | grep -ac "^${{ matrix.langue }} fini\|^${{ matrix.langue }} 0 à")" = 4 ]
       - name: Dépôt
         run: |
-          nom=$NIVEAU-${{ matrix.langue }}-${{ matrix.lot }}.tar
+          nom=$NIVEAU${VOIX_GENRE:0:1}-${{ matrix.langue }}-${{ matrix.lot }}.tar
           tar cf "$nom" -C build "audio/${{ matrix.langue }}" $(cd build && ls voix-${{ matrix.langue }}.*.json)
           gh release upload "fabrique-$NIVEAU" "$nom" --clobber

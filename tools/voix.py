@@ -25,6 +25,7 @@ HISS = 15  # millisecondes de sifflement : à partir de 25 environ, on entend un
 VOICES = {'fr': [30], 'es': [28, 29], 'it': [35, 36], 'en': [3, 16], 'de': [0], 'ar': [0]}
 # Voix de l'arabe, essayée d'abord pour les mots seuls : la voix de la langue y ajoute souvent un son au début ou à la fin (« trois » entendu « e-trois »).
 RELAIS = {'fr': 2, 'es': 2, 'it': 2, 'en': 2}
+POSE = {'de': .7}  # la voix allemande dit un mot seul deux fois plus vite que les autres voix (63 ms par lettre au lieu de 88) : on la ralentit
 K = {'fr': 'fr', 'es': 'es', 'it': 'it', 'en': 'en-us'}
 
 
@@ -257,6 +258,8 @@ def main(lang, check, redo=False, again=False):
     again=True : essaie de faire mieux pour ceux que la reconnaissance vocale comprend mal."""
     level = os.environ.get('VOIX_NIVEAU')  # « a2 » : seulement les sons de ce niveau
     clips = [c for c in json.load(open('build/clips.json')) if c['lang'] == lang and (level is None or c['level'] == level)]
+    if os.environ.get('VOIX_GENRE') == 'mots':  # seulement les mots seuls et leurs précisions
+        clips = [c for c in clips if c['kind'] != 'sentence']
     done = {}
     todo = []
     os.makedirs(f'build/audio/{lang}', exist_ok=True)
@@ -327,6 +330,8 @@ def main(lang, check, redo=False, again=False):
             tries += [(f'{word}, {word}, {word}.', .85, True), (f'{word}. {word}. {word}.', .9, True)]
         elif redo:
             tries += [(read, 1.0, False), (read, .8, False)]
+        if short and lang in POSE:
+            tries = [(t, sp * POSE[lang], middle) for t, sp, middle in tries]
         if again:  # plus lent encore, et sans signe sur la consonne finale quand il ne change pas ce qu'on entend
             plain = re.sub('[\u0651\u0652]+$', '', read)
             tries = [(t + end, sp, False) for sp in (.77, .7, .63) for t in dict.fromkeys((plain, read))]
