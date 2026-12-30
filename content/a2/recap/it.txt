@@ -111,7 +111,7 @@ R Le conditionnel rend la demande **polie**. > Potrebbe ripetere, signora?
 R « Noi » prend deux m : **vorremmo**. Avec un seul m, c'est le futur. > Noi vorremmo parlare con un impiegato.
 ## u05l5
 T
-R Avec Lei, « vous » = **La** s'il répond à « qui ? ». Le même pour un homme. > La ringrazio, dottore.
+R Avec Lei, « vous » = **La** s'il répond à « qui ? », souvent avec une majuscule. Le même pour un homme. > La ringrazio, dottore.
 R « Vous » = **Le** s'il répond à « à qui ? ». > Le mando il modulo oggi.
 ## u06l1
 T
@@ -348,7 +348,7 @@ R Raison, tort : avec **avere**. > Hai ragione, la traduzione è brutta.
 ## u15l1
 T
 R L'infinitif sans **-e** + les terminaisons. > Domani partirò presto.
-R Les verbes en -are changent le **a** en **e**. > Impareremo tre lingue.
+R Les verbes en -are changent le **a** en **e**, sauf dare, fare et stare. > Impareremo tre lingue.
 R Verbes en -care et -gare : un **h**. > Chi pagherà il conto?
 R L'accent s'écrit à « io » et à « lui, lei ». > Lina studierà medicina.
 ## u15l2
@@ -374,11 +374,12 @@ R **Fra** dix ans, **nel** 2050. > Fra cento anni vivremo sulla Luna.
 T
 R À un proche : **ciao, caro**. « Caro » s'accorde. > Cara nonna, come stai?
 R Poli : **gentile** ; très formel : **egregio**. > Gentile signora, La ringrazio.
+R Après le nom, une **virgule**, puis souvent une minuscule. > Caro Adam, grazie per la tua lettera. = Cher Adam, merci pour ta lettre.
 R Pour finir : **un abbraccio** à un proche, **cordiali saluti** si c'est formel. > Cordiali saluti, Karim Rossi.
 ## u16l2
 T
 R **Grazie per** ou **di** + nom. > Grazie per la tua lettera.
-R Avec un verbe : **per aver** + participe. > Grazie per avermi risposto subito.
+R Avec un verbe : **per aver** + participe, ou **di** + infinitif passé. > Grazie per avermi risposto subito.
 R **Ringraziare** qualcuno, sans « a ». > Vorrei ringraziare i miei colleghi.
 ## u16l3
 T

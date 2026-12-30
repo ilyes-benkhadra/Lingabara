@@ -373,6 +373,7 @@ R **Aunque** + indicatif : un fait réel. > Aunque vive lejos, viene cada semana
 R **Así que** : la conséquence. > No tengo coche, así que voy en tren.
 R **Ni … ni** : après un verbe avec « no ». > No come ni carne ni pescado.
 R **Sin embargo** : cependant. > Trabaja mucho; sin embargo, gana poco.
+R **Además** : en plus. > El piso es bonito y además es barato.
 ## u16l1
 T
 R **Estimado** et **querido** s'accordent. > Estimadas señoras:

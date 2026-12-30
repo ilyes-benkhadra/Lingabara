@@ -206,7 +206,7 @@ R **Been in** : installé là depuis un moment. > She's been in London for a mon
 ## u08l5
 T
 R **Tell** + la personne. > She told me a secret.
-R **Say**, sans la personne. Jamais « said me ». > What did he say?
+R **Say**, sans la personne, ou **say to me**. Jamais « said me ». > What did he say?
 R Avec « that » aussi. > They said that the news was true.
 R La vérité, un mensonge, une histoire : **tell**. > Can you tell me the truth?
 ## u09l1
@@ -310,8 +310,8 @@ R La préposition reste à la **fin** de la question. > Who do you live with?
 R À qui : **whose**, sans préposition. > Whose dog is this?
 ## u12l4
 T
-R **Sujet** : ni « do » ni inversion. > Who wants this job?
-R **Complément** : avec do, does, did. > Who did you call?
+R Si la réponse est le **sujet** : ni « do » ni inversion. > Who wants this job?
+R Si c'est le **complément** : avec do, does, did. > Who did you call?
 ## u12l5
 T
 R **How** + adjectif ou adverbe : une mesure. > How far is the station?

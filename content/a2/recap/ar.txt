@@ -25,7 +25,7 @@ R Pour une question : **مَتَى**. > مَتَى تَرْجِعُ إِلَى �
 R **لَمَّا** a le même sens, surtout au passé. > لَمَّا وَصَلْتُ، كَانَ الْبَابُ مُغْلَقًا. = Quand je suis arrivé, la porte était fermée.
 ## u02l1
 T
-R Deux : **ـَانِ** quand le nom est sujet. > فِي الشَّقَّةِ غُرْفَتَانِ وَمَطْبَخٌ.
+R Deux : **ـَانِ** quand le nom est sujet, aussi après هُنَاكَ. Pas besoin du chiffre. > فِي الشَّقَّةِ غُرْفَتَانِ وَمَطْبَخٌ.
 R **ـَيْنِ** pour un complément, ou après une préposition. > أَسْكُنُ مَعَ صَدِيقَيْنِ.
 R L'adjectif prend aussi le duel. > عِنْدِي أَخَوَانِ صَغِيرَانِ.
 R **ة** devient **ت** : سَيَّارَةٌ, سَيَّارَتَانِ. > هُنَاكَ سَيَّارَتَانِ أَمَامَ الْعِمَارَةِ.
@@ -33,6 +33,7 @@ R Devant un complément, le **ن** tombe. > عَيْنَاهُ كَبِيرَت�
 ## u02l2
 T
 R L'adjectif copie le nom : genre, nombre, article, voyelle finale. > الْغُرْفَةُ الصَّغِيرَةُ لِابْنِي.
+R Avec deux adjectifs, tous les deux s'accordent. > عِنْدِي غُرْفَةٌ صَغِيرَةٌ جَمِيلَةٌ. = J'ai une jolie petite chambre.
 R Après un nom avec possessif, il prend l'**article**. > أُحِبُّ شَقَّتَكَ الْجَدِيدَةَ.
 R Sans article, c'est une **phrase** : « est ». > الشُّرْفَةُ كَبِيرَةٌ.
 ## u02l3
@@ -80,7 +81,7 @@ R Et demi, et quart : **وَنِصْف, وَرُبْع**. > اِنْتَظَرْ
 R **الثُّلُثُ** : le tiers ; **الثَّالِثُ** : le troisième. > أَكَلْنَا ثُلُثَ الْكَعْكَةِ.
 ## u04l1
 T
-R Le nom d'action remplace l'infinitif. En général, il prend l'**article**. > أُحِبُّ الْقِرَاءَةَ فِي الْقِطَارِ.
+R Le nom d'action remplace l'infinitif et s'apprend avec le verbe. En général, il prend l'**article**. > أُحِبُّ الْقِرَاءَةَ فِي الْقِطَارِ.
 R Après **قَبْلَ** et **بَعْدَ**, il finit en **-i**. > اِتَّصِلْ بِي قَبْلَ الْوُصُولِ.
 ## u04l2
 R **وَ** : et, sans ordre précis. Collé au mot suivant. > نَزَلْنَا مِنَ الْقِطَارِ وَأَخَذْنَا حَقَائِبَنَا.
@@ -115,7 +116,7 @@ R Avec un **nom d'action**, لِـ suffit. > اِتَّصَلْتُ لِلسُّ
 T
 R **قَدْ** ou **لَقَدْ** + passé : c'est fait. > لَقَدْ أَكَّدْتُ الْمَوْعِدَ.
 R **قَدْ** + présent : peut-être. > قَدْ أَصِلُ مُتَأَخِّرًا قَلِيلًا.
-R Peut-être pas : **قَدْ لَا**. > قَدْ لَا يَأْتِي الْيَوْمَ.
+R Peut-être pas : **قَدْ لَا**, jamais « قَدْ لَمْ ». > قَدْ لَا يَأْتِي الْيَوْمَ.
 R **رُبَّمَا** : peut-être, avec les deux temps. > رُبَّمَا كَانَ مَشْغُولًا.
 ## u05l3
 R S'il te plaît : **مِنْ فَضْلِكَ**, à une femme **مِنْ فَضْلِكِ**. > أَعْطِنِي مِنْدِيلًا مِنْ فَضْلِكَ.
@@ -147,7 +148,7 @@ R Ne… plus : **لَمْ يَعُدْ** + présent. > الْجِهَازُ لَ
 R Un adjectif après مَا زَالَ finit en **-an**. > الْمَحَلُّ مَا زَالَ مَفْتُوحًا.
 ## u06l3
 T
-R Loin : **ذَلِكَ**, **تِلْكَ**. > أُفَضِّلُ تِلْكَ الْحَقِيبَةَ.
+R Loin : **ذَلِكَ**, **تِلْكَ** + nom avec الـ. > أُفَضِّلُ تِلْكَ الْحَقِيبَةَ.
 R Des personnes : **هَؤُلَاءِ** près, **أُولَئِكَ** loin. > هَؤُلَاءِ الزَّبَائِنُ يَنْتَظِرُونَ مُنْذُ سَاعَةٍ.
 R Des choses au pluriel : **هَذِهِ, تِلْكَ**. > تِلْكَ الْبُيُوتُ بَعِيدَةٌ.
 R Sans article, c'est une **phrase** : « c'est ». > ذَلِكَ قَمِيصٌ. = C'est une chemise, là-bas.
@@ -159,18 +160,18 @@ R Autre que : **غَيْرُ** + nom ou pronom. > هَلْ عِنْدَكَ لَ
 R Jamais « لَا » devant un adjectif : غَيْرُ ou **لَيْسَ**. > هَذَا الْحِزَامُ لَيْسَ غَالِيًا.
 ## u06l5
 T
-R La personne, puis la chose, **sans préposition**. > أَعْطَانِي أَبِي عِشْرِينَ يُورُو.
+R Donner, prêter, montrer (**أَعْطَى, أَقْرَضَ, أَرَى**) : la personne, puis la chose, **sans préposition**. > أَعْطَانِي أَبِي عِشْرِينَ يُورُو.
 R Ou la chose, puis **لِـ** + la personne. > أَعْطَيْتُ الْكِتَابَ لِسَلْمَى. = J'ai donné le livre à Salma.
 R « Me » se dit **ـنِي** après un verbe. > أَرِنِي الْفَاتُورَةَ مِنْ فَضْلِكَ.
 ## u07l1
 T
-R La consonne du milieu **doublée** : faire faire. > أُمِّي تُدَرِّسُ الْفَرَنْسِيَّةَ.
+R La consonne du milieu **doublée**, bien appuyée : faire faire. > أُمِّي تُدَرِّسُ الْفَرَنْسِيَّةَ.
 R Avec **تَـ** devant, l'action revient sur le sujet. > كَيْفَ تَعَلَّمْتَ الْأَلْمَانِيَّةَ يَا كَرِيمُ؟
 R Présent : **يُـ** et -i- pour le premier. > الْمُعَلِّمُ يُعَلِّمُ التَّلَامِيذَ الْقِرَاءَةَ.
 R Présent : **يَـ** et -a- avec تَـ. > يَتَعَلَّمُ الْأَطْفَالُ السِّبَاحَةَ الْآنَ.
 ## u07l2
 T
-R Un **â** après la première consonne : une action avec quelqu'un. > قَابَلْتُ الْمُدِيرَ أَمْسِ.
+R Un **â** après la première consonne : une action avec quelqu'un, nommé après le verbe. > قَابَلْتُ الْمُدِيرَ أَمْسِ.
 R Avec **تَـ** devant : l'un avec l'autre, à plusieurs. > تَقَابَلَ الْأَصْدِقَاءُ أَمَامَ الْجَامِعَةِ.
 ## u07l3
 T
@@ -237,12 +238,12 @@ R La plupart de : **مُعْظَمُ**. > مُعْظَمُ أَصْدِقَائ�
 R Personne : **لَا أَحَدَ**. > لَا أَحَدَ يَلْبَسُ نَظَّارَةً فِي عَائِلَتِي.
 ## u09l4
 T
-R Adjectif + partie du corps avec **الـ**, en **-i**. > خَطِيبُهَا طَوِيلُ الْقَامَةِ.
+R Adjectif + partie du corps, toujours avec **الـ**, en **-i**. > خَطِيبُهَا طَوِيلُ الْقَامَةِ.
 R L'adjectif s'accorde avec la **personne**. > جَدَّتِي امْرَأَةٌ طَيِّبَةُ الْقَلْبِ.
 R Qui a : **ذُو** pour un homme, **ذَاتُ** pour une femme. > هِيَ فَتَاةٌ ذَاتُ شَعْرٍ قَصِيرٍ.
 ## u09l5
 T
-R Masculin : **ـُونَ** pour le sujet. > الْمُعَلِّمُونَ فِي الِاجْتِمَاعِ.
+R Masculin, ou groupe mixte : **ـُونَ** pour le sujet. > الْمُعَلِّمُونَ فِي الِاجْتِمَاعِ.
 R **ـِينَ** dans les autres cas. > تَكَلَّمْتُ مَعَ الْمُهَنْدِسِينَ.
 R Féminin : **ـَاتٌ**. L'adjectif suit la même règle. > الْمُمَرِّضَاتُ هُنَا لَطِيفَاتٌ جِدًّا.
 R Devant un complément, le **ن** tombe. > هَؤُلَاءِ لَاعِبُو كُرَةِ الْقَدَمِ.
@@ -253,9 +254,10 @@ R **هَيَّا** + « nous », sans voyelle finale. > هَيَّا نُنَظ�
 R **مَا رَأْيُكَ فِي** + nom, **مَا رَأْيُكَ أَنْ** + verbe. > مَا رَأْيُكَ فِي نُزْهَةٍ غَدًا؟
 R **ـكَ** s'accorde : à une femme **ـكِ**, à plusieurs **ـكُمْ**. > مَا رَأْيُكُمْ أَنْ نَذْهَبَ إِلَى الشَّاطِئِ؟
 R Pourquoi ne pas : **لِمَ لَا**. > لِمَ لَا نَلْتَقِي عِنْدِي؟
+R Pour répondre : **فِكْرَةٌ جَيِّدَةٌ!** (bonne idée !) ou **لِمَ لَا؟** (pourquoi pas ?). > فِكْرَةٌ جَيِّدَةٌ! هَيَّا بِنَا! = Bonne idée ! Allons-y !
 ## u10l2
 T
-R Un ordre à nous, à lui : **لِـ** + présent sans voyelle finale. > لِنَأْكُلِ الْكَعْكَةَ الْآنَ!
+R Un ordre à nous, à lui, plus soutenu que هَيَّا : **لِـ** + présent sans voyelle finale. > لِنَأْكُلِ الْكَعْكَةَ الْآنَ!
 R Après فَـ : **فَلْـ**. > الطَّعَامُ جَاهِزٌ، فَلْنَجْلِسْ.
 R **لِـ** + verbe en **-a** : pour. > جَاءَتْ سَلْمَى لِتُسَاعِدَ أُمِّي.
 ## u10l3
@@ -263,6 +265,7 @@ T
 R **يَا** + prénom, ou nom sans article en -u. > صَفِّقُوا يَا أَوْلَادُ!
 R **يَا** + nom avec complément, en **-a**. > يَا صَاحِبَ الْبَيْتِ! = Hé, propriétaire !
 R Devant الـ : **أَيُّهَا**, au féminin **أَيَّتُهَا**. > أَيُّهَا الْأَصْدِقَاءُ، أَهْلًا وَسَهْلًا بِكُمْ!
+R Au début d'un discours : **أَيُّهَا السَّيِّدَاتُ وَالسَّادَةُ**. > أَيُّهَا السَّيِّدَاتُ وَالسَّادَةُ، مَسَاءَ الْخَيْرِ! = Mesdames et messieurs, bonsoir !
 ## u10l4
 T
 R La formule s'accorde : **وَأَنْتَ, وَأَنْتِ, وَأَنْتُمْ**. > كُلَّ عَامٍ وَأَنْتُمْ بِخَيْرٍ يَا أَصْدِقَائِي!
@@ -273,16 +276,17 @@ T
 R À deux : **هُمَا, أَنْتُمَا**. Au présent, **ـَانِ**. > وَالِدَايَ يَحْتَفِلَانِ بِعِيدِ زَوَاجِهِمَا.
 R Des femmes : **هُنَّ, أَنْتُنَّ**. Au présent, **ـْنَ**. > أَخَوَاتِي يَسْكُنَّ فِي الْمَغْرِبِ.
 R Au passé : **ـَا** à deux, **ـْنَ** pour des femmes. > الضَّيْفَانِ وَصَلَا قَبْلَ سَاعَةٍ.
+R Leur : **ـهُمَا** à deux, **ـهُنَّ** à des femmes. > أَيْنَ أَخَوَاتُكَ؟ هَذِهِ حَقَائِبُهُنَّ. = Où sont tes sœurs ? Ce sont leurs valises.
 R Verbe **avant** le nom : au singulier. > وَصَلَتِ الْبَنَاتُ مُتَأَخِّرَاتٍ.
 ## u11l1
 T
-R Ce qui va **par deux** est presque toujours **féminin**. > كَسَرَ يَدَهُ الْيُسْرَى.
+R Ce qui va **par deux** est presque toujours **féminin**, même sans ة. > كَسَرَ يَدَهُ الْيُسْرَى.
 R La tête, le nez, le dos, le cœur : **masculin**. > أَنْفُهُ كَبِيرٌ.
 R Devant un pronom, le **ن** du duel tombe. > عَيْنَاهَا جَمِيلَتَانِ.
 R J'ai mal : **يُؤْلِمُنِي** au masculin, **تُؤْلِمُنِي** au féminin. > أُذُنِي تُؤْلِمُنِي مُنْذُ أَمْسِ.
 ## u11l2
 T
-R **لَا** + présent avec « tu », sans voyelle finale. > لَا تَذْهَبْ إِلَى الْعَمَلِ وَأَنْتَ مَرِيضٌ.
+R **لَا** + présent avec « tu », sans voyelle finale, comme après لَمْ. > لَا تَذْهَبْ إِلَى الْعَمَلِ وَأَنْتَ مَرِيضٌ.
 R La voyelle longue devient **courte**, ou tombe à la fin. > لَا تَخَفْ مِنَ الطَّبِيبِ.
 R À une femme **ـِي**, à plusieurs **ـُوا** : la longue du milieu revient. > لَا تَقُولِي لَهُ شَيْئًا يَا مَرْيَمُ.
 ## u11l3
@@ -337,9 +341,10 @@ R Les voyelles changent : on apprend le pluriel **avec le mot**. > هَذِهِ 
 R Le modèle **مَفَاعِلُ** ne prend jamais de -n final. > هَذِهِ مَدَارِسُ جَدِيدَةٌ. = Ce sont des écoles neuves.
 ## u13l2
 T
-R **أَفْعَلُ** + nom **singulier** sans article. > الْفَهْدُ أَسْرَعُ حَيَوَانٍ فِي الْعَالَمِ.
+R **أَفْعَلُ** + nom **singulier** sans article, ou pluriel avec الـ. > الْفَهْدُ أَسْرَعُ حَيَوَانٍ فِي الْعَالَمِ.
 R L'un des plus : **مِنْ أَفْعَلِ** + **pluriel** avec الـ. > الْقِرْدُ مِنْ أَذْكَى الْحَيَوَانَاتِ.
 R La forme **ne s'accorde pas**. > هَذِهِ أَجْمَلُ حَدِيقَةٍ فِي الْمَدِينَةِ.
+R À connaître : **أَهَمُّ** (le plus important), **أَشْهَرُ** (célèbre), **أَقْوَى** (fort), **أَسْرَعُ** (rapide). > هَذَا أَشْهَرُ مَسْجِدٍ فِي الْبِلَادِ.
 ## u13l3
 T
 R L'espèce, en général : **sans ة**, au masculin singulier. > أُحِبُّ التُّفَّاحَ الْأَخْضَرَ.
@@ -363,7 +368,7 @@ R Les événements : le **passé**. > ذَاتَ يَوْمٍ وَصَلَ رَ�
 R Soudain : **فَجْأَةً**. À la fin : **فِي النِّهَايَةِ**. > فَجْأَةً ظَهَرَ ذِئْبٌ كَبِيرٌ!
 ## u14l2
 T
-R Au passé : **-u-i-**. > سُرِقَ تَاجُ الْمَلِكَةِ.
+R Au passé : **-u-i-**. Les lettres ne changent pas. > سُرِقَ تَاجُ الْمَلِكَةِ.
 R Au présent : **يُـ** et **-a-**. > كَيْفَ تُكْتَبُ هَذِهِ الْكَلِمَةُ؟
 R Le verbe s'accorde avec le **sujet**. > كُتِبَتْ هَذِهِ الرِّوَايَةُ فِي مِصْرَ.
 ## u14l3
@@ -382,6 +387,7 @@ T
 R Ce que, ce qui : **مَا**. > لَا أَتَذَكَّرُ مَا حَدَثَ.
 R Celui qui, qui : **مَنْ**. > أَعْرِفُ مَنْ كَتَبَ هَذِهِ الرِّوَايَةَ.
 R Tout ce que : **كُلُّ مَا**. Tous ceux qui : **كُلُّ مَنْ**. > خُذْ كُلَّ مَا تَحْتَاجُ إِلَيْهِ.
+R La première chose que… : **أَوَّلُ شَيْءٍ**. > هَذَا أَوَّلُ شَيْءٍ فَعَلْتُهُ. = C'est la première chose que j'ai faite.
 R Question directe : **مَاذَا** devant un verbe. > مَاذَا تَقْرَأُ الْآنَ؟
 ## u15l1
 T
@@ -412,7 +418,8 @@ R Mais plutôt, après une négation : **بَلْ**. > لَيْسَتْ هَذِ
 T
 R **كُلَّمَا** : une seule fois, et les deux verbes au **passé**. > كُلَّمَا سَمِعْتُ هَذِهِ الْأُغْنِيَةَ، بَكَيْتُ.
 R L'avenir avec « si » : **إِذَا** + passé, puis **فَسَـ** + présent. > إِذَا اخْتَرَعُوا هَذَا الدَّوَاءَ، فَسَيُنْقِذُونَ نَاسًا كَثِيرِينَ.
-R Dans vingt ans : **بَعْدَ**. Un jour : **يَوْمًا مَا**. > سَأَزُورُ الْقَمَرَ يَوْمًا مَا.
+R Dans vingt ans : **بَعْدَ عِشْرِينَ سَنَةً**. À l'avenir : **فِي الْمُسْتَقْبَلِ**. > بَعْدَ عِشْرِينَ سَنَةً، سَيَتَغَيَّرُ الْعَالَمُ. = Dans vingt ans, le monde changera.
+R Un jour : **يَوْمًا مَا**. > سَأَزُورُ الْقَمَرَ يَوْمًا مَا.
 ## u16l1
 T
 R À un homme **عَزِيزِي**, à une femme **عَزِيزَتِي**. > عَزِيزَتِي لَيْلَى، شُكْرًا عَلَى رِسَالَتِكِ.

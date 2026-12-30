@@ -105,9 +105,10 @@ R Some verbs take **à**. > Il commence à pleuvoir.
 R Others take **de**. > J'ai oublié de confirmer.
 R **Vouloir, pouvoir, devoir, aimer, espérer, savoir**: nothing. > Je voudrais changer la date.
 ## u05l3
-T
-R **Dans**: in, from now. **Vers**: around. **Entre … et**: between. > Le dentiste vous reçoit dans cinq minutes.
-R **À partir de**: from then on. With le: **du**. > Je suis libre à partir de mardi.
+R **Dans**: in, from now. > Le dentiste vous reçoit dans cinq minutes.
+R **Vers**: around. > Je peux venir vers dix heures. = I can come around ten.
+R **Entre … et**: between. > Le bureau est fermé entre midi et deux. = The office is closed between twelve and two.
+R **À partir de**: from then on. With le: **à partir du**. > Le magasin est ouvert à partir du 3 mai. = The shop is open from the 3rd of May onwards.
 R **Jusqu'à**: until. With le: **jusqu'au**. > Le coiffeur est absent jusqu'au 15 mai.
 R **De … à**: from… to. > Elle travaille de neuf heures à dix-sept heures.
 ## u05l4
@@ -255,7 +256,7 @@ R With me, te, lui: the person who is short of something. > Il me manque un verr
 R It's better to: **il vaut mieux**. All you have to do is: **il suffit de**. > Il vaut mieux accepter.
 ## u10l5
 T
-R The **thing** is the subject, the person is the object. > Le feu d'artifice leur a plu.
+R The **thing** is the subject, the person is the object: me, te, lui, leur. But: ça l'intéresse. > Le feu d'artifice leur a plu.
 R I miss you: **tu me manques**. It turns around. > Mes parents me manquent.
 R It suits you: **ça te va bien**. > Cette robe te va très bien.
 ## u11l1
@@ -349,7 +350,7 @@ T
 R Description, feelings, background: the **imperfect**. > Il neigeait et la rue était vide.
 R Events that move the story on: the **perfect**. > Tout à coup, une femme a ouvert la porte.
 R Two actions at once: imperfect + imperfect. > Pendant qu'il lisait, le chat dormait.
-R **Je savais**: I knew. **J'ai su**: I found out. > J'ai su la vérité hier. = I found out the truth yesterday.
+R Some verbs change: **je savais** (I knew), **j'ai su** (I found out); **je connaissais** (I knew), **j'ai connu** (I met). > J'ai su la vérité hier. = I found out the truth yesterday.
 ## u14l2
 T
 R These words mark the **steps** of a story. > Un jour, le roi est tombé malade.
@@ -383,7 +384,7 @@ R Only the **stem** changes. The endings are regular. > Je serai toujours là po
 R **Pourrai, verrai, enverrai**: two r's. Devrai, saurai: one. > Nous ne pourrons pas venir.
 ## u15l3
 T
-R After **quand, dès que, tant que**: the future, not the present. > Quand je serai grand, je serai pilote.
+R After **quand, dès que, aussitôt que, tant que**: the future, not the present. > Quand je serai grand, je serai pilote.
 R After **si**: the present. > Si tu vas à Paris, visite le Louvre.
 R Probably: **sans doute**. > Il viendra sans doute demain.
 ## u15l4
@@ -397,7 +398,8 @@ R **Ni … ni**, with ne: neither … nor. > Il n'a ni frère ni sœur.
 T
 R A prediction: the **future**. > Les robots feront le ménage.
 R **Si** + present, then the future. > Si nous recyclons plus, la planète ira mieux.
-R There will be: **il y aura**. It will be: **ce sera**. > Ce sera un monde différent.
+R There will be: **il y aura**. > Dans cinquante ans, il y aura des villes sur la Lune.
+R It will be: **ce sera**. > Ce sera un monde différent.
 ## u16l1
 T
 R No name: **Madame, Monsieur**. > Madame, Monsieur, je vous écris au sujet de votre annonce.
