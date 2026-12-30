@@ -2,6 +2,8 @@
 ##
 الْحِبْر | l'encre
 يَخْتَفِي هَذَا *الْحِبْرُ* حِينَ يُطَالِبُ الزَّبُونُ بِحَقِّهِ. | Cette *encre* disparaît quand le client réclame son droit.
+O يَخْتَفِي هَذَا الْحِبْرُ حِينَ يُطَالِبُ بِحَقِّهِ الزَّبُونُ.
+O يَخْتَفِي حِينَ يُطَالِبُ الزَّبُونُ بِحَقِّهِ هَذَا الْحِبْرُ.
 الْأَحْكَامُ الْعَامَّة | les conditions générales
 وَافَقْتُ عَلَى *الْأَحْكَامِ الْعَامَّةِ~الشُّرُوطِ الْعَامَّةِ* وَرُبَّمَا بِعْتُ حِمَارَ جَدِّي. | J'ai accepté les *conditions générales* et j'ai peut-être vendu l'âne de mon grand-père.
 الْمُدَّة[الْمُدَد] | la durée
@@ -40,7 +42,8 @@ Q سَوَاءٌ أَفَهِمَتْ أَمْ ___ تَفْهَمْ. [négation]
 Q سَوَاءٌ كَانُوا ___ أَوْ بَعِيدِينَ. [قَرِيب, pluriel] = Qu'ils soient proches ou loin. > قَرِيبِينَ / قَرِيبًا / الْأَقَارِبُ
 ##
 السِّلْعَة[السِّلَع] | la marchandise, l'article
-رَدَّ الزَّبُونُ *السِّلْعَةَ~الْبِضَاعَةَ~الْمُنْتَجَ* وَمَعَهَا رِسَالَةُ وَدَاعٍ طَوِيلَةٌ. | Le client a rendu l'*article*, accompagné d'une longue lettre d'adieu.
+رَدَّ الزَّبُونُ *السِّلْعَةَ~الْبِضَاعَةَ* وَمَعَهَا رِسَالَةُ وَدَاعٍ طَوِيلَةٌ. | Le client a rendu l'*article*, accompagné d'une longue lettre d'adieu.
+O رَدَّ السِّلْعَةَ الزَّبُونُ وَمَعَهَا رِسَالَةُ وَدَاعٍ طَوِيلَةٌ.
 مُطَابِقٌ لِـ | conforme à
 هَذَا الْفُسْتَانُ غَيْرُ *مُطَابِقٍ* لِلصُّورَةِ وَلَا لِجِسْمِ أَيِّ إِنْسَانٍ. | Cette robe n'est *conforme* ni à la photo ni au corps d'aucun être humain.
 الْعَيْبُ الْخَفِيّ[الْعُيُوبُ الْخَفِيَّة] | le vice caché
@@ -82,6 +85,7 @@ Q لَا يَحِقُّ ___ أَنْ يَرْفُضُوا. [لِـ + eux] = Ils 
 وَجَدْنَا فِي الْخِزَانَةِ عُلْبَةَ سَرْدِينٍ *مُنْتَهِيَةَ الصَّلَاحِيَّةِ* مُنْذُ عُرْسِ جَدِّي. | Nous avons trouvé dans le placard une boîte de sardines *périmée* depuis le mariage de mon grand-père.
 الْحَسَّاسِيَّة[الْحَسَّاسِيَّات] | l'allergie, la sensibilité
 عِنْدَهُ *حَسَّاسِيَّةٌ* مِنَ الْجَوْزِ وَمِنْ أَسْئِلَةِ حَمَاتِهِ. | Il a une *allergie* aux noix et aux questions de sa belle-mère.
+O عِنْدَهُ مِنَ الْجَوْزِ وَمِنْ أَسْئِلَةِ حَمَاتِهِ حَسَّاسِيَّةٌ.
 سَحَبَ مِنَ السُّوق | retirer du marché
 تَتَكَلَّمُ هَذِهِ الدُّمْيَةُ لَيْلًا وَلِذَلِكَ *سَحَبُوهَا مِنَ السُّوقِ~سَحَبُوهَا مِنَ الْأَسْوَاقِ* أَمْسِ. | Cette poupée parle la nuit, c'est pourquoi on l'a *retirée du marché* hier.
 الْمَادَّةُ الْحَافِظَة[الْمَوَادُّ الْحَافِظَة] | le conservateur
@@ -98,6 +102,7 @@ Q لَا يَحِقُّ ___ أَنْ يَرْفُضُوا. [لِـ + eux] = Ils 
 لِهَذَا الْعَصِيرِ لَوْنٌ أَخْضَرُ لَا يَعْرِفُهُ إِلَّا الْمُهَنْدِسُ *الْكِيمْيَائِيُّ~الْكِيمَاوِيُّ*. | Ce jus a une couleur verte que seul l'ingénieur *chimiste* connaît.
 الْمَخَاطِر | les risques, les dangers
 عَرَّفَنَا الْمُدَرِّبُ *بِمَخَاطِرِ~بِأَخْطَارِ* السُّلَّمِ ثُمَّ سَقَطَ عَنْهُ. | Le formateur nous a présenté les *risques* de l'échelle, puis il en est tombé.
+O عَرَّفَنَا بِمَخَاطِرِ السُّلَّمِ الْمُدَرِّبُ ثُمَّ سَقَطَ عَنْهُ.
 ### Les schèmes فَعِيلٌ et فَعَّالٌ
 En arabe, la forme du mot aide à deviner son sens. Deux schèmes très courants décrivent une **qualité** ou une **habitude**.
 T| فَعِيلٌ : qualité durable | خَطِيرٌ, نَظِيفٌ | مُنْتَجٌ خَطِيرٌ
@@ -176,6 +181,7 @@ Q الشُّرْطَةُ صَدِيقَتُكُمْ، ___ إِلَيْهَا. [�
 شَارَكَ الْكَلْبُ فِي *جَمْعِ التَّبَرُّعَاتِ* بِعَيْنَيْنِ لَا يُقَاوِمُهُمَا أَحَدٌ. | Le chien a participé à la *collecte de dons* avec des yeux auxquels personne ne résiste.
 الِاتِّحَاد[الِاتِّحَادَات] | l'union, la fédération
 فِي *الِاتِّحَادِ* قُوَّةٌ كَمَا قَالَتِ النَّمْلَةُ لِلْفِيلِ. | L'*union* fait la force, comme l'a dit la fourmi à l'éléphant.
+O فِي الِاتِّحَادِ قُوَّةٌ كَمَا قَالَتِ لِلْفِيلِ النَّمْلَةُ.
 ### Unissons-nous ! : لَامُ الْأَمْرِ
 Pour appeler à agir **avec nous** ou parler d'un **tiers**, on met لِـ devant l'**apocopé**. Après فَـ et وَ, ce لِـ devient **لْـ**.
 T| Agissons ! | **لِنَعْمَلْ**, **فَلْنَعْمَلْ** | فَلْنَعْمَلْ مَعًا

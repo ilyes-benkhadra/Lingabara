@@ -29,6 +29,7 @@ T| Noms liés | **اِسْتِقْبَالٌ**, **مُسْتَشَارٌ** | acc
 ! Présent : **يَسْتَـ** (يَسْتَخْرِجُ). Nom d'action : **اِسْتِخْرَاجٌ** ; quand la racine a une voyelle longue au milieu, il finit par ـَة : اِسْتِشَارَ**ةٌ**.
 E *اِسْتَشَارَتِ* الْمُدِيرَةُ الْمُحَامِيَ قَبْلَ أَنْ تَفْصِلَ الْمُوَظَّفَ النَّائِمَ. = La directrice a consulté l'avocat avant de renvoyer l'employé endormi.
 E *اِسْتَغْرَبَ* الْجَمِيعُ حِينَ طَلَبَ الْمُتَقَدِّمُ رَاتِبًا أَقَلَّ. = Tout le monde a trouvé cela étrange quand le candidat a demandé un salaire plus bas.
+O اِسْتَغْرَبَ الْجَمِيعُ حِينَ طَلَبَ رَاتِبًا أَقَلَّ الْمُتَقَدِّمُ.
 E *يَسْتَحْسِنُ* مُدِيرُنَا أَنْ نَبْتَسِمَ لِلزَّبَائِنِ حَتَّى عَلَى الْهَاتِفِ. = Notre directeur trouve bon que nous souriions aux clients, même au téléphone.
 Q يَجِبُ أَنْ ___ طَبِيبًا. [اِسْتَشَارَ, tu, homme] = Tu dois consulter un médecin. > تَسْتَشِيرَ / اسْتَشَرْتَ / اسْتِشَارَةَ
 Q ___ مُدِيرَتِي ثُمَّ خَرَجْتُ. [اِسْتَأْذَنَ, je] = J'ai demandé la permission à ma directrice, puis je suis sorti. > اِسْتَأْذَنْتُ / اِسْتِئْذَانُ / اِسْتَأْذَنُوا
@@ -60,6 +61,9 @@ O يَتَشَتَّتُ انْتِبَاهِي كُلَّمَا مَرَّتْ 
 أُخْتِي *مُنْضَبِطَةٌ* جِدًّا فَهِيَ تَلْبَسُ الْحِذَاءَ لِتَعْمَلَ فِي سَرِيرِهَا. | Ma sœur est très *disciplinée* : elle met ses chaussures pour travailler dans son lit.
 مُتَّصِلٌ | connecté, en ligne
 كُنْتُ *مُتَّصِلًا~مُتَّصِلَةً* بِالْإِنْتِرْنِتِ عِنْدَمَا أَكَلَ الْفَأْرُ السِّلْكَ. | J'étais *connecté* à Internet quand la souris a mangé le câble.
+O كُنْتُ مُتَّصِلًا بِالْإِنْتِرْنِتِ عِنْدَمَا أَكَلَ السِّلْكَ الْفَأْرُ.
+O كُنْتُ بِالْإِنْتِرْنِتِ مُتَّصِلًا عِنْدَمَا أَكَلَ الْفَأْرُ السِّلْكَ.
+O كُنْتُ عِنْدَمَا أَكَلَ الْفَأْرُ السِّلْكَ مُتَّصِلًا بِالْإِنْتِرْنِتِ.
 ### Tant que… ne… pas : مَا لَمْ
 **مَا لَمْ** + apocopé pose une condition : la situation ne change pas **tant que** l'autre action n'arrive pas.
 T| Tant que… ne… pas, à moins que | **مَا لَمْ** + apocopé | مَا لَمْ تُوَافِقْ
@@ -85,6 +89,7 @@ Q لَنْ أَنَامَ مَا لَمْ ___ ابْنِي. [أَتَى] = Je ne
 رَئِيسَتُهُ *مُتَسَلِّطَةٌ~مُسْتَبِدَّةٌ* إِلَى دَرَجَةِ أَنَّ الْهَاتِفَ يَخَافُ أَنْ يَرِنَّ. | Sa cheffe est *autoritaire* au point que le téléphone a peur de sonner.
 مُتَعَاوِنٌ | coopératif
 كَانَ الزَّبُونُ *مُتَعَاوِنًا* جِدًّا حَتَّى رَأَى الْفَاتُورَةَ. | Le client a été très *coopératif* jusqu'à ce qu'il voie la facture.
+O كَانَ مُتَعَاوِنًا جِدًّا الزَّبُونُ حَتَّى رَأَى الْفَاتُورَةَ.
 الِانْتِقَاد[الِانْتِقَادَات] | la critique
 لَا يَتَحَمَّلُ أَيَّ *انْتِقَادٍ~نَقْدٍ* وَيُغْلِقُ الْبَابَ بِقُوَّةٍ كُلَّ مَرَّةٍ. | Il ne supporte aucune *critique* et claque la porte à chaque fois.
 تَفَاقَمَ | s'aggraver

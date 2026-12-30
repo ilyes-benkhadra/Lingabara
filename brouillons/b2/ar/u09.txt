@@ -6,6 +6,7 @@
 تَعْمَلُ مِلْيَارَاتُ *الْخَلَايَا الْعَصَبِيَّةِ~الْعَصَبُونَاتِ* مَعًا لِكَيْ تَتَذَكَّرَ أَيْنَ وَضَعْتَ نَظَّارَتَكَ. | Des milliards de *neurones* travaillent ensemble pour que tu te rappelles où tu as mis tes lunettes.
 الْإِدْرَاك | la perception
 يُغَيِّرُ الْجُوعُ *إِدْرَاكَنَا* لِلْوَقْتِ وَلِحَجْمِ السَّنْدَوِيشِ. | La faim change notre *perception* du temps et de la taille du sandwich.
+O يُغَيِّرُ إِدْرَاكَنَا لِلْوَقْتِ وَلِحَجْمِ السَّنْدَوِيشِ الْجُوعُ.
 الْإِشَارَة[الْإِشَارَات] | le signal
 يُرْسِلُ الْبَطْنُ إِلَى الرَّأْسِ *إِشَارَةً* وَاضِحَةً عِنْدَ رُؤْيَةِ الْبِيتْزَا. | Le ventre envoie à la tête un *signal* clair à la vue de la pizza.
 خَزَّنَ | stocker, emmagasiner
@@ -45,6 +46,7 @@ Q ___ أَنَّ هَذَا الْقَصْرَ مَهْجُورٌ. [اِفْتَ
 تَأَخَّرَ إِطْلَاقُ *الصَّارُوخِ* لِأَنَّ حَمَامَةً بَنَتْ بَيْتَهَا فَوْقَهُ. | Le lancement de la *fusée* a été retardé, car un pigeon avait fait son nid dessus.
 الْمَدَار[الْمَدَارَات] | l'orbite
 يَدُورُ أَخِي حَوْلَ الثَّلَّاجَةِ كَأَنَّهُ فِي *مَدَارِهَا*. | Mon frère tourne autour du réfrigérateur comme s'il était en *orbite*.
+O يَدُورُ حَوْلَ الثَّلَّاجَةِ أَخِي كَأَنَّهُ فِي مَدَارِهَا.
 الْقَمَرُ الصِّنَاعِيّ[الْأَقْمَارُ الصِّنَاعِيَّة] | le satellite (artificiel)
 يَرَى *الْقَمَرُ الصِّنَاعِيُّ~الْقَمَرُ الِاصْطِنَاعِيُّ* كُلَّ شَيْءٍ إِلَّا مَفَاتِيحَ أَبِي. | Le *satellite* voit tout, sauf les clés de mon père.
 الثُّقْبُ الْأَسْوَد[الثُّقُوبُ السَّوْدَاء] | le trou noir
@@ -174,8 +176,10 @@ Q لَا أَعْرِفُ ___ يَنَامُ هَذَا الْقُنْفُذُ. 
 هَلْ تَحْتَاجُ *الْإِنْسَانِيَّةُ~الْبَشَرِيَّةُ* حَقًّا إِلَى شَوْكَةٍ تَتَّصِلُ بِالْإِنْتَرْنِت؟ | L'*humanité* a-t-elle vraiment besoin d'une fourchette connectée à Internet ?
 مَحْظُورٌ | interdit, prohibé
 النَّوْمُ فِي الْمُخْتَبَرِ *مَحْظُورٌ~مَمْنُوعٌ* إِلَّا لِلْفِئْرَانِ وَلِلْمُدِيرِ. | Il est *interdit* de dormir au laboratoire, sauf pour les souris et le directeur.
+O النَّوْمُ مَحْظُورٌ فِي الْمُخْتَبَرِ إِلَّا لِلْفِئْرَانِ وَلِلْمُدِيرِ.
 الشَّفَافِيَّة | la transparence
 وَعَدَتِ الشَّرِكَةُ *بِالشَّفَافِيَّةِ* ثُمَّ أَغْلَقَتِ السَّتَائِرَ كُلَّهَا. | L'entreprise a promis la *transparence*, puis elle a fermé tous les rideaux.
+O وَعَدَتِ بِالشَّفَافِيَّةِ الشَّرِكَةُ ثُمَّ أَغْلَقَتِ السَّتَائِرَ كُلَّهَا.
 ### Il est inconcevable que : مِنْ غَيْرِ الْمَعْقُولِ أَنْ
 Pour **porter un jugement** sans dire « je », on emploie مِنَ + adjectif + أَنْ + **subjonctif**. On nie avec **غَيْر**.
 T| Il est inconcevable que | **مِنْ غَيْرِ الْمَعْقُولِ أَنْ** | مِنْ غَيْرِ الْمَعْقُولِ أَنْ نَسْكُتَ

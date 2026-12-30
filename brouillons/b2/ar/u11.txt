@@ -4,6 +4,9 @@
 تَعَلَّمَ *الْفُصْحَى~الْعَرَبِيَّةَ الْفُصْحَى* مِنَ الرُّسُومِ الْمُتَحَرِّكَةِ فَصَارَ يَتَكَلَّمُ مِثْلَ الذِّئْبِ. | Il a appris l'*arabe littéraire* dans les dessins animés, et il s'est mis à parler comme le loup.
 الْعَامِّيَّة | la langue familière, le dialecte
 طَلَبْتُ الْخُبْزَ بِالْفُصْحَى فَأَجَابَنِي الْبَائِعُ *بِالْعَامِّيَّةِ~بِالدَّارِجَةِ* وَضَحِكَ. | J'ai demandé du pain en arabe littéraire ; le vendeur m'a répondu en *dialecte* et a ri.
+O طَلَبْتُ بِالْفُصْحَى الْخُبْزَ فَأَجَابَنِي الْبَائِعُ بِالْعَامِّيَّةِ وَضَحِكَ.
+O طَلَبْتُ الْخُبْزَ بِالْفُصْحَى فَأَجَابَنِي بِالْعَامِّيَّةِ الْبَائِعُ وَضَحِكَ.
+O طَلَبْتُ بِالْفُصْحَى الْخُبْزَ فَأَجَابَنِي بِالْعَامِّيَّةِ الْبَائِعُ وَضَحِكَ.
 اللَّكْنَة | l'accent (étranger, régional)
 لِلْبَبَّغَاءِ *لَكْنَةٌ* إِيطَالِيَّةٌ لِأَنَّ صَاحِبَهُ الْأَوَّلَ كَانَ طَبَّاخًا. | Le perroquet a un *accent* italien, car son premier maître était cuisinier.
 نَاطِقٌ بِـ | qui parle (une langue), locuteur de
@@ -48,10 +51,15 @@ Q تَخْتَفِي الْحَرَكَةُ ___ فِي الْعَامِّيَّ�
 حِينَ يُسْرِعُ أَخِي فِي الْكَلَامِ *يُدْغِمُ* الْكَلِمَاتِ كُلَّهَا فِي كَلِمَةٍ وَاحِدَةٍ. | Quand mon frère parle vite, il *fusionne* tous les mots en un seul.
 بَلَعَ | avaler
 *يَبْلَعُ~يَأْكُلُ* جَارُنَا نِصْفَ الْكَلِمَاتِ لِأَنَّهُ دَائِمًا جَائِعٌ. | Notre voisin *avale* la moitié des mots, car il a toujours faim.
+O يَبْلَعُ جَارُنَا نِصْفَ الْكَلِمَاتِ لِأَنَّهُ جَائِعٌ دَائِمًا.
+O يَبْلَعُ نِصْفَ الْكَلِمَاتِ جَارُنَا لِأَنَّهُ دَائِمًا جَائِعٌ.
+O يَبْلَعُ نِصْفَ الْكَلِمَاتِ جَارُنَا لِأَنَّهُ جَائِعٌ دَائِمًا.
 أَبْطَأَ | ralentir
 رَجَوْتُهَا أَنْ *تُبْطِئَ~تَتَمَهَّلَ* قَلِيلًا فَكَرَّرَتِ الْجُمْلَةَ نَفْسَهَا أَسْرَعَ. | Je l'ai priée de *ralentir* un peu, et elle a répété la même phrase plus vite.
 تَمْتَمَ | marmonner
 *تَمْتَمَ~غَمْغَمَ~هَمْهَمَ* السَّاحِرُ شَيْئًا فَتَحَوَّلَ الْأَرْنَبُ إِلَى فَاتُورَةٍ. | Le magicien a *marmonné* quelque chose, et le lapin s'est transformé en facture.
+O تَمْتَمَ شَيْئًا السَّاحِرُ فَتَحَوَّلَ الْأَرْنَبُ إِلَى فَاتُورَةٍ.
+O تَمْتَمَ السَّاحِرُ شَيْئًا فَتَحَوَّلَ إِلَى فَاتُورَةٍ الْأَرْنَبُ.
 النَّفَس[الْأَنْفَاس] | le souffle, la respiration
 قَرَأَتِ الصَّفْحَةَ كُلَّهَا فِي *نَفَسٍ* وَاحِدٍ ثُمَّ شَرِبَتْ لِتْرًا مِنَ الْمَاءِ. | Elle a lu toute la page d'un seul *souffle*, puis elle a bu un litre d'eau.
 مَسْمُوعٌ | audible
@@ -125,6 +133,7 @@ Q فِي الْمَدِينَةِ خَمْسُ ___ لِلْأَطْفَالِ. [
 إِذَا حَذَفْنَا *الْحَشْوَ* مِنْ خِطَابِهِ بَقِيَتْ كَلِمَتَانِ هُمَا مَسَاءُ الْخَيْرِ. | Si l'on supprime le *remplissage* de son discours, il reste deux mots : « bonsoir ».
 مَازَحَ | plaisanter avec, taquiner
 كَانَ الطَّبِيبُ *يُمَازِحُنِي~يَمْزَحُ مَعِي~يُدَاعِبُنِي* لَكِنَّ الْإِبْرَةَ كَانَتْ جَادَّةً. | Le médecin *plaisantait avec moi*, mais l'aiguille, elle, était sérieuse.
+O كَانَ يُمَازِحُنِي الطَّبِيبُ لَكِنَّ الْإِبْرَةَ كَانَتْ جَادَّةً.
 الْأُلْفَة | la familiarité, l'intimité
 نَشَأَتْ *أُلْفَةٌ~مَوَدَّةٌ* بَيْنِي وَبَيْنَ مُوَظَّفَةِ الضَّرَائِبِ فَصَارَتْ تَدْعُونِي حَبِيبِي. | Une *familiarité* est née entre l'employée des impôts et moi : elle s'est mise à m'appeler « chéri ».
 الْعَفْوِيَّة | la spontanéité
@@ -164,10 +173,12 @@ Q فِي النَّصِّ الرَّسْمِيِّ ___ يَعْنِي. [تَجَ
 *أَعَدْتُ صِيَاغَةَ* السُّؤَالِ أَرْبَعَ مَرَّاتٍ وَفِي كُلِّ مَرَّةٍ أَحْضَرَ لِي حَسَاءً. | J'ai *reformulé* la question quatre fois, et chaque fois il m'a apporté une soupe.
 بِعِبَارَةٍ أُخْرَى | autrement dit
 الثَّلَّاجَةُ فَارِغَةٌ *بِعِبَارَةٍ أُخْرَى~بِكَلِمَاتٍ أُخْرَى~بِتَعْبِيرٍ آخَرَ* جَاءَ أَخُوكَ أَمْسِ. | Le réfrigérateur est vide ; *autrement dit*, ton frère est passé hier.
+O الثَّلَّاجَةُ فَارِغَةٌ بِعِبَارَةٍ أُخْرَى جَاءَ أَمْسِ أَخُوكَ.
 الْمَقْصُود | le sens voulu, ce qu'on veut dire
 لَيْسَ *الْمَقْصُودُ~الْقَصْدُ~الْمَعْنَى* أَنْ تَقْفِزَ فِعْلًا مِنَ الْفَرَحِ فَوْقَ الطَّاوِلَةِ. | Ce qu'on *veut dire*, ce n'est pas que tu sautes vraiment de joie sur la table.
 الْمُتَرْجِم[الْمُتَرْجِمُونَ] | le traducteur, l'interprète
 عَطَسَ الرَّئِيسُ فَاحْتَارَ *الْمُتَرْجِمُ~التُّرْجُمَانُ* فِي تَرْجَمَةِ ذَلِكَ. | Le président a éternué, et l'*interprète* n'a pas su comment traduire cela.
+O عَطَسَ الرَّئِيسُ فَاحْتَارَ فِي تَرْجَمَةِ ذَلِكَ الْمُتَرْجِمُ.
 الْحَاجِز[الْحَوَاجِز] | la barrière, l'obstacle
 كَسَرَ الْكُسْكُسُ *حَاجِزَ* اللُّغَةِ بَيْنَ الْعَائِلَتَيْنِ مِنْ أَوَّلِ مِلْعَقَةٍ. | Le couscous a fait tomber la *barrière* de la langue entre les deux familles dès la première cuillère.
 اِتَّضَحَ | s'éclaircir, s'avérer

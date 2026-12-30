@@ -9,7 +9,7 @@
 أَبْحَرَ | prendre la mer
 *أَبْحَرَ* جَدِّي فِي عَاصِفَةٍ وَلَمْ يَخَفْ إِلَّا مِنَ الْأَسْمَاكِ. | Mon grand-père a *pris la mer* en pleine tempête et n'a eu peur que des poissons.
 الْمُؤُونَة[الْمُؤَن] | les provisions
-أَكَلْنَا *الْمُؤُونَةَ~الزَّادَ* كُلَّهَا قَبْلَ أَنْ نَخْرُجَ مِنَ الْمَدِينَةِ. | Nous avons mangé toutes les *provisions* avant même de sortir de la ville.
+أَكَلْنَا *الْمُؤُونَةَ* كُلَّهَا قَبْلَ أَنْ نَخْرُجَ مِنَ الْمَدِينَةِ. | Nous avons mangé toutes les *provisions* avant même de sortir de la ville.
 الْقَارِب[الْقَوَارِب] | la barque
 رَسَمَ أَخِي الصَّغِيرُ *قَارِبًا~زَوْرَقًا* وَوَضَعَ فِيهِ عَائِلَتَنَا وَالْبَقَرَةَ. | Mon petit frère a dessiné une *barque* et y a mis notre famille et la vache.
 اِقْتَلَعَ | arracher, déraciner
@@ -30,6 +30,8 @@ T| Impératif | **هَاجِرْ** | **غَادِرْ**
 ! Le nom d'action suit le modèle **مُفَاعَلَةٌ** (مُغَامَرَةٌ, مُسَاعَدَةٌ) ou **فِعَالٌ** (فِرَاقٌ, كِفَاحٌ), parfois les deux. Le présent commence par **يُـ** : يُسَافِرُ.
 E كَانَتْ *مُغَادَرَةُ* الْبَيْتِ أَصْعَبَ مِنْ إِغْلَاقِ الْحَقِيبَةِ. = Quitter la maison a été plus difficile que fermer la valise.
 E *يُرَاسِلُ* جَدِّي أَصْدِقَاءَ الْمَدْرَسَةِ وَيَطْلُبُ مِنْهُمُ الْوَاجِبَاتِ. = Mon grand-père correspond avec ses copains d'école et leur demande les devoirs.
+O يُرَاسِلُ أَصْدِقَاءَ الْمَدْرَسَةِ جَدِّي وَيَطْلُبُ مِنْهُمُ الْوَاجِبَاتِ.
+O يُرَاسِلُ جَدِّي أَصْدِقَاءَ الْمَدْرَسَةِ وَيَطْلُبُ الْوَاجِبَاتِ مِنْهُمُ.
 E كُلُّ *مُهَاجِرٍ* يَحْمِلُ فِي جَيْبِهِ مِفْتَاحًا لَا يَفْتَحُ شَيْئًا. = Chaque émigré porte dans sa poche une clé qui n'ouvre rien.
 Q ___ الطُّيُورُ فِي الْخَرِيفِ. [هَاجَرَ, présent] = Les oiseaux migrent en automne. > تُهَاجِرُ~يُهَاجِرُ / الْهِجْرَةُ / أُهَاجِرُ
 Q مَوْعِدُ ___ السَّاعَةُ الْخَامِسَةُ. [غَادَرَ, nom d'action, le] = L'heure du départ est cinq heures. > الْمُغَادَرَةِ / الْمُغَادِرِينَ / غَادَرْتُ
@@ -68,7 +70,9 @@ T| Adjectif annexé | عَادَ **خَالِيَ الْيَدَيْنِ** | les
 T| Négatif avec غَيْرَ | مَشَى **غَيْرَ مُبَالٍ بِـ** | indifférent à
 ! Dans خَالِيَ الْيَدَيْنِ, l'adjectif reste **indéfini par le sens** malgré الْيَدَيْنِ. Au pluriel, le ن tombe devant le nom : عَادُوا **خَالِي** الْأَيْدِي.
 E دَخَلَ خَالِي الْمَدِينَةَ *جَارًّا حَقِيبَةً* أَكْبَرَ مِنْهُ. = Mon oncle est entré dans la ville en traînant une valise plus grande que lui.
+O دَخَلَ الْمَدِينَةَ خَالِي جَارًّا حَقِيبَةً أَكْبَرَ مِنْهُ.
 E وَصَلَتْ عَمَّتِي *خَالِيَةَ الْيَدَيْنِ* وَعَادَتْ بِنِصْفِ السُّوقِ. = Ma tante est arrivée les mains vides et est repartie avec la moitié du marché.
+O وَصَلَتْ خَالِيَةَ الْيَدَيْنِ عَمَّتِي وَعَادَتْ بِنِصْفِ السُّوقِ.
 E وَقَفَ الْمُسَافِرُ أَمَامَ الْخَرِيطَةِ *غَيْرَ قَادِرٍ* عَلَى قِرَاءَةِ حَرْفٍ وَاحِدٍ. = Le voyageur se tenait devant la carte, incapable d'en lire une seule lettre.
 Q وَصَلَ أَبِي ___ طِفْلًا نَائِمًا. [حَمَلَ, participe actif] = Mon père est arrivé en portant un enfant endormi. > حَامِلًا / الْحَامِلُ / مَحْمُولًا
 Q عَادَ الصَّيَّادُ خَالِيَ ___. [يَد, duel, les] = Le pêcheur est revenu les mains vides. > الْيَدَيْنِ / الْيَدُ / بِيَدَيْهِ
@@ -85,10 +89,13 @@ Q دَخَلَ الْفَرِيقُ الْمَلْعَبَ ___ الْعَلَم�
 *يَمْزُجُ~يَخْلِطُ* ابْنِي اللُّغَتَيْنِ فِي جُمْلَةٍ وَاحِدَةٍ وَيَطْلُبُ الْحَلْوَى بِالثَّالِثَةِ. | Mon fils *mélange* les deux langues dans une seule phrase et demande des bonbons dans une troisième.
 الْأَبْجَدِيَّة[الْأَبْجَدِيَّات] | l'alphabet
 حَفِظَ جَدِّي *الْأَبْجَدِيَّةَ~الْحُرُوفَ الْأَبْجَدِيَّةَ* الْجَدِيدَةَ بِأَسْمَاءِ الْخُضَارِ. | Mon grand-père a appris le nouvel *alphabet* avec des noms de légumes.
+O حَفِظَ الْأَبْجَدِيَّةَ الْجَدِيدَةَ جَدِّي بِأَسْمَاءِ الْخُضَارِ.
+O حَفِظَ جَدِّي بِأَسْمَاءِ الْخُضَارِ الْأَبْجَدِيَّةَ الْجَدِيدَةَ.
 اِلْتَبَسَ عَلَى | prêter à confusion pour, s'embrouiller dans l'esprit de
 *اِلْتَبَسَ~اِخْتَلَطَ* الْأَمْرُ عَلَى أَبِي فَطَلَبَ مِنَ الْخَبَّازِ عَرُوسًا. | Tout *s'est embrouillé* dans l'esprit de mon père, et il a demandé une mariée au boulanger.
 لَاشُعُورِيًّا | inconsciemment
 أَعُدُّ *لَاشُعُورِيًّا~بِلَا شُعُورٍ* بِلُغَةِ أُمِّي حِينَ أَلْعَبُ الْوَرَقَ. | Quand je joue aux cartes, je compte *inconsciemment* dans la langue de ma mère.
+O أَعُدُّ بِلُغَةِ أُمِّي لَاشُعُورِيًّا حِينَ أَلْعَبُ الْوَرَقَ.
 هَجِينٌ | hybride
 اِخْتَرَعَتْ عَائِلَتُنَا لُغَةً *هَجِينَةً* لَا يَفْهَمُهَا سِوَى الْكَلْبِ. | Notre famille a inventé une langue *hybride* que seul le chien comprend.
 التَّعَدُّدُ اللُّغَوِيّ | le plurilinguisme
@@ -136,6 +143,8 @@ Q نَعِيشُ ___ بَلَدَيْنِ. = Nous vivons entre deux pays. > بَ
 يَحْتَاجُ الْمِلَفُّ إِلَى *طَابَعٍ* وَإِلَى تَوْقِيعٍ وَإِلَى كَثِيرٍ مِنَ الصَّبْرِ. | Le dossier a besoin d'un *timbre*, d'une signature et de beaucoup de patience.
 الْبِيرُوقْرَاطِيَّة | la bureaucratie
 هَزَمَ جَدِّي *الْبِيرُوقْرَاطِيَّةَ* بِالِابْتِسَامِ وَبِعُلْبَةِ تَمْرٍ. | Mon grand-père a vaincu la *bureaucratie* avec un sourire et une boîte de dattes.
+O هَزَمَ الْبِيرُوقْرَاطِيَّةَ جَدِّي بِالِابْتِسَامِ وَبِعُلْبَةِ تَمْرٍ.
+O هَزَمَ جَدِّي بِالِابْتِسَامِ وَبِعُلْبَةِ تَمْرٍ الْبِيرُوقْرَاطِيَّةَ.
 صَالِحٌ | valable
 جَوَازُ سَفَرِي *صَالِحٌ~سَارِي الْمَفْعُولِ* لَكِنَّ الصُّورَةَ لَمْ تَعُدْ تُشْبِهُنِي. | Mon passeport est *valable*, mais la photo ne me ressemble plus.
 ### Dans le but de, en vue de : بِهَدَفِ, بِغَرَضِ, كَيْ
@@ -146,6 +155,7 @@ T| Dans l'espoir de, en vue de | **بُغْيَةَ**, **سَعْيًا إِلَ
 T| Pour que, afin de | **كَيْ**, **لِكَيْ** + subjonctif | جِئْتُ كَيْ أَعْمَلَ
 ! بِهَدَفِ et بِغَرَضِ sont suivis d'un **génitif**, jamais directement d'un verbe. Après بُغْيَةَ, on met aussi un génitif ; après سَعْيًا, il faut **إِلَى**.
 E عَبَرَ جَدِّي الْحُدُودَ *بِهَدَفِ* زِيَارَةِ خَالَتِهِ وَثَلَّاجَتِهَا. = Mon grand-père a passé la frontière dans le but de rendre visite à sa tante et à son réfrigérateur.
+O عَبَرَ الْحُدُودَ جَدِّي بِهَدَفِ زِيَارَةِ خَالَتِهِ وَثَلَّاجَتِهَا.
 E كَتَبْتُ فِي الِاسْتِمَارَةِ أَنَّنِي مُسَافِرٌ *بِغَرَضِ* النَّوْمِ. = J'ai écrit sur le formulaire que je voyageais à des fins de sommeil.
 E مَلَأَ عِشْرِينَ وَرَقَةً *بُغْيَةَ* الْحُصُولِ عَلَى الْوَرَقَةِ الْحَادِيَةِ وَالْعِشْرِينَ. = Il a rempli vingt papiers en vue d'obtenir le vingt et unième.
 Q سَافَرَ ___ الدِّرَاسَةِ. [هَدَف, dans le but de] = Il est parti dans le but d'étudier. > بِهَدَفِ / هَادِفًا / أَهْدَافُ
@@ -177,6 +187,8 @@ Q نَزُورُ الْمَدِينَةَ ___ التَّعَرُّفِ عَلَ�
 الْبَيْتُ حَيْثُ يَجْلِسُ *الْأَحْبَابُ~الْأَحِبَّةُ* وَحَيْثُ لَا يَطْرُقُ أَحَدٌ بَابَ الثَّلَّاجَةِ. | La maison, c'est là où s'assoient les *êtres chers* et où personne ne frappe à la porte du réfrigérateur.
 اِسْتَوْطَنَ | s'établir dans, coloniser
 *اِسْتَوْطَنَتِ~سَكَنَتِ* الْعَصَافِيرُ شُرْفَتَنَا وَلَمْ تَدْفَعِ الْإِيجَارَ قَطُّ. | Les moineaux *se sont établis* sur notre balcon et n'ont jamais payé le loyer.
+O اِسْتَوْطَنَتِ شُرْفَتَنَا الْعَصَافِيرُ وَلَمْ تَدْفَعِ الْإِيجَارَ قَطُّ.
+O اِسْتَوْطَنَتِ الْعَصَافِيرُ شُرْفَتَنَا وَلَمْ تَدْفَعِ قَطُّ الْإِيجَارَ.
 ### Ce qui me manque : أَشْتَاقُ إِلَى, أَحِنُّ إِلَى, أَفْتَقِدُ
 Le **manque** s'exprime avec plusieurs verbes ; la construction change de l'un à l'autre.
 T| Désirer revoir | **اِشْتَاقَ إِلَى** | أَشْتَاقُ إِلَى أُمِّي

@@ -30,6 +30,7 @@ T| Complément avec لِـ | **نَشْرُهَا لِلْخَبَرِ** | même
 E أَغْضَبَ الْوَزِيرَ *اخْتِيَارُ الْجَرِيدَةِ صُورَةً* يَنَامُ فِيهَا أَثْنَاءَ الْمُؤْتَمَرِ. = Le ministre a été fâché que le journal choisisse une photo où il dort pendant la conférence.
 E *كِتَابَتُكَ الْمَقَالَ* بِحِبْرٍ أَبْيَضَ عَلَى وَرَقٍ أَبْيَضَ فِكْرَةٌ شُجَاعَةٌ. = Que tu écrives l'article à l'encre blanche sur du papier blanc, c'est une idée courageuse.
 E يُسْعِدُنَا *فَهْمُ الْقُرَّاءِ لِلْمَوْضُوعِ* أَكْثَرَ مِنَّا نَحْنُ. = Nous sommes heureux que les lecteurs comprennent le sujet mieux que nous.
+O يُسْعِدُنَا فَهْمُ الْقُرَّاءِ أَكْثَرَ مِنَّا نَحْنُ لِلْمَوْضُوعِ.
 Q نَنْتَظِرُ نَشْرَ الْجَرِيدَةِ ___. [خَبَر, le] = Nous attendons que le journal publie la nouvelle. > الْخَبَرَ~لِلْخَبَرِ / الْأَخْبَارِ / الْخَبِيرَ
 Q أَعْجَبَنِي ___ الْمَوْضُوعَ. [اِخْتَارَ, nom d'action + toi] = J'ai aimé que tu choisisses ce sujet. > اخْتِيَارُكَ / تَخْتَارُهُ / مُخْتَارُكَ
 Q فَاجَأَنَا ___ الْبَيْتِ بِسُرْعَةٍ. [بَاعَ, nom d'action] = La vente rapide de la maison nous a surpris. > بَيْعُ / بَائِعُ / بَاعَ
@@ -84,6 +85,8 @@ Q تَذَكَّرْتُ مَدَى ___ الْبَيْتِ. [بَعِيد, nom] 
 بَنَى الْخَبِيرُ نَظَرِيَّتَهُ عَلَى *مُعْطَيَاتٍ~بَيَانَاتٍ* جَمَعَهَا مِنْ زَبُونٍ وَاحِدٍ. | L'expert a bâti sa théorie sur des *données* recueillies auprès d'un seul client.
 عَزَّزَ | renforcer, consolider
 *عَزَّزَ~قَوَّى* الْمُحَامِي مَوْقِفَهُ بِرَسْمٍ بَيَانِيٍّ وَعُلْبَةِ شُوكُولَاتَةٍ. | L'avocat a *renforcé* sa position avec un graphique et une boîte de chocolats.
+O عَزَّزَ مَوْقِفَهُ الْمُحَامِي بِرَسْمٍ بَيَانِيٍّ وَعُلْبَةِ شُوكُولَاتَةٍ.
+O عَزَّزَ الْمُحَامِي بِرَسْمٍ بَيَانِيٍّ وَعُلْبَةِ شُوكُولَاتَةٍ مَوْقِفَهُ.
 الِافْتِرَاض[الِافْتِرَاضَات] | la supposition, l'hypothèse
 بَنَى كُلَّ نَظَرِيَّتِهِ عَلَى *افْتِرَاضِ~فَرْضِيَّةِ* أَنَّ الْقِطَطَ تُصْغِي إِلَيْنَا. | Il a bâti toute sa théorie sur l'*hypothèse* que les chats nous écoutent.
 الْإِثْبَات[الْإِثْبَاتَات] | la preuve, le fait de prouver
@@ -107,6 +110,8 @@ T| Sans compter, sans parler de | **نَاهِيكَ عَنْ** + génitif | ن�
 ! La préposition ne change pas : فَضْلًا **عَنْ**, عِلَاوَةً **عَلَى**. Devant une phrase entière, on ajoute **أَنَّ** : فَضْلًا عَنْ **أَنَّهُ** غَالٍ.
 E هَذِهِ الْحُجَّةُ ضَعِيفَةٌ *فَضْلًا عَنْ أَنَّكَ* قَرَأْتَهَا عَلَى كِيسِ سُكَّرٍ. = Cet argument est faible, sans compter que tu l'as lu sur un sachet de sucre.
 E *عِلَاوَةً عَلَى* الْإِحْصَاءَاتِ أَحْضَرَتِ الْمُدِيرَةُ حَمَاتَهَا شَاهِدَةً. = En plus des statistiques, la directrice a amené sa belle-mère comme témoin.
+O عِلَاوَةً عَلَى الْإِحْصَاءَاتِ أَحْضَرَتِ حَمَاتَهَا الْمُدِيرَةُ شَاهِدَةً.
+O عِلَاوَةً عَلَى الْإِحْصَاءَاتِ أَحْضَرَتِ الْمُدِيرَةُ شَاهِدَةً حَمَاتَهَا.
 E يُفِيدُ الْمَشْيُ الْقَلْبَ *إِلَى جَانِبِ* أَنَّهُ يُبْعِدُكَ عَنِ الثَّلَّاجَةِ. = La marche est bonne pour le cœur, outre qu'elle t'éloigne du réfrigérateur.
 Q الْفُنْدُقُ بَعِيدٌ، ___ عَنْ ثَمَنِهِ. [فَضْل] = L'hôtel est loin, sans parler de son prix. > فَضْلًا / تَفْضِيلًا / أَفْضَلَ
 Q عِلَاوَةً ___ ذَلِكَ، لَا أُحِبُّ السَّمَكَ. = En plus de cela, je n'aime pas le poisson. > عَلَى / عَنْ / إِلَى
@@ -185,6 +190,7 @@ T| Si seulement | **لَيْتَ** + accusatif | لَيْتَ الشِّتَاء
 ! Après لَوْ أَنَّ, le nom est à l'**accusatif** : لَوْ أَنَّ النَّا**سَ**. La réponse prend **لَـ** si elle est affirmative, et **مَا** ou **لَمَا** si elle est négative.
 E *لَوْ أَنَّ* كُلَّ وَاحِدٍ زَرَعَ شَجَرَةً *لَأَصْبَحَ* مَوْقِفُ السَّيَّارَاتِ غَابَةً. = Si chacun plantait un arbre, le parking deviendrait une forêt.
 E *لَيْتَ* الِاجْتِمَاعَاتِ كَانَتْ قَصِيرَةً مِثْلَ عُطَلِ الصَّيْفِ. = Si seulement les réunions étaient aussi courtes que les vacances d'été.
+O لَيْتَ الِاجْتِمَاعَاتِ كَانَتْ مِثْلَ عُطَلِ الصَّيْفِ قَصِيرَةً.
 E *لَوْ أَنَّ* الْكَلْبَ يَعْرِفُ الْقِرَاءَةَ *لَمَا* أَكَلَ هَذَا الْكِتَابَ الْمُمِلَّ. = Si le chien savait lire, il n'aurait pas mangé ce livre ennuyeux.
 Q ___ أَنَّ النَّاسَ يَفْهَمُونَ! = Si seulement les gens comprenaient ! > لَوْ~لَيْتَ / إِذَا / مَهْمَا
 Q لَوْ أَنَّ ___ أَطْوَلُ لَنِمْنَا أَكْثَرَ. [لَيْل, le] = Si la nuit était plus longue, nous dormirions davantage. > اللَّيْلَ / لِلَّيْلِ / لَيْلَةٌ

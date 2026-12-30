@@ -10,6 +10,7 @@
 *بَرَّأَ* الْقَاضِي الْحِمَارَ لِأَنَّ أَحَدًا لَمْ يَفْهَمْ أَقْوَالَهُ. | Le juge a *acquitté* l'âne, car personne n'avait compris ses déclarations.
 الْقَفَص[الْأَقْفَاص] | la cage, le box (des accusés)
 نَامَ الْمُتَّهَمُ فِي *الْقَفَصِ* وَأَيْقَظَهُ شَخِيرُ مُحَامِيهِ. | L'accusé s'est endormi dans le *box*, et les ronflements de son avocat l'ont réveillé.
+O نَامَ فِي الْقَفَصِ الْمُتَّهَمُ وَأَيْقَظَهُ شَخِيرُ مُحَامِيهِ.
 الْمُدَّعِي الْعَامّ[الْمُدَّعُونَ الْعَامُّونَ] | le procureur
 تَكَلَّمَ *الْمُدَّعِي الْعَامُّ~النَّائِبُ الْعَامُّ~وَكِيلُ النِّيَابَةِ* ثَلَاثَ سَاعَاتٍ عَنْ جُبْنَةٍ مَفْقُودَةٍ. | Le *procureur* a parlé trois heures d'un fromage disparu.
 الْيَمِين | le serment
@@ -28,6 +29,7 @@ T| Soupçonner X de | **اِشْتَبَهَ فِي** X | اِشْتَبَهُو
 T| Reprocher à X de | **أَخَذَ عَلَى** X + accusatif | أَخَذَ عَلَيْهِ تَأَخُّرَهُ
 ! Après بِـ, on emploie un **nom** ou **أَنَّ**, pas un verbe seul : بِ**سَرِقَةِ** الْخُبْزِ ou بِ**أَنَّهُ** سَرَقَ الْخُبْزَ.
 E *اِتَّهَمَتْ* خَالَتِي الْغَسَّالَةَ *بِأَكْلِ* نِصْفِ جَوَارِبِ الْعَائِلَةِ. = Ma tante a accusé la machine à laver de manger la moitié des chaussettes de la famille.
+O اِتَّهَمَتْ الْغَسَّالَةَ خَالَتِي بِأَكْلِ نِصْفِ جَوَارِبِ الْعَائِلَةِ.
 E *اُتُّهِمَ* الدِّيكُ *بِإِزْعَاجِ* الْحَيِّ لَكِنَّهُ اخْتَارَ أَنْ يُدَافِعَ عَنْ نَفْسِهِ عِنْدَ الْفَجْرِ. = Le coq a été accusé de déranger le quartier, mais il a choisi de se défendre à l'aube.
 E *يَأْخُذُونَ عَلَى* الْقَاضِي ضَحِكَهُ أَثْنَاءَ قِرَاءَةِ الْحُكْمِ. = On reproche au juge d'avoir ri pendant la lecture du jugement.
 Q اِتَّهَمُونِي ___. [بِـ + كَذِب, le] = Ils m'ont accusé de mentir. > بِالْكَذِبِ / لِلْكَذِبِ / الْكَاذِبَ
@@ -43,8 +45,10 @@ Q اِشْتَبَهُوا ___ رَجُلٍ بِقِنَاعٍ. = Ils ont soupç
 لَيْسَ النَّوْمُ فِي الْمَكْتَبَةِ *جُنْحَةً* مَا دُمْتَ لَا تَشْخِرُ. | Dormir à la bibliothèque n'est pas un *délit*, tant que tu ne ronfles pas.
 زَوَّرَ | falsifier, contrefaire
 *زَوَّرَ~قَلَّدَ* التِّلْمِيذُ تَوْقِيعَ أُمِّهِ وَكَتَبَهُ بِخَطَأٍ إِمْلَائِيٍّ. | L'élève a *falsifié* la signature de sa mère et l'a écrite avec une faute d'orthographe.
+O زَوَّرَ تَوْقِيعَ أُمِّهِ التِّلْمِيذُ وَكَتَبَهُ بِخَطَأٍ إِمْلَائِيٍّ.
 الرِّشْوَة[الرَّشَاوَى] | le pot-de-vin, la corruption
 رَفَضَ الشُّرْطِيُّ *الرِّشْوَةَ~رِشْوَةً* لِأَنَّ الشُّوكُولَاتَةَ كَانَتْ بِالْحَلِيبِ. | Le policier a refusé le *pot-de-vin*, car le chocolat était au lait.
+O رَفَضَ الرِّشْوَةَ الشُّرْطِيُّ لِأَنَّ الشُّوكُولَاتَةَ كَانَتْ بِالْحَلِيبِ.
 اِرْتَكَبَ | commettre
 *اِرْتَكَبَ~اِقْتَرَفَ* اللِّصُّ خَطَأً صَغِيرًا إِذْ تَرَكَ بِطَاقَةَ هُوِيَّتِهِ. | Le voleur a *commis* une petite erreur : il a laissé sa carte d'identité.
 الْعِصَابَة[الْعِصَابَات] | la bande, le gang
@@ -80,6 +84,9 @@ Q لَمْ ___ الْمُتَّهَمُ شَيْئًا. [أَنْكَرَ] = L'a
 ##
 مُؤَبَّدٌ | à perpétuité
 حُكِمَ عَلَى زَوْجِي بِغَسْلِ الصُّحُونِ حُكْمًا *مُؤَبَّدًا~أَبَدِيًّا*. | Mon mari a été condamné à la vaisselle *à perpétuité*.
+O حُكِمَ عَلَى زَوْجِي حُكْمًا مُؤَبَّدًا بِغَسْلِ الصُّحُونِ.
+O حُكِمَ بِغَسْلِ الصُّحُونِ عَلَى زَوْجِي حُكْمًا مُؤَبَّدًا.
+O حُكِمَ حُكْمًا مُؤَبَّدًا عَلَى زَوْجِي بِغَسْلِ الصُّحُونِ.
 مَعَ وَقْفِ التَّنْفِيذ | avec sursis
 حَصَلَ عَلَى حِمْيَةٍ *مَعَ وَقْفِ التَّنْفِيذِ* فَهُوَ يَبْدَؤُهَا كُلَّ يَوْمِ اثْنَيْنِ. | Il a écopé d'un régime *avec sursis* : il le commence tous les lundis.
 الْخِدْمَةُ الْمُجْتَمَعِيَّة | les travaux d'intérêt général
@@ -123,8 +130,14 @@ Q لِمَاذَا حُكِمَ عَلَى السَّائِقِ ___ يَمْشِ
 كَانَتِ *الْمُرَافَعَةُ* مُؤَثِّرَةً حَتَّى إِنَّ الْمُدَّعِيَ الْعَامَّ عَانَقَ الْمُتَّهَمَ. | La *plaidoirie* était si émouvante que le procureur a serré l'accusé dans ses bras.
 الرِّدَاء[الْأَرْدِيَة] | la robe (de juge, d'avocat), la tenue
 لَبِسَ الْقَاضِي *رِدَاءَهُ~ثَوْبَهُ* فَوْقَ بِيجَامَا عَلَيْهَا بَطَارِيقُ. | Le juge a mis sa *robe* par-dessus un pyjama à pingouins.
+O لَبِسَ رِدَاءَهُ الْقَاضِي فَوْقَ بِيجَامَا عَلَيْهَا بَطَارِيقُ.
+O لَبِسَ الْقَاضِي فَوْقَ بِيجَامَا عَلَيْهَا بَطَارِيقُ رِدَاءَهُ.
 نَزِيهٌ | intègre, impartial
 كَانَ الْحَكَمُ *نَزِيهًا~مُحَايِدًا~مُنْصِفًا* فَغَضِبَ مِنْهُ الْفَرِيقَانِ بِالتَّسَاوِي. | L'arbitre était *impartial*, et les deux équipes lui en ont voulu à égalité.
+O كَانَ الْحَكَمُ نَزِيهًا فَغَضِبَ الْفَرِيقَانِ مِنْهُ بِالتَّسَاوِي.
+O كَانَ الْحَكَمُ نَزِيهًا فَغَضِبَ مِنْهُ بِالتَّسَاوِي الْفَرِيقَانِ.
+O كَانَ نَزِيهًا الْحَكَمُ فَغَضِبَ مِنْهُ الْفَرِيقَانِ بِالتَّسَاوِي.
+O كَانَ نَزِيهًا الْحَكَمُ فَغَضِبَ الْفَرِيقَانِ مِنْهُ بِالتَّسَاوِي.
 الْحَصَانَة | l'immunité (devant la justice)
 عِنْدَ الْأَجْدَادِ *حَصَانَةٌ* كَامِلَةٌ حِينَ يُفْسِدُونَ أَحْفَادَهُمْ بِالْحَلْوَى. | Les grands-parents ont une *immunité* totale quand ils gâtent leurs petits-enfants de bonbons.
 اِسْتَدْعَى | convoquer, citer (à comparaître)
@@ -174,6 +187,7 @@ Q إِنْ لَمْ ___ الْبَابَ يَدْخُلِ الْبَرْدُ. [�
 هَذَا قَانُونٌ *عَفَا عَلَيْهِ الزَّمَنُ* فَهُوَ يَمْنَعُ الْإِبِلَ مِنَ الرَّقْصِ فِي السُّوقِ. | C'est une loi *dépassée* : elle interdit aux chameaux de danser au marché.
 بِالْأَغْلَبِيَّة | à la majorité
 تَقَرَّرَ *بِالْأَغْلَبِيَّةِ~بِالْأَكْثَرِيَّةِ* أَنْ يَدْفَعَ الْغَائِبُ ثَمَنَ الْعَشَاءِ. | Il a été décidé *à la majorité* que l'absent paierait le dîner.
+O تَقَرَّرَ بِالْأَغْلَبِيَّةِ أَنْ يَدْفَعَ ثَمَنَ الْعَشَاءِ الْغَائِبُ.
 التَّعْدِيل[التَّعْدِيلَات] | l'amendement, la modification
 اِقْتَرَحَتْ نَائِبَةٌ *تَعْدِيلًا~تَغْيِيرًا* بَسِيطًا وَهُوَ حَذْفُ كُلِّ الْمَوَادِّ. | Une députée a proposé un *amendement* simple : supprimer tous les articles.
 ### Ce que dit la loi : يَنُصُّ عَلَى, يَسْرِي
@@ -185,7 +199,7 @@ T| Interdire à X de | **يَحْظُرُ عَلَى** X + accusatif | يَحْ�
 ! نَصَّ est un verbe **à consonne double** : يَنُ**صُّ**, نَ**صَّ**تْ, mais نَ**صَصْ**نَا. Sans عَلَى, il ne prend pas ce sens.
 E *يَنُصُّ* الْقَانُونُ *عَلَى أَنَّ* الدِّيكَ يَحِقُّ لَهُ الصِّيَاحُ حَتَّى يَوْمَ الْأَحَدِ. = La loi stipule que le coq a le droit de chanter, même le dimanche.
 E لَا *يَسْرِي* هَذَا الْقَرَارُ *عَلَى* مَنْ يَحْمِلُ كَعْكَةً سَاخِنَةً. = Cette décision ne s'applique pas à ceux qui portent un gâteau chaud.
-E *يُلْزِمُ* الْمَرْسُومُ الْجِيرَانَ *بِتَحِيَّةِ* بَعْضِهِمْ بَعْضًا فِي الْمَصْعَدِ. = Le décret oblige les voisins à se saluer dans l'ascenseur.
+E *يُلْزِمُ* الْمَرْسُومُ الْجِيرَانَ *بِتَحِيَّةِ* بَعْضِهِمْ بَعْضًا فِي الْمِصْعَدِ. = Le décret oblige les voisins à se saluer dans l'ascenseur.
 Q يَنُصُّ الدُّسْتُورُ ___ حُرِّيَّةِ التَّعْبِيرِ. = La constitution garantit par écrit la liberté d'expression. > عَلَى / إِلَى / عَنْ
 Q ___ الْمَادَّةُ عَلَى أَنَّ التَّعْلِيمَ مَجَّانِيٌّ. [نَصَّ, présent] = L'article stipule que l'enseignement est gratuit. > تَنُصُّ / نُصُوصٌ / تَنْصِيصٌ
 Q يَسْرِي الْقَانُونُ ___ جَمِيعِ السُّكَّانِ. = La loi s'applique à tous les habitants. > عَلَى / عَنْ / مِنْ

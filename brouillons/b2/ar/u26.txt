@@ -6,6 +6,7 @@
 بِسَبَبِ *غَلَاءِ الْمَعِيشَةِ~الْغَلَاءِ* صَارَ جَدِّي يُهْدِي الْبَصَلَ بَدَلَ الْوُرُودِ. | À cause de la *vie chère*, mon grand-père offre désormais des oignons à la place des roses.
 زَهِيدٌ | modique, dérisoire (prix)
 اِشْتَرَيْتُ حِصَانًا بِثَمَنٍ *زَهِيدٍ~بَخْسٍ~رَخِيصٍ* وَلَكِنَّهُ مِنْ بِلَاسْتِيكٍ. | J'ai acheté un cheval à un prix *modique*, mais il est en plastique.
+O اِشْتَرَيْتُ بِثَمَنٍ زَهِيدٍ حِصَانًا وَلَكِنَّهُ مِنْ بِلَاسْتِيكٍ.
 بَاهِظٌ | exorbitant
 ثَمَنُ هَذِهِ التُّفَّاحَةِ *بَاهِظٌ~غَالٍ جِدًّا* فَلَا بُدَّ أَنَّهَا تَتَكَلَّمُ. | Le prix de cette pomme est *exorbitant* : elle doit savoir parler.
 شَدَّ الْحِزَامَ | se serrer la ceinture
@@ -14,6 +15,9 @@
 أَعْلَنَ أَبِي *التَّقَشُّفَ* وَهُوَ يُخْفِي عُلْبَةَ شُوكُولَاتَةٍ وَرَاءَ ظَهْرِهِ. | Mon père a annoncé l'*austérité* en cachant une boîte de chocolats derrière son dos.
 الضَّرُورِيَّات | les produits de première nécessité
 نَشْتَرِي *الضَّرُورِيَّاتِ~الْأَسَاسِيَّاتِ* فَقَطْ وَالْمُثَلَّجَاتُ عِنْدَنَا مِنَ الضَّرُورِيَّاتِ. | Nous n'achetons que les *produits de première nécessité*, et chez nous les glaces en font partie.
+O نَشْتَرِي فَقَطْ الضَّرُورِيَّاتِ وَالْمُثَلَّجَاتُ عِنْدَنَا مِنَ الضَّرُورِيَّاتِ.
+O نَشْتَرِي الضَّرُورِيَّاتِ فَقَطْ وَالْمُثَلَّجَاتُ مِنَ الضَّرُورِيَّاتِ عِنْدَنَا.
+O نَشْتَرِي فَقَطْ الضَّرُورِيَّاتِ وَالْمُثَلَّجَاتُ مِنَ الضَّرُورِيَّاتِ عِنْدَنَا.
 تَدَبَّرَ أَمْرَهُ | se débrouiller
 *تَدَبَّرَ أَمْرَهُ* بِعِشْرِينَ يُورُو فِي الْأُسْبُوعِ وَبِغَدَاءِ أُمِّهِ كُلَّ يَوْمٍ. | Il s'est *débrouillé* avec vingt euros par semaine et le déjeuner de sa mère chaque jour.
 الْمَعُونَة[الْمَعُونَات] | l'aide (financière)
@@ -82,6 +86,8 @@ Q يُفَضِّلُ أَخِي ___ عَلَى الْكُتُبِ. [لُعْبَ
 اِنْتَقَلَتْ *مِلْكِيَّةُ* الْبَيْتِ إِلَيْنَا وَمَعَهَا مِلْكِيَّةُ سَبْعِ عَنَاكِبَ. | La *propriété* de la maison nous a été transférée, et avec elle celle de sept araignées.
 الْوَكَالَةُ الْعَقَارِيَّة[الْوَكَالَاتُ الْعَقَارِيَّة] | l'agence immobilière
 سَمَّتِ *الْوَكَالَةُ الْعَقَارِيَّةُ* الْخِزَانَةَ غُرْفَةً صَغِيرَةً سَاحِرَةً. | L'*agence immobilière* a appelé le placard « charmante petite chambre ».
+O سَمَّتِ الْخِزَانَةَ الْوَكَالَةُ الْعَقَارِيَّةُ غُرْفَةً صَغِيرَةً سَاحِرَةً.
+O سَمَّتِ الْوَكَالَةُ الْعَقَارِيَّةُ الْخِزَانَةَ غُرْفَةً سَاحِرَةً صَغِيرَةً.
 الْإِخْلَاء | l'expulsion, l'évacuation
 وَصَلَ أَمْرُ *الْإِخْلَاءِ* إِلَى الْفِئْرَانِ وَلَمْ يَقْرَأْهُ أَحَدٌ مِنْهَا. | L'avis d'*expulsion* est arrivé aux souris, et aucune ne l'a lu.
 الْمُشَرَّد[الْمُشَرَّدُونَ] | le sans-abri
@@ -90,6 +96,7 @@ Q يُفَضِّلُ أَخِي ___ عَلَى الْكُتُبِ. [لُعْبَ
 حَجَزْنَا شَقَّةً *مُطِلَّةً~تُطِلُّ* عَلَى الْبَحْرِ إِذَا وَقَفْتَ عَلَى السَّطْحِ وَقَفَزْتَ. | Nous avons réservé un appartement *donnant* sur la mer, à condition de monter sur le toit et de sauter.
 الْمِسَاحَة[الْمِسَاحَات] | la superficie
 *مِسَاحَةُ* غُرْفَتِي تِسْعَةُ أَمْتَارٍ نِصْفُهَا لِلْقِطِّ. | La *superficie* de ma chambre est de neuf mètres carrés, dont la moitié pour le chat.
+O مِسَاحَةُ غُرْفَتِي تِسْعَةُ أَمْتَارٍ لِلْقِطِّ نِصْفُهَا.
 مُشْمِسٌ | ensoleillé
 الشُّرْفَةُ *مُشْمِسَةٌ* مِنَ السَّاعَةِ الْوَاحِدَةِ إِلَى السَّاعَةِ الْوَاحِدَةِ وَخَمْسِ دَقَائِقَ. | Le balcon est *ensoleillé* de une heure à une heure cinq.
 الْبَوَّاب[الْبَوَّابُونَ] | le concierge
@@ -126,7 +133,7 @@ Q لَنْ أَدْفَعَ ___ نِصْفَ الْمَبْلَغِ. = Je ne pai
 جَمَاعِيٌّ | collectif
 فِي الْعِمَارَةِ حَدِيقَةٌ *جَمَاعِيَّةٌ~مُشْتَرَكَةٌ* وَطَمَاطِمُ يَأْكُلُهَا شَخْصٌ وَاحِدٌ. | L'immeuble a un jardin *collectif* et des tomates qu'une seule personne mange.
 الْهِبَة[الْهِبَات] | le don
-قَبِلَتِ الْمَدْرَسَةُ *هِبَةَ~تَبَرُّعَ* جَدِّي وَهِيَ ثَلَاثُونَ عُلْبَةَ أَزْرَارٍ. | L'école a accepté le *don* de mon grand-père : trente boîtes de boutons.
+قَبِلَتِ الْمَدْرَسَةُ *هِبَةَ* جَدِّي وَهِيَ ثَلَاثُونَ عُلْبَةَ أَزْرَارٍ. | L'école a accepté le *don* de mon grand-père : trente boîtes de boutons.
 الْعُضْوِيَّة | l'adhésion, la qualité de membre
 *عُضْوِيَّةُ* نَادِي الْقَيْلُولَةِ مَجَّانِيَّةٌ وَلَكِنَّ الْأَعْضَاءَ يَنْسَوْنَ الْحُضُورَ. | L'*adhésion* au club de sieste est gratuite, mais les membres oublient de venir.
 الِاكْتِفَاءُ الذَّاتِيّ | l'autosuffisance
@@ -185,6 +192,8 @@ T| Sous l'effet de | **بِفِعْلِ** | أَفْلَسَ بِفِعْلِ ا
 ! Avec un pronom : عَلَى حِسَابِ**ي**, لِصَالِحِ**نَا**, عَلَى عَاتِقِ**هِمْ**. Dans un café, عَلَى حِسَابِي veut dire « **c'est moi qui paie** ».
 E نَجَحَ الْمَصْرِفُ *عَلَى حِسَابِ* زَبَائِنِهِ وَنَجَحَ أَخِي عَلَى حِسَابِ حِصَّتِي. = La banque a réussi aux dépens de ses clients, et mon frère, aux dépens de ma part.
 E تَنَازَلَ جَدِّي عَنِ الْكُرْسِيِّ الْمُرِيحِ *لِصَالِحِ* الْقِطَّةِ. = Mon grand-père a renoncé au fauteuil confortable au profit de la chatte.
+O تَنَازَلَ جَدِّي لِصَالِحِ الْقِطَّةِ عَنِ الْكُرْسِيِّ الْمُرِيحِ.
+O تَنَازَلَ عَنِ الْكُرْسِيِّ الْمُرِيحِ جَدِّي لِصَالِحِ الْقِطَّةِ.
 E ذَابَتْ مُدَّخَرَاتُنَا *بِفِعْلِ* التَّضَخُّمِ وَذَابَتِ الْبُوظَةُ بِفِعْلِ الشَّمْسِ. = Nos économies ont fondu sous l'effet de l'inflation, et la glace sous l'effet du soleil.
 Q اِغْتَنَى عَلَى ___ الْفُقَرَاءِ. [aux dépens de] = Il s'est enrichi aux dépens des pauvres. > حِسَابِ / أَسَاسِ / سَبِيلِ
 Q صَوَّتُوا ___ الْمَشْرُوعِ. [en faveur de] = Ils ont voté en faveur du projet. > لِصَالِحِ / مُصَالَحَةِ / صَالِحَةً

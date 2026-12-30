@@ -8,6 +8,8 @@
 بِاسْمِ *تَرْشِيدِ~تَوْفِيرِ* الطَّاقَةِ يَقْرَأُ جَدِّي عَلَى ضَوْءِ الثَّلَّاجَةِ. | Au nom des *économies* d'énergie, mon grand-père lit à la lumière du réfrigérateur.
 الْإِنَارَة | l'éclairage (public)
 تَنْطَفِئُ *إِنَارَةُ~إِضَاءَةُ* الشَّارِعِ وَحْدَهَا حِينَ يَمُرُّ عَاشِقَانِ. | L'*éclairage* de la rue s'éteint tout seul quand passent deux amoureux.
+O تَنْطَفِئُ وَحْدَهَا إِنَارَةُ الشَّارِعِ حِينَ يَمُرُّ عَاشِقَانِ.
+O تَنْطَفِئُ حِينَ يَمُرُّ عَاشِقَانِ إِنَارَةُ الشَّارِعِ وَحْدَهَا.
 التَّنْسِيق | la coordination
 بِفَضْلِ *التَّنْسِيقِ* بَيْنَ الْإِشَارَاتِ أَصْبَحَتْ كُلُّهَا حَمْرَاءَ فِي وَقْتٍ وَاحِدٍ. | Grâce à la *coordination* entre les feux, ils sont maintenant tous rouges en même temps.
 الْكَفَاءَة | l'efficacité, la compétence
@@ -47,8 +49,12 @@ Q الشَّرِكَةُ عَلَى وَشْكِ ___. [أَفْلَسَ, nom d'a
 كَانَ الدُّخَانُ *يَخْنُقُ* الْمَدِينَةَ حَتَّى إِنَّ الْعَصَافِيرَ تَسْعُلُ. | La fumée *étouffait* tellement la ville que les moineaux toussaient.
 نَقِيٌّ | pur
 كَانَ الْهَوَاءُ *نَقِيًّا~نَظِيفًا~صَافِيًا* جِدًّا فَأَصَابَنَا الدُّوَارُ. | L'air était si *pur* que nous avons eu le vertige.
+O كَانَ نَقِيًّا جِدًّا الْهَوَاءُ فَأَصَابَنَا الدُّوَارُ.
 أَفْسَحَ الْمَجَال | laisser la place, faire place
 *أَفْسَحَتِ الْمَجَالَ~تَرَكَتِ الْمَكَانَ* السَّيَّارَاتُ لِلدَّرَّاجَاتِ وَلِلسَّلَاحِفِ الْمُسْتَعْجِلَةِ. | Les voitures ont *laissé la place* aux vélos et aux tortues pressées.
+O أَفْسَحَتِ السَّيَّارَاتُ الْمَجَالَ لِلدَّرَّاجَاتِ وَلِلسَّلَاحِفِ الْمُسْتَعْجِلَةِ.
+O أَفْسَحَتِ الْمَجَالَ لِلدَّرَّاجَاتِ وَلِلسَّلَاحِفِ الْمُسْتَعْجِلَةِ السَّيَّارَاتُ.
+O أَفْسَحَتِ السَّيَّارَاتُ لِلدَّرَّاجَاتِ وَلِلسَّلَاحِفِ الْمُسْتَعْجِلَةِ الْمَجَالَ.
 الْمَارَّة | les passants
 يَبْتَسِمُ *الْمَارَّةُ* بَعْضُهُمْ لِبَعْضٍ مُنْذُ أَنْ سَكَتَتِ السَّيَّارَاتُ. | Les *passants* se sourient depuis que les voitures se sont tues.
 التَّحْوِيلَة[التَّحْوِيلَات] | la déviation
@@ -59,6 +65,7 @@ Q الشَّرِكَةُ عَلَى وَشْكِ ___. [أَفْلَسَ, nom d'a
 حَلَّ جَرَسُ الدَّرَّاجَةِ مَحَلَّ *الْأَبْوَاقِ~الْبُوقِ~الزَّمَّارَاتِ* وَاسْتَيْقَظَ الدِّيكُ أَخِيرًا قَبْلَنَا. | La sonnette du vélo a remplacé les *klaxons*, et le coq s'est enfin réveillé avant nous.
 مَمَرُّ الدَّرَّاجَات[مَمَرَّاتُ الدَّرَّاجَات] | la piste cyclable
 يَنْتَهِي *مَمَرُّ الدَّرَّاجَاتِ~مَسَارُ الدَّرَّاجَاتِ* فَجْأَةً أَمَامَ شَجَرَةٍ مُنْدَهِشَةٍ. | La *piste cyclable* se termine brusquement devant un arbre étonné.
+O يَنْتَهِي فَجْأَةً مَمَرُّ الدَّرَّاجَاتِ أَمَامَ شَجَرَةٍ مُنْدَهِشَةٍ.
 ### Moins il y a de…, plus… : كُلَّمَا قَلَّ… زَادَ, بِقَدْرِ مَا
 Pour comparer deux évolutions **opposées** ou **égales**, on combine كُلَّمَا avec قَلَّ et زَادَ, ou l'on emploie بِقَدْرِ مَا.
 T| Moins il y a de…, plus il y a de | **كُلَّمَا قَلَّ**… **زَادَ** | كُلَّمَا قَلَّ الضَّجِيجُ زَادَ النَّوْمُ
@@ -123,8 +130,12 @@ Q نَبْنِي بِالْخَشَبِ بَدَلًا ___ الْحَدِيدِ.
 الْقِطَارُ *فَائِقُ السُّرْعَةِ* وَلِذَلِكَ وَصَلْنَا قَبْلَ حَقَائِبِنَا بِيَوْمَيْنِ. | Le train est *à grande vitesse* ; c'est pourquoi nous sommes arrivés deux jours avant nos valises.
 الطَّائِرَةُ الْمُسَيَّرَة[الطَّائِرَاتُ الْمُسَيَّرَة] | le drone
 أَوْصَلَتِ *الطَّائِرَةُ الْمُسَيَّرَةُ~الْمُسَيَّرَةُ* الْبِيتْزَا إِلَى نَسْرٍ جَائِعٍ. | Le *drone* a livré la pizza à un aigle affamé.
+O أَوْصَلَتِ الْبِيتْزَا الطَّائِرَةُ الْمُسَيَّرَةُ إِلَى نَسْرٍ جَائِعٍ.
+O أَوْصَلَتِ الطَّائِرَةُ الْمُسَيَّرَةُ إِلَى نَسْرٍ جَائِعٍ الْبِيتْزَا.
 الْهِيدْرُوجِين | l'hydrogène
 يَسِيرُ هَذَا الْبَاصُ *بِالْهِيدْرُوجِينِ* وَيَسِيرُ سَائِقُهُ بِالْقَهْوَةِ. | Ce bus roule à l'*hydrogène*, et son chauffeur au café.
+O يَسِيرُ بِالْهِيدْرُوجِينِ هَذَا الْبَاصُ وَيَسِيرُ سَائِقُهُ بِالْقَهْوَةِ.
+O يَسِيرُ هَذَا الْبَاصُ بِالْهِيدْرُوجِينِ وَيَسِيرُ بِالْقَهْوَةِ سَائِقُهُ.
 الْكَبْسُولَة[الْكَبْسُولَات] | la capsule
 فِي *الْكَبْسُولَةِ* مَكَانٌ لِشَخْصَيْنِ أَوْ لِشَخْصٍ وَاحِدٍ وَحَقِيبَةِ زَوْجَتِهِ. | Dans la *capsule*, il y a de la place pour deux personnes, ou pour une seule et le sac de sa femme.
 التَّنَقُّل[التَّنَقُّلَات] | le déplacement, la mobilité
@@ -133,10 +144,14 @@ Q نَبْنِي بِالْخَشَبِ بَدَلًا ___ الْحَدِيدِ.
 حُبُّهُمَا *عَابِرٌ لِلْقَارَّاتِ* أَمَّا الشَّبَكَةُ فَلَا تَعْبُرُ الشَّارِعَ. | Leur amour est *intercontinental* ; le réseau, lui, ne traverse même pas la rue.
 قَطَعَ مَسَافَةً | parcourir une distance
 *قَطَعَتِ~اِجْتَازَتِ~مَشَتِ* السُّلَحْفَاةُ مَسَافَةً طَوِيلَةً وَوَصَلَتْ قَبْلَ الْحَافِلَةِ. | La tortue a *parcouru* une longue distance et est arrivée avant le bus.
+O قَطَعَتِ مَسَافَةً طَوِيلَةً السُّلَحْفَاةُ وَوَصَلَتْ قَبْلَ الْحَافِلَةِ.
 الْبَصْمَةُ الْكَرْبُونِيَّة | l'empreinte carbone
 لِتَقْلِيلِ *الْبَصْمَةِ الْكَرْبُونِيَّةِ~بَصْمَتِهِ الْكَرْبُونِيَّةِ* صَارَ يُسَافِرُ أَمَامَ التِّلْفَازِ. | Pour réduire son *empreinte carbone*, il voyage désormais devant la télévision.
 التَّحْلِيق | le vol, le fait de planer
 يَحْلُمُ الدَّجَاجُ *بِالتَّحْلِيقِ~بِالطَّيَرَانِ* وَيَحْلُمُ الطَّيَّارُ بِعُشٍّ دَافِئٍ. | Les poules rêvent de *planer*, et le pilote rêve d'un nid chaud.
+O يَحْلُمُ بِالتَّحْلِيقِ الدَّجَاجُ وَيَحْلُمُ الطَّيَّارُ بِعُشٍّ دَافِئٍ.
+O يَحْلُمُ الدَّجَاجُ بِالتَّحْلِيقِ وَيَحْلُمُ بِعُشٍّ دَافِئٍ الطَّيَّارُ.
+O يَحْلُمُ بِالتَّحْلِيقِ الدَّجَاجُ وَيَحْلُمُ بِعُشٍّ دَافِئٍ الطَّيَّارُ.
 ### Au cas où, dès que : فِي حَالِ, حَالَمَا
 Pour lier un événement **futur** et sa suite, l'arabe a d'autres mots que إِذَا.
 T| En cas de + nom | **فِي حَالِ**, **فِي حَالَةِ** | فِي حَالِ الْحَرِيقِ
@@ -146,6 +161,7 @@ T| Tant que | **مَا دَامَ**, **طَالَمَا** | مَا دَامَ ا
 ! حَالَمَا est suivi directement du verbe ; فِي حَالِ s'emploie très souvent avec un **nom d'action** : فِي حَالِ **تَأَخُّرِ** الْقِطَارِ, en cas de retard du train.
 E *فِي حَالِ* انْقِطَاعِ الْكَهْرَبَاءِ تَسْأَلُ السَّيَّارَةُ الطَّرِيقَ مِنَ الْمَارَّةِ. = En cas de coupure d'électricité, la voiture demande son chemin aux passants.
 E سَنَأْكُلُ *حَالَمَا* تَجِدُ الطَّائِرَةُ الْمُسَيَّرَةُ شُرْفَتَنَا. = Nous mangerons dès que le drone aura trouvé notre balcon.
+O سَنَأْكُلُ حَالَمَا تَجِدُ شُرْفَتَنَا الطَّائِرَةُ الْمُسَيَّرَةُ.
 E لَنْ أَرْكَبَ هَذَا الْقِطَارَ *مَا دَامَ* السَّائِقُ يُصَلِّحُهُ بِالْمِطْرَقَةِ. = Je ne monterai pas dans ce train tant que le conducteur le répare au marteau.
 Q اِتَّصِلْ بِي ___ تَصِلُ. [dès que] = Appelle-moi dès que tu arrives. > حَالَمَا~عِنْدَمَا / مَا لَمْ / لِأَنَّ
 Q فِي ___ الْخَطَرِ، اِضْغَطْ هُنَا. = En cas de danger, appuie ici. > حَالِ~حَالَةِ / مَحَلِّ / حَوْلِ
@@ -174,6 +190,7 @@ Q نَبْدَأُ ___ وُصُولِ الضُّيُوفِ. [dès] = Nous commen
 أَقْوَى *جَمَاعَةِ ضَغْطٍ~لُوبِي* فِي الْمَدِينَةِ هِيَ رَابِطَةُ مُحِبِّي الْكِلَابِ. | Le plus puissant *groupe de pression* de la ville est l'association des amis des chiens.
 تَرَشَّحَ | se porter candidat
 *تَرَشَّحَتْ~رَشَّحَتْ نَفْسَهَا* جَارَتِي لِلْبَلَدِيَّةِ وَبَرْنَامَجُهَا كَعْكٌ لِكُلِّ مُوَاطِنٍ. | Ma voisine s'est *portée candidate* à la mairie ; son programme : un gâteau pour chaque citoyen.
+O تَرَشَّحَتْ لِلْبَلَدِيَّةِ جَارَتِي وَبَرْنَامَجُهَا كَعْكٌ لِكُلِّ مُوَاطِنٍ.
 الْعَقَار[الْعَقَارَات] | le bien immobilier
 اِرْتَفَعَ ثَمَنُ *الْعَقَارِ~الْعَقَارَاتِ* حَتَّى إِنَّ الْفِئْرَانَ تَتَقَاسَمُ الْإِيجَارَ. | Le prix de l'*immobilier* a tellement augmenté que les souris partagent le loyer.
 ### De nature à, il convient de : مِنْ شَأْنِهِ أَنْ, يَجْدُرُ بِـ

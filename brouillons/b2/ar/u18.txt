@@ -12,8 +12,12 @@
 تَحْكِي هَذِهِ *الْأُغْنِيَةُ الشَّعْبِيَّةُ* قِصَّةَ حِمَارٍ أَذْكَى مِنْ صَاحِبِهِ. | Cette *chanson populaire* raconte l'histoire d'un âne plus malin que son maître.
 النَّشِيد[الْأَنَاشِيد] | l'hymne, le chant
 كَتَبَ عَمِّي *نَشِيدًا* لِعِمَارَتِنَا يَبْدَأُ بِكَلِمَةِ الْمِصْعَدِ. | Mon oncle a écrit pour notre immeuble un *hymne* qui commence par le mot « ascenseur ».
+O كَتَبَ عَمِّي لِعِمَارَتِنَا نَشِيدًا يَبْدَأُ بِكَلِمَةِ الْمِصْعَدِ.
+O كَتَبَ لِعِمَارَتِنَا عَمِّي نَشِيدًا يَبْدَأُ بِكَلِمَةِ الْمِصْعَدِ.
 الْمُلَحِّن[الْمُلَحِّنُونَ] | le compositeur
 يَجِدُ *الْمُلَحِّنُ* أَجْمَلَ أَلْحَانِهِ وَهُوَ يَغْسِلُ الصُّحُونَ. | Le *compositeur* trouve ses plus belles mélodies en faisant la vaisselle.
+O يَجِدُ أَجْمَلَ أَلْحَانِهِ الْمُلَحِّنُ وَهُوَ يَغْسِلُ الصُّحُونَ.
+O يَجِدُ الْمُلَحِّنُ وَهُوَ يَغْسِلُ الصُّحُونَ أَجْمَلَ أَلْحَانِهِ.
 النَّشَاز | la fausse note
 فِي عَائِلَتِنَا *النَّشَازُ* تَقْلِيدٌ يَنْتَقِلُ مِنَ الْأَبِ إِلَى الِابْنِ. | Dans notre famille, la *fausse note* est une tradition qui se transmet de père en fils.
 الْمَوَّال[الْمَوَاوِيل] | le mawwal, le chant improvisé
@@ -29,6 +33,7 @@ T| Avec le présent | **يُعْطِيكَ الْعَافِيَةَ** | que Dieu
 ! Le sens de souhait vient du contexte : رَحِمَهُ اللَّهُ, que Dieu lui **fasse** miséricorde, se dit d'un défunt. لَا + passé est un souhait négatif, pas une négation du passé.
 E *عَاشَتِ* الْجَدَّاتُ اللَّوَاتِي يُغَنِّينَ وَهُنَّ يَطْبُخْنَ. = Vivent les grands-mères qui chantent en cuisinant !
 E *سَلِمَتْ يَدَاكِ* يَا أُمِّي فَهَذَا الْكَعْكُ أُغْنِيَةٌ. = Bénies soient tes mains, maman : ce gâteau est une chanson.
+O سَلِمَتْ يَا أُمِّي يَدَاكِ فَهَذَا الْكَعْكُ أُغْنِيَةٌ.
 E *سَامَحَكَ اللَّهُ* يَا جَارِي، لَقَدْ غَنَّيْتَ حَتَّى الْفَجْرِ. = Que Dieu te pardonne, mon voisin : tu as chanté jusqu'à l'aube.
 Q ___ اللَّهُ لِأَوْلَادِكَ. [حَفِظَ, passé + toi, homme] = Que Dieu te garde pour tes enfants. > حَفِظَكَ / الْحِفْظُ / حَفِظْتَهُ
 Q ___ السَّلَامُ! [« vive »] = Vive la paix ! > عَاشَ~يَحْيَا / عَاشُوا / الْعَيْشُ
@@ -49,12 +54,14 @@ Q ___ اللَّهُ يَا أَبِي. [شَفَى, passé + toi, homme] = Que 
 يَبْكِي الْوَرْدُ فِي الْأُغْنِيَةِ دُمُوعًا مِنَ *النَّدَى* لِأَنَّ الْبُسْتَانِيَّ نَسِيَهُ. | Dans la chanson, les roses versent des larmes de *rosée*, car le jardinier les a oubliées.
 اللَّهِيب | la flamme, les flammes
 غَنَّى عَنْ *لَهِيبِ~نَارِ* الْحُبِّ فَأَحْضَرَ الْجُمْهُورُ الْمَاءَ. | Il a chanté les *flammes* de l'amour, et le public a apporté de l'eau.
+O غَنَّى عَنْ لَهِيبِ الْحُبِّ فَأَحْضَرَ الْمَاءَ الْجُمْهُورُ.
 النَّسِيم | la brise
 يَقُولُ لِحَبِيبَتِهِ إِنَّهَا *نَسِيمُ* الصَّبَاحِ وَهِيَ تَكْرَهُ الِاسْتِيقَاظَ. | Il dit à sa bien-aimée qu'elle est la *brise* du matin, alors qu'elle déteste se lever.
 الْمَنَارَة[الْمَنَارَات] | le phare
 كُنْتِ *مَنَارَةً* فِي لَيْلِي ثُمَّ أَطْفَأْتِ الضَّوْءَ لِتَنَامِي. | Tu étais un *phare* dans ma nuit, puis tu as éteint la lumière pour dormir.
 اللُّؤْلُؤَة[اللَّآلِئ] | la perle
 سَمَّاهَا *لُؤْلُؤَةً~دُرَّةً* فَسَأَلَتْهُ كَمْ دَفَعَ ثَمَنًا لِلْمَحَارَةِ. | Il l'a appelée « *perle* », et elle lui a demandé combien il avait payé l'huître.
+O سَمَّاهَا لُؤْلُؤَةً فَسَأَلَتْهُ كَمْ دَفَعَ لِلْمَحَارَةِ ثَمَنًا.
 الْجَنَاح[الْأَجْنِحَة] | l'aile
 أَعْطَاهُ الْحُبُّ *جَنَاحَيْنِ* وَأَعْطَاهُ الطَّبِيبُ عُكَّازَيْنِ بَعْدَ الْقَفْزَةِ. | L'amour lui a donné deux *ailes*, et le médecin, deux béquilles après le saut.
 الْخَيَال | l'imagination
@@ -69,6 +76,7 @@ T| On dirait que | **كَأَنَّمَا** + phrase | كَأَنَّمَا نَ
 E كَانَتْ حَفْلَتُهُ *أَشْبَهَ بِزِلْزَالٍ* فِي مَحَلِّ أَطْبَاقٍ. = Son concert tenait du tremblement de terre dans un magasin de vaisselle.
 E هَذِهِ الْأُغْنِيَةُ *بِمَثَابَةِ* رِسَالَةِ اعْتِذَارٍ إِلَى جَارَتِهِ النَّائِمَةِ. = Cette chanson tient lieu de lettre d'excuses à sa voisine endormie.
 E سَكَتَ الْجَمِيعُ *كَأَنَّمَا* ابْتَلَعَتِ الْقَاعَةُ أَصْوَاتَهُمْ. = Tout le monde s'est tu, comme si la salle avait avalé les voix.
+O سَكَتَ الْجَمِيعُ كَأَنَّمَا ابْتَلَعَتِ أَصْوَاتَهُمْ الْقَاعَةُ.
 Q صَوْتُهَا أَشْبَهُ ___. [بِـ + مُوسِيقَى, la] = Sa voix ressemble plutôt à de la musique. > بِالْمُوسِيقَى / الْمُوسِيقَى / لِلْمُوسِيقَى
 Q هُوَ بِمَثَابَةِ ___ لِي. = Il est comme un frère pour moi. > أَخٍ / أَخًا / الْإِخْوَةُ
 Q هَذَا الْقَصْرُ ___ بِمُتْحَفٍ. [شَبَّهَ, comparatif] = Ce palais tient plutôt du musée. > أَشْبَهُ / شَبِيهَةٌ / يُشْبِهُ
@@ -129,6 +137,7 @@ Q أَيَّتُهَا ___، أَيْنَ شَمْسُكِ؟ [سَمَاء, le] 
 فِي الْأُغْنِيَةِ نَقْدٌ *مُبَطَّنٌ~ضِمْنِيٌّ~خَفِيٌّ* لِلْمَلِكِ لَكِنَّ الْمَلِكَ رَقَصَ عَلَيْهَا. | Il y a dans la chanson une critique *voilée* du roi, mais le roi a dansé dessus.
 تَحَايَلَ عَلَى | contourner par la ruse
 *تَحَايَلَ~اِحْتَالَ* الشَّاعِرُ عَلَى الرَّقِيبِ وَسَمَّى الْوَزِيرَ بَصَلَةً. | Le poète a *contourné* le censeur en appelant le ministre « oignon ».
+O تَحَايَلَ عَلَى الرَّقِيبِ الشَّاعِرُ وَسَمَّى الْوَزِيرَ بَصَلَةً.
 الْمَرَارَة | l'amertume
 غَنَّتْ *بِمَرَارَةٍ* عَنْ حُبٍّ ضَاعَ مَعَ مَفَاتِيحِ السَّيَّارَةِ. | Elle a chanté avec *amertume* un amour perdu en même temps que les clés de la voiture.
 فَكَّ رُمُوزَ | décoder, déchiffrer
@@ -176,6 +185,7 @@ Q لَمْ ___ إِلَى اسْمِهِ أَحَدٌ. [لَمَّحَ] = Person
 صَارَتِ الْمُغَنِّيَةُ *أَيْقُونَةً~رَمْزًا* لِلْحُرِّيَّةِ وَلِلْقُبَّعَاتِ الْكَبِيرَةِ. | La chanteuse est devenue une *icône* de la liberté et des grands chapeaux.
 الرَّايَة[الرَّايَات] | le drapeau, l'étendard
 رَفَعَ الْمُتَظَاهِرُونَ *رَايَةً* بَيْضَاءَ وَكَانَتْ مِفْرَشَ خَالَتِي. | Les manifestants ont levé un *drapeau* blanc : c'était la nappe de ma tante.
+O رَفَعَ رَايَةً بَيْضَاءَ الْمُتَظَاهِرُونَ وَكَانَتْ مِفْرَشَ خَالَتِي.
 ### Point de, aucun : لَا النَّافِيَةُ لِلْجِنْسِ
 Pour nier **toute** existence d'une chose, on place لَا devant un nom **indéfini** à l'accusatif **sans tanwin**.
 T| Il n'y a pas de | **لَا** + ـَ sans tanwin | لَا **حُرِّيَّةَ** بِلَا عَدْلٍ
@@ -186,6 +196,7 @@ T| Formules fixes | **لَا شَكَّ**, **لَا بَأْسَ** | لَا دَ
 E *لَا كَرَامَةَ* مَعَ الْجُوعِ، قَالَ الْمُغَنِّي وَطَلَبَ شَطِيرَةً ثَانِيَةً. = « Point de dignité avec la faim », a dit le chanteur, et il a demandé un deuxième sandwich.
 E *لَا أَحَدَ* يَسْمَعُ الْأَغَانِي الْحَزِينَةَ أَكْثَرَ مِنَ الْفَائِزِينَ. = Personne n'écoute les chansons tristes plus que les vainqueurs.
 E *لَا دَاعِيَ* لِلصُّرَاخِ فَالْمِيكْرُوفُونُ يَعْمَلُ مُنْذُ سَاعَةٍ. = Inutile de crier : le micro marche depuis une heure.
+O لَا دَاعِيَ لِلصُّرَاخِ فَالْمِيكْرُوفُونُ مُنْذُ سَاعَةٍ يَعْمَلُ.
 Q لَا ___ بِلَا عَمَلٍ. [نَجَحَ, nom d'action] = Pas de réussite sans travail. > نَجَاحَ / النَّجَاحُ / نَاجِحِينَ
 Q لَا ___ فِي أَنَّهَا مَوْهُوبَةٌ. [doute] = Il ne fait aucun doute qu'elle est douée. > شَكَّ~رَيْبَ / الشَّكُّ / شَكًّا
 Q ___ مَاءَ فِي الْبَيْتِ. = Il n'y a pas d'eau à la maison. > لَا / لَيْسَ / لَمْ

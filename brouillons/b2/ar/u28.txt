@@ -14,12 +14,14 @@
 قَالَ الْبَبَّغَاءُ كَلِمَةً *بَذِيئَةً~نَابِيَةً* أَمَامَ الْعُمْدَةِ فَصَفَّقَ جَدِّي. | Le perroquet a dit un mot *grossier* devant le maire, et mon grand-père a applaudi.
 التَّهْذِيب | la politesse, la bonne éducation
 رَدَّتِ الطِّفْلَةُ *بِتَهْذِيبٍ~بِأَدَبٍ~بِلَبَاقَةٍ* بِأَنَّ الْحَسَاءَ يُشْبِهُ الْبِرْكَةَ. | La fillette a répondu avec *politesse* que la soupe ressemblait à une mare.
+O رَدَّتِ بِتَهْذِيبٍ الطِّفْلَةُ بِأَنَّ الْحَسَاءَ يُشْبِهُ الْبِرْكَةَ.
 التَّكَلُّف | l'affectation, le manque de naturel
 تَكَلَّمَ النَّادِلُ *بِتَكَلُّفٍ~بِتَصَنُّعٍ* كَأَنَّهُ يُقَدِّمُ الْحَسَاءَ لِلْمَلِكِ نَفْسِهِ. | Le serveur a parlé avec *affectation*, comme s'il servait la soupe au roi lui-même.
 الْمُخَاطَب[الْمُخَاطَبُونَ] | l'interlocuteur
 اِخْتَرْ كَلِمَاتِكَ حَسَبَ *الْمُخَاطَبِ~الْمُسْتَمِعِ* فَالْقِطُّ لَا يُحِبُّ الشِّعْرَ. | Choisis tes mots selon ton *interlocuteur* : le chat n'aime pas la poésie.
 الِاسْتِعْلَاء | la condescendance
 يَتَكَلَّمُ *بِاسْتِعْلَاءٍ~بِتَكَبُّرٍ~بِتَعَالٍ* حَتَّى مَعَ إِشَارَاتِ الْمُرُورِ. | Il parle avec *condescendance*, même aux feux de circulation.
+O يَتَكَلَّمُ حَتَّى مَعَ إِشَارَاتِ الْمُرُورِ بِاسْتِعْلَاءٍ.
 ### Courant ou soutenu : أَيْضًا ou كَذَلِكَ ?
 En arabe littéral aussi, il existe plusieurs **niveaux**. Dans une lettre, on choisit la forme soutenue.
 H| français | courant | soutenu
@@ -83,6 +85,7 @@ Q كُنْتُ ___ إِنْ كُنْتِ غَاضِبَةً. [تَسَاءَلَ
 *لَطَّفَ~خَفَّفَ* الْمُدِيرُ انْتِقَادَهُ بِقِطْعَةِ حَلْوَى فَأَكَلْتُهَا وَنَسِيتُ الِانْتِقَادَ. | Le directeur a *adouci* sa critique avec un bonbon ; je l'ai mangé et j'ai oublié la critique.
 التَّجْرِيح | les propos blessants
 اِنْتَقِدِ الْكَعْكَةَ بِلَا *تَجْرِيحٍ~إِهَانَةٍ* فَالطَّبَّاخُ يَحْمِلُ سِكِّينًا. | Critique le gâteau sans *propos blessants* : le cuisinier tient un couteau.
+O اِنْتَقِدِ بِلَا تَجْرِيحٍ الْكَعْكَةَ فَالطَّبَّاخُ يَحْمِلُ سِكِّينًا.
 قَابِلٌ لِلتَّحْسِينِ | perfectible
 صَوْتُكَ جَمِيلٌ *وَقَابِلٌ لِلتَّحْسِينِ* خَاصَّةً حِينَ تَسْكُتُ. | Ta voix est belle et *perfectible*, surtout quand tu te tais.
 بِلُطْفٍ | gentiment
@@ -91,6 +94,8 @@ Q كُنْتُ ___ إِنْ كُنْتِ غَاضِبَةً. [تَسَاءَلَ
 رَفَعَ الْمُدَرِّبُ *مَعْنَوِيَّاتِ* الْفَرِيقِ بِخَطَأٍ فِي عَدِّ الْأَهْدَافِ. | L'entraîneur a remonté le *moral* de l'équipe en se trompant dans le compte des buts.
 الْحِدَّة | la vivacité, la dureté (de ton)
 خَفَّتْ *حِدَّةُ~شِدَّةُ* النِّقَاشِ حِينَ دَخَلَ جَدِّي بِالْبِطِّيخِ. | La *vivacité* de la discussion est retombée quand mon grand-père est entré avec la pastèque.
+O خَفَّتْ حِدَّةُ النِّقَاشِ حِينَ دَخَلَ بِالْبِطِّيخِ جَدِّي.
+O خَفَّتْ حِينَ دَخَلَ جَدِّي بِالْبِطِّيخِ حِدَّةُ النِّقَاشِ.
 عَابَ عَلَى | reprocher à
 *عَابَ~أَخَذَ* النُّقَّادُ عَلَى الْفِيلْمِ أَنَّهُ أَطْوَلُ مِنَ الْعُطْلَةِ. | Les critiques ont *reproché* au film d'être plus long que les vacances.
 وَاعِدٌ | prometteur
@@ -130,12 +135,15 @@ Q يَحْسُنُ أَنْ ___ الْفِقْرَةُ أَقْصَرَ. [كَا
 كَانَتْ *دُعَابَةً~مُزْحَةً~مَزْحَةً~نُكْتَةً* لَكِنَّ الْمُدِيرَ وَقَّعَ عَلَيْهَا. | C'était une *plaisanterie*, mais le directeur l'a signée.
 اِبْتِسَامَةٌ صَفْرَاءُ | un sourire jaune, forcé
 أَهْدَيْتُهَا مِكْنَسَةً فِي عِيدِهَا فَشَكَرَتْنِي *بِابْتِسَامَةٍ صَفْرَاءَ*. | Je lui ai offert un balai pour son anniversaire, et elle m'a remercié avec un *sourire jaune*.
+O أَهْدَيْتُهَا فِي عِيدِهَا مِكْنَسَةً فَشَكَرَتْنِي بِابْتِسَامَةٍ صَفْرَاءَ.
 عَلَنًا | publiquement, ouvertement
 لَا أَحَدَ يَقُولُ *عَلَنًا~جَهْرًا~عَلَانِيَةً* إِنَّ طَبْخَ الْمَلِكَةِ سَيِّئٌ. | Personne ne dit *publiquement* que la cuisine de la reine est mauvaise.
 تَغَامَزَ | échanger des clins d'œil
 *تَغَامَزَ* التَّلَامِيذُ حِينَ جَلَسَ الْمُعَلِّمُ عَلَى الصَّمْغِ. | Les élèves ont *échangé des clins d'œil* quand le maître s'est assis sur la colle.
+O تَغَامَزَ التَّلَامِيذُ حِينَ جَلَسَ عَلَى الصَّمْغِ الْمُعَلِّمُ.
 الْإِطْرَاء | la flatterie, le compliment
 سَمِعَ الْغُرَابُ *الْإِطْرَاءَ~الْمَدِيحَ* فَفَتَحَ فَمَهُ وَسَقَطَ الْجُبْنُ. | Le corbeau a entendu la *flatterie*, a ouvert le bec, et le fromage est tombé.
+O سَمِعَ الْإِطْرَاءَ الْغُرَابُ فَفَتَحَ فَمَهُ وَسَقَطَ الْجُبْنُ.
 سُوءُ الظَّنِّ | la méfiance, le procès d'intention
 بِسَبَبِ *سُوءِ الظَّنِّ* بَحَثَ جَارِي عَنْ مَعْنًى خَفِيٍّ فِي صَبَاحِ الْخَيْرِ. | À cause de sa *méfiance*, mon voisin a cherché un sens caché à « bonjour ».
 ### Bravo, vraiment ! : l'ironie
@@ -161,6 +169,8 @@ Q ___ جَزِيلًا، لَقَدْ كَسَرْتَ النَّظَّارَة�
 يُتْقِنُ أَخِي *التَّمَلُّصَ~التَّهَرُّبَ* مِنْ غَسْلِ الصُّحُونِ بِآلَامٍ فِي الظَّهْرِ. | Mon frère maîtrise l'art de *se défiler* devant la vaisselle grâce à des maux de dos.
 بِأَدَبٍ | poliment
 رَفَضَ الْقِطُّ الدَّوَاءَ *بِأَدَبٍ~بِتَهْذِيبٍ* ثُمَّ بِمَخَالِبِهِ. | Le chat a refusé le médicament *poliment*, puis avec ses griffes.
+O رَفَضَ الدَّوَاءَ الْقِطُّ بِأَدَبٍ ثُمَّ بِمَخَالِبِهِ.
+O رَفَضَ الْقِطُّ بِأَدَبٍ ثُمَّ بِمَخَالِبِهِ الدَّوَاءَ.
 الِامْتِنَان | la gratitude
 أُعَبِّرُ عَنِ *امْتِنَانِي~شُكْرِي* لِدَعْوَتِكُمْ وَعَنْ خَوْفِي مِنْ طَبْخِكُمْ. | J'exprime ma *gratitude* pour votre invitation, et ma crainte de votre cuisine.
 خَذَلَ | laisser tomber, faire faux bond à

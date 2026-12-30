@@ -2,6 +2,8 @@
 ##
 السَّبُّورَة[السَّبُّورَات] | le tableau (de classe)
 كَتَبَ الْأُسْتَاذُ اسْمَهُ عَلَى *السَّبُّورَةِ~اللَّوْحِ* وَأَخْطَأَ فِيهِ. | Le professeur a écrit son nom au *tableau* et y a fait une faute.
+O كَتَبَ الْأُسْتَاذُ عَلَى السَّبُّورَةِ اسْمَهُ وَأَخْطَأَ فِيهِ.
+O كَتَبَ اسْمَهُ الْأُسْتَاذُ عَلَى السَّبُّورَةِ وَأَخْطَأَ فِيهِ.
 الطَّبَاشِير | la craie
 كَانَتْ مَلَابِسُ الْمُعَلِّمَةِ بَيْضَاءَ مِنَ *الطَّبَاشِيرِ* كَأَنَّهَا خَبَّازَةٌ. | Les vêtements de la maîtresse étaient blancs de *craie*, comme si elle était boulangère.
 الْفُسْحَة[الْفُسَح] | la récréation
@@ -53,6 +55,9 @@ Q هَلْ تَذْكُرِينَ ___ سَافَرْنَا بِالْقِطَا�
 أَفْضَلُ وَسِيلَةٍ *لِلتَّحْفِيزِ~لِلتَّشْجِيعِ* هِيَ نَجْمَةٌ ذَهَبِيَّةٌ حَتَّى لِلْمُدِيرِينَ. | Le meilleur moyen de *motivation* est une étoile dorée, même pour les directeurs.
 التَّجْرِيب | l'expérimentation
 تَعَلَّمْنَا الْكِيمْيَاءَ *بِالتَّجْرِيبِ~بِالتَّجْرِبَةِ* وَتَعَلَّمَ السَّقْفُ مَعَنَا. | Nous avons appris la chimie par l'*expérimentation*, et le plafond a appris avec nous.
+O تَعَلَّمْنَا بِالتَّجْرِيبِ الْكِيمْيَاءَ وَتَعَلَّمَ السَّقْفُ مَعَنَا.
+O تَعَلَّمْنَا الْكِيمْيَاءَ بِالتَّجْرِيبِ وَتَعَلَّمَ مَعَنَا السَّقْفُ.
+O تَعَلَّمْنَا بِالتَّجْرِيبِ الْكِيمْيَاءَ وَتَعَلَّمَ مَعَنَا السَّقْفُ.
 تَفَاعُلِيٌّ | interactif
 كَانَ الدَّرْسُ *تَفَاعُلِيًّا* جِدًّا فَقَدْ كَانَ التَّلَامِيذُ يَرْمُونَ الْكُرَاتِ. | Le cours était très *interactif* : les élèves lançaient des balles.
 الْمُحَاكَاة | la simulation, l'imitation
@@ -170,6 +175,7 @@ Q سَجَّلَ أَرْبَعَةُ آلَافِ ___. = Quatre mille étudiant
 كُلَّمَا *تَقَدَّمْتُ فِي السِّنِّ~تَقَدَّمْتُ فِي الْعُمْرِ~كَبِرْتُ* عَرَفْتُ أَنَّنِي لَا أَعْرِفُ شَيْئًا. | Plus je *prends de l'âge*, plus je sais que je ne sais rien.
 غَيَّرَ مِهْنَتَهُ | changer de métier
 *غَيَّرَ مِهْنَتَهُ~غَيَّرَ عَمَلَهُ* فِي السِّتِّينَ وَأَصْبَحَ مُهَرِّجًا مُحْتَرِفًا. | Il a *changé de métier* à soixante ans et est devenu clown professionnel.
+O غَيَّرَ فِي السِّتِّينَ مِهْنَتَهُ وَأَصْبَحَ مُهَرِّجًا مُحْتَرِفًا.
 الِاسْتِثْمَار[الِاسْتِثْمَارَات] | l'investissement
 دَرْسُ الطَّبْخِ أَفْضَلُ *اسْتِثْمَارٍ* قَامَ بِهِ زَوْجِي فِي حَيَاتِي. | Le cours de cuisine est le meilleur *investissement* que mon mari ait fait dans ma vie.
 صَقَلَ | polir, perfectionner (un talent)

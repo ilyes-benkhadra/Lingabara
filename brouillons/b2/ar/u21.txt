@@ -16,10 +16,14 @@
 سَأَلْنَا الْمُرْشِدَ أَيْنَ نَحْنُ *فَهَزَّ كَتِفَيْهِ~فَرَفَعَ كَتِفَيْهِ* وَابْتَسَمَ. | Nous avons demandé au guide où nous étions ; il a *haussé les épaules* et souri.
 عَقَدَ حَاجِبَيْهِ | froncer les sourcils
 *عَقَدَ حَاجِبَيْهِ~قَطَّبَ حَاجِبَيْهِ* وَقَرَأَ الرِّسَالَةَ بِالْمَقْلُوبِ أَمَامَ الْجَمِيعِ. | Il a *froncé les sourcils* et lu la lettre à l'envers devant tout le monde.
+O عَقَدَ حَاجِبَيْهِ وَقَرَأَ أَمَامَ الْجَمِيعِ الرِّسَالَةَ بِالْمَقْلُوبِ.
+O عَقَدَ حَاجِبَيْهِ وَقَرَأَ الرِّسَالَةَ أَمَامَ الْجَمِيعِ بِالْمَقْلُوبِ.
+O عَقَدَ حَاجِبَيْهِ وَقَرَأَ بِالْمَقْلُوبِ الرِّسَالَةَ أَمَامَ الْجَمِيعِ.
 بِصَدْرٍ رَحْبٍ | de bonne grâce, avec bienveillance
 قَبِلَ الطَّبَّاخُ مُلَاحَظَاتِي *بِصَدْرٍ رَحْبٍ~بِرَحَابَةِ صَدْرٍ* ثُمَّ أَخَذَ صَحْنِي. | Le cuisinier a accepté mes remarques *de bonne grâce*, puis il a pris mon assiette.
 مَكْتُوفُ الْيَدَيْنِ | les bras croisés, sans rien faire
 لَنْ نَبْقَى *مَكْتُوفِي الْأَيْدِي~مَكْتُوفِي الْيَدَيْنِ* أَمَامَ هَذَا الْكَعْكِ. | Nous n'allons pas rester *les bras croisés* devant ces gâteaux.
+O لَنْ نَبْقَى أَمَامَ هَذَا الْكَعْكِ مَكْتُوفِي الْأَيْدِي.
 ### Ses yeux, mes mains : عَيْنَاهُ, بِيَدَيَّ
 Le duel perd son **ن** devant un nom ou un pronom. C'est très fréquent avec les parties du **corps**.
 H| | sujet | autres cas
@@ -29,6 +33,7 @@ T| Mes yeux | عَيْنَ**ايَ** | عَيْنَ**يَّ**
 T| Les yeux du chat | عَيْنَ**ا** الْقِطِّ | عَيْنَ**يِ** الْقِطِّ
 ! Avec « mes », on obtient **ـَايَ** au nominatif (يَدَ**ايَ** بَارِدَتَانِ) et **ـَيَّ** aux autres cas (بِيَدَ**يَّ**). Les membres doubles sont **féminins** : l'adjectif s'accorde au duel féminin.
 E *عَيْنَاهَا* كَبِيرَتَانِ لِأَنَّهَا رَأَتِ الْفَاتُورَةَ قَبْلَ قَلِيلٍ. = Ses yeux sont grands parce qu'elle vient de voir la facture.
+O عَيْنَاهَا كَبِيرَتَانِ لِأَنَّهَا رَأَتِ قَبْلَ قَلِيلٍ الْفَاتُورَةَ.
 E صَنَعْتُ هَذَا الْكُرْسِيَّ *بِيَدَيَّ* وَسَقَطْتُ مِنْهُ وَحْدِي أَيْضًا. = J'ai fabriqué cette chaise de mes mains, et j'en suis tombé tout seul aussi.
 E رَسَمْتُ قَمَرًا عَلَى *قَدَمَيْ* أَخِي وَهُوَ نَائِمٌ فِي الْقِطَارِ. = J'ai dessiné une lune sur les pieds de mon frère pendant qu'il dormait dans le train.
 Q ___ الطِّفْلِ زَرْقَاوَانِ. [عَيْن, duel] = Les yeux de l'enfant sont bleus. > عَيْنَا / عَيْنَانِ / عُيُونٌ
@@ -54,8 +59,11 @@ Q ___ تُؤْلِمَانِنِي. [رُكْبَة, duel + moi] = Mes genoux me
 كَانَ جَدِّي يَخَافُ مِنَ *الْغُرَابِ* وَالْغُرَابُ يَخَافُ مِنْ غِنَائِهِ. | Mon grand-père avait peur du *corbeau*, et le corbeau avait peur de son chant.
 مَاكِرٌ | rusé
 كَانَ التَّاجِرُ *مَاكِرًا~مُحْتَالًا~خَبِيثًا* فَبَاعَ لِلصَّيَّادِ سَمَكًا. | Le marchand était si *rusé* qu'il a vendu du poisson au pêcheur.
+O كَانَ التَّاجِرُ مَاكِرًا فَبَاعَ سَمَكًا لِلصَّيَّادِ.
+O كَانَ مَاكِرًا التَّاجِرُ فَبَاعَ لِلصَّيَّادِ سَمَكًا.
 وَدِيعٌ | doux, docile
 كَلْبُنَا *وَدِيعٌ~لَطِيفٌ* كَالْحَمَلِ حَتَّى يَصِلَ سَاعِي الْبَرِيدِ. | Notre chien est *doux* comme un agneau jusqu'à l'arrivée du facteur.
+O كَلْبُنَا كَالْحَمَلِ وَدِيعٌ حَتَّى يَصِلَ سَاعِي الْبَرِيدِ.
 الطَّاوُوس[الطَّوَاوِيس] | le paon
 مَشَى ابْنُ خَالِي *كَالطَّاوُوسِ* بِبَدْلَتِهِ الْجَدِيدَةِ وَسِعْرُهَا مَا زَالَ مُعَلَّقًا بِهَا. | Mon cousin marchait comme un *paon* dans son costume neuf, l'étiquette du prix encore accrochée.
 خَبْطَ عَشْوَاءَ | à l'aveuglette
@@ -149,6 +157,7 @@ T| Nom d'action | **اِحْمِرَارٌ** | **اِصْفِرَارٌ**
 E *اِحْمَرَّتْ* أُذُنَا أَخِي فَعَرَفْنَا مَنْ أَكَلَ الشُّوكُولَاتَةَ. = Les oreilles de mon frère ont rougi, et nous avons su qui avait mangé le chocolat.
 E *يَخْضَرُّ* وَجْهُ خَالَتِي كُلَّمَا رَكِبَتْ قَارِبًا أَوْ أُرْجُوحَةً. = Le visage de ma tante verdit chaque fois qu'elle monte dans une barque ou sur une balançoire.
 E *اِسْوَدَّ* الْخُبْزُ فِي الْفُرْنِ وَابْيَضَّ وَجْهُ الطَّبَّاخِ. = Le pain a noirci dans le four, et le visage du cuisinier a blanchi.
+O اِسْوَدَّ فِي الْفُرْنِ الْخُبْزُ وَابْيَضَّ وَجْهُ الطَّبَّاخِ.
 Q ___ وَجْهُهَا مِنَ الْخَجَلِ. [أَحْمَر, verbe, passé] = Son visage a rougi de honte. > اِحْمَرَّ / حَمْرَاءُ / مُحْمَرَّةٌ
 Q ___ أَوْرَاقُ الشَّجَرِ فِي الْخَرِيفِ. [أَصْفَر, verbe, présent] = Les feuilles des arbres jaunissent en automne. > تَصْفَرُّ / صَفْرَاءُ / اِصْفِرَارُ
 Q ___ شَعْرُ جَدِّي مُبَكِّرًا. [أَبْيَض, verbe, passé] = Les cheveux de mon grand-père ont blanchi tôt. > اِبْيَضَّ / بَيْضَاءُ / مُبْيَضَّةٌ
@@ -172,6 +181,7 @@ Q ___ السَّمَاءُ قَبْلَ الْعَاصِفَةِ. [أَسْوَ�
 يُقَالُ إِنَّ الْكَلْبَ رَمْزُ *الْوَفَاءِ~الْإِخْلَاصِ* إِلَى أَنْ يَرَى شَطِيرَتَكَ. | On dit que le chien est le symbole de la *loyauté*, jusqu'à ce qu'il voie ton sandwich.
 الْعَاقِل[الْعُقَلَاء] | la personne sensée
 يَسْكُتُ *الْعَاقِلُ~الْحَكِيمُ* حِينَ تَسْأَلُهُ حَمَاتُهُ عَنِ الطَّبْخِ. | L'homme *sensé* se tait quand sa belle-mère l'interroge sur la cuisine.
+O يَسْكُتُ الْعَاقِلُ حِينَ تَسْأَلُهُ عَنِ الطَّبْخِ حَمَاتُهُ.
 الْأَحْمَق[الْحَمْقَى] | le sot, l'imbécile
 يَضْحَكُ *الْأَحْمَقُ~الْغَبِيُّ* ثَلَاثَ مَرَّاتٍ عَلَى النُّكْتَةِ نَفْسِهَا وَأَنَا أَرْبَعًا. | Le *sot* rit trois fois de la même blague, et moi quatre.
 الْمَوْعِظَة[الْمَوَاعِظ] | la leçon de morale, le sermon
@@ -188,6 +198,7 @@ T| Exhortation avec فَلْـ | مَنْ أَرَادَ **فَلْيَأْتِ*
 E *مَنْ يَسْأَلْ* جَدَّتِي عَنْ صِحَّتِهَا *يَجْلِسْ* سَاعَتَيْنِ. = Qui demande à ma grand-mère comment elle va s'assoit pour deux heures.
 E *مَنْ نَامَ* قُرْبَ الْمُنَبِّهِ *نَدِمَ* فِي السَّادِسَةِ صَبَاحًا. = Qui dort près du réveil le regrette à six heures du matin.
 E *مَنْ أَرَادَ* الْحَلْوَى *فَلْيَغْسِلْ* يَدَيْهِ أَوَّلًا. = Que celui qui veut des bonbons se lave d'abord les mains.
+O مَنْ أَرَادَ الْحَلْوَى فَلْيَغْسِلْ أَوَّلًا يَدَيْهِ.
 Q ___ يَزْرَعْ يَحْصُدْ. [quiconque] = Qui sème récolte. > مَنْ / هَلْ / الَّذِينَ
 Q مَنْ صَبَرَ ___. [« obtenir », passé] = Qui patiente obtient. > نَالَ / النَّيْلُ / نَائِلًا
 Q مَنْ يَكْذِبْ ___ أَصْدِقَاءَهُ. [خَسِرَ, jussif] = Qui ment perd ses amis. > يَخْسَرْ / الْخَسَارَةَ / خَاسِرِينَ

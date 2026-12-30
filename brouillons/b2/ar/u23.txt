@@ -16,6 +16,7 @@
 *الْإِفْرَاطُ~الْإِسْرَافُ* فِي أَكْلِ الْجَزَرِ جَعَلَ أَخِي بُرْتُقَالِيًّا. | L'*excès* de carottes a rendu mon frère orange.
 وِرَاثِيٌّ | héréditaire
 حُبُّ الْقَيْلُولَةِ مَرَضٌ *وِرَاثِيٌّ* فِي عَائِلَةِ أُمِّي. | L'amour de la sieste est une maladie *héréditaire* dans la famille de ma mère.
+O حُبُّ الْقَيْلُولَةِ فِي عَائِلَةِ أُمِّي مَرَضٌ وِرَاثِيٌّ.
 التَّغْذِيَة | l'alimentation, la nutrition
 قَرَأْتُ كِتَابًا عَنِ *التَّغْذِيَةِ* السَّلِيمَةِ وَأَنَا آكُلُ رَقَائِقَ الْبَطَاطَا. | J'ai lu un livre sur l'*alimentation* saine en mangeant des chips.
 الْأَلْيَاف | les fibres
@@ -28,6 +29,8 @@ T| Mettre en garde contre | **حَذَّرَهُ مِنْ** | حَذَّرَنَ
 T| Déconseiller | **نَصَحَهُ بِعَدَمِ** + nom d'action | نَصَحَنِي بِعَدَمِ التَّدْخِينِ
 ! La personne est un complément **direct** : حَثَّ **الْأَطْفَالَ** عَلَى. Mais on dit aussi أَوْصَا**هُ** بِالرَّاحَةِ. Au présent : **يُوصِي**, **يَحُثُّ**, **يُحَذِّرُ**.
 E *أَوْصَى* الطَّبِيبُ *بِالرَّاحَةِ* فَنَامَ أَبِي فِي عِيَادَتِهِ. = Le médecin a recommandé du repos, et mon père s'est endormi dans son cabinet.
+O أَوْصَى بِالرَّاحَةِ الطَّبِيبُ فَنَامَ أَبِي فِي عِيَادَتِهِ.
+O أَوْصَى الطَّبِيبُ بِالرَّاحَةِ فَنَامَ فِي عِيَادَتِهِ أَبِي.
 E *تَحُثُّ* الْمُدِيرَةُ الْمُوَظَّفِينَ *عَلَى* صُعُودِ السُّلَّمِ وَهِيَ فِي الْمِصْعَدِ. = La directrice incite les employés à prendre l'escalier, elle qui est dans l'ascenseur.
 E *نَصَحَتْنِي* الطَّبِيبَةُ *بِعَدَمِ* الْقَفْزِ مِنَ السَّرِيرِ فَوْقَ الْقِطِّ. = La médecin m'a déconseillé de sauter du lit par-dessus le chat.
 Q يُوصِي الْأَطِبَّاءُ ___. [بِـ + رِيَاضَة, la] = Les médecins recommandent le sport. > بِالرِّيَاضَةِ / عَلَى الرِّيَاضَةِ / إِلَى الرِّيَاضَةِ
@@ -80,6 +83,7 @@ Q ظَلَّتْ تَسْعُلُ إِلَى أَنْ ___ الدَّوَاءَ. 
 ##
 الطَّاقَمُ الطِّبِّيّ[الطَّوَاقِمُ الطِّبِّيَّة] | le personnel médical, l'équipe médicale
 شَكَرَ جَدِّي *الطَّاقَمَ الطِّبِّيَّ~الْفَرِيقَ الطِّبِّيَّ* وَطَلَبَ وَصْفَةَ الْحَسَاءِ. | Mon grand-père a remercié le *personnel médical* et demandé la recette de la soupe.
+O شَكَرَ الطَّاقَمَ الطِّبِّيَّ جَدِّي وَطَلَبَ وَصْفَةَ الْحَسَاءِ.
 غُرْفَةُ الْعَمَلِيَّات[غُرَفُ الْعَمَلِيَّات] | le bloc opératoire
 فِي *غُرْفَةِ الْعَمَلِيَّاتِ* يَسْمَعُ الْجَرَّاحُ مُوسِيقَى هَادِئَةً وَالْمَرِيضُ لَا يَعْتَرِضُ. | Au *bloc opératoire*, le chirurgien écoute de la musique douce, et le patient ne proteste pas.
 الِاكْتِظَاظ | l'encombrement, la surpopulation
@@ -96,8 +100,10 @@ Q ظَلَّتْ تَسْعُلُ إِلَى أَنْ ___ الدَّوَاءَ. 
 وَصَلَ *الْمُسْعِفُ~رَجُلُ الْإِسْعَافِ* فِي دَقِيقَتَيْنِ وَفَرَغَ صَبْرُ جَدِّي فِي دَقِيقَةٍ. | Le *secouriste* est arrivé en deux minutes ; mon grand-père avait perdu patience en une.
 الْمُسْتَلْزَمَات | les fournitures
 نَفِدَتِ *الْمُسْتَلْزَمَاتُ~اللَّوَازِمُ* فَرَبَطَتِ الْمُمَرِّضَةُ ذِرَاعِي بِوِشَاحِهَا الْأَحْمَرِ. | Les *fournitures* étaient épuisées, et l'infirmière m'a bandé le bras avec son écharpe rouge.
+O نَفِدَتِ الْمُسْتَلْزَمَاتُ فَرَبَطَتِ ذِرَاعِي الْمُمَرِّضَةُ بِوِشَاحِهَا الْأَحْمَرِ.
+O نَفِدَتِ الْمُسْتَلْزَمَاتُ فَرَبَطَتِ الْمُمَرِّضَةُ بِوِشَاحِهَا الْأَحْمَرِ ذِرَاعِي.
 النَّقْص | le manque, la pénurie
-سَبَّبَ *نَقْصُ~قِلَّةُ* الْقَهْوَةِ أَزْمَةً أَخْطَرَ مِنْ أَزْمَةِ الْأَسِرَّةِ. | La *pénurie* de café a provoqué une crise plus grave que celle des lits.
+سَبَّبَ *نَقْصُ* الْقَهْوَةِ أَزْمَةً أَخْطَرَ مِنْ أَزْمَةِ الْأَسِرَّةِ. | La *pénurie* de café a provoqué une crise plus grave que celle des lits.
 ### Manquer de, avoir grand besoin de : يَفْتَقِرُ إِلَى, بِأَمَسِّ الْحَاجَةِ إِلَى
 Pour décrire un service **en difficulté**, on nomme ce qui lui fait défaut.
 T| Manquer de, être dépourvu de | **اِفْتَقَرَ إِلَى** | يَفْتَقِرُ إِلَى الْأَسِرَّةِ
@@ -131,10 +137,14 @@ Q كَانَتِ الْمُسْتَشْفَيَاتُ ___ إِلَى الْمَ�
 أَفْضَلُ *مُهَدِّئٍ* لِجَدَّتِي هُوَ كُرَةُ صُوفٍ وَجَارَةٌ تَسْمَعُ. | Le meilleur *calmant* pour ma grand-mère, c'est une pelote de laine et une voisine qui écoute.
 هَشٌّ | fragile
 كُلُّنَا *هَشُّونَ~ضُعَفَاءُ* فِي يَوْمِ الِاثْنَيْنِ قَبْلَ الْقَهْوَةِ. | Nous sommes tous *fragiles* le lundi avant le café.
+O كُلُّنَا هَشُّونَ قَبْلَ الْقَهْوَةِ فِي يَوْمِ الِاثْنَيْنِ.
+O كُلُّنَا فِي يَوْمِ الِاثْنَيْنِ هَشُّونَ قَبْلَ الْقَهْوَةِ.
+O كُلُّنَا فِي يَوْمِ الِاثْنَيْنِ قَبْلَ الْقَهْوَةِ هَشُّونَ.
 الْيَأْس | le désespoir
 فِي لَحْظَةِ *يَأْسٍ* طَلَبْتُ مِنَ الْقِطِّ نَصِيحَةً فَنَامَ عَلَى رُكْبَتَيَّ. | Dans un moment de *désespoir*, j'ai demandé conseil au chat, et il s'est endormi sur mes genoux.
 الِاسْتِرْخَاء | la détente, la relaxation
 كَانَ دَرْسُ *الِاسْتِرْخَاءِ* مُزْدَحِمًا وَصَرَخَتِ الْمُدَرِّبَةُ: اِهْدَؤُوا! | Le cours de *relaxation* était bondé, et la monitrice a crié : « Calmez-vous ! »
+O كَانَ مُزْدَحِمًا دَرْسُ الِاسْتِرْخَاءِ وَصَرَخَتِ الْمُدَرِّبَةُ: اِهْدَؤُوا!
 الْإِنْصَات | l'écoute attentive
 يُجِيدُ الْكَلْبُ *الْإِنْصَاتَ~الِاسْتِمَاعَ* وَلَا يُقَاطِعُ أَحَدًا إِلَّا عِنْدَ الْعَشَاءِ. | Le chien pratique bien l'*écoute* et n'interrompt personne, sauf à l'heure du dîner.
 ### Craindre que, de peur que : خَشِيَ أَنْ, خَشْيَةَ أَنْ
@@ -160,6 +170,9 @@ Q كَانُوا ___ الظَّلَامَ. [خَشِيَ, présent, ils] = Ils c
 كُلُّ خَطٍّ مِنْ *تَجَاعِيدِ* جَدَّتِي ضَحْكَةٌ سَبَّبَهَا جَدِّي. | Chacune des *rides* de ma grand-mère est un rire dont mon grand-père est responsable.
 السَّمَّاعَة[السَّمَّاعَات] | l'appareil auditif, l'écouteur
 يُطْفِئُ جَدِّي *سَمَّاعَتَهُ* حِينَ تَبْدَأُ خَالَتِي بِالشَّكْوَى. | Mon grand-père éteint son *appareil auditif* quand ma tante commence à se plaindre.
+O يُطْفِئُ سَمَّاعَتَهُ جَدِّي حِينَ تَبْدَأُ خَالَتِي بِالشَّكْوَى.
+O يُطْفِئُ جَدِّي سَمَّاعَتَهُ حِينَ تَبْدَأُ بِالشَّكْوَى خَالَتِي.
+O يُطْفِئُ جَدِّي حِينَ تَبْدَأُ خَالَتِي بِالشَّكْوَى سَمَّاعَتَهُ.
 الْحَيَوِيَّة | la vitalité
 تَرْقُصُ جَارَتُنَا *بِحَيَوِيَّةٍ~بِنَشَاطٍ* وَعُمْرُهَا تِسْعُونَ سَنَةً وَيَشْتَكِي أَهْلُ الطَّابِقِ الْأَسْفَلِ. | Notre voisine danse avec *vitalité* à quatre-vingt-dix ans, et les gens de l'étage du dessous se plaignent.
 الشَّيْب | les cheveux blancs

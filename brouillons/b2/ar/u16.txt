@@ -8,6 +8,7 @@
 *يَنْبُعُ~يَنْشَأُ~يَنْتُجُ* مُعْظَمُ مَشَاكِلِنَا مِنْ أَنَّ أَحَدًا لَا يَقْرَأُ التَّعْلِيمَاتِ. | La plupart de nos problèmes *proviennent* du fait que personne ne lit les instructions.
 مُتَشَابِكٌ | enchevêtré, imbriqué
 كَانَتِ الْأَسْبَابُ *مُتَشَابِكَةً~مُتَدَاخِلَةً* مِثْلَ أَسْلَاكٍ خَلْفَ التِّلْفَازِ. | Les causes étaient *enchevêtrées* comme des fils derrière la télévision.
+O كَانَتِ مُتَشَابِكَةً الْأَسْبَابُ مِثْلَ أَسْلَاكٍ خَلْفَ التِّلْفَازِ.
 التَّعْقِيد[التَّعْقِيدَات] | la complexité, la complication
 لِشِدَّةِ *تَعْقِيدِ~صُعُوبَةِ* الْمَسْأَلَةِ اسْتَشَارَ الْوَزِيرُ مَنْ يَقْرَأُ الْفِنْجَانَ. | Vu la grande *complexité* de la question, le ministre a consulté une diseuse de bonne aventure.
 مُتَجَذِّرٌ | enraciné, bien ancré
@@ -53,12 +54,14 @@ Q لَمْ ___ عَنِ الْحَادِثِ أَيُّ جَرْحَى. [نَت�
 *شَلَّ* الثَّلْجُ الْمَدِينَةَ فَذَهَبَ الْمُدِيرُ إِلَى عَمَلِهِ عَلَى صِينِيَّةٍ. | La neige a *paralysé* la ville, et le directeur est allé au travail sur un plateau.
 أَرْبَكَ | perturber, déconcerter
 *أَرْبَكَ~شَوَّشَ* إِضْرَابُ الْخَبَّازِينَ فَطُورَ الْبَلَدِ كُلِّهِ. | La grève des boulangers a *perturbé* le petit déjeuner de tout le pays.
+O أَرْبَكَ فَطُورَ الْبَلَدِ كُلِّهِ إِضْرَابُ الْخَبَّازِينَ.
 كُرَةُ الثَّلْج[كُرَاتُ الثَّلْج] | la boule de neige
 كَبُرَتِ الْكِذْبَةُ مِثْلَ *كُرَةِ ثَلْجٍ~كُرَةِ الثَّلْجِ* وَنَحْنُ فِي شَهْرِ يُولْيُو. | Le mensonge a grossi comme une *boule de neige*, alors qu'on était en juillet.
 الْهَزَّة[الْهَزَّات] | la secousse
 لَمْ تَكُنْ *هَزَّةً~رَجَّةً* أَرْضِيَّةً بَلْ كَانَ جَارُنَا يَقْفِزُ عَلَى الْحَبْلِ. | Ce n'était pas une *secousse* sismique, mais notre voisin qui sautait à la corde.
 الْخَسَائِر | les pertes, les dégâts
 كَانَتِ *الْخَسَائِرُ~الْأَضْرَارُ* قَلِيلَةً وَهِيَ مِزْهَرِيَّتَانِ وَكَرَامَةُ أَبِي. | Les *pertes* ont été légères : deux vases et la dignité de mon père.
+O كَانَتِ قَلِيلَةً الْخَسَائِرُ وَهِيَ مِزْهَرِيَّتَانِ وَكَرَامَةُ أَبِي.
 ### Provoquer, aboutir à : تَسَبَّبَ فِي, أَسْفَرَ عَنْ
 Pour aller **de la cause vers l'effet**, on choisit un verbe avec sa préposition. La cause est le sujet.
 T| Provoquer | **سَبَّبَ** + accusatif | سَبَّبَ الْمَطَرُ حَوَادِثَ
@@ -67,6 +70,7 @@ T| Avoir pour bilan | **أَسْفَرَ عَنْ** + génitif | أَسْفَر�
 T| Entraîner à sa suite | **تَرَتَّبَ عَلَى** + cause | تَرَتَّبَتْ عَلَى ذَلِكَ دُيُونٌ
 ! Avec **تَرَتَّبَ عَلَى**, l'ordre s'inverse : l'effet est le sujet et la cause suit عَلَى. **عَنْ** suit la cause après نَتَجَ, mais l'effet après أَسْفَرَ.
 E *تَسَبَّبَتْ* نَحْلَةٌ وَاحِدَةٌ *فِي* إِلْغَاءِ مُبَارَاةِ التِّنِسِ. = Une seule abeille a causé l'annulation du match de tennis.
+O تَسَبَّبَتْ فِي إِلْغَاءِ مُبَارَاةِ التِّنِسِ نَحْلَةٌ وَاحِدَةٌ.
 E *أَسْفَرَ* الِاجْتِمَاعُ *عَنْ* صَدَاقَتَيْنِ جَدِيدَتَيْنِ وَعَنْ كُرْسِيٍّ مَكْسُورٍ. = La réunion a eu pour bilan deux nouvelles amitiés et une chaise cassée.
 E *سَبَّبَتِ* الرِّيَاحُ أَضْرَارًا فِي الْحَدِيقَةِ وَأَعْطَتْنَا مِظَلَّةَ الْجَارِ. = Le vent a provoqué des dégâts dans le jardin et nous a donné le parasol du voisin.
 Q تَسَبَّبَ السَّائِقُ ___ حَادِثٍ خَطِيرٍ. = Le chauffeur a causé un grave accident. > فِي~بِـ / عَنْ / إِلَى
@@ -123,6 +127,7 @@ Q فَعَلْتُ ذَلِكَ ___ فِي مُسَاعَدَتِكَ. [رَغِ
 تَأَخَّرَ الْقِطَارُ فَتَعَرَّفْتُ عَلَى زَوْجَتِي *وَرُبَّ ضَارَّةٍ نَافِعَةٌ*. | Le train a eu du retard, et j'ai rencontré ma femme : *à quelque chose malheur est bon*.
 عَكْسِيٌّ | inverse, contraire
 كَانَتِ النَّتِيجَةُ *عَكْسِيَّةً~مُعَاكِسَةً* فَالْفِئْرَانُ أَحَبَّتِ السُّمَّ وَسَمِنَتْ. | Le résultat a été *inverse* : les souris ont aimé le poison et ont grossi.
+O كَانَتِ عَكْسِيَّةً النَّتِيجَةُ فَالْفِئْرَانُ أَحَبَّتِ السُّمَّ وَسَمِنَتْ.
 الْمَنْفَعَة[الْمَنَافِع] | l'utilité, le profit
 وَجَدَ أَبِي *مَنْفَعَةً~فَائِدَةً* لِآلَةِ الرِّيَاضَةِ فَصَارَ يُعَلِّقُ عَلَيْهَا قُمْصَانَهُ. | Mon père a trouvé une *utilité* à l'appareil de sport : il y accroche maintenant ses chemises.
 الْمُنْعَطَف[الْمُنْعَطَفَات] | le tournant

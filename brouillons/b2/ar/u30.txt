@@ -58,7 +58,7 @@ Q ___ غِرَارِ أَبِيهَا، صَارَتْ صِحَافِيَّةً.
 الْكَوْمَة[الْأَكْوَام] | le tas, la pile
 وَجَدْنَا الْمَعْلُومَةَ تَحْتَ *كَوْمَةٍ* مِنَ الْأَوْرَاقِ وَوَجَدْنَا أَبِي أَيْضًا. | Nous avons trouvé l'information sous un *tas* de papiers, et nous y avons trouvé aussi mon père.
 الِانْتِقَاء | la sélection
-يَحْتَاجُ *انْتِقَاءُ~اِخْتِيَارُ* الْمَصَادِرِ إِلَى صَبْرٍ وَإِلَى كُرْسِيٍّ مُرِيحٍ. | La *sélection* des sources demande de la patience et une chaise confortable.
+يَحْتَاجُ *انْتِقَاءُ~اخْتِيَارُ* الْمَصَادِرِ إِلَى صَبْرٍ وَإِلَى كُرْسِيٍّ مُرِيحٍ. | La *sélection* des sources demande de la patience et une chaise confortable.
 ### Ce dernier, le premier et le second, susmentionné
 Pour ne pas répéter un nom, un texte renvoie à ce qui **précède**. Ces mots s'accordent avec le nom qu'ils remplacent.
 T| Ce dernier, cette dernière | **هَذَا الْأَخِيرُ**, **هَذِهِ الْأَخِيرَةُ** | فَضَحِكَ هَذَا الْأَخِيرُ
@@ -67,6 +67,7 @@ T| Susmentionné, style officiel | **السَّالِفُ الذِّكْرِ**, 
 T| De ce qui précède | **مِمَّا سَبَقَ** | نَسْتَنْتِجُ مِمَّا سَبَقَ
 ! **هَذَا الْأَخِيرُ** renvoie au **dernier** nom cité, et à lui seul. Dans **السَّالِفُ الذِّكْرِ**, seul le premier mot s'accorde ; **الذِّكْرِ** reste au génitif.
 E سَأَلَ الْقَاضِي الْبَبَّغَاءَ فَطَلَبَ *هَذَا الْأَخِيرُ* مُحَامِيًا. = Le juge a interrogé le perroquet, et ce dernier a demandé un avocat.
+O سَأَلَ الْقَاضِي الْبَبَّغَاءَ فَطَلَبَ مُحَامِيًا هَذَا الْأَخِيرُ.
 E عِنْدِي هَاتِفَانِ: *الْأَوَّلُ* لِلْعَمَلِ *وَالثَّانِي* لِلِاعْتِذَارِ عَنِ الْعَمَلِ. = J'ai deux téléphones : le premier pour le travail et le second pour me décommander.
 E الْبَقَرَةُ *السَّالِفَةُ الذِّكْرِ* مَا زَالَتْ فِي الْمَكْتَبِ. = La vache susmentionnée est toujours dans le bureau.
 Q سَأَلَ الْمُدِيرُ الْمُحَاسِبَ، فَضَحِكَ ___ الْأَخِيرُ. [démonstratif] = Le directeur a interrogé le comptable, et ce dernier a ri. > هَذَا / هَذِهِ / هَؤُلَاءِ
@@ -107,6 +108,7 @@ T| Sans parler de | **نَاهِيكَ عَنْ** + génitif | نَاهِيكَ 
 ! **نَاهِيكَ عَنْ** garde l'argument le plus **fort** pour la fin. Après **كَمَا أَنَّ**, le nom est à l'accusatif et le verbe ne vient jamais tout de suite.
 E الْمُخَطَّطُ بَسِيطٌ *كَمَا أَنَّهُ* يَدْخُلُ فِي الْجَيْبِ. = Le plan est simple et, de plus, il tient dans la poche.
 E *إِضَافَةً إِلَى* الْمُقَدِّمَةِ، كَتَبَ أَخِي اسْمَهُ وَنَامَ. = En plus de l'introduction, mon frère a écrit son nom et s'est endormi.
+O إِضَافَةً إِلَى الْمُقَدِّمَةِ، كَتَبَ اسْمَهُ أَخِي وَنَامَ.
 E الْفُنْدُقُ بَعِيدٌ وَبَارِدٌ *نَاهِيكَ عَنِ* الدَّجَاجَةِ الَّتِي تَنَامُ فِي الْحَوْضِ. = L'hôtel est loin et froid, sans parler de la poule qui dort dans la baignoire.
 Q الْمُخَطَّطُ وَاضِحٌ، كَمَا ___ قَصِيرٌ. [أَنَّ + lui] = Le plan est clair et, de plus, il est court. > أَنَّهُ / أَنَّهَا / لَهُ
 Q إِضَافَةً ___ الْمُقَدِّمَةِ، كَتَبْتُ الْخَاتِمَةَ. = En plus de l'introduction, j'ai écrit la conclusion. > إِلَى / عَنِ / فِي
@@ -125,6 +127,7 @@ Q الْحُجَّةُ ضَعِيفَةٌ، كَمَا أَنَّ ___ قَدِي
 وَضَعَ الْحُجَجَ فِي *كِفَّةٍ* وَالْكَعْكَةَ فِي الْأُخْرَى فَفَازَتِ الْكَعْكَةُ. | Il a mis les arguments sur un *plateau de la balance* et le gâteau sur l'autre, et le gâteau a gagné.
 مُتَّزِنٌ | équilibré, pondéré
 كَانَ خِطَابُهَا *مُتَّزِنًا~مُتَوَازِنًا* أَمَّا الْكُرْسِيُّ فَسَقَطَ مَرَّتَيْنِ. | Son discours était *équilibré* ; la chaise, elle, est tombée deux fois.
+O كَانَ مُتَّزِنًا خِطَابُهَا أَمَّا الْكُرْسِيُّ فَسَقَطَ مَرَّتَيْنِ.
 التَّجَرُّد | le détachement, l'impartialité
 حَكَمَتْ جَدَّتِي *بِتَجَرُّدٍ* بَيْنَ الطَّبَقَيْنِ ثُمَّ فَضَّلَتْ طَبَقَهَا. | Ma grand-mère a jugé avec *détachement* les deux plats, puis elle a préféré le sien.
 اِسْتَنْكَرَ | dénoncer, réprouver
@@ -134,7 +137,7 @@ Q الْحُجَّةُ ضَعِيفَةٌ، كَمَا أَنَّ ___ قَدِي
 وَازَنَ بَيْنَ | mettre en balance
 *يُوَازِنُ* النَّصُّ بَيْنَ الرَّأْيَيْنِ كَنَادِلٍ مَاهِرٍ يَحْمِلُ صِينِيَّتَيْنِ. | Le texte *met en balance* les deux avis, comme un serveur habile qui porte deux plateaux.
 نَأَى بِنَفْسِهِ عَنْ | prendre ses distances avec
-الْمُتَحَدِّثُ *نَأَى بِنَفْسِهِ~اِبْتَعَدَ* عَنِ الْجَدَلِ وَاخْتَبَأَ وَرَاءَ النَّبَاتَاتِ. | Le porte-parole a *pris ses distances* avec la polémique et s'est caché derrière les plantes.
+الْمُتَحَدِّثُ *نَأَى بِنَفْسِهِ~ابْتَعَدَ* عَنِ الْجَدَلِ وَاخْتَبَأَ وَرَاءَ النَّبَاتَاتِ. | Le porte-parole a *pris ses distances* avec la polémique et s'est caché derrière les plantes.
 الِانْفِعَال[الِانْفِعَالَات] | l'emportement, la vive émotion
 قَرَأَ الْمُذِيعُ نَتِيجَةَ فَرِيقِهِ دُونَ *انْفِعَالٍ* ثُمَّ بَكَى فِي الْمِصْعَدِ. | Le présentateur a lu le résultat de son équipe sans *vive émotion*, puis il a pleuré dans l'ascenseur.
 ### Il convient de signaler : تَجْدُرُ الْإِشَارَةُ إِلَى

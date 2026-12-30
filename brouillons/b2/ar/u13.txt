@@ -55,6 +55,7 @@ Q لَوْحَاتُ الْمُتْحَفِ ___ مَسْرُوقَةٌ. [قَد�
 بُنِيَ الْجِدَارُ *مُنْحَنِيًا~مَائِلًا* لِأَنَّ الْمُهَنْدِسَ عَطَسَ أَثْنَاءَ الرَّسْمِ. | Le mur a été construit *courbe*, car l'ingénieur a éternué en dessinant.
 أَجْوَفُ[جَوْفَاءُ] | creux
 التِّمْثَالُ *أَجْوَفُ~مُجَوَّفٌ~فَارِغٌ* وَفِي دَاخِلِهِ يُخْفِي الْحَارِسُ غَدَاءَهُ. | La statue est *creuse*, et le gardien cache son déjeuner à l'intérieur.
+O التِّمْثَالُ أَجْوَفُ وَفِي دَاخِلِهِ يُخْفِي غَدَاءَهُ الْحَارِسُ.
 الْمَلْمَس | le toucher, la texture
 لِهَذِهِ الْمَنْحُوتَةِ *مَلْمَسُ* الْخُبْزِ وَلِلْأَسَفِ لَهَا رَائِحَتُهُ أَيْضًا. | Cette sculpture a la *texture* du pain, et malheureusement, elle en a aussi l'odeur.
 الزَّخْرَفَة[الزَّخَارِف] | l'ornement, la décoration
@@ -68,6 +69,7 @@ T| Une idée de peu de valeur | فِكْرَةٌ **قَلِيلَةُ الْقِ
 ! L'adjectif s'accorde avec le nom **décrit**, pas avec celui qui suit : غُرْفَ**ةٌ** عَالِيَ**ةُ** السَّقْفِ, même si سَقْفٌ est masculin.
 E يَعِيشُ النَّحَّاتُ مَعَ تِمْثَالٍ *طَوِيلِ الْأَنْفِ* يُشْبِهُ جَارَهُ. = Le sculpteur vit avec une statue au long nez qui ressemble à son voisin.
 E اِشْتَرَتْ طَاوِلَةً *مُرَبَّعَةَ الشَّكْلِ* لِغُرْفَةٍ مُسْتَدِيرَةٍ تَمَامًا. = Elle a acheté une table de forme carrée pour une pièce parfaitement ronde.
+O اِشْتَرَتْ لِغُرْفَةٍ مُسْتَدِيرَةٍ تَمَامًا طَاوِلَةً مُرَبَّعَةَ الشَّكْلِ.
 E هَذَا الْفَنَّانُ *الْوَاسِعُ الْخَيَالِ* يَرَى حِصَانًا فِي كُلِّ بَصَلَةٍ. = Cet artiste à l'imagination débordante voit un cheval dans chaque oignon.
 Q رَأَيْنَا تِمْثَالًا ___ الرَّأْسِ. = Nous avons vu une statue à la grosse tête. > كَبِيرَ / كَبِيرَةَ / الْكِبَرَ
 Q هِيَ فَنَّانَةٌ ___ الْخَيَالِ. [وَاسِع] = C'est une artiste à l'imagination débordante. > وَاسِعَةُ / وَاسِعُ / سَعَةُ
@@ -80,6 +82,7 @@ Q يَبِيعُ أَطْبَاقًا ___ الثَّمَنِ. [غَالٍ] = Il 
 ##
 خَلَّدَ | immortaliser
 *خَلَّدَ* الْمُصَوِّرُ لَحْظَةَ سُقُوطِ الْعَرُوسِ فِي الْكَعْكَةِ. | Le photographe a *immortalisé* le moment où la mariée est tombée dans le gâteau.
+O خَلَّدَ لَحْظَةَ سُقُوطِ الْعَرُوسِ فِي الْكَعْكَةِ الْمُصَوِّرُ.
 الْوَضْعِيَّة[الْوَضْعِيَّات] | la pose, la position
 بَقِيَ جَدِّي فِي *الْوَضْعِيَّةِ* نَفْسِهَا سَاعَةً لِأَنَّ ظَهْرَهُ عَلِقَ. | Mon grand-père est resté une heure dans la même *pose*, car son dos s'était bloqué.
 التَّأْطِير | le cadrage
@@ -107,6 +110,7 @@ T| Avec مُـ | طِفْلٌ **مُرْتَفِعَةٌ حَرَارَتُهُ*
 ! Double accord : l'adjectif prend le **cas** du nom d'avant (رَأَيْتُ بَيْ**تًا** مَكْسُورَةً) mais le **genre** du nom d'après (أَبْوَابُهُ). Il reste au singulier.
 E تَزَوَّجَ الْمُصَوِّرُ مِنِ امْرَأَةٍ *مَشْهُورَةٍ ضَحْكَتُهَا* فِي الْحَيِّ كُلِّهِ. = Le photographe a épousé une femme au rire célèbre dans tout le quartier.
 E اِشْتَرَيْنَا بَيْتًا *مَفْتُوحَةً نَوَافِذُهُ* عَلَى مَصْنَعِ شُوكُولَاتَةٍ. = Nous avons acheté une maison aux fenêtres ouvertes sur une usine de chocolat.
+O اِشْتَرَيْنَا بَيْتًا مَفْتُوحَةً عَلَى مَصْنَعِ شُوكُولَاتَةٍ نَوَافِذُهُ.
 E هَذِهِ صُورَةٌ *مَقْطُوعٌ جُزْؤُهَا الْأَعْلَى* فَلَا أَحَدَ يَعْرِفُ مَنْ يَبْتَسِمُ. = C'est une photo dont la partie supérieure est coupée : personne ne sait qui sourit.
 Q هَذَا قَمِيصٌ جَمِيلٌ ___. [لَوْن + lui] = C'est une chemise d'une belle couleur. > لَوْنُهُ / لَوْنُهَا / اللَّوْنُ
 Q رَأَيْتُ امْرَأَةً ___ شَعْرُهَا. [طَوِيل] = J'ai vu une femme aux longs cheveux. > طَوِيلًا / طَوِيلَةً / طِوَالًا
@@ -121,6 +125,7 @@ Q هَذَا كِتَابٌ ___ صَفَحَاتُهُ. [مُمَزَّق] = C'e
 نَزَعَ خَالِي نَظَّارَتَهُ وَقَالَ إِنَّهُ يَفْهَمُ *الِانْطِبَاعِيَّةَ* أَخِيرًا. | Mon oncle a enlevé ses lunettes et a dit qu'il comprenait enfin l'*impressionnisme*.
 السُّرْيَالِيَّة | le surréalisme
 بَعْدَ الْعَشَاءِ الْعَائِلِيِّ لَمْ تَعُدِ *السُّرْيَالِيَّةُ* تُدْهِشُنِي. | Après le dîner de famille, le *surréalisme* ne m'étonne plus.
+O بَعْدَ الْعَشَاءِ الْعَائِلِيِّ لَمْ تَعُدِ تُدْهِشُنِي السُّرْيَالِيَّةُ.
 عَصْرُ النَّهْضَة | la Renaissance
 فِي *عَصْرِ النَّهْضَةِ* كَانَ الرَّسَّامُونَ عَبَاقِرَةً وَكَانَتِ الْكَرَاسِيُّ مُؤْلِمَةً. | À la *Renaissance*, les peintres étaient des génies et les chaises faisaient mal.
 الْوَاقِعِيَّة | le réalisme
@@ -168,6 +173,7 @@ Q تَغَيَّرَتِ الْمَدِينَةُ فِي أَوَاخِرِ ال
 وَجَدْتُ *السَّكِينَةَ~الطُّمَأْنِينَةَ~السَّلَامَ* أَخِيرًا فِي قَاعَةٍ لَا يَصِلُ إِلَيْهَا الْهَاتِفُ. | J'ai enfin trouvé la *sérénité* dans une salle où le téléphone ne passe pas.
 خَلَّابٌ | enchanteur, superbe
 لِلْمُتْحَفِ مَنْظَرٌ *خَلَّابٌ~سَاحِرٌ~رَائِعٌ* عَلَى مَوْقِفِ الْحَافِلَاتِ. | Le musée a une vue *superbe* sur la gare routière.
+O لِلْمُتْحَفِ عَلَى مَوْقِفِ الْحَافِلَاتِ مَنْظَرٌ خَلَّابٌ.
 فَرِيدٌ | unique, singulier
 لَهُ أُسْلُوبٌ *فَرِيدٌ~مُتَمَيِّزٌ~مُمَيَّزٌ* فَهُوَ يَرْسُمُ بِفُرْشَاةِ أَسْنَانِهِ. | Il a un style *unique* : il peint avec sa brosse à dents.
 بَهَرَ | éblouir
@@ -184,6 +190,7 @@ T| Me donner l'impression que | **يُشْعِرُنِي بِأَنَّ** | يُ
 T| Susciter en moi | **يُثِيرُ فِيَّ** + accusatif | يُثِيرُ فِيَّ الْحَنِينَ
 ! La **personne** est complément direct et la **chose** vient avec بِـ : تُذَكِّرُ**نِي** اللَّوْحَةُ **بِ**الْبَحْرِ. C'est l'inverse du français « me rappelle la mer ».
 E *تُذَكِّرُنِي* هَذِهِ الْمَنْحُوتَةُ *بِعَمِّي* بَعْدَ عَشَاءِ الْعِيدِ. = Cette sculpture me rappelle mon oncle après le dîner de fête.
+O تُذَكِّرُنِي بِعَمِّي هَذِهِ الْمَنْحُوتَةُ بَعْدَ عَشَاءِ الْعِيدِ.
 E *يُوحِي* الْأَزْرَقُ *بِالْهُدُوءِ* إِلَّا إِذَا كَانَ لَوْنَ فَاتُورَةٍ. = Le bleu évoque le calme, sauf si c'est la couleur d'une facture.
 E *تُشْعِرُنِي* هَذِهِ الْعُيُونُ *بِأَنَّ* أَحَدًا يَعْرِفُ مَنْ أَكَلَ الْكَعْكَةَ. = Ces yeux me donnent l'impression que quelqu'un sait qui a mangé le gâteau.
 Q تُذَكِّرُنِي هَذِهِ الرَّائِحَةُ ___ جَدَّتِي. [بِـ + بَيْت] = Cette odeur me rappelle la maison de ma grand-mère. > بِبَيْتِ / لِبَيْتِ / بَيْتًا

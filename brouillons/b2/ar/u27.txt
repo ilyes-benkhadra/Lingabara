@@ -4,6 +4,7 @@
 *جَذَبَ~لَفَتَ~شَدَّ* الْخَطِيبُ انْتِبَاهَ الْجَمِيعِ حِينَ عَلِقَتْ رَبْطَةُ عُنُقِهِ فِي الْمِيكْرُوفُونِ. | L'orateur a *capté* l'attention de tous quand sa cravate s'est coincée dans le micro.
 الطُّرْفَة[الطُّرَف] | l'anecdote amusante
 بَدَأَتْ عَرْضَهَا *بِطُرْفَةٍ~بِنُكْتَةٍ* عَنِ الضَّرَائِبِ فَبَكَى الْمُحَاسِبُ. | Elle a commencé son exposé par une *anecdote* sur les impôts, et le comptable a pleuré.
+O بَدَأَتْ بِطُرْفَةٍ عَنِ الضَّرَائِبِ عَرْضَهَا فَبَكَى الْمُحَاسِبُ.
 السُّؤَالُ الْبَلَاغِيّ[الْأَسْئِلَةُ الْبَلَاغِيَّة] | la question rhétorique
 طَرَحَ الْوَزِيرُ *سُؤَالًا بَلَاغِيًّا* وَلَكِنَّ جَدَّتِي أَجَابَتْ عَنْهُ. | Le ministre a posé une *question rhétorique*, mais ma grand-mère y a répondu.
 لُغَةُ الْجَسَد | le langage du corps
@@ -43,6 +44,9 @@ Q ___ أَنَّكُمْ وَحْدَكُمْ فِي جَزِيرَةٍ. [تَخ
 كَانَتْ *حُجَّتُهَا الْمُضَادَّةُ* قَوِيَّةً: السَّرِيرُ أَدْفَأُ مِنَ الْمَدْرَسَةِ. | Son *contre-argument* était solide : le lit est plus chaud que l'école.
 الْمُشَكِّك[الْمُشَكِّكُونَ] | le sceptique
 يَسْأَلُ *الْمُشَكِّكُ* إِنْ كَانَ الْمَاءُ مُبَلَّلًا حَقًّا. | Le *sceptique* demande si l'eau est vraiment mouillée.
+O يَسْأَلُ الْمُشَكِّكُ إِنْ كَانَ حَقًّا الْمَاءُ مُبَلَّلًا.
+O يَسْأَلُ الْمُشَكِّكُ إِنْ كَانَ الْمَاءُ حَقًّا مُبَلَّلًا.
+O يَسْأَلُ الْمُشَكِّكُ إِنْ كَانَ مُبَلَّلًا الْمَاءُ حَقًّا.
 الْعَقَبَة[الْعَقَبَات] | l'obstacle
 *الْعَقَبَةُ* الْوَحِيدَةُ أَمَامَ مَشْرُوعِنَا هِيَ أَنَّهُ مُسْتَحِيلٌ. | Le seul *obstacle* à notre projet, c'est qu'il est impossible.
 الْجَدْوَى | l'utilité, la rentabilité
@@ -59,6 +63,7 @@ Q ___ أَنَّكُمْ وَحْدَكُمْ فِي جَزِيرَةٍ. [تَخ
 الضَّحِكُ دَوَاءٌ *لَا غِنَى عَنْهُ* خَاصَّةً فِي اجْتِمَاعَاتِ الْمِيزَانِيَّةِ. | Le rire est un remède *indispensable*, surtout dans les réunions budgétaires.
 قَابِلٌ لِلتَّطْبِيقِ | applicable, réalisable
 هَذِهِ الْفِكْرَةُ *قَابِلَةٌ لِلتَّطْبِيقِ~قَابِلَةٌ لِلتَّنْفِيذِ* إِذَا وَافَقَتِ الْبَقَرَةُ. | Cette idée est *applicable*, si la vache est d'accord.
+O هَذِهِ الْفِكْرَةُ إِذَا وَافَقَتِ الْبَقَرَةُ قَابِلَةٌ لِلتَّطْبِيقِ.
 ### On me dira que : قَدْ يَقُولُ قَائِلٌ
 Pour **devancer** une objection, on la formule soi-même, puis on y répond.
 T| On me dira que | **قَدْ يَقُولُ قَائِلٌ إِنَّ** | قَدْ يَقُولُ قَائِلٌ إِنَّهُ مُكْلِفٌ
@@ -84,10 +89,13 @@ Q قَدْ ___ قَائِلٌ إِنَّنَا مَجَانِينُ. [قَالَ
 بَعْدَ سَاعَتَيْنِ مِنَ الْكَلَامِ وَصَلَ إِلَى *لُبِّ الْمَوْضُوعِ~صُلْبِ الْمَوْضُوعِ~جَوْهَرِ الْمَوْضُوعِ*: مَنْ يَدْفَعُ؟ | Après deux heures de discussion, il est arrivé au *cœur du sujet* : qui paie ?
 الِاسْتِفْسَار[الِاسْتِفْسَارَات] | la demande de précisions
 أَجَابَ الْبَبَّغَاءُ عَنْ كُلِّ *الِاسْتِفْسَارَاتِ~الْأَسْئِلَةِ* بِكَلِمَةِ مَوْزٍ. | Le perroquet a répondu à toutes les *demandes de précisions* par le mot « banane ».
+O أَجَابَ الْبَبَّغَاءُ بِكَلِمَةِ مَوْزٍ عَنْ كُلِّ الِاسْتِفْسَارَاتِ.
+O أَجَابَ عَنْ كُلِّ الِاسْتِفْسَارَاتِ الْبَبَّغَاءُ بِكَلِمَةِ مَوْزٍ.
 الْفَحْوَى | la teneur
 *فَحْوَى~مَضْمُونُ* الرِّسَالَةِ أَنَّ خَالَتِي سَتَزُورُنَا وَسَتَبْقَى حَتَّى الرَّبِيعِ. | La *teneur* de la lettre, c'est que ma tante viendra nous voir et restera jusqu'au printemps.
 الْمَقْصِد[الْمَقَاصِد] | l'intention, le but visé
 كَانَ *مَقْصِدُهُ~قَصْدُهُ~هَدَفُهُ* نَبِيلًا لَكِنَّهُ سَقَى الزُّهُورَ الْبِلَاسْتِيكِيَّةَ. | Son *intention* était noble, mais il a arrosé les fleurs en plastique.
+O كَانَ نَبِيلًا مَقْصِدُهُ لَكِنَّهُ سَقَى الزُّهُورَ الْبِلَاسْتِيكِيَّةَ.
 اِسْتَدْرَكَ | se reprendre, rectifier
 قَالَ إِنَّهُ لَا يَخَافُ شَيْئًا ثُمَّ *اسْتَدْرَكَ*: إِلَّا الْإِوَزَّ. | Il a dit qu'il n'avait peur de rien, puis il s'est *repris* : « sauf des oies. »
 تَحْدِيدًا | précisément
@@ -100,22 +108,22 @@ Q قَدْ ___ قَائِلٌ إِنَّنَا مَجَانِينُ. [قَالَ
 كَانَ جَوَابُ أَخِي *مُرَاوِغًا* حِينَ سَأَلَتْهُ أُمِّي عَنِ الْكَعْكَةِ. | La réponse de mon frère a été *évasive* quand ma mère l'a interrogé sur le gâteau.
 ### Si j'ai bien compris : إِنْ صَحَّ فَهْمِي
 Avant de répondre, on **vérifie** poliment que l'on a compris l'autre.
-T| Si j'ai bien compris | **إِنْ صَحَّ فَهْمِي** | إِنْ صَحَّ فَهْمِي، أَنْتَ تَرْفُضُ
-T| Si je ne me trompe | **إِنْ لَمْ أُخْطِئْ** | إِنْ لَمْ أُخْطِئْ، هَذَا رَأْيُكِ
+T| Si j'ai bien compris | **إِنْ صَحَّ فَهْمِي** | إِنْ صَحَّ فَهْمِي، فَأَنْتَ تَرْفُضُ
+T| Si je ne me trompe | **إِنْ لَمْ أُخْطِئْ** | إِنْ لَمْ أُخْطِئْ، فَهَذَا رَأْيُكِ
 T| Pour ainsi dire | **إِنْ صَحَّ التَّعْبِيرُ** | هُوَ أَبِي الثَّانِي، إِنْ صَحَّ التَّعْبِيرُ
 T| Veux-tu dire que | **هَلْ تَقْصِدُ أَنَّ** | هَلْ تَقْصِدُ أَنَّنِي مُخْطِئٌ؟
-! **إِنْ** + passé (**صَحَّ**) a ici un sens **présent**. Avec لَمْ, le verbe est au jussif : إِنْ لَمْ **أُخْطِئْ**. L'expression se place au début ou à la fin de la phrase.
+! **إِنْ** + passé (**صَحَّ**) a ici un sens **présent**. Avec لَمْ, le verbe est au jussif : إِنْ لَمْ **أُخْطِئْ**. Au début de la phrase, la suite commence par **فَـ**.
 E *إِنْ صَحَّ فَهْمِي* فَأَنْتُمْ تُرِيدُونَ أَنْ نَعْمَلَ أَكْثَرَ وَنَنَامَ أَقَلَّ. = Si j'ai bien compris, vous voulez que nous travaillions plus et dormions moins.
 E أَنْتِ، *إِنْ لَمْ أُخْطِئْ*، صَاحِبَةُ الْبَطَّةِ الَّتِي عَضَّتْنِي. = Si je ne me trompe, vous êtes la propriétaire du canard qui m'a mordu.
 E *هَلْ تَقْصِدُ أَنَّ* هَذَا كَانَ حَسَاءً وَلَيْسَ دِهَانًا؟ = Tu veux dire que c'était de la soupe et non de la peinture ?
-Q إِنْ ___ فَهْمِي، الْمَوْعِدُ غَدًا. [« être exact », passé] = Si j'ai bien compris, le rendez-vous est demain. > صَحَّ / الصِّحَّةُ / صَحِيحَةٌ
-Q إِنْ لَمْ ___، اِسْمُكَ سَلِيمٌ. [أَخْطَأَ, je] = Si je ne me trompe, tu t'appelles Salim. > أُخْطِئْ / أَخْطَأْتُ / خَطَأٌ
+Q إِنْ ___ فَهْمِي، فَالْمَوْعِدُ غَدًا. [« être exact », passé] = Si j'ai bien compris, le rendez-vous est demain. > صَحَّ / الصِّحَّةُ / صَحِيحَةٌ
+Q إِنْ لَمْ ___، فَاسْمُكَ سَلِيمٌ. [أَخْطَأَ, je] = Si je ne me trompe, tu t'appelles Salim. > أُخْطِئْ / أَخْطَأْتُ / خَطَأٌ
 Q هَلْ ___ أَنَّكَ مُوَافِقٌ؟ [قَصَدَ, présent, toi, homme] = Veux-tu dire que tu es d'accord ? > تَقْصِدُ / يَقْصِدُ / الْقَصْدُ
 Q هُوَ مَلِكُ الْحَيِّ إِنْ صَحَّ ___. [عَبَّرَ, nom d'action, le] = C'est le roi du quartier, pour ainsi dire. > التَّعْبِيرُ / الْعَابِرُ / الْمُعَبِّرَ
-Q إِنْ ___ أُخْطِئْ، هَذَا مِفْتَاحُكِ. = Si je ne me trompe, c'est ta clé. > لَمْ / لَنْ / مَا
+Q إِنْ ___ أُخْطِئْ، فَهَذَا مِفْتَاحُكِ. = Si je ne me trompe, c'est ta clé. > لَمْ / لَنْ / مَا
 Q هَلْ تَقْصِدِينَ ___ مُخْطِئٌ؟ [que + moi] = Veux-tu dire que je me trompe ? > أَنَّنِي~أَنِّي / أَنَا / لِأَنِّي
-Q ___ صَحَّ فَهْمِي، أَنْتُمْ لَا تَبِيعُونَ. = Si j'ai bien compris, vous ne vendez pas. > إِنْ~إِذَا / لَوْلَا / كَيْ
-Q إِنْ صَحَّ ___، سَتُسَافِرُونَ وَحْدَكُمْ. [فَهْم + nous] = Si nous avons bien compris, vous voyagerez seuls. > فَهْمُنَا / الْفَهْمُ لَنَا / مَفْهُومٌ
+Q ___ صَحَّ فَهْمِي، فَأَنْتُمْ لَا تَبِيعُونَ. = Si j'ai bien compris, vous ne vendez pas. > إِنْ~إِذَا / لَوْلَا / كَيْ
+Q إِنْ صَحَّ ___، فَسَتُسَافِرُونَ وَحْدَكُمْ. [فَهْم + nous] = Si nous avons bien compris, vous voyagerez seuls. > فَهْمُنَا / الْفَهْمُ لَنَا / مَفْهُومٌ
 ##
 خُطْوَةٌ إِلَى الْأَمَام | un pas en avant
 هَذَا الِاتِّفَاقُ *خُطْوَةٌ إِلَى الْأَمَامِ* مَعَ أَنَّ أَحَدًا لَمْ يَقْرَأْهُ. | Cet accord est un *pas en avant*, bien que personne ne l'ait lu.
@@ -137,6 +145,7 @@ Q إِنْ صَحَّ ___، سَتُسَافِرُونَ وَحْدَكُمْ. [
 قَدَّمَ *الطَّرَفُ الْآخَرُ* تَنَازُلًا كَبِيرًا: سَيُطْفِئُ الطَّبْلَ فِي مُنْتَصَفِ اللَّيْلِ. | L'*autre camp* a fait une grande concession : il arrêtera le tambour à minuit.
 الِانْفِرَاج | le dénouement, la détente
 بَدَأَ *الِانْفِرَاجُ* حِينَ أَحْضَرَ أَحَدُهُمْ شَايًا بِالنَّعْنَاعِ. | La *détente* a commencé quand quelqu'un a apporté du thé à la menthe.
+O بَدَأَ الِانْفِرَاجُ حِينَ أَحْضَرَ شَايًا بِالنَّعْنَاعِ أَحَدُهُمْ.
 ### Sur la base de, en échange : عَلَى أَنْ, مُقَابِلَ أَنْ
 Un compromis se formule avec une **condition** ou une **contrepartie**.
 T| Étant entendu que | **عَلَى أَسَاسِ أَنَّ** + nom | عَلَى أَسَاسِ أَنَّ الثَّمَنَ ثَابِتٌ
@@ -158,10 +167,13 @@ Q سَكَتَ مُقَابِلَ أَنْ ___ حَلْوَى. [أَعْطَى, 
 ##
 التَّأْيِيد | le soutien, l'approbation
 حَصَلَ اقْتِرَاحُ الْمُثَلَّجَاتِ عَلَى *تَأْيِيدِ~دَعْمِ* كُلِّ الْأَحْزَابِ. | La proposition des glaces a obtenu le *soutien* de tous les partis.
+O حَصَلَ عَلَى تَأْيِيدِ كُلِّ الْأَحْزَابِ اقْتِرَاحُ الْمُثَلَّجَاتِ.
 الْإِقْنَاع | la persuasion
 لِأُخْتِي قُدْرَةٌ عَلَى *الْإِقْنَاعِ* فَقَدْ بَاعَتْ لِي سَرِيرِي. | Ma sœur a un tel pouvoir de *persuasion* qu'elle m'a vendu mon propre lit.
 اِسْتَمَالَ | gagner à sa cause
 *اِسْتَمَالَ~كَسَبَ* الْمُرَشَّحُ الْحُضُورَ بِفَطَائِرَ سَاخِنَةٍ وَوُعُودٍ بَارِدَةٍ. | Le candidat a *gagné* le public *à sa cause* avec des tartes chaudes et des promesses froides.
+O اِسْتَمَالَ الْحُضُورَ الْمُرَشَّحُ بِفَطَائِرَ سَاخِنَةٍ وَوُعُودٍ بَارِدَةٍ.
+O اِسْتَمَالَ الْمُرَشَّحُ بِفَطَائِرَ سَاخِنَةٍ وَوُعُودٍ بَارِدَةٍ الْحُضُورَ.
 بِحَرَارَةٍ | chaleureusement
 صَفَّقُوا لَهُ *بِحَرَارَةٍ~بِحَمَاسَةٍ* لِأَنَّ الْقَاعَةَ كَانَتْ بِلَا تَدْفِئَةٍ. | On l'a applaudi *chaleureusement*, car la salle n'était pas chauffée.
 أَجْمَعَ عَلَى | être unanime sur

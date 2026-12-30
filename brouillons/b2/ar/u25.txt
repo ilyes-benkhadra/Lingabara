@@ -6,6 +6,7 @@
 *تَوَالَتِ~تَعَاقَبَتِ~تَتَابَعَتِ* الْمَصَائِبُ عَلَى الْبَطَلِ وَفَقَدَ حَتَّى فُرْشَاةَ أَسْنَانِهِ. | Les malheurs *se sont succédé* pour le héros, qui a même perdu sa brosse à dents.
 الِاسْتِرْجَاع | le retour en arrière, le flash-back
 فِي *الِاسْتِرْجَاعِ~الْفِلَاشْ بَاكْ* نَفْهَمُ لِمَاذَا يَكْرَهُ الْبَطَلُ الْجَزَرَ. | Dans le *retour en arrière*, on comprend pourquoi le héros déteste les carottes.
+O فِي الِاسْتِرْجَاعِ نَفْهَمُ لِمَاذَا يَكْرَهُ الْجَزَرَ الْبَطَلُ.
 حَبَسَ الْأَنْفَاسَ | tenir en haleine
 رِوَايَةٌ *تَحْبِسُ الْأَنْفَاسَ* عَنْ رَجُلٍ يَبْحَثُ عَنْ نَظَّارَتِهِ وَهِيَ عَلَى أَنْفِهِ. | Un roman qui *tient en haleine*, sur un homme qui cherche ses lunettes alors qu'elles sont sur son nez.
 نَسَجَ | tisser
@@ -30,6 +31,7 @@ T| Début, fin | **تَبْدَأُ بِـ**, **تَنْتَهِي بِـ** | ت
 E *تَدُورُ أَحْدَاثُ* الرِّوَايَةِ *فِي* قَرْيَةٍ لَا يَنَامُ فِيهَا إِلَّا الْحَارِسُ. = Le roman se déroule dans un village où seul le gardien dort.
 E *يَجِدُ* الْمُحَقِّقُ *نَفْسَهُ* مَسْجُونًا فِي خِزَانَةٍ مَعَ الْقَاتِلِ وَقِطَّتِهِ. = L'enquêteur se retrouve enfermé dans un placard avec l'assassin et son chat.
 E *تَبْدَأُ* الْقِصَّةُ *بِجَرِيمَةٍ وَتَنْتَهِي بِوَلِيمَةٍ*. = L'histoire commence par un crime et finit par un festin.
+O تَبْدَأُ بِجَرِيمَةٍ الْقِصَّةُ وَتَنْتَهِي بِوَلِيمَةٍ.
 Q ___ أَحْدَاثُ الْقِصَّةِ فِي تُونِسَ. [دَارَ, présent] = L'histoire se déroule en Tunisie. > تَدُورُ / يَدُورُونَ / الدَّوْرُ
 Q تَجِدُ الْفَتَاةُ ___ فِي غَابَةٍ. [نَفْس + elle] = La jeune fille se retrouve dans une forêt. > نَفْسَهَا / نَفْسَهُ / أَنْفُسَهُمْ
 Q تَبْدَأُ الرِّوَايَةُ ___ غَرِيبٍ. [بِـ + حُلْم] = Le roman commence par un rêve étrange. > بِحُلْمٍ / حُلْمًا / إِلَى حُلْمٍ
@@ -47,6 +49,8 @@ Q تَدُورُ الْأَحْدَاثُ ___ سَفِينَةٍ. [sur le bord d
 *تَمَاهَيْتُ* مَعَ الشِّرِّيرِ لِأَنَّهُ هُوَ أَيْضًا يَكْرَهُ الِاسْتِيقَاظَ. | Je me suis *identifié* au méchant, car lui aussi déteste se lever.
 الدَّهَاء | la ruse, l'habileté
 هَزَمَتِ الْخَادِمَةُ الْقَرَاصِنَةَ *بِالدَّهَاءِ~بِالْمَكْرِ~بِالْحِيلَةِ* وَبِقِدْرِ حَسَاءٍ. | La servante a vaincu les pirates par la *ruse* et avec une marmite de soupe.
+O هَزَمَتِ الْقَرَاصِنَةَ الْخَادِمَةُ بِالدَّهَاءِ وَبِقِدْرِ حَسَاءٍ.
+O هَزَمَتِ الْخَادِمَةُ بِالدَّهَاءِ وَبِقِدْرِ حَسَاءٍ الْقَرَاصِنَةَ.
 مُتَقَلِّبٌ | versatile, changeant
 الْمَلِكَةُ *مُتَقَلِّبَةٌ* فَهِيَ تُحِبُّ الشَّاعِرَ صَبَاحًا وَتَطْرُدُهُ مَسَاءً. | La reine est *versatile* : elle aime le poète le matin et le chasse le soir.
 مِحْوَرِيٌّ | central, essentiel
@@ -92,8 +96,10 @@ Q أَنْتَ مُجِدٌّ بِمَا يَكْفِي ___. [لِـ + نَجَ�
 يَصِفُ الْكَاتِبُ الْجُبْنَ *بِبَرَاعَةٍ~بِمَهَارَةٍ* حَتَّى إِنَّ الْكِتَابَ تَفُوحُ رَائِحَتُهُ. | L'écrivain décrit le fromage avec une telle *virtuosité* que le livre sent.
 ضَمِيرُ الْمُتَكَلِّمِ | la première personne
 تُرْوَى الْقِصَّةُ *بِضَمِيرِ الْمُتَكَلِّمِ* وَالْمُتَكَلِّمُ هُنَا مِلْعَقَةٌ. | L'histoire est racontée à la *première personne*, et celui qui parle ici est une cuillère.
+O تُرْوَى بِضَمِيرِ الْمُتَكَلِّمِ الْقِصَّةُ وَالْمُتَكَلِّمُ هُنَا مِلْعَقَةٌ.
 مُتَكَلَّفٌ | affecté, artificiel
 يَبْدُو الْحِوَارُ *مُتَكَلَّفًا~مُصْطَنَعًا* فَلَا أَحَدَ يَشْكُرُ الْبَابَ. | Le dialogue semble *artificiel* : personne ne remercie une porte.
+O يَبْدُو مُتَكَلَّفًا الْحِوَارُ فَلَا أَحَدَ يَشْكُرُ الْبَابَ.
 فُكَاهِيٌّ | humoristique
 الْمَقَالُ *فُكَاهِيٌّ~هَزْلِيٌّ* وَلَكِنَّ الْمُدِيرَ وَقَّعَهُ بِجِدِّيَّةٍ. | L'article est *humoristique*, mais le directeur l'a signé avec sérieux.
 مَلْحَمِيٌّ | épique
@@ -125,10 +131,13 @@ Q تَطَوَّرَتِ الشَّخْصِيَّةُ بِشَكْلٍ ___. = Le
 حَطَّمَ الْفِيلْمُ أَرْقَامَ *شُبَّاكِ التَّذَاكِرِ* فِي قَرْيَتِنَا بِسَبْعِ تَذَاكِرَ. | Le film a battu les records du *box-office* dans notre village, avec sept billets.
 الدَّبْلَجَة | le doublage
 بَعْدَ *الدَّبْلَجَةِ* صَارَ لِلْعِمْلَاقِ صَوْتُ خَالَتِي. | Après le *doublage*, le géant avait la voix de ma tante.
+O بَعْدَ الدَّبْلَجَةِ صَارَ صَوْتُ خَالَتِي لِلْعِمْلَاقِ.
 جَسَّدَ | incarner
 *جَسَّدَ~مَثَّلَ~أَدَّى* أَخِي دَوْرَ شَجَرَةٍ وَلَمْ يَتَحَرَّكْ يَوْمَيْنِ. | Mon frère a *incarné* un arbre et n'a pas bougé pendant deux jours.
+O جَسَّدَ دَوْرَ شَجَرَةٍ أَخِي وَلَمْ يَتَحَرَّكْ يَوْمَيْنِ.
 الْأَدَاء | le jeu, l'interprétation
 مَدَحَ النُّقَّادُ *أَدَاءَ~تَمْثِيلَ* الْكَلْبِ وَلَمْ يَذْكُرُوا الْأَمِيرَ. | Les critiques ont loué le *jeu* du chien et n'ont pas mentionné le prince.
+O مَدَحَ أَدَاءَ الْكَلْبِ النُّقَّادُ وَلَمْ يَذْكُرُوا الْأَمِيرَ.
 الْإِخْرَاج | la mise en scène
 كَانَ *الْإِخْرَاجُ* جَرِيئًا فَقَدْ صُوِّرَ الْفِيلْمُ كُلُّهُ تَحْتَ الطَّاوِلَةِ. | La *mise en scène* était audacieuse : tout le film a été tourné sous la table.
 الْكَوَالِيس | les coulisses
@@ -174,6 +183,7 @@ Q الْمَشْهَدُ ___ مِنْ لَوْحَةٍ. = La scène est inspiré
 كَانَ الْمَشْهَدُ الْأَخِيرُ *مُدْهِشًا~مُذْهِلًا~مُثِيرًا لِلدَّهْشَةِ* فَقَدْ نَامَ الْبَطَلُ فِعْلًا. | La dernière scène était *étonnante* : le héros s'est vraiment endormi.
 مُلَائِمٌ | adapté, approprié
 هَذَا الْفِيلْمُ *مُلَائِمٌ~مُنَاسِبٌ* لِلْأَطْفَالِ وَمُخِيفٌ جِدًّا لِأَبِي. | Ce film est *adapté* aux enfants et fait très peur à mon père.
+O هَذَا الْفِيلْمُ مُلَائِمٌ لِلْأَطْفَالِ وَمُخِيفٌ لِأَبِي جِدًّا.
 مُخَيِّبٌ لِلْآمَالِ | décevant
 كَانَ الْفَصْلُ الْأَخِيرُ *مُخَيِّبًا لِلْآمَالِ* فَقَدْ كَانَ إِعْلَانًا عَنْ مِكْنَسَةٍ. | Le dernier chapitre était *décevant* : c'était une publicité pour un balai.
 ### Digne d'être lu, qui vaut la peine : جَدِيرٌ بِـ, يَسْتَحِقُّ
@@ -185,6 +195,8 @@ T| Ne pas valoir la peine | **لَا يَسْتَحِقُّ الْعَنَاءَ
 ! جَدِيرٌ **s'accorde** : رِوَايَةٌ **جَدِيرَةٌ** بِالْقِرَاءَةِ. La formule **جَدِيرٌ بِالذِّكْرِ** veut dire « qui mérite d'être mentionné ».
 E هَذِهِ الرِّوَايَةُ *جَدِيرَةٌ بِالْقِرَاءَةِ* حَتَّى وَأَنْتَ جَالِسٌ عَلَى كَنْزٍ. = Ce roman mérite d'être lu, même si l'on est assis sur un trésor.
 E *يَسْتَحِقُّ* الْمُخْرِجُ جَائِزَةً وَنَسْتَحِقُّ نَحْنُ وِسَامَ الصَّبْرِ. = Le réalisateur mérite un prix, et nous, la médaille de la patience.
+O يَسْتَحِقُّ جَائِزَةً الْمُخْرِجُ وَنَسْتَحِقُّ نَحْنُ وِسَامَ الصَّبْرِ.
+O يَسْتَحِقُّ الْمُخْرِجُ جَائِزَةً وَنَسْتَحِقُّ وِسَامَ الصَّبْرِ نَحْنُ.
 E لَا *تَسْتَحِقُّ* النِّهَايَةُ *أَنْ تُحْكَى* فَهِيَ لَا تَنْتَهِي. = La fin ne mérite pas d'être racontée : elle ne finit pas.
 Q الْكِتَابُ جَدِيرٌ ___. [بِـ + قِرَاءَة, la] = Le livre mérite d'être lu. > بِالْقِرَاءَةِ / الْقِرَاءَةَ / لِلْقِرَاءَةِ
 Q هَذِهِ الْمَدِينَةُ ___ بِالزِّيَارَةِ. [جَدِير] = Cette ville mérite une visite. > جَدِيرَةٌ / جَدِيرٌ / جُدَرَاءُ

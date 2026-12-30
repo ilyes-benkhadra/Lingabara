@@ -6,6 +6,7 @@
 *اِرْتَعَدَ~اِرْتَعَشَ~اِرْتَجَفَ* الْحَارِسُ مِنَ الْخَوْفِ لِأَنَّ التِّمْثَالَ عَطَسَ مَرَّتَيْنِ. | Le gardien a *tremblé* de peur, car la statue avait éternué deux fois.
 الْخُطَى | les pas (de quelqu'un qui marche)
 سَمِعْنَا *خُطًى~خُطُوَاتٍ* عَلَى السَّطْحِ وَلَيْسَ لِبَيْتِنَا سَطْحٌ. | Nous avons entendu des *pas* sur le toit, or notre maison n'a pas de toit.
+O سَمِعْنَا عَلَى السَّطْحِ خُطًى وَلَيْسَ لِبَيْتِنَا سَطْحٌ.
 تَسَلَّلَ | se glisser, s'introduire en douce
 *تَسَلَّلَ* ظِلٌّ إِلَى الْمَطْبَخِ وَاخْتَفَى مَعَهُ آخِرُ طَبَقِ حَلْوَى. | Une ombre *s'est glissée* dans la cuisine, et le dernier plat de dessert a disparu avec elle.
 مَذْعُورٌ | terrifié, pris de panique
@@ -18,6 +19,8 @@
 نَادَيْتُ فِي الْوَادِي فَأَجَابَنِي *الصَّدَى* بِاسْمِ شَخْصٍ آخَرَ. | J'ai appelé dans la vallée, et l'*écho* m'a répondu avec le nom de quelqu'un d'autre.
 حَبَسَ أَنْفَاسَهُ | retenir son souffle
 *حَبَسْنَا أَنْفَاسَنَا~كَتَمْنَا أَنْفَاسَنَا~حَبَسْنَا نَفَسَنَا* حِينَ تَحَرَّكَ مِقْبَضُ الْبَابِ وَحْدَهُ. | Nous avons *retenu notre souffle* quand la poignée de la porte a bougé toute seule.
+O حَبَسْنَا أَنْفَاسَنَا حِينَ تَحَرَّكَ وَحْدَهُ مِقْبَضُ الْبَابِ.
+O حَبَسْنَا حِينَ تَحَرَّكَ مِقْبَضُ الْبَابِ وَحْدَهُ أَنْفَاسَنَا.
 خَيَّمَ | planer, s'étendre sur (silence, nuit)
 *خَيَّمَ~سَادَ* الصَّمْتُ عَلَى الْقَصْرِ حَتَّى الْفِئْرَانُ خَلَعَتْ أَحْذِيَتَهَا. | Le silence *planait* sur le château ; même les souris avaient enlevé leurs chaussures.
 ### À peine… que : مَا إِنْ… حَتَّى
@@ -42,7 +45,7 @@ Q ___ خُرُوجِكُمْ، أَغْلِقُوا النَّوَافِذَ. [d
 الْمُشْتَبَهُ بِهِ[الْمُشْتَبَهُ بِهِمْ] | le suspect
 كَانَ *الْمُشْتَبَهُ بِهِ~الْمُشْتَبَهُ فِيهِ* الْوَحِيدُ يَنَامُ فِي قَفَصِهِ وَيَقُولُ مَرْحَبًا. | Le seul *suspect* dormait dans sa cage et disait bonjour.
 التَّلْمِيح[التَّلْمِيحَات] | l'allusion, le sous-entendu
-تَرَكَ الْكَاتِبُ *تَلْمِيحًا~إِشَارَةً* فِي الصَّفْحَةِ الْأُولَى لَمْ يَفْهَمْهُ إِلَّا نَاشِرُهُ. | L'écrivain a laissé à la première page une *allusion* que seul son éditeur a comprise.
+تَرَكَ الْكَاتِبُ *تَلْمِيحًا* فِي الصَّفْحَةِ الْأُولَى لَمْ يَفْهَمْهُ إِلَّا نَاشِرُهُ. | L'écrivain a laissé à la première page une *allusion* que seul son éditeur a comprise.
 غَفَلَ عَنْ | ne pas remarquer, négliger
 *غَفَلَ* الْمُحَقِّقُ عَنْ أَهَمِّ دَلِيلٍ لِأَنَّهُ كَانَ جَالِسًا فَوْقَهُ. | L'enquêteur *n'a pas remarqué* la preuve la plus importante, car il était assis dessus.
 أَلْقَى نَظْرَةً | jeter un coup d'œil
@@ -119,12 +122,17 @@ Q بَدَأْتُ ___ الْقِصَّةَ. [فَهِمَ] = J'ai commencé à 
 ##
 اِنْكَشَفَ | se révéler, être découvert
 *اِنْكَشَفَتِ~ظَهَرَتِ* الْحَقِيقَةُ عِنْدَمَا عَطَسَ الْمَيِّتُ أَثْنَاءَ التَّحْقِيقِ. | La vérité *s'est révélée* quand le mort a éternué pendant l'enquête.
+O اِنْكَشَفَتِ الْحَقِيقَةُ عِنْدَمَا عَطَسَ أَثْنَاءَ التَّحْقِيقِ الْمَيِّتُ.
+O اِنْكَشَفَتِ الْحَقِيقَةُ أَثْنَاءَ التَّحْقِيقِ عِنْدَمَا عَطَسَ الْمَيِّتُ.
 الْقِنَاع[الْأَقْنِعَة] | le masque
 سَقَطَ *الْقِنَاعُ* فَرَأَيْنَا تَحْتَهُ قِنَاعًا آخَرَ أَقْبَحَ مِنْهُ. | Le *masque* est tombé, et nous avons vu dessous un autre masque, plus laid encore.
 الْخَائِن[الْخَوَنَة] | le traître
 لَمْ يَشُكَّ أَحَدٌ فِي أَنَّ *الْخَائِنَ~الْغَدَّارَ* هُوَ الطَّبَّاخُ إِلَّا الْحَسَاءُ. | Personne ne s'est douté que le *traître* était le cuisinier, à part la soupe.
 مَذْهُولٌ | stupéfait, abasourdi
 بَقِيَ الْجُمْهُورُ *مَذْهُولًا~مُنْدَهِشًا~مَدْهُوشًا~مَصْدُومًا* حِينَ تَزَوَّجَتِ الْأَمِيرَةُ التِّنِّينَ. | Le public est resté *stupéfait* quand la princesse a épousé le dragon.
+O بَقِيَ مَذْهُولًا الْجُمْهُورُ حِينَ تَزَوَّجَتِ الْأَمِيرَةُ التِّنِّينَ.
+O بَقِيَ الْجُمْهُورُ مَذْهُولًا حِينَ تَزَوَّجَتِ التِّنِّينَ الْأَمِيرَةُ.
+O بَقِيَ الْجُمْهُورُ حِينَ تَزَوَّجَتِ الْأَمِيرَةُ التِّنِّينَ مَذْهُولًا.
 فِي غَمْضَةِ عَيْن | en un clin d'œil
 اِخْتَفَى الْكَنْزُ *فِي غَمْضَةِ عَيْنٍ~فِي لَمْحِ الْبَصَرِ~فِي طَرْفَةِ عَيْنٍ* وَبَقِيَتْ مَكَانَهُ فَاتُورَةٌ. | Le trésor a disparu *en un clin d'œil*, et une facture est restée à sa place.
 عَلَى حِينِ غِرَّة | à l'improviste, par surprise
@@ -135,6 +143,8 @@ Q بَدَأْتُ ___ الْقِصَّةَ. [فَهِمَ] = J'ai commencé à 
 كَشَفَتِ الطَّبَّاخَةُ *الْمَكِيدَةَ~الْمُؤَامَرَةَ* لِأَنَّ السُّمَّ كَانَ بِطَعْمِ الْفَرَاوِلَةِ. | La cuisinière a découvert la *machination*, car le poison avait un goût de fraise.
 تَوَاطَأَ مَعَ | être de mèche avec, être complice de
 *تَوَاطَأَ* الْكَلْبُ مَعَ اللِّصِّ مُقَابِلَ عَظْمَةٍ وَاحِدَةٍ. | Le chien *a été de mèche* avec le voleur en échange d'un seul os.
+O تَوَاطَأَ الْكَلْبُ مُقَابِلَ عَظْمَةٍ وَاحِدَةٍ مَعَ اللِّصِّ.
+O تَوَاطَأَ مَعَ اللِّصِّ الْكَلْبُ مُقَابِلَ عَظْمَةٍ وَاحِدَةٍ.
 الْعُقْدَة[الْعُقَد] | le nœud (de l'intrigue)
 حَلَّتِ الْكَاتِبَةُ *عُقْدَةَ~حَبْكَةَ* الرِّوَايَةِ فِي جُمْلَةٍ وَاحِدَةٍ لِأَنَّ الْحِبْرَ انْتَهَى. | L'écrivaine a dénoué le *nœud* du roman en une seule phrase, car il n'y avait plus d'encre.
 ### Il avait à peine… que : لَمْ يَكَدْ… حَتَّى
@@ -173,7 +183,7 @@ Q لَمْ يَكَادُوا ___ حَتَّى نَامُوا. [أَكَلَ] = 
 نَالَ جَزَاءَهُ | recevoir ce qu'on mérite
 لَمْ يَبْقَ شِرِّيرٌ وَاحِدٌ إِلَّا *نَالَ جَزَاءَهُ* بِالْمِكْنَسَةِ أَوْ بِالْقَانُونِ. | Il n'est pas resté un seul méchant qui n'ait *reçu ce qu'il méritait*, par le balai ou par la loi.
 السِّتَار | le rideau (de scène)
-نَزَلَ *السِّتَارُ~السِّتَارَةُ* عَلَى رَأْسِ الْمُمَثِّلِ الَّذِي كَانَ يُحَيِّي الْجُمْهُورَ. | Le *rideau* est tombé sur la tête de l'acteur qui saluait le public.
+نَزَلَ *السِّتَارُ* عَلَى رَأْسِ الْمُمَثِّلِ الَّذِي كَانَ يُحَيِّي الْجُمْهُورَ. | Le *rideau* est tombé sur la tête de l'acteur qui saluait le public.
 لَمُّ الشَّمْل | les retrouvailles, la réunion (de proches séparés)
 اِنْتَهَتِ الْقِصَّةُ *بِلَمِّ شَمْلِ* الْعَائِلَةِ وَبِخِصَامٍ عَلَى آخِرِ كَعْكَةٍ. | L'histoire s'est terminée par les *retrouvailles* de la famille et par une dispute pour le dernier gâteau.
 ### Ce qui allait arriver : كَانَ سَـ

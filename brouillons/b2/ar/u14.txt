@@ -2,6 +2,7 @@
 ##
 اِفْتَتَحَ | ouvrir, inaugurer (une séance)
 *اِفْتَتَحَتِ~بَدَأَتِ* الْمُدِيرَةُ الِاجْتِمَاعَ وَهِيَ تَبْحَثُ عَنْ حِذَائِهَا. | La directrice a *ouvert* la réunion en cherchant sa chaussure.
+O اِفْتَتَحَتِ الِاجْتِمَاعَ الْمُدِيرَةُ وَهِيَ تَبْحَثُ عَنْ حِذَائِهَا.
 التَّرْحِيب | l'accueil, les mots de bienvenue
 دَامَ *التَّرْحِيبُ* نِصْفَ سَاعَةٍ وَدَامَ الْعَمَلُ خَمْسَ دَقَائِقَ. | Les *mots de bienvenue* ont duré une demi-heure et le travail, cinq minutes.
 الْغَائِب[الْغَائِبُونَ] | l'absent
@@ -14,8 +15,11 @@
 طَلَبْنَا مِنْ كُلِّ وَاحِدٍ أَنْ *يُعَرِّفَ بِنَفْسِهِ~يُقَدِّمَ نَفْسَهُ* وَأَنْ يَقُولَ أَيَّ كَعْكٍ يُفَضِّلُ. | Nous avons demandé à chacun de *se présenter* et de dire quel gâteau il préfère.
 الْمِيكْرُوفُون[الْمِيكْرُوفُونَات] | le microphone
 بَقِيَ *الْمِيكْرُوفُونُ* مَفْتُوحًا فَسَمِعَ الْجَمِيعُ بَطْنَ الْوَزِيرِ. | Le *microphone* est resté ouvert, et tout le monde a entendu le ventre du ministre.
+O بَقِيَ مَفْتُوحًا الْمِيكْرُوفُونُ فَسَمِعَ الْجَمِيعُ بَطْنَ الْوَزِيرِ.
+O بَقِيَ الْمِيكْرُوفُونُ مَفْتُوحًا فَسَمِعَ بَطْنَ الْوَزِيرِ الْجَمِيعُ.
 التَّأْجِيل | le report, l'ajournement
 طَلَبَ الْمُحَاسِبُ *التَّأْجِيلَ* لِأَنَّ كَلْبَهُ أَكَلَ الْأَرْقَامَ. | Le comptable a demandé le *report*, car son chien avait mangé les chiffres.
+O طَلَبَ التَّأْجِيلَ الْمُحَاسِبُ لِأَنَّ كَلْبَهُ أَكَلَ الْأَرْقَامَ.
 مُقْتَضَبٌ | concis, bref
 كَانَتْ كَلِمَتُهَا *مُقْتَضَبَةً~مُخْتَصَرَةً~قَصِيرَةً* جِدًّا فَقَدْ قَالَتْ صَبَاحَ الْخَيْرِ وَخَرَجَتْ. | Son discours a été très *bref* : elle a dit bonjour et elle est sortie.
 تَنَحْنَحَ | se racler la gorge
@@ -59,6 +63,7 @@ Q ___ أَنْ نَنْتَظِرَ الْمُنَسِّقَةَ. [رَأَى, j
 قَبْلَ أَنْ نُنَاقِشَ *الْجَانِبَ الْمَالِيَّ~الْأُمُورَ الْمَالِيَّةَ* اخْتَفَى أَمِينُ الصُّنْدُوقِ وَدَرَّاجَتُهُ. | Avant que nous discutions de l'*aspect financier*, le trésorier avait disparu avec son vélo.
 تَخَطَّى | sauter (un point), passer outre
 *تَخَطَّى~تَجَاوَزَ* الرَّئِيسُ النُّقْطَةَ الثَّالِثَةَ لِأَنَّهَا كَانَتْ عَنْهُ. | Le président a *sauté* le troisième point, car il le concernait.
+O تَخَطَّى النُّقْطَةَ الثَّالِثَةَ الرَّئِيسُ لِأَنَّهَا كَانَتْ عَنْهُ.
 ### Je propose que : أَقْتَرِحُ أَنْ, حَبَّذَا لَوْ
 Pour faire une proposition en réunion, on choisit entre une formule **directe** et une formule **souhaitée**, plus douce.
 T| Je propose que | **أَقْتَرِحُ أَنْ** + subj. | أَقْتَرِحُ أَنْ نُصَوِّتَ
@@ -96,6 +101,9 @@ Q اِقْتَرَحَتْ أَنْ ___ الْقَاعَةَ. [غَيَّرَ, i
 شَكَرَ الرَّئِيسُ *الْمُتَدَخِّلَ* الْأَخِيرَ وَنَسِيَ أَنْ يُوقِظَ الْقَاعَةَ. | Le président a remercié le dernier *intervenant* et a oublié de réveiller la salle.
 خَفَضَ صَوْتَهُ | baisser la voix
 *خَفَضَتْ صَوْتَهَا* فَجْأَةً فَاقْتَرَبَتِ الْكَرَاسِيُّ كُلُّهَا مِنْهَا. | Elle a soudain *baissé la voix*, et toutes les chaises se sont rapprochées d'elle.
+O خَفَضَتْ فَجْأَةً صَوْتَهَا فَاقْتَرَبَتِ الْكَرَاسِيُّ كُلُّهَا مِنْهَا.
+O خَفَضَتْ صَوْتَهَا فَجْأَةً فَاقْتَرَبَتِ مِنْهَا الْكَرَاسِيُّ كُلُّهَا.
+O خَفَضَتْ فَجْأَةً صَوْتَهَا فَاقْتَرَبَتِ مِنْهَا الْكَرَاسِيُّ كُلُّهَا.
 اِخْتَصَرَ | abréger, résumer
 طَلَبْنَا مِنَ الْمُحَاضِرِ أَنْ *يَخْتَصِرَ~يُوجِزَ* فَخَلَعَ مِعْطَفَهُ وَجَلَسَ. | Nous avons demandé au conférencier d'*abréger* ; il a enlevé son manteau et s'est assis.
 ### La parole est à vous : اَلْكَلِمَةُ لَكَ, فَلْيَتَفَضَّلْ
@@ -106,6 +114,7 @@ T| Que celui qui veut… | **مَنْ يُرِيدُ**… **فَلْيَتَفَ
 T| Laissez-le finir | **دَعُوهُ** + apocopé | دَعُوهُ يُكْمِلْ
 ! تَفَضَّلْ s'accorde avec la personne à qui l'on parle ; فَلْيَتَفَضَّلْ parle d'un **tiers** et est à l'apocopé. Avec une dame : **فَلْتَتَفَضَّلْ**.
 E *الْكَلِمَةُ لِمَنْ* لَمْ يَقُلْ شَيْئًا مُنْذُ سَنَةٍ. = La parole est à celui qui n'a rien dit depuis un an.
+O الْكَلِمَةُ لِمَنْ لَمْ يَقُلْ مُنْذُ سَنَةٍ شَيْئًا.
 E مَنْ عِنْدَهُ حَلٌّ لِمُشْكِلَةِ الْفِئْرَانِ *فَلْيَتَفَضَّلْ* هُوَ وَقِطُّهُ. = Que celui qui a une solution au problème des souris prenne la parole, lui et son chat.
 E *دَعُوهَا تُكْمِلْ* جُمْلَتَهَا فَقَدْ بَدَأَتْهَا قَبْلَ الْغَدَاءِ. = Laissez-la finir sa phrase : elle l'a commencée avant le déjeuner.
 Q ___ لَكُمُ الْآنَ. [la parole] = La parole est à vous maintenant. > الْكَلِمَةُ / الْكَلْبُ / تَكَلَّمَ
@@ -121,6 +130,7 @@ Q تَفَضَّلُوا، نَحْنُ ___. [سَمِعَ, présent + vous] = A
 حَصَلَتِ الْبِيتْزَا عَلَى كُلِّ الْأَصْوَاتِ قَبْلَ بَدْءِ *التَّصْوِيتِ~الِاقْتِرَاعِ*. | La pizza a obtenu toutes les voix avant le début du *vote*.
 اِمْتَنَعَ عَنْ | s'abstenir de
 *اِمْتَنَعَ* أَخِي عَنِ الِاخْتِيَارِ وَأَكَلَ الْبِيتْزَا وَالْكُسْكُسَ. | Mon frère *s'est abstenu* de choisir et a mangé la pizza et le couscous.
+O اِمْتَنَعَ عَنِ الِاخْتِيَارِ أَخِي وَأَكَلَ الْبِيتْزَا وَالْكُسْكُسَ.
 الْقُرْعَة | le tirage au sort
 وَقَعَتِ *الْقُرْعَةُ* عَلَى الْمُدِيرِ فَأَعَدْنَاهَا ثَلَاثَ مَرَّاتٍ خَوْفًا مِنْهُ. | Le *tirage au sort* est tombé sur le directeur, et nous l'avons refait trois fois par peur de lui.
 رَجَّحَ | faire pencher (la balance), juger plus probable
@@ -147,6 +157,9 @@ T| Forme avec شَكْلٍ | **بِشَكْلٍ** + adjectif | بِشَكْلٍ 
 E قَرَّرَ الْجِيرَانُ *بِالْإِجْمَاعِ* أَنَّ الْكَلْبَ أَذْكَى مِنْ صَاحِبِهِ. = Les voisins ont décidé à l'unanimité que le chien était plus intelligent que son maître.
 E اِخْتَرْنَا *بِالْقُرْعَةِ* مَنْ سَيُخْبِرُ الْجَدَّ أَنَّ سَيَّارَتَهُ فِي النَّهْرِ. = Nous avons tiré au sort celui qui dirait au grand-père que sa voiture était dans la rivière.
 E وَافَقَ الْأَطْفَالُ *بِلَا تَرَدُّدٍ* عَلَى إِلْغَاءِ الْوَاجِبَاتِ. = Les enfants ont accepté sans hésitation la suppression des devoirs.
+O وَافَقَ الْأَطْفَالُ عَلَى إِلْغَاءِ الْوَاجِبَاتِ بِلَا تَرَدُّدٍ.
+O وَافَقَ بِلَا تَرَدُّدٍ الْأَطْفَالُ عَلَى إِلْغَاءِ الْوَاجِبَاتِ.
+O وَافَقَ عَلَى إِلْغَاءِ الْوَاجِبَاتِ الْأَطْفَالُ بِلَا تَرَدُّدٍ.
 Q تَمَّتِ الْمُوَافَقَةُ ___. [إِجْمَاع, à l'unanimité] = L'accord a été donné à l'unanimité. > بِالْإِجْمَاعِ / فِي الِاجْتِمَاعِ / الْجَمِيعُ
 Q نَخْتَارُ الرَّئِيسَ ___. [صَوَّتَ, nom d'action] = Nous choisissons le président par vote. > بِالتَّصْوِيتِ / بِالصَّوْتِ / صَوَّتَ
 Q قَبِلَتِ الْعَرْضَ بِلَا ___. [« hésitation »] = Elle a accepté l'offre sans hésitation. > تَرَدُّدٍ / التَّرَدُّدِ / مُتَرَدِّدٍ
@@ -186,6 +199,7 @@ T| Passif classique | verbe au passif | أُجِّلَتِ الْجَلْسَة�
 E *تَمَّ تَأْجِيلُ* الْقَرَارِ لِأَنَّ أَحَدًا لَمْ يَتَذَكَّرِ السُّؤَالَ. = La décision a été reportée, car personne ne se rappelait la question.
 E *تَمَّتْ دِرَاسَةُ* كُلِّ الْمُقْتَرَحَاتِ مَا عَدَا الَّتِي كَانَتْ مَعْقُولَةً. = Toutes les propositions ont été étudiées, sauf celles qui étaient raisonnables.
 E *جَرَى انْتِخَابُ* الرَّئِيسِ بَيْنَ الْحَلْوَى وَالْقَهْوَةِ. = Le président a été élu entre le dessert et le café.
+O جَرَى بَيْنَ الْحَلْوَى وَالْقَهْوَةِ انْتِخَابُ الرَّئِيسِ.
 Q ___ تَأْجِيلُ الْحَفْلَةِ. = La fête a été reportée. > تَمَّ / تَمَّتْ / تَمَامًا
 Q تَمَّ ___ الْمِلَفِّ إِلَى الْمُدِيرَةِ. [أَرْسَلَ, nom d'action] = Le dossier a été envoyé à la directrice. > إِرْسَالُ / رِسَالَةُ / مُرْسَلُ
 Q ___ مُنَاقَشَةُ الْمَوْضُوعِ أَمْسِ. = Le sujet a été discuté hier. > تَمَّتْ~تَمَّ / يَتِمُّ / تَمِيمَةٌ

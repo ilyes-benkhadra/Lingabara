@@ -2,6 +2,7 @@
 ##
 الْوَقَائِع | les faits
 تَبْدَأُ *الْوَقَائِعُ~الْأَحْدَاثُ* بِثَلَّاجَةٍ جَدِيدَةٍ وَتَنْتَهِي بِسَمَكَةٍ حَزِينَةٍ. | Les *faits* commencent par un réfrigérateur neuf et finissent par un poisson triste.
+O تَبْدَأُ بِثَلَّاجَةٍ جَدِيدَةٍ الْوَقَائِعُ وَتَنْتَهِي بِسَمَكَةٍ حَزِينَةٍ.
 التَّسَلْسُلُ الزَّمَنِيّ | l'ordre chronologique
 سَأَحْكِي مَا حَدَثَ حَسَبَ *التَّسَلْسُلِ الزَّمَنِيِّ~التَّرْتِيبِ الزَّمَنِيِّ* مِنَ الْفَرَحِ إِلَى الْبُكَاءِ. | Je vais raconter ce qui s'est passé dans l'*ordre chronologique*, de la joie aux larmes.
 الْمُسْتَنَد[الْمُسْتَنَدَات] | le document justificatif
@@ -12,12 +13,16 @@
 *أُحِيطُكُمْ عِلْمًا~أُعْلِمُكُمْ~أُخْبِرُكُمْ* بِأَنَّ الْمِكْوَاةَ الَّتِي بِعْتُمُوهَا لِي تُغَنِّي لَيْلًا. | Je vous *informe officiellement* que le fer à repasser que vous m'avez vendu chante la nuit.
 التَّذْكِير | le rappel
 أَرْسَلْتُ إِلَيْهِمْ رِسَالَةَ *تَذْكِيرٍ* ثُمَّ نَسِيتُ مَوْضُوعَهَا. | Je leur ai envoyé une lettre de *rappel*, puis j'en ai oublié le sujet.
+O أَرْسَلْتُ رِسَالَةَ تَذْكِيرٍ إِلَيْهِمْ ثُمَّ نَسِيتُ مَوْضُوعَهَا.
 الْمُشْتَكِي[الْمُشْتَكُونَ] | le plaignant
 كَانَ *الْمُشْتَكِي~الشَّاكِي~الْمُدَّعِي* غَاضِبًا لَكِنَّهُ أَحْضَرَ كَعْكًا لِلْجَمِيعِ. | Le *plaignant* était en colère, mais il avait apporté des gâteaux pour tout le monde.
+O كَانَ الْمُشْتَكِي غَاضِبًا لَكِنَّهُ أَحْضَرَ لِلْجَمِيعِ كَعْكًا.
+O كَانَ غَاضِبًا الْمُشْتَكِي لَكِنَّهُ أَحْضَرَ كَعْكًا لِلْجَمِيعِ.
 تَلِفَ | être abîmé, s'abîmer
 *تَلِفَتِ~فَسَدَتِ* الْبِضَاعَةُ فِي الطَّرِيقِ لِأَنَّ السَّائِقَ جَلَسَ عَلَيْهَا. | La marchandise *a été abîmée* en route, car le chauffeur s'est assis dessus.
 مِرَارًا | à maintes reprises
 اِتَّصَلْتُ بِهِمْ *مِرَارًا~تَكْرَارًا~مِرَارًا وَتَكْرَارًا* حَتَّى حَفِظْتُ مُوسِيقَى الِانْتِظَارِ. | Je les ai appelés *à maintes reprises*, jusqu'à connaître par cœur la musique d'attente.
+O اِتَّصَلْتُ مِرَارًا بِهِمْ حَتَّى حَفِظْتُ مُوسِيقَى الِانْتِظَارِ.
 اِلْتَزَمَ الصَّمْتَ | garder le silence
 سَأَلْتُ الْبَائِعَ عَنِ الْعَيْبِ *فَالْتَزَمَ الصَّمْتَ* وَأَكَلَ تُفَّاحَةً. | J'ai interrogé le vendeur sur le défaut ; il a *gardé le silence* et mangé une pomme.
 ### Avoir déjà fait : سَبَقَ أَنْ
@@ -49,6 +54,7 @@ Q سَبَقَ أَنْ ___ لَكُمْ إِشْعَارٌ. [« envoyer », pas
 هَذَا الْعَقْدُ *مُجْحِفٌ~جَائِرٌ~ظَالِمٌ* فَهُوَ يُعْطِيهِمُ الْبَيْتَ وَيُعْطِينِي الْمِفْتَاحَ. | Ce contrat est *inéquitable* : il leur donne la maison et à moi, la clé.
 كَفَلَ | garantir (un droit)
 *يَكْفُلُ~يَضْمَنُ* الدُّسْتُورُ حُرِّيَّةَ الرَّأْيِ إِلَّا أَمَامَ جَدَّتِي. | La Constitution *garantit* la liberté d'opinion, sauf devant ma grand-mère.
+O يَكْفُلُ حُرِّيَّةَ الرَّأْيِ الدُّسْتُورُ إِلَّا أَمَامَ جَدَّتِي.
 أَبْطَلَ | annuler, invalider
 *أَبْطَلَ~أَلْغَى* الْقَاضِي الْعَقْدَ لِأَنَّهُ مَكْتُوبٌ عَلَى مِنْدِيلِ الْمَطْعَمِ. | Le juge a *annulé* le contrat parce qu'il était écrit sur une serviette de restaurant.
 خَوَّلَ | habiliter, donner le droit de
@@ -82,10 +88,13 @@ Q ___ الْقَانُونِ، هَذَا الشَّرْطُ مُجْحِفٌ. [
 *تَكَبَّدَ~تَحَمَّلَ* الْمَطْعَمُ خَسَائِرَ كَبِيرَةً يَوْمَ جَاءَ أَخِي جَائِعًا. | Le restaurant a *subi* de lourdes pertes le jour où mon frère est venu affamé.
 الْمُطَالَبَة[الْمُطَالَبَات] | la réclamation, la revendication
 رَفَضَتِ الشَّرِكَةُ *مُطَالَبَتِي* لِأَنَّنِي كَتَبْتُهَا شِعْرًا. | L'entreprise a rejeté ma *réclamation* parce que je l'avais écrite en vers.
+O رَفَضَتِ مُطَالَبَتِي الشَّرِكَةُ لِأَنَّنِي كَتَبْتُهَا شِعْرًا.
 اِسْتِرْدَادُ الْمَبْلَغ | le remboursement
 أُرِيدُ *اسْتِرْدَادَ الْمَبْلَغِ~اسْتِرْجَاعَ الْمَبْلَغِ~رَدَّ الْمَبْلَغِ* لِأَنَّ الْمِظَلَّةَ تَخَافُ مِنَ الْمَطَرِ. | Je veux le *remboursement*, car le parapluie a peur de la pluie.
 كَامِلًا | intégralement
 أَعَادُوا إِلَيَّ الثَّمَنَ *كَامِلًا~بِالْكَامِلِ* وَاحْتَفَظُوا بِابْتِسَامَتِي. | Ils m'ont rendu *intégralement* le prix et ont gardé mon sourire.
+O أَعَادُوا الثَّمَنَ كَامِلًا إِلَيَّ وَاحْتَفَظُوا بِابْتِسَامَتِي.
+O أَعَادُوا الثَّمَنَ إِلَيَّ كَامِلًا وَاحْتَفَظُوا بِابْتِسَامَتِي.
 مَعْنَوِيٌّ | moral
 طَلَبَ تَعْوِيضًا عَنِ الضَّرَرِ *الْمَعْنَوِيِّ~النَّفْسِيِّ* بَعْدَ تِسْرِيحَةِ الشَّعْرِ هَذِهِ. | Il a demandé une indemnisation pour préjudice *moral* après cette coupe de cheveux.
 مَادِّيٌّ | matériel
@@ -107,6 +116,7 @@ T| Avoir droit à, le droit de | **يَحِقُّ لِي** + أَنْ | يَحِ
 ! On demande **à** quelqu'un avec مِنْ : طَلَبْتُ **مِنَ** الْبَائِعِ. Mais on réclame **directement** : طَالَبْتُ **الْبَائِعَ**. Pour une action, on dit طَالَبَ **بِأَنْ** + subjonctif.
 E *أُطَالِبُ بِتَعْوِيضٍ* عَنْ كُلِّ دَقِيقَةٍ قَضَيْتُهَا مَعَ مُوسِيقَى الِانْتِظَارِ. = Je réclame une indemnisation pour chaque minute passée avec la musique d'attente.
 E *طَالَبَتِ* الْجَدَّةُ الْمَطْعَمَ *بِأَنْ* يَعْتَذِرَ لِلْعَدَسِ. = La grand-mère a exigé du restaurant qu'il présente ses excuses aux lentilles.
+O طَالَبَتِ الْمَطْعَمَ الْجَدَّةُ بِأَنْ يَعْتَذِرَ لِلْعَدَسِ.
 E *يَحِقُّ لَنَا أَنْ* نَعْرِفَ مَنْ أَكَلَ الدَّلِيلَ. = Nous avons le droit de savoir qui a mangé la pièce à conviction.
 Q أُطَالِبُ ___ كَامِلٍ. [بِـ + تَعْوِيض] = Je réclame une indemnisation intégrale. > بِتَعْوِيضٍ / تَعْوِيضًا / لِتَعْوِيضٍ
 Q ___ الْعُمَّالُ بِحُقُوقِهِمْ. [طَالَبَ, présent] = Les ouvriers réclament leurs droits. > يُطَالِبُ~تُطَالِبُ / يَطْلُبُونَ / الْمُطَالَبَةُ
@@ -129,6 +139,7 @@ Q طَالَبَتْنِي الْجَارَةُ ___ الْكُرَةِ. [بِـ 
 تَنْظُرُ الْمُدِيرَةُ إِلَى *السَّاعَةِ الرَّمْلِيَّةِ* كُلَّمَا بَدَأْتُ أَتَكَلَّمُ عَنِ الْعُطْلَةِ. | La directrice regarde le *sablier* chaque fois que je commence à parler des vacances.
 فَوْرِيٌّ | immédiat
 وَعَدُونِي بِحَلٍّ *فَوْرِيٍّ* مُنْذُ ثَلَاثَةِ أَشْهُرٍ. | On m'a promis une solution *immédiate* il y a trois mois.
+O وَعَدُونِي مُنْذُ ثَلَاثَةِ أَشْهُرٍ بِحَلٍّ فَوْرِيٍّ.
 الْمُمَاطَلَة | les manœuvres dilatoires, l'atermoiement
 يُتْقِنُ أَخِي فَنَّ *الْمُمَاطَلَةِ~التَّسْوِيفِ* عِنْدَمَا يَحِينُ وَقْتُ غَسْلِ الصُّحُونِ. | Mon frère maîtrise l'art de l'*atermoiement* quand vient l'heure de la vaisselle.
 الْعَدُّ التَّنَازُلِيّ | le compte à rebours

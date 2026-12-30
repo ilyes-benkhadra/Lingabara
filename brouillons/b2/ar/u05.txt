@@ -57,6 +57,7 @@ Q مَا ___ السَّيَّارَةُ جَدِيدَةً. [toujours] = La voit
 *تَتَبَّعْنَا~تَبِعْنَا* السِّلْكَ مِنَ الْمِصْبَاحِ إِلَى الْقَبْوِ فَوَجَدْنَا عَائِلَةً مِنَ الْفِئْرَانِ. | Nous avons *suivi* le fil de la lampe jusqu'à la cave et trouvé une famille de souris.
 بِالتَّدْرِيج | progressivement, peu à peu
 عَادَ الضَّوْءُ *بِالتَّدْرِيجِ~تَدْرِيجِيًّا~شَيْئًا فَشَيْئًا* وَاكْتَشَفْنَا مَنْ أَكَلَ الْحَلْوَى. | La lumière est revenue *progressivement*, et nous avons découvert qui avait mangé les gâteaux.
+O عَادَ بِالتَّدْرِيجِ الضَّوْءُ وَاكْتَشَفْنَا مَنْ أَكَلَ الْحَلْوَى.
 الْمِصْبَاحُ الْيَدَوِيّ | la lampe de poche
 لَا يَنْزِلُ إِلَى الْقَبْوِ دُونَ *مِصْبَاحِهِ الْيَدَوِيِّ~كَشَّافِهِ* وَدُونَ أُخْتِهِ الْكَبِيرَةِ. | Il ne descend pas à la cave sans sa *lampe de poche* ni sans sa grande sœur.
 ### La cause en est… : يَعُودُ السَّبَبُ إِلَى
@@ -94,6 +95,7 @@ Q يَرْجِعُ ذَلِكَ إِلَى أَنَّ ___ لَمْ يَنَمْ.
 اِتَّصَلْتُ *بِالدَّعْمِ الْفَنِّيِّ~بِالدَّعْمِ التِّقْنِيِّ~بِالْمُسَاعَدَةِ التِّقْنِيَّةِ* فَأَجَابَ رَجُلٌ يَبْكِي مِثْلِي. | J'ai appelé l'*assistance technique*, et un homme qui pleurait comme moi a répondu.
 خُطْوَةً بِخُطْوَة | pas à pas, étape par étape
 اِتَّبَعْنَا الشَّرْحَ *خُطْوَةً بِخُطْوَةٍ~خُطْوَةً خُطْوَةً~خُطْوَةً فَخُطْوَةً* فَأَصْبَحَتِ الْخِزَانَةُ سَرِيرًا. | Nous avons suivi l'explication *pas à pas*, et l'armoire est devenue un lit.
+O اِتَّبَعْنَا خُطْوَةً بِخُطْوَةٍ الشَّرْحَ فَأَصْبَحَتِ الْخِزَانَةُ سَرِيرًا.
 اِسْتَرْجَعَ | récupérer
 لَمْ *أَسْتَرْجِعْ~أَسْتَعِدْ* صُوَرَ الْعُطْلَةِ لَكِنَّنِي وَجَدْتُ وَصْفَةَ الْكَعْكِ الضَّائِعَةَ. | Je n'ai pas *récupéré* les photos de vacances, mais j'ai retrouvé la recette de gâteau perdue.
 الْمُتَصَفِّح[الْمُتَصَفِّحَات] | le navigateur (Internet)
@@ -186,6 +188,7 @@ T| Il est préférable de | **يُسْتَحْسَنُ أَنْ**, **يُفَض�
 E *يُرْجَى إِغْلَاقُ* الْعُلْبَةِ جَيِّدًا لِأَنَّ مَا فِيهَا يُحِبُّ الْهَرَبَ. = Prière de bien fermer la boîte, car ce qu'elle contient aime s'échapper.
 E *يَتَعَيَّنُ عَلَى* الْمُسْتَخْدِمِ *أَنْ* يَقْرَأَ هَذِهِ الصَّفْحَةَ قَبْلَ تَشْغِيلِ الْجِهَازِ. = L'utilisateur doit lire cette page avant de mettre l'appareil en marche.
 E *يُنْصَحُ بِعَدَمِ* اسْتِعْمَالِ الْفُرْنِ لِتَجْفِيفِ الْجَوَارِبِ وَالْكُتُبِ. = Il est conseillé de ne pas utiliser le four pour sécher les chaussettes et les livres.
+O يُنْصَحُ لِتَجْفِيفِ الْجَوَارِبِ وَالْكُتُبِ بِعَدَمِ اسْتِعْمَالِ الْفُرْنِ.
 Q ___ إِطْفَاءُ الْهَوَاتِفِ. [prière de] = Prière d'éteindre les téléphones. > يُرْجَى / يَرْجُو / رَجَاءً
 Q يَتَعَيَّنُ ___ أَنْ تُوَقِّعُوا. [عَلَى + vous] = Vous devez signer. > عَلَيْكُمْ / لَكُمْ / عَلَيْهِمْ
 Q يُنْصَحُ ___ الْمَاءِ كَثِيرًا. [شُرْب] = Il est conseillé de boire beaucoup d'eau. > بِشُرْبِ / شُرْبُ / عَلَى شُرْبِ
