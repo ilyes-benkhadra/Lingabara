@@ -368,9 +368,9 @@ R Condition possible : **si + présent**, puis futur, présent ou impératif. > 
 R Jamais de futur juste après « si ». > Si tengo dinero, viajaré a México.
 R L'ordre est libre. > Te llamaré si tengo tiempo.
 ## u15l5
-T
-R **Aunque** + indicatif : un fait réel. > Aunque vive lejos, viene cada semana.
-R **Así que** : la conséquence. > No tengo coche, así que voy en tren.
+R **Aunque** + indicatif : bien que, pour un fait réel. > Aunque vive lejos, viene cada semana.
+R **Pero** : mais. > El trabajo es duro, pero el sueldo es bueno.
+R **Así que** : donc, la conséquence. > No tengo coche, así que voy en tren.
 R **Ni … ni** : après un verbe avec « no ». > No come ni carne ni pescado.
 R **Sin embargo** : cependant. > Trabaja mucho; sin embargo, gana poco.
 R **Además** : en plus. > El piso es bonito y además es barato.

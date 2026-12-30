@@ -346,9 +346,9 @@ R It can also mean **by** doing. > J'ai appris le français en regardant des fil
 R Both actions have the **same subject**. > J'ai vu un renard en rentrant.
 R Irregular: étant, ayant, **sachant**. > Il est parti en sachant la vérité. = He left knowing the truth.
 ## u14l1
-T
 R Description, feelings, background: the **imperfect**. > Il neigeait et la rue était vide.
 R Events that move the story on: the **perfect**. > Tout à coup, une femme a ouvert la porte.
+R Two actions in a row: perfect + perfect. > Elle a pris son sac et elle est partie.
 R Two actions at once: imperfect + imperfect. > Pendant qu'il lisait, le chat dormait.
 R Some verbs change: **je savais** (I knew), **j'ai su** (I found out); **je connaissais** (I knew), **j'ai connu** (I met). > J'ai su la vérité hier. = I found out the truth yesterday.
 ## u14l2
