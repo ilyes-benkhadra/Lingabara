@@ -100,7 +100,7 @@ R « Le 10 juillet », pour dire quand : **فِي** devant. > الْحَفْلَ
 R Au mois de : **فِي شَهْرِ**. > عِيدُ مِيلَادِي فِي شَهْرِ مَايُو.
 R Quand ? **مَتَى؟** > مَتَى عِيدُ مِيلَادِكَ؟
 R Les ordinaux : الْأَوَّلُ (1er), الثَّانِي (2e), الثَّالِثُ (3e), الرَّابِعُ (4e), الْخَامِسُ (5e). > الْيَوْمُ الثَّانِي مِنْ أَبْرِيل.
-R Les mois changent selon les pays : يَنَايِر en Égypte et dans le Golfe, كَانُون au Liban ou en Syrie. > الْيَوْمُ الثَّالِثُ مِنْ يُونْيُو.
+R Les mois changent selon les pays : يَنَايِر en Égypte, كَانُون en Syrie. > الْيَوْمُ الثَّالِثُ مِنْ يُونْيُو.
 R En l'an… : **فِي عَامِ**. > فِي عَامِ أَلْفَيْنِ = en l'an 2000
 ## u04l1
 R Il y a : **هُنَاكَ**, qui ne change jamais. > هُنَاكَ طَاوِلَةٌ فِي الْمَطْبَخِ.
@@ -216,11 +216,10 @@ R Le verbe vient souvent avant le sujet. Devant un sujet pluriel, il reste au **
 ## u08l2
 T
 R On part du présent, sans le **ta-** ni la voyelle finale. > تَكَلَّمْ مَعِي! = Parle avec moi !
-R Si le mot commence alors par deux consonnes, on ajoute une petite voyelle devant. > اِذْهَبْ إِلَى الْأَمَامِ.
+R S'il reste deux consonnes au début, on ajoute une petite voyelle devant. > اِذْهَبْ إِلَى الْأَمَامِ.
 R À une femme : **-î**. À plusieurs : **-oû**. > اِنْعَطِفِي عَلَى الْيَمِينِ.
-R Devant **الـ**, une petite voyelle de liaison. > خُذِ الْحَافِلَةَ.
-R « Prends » et « mange » sont plus courts : **خُذْ**, **كُلْ**. > خُذْ مِعْطَفَكَ!
-R Avec quelqu'un qu'on ne connaît pas, ajoute **مِنْ فَضْلِكَ**. > اِنْتَظِرْ هُنَا، مِنْ فَضْلِكَ. = Attendez ici, s'il vous plaît.
+R Prends : **خُذْ**. Mange : **كُلْ**. Devant **الـ**, petite voyelle de liaison : **خُذِ**. > خُذِ الْحَافِلَةَ.
+R À un inconnu, ajoute **مِنْ فَضْلِكَ**. > اِنْتَظِرْ هُنَا، مِنْ فَضْلِكَ. = Attendez ici, s'il vous plaît.
 ## u08l3
 R Le transport : **بِـ** collé au mot. > أَذْهَبُ إِلَى الْعَمَلِ بِالْحَافِلَةِ.
 R **بِـ** + **الـ** s'écrit **بِالْـ**, et le mot finit par **-i**. > أَذْهَبُ بِالْقِطَارِ.

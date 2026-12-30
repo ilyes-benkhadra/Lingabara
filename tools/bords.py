@@ -1,9 +1,9 @@
 """Cherche les mots seuls dont la voix a un son en trop, au début (« trois » entendu « e-trois ») ou à la fin (« viejo » entendu « viejos »), et les refait.
 
     python tools/bords.py fr es it en            liste les mots touchés (build/bords-<langue>.json)
-    python tools/bords.py fr es it en --refaire  les réenregistre avec la voix de relais ; un son n'est remplacé que par une prise mieux notée
+    python tools/bords.py fr es it en --refaire  les réenregistre (voix de relais, puis voix de la langue) ; un son n'est remplacé que par une prise mieux notée
 
-VOIX_NIVEAU=a2 limite à un niveau, VOIX_PART=0/4 partage le travail entre plusieurs lancements (environ 700 Mo de mémoire chacun).
+VOIX_NIVEAU=a2 limite à un niveau, VOIX_PART=0/4 partage le travail entre plusieurs lancements (700 Mo de mémoire chacun, 2 Go avec --refaire).
 
 Whisper connaît les mots de la langue et corrige ce défaut sans le dire. Ici, un modèle écrit les sons un par un, sans connaître les mots,
 et on les compare à la prononciation donnée par espeak-ng. Il faut : pip install onnxruntime, apt install espeak-ng, et dans
@@ -61,6 +61,15 @@ def align(want, got, gap=.75):
     return D[-1][-1][0], ops[::-1]
 
 
+def missing(want, heard):
+    """Les consonnes propres à la langue qu'on n'entend pas : « fille » lu « file », « nuit » lu « ni », le z espagnol lu « s »."""
+    got, n = sounds(heard), 0
+    for c, near in (('θ', 'θð'), ('ɲ', 'ɲ'), ('ʎ', 'ʎjʝɟʒ'), ('j', 'jiʝ')):
+        found = sum(g in near for g in got) + (c == 'ɲ' and 'n j' in heard)
+        n += max(0, want.count(c) - found)
+    return n + ('yi' in ''.join(want) and not re.search('[yvwbøu]ː?[iɪj]', ''.join(got)))
+
+
 def voice_before(x, want, sr=16000):
     """Mesure sans modèle : la voix (en ms) placée avant la première consonne sourde. 0 s'il n'y en a pas."""
     n, h, lo, hi = int(.03 * sr), int(.01 * sr), sr // 400, sr // 70
@@ -106,6 +115,11 @@ class Ear:
         early = 60 <= voice_before(x, want) <= 200
         return round(3 * (start > 0) + 3 * (end > 0) + 1.5 * early + 1.5 * lost + 2 * d / max(1, len(want)), 2), start, end, heard
 
+    def rank(self, x, sr, want):
+        """Pour choisir entre deux prises : la note, plus 1,2 par consonne propre à la langue qui manque."""
+        g = self.grade(x, sr, want)
+        return (round(g[0] + 1.2 * missing(want, g[3]), 2), *g[1:])
+
 
 def resample(x, sr):
     n = int(len(x) * 16000 / sr)
@@ -127,17 +141,23 @@ def main(lang, redo):
         now = ear.grade(voix.load(p), 24000, want)
         if now[0] < SEUIL:
             continue
-        best = (now, None, 0)
+        best = (ear.rank(voix.load(p), 24000, want) if redo else now, None, 0)
         if redo and lang in voix.RELAIS:
-            say = say or voix.engine(lang, True)
-            read = spoken(lang, text)
-            other = RELAY.get(lang, {}).get(read, read)
-            for t, speed in [(read, .9), (other, .9), (other, 1.0), (other, .85), (other, .8)]:
-                x, sr = say(t[0].upper() + t[1:] + ('' if t[-1] in '.!?…' else '.'), voix.RELAIS[lang], speed)
+            say = say or [voix.engine(lang, True), voix.engine(lang)]
+            read, own = spoken(lang, text), voix.VOICES[lang][0]
+            other, usual = RELAY.get(lang, {}).get(read, read), voix.respelled(lang, text) or read
+            cap = lambda t, end: t[0].upper() + t[1:].rstrip('.!?…') + end
+            # la voix de relais d'abord, puis la voix de la langue : sa dixième prise est souvent propre
+            takes = [(0, cap(t, '.'), voix.RELAIS[lang], v) for t, v in dict.fromkeys([(read, .9), (other, .9), (other, 1.0), (other, .85)])]
+            takes += [(1, t, own, v) for v in (.9, 1.0, .8) for t in (usual + '.', usual, cap(usual, ' !'), usual + '…')]
+            for who, t, sid, speed in takes:
+                x, sr = say[who](t, sid, speed)
                 x = voix.clean(x, sr)
+                if len(x) < .15 * sr:
+                    continue
                 if voix.ends_open(lang, text) and voix.hiss(x, sr)[0] >= voix.HISS:
                     x = voix.cut_hiss(x, sr)
-                g = ear.grade(x, sr, want)
+                g = ear.rank(x, sr, want)
                 if g[0] < best[0][0]:
                     best = (g, x, sr)
                 if g[0] < .3:
