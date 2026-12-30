@@ -1,0 +1,106 @@
+# Expliquer un problème technique | Explain a technical problem
+## Décrire la panne | Describing the fault
+el chispazo | l'étincelle (électrique)
+Hubo un *chispazo* y olor a pelo quemado. | Il y a eu une *étincelle* et une odeur de cheveux brûlés.
+parpadear | clignoter
+La luz roja *parpadea* cada vez que abro la nevera. | Le voyant rouge *clignote* chaque fois que j'ouvre le frigo.
+chirriar | grincer
+La puerta *chirría~rechina* como en las películas de miedo. | La porte *grince* comme dans les films d'horreur.
+el pitido | le bip, le sifflement
+¿De dónde sale ese *pitido*? Lleva así toda la noche. | D'où vient ce *bip* ? Ça dure depuis toute la nuit.
+sobrecalentarse | surchauffer
+El portátil *se sobrecalienta~se calienta demasiado* si lo pones en la cama. | L'ordinateur portable *surchauffe* si tu le poses sur le lit.
+el traqueteo | le bruit de ferraille, le cahot
+El *traqueteo~ruido* empieza a los cien por hora. | Le *bruit de ferraille* commence à cent à l'heure.
+el zumbido | le bourdonnement
+Oigo un *zumbido* cada vez que lo enciendo. | J'entends un *bourdonnement* chaque fois que je l'allume.
+suelto | mal fixé, qui se balade
+Hay un cable *suelto* detrás del televisor. | Il y a un câble *mal fixé* derrière la télé.
+quedarse colgado | planter, se bloquer
+El ordenador se *quedó colgado~colgó~bloqueó* en plena reunión. | L'ordinateur a *planté* en pleine réunion.
+a trompicones | par à-coups
+El motor arranca *a trompicones~a tirones*. | Le moteur démarre *par à-coups*.
+## Chercher la cause | Looking for the cause
+dar con | trouver (en cherchant)
+*Dio con~Encontró* el fallo en el último cajón. | Elle a *trouvé* la panne dans le dernier tiroir.
+descartar | écarter, exclure
+El técnico *descartó* un fallo eléctrico. | Le technicien a *écarté* une panne électrique.
+la correa | la courroie, la sangle
+La *correa* se rompió en la autopista. | La *courroie* s'est cassée sur l'autoroute.
+el fusible | le fusible
+Se ha fundido un *fusible*, pero no es grave. | Un *fusible* a grillé, mais ce n'est pas grave.
+la fuga | la fuite
+Encontraron la *fuga~filtración* detrás de la bañera. | Ils ont trouvé la *fuite* derrière la baignoire.
+desgastado | usé
+Los neumáticos están *desgastados~gastados* y resbalan. | Les pneus sont *usés* et glissent.
+el polvillo | la fine poussière
+Hay un *polvillo* blanco junto al motor. | Il y a une *fine poussière* blanche près du moteur.
+el desajuste | le dérèglement
+Un pequeño *desajuste~desarreglo* basta para parar la máquina. | Un petit *dérèglement* suffit à arrêter la machine.
+la raíz del problema | la racine du problème
+Cambiar la bombilla no resuelve *la raíz del problema~el origen del problema*. | Changer l'ampoule ne règle pas *la racine du problème*.
+a simple vista | à l'œil nu
+La grieta no se ve *a simple vista*. | La fissure ne se voit pas *à l'œil nu*.
+## Dépanner à distance | Fixing things remotely
+reiniciar | redémarrer (un appareil)
+¿Ha probado usted a *reiniciar~volver a encender* el ordenador? | Avez-vous essayé de *redémarrer* l'ordinateur ?
+la arandela | la rondelle (de vis)
+Sobra una *arandela*, mala señal. | Il reste une *rondelle*, mauvais signe.
+el asistente | l'assistant (technique)
+El *asistente~técnico* habla despacio, como si yo tuviera cien años. | L'*assistant* parle lentement, comme si j'avais cent ans.
+mantener pulsado | maintenir appuyé
+*Mantenga pulsado~Mantenga presionado~Mantenga apretado* el botón rojo durante diez segundos. | *Maintenez* le bouton rouge *appuyé* pendant dix secondes.
+el soplete | le chalumeau
+No necesitas un *soplete* para cambiar una pila. | Tu n'as pas besoin d'un *chalumeau* pour changer une pile.
+la masilla | le mastic
+Con *masilla* y optimismo, tapó el agujero. | Avec du *mastic* et de l'optimisme, il a bouché le trou.
+desmontable | démontable
+La cama es *desmontable~desarmable*; volver a montarla, no tanto. | Le lit est *démontable* ; le remonter, c'est autre chose.
+atascado | coincé, bouché
+El papel se ha quedado *atascado~atrancado~atorado* en la impresora. | Le papier est resté *coincé* dans l'imprimante.
+la manivela | la manivelle
+Da tres vueltas a la *manivela* y reza. | Donne trois tours de *manivelle* et prie.
+a distancia | à distance
+Me arreglaron el ordenador *a distancia~en remoto*. | On m'a réparé l'ordinateur *à distance*.
+## Prévenir les pannes | Preventing breakdowns
+la revisión | la révision, le contrôle technique
+La *revisión* del coche cuesta más que el coche. | La *révision* de la voiture coûte plus cher que la voiture.
+la puesta a punto | la révision (d'un appareil)
+La caldera necesita una *puesta a punto~revisión* anual. | La chaudière a besoin d'une *révision* annuelle.
+engrasar | graisser
+*Engrasa~Lubrica* la cadena una vez al mes. | *Graisse* la chaîne une fois par mois.
+el cortafuegos | le pare-feu
+El *cortafuegos* bloquea los virus y a mi abuela. | Le *pare-feu* bloque les virus et ma grand-mère.
+el recambio | la pièce de rechange
+Ya no fabrican *recambios~repuestos* para este modelo. | On ne fabrique plus de *pièces de rechange* pour ce modèle.
+la vida útil | la durée de vie
+La *vida útil* de esta batería es de cinco años. | La *durée de vie* de cette batterie est de cinq ans.
+deteriorarse | se détériorer, s'abîmer
+La madera *se deteriora~se estropea~se daña* con la humedad. | Le bois *s'abîme* avec l'humidité.
+el desgaste | l'usure
+El *desgaste* se nota en los frenos. | L'*usure* se remarque sur les freins.
+desinstalar | désinstaller
+*Desinstala* ese programa antes de que se reproduzca. | *Désinstalle* ce programme avant qu'il ne se reproduise.
+más vale prevenir que curar | mieux vaut prévenir que guérir
+Llevo dos ruedas de recambio: *más vale prevenir que curar~más vale prevenir*. | J'ai deux roues de secours : *mieux vaut prévenir que guérir*.
+## Un mode d'emploi clair | A clear user guide
+detallado | détaillé
+Las instrucciones son tan *detalladas* que ocupan más que el mueble. | Les instructions sont si *détaillées* qu'elles prennent plus de place que le meuble.
+el diagrama | le schéma
+El *diagrama~esquema* número tres está al revés. | Le *schéma* numéro trois est à l'envers.
+comprensible | compréhensible
+Lo escribió un ingeniero, pero es *comprensible*. | C'est un ingénieur qui l'a écrit, mais c'est *compréhensible*.
+el pictograma | le pictogramme
+El *pictograma* muestra a un hombre muy sorprendido. | Le *pictogramme* montre un homme très surpris.
+intuitivo | intuitif
+El menú es *intuitivo* para quien lo inventó. | Le menu est *intuitif* pour celui qui l'a inventé.
+el croquis | le croquis
+El *croquis~esquema* parece dibujado en un autobús. | Le *croquis* semble dessiné dans un bus.
+la viñeta | la vignette, le dessin
+En la *viñeta* cinco aparece una herramienta que no viene en la caja. | Sur le *dessin* cinq apparaît un outil qui n'est pas dans la boîte.
+consecutivo | consécutif
+Pulse tres segundos *consecutivos~seguidos*. | Appuyez pendant trois secondes *consécutives*.
+numerado | numéroté
+Los pasos están *numerados*, menos el importante. | Les étapes sont *numérotées*, sauf l'importante.
+tirar la toalla | jeter l'éponge
+A la tercera hora *tiré la toalla~me rendí~tiré la esponja*. | Au bout de la troisième heure, j'ai *jeté l'éponge*.

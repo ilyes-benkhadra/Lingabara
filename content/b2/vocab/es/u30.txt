@@ -1,0 +1,106 @@
+# Rédiger une synthèse | Write a summary of several sources
+## Comparer deux sources | Comparing two sources
+contrastar | confronter, recouper (des informations)
+Hay que *contrastar* los datos, incluso los bonitos. | Il faut *recouper* les données, même les belles.
+divergir | diverger
+Los dos relatos *divergen~difieren* en el número de muertos. | Les deux récits *divergent* sur le nombre de morts.
+la fuente fiable | la source fiable
+Mi cuñado no es una *fuente fiable*. | Mon beau-frère n'est pas une *source fiable*.
+paralelo | parallèle
+Ofrecen dos visiones *paralelas* del mismo día. | Ils offrent deux visions *parallèles* de la même journée.
+la similitud | la similitude
+La única *similitud~semejanza* es el título. | La seule *similitude*, c'est le titre.
+la divergencia | la divergence
+Hay una *divergencia~discrepancia* sobre el número de gatos. | Il y a une *divergence* sur le nombre de chats.
+complementario | complémentaire
+Los dos textos son *complementarios*, como el pan y el queso. | Les deux textes sont *complémentaires*, comme le pain et le fromage.
+el prisma | le prisme, l'angle
+Cada autor lo mira desde su *prisma~punto de vista*. | Chaque auteur le voit à travers son *prisme*.
+opuesto | opposé
+Llegan a conclusiones *opuestas~contrarias* con las mismas cifras. | Ils arrivent à des conclusions *opposées* avec les mêmes chiffres.
+concordar | concorder
+Ambos relatos *concuerdan~coinciden* en una cosa: hacía frío. | Les deux récits *concordent* sur une chose : il faisait froid.
+## Trier l'information | Sorting information
+la información secundaria | l'information secondaire
+El color del coche es *información secundaria*. | La couleur de la voiture est une *information secondaire*.
+el dato relevante | la donnée importante
+El único *dato relevante~dato importante* estaba en la portada. | La seule *donnée importante* était en couverture.
+subrayado | surligné, souligné
+Lo *subrayado* ocupa ya toda la página. | Ce qui est *souligné* occupe déjà toute la page.
+jerarquizar | hiérarchiser
+Aprendió a *jerarquizar~priorizar* haciendo maletas. | Il a appris à *hiérarchiser* en faisant des valises.
+superfluo | superflu
+Quite lo *superfluo*: quedan dos líneas. | Enlevez le *superflu* : il reste deux lignes.
+la paja | le remplissage (dans un texte)
+Aquí sobra *paja~relleno* y falta trigo. | Ici, il y a trop de *remplissage* et pas assez de contenu.
+la idea principal | l'idée principale
+La *idea principal~idea central* se esconde en la nota siete. | L'*idée principale* se cache dans la note sept.
+extraer | extraire, tirer
+De cuarenta páginas, *extrajo~sacó* una frase. | De quarante pages, elle a *tiré* une phrase.
+la palabra clave | le mot-clé
+La *palabra clave* aparece solo una vez. | Le *mot-clé* n'apparaît qu'une seule fois.
+redundante | redondant
+Es *redundante~repetitivo* y, además, lo repite. | C'est *redondant* et, en plus, il le répète.
+## Organiser ses idées | Organising your ideas
+el índice | la table des matières
+El *índice* promete más que el libro. | La *table des matières* promet plus que le livre.
+el preámbulo | le préambule
+El *preámbulo* promete, la conclusión pide perdón. | Le *préambule* promet, la conclusion demande pardon.
+el hilo conductor | le fil conducteur
+Perdí el *hilo conductor* en el segundo párrafo. | J'ai perdu le *fil conducteur* au deuxième paragraphe.
+estructurar | structurer
+Hay que *estructurar~organizar* el texto antes de adornarlo. | Il faut *structurer* le texte avant de l'embellir.
+el apartado | la partie, la rubrique
+El tercer *apartado* contradice al primero. | La troisième *partie* contredit la première.
+enlazar | relier, enchaîner
+*Enlaza~Conecta* las ideas como cerezas. | Elle *enchaîne* les idées comme des cerises.
+coherente | cohérent
+Es un texto *coherente~lógico*, aunque absurdo. | C'est un texte *cohérent*, quoique absurde.
+esbozar | ébaucher
+*Esbozó* un plan en una servilleta. | Il a *ébauché* un plan sur une serviette en papier.
+sucesivamente | successivement
+Y así *sucesivamente*, hasta el postre. | Et ainsi *de suite*, jusqu'au dessert.
+la transición | la transition
+La *transición* es brusca, como mi despertador. | La *transition* est brutale, comme mon réveil.
+## Rester neutre | Staying neutral
+neutral | neutre
+Intenta ser *neutral~imparcial*, pero se le ve la bufanda. | Il essaie d'être *neutre*, mais on voit son écharpe.
+la objetividad | l'objectivité
+Su *objetividad~imparcialidad* termina donde empieza su barrio. | Son *objectivité* s'arrête là où commence son quartier.
+el juicio de valor | le jugement de valeur
+«Horrible» es un *juicio de valor*, aunque sea verdad. | « Horrible » est un *jugement de valeur*, même si c'est vrai.
+mantenerse al margen | rester en dehors, rester neutre
+El árbitro debe *mantenerse al margen~quedarse al margen*. | L'arbitre doit *rester en dehors*.
+la carga emocional | la charge émotionnelle
+«Masacre» tiene más *carga emocional* que «incidente». | « Massacre » a une plus forte *charge émotionnelle* qu'« incident ».
+desapasionado | sans passion, dépassionné
+Es un análisis *desapasionado* y sin adjetivos. | C'est une analyse *dépassionnée* et sans adjectifs.
+constatar | constater
+El informe *constata~comprueba* que nadie lee informes. | Le rapport *constate* que personne ne lit de rapports.
+tendencioso | tendancieux
+El titular es *tendencioso~parcial*, no falso. | Le titre est *tendancieux*, pas faux.
+citar textualmente | citer mot pour mot
+Si *cita textualmente~cita literalmente*, ponga comillas. | Si vous *citez mot pour mot*, mettez des guillemets.
+presuntamente | présumément, prétendument
+El alcalde, *presuntamente~supuestamente*, no sabía nada. | Le maire, *prétendument*, ne savait rien.
+## La synthèse finale | The final summary
+en resumidas cuentas | en fin de compte, bref
+*En resumidas cuentas~En resumen*, todos querían tener razón. | *Bref*, tout le monde voulait avoir raison.
+sintetizar | synthétiser
+*Sintetizó~Resumió* tres horas en una frase. | Elle a *synthétisé* trois heures en une phrase.
+englobar | englober
+El dosier *engloba~abarca* veinte años y un divorcio. | Le dossier *englobe* vingt ans et un divorce.
+la recopilación | la compilation, le recueil
+La *recopilación* de datos llevó más tiempo que el análisis. | La *collecte* des données a pris plus de temps que l'analyse.
+exhaustivo | exhaustif
+Sería *exhaustivo~completo* si no faltara el final. | Ce serait *exhaustif* s'il ne manquait pas la fin.
+la valoración | l'appréciation, l'évaluation
+La *valoración~evaluación* final cabe en una nota. | L'*évaluation* finale tient en une note.
+concluir | conclure
+El autor *concluye* que hay que seguir estudiando. | L'auteur *conclut* qu'il faut continuer à étudier.
+condensar | condenser
+*Condensar~Resumir* es dejar fuera lo que más costó. | *Condenser*, c'est laisser de côté ce qui a coûté le plus d'efforts.
+la visión de conjunto | la vue d'ensemble
+Tiene *visión de conjunto*, pero pierde las llaves. | Il a une *vue d'ensemble*, mais il perd ses clés.
+dar forma a | mettre en forme
+*Dio forma a* sus notas en el tren. | Il a *mis en forme* ses notes dans le train.

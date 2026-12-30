@@ -101,7 +101,7 @@ describe.each(LEVELS.slice(1))('contenu %s', (level) => {
         }
         if (lang !== 'fr' && lang !== 'it') continue;
         const written = [...l.lesson.words.map((w) => w.s), ...l.lesson.grammar.q.map((q) => fill(q.q.split('___') as [string, string], q.o[0]))];
-        for (const s of written.map(plain)) if (/['’] /.test(s.replace(/\b(?:po|di|da|fa|va|sta)' /gi, ''))) wrong.push(`${l.lesson.id} élision : ${s}`);
+        for (const s of written.map(plain)) if (/['’] /.test(s.replace(/\b(?:po|mo|di|da|fa|va|sta)' /gi, ''))) wrong.push(`${l.lesson.id} élision : ${s}`);
       }
       expect(wrong).toEqual([]);
     });

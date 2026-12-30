@@ -2,8 +2,8 @@
 ##
 la voyelle[les voyelles] | the vowel
 Ce bébé ne connaît que les *voyelles* : « aaaa », « ooo ». | This baby only knows the *vowels*: "aaaa", "ooo".
-nasal[nasale, nasaux ou nasals] | nasal
-Avec un rhume, tous mes mots deviennent *nasaux~nasals*. | When I have a cold, all my words become *nasal*.
+nasal[nasale, nasaux] | nasal
+Avec un rhume, tous mes mots deviennent *nasaux*. | When I have a cold, all my words become *nasal*.
 muet[muette] | silent, mute
 La lettre finale est *muette*, comme mon mari le matin. | The final letter is *silent*, like my husband in the morning.
 l'intonation (féminin)[les intonations] | the intonation

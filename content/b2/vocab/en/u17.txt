@@ -1,0 +1,106 @@
+# Parler de villes et de transports de demain | Talk about tomorrow's cities and transport
+## La ville intelligente | The smart city
+the sensor[the sensors] | le capteur
+A *sensor* warns the bin when it smells. | Un *capteur* prévient la poubelle quand elle sent mauvais.
+the network[the networks] | le réseau
+The lampposts have their own *network* of gossip. | Les réverbères ont leur propre *réseau* de commérages.
+monitor | surveiller, suivre (des données)
+Cameras *monitor~track* the traffic and the pigeons. | Des caméras *surveillent* la circulation et les pigeons.
+the hub[the hubs] | la plaque tournante, le pôle
+The new station is a *hub* for lost tourists. | La nouvelle gare est une *plaque tournante* pour touristes perdus.
+real-time | en temps réel
+A screen gives *real-time~live* news of the lift. | Un écran donne des nouvelles *en temps réel* de l'ascenseur.
+seamless | fluide, sans accroc
+They promised a *seamless~smooth* journey; I got stuck twice. | Ils promettaient un trajet *fluide* ; je suis resté coincé deux fois.
+tailor | adapter (sur mesure)
+The bus *tailors* its music to the weather. | Le bus *adapte* sa musique à la météo.
+the charging point[the charging points] | la borne de recharge
+The only *charging point* is inside the fish market. | L'unique *borne de recharge* est dans le marché aux poissons.
+automate | automatiser
+They *automated* everything except the apologies. | Ils ont tout *automatisé*, sauf les excuses.
+intrusive | intrusif, indiscret
+A fridge that counts my snacks is too *intrusive*. | Un frigo qui compte mes en-cas, c'est trop *intrusif*.
+## Une ville sans voitures | A car-free city
+pedestrianise | rendre piéton
+They *pedestrianised~pedestrianized* the square, and the ducks moved in. | On a *rendu* la place *piétonne*, et les canards s'y sont installés.
+the cycle lane[the cycle lanes] | la piste cyclable
+The *cycle lane~bike lane~cycle path~bike path* ends in a pond. | La *piste cyclable* se termine dans un étang.
+the congestion | les embouteillages, l'encombrement
+To reduce *congestion~traffic*, the mayor sold her car. | Pour réduire les *embouteillages*, la maire a vendu sa voiture.
+the bypass[the bypasses] | la rocade, le contournement
+Since the *bypass* opened, only lost drivers visit us. | Depuis l'ouverture de la *rocade*, seuls des conducteurs perdus nous rendent visite.
+the toll[the tolls] | le péage
+He pays the *toll* with a bag of coins. | Il paie le *péage* avec un sac de pièces.
+the commuter[the commuters] | le banlieusard, la personne qui fait la navette
+Every morning, sleepy *commuters* fill the ferry. | Chaque matin, des *banlieusards* endormis remplissent le ferry.
+the scooter[the scooters] | la trottinette, le scooter
+My grandmother overtook me on a *scooter*. | Ma grand-mère m'a doublé en *trottinette*.
+the parking space[the parking spaces] | la place de parking
+I found love while looking for a *parking space~parking spot*. | J'ai trouvé l'amour en cherchant une *place de parking*.
+reclaim | se réapproprier, reconquérir
+Children have *reclaimed~taken back* the streets with chalk. | Les enfants se sont *réapproprié* les rues avec de la craie.
+the bench[the benches] | le banc
+On every *bench*, someone is arguing about parking. | Sur chaque *banc*, quelqu'un se dispute à propos du stationnement.
+## Construire autrement | Building differently
+the timber | le bois de construction
+The new school is built entirely of *timber~wood*. | La nouvelle école est entièrement construite en *bois*.
+the brick[the bricks] | la brique
+He builds one wall a year, *brick* by brick. | Il construit un mur par an, *brique* par brique.
+the insulation | l'isolation
+Sheep's wool makes excellent *insulation*. | La laine de mouton fait une excellente *isolation*.
+the crane[the cranes] | la grue
+The *crane* lifted the piano, then the pianist. | La *grue* a soulevé le piano, puis le pianiste.
+the building site[the building sites] | le chantier
+Our street has been a *building site~construction site* since my childhood. | Notre rue est un *chantier* depuis mon enfance.
+energy-efficient | économe en énergie
+Our house is so *energy-efficient* that a candle heats it. | Notre maison est si *économe en énergie* qu'une bougie la chauffe.
+the straw | la paille
+His *straw* house survived the wolf and the inspector. | Sa maison de *paille* a survécu au loup et à l'inspecteur.
+the scaffolding | l'échafaudage
+A family of owls has moved into the *scaffolding*. | Une famille de hiboux s'est installée dans l'*échafaudage*.
+demolish | démolir
+They *demolished~knocked down~pulled down~tore down* the wrong building by mistake. | Ils ont *démoli* le mauvais immeuble par erreur.
+sturdy | solide, robuste
+It looks fragile, but this paper bridge is *sturdy~solid~strong~robust*. | Il a l'air fragile, mais ce pont en papier est *solide*.
+## Voyager demain | Tomorrow's travel
+the driverless car[the driverless cars] | la voiture sans conducteur
+The *driverless car~self-driving car~autonomous car* stopped to let a snail pass. | La *voiture sans conducteur* s'est arrêtée pour laisser passer un escargot.
+the airship[the airships] | le dirigeable
+We crossed the Alps by *airship*, very slowly. | Nous avons traversé les Alpes en *dirigeable*, très lentement.
+the high-speed train[the high-speed trains] | le train à grande vitesse
+The *high-speed train* waited an hour for a cow. | Le *train à grande vitesse* a attendu une vache pendant une heure.
+the drone[the drones] | le drone
+A *drone* delivered my pizza to the neighbour's dog. | Un *drone* a livré ma pizza au chien du voisin.
+the cable car[the cable cars] | le téléphérique
+The *cable car* goes over the traffic jams. | Le *téléphérique* passe au-dessus des embouteillages.
+the range | l'autonomie (d'un véhicule), la portée
+With a *range* of six miles, stay close to home. | Avec une *autonomie* de dix kilomètres, reste près de chez toi.
+the sleeper train[the sleeper trains] | le train de nuit
+Nobody ever sleeps on the *sleeper train~night train*. | Personne ne dort jamais dans le *train de nuit*.
+the emission[the emissions] | l'émission (de gaz)
+Bicycles produce no *emissions*, except bad language. | Les vélos ne produisent aucune *émission*, à part des gros mots.
+the seat belt[the seat belts] | la ceinture de sécurité
+Fasten your *seat belt~seatbelt~safety belt*: my niece is driving. | Attache ta *ceinture de sécurité* : c'est ma nièce qui conduit.
+the electric bike[the electric bikes] | le vélo électrique
+On his *electric bike~e-bike*, he feels like a champion. | Sur son *vélo électrique*, il se prend pour un champion.
+## Qui décide de la ville ? | Who decides about the city?
+the town council[the town councils] | le conseil municipal
+The *town council~city council~council* debated the colour of the bins. | Le *conseil municipal* a débattu de la couleur des poubelles.
+the councillor[the councillors] | le conseiller municipal
+One *councillor* fell asleep on the budget. | Un *conseiller municipal* s'est endormi sur le budget.
+the referendum[the referendums] | le référendum
+They held a *referendum* about the clock's name. | Ils ont organisé un *référendum* sur le nom de l'horloge.
+the resident[the residents] | l'habitant, le riverain
+Angry *residents~inhabitants~locals* have adopted the hole in the road. | Des *riverains* en colère ont adopté le trou dans la route.
+the consultation[the consultations] | la consultation (publique)
+After a long *consultation*, nothing changed. | Après une longue *consultation*, rien n'a changé.
+the planning permission | le permis de construire
+You need *planning permission* for a castle, even a small one. | Il faut un *permis de construire* pour un château, même petit.
+have a say[had a say] | avoir son mot à dire
+Even the cats want to *have a say*. | Même les chats veulent *avoir leur mot à dire*.
+the ballot box[the ballot boxes] | l'urne
+Someone had put a sandwich in the *ballot box*. | Quelqu'un avait mis un sandwich dans l'*urne*.
+oversee[oversaw, overseen] | superviser
+A retired general *oversees~supervises* the flower beds. | Un général à la retraite *supervise* les massifs de fleurs.
+the red tape | la paperasse, la lourdeur administrative
+Because of *red tape~bureaucracy*, the bench took nine years. | À cause de la *paperasse*, le banc a pris neuf ans.

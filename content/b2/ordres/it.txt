@@ -1,0 +1,143 @@
+// Phrase du cours = autre ordre correct = autre ordre correct. Le premier mot est déjà posé dans l'exercice : il ne change pas.
+Mio fratello dimentica sistematicamente le chiavi. = Mio fratello dimentica le chiavi sistematicamente. = Mio fratello sistematicamente dimentica le chiavi.
+Ho sentito cantare il vicino alle tre. = Ho sentito il vicino cantare alle tre. = Ho sentito alle tre cantare il vicino. = Ho sentito alle tre il vicino cantare.
+Lo scandalo è scoppiato durante il dolce. = Lo scandalo durante il dolce è scoppiato.
+Aspetta che gli sbollisca la rabbia. = Aspetta che la rabbia gli sbollisca.
+Aspetta gli arretrati da marzo. = Aspetta da marzo gli arretrati.
+Lo scooter fa cilecca solo quando piove. = Lo scooter solo quando piove fa cilecca.
+Il motore perde colpi in salita. = Il motore in salita perde colpi.
+La luce intermittente del frigo mi ipnotizza. = La luce del frigo intermittente mi ipnotizza.
+La spia rossa è accesa da Natale. = La spia rossa da Natale è accesa.
+Il programma non è aggiornato dal 2015. = Il programma dal 2015 non è aggiornato.
+Abbiamo risolto l'inconveniente in cinque minuti. = Abbiamo risolto in cinque minuti l'inconveniente.
+La caldaia si rompe sempre a gennaio. = La caldaia si rompe a gennaio sempre. = La caldaia a gennaio si rompe sempre.
+L'auto ha passato la revisione per miracolo. = L'auto ha passato per miracolo la revisione. = L'auto per miracolo ha passato la revisione.
+Il filtro andava cambiato tre anni fa. = Il filtro tre anni fa andava cambiato.
+Ho montato la mensola capovolta. = Ho montato capovolta la mensola.
+Cerca la chiave inglese da quarant'anni. = Cerca da quarant'anni la chiave inglese.
+Sul cartellone sorride un tonno. = Sul cartellone un tonno sorride.
+Mio zio abbocca ogni volta. = Mio zio ogni volta abbocca.
+Hanno boicottato la marca per un mese. = Hanno boicottato per un mese la marca.
+Il neonato aveva già una tuta griffata. = Il neonato già aveva una tuta griffata.
+Si sentono dei passi sul tetto. = Si sentono sul tetto dei passi.
+L'autore dissemina indizi nel primo capitolo. = L'autore nel primo capitolo dissemina indizi.
+Nell'epilogo il cane ritrova l'osso. = Nell'epilogo ritrova l'osso il cane.
+Dopo vent'anni la verità torna a galla. = Dopo vent'anni torna a galla la verità.
+Disse che sarebbe tornato il giorno dopo. = Disse che il giorno dopo sarebbe tornato.
+Scrivere di calcio qui è un'imprudenza. = Scrivere qui di calcio è un'imprudenza.
+Scrivi il numero per esteso. = Scrivi per esteso il numero.
+L'autore interpella il lettore già nel titolo. = L'autore già nel titolo interpella il lettore. = L'autore interpella già nel titolo il lettore.
+L'articolo chiama in causa ognuno di noi. = L'articolo chiama ognuno di noi in causa.
+Cerca una frase ad effetto da un'ora. = Cerca da un'ora una frase ad effetto.
+L'astronauta sogna una pizza da sei mesi. = L'astronauta da sei mesi sogna una pizza. = L'astronauta sogna da sei mesi una pizza.
+Senza gravità la zuppa vola. = Senza gravità vola la zuppa.
+La volpe esce dalla tana al tramonto. = La volpe al tramonto esce dalla tana. = La volpe esce al tramonto dalla tana.
+La balena respira ogni venti minuti. = La balena ogni venti minuti respira.
+Firma i contratti con la lente d'ingrandimento. = Firma con la lente d'ingrandimento i contratti.
+Ha afferrato al volo il doppio senso. = Ha afferrato il doppio senso al volo.
+Ha ordinato la cena a gesti. = Ha ordinato a gesti la cena.
+Deve comparire davanti al giudice lunedì. = Deve comparire lunedì davanti al giudice.
+Per lui il matrimonio è un ergastolo. = Per lui è un ergastolo il matrimonio.
+Fa lavori socialmente utili allo zoo. = Fa allo zoo lavori socialmente utili.
+Ha patrocinato gratis cento famiglie. = Ha patrocinato cento famiglie gratis.
+Il divieto entra in vigore a mezzanotte. = Il divieto a mezzanotte entra in vigore.
+Modella l'argilla a occhi chiusi. = Modella a occhi chiusi l'argilla.
+L'inquadratura taglia la testa allo sposo. = L'inquadratura taglia allo sposo la testa.
+Quel piccolo quadro mi commuove ogni volta. = Quel piccolo quadro ogni volta mi commuove.
+Di notte il cortile è suggestivo. = Di notte è suggestivo il cortile.
+Passiamo in rassegna tutti i punti. = Passiamo tutti i punti in rassegna.
+Hanno tolto la parola al direttore. = Hanno tolto al direttore la parola.
+Hanno deciso all'unanimità di andare a pranzo. = Hanno deciso di andare a pranzo all'unanimità.
+Alla fine ha prevalso il buon senso. = Alla fine il buon senso ha prevalso.
+Hanno archiviato il documento sotto il caffè. = Hanno archiviato sotto il caffè il documento.
+Ha steso la relazione durante la partita. = Ha steso durante la partita la relazione.
+Prova a mettere in pratica la regola. = Prova a mettere la regola in pratica.
+Imparano la storia attraverso il teatro. = Imparano attraverso il teatro la storia.
+Studia d'estate per recuperare matematica. = Studia per recuperare matematica d'estate.
+Una pensionata offre sostegno scolastico gratis. = Una pensionata offre gratis sostegno scolastico.
+In mensa il pesce ha forma quadrata. = In mensa ha forma quadrata il pesce.
+Al corso serale metà classe sbadiglia. = Al corso serale sbadiglia metà classe.
+Attribuisce tutti i suoi mali al vento. = Attribuisce al vento tutti i suoi mali.
+La nebbia genera confusione all'aeroporto. = La nebbia all'aeroporto genera confusione.
+Scarica la colpa sul fratellino. = Scarica sul fratellino la colpa.
+Per negligenza ha lasciato acceso il forno. = Per negligenza ha lasciato il forno acceso.
+L'hanno iscritto al concorso a sua insaputa. = L'hanno iscritto a sua insaputa al concorso.
+Ha tratto una lezione dal fallimento. = Ha tratto dal fallimento una lezione.
+Il comune corre ai ripari dopo l'alluvione. = Il comune dopo l'alluvione corre ai ripari.
+Il muratore canta arie d'opera sul tetto. = Il muratore sul tetto canta arie d'opera. = Il muratore canta sul tetto arie d'opera.
+Hanno demolito l'edificio con un solo colpo. = Hanno demolito con un solo colpo l'edificio.
+Vogliono trasformare lo spazio verde in parcheggio. = Vogliono trasformare in parcheggio lo spazio verde.
+Per la vivibilità il paese è primo. = Per la vivibilità è primo il paese.
+Il ritornello mi perseguita sotto la doccia. = Il ritornello sotto la doccia mi perseguita.
+Nella seconda strofa muore il cavallo. = Nella seconda strofa il cavallo muore.
+Paragona il suo divorzio a un naufragio. = Paragona a un naufragio il suo divorzio.
+Il profumo svanisce all'alba. = Il profumo all'alba svanisce.
+Usa la scopa a mo' di microfono. = Usa a mo' di microfono la scopa.
+Ha sfidato il divieto con un violino. = Ha sfidato con un violino il divieto.
+Ho telefonato invano per due settimane. = Ho telefonato per due settimane invano.
+Il sottoscritto aspetta ancora la sedia. = Il sottoscritto ancora aspetta la sedia.
+Disdico il contratto con effetto immediato. = Disdico con effetto immediato il contratto.
+Hanno prorogato la scadenza per lo sciopero. = Hanno prorogato per lo sciopero la scadenza.
+In ultima istanza scriverò al papa. = In ultima istanza al papa scriverò.
+Secondo la perizia la torre pende. = Secondo la perizia pende la torre.
+Lasciarono il villaggio all'alba. = Lasciarono all'alba il villaggio.
+Partiamo per il Belgio con tre valigie. = Partiamo con tre valigie per il Belgio.
+Con un pallone la barriera linguistica sparisce. = Con un pallone sparisce la barriera linguistica.
+Da ragazza mia nonna viveva a Tunisi. = Da ragazza viveva mia nonna a Tunisi. = Da ragazza viveva a Tunisi mia nonna.
+Vogliono mantenere viva la lingua dei nonni. = Vogliono mantenere la lingua dei nonni viva.
+Tra due lingue smarrisco sempre un aggettivo. = Tra due lingue sempre smarrisco un aggettivo.
+Sogno sia in francese che in polacco. = Sogno sia in polacco che in francese.
+Varcarono il confine di notte. = Varcarono di notte il confine.
+L'esule scrive ogni sera allo stesso albero. = L'esule scrive allo stesso albero ogni sera. = L'esule ogni sera scrive allo stesso albero.
+Dopo quarant'anni fece ritorno al villaggio. = Dopo quarant'anni al villaggio fece ritorno.
+Oggi il capo ha la luna storta. = Oggi ha la luna storta il capo.
+Il commissario ragiona meglio dopo pranzo. = Il commissario dopo pranzo ragiona meglio.
+Hanno forzato la serratura con una forchetta. = Hanno forzato con una forchetta la serratura.
+Hanno chiuso il caso con una pizza. = Hanno chiuso con una pizza il caso.
+Dalla cella si vede il mare. = Dalla cella il mare si vede.
+La calvizie è spesso ereditaria. = La calvizie spesso è ereditaria.
+Hanno scoperto un focolaio in un coro. = Hanno scoperto in un coro un focolaio.
+Ha dormito su una barella in corridoio. = Ha dormito in corridoio su una barella.
+Il reparto è sovraffollato da lunedì. = Il reparto da lunedì è sovraffollato.
+In agosto scarseggia anche il sangue. = In agosto anche il sangue scarseggia.
+Ha paura di restare sola la sera. = Ha paura di restare la sera sola.
+Mia zia si mantiene giovane ballando. = Mia zia ballando si mantiene giovane.
+Mangiano dieci chili di mele a testa. = Mangiano a testa dieci chili di mele.
+Gli stipendi stagnano da dieci anni. = Gli stipendi da dieci anni stagnano.
+Hanno rivisto le previsioni al ribasso. = Hanno rivisto al ribasso le previsioni.
+In un anno le galline sono raddoppiate. = In un anno sono raddoppiate le galline.
+A lungo termine il risparmio è reale. = A lungo termine è reale il risparmio.
+Ha arrotondato la sua età a quaranta. = Ha arrotondato a quaranta la sua età.
+Un tempo i romanzi uscivano a puntate. = Un tempo uscivano i romanzi a puntate. = Un tempo uscivano a puntate i romanzi.
+Descrive minuziosamente ogni bottone. = Descrive ogni bottone minuziosamente.
+Ha scritto la sceneggiatura in treno. = Ha scritto in treno la sceneggiatura.
+Hanno girato la scena trenta volte. = Hanno girato trenta volte la scena.
+Con quello stipendio tirano avanti a fatica. = Con quello stipendio a fatica tirano avanti.
+Discutono del salario minimo davanti alle ostriche. = Discutono davanti alle ostriche del salario minimo.
+La pensione basta a malapena per l'affitto. = La pensione a malapena basta per l'affitto.
+Trattengo a stento le risate. = Trattengo le risate a stento.
+Ha sperperato l'eredità in orologi. = Ha sperperato in orologi l'eredità.
+Hanno acquistato a rate anche il campanello. = Hanno acquistato anche il campanello a rate.
+Aspetta un alloggio popolare da sei anni. = Aspetta da sei anni un alloggio popolare.
+Dà in affitto la cuccia del cane. = Dà la cuccia del cane in affitto.
+L'economia circolare trasforma le bucce in carta. = L'economia circolare trasforma in carta le bucce.
+Ha estinto il debito dopo vent'anni. = Ha estinto dopo vent'anni il debito.
+L'argomento ha fatto breccia tra i nonni. = L'argomento tra i nonni ha fatto breccia.
+A parole sono tutti generosi. = A parole tutti sono generosi.
+Sul sale nonna non transige. = Sul sale non transige nonna.
+La trattativa è in stallo da martedì. = La trattativa è da martedì in stallo. = La trattativa da martedì è in stallo.
+Ha indorato la pillola con un tiramisù. = Ha indorato con un tiramisù la pillola.
+Mi ha velatamente dato dell'avaro. = Mi ha dato dell'avaro velatamente.
+Ha declinato l'invito con una poesia. = Ha declinato con una poesia l'invito.
+Spero che vogliate rinnovare l'invito a maggio. = Spero che vogliate rinnovare a maggio l'invito.
+Contro ogni pronostico ha vinto la tartaruga. = Contro ogni pronostico la tartaruga ha vinto.
+È probabile che domani piova ancora. = È probabile che piova ancora domani. = È probabile che piova domani ancora.
+Vogliono dimezzare le emissioni entro dieci anni. = Vogliono dimezzare entro dieci anni le emissioni. = Vogliono entro dieci anni dimezzare le emissioni.
+Capiremo dopo che sarà sparita la neve. = Capiremo dopo che la neve sarà sparita.
+Hanno addestrato il programma con mille ricette. = Hanno addestrato con mille ricette il programma.
+Contiamo di inaugurare la biblioteca in autunno. = Contiamo di inaugurare in autunno la biblioteca.
+Ho riscontrato due differenze nelle cifre. = Ho riscontrato nelle cifre due differenze.
+Ecco la storia a grandi linee. = Ecco a grandi linee la storia.
+Racconta il suo divorzio in tono distaccato. = Racconta in tono distaccato il suo divorzio.
+Ha condensato tre romanzi in un messaggio. = Ha condensato in un messaggio tre romanzi.
+Rielabora il testo con parole tue. = Rielabora con parole tue il testo.

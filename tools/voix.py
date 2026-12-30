@@ -10,7 +10,7 @@ sans sifflement, sinon on coupe juste après la voyelle. Avec --sifflements, seu
 
 Avec --reprendre, chaque son arabe mal reconnu a droit à d'autres prises ; il n'est remplacé que par une prise mieux reconnue.
 """
-import glob, json, os, re, subprocess, sys, unicodedata, zlib
+import functools, glob, json, os, re, shutil, subprocess, sys, unicodedata, zlib
 from difflib import SequenceMatcher
 import numpy as np
 import sherpa_onnx as so
@@ -58,7 +58,8 @@ def engine(lang, relay=False):
             a = tts.generate(text, how)
         else:
             a = tts.generate(text, sid=sid, speed=speed)
-        return np.asarray(a.samples, np.float32), a.sample_rate
+        x = np.asarray(a.samples, np.float32)
+        return (soften(x, a.sample_rate) if relay and lang != 'ar' else x), a.sample_rate
     return read
 
 
@@ -91,6 +92,26 @@ def clean(x, sr):
     f = int(.01 * sr)
     x[:f] *= np.linspace(0, 1, f); x[-3 * f:] *= np.linspace(1, 0, 3 * f)
     return x
+
+
+def soften(x, sr, level=-10):
+    """La voix de relais a des « s » plus forts que ses voyelles : ramène l'aigu (au-dessus de 4 kHz) à `level` dB sous la voyelle la plus forte."""
+    n = 512 if sr > 30000 else 256
+    h = n // 4
+    w = np.hanning(n + 1)[:n]
+    y = np.concatenate([np.zeros(n), np.asarray(x, dtype=np.float64), np.zeros(2 * n)])
+    at = range(0, len(y) - n, h)
+    F = np.fft.rfft(np.stack([y[i:i + n] * w for i in at]), axis=1)
+    f = np.fft.rfftfreq(n, 1 / sr)
+    power = np.abs(F) ** 2
+    high, low = power[:, f > 4000].sum(1), power[:, f <= 4000].sum(1)
+    gain = np.minimum(1, np.sqrt(low.max() * 10 ** (level / 10) / np.maximum(high, 1e-12)))
+    gain = np.convolve(np.pad(gain, 2, mode='edge'), np.ones(5) / 5, 'valid')
+    F *= 1 - np.clip((f - 3000) / 1000, 0, 1)[None] * (1 - gain[:, None])
+    out = np.zeros(len(y))
+    for i, frame in zip(at, np.fft.irfft(F, n, axis=1)):
+        out[i:i + n] += frame * w
+    return (out[n:n + len(x)] / 1.5).astype(np.float32)
 
 
 def middle_of_three(x, sr):
@@ -197,7 +218,23 @@ def score(lang, want, got):
         return .9
     if a and a in b:
         return 1.0
+    if a != b and lang in 'fr en es it'.split() and ipa(lang, want) == ipa(lang, got) != '':  # « fermé » pour « fermer » : le même son
+        return 1.0
     return SequenceMatcher(None, a, b).ratio()
+
+
+@functools.lru_cache(None)
+def ipa(lang, text):
+    """Les sons d'un texte selon espeak-ng, sans accent ni pause ; vide si espeak-ng n'est pas installé."""
+    if not shutil.which('espeak-ng'):
+        return ''
+    out = subprocess.run(['espeak-ng', '-v', 'en-us' if lang == 'en' else lang, '-q', '--ipa', '--', re.sub(r'[?!¿¡….()]', '', text)], capture_output=True, text=True).stdout
+    return re.sub(r'\([a-z-]+\)|[\sˈˌː‿-]', '', out)
+
+
+def silent_r(text):
+    """« fermer » donné comme « fermé » à la voix de relais, qui lit parfois le r. Seulement si les deux s'entendent pareil : pas « la mer »."""
+    return re.sub(r"(?<!\b(?:le|un|du) )\b(?!amer|supporter$|supporter,)(\w{2,})er\b(?!\s+[aeiouyhàâéèêëîïôûœæ])", lambda m: m[1] + 'é' if ipa('fr', m[0]) == ipa('fr', m[1] + 'é') != '' else m[0], text)
 
 
 def hurried(text, x, sr):
@@ -256,7 +293,7 @@ def main(lang, check, redo=False, again=False):
             continue
         if c['key'] not in {t['key'] for t in todo}:
             todo.append(c)
-    todo = todo[part::parts]
+    todo = [c for c in todo if int(c['key'], 16) % parts == part]  # un partage stable : une part peut être arrêtée et relancée seule
     print(lang, len(todo), 'à reprendre' if again else 'à refaire' if redo else 'à vérifier' if check else 'à faire', flush=True)
     if not todo:
         return
@@ -303,6 +340,7 @@ def main(lang, check, redo=False, again=False):
             tries = [(*t, sid) for t in tries] + [(*t, x) for x in v if x != sid for t in tries[:3]]
             if lang in RELAIS:
                 word = RELAY.get(lang, {}).get(text, read).rstrip('.!?')
+                word = silent_r(word) if lang == 'fr' else word
                 tries = [(word[0].upper() + word[1:] + '.', sp, False, None) for sp in (.9, 1.0, .85)] + tries
         else:
             tries = [(*t, sid) for t in tries]

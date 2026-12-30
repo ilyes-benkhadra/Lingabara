@@ -242,7 +242,7 @@ R **rendre** + object + **adjective**: to make; never faire. > Le succès ne l'a
 R **faire de** + object + noun: to turn into. > Elle a fait de la cave un laboratoire.
 ## u09l4
 R **chaque fois que** + indicative: every time. > Chaque fois que je chante, le chien pleure.
-R **toutes les fois que** + indicative: every time. > Toutes les fois qu' elle rit, le perroquet l'imite.
+R **toutes les fois que** + indicative: every time. > Toutes les fois qu'il pleut, je lis. = Every time it rains, I read.
 R **dès que**: as soon as. > Dès que le renard approche, les poules se taisent.
 R **lorsque**, **quand**: when. > Lorsque le lion dort, tout le monde chuchote.
 R For the future, use the **future** after all of them. > Dès qu'il fera froid, ils partiront vers le sud.
@@ -325,7 +325,7 @@ R **reconnaître que** + **indicative**: to admit that. > Il reconnaît qu'il av
 ## u12l3
 R **condamner** + person + **à** + noun or infinitive: to sentence to. > Il a été condamné à deux ans de prison.
 R **être passible de** + noun: punishable by. > Cette fraude est passible d'une lourde amende.
-R **puni de** + penalty. > Le vol est puni d' une amende.
+R **puni de** + penalty. > Ce vol est puni de prison. = This theft is punished by prison.
 R **puni pour** + reason. > Elle a été punie pour avoir menti.
 R **risquer** + noun: could get. > Le conducteur risque une forte amende.
 ## u12l4
@@ -400,7 +400,7 @@ R **décidé que** + future or conditional. > Il a été décidé qu'on voterait
 ## u15l1
 R **se souvenir de** + past infinitive: to remember doing. > Je me souviens d'avoir mangé de la craie.
 R **se rappeler** + past infinitive, with no **de**. > Elle se rappelle être tombée dans la cour.
-R **se souvenir que**, **se rappeler que** + indicative. > Je me rappelle qu' il portait un chapeau vert.
+R **se souvenir que**, **se rappeler que** + indicative. > Je me rappelle qu'il neigeait. = I remember that it was snowing.
 R **se souvenir de** + noun or person. > Tu te souviens de notre premier jour ?
 R Pronouns: je **m'en** souviens, but je **me la** rappelle. > Cette chanson ? Je me la rappelle encore.
 ## u15l2

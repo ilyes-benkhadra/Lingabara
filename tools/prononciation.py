@@ -97,7 +97,8 @@ RELAY = {
     'fr': {'froid': 'froi', 'le riz': 'le ri', 'long': 'lon', 'chaud': 'chô', 'plus': 'plu', 'le jus': 'le ju', 'blanc': 'blan', 'gris': 'gri', 'le prix': 'le pri',
            'quand': 'quan', 'fermer': 'fermé', 'trouver': 'trouvé', 'monter': 'monté', 'tomber': 'tombé', 'payer': 'payé', 'rester': 'resté', 'fumer': 'fumé',
            'aider': 'aidé', 'rentrer': 'rentré', 'essayer': 'essayé', 'ils': 'il', 'vingt': 'vin', 'juillet': 'juillé', 'le nez': 'le né', 'le fils': 'le fisse', 'six': 'sisse',
-           'août': 'oute', 'faux': 'fô', 'marron': 'maron', 'huit': 'uite', 'porter': 'porté', 'gagner': 'gagné', 'qui': 'ki'},
+           'août': 'oute', 'faux': 'fô', 'marron': 'maron', 'huit': 'uite', 'porter': 'porté', 'gagner': 'gagné', 'qui': 'ki',
+           'le supporter': 'le supporteur', 'le supporter, le fan': 'le supporteur, le fan'},
 }
 
 

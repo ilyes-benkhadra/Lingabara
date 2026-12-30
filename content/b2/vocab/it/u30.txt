@@ -1,0 +1,106 @@
+# Rédiger une synthèse | Write a summary of several sources
+## Comparer deux sources | Comparing two sources
+la fonte primaria | la source primaire
+Il diario è una *fonte primaria*, anche se unto. | Le journal intime est une *source primaire*, même taché de gras.
+attingere a | puiser dans
+L'autore *attinge a* tre archivi. | L'auteur *puise dans* trois archives.
+divergere | diverger
+I due articoli *divergono~discordano* sulla data. | Les deux articles *divergent* sur la date.
+riscontrare | constater, relever
+Ho *riscontrato~rilevato~trovato* due differenze nelle cifre. | J'ai *relevé* deux différences dans les chiffres.
+il punto di contatto | le point commun
+C'è un solo *punto di contatto*: l'amore per la polenta. | Il n'y a qu'un *point commun* : l'amour de la polenta.
+contrapporre | opposer
+L'autrice *contrappone~oppone* città e campagna. | L'autrice *oppose* la ville et la campagne.
+speculare | symétrique, en miroir
+Le due tesi sono *speculari*. | Les deux thèses sont *symétriques*.
+la discrepanza | la discordance, l'écart
+C'è una *discrepanza~differenza~divergenza* di mille anni. | Il y a un *écart* de mille ans.
+analogo | analogue
+Il secondo testo arriva a conclusioni *analoghe~simili*. | Le deuxième texte arrive à des conclusions *analogues*.
+di pari passo | de pair, au même rythme
+Il prezzo e la rabbia vanno *di pari passo*. | Le prix et la colère vont *de pair*.
+## Trier l'information | Sorting information
+la rilevanza | la pertinence, l'importance
+Qual è la *rilevanza* del gatto in questa storia? | Quelle est la *pertinence* du chat dans cette histoire ?
+prescindere da | faire abstraction de
+*Prescindendo dal* titolo, l'articolo è serio. | En *faisant abstraction du* titre, l'article est sérieux.
+di primaria importanza | de première importance
+È un dato *di primaria importanza~fondamentale*. | C'est une donnée *de première importance*.
+filtrare | filtrer
+Bisogna *filtrare~selezionare* le notizie come il caffè. | Il faut *filtrer* les nouvelles comme le café.
+ridondante | redondant
+Il terzo paragrafo è *ridondante~ripetitivo*. | Le troisième paragraphe est *redondant*.
+irrilevante | non pertinent, sans importance
+Il colore della cravatta è *irrilevante~ininfluente~insignificante*, o quasi. | La couleur de la cravate est *sans importance*, ou presque.
+estrapolare | extraire, tirer (d'un texte)
+Ha *estrapolato~estratto* una frase comica da un testo triste. | Il a *extrait* une phrase comique d'un texte triste.
+sfrondare | élaguer
+Il testo va *sfrondato*, come il mio melo. | Le texte est à *élaguer*, comme mon pommier.
+la parola d'ordine | le mot d'ordre
+La *parola d'ordine* è: tagliare. | Le *mot d'ordre* : couper.
+a grandi linee | dans les grandes lignes
+Ecco la storia *a grandi linee~per sommi capi*. | Voici l'histoire *dans les grandes lignes*.
+## Organiser ses idées | Organising your ideas
+l'ossatura | la structure, l'ossature (d'un texte)
+Senza *ossatura~struttura* il tema diventa un labirinto. | Sans *structure*, la dissertation devient un labyrinthe.
+concatenare | enchaîner
+*Concatena~Collega* le idee come vagoni. | Il *enchaîne* les idées comme des wagons.
+suddividere | subdiviser, diviser
+*Suddividi~Dividi* il testo in quattro parti, non quaranta. | *Divise* le texte en quatre parties, pas quarante.
+l'incipit | l'incipit, les premiers mots
+L'*incipit* è bello, il resto è silenzio. | L'*incipit* est beau, le reste est silence.
+addentrarsi in | entrer dans, s'enfoncer dans
+Prima di *addentrarci nei* dettagli, un caffè. | Avant d'*entrer dans les* détails, un café.
+il preambolo | le préambule
+Il *preambolo* è più lungo del romanzo. | Le *préambule* est plus long que le roman.
+il filo logico | le fil logique
+Ha perso il *filo logico* a pagina due. | Il a perdu le *fil logique* à la page deux.
+la stesura | la rédaction (action de rédiger)
+La *stesura~redazione* della lettera ha richiesto un mese. | La *rédaction* de la lettre a demandé un mois.
+la digressione | la digression
+La sua *digressione* sulle capre è durata un'ora. | Sa *digression* sur les chèvres a duré une heure.
+la frase conclusiva | la phrase de conclusion
+La sua *frase conclusiva* era: «Ho fame». | Sa *phrase de conclusion* était : « J'ai faim ».
+## Rester neutre | Staying neutral
+l'equidistanza | l'équidistance, la neutralité
+La sua *equidistanza~neutralità* dura fino al derby. | Sa *neutralité* dure jusqu'au derby.
+il partito preso | le parti pris
+È un *partito preso~preconcetto~pregiudizio*: odia le melanzane. | C'est un *parti pris* : il déteste les aubergines.
+soppesare | peser (ses mots)
+*Soppesa~Misura* ogni parola, anche «ciao». | Il *pèse* chaque mot, même « salut ».
+asettico | aseptisé, froid et neutre
+Il suo stile è *asettico* come una farmacia. | Son style est *aseptisé* comme une pharmacie.
+spassionato | impartial, désintéressé
+Vuoi un parere *spassionato~imparziale~obiettivo*? Taglia i baffi. | Tu veux un avis *impartial* ? Coupe ta moustache.
+la forzatura | l'interprétation forcée
+Vedere un messaggio nella zuppa è una *forzatura*. | Voir un message dans la soupe, c'est une *interprétation forcée*.
+tendenzioso | tendancieux
+Una domanda *tendenziosa*: «Perché cucini così male?». | Une question *tendancieuse* : « Pourquoi cuisines-tu si mal ? »
+il giudizio di valore | le jugement de valeur
+«Che schifo» è un *giudizio di valore*. | « C'est dégoûtant » est un *jugement de valeur*.
+distaccato | détaché, distant
+Racconta il suo divorzio in tono *distaccato*. | Il raconte son divorce sur un ton *détaché*.
+di parte | partisan, partial
+Mia madre è *di parte~parziale*: per lei canto bene. | Ma mère est *partiale* : pour elle, je chante bien.
+## La synthèse finale | The final summary
+condensare | condenser
+Ha *condensato* tre romanzi in un messaggio. | Il a *condensé* trois romans en un message.
+in sintesi | en résumé
+*In sintesi~In breve~In poche parole*: hanno litigato, poi hanno cenato. | *En résumé* : ils se sont disputés, puis ils ont dîné.
+la visione d'insieme | la vue d'ensemble
+Dal tetto ho una bella *visione d'insieme*. | Du toit, j'ai une belle *vue d'ensemble*.
+evincere | déduire, conclure (d'un texte)
+Dal testo *si evince~si deduce~si capisce* che l'autore ha fame. | On *déduit* du texte que l'auteur a faim.
+esaustivo | exhaustif
+La lista non è *esaustiva~completa*, ma lunga. | La liste n'est pas *exhaustive*, mais longue.
+il quadro generale | le tableau d'ensemble
+Il *quadro generale* è chiaro: nessuno vuole lavare i piatti. | Le *tableau d'ensemble* est clair : personne ne veut faire la vaisselle.
+rielaborare | remanier, reformuler
+*Rielabora* il testo con parole tue. | *Reformule* le texte avec tes propres mots.
+confluire | converger, se rejoindre
+Tutte le strade *confluiscono~convergono* in cucina. | Tous les chemins *se rejoignent* dans la cuisine.
+onnicomprensivo | qui englobe tout, global
+Cerco una formula *onnicomprensiva* per «scusa». | Je cherche une formule *qui englobe tout* pour dire « pardon ».
+mettere un punto | mettre un point final
+*Mettiamo un punto~Mettiamo la parola fine* e andiamo a cena. | *Mettons un point final* et allons dîner.

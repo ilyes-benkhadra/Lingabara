@@ -1,0 +1,106 @@
+# Expliquer un problème technique | Explain a technical problem
+## Décrire la panne | Describing the fault
+clignoter | to flash, to blink
+Le four *clignote* comme un sapin de Noël. | The oven is *flashing* like a Christmas tree.
+le voyant[les voyants] | the warning light, the indicator light
+Quand le *voyant* rouge s'allume, sors en courant. | When the red *light* comes on, run outside.
+grincer[grincé] | to squeak, to creak
+La porte *grince* seulement quand je rentre tard. | The door only *creaks* when I come home late.
+caler | to stall
+La voiture a *calé* devant tous mes élèves. | The car *stalled* in front of all my pupils.
+rendre l'âme[rendu l'âme] | to give up the ghost
+Notre grille-pain a *rendu l'âme* un dimanche matin. | Our toaster *gave up the ghost* one Sunday morning.
+capricieux[capricieuse] | temperamental
+Cette imprimante est *capricieuse* : elle déteste le bleu. | This printer is *temperamental*: it hates blue.
+l'étincelle (féminin)[les étincelles] | the spark
+Une *étincelle*, un petit bruit, puis plus de café. | A *spark*, a little noise, then no more coffee.
+fuir[fui] | to leak
+Le robinet *fuit~goutte* au rythme de ma chanson préférée. | The tap *leaks* to the beat of my favourite song.
+le bourdonnement[les bourdonnements] | the humming, the buzzing
+Ce *bourdonnement* vient du frigo ou de mon oncle. | That *humming* is coming from the fridge or from my uncle.
+hors service | out of order
+L'ascenseur est *hors service~en panne* et j'habite au dixième. | The lift is *out of order* and I live on the tenth floor.
+## Chercher la cause | Looking for the cause
+diagnostiquer | to diagnose
+Le mécanicien a *diagnostiqué* un sandwich dans le moteur. | The mechanic *diagnosed* a sandwich in the engine.
+desserré | loose (not tight)
+Une vis *desserrée* fait trembler toute la maison. | One *loose* screw makes the whole house shake.
+bouché | blocked
+Le tuyau est *bouché~obstrué* : on y a trouvé un canard. | The pipe is *blocked*: we found a duck in it.
+l'usure (féminin) | wear and tear
+À cause de l'*usure*, mon canapé a la forme de mon père. | Because of *wear and tear*, my sofa is the shape of my father.
+tâtonner | to proceed by trial and error, to grope about
+J'ai *tâtonné* une heure avant de trouver l'interrupteur. | I *groped about* for an hour before finding the switch.
+élucider | to clear up, to solve
+Le mystère du bruit est *élucidé~résolu~éclairci* : c'était un hérisson. | The mystery of the noise is *solved*: it was a hedgehog.
+inspecter | to inspect
+Il *inspecte~examine* le moteur avec une loupe et un biscuit. | He is *inspecting* the engine with a magnifying glass and a biscuit.
+à plat | flat (battery, tyre)
+La batterie est *à plat~déchargée*, et moi aussi. | The battery is *flat*, and so am I.
+le joint[les joints] | the seal, the washer
+Pour deux euros, un nouveau *joint* a sauvé la cuisine. | For two euros, a new *washer* saved the kitchen.
+débranché | unplugged
+Après une heure de recherche, l'appareil était simplement *débranché*. | After an hour of searching, the machine was simply *unplugged*.
+## Dépanner à distance | Fixing things remotely
+réinitialiser | to reset
+J'ai *réinitialisé* le routeur, puis mes espoirs. | I *reset* the router, then my hopes.
+le curseur[les curseurs] | the cursor
+Le bébé essaie d'attraper le *curseur* avec les dents. | The baby is trying to catch the *cursor* with his teeth.
+la manipulation[les manipulations] | the procedure, the operation
+Répétez la *manipulation* trois fois, puis faites un vœu. | Repeat the *procedure* three times, then make a wish.
+pas à pas | step by step
+Je vous guide *pas à pas~étape par étape* : d'abord, enlevez le chat. | I'll guide you *step by step*: first, remove the cat.
+l'onglet (masculin)[les onglets] | the tab (in a browser)
+Elle a quarante *onglets* ouverts et aucun regret. | She has forty *tabs* open and no regrets.
+le navigateur[les navigateurs] | the browser
+Fermez le *navigateur*, puis les yeux, et respirez. | Close the *browser*, then your eyes, and breathe.
+rebrancher | to plug back in
+*Rebranche~Rebranchez* le frigo avant de réveiller les glaçons. | *Plug* the fridge *back in* before you wake the ice cubes.
+le service après-vente | after-sales service, customer support
+Le *service après-vente* m'a chanté une chanson pendant une heure. | *Customer support* sang me a song for an hour.
+maintenir enfoncé[maintenu enfoncé] | to hold down (a button)
+Il faut *maintenir enfoncé* le bouton et retenir son souffle. | You have to *hold down* the button and hold your breath.
+à tâtons | by feel, gropingly
+Dans le noir, il a réparé la lampe *à tâtons*. | In the dark, he fixed the lamp *by feel*.
+## Prévenir les pannes | Preventing breakdowns
+la chaudière[les chaudières] | the boiler
+La *chaudière* fait le bruit d'un ours qui rêve. | The *boiler* sounds like a dreaming bear.
+détartrer | to descale
+Il a *détartré* la cafetière, puis la théière, puis le chien. | He *descaled* the coffee machine, then the teapot, then the dog.
+le calcaire | limescale
+Le *calcaire* a transformé ma bouilloire en grotte. | *Limescale* has turned my kettle into a cave.
+la durée de vie | the lifespan
+La *durée de vie* d'un biscuit chez nous est de dix secondes. | The *lifespan* of a biscuit in our house is ten seconds.
+graisser | to grease, to oil
+Pense à *graisser~huiler~lubrifier* la chaîne, pas le guidon ! | Remember to *grease* the chain, not the handlebars!
+dépoussiérer | to dust
+En *dépoussiérant* l'étagère, elle a retrouvé son diplôme. | While *dusting* the shelf, she found her diploma.
+resserrer | to tighten
+Un petit tour de clé pour *resserrer* l'ensemble, et voilà ! | One little turn of the spanner to *tighten* everything up, and there you go!
+périodiquement | periodically
+Il faut *périodiquement~régulièrement* parler aux plantes. | You have to talk to the plants *periodically*.
+étanche | waterproof, watertight
+Ma montre est *étanche* ; mon téléphone, hélas, non. | My watch is *waterproof*; my phone, alas, isn't.
+aérer | to air, to ventilate
+*Aérez~Aère* la chambre des ados une fois par jour, avec courage. | *Air* the teenagers' room once a day, bravely.
+## Un mode d'emploi clair | A clear user guide
+la notice[les notices] | the instructions, the leaflet
+La *notice~brochure* fait cent pages ; le meuble, trois planches. | The *instructions* are a hundred pages long; the furniture is three planks.
+dévisser | to unscrew
+*Dévissez* le couvercle sans vous énerver contre les cornichons. | *Unscrew* the lid without getting angry with the gherkins.
+emboîter | to fit together
+Il suffit d'*emboîter~assembler* les pièces, comme un château de sable. | You just have to *fit* the pieces *together*, like a sandcastle.
+au préalable | beforehand
+*Au préalable~Avant tout*, éloignez les enfants et les maris. | *Beforehand*, keep children and husbands away.
+manier | to handle, to wield
+Il *manie* le tournevis comme une épée. | He *wields* the screwdriver like a sword.
+l'avertissement (masculin)[les avertissements] | the warning
+Dernier *avertissement* : ce jouet n'est pas un repas. | Final *warning*: this toy is not a meal.
+le récipient[les récipients] | the container
+Versez le tout dans un *récipient* propre, donc pas celui-là. | Pour everything into a clean *container*, so not that one.
+retirer | to remove, to take out
+Avant de laver le pull, *retirez~enlevez* votre fils. | Before washing the jumper, *remove* your son.
+aligner | to line up, to align
+Elle *aligne* les vis par taille, puis par beauté. | She *lines up* the screws by size, then by beauty.
+veiller à | to make sure of, to see to
+*Veillez à~Veille à* fermer la cage du perroquet. | *Make sure* you close the parrot's cage.

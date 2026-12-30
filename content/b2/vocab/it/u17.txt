@@ -1,0 +1,106 @@
+# Parler de villes et de transports de demain | Talk about tomorrow's cities and transport
+## La ville intelligente | The smart city
+il sensore | le capteur
+Un *sensore* avvisa quando il bidone è pieno. | Un *capteur* prévient quand la poubelle est pleine.
+connesso | connecté
+Nella casa *connessa~collegata* anche il frigo mi giudica. | Dans la maison *connectée*, même le frigo me juge.
+l'infrastruttura | l'infrastructure
+L'*infrastruttura* è pronta, mancano i treni. | L'*infrastructure* est prête, il manque les trains.
+a impatto zero | à impact zéro
+Vivono in un quartiere *a impatto zero*, con galline. | Ils vivent dans un quartier *à impact zéro*, avec des poules.
+ottimizzare | optimiser
+Un algoritmo *ottimizza* i semafori. | Un algorithme *optimise* les feux.
+l'algoritmo | l'algorithme
+L'*algoritmo* mi consiglia solo zucchine. | L'*algorithme* ne me conseille que des courgettes.
+la rete elettrica | le réseau électrique
+La *rete elettrica* ha avuto un colpo di sonno. | Le *réseau électrique* a eu un coup de fatigue.
+la videosorveglianza | la vidéosurveillance
+La *videosorveglianza* divide gli abitanti. | La *vidéosurveillance* divise les habitants.
+in tempo reale | en temps réel
+Vedo l'autobus *in tempo reale*: è fermo. | Je vois le bus *en temps réel* : il est à l'arrêt.
+all'avanguardia | à la pointe, d'avant-garde
+La città è *all'avanguardia*, le fogne no. | La ville est *à la pointe*, les égouts non.
+## Une ville sans voitures | A car-free city
+pedonalizzare | rendre piéton
+Hanno *pedonalizzato* il centro e i piccioni ringraziano. | On a *rendu* le centre *piéton*, et les pigeons remercient.
+il monopattino elettrico | la trottinette électrique
+Il *monopattino elettrico~monopattino* dorme in mezzo al marciapiede. | La *trottinette électrique* dort au milieu du trottoir.
+la mobilità dolce | la mobilité douce
+La *mobilità dolce* piace a chi abita in pianura. | La *mobilité douce* plaît à ceux qui habitent en plaine.
+l'ingorgo | l'embouteillage
+Nell'*ingorgo* ho conosciuto mio marito. | Dans l'*embouteillage*, j'ai rencontré mon mari.
+il pedaggio | le péage
+Vogliono introdurre un *pedaggio* per entrare in centro. | Ils veulent introduire un *péage* pour entrer dans le centre.
+le polveri sottili | les particules fines
+Le *polveri sottili* superano i limiti da giorni. | Les *particules fines* dépassent les limites depuis des jours.
+il parcheggio scambiatore | le parking relais
+Dal *parcheggio scambiatore* parte una navetta. | Du *parking relais* part une navette.
+la navetta | la navette
+La *navetta* passa ogni ora, più o meno. | La *navette* passe toutes les heures, plus ou moins.
+decongestionare | désengorger
+Il nuovo ponte dovrebbe *decongestionare* la zona. | Le nouveau pont devrait *désengorger* le secteur.
+il car sharing | l'autopartage
+Con il *car sharing~servizio di auto condivise* ho guidato un'auto rosa. | Avec l'*autopartage*, j'ai conduit une voiture rose.
+## Construire autrement | Building differently
+la bioedilizia | la construction écologique
+La *bioedilizia* usa paglia, legno e pazienza. | La *construction écologique* utilise de la paille, du bois et de la patience.
+l'isolamento termico | l'isolation thermique
+Senza *isolamento termico* scaldiamo i piccioni. | Sans *isolation thermique*, nous chauffons les pigeons.
+il cantiere | le chantier
+Il *cantiere* apre alle sette, sotto la mia finestra. | Le *chantier* ouvre à sept heures, sous ma fenêtre.
+il muratore | le maçon
+Il *muratore* canta arie d'opera sul tetto. | Le *maçon* chante des airs d'opéra sur le toit.
+il cemento | le béton, le ciment
+Meno *cemento~calcestruzzo* e più alberi, chiedono. | Moins de *béton* et plus d'arbres, demandent-ils.
+le fondamenta | les fondations
+Nelle *fondamenta* hanno trovato una villa romana. | Dans les *fondations*, on a trouvé une villa romaine.
+ristrutturare | rénover
+Stanno *ristrutturando~rinnovando~restaurando* un vecchio mulino. | Ils *rénovent* un vieux moulin.
+il risparmio energetico | les économies d'énergie
+Per il *risparmio energetico* porta due maglioni. | Par *économie d'énergie*, il porte deux pulls.
+modulare | modulable, modulaire
+Una casa *modulare* si monta in tre giorni. | Une maison *modulaire* se monte en trois jours.
+demolire un edificio | démolir un bâtiment
+Hanno *demolito l'edificio~abbattuto l'edificio~demolito il palazzo* con un solo colpo. | On a *démoli le bâtiment* d'un seul coup.
+## Voyager demain | Tomorrow's travel
+la guida autonoma | la conduite autonome
+Con la *guida autonoma* litigheremo con l'auto. | Avec la *conduite autonome*, nous nous disputerons avec la voiture.
+il treno ad alta velocità | le train à grande vitesse
+Il *treno ad alta velocità* corre, il bar è chiuso. | Le *train à grande vitesse* file, le bar est fermé.
+la tratta | la liaison, le trajet
+Sulla *tratta* Roma–Milano dorme sempre. | Sur la *liaison* Rome–Milan, il dort toujours.
+il drone | le drone
+Un *drone* mi ha consegnato la pizza del vicino. | Un *drone* m'a livré la pizza du voisin.
+sfrecciare | filer à toute allure
+Le bici *sfrecciano* tra i turisti. | Les vélos *filent à toute allure* entre les touristes.
+l'idrogeno | l'hydrogène
+L'autobus a *idrogeno* lascia solo un po' di vapore. | Le bus à *hydrogène* ne laisse qu'un peu de vapeur.
+la stazione di ricarica | la borne de recharge
+L'unica *stazione di ricarica~colonnina di ricarica* è dietro un pollaio. | La seule *borne de recharge* est derrière un poulailler.
+il viaggio spaziale | le voyage dans l'espace
+Per un *viaggio spaziale~viaggio nello spazio* il bagaglio a mano non basta. | Pour un *voyage dans l'espace*, le bagage à main ne suffit pas.
+il fanalino di coda | la lanterne rouge
+Per i treni notturni siamo il *fanalino di coda* d'Europa. | Pour les trains de nuit, nous sommes la *lanterne rouge* de l'Europe.
+rallentare | ralentir
+Il conducente *rallenta* per salutare la nonna. | Le conducteur *ralentit* pour saluer sa grand-mère.
+## Qui décide de la ville ? | Who decides about the city?
+l'urbanista | l'urbaniste
+L'*urbanista* disegna piazze e sogna panchine. | L'*urbaniste* dessine des places et rêve de bancs.
+la consultazione pubblica | la consultation publique
+Alla *consultazione pubblica* sono venuti in otto. | Ils sont venus à huit à la *consultation publique*.
+la gentrificazione | l'embourgeoisement (d'un quartier)
+Con la *gentrificazione* il ferramenta è diventato un bar bio. | Avec l'*embourgeoisement* du quartier, la quincaillerie est devenue un bar bio.
+il comitato di quartiere | le comité de quartier
+Il *comitato di quartiere* difende un albero. | Le *comité de quartier* défend un arbre.
+lo spazio verde | l'espace vert
+Vogliono trasformare lo *spazio verde* in parcheggio. | Ils veulent transformer l'*espace vert* en parking.
+edificabile | constructible
+Il terreno è *edificabile*, dicono i costruttori. | Le terrain est *constructible*, disent les promoteurs.
+il piano regolatore | le plan d'urbanisme
+Il *piano regolatore* ignora le mucche. | Le *plan d'urbanisme* ignore les vaches.
+riqualificare | réhabiliter (un quartier)
+Hanno *riqualificato~risanato~recuperato~ristrutturato* la vecchia fabbrica di bottoni. | On a *réhabilité* l'ancienne usine de boutons.
+il degrado | la dégradation, le délabrement
+Contro il *degrado* piantano rose. | Contre la *dégradation*, ils plantent des roses.
+la vivibilità | la qualité de vie (d'un lieu)
+Per la *vivibilità~qualità della vita* il paese è primo. | Pour la *qualité de vie*, le village est premier.

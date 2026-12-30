@@ -1,0 +1,106 @@
+# Expliquer un problème technique | Explain a technical problem
+## Décrire la panne | Describing the fault
+flackern | vaciller, trembloter (lumière)
+Das Licht *flackert*, sobald Oma von Geistern erzählt. | La lumière *vacille* dès que mamie parle de fantômes.
+streiken | faire grève ; refuser de marcher (appareil)
+Der Drucker *streikt*, sobald er mich sieht. | L'imprimante *refuse de marcher* dès qu'elle me voit.
+ruckeln | saccader, avancer par à-coups
+Der Film *ruckelt*, alle Schauspieler tanzen wie Roboter. | Le film *saccade*, tous les acteurs dansent comme des robots.
+piepen | biper
+Irgendetwas *piept* in der Küche, und es ist nicht der Vogel. | Quelque chose *bipe* dans la cuisine, et ce n'est pas l'oiseau.
+blinken | clignoter
+Eine rote Lampe *blinkt*, also tun wir, als wäre nichts. | Une lampe rouge *clignote*, alors nous faisons comme si de rien n'était.
+überhitzen | surchauffer
+Der Laptop ist *überhitzt*, die Katze findet das toll. | L'ordinateur portable a *surchauffé*, le chat trouve ça génial.
+der Aussetzer[die Aussetzer] | le raté, la défaillance passagère
+Der Motor hat *Aussetzer*, genau wie mein Gedächtnis. | Le moteur a des *ratés*, exactement comme ma mémoire.
+brummen | bourdonner, ronfler (appareil)
+Der Kühlschrank *brummt* in b-Moll. | Le réfrigérateur *bourdonne* en si bémol mineur.
+der Kurzschluss[die Kurzschlüsse] | le court-circuit
+Eine Maus hat den *Kurzschluss* verursacht. | Une souris a causé le *court-circuit*.
+einfrieren[friert ein, fror ein, ist eingefroren] | se figer ; geler
+Der Bildschirm ist *eingefroren*, Papa pustet mit dem Föhn. | L'écran s'est *figé*, papa souffle dessus avec le sèche-cheveux.
+## Chercher la cause | Looking for the cause
+die Fehlersuche | la recherche de la panne
+Bei der *Fehlersuche* fand er drei Socken und ein Butterbrot. | En *cherchant la panne*, il a trouvé trois chaussettes et une tartine.
+die Sicherung[die Sicherungen] | le fusible
+Erst flog die *Sicherung* raus, dann der Elektriker. | D'abord le *fusible* a sauté, puis l'électricien a été mis à la porte.
+rosten | rouiller
+Das Fahrrad *rostet*, aber die Klingel funktioniert perfekt. | Le vélo *rouille*, mais la sonnette marche parfaitement.
+der Rost | la rouille
+Ohne den *Rost* würde das Auto auseinanderfallen. | Sans la *rouille*, la voiture tomberait en morceaux.
+abgenutzt | usé
+Die Bremsen sind *abgenutzt~verschlissen*, der Fahrer auch. | Les freins sont *usés*, le conducteur aussi.
+das Ersatzteil[die Ersatzteile] | la pièce de rechange
+Das *Ersatzteil* kostet mehr als die Maschine. | La *pièce de rechange* coûte plus cher que la machine.
+der Wackelkontakt[die Wackelkontakte] | le faux contact
+Die Lampe hat einen *Wackelkontakt*, sehr romantisch. | La lampe a un *faux contact*, c'est très romantique.
+eingrenzen[grenzt ein] | cerner, délimiter
+Wir haben das Problem *eingegrenzt*: Es sitzt vor dem Bildschirm. | Nous avons *cerné* le problème : il est assis devant l'écran.
+der Dichtungsring[die Dichtungsringe] | le joint (rond)
+Ein *Dichtungsring* für zwei Euro hätte die Küche gerettet. | Un *joint* à deux euros aurait sauvé la cuisine.
+systematisch | systématique
+Sie geht *systematisch~methodisch* vor und schüttelt alles einmal. | Elle procède *systématiquement* et secoue chaque chose une fois.
+## Dépanner à distance | Fixing things remotely
+die Fernwartung | la télémaintenance
+Bei der *Fernwartung* sah der Techniker alle meine Urlaubsfotos. | Pendant la *télémaintenance*, le technicien a vu toutes mes photos de vacances.
+neu starten[startet neu] | redémarrer
+Haben Sie schon versucht, das Gerät *neu zu starten*? | Avez-vous déjà essayé de *redémarrer* l'appareil ?
+der Router[die Router] | le routeur, la box
+Der *Router* steht im Bad, weil dort der Empfang gut ist. | La *box* est dans la salle de bains, parce que la réception y est bonne.
+der Neustart[die Neustarts] | le redémarrage
+Nach dem *Neustart* war alles gut, außer dem Problem. | Après le *redémarrage*, tout allait bien, sauf le problème.
+aktualisieren | mettre à jour
+*Aktualisieren* Sie bitte das Programm, es stammt aus dem Mittelalter. | Veuillez *mettre à jour* le programme, il date du Moyen Âge.
+das Update[die Updates] | la mise à jour
+Das *Update* dauert noch zwei Minuten oder zwei Tage. | La *mise à jour* prendra encore deux minutes, ou deux jours.
+die Fehlermeldung[die Fehlermeldungen] | le message d'erreur
+Die *Fehlermeldung* lautet nur: «Fehler». | Le *message d'erreur* dit seulement : « Erreur ».
+durchgehen[geht durch] | passer en revue
+Wir *gehen* jetzt alle Schritte noch einmal durch. | Nous allons maintenant *repasser* toutes les étapes *en revue*.
+beheben[behebt, behob, hat behoben] | réparer, éliminer (un défaut)
+Er hat die Störung *behoben~beseitigt*, indem er den Stecker einsteckte. | Il a *réparé* la panne en branchant la prise.
+der Bildschirminhalt[die Bildschirminhalte] | le contenu de l'écran
+Ich teile meinen *Bildschirminhalt*, bitte nicht lachen. | Je partage le *contenu de mon écran*, ne riez pas, s'il vous plaît.
+## Prévenir les pannes | Preventing breakdowns
+die Wartung[die Wartungen] | l'entretien (technique)
+Nach der *Wartung~Inspektion* fuhr das Auto besser und das Konto schlechter. | Après l'*entretien*, la voiture allait mieux et le compte en banque plus mal.
+ölen | huiler, graisser
+Man sollte die Tür *ölen~schmieren*, die Nachbarn kennen unseren Tagesablauf. | Il faudrait *huiler* la porte, les voisins connaissent nos horaires.
+die Sicherungskopie[die Sicherungskopien] | la copie de sauvegarde
+Ohne *Sicherungskopie~Backup* war der Roman nach einer Tasse Tee weg. | Sans *copie de sauvegarde*, le roman a disparu après une tasse de thé.
+der Verschleiß | l'usure
+Sofas zeigen bei uns schnell *Verschleiß~Abnutzung*. | Chez nous, les canapés montrent vite des signes d'*usure*.
+entkalken | détartrer
+Wer die Kaffeemaschine *entkalkt*, rettet das Büro. | Celui qui *détartre* la machine à café sauve le bureau.
+austauschen[tauscht aus] | remplacer (une pièce)
+Der Filter muss jedes Jahr *ausgetauscht~gewechselt~ausgewechselt~ersetzt* werden. | Le filtre doit être *remplacé* chaque année.
+vorsorglich | par précaution
+Sie hat *vorsorglich~sicherheitshalber~vorsichtshalber* drei Ersatzbrillen gekauft. | Elle a acheté trois paires de lunettes de rechange *par précaution*.
+pannenanfällig | sujet aux pannes
+Unser *pannenanfälliges* Auto kennt den Mechaniker beim Vornamen. | Notre voiture *sujette aux pannes* appelle le mécanicien par son prénom.
+der TÜV | le contrôle technique (en Allemagne)
+Das Auto kam durch den *TÜV*, der Prüfer hatte Mitleid. | La voiture a passé le *contrôle technique*, l'inspecteur a eu pitié.
+die Lebensdauer | la durée de vie
+Die *Lebensdauer* meiner Kopfhörer beträgt drei Wochen. | La *durée de vie* de mes écouteurs est de trois semaines.
+## Un mode d'emploi clair | A clear user guide
+der Pfeil[die Pfeile] | la flèche
+Der *Pfeil* auf der Zeichnung zeigt ins Nichts. | La *flèche* du dessin ne montre rien.
+zusammenbauen[baut zusammen] | assembler, monter
+Wir haben das Regal *zusammengebaut~montiert~aufgebaut*, jetzt sind wir geschieden. | Nous avons *monté* l'étagère, maintenant nous sommes divorcés.
+der Dübel[die Dübel] | la cheville (de fixation)
+Ohne *Dübel* hält das Bild genau eine Nacht. | Sans *cheville*, le tableau tient exactement une nuit.
+die Bauanleitung[die Bauanleitungen] | la notice de montage
+Die *Bauanleitung~Montageanleitung~Anleitung* ist auf Schwedisch, die Tränen sind international. | La *notice de montage* est en suédois, les larmes sont internationales.
+der Schraubenschlüssel[die Schraubenschlüssel] | la clé (outil)
+Er sucht den *Schraubenschlüssel*, auf dem er sitzt. | Il cherche la *clé* sur laquelle il est assis.
+festziehen[zieht fest, zog fest, hat festgezogen] | serrer
+Bitte die Schrauben nicht zu stark *festziehen~anziehen*. | Prière de ne pas trop *serrer* les vis.
+im Uhrzeigersinn | dans le sens des aiguilles d'une montre
+Man dreht den Deckel *im Uhrzeigersinn*, sonst fliegt die Suppe. | On tourne le couvercle *dans le sens des aiguilles d'une montre*, sinon la soupe s'envole.
+das Zubehör | les accessoires
+Zum *Zubehör* gehört ein Schlüssel, den niemand versteht. | Parmi les *accessoires*, il y a une clé que personne ne comprend.
+übrig bleiben[bleibt übrig, blieb übrig, ist übrig geblieben] | rester (en trop)
+Am Ende *bleiben* immer drei Schrauben übrig. | À la fin, il *reste* toujours trois vis.
+senkrecht | vertical
+Das Brett muss *senkrecht* stehen, der Schreiner auch. | La planche doit être à la *verticale*, le menuisier aussi.

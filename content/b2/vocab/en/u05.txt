@@ -1,0 +1,106 @@
+# Expliquer un problème technique | Explain a technical problem
+## Décrire la panne | Describing the fault
+the glitch[the glitches] | le bug, le petit problème technique
+Because of a *glitch~bug*, my fridge ordered ninety lemons. | À cause d'un *bug*, mon frigo a commandé quatre-vingt-dix citrons.
+flicker | clignoter, vaciller (lumière)
+The lights *flicker* whenever Grandma turns on her hairdryer. | Les lumières *vacillent* chaque fois que mamie allume son sèche-cheveux.
+rattle | cliqueter, faire un bruit de ferraille
+The old bus *rattles* like a drawer full of spoons. | Le vieux bus *cliquette* comme un tiroir plein de cuillères.
+the short circuit[the short circuits] | le court-circuit
+A curious mouse caused the *short circuit*. | Une souris curieuse a provoqué le *court-circuit*.
+sluggish | lent, mou
+My computer is *sluggish~slow* before ten, just like me. | Mon ordinateur est *lent* avant dix heures, exactement comme moi.
+play up | faire des siennes
+The washing machine is *playing up* again: it only washes socks. | La machine à laver *fait* encore *des siennes* : elle ne lave que les chaussettes.
+cut out[cut out] | s'arrêter net, caler (moteur)
+The engine *cut out* in the middle of the wedding procession. | Le moteur s'est *arrêté net* au milieu du cortège du mariage.
+buzz | bourdonner
+The radio *buzzes* when the neighbour uses his electric toothbrush. | La radio *bourdonne* quand le voisin utilise sa brosse à dents électrique.
+unresponsive | qui ne répond pas
+The screen is completely *unresponsive*, even to chocolate. | L'écran *ne répond* plus du tout, même au chocolat.
+intermittent | intermittent
+The fault is *intermittent*: it disappears when the mechanic comes. | La panne est *intermittente* : elle disparaît quand le mécanicien arrive.
+## Chercher la cause | Looking for the cause
+troubleshoot[troubleshot] | dépanner, chercher la panne
+She *troubleshoots* computers by day and cakes by night. | Elle *dépanne* des ordinateurs le jour et des gâteaux la nuit.
+pinpoint | localiser, cerner avec précision
+We can't *pinpoint* where the smell of cheese comes from. | Nous n'arrivons pas à *localiser* l'origine de l'odeur de fromage.
+the root cause[the root causes] | la cause profonde
+The *root cause* of the problem was a hungry squirrel. | La *cause profonde* du problème était un écureuil affamé.
+narrow down | réduire, restreindre (des possibilités)
+We *narrowed down* the list to two suspects: the cat and Dad. | Nous avons *réduit* la liste à deux suspects : le chat et papa.
+the fuse[the fuses] | le fusible
+The *fuse* blew when I made toast for forty people. | Le *fusible* a sauté quand j'ai grillé du pain pour quarante personnes.
+the wiring | le câblage, l'installation électrique
+The *wiring* in this castle is older than the ghosts. | L'*installation électrique* de ce château est plus vieille que les fantômes.
+loose | desserré, mal fixé
+There's a *loose* screw somewhere, perhaps in my head. | Il y a une vis *desserrée* quelque part, peut-être dans ma tête.
+clogged (up) | bouché, encrassé
+The pipe was *clogged~blocked* with hair and one small toy. | Le tuyau était *bouché* par des cheveux et un petit jouet.
+rule out | écarter, exclure (une hypothèse)
+The plumber has *ruled out* witchcraft. | Le plombier a *écarté* la sorcellerie.
+rusty | rouillé
+My bicycle and my German are equally *rusty*. | Mon vélo et mon allemand sont aussi *rouillés* l'un que l'autre.
+## Dépanner à distance | Fixing things remotely
+the helpline[the helplines] | l'assistance téléphonique
+The *helpline* played flute music for an hour. | L'*assistance téléphonique* a passé de la flûte pendant une heure.
+reboot | redémarrer (un appareil)
+Have you tried *rebooting~restarting* the toaster? | Avez-vous essayé de *redémarrer* le grille-pain ?
+reset[reset] | réinitialiser
+I have to *reset* my password every time I sneeze. | Je dois *réinitialiser* mon mot de passe à chaque éternuement.
+walk someone through[walked someone through] | guider quelqu'un pas à pas
+A patient man *walked me through~guided me through* the whole process. | Un homme patient *m'a guidé pas à pas* tout au long de la procédure.
+plug in | brancher
+"Is it *plugged in*?" he asked, and I went red. | « Est-ce que c'est *branché* ? » demanda-t-il, et je devins rouge.
+the serial number[the serial numbers] | le numéro de série
+The *serial number* is hidden under the machine, of course. | Le *numéro de série* est caché sous la machine, évidemment.
+back up | sauvegarder
+*Back up* your files before your nephew visits. | *Sauvegarde* tes fichiers avant la visite de ton neveu.
+bear with[bore with, borne with] | patienter avec, être indulgent envers
+Please *bear with* me, my computer is thinking. | *Patientez* un instant, s'il vous plaît, mon ordinateur réfléchit.
+the error message[the error messages] | le message d'erreur
+The *error message* only says "Oh no". | Le *message d'erreur* dit seulement « Oh non ».
+the cursor[the cursors] | le curseur
+Grandpa chased the *cursor* with his finger. | Papi poursuivait le *curseur* avec son doigt.
+## Prévenir les pannes | Preventing breakdowns
+the maintenance | l'entretien, la maintenance
+The lift is closed for *maintenance*, so take the forty flights of stairs. | L'ascenseur est fermé pour *entretien* : prenez donc les quarante étages à pied.
+the wear and tear | l'usure (normale)
+The hole in the sofa is normal *wear and tear*, I swear. | Le trou dans le canapé, c'est l'*usure* normale, je le jure.
+the spare part[the spare parts] | la pièce de rechange
+You can't get *spare parts* for a knee, sadly. | On ne trouve pas de *pièces de rechange* pour un genou, hélas.
+prolong | prolonger
+A little oil will *prolong~extend* the life of your sewing machine. | Un peu d'huile *prolongera* la vie de votre machine à coudre.
+the lifespan[the lifespans] | la durée de vie
+The *lifespan* of a biscuit in this house is ten minutes. | La *durée de vie* d'un biscuit dans cette maison est de dix minutes.
+the filter[the filters] | le filtre
+Clean the *filter* once a month, not once a century. | Nettoyez le *filtre* une fois par mois, pas une fois par siècle.
+the precaution[the precautions] | la précaution
+As a *precaution*, he wears a helmet to change light bulbs. | Par *précaution*, il met un casque pour changer les ampoules.
+overload | surcharger
+Don't *overload* the machine with your entire wardrobe. | Ne *surcharge* pas la machine avec toute ta garde-robe.
+as good as new | comme neuf
+A bit of glue, and Grandma's vase is *as good as new*. | Un peu de colle, et le vase de mamie est *comme neuf*.
+overdue | en retard (échéance dépassée)
+Our boiler check is two years *overdue~late*. | Le contrôle de notre chaudière a deux ans de *retard*.
+## Un mode d'emploi clair | A clear user guide
+the user guide[the user guides] | le guide d'utilisation
+The *user guide~user manual* has three hundred pages and no answers. | Le *guide d'utilisation* a trois cents pages et aucune réponse.
+the assembly | le montage, l'assemblage
+*Assembly* takes ten minutes, or one weekend and a divorce. | Le *montage* prend dix minutes, ou un week-end et un divorce.
+the bolt[the bolts] | le boulon
+There's always one *bolt* left at the end. | Il reste toujours un *boulon* à la fin.
+the slot[the slots] | la fente, l'encoche
+Push the coin into the *slot*, not into your nose. | Pousse la pièce dans la *fente*, pas dans ton nez.
+clockwise | dans le sens des aiguilles d'une montre
+Turn the handle *clockwise* until you hear a scream. | Tournez la poignée *dans le sens des aiguilles d'une montre* jusqu'à entendre un cri.
+insert | insérer, introduire
+*Insert* the key gently, as if the door were asleep. | *Insérez* la clé doucement, comme si la porte dormait.
+upright | debout, vertical
+Keep the box *upright~vertical*: there's a cake inside. | Gardez la boîte *debout* : il y a un gâteau dedans.
+detach | détacher, retirer
+*Detach~Remove* the lid before pouring the milk. | *Détachez* le couvercle avant de verser le lait.
+firmly | fermement
+Hold the hammer *firmly*, and keep your thumb elsewhere. | Tenez le marteau *fermement*, et gardez votre pouce ailleurs.
+foolproof | infaillible, à toute épreuve
+These instructions are *foolproof*, but they haven't met my uncle. | Ces instructions sont *infaillibles*, mais elles n'ont pas rencontré mon oncle.

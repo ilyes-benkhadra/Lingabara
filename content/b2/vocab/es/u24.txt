@@ -1,0 +1,106 @@
+# Faire une présentation chiffrée | Give a presentation with figures
+## Lire un tableau | Reading a table
+el gráfico circular | le camembert (graphique)
+El *gráfico circular* da hambre. | Le *camembert* donne faim.
+la barra | la barre (d'un graphique)
+La *barra* más alta es la de las excusas. | La *barre* la plus haute est celle des excuses.
+el promedio | la moyenne
+El *promedio* es de dos hijos y medio gato. | La *moyenne* est de deux enfants et d'un demi-chat.
+ínfimo | infime
+Una parte *ínfima~mínima* lee las condiciones. | Une part *infime* lit les conditions.
+la nota al pie | la note de bas de page
+La *nota al pie~nota a pie de página* lo explica todo. | La *note de bas de page* explique tout.
+desglosar | détailler, décomposer
+El informe *desglosa~detalla* los gastos por mes. | Le rapport *décompose* les dépenses par mois.
+el total | le total
+El *total* aparece en rojo. | Le *total* apparaît en rouge.
+la encuesta de población | l'enquête démographique
+La *encuesta de población* se hace cada diez años. | L'*enquête démographique* se fait tous les dix ans.
+corresponder a | correspondre à
+La barra azul *corresponde a* los que mienten. | La barre bleue *correspond à* ceux qui mentent.
+la leyenda | la légende
+Sin la *leyenda*, el mapa parece una pizza. | Sans la *légende*, la carte ressemble à une pizza.
+## Hausses et baisses | Rises and falls
+el alza | la hausse
+El *alza* fue mínima, pero la celebraron. | La *hausse* a été minime, mais ils l'ont fêtée.
+el descenso | la baisse
+El *descenso* de la natalidad vacía las escuelas. | La *baisse* de la natalité vide les écoles.
+estancarse | stagner
+Las ventas se *estancaron* en verano. | Les ventes ont *stagné* en été.
+dispararse | s'envoler, exploser
+Los precios se *dispararon* de la noche a la mañana. | Les prix se sont *envolés* du jour au lendemain.
+en picado | en piqué, en chute libre
+Las ventas cayeron *en picado* tras el anuncio. | Les ventes sont tombées *en chute libre* après l'annonce.
+desplomarse | s'effondrer
+La bolsa se *desplomó~hundió* un lunes negro. | La Bourse s'est *effondrée* un lundi noir.
+duplicar | doubler
+*Duplicaron* los beneficios vendiendo humo. | Ils ont *doublé* leurs bénéfices en vendant du vent.
+repuntar | remonter, repartir à la hausse
+El turismo *repuntó* gracias a una serie. | Le tourisme est *reparti à la hausse* grâce à une série.
+la tasa | le taux
+La *tasa* de paro bajó dos puntos. | Le *taux* de chômage a baissé de deux points.
+gradual | progressif, graduel
+Fue un cambio *gradual~progresivo~paulatino*. | Ce fut un changement *progressif*.
+## Comparer des données | Comparing data
+la proporción | la proportion
+La *proporción* de médicos es la más alta de Europa. | La *proportion* de médecins est la plus élevée d'Europe.
+equivaler a | équivaloir à
+Esa mansión *equivale a* mil años de mi sueldo. | Ce manoir *équivaut à* mille ans de mon salaire.
+abismal | abyssal
+La diferencia es *abismal~enorme*, como la cuenta. | La différence est *abyssale*, comme l'addition.
+en comparación con | en comparaison de, par rapport à
+*En comparación con~Comparado con* 2010, dormimos una hora menos. | *Par rapport à* 2010, nous dormons une heure de moins.
+inferior | inférieur
+La nota es *inferior* a la media, como la mía. | La note est *inférieure* à la moyenne, comme la mienne.
+rebasar | dépasser (une limite)
+*Rebasó~Superó~Sobrepasó* el límite y la paciencia. | Il a *dépassé* la limite et la patience.
+la muestra | l'échantillon
+La *muestra* es de doce personas, todas primas. | L'*échantillon* est de douze personnes, toutes cousines.
+equiparable | comparable, équivalent
+Su sueldo es *equiparable~comparable* al de un ministro. | Son salaire est *comparable* à celui d'un ministre.
+el máximo histórico | le record historique
+La luz alcanzó un *máximo histórico~récord histórico*. | L'électricité a atteint un *record historique*.
+el ranking | le classement
+Somos cuartos en el *ranking* de siestas. | Nous sommes quatrièmes au *classement* des siestes.
+## Expliquer une tendance | Explaining a trend
+la tendencia | la tendance
+La *tendencia* es clara: compramos menos y pagamos más. | La *tendance* est claire : nous achetons moins et nous payons plus.
+la natalidad | la natalité
+La *natalidad* baja y las guarderías cierran. | La *natalité* baisse et les crèches ferment.
+a escala mundial | à l'échelle mondiale
+El fenómeno existe *a escala mundial~a nivel mundial*. | Le phénomène existe *à l'échelle mondiale*.
+coyuntural | conjoncturel
+El problema no es *coyuntural*, viene de lejos. | Le problème n'est pas *conjoncturel*, il vient de loin.
+el motor | le moteur
+El turismo es el *motor* de la región. | Le tourisme est le *moteur* de la région.
+la demanda | la demande
+La *demanda* de helados cayó en enero, qué sorpresa. | La *demande* de glaces a chuté en janvier, quelle surprise.
+consolidarse | se consolider, se confirmer
+El cambio se *consolida~afianza* año tras año. | Le changement se *confirme* d'année en année.
+el punto de inflexión | le tournant
+Aquel verano fue un *punto de inflexión*. | Cet été-là a été un *tournant*.
+el auge | l'essor
+El *auge* de las bicicletas alegra a los médicos. | L'*essor* des vélos réjouit les médecins.
+a corto plazo | à court terme
+*A corto plazo*, nadie notará la diferencia. | *À court terme*, personne ne verra la différence.
+## Des chiffres trompeurs | Misleading figures
+el espejismo | le mirage
+El crecimiento es un *espejismo*. | La croissance est un *mirage*.
+maquillar | maquiller
+*Maquillaron~Falsearon* las cuentas antes de la fiesta. | Ils ont *maquillé* les comptes avant la fête.
+el sesgo | le biais
+El *sesgo* está en la pregunta. | Le *biais* est dans la question.
+sesgado | biaisé
+La encuesta estaba *sesgada* desde el título. | Le sondage était *biaisé* dès le titre.
+aislado | isolé
+Un dato *aislado* no demuestra nada. | Une donnée *isolée* ne prouve rien.
+redondear | arrondir
+*Redondean* siempre a su favor. | Ils *arrondissent* toujours en leur faveur.
+la correlación | la corrélation
+Hay *correlación* entre helados y ahogados, no causa. | Il y a une *corrélation* entre glaces et noyades, pas un lien de cause.
+representativo | représentatif
+Mi familia no es *representativa* de nada. | Ma famille n'est *représentative* de rien.
+omitir | omettre
+El anuncio *omite~calla* un detalle: el precio. | L'annonce *omet* un détail : le prix.
+el margen de error | la marge d'erreur
+El *margen de error* es más grande que el resultado. | La *marge d'erreur* est plus grande que le résultat.

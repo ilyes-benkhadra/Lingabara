@@ -1,0 +1,106 @@
+# Expliquer un problème technique | Explain a technical problem
+## Décrire la panne | Describing the fault
+الْخَلَل | le dysfonctionnement, le défaut
+بِسَبَبِ *خَلَلٍ~عُطْلٍ* فِي بَرْنَامَجِهَا تَغْسِلُ الْغَسَّالَةُ الْمَلَابِسَ مُنْذُ أُسْبُوعٍ. | À cause d'un *dysfonctionnement* de son programme, la machine lave le linge depuis une semaine.
+الصَّرِير | le grincement
+يُصْدِرُ الْكُرْسِيُّ *صَرِيرًا* فِي كُلِّ مَرَّةٍ يَكْذِبُ فِيهَا الْمُدِيرُ. | La chaise émet un *grincement* chaque fois que le directeur ment.
+الْوَمِيض | le clignotement, la lueur
+رَأَيْتُ *وَمِيضًا~ضَوْءًا* أَحْمَرَ عَلَى الشَّاشَةِ ثُمَّ سَادَ الصَّمْتُ. | J'ai vu une *lueur* rouge sur l'écran, puis le silence a régné.
+مُتَقَطِّعٌ | intermittent, par à-coups
+يَصْدُرُ مِنَ الْمُحَرِّكِ صَوْتٌ *مُتَقَطِّعٌ* يُشْبِهُ سُعَالَ خَرُوفٍ مَرِيضٍ. | Il sort du moteur un bruit *intermittent* qui ressemble à la toux d'un mouton malade.
+الشَّرَارَة[الشَّرَارَات] | l'étincelle
+خَرَجَتْ *شَرَارَةٌ* مِنَ الْمِقْبَسِ وَلَمْ يُصَدِّقْنِي أَحَدٌ إِلَّا الْكَلْبُ. | Une *étincelle* est sortie de la prise et personne ne m'a cru, sauf le chien.
+تَجَمَّدَ | se figer, geler
+كُلَّمَا فَتَحْتُ هَذَا الْمِلَفَّ *تَجَمَّدَتِ~عَلِقَتِ~تَوَقَّفَتِ* الشَّاشَةُ وَذَهَبْتُ لِأَشْرَبَ الْقَهْوَةَ. | Chaque fois que j'ouvre ce fichier, l'écran *se fige* et je vais boire un café.
+الطَّنِين | le bourdonnement
+لَا أَسْتَطِيعُ النَّوْمَ بِسَبَبِ *طَنِينِ~أَزِيزِ* الثَّلَّاجَةِ وَغِنَاءِ الضَّفَادِعِ. | Je n'arrive pas à dormir à cause du *bourdonnement* du réfrigérateur et du chant des grenouilles.
+تَشَقَّقَ | se fissurer
+*تَشَقَّقَتْ~تَصَدَّعَتْ* شَاشَةُ الْهَاتِفِ حِينَ سَقَطَ فِي طَبَقِ الْكُسْكُسِ. | L'écran du téléphone s'est *fissuré* quand il est tombé dans le plat de couscous.
+مُتَكَرِّرٌ | répété, récurrent
+سَجَّلَ الْفَنِّيُّ أَنَّ الْعُطْلَ *مُتَكَرِّرٌ* وَأَنَّ الزَّبُونَ مُتَكَرِّرٌ أَيْضًا. | Le technicien a noté que la panne était *récurrente*, et le client aussi.
+غَيْرُ طَبِيعِيٍّ | anormal
+اِرْتِفَاعُ الْحَرَارَةِ *غَيْرُ طَبِيعِيٍّ~غَيْرُ عَادِيٍّ* فَنَحْنُ نَطْبُخُ الْبَيْضَ فَوْقَ الْحَاسُوبِ. | La hausse de température est *anormale* : nous cuisons des œufs sur l'ordinateur.
+## Chercher la cause | Looking for the cause
+اِخْتَبَرَ | tester
+*اِخْتَبَرَ~جَرَّبَ* الْفَنِّيُّ الْجَرَسَ مِئَةَ مَرَّةٍ فَهَرَبَتِ الْقِطَّةُ مِنَ الْبَيْتِ. | Le technicien a *testé* la sonnette cent fois et la chatte s'est enfuie de la maison.
+الصِّمَام[الصِّمَامَات] | la valve
+وَجَدْتُ *الصِّمَامَ* الْمَفْقُودَ دَاخِلَ لُعْبَةِ ابْنِي بَعْدَ يَوْمَيْنِ. | J'ai retrouvé deux jours plus tard la *valve* perdue à l'intérieur du jouet de mon fils.
+مَعْطُوبٌ | défectueux, endommagé
+هَذِهِ الْبَطَّارِيَّةُ *مَعْطُوبَةٌ~تَالِفَةٌ* لَكِنَّهَا تَصْلُحُ لِإِغْلَاقِ الْبَابِ. | Cette batterie est *défectueuse*, mais elle convient pour bloquer la porte.
+الْكَمَّاشَة[الْكَمَّاشَات] | la pince, les tenailles
+أَخْرَجَ جَدِّي الْمِسْمَارَ *بِكَمَّاشَةٍ* أَقْدَمَ مِنَ الْبَيْتِ نَفْسِهِ. | Mon grand-père a arraché le clou avec une *pince* plus vieille que la maison elle-même.
+الْفَنِّيّ[الْفَنِّيُّونَ] | le technicien
+قَالَ *الْفَنِّيُّ~التِّقْنِيُّ* إِنَّ الْمُشْكِلَةَ بَسِيطَةٌ وَطَلَبَ ثَلَاثَةَ آلَافِ يُورُو. | Le *technicien* a dit que le problème était simple et a demandé trois mille euros.
+الْمُوَلِّد[الْمُوَلِّدَات] | le générateur
+يَحْتَفِظُ الْمَخْبَزُ *بِمُوَلِّدٍ* صَغِيرٍ لِأَنَّ الْكَعْكَ لَا يَنْتَظِرُ. | La boulangerie garde un petit *générateur*, car les gâteaux n'attendent pas.
+الْمَاسُّ الْكَهْرَبَائِيّ | le court-circuit
+حَدَثَ *مَاسٌّ كَهْرَبَائِيٌّ~تَمَاسٌّ كَهْرَبَائِيٌّ* فِي الْمَطْبَخِ فَتَعَشَّيْنَا عَلَى ضَوْءِ الشُّمُوعِ. | Il y a eu un *court-circuit* dans la cuisine, alors nous avons dîné aux chandelles.
+تَتَبَّعَ | suivre (une trace)
+*تَتَبَّعْنَا~تَبِعْنَا* السِّلْكَ مِنَ الْمِصْبَاحِ إِلَى الْقَبْوِ فَوَجَدْنَا عَائِلَةً مِنَ الْفِئْرَانِ. | Nous avons *suivi* le fil de la lampe jusqu'à la cave et trouvé une famille de souris.
+بِالتَّدْرِيج | progressivement, peu à peu
+عَادَ الضَّوْءُ *بِالتَّدْرِيجِ~تَدْرِيجِيًّا~شَيْئًا فَشَيْئًا* وَاكْتَشَفْنَا مَنْ أَكَلَ الْحَلْوَى. | La lumière est revenue *progressivement*, et nous avons découvert qui avait mangé les gâteaux.
+الْمِصْبَاحُ الْيَدَوِيّ | la lampe de poche
+لَا يَنْزِلُ إِلَى الْقَبْوِ دُونَ *مِصْبَاحِهِ الْيَدَوِيِّ~كَشَّافِهِ* وَدُونَ أُخْتِهِ الْكَبِيرَةِ. | Il ne descend pas à la cave sans sa *lampe de poche* ni sans sa grande sœur.
+## Dépanner à distance | Fixing things remotely
+أَعَادَ التَّشْغِيل | redémarrer
+هَلْ حَاوَلْتَ أَنْ *تُعِيدَ تَشْغِيلَ* الْجِهَازِ قَبْلَ أَنْ تَصْرُخَ فِي وَجْهِي؟ | As-tu essayé de *redémarrer* l'appareil avant de me crier dessus ?
+التَّحْدِيث[التَّحْدِيثَات] | la mise à jour
+بَدَأَ *التَّحْدِيثُ* قَبْلَ دَقِيقَةٍ مِنَ الْعَرْضِ وَانْتَهَى بَعْدَ خُرُوجِ الْجَمِيعِ. | La *mise à jour* a commencé une minute avant la présentation et s'est terminée après le départ de tout le monde.
+مُشَارَكَةُ الشَّاشَة | le partage d'écran
+أَثْنَاءَ *مُشَارَكَةِ الشَّاشَةِ* رَأَى الْجَمِيعُ أَنَّنِي أَشْتَرِي جَوَارِبَ. | Pendant le *partage d'écran*, tout le monde a vu que j'achetais des chaussettes.
+أَرْشَدَ | guider, orienter
+*أَرْشَدَتْنِي~وَجَّهَتْنِي~دَلَّتْنِي* مُوَظَّفَةٌ صَبُورَةٌ حَتَّى وَجَدْتُ الزِّرَّ الَّذِي كَانَ أَمَامَ عَيْنَيَّ. | Une employée patiente m'a *guidé* jusqu'à ce que je trouve le bouton, qui était sous mes yeux.
+التَّحْمِيل | le téléchargement
+بَقِيَ *التَّحْمِيلُ~التَّنْزِيلُ* عَالِقًا عِنْدَ آخِرِ ثَانِيَةٍ طَوَالَ الْعُطْلَةِ. | Le *téléchargement* est resté bloqué à la dernière seconde pendant toutes les vacances.
+الْفَيْرُوس[الْفَيْرُوسَات] | le virus
+قَالُوا لِي إِنَّ فِي حَاسُوبِي *فَيْرُوسًا* فَوَضَعْتُ لَهُ وِشَاحًا. | On m'a dit qu'il y avait un *virus* dans mon ordinateur, alors je lui ai mis une écharpe.
+الدَّعْمُ الْفَنِّيّ | l'assistance technique
+اِتَّصَلْتُ *بِالدَّعْمِ الْفَنِّيِّ~بِالدَّعْمِ التِّقْنِيِّ~بِالْمُسَاعَدَةِ التِّقْنِيَّةِ* فَأَجَابَ رَجُلٌ يَبْكِي مِثْلِي. | J'ai appelé l'*assistance technique*, et un homme qui pleurait comme moi a répondu.
+خُطْوَةً بِخُطْوَة | pas à pas, étape par étape
+اِتَّبَعْنَا الشَّرْحَ *خُطْوَةً بِخُطْوَةٍ~خُطْوَةً خُطْوَةً~خُطْوَةً فَخُطْوَةً* فَأَصْبَحَتِ الْخِزَانَةُ سَرِيرًا. | Nous avons suivi l'explication *pas à pas*, et l'armoire est devenue un lit.
+اِسْتَرْجَعَ | récupérer
+لَمْ *أَسْتَرْجِعْ~أَسْتَعِدْ* صُوَرَ الْعُطْلَةِ لَكِنَّنِي وَجَدْتُ وَصْفَةَ الْكَعْكِ الضَّائِعَةَ. | Je n'ai pas *récupéré* les photos de vacances, mais j'ai retrouvé la recette de gâteau perdue.
+الْمُتَصَفِّح[الْمُتَصَفِّحَات] | le navigateur (Internet)
+فَتَحَ أَبِي خَمْسِينَ نَافِذَةً فِي *الْمُتَصَفِّحِ* وَهُوَ يَبْحَثُ عَنْ نَظَّارَتِهِ. | Mon père a ouvert cinquante fenêtres dans le *navigateur* en cherchant ses lunettes.
+## Prévenir les pannes | Preventing breakdowns
+صَانَ | entretenir, préserver
+مَنْ *يَصُنْ* دَرَّاجَتَهُ جَيِّدًا يَذْهَبْ إِلَى عَمَلِهِ بِأَقَلِّ ضَجِيجٍ. | Celui qui *entretient* bien son vélo va au travail avec moins de bruit.
+دَوْرِيٌّ | périodique, régulier
+تَخْضَعُ حَافِلَتُنَا لِفَحْصٍ *دَوْرِيٍّ~مُنْتَظِمٍ* وَسَائِقُهَا لِفَحْصِ السَّمْعِ. | Notre bus est soumis à un contrôle *périodique*, et son chauffeur à un contrôle de l'ouïe.
+أَطَالَ | prolonger
+التَّنْظِيفُ *يُطِيلُ~يُمَدِّدُ* عُمْرَ الْفُرْنِ وَالِابْتِسَامُ يُطِيلُ عُمْرَ الطَّبَّاخِ. | Le nettoyage *prolonge* la vie du four, et le sourire prolonge celle du cuisinier.
+الِاحْتِيَاط[الِاحْتِيَاطَات] | la précaution
+حَمَلَتْ جَدَّتِي ثَلَاثَ مِظَلَّاتٍ مِنْ بَابِ *الِاحْتِيَاطِ~الْحِيطَةِ~الْحَذَرِ* مَعَ أَنَّ الشَّمْسَ سَاطِعَةٌ. | Ma grand-mère a pris trois parapluies par *précaution*, bien que le soleil brille.
+التَّآكُل | la corrosion, l'usure
+يَحْمِي هَذَا الطِّلَاءُ السُّورَ مِنَ *التَّآكُلِ~الصَّدَإِ* وَمِنْ رَسَّامِي الْحَيِّ. | Cette peinture protège la clôture de la *corrosion* et des dessinateurs du quartier.
+الِانْقِطَاع[الِانْقِطَاعَات] | la coupure (d'eau, de courant)
+أَثْنَاءَ *انْقِطَاعِ~قَطْعِ* الْمَاءِ غَسَلَ التَّوْأَمَانِ أَسْنَانَهُمَا بِعَصِيرِ التُّفَّاحِ. | Pendant la *coupure* d'eau, les jumeaux se sont lavé les dents au jus de pomme.
+الرُّطُوبَة | l'humidité
+مِنْ شِدَّةِ *الرُّطُوبَةِ~الْبَلَلِ* نَبَتَ فُطْرٌ جَمِيلٌ وَرَاءَ الْخِزَانَةِ. | L'*humidité* est si forte qu'un joli champignon a poussé derrière l'armoire.
+تَفَقَّدَ | inspecter, vérifier
+*تَفَقَّدِ~اِفْحَصِ* الْعَجَلَاتِ قَبْلَ السَّفَرِ وَلَا تَنْسَ أَنْ تَعُدَّ الْأَوْلَادَ. | *Inspecte* les roues avant le voyage, et n'oublie pas de compter les enfants.
+أَفْرَغَ | vider
+*أَفْرَغَ* الْعَامِلُ الْخَزَّانَ فَوَجَدَ فِيهِ سَمَكَةً وَخَاتَمَ زَوَاجٍ. | L'ouvrier a *vidé* le réservoir et y a trouvé un poisson et une alliance.
+مَتِينٌ | solide, résistant
+هَذَا الْكُرْسِيُّ *مَتِينٌ~صُلْبٌ~قَوِيٌّ* فَقَدْ جَلَسَ عَلَيْهِ أَعْمَامِي السَّبْعَةُ. | Cette chaise est *solide* : mes sept oncles s'y sont assis.
+## Un mode d'emploi clair | A clear user guide
+الْمُصْطَلَح[الْمُصْطَلَحَات] | le terme (technique)
+فِي هَذَا الدَّلِيلِ *مُصْطَلَحَاتٌ* لَا يَفْهَمُهَا حَتَّى مَنْ كَتَبَهُ. | Il y a dans ce mode d'emploi des *termes* que même son auteur ne comprend pas.
+عِنْدَ الضَّرُورَة | si nécessaire, en cas de besoin
+اِفْتَحُوا النَّافِذَةَ *عِنْدَ الضَّرُورَةِ~عِنْدَ الْحَاجَةِ~إِذَا لَزِمَ الْأَمْرُ* وَلَكِنْ لَيْسَ أَثْنَاءَ الطَّيَرَانِ. | Ouvrez la fenêtre *si nécessaire*, mais pas pendant le vol.
+عَقَارِبُ السَّاعَة | les aiguilles d'une montre
+أَدِرِ الْمِفْتَاحَ فِي اتِّجَاهِ *عَقَارِبِ السَّاعَةِ* حَتَّى تَسْمَعَ صَوْتًا مُقْلِقًا. | Tourne la clé dans le sens des *aiguilles d'une montre* jusqu'à entendre un bruit inquiétant.
+الْمُلْحَقَات | les accessoires
+تُبَاعُ الْمِكْنَسَةُ مَعَ عِشْرِينَ مِنَ *الْمُلْحَقَاتِ~الْإِكْسِسْوَارَاتِ* الَّتِي سَتَنَامُ فِي الدُّرْجِ. | L'aspirateur est vendu avec vingt *accessoires* qui dormiront dans le tiroir.
+مُبَسَّطٌ | simplifié
+كَتَبَتِ ابْنَتِي نُسْخَةً *مُبَسَّطَةً* مِنَ التَّعْلِيمَاتِ فِيهَا رُسُومُ دِبَبَةٍ. | Ma fille a écrit une version *simplifiée* des instructions, avec des dessins d'ours.
+الْإِرْشَادَات | les consignes, les instructions
+قَرَأَ *الْإِرْشَادَاتِ~التَّعْلِيمَاتِ* بِالْمَقْلُوبِ فَصَارَ الْمِقْعَدُ جَمِيلًا لَكِنْ بِلَا أَرْجُلٍ. | Il a lu les *consignes* à l'envers, et le siège est devenu beau, mais sans pieds.
+مُفَصَّلٌ | détaillé
+أَعْطَانِي شَرْحًا *مُفَصَّلًا* لِطَرِيقَةِ غَلْيِ الْبَيْضِ فِي عِشْرِينَ صَفْحَةً. | Il m'a donné en vingt pages une explication *détaillée* de la façon de faire bouillir un œuf.
+الْمُبْتَدِئ[الْمُبْتَدِئُونَ] | le débutant
+هَذَا الْفَصْلُ *لِلْمُبْتَدِئِينَ* وَفِيهِ نَتَعَلَّمُ أَيْنَ يُوجَدُ الْبَابُ. | Ce chapitre s'adresse aux *débutants* : on y apprend où se trouve la porte.
+زَوَّدَ بِـ | équiper de, fournir
+*زَوَّدَتْنَا~جَهَّزَتْنَا* الشَّرِكَةُ بِخُوذَةٍ وَحِذَاءٍ وَكَثِيرٍ مِنَ النَّصَائِحِ. | L'entreprise nous a *fourni* un casque, des chaussures et beaucoup de conseils.
+قَبْلَ كُلِّ شَيْء | avant tout
+*قَبْلَ كُلِّ شَيْءٍ~أَوَّلًا* تَأَكَّدْ أَنَّ الْعُلْبَةَ لَا تَحْتَوِي عَلَى ثُعْبَانٍ. | *Avant tout*, assure-toi que la boîte ne contient pas de serpent.

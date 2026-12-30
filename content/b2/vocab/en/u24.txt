@@ -1,0 +1,106 @@
+# Faire une présentation chiffrée | Give a presentation with figures
+## Lire un tableau | Reading a table
+the column[the columns] | la colonne
+The last *column* shows how many cakes went missing. | La dernière *colonne* indique combien de gâteaux ont disparu.
+the bar chart[the bar charts] | le diagramme en barres
+This *bar chart* compares the noise of my neighbours. | Ce *diagramme en barres* compare le bruit de mes voisins.
+the pie chart[the pie charts] | le camembert (graphique)
+He drew a *pie chart* with a real pie. | Il a fait un *camembert* avec une vraie tarte.
+the spreadsheet[the spreadsheets] | le tableur, la feuille de calcul
+She plans her holidays on a *spreadsheet*. | Elle prépare ses vacances sur un *tableur*.
+respectively | respectivement
+Tom and Zoe ate two and nine pancakes *respectively*. | Tom et Zoé ont mangé *respectivement* deux et neuf crêpes.
+amount to | s'élever à
+My savings *amount to~add up to~come to* six buttons. | Mes économies *s'élèvent à* six boutons.
+the respondent[the respondents] | la personne interrogée, le sondé
+Half the *respondents* didn't understand the question. | La moitié des *personnes interrogées* n'ont pas compris la question.
+the category[the categories] | la catégorie
+My cat won in the "laziest" *category*. | Mon chat a gagné dans la *catégorie* « le plus paresseux ».
+the ratio[the ratios] | le rapport, le ratio
+The ideal *ratio* is two biscuits per cup of tea. | Le *rapport* idéal est de deux biscuits par tasse de thé.
+round up | arrondir (au chiffre supérieur)
+I *rounded up* my age to impress my nephew. | J'ai *arrondi* mon âge pour impressionner mon neveu.
+## Hausses et baisses | Rises and falls
+soar | monter en flèche
+Umbrella sales *soared~rocketed~skyrocketed~shot up* after his weather forecast. | Les ventes de parapluies ont *monté en flèche* après sa météo.
+plummet | chuter, s'effondrer (chiffres)
+My popularity *plummeted~plunged~collapsed* after the karaoke. | Ma popularité a *chuté* après le karaoké.
+level off | se stabiliser, plafonner
+His height *levelled off~leveled off* at the age of nine. | Sa taille s'est *stabilisée* à l'âge de neuf ans.
+fluctuate | fluctuer
+Her mood *fluctuates~varies* with the price of butter. | Son humeur *fluctue* avec le prix du beurre.
+the surge[the surges] | la forte hausse, l'afflux
+There was a *surge* in yoga after the exam results. | Il y a eu une *forte hausse* du yoga après les résultats d'examen.
+the slump[the slumps] | la forte baisse, le marasme
+The *slump* in ice cream sales coincided with snow. | La *forte baisse* des ventes de glaces a coïncidé avec la neige.
+sharply | fortement, brusquement
+The cost of silence has risen *sharply~steeply~dramatically*. | Le coût du silence a *fortement* augmenté.
+gradual | progressif, graduel
+The *gradual~slow~steady* disappearance of my pens is a mystery. | La disparition *progressive* de mes stylos est un mystère.
+halve | réduire de moitié, diminuer de moitié
+We *halved* our waste by adopting two pigs. | Nous avons *réduit de moitié* nos déchets en adoptant deux cochons.
+bounce back | rebondir, se redresser
+After a bad week, the lottery always *bounces back~recovers*. | Après une mauvaise semaine, la loterie *rebondit* toujours.
+## Comparer des données | Comparing data
+outnumber | être plus nombreux que
+In our street, cats *outnumber* people. | Dans notre rue, les chats *sont plus nombreux que* les gens.
+exceed | dépasser, excéder
+The queue *exceeded~surpassed* the length of the parade. | La file d'attente a *dépassé* la longueur du défilé.
+the discrepancy[the discrepancies] | l'écart, la divergence
+There's a *discrepancy* between his diet and his plate. | Il y a une *divergence* entre son régime et son assiette.
+the disparity[the disparities] | la disparité, l'inégalité
+The *disparity~inequality~gap* between rich and poor pigeons is shocking. | L'*inégalité* entre pigeons riches et pauvres est choquante.
+disproportionate | disproportionné
+My grandmother's helpings are *disproportionate* to the size of our plates. | Les portions de ma grand-mère sont *disproportionnées* par rapport à la taille de nos assiettes.
+vary | varier
+Opinions *vary~differ* on the best way to cook an egg. | Les avis *varient* sur la meilleure façon de cuire un œuf.
+equivalent | équivalent
+One hour with him is *equivalent~equal* to a day at sea. | Une heure avec lui est *équivalente* à une journée en mer.
+widen | s'élargir, se creuser
+The gap is *widening~growing* between my jacket's buttons. | L'écart se *creuse* entre les boutons de ma veste.
+lag behind | être à la traîne, prendre du retard
+Our village still *lags behind* in robot butlers. | Notre village est encore *à la traîne* en matière de majordomes robots.
+the ranking[the rankings] | le classement
+In the world *ranking* of naps, he's unbeatable. | Au *classement* mondial de la sieste, il est imbattable.
+## Expliquer une tendance | Explaining a trend
+the trend[the trends] | la tendance
+The new *trend* is to cycle in pyjamas. | La nouvelle *tendance* est de faire du vélo en pyjama.
+the factor[the factors] | le facteur (cause)
+Free biscuits were the decisive *factor*. | Les biscuits gratuits ont été le *facteur* décisif.
+account for | expliquer, représenter (une part)
+How do you *account for~explain* the feathers in your hair? | Comment *expliques*-tu les plumes dans tes cheveux ?
+attribute | attribuer (à une cause)
+She *attributes* her long life to garlic. | Elle *attribue* sa longue vie à l'ail.
+the driving force | le moteur (d'un changement)
+Boredom is the *driving force* behind great inventions. | L'ennui est le *moteur* des grandes inventions.
+coincide with | coïncider avec
+His headaches *coincide with* my piano lessons. | Ses maux de tête *coïncident avec* mes leçons de piano.
+the correlation[the correlations] | la corrélation
+There's a *correlation* between rain and bus delays. | Il y a une *corrélation* entre la pluie et les retards de bus.
+short-lived | de courte durée, éphémère
+The fashion for square wheels was *short-lived~brief*. | La mode des roues carrées a été *de courte durée*.
+seasonal | saisonnier
+His kindness is *seasonal*: it appears in December. | Sa gentillesse est *saisonnière* : elle apparaît en décembre.
+the forecast[the forecasts] | la prévision
+Every *forecast~prediction* was wrong, except grandma's knee. | Toutes les *prévisions* étaient fausses, sauf le genou de grand-mère.
+## Des chiffres trompeurs | Misleading figures
+biased | partial, biaisé
+The survey was *biased*: only bakers replied. | Le sondage était *biaisé* : seuls des boulangers ont répondu.
+distort | déformer, fausser
+A tiny scale can *distort* the whole picture. | Une échelle minuscule peut *déformer* toute la réalité.
+the margin of error | la marge d'erreur
+He's thirty, with a *margin of error* of twenty years. | Il a trente ans, avec une *marge d'erreur* de vingt ans.
+cherry-pick | sélectionner (ce qui arrange)
+They *cherry-picked* the only sunny day for the brochure. | Ils ont *sélectionné* le seul jour ensoleillé pour la brochure.
+out of context | hors contexte
+*Out of context*, my love letter sounds like a recipe. | *Hors contexte*, ma lettre d'amour ressemble à une recette.
+inaccurate | inexact
+The map was so *inaccurate~wrong* that we ended up at sea. | La carte était si *inexacte* que nous nous sommes retrouvés en mer.
+the misconception[the misconceptions] | l'idée fausse
+It's a common *misconception~myth* that bats are blind. | C'est une *idée fausse* répandue que les chauves-souris sont aveugles.
+sceptical | sceptique
+I'm *sceptical~skeptical~doubtful*: nine out of ten cats can't answer surveys. | Je suis *sceptique* : neuf chats sur dix ne savent pas répondre aux sondages.
+deceive | tromper, induire en erreur
+Don't let the smile *deceive~fool~mislead* you: he's furious. | Ne te laisse pas *tromper* par son sourire : il est furieux.
+double-check | revérifier
+*Double-check* the numbers, then check my sandwich. | *Revérifie* les chiffres, puis vérifie mon sandwich.

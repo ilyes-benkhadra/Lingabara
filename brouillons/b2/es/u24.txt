@@ -41,7 +41,7 @@ Q Tres ___ de la energía es solar. [3/4] = Trois quarts de l'énergie sont d'or
 Q La ___ de los encuestados duda. [1/2] = La moitié des personnes interrogées hésitent. > mitad / media / medio
 ##
 el alza | la hausse
-El *alza~subida* fue mínima, pero la celebraron. | La *hausse* a été minime, mais ils l'ont fêtée.
+El *alza* fue mínima, pero la celebraron. | La *hausse* a été minime, mais ils l'ont fêtée.
 el descenso | la baisse
 El *descenso* de la natalidad vacía las escuelas. | La *baisse* de la natalité vide les écoles.
 estancarse | stagner

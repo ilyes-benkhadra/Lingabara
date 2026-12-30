@@ -1,0 +1,106 @@
+# Faire une présentation chiffrée | Give a presentation with figures
+## Lire un tableau | Reading a table
+die Spalte[die Spalten] | la colonne
+In der letzten *Spalte* steht, wie oft jemand Kaffee verschüttet hat. | Dans la dernière *colonne*, on voit combien de fois quelqu'un a renversé du café.
+der Prozentsatz[die Prozentsätze] | le pourcentage
+Ein hoher *Prozentsatz~Anteil* der Männer findet die Butter nicht. | Un *pourcentage* élevé d'hommes ne trouve pas le beurre.
+der Befragte[die Befragten] | la personne interrogée
+Jeder dritte *Befragte* wollte nur nach Hause. | Une *personne interrogée* sur trois voulait seulement rentrer chez elle.
+das Balkendiagramm[die Balkendiagramme] | le diagramme en barres
+Im *Balkendiagramm~Säulendiagramm* ist Schokolade der höchste Turm. | Dans le *diagramme en barres*, le chocolat est la tour la plus haute.
+die Achse[die Achsen] | l'axe
+Auf der waagerechten *Achse* stehen die Jahre, auf der senkrechten die Kilos. | Sur l'*axe* horizontal, il y a les années, sur l'axe vertical, les kilos.
+ablesen[liest ab, las ab, hat abgelesen] | lire (une valeur), relever
+An der Kurve kann man meine Laune *ablesen~erkennen*. | On peut *lire* mon humeur sur la courbe.
+die Erhebung[die Erhebungen] | l'enquête, la collecte de données
+Die *Erhebung~Umfrage* fand vor einer Eisdiele statt. | L'*enquête* a eu lieu devant un glacier.
+im Schnitt | en moyenne
+*Im Schnitt~Durchschnittlich~Im Durchschnitt* sucht man zehn Minuten am Tag etwas. | *En moyenne*, on cherche quelque chose dix minutes par jour.
+aufschlüsseln[schlüsselt auf, schlüsselte auf, hat aufgeschlüsselt] | ventiler, détailler (des chiffres)
+Die Kosten sind nach Monaten *aufgeschlüsselt*, der Dezember erschreckt. | Les dépenses sont *détaillées* par mois, décembre fait peur.
+repräsentativ | représentatif
+Drei Onkel sind keine *repräsentative* Gruppe. | Trois oncles ne forment pas un groupe *représentatif*.
+## Hausses et baisses | Rises and falls
+der Rückgang[die Rückgänge] | la baisse, le recul
+Der *Rückgang* der Keksvorräte beginnt immer gegen elf Uhr. | La *baisse* des réserves de biscuits commence toujours vers onze heures.
+der Anstieg[die Anstiege] | la hausse, l'augmentation
+Der *Anstieg* der Temperaturen freut nur den Eisverkäufer. | La *hausse* des températures ne réjouit que le marchand de glaces.
+schwanken | fluctuer, hésiter
+Die Preise *schwanken* wie mein Onkel nach dem Oktoberfest. | Les prix *fluctuent* comme mon oncle après la fête de la bière.
+der Höchststand[die Höchststände] | le niveau record
+Die Wäsche hat einen historischen *Höchststand* erreicht. | Le linge sale a atteint un *niveau record* historique.
+stetig | constant, régulier
+Die Zahl der Tauben wächst *stetig~kontinuierlich~ständig*. | Le nombre de pigeons augmente de façon *constante*.
+halbieren | réduire de moitié
+Er wollte seinen Zucker *halbieren* und isst jetzt halbe Torten. | Il voulait *réduire* son sucre *de moitié* et mange maintenant des moitiés de gâteaux.
+rapide | très rapide, fulgurant
+Mein Interesse an Statistik sinkt *rapide~rasant*. | Mon intérêt pour les statistiques baisse *très vite*.
+stagnieren | stagner
+Mein Klavierspiel *stagniert* seit der zweiten Stunde. | Mon niveau au piano *stagne* depuis la deuxième leçon.
+in die Höhe schnellen | monter en flèche
+Vor Weihnachten lässt der Kerzenverkauf die Umsätze *in die Höhe schnellen*. | Avant Noël, la vente de bougies fait *monter* le chiffre d'affaires *en flèche*.
+das Wachstum | la croissance
+Das *Wachstum* der Firma und des Chefbauchs verlief parallel. | La *croissance* de l'entreprise et celle du ventre du patron furent parallèles.
+## Comparer des données | Comparing data
+gegenüberstellen[stellt gegenüber, stellte gegenüber, hat gegenübergestellt] | comparer, mettre en regard
+Man kann Äpfel und Birnen durchaus *gegenüberstellen~vergleichen*. | On peut tout à fait *comparer* des pommes et des poires.
+überdurchschnittlich | supérieur à la moyenne
+Unser Dorf hat *überdurchschnittlich* viele Hühner pro Einwohner. | Notre village a un nombre de poules par habitant *supérieur à la moyenne*.
+das Schlusslicht[die Schlusslichter] | la lanterne rouge, le dernier du classement
+Beim Wandern bin ich gern das *Schlusslicht*, dort ist es still. | En randonnée, j'aime être la *lanterne rouge*, c'est calme là-bas.
+der Spitzenreiter[die Spitzenreiter] | le leader, le numéro un
+*Spitzenreiter* beim Zuspätkommen ist seit Jahren der Chef. | Le *numéro un* des retards est depuis des années le chef.
+das Verhältnis[die Verhältnisse] | la proportion, le rapport
+Das *Verhältnis* von Nudeln zu Soße muss stimmen. | La *proportion* entre les pâtes et la sauce doit être juste.
+abweichen[weicht ab, wich ab, ist abgewichen] | s'écarter, différer
+Vom Rezept sollte man nur mit gutem Grund *abweichen*. | On ne devrait *s'écarter* de la recette qu'avec une bonne raison.
+das Gefälle | l'écart, la disparité
+Zwischen Stadt und Land gibt es ein *Gefälle* beim Internet und beim Brot. | Entre la ville et la campagne, il y a un *écart* pour Internet et pour le pain.
+pro Kopf | par habitant, par personne
+Die Deutschen essen *pro Kopf* etwa zehn Kilo Schokolade im Jahr. | Les Allemands mangent environ dix kilos de chocolat par an et *par personne*.
+übertreffen[übertrifft, übertraf, hat übertroffen] | dépasser, surpasser
+Der Kuchen hat alle Erwartungen *übertroffen*, er war sogar gar. | Le gâteau a *dépassé* toutes les attentes, il était même cuit.
+hinterherhinken[hinkt hinterher, hinkte hinterher, ist hinterhergehinkt] | être à la traîne
+Beim Ausbau der Radwege darf die Stadt nicht *hinterherhinken*. | Pour les pistes cyclables, la ville ne doit pas *être à la traîne*.
+## Expliquer une tendance | Explaining a trend
+sich abzeichnen[zeichnet sich ab, zeichnete sich ab, hat sich abgezeichnet] | se dessiner, s'annoncer
+Beim Wort «Erbe» begann sich ein Streit *abzuzeichnen*. | Au mot « héritage », une dispute commença à *se dessiner*.
+die Prognose[die Prognosen] | la prévision, le pronostic
+Die *Prognose~Vorhersage* war perfekt, nur das Jahr stimmte nicht. | La *prévision* était parfaite, seule l'année était fausse.
+tendenziell | plutôt, à tendance
+Montags sind die Leute *tendenziell* unfreundlicher. | Le lundi, les gens sont *plutôt* moins aimables.
+die Geburtenrate[die Geburtenraten] | le taux de natalité
+Die *Geburtenrate* steigt neun Monate nach jedem Stromausfall. | Le *taux de natalité* augmente neuf mois après chaque coupure de courant.
+der demografische Wandel | l'évolution démographique
+Wegen des *demografischen Wandels* verkauft der Spielzeugladen Rollatoren. | En raison de l'*évolution démographique*, le magasin de jouets vend des déambulateurs.
+begünstigen | favoriser
+Schlechtes Wetter *begünstigt~fördert* den Verkauf von Suppe. | Le mauvais temps *favorise* la vente de soupe.
+anhaltend | persistant, durable
+Der *anhaltende~andauernde* Regen freute nur die Schnecken. | La pluie *persistante* ne réjouissait que les escargots.
+maßgeblich | de façon déterminante, décisif
+Sein Hund hat *maßgeblich~entscheidend* zum Erfolg beigetragen. | Son chien a contribué *de façon déterminante* au succès.
+nachlassen[lässt nach, ließ nach, hat nachgelassen] | diminuer, faiblir
+Nach dem dritten Kaffee hat die Wirkung *nachgelassen*. | Après le troisième café, l'effet a *diminué*.
+die Verlagerung[die Verlagerungen] | le déplacement, le transfert
+Die *Verlagerung* der Produktion begann mit einem leeren Parkplatz. | Le *transfert* de la production commença par un parking vide.
+## Des chiffres trompeurs | Misleading figures
+verzerren | déformer, fausser
+Die Grafik *verzerrt~verfälscht* die Wahrheit, genau wie der Spiegel im Zirkus. | Le graphique *déforme* la vérité, exactement comme le miroir du cirque.
+aus dem Zusammenhang gerissen | sorti de son contexte
+Das Zitat ist *aus dem Zusammenhang gerissen*, er sprach von seinem Hund. | La citation est *sortie de son contexte*, il parlait de son chien.
+der Ausreißer[die Ausreißer] | la valeur aberrante, l'exception
+Der Tag mit elf Kaffees ist ein *Ausreißer*, hoffe ich. | Le jour aux onze cafés est une *exception*, j'espère.
+die Milchmädchenrechnung[die Milchmädchenrechnungen] | le calcul naïf, simpliste
+Gratis essen und dann abnehmen, das ist eine *Milchmädchenrechnung*. | Manger gratis puis maigrir, c'est un *calcul simpliste*.
+schönreden[redet schön, redete schön, hat schöngeredet] | enjoliver, présenter sous un beau jour
+Er wollte die Niederlage *schönreden~beschönigen*: «Wir sind Zweite!» | Il voulait *enjoliver* la défaite : « Nous sommes deuxièmes ! »
+die Skala[die Skalen] | l'échelle (de mesure)
+Auf einer *Skala* von eins bis zehn bin ich müde. | Sur une *échelle* de un à dix, je suis fatigué.
+die Schätzung[die Schätzungen] | l'estimation
+Seine *Schätzung* lag nur um eine Million daneben. | Son *estimation* n'était fausse que d'un million.
+aussagekräftig | parlant, significatif
+Eine Umfrage unter Katzen ist wenig *aussagekräftig*. | Un sondage auprès des chats n'est guère *significatif*.
+willkürlich | arbitraire
+Die Auswahl war *willkürlich*: Er nahm alle mit Hut. | Le choix était *arbitraire* : il prit tous ceux qui avaient un chapeau.
+nachrechnen[rechnet nach, rechnete nach, hat nachgerechnet] | recalculer, vérifier un calcul
+Ich habe dreimal *nachgerechnet*, wir haben wirklich kein Geld. | J'ai *refait le calcul* trois fois, nous n'avons vraiment pas d'argent.
