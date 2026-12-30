@@ -61,7 +61,7 @@ O Die Banken umwerben mit Eis junge Kunden.
 die Mundpropaganda | le bouche-à-oreille
 Dank *Mundpropaganda* ist der Bäcker jeden Morgen ausverkauft. | Grâce au *bouche-à-oreille*, le boulanger est en rupture de stock chaque matin.
 ansprechend | attrayant
-Die Verpackung ist *ansprechender~schöner~attraktiver* als der Inhalt. | L'emballage est plus *attrayant* que le contenu.
+Die Verpackung ist *ansprechender~schöner~attraktiver~anziehender* als der Inhalt. | L'emballage est plus *attrayant* que le contenu.
 ### S'adresser à : sich richten an, sich wenden an
 Deux verbes réfléchis se traduisent par « s'adresser à » : l'un pour un message, l'autre pour une personne qui demande de l'aide.
 T| sich richten an + acc., message | Die Werbung **richtet sich an** Eltern. | la publicité s'adresse aux parents

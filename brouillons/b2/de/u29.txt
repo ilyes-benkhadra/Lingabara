@@ -131,7 +131,7 @@ Er hat den Toaster *programmiert*, und nun schreibt der Gedichte. | Il a *progra
 überflüssig | superflu
 Der Roboter fand den Direktor *überflüssig~unnötig*. | Le robot trouva le directeur *superflu*.
 bedienen | faire fonctionner, utiliser (une machine)
-Nur meine kleine Tochter kann die Fernbedienung *bedienen*. | Seule ma petite fille sait *faire fonctionner* la télécommande.
+Nur meine kleine Tochter kann die Fernbedienung *bedienen~benutzen*. | Seule ma petite fille sait *faire fonctionner* la télécommande.
 fehleranfällig | sujet aux erreurs
 Das System ist *fehleranfällig*, besonders wenn ich davor sitze. | Le système est *sujet aux erreurs*, surtout quand je suis devant.
 auf Knopfdruck | en appuyant sur un bouton

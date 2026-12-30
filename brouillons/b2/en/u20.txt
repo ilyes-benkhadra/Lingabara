@@ -43,7 +43,7 @@ Q When did you set ___ on this journey? = Quand t'es-tu lancé dans ce voyage ? 
 the arrival[the arrivals] | l'arrivée
 On *arrival*, someone offered them hot soup. | À l'*arrivée*, quelqu'un leur a offert de la soupe chaude.
 the shelter[the shelters] | l'abri, le refuge
-A disused cinema became their *shelter~refuge*. | Un cinéma désaffecté est devenu leur *abri*.
+A disused cinema became their *shelter~refuge~sanctuary*. | Un cinéma désaffecté est devenu leur *abri*.
 bewildered | désorienté, perplexe
 He was *bewildered~confused~perplexed~puzzled~baffled* by the two taps. | Il était *perplexe* devant les deux robinets.
 the culture shock | le choc culturel

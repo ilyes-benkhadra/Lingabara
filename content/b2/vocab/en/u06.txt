@@ -51,7 +51,7 @@ He looks better in *glossy~shiny* magazines than in the lift. | Il est mieux dan
 eye-catching | qui attire l'œil, accrocheur (à voir)
 The *eye-catching~striking* poster caused six bicycle accidents. | L'affiche *qui attirait l'œil* a causé six accidents de vélo.
 the charm[the charms] | le charme
-The house has great *charm* and very little roof. | La maison a beaucoup de *charme* et très peu de toit.
+The house has great *charm~character* and very little roof. | La maison a beaucoup de *charme* et très peu de toit.
 glamorous | glamour, chic
 Working in fashion isn't *glamorous~glamourous~=glamourous*: I carry coat hangers. | Travailler dans la mode n'a rien de *glamour* : je porte des cintres.
 the celebrity[the celebrities] | la célébrité, la vedette
@@ -101,6 +101,6 @@ You can't register "the" as a *trademark~trade mark~=trade mark*. | On ne peut p
 sought-after | recherché, prisé
 This ugly lamp is highly *sought-after* by collectors. | Cette lampe hideuse est très *recherchée* des collectionneurs.
 splash out (on) | faire une folie, se faire plaisir (dépense)
-Let's *splash out* on a taxi, it's raining. | *Faisons une folie*, prenons un taxi : il pleut.
+Let's *splash out~splurge* on a taxi, it's raining. | *Faisons une folie*, prenons un taxi : il pleut.
 swear by[swore by, sworn by] | ne jurer que par
 My grandmother *swears by* vinegar for everything, even love. | Ma grand-mère *ne jure que par* le vinaigre pour tout, même l'amour.

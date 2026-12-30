@@ -70,7 +70,7 @@ Contesten *en un plazo de~en el plazo de* diez días. | Répondez *dans un déla
 a más tardar | au plus tard
 Lo necesito el lunes *a más tardar~como muy tarde~a mucho tardar*. | J'en ai besoin lundi *au plus tard*.
 improrrogable | non prolongeable
-La fecha es *improrrogable*, salvo para ellos. | La date n'est *pas prolongeable*, sauf pour eux.
+La fecha es *improrrogable~inaplazable*, salvo para ellos. | La date n'est *pas prolongeable*, sauf pour eux.
 la demora | le retard
 Cualquier *demora~retraso~dilación* tendrá un coste. | Tout *retard* aura un coût.
 emprender acciones legales | engager des poursuites

@@ -48,7 +48,7 @@ On vérifie la *conformité* du produit avant de l'envoyer. | The product's *com
 le vice caché[les vices cachés] | the hidden defect
 La maison avait un *vice caché* : le voisin joue du tambour. | The house had a *hidden defect*: the neighbour plays the drums.
 prolonger | to extend
-Peut-on *prolonger~étendre* la garantie jusqu'à ma retraite ? | Can we *extend* the guarantee until I retire?
+Peut-on *prolonger~étendre~proroger* la garantie jusqu'à ma retraite ? | Can we *extend* the guarantee until I retire?
 O Peut-on prolonger jusqu'à ma retraite la garantie?
 le ticket de caisse[les tickets de caisse] | the till receipt
 Le *ticket de caisse* a disparu dans le lave-linge. | The *till receipt* disappeared in the washing machine.

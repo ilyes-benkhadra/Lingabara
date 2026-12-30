@@ -1,7 +1,7 @@
 
 ##
 dar origen a | donner naissance à
-Una tostada *dio origen al~dio lugar al* incendio. | Une tranche de pain grillé a *été à l'origine de* l'incendie.
+Una tostada *dio origen al~dio lugar al~dio pie al* incendio. | Une tranche de pain grillé a *été à l'origine de* l'incendie.
 propiciar | favoriser (un événement)
 El silencio *propició~favoreció* los rumores. | Le silence a *favorisé* les rumeurs.
 el factor | le facteur
@@ -97,7 +97,7 @@ La lluvia no lo *exime~exonera* de toda responsabilidad. | La pluie ne l'*exempt
 los remordimientos | les remords
 Tiene *remordimientos* por haberse comido la última galleta. | Elle a des *remords* d'avoir mangé le dernier biscuit.
 a sabiendas | sciemment, en connaissance de cause
-Mintió *a sabiendas~con conocimiento de causa*. | Il a menti *sciemment*.
+Mintió *a sabiendas~con conocimiento de causa~a propósito*. | Il a menti *sciemment*.
 ### Por culpa de, gracias a, de no ser por
 Le choix de l'expression montre si la cause est jugée bonne ou mauvaise. **De no ser por** imagine ce qui se serait passé sans elle.
 T| négatif | **Por culpa de** la niebla, no salimos. | à cause du brouillard

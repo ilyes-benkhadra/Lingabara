@@ -136,7 +136,7 @@ O Un rapport dénué de voyelles et d'humour.
 factuel[factuelle] | factual
 Un résumé *factuel* : il est venu, il a mangé, il est reparti. | A *factual* summary: he came, he ate, he left.
 prendre du recul[pris du recul] | to take a step back
-Elle a *pris du recul* et marché sur le chien. | She *took a step back* and trod on the dog.
+Elle a *pris du recul~pris de la distance* et marché sur le chien. | She *took a step back* and trod on the dog.
 la formulation[les formulations] | the wording
 La *formulation* est prudente : « Le gâteau semble cuit. » | The *wording* is cautious: "The cake appears to be cooked."
 ### Il convient de, on constate que, force est de: impersonal style

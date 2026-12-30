@@ -11,7 +11,7 @@ cautivar | captiver
 elocuente | éloquent
 Su silencio fue más *elocuente~expresivo* que el discurso. | Son silence a été plus *éloquent* que le discours.
 ir al meollo | aller au cœur du sujet
-*Fue al meollo~Fue al grano~Fue a lo esencial* antes de sentarse. | Elle est *allée au cœur du sujet* avant de s'asseoir.
+*Fue al meollo~Fue al grano~Fue a lo esencial~Fue directo al grano* antes de sentarse. | Elle est *allée au cœur du sujet* avant de s'asseoir.
 poner el acento en | mettre l'accent sur
 *Puso el acento en~Puso el énfasis en~Hizo hincapié en* el precio. | Il a *mis l'accent sur* le prix.
 persuasivo | persuasif
@@ -60,7 +60,7 @@ contraatacar | contre-attaquer
 sin pies ni cabeza | sans queue ni tête
 Es una crítica *sin pies ni cabeza~sin sentido*. | C'est une critique *sans queue ni tête*.
 caer por su propio peso | aller de soi, tomber sous le sens
-La respuesta *cae por su propio peso*. | La réponse *va de soi*.
+La respuesta *cae por su propio peso~cae de cajón*. | La réponse *va de soi*.
 ### Se podría objetar que, hay quien dirá que
 Pour annoncer une objection avant l'adversaire, on la présente au conditionnel ou au futur, puis on y répond par **pero** ou **sin embargo**.
 T| conditionnel | **Se podría objetar que** es caro. | on pourrait objecter que c'est cher
@@ -125,7 +125,7 @@ Los dos se *mantuvieron en sus trece*. | Tous deux ont *campé sur leurs positio
 hacer un esfuerzo | faire un effort
 Todos *hicieron un esfuerzo*, menos el que paga. | Tout le monde a *fait un effort*, sauf celui qui paie.
 ni tanto ni tan poco | ni trop ni trop peu
-*Ni tanto ni tan poco*, decía mi abuela con la sal. | *Ni trop ni trop peu*, disait ma grand-mère pour le sel.
+*Ni tanto ni tan poco~Ni tanto ni tan calvo*, decía mi abuela con la sal. | *Ni trop ni trop peu*, disait ma grand-mère pour le sel.
 equitativo | équitable
 El reparto parece *equitativo~justo~ecuánime*, visto de lejos. | Le partage semble *équitable*, vu de loin.
 trato hecho | marché conclu

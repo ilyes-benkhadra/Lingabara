@@ -24,7 +24,7 @@ L'ascenseur est *hors service~en panne~hors d'usage* et j'habite au dixième. | 
 diagnostiquer | to diagnose
 Le mécanicien a *diagnostiqué* un sandwich dans le moteur. | The mechanic *diagnosed* a sandwich in the engine.
 desserré | loose (not tight)
-Une vis *desserrée* fait trembler toute la maison. | One *loose* screw makes the whole house shake.
+Une vis *desserrée~dévissée* fait trembler toute la maison. | One *loose* screw makes the whole house shake.
 bouché | blocked
 Le tuyau est *bouché~obstrué~bloqué* : on y a trouvé un canard. | The pipe is *blocked*: we found a duck in it.
 l'usure (féminin) | wear and tear
@@ -89,7 +89,7 @@ La *notice~brochure* fait cent pages ; le meuble, trois planches. | The *instruc
 dévisser | to unscrew
 *Dévissez* le couvercle sans vous énerver contre les cornichons. | *Unscrew* the lid without getting angry with the gherkins.
 emboîter | to fit together
-Il suffit d'*emboîter~assembler* les pièces, comme un château de sable. | You just have to *fit* the pieces *together*, like a sandcastle.
+Il suffit d'*emboîter~assembler~encastrer* les pièces, comme un château de sable. | You just have to *fit* the pieces *together*, like a sandcastle.
 au préalable | beforehand
 *Au préalable~Avant tout~Avant toute chose~Auparavant*, éloignez les enfants et les maris. | *Beforehand*, keep children and husbands away.
 manier | to handle, to wield

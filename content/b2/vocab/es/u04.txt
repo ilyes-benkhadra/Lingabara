@@ -17,7 +17,7 @@ Tardaron seis meses en *cubrir el puesto~cubrir ese puesto*. | Ils ont mis six m
 la antigüedad | l'ancienneté
 Aquí la *antigüedad* pesa más que el talento. | Ici, l'*ancienneté* compte plus que le talent.
 la carta de motivación | la lettre de motivation
-Su *carta de motivación* tenía manchas de tomate. | Sa *lettre de motivation* avait des taches de tomate.
+Su *carta de motivación~carta de presentación* tenía manchas de tomate. | Sa *lettre de motivation* avait des taches de tomate.
 quedarse en la calle | se retrouver à la rue, sans rien
 Con cincuenta años, *se quedó en la calle*. | À cinquante ans, il *s'est retrouvé à la rue*.
 ## Travailler à distance | Working remotely
@@ -32,7 +32,7 @@ La reunión del lunes es *presencial*: trae galletas. | La réunion de lundi est
 híbrido | hybride
 Tenemos un sistema *híbrido~mixto*: dos días en casa y tres en la oficina. | Nous avons un système *hybride* : deux jours à la maison et trois au bureau.
 silenciar el micrófono | couper son micro
-*Silencia el micrófono~Apaga el micrófono*, que se oye a tu perro. | *Coupe ton micro*, on entend ton chien.
+*Silencia el micrófono~Apaga el micrófono~Silencia el micro~Apaga el micro*, que se oye a tu perro. | *Coupe ton micro*, on entend ton chien.
 en pijama | en pyjama
 Media empresa trabaja *en pijama* de cintura para abajo. | La moitié de l'entreprise travaille *en pyjama* en dessous de la ceinture.
 ausentarse | s'absenter
@@ -57,7 +57,7 @@ Le tienen *envidia* porque su mesa está junto a la ventana. | On l'*envie* parc
 poner la zancadilla | faire un croche-pied, mettre des bâtons dans les roues
 Aquí sonríen todos mientras *te ponen la zancadilla~ponen la zancadilla*. | Ici, tout le monde sourit en vous *faisant des croche-pieds*.
 la puñalada por la espalda | le coup de poignard dans le dos
-Ese correo fue una *puñalada por la espalda*. | Ce courriel a été un *coup de poignard dans le dos*.
+Ese correo fue una *puñalada por la espalda~puñalada trapera*. | Ce courriel a été un *coup de poignard dans le dos*.
 el resquemor | le ressentiment
 Queda un *resquemor~resentimiento~rencor* desde la cena de Navidad. | Il reste un *ressentiment* depuis le dîner de Noël.
 tirante | tendu (relations)

@@ -1,7 +1,7 @@
 
 ##
 la scène de crime[les scènes de crime] | the crime scene
-Sur la *scène de crime*, il reste une part de pizza. | At the *crime scene*, there's one slice of pizza left.
+Sur la *scène de crime~scène du crime*, il reste une part de pizza. | At the *crime scene*, there's one slice of pizza left.
 l'enquêteur (masculin)[l'enquêtrice] | the investigator
 L'*enquêtrice* prend des notes sur un ticket de pressing. | The *investigator* takes notes on a dry-cleaning ticket.
 les empreintes digitales (féminin) | the fingerprints
@@ -46,7 +46,7 @@ Le seul *témoin oculaire* avait perdu ses lunettes. | The only *eyewitness* had
 l'interrogatoire (masculin)[les interrogatoires] | the questioning
 Pendant l'*interrogatoire*, elle a réclamé un coussin. | During the *questioning*, she asked for a cushion.
 aux alentours de | at around, in the vicinity of
-*Aux alentours de~Vers* minuit, on a entendu un trombone. | *At around* midnight, a trombone was heard.
+*Aux alentours de~Vers~Aux environs de~Autour de* minuit, on a entendu un trombone. | *At around* midnight, a trombone was heard.
 apercevoir[aperçu] | to catch sight of, to glimpse
 J'ai *aperçu~vu* une ombre avec un sac et un beau manteau. | I *caught sight of* a shadow with a bag and a nice coat.
 le portrait-robot[les portraits-robots] | the identikit picture, the police sketch

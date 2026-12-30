@@ -92,7 +92,7 @@ Comment *chiffrer~évaluer~estimer* la perte d'une photo de famille ? | How can 
 le montant[les montants] | the amount
 Le *montant* de la facture a fait tomber ses lunettes. | The *amount* on the bill made his glasses fall off.
 les dommages et intérêts (masculin) | the damages
-Le jardinier réclame des *dommages et intérêts* aux escargots. | The gardener is claiming *damages* from the snails.
+Le jardinier réclame des *dommages et intérêts~dommages-intérêts* aux escargots. | The gardener is claiming *damages* from the snails.
 subir[subi] | to suffer, to undergo
 Nous avons *subi* trois heures de musique d'attente. | We *suffered* three hours of hold music.
 dérisoire | paltry, laughable
@@ -135,7 +135,7 @@ Mes sept courriers *sont restés lettre morte~sont restés sans réponse*. | My 
 s'impatienter | to lose patience
 Même la plante de l'accueil commence à *s'impatienter*. | Even the plant in reception is starting to *lose patience*.
 le jour ouvré[les jours ouvrés] | the working day
-La réponse arrive en cinq *jours ouvrés*, donc jamais en août. | The answer comes within five *working days*, so never in August.
+La réponse arrive en cinq *jours ouvrés~jours ouvrables*, donc jamais en août. | The answer comes within five *working days*, so never in August.
 imminent | imminent
 La livraison est *imminente* depuis le mois de mars. | Delivery has been *imminent* since March.
 accélérer | to speed up
@@ -162,7 +162,7 @@ Q À défaut ___ lit, il a dormi dans la baignoire. = In the absence of a bed, h
 engager des poursuites | to take legal action
 Elle menace d'*engager des poursuites* contre le coq du voisin. | She is threatening to *take legal action* against the neighbour's cockerel.
 en dernier recours | as a last resort
-*En dernier recours*, il a essayé la politesse. | *As a last resort*, he tried politeness.
+*En dernier recours~En dernier ressort*, il a essayé la politesse. | *As a last resort*, he tried politeness.
 renoncer (à) | to give up
 Je ne *renoncerai* jamais à mes trois euros cinquante. | I will never *give up* my three euros fifty.
 se résigner (à) | to resign oneself (to)

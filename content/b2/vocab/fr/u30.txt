@@ -80,7 +80,7 @@ Un rapport *dénué d'~dépourvu d'*humour et de voyelles. | A report *devoid of
 factuel[factuelle] | factual
 Un résumé *factuel* : il est venu, il a mangé, il est reparti. | A *factual* summary: he came, he ate, he left.
 prendre du recul[pris du recul] | to take a step back
-Elle a *pris du recul* et marché sur le chien. | She *took a step back* and trod on the dog.
+Elle a *pris du recul~pris de la distance* et marché sur le chien. | She *took a step back* and trod on the dog.
 la formulation[les formulations] | the wording
 La *formulation* est prudente : « Le gâteau semble cuit. » | The *wording* is cautious: "The cake appears to be cooked."
 ## La synthèse finale | The final summary

@@ -45,7 +45,7 @@ Une seule *certitude* : il reste du fromage. | One *certainty*: there's some che
 vraisemblable | likely, plausible
 L'histoire est peu *vraisemblable~crédible~plausible*, mais très drôle. | The story isn't very *plausible*, but it's very funny.
 à coup sûr | for sure, without fail
-Ce gâteau rate *à coup sûr~toujours* quand ma belle-mère regarde. | This cake fails *without fail* when my mother-in-law is watching.
+Ce gâteau rate *à coup sûr~toujours~à tous les coups* quand ma belle-mère regarde. | This cake fails *without fail* when my mother-in-law is watching.
 douteux[douteuse] | doubtful, dubious
 Ce poisson a une odeur *douteuse~suspecte~louche*. | This fish has a *dubious* smell.
 supposer | to suppose, to assume
@@ -89,7 +89,7 @@ La pluie a *donné raison* à ma grand-mère et à son parapluie. | The rain *pr
 le mérite[les mérites] | the merit
 Cette idée a le *mérite* d'être courte. | This idea has the *merit* of being short.
 à juste titre | rightly, with good reason
-Il est fier de sa tarte, *à juste titre~avec raison*. | He's proud of his tart, and *rightly* so.
+Il est fier de sa tarte, *à juste titre~avec raison~à raison*. | He's proud of his tart, and *rightly* so.
 le bémol[les bémols] | the drawback, the reservation
 Tout est parfait, avec un petit *bémol* : il n'y a pas de toit. | Everything's perfect, with one small *drawback*: there's no roof.
 le revers de la médaille | the downside, the other side of the coin

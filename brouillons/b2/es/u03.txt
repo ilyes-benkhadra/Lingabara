@@ -99,7 +99,7 @@ La película *retrata* a una familia sin secretos. | Le film *fait le portrait* 
 a vista de pájaro | à vol d'oiseau, vu du ciel
 Desde el globo vimos la ciudad *a vista de pájaro*. | Depuis la montgolfière, nous avons vu la ville *vue du ciel*.
 a cámara lenta | au ralenti
-Repitieron el gol *a cámara lenta* veinte veces. | On a repassé le but *au ralenti* vingt fois.
+Repitieron el gol *a cámara lenta~al ralentí* veinte veces. | On a repassé le but *au ralenti* vingt fois.
 el pie de foto | la légende (d'une photo)
 El *pie de foto* decía otra cosa muy distinta. | La *légende* disait tout autre chose.
 ### Lo vi salir, lo vi saliendo
@@ -175,7 +175,7 @@ El *escándalo* le costó el puesto al director. | Le *scandale* a coûté son p
 la censura | la censure
 La novela pasó la *censura* gracias a un error. | Le roman a passé la *censure* grâce à une erreur.
 salir a la luz | éclater au grand jour
-Tarde o temprano, todo *sale a la luz~se acaba sabiendo*. | Tôt ou tard, tout *éclate au grand jour*.
+Tarde o temprano, todo *sale a la luz~se acaba sabiendo~se sabe~se descubre*. | Tôt ou tard, tout *éclate au grand jour*.
 espinoso | épineux
 Prefirieron no tocar un tema tan *espinoso~delicado* en la cena. | Ils ont préféré ne pas aborder un sujet aussi *épineux* au dîner.
 hacer la vista gorda | fermer les yeux (sur quelque chose)

@@ -83,7 +83,7 @@ Q Le sport ___ le sommeil. [« promotes », positive] = Sport promotes sleep. > 
 rejeter la faute sur | to put the blame on
 C'est facile de *rejeter la faute sur* le chien ! | It's easy to *put the blame on* the dog!
 se dédouaner | to clear oneself of blame
-Pour *se dédouaner~se disculper*, elle a montré son ticket de cinéma. | To *clear herself*, she showed her cinema ticket.
+Pour *se dédouaner~se disculper~s'innocenter*, elle a montré son ticket de cinéma. | To *clear herself*, she showed her cinema ticket.
 blâmer | to blame
 Je ne te *blâme* pas : ce gâteau était irrésistible. | I don't *blame* you: that cake was irresistible.
 la culpabilité | guilt

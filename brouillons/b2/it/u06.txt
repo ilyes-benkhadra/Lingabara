@@ -7,7 +7,7 @@ La musichetta è *orecchiabile*, purtroppo. | La petite musique *reste dans l'or
 la campagna pubblicitaria | la campagne publicitaire
 La *campagna pubblicitaria~campagna* è costata più del prodotto. | La *campagne publicitaire* a coûté plus cher que le produit.
 il cartellone | l'affiche, le panneau publicitaire
-Sul *cartellone~manifesto* sorride un tonno. | Sur l'*affiche*, un thon sourit.
+Sul *cartellone~manifesto~cartello* sorride un tonno. | Sur l'*affiche*, un thon sourit.
 O Sul cartellone un tonno sorride.
 lanciare un prodotto | lancer un produit
 Vogliono *lanciare un prodotto* contro la noia. | Ils veulent *lancer un produit* contre l'ennui.
@@ -80,7 +80,7 @@ Q ___ che si annoiano possono uscire. [soutenu, pluriel] = Ceux qui s'ennuient p
 Q Il corso è rivolto a ___ non ha mai cucinato. = Le cours s'adresse à celui qui n'a jamais cuisiné. > chi / che / cui
 ##
 allettante | alléchant
-L'offerta è *allettante~attraente~appetibile*, ma il divano è viola. | L'offre est *alléchante*, mais le canapé est violet.
+L'offerta è *allettante~attraente~appetibile~accattivante*, ma il divano è viola. | L'offre est *alléchante*, mais le canapé est violet.
 invogliare | donner envie, inciter
 L'odore del pane *invoglia~spinge~invita* a entrare. | L'odeur du pain *donne envie* d'entrer.
 la seduzione | la séduction

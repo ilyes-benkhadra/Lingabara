@@ -44,9 +44,9 @@ El primer punto del *orden del día* es la cafetera. | Le premier point de l'*or
 el punto | le point
 Pasemos al siguiente *punto~asunto~tema*, que es más delicado. | Passons au *point* suivant, qui est plus délicat.
 dejar para otro día | remettre à un autre jour
-*Dejemos para otro día* la cuestión del karaoke. | *Remettons à un autre jour* la question du karaoké.
+*Dejemos para otro día~Dejemos para otra ocasión* la cuestión del karaoke. | *Remettons à un autre jour* la question du karaoké.
 prioritario | prioritaire
-Lo *prioritario* es arreglar el techo, no pintarlo. | Ce qui est *prioritaire*, c'est de réparer le toit, pas de le peindre.
+Lo *prioritario~primero* es arreglar el techo, no pintarlo. | Ce qui est *prioritaire*, c'est de réparer le toit, pas de le peindre.
 el turno de preguntas | le temps des questions
 En el *turno de preguntas* todos miran al suelo. | Pendant le *temps des questions*, tout le monde regarde par terre.
 pendiente | en suspens, à régler

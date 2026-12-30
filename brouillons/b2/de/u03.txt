@@ -84,11 +84,11 @@ Q Das Kind behauptet, der Hund ___ das Heft gefressen. [haben, Konjunktiv I] = L
 die Aufnahme[die Aufnahmen] | l'enregistrement, la prise de vue
 Auf der *Aufnahme~Aufzeichnung* hört man nur den Kameramann essen. | Sur l'*enregistrement*, on n'entend que le caméraman manger.
 das Filmmaterial | les images, les rushes
-Von zehn Stunden *Filmmaterial* bleiben zwei Minuten. | De dix heures d'*images*, il reste deux minutes.
+Von zehn Stunden *Filmmaterial~Filmaufnahmen~Film* bleiben zwei Minuten. | De dix heures d'*images*, il reste deux minutes.
 im Vordergrund | au premier plan
 *Im Vordergrund* sieht man einen Daumen. | *Au premier plan*, on voit un pouce.
 unscharf | flou
-Das Ungeheuer ist wie immer *unscharf~verschwommen*. | Le monstre est *flou*, comme toujours.
+Das Ungeheuer ist wie immer *unscharf~verschwommen~undeutlich*. | Le monstre est *flou*, comme toujours.
 O Das Ungeheuer ist unscharf wie immer.
 die Überwachungskamera[die Überwachungskameras] | la caméra de surveillance
 Die *Überwachungskamera* filmt seit Jahren eine Taube. | La *caméra de surveillance* filme un pigeon depuis des années.

@@ -121,7 +121,7 @@ Q Il a payé la ___ du prix. [« half »] = He paid half the price. > moitié / 
 la tendance[les tendances] | the trend, the tendency
 La *tendance* est claire : les chaussettes reviennent dans les sandales. | The *trend* is clear: socks are back in sandals.
 l'essor (masculin) | the boom, the rapid growth
-Le télétravail a favorisé l'*essor~expansion* du pyjama. | Remote working has favoured the *rapid growth* of pyjamas.
+Le télétravail a favorisé l'*essor~expansion~envol* du pyjama. | Remote working has favoured the *rapid growth* of pyjamas.
 le déclin | the decline
 Le *déclin* de la cravate réjouit mon cou. | The *decline* of the tie delights my neck.
 s'accentuer | to become more marked

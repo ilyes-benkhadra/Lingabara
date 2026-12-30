@@ -48,13 +48,13 @@ Le chauffage est *prioritaire~urgent* : l'encre a gelé. | The heating is a *pri
 en suspens | pending, unresolved
 Une question reste *en suspens* : qui a mangé mon yaourt ? | One question remains *unresolved*: who ate my yoghurt?
 s'éterniser | to drag on
-La réunion *s'éternise~traîne en longueur*, les plantes meurent. | The meeting is *dragging on*, the plants are dying.
+La réunion *s'éternise~traîne en longueur~s'étire en longueur~s'étire~se prolonge*, les plantes meurent. | The meeting is *dragging on*, the plants are dying.
 la digression[les digressions] | the digression
 Après une *digression* sur ses genoux, il reprit son discours. | After a *digression* about his knees, he went back to his speech.
 écarter | to rule out, to dismiss
 Ils ont *écarté~rejeté~refusé* ma proposition d'acheter un trampoline. | They *ruled out* my suggestion to buy a trampoline.
 s'attarder sur | to dwell on
-Il aime *s'attarder sur* les détails, surtout sur les miettes. | He likes to *dwell on* details, especially crumbs.
+Il aime *s'attarder sur~s'arrêter sur~s'appesantir sur* les détails, surtout sur les miettes. | He likes to *dwell on* details, especially crumbs.
 faire le tour de | to cover, to go over
 On a *fait le tour de* la question, et même du bâtiment. | We have *covered* the question, and even walked round the building.
 expédier | to rush through, to dispatch
@@ -179,7 +179,7 @@ Soyez *synthétique~synthétiques~concis~concise~succinct~succincts* : une page,
 omettre[omis] | to omit, to leave out
 Elle a *omis~oublié* de noter qui devait payer. | She *omitted* to write down who had to pay.
 mettre par écrit[mis par écrit] | to put in writing
-Il faut *mettre par écrit* cette promesse incroyable. | This incredible promise must be *put in writing*.
+Il faut *mettre par écrit~mettre sur papier~mettre noir sur blanc* cette promesse incroyable. | This incredible promise must be *put in writing*.
 ### Il a été décidé de, il est convenu que: reporting decisions
 In **minutes**, decisions matter more than people. Use impersonal **il** or **on**, without names.
 T| il a été décidé de + inf. | **Il a été décidé de** repeindre. | it was decided to

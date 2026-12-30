@@ -59,7 +59,7 @@ habitable | habitable
 las renovables | les énergies renouvelables
 Las *renovables* ya cubren la mitad de la demanda. | Les *énergies renouvelables* couvrent déjà la moitié de la demande.
 la desertificación | la désertification
-La *desertificación* avanza un campo al año. | La *désertification* gagne un champ par an.
+La *desertificación~desertización* avanza un campo al año. | La *désertification* gagne un champ par an.
 mitigar | atténuer
 Los árboles *mitigan~atenúan~reducen* el calor y los malos olores. | Les arbres *atténuent* la chaleur et les mauvaises odeurs.
 ## Machines et humains | Machines and humans

@@ -53,7 +53,7 @@ En este país no existe la *cadena perpetua*. | Dans ce pays, la *réclusion à 
 en libertad condicional | en liberté conditionnelle
 Salió *en libertad condicional* y se hizo jardinero. | Il est sorti *en liberté conditionnelle* et il est devenu jardinier.
 cumplir condena | purger sa peine
-*Cumple condena~Está cumpliendo condena* por vender el puente de otro. | Il *purge sa peine* pour avoir vendu le pont de quelqu'un d'autre.
+*Cumple condena~Está cumpliendo condena~Cumple una condena~Cumple una pena* por vender el puente de otro. | Il *purge sa peine* pour avoir vendu le pont de quelqu'un d'autre.
 la pena de muerte | la peine de mort
 Abolieron la *pena de muerte~pena capital* en 1978. | On a aboli la *peine de mort* en 1978.
 la reinserción | la réinsertion
@@ -103,4 +103,4 @@ La *diputada* más joven tiene veintiún años. | La plus jeune *députée* a vi
 despenalizar | dépénaliser
 *Despenalizaron* el aborto en los años ochenta. | On a *dépénalisé* l'avortement dans les années quatre-vingt.
 quedar obsoleto | devenir obsolète
-La ley *quedó obsoleta* con la llegada de internet. | La loi est *devenue obsolète* avec l'arrivée d'internet.
+La ley *quedó obsoleta~quedó desfasada~quedó anticuada* con la llegada de internet. | La loi est *devenue obsolète* avec l'arrivée d'internet.

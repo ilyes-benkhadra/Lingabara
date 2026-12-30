@@ -5,7 +5,7 @@ Aus dem *Blickwinkel* der Katze ist der Montag ein Feiertag. | Du *point de vue*
 der Gastbeitrag[die Gastbeiträge] | la tribune (dans un journal)
 Ihr *Gastbeitrag* über Socken wurde in der ganzen Stadt gelesen. | Sa *tribune* sur les chaussettes a été lue dans toute la ville.
 beleuchten | éclairer (un sujet), examiner
-Der Autor *beleuchtet* das Thema von allen Seiten, nur nicht von vorn. | L'auteur *éclaire* le sujet de tous les côtés, sauf de face.
+Der Autor *beleuchtet~betrachtet* das Thema von allen Seiten, nur nicht von vorn. | L'auteur *éclaire* le sujet de tous les côtés, sauf de face.
 der Aufhänger[die Aufhänger] | l'accroche
 Als *Aufhänger* nahm sie den Hund des Ministers. | Comme *accroche*, elle a pris le chien du ministre.
 aktuell bleiben | rester d'actualité
@@ -43,7 +43,7 @@ das Schlagwort[die Schlagwörter] | le mot-clé, le mot d'ordre
 «Digital» ist ein *Schlagwort*, das jeder benutzt und keiner erklärt. | « Numérique » est un *mot d'ordre* que tout le monde utilise et que personne n'explique.
 ## Étayer ses arguments | Backing up your arguments
 untermauern | étayer
-Sie *untermauert~stützt~belegt* ihre These mit zwölf Tabellen und einem Kuchen. | Elle *étaye* sa thèse avec douze tableaux et un gâteau.
+Sie *untermauert~stützt~belegt~unterstützt* ihre These mit zwölf Tabellen und einem Kuchen. | Elle *étaye* sa thèse avec douze tableaux et un gâteau.
 die These[die Thesen] | la thèse
 Seine *These*: Wer lange schläft, hat mehr Zeit. | Sa *thèse* : qui dort longtemps a plus de temps.
 belegen | prouver, justifier
@@ -101,6 +101,6 @@ Sie beendet ihre Texte immer mit einem *Augenzwinkern*. | Elle termine toujours 
 schwungvoll | plein d'élan
 Nach einem *schwungvollen* Anfang schlief der Redner fast ein. | Après un début *plein d'élan*, l'orateur s'est presque endormi.
 beherzigen | prendre à cœur, suivre (un conseil)
-Diesen Rat habe ich *beherzigt~befolgt*, leider war er falsch. | J'ai *suivi* ce conseil, malheureusement il était mauvais.
+Diesen Rat habe ich *beherzigt~befolgt~beachtet*, leider war er falsch. | J'ai *suivi* ce conseil, malheureusement il était mauvais.
 der Appell[die Appelle] | l'appel (à agir)
 Am Ende steht ein *Appell~Aufruf* an alle, endlich den Müll rauszubringen. | À la fin, il y a un *appel* à tous pour sortir enfin la poubelle.

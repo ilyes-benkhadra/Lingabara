@@ -40,7 +40,7 @@ Die Banken *umwerben* junge Kunden mit Eis. | Les banques *courtisent* les jeune
 die Mundpropaganda | le bouche-à-oreille
 Dank *Mundpropaganda* ist der Bäcker jeden Morgen ausverkauft. | Grâce au *bouche-à-oreille*, le boulanger est en rupture de stock chaque matin.
 ansprechend | attrayant
-Die Verpackung ist *ansprechender~schöner~attraktiver* als der Inhalt. | L'emballage est plus *attrayant* que le contenu.
+Die Verpackung ist *ansprechender~schöner~attraktiver~anziehender* als der Inhalt. | L'emballage est plus *attrayant* que le contenu.
 ## Séduire pour vendre | Charming to sell
 die Versuchung[die Versuchungen] | la tentation
 Der Schokoladenstand an der Kasse ist eine *Versuchung~Verlockung*. | Le rayon de chocolat près de la caisse est une *tentation*.

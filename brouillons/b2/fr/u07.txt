@@ -3,7 +3,7 @@
 lugubre | gloomy, dismal
 Un cri *lugubre~sinistre* monta de la cave : c'était mon oncle. | A *gloomy* cry rose from the cellar: it was my uncle.
 frissonner | to shiver
-Elle *frissonna~trembla*, puis ferma enfin la fenêtre. | She *shivered*, then finally closed the window.
+Elle *frissonna~trembla~frémit*, puis ferma enfin la fenêtre. | She *shivered*, then finally closed the window.
 O Elle frissonna puis enfin ferma la fenêtre.
 O Elle frissonna puis ferma la fenêtre enfin.
 le grenier[les greniers] | the attic
@@ -47,7 +47,7 @@ Les *empreintes~traces* menaient tout droit au réfrigérateur. | The *footprint
 semer | to sow, to scatter
 L'auteur *sème* des indices comme un enfant ses jouets. | The author *scatters* clues like a child scattering toys.
 déchiffrer | to decipher
-Personne ne put *déchiffrer~décoder* l'écriture du médecin. | Nobody could *decipher* the doctor's handwriting.
+Personne ne put *déchiffrer~décoder~décrypter* l'écriture du médecin. | Nobody could *decipher* the doctor's handwriting.
 l'énigme (féminin)[les énigmes] | the riddle, the enigma
 L'*énigme* avait une seule solution : la belle-mère. | The *riddle* had only one solution: the mother-in-law.
 anodin | trivial, harmless

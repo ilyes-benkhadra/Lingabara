@@ -9,7 +9,7 @@ La puerta *chirría~rechina~cruje* como en las películas de miedo. | La porte *
 el pitido | le bip, le sifflement
 ¿De dónde sale ese *pitido*? Lleva así toda la noche. | D'où vient ce *bip* ? Ça dure toute la nuit.
 sobrecalentarse | surchauffer
-El portátil *se sobrecalienta~se calienta demasiado* si lo pones en la cama. | L'ordinateur portable *surchauffe* si tu le poses sur le lit.
+El portátil *se sobrecalienta~se calienta demasiado~se recalienta* si lo pones en la cama. | L'ordinateur portable *surchauffe* si tu le poses sur le lit.
 el traqueteo | le bruit de ferraille, le cahot
 El *traqueteo~ruido* empieza a los cien por hora. | Le *bruit de ferraille* commence à cent à l'heure.
 el zumbido | le bourdonnement
@@ -18,7 +18,7 @@ suelto | mal fixé, qui se balade
 Hay un cable *suelto* detrás del televisor. | Il y a un câble *mal fixé* derrière la télé.
 O Hay detrás del televisor un cable suelto.
 quedarse colgado | planter, se bloquer
-El ordenador se *quedó colgado~colgó~bloqueó* en plena reunión. | L'ordinateur a *planté* en pleine réunion.
+El ordenador se *quedó colgado~colgó~bloqueó~quedó bloqueado~quedó congelado* en plena reunión. | L'ordinateur a *planté* en pleine réunion.
 a trompicones | par à-coups
 El motor arranca *a trompicones~a tirones~a sacudidas*. | Le moteur démarre *par à-coups*.
 ### Viene fallando, anda diciendo : le gérondif et ses verbes

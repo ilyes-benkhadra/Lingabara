@@ -7,7 +7,7 @@ Der Drucker *streikt*, sobald er mich sieht. | L'imprimante *refuse de marcher* 
 ruckeln | saccader, avancer par à-coups
 Der Film *ruckelt*, alle Schauspieler tanzen wie Roboter. | Le film *saccade*, tous les acteurs dansent comme des robots.
 piepen | biper
-Irgendetwas *piept* in der Küche, und es ist nicht der Vogel. | Quelque chose *bipe* dans la cuisine, et ce n'est pas l'oiseau.
+Irgendetwas *piept~piepst* in der Küche, und es ist nicht der Vogel. | Quelque chose *bipe* dans la cuisine, et ce n'est pas l'oiseau.
 blinken | clignoter
 Eine rote Lampe *blinkt*, also tun wir, als wäre nichts. | Une lampe rouge *clignote*, alors nous faisons comme si de rien n'était.
 überhitzen | surchauffer
@@ -48,7 +48,7 @@ Das Fahrrad *rostet*, aber die Klingel funktioniert perfekt. | Le vélo *rouille
 der Rost | la rouille
 Ohne den *Rost* würde das Auto auseinanderfallen. | Sans la *rouille*, la voiture tomberait en morceaux.
 abgenutzt | usé
-Die Bremsen sind *abgenutzt~verschlissen*, der Fahrer auch. | Les freins sont *usés*, le conducteur aussi.
+Die Bremsen sind *abgenutzt~verschlissen~abgefahren*, der Fahrer auch. | Les freins sont *usés*, le conducteur aussi.
 das Ersatzteil[die Ersatzteile] | la pièce de rechange
 Das *Ersatzteil* kostet mehr als die Maschine. | La *pièce de rechange* coûte plus cher que la machine.
 der Wackelkontakt[die Wackelkontakte] | le faux contact

@@ -46,7 +46,7 @@ He found a *scrap~piece* of paper in the soup. | Il trouva un *bout* de papier d
 decipher | déchiffrer
 Nobody can *decipher~decode* the doctor's shopping list. | Personne n'arrive à *déchiffrer* la liste de courses du médecin.
 piece together | reconstituer
-They *pieced together* the letter and the broken teapot. | Ils *reconstituèrent* la lettre et la théière cassée.
+They *pieced together~put together~put back together* the letter and the broken teapot. | Ils *reconstituèrent* la lettre et la théière cassée.
 the red herring[the red herrings] | la fausse piste
 The muddy boots were only a *red herring*. | Les bottes boueuses n'étaient qu'une *fausse piste*.
 cryptic | énigmatique
@@ -58,7 +58,7 @@ A *torn~ripped* glove hung from the chandelier. | Un gant *déchiré* pendait au
 the initials | les initiales
 The *initials* on the knife were his own. | Les *initiales* sur le couteau étaient les siennes.
 foreshadow | annoncer, laisser présager (dans un récit)
-The dead goldfish *foreshadows* the terrible picnic. | Le poisson rouge mort *annonce* le terrible pique-nique.
+The dead goldfish *foreshadows~foretells* the terrible picnic. | Le poisson rouge mort *annonce* le terrible pique-nique.
 ### Expliquer un état passé : she had been crying
 Le **past perfect continuous** (**had been** + -ing) décrit une activité qui a duré **jusqu'à** un moment du passé et l'explique souvent.
 T| had been + -ing | He **had been waiting** for hours. | il attendait depuis des heures
