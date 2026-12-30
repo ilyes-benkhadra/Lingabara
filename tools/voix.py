@@ -262,6 +262,8 @@ def main(lang, check, redo=False, again=False):
     again=True : essaie de faire mieux pour ceux que la reconnaissance vocale comprend mal."""
     level = os.environ.get('VOIX_NIVEAU')  # « a2 » : seulement les sons de ce niveau
     clips = [c for c in json.load(open('build/clips.json')) if c['lang'] == lang and (level is None or c['level'] == level)]
+    if os.environ.get('VOIX_GENRE'):  # « mots » : seulement les mots seuls et leurs précisions ; « phrases » : seulement les phrases
+        clips = [c for c in clips if (c['kind'] == 'sentence') == (os.environ['VOIX_GENRE'] == 'phrases')]
     done = {}
     todo = []
     os.makedirs(f'build/audio/{lang}', exist_ok=True)
