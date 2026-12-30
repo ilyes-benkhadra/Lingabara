@@ -10,6 +10,7 @@ content/
     vocab/u01.txt …        les mots, communs aux six langues, un fichier par unité
     vocab/ar/u00.txt       unité propre à une langue (l'alphabet arabe)
     grammar/<langue>.txt   les points de grammaire, un par leçon, dans l'ordre
+    recap/<langue>.txt     le récap de grammaire de chaque leçon
     ordres/<langue>.txt    les autres ordres corrects des phrases à remettre en ordre
 ```
 
@@ -32,7 +33,7 @@ Dix mots par leçon, deux lignes par mot. Dans une case :
 | `tarde{tard}` | traduction propre à cette langue |
 | `el libro[los libros]` | forme utile affichée sous le mot (pluriel, féminin…) |
 | `il nipote[i nipoti (aussi : le neveu)]` | indication ou traduction entre parenthèses dans la forme utile : affichée, jamais lue par la voix |
-| `ب<بَاءْ>` | ce que dit la voix, si ce n'est pas le texte |
+| `ب<بَاءْ>` | ce que dit la voix, si ce n'est pas le texte (dans la case de la traduction aussi : `b<b, comme dans bateau>`) |
 | `!mot` | ne pas enseigner ce mot dans cette langue (doublon) |
 | `@` en début de ligne | la ligne présente une lettre |
 
@@ -66,6 +67,19 @@ La ligne `H|` est facultative : elle s'affiche en titre, au-dessus des lignes `T
 
 Trois exemples et au moins huit questions par point, pour que « refaire avec de nouvelles questions » soit possible. Un indice entre crochets rend la question posable à l'écrit : `Q Yo ___ pan. [comer] = … > como / come / comen`. Plusieurs réponses justes à l'écrit se séparent par `~` : `> cooking~to cook / cook / cooks`.
 
+## Récap de grammaire
+
+Toutes les règles de la leçon en court, chacune avec un exemple traduit. Il dit la même chose que le cours et tient sur un écran ou presque.
+
+```
+## u01l1
+T
+R **Ser** = être : qui on est. > Soy estudiante.
+R Règle en court. > Phrase nouvelle. = Sa traduction.
+```
+
+La ligne `T` est facultative : le récap montre alors aussi le tableau du cours. L'exemple reprend une phrase de la leçon, ou du même niveau, et sa traduction vient avec ; une phrase qui n'est nulle part dans le cours porte la sienne. La fabrication s'arrête s'il manque un récap, un exemple ou une traduction.
+
 ## Phrases à remettre en ordre
 
 Toute phrase de 4 à 7 mots (mots et exemples de grammaire) sert aussi à l'exercice « remets dans l'ordre ». Le premier mot est donné. Si d'autres ordres sont corrects, ils s'écrivent dans `ordres/<langue>.txt`, une phrase par ligne :
@@ -91,10 +105,15 @@ Huit questions par niveau. Une seule réponse doit être possible.
 
 ```
 npm run contenu -- --sans-voix   vérifie tout et écrit src/content/generated/ (les voix absentes sont permises)
+npx tsx scripts/ressortir.ts     dans un dossier neuf : ressort les voix déjà livrées, pour ne rien refaire
 npx tsx scripts/clips.ts         liste les textes à lire dans build/clips.json
 python tools/voix.py es it       fabrique les voix qui manquent (modèles à télécharger, voir tools/voix.py)
+python tools/voix.py ar --reprendre   redonne une chance aux sons arabes mal reconnus ou dits trop vite
+python tools/volume.py           met tous les sons au même volume (-16 LUFS), sans toucher à ceux qui y sont
 npm run contenu                  fabrique tout et range les voix dans assets/audio/
 npm run verifier                 types et essais automatiques
 ```
 
 Un texte modifié change de voix tout seul : seul ce qui manque est refait. En attendant, l'app utilise la voix du téléphone.
+
+La traduction de chaque mot a aussi sa voix, en français (en anglais dans le cours de français). C'est le son du même mot dans le cours de cette langue ; il est recopié dans les paquets de la langue étudiée, pour qu'un niveau téléchargé soit complet.

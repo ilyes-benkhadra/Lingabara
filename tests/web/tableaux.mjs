@@ -1,4 +1,4 @@
-// Dans les tableaux de grammaire, sur un petit téléphone : aucun mot coupé en deux, et les cases tout en arabe se lisent de droite à gauche,
+// Dans les tableaux de grammaire, du cours et du récap, sur un petit téléphone : aucun mot coupé en deux, et les cases tout en arabe se lisent de droite à gauche,
 // sans couper une forme d'une liste entre deux lignes quand elle tient sur une seule. Dans toute la page, une terminaison (« -keit ») garde son trait.
 // Demande un export d'essai (EXPO_PUBLIC_ESSAIS=1).
 // node tests/web/tableaux.mjs [langue …]
@@ -9,7 +9,10 @@ const langs = process.argv.length > 2 ? process.argv.slice(2) : ['fr', 'es', 'it
 const todo = langs.flatMap((lang) => ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'].flatMap((level) => {
   const f = `src/content/generated/${level}.${lang}.json`;
   if (!existsSync(f)) return [];
-  return JSON.parse(readFileSync(f, 'utf8')).units.flatMap((u) => u.lessons.filter((l) => l.grammar.table)).map((l) => ({ lang, id: `${level.toUpperCase()}.${l.id}` }));
+  return JSON.parse(readFileSync(f, 'utf8')).units.flatMap((u) => u.lessons.filter((l) => l.grammar.table)).flatMap((l) => {
+    const id = `${level.toUpperCase()}.${l.id}`;
+    return [{ lang, id, url: `lecon/${id}?grammaire=1&` }, ...(l.grammar.recapTable ? [{ lang, id: `${id} (récap)`, url: `recap/${id}?` }] : [])];
+  });
 }));
 const count = todo.length;
 const b = await launch();
@@ -24,11 +27,11 @@ async function worker() {
     const lang = new URLSearchParams(location.search).get('langue');
     localStorage.setItem('lingabara.etat', JSON.stringify({
       v: 1, lang, langAt: 1, activity: {}, settings: { sounds: false, haptics: false, minutes: 15, roman: true, at: 1 },
-      courses: { [lang]: { started: 1, lessons: {}, tests: {}, cards: {} } },
+      courses: { [lang]: { started: 1, estimate: { level: 'C2', at: 1 }, open: 'C2', lessons: {}, tests: {}, cards: {} } },
     }));
   });
   for (let x = todo.shift(); x; x = todo.shift()) {
-    await page.goto(`${BASE}/lecon/${x.id}?grammaire=1&langue=${x.lang}`);
+    await page.goto(`${BASE}/${x.url}langue=${x.lang}`);
     await page.locator('[data-testid="tableau"]').waitFor();
     await page.evaluate(() => document.fonts.ready);
     for (const width of [320, 360, 390]) {

@@ -77,7 +77,8 @@ jobs:
       - uses: actions/upload-artifact@v4
         with: { name: Lingabara-android, path: sortie/Lingabara.apk }
       - name: Publier l'APK
-        if: hashFiles('assets/audio/a1/**') != ''
+        # Un essai lancé depuis une branche ne publie rien : son APK reste dans les fichiers de l'exécution.
+        if: github.ref == 'refs/heads/main' && hashFiles('assets/audio/a1/**') != ''
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           version=$(node -p "require('./app.json').expo.version")
