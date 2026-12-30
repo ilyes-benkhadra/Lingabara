@@ -7,7 +7,7 @@ on:
     paths: [.github/workflows/voix-fabrique.yml]
 permissions:
   contents: write
-concurrency: voix-fabrique
+concurrency: { group: voix-fabrique, cancel-in-progress: true }
 env:
   NIVEAU: b2
   GH_TOKEN: ${{ github.token }}
@@ -52,7 +52,7 @@ jobs:
           P
       - name: Voix
         run: |
-          for n in $(ls content); do [ "$n" = a1 ] || [ "$n" = "$NIVEAU" ] || rm -rf "content/$n"; done
+          for n in $(ls content | grep -E '^[abc][12]$'); do [ "$n" = a1 ] || [ "$n" = "$NIVEAU" ] || rm -rf "content/$n"; done
           npx tsx scripts/clips.ts
           for i in 0 1 2 3; do
             ( for essai in 1 2 3; do VOIX_PART=$((${{ matrix.lot }} * 4 + i))/40 VOIX_THREADS=1 VOIX_NIVEAU=$NIVEAU python tools/voix.py ${{ matrix.langue }} --verifier > "journal.$i.txt" 2>&1 && break; done ) &
