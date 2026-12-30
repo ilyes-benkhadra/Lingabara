@@ -85,6 +85,7 @@ async function run(lang) {
 
   // Le récap de toutes les leçons.
   const long = [];
+  let tallest = 1;
   for (const [i, l] of lessons.entries()) {
     await open(page, `lecon/${LEVEL}.${l.id}`, 'recap', { without: mute });
     await id('recap').click();
@@ -96,12 +97,13 @@ async function run(lang) {
     recap.forEach((r, k) => { for (const t of [r.t, r.s, r.g]) if (!clean(rules[k]).includes(clean(t))) throw new Error(`ÉCHEC : ${lang} ${l.id}, « ${t} » absent du récap : ${clean(rules[k])}`); });
     if (recapTable && !clean(await page.innerText('body')).includes(clean(table[1][0]))) throw new Error(`ÉCHEC : ${lang} ${l.id}, tableau absent du récap`);
     const h = await page.evaluate(() => Math.max(...[...document.querySelectorAll('*')].filter((e) => e.checkVisibility() && e.scrollHeight > e.clientHeight + 1 && /auto|scroll/.test(getComputedStyle(e).overflowY)).map((e) => e.scrollHeight - e.clientHeight), 0));
+    tallest = Math.max(tallest, 1 + h / 844);
     if (h > 844 * (SCREENS - 1)) long.push(`${l.id} (${(1 + h / 844).toFixed(2)})`);
     if (i % 10 === 0) { await page.locator('[data-testid="regle"]:visible').first().getByRole('button').first().click(); await said(recap[0].s.replaceAll('*', ''), 'exemple du récap'); }
     if ([5, 30, 55].includes(i)) await shot(`${lang}-recap-${l.id}`);
   }
   check(true, `${lang} : récap des ${lessons.length} leçons complet, exemples lus`);
-  check(!long.length, `${lang} : chaque récap tient en un écran ou presque${long.length ? `, sauf ${long.join(', ')}` : ''}`);
+  check(!long.length, `${lang} : chaque récap tient en un écran ou presque (le plus long : ${tallest.toFixed(2)})${long.length ? `, sauf ${long.join(', ')}` : ''}`);
   if (mute) errors.splice(0, 999, ...errors.filter((e) => !e.includes('voix absente')));
   check(!errors.length, `${lang} : aucune erreur${errors.length ? ` : ${errors.slice(0, 3).join(' | ')}` : ''}`);
   await page.context().close();
