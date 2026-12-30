@@ -134,7 +134,7 @@ def main(lang, redo):
             read = spoken(lang, text)
             other = RELAY.get(lang, {}).get(read, read)
             other = voix.silent_r(other) if lang == 'fr' else other
-            for t, speed in [(read, .9), (other, .9), (other, 1.0), (other, .85), (other, .8)]:
+            for t, speed in [(read, .8), (read, .85), (read, .75)] if lang == 'de' else [(read, .9), (other, .9), (other, 1.0), (other, .85), (other, .8)]:
                 x, sr = say(t[0].upper() + t[1:] + ('' if t[-1] in '.!?…' else '.'), voix.RELAIS[lang], speed)
                 x = voix.clean(x, sr)
                 if voix.ends_open(lang, text) and voix.hiss(x, sr)[0] >= voix.HISS:
