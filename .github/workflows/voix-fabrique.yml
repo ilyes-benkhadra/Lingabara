@@ -35,7 +35,7 @@ jobs:
         with: { python-version: '3.12' }
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng > /dev/null
-          pip install -q "sherpa-onnx~=1.13.8" onnxruntime numpy huggingface_hub
+          pip install -q "sherpa-onnx~=1.13.8" onnxruntime numpy scipy huggingface_hub
           npm ci --silent --no-audit --no-fund
       - name: Modèles
         run: |
@@ -59,6 +59,7 @@ jobs:
           done
           wait
           tail -n 2 journal.*.txt
+          [ "$(cat journal.*.txt | grep -ac "^${{ matrix.langue }} fini\|^${{ matrix.langue }} 0 à")" = 4 ]
       - name: Dépôt
         run: |
           nom=$NIVEAU-${{ matrix.langue }}-${{ matrix.lot }}.tar
