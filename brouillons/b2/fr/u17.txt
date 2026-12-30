@@ -1,3 +1,4 @@
+
 ##
 le capteur[les capteurs] | the sensor
 Un *capteur* prévient la mairie quand la poubelle est pleine. | A *sensor* alerts the town hall when the bin is full.
@@ -30,7 +31,7 @@ E *D'ici à* deux mille trente, la ville sera verte. = By twenty thirty, the cit
 E *D'ici là*, les bus resteront gratuits. = Until then, buses will remain free.
 E *À l'avenir*, nous partagerons nos voitures. = In future, we will share our cars.
 Q D'ici ___ la fin de l'année, tout sera connecté. = By the end of the year, everything will be connected. > à / de / en
-Q ___ cinq ans, il n'y aura plus de clés. [« within »] = Within five years, there will be no more keys. > D'ici~D'ici à~Dans / Depuis / Il y a
+Q ___ cinq ans, il n'y aura plus de clés. [« within »] = Within five years, there will be no more keys. > D'ici~D'ici à / Depuis / Il y a
 Q Le tramway arrive en mars ; d'ici ___, prenez le vélo. [« until then »] = The tram is coming in March; until then, use your bike. > là / ici / où
 Q À l'___, vérifiez l'adresse avant de sonner. [« in future »] = In future, check the address before ringing. > avenir / avance / avant
 Q D'ici demain, le problème ___ réglé. [être, future] = By tomorrow, the problem will be solved. > sera / est / était

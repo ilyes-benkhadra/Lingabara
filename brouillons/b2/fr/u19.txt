@@ -1,3 +1,4 @@
+
 ##
 suite à | following, further to
 *Suite à~À la suite de* notre appel, j'attends toujours mon canapé. | *Following* our call, I am still waiting for my sofa.
@@ -154,7 +155,7 @@ Q Dépêchez-vous, ___ quoi le magasin sera fermé. [« otherwise »] = Hurry up
 Q ___ ces huit jours, il sera trop tard. [« after », passer] = After these eight days, it will be too late. > Passé / Passant / Passer
 Q À ___ de réponse, j'appellerai chaque matin. [« in the absence of »] = In the absence of a reply, I will call every morning. > défaut / faute / défi
 Q Signez ici, faute de ___ le contrat est nul. = Sign here, failing which the contract is void. > quoi / que / qui
-Q Baissez le son, ___ j'appelle votre mère. [« otherwise »] = Turn the sound down, otherwise I'm calling your mother. > sinon / si / si bien que
+Q Baissez le son, ___ j'appelle votre mère. [« otherwise »] = Turn the sound down, otherwise I'm calling your mother. > sinon~sans quoi / si / si bien que
 Q Envoyez le colis, faute de quoi nous ___ la commande. [annuler, future] = Send the parcel, failing which we will cancel the order. > annulerons / annulions / annuler
 Q À défaut ___ lit, il a dormi dans la baignoire. = In the absence of a bed, he slept in the bathtub. > de / du / à
 ##
