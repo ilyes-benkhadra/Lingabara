@@ -17,7 +17,7 @@ Ein kleines *Häkchen* genügt, und schon hast du eine Versicherung. | Une petit
 unverbindlich | sans engagement
 Das Angebot ist *unverbindlich*, der Verkäufer leider nicht. | L'offre est *sans engagement*, mais pas le vendeur, hélas.
 das Widerrufsrecht | le droit de rétractation
-Dank des *Widerrufsrechts* hat sie das Trampolin zurückgeschickt. | Grâce au *droit de rétractation*, elle a renvoyé le trampoline.
+Dank des *Widerrufsrechts~Widerrufsrechtes* hat sie das Trampolin zurückgeschickt. | Grâce au *droit de rétractation*, elle a renvoyé le trampoline.
 das Schlupfloch[die Schlupflöcher] | l'échappatoire, la faille (d'une loi)
 Mein Anwalt fand im Vertrag ein winziges *Schlupfloch~Hintertürchen*. | Mon avocat a trouvé une minuscule *faille* dans le contrat.
 ## La garantie légale | The legal guarantee
@@ -26,7 +26,7 @@ Die *Gewährleistung* gilt zwei Jahre, das Gerät hielt zwei Tage. | La *garanti
 mangelhaft | défectueux
 Der Regenschirm ist *mangelhaft~defekt~fehlerhaft*, er hat nämlich ein Loch. | Le parapluie est *défectueux*, il a en effet un trou.
 der Kaufbeleg[die Kaufbelege] | la preuve d'achat
-Den *Kaufbeleg* hat natürlich der Hund gefressen. | C'est le chien, bien sûr, qui a mangé la *preuve d'achat*.
+Den *Kaufbeleg~Kaufnachweis* hat natürlich der Hund gefressen. | C'est le chien, bien sûr, qui a mangé la *preuve d'achat*.
 einwandfrei | impeccable, sans défaut
 Laut Verkäufer funktioniert das Radio *einwandfrei~tadellos~perfekt*. | Selon le vendeur, la radio marche *impeccablement*.
 nachbessern[bessert nach, besserte nach, hat nachgebessert] | réparer, corriger (un défaut)
@@ -45,7 +45,7 @@ Sie will ihr Geld notfalls vor Gericht *einklagen*. | S'il le faut, elle veut *r
 der Rückruf[die Rückrufe] | le rappel (d'un produit)
 Der *Rückruf* betrifft alle Teddys, die nachts reden. | Le *rappel* concerne tous les ours en peluche qui parlent la nuit.
 gesundheitsschädlich | nocif pour la santé
-Laut meinem Sohn ist Spinat *gesundheitsschädlich*. | D'après mon fils, les épinards sont *nocifs pour la santé*.
+Laut meinem Sohn ist Spinat *gesundheitsschädlich~gesundheitsgefährdend*. | D'après mon fils, les épinards sont *nocifs pour la santé*.
 der Schadstoff[die Schadstoffe] | la substance nocive
 In dem billigen Teppich steckten mehr *Schadstoffe* als Wolle. | Dans ce tapis bon marché, il y avait plus de *substances nocives* que de laine.
 der Grenzwert[die Grenzwerte] | la valeur limite, le seuil
@@ -59,9 +59,9 @@ Auf dem Kaffee steht ein *Warnhinweis*: Vorsicht, heiß! | Sur le café, il y a 
 haften für | être responsable de
 Eltern *haften* für ihre Kinder, Katzen für niemanden. | Les parents *sont responsables* de leurs enfants, les chats de personne.
 das Gütesiegel[die Gütesiegel] | le label de qualité
-Das *Gütesiegel* hatte der Hersteller selbst gemalt. | Le fabricant avait dessiné lui-même le *label de qualité*.
+Das *Gütesiegel~Gütezeichen* hatte der Hersteller selbst gemalt. | Le fabricant avait dessiné lui-même le *label de qualité*.
 entflammbar | inflammable
-Dieser Pullover ist leicht *entflammbar~brennbar*, also Vorsicht bei Kerzen. | Ce pull est facilement *inflammable*, donc attention aux bougies.
+Dieser Pullover ist leicht *entflammbar~brennbar~entzündlich*, also Vorsicht bei Kerzen. | Ce pull est facilement *inflammable*, donc attention aux bougies.
 ## Faire appel à un médiateur | Calling in a mediator
 schlichten | régler à l'amiable, arbitrer
 Die Lehrerin *schlichtet* jeden Tag einen Streit um dasselbe Auto. | La maîtresse *arbitre* chaque jour une dispute pour la même voiture.
@@ -95,11 +95,11 @@ Unsere *Petition* für längere Pausen hat schon drei Unterschriften. | Notre *p
 boykottieren | boycotter
 Seit dem Preisanstieg *boykottiert* mein Vater Oliven. | Depuis la hausse des prix, mon père *boycotte* les olives.
 der Mitstreiter[die Mitstreiter] | le compagnon de lutte
-Er sucht *Mitstreiter* für den Kampf gegen Laubbläser. | Il cherche des *compagnons de lutte* contre les souffleurs de feuilles.
+Er sucht *Mitstreiter~Mitkämpfer* für den Kampf gegen Laubbläser. | Il cherche des *compagnons de lutte* contre les souffleurs de feuilles.
 bewirken | produire (un effet), obtenir
 Ein einziger Brief kann manchmal viel *bewirken*. | Une seule lettre peut parfois *avoir* beaucoup *d'effet*.
 der Aufruf[die Aufrufe] | l'appel (à une action)
-Auf ihren *Aufruf* hin kamen tausend Leute mit Töpfen. | À son *appel*, mille personnes sont venues avec des casseroles.
+Auf ihren *Aufruf~Appell* hin kamen tausend Leute mit Töpfen. | À son *appel*, mille personnes sont venues avec des casseroles.
 einschüchtern[schüchtert ein, schüchterte ein, hat eingeschüchtert] | intimider
 Lass dich von dem langen Brief nicht *einschüchtern*. | Ne te laisse pas *intimider* par cette longue lettre.
 an einem Strang ziehen | tirer dans le même sens

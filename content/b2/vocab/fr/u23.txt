@@ -11,7 +11,7 @@ Son repas est *équilibré* : une frite dans chaque main. | His meal is *balance
 l'hygiène de vie (féminin) | the lifestyle, healthy habits
 Avec une meilleure *hygiène de vie*, il ronfle moins fort. | With *healthier habits*, he snores less loudly.
 néfaste | harmful, having a bad effect
-Le bruit est *néfaste~nuisible~mauvais* pour le cœur, surtout le lundi matin. | Noise is *harmful* to the heart, especially on Monday mornings.
+Le bruit est *néfaste~nuisible~mauvais~nocif* pour le cœur, surtout le lundi matin. | Noise is *harmful* to the heart, especially on Monday mornings.
 le bilan de santé[les bilans de santé] | the check-up
 Elle passe un *bilan de santé* chaque année, son vélo aussi. | She has a *check-up* every year, and so does her bike.
 s'hydrater | to stay hydrated
@@ -40,7 +40,7 @@ On a fermé la cantine pour *endiguer~stopper~enrayer* la maladie. | The canteen
 désinfecter | to disinfect
 Papi *désinfecte* tout, y compris le courrier. | Grandpa *disinfects* everything, including the mail.
 éradiquer | to eradicate
-On a *éradiqué* la maladie, pas les pique-niques sous la pluie. | They have *eradicated* the disease, but not picnics in the rain.
+On a *éradiqué~éliminé* la maladie, pas les pique-niques sous la pluie. | They have *eradicated* the disease, but not picnics in the rain.
 ## L'hôpital sous pression | Hospitals under pressure
 les urgences (féminin) | the emergency department, A&E
 Aux *urgences*, il attendait avec une casserole sur la tête. | In the *emergency department*, he was waiting with a saucepan on his head.
@@ -74,7 +74,7 @@ Le jardinage est sa *thérapie*, les carottes sont ses confidentes. | Gardening 
 s'isoler | to cut oneself off
 Quand il est triste, il *s'isole* avec un puzzle de mille pièces. | When he's sad, he *cuts himself off* with a thousand-piece jigsaw.
 le mal-être | the feeling of unease, ill-being
-Derrière ses blagues se cachait un vrai *mal-être*. | Behind his jokes lay a real *feeling of unease*.
+Derrière ses blagues se cachait un vrai *mal-être~malaise*. | Behind his jokes lay a real *feeling of unease*.
 à fleur de peau | on edge, raw
 Avant les examens, il a les nerfs *à fleur de peau*. | Before exams, his nerves are *on edge*.
 vulnérable | vulnerable

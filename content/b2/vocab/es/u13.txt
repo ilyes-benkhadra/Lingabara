@@ -38,14 +38,14 @@ tallar | tailler, sculpter (le bois, la pierre)
 macizo | massif
 El caballo es de oro *macizo*, dice el cartel. | Le cheval est en or *massif*, dit la pancarte.
 translúcido | translucide
-El vidrio *translúcido* deja pasar la luz, no las miradas. | Le verre *translucide* laisse passer la lumière, pas les regards.
+El vidrio *translúcido~traslúcido* deja pasar la luz, no las miradas. | Le verre *translucide* laisse passer la lumière, pas les regards.
 el relieve | le relief
 Con la sombra da *relieve~volumen* a una hoja plana. | Avec l'ombre, elle donne du *relief* à une feuille plate.
 ## L'art de la photo | The art of photography
 el encuadre | le cadrage
 El *encuadre~plano* corta la cabeza a mi padre, como siempre. | Le *cadrage* coupe la tête de mon père, comme toujours.
 sobreexpuesto | surexposé
-Salió *sobreexpuesto*, como un fantasma. | Il est sorti *surexposé*, comme un fantôme.
+Salió *sobreexpuesto~sobrexpuesto*, como un fantasma. | Il est sorti *surexposé*, comme un fantôme.
 a contraluz | à contre-jour
 *A contraluz*, los pescadores parecen sombras chinas. | *À contre-jour*, les pêcheurs ressemblent à des ombres chinoises.
 la instantánea | l'instantané (photo)

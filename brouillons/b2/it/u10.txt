@@ -5,7 +5,7 @@ Il contratto contiene una *clausola vessatoria~clausola abusiva*. | Le contrat c
 vincolare | engager, lier
 La firma *vincola~impegna* anche chi non ha letto. | La signature *engage* même celui qui n'a pas lu.
 il recesso | la rétractation
-Hai quattordici giorni per il *recesso*. | Tu as quatorze jours pour la *rétractation*.
+Hai quattordici giorni per il *recesso~ripensamento*. | Tu as quatorze jours pour la *rétractation*.
 il rinnovo automatico | le renouvellement automatique
 Il *rinnovo automatico~rinnovo tacito* mi ha regalato due anni di yoga. | Le *renouvellement automatique* m'a offert deux ans de yoga.
 recedere | se rétracter, se désengager
@@ -13,7 +13,7 @@ Chi ha firmato in un negozio non può sempre *recedere*. | Celui qui a signé en
 la postilla | la note en bas de contrat
 Una *postilla* minuscola cambia tutto. | Une *note* minuscule change tout.
 minuscolo | minuscule
-Le lettere sono *minuscole~piccolissime*. | Les lettres sont *minuscules*.
+Le lettere sono *minuscole~piccolissime~microscopiche*. | Les lettres sont *minuscules*.
 la lente d'ingrandimento | la loupe
 Firma i contratti con la *lente d'ingrandimento~lente*. | Il signe les contrats avec une *loupe*.
 O Firma con la lente d'ingrandimento i contratti.
@@ -184,7 +184,7 @@ T| s'inclure | **Facciamolo** insieme. | faisons-le ensemble
 T| s'inclure, négation | **Non facciamolo**. | ne le faisons pas
 T| avec un pronom réfléchi | **Uniamoci**! | unissons-nous !
 ! Au négatif, on peut dire « non facciamo**lo** » ou « non **lo** facciamo ».
-E *Che rispondano* entro lunedì! = Qu'ils répondent avant lundi !
+E *Che rispondano* entro lunedì! = Qu'ils répondent d'ici lundi !
 E Scriviamo una lettera e *mandiamola* subito. = Écrivons une lettre et envoyons-la tout de suite.
 E *Aiutiamoci* a vicenda. = Aidons-nous les uns les autres.
 Q Che mi ___ loro! [chiamare, subjonctif présent] = Qu'ils m'appellent, eux ! > chiamino / chiamano / chiamare

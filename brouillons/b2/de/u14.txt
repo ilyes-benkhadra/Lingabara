@@ -90,15 +90,15 @@ Ein *Zwischenruf* aus der letzten Reihe rettete den Abend. | Un *cri* venu du de
 der Vorredner[die Vorredner] | l'orateur précédent
 Mein *Vorredner* hat alles gesagt, ich sage es noch einmal. | L'*orateur précédent* a tout dit, je le redis encore une fois.
 die Redeliste[die Redelisten] | la liste des intervenants
-Auf der *Redeliste* stehen zehn Namen, neun davon heißen Müller. | Sur la *liste des intervenants*, il y a dix noms, dont neuf Müller.
+Auf der *Redeliste~Rednerliste* stehen zehn Namen, neun davon heißen Müller. | Sur la *liste des intervenants*, il y a dix noms, dont neuf Müller.
 einbeziehen[bezieht ein, bezog ein, hat einbezogen] | impliquer, associer (quelqu'un)
-Man sollte auch die Stillen *einbeziehen*, notfalls mit Schokolade. | On devrait aussi *impliquer* les silencieux, s'il le faut avec du chocolat.
+Man sollte auch die Stillen *einbeziehen~einbinden*, notfalls mit Schokolade. | On devrait aussi *impliquer* les silencieux, s'il le faut avec du chocolat.
 ins Wort fallen | couper la parole (expression)
 Ich will dir nicht *ins Wort fallen*, aber dein Ärmel brennt. | Je ne veux pas te *couper la parole*, mais ta manche brûle.
 die Rückmeldung[die Rückmeldungen] | le retour, le feed-back
 Die einzige *Rückmeldung~Reaktion* war ein Schnarchen. | Le seul *retour* fut un ronflement.
 abdriften[driftet ab, driftete ab, ist abgedriftet] | dériver (hors du sujet)
-Die Diskussion ist leider Richtung Fußball *abgedriftet*. | La discussion a malheureusement *dérivé* vers le foot.
+Die Diskussion ist leider Richtung Fußball *abgedriftet~abgeschweift*. | La discussion a malheureusement *dérivé* vers le foot.
 sich räuspern | se racler la gorge
 Der Leiter *räusperte* sich so lange, bis alle schwiegen. | L'animateur *se racla la gorge* jusqu'à ce que tous se taisent.
 ### Donner la parole avec tact : möge, soll, darf ich Sie bitten
@@ -173,9 +173,9 @@ Hier eine *Richtigstellung*: Herr Huber ist nicht «senil», sondern «sensibel�
 rundschicken[schickt rund, schickte rund, hat rundgeschickt] | envoyer à tout le monde
 Aus Versehen hat sie ihre Einkaufsliste *rundgeschickt*. | Par erreur, elle a *envoyé à tout le monde* sa liste de courses.
 genehmigen | approuver, autoriser
-Das Protokoll wurde ohne Lektüre *genehmigt*. | Le compte rendu a été *approuvé* sans avoir été lu.
+Das Protokoll wurde ohne Lektüre *genehmigt~gebilligt*. | Le compte rendu a été *approuvé* sans avoir été lu.
 wortwörtlich | mot pour mot
-Er schrieb *wortwörtlich* mit, sogar jedes «Ähm». | Il nota tout *mot pour mot*, même chaque « euh ».
+Er schrieb *wortwörtlich~wörtlich* mit, sogar jedes «Ähm». | Il nota tout *mot pour mot*, même chaque « euh ».
 O Er schrieb sogar jedes Ähm wortwörtlich mit.
 O Er schrieb wortwörtlich sogar jedes Ähm mit.
 der Wortlaut | le libellé, les termes exacts

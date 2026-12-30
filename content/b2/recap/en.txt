@@ -129,9 +129,8 @@ R **can't seem to** + verbe : ne pas arriver à. > I can't seem to find the leak
 ## u05l3
 R **try to** : faire un effort ; **try** + **-ing** : essayer pour voir. > Try pressing both buttons at once.
 R **mean to** : avoir l'intention de. > Sorry, I didn't mean to break your screen.
-R **mean** + **-ing** : impliquer de. > A new system means changing all the passwords.
-R **go on to** : passer à la suite. > After fixing the printer, she went on to repair the coffee machine.
-R **go on** + **-ing** : continuer à. > She went on typing during the earthquake.
+R **mean** + **-ing** : impliquer de. > Updating it means waiting for three hours.
+R **go on to** : passer à la suite ; **go on** + **-ing** : continuer à. > The phone went on ringing all night.
 R **regret to** : avoir le regret d'annoncer. > We regret to inform you that your computer is dead.
 R **regret** + **-ing** : regretter d'avoir fait. > He regrets throwing away the instructions without reading them.
 ## u05l4
@@ -301,7 +300,7 @@ R **gonna** = going to + **verbe**. > She's gonna love it.
 R **going to** + lieu reste entier. > We're going to Scotland on Friday.
 R **wanna** = want to. > Do you wanna dance?
 R **gotta** = got to : il faut. > We've gotta hurry.
-R **lemme** = let me, **gimme** = give me. > Let me see your ticket.
+R **lemme** = let me, **gimme** = give me. > Lemme see. Gimme that. = Laisse-moi voir. Donne-moi ça.
 R Formes de l'oral, à éviter dans un écrit soigné. > In a formal letter, write "I am going to".
 ## u11l3
 R **'d** + participe passé = **had**. > I'd never heard that word before.
@@ -631,7 +630,7 @@ R **prove to be** : se révéler. > The key proved to be useless.
 R **happen to** + verbe : faire par hasard. > I happened to look out of the window.
 R **Do you happen to** : auriez-vous, par hasard ; question polie. > Do you happen to have a spare handkerchief?
 R **be found to** + verbe : on a découvert que. > The box was found to contain only letters.
-R **happen to** garde le vrai sujet. > His story turned out to be true.
+R **She happened to** : « il se trouve qu'elle » ; on garde le vrai sujet. > She happened to be sitting behind him.
 ## u22l5
 R **the one who**, **the ones who** : celui qui, ceux qui. > You're the one who left the door open!
 R **It was** + nom + **who** ou **that** : c'est… qui. > It was the cook who found the ring.
@@ -665,7 +664,7 @@ R Sans infinitif ni phrase ensuite, pas de **it**. > I find mornings difficult. 
 R **stay** + adjectif : rester ; courant. > He stayed active until ninety.
 R **remain** + adjectif : rester ; soigné. > The causes remain unknown.
 R **keep** + complément + adjectif : garder, maintenir. > Crosswords keep her mind sharp.
-R **There remains** + nom : il reste. > The door stayed open all night.
+R **There remains** + nom : il reste. > There remains one question.
 R Un **adjectif**, jamais un adverbe. > How do you stay so calm?
 ## u24l1
 R **One in** + nombre : un sur ; verbe au **singulier**. > One in three children walks to school.
@@ -822,8 +821,7 @@ R **be unlikely to** + verbe : il est peu probable que. > We're unlikely to live
 T
 R Condition **passée**, résultat **présent** : **had** + participe, **would** + verbe. > If I had slept, I wouldn't be so tired now.
 R Condition **présente**, résultat **passé** : prétérit, **would have** + participe. > If he were brave, he would have spoken.
-R **now**, **today** : le résultat est au présent. > Where would you be now if you hadn't met him?
-R Le **if** peut venir en second. > We'd be there now if we hadn't stopped.
+R **now**, **today** : le résultat est au présent. Le **if** peut venir en second. > Where would you be now if you hadn't met him?
 ## u29l3
 R **Once** + present perfect : une fois que. > Once the ice has melted, it won't come back.
 R **When** + present perfect : quand on aura fait. > We'll rest when we've planted the last tree.

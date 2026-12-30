@@ -3,7 +3,7 @@
 der Refrain[die Refrains] | le refrain
 Vom ganzen Lied kennt er nur den *Refrain~Kehrreim*, aber den laut. | De toute la chanson, il ne connaît que le *refrain*, mais il le chante fort.
 eingängig | facile à retenir, entraînant
-Die Melodie ist so *eingängig*, dass sogar die Nachbarn sie hassen. | La mélodie est si *facile à retenir* que même les voisins la détestent.
+Die Melodie ist so *eingängig~einprägsam*, dass sogar die Nachbarn sie hassen. | La mélodie est si *facile à retenir* que même les voisins la détestent.
 summen | fredonner
 Der Zahnarzt *summt* bei der Arbeit fröhliche Lieder. | Le dentiste *fredonne* des chansons joyeuses en travaillant.
 der Liedermacher[die Liedermacher] | l'auteur-compositeur-interprète
@@ -50,7 +50,7 @@ Voller *Sehnsucht* blickt der Hund auf mein Schnitzel. | Plein d'un *ardent dés
 der Vers[die Verse] | le vers
 In jedem *Vers* kommt der Mond vor, manchmal zweimal. | Dans chaque *vers*, il y a la lune, parfois deux fois.
 bildhaft | imagé
-Ihre Sprache ist so *bildhaft~anschaulich*, dass man das Meer riecht. | Sa langue est si *imagée* qu'on sent la mer.
+Ihre Sprache ist so *bildhaft~anschaulich~bildlich*, dass man das Meer riecht. | Sa langue est si *imagée* qu'on sent la mer.
 die Wehmut | la mélancolie, la nostalgie douce
 Mit *Wehmut* denkt er an seine erste Gitarre und seine Haare. | Il pense avec *mélancolie* à sa première guitare et à ses cheveux.
 das Morgengrauen | l'aube
@@ -128,11 +128,11 @@ Wer *zwischen den Zeilen lesen* kann, braucht hier eine Lupe. | Qui sait *lire e
 die Zensur | la censure
 Die *Zensur* strich alles außer dem Wort «und». | La *censure* a tout barré, sauf le mot « et ».
 verschleiern | voiler, dissimuler
-Er versucht nicht einmal, seine Müdigkeit zu *verschleiern~verbergen*. | Il n'essaie même pas de *dissimuler* sa fatigue.
+Er versucht nicht einmal, seine Müdigkeit zu *verschleiern~verbergen~vertuschen~verheimlichen~verstecken*. | Il n'essaie même pas de *dissimuler* sa fatigue.
 der Unterton[die Untertöne] | la nuance, le ton sous-jacent
 In ihrem «Schön, dass du da bist» lag ein seltsamer *Unterton*. | Dans son « ravie de te voir », il y avait une *nuance* étrange.
 doppelbödig | à double fond, ambigu
-Das Lied ist *doppelbödig*: Es geht um Liebe und um Steuern. | La chanson est *à double fond* : elle parle d'amour et d'impôts.
+Das Lied ist *doppelbödig~doppeldeutig*: Es geht um Liebe und um Steuern. | La chanson est *à double fond* : elle parle d'amour et d'impôts.
 durchschauen[durchschaut, durchschaute, hat durchschaut] | percer à jour
 Meine Oma *durchschaut* jeden, sogar ohne Brille. | Ma mamie *perce à jour* n'importe qui, même sans lunettes.
 O Meine Oma durchschaut sogar ohne Brille jeden.

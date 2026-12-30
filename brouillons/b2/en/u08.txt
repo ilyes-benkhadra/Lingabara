@@ -10,7 +10,7 @@ the columnist[the columnists] | le chroniqueur
 Our *columnist* complains about bicycles every Tuesday. | Notre *chroniqueur* se plaint des vélos tous les mardis.
 O Our columnist complains every Tuesday about bicycles.
 delve into | se plonger dans, creuser (un sujet)
-The article *delves into* the secret life of pigeons. | L'article *se plonge dans* la vie secrète des pigeons.
+The article *delves into~dives into* the secret life of pigeons. | L'article *se plonge dans* la vie secrète des pigeons.
 the scope | l'étendue, le champ (d'un sujet)
 The history of soup is beyond the *scope* of this article. | L'histoire de la soupe dépasse le *champ* de cet article.
 the readership | le lectorat
@@ -41,7 +41,7 @@ Q The ___ is, nobody reads the last page. [« chose »] = Le problème, c'est qu
 Q All she did ___ change one word. [be, passé] = Tout ce qu'elle a fait, c'est changer un mot. > was / did / were
 ##
 the clickbait | le piège à clics
-"You won't believe this carrot" is pure *clickbait*. | « Vous n'en croirez pas cette carotte », c'est un pur *piège à clics*.
+"You won't believe this carrot" is pure *clickbait*. | « Vous n'allez pas y croire, à cette carotte », c'est un pur *piège à clics*.
 sensational | sensationnaliste, à sensation
 The headline was *sensational*, the article was about parking. | Le titre était *à sensation*, l'article parlait de stationnement.
 concise | concis
@@ -81,7 +81,7 @@ Q We noticed a change ___ his tone. = Nous avons remarqué un changement dans so
 Q The demand ___ paper newspapers is falling. = La demande de journaux papier baisse. > for / in / at
 ##
 substantiate | étayer, prouver
-Can you *substantiate~prove* your claim that ducks can read? | Pouvez-vous *étayer* votre affirmation selon laquelle les canards savent lire ?
+Can you *substantiate~prove~support* your claim that ducks can read? | Pouvez-vous *étayer* votre affirmation selon laquelle les canards savent lire ?
 compelling | convaincant, irréfutable
 She gave three *compelling~convincing* reasons to order dessert. | Elle donna trois raisons *convaincantes* de commander un dessert.
 the anecdote[the anecdotes] | l'anecdote
@@ -139,7 +139,7 @@ He *pondered* the question until his tea was cold. | Il *réfléchit à* la ques
 touch a nerve | toucher un point sensible
 The article about lazy husbands *touched a nerve*. | L'article sur les maris paresseux a *touché un point sensible*.
 patronising | condescendant
-The tone is *patronising~condescending*, as if we were five. | Le ton est *condescendant*, comme si nous avions cinq ans.
+The tone is *patronising~condescending~patronizing*, as if we were five. | Le ton est *condescendant*, comme si nous avions cinq ans.
 ### Interpeller par une question : Who wouldn't…? Why bother…?
 Une **question rhétorique** n'attend pas de réponse : elle affirme une évidence. Certaines tournures n'ont pas de sujet.
 T| who wouldn't + verbe | **Who wouldn't** want that? | qui n'en voudrait pas ?

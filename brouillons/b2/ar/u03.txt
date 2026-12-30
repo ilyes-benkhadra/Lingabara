@@ -134,7 +134,7 @@ Q أَحْسَسْتُ بِالْأَرْضِ ___. [اِهْتَزَّ] = J'ai s
 التَّصْرِيح[التَّصْرِيحَات] | la déclaration
 أَثَارَ *تَصْرِيحُ* الْوَزِيرِ عَنْ ثَمَنِ الْخُبْزِ ضَحِكَ الْخَبَّازِينَ. | La *déclaration* du ministre sur le prix du pain a provoqué le rire des boulangers.
 مُنْحَازٌ | partial, de parti pris
-الْمَقَالُ *مُنْحَازٌ~غَيْرُ مُحَايِدٍ~غَيْرُ مَوْضُوعِيٍّ* فَقَدْ كَتَبَهُ خَالُ الْمُرَشَّحِ وَصَحَّحَتْهُ أُمُّهُ. | L'article est *partial* : l'oncle du candidat l'a écrit et sa mère l'a corrigé.
+الْمَقَالُ *مُنْحَازٌ~غَيْرُ مُحَايِدٍ~غَيْرُ مَوْضُوعِيٍّ~مُتَحَيِّزٌ* فَقَدْ كَتَبَهُ خَالُ الْمُرَشَّحِ وَصَحَّحَتْهُ أُمُّهُ. | L'article est *partial* : l'oncle du candidat l'a écrit et sa mère l'a corrigé.
 سَاخِرٌ | ironique, moqueur
 بِلَهْجَةٍ *سَاخِرَةٍ* هَنَّأَ الْمُذِيعُ الْفَرِيقَ عَلَى خَسَارَتِهِ الْعَاشِرَةِ. | D'un ton *ironique*, le présentateur a félicité l'équipe pour sa dixième défaite.
 ### Ceux qui, celles qui, les deux qui : الَّذِينَ, اللَّوَاتِي, اللَّذَانِ

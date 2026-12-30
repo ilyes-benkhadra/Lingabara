@@ -53,7 +53,6 @@ der Astronaut[die Astronauten] | l'astronaute
 Der *Astronaut* suchte seine zweite Socke im ganzen Schiff. | L'*astronaute* cherchait sa deuxième chaussette dans tout le vaisseau.
 schweben | flotter, planer
 Im Weltraum *schwebt* sogar die Zahnpasta. | Dans l'espace, même le dentifrice *flotte*.
-O Im Weltraum schwebt die Zahnpasta sogar.
 außerirdisch | extraterrestre
 Unser neuer Nachbar hat einen fast *außerirdischen* Musikgeschmack. | Notre nouveau voisin a des goûts musicaux presque *extraterrestres*.
 die Raumstation[die Raumstationen] | la station spatiale
@@ -98,7 +97,7 @@ Das neue *Verfahren* macht aus altem Brot frisches Bier. | Le nouveau *procédé
 die Vorrichtung[die Vorrichtungen] | le dispositif
 Mit dieser *Vorrichtung* kann die Katze selbst die Tür öffnen. | Avec ce *dispositif*, le chat peut ouvrir lui-même la porte.
 ausgeklügelt | ingénieux, sophistiqué
-Sein System gegen Unordnung ist *ausgeklügelt*, aber unauffindbar. | Son système contre le désordre est *ingénieux*, mais introuvable.
+Sein System gegen Unordnung ist *ausgeklügelt~ausgefeilt*, aber unauffindbar. | Son système contre le désordre est *ingénieux*, mais introuvable.
 das Versuchskaninchen[die Versuchskaninchen] | le cobaye
 Bei neuen Suppen bin ich immer das *Versuchskaninchen*. | Pour les nouvelles soupes, c'est toujours moi le *cobaye*.
 ### Naître et devenir : entstehen, sich entwickeln zu, werden zu
@@ -165,7 +164,7 @@ In der *Ethik* gibt es selten nur eine richtige Antwort. | En *éthique*, il y a
 der Tierversuch[die Tierversuche] | l'expérience sur les animaux
 Diese Creme wurde ganz ohne *Tierversuche* entwickelt. | Cette crème a été développée sans aucune *expérience sur les animaux*.
 das Erbgut | le patrimoine génétique
-Wir teilen einen Großteil unseres *Erbguts* mit der Banane. | Nous partageons une grande partie de notre *patrimoine génétique* avec la banane.
+Wir teilen einen Großteil unseres *Erbguts~Erbgutes* mit der Banane. | Nous partageons une grande partie de notre *patrimoine génétique* avec la banane.
 klonen | cloner
 Ich würde mich gern *klonen*, einer von uns könnte aufräumen. | J'aimerais bien me *cloner*, l'un de nous pourrait ranger.
 die Sterbehilfe | l'aide à mourir

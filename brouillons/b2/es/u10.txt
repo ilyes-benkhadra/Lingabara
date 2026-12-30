@@ -8,7 +8,7 @@ leonino | léonin (contrat)
 Firmó un contrato *leonino~abusivo* sin gafas. | Il a signé un contrat *léonin* sans ses lunettes.
 O Firmó sin gafas un contrato leonino.
 dar de baja | résilier, désabonner
-Pedí que *dieran de baja~anularan~cancelaran* la línea. | J'ai demandé qu'on *résilie* la ligne.
+Pedí que *dieran de baja~anularan~cancelaran~diesen de baja* la línea. | J'ai demandé qu'on *résilie* la ligne.
 a traición | en traître, par surprise
 Te suben la tarifa *a traición*, en agosto. | On t'augmente le tarif *en traître*, en août.
 tácito | tacite

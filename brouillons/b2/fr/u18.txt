@@ -80,7 +80,7 @@ Q La lune, ___ à une assiette, brillait. [« like », semblable] = The moon, li
 Q Le refrain, de même ___ le titre, parle d'eau. = The chorus, just like the title, is about water. > que / comme / à
 ##
 aigu[aiguë] | high-pitched
-Sa voix *aiguë* a brisé un verre et une amitié. | Her *high-pitched* voice broke a glass and a friendship.
+Sa voix *aiguë~aigüe* a brisé un verre et une amitié. | Her *high-pitched* voice broke a glass and a friendship.
 rauque | husky, hoarse
 Le chanteur à la voix *rauque* boit surtout du lait. | The singer with the *husky* voice mostly drinks milk.
 la basse[les basses] | the bass

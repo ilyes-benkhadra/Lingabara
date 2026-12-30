@@ -51,7 +51,7 @@ O Con un pallone sparisce la barriera linguistica.
 i primi tempi | les premiers temps
 I *primi tempi* dormivamo in quattro in una stanza. | Les *premiers temps*, nous dormions à quatre dans une chambre.
 sistemarsi | s'installer, trouver sa place
-Si è *sistemato* in un paese di mille anime. | Il *s'est installé* dans un village de mille âmes.
+Si è *sistemato~stabilito* in un paese di mille anime. | Il *s'est installé* dans un village de mille âmes.
 il connazionale | le compatriote
 Un *connazionale~compatriota* mi ha trovato il primo letto. | Un *compatriote* m'a trouvé mon premier lit.
 il punto di riferimento | le repère
@@ -137,7 +137,7 @@ Un passeggero *clandestino*: una gallina. | Un passager *clandestin* : une poule
 respingere | refouler, repousser
 Li hanno *respinti* senza ascoltarli. | On les a *refoulés* sans les écouter.
 il ricongiungimento familiare | le regroupement familial
-Grazie al *ricongiungimento familiare* cenano in sei. | Grâce au *regroupement familial*, ils dînent à six.
+Grazie al *ricongiungimento familiare~ricongiungimento famigliare* cenano in sei. | Grâce au *regroupement familial*, ils dînent à six.
 naturalizzato | naturalisé
 È *naturalizzato* svizzero e puntualissimo. | Il est *naturalisé* suisse et très ponctuel.
 la burocrazia | la bureaucratie

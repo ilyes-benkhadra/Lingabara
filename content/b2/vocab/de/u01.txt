@@ -43,7 +43,7 @@ sich äußern | s'exprimer, se prononcer
 Zum Gehalt möchte sich der Chef nicht *äußern*. | Le chef ne souhaite pas *s'exprimer* sur le salaire.
 ## Tenir sa position | Holding your ground
 beharren auf | s'obstiner à, ne pas démordre de
-Er *beharrt* auf seiner Version, obwohl es ein Video gibt. | Il ne *démord* pas de sa version, bien qu'il existe une vidéo.
+Er *beharrt~besteht* auf seiner Version, obwohl es ein Video gibt. | Il ne *démord* pas de sa version, bien qu'il existe une vidéo.
 standhaft | ferme, inébranlable
 Sie blieb *standhaft~unerschütterlich* und aß kein einziges Stück. | Elle est restée *ferme* et n'a pas mangé un seul morceau.
 vertreten[vertritt, vertrat, hat vertreten] | défendre (une opinion)
@@ -95,7 +95,7 @@ Wir haben *einmütig~einstimmig* gegen den Spinat gestimmt. | Nous avons voté *
 die Kluft | le fossé, l'abîme
 Zwischen Tee- und Kaffeetrinkern liegt eine tiefe *Kluft*. | Il y a un *fossé* profond entre les buveurs de thé et de café.
 gutheißen[heißt gut, hieß gut, hat gutgeheißen] | approuver
-Ich kann das nicht *gutheißen~billigen*, aber es war lustig. | Je ne peux pas *approuver*, mais c'était drôle.
+Ich kann das nicht *gutheißen~billigen~genehmigen*, aber es war lustig. | Je ne peux pas *approuver*, mais c'était drôle.
 überbrücken | combler (un fossé, une différence)
 Humor kann fast jeden Graben *überbrücken~überwinden*. | L'humour peut *combler* presque tous les fossés.
 der Konsens | le consensus

@@ -57,7 +57,7 @@ tallar | tailler, sculpter (le bois, la pierre)
 macizo | massif
 El caballo es de oro *macizo*, dice el cartel. | Le cheval est en or *massif*, dit la pancarte.
 translúcido | translucide
-El vidrio *translúcido* deja pasar la luz, no las miradas. | Le verre *translucide* laisse passer la lumière, pas les regards.
+El vidrio *translúcido~traslúcido* deja pasar la luz, no las miradas. | Le verre *translucide* laisse passer la lumière, pas les regards.
 el relieve | le relief
 Con la sombra da *relieve~volumen* a una hoja plana. | Avec l'ombre, elle donne du *relief* à une feuille plate.
 ### -oso, -izo, -udo, -ado : fabriquer un adjectif
@@ -82,7 +82,7 @@ Q La costa es ___ en esta zona. [roca] = La côte est rocheuse dans cette zone. 
 el encuadre | le cadrage
 El *encuadre~plano* corta la cabeza a mi padre, como siempre. | Le *cadrage* coupe la tête de mon père, comme toujours.
 sobreexpuesto | surexposé
-Salió *sobreexpuesto*, como un fantasma. | Il est sorti *surexposé*, comme un fantôme.
+Salió *sobreexpuesto~sobrexpuesto*, como un fantasma. | Il est sorti *surexposé*, comme un fantôme.
 a contraluz | à contre-jour
 *A contraluz*, los pescadores parecen sombras chinas. | *À contre-jour*, les pêcheurs ressemblent à des ombres chinoises.
 O A contraluz, parecen los pescadores sombras chinas.
@@ -191,7 +191,7 @@ E Esta escultura *me recuerda a* mi profesor de latín. = Cette sculpture me rap
 E El azul *me transmite* tranquilidad. = Le bleu m'apporte de la tranquillité.
 E La música *le hace olvidar* el dolor. = La musique lui fait oublier la douleur.
 Q Este paisaje me recuerda ___ mi pueblo. = Ce paysage me rappelle mon village. > a / de / en
-Q Los colores me ___ alegría. [transmitir, présent] = Les couleurs m'apportent de la joie. > transmiten / transmite / transmito
+Q Los colores me ___ alegría. [transmitir, présent] = Les couleurs m'apportent de la joie. > transmiten~trasmiten / transmite / transmito
 Q Me hace ___ en mi abuela. [pensar] = Ça me fait penser à ma grand-mère. > pensar / piensa / pensando
 Q A mis hijos les ___ miedo esa máscara. [dar, présent] = Ce masque fait peur à mes enfants. > da / dan / hace
 Q ¿A quién te ___ este retrato? [recordar, présent] = À qui te fait penser ce portrait ? > recuerda / recuerdas / recuerdan

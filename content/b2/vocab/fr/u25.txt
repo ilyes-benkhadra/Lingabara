@@ -9,7 +9,7 @@ Le *fil conducteur* du roman est un parapluie perdu. | The *common thread* of th
 captivant | captivating, gripping
 Une histoire si *captivante~passionnante* que j'ai raté mon arrêt. | A story so *gripping* that I missed my stop.
 le retour en arrière[les retours en arrière] | the flashback
-Un *retour en arrière~flash-back* nous montre le héros en couches. | A *flashback* shows us the hero in nappies.
+Un *retour en arrière~flash-back~flashback* nous montre le héros en couches. | A *flashback* shows us the hero in nappies.
 la quête[les quêtes] | the quest
 Sa *quête* du sandwich parfait l'emmène jusqu'en Islande. | His *quest* for the perfect sandwich takes him as far as Iceland.
 prévisible | predictable
@@ -95,7 +95,7 @@ Notre *coup de cœur* du mois : un roman sur la moutarde. | Our *favourite* of t
 élogieux[élogieuse] | full of praise
 La critique est *élogieuse* ; l'auteur l'a écrite lui-même. | The review is *full of praise*; the author wrote it himself.
 surestimé | overrated
-Ce classique est *surestimé*, sauf comme oreiller. | This classic is *overrated*, except as a pillow.
+Ce classique est *surestimé~surcoté~surévalué*, sauf comme oreiller. | This classic is *overrated*, except as a pillow.
 le régal[les régals] | the treat, the delight
 Les dialogues sont un *régal~délice*, comme le goûter de l'entracte. | The dialogue is a *delight*, like the snack in the interval.
 à couper le souffle | breathtaking

@@ -58,7 +58,7 @@ Q ___ تُؤْلِمَانِنِي. [رُكْبَة, duel + moi] = Mes genoux me
 الْغُرَاب[الْغِرْبَان] | le corbeau
 كَانَ جَدِّي يَخَافُ مِنَ *الْغُرَابِ* وَالْغُرَابُ يَخَافُ مِنْ غِنَائِهِ. | Mon grand-père avait peur du *corbeau*, et le corbeau avait peur de son chant.
 مَاكِرٌ | rusé
-كَانَ التَّاجِرُ *مَاكِرًا~مُحْتَالًا~خَبِيثًا* فَبَاعَ لِلصَّيَّادِ سَمَكًا. | Le marchand était si *rusé* qu'il a vendu du poisson au pêcheur.
+كَانَ التَّاجِرُ *مَاكِرًا~مُحْتَالًا~خَبِيثًا~مَكَّارًا* فَبَاعَ لِلصَّيَّادِ سَمَكًا. | Le marchand était si *rusé* qu'il a vendu du poisson au pêcheur.
 O كَانَ التَّاجِرُ مَاكِرًا فَبَاعَ سَمَكًا لِلصَّيَّادِ.
 O كَانَ مَاكِرًا التَّاجِرُ فَبَاعَ لِلصَّيَّادِ سَمَكًا.
 وَدِيعٌ | doux, docile
@@ -178,12 +178,12 @@ Q ___ السَّمَاءُ قَبْلَ الْعَاصِفَةِ. [أَسْوَ�
 الطَّمَع | la cupidité
 ضَيَّعَ *الطَّمَعُ~الْجَشَعُ* مَا جَمَعَهُ أَخِي مِنْ بَيْضِ الْعِيدِ. | La *cupidité* a fait perdre à mon frère les œufs de fête qu'il avait ramassés.
 الْوَفَاء | la loyauté
-يُقَالُ إِنَّ الْكَلْبَ رَمْزُ *الْوَفَاءِ~الْإِخْلَاصِ* إِلَى أَنْ يَرَى شَطِيرَتَكَ. | On dit que le chien est le symbole de la *loyauté*, jusqu'à ce qu'il voie ton sandwich.
+يُقَالُ إِنَّ الْكَلْبَ رَمْزُ *الْوَفَاءِ~الْإِخْلَاصِ~الْوَلَاءِ* إِلَى أَنْ يَرَى شَطِيرَتَكَ. | On dit que le chien est le symbole de la *loyauté*, jusqu'à ce qu'il voie ton sandwich.
 الْعَاقِل[الْعُقَلَاء] | la personne sensée
 يَسْكُتُ *الْعَاقِلُ~الْحَكِيمُ* حِينَ تَسْأَلُهُ حَمَاتُهُ عَنِ الطَّبْخِ. | L'homme *sensé* se tait quand sa belle-mère l'interroge sur la cuisine.
 O يَسْكُتُ الْعَاقِلُ حِينَ تَسْأَلُهُ عَنِ الطَّبْخِ حَمَاتُهُ.
 الْأَحْمَق[الْحَمْقَى] | le sot, l'imbécile
-يَضْحَكُ *الْأَحْمَقُ~الْغَبِيُّ* ثَلَاثَ مَرَّاتٍ عَلَى النُّكْتَةِ نَفْسِهَا وَأَنَا أَرْبَعًا. | Le *sot* rit trois fois de la même blague, et moi quatre.
+يَضْحَكُ *الْأَحْمَقُ~الْغَبِيُّ~الْأَبْلَهُ* ثَلَاثَ مَرَّاتٍ عَلَى النُّكْتَةِ نَفْسِهَا وَأَنَا أَرْبَعًا. | Le *sot* rit trois fois de la même blague, et moi quatre.
 الْمَوْعِظَة[الْمَوَاعِظ] | la leçon de morale, le sermon
 أَلْقَى أَبِي *مَوْعِظَةً~خُطْبَةً* طَوِيلَةً عَنِ النَّظَافَةِ وَالْجُبْنُ عَلَى لِحْيَتِهِ. | Mon père a fait un long *sermon* sur la propreté, avec du fromage sur la barbe.
 الْفَضِيلَة[الْفَضَائِل] | la vertu

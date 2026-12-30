@@ -160,7 +160,7 @@ Q Le fait de ___ tard fatigue tout le monde. [manger] = Eating late makes everyo
 Q Le fait que vous ___ là me rassure. [être] = The fact that you're here reassures me. > soyez~êtes / être / étant
 Q Le fait que les gens ___ différents est une chance. [être] = The fact that people are different is a blessing. > soient~sont / soit / être
 Q ___ fait de crier n'arrange rien. = Shouting doesn't solve anything. > Le / Du / Un
-## En venir à, revenir sur, finir par: how opinions change
+## En venir à, revenir sur, changer de: how opinions change
 These verbs describe the **path** from one opinion to another.
 T| en venir à + inf. | J'**en suis venu à** douter. | I came to have doubts
 T| revenir sur + noun | Il est **revenu sur** sa décision. | he went back on his decision
@@ -174,7 +174,7 @@ Q J'en suis ___ à regretter mon choix. [venir] = I've come to regret my choice.
 Q Il refuse de revenir ___ sa décision. = He refuses to go back on his decision. > sur / à / de
 Q J'ai changé ___ avis en lisant ce livre. = I changed my mind when I read this book. > d' / mon / l'
 Q Comment en es-tu ___ à croire ça ? [arriver] = How did you come to believe that? > arrivé~arrivée / arriver / arrives
-Q Il a fini ___ admettre son erreur. = He ended up admitting his mistake. > par / de / à
+Q Il en est venu ___ admettre son erreur. = He came to admit his mistake. > à / de / par
 Q Tu m'as fait ___ d'avis. [changer] = You made me change my mind. > changer / changé / change
 Q Je ne le vois ___ de la même façon. [« not any more »] = I don't see it the same way any more. > plus / pas / rien
 Q Elle est revenue ___ ses promesses. = She went back on her promises. > sur / de / dans

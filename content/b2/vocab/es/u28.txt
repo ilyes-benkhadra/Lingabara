@@ -55,7 +55,7 @@ Fue un comentario *desafortunado* en una boda perfecta. | C'était un commentair
 la torpeza | la maladresse
 Perdona mi *torpeza* y mi salsa. | Pardonne ma *maladresse* et ma sauce.
 ligeramente | légèrement
-El traje te queda *ligeramente~un poco* grande, dijo el sastre. | « Le costume est *légèrement* grand », a dit le tailleur.
+El traje te queda *ligeramente~un poco~levemente* grande, dijo el sastre. | « Le costume est *légèrement* grand », a dit le tailleur.
 sin ánimo de ofender | sans vouloir offenser
 *Sin ánimo de ofender*, tu loro canta mejor. | *Sans vouloir t'offenser*, ton perroquet chante mieux.
 sutil | subtil
@@ -66,7 +66,7 @@ No sabe *encajar una crítica* sin portazo. | Il ne sait pas *encaisser une crit
 la indirecta | l'allusion, la pique
 Me lanzó una *indirecta* y la esquivé. | Il m'a lancé une *pique* et je l'ai esquivée.
 sobreentendido | sous-entendu
-Estaba *sobreentendido~implícito* que pagabas tú. | Il était *sous-entendu* que c'était toi qui payais.
+Estaba *sobreentendido~implícito~sobrentendido* que pagabas tú. | Il était *sous-entendu* que c'était toi qui payais.
 la sorna | la raillerie, le ton moqueur
 Contestó con *sorna~ironía* y siguió comiendo. | Il a répondu d'un ton *moqueur* et a continué à manger.
 el cumplido envenenado | le compliment empoisonné

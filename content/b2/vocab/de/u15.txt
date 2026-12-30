@@ -7,9 +7,9 @@ Der *Streich* mit dem Huhn im Lehrerzimmer ist legendär. | La *farce* de la pou
 die Kreide | la craie
 Der Lehrer hatte mehr *Kreide* im Haar als an der Tafel. | Le professeur avait plus de *craie* dans les cheveux qu'au tableau.
 schwänzen | sécher (les cours)
-Er wollte Sport *schwänzen~blaumachen* und traf im Park den Sportlehrer. | Il voulait *sécher* le sport et a croisé le prof de sport au parc.
+Er wollte Sport *schwänzen* und traf im Park den Sportlehrer. | Il voulait *sécher* le sport et a croisé le prof de sport au parc.
 der Spickzettel[die Spickzettel] | l'antisèche
-Der *Spickzettel* war so klein, dass niemand ihn lesen konnte. | L'*antisèche* était si petite que personne ne pouvait la lire.
+Der *Spickzettel~Spicker* war so klein, dass niemand ihn lesen konnte. | L'*antisèche* était si petite que personne ne pouvait la lire.
 nachsitzen[sitzt nach, saß nach, hat nachgesessen] | être en retenue
 Wegen eines Papierfliegers musste die ganze Reihe *nachsitzen*. | À cause d'un avion en papier, toute la rangée a dû *rester en retenue*.
 der Schulranzen[die Schulranzen] | le cartable
@@ -43,7 +43,7 @@ der Fernunterricht | l'enseignement à distance
 Im *Fernunterricht* tragen alle Hemden, aber keiner Hosen. | En *enseignement à distance*, tous portent une chemise, mais personne un pantalon.
 ## L'échec scolaire | Failing at school
 sitzen bleiben[bleibt sitzen, blieb sitzen, ist sitzen geblieben] | redoubler (une classe)
-Einstein ist übrigens nie *sitzen geblieben*. | Au fait, Einstein n'a jamais *redoublé*.
+Einstein ist übrigens nie *sitzen geblieben~sitzengeblieben*. | Au fait, Einstein n'a jamais *redoublé*.
 der Schulabbrecher[die Schulabbrecher] | le décrocheur scolaire
 Der reichste Mann im Dorf ist ein *Schulabbrecher*. | L'homme le plus riche du village est un *décrocheur scolaire*.
 überfordert | dépassé, débordé

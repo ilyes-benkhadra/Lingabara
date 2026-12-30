@@ -38,12 +38,12 @@ Den Fernseher nahm er per *Ratenkauf*, die Fernbedienung auch. | Il a pris le t�
 die Altersvorsorge | l'épargne retraite
 Fünf Kinder sind keine sichere *Altersvorsorge*. | Cinq enfants ne sont pas une *épargne retraite* fiable.
 verprassen | dilapider
-In einer Nacht *verprasste* der Graf das Schloss und das Pferd. | En une nuit, le comte *dilapida* le château et le cheval.
+In einer Nacht *verprasste~verschwendete~vergeudete* der Graf das Schloss und das Pferd. | En une nuit, le comte *dilapida* le château et le cheval.
 sich verkalkulieren | se tromper dans ses calculs
 Der Bäcker hat sich *verkalkuliert~verrechnet* und verschenkt jetzt Torten. | Le boulanger *s'est trompé dans ses calculs* et offre maintenant des gâteaux.
 ## Se loger | Finding a home
 die Wohnungsnot | la crise du logement
-Wegen der *Wohnungsnot* teilt er sein Zimmer mit einer Harfe. | À cause de la *crise du logement*, il partage sa chambre avec une harpe.
+Wegen der *Wohnungsnot~Wohnungsknappheit* teilt er sein Zimmer mit einer Harfe. | À cause de la *crise du logement*, il partage sa chambre avec une harpe.
 die Kaltmiete[die Kaltmieten] | le loyer hors charges
 Die *Kaltmiete* ist niedrig, die Wohnung aber auch. | Le *loyer hors charges* est bas, mais l'appartement aussi.
 die Wohnungsbesichtigung[die Wohnungsbesichtigungen] | la visite d'appartement
@@ -70,7 +70,7 @@ Meine Leiter habe ich *verliehen*, jetzt sitze ich auf dem Dach. | J'ai *prêté
 die Genossenschaft[die Genossenschaften] | la coopérative
 In der *Genossenschaft* gehört jedem ein Stück vom Traktor. | Dans la *coopérative*, chacun possède un bout du tracteur.
 gemeinschaftlich | commun, collectif
-Der *gemeinschaftliche* Rasenmäher ist immer beim Nachbarn. | La tondeuse *commune* est toujours chez le voisin.
+Der *gemeinschaftliche~gemeinsame* Rasenmäher ist immer beim Nachbarn. | La tondeuse *commune* est toujours chez le voisin.
 der Überfluss | la surabondance, l'abondance
 Wir leben im *Überfluss*, zumindest was Schrauben angeht. | Nous vivons dans l'*abondance*, du moins pour ce qui est des vis.
 verschenken | donner, offrir
@@ -95,7 +95,7 @@ In der *Rezession* verkauft sich Lippenstift erstaunlich gut. | Pendant la *réc
 die Kurzarbeit | le chômage partiel
 Während der *Kurzarbeit* hat er das ganze Haus gelb gestrichen. | Pendant le *chômage partiel*, il a peint toute la maison en jaune.
 abbezahlen[bezahlt ab, bezahlte ab, hat abbezahlt] | rembourser (à tempérament)
-Mit neunzig hat Opa das Haus endlich *abbezahlt*. | À quatre-vingt-dix ans, papi a enfin fini de *rembourser* la maison.
+Mit neunzig hat Opa das Haus endlich *abbezahlt~abgezahlt*. | À quatre-vingt-dix ans, papi a enfin fini de *rembourser* la maison.
 ankurbeln[kurbelt an, kurbelte an, hat angekurbelt] | relancer, stimuler
 Ihr Schuhkauf soll die Wirtschaft *ankurbeln*, sagt sie. | Ses achats de chaussures doivent *relancer* l'économie, dit-elle.
 das Rettungspaket[die Rettungspakete] | le plan de sauvetage

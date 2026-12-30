@@ -138,7 +138,7 @@ Q مَاذَا لَوْ ___ لَهُ رِسَالَةً؟ [أَرْسَلَ, tu,
 أَفْرَغَ | vider
 *أَفْرَغَ* الْعَامِلُ الْخَزَّانَ فَوَجَدَ فِيهِ سَمَكَةً وَخَاتَمَ زَوَاجٍ. | L'ouvrier a *vidé* le réservoir et y a trouvé un poisson et une alliance.
 مَتِينٌ | solide, résistant
-هَذَا الْكُرْسِيُّ *مَتِينٌ~صُلْبٌ~قَوِيٌّ* فَقَدْ جَلَسَ عَلَيْهِ أَعْمَامِي السَّبْعَةُ. | Cette chaise est *solide* : mes sept oncles s'y sont assis.
+هَذَا الْكُرْسِيُّ *مَتِينٌ~صُلْبٌ~قَوِيٌّ~مُتَمَاسِكٌ* فَقَدْ جَلَسَ عَلَيْهِ أَعْمَامِي السَّبْعَةُ. | Cette chaise est *solide* : mes sept oncles s'y sont assis.
 ### Pour ne pas, de peur que : لِئَلَّا, كَيْ لَا
 Pour dire ce qu'on veut **éviter**, on ajoute une négation au mot de but. Le verbe est au **subjonctif**.
 T| Pour ne pas, langue courante | **كَيْ لَا**, **لِكَيْ لَا** | كَيْ لَا يَبْرُدَ

@@ -47,7 +47,7 @@ Der *Anstieg* der Temperaturen freut nur den Eisverkäufer. | La *hausse* des te
 schwanken | fluctuer, hésiter
 Die Preise *schwanken* wie mein Onkel nach dem Oktoberfest. | Les prix *fluctuent* comme mon oncle après la fête de la bière.
 der Höchststand[die Höchststände] | le niveau record
-Die Wäsche hat einen historischen *Höchststand* erreicht. | Le linge sale a atteint un *niveau record* historique.
+Die Wäsche hat einen historischen *Höchststand~Höchstwert* erreicht. | Le linge sale a atteint un *niveau record* historique.
 stetig | constant, régulier
 Die Zahl der Tauben wächst *stetig~kontinuierlich~ständig*. | Le nombre de pigeons augmente de façon *constante*.
 halbieren | réduire de moitié
@@ -130,7 +130,7 @@ Montags sind die Leute *tendenziell* unfreundlicher. | Le lundi, les gens sont *
 die Geburtenrate[die Geburtenraten] | le taux de natalité
 Die *Geburtenrate* steigt neun Monate nach jedem Stromausfall. | Le *taux de natalité* augmente neuf mois après chaque coupure de courant.
 der demografische Wandel | l'évolution démographique
-Wegen des *demografischen Wandels* verkauft der Spielzeugladen Rollatoren. | En raison de l'*évolution démographique*, le magasin de jouets vend des déambulateurs.
+Wegen des *demografischen Wandels~demographischen Wandels* verkauft der Spielzeugladen Rollatoren. | En raison de l'*évolution démographique*, le magasin de jouets vend des déambulateurs.
 begünstigen | favoriser
 Schlechtes Wetter *begünstigt~fördert* den Verkauf von Suppe. | Le mauvais temps *favorise* la vente de soupe.
 anhaltend | persistant, durable

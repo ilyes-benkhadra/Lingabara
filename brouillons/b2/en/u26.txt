@@ -91,7 +91,7 @@ At the *viewing*, forty people admired one cupboard. | Pendant la *visite*, quar
 the damp | l'humidité (d'un mur)
 The *damp* has drawn a map of Italy on the wall. | L'*humidité* a dessiné une carte de l'Italie sur le mur.
 draughty | plein de courants d'air
-The bathroom is so *draughty* that the towels wave. | La salle de bains est si *pleine de courants d'air* que les serviettes font signe.
+The bathroom is so *draughty~drafty* that the towels wave. | La salle de bains est si *pleine de courants d'air* que les serviettes font signe.
 the attic[the attics] | le grenier
 Something in the *attic~loft* plays the accordion at night. | Quelque chose au *grenier* joue de l'accordéon la nuit.
 the lodger[the lodgers] | le locataire (d'une chambre chez l'habitant)

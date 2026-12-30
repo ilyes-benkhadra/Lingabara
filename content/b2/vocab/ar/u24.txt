@@ -11,7 +11,7 @@
 تَمْثِيلِيٌّ | représentatif
 سَأَلُوا ثَلَاثَةَ قِطَطٍ فَقَطْ وَقَالُوا إِنَّ الْعَيِّنَةَ *تَمْثِيلِيَّةٌ*. | Ils n'ont interrogé que trois chats et ont dit que l'échantillon était *représentatif*.
 الْمَرْتَبَة[الْمَرَاتِب] | le rang, la place
-يَحْتَلُّ حَيُّنَا *الْمَرْتَبَةَ* الْأُولَى فِي عَدَدِ الدِّيكَةِ. | Notre quartier occupe le premier *rang* pour le nombre de coqs.
+يَحْتَلُّ حَيُّنَا *الْمَرْتَبَةَ~الْمَكَانَةَ* الْأُولَى فِي عَدَدِ الدِّيكَةِ. | Notre quartier occupe le premier *rang* pour le nombre de coqs.
 إِجْمَالِيٌّ | total, global
 الْعَدَدُ *الْإِجْمَالِيُّ~الْكُلِّيُّ* لِلْجَوَارِبِ الضَّائِعَةِ فِي بَيْتِنَا هُوَ سَبْعَةٌ وَأَرْبَعُونَ. | Le nombre *total* de chaussettes perdues chez nous est de quarante-sept.
 التَّوْزِيع | la répartition
@@ -26,7 +26,7 @@
 طَفِيفٌ | léger, faible (variation)
 سَجَّلْنَا انْخِفَاضًا *طَفِيفًا~بَسِيطًا~خَفِيفًا* فِي عَدَدِ الْأَسْئِلَةِ بَعْدَ نَوْمِ ابْنَتِي. | Nous avons enregistré une *légère* baisse du nombre de questions après le coucher de ma fille.
 مَلْحُوظٌ | notable, sensible
-هُنَاكَ تَحَسُّنٌ *مَلْحُوظٌ* فِي طَبْخِ أَبِي فَقَدْ صَارَ الدُّخَانُ أَبْيَضَ. | Il y a une amélioration *notable* dans la cuisine de mon père : la fumée est devenue blanche.
+هُنَاكَ تَحَسُّنٌ *مَلْحُوظٌ~مَلْمُوسٌ* فِي طَبْخِ أَبِي فَقَدْ صَارَ الدُّخَانُ أَبْيَضَ. | Il y a une amélioration *notable* dans la cuisine de mon père : la fumée est devenue blanche.
 التَّذَبْذُب[التَّذَبْذُبَات] | la fluctuation
 يُقْلِقُ *تَذَبْذُبُ~تَقَلُّبُ* سِعْرِ الشُّوكُولَاتَةِ أُخْتِي أَكْثَرَ مِنَ الِامْتِحَانَاتِ. | La *fluctuation* du prix du chocolat inquiète plus ma sœur que les examens.
 الرُّكُود | la stagnation

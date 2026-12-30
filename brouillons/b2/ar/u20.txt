@@ -3,7 +3,7 @@
 الْهِجْرَة | l'émigration, l'immigration, la migration
 لَمْ تَكُنِ *الْهِجْرَةُ* سَهْلَةً عَلَى أَبِي لَكِنَّ الشَّايَ كَانَ مَعَهُ. | L'*émigration* n'a pas été facile pour mon père, mais il avait son thé avec lui.
 الرَّحِيل | le départ
-فِي صَبَاحِ *الرَّحِيلِ~السَّفَرِ~الْمُغَادَرَةِ* أَعْطَتْنَا جَدَّتِي طَعَامًا يَكْفِي سَبْعَ سَنَوَاتٍ. | Le matin du *départ*, ma grand-mère nous a donné à manger pour sept ans.
+فِي صَبَاحِ *الرَّحِيلِ~السَّفَرِ~الْمُغَادَرَةِ~الِانْطِلَاقِ* أَعْطَتْنَا جَدَّتِي طَعَامًا يَكْفِي سَبْعَ سَنَوَاتٍ. | Le matin du *départ*, ma grand-mère nous a donné à manger pour sept ans.
 اِغْتَرَبَ | s'expatrier
 *اِغْتَرَبَ~هَاجَرَ* خَالِي ثَلَاثِينَ سَنَةً وَمَا زَالَ يَضَعُ النَّعْنَاعَ فِي كُلِّ شَيْءٍ. | Mon oncle a vécu *expatrié* trente ans, et il met encore de la menthe partout.
 أَبْحَرَ | prendre la mer
@@ -20,7 +20,7 @@
 يَجْتَمِعُ أَبْنَاءُ الْقَرْيَةِ فِي *الشَّتَاتِ~الْمَهْجَرِ* كُلَّ سَنَةٍ لِيَخْتَلِفُوا حَوْلَ الْكُسْكُسِ. | Les enfants du village dans la *diaspora* se réunissent chaque année pour se disputer au sujet du couscous.
 النَّازِح[النَّازِحُونَ] | le déplacé
 اِسْتَقْبَلَتِ الْقَرْيَةُ الصَّغِيرَةُ *النَّازِحِينَ* بِالْخُبْزِ وَالْبَطَّانِيَّاتِ وَأَلْفِ سُؤَالٍ. | Le petit village a accueilli les *déplacés* avec du pain, des couvertures et mille questions.
-### Quitter, migrer, dire adieu : مُغَادَرَةٌ, وَدَاعٌ, مُهَاجِرٌ
+### Quitter, se séparer, migrer : مُغَادَرَةٌ, فِرَاقٌ, مُهَاجِرٌ
 Les verbes de la forme **فَاعَلَ** ont des dérivés réguliers. Le participe commence par **مُـ**.
 H| | هَاجَرَ émigrer | غَادَرَ quitter
 T| Présent | **يُهَاجِرُ** | **يُغَادِرُ**
@@ -39,7 +39,7 @@ Q كَانَتْ أُمِّي ___ شُجَاعَةً. [هَاجَرَ, participe
 Q لَا ___ قَبْلَ أَنْ تَأْكُلَ. [غَادَرَ, toi, homme] = Ne pars pas avant d'avoir mangé. > تُغَادِرْ / غَادِرْ / مُغَادَرَةٌ
 Q سَأَنْجَحُ بِفَضْلِ ___ أَصْدِقَائِي. [سَاعَدَ, nom d'action] = Je réussirai grâce à l'aide de mes amis. > مُسَاعَدَةِ / مُسَاعِدِينَ / سَاعَدُوا
 Q ___ صَدِيقَتِي كُلَّ أُسْبُوعٍ. [رَاسَلَ, présent, je] = Je corresponds chaque semaine avec mon amie. > أُرَاسِلُ / رَسُولُ / أَرْسَلَتْ
-Q كَانَ ___ طَوِيلًا فِي الْمَطَارِ. [وَدَّعَ, l'adieu] = Les adieux ont été longs à l'aéroport. > الْوَدَاعُ / الْوَدِيعَةُ / الْمُوَدِّعَاتُ
+Q كَانَ ___ صَعْبًا فِي الْمَطَارِ. [فَارَقَ, nom d'action, la séparation] = La séparation a été difficile à l'aéroport. > الْفِرَاقُ / الْفَارِقُ / الْفَرِيقُ
 Q نَحْنُ ___ إِلَى بَلَدٍ جَدِيدٍ. [سَافَرَ, participe actif] = Nous sommes en route pour un nouveau pays. > مُسَافِرُونَ / السَّفَرُ / سَافَرُوا
 ##
 الْوُصُول | l'arrivée

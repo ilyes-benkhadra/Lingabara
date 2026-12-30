@@ -40,7 +40,7 @@ Auf jeden Vorwurf *konterte* sie mit einem Sprichwort. | À chaque reproche, ell
 der Zweifler[die Zweifler] | le sceptique
 Auch die *Zweifler~Skeptiker* aßen am Ende zwei Portionen. | Même les *sceptiques* mangèrent finalement deux portions.
 die Gegenseite | la partie adverse
-Die *Gegenseite* hatte bessere Argumente und besseren Kaffee. | La *partie adverse* avait de meilleurs arguments et un meilleur café.
+Die *Gegenseite~Gegenpartei* hatte bessere Argumente und besseren Kaffee. | La *partie adverse* avait de meilleurs arguments et un meilleur café.
 ## Reformuler l'objection | Rephrasing the objection
 die Formulierung[die Formulierungen] | la formulation
 Diese *Formulierung* ist höflich, der Finger dabei nicht. | Cette *formulation* est polie, mais pas le geste qui l'accompagne.
@@ -51,7 +51,7 @@ Du *verdrehst~verfälschst* mir jedes Wort, wie Spaghetti. | Tu *déformes* chac
 präzisieren | préciser (une idée)
 Können Sie «bald» bitte *präzisieren*, möglichst mit einem Datum? | Pouvez-vous *préciser* « bientôt », si possible avec une date ?
 überspitzt | exagéré, outré
-*Überspitzt* gesagt: Ohne Oma geht die Welt unter. | Pour dire les choses de façon *exagérée* : sans mamie, c'est la fin du monde.
+*Überspitzt~Übertrieben* gesagt: Ohne Oma geht die Welt unter. | Pour dire les choses de façon *exagérée* : sans mamie, c'est la fin du monde.
 entschärfen | désamorcer
 Mit einer Umarmung konnte sie den Streit *entschärfen*. | Avec une embrassade, elle a pu *désamorcer* la dispute.
 wohlwollend | bienveillant
@@ -59,7 +59,7 @@ Der *wohlwollende* Blick des Prüfers galt leider seinem Sandwich. | Le regard *
 die Unklarheit[die Unklarheiten] | le point obscur, le flou
 Bei *Unklarheiten* fragen Sie den Hausmeister, er weiß alles. | En cas de *point obscur*, demandez au concierge, il sait tout.
 hineininterpretieren[interpretiert hinein, hat hineininterpretiert] | prêter (une intention) à, voir dans
-In ein «Hm» kann man viel *hineininterpretieren*. | On peut *voir* beaucoup de choses dans un « hum ».
+In ein «Hm» kann man viel *hineininterpretieren~hineinlesen*. | On peut *voir* beaucoup de choses dans un « hum ».
 das Gesagte | ce qui a été dit
 Er fasste das *Gesagte* so zusammen: «Also, nein.» | Il résuma ainsi *ce qui avait été dit* : « Bref, non. »
 ## Trouver un compromis | Finding a compromise
@@ -82,7 +82,7 @@ Nach dem Streit haben sich die Musiker wieder *zusammengerauft*. | Après la dis
 sich annähern[nähert sich an, näherte sich an, hat sich angenähert] | se rapprocher (de positions)
 Langsam haben sich die Zahlen und die Stühle *angenähert*. | Lentement, les chiffres et les chaises *se sont rapprochés*.
 in beiderseitigem Einvernehmen | d'un commun accord
-Sie trennten sich *in beiderseitigem Einvernehmen* und behielten beide den Kater. | Ils se séparèrent *d'un commun accord* et gardèrent tous deux le chat.
+Sie trennten sich *in beiderseitigem Einvernehmen~im beiderseitigen Einvernehmen* und behielten beide den Kater. | Ils se séparèrent *d'un commun accord* et gardèrent tous deux le chat.
 ## Emporter l'adhésion | Winning people over
 die Überzeugungskraft | la force de persuasion
 Ihre *Überzeugungskraft* reicht sogar für Katzen und Beamte. | Sa *force de persuasion* marche même sur les chats et les fonctionnaires.
@@ -101,6 +101,6 @@ Der Vorschlag mit dem Mittagsschlaf wird bei allen *Anklang finden*. | La propos
 zu Tränen rühren | émouvoir aux larmes
 Das Lied der Müllmänner hat uns *zu Tränen gerührt*. | La chanson des éboueurs nous a *émus aux larmes*.
 der Ansporn | la motivation, l'aiguillon
-Als *Ansporn* hing ein Schinken über der Ziellinie. | En guise de *motivation*, un jambon était suspendu au-dessus de la ligne d'arrivée.
+Als *Ansporn~Anreiz* hing ein Schinken über der Ziellinie. | En guise de *motivation*, un jambon était suspendu au-dessus de la ligne d'arrivée.
 eindrucksvoll | impressionnant
 Mit *eindrucksvoller~beeindruckender* Geste warf er das Wasserglas um. | D'un geste *impressionnant*, il renversa le verre d'eau.

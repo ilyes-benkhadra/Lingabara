@@ -31,7 +31,7 @@ T| Souabe | **-le : Häusle, ebbes** | Häuschen, etwas
 E «*Ick* bin müde» heißt: *Ich* bin müde. = « Ick bin müde » veut dire : je suis fatigué.
 E «Des is *net* schlecht» heißt: Das ist *nicht* schlecht. = « Des is net schlecht » veut dire : ce n'est pas mal.
 E «*Wat* willste?» heißt: *Was* willst du? = « Wat willste? » veut dire : qu'est-ce que tu veux ?
-Q «Dat is schön» heißt auf Hochdeutsch: ___ ist schön. [forme standard] = « Dat is schön » se dit en allemand standard : « Das ist schön ». > Das / Da / Was
+Q «Dat is schön» heißt auf Hochdeutsch: ___ ist schön. [forme standard] = « Dat is schön » veut dire : c'est beau. > Das / Da / Was
 Q «Ick weeß» heißt: ___ weiß. [forme standard] = « Ick weeß » veut dire : je sais. > Ich / Er / Du
 Q «I mag net» heißt: Ich mag ___. [forme standard] = « I mag net » veut dire : je n'ai pas envie. > nicht / nett / nichts
 Q «Wat is los?» heißt: ___ ist los? [forme standard] = « Wat is los? » veut dire : que se passe-t-il ? > Was / Wer / Wo
@@ -46,7 +46,7 @@ undeutlich | indistinct, peu clair
 Die Durchsage am Bahnhof ist absichtlich *undeutlich~unverständlich*. | L'annonce à la gare est exprès *peu claire*.
 O Die Durchsage ist am Bahnhof absichtlich undeutlich.
 sich verhaspeln | s'emmêler en parlant
-Vor lauter Aufregung hat der Bräutigam sich *verhaspelt*. | Sous le coup de l'émotion, le marié *s'est emmêlé* dans ses mots.
+Vor lauter Aufregung hat der Bräutigam sich *verhaspelt~verheddert*. | Sous le coup de l'émotion, le marié *s'est emmêlé* dans ses mots.
 umgangssprachlich | familier, de la langue parlée
 «Kriegen» ist *umgangssprachlich*, aber alle sagen es. | « Kriegen » est *familier*, mais tout le monde le dit.
 O Kriegen ist umgangssprachlich alle sagen es aber.
@@ -98,7 +98,7 @@ Im deutschen *Sprachraum* streitet man gern über das Brot. | Dans l'*aire lingu
 das Lehnwort[die Lehnwörter] | le mot d'emprunt
 «Fenster» ist ein altes *Lehnwort* aus dem Lateinischen. | « Fenster » est un vieux *mot d'emprunt* venu du latin.
 die Eigenheit[die Eigenheiten] | la particularité
-Jede Region hat ihre *Eigenheiten~Besonderheiten*, unsere heißt Kartoffelsalat. | Chaque région a ses *particularités*, la nôtre s'appelle salade de pommes de terre.
+Jede Region hat ihre *Eigenheiten~Besonderheiten~Eigenarten*, unsere heißt Kartoffelsalat. | Chaque région a ses *particularités*, la nôtre s'appelle salade de pommes de terre.
 landestypisch | typique du pays
 Er bestellte etwas *Landestypisches* und bekam eine Pizza. | Il a commandé quelque chose de *typique du pays* et a reçu une pizza.
 ### L'allemand d'Autriche et de Suisse : ich bin gestanden, die Strasse
@@ -112,11 +112,11 @@ E Eine Wienerin sagt: Ich *bin* dort *gesessen*. = Une Viennoise dit : « Ich bi
 E In Zürich schreibt man «*gross*» ohne ß. = À Zurich, on écrit « gross » sans ß.
 E Der österreichische *Jänner* ist kalt. = Le mois de janvier autrichien est froid.
 Q Eine Schweizerin will ihr Auto ___. [« garer »] = Une Suissesse veut garer sa voiture. > parkieren~parken / parkiert / Parkplatz
-Q In Berlin sagt man: Ich ___ lange gestanden. [auxiliaire] = À Berlin, on dit : « Ich habe lange gestanden ». > habe / bin / werde
-Q In München hört man: Ich ___ im Garten gelegen. [auxiliaire] = À Munich, on entend : « Ich bin im Garten gelegen ». > bin / werde / wurde
-Q Der erste Monat heißt in Wien ___. = À Vienne, le premier mois s'appelle « Jänner ». > Jänner / Jause / Velo
+Q In Berlin sagt man: Ich ___ lange gestanden. [auxiliaire] = À Berlin, on dit : je suis resté longtemps debout. > habe / bin / werde
+Q In München hört man: Ich ___ im Garten gelegen. [auxiliaire] = À Munich, on entend : j'étais allongé dans le jardin. > bin / werde / wurde
+Q Der erste Monat heißt in Wien ___. = À Vienne, le premier mois de l'année porte un autre nom. > Jänner / Jause / Velo
 Q In Bern schreibt man «Strasse» mit ___ s. [« deux »] = À Berne, on écrit « Strasse » avec deux s. > zwei / zweite / zwölf
-Q «Erdapfel» ist ein anderes Wort für ___. = « Erdapfel » est un autre mot pour « Kartoffel ». > Kartoffel / Apfel / Tomate
+Q «Erdapfel» ist ein anderes Wort für ___. = « Erdapfel » est un autre mot pour la pomme de terre. > Kartoffel / Apfel / Tomate
 Q ___ regnet es in Salzburg besonders viel. [« cette année », forme autrichienne] = Cette année, il pleut particulièrement à Salzbourg. > Heuer / Heute / Hier
 Q Wir sind drei Stunden im Café ___. [sitzen, participe] = Nous sommes restés trois heures assis au café. > gesessen / sitzen / gesetzt
 ##

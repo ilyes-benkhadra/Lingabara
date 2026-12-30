@@ -105,7 +105,7 @@ T| verlangen von + datif | Ich **verlange von Ihnen** eine Antwort. | j'exige de
 T| bestehen auf + datif | Ich **bestehe auf** meinem Recht. | j'insiste sur mon droit
 T| bitten um + accusatif | Ich **bitte um** eine Gutschrift. | je demande un avoir
 ! Avec **bestehen darauf**, on emploie **dass** ou **zu** : « Ich bestehe **darauf, dass** Sie kommen. »
-E Ich *fordere* Sie *auf*, den Schaden zu ersetzen. = Je vous somme de remplacer ce qui est abîmé.
+E Ich *fordere* Sie *auf*, den Schaden zu ersetzen. = Je vous somme de réparer les dégâts.
 E Sie *besteht auf* einer Rückzahlung. = Elle insiste pour être remboursée.
 E Er *verlangt* einen Ersatz *von* der Firma. = Il exige un remplacement de l'entreprise.
 O Er verlangt von der Firma einen Ersatz.
@@ -127,7 +127,7 @@ Der Verlag ist mit dem Buch über Pünktlichkeit *in Verzug geraten*. | L'édite
 verstreichen[verstreicht, verstrich, ist verstrichen] | s'écouler, expirer (un délai)
 Die Frist ist *verstrichen~abgelaufen*, das Fahrrad steht noch immer bei euch. | Le délai a *expiré*, le vélo est toujours chez vous.
 hinauszögern[zögert hinaus, zögerte hinaus, hat hinausgezögert] | faire traîner, retarder
-Er wollte die Rückgabe *hinauszögern*, bis ich vergesslich werde. | Il voulait *faire traîner* la restitution jusqu'à ce que je perde la mémoire.
+Er wollte die Rückgabe *hinauszögern~hinausschieben*, bis ich vergesslich werde. | Il voulait *faire traîner* la restitution jusqu'à ce que je perde la mémoire.
 vertrösten | faire patienter (avec des promesses)
 Man *vertröstet* mich jeden Montag auf den nächsten Montag. | Chaque lundi, on me *fait patienter* jusqu'au lundi suivant.
 der Stichtag[die Stichtage] | la date limite, la date de référence

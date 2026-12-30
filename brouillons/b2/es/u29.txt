@@ -15,7 +15,7 @@ vaticinar | prédire
 a todas luces | de toute évidence
 Es, *a todas luces~claramente*, un mal presagio. | C'est, *de toute évidence*, un mauvais présage.
 augurar | augurer, présager
-Las nubes no *auguran~presagian* nada bueno. | Les nuages n'*augurent* rien de bon.
+Las nubes no *auguran~presagian~anuncian* nada bueno. | Les nuages n'*augurent* rien de bon.
 inminente | imminent
 La tormenta es *inminente*, y la boda también. | L'orage est *imminent*, et le mariage aussi.
 halagüeño | prometteur, encourageant
@@ -130,7 +130,7 @@ La *automatización* cambió la fábrica y el bar de enfrente. | L'*automatisati
 el algoritmo | l'algorithme
 El *algoritmo* cree que tengo ochenta años. | L'*algorithme* croit que j'ai quatre-vingts ans.
 reemplazar | remplacer
-Una máquina *reemplazará~sustituirá* al jefe, quizá mejor. | Une machine *remplacera* le chef, peut-être en mieux.
+Una máquina *reemplazará~sustituirá~remplazará* al jefe, quizá mejor. | Une machine *remplacera* le chef, peut-être en mieux.
 el asistente virtual | l'assistant virtuel
 El *asistente virtual* se ríe sin motivo de madrugada. | L'*assistant virtuel* rit sans raison au petit matin.
 obsoleto | obsolète

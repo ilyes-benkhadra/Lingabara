@@ -67,7 +67,7 @@ R Only when both verbs have the same subject. > Il nie connaître le propriétai
 ## u03l3
 R **voir**, **entendre**, **sentir** + noun + infinitive. > Nous avons vu le mur tomber.
 R A pronoun goes before **voir** or **entendre**. > Je l'entends ronfler d'ici.
-R **qui** + verb: action in progress. > Tu m'as vu pleurer ?
+R **qui** + verb: action in progress. > Je l'ai aperçu qui courait vers la gare.
 R **se voir** + infinitive: something happens to you. > Il s'est vu refuser l'entrée. = He was refused entry.
 ## u03l4
 T
@@ -176,7 +176,8 @@ R The past tense of **written stories**, for the main events. > Il ouvrit la por
 R -er verbs: il **-a**, ils **-èrent**. > Elles trouvèrent une lettre sous le tapis.
 R -ir and -re verbs: il **-it**, ils **-irent**. > Elles finirent par avouer.
 R With **je**: **-ai** or **-is**. > Je répondis que je ne savais rien.
-R The **imperfect** still gives the background; in speech, use the perfect. > Le chien aboya toute la nuit, puis se tut.
+R The **imperfect** still gives the background. > Il pleuvait quand elle entra. = It was raining when she came in.
+R In speech, always use the **perfect**. > Il a ouvert la porte et il a crié. = He opened the door and shouted.
 ## u07l3
 R **à mesure que** + indicative: as, step by step. > À mesure qu'elle avançait, le couloir rétrécissait.
 R **au fur et à mesure**, alone: as you go along. > Range au fur et à mesure.
@@ -281,10 +282,10 @@ R **Que** + noun + subjunctive. > Que le directeur réponde enfin !
 R Fixed phrase without que: **Vive** + noun. > Vive notre association !
 R For tu, nous, vous: the ordinary **imperative**. > Signez ici, s'il vous plaît. = Sign here, please.
 ## u11l1
-T
-R **septante**, **nonante**: seventy, ninety, in Belgium and Switzerland. > Le train part à septante kilomètres de Bruxelles.
+R **septante**, **nonante**: seventy, ninety, in Belgium and Switzerland. > Un Belge dit nonante, un Français dit quatre-vingt-dix.
 R **le dîner** at noon, **le souper** in the evening: Belgium, Switzerland, Quebec. > En Suisse, le souper se prend le soir.
 R **la fin de semaine**: the weekend, in Quebec. > Au Québec, on se repose la fin de semaine.
+R **le char**: the car, in Quebec; informal. > À Montréal, « mon char » veut dire « ma voiture ».
 R **Bienvenue** can mean "you're welcome" in Quebec. > Au Québec, on peut répondre « bienvenue » à « merci ».
 ## u11l2
 T
@@ -819,7 +820,7 @@ R Never a conditional after **si**. > Si j'avais étudié le piano, je serais c�
 ## u29l3
 R **avoir** in the future + participle: finished before another action. > Quand nous aurons planté ces arbres, il fera moins chaud.
 R With être verbs: **être** in the future + participle, which agrees. > Dès que la pluie sera revenue, la rivière coulera.
-R After **quand**, **dès que**, **une fois que**, never the perfect. > Une fois que la glace aura fondu, il sera trop tard.
+R About the future, after **quand**, **dès que**, **une fois que**: future perfect, not the perfect. > Une fois que la glace aura fondu, il sera trop tard.
 R **d'ici** + time + future perfect: will have. > D'ici là, les prix auront doublé.
 ## u29l4
 R **quand bien même** + **conditional**, in both clauses: even if. > Quand bien même la machine penserait, elle ne rirait pas.

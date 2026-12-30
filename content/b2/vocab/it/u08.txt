@@ -11,7 +11,7 @@ Il *filo conduttore~filo rosso* dell'articolo è il pane. | Le *fil conducteur* 
 sfruttare un'idea | exploiter une idée
 Ha *sfruttato l'idea* di sua nipote senza dirglielo. | Il a *exploité l'idée* de sa nièce sans le lui dire.
 stringato | concis
-Lo stile è *stringato~conciso*: sette parole. | Le style est *concis* : sept mots.
+Lo stile è *stringato~conciso~sintetico~succinto*: sette parole. | Le style est *concis* : sept mots.
 trito e ritrito | rebattu, archi-usé
 È un tema *trito e ritrito*, ma vende ancora. | C'est un sujet *rebattu*, mais il fait encore vendre.
 andare controcorrente | aller à contre-courant
@@ -36,7 +36,7 @@ acchiappaclic | racoleur, « piège à clics »
 all'apparenza | en apparence
 Una notizia *all'apparenza~apparentemente* noiosa: un tombino. | Une nouvelle *en apparence* ennuyeuse : une plaque d'égout.
 stuzzicare | piquer, titiller
-Il titolo *stuzzica~risveglia~stimola* la curiosità, non la fame. | Le titre *pique* la curiosité, pas la faim.
+Il titolo *stuzzica~risveglia~stimola~solletica* la curiosità, non la fame. | Le titre *pique* la curiosité, pas la faim.
 provocatorio | provocateur
 La domanda è *provocatoria*: a che cosa serve il lunedì? | La question est *provocatrice* : à quoi sert le lundi ?
 in due parole | en deux mots
@@ -85,7 +85,7 @@ la domanda retorica | la question rhétorique
 «Chi non ama il pane?» è una *domanda retorica*. | « Qui n'aime pas le pain ? » est une *question rhétorique*.
 ## Finir en beauté | Ending with a flourish
 la chiusa | la conclusion, la chute (d'un texte)
-La *chiusa~conclusione* dell'articolo riprende il titolo. | La *chute* de l'article reprend le titre.
+La *chiusa~conclusione~chiusura* dell'articolo riprende il titolo. | La *chute* de l'article reprend le titre.
 dulcis in fundo | cerise sur le gâteau
 E, *dulcis in fundo*, il sindaco ha cantato. | Et, *cerise sur le gâteau*, le maire a chanté.
 lapidario | lapidaire

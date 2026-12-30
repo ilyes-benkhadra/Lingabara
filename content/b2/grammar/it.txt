@@ -100,7 +100,7 @@ E *Più che* cattivo, *direi* maleducato. = Je le dirais mal élevé plutôt que
 Q In un ___ senso, è stata una fortuna. = En un sens, ce fut une chance. > certo / vero / qualche
 Q È in qualche ___ un esperimento. = C'est en quelque sorte une expérience. > modo / senso / forma
 Q Non è pigro, è più che ___ distratto. = Il n'est pas paresseux, il est surtout distrait. > altro / mai / altri
-Q ___ che arrabbiata, la direi delusa. = Je la dirais déçue plutôt que fâchée. > Più / Piuttosto / Meglio
+Q ___ che arrabbiata, la direi delusa. = Je la dirais déçue plutôt que fâchée. > Più~Piuttosto / Meglio / Tanto
 Q È un libro ___ lungo, ma si legge bene. [« assez »] = C'est un livre assez long, mais il se lit bien. > piuttosto~abbastanza / soprattutto / tuttavia
 Q È ___ una scusa che una ragione. = C'est plus une excuse qu'une raison. > più / tanto / così
 Q In ___ modo ce la faremo. [« d'une manière ou d'une autre »] = Nous y arriverons d'une manière ou d'une autre. > qualche / certo / alcun
@@ -175,7 +175,7 @@ Q Pensavo ___ sapere tutto. [même sujet] = Je pensais tout savoir. > di / che /
 Q Non immaginavo che ___ così lontano. [essere, subjonctif imparfait] = Je n'imaginais pas que c'était aussi loin. > fosse / sia / sarà
 Q Speravo che il giorno dopo ___ il sole. [tornare, conditionnel passé] = J'espérais que le soleil reviendrait le lendemain. > sarebbe tornato / sia tornato / tornerà
 Q Credevate che io ___ italiano? [parlare, subjonctif imparfait] = Vous croyiez que je parlais italien ? > parlassi / parli / parlerei
-Q Temevo che ___ l'ultimo autobus. [perdere, voi, subjonctif plus-que-parfait] = Je craignais que vous n'ayez raté le dernier bus. > aveste perso / abbiate perso / avreste perso
+Q Temevo che ___ l'ultimo autobus. [perdere, voi, subjonctif plus-que-parfait] = Je craignais que vous n'ayez raté le dernier bus. > aveste perso~aveste perduto / abbiate perso / avreste perso
 ## Raconter dans l'ordre : avendo visto, essendo arrivato
 Le **gérondif passé** (avendo / essendo + participe) exprime une action terminée avant l'autre, souvent sa cause.
 T| avec avere | **Avendo finito** presto, siamo usciti. | ayant fini tôt, nous sommes sortis
@@ -479,7 +479,7 @@ Q La campagna è ___ ai giovani. [rivolgere] = La campagne s'adresse aux jeunes.
 Q Coloro ___ hanno un cane capiranno. = Ceux qui ont un chien comprendront. > che / chi / i quali
 Q ___ cerca trova, dice il proverbio. = Qui cherche trouve, dit le proverbe. > Chi / Che / Coloro che
 Q Un'offerta per coloro che ___ in treno. [viaggiare, présent] = Une offre pour ceux qui voyagent en train. > viaggiano / viaggia / viaggiamo
-Q Chi ___ entro lunedì riceve un regalo. [ordinare, présent] = Celui qui commande avant lundi reçoit un cadeau. > ordina / ordinano / ordino
+Q Chi ___ entro lunedì riceve un regalo. [ordinare, présent] = Celui qui commande d'ici lundi reçoit un cadeau. > ordina / ordinano / ordino
 Q È un messaggio rivolto ___ genitori. [préposition + article] = C'est un message destiné aux parents. > ai / agli / dei
 Q ___ che si annoiano possono uscire. [soutenu, pluriel] = Ceux qui s'ennuient peuvent sortir. > Coloro~Quelli / Colui / Chi
 Q Il corso è rivolto a ___ non ha mai cucinato. = Le cours s'adresse à celui qui n'a jamais cuisiné. > chi / che / cui
@@ -553,7 +553,7 @@ Q Appena ___, ti racconto tutto. [arrivare, io, présent] = Dès que j'arrive, j
 Q Appena la porta si ___, scappò. [aprire, passé simple] = Dès que la porte s'ouvrit, il s'enfuit. > aprì / aprii / aprirono
 Q Appena ___ a casa, si è tolta le scarpe. [tornare, elle] = Sitôt rentrée à la maison, elle a enlevé ses chaussures. > tornata / tornando / tornato
 Q Non appena la luna ___ alta, partiremo. [essere, futur] = Dès que la lune sera haute, nous partirons. > sarà / fosse / sia stata
-Q Appena mi ___, il fantasma ha chiesto scusa. [vedere, passé composé] = Dès qu'il m'a vu, le fantôme s'est excusé. > ha visto / avesse visto / abbia visto
+Q Appena mi ___, il fantasma ha chiesto scusa. [vedere, passé composé] = Dès qu'il m'a vu, le fantôme s'est excusé. > ha visto~ha veduto / avesse visto / abbia visto
 Q Appena ___ di mangiare, andiamo via. [finire, noi, futur antérieur] = Dès que nous aurons fini de manger, nous partirons. > avremo finito / avessimo finito / avevamo finito
 ## L'action interrompue : stava per… quando
 **Stare per** + infinitif à l'imparfait décrit une action sur le point de se faire ; **quando** + passé introduit l'événement qui la coupe.
@@ -886,7 +886,7 @@ T| s'inclure | **Facciamolo** insieme. | faisons-le ensemble
 T| s'inclure, négation | **Non facciamolo**. | ne le faisons pas
 T| avec un pronom réfléchi | **Uniamoci**! | unissons-nous !
 ! Au négatif, on peut dire « non facciamo**lo** » ou « non **lo** facciamo ».
-E *Che rispondano* entro lunedì! = Qu'ils répondent avant lundi !
+E *Che rispondano* entro lunedì! = Qu'ils répondent d'ici lundi !
 E Scriviamo una lettera e *mandiamola* subito. = Écrivons une lettre et envoyons-la tout de suite.
 E *Aiutiamoci* a vicenda. = Aidons-nous les uns les autres.
 Q Che mi ___ loro! [chiamare, subjonctif présent] = Qu'ils m'appellent, eux ! > chiamino / chiamano / chiamare
@@ -909,7 +909,7 @@ E A Palermo dicono: «Ieri *andai* al mare». = À Palerme, on dit : « Hier, je
 E A Milano è «*la Giulia*», a Roma solo «Giulia». = À Milan, c'est « la Giulia », à Rome seulement « Giulia ».
 Q In Toscana: «Noi ___ va a casa». = En Toscane : « Nous, on va à la maison ». > si / ci / li
 Q A Napoli: «Due ore fa ___ tua madre». [vedere, io, passé simple] = À Naples : « Il y a deux heures, j'ai vu ta mère ». > vidi / vide / vedevo
-Q A Torino: «Due ore fa ___ tua madre». [vedere, io, passé composé] = À Turin : « Il y a deux heures, j'ai vu ta mère ». > ho visto / vidi / sono visto
+Q A Torino: «Due ore fa ___ tua madre». [vedere, io, passé composé] = À Turin : « Il y a deux heures, j'ai vu ta mère ». > ho visto~ho veduto / vidi / sono visto
 Q A Milano molti dicono «___ Marco». [article] = À Milan, beaucoup disent « le Marco ». > il / lo / la
 Q In Sicilia: «Ieri ___ la pasta». [mangiare, noi, passé simple] = En Sicile : « Hier, nous avons mangé des pâtes ». > mangiammo / mangiamo / mangiavamo
 Q In un testo formale scrivo: «___ andiamo». = Dans un texte soigné, j'écris : « Nous allons ». > Noi / Noi si / Ci si
@@ -925,14 +925,14 @@ T| va bene → vabbè | **Vabbè**, andiamo. | bon, allons-y
 E «C'ho sonno» vuol dire «*ho sonno*». = « C'ho sonno » veut dire « j'ai sommeil ».
 E «'Sta storia» si scrive «*questa storia*». = « 'Sta storia » s'écrit « questa storia ».
 E «*Vabbè*, dai, torno domani», disse. = « Bon, allez, je reviens demain », dit-il.
-Q «'Sto film» si scrive «___ film». [« ce »] = « 'Sto film » s'écrit « questo film ». > questo / quello / questa
-Q «C'ho fame» si scrive «___ fame». [avere, io] = « C'ho fame » s'écrit « ho fame ». > ho / sono / c'è
-Q «'Sta macchina» si scrive «___ macchina». = « 'Sta macchina » s'écrit « questa macchina ». > questa / quella / questo
-Q «'Na birra» è la forma parlata di «___ birra». [« une »] = « 'Na birra » est la forme parlée de « una birra ». > una / la / nessuna
-Q «Vabbè» viene da «va ___». = « Vabbè » vient de « va bene ». > bene / bello / buono
-Q «'Sti ragazzi» si scrive «___ ragazzi». = « 'Sti ragazzi » s'écrit « questi ragazzi ». > questi / quelli / queste
-Q «C'hai ragione» si scrive «___ ragione». [avere, tu] = « C'hai ragione » s'écrit « hai ragione ». > hai / sei / ha
-Q «C'avete tempo?» si scrive «___ tempo?». = « C'avete tempo ? » s'écrit « avete tempo ? ». > avete / siete / avere
+Q «'Sto film» si scrive «___ film». [« ce »] = « 'Sto film » est la forme parlée de « ce film ». > questo / quello / questa
+Q «C'ho fame» si scrive «___ fame». [avere, io] = « C'ho fame » est la forme parlée de « j'ai faim ». > ho / sono / c'è
+Q «'Sta macchina» si scrive «___ macchina». = « 'Sta macchina » est la forme parlée de « cette voiture ». > questa / quella / questo
+Q «'Na birra» è la forma parlata di «___ birra». [« une »] = « 'Na birra » est la forme parlée de « une bière ». > una / la / nessuna
+Q «Vabbè» viene da «va ___». = « Vabbè » vient de l'expression « ça va ». > bene / bello / buono
+Q «'Sti ragazzi» si scrive «___ ragazzi». = « 'Sti ragazzi » est la forme parlée de « ces garçons ». > questi / quelli / queste
+Q «C'hai ragione» si scrive «___ ragione». [avere, tu] = « C'hai ragione » est la forme parlée de « tu as raison ». > hai / sei / ha
+Q «C'avete tempo?» si scrive «___ tempo?». = « C'avete tempo ? » est la forme parlée de « vous avez le temps ? ». > avete / siete / avere
 ## Mots coupés : gran, buon, bel, san
 Devant certains noms, des adjectifs perdent leur fin : on dit alors une forme courte, au singulier surtout.
 T| buono → buon | un **buon** amico, un **buono** studente | un bon ami, un bon étudiant
@@ -1681,7 +1681,7 @@ T| mi vedrò costretto a | **Mi vedrò costretto a** disdire. | je me verrai con
 ! **Se no** s'écrit en deux mots et a le même sens que **altrimenti**.
 E Restituite i soldi; *in caso contrario*, andrò dal giudice. = Rendez l'argent ; dans le cas contraire, j'irai devant le juge.
 E Rispondete subito, *altrimenti* disdico. = Répondez tout de suite, sinon je résilie.
-E Entro lunedì, *pena* la chiusura del conto. = Avant lundi, sous peine de clôture du compte.
+E Entro lunedì, *pena* la chiusura del conto. = D'ici lundi, sous peine de clôture du compte.
 Q In caso ___, chiamerò il mio avvocato. = Dans le cas contraire, j'appellerai mon avocat. > contrario / contrari / contraria
 Q Firmi qui, ___ non possiamo procedere. [« sinon »] = Signez ici, sinon nous ne pouvons pas continuer. > altrimenti~se no~sennò / affinché / inoltre
 Q Consegnate tutto oggi, ___ una multa. [« sous peine de »] = Remettez tout aujourd'hui, sous peine d'amende. > pena / causa / dopo
@@ -2298,7 +2298,7 @@ E È il monolocale *più piccolo che esista*. = C'est le plus petit studio qui e
 Q Non c'è nessuno che ___ affittarlo. [volere, subjonctif présent] = Il n'y a personne qui veuille le louer. > voglia / vuole / volere
 Q Cerco un quartiere che ___ tranquillo. [essere, subjonctif présent] = Je cherche un quartier qui soit calme. > sia / essere / fosse stato
 Q Ho una zia che ___ tre case. [avere, présent] = J'ai une tante qui a trois maisons. > ha / abbia / avesse
-Q È la stanza più fredda che io ___. [vedere, subjonctif passé] = C'est la pièce la plus froide que j'aie vue. > abbia visto / avevo visto / vedere
+Q È la stanza più fredda che io ___. [vedere, subjonctif passé] = C'est la pièce la plus froide que j'aie vue. > abbia visto~abbia veduto / avevo visto / vedere
 Q Non trovo niente che mi ___. [piacere, subjonctif présent] = Je ne trouve rien qui me plaise. > piaccia / piacere / piacerebbe
 Q Avete qualcosa che ___ meno? [costare, subjonctif présent] = Avez-vous quelque chose qui coûte moins ? > costi / costare / costeranno
 Q Non conosco vicini che ___ prima di mezzanotte. [dormire, subjonctif présent] = Je ne connais pas de voisins qui dorment avant minuit. > dormano / dormire / dormirebbero
@@ -2371,8 +2371,8 @@ Q Si ___ obiettare che manca il tempo. [potere, conditionnel] = On pourrait obje
 Q Qualcuno ___ che costa troppo. [dire, futur] = Certains diront que ça coûte trop cher. > dirà / diranno / dicesse
 Q ___ si dirà che non è possibile. [« à moi »] = On me dira que ce n'est pas possible. > Mi / Me / Ci
 Q Costa molto, ___ lo comprano tutti. [« et pourtant »] = Ça coûte cher, et pourtant tout le monde l'achète. > eppure~ma~però / quindi / perché
-Q A chi ___ che è tardi, rispondo di no. [obiettare, présent] = À ceux qui objectent qu'il est tard, je réponds non. > obietta / obiettano / obiettare
-Q Si potrebbe ___ che i dati sono vecchi. [obiettare] = On pourrait objecter que les données sont vieilles. > obiettare / obietta / obiettando
+Q A chi ___ che è tardi, rispondo di no. [obiettare, présent] = À ceux qui objectent qu'il est tard, je réponds non. > obietta~obbietta / obiettano / obiettare
+Q Si potrebbe ___ che i dati sono vecchi. [obiettare] = On pourrait objecter que les données sont vieilles. > obiettare~obbiettare / obietta / obiettando
 Q ___ ne parla da mesi, eppure niente cambia. [on] = On en parle depuis des mois, et pourtant rien ne change. > Se / Si / Ci
 Q Mi si ___ perché insisto. [chiedere, futur] = On me demandera pourquoi j'insiste. > chiederà / chiederò / chiedesse
 ## Vérifier qu'on a compris : se ho capito bene, Lei intende dire che
@@ -2550,7 +2550,7 @@ E Se *avesse mangiato*, ora non *avrebbe* fame. = S'il avait mangé, il n'aurait
 Q Se avessi dormito, ora non ___ così stanca. [essere, io, conditionnel présent] = Si j'avais dormi, je ne serais pas si fatiguée maintenant. > sarei / fossi / sarò
 Q Se tu mi ___ ascoltato, ora saremmo a casa. [avere, subjonctif imparfait] = Si tu m'avais écouté, nous serions à la maison maintenant. > avessi / avresti / hai
 Q Se fosse meno timido, le ___ ieri. [parlare, conditionnel passé] = S'il était moins timide, il lui aurait parlé hier. > avrebbe parlato / avesse parlato / parlerà
-Q Se non ___ quel treno, oggi non saremmo sposati. [perdere, io, subjonctif plus-que-parfait] = Si je n'avais pas raté ce train, nous ne serions pas mariés aujourd'hui. > avessi perso / avrei perso / ho perso
+Q Se non ___ quel treno, oggi non saremmo sposati. [perdere, io, subjonctif plus-que-parfait] = Si je n'avais pas raté ce train, nous ne serions pas mariés aujourd'hui. > avessi perso~avessi perduto / avrei perso / ho perso
 Q Se voi ___ partiti prima, ora sareste al mare. [essere, subjonctif imparfait] = Si vous étiez partis plus tôt, vous seriez à la mer maintenant. > foste / sareste / siate
 Q Se avessero studiato, ___ la risposta. [sapere, conditionnel présent] = S'ils avaient étudié, ils sauraient la réponse. > saprebbero / sapessero / sapranno
 Q Se ___ in te, avrei chiesto scusa. [essere, io, subjonctif imparfait] = Si j'étais toi, je me serais excusé. > fossi / sarei / ero stato

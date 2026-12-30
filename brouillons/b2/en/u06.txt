@@ -13,7 +13,7 @@ A *witty* advert makes you laugh and forget the product. | Une publicité *spiri
 the hype | le battage médiatique
 After all the *hype*, it was only a yoghurt. | Après tout ce *battage médiatique*, ce n'était qu'un yaourt.
 mouth-watering | appétissant, qui met l'eau à la bouche
-The *mouth-watering* burger in the picture was made of plastic. | Le hamburger *appétissant* de la photo était en plastique.
+The *mouth-watering~mouthwatering* burger in the picture was made of plastic. | Le hamburger *appétissant* de la photo était en plastique.
 brand-new | tout neuf, flambant neuf
 He fell into the pond in his *brand-new* suit. | Il est tombé dans la mare avec son costume *tout neuf*.
 cutting-edge | de pointe
@@ -49,7 +49,7 @@ They found a *niche*: umbrellas for dogs. | Ils ont trouvé un *créneau* : les 
 the age group[the age groups] | la tranche d'âge
 This game is popular with every *age group*, except teenagers. | Ce jeu plaît à toutes les *tranches d'âge*, sauf aux adolescents.
 cater for | s'adresser à, répondre aux besoins de
-The hotel *caters for* families, honeymooners and one vampire. | L'hôtel *s'adresse aux* familles, aux jeunes mariés et à un vampire.
+The hotel *caters for~caters to* families, honeymooners and one vampire. | L'hôtel *s'adresse aux* familles, aux jeunes mariés et à un vampire.
 tailor-made | sur mesure
 We offer *tailor-made~customised~bespoke* holidays for people who hate holidays. | Nous proposons des vacances *sur mesure* aux gens qui détestent les vacances.
 high-end | haut de gamme
@@ -136,7 +136,7 @@ The *hidden cost* of a free kitten is a new sofa. | Le *coût caché* d'un chato
 bogus | faux, bidon
 The *bogus~fake* doctor was actually a very good singer. | Le *faux* médecin était en fait un très bon chanteur.
 swindle | escroquer
-He *swindled* a banker and gave the money to pigeons. | Il a *escroqué* un banquier et donné l'argent aux pigeons.
+He *swindled~scammed* a banker and gave the money to pigeons. | Il a *escroqué* un banquier et donné l'argent aux pigeons.
 the gimmick[the gimmicks] | le gadget, l'astuce publicitaire
 The talking bottle is just a *gimmick*. | La bouteille qui parle n'est qu'une *astuce publicitaire*.
 ### Des préfixes utiles : mis-, over-, under-

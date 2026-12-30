@@ -28,7 +28,7 @@ El *crimen* se cometió a la hora de la siesta. | Le *crime* a été commis à l
 el fraude | la fraude
 El *fraude* fiscal cuesta miles de millones cada año. | La *fraude* fiscale coûte des milliards chaque année.
 atracar | braquer
-*Atracaron* el banco con una pistola de agua. | Ils ont *braqué* la banque avec un pistolet à eau.
+*Atracaron~Asaltaron* el banco con una pistola de agua. | Ils ont *braqué* la banque avec un pistolet à eau.
 el rehén | l'otage
 Soltaron al último *rehén* al amanecer. | On a libéré le dernier *otage* à l'aube.
 el secuestro | l'enlèvement

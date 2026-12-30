@@ -28,11 +28,11 @@ L'autore *dissemina* indizi nel primo capitolo. | L'auteur *sème* des indices d
 apparentemente | apparemment, en apparence
 Un oggetto *apparentemente~all'apparenza* innocuo: un cucchiaio. | Un objet *en apparence* inoffensif : une cuillère.
 innocuo | inoffensif
-Il serpente è *innocuo*, il suo padrone meno. | Le serpent est *inoffensif*, son maître moins.
+Il serpente è *innocuo~inoffensivo*, il suo padrone meno. | Le serpent est *inoffensif*, son maître moins.
 il doppio fondo | le double fond
 La valigia aveva un *doppio fondo* pieno di caramelle. | La valise avait un *double fond* rempli de bonbons.
 premonitore | prémonitoire
-Ha fatto un sogno *premonitore* sulla lavatrice. | Elle a fait un rêve *prémonitoire* sur la machine à laver.
+Ha fatto un sogno *premonitore~premonitorio* sulla lavatrice. | Elle a fait un rêve *prémonitoire* sur la machine à laver.
 il presagio | le présage
 Tre gatti neri: un *presagio*? No, tre gatti. | Trois chats noirs : un *présage* ? Non, trois chats.
 enigmatico | énigmatique
@@ -68,9 +68,9 @@ il colpo di scena | le coup de théâtre
 il sosia | le sosie
 L'uomo della foto era solo un *sosia*. | L'homme de la photo n'était qu'un *sosie*.
 ribaltare | renverser
-Una frase *ribalta~capovolge* tutta la storia. | Une phrase *renverse* toute l'histoire.
+Una frase *ribalta~capovolge~rovescia* tutta la storia. | Une phrase *renverse* toute l'histoire.
 di punto in bianco | de but en blanc, tout à coup
-*Di punto in bianco~All'improvviso~Improvvisamente* ha venduto la casa. | *Tout à coup*, il a vendu la maison.
+*Di punto in bianco~All'improvviso~Improvvisamente~D'un tratto~D'improvviso* ha venduto la casa. | *Tout à coup*, il a vendu la maison.
 sbucare | surgir, déboucher
 Un cinghiale *è sbucato~è spuntato* dal bosco. | Un sanglier *a surgi* du bois.
 rimanere di sasso | rester pétrifié
@@ -82,7 +82,7 @@ Il falso medico è stato *smascherato* da un cerotto. | Le faux médecin a été
 l'erede | l'héritier
 L'unico *erede* è un pesce rosso. | L'unique *héritier* est un poisson rouge.
 sbalorditivo | stupéfiant
-La verità è *sbalorditiva~stupefacente*. | La vérité est *stupéfiante*.
+La verità è *sbalorditiva~stupefacente~strabiliante*. | La vérité est *stupéfiante*.
 ## La fin de l'histoire | The end of the story
 l'epilogo | l'épilogue
 Nell'*epilogo* il cane ritrova l'osso. | Dans l'*épilogue*, le chien retrouve son os.

@@ -167,7 +167,7 @@ Q I set two alarms; otherwise, I ___ miss my train. = Je mets deux réveils ; si
 the town council[the town councils] | le conseil municipal
 The *town council~city council~council* debated the colour of the bins. | Le *conseil municipal* a débattu de la couleur des poubelles.
 the councillor[the councillors] | le conseiller municipal
-One *councillor* fell asleep on the budget. | Un *conseiller municipal* s'est endormi sur le budget.
+One *councillor~councilor* fell asleep on the budget. | Un *conseiller municipal* s'est endormi sur le budget.
 the referendum[the referendums] | le référendum
 They held a *referendum* about the clock's name. | Ils ont organisé un *référendum* sur le nom de l'horloge.
 the resident[the residents] | l'habitant, le riverain
@@ -199,6 +199,6 @@ Q They would do ___ to read the petition. = Ils feraient bien de lire la pétiti
 Q This park could ___ with a few benches. = Quelques bancs ne feraient pas de mal à ce parc. > do / make / be
 Q There's a case for ___ buses free. [make] = Il y a de bonnes raisons de rendre les bus gratuits. > making / make / made
 Q The mayor would do well ___ on time. [arrive] = La maire ferait bien d'arriver à l'heure. > to arrive / arriving / arrived
-Q Everyone would ___ from cleaner air. [« profiter »] = Tout le monde profiterait d'un air plus pur. > benefit~profit / enjoy / gain
+Q Everyone would ___ from cleaner air. [« profiter »] = Tout le monde profiterait d'un air plus pur. > benefit~profit~gain / enjoy / suffer
 Q The plan would benefit from ___ simplified. [be] = Le projet gagnerait à être simplifié. > being / be / been
 Q I could ___ with some help, councillor. = Un peu d'aide ne serait pas de refus, monsieur le conseiller. > do / use / need

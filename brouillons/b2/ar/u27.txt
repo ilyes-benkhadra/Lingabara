@@ -142,9 +142,9 @@ Q إِنْ صَحَّ ___، فَسَتُسَافِرُونَ وَحْدَكُم�
 طَاوِلَةُ الْمُفَاوَضَات | la table des négociations
 جَلَسَ الْقِطُّ عَلَى *طَاوِلَةِ الْمُفَاوَضَاتِ* وَنَامَ فَوْقَ الِاتِّفَاقِ. | Le chat s'est installé sur la *table des négociations* et s'est endormi sur l'accord.
 الطَّرَفُ الْآخَر | la partie adverse, l'autre camp
-قَدَّمَ *الطَّرَفُ الْآخَرُ* تَنَازُلًا كَبِيرًا: سَيُطْفِئُ الطَّبْلَ فِي مُنْتَصَفِ اللَّيْلِ. | L'*autre camp* a fait une grande concession : il arrêtera le tambour à minuit.
+قَدَّمَ *الطَّرَفُ الْآخَرُ* تَنَازُلًا كَبِيرًا: سَيُوقِفُ قَرْعَ الطَّبْلِ عِنْدَ مُنْتَصَفِ اللَّيْلِ. | L'*autre camp* a fait une grande concession : il arrêtera le tambour à minuit.
 الِانْفِرَاج | le dénouement, la détente
-بَدَأَ *الِانْفِرَاجُ* حِينَ أَحْضَرَ أَحَدُهُمْ شَايًا بِالنَّعْنَاعِ. | La *détente* a commencé quand quelqu'un a apporté du thé à la menthe.
+بَدَأَ *الِانْفِرَاجُ~الِاسْتِرْخَاءُ* حِينَ أَحْضَرَ أَحَدُهُمْ شَايًا بِالنَّعْنَاعِ. | La *détente* a commencé quand quelqu'un a apporté du thé à la menthe.
 O بَدَأَ الِانْفِرَاجُ حِينَ أَحْضَرَ شَايًا بِالنَّعْنَاعِ أَحَدُهُمْ.
 ### Sur la base de, en échange : عَلَى أَنْ, مُقَابِلَ أَنْ
 Un compromis se formule avec une **condition** ou une **contrepartie**.
@@ -171,7 +171,7 @@ O حَصَلَ عَلَى تَأْيِيدِ كُلِّ الْأَحْزَابِ
 الْإِقْنَاع | la persuasion
 لِأُخْتِي قُدْرَةٌ عَلَى *الْإِقْنَاعِ* فَقَدْ بَاعَتْ لِي سَرِيرِي. | Ma sœur a un tel pouvoir de *persuasion* qu'elle m'a vendu mon propre lit.
 اِسْتَمَالَ | gagner à sa cause
-*اِسْتَمَالَ~كَسَبَ* الْمُرَشَّحُ الْحُضُورَ بِفَطَائِرَ سَاخِنَةٍ وَوُعُودٍ بَارِدَةٍ. | Le candidat a *gagné* le public *à sa cause* avec des tartes chaudes et des promesses froides.
+*اِسْتَمَالَ~كَسَبَ~اِسْتَقْطَبَ* الْمُرَشَّحُ الْحُضُورَ بِفَطَائِرَ سَاخِنَةٍ وَوُعُودٍ بَارِدَةٍ. | Le candidat a *gagné* le public *à sa cause* avec des tartes chaudes et des promesses froides.
 O اِسْتَمَالَ الْحُضُورَ الْمُرَشَّحُ بِفَطَائِرَ سَاخِنَةٍ وَوُعُودٍ بَارِدَةٍ.
 O اِسْتَمَالَ الْمُرَشَّحُ بِفَطَائِرَ سَاخِنَةٍ وَوُعُودٍ بَارِدَةٍ الْحُضُورَ.
 بِحَرَارَةٍ | chaleureusement

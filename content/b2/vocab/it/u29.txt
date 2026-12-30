@@ -7,7 +7,7 @@ La mia *sfera di cristallo* è in riparazione. | Ma *boule de cristal* est en r�
 incombere | menacer, planer
 Una riunione *incombe* sul nostro venerdì. | Une réunion *menace* notre vendredi.
 all'orizzonte | à l'horizon
-*All'orizzonte* vedo una lunga lista di piatti. | *À l'horizon*, je vois une longue pile de vaisselle.
+*All'orizzonte* vedo una lunga lista di piatti. | *À l'horizon*, je vois une longue liste de plats.
 il pronostico | le pronostic
 Contro ogni *pronostico~previsione* ha vinto la tartaruga. | Contre tout *pronostic*, la tortue a gagné.
 imminente | imminent
@@ -64,7 +64,7 @@ il punto di non ritorno | le point de non-retour
 Secondo alcuni siamo vicini al *punto di non ritorno*. | Selon certains, nous sommes près du *point de non-retour*.
 ## Machines et humains | Machines and humans
 l'automazione | l'automatisation
-L'*automazione* ha sostituito anche il barista. | L'*automatisation* a remplacé même le barman.
+L'*automazione~automatizzazione* ha sostituito anche il barista. | L'*automatisation* a remplacé même le barman.
 l'assistente virtuale | l'assistant virtuel
 L'*assistente virtuale* non capisce il mio accento. | L'*assistant virtuel* ne comprend pas mon accent.
 sorpassare | dépasser

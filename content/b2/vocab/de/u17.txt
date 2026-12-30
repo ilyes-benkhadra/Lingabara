@@ -22,7 +22,7 @@ auswerten[wertet aus, wertete aus, hat ausgewertet] | analyser, exploiter (des d
 Die Stadt will die Daten der Parkuhren *auswerten~analysieren*. | La ville veut *analyser* les données des parcmètres.
 ## Une ville sans voitures | A car-free city
 das Lastenrad[die Lastenräder] | le vélo cargo
-Im *Lastenrad* sitzen zwei Kinder, ein Hund und die Einkäufe. | Dans le *vélo cargo*, il y a deux enfants, un chien et les courses.
+Im *Lastenrad~Lastenfahrrad* sitzen zwei Kinder, ein Hund und die Einkäufe. | Dans le *vélo cargo*, il y a deux enfants, un chien et les courses.
 verkehrsberuhigt | à circulation réduite
 In der *verkehrsberuhigten* Straße hupt nur noch der Papagei. | Dans la rue *à circulation réduite*, seul le perroquet klaxonne encore.
 der Radweg[die Radwege] | la piste cyclable
@@ -38,7 +38,7 @@ Aus dem *Parkhaus* wurde ein Club, die Preise blieben gleich. | Le *parking à �
 die Grünfläche[die Grünflächen] | l'espace vert
 Auf der kleinen *Grünfläche* grillen dreihundert Menschen. | Sur le petit *espace vert*, trois cents personnes font un barbecue.
 barrierefrei | accessible (aux personnes handicapées)
-Der Bahnhof ist jetzt *barrierefrei*, bis auf die Treppe. | La gare est maintenant *accessible*, sauf l'escalier.
+Der Bahnhof ist jetzt *barrierefrei~behindertengerecht*, bis auf die Treppe. | La gare est maintenant *accessible*, sauf l'escalier.
 verbannen | bannir
 Man hat die Autos aus dem Zentrum *verbannt*, nicht aber die Tauben. | On a *banni* les voitures du centre, mais pas les pigeons.
 ## Construire autrement | Building differently
@@ -57,7 +57,7 @@ Die Wohnung ist *bezugsfertig*, man braucht nur noch Fenster. | L'appartement es
 der Altbau[die Altbauten] | l'immeuble ancien
 Im *Altbau* sind die Decken hoch und die Heizkosten auch. | Dans l'*immeuble ancien*, les plafonds sont hauts et les frais de chauffage aussi.
 energieeffizient | économe en énergie
-Mein Mann ist *energieeffizient*: Er bewegt sich kaum. | Mon mari est *économe en énergie* : il bouge à peine.
+Mein Mann ist *energieeffizient~energiesparend*: Er bewegt sich kaum. | Mon mari est *économe en énergie* : il bouge à peine.
 das Gerüst[die Gerüste] | l'échafaudage
 Vor unserem Haus steht seit drei Jahren ein *Gerüst*. | Il y a un *échafaudage* devant notre immeuble depuis trois ans.
 platzsparend | peu encombrant
@@ -72,7 +72,7 @@ Im *Nachtzug* schnarchen sechs Nationen im selben Takt. | Dans le *train de nuit
 die Reichweite[die Reichweiten] | l'autonomie, la portée
 Die *Reichweite* des Autos genügt genau bis zur Schwiegermutter. | L'*autonomie* de la voiture suffit juste pour aller chez la belle-mère.
 die Ladestation[die Ladestationen] | la borne de recharge
-An der *Ladestation* hat sie ihren Mann kennengelernt. | C'est à la *borne de recharge* qu'elle a rencontré son mari.
+An der *Ladestation~Ladesäule* hat sie ihren Mann kennengelernt. | C'est à la *borne de recharge* qu'elle a rencontré son mari.
 das Schienennetz[die Schienennetze] | le réseau ferré
 Das *Schienennetz* ist so alt, dass Goethe es kennen könnte. | Le *réseau ferré* est si vieux que Goethe pourrait le connaître.
 der Antrieb[die Antriebe] | la propulsion, le moteur
@@ -97,7 +97,7 @@ Der *Bürgerentscheid* über den Brunnen endete unentschieden. | Le *référendu
 umgestalten[gestaltet um, gestaltete um, hat umgestaltet] | réaménager
 Man will den Marktplatz *umgestalten~neu gestalten* und niemanden ärgern. | On veut *réaménager* la place du marché sans fâcher personne.
 verdrängen | chasser, évincer
-Teure Cafés *verdrängen* die alte Kneipe an der Ecke. | Des cafés chers *chassent* le vieux bistrot du coin.
+Teure Cafés *verdrängen~vertreiben* die alte Kneipe an der Ecke. | Des cafés chers *chassent* le vieux bistrot du coin.
 gemeinnützig | d'utilité publique, à but non lucratif
 Der *gemeinnützige* Verein repariert Fahrräder und einsame Herzen. | L'association *d'utilité publique* répare les vélos et les cœurs solitaires.
 das Gutachten[die Gutachten] | l'expertise, le rapport d'expert

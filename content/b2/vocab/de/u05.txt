@@ -93,7 +93,7 @@ Ohne *Dübel* hält das Bild genau eine Nacht. | Sans *cheville*, le tableau tie
 die Bauanleitung[die Bauanleitungen] | la notice de montage
 Die *Bauanleitung~Montageanleitung~Anleitung* ist auf Schwedisch, die Tränen sind international. | La *notice de montage* est en suédois, les larmes sont internationales.
 der Schraubenschlüssel[die Schraubenschlüssel] | la clé (outil)
-Er sucht den *Schraubenschlüssel*, auf dem er sitzt. | Il cherche la *clé* sur laquelle il est assis.
+Er sucht den *Schraubenschlüssel~Schlüssel*, auf dem er sitzt. | Il cherche la *clé* sur laquelle il est assis.
 festziehen[zieht fest, zog fest, hat festgezogen] | serrer
 Bitte die Schrauben nicht zu stark *festziehen~anziehen*. | Prière de ne pas trop *serrer* les vis.
 im Uhrzeigersinn | dans le sens des aiguilles d'une montre

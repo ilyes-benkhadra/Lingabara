@@ -148,7 +148,7 @@ R **-evole** : une qualité. > È stata una serata piacevole.
 T
 R **Chiunque**, **ovunque** + subjonctif : quiconque, où que. > Chiunque l'abbia provato lo ricompra.
 R **Qualunque**, **qualsiasi** + nom au singulier : n'importe quel. > Va bene qualunque colore, tranne il marrone.
-R Suivi d'un verbe, le nom prend aussi le subjonctif. > Qualunque sia il prezzo, è troppo.
+R **Qualunque** + verbe : ce verbe se met au **subjonctif**. > Qualunque sia il prezzo, è troppo.
 R Seul, **chiunque** ne demande pas de subjonctif. > Chiunque può aprire un negozio online.
 ## u07l1
 T
@@ -231,8 +231,7 @@ R **È** + adjectif + **che** + **subjonctif présent**. > È giusto che ognuno 
 R Sujet général : l'infinitif, sans préposition. > Sarebbe pericoloso andare troppo in fretta.
 R **Bisognerebbe che** + subjonctif imparfait. > Bisognerebbe che voi foste più sinceri.
 ## u10l1
-T
-R **Qualsiasi cosa** + **subjonctif** : quoi que. > Qualsiasi cosa dicano, legga tutto.
+R **Qualsiasi cosa** + **subjonctif** : quoi que. > Qualsiasi cosa chiediamo, non risponde.
 R **Comunque** + **subjonctif** : quelle que soit la façon. > Comunque vada, noi non firmiamo.
 R **Quale che sia** + nom : quel que soit. > Quale che sia il prezzo, voglio una ricevuta.
 R Suivi d'une virgule, **comunque** : de toute façon, avec l'indicatif. > Comunque, io non ho firmato niente.
@@ -250,10 +249,9 @@ R **Una volta** + participe : une fois. > Una volta aperta, la crema dura un mes
 R Verbe avec **essere** : accord avec le sujet. > Arrivata alla stazione, Lucia comprò un panino.
 R Un pronom se colle à la fin du participe. > Apertala, trovò un topo. = L'ayant ouverte, il trouva une souris.
 ## u10l4
-T
-R **Rivolgersi a** une personne, **ricorrere a** un moyen. > Se non rispondono, rivolgiti a un'associazione.
-R **Opporsi a** + nom. > Ci opponiamo a questa decisione.
-R **Rifiutarsi di** + infinitif. > Il venditore si rifiuta di ammettere l'errore.
+R **Rivolgersi a** une personne : s'adresser à. > Se non rispondono, rivolgiti a un'associazione.
+R **Ricorrere a** un moyen : recourir à. > Non vorrei ricorrere alla forza.
+R **Opporsi a** + nom, **rifiutarsi di** + infinitif. > Si rifiuta di firmare.
 R Pour une chose, **a** + nom devient **ci**. > La mediazione? Ci ricorriamo volentieri.
 R Pour une personne : **a lui**, **a lei**. > Conosci quell'avvocata? Mi sono rivolto a lei.
 ## u10l5
@@ -288,9 +286,8 @@ R **Mah** : le doute. > Mah, secondo me piove.
 R **Cioè** : c'est-à-dire. > Vengo dopo, cioè verso le nove.
 R **Figurati**, avec Lei **si figuri** : je t'en prie, je vous en prie. > — Grazie del passaggio. — Si figuri, signora.
 ## u11l5
-T
 R **Nel senso che** + **indicatif** : en ce sens que. > È una casa viva, nel senso che ci sono i topi.
-R **Vale a dire** : c'est-à-dire. > Parte fra tre giorni, vale a dire domenica.
+R **Vale a dire** : c'est-à-dire ; **voglio dire** : je veux dire. > Parte fra tre giorni, vale a dire domenica.
 R **Intendere per** : entendre par. > Che cosa intendi per «quasi pronto»?
 R **Insomma**, seul en réponse : comme ci, comme ça. > — Come stai? — Insomma, così così.
 ## u12l1
@@ -321,9 +318,8 @@ R **-ante** (verbes en **-are**), **-ente** (verbes en **-ere**, **-ire**) : « 
 R Au pluriel : **-i**. > Le regole riguardanti i cani sono severe.
 R « En + participe » se dit avec le gérondif. > Ha parlato mangiando, come sempre.
 ## u13l1
-T
-R Après le nom, l'adjectif garde son sens propre. > Il re era un uomo povero: non aveva un soldo.
-R Devant le nom, il peut changer de sens : **vecchio amico**, ami de longue date. > È un vecchio amico di appena vent'anni.
+R Après le nom, l'adjectif garde son sens propre : **un uomo grande**, un homme grand. > Il re era un uomo povero: non aveva un soldo.
+R Devant, il peut changer de sens : **un grand'uomo**, un grand homme. > È un vecchio amico di appena vent'anni.
 R **Certo** : devant, certain, quelques ; après, sûr. > Abbiamo bisogno di notizie certe, non di voci.
 R Couleur, forme, nationalité : après le nom. > Ho comprato un tavolo rotondo.
 ## u13l2
@@ -373,10 +369,10 @@ R **Ne** remplace **di** + chose. > È una decisione difficile: ne discutiamo do
 R **Ci** remplace **a** ou **su** + chose. > Non ci avevo pensato.
 R **Ne** + nombre : une partie de ; le participe s'accorde. > Di proposte ne abbiamo scartate due.
 ## u14l5
-T
 R **Si è deciso di** + infinitif : on a décidé de. > Si è deciso di comprare due sedie.
 R **È stato** + participe accordé : le passif. > Sono state sollevate tre obiezioni.
 R **È stato stabilito che**, **si è stabilito che** + indicatif. > Si è stabilito che la prossima riunione sarà a maggio.
+R **Si riporta che** : on rapporte que. > Si riporta che mancava il sale. = On rapporte qu'il manquait du sel.
 R **Venire** + participe : passif aux temps simples seulement. > Il verbale viene letto ad alta voce.
 ## u15l1
 T
@@ -402,9 +398,8 @@ R Au passé : **pur avendo**, **pur essendo** + participe. > Pur essendo partita
 R Le gérondif seul dit le moment ou la manière. > Ripassa camminando in corridoio.
 R Autre sujet : **benché** + subjonctif. > Benché io studi, Leo suona il tamburo.
 ## u15l5
-T
-R **Troppo** + adjectif + **per** + infinitif. > Non è mai troppo tardi per imparare.
-R **Abbastanza** + adjectif + **per** + infinitif : assez… pour. > È abbastanza grande per decidere da solo.
+R **Troppo** + adjectif + **per** + infinitif : trop… pour. > Non è mai troppo tardi per imparare.
+R **Abbastanza** + adjectif + **per** + infinitif : assez… pour. > Sei abbastanza adulta per capire.
 R **Così** + adjectif + **da** + infinitif : si… que. > Era così stanco da dormire in piedi.
 R Autre sujet : **perché** + subjonctif. > È troppo caldo perché i cani escano.
 ## u16l1
@@ -419,11 +414,10 @@ R **Portare a** + nom ou infinitif : mener à. > Questo errore ci porta a rifare
 R **Fare sì che** + **subjonctif** : faire en sorte que. > La neve ha fatto sì che la scuola chiudesse.
 R **Dare origine a** : donner lieu à. > La sua frase ha dato origine a un equivoco.
 ## u16l3
-T
 R **Per colpa di** : à cause de, reproche ; **a causa di** : neutre. > Per colpa del traffico ho perso l'aereo.
 R Avec un possessif : **per colpa tua**. > Per colpa tua abbiamo dormito in stazione.
 R **Grazie a** : cause heureuse. > Grazie alla nonna, abbiamo mangiato bene.
-R **Se non fosse per** : sans, au présent. > Se non fosse per il gatto, la casa sarebbe pulita.
+R **Se non fosse per** : sans, au présent. > Se non fosse per lui, noi saremmo felici.
 R **Se non fosse stato per** : sans, au passé. > Se non fosse stato per te, avrei rinunciato.
 ## u16l4
 T
@@ -431,10 +425,9 @@ R Résultat réel : **cosicché**, **tanto che**, **al punto che** + **indicatif
 R But : **affinché** + **subjonctif**. > Parla piano affinché i bambini dormano.
 R **Ragion per cui** : raison pour laquelle. > È allergica ai gatti, ragion per cui ha un pesce.
 ## u16l5
-T
-R **Talmente**, **così** + adjectif + **che** : si… que. > Ero talmente stanca che ho dormito vestita.
-R **Così** + adjectif + **da** + infinitif : même sujet. > È così gentile da portarmi la spesa.
-R Nom + **tale da** + infinitif. > Fa un rumore tale da svegliare i morti.
+R **Talmente**, **così** + adjectif + **che** : si… que. > Parlava così piano che nessuno sentiva.
+R **Così** + adjectif + **da** + infinitif : même sujet. > È così alto da toccare la lampada.
+R Nom + **tale da** + infinitif, ou **tale che** + indicatif. > Fa un rumore tale da svegliare i morti.
 R Verbe + **tanto che** : tellement que. > Ho mangiato tanto che non riesco ad alzarmi.
 ## u17l1
 T
@@ -736,10 +729,9 @@ R On prévoit la critique, puis on répond avec **eppure** ou **ma**. > Qualcuno
 R **Mi** se place devant **si** : **mi si dirà**. > Mi si chiederà chi paga: pagano loro.
 R Avec **ne**, l'ordre est **se ne**. > Se ne parla da mesi, eppure niente cambia.
 ## u27l3
-T
 R **Se ho capito bene** : si j'ai bien compris. > Se ho capito bene, la festa è annullata.
-R **Mi corregga se sbaglio** : corrigez-moi si je me trompe. > Mi corregga se sbaglio, dottoressa.
-R **Detto altrimenti** : autrement dit. > Detto altrimenti, paghiamo due volte.
+R **Mi corregga se sbaglio** : corrigez-moi si je me trompe. > Mi corregga se sbaglio, signore.
+R **Detto altrimenti** : autrement dit. > Detto altrimenti, siamo perduti.
 R **Intendere dire** : vouloir dire. > Lei intende dire che ho torto?
 R **Intendere** + autre infinitif : avoir l'intention de. > Noi intendiamo restare fino a domani.
 ## u27l4
@@ -791,8 +783,8 @@ R **È probabile che** + **subjonctif**. > È probabile che domani piova ancora.
 R **Probabilmente**, **con ogni probabilità** + **futur**. > Con ogni probabilità il treno avrà un'ora di ritardo.
 R **È difficile che** + **subjonctif** : il y a peu de chances que. > È difficile che lui cambi idea.
 ## u29l2
-T
 R Passé puis présent : **subjonctif plus-que-parfait**, **conditionnel présent**. > Se avesse mangiato, ora non avrebbe fame.
+R Passé puis passé : **subjonctif plus-que-parfait**, **conditionnel passé**. > Se avessi studiato, avrei passato l'esame. = Si j'avais étudié, j'aurais réussi l'examen.
 R Présent puis passé : **subjonctif imparfait**, **conditionnel passé**. > Se fossi in te, avrei chiesto scusa.
 R Jamais de conditionnel après **se**. > Se avessimo prenotato, adesso saremmo al caldo.
 R À l'oral, on entend le double imparfait ; pas à l'écrit. > Se lo sapevo, non venivo. = Si j'avais su, je ne serais pas venu.
@@ -815,10 +807,10 @@ R **Prevedere di** : prévoir de ; **prevedere che** : annoncer que. > Gli esper
 R **Avere in programma di** : avoir prévu de. > Ho in programma di imparare a nuotare.
 R **Avere intenzione di** : avoir l'intention de. > Non ha intenzione di andare in pensione.
 ## u30l1
-T
-R **Mentre** + indicatif : tandis que. > Il primo testo è breve, mentre il secondo è infinito.
+R **Mentre** + indicatif : tandis que. > Uno è a favore, mentre l'altro è contrario.
 R **A differenza di** + nom : contrairement à. > A differenza di suo fratello, sa cucinare.
 R **Entrambi**, **entrambe** + article + nom : les deux. > Entrambe le autrici parlano di pesca.
+R **Sia… sia** : aussi bien… que. > Sia il primo sia il secondo citano la legge. = Le premier comme le second citent la loi.
 R **Al contrario**, **viceversa**, **invece** : au contraire, en revanche. > Io leggo; lui, invece, guarda le figure.
 ## u30l2
 T
@@ -833,12 +825,10 @@ R Ajouter : **inoltre**, **per di più**. > È caro; inoltre, è brutto.
 R Changer de sujet : **quanto a**, **per quanto riguarda**. > Quanto a me, resto a letto.
 R Terminer : **infine** ; **finalmente** dit le soulagement. > Finalmente sei tornata, ti aspetto da ore!
 ## u30l4
-T
 R **Va** + participe : il faut ; le participe s'accorde. > Vanno sottolineati due aspetti.
-R **Occorre** + infinitif. > Occorre distinguere i fatti dalle opinioni.
-R **Occorre che** + **subjonctif**. > Occorre che voi leggiate il documento.
-R Avec un nom, **occorrere** s'accorde. > Occorrono tre uova e molta pazienza.
-R **Si tratta di** + nom ou infinitif, impersonnel. > Si tratta di capire chi ha mangiato la torta.
+R **Occorre** + infinitif, **occorre che** + **subjonctif**. > Occorre che voi leggiate il documento.
+R Avec un nom, **occorrere** s'accorde. > Occorrono prove, non parole.
+R **Si tratta di** + nom ou infinitif, impersonnel. > Si tratta di una vecchia storia.
 ## u30l5
 T
 R Certitude : **indicatif**. > Sappiamo che la terra è rotonda.

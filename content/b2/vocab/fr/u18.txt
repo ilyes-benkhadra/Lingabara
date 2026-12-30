@@ -43,7 +43,7 @@ dépeindre[dépeint] | to portray, to depict
 L'auteur *dépeint~décrit* la ville comme une baleine endormie. | The author *portrays* the city as a sleeping whale.
 ## Voix et instruments | Voices and instruments
 aigu[aiguë] | high-pitched
-Sa voix *aiguë* a brisé un verre et une amitié. | Her *high-pitched* voice broke a glass and a friendship.
+Sa voix *aiguë~aigüe* a brisé un verre et une amitié. | Her *high-pitched* voice broke a glass and a friendship.
 rauque | husky, hoarse
 Le chanteur à la voix *rauque* boit surtout du lait. | The singer with the *husky* voice mostly drinks milk.
 la basse[les basses] | the bass

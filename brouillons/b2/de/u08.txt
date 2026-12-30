@@ -132,7 +132,6 @@ rhetorisch | rhétorique
 Das war eine *rhetorische* Frage, du musst nicht zwei Stunden antworten. | C'était une question *rhétorique*, tu n'es pas obligé de répondre pendant deux heures.
 nachdenklich | pensif
 Der Schluss machte sogar meinen Bruder *nachdenklich*. | La fin a même rendu mon frère *pensif*.
-O Der Schluss machte meinen Bruder sogar nachdenklich.
 appellieren an | en appeler à
 Sie *appellierte* an die Vernunft der Autofahrer, also an niemanden. | Elle *en appela* à la raison des automobilistes, donc à personne.
 die Vernunft | la raison, le bon sens
@@ -180,7 +179,7 @@ Nach einem *schwungvollen* Anfang schlief der Redner fast ein. | Après un débu
 beherzigen | prendre à cœur, suivre (un conseil)
 Diesen Rat habe ich *beherzigt~befolgt*, leider war er falsch. | J'ai *suivi* ce conseil, malheureusement il était mauvais.
 der Appell[die Appelle] | l'appel (à agir)
-Am Ende steht ein *Appell* an alle, endlich den Müll rauszubringen. | À la fin, il y a un *appel* à tous pour sortir enfin la poubelle.
+Am Ende steht ein *Appell~Aufruf* an alle, endlich den Müll rauszubringen. | À la fin, il y a un *appel* à tous pour sortir enfin la poubelle.
 ### Regrets et souhaits : hätte ich doch nur…, wenn … bloß
 Un vœu sans suite s'exprime au **subjonctif II** avec **doch**, **nur** ou **bloß**.
 T| verbe en tête | **Hätte** ich **doch nur** geschwiegen! | si seulement je m'étais tu !

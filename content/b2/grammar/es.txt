@@ -354,7 +354,7 @@ Q Está al borde ___ un ataque de nervios. = Elle est au bord de la crise de ner
 Q De ___ repetirlo, ya nadie lo escucha. = À force de le répéter, plus personne ne l'écoute. > tanto / tan / tantos
 Q La empresa está ___ borde de la quiebra. = L'entreprise est au bord de la faillite. > al / en / del
 Q De ___ horas sentada, le duele la espalda. = À cause de tant d'heures assise, elle a mal au dos. > tantas / tanto / tan
-Q De tanto ___, se quedó dormido en el tren. [trabajar] = À force de travailler, il s'est endormi dans le train. > trabajar / trabajo / trabajando
+Q De tanto ___, se quedó dormido en el tren. [trabajar] = À force de travailler, il s'est endormi dans le train. > trabajar~trabajo / trabajando / trabajaba
 Q Estaba a punto de ___ cuando la llamaron. [dimitir] = Elle était sur le point de démissionner quand on l'a appelée. > dimitir / dimitiendo / dimitió
 Q El bosque está al borde ___ desastre. [préposition + article] = La forêt est au bord du désastre. > del / de / al
 ## Viene fallando, anda diciendo : le gérondif et ses verbes
@@ -439,7 +439,7 @@ T| finalité | de modo que **quede** plano | de sorte que ce soit plat
 E *Asegúrese de que* no haya nadie debajo. = Assurez-vous qu'il n'y a personne en dessous.
 E *Una vez montada* la estantería, no se suba. = Une fois l'étagère montée, ne montez pas dessus.
 E Coloque la pieza *de modo que* encaje. = Placez la pièce de sorte qu'elle s'emboîte.
-Q Asegúrese de que el aparato ___ apagado. [estar] = Assurez-vous que l'appareil est éteint. > esté / está / estar
+Q Asegúrese de que el aparato ___ apagado. [estar] = Assurez-vous que l'appareil est éteint. > esté~está / estar / estando
 Q Asegúrese de ___ el cable. [desconectar] = Veillez à débrancher le câble. > desconectar / desconecte / desconectado
 Q Una vez ___ los tornillos, gire la rueda. [apretar] = Une fois les vis serrées, tournez la molette. > apretados / apretado / apretando
 Q ___ vez hecho esto, pulse «Aceptar». = Une fois cela fait, appuyez sur « Accepter ». > Una / Cada / Un
@@ -911,7 +911,7 @@ Q ¿Vos ___ hambre? [tener, Argentina] = Tu as faim ? > tenés / tienen / tenéi
 Q Ustedes ___ muy amables. [ser] = Vous êtes très aimables. > son / sois / sos
 Q ¿Vos ___ el hermano de Pablo? [ser, Argentina] = C'est toi le frère de Pablo ? > sos / son / sois
 Q Che, ___ más despacio. [hablar, vos, impératif] = Eh, parle plus lentement. > hablá / hablás / hablad
-Q En México, a los hijos se les dice «___». = Au Mexique, à ses enfants on dit « ustedes ». > ustedes / vosotros / vos
+Q En México, a los hijos se les dice «___». = Au Mexique, on dit à ses enfants le même « vous » qu'à des inconnus. > ustedes / vosotros / vos
 Q ¿Vos ___ venir mañana? [poder, Argentina] = Tu peux venir demain ? > podés / podéis / pueden
 Q Niños, ¿ya ___ los dientes? [lavarse, ustedes, passé simple] = Les enfants, vous vous êtes déjà lavé les dents ? > se lavaron / os lavasteis / te lavaste
 Q A ___ te gusta el fútbol, ¿no? [toi, Argentina] = Toi, tu aimes le football, non ? > vos / tú / tu
@@ -925,14 +925,14 @@ T| está, estoy → **'tá**, **'toy** | **'Toy** cansao. | Estoy cansado.
 E «Voy *pa'llá*» quiere decir «Voy para allá». = « Voy pa'llá » veut dire « J'y vais ».
 E «He *terminao*» es la forma oral de «he terminado». = « He terminao » est la forme orale de « he terminado ».
 E «No sé *na'*» significa «no sé nada». = « No sé na' » signifie « je ne sais rien ».
-Q «Estoy cansao» se escribe «Estoy ___». [forma completa] = « Estoy cansao » s'écrit « Estoy cansado ». > cansado / cansando / cansada
-Q «Ven pa' acá» se escribe «Ven ___ acá». [forma completa] = « Ven pa' acá » s'écrit « Ven para acá ». > para / por / a
-Q «No pasa na'» se escribe «No pasa ___». [forma completa] = « No pasa na' » s'écrit « No pasa nada ». > nada / nadie / nado
-Q «Se lo ha comío to'» se escribe «Se lo ha comido ___». [forma completa] = « Se lo ha comío to' » s'écrit « Se lo ha comido todo ». > todo / toda / tonto
-Q «He ___ mucho» es la forma escrita de «he trabajao mucho». [forma completa] = « He trabajado mucho » est la forme écrite de « he trabajao mucho ». > trabajado / trabajo / trabajando
+Q «Estoy cansao» se escribe «Estoy ___». [forma completa] = « Estoy cansao » est la forme parlée de « je suis fatigué ». > cansado / cansando / cansada
+Q «Ven pa' acá» se escribe «Ven ___ acá». [forma completa] = « Ven pa' acá » est la forme parlée de « viens par ici ». > para / por / a
+Q «No pasa na'» se escribe «No pasa ___». [forma completa] = « No pasa na' » est la forme parlée de « ce n'est rien ». > nada / nadie / nado
+Q «Se lo ha comío to'» se escribe «Se lo ha comido ___». [forma completa] = « Se lo ha comío to' » est la forme parlée de « il a tout mangé ». > todo / toda / tonto
+Q «He ___ mucho» es la forma escrita de «he trabajao mucho». [forma completa] = C'est la forme écrite de « he trabajao mucho », « j'ai beaucoup travaillé ». > trabajado / trabajo / trabajando
 Q «¿Ande vas?» quiere decir «¿___ vas?». [où] = « ¿Ande vas? » veut dire « Où vas-tu ? ». > Adónde~Dónde~A dónde / Cuándo / Cómo
 Q «Vamos pal pueblo» quiere decir «Vamos ___ pueblo». [pour, avec l'article] = « Vamos pal pueblo » veut dire « Allons au village ». > para el / para / por el
-Q «¿Has ___?» es la forma escrita de «¿has acabao?». [forma completa] = « ¿Has acabado? » est la forme écrite de « ¿has acabao? ». > acabado / acabando / acabo
+Q «¿Has ___?» es la forma escrita de «¿has acabao?». [forma completa] = C'est la forme écrite de « ¿has acabao? », « tu as fini ? ». > acabado / acabando / acabo
 ## Hoy he comido, hoy comí : le passé selon les pays
 En Espagne, on emploie le **pretérito perfecto** quand la période n'est pas finie. Dans presque toute l'Amérique, on emploie le **passé simple** dans les deux cas.
 T| Espagne, période non finie | Hoy **he comido** poco. | aujourd'hui, j'ai peu mangé
@@ -965,7 +965,7 @@ E *A ver*, enséñame esa mano. = Voyons, montre-moi cette main.
 Q ___ ver si nos vemos pronto. = J'espère qu'on se verra bientôt. > A / Por / Al
 Q Llega el lunes, o ___, mañana. = Il arrive lundi, c'est-à-dire demain. > sea / es / ser
 Q —¿Vienes? —___ no sé, depende. [ben] = —Tu viens ? —Ben, je ne sais pas, ça dépend. > Pues / Después / Porque
-Q ___, vámonos, que es tarde. [bon] = Bon, allons-y, il est tard. > Bueno~Venga / Bien / Buena
+Q ___, vámonos, que es tarde. [bon] = Bon, allons-y, il est tard. > Bueno~Venga~Bien / Buena / Buenos
 Q No tengo dinero, o sea ___ no voy. = Je n'ai pas d'argent, donc je n'y vais pas. > que / de / por
 Q ___, date prisa, que perdemos el tren. [allez !] = Allez, dépêche-toi, on va rater le train. > Venga~Vamos / Viene / Vino
 Q A ver ___ me entiendes de una vez. = J'aimerais bien que tu me comprennes une bonne fois. > si / que / lo
@@ -987,7 +987,7 @@ Q ¿Qué quieres ___ con eso? [vouloir dire] = Que veux-tu dire par là ? > deci
 Q Es un genio, en el sentido ___ que nadie lo entiende. = C'est un génie, en ce sens que personne ne le comprend. > de / a / por
 Q ¿___ dice? No se oye bien. = Pardon ? On n'entend pas bien. > Cómo~Qué / Cuál / Que
 Q ¿A quién se ___ el profesor? [referir, présent] = De qui parle le professeur ? > refiere / refieren / referir
-Q ¿Qué significa ___ «ahorita»? [cela, ce mot] = Que veut dire ce « ahorita » ? > eso de~lo de / ese de / este
+Q ¿Qué significa ___ «ahorita»? [cela, ce mot] = Que veut dire ce « ahorita » ? > eso de~lo de~este / ese de / esta
 ## Acusado de haber robado : l'infinitif composé
 **Haber** + participe présente une action antérieure à celle du verbe principal.
 T| antérieur | Lo acusan de **haber robado**. | on l'accuse d'avoir volé
@@ -1162,7 +1162,7 @@ E Esta escultura *me recuerda a* mi profesor de latín. = Cette sculpture me rap
 E El azul *me transmite* tranquilidad. = Le bleu m'apporte de la tranquillité.
 E La música *le hace olvidar* el dolor. = La musique lui fait oublier la douleur.
 Q Este paisaje me recuerda ___ mi pueblo. = Ce paysage me rappelle mon village. > a / de / en
-Q Los colores me ___ alegría. [transmitir, présent] = Les couleurs m'apportent de la joie. > transmiten / transmite / transmito
+Q Los colores me ___ alegría. [transmitir, présent] = Les couleurs m'apportent de la joie. > transmiten~trasmiten / transmite / transmito
 Q Me hace ___ en mi abuela. [pensar] = Ça me fait penser à ma grand-mère. > pensar / piensa / pensando
 Q A mis hijos les ___ miedo esa máscara. [dar, présent] = Ce masque fait peur à mes enfants. > da / dan / hace
 Q ¿A quién te ___ este retrato? [recordar, présent] = À qui te fait penser ce portrait ? > recuerda / recuerdas / recuerdan

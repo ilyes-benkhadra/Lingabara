@@ -27,7 +27,7 @@ T| Plus fort, plus intense | **أَشَدُّ** + accusatif | أَشَدُّ ت�
 T| Moins, le contraire | **أَقَلُّ** + accusatif | أَقَلُّ وُضُوحًا
 T| Le plus vendu, le plus lu | **الْأَكْثَرُ مَبِيعًا**, **قِرَاءَةً** | الْكِتَابُ الْأَكْثَرُ مَبِيعًا
 ! أَكْثَر, أَشَدّ et أَقَلّ ne changent pas avec le genre : هِيَ **أَكْثَرُ** اجْتِهَادًا مِنْهُ. C'est le nom qui porte l'idée.
-E هَذَا الشِّعَارُ *أَكْثَرُ بَسَاطَةً مِنَ* الْقَدِيمِ وَلَا يُشْبِهُ قَصِيدَةً حَزِينَةً. = Ce slogan est plus simple que l'ancien et ne ressemble pas à un poème triste.
+E هَذَا الشِّعَارُ *أَكْثَرُ ابْتِكَارًا مِنَ* الْقَدِيمِ وَلَا يُشْبِهُ قَصِيدَةً حَزِينَةً. = Ce slogan est plus innovant que l'ancien et ne ressemble pas à un poème triste.
 E كَانَ ضَحِكُ الطِّفْلِ *أَشَدَّ تَأْثِيرًا مِنْ* خُطَبِ الْمُعْلِنِينَ كُلِّهِمْ. = Le rire de l'enfant a eu plus d'effet que les discours de tous les annonceurs.
 E أَصْبَحَ كِتَابُ الطَّبْخِ *الْأَكْثَرَ مَبِيعًا* رَغْمَ أَنَّ الصُّوَرَ مُحْتَرِقَةٌ. = Le livre de cuisine est devenu le plus vendu, bien que les photos soient brûlées.
 Q هِيَ أَكْثَرُ ___ مِنْ أَخِيهَا. [اِجْتَهَدَ, nom d'action] = Elle est plus travailleuse que son frère. > اجْتِهَادًا / مُجْتَهِدَةً / تَجْتَهِدُ
@@ -86,7 +86,7 @@ Q ___ هُمْ مَنْ يَدْفَعُونَ. [اِسْتَهْلَكَ, ceux 
 مَحْدُودٌ | limité
 عَدَدُ الْمَقَاعِدِ *مَحْدُودٌ* لِذَلِكَ وَصَلَ بَعْضُهُمْ مَعَ كُرْسِيِّهِ. | Le nombre de places est *limité* ; c'est pourquoi certains sont venus avec leur chaise.
 فَاخِرٌ | luxueux, de luxe
-تَنَاوَلْنَا طَعَامًا *فَاخِرًا* فِي أَطْبَاقٍ كَبِيرَةٍ جِدًّا وَرَجَعْنَا جَائِعِينَ. | Nous avons mangé un repas *luxueux* dans de très grandes assiettes et sommes rentrés affamés.
+تَنَاوَلْنَا طَعَامًا *فَاخِرًا~فَخْمًا* فِي أَطْبَاقٍ كَبِيرَةٍ جِدًّا وَرَجَعْنَا جَائِعِينَ. | Nous avons mangé un repas *luxueux* dans de très grandes assiettes et sommes rentrés affamés.
 الْجَاذِبِيَّة | l'attrait, le charme
 لَا تَنْقُصُ الْإِعْلَانَ *الْجَاذِبِيَّةُ* بَلْ يَنْقُصُهُ اسْمُ الْمُنْتَجِ. | Ce n'est pas l'*attrait* qui manque à la publicité, mais le nom du produit.
 لَبِقٌ | courtois, qui parle avec tact
@@ -127,7 +127,7 @@ Q حَقَّقُوا أَرْبَاحًا لَمْ يَسْبِقْ ___ مَثِ
 الْوَهْم[الْأَوْهَام] | l'illusion
 بَاعُوا لَهُ *الْوَهْمَ* فِي زُجَاجَةٍ جَمِيلَةٍ رَائِحَتُهَا رَائِحَةُ الْبَصَلِ. | On lui a vendu de l'*illusion* dans une jolie bouteille qui sentait l'oignon.
 الْخِدَاع | la tromperie
-هَذَا لَيْسَ إِعْلَانًا بَلْ *خِدَاعٌ~غِشٌّ~احْتِيَالٌ~تَضْلِيلٌ* فَالْعَصِيرُ بِلَا فَاكِهَةٍ وَلَا عَصِيرٍ. | Ce n'est pas de la publicité, mais de la *tromperie* : le jus est sans fruits et sans jus.
+هَذَا لَيْسَ إِعْلَانًا بَلْ *خِدَاعٌ~غِشٌّ~احْتِيَالٌ~تَضْلِيلٌ~خَدِيعَةٌ* فَالْعَصِيرُ بِلَا فَاكِهَةٍ وَلَا عَصِيرٍ. | Ce n'est pas de la publicité, mais de la *tromperie* : le jus est sans fruits et sans jus.
 مَخْفِيٌّ | caché
 كَانَتِ الْمَعْلُومَةُ الْمُهِمَّةُ *مَخْفِيَّةً~مُخَبَّأَةً* تَحْتَ الْعُلْبَةِ بِحُرُوفٍ يَقْرَؤُهَا النَّمْلُ فَقَطْ. | L'information importante était *cachée* sous la boîte, en lettres que seules les fourmis peuvent lire.
 الْفَاعِلِيَّة | l'efficacité
@@ -186,12 +186,12 @@ T| Dans tous les cas | **عَلَى أَيِّ حَالٍ** | سَأَحْضُر
 ! Après مَهْمَا, on emploie le passé ou l'apocopé, même pour l'avenir : مَهْمَا **تَقُلْ**, مَهْمَا **قُلْتَ**. أَيًّا كَانَ se construit avec un nominatif : أَيًّا كَانَ الثَّمَ**نُ**.
 E *مَهْمَا كَانَ* الْحِذَاءُ مَشْهُورًا فَهُوَ لَا يُعَلِّمُكَ الرَّكْضَ. = Une chaussure a beau être célèbre, elle ne t'apprend pas à courir.
 E سَأَشْتَرِي هَذِهِ الْمِظَلَّةَ *أَيًّا كَانَ* ثَمَنُهَا لِأَنَّهَا تُشْبِهُ بَطَّةً. = J'achèterai ce parapluie quel que soit son prix, car il ressemble à un canard.
-E *مَهْمَا دَفَعْتُمْ* لِلْمُمَثِّلِ لَنْ يُحِبَّ جُبْنَ الْمَاعِزِ أَبَدًا. = Quoi que vous payiez à l'acteur, il n'aimera jamais le fromage de chèvre.
-Q ___ قُلْتَ، لَنْ يُصَدِّقُوكَ. = Quoi que tu dises, ils ne te croiront pas. > مَهْمَا / رُبَّمَا / كَمَا
+E *مَهْمَا دَفَعْتُمْ* لِلْمُمَثِّلِ فَلَنْ يُحِبَّ جُبْنَ الْمَاعِزِ أَبَدًا. = Quoi que vous payiez à l'acteur, il n'aimera jamais le fromage de chèvre.
+Q ___ قُلْتَ، فَلَنْ يُصَدِّقُوكَ. = Quoi que tu dises, ils ne te croiront pas. > مَهْمَا / رُبَّمَا / كَمَا
 Q سَنَحْتَفِلُ أَيًّا ___ الْفَائِزَةُ. [كَانَ] = Nous ferons la fête, quelle que soit la gagnante. > كَانَتِ / يَكُونَ / كَائِنٌ
 Q أَيًّا ___ الْأَسْبَابُ، هَذَا خَطَأٌ. [« être », passé] = Quelles que soient les raisons, c'est une erreur. > كَانَتِ~كَانَ / كَانُوا / تَكُونِينَ
-Q مَهْمَا ___ الْمِيَاهُ بَارِدَةً، سَأَسْبَحُ. [« être »] = Si froide que soit l'eau, je nagerai. > كَانَتِ~تَكُنِ~كَانَ~يَكُنِ / كَانُوا / كَوْنُ
+Q مَهْمَا ___ الْمِيَاهُ بَارِدَةً، فَسَأَسْبَحُ. [« être »] = Si froide que soit l'eau, je nagerai. > كَانَتِ~تَكُنِ~كَانَ~يَكُنِ / كَانُوا / كَوْنُ
 Q سَأَسْأَلُهُ عَلَى ___ حَالٍ. = Je lui demanderai dans tous les cas. > أَيِّ~كُلِّ / مَهْمَا / بَعْضِ
-Q مَهْمَا ___، لَا تَفْتَحُوا الْبَابَ. [« se passer »] = Quoi qu'il arrive, n'ouvrez pas la porte. > حَدَثَ~يَحْدُثْ~حَصَلَ~يَحْصُلْ~جَرَى~يَجْرِ / حُدُوثٌ / حَدِيثٌ
+Q مَهْمَا ___، فَلَا تَفْتَحُوا الْبَابَ. [« se passer »] = Quoi qu'il arrive, n'ouvrez pas la porte. > حَدَثَ~يَحْدُثْ~حَصَلَ~يَحْصُلْ~جَرَى~يَجْرِ / حُدُوثٌ / حَدِيثٌ
 Q سَأَحْتَرِمُ رَأْيَكَ ___ كَانَ. [quel que] = Je respecterai ton avis, quel qu'il soit. > أَيًّا~مَهْمَا / كُلًّا / إِذَا
 Q أَيًّا كَانَ ___، سَنَدْفَعُ. [ثَمَن, le] = Quel que soit le prix, nous paierons. > الثَّمَنُ / الثَّمِينُ / الْأَثْمَانُ

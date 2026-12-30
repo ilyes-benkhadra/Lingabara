@@ -11,7 +11,7 @@ Trabajan en un local *insalubre* sin ventanas. | Ils travaillent dans un local *
 el tabaquismo | le tabagisme
 La campaña contra el *tabaquismo* asusta más que cura. | La campagne contre le *tabagisme* fait plus peur qu'elle ne soigne.
 la ingesta | la consommation, l'apport (alimentaire)
-Hay que reducir la *ingesta* de sal. | Il faut réduire la *consommation* de sel.
+Hay que reducir la *ingesta~ingestión* de sal. | Il faut réduire la *consommation* de sel.
 la obesidad | l'obésité
 La *obesidad* infantil preocupa a los pediatras. | L'*obésité* infantile inquiète les pédiatres.
 la revisión médica | la visite médicale, le bilan de santé
@@ -26,7 +26,7 @@ La *dosis de refuerzo* duele menos que la espera. | La *dose de rappel* fait moi
 el brote | le foyer (de maladie), la flambée
 Hubo un *brote* de varicela en el parlamento. | Il y a eu un *foyer* de varicelle au parlement.
 transmisible | transmissible
-El bostezo es *transmisible~contagioso*, haga la prueba. | Le bâillement est *transmissible*, faites le test.
+El bostezo es *transmisible~contagioso~trasmisible*, haga la prueba. | Le bâillement est *transmissible*, faites le test.
 la cuarentena | la quarantaine
 Pasó la *cuarentena* con un acordeón. | Il a passé la *quarantaine* avec un accordéon.
 el confinamiento | le confinement
@@ -57,7 +57,7 @@ Defienden la *sanidad pública* con batas blancas. | Ils défendent la *santé p
 el traslado | le transfert
 El *traslado* en helicóptero duró seis minutos. | Le *transfert* en hélicoptère a duré six minutes.
 el celador | le brancardier
-El *celador* conoce todos los pasillos y todos los chistes. | Le *brancardier* connaît tous les couloirs et toutes les blagues.
+El *celador~camillero* conoce todos los pasillos y todos los chistes. | Le *brancardier* connaît tous les couloirs et toutes les blagues.
 dar el alta | autoriser la sortie (de l'hôpital)
 Le *dieron el alta* y se fue sin las muletas. | On l'a *autorisé à sortir* et il est parti sans ses béquilles.
 la bata blanca | la blouse blanche

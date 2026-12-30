@@ -15,7 +15,7 @@ Cette ligne est *illisible* sans microscope. | This line is *unreadable* without
 se rétracter | to change one's mind, to withdraw
 Vous avez quatorze jours pour *vous rétracter~changer d'avis*. | You have fourteen days to *change your mind*.
 parapher | to initial
-Il faut *parapher* chaque page, même la page blanche. | You must *initial* every page, even the blank one.
+Il faut *parapher~parafer* chaque page, même la page blanche. | You must *initial* every page, even the blank one.
 caduc[caduque] | null and void, lapsed
 L'offre est devenue *caduque* hier à minuit. | The offer became *null and void* at midnight yesterday.
 en vigueur | in force
@@ -47,7 +47,7 @@ Le fabricant organise le *rappel* de dix mille poussettes. | The manufacturer is
 inflammable | flammable
 Ce costume de fantôme est très *inflammable*. | This ghost costume is highly *flammable*.
 nocif[nocive] | harmful
-Ce produit est *nocif~dangereux~toxique~nuisible*, surtout pour les poissons. | This product is *harmful*, especially to fish.
+Ce produit est *nocif~dangereux~toxique~nuisible~néfaste*, surtout pour les poissons. | This product is *harmful*, especially to fish.
 la substance[les substances] | the substance
 Une *substance* verte pousse au fond du réfrigérateur. | A green *substance* is growing at the back of the fridge.
 l'étiquetage (masculin) | the labelling

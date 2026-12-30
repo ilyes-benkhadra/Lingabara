@@ -111,7 +111,6 @@ T| demander | Dice que **venga** Ana. | il dit à Ana de venir
 E Mi abuela insiste en que *comamos* más. = Ma grand-mère insiste pour que nous mangions plus.
 E Insiste en que nadie lo *avisó*. = Il insiste sur le fait que personne ne l'a prévenu.
 E Dile que me *llame* esta noche. = Dis-lui de m'appeler ce soir.
-O Dile esta noche que me llame.
 Q Insisten en que ___ a cenar. [quedarse, nosotros] = Ils insistent pour que nous restions dîner. > nos quedemos / nos quedamos / quedamos
 Q Insiste en que él no ___ nada. [saber] = Il insiste sur le fait qu'il ne sait rien. > sabe / sepa / saber
 Q El médico dice que ___ menos sal. [comer, yo] = Le médecin me dit de manger moins de sel. > coma / como / comer
@@ -168,7 +167,7 @@ Es difícil *conciliar~compaginar* los intereses de todos. | Il est difficile de
 tender puentes | jeter des ponts, rapprocher
 El fútbol *tiende puentes* entre los dos barrios. | Le football *jette des ponts* entre les deux quartiers.
 la discrepancia | le désaccord, la divergence
-Nuestra única *discrepancia~diferencia* es el color de las cortinas. | Notre seule *divergence* est la couleur des rideaux.
+Nuestra única *discrepancia~diferencia~divergencia* es el color de las cortinas. | Notre seule *divergence* est la couleur des rideaux.
 discrepar | être en désaccord
 *Discrepo~Disiento~Difiero* de usted en casi todo, pero lo respeto. | Je *suis en désaccord* avec vous sur presque tout, mais je vous respecte.
 acercar posturas | rapprocher les points de vue

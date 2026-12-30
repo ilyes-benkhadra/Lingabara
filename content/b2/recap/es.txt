@@ -700,9 +700,9 @@ R **Seguro que** + indicatif : sûrement. > Seguro que se le ha olvidado.
 R **Todo apunta a que** + indicatif : tout porte à croire que. > Todo apunta a que cerrarán la fábrica.
 ## u29l2
 T
-R Condition passée, résultat présent : **si hubiera** + participe, puis **conditionnel simple**. > Si me hubieras escuchado, no estaríamos aquí.
-R Condition générale, résultat passé : **si** + subjonctif imparfait, puis **habría** + participe. > Si fuera más valiente, se lo habría dicho.
-R Jamais de conditionnel après **si**. > Si no hubiera perdido el tren, no te conocería.
+R Condition passée, résultat présent : **si hubiera** + participe, puis **conditionnel**. > Si me hubieras escuchado, no estaríamos aquí.
+R Condition générale, résultat passé : **si fuera**, puis **habría** + participe. > Si fuera tu amigo, te habría avisado.
+R Jamais de conditionnel après **si**. > Si no te hubiera conocido, seguiría solo.
 ## u29l3
 T
 R Action achevée dans l'avenir : **cuando** + **haya** + participe. > Cuando hayan talado el último árbol, lo entenderán.
@@ -738,8 +738,7 @@ R **Cabe señalar que**, **se observa que** + indicatif : on rapporte un fait. >
 R **Se observa** s'accorde avec le nom qui suit. > Se observan cambios importantes.
 R **Conviene que** + subjonctif est un conseil. > Conviene que lo recuerdes. = Il vaut mieux que tu t'en souviennes.
 ## u30l5
-T
 R J'affirme : **indicatif** ; je doute, je veux, je ressens : **subjonctif**. > Dice que es fácil, pero no creo que lo sea.
-R Même sujet : **infinitif**. > Quería que lo supieras antes de irte.
+R Même sujet : **infinitif**. > Espero haber entendido bien.
 R Avenir après **cuando**, **en cuanto** : subjonctif. > Cuando lo leas, verás que tengo razón.
 R Irréel : **si** + subjonctif imparfait. > Si tuviera más tiempo, leería los dos.

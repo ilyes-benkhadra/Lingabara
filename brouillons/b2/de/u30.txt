@@ -60,7 +60,7 @@ Mit zwölf Hobbys kann man sich leicht *verzetteln*. | Avec douze passe-temps, o
 einordnen[ordnet ein, ordnete ein, hat eingeordnet] | classer, situer
 Den Pinguin hat er unter «Kellner» *eingeordnet*. | Il a *classé* le pingouin dans « serveurs ».
 zusammentragen[trägt zusammen, trug zusammen, hat zusammengetragen] | rassembler, réunir
-Die Schüler haben Fakten und viele Krümel *zusammengetragen*. | Les élèves ont *rassemblé* des faits et beaucoup de miettes.
+Die Schüler haben Fakten und viele Krümel *zusammengetragen~zusammengestellt*. | Les élèves ont *rassemblé* des faits et beaucoup de miettes.
 verwerfen[verwirft, verwarf, hat verworfen] | écarter, rejeter (une idée)
 Die Idee mit dem Tiger im Büro wurde *verworfen*. | L'idée du tigre au bureau a été *écartée*.
 ### Renvoyer sans répéter : Ersterer, Letzterer, dieser … jener
@@ -99,11 +99,11 @@ Mitten im *Gedankengang* kam der Pizzabote. | Au milieu du *raisonnement* arriva
 umstellen[stellt um, stellte um, hat umgestellt] | déplacer, changer l'ordre de
 Sie hat zwei Absätze und das Sofa *umgestellt*. | Elle a *changé de place* deux paragraphes et le canapé.
 die Stichpunkte | les notes, les points clés
-Seine *Stichpunkte* bestanden nur aus Fragezeichen. | Ses *notes* n'étaient faites que de points d'interrogation.
+Seine *Stichpunkte~Stichworte* bestanden nur aus Fragezeichen. | Ses *notes* n'étaient faites que de points d'interrogation.
 auflisten | énumérer, dresser la liste de
 Zuerst muss man alle Argumente und Kekse *auflisten~aufzählen*. | Il faut d'abord *énumérer* tous les arguments et les biscuits.
 untergliedern in | subdiviser en
-Den Vortrag habe ich in drei Pausen *untergliedert*. | J'ai *subdivisé* l'exposé en trois pauses.
+Den Vortrag habe ich in drei Pausen *untergliedert~unterteilt*. | J'ai *subdivisé* l'exposé en trois pauses.
 ### Organiser le texte : zunächst, ferner, schließlich
 Des **connecteurs** placés en tête guident le lecteur ; le verbe reste en **deuxième** position.
 H| fonction | mots | exemple
@@ -166,7 +166,7 @@ Q Man ___ meinen, alles sei klar. [können, subjonctif II] = On pourrait croire 
 Q Aus den Zahlen ___ sich, dass viele umziehen. [ergeben, présent] = Il ressort des chiffres que beaucoup déménagent. > ergibt / ergebt / ergeben
 ##
 die Endfassung[die Endfassungen] | la version finale
-Die *Endfassung* heißt jetzt «endgültig, neu, wirklich fertig». | La *version finale* s'appelle maintenant « définitif, nouveau, vraiment fini ».
+Die *Endfassung~Endversion* heißt jetzt «endgültig, neu, wirklich fertig». | La *version finale* s'appelle maintenant « définitif, nouveau, vraiment fini ».
 überarbeiten[überarbeitete, hat überarbeitet] | retravailler, remanier
 Er hat den Text so oft *überarbeitet*, dass nur der Titel blieb. | Il a tellement *retravaillé* le texte qu'il n'est resté que le titre.
 verdichten | condenser

@@ -44,7 +44,7 @@ Lo *scultore* parla con il marmo. | Le *sculpteur* parle avec le marbre.
 il marmo | le marbre
 Un blocco di *marmo* gli è caduto sul pranzo. | Un bloc de *marbre* est tombé sur son déjeuner.
 ruvido | rugueux
-La superficie è *ruvida*, come la barba di mio padre. | La surface est *rugueuse*, comme la barbe de mon père.
+La superficie è *ruvida~rugosa*, come la barba di mio padre. | La surface est *rugueuse*, comme la barbe de mon père.
 l'argilla | l'argile
 Modella l'*argilla* a occhi chiusi. | Elle modèle l'*argile* les yeux fermés.
 O Modella a occhi chiusi l'argilla.
@@ -173,7 +173,7 @@ Il suo sguardo comunica *inquietudine*. | Son regard communique de l'*inquiétud
 evocare | évoquer
 Il blu *evoca~richiama* l'infanzia al mare. | Le bleu *évoque* l'enfance à la mer.
 affascinare | fasciner
-Le mani del vecchio mi *affascinano*. | Les mains du vieil homme me *fascinent*.
+Le mani del vecchio mi *affascinano~ammaliano*. | Les mains du vieil homme me *fascinent*.
 turbare | troubler
 È un'immagine che *turba* senza spiegare. | C'est une image qui *trouble* sans expliquer.
 l'interpretazione | l'interprétation

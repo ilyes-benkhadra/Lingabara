@@ -5,7 +5,7 @@ La cliente *ricostruisce~ripercorre* i fatti ora per ora. | La cliente *retrace*
 il sollecito | la relance, le rappel
 Ho mandato tre *solleciti* e un cioccolatino. | J'ai envoyé trois *relances* et un chocolat.
 constatare | constater
-All'arrivo ho *constatato* la mancanza di una ruota. | À l'arrivée, j'ai *constaté* l'absence d'une roue.
+All'arrivo ho *constatato~costatato* la mancanza di una ruota. | À l'arrivée, j'ai *constaté* l'absence d'une roue.
 l'inadempienza | le manquement (à un contrat)
 La vostra *inadempienza* mi è costata una vacanza. | Votre *manquement* m'a coûté des vacances.
 invano | en vain
@@ -72,7 +72,7 @@ I trenta giorni *decorrono~partono* da oggi. | Les trente jours *courent* à par
 tassativo | impératif, strict
 Il termine è *tassativo~inderogabile*: mezzogiorno. | Le délai est *impératif* : midi.
 prorogare | prolonger, proroger
-Hanno *prorogato* la scadenza per lo sciopero. | Ils ont *prolongé* le délai à cause de la grève.
+Hanno *prorogato~prolungato* la scadenza per lo sciopero. | Ils ont *prolongé* le délai à cause de la grève.
 il lasso di tempo | le laps de temps
 In quel *lasso di tempo~periodo* ho finito un puzzle. | Pendant ce *laps de temps*, j'ai fini un puzzle.
 tempestivo | rapide, en temps utile

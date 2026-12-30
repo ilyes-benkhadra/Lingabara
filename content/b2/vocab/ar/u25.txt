@@ -32,7 +32,7 @@
 مُتَقَلِّبٌ | versatile, changeant
 الْمَلِكَةُ *مُتَقَلِّبَةٌ* فَهِيَ تُحِبُّ الشَّاعِرَ صَبَاحًا وَتَطْرُدُهُ مَسَاءً. | La reine est *versatile* : elle aime le poète le matin et le chasse le soir.
 مِحْوَرِيٌّ | central, essentiel
-لِلْحِمَارِ دَوْرٌ *مِحْوَرِيٌّ~أَسَاسِيٌّ~رَئِيسِيٌّ* فَهُوَ الْوَحِيدُ الَّذِي يَعْرِفُ الطَّرِيقَ. | L'âne a un rôle *central* : il est le seul à connaître le chemin.
+لِلْحِمَارِ دَوْرٌ *مِحْوَرِيٌّ~أَسَاسِيٌّ~رَئِيسِيٌّ~مَرْكَزِيٌّ* فَهُوَ الْوَحِيدُ الَّذِي يَعْرِفُ الطَّرِيقَ. | L'âne a un rôle *central* : il est le seul à connaître le chemin.
 النَّزْوَة[النَّزَوَات] | le caprice, la lubie
 اِشْتَرَى الْأَمِيرُ جَزِيرَةً فِي لَحْظَةِ *نَزْوَةٍ* وَنَسِيَ أَيْنَ هِيَ. | Le prince a acheté une île sur un *caprice* et a oublié où elle se trouvait.
 الْخِيَانَة | la trahison
@@ -40,7 +40,7 @@
 النُّبْل | la noblesse (de cœur)
 أَعْطَى اللِّصُّ الْفَقِيرَ مِعْطَفَهُ *بِنُبْلٍ~بِشَهَامَةٍ* وَكَانَ الْمِعْطَفُ لِأَبِي. | Le voleur a donné avec *noblesse* son manteau au pauvre, et c'était le manteau de mon père.
 مُتَنَاقِضٌ | contradictoire
-مَشَاعِرُ الْبَطَلَةِ *مُتَنَاقِضَةٌ* فَهِيَ تُرِيدُ الْحُرِّيَّةَ وَغَسَّالَةَ صُحُونٍ. | Les sentiments de l'héroïne sont *contradictoires* : elle veut la liberté et un lave-vaisselle.
+مَشَاعِرُ الْبَطَلَةِ *مُتَنَاقِضَةٌ~مُتَضَارِبَةٌ* فَهِيَ تُرِيدُ الْحُرِّيَّةَ وَغَسَّالَةَ صُحُونٍ. | Les sentiments de l'héroïne sont *contradictoires* : elle veut la liberté et un lave-vaisselle.
 ## Le style de l'auteur | The author's style
 مُنَمَّقٌ | fleuri, orné (style)
 كَتَبَ لِي رِسَالَةً *مُنَمَّقَةً~مُزَخْرَفَةً* مِنْ ثَلَاثِ صَفَحَاتٍ لِيَطْلُبَ الْمِلْحَ. | Il m'a écrit une lettre *fleurie* de trois pages pour me demander du sel.
@@ -89,7 +89,7 @@
 فَوَّتَ | manquer, rater (une occasion)
 لَا *تُفَوِّتُوا~تُفَوِّتْ~تُفَوِّتِي* هَذِهِ الْمَسْرَحِيَّةَ فَالْكَرَاسِيُّ مُرِيحَةٌ جِدًّا. | Ne *manquez* pas cette pièce : les fauteuils sont très confortables.
 أَثْنَى عَلَى | faire l'éloge de
-*أَثْنَى* النَّاقِدُ عَلَى الْغِلَافِ وَعَلَى رَقْمِ الصَّفَحَاتِ فَقَطْ. | Le critique n'a *fait l'éloge* que de la couverture et de la numérotation des pages.
+*أَثْنَى* النَّاقِدُ عَلَى الْغِلَافِ وَعَلَى تَرْقِيمِ الصَّفَحَاتِ فَقَطْ. | Le critique n'a *fait l'éloge* que de la couverture et de la numérotation des pages.
 الطَّبْعَة[الطَّبَعَات] | l'édition
 نَفِدَتِ *الطَّبْعَةُ* الْأُولَى لِأَنَّ أُمَّ الْكَاتِبِ اشْتَرَتْهَا كُلَّهَا. | La première *édition* est épuisée, car la mère de l'auteur l'a achetée en entier.
 مَضْيَعَةٌ لِلْوَقْتِ | une perte de temps

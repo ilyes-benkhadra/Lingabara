@@ -40,7 +40,7 @@ Q Le chien est ___ doute le seul témoin. [« probably »] = The dog is probably
 Q Les voleurs ___ dû être surpris. [avoir, present] = The thieves must have been surprised. > ont / sont / avait
 ##
 la déposition[les dépositions] | the statement
-Sa *déposition* change à chaque café. | His *statement* changes with every coffee.
+Sa *déposition~déclaration* change à chaque café. | His *statement* changes with every coffee.
 le témoin oculaire[les témoins oculaires] | the eyewitness
 Le seul *témoin oculaire* avait perdu ses lunettes. | The only *eyewitness* had lost his glasses.
 l'interrogatoire (masculin)[les interrogatoires] | the questioning

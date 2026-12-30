@@ -908,7 +908,7 @@ T| Souabe | **-le : Häusle, ebbes** | Häuschen, etwas
 E «*Ick* bin müde» heißt: *Ich* bin müde. = « Ick bin müde » veut dire : je suis fatigué.
 E «Des is *net* schlecht» heißt: Das ist *nicht* schlecht. = « Des is net schlecht » veut dire : ce n'est pas mal.
 E «*Wat* willste?» heißt: *Was* willst du? = « Wat willste? » veut dire : qu'est-ce que tu veux ?
-Q «Dat is schön» heißt auf Hochdeutsch: ___ ist schön. [forme standard] = « Dat is schön » se dit en allemand standard : « Das ist schön ». > Das / Da / Was
+Q «Dat is schön» heißt auf Hochdeutsch: ___ ist schön. [forme standard] = « Dat is schön » veut dire : c'est beau. > Das / Da / Was
 Q «Ick weeß» heißt: ___ weiß. [forme standard] = « Ick weeß » veut dire : je sais. > Ich / Er / Du
 Q «I mag net» heißt: Ich mag ___. [forme standard] = « I mag net » veut dire : je n'ai pas envie. > nicht / nett / nichts
 Q «Wat is los?» heißt: ___ ist los? [forme standard] = « Wat is los? » veut dire : que se passe-t-il ? > Was / Wer / Wo
@@ -945,11 +945,11 @@ E Eine Wienerin sagt: Ich *bin* dort *gesessen*. = Une Viennoise dit : « Ich bi
 E In Zürich schreibt man «*gross*» ohne ß. = À Zurich, on écrit « gross » sans ß.
 E Der österreichische *Jänner* ist kalt. = Le mois de janvier autrichien est froid.
 Q Eine Schweizerin will ihr Auto ___. [« garer »] = Une Suissesse veut garer sa voiture. > parkieren~parken / parkiert / Parkplatz
-Q In Berlin sagt man: Ich ___ lange gestanden. [auxiliaire] = À Berlin, on dit : « Ich habe lange gestanden ». > habe / bin / werde
-Q In München hört man: Ich ___ im Garten gelegen. [auxiliaire] = À Munich, on entend : « Ich bin im Garten gelegen ». > bin / werde / wurde
-Q Der erste Monat heißt in Wien ___. = À Vienne, le premier mois s'appelle « Jänner ». > Jänner / Jause / Velo
+Q In Berlin sagt man: Ich ___ lange gestanden. [auxiliaire] = À Berlin, on dit : je suis resté longtemps debout. > habe / bin / werde
+Q In München hört man: Ich ___ im Garten gelegen. [auxiliaire] = À Munich, on entend : j'étais allongé dans le jardin. > bin / werde / wurde
+Q Der erste Monat heißt in Wien ___. = À Vienne, le premier mois de l'année porte un autre nom. > Jänner / Jause / Velo
 Q In Bern schreibt man «Strasse» mit ___ s. [« deux »] = À Berne, on écrit « Strasse » avec deux s. > zwei / zweite / zwölf
-Q «Erdapfel» ist ein anderes Wort für ___. = « Erdapfel » est un autre mot pour « Kartoffel ». > Kartoffel / Apfel / Tomate
+Q «Erdapfel» ist ein anderes Wort für ___. = « Erdapfel » est un autre mot pour la pomme de terre. > Kartoffel / Apfel / Tomate
 Q ___ regnet es in Salzburg besonders viel. [« cette année », forme autrichienne] = Cette année, il pleut particulièrement à Salzbourg. > Heuer / Heute / Hier
 Q Wir sind drei Stunden im Café ___. [sitzen, participe] = Nous sommes restés trois heures assis au café. > gesessen / sitzen / gesetzt
 ## La langue de la rue : weil + verbe en deuxième place, eben, bloß, schon
@@ -1387,7 +1387,7 @@ Q Der Zug fiel aus, mit der Folge, dass wir ___. [warten, prétérit] = Le train
 ## La faute à qui : schuld sein an, ohne dich wäre … nicht
 On désigne le responsable avec **schuld an** ou en imaginant ce qui se serait passé sans lui.
 T| schuld sein an + datif | Er **ist schuld an** dem Unfall. | c'est sa faute s'il y a eu l'accident
-T| die Schuld geben + datif | Sie **gibt mir die Schuld**. | elle me donne tort, elle m'accuse
+T| die Schuld geben + datif | Sie **gibt mir die Schuld**. | elle dit que c'est ma faute
 T| hätte … nicht, wäre … | **Hättest** du **nicht** geschlafen, **wäre** es nicht passiert. | si tu n'avais pas dormi, ça ne serait pas arrivé
 T| ohne + accusatif | **Ohne dich wäre** das nicht passiert. | sans toi, ça ne serait pas arrivé
 ! **Schuld** s'écrit avec une minuscule après **sein** (er ist **schuld**), avec une majuscule après **haben** et **geben** (er hat **Schuld**).
@@ -1415,7 +1415,7 @@ E Der Zug ist weg, *folglich* müssen wir laufen. = Le train est parti, nous dev
 Q Er verschlief, ___ er den Flug verpasste. [« si bien que »] = Il ne se réveilla pas, si bien qu'il rata l'avion. > sodass~so dass / damit / somit
 Q Das Dach ist kaputt, weshalb es ins Zimmer ___. [regnen, présent] = Le toit est cassé, c'est pourquoi il pleut dans la chambre. > regnet / regnen / geregnet
 Q Niemand kam, folglich ___ allein. [ich, essen, prétérit] = Personne ne vint, je mangeai donc seul. > aß ich / ich aß / ich esse
-Q Die Kiste war ___ schwer, dass sie zu dritt trugen. = La caisse était si lourde qu'ils la portèrent à trois. > so / sehr / zu
+Q Die Kiste war ___ schwer, dass wir sie zu dritt trugen. = La caisse était si lourde que nous l'avons portée à trois. > so / sehr / zu
 Q Sie hatte gewonnen, ___ sie alle einlud. [« c'est pourquoi »] = Elle avait gagné, c'est pourquoi elle invita tout le monde. > weshalb~weswegen / deshalb / darum
 Q Der Wein war leer, ___ endete der Abend. [« ainsi, donc »] = Il n'y avait plus de vin, la soirée prit donc fin. > somit~folglich~so~daher~deshalb~also / sodass / weshalb
 Q Es schneite so stark, ___ die Schule ausfiel. = Il neigeait si fort que l'école fut annulée. > dass / als / ob
@@ -1480,7 +1480,7 @@ T| hinsichtlich, bezüglich + génitif | **hinsichtlich der Kosten** | en ce qui
 T| in Bezug auf + accusatif | **in Bezug auf den Lärm** | par rapport au bruit
 T| was … betrifft, angeht | **Was** den Preis **betrifft**, … | pour ce qui est du prix
 T| aus … Sicht | **aus technischer Sicht** | d'un point de vue technique
-! Après « Was … betrifft », on met une virgule, puis une phrase **normale** : « Was den Preis betrifft, **er ist** zu hoch. »
+! Après « Was … betrifft », on met une virgule, puis le **sujet** ou le **verbe** : « Was den Preis betrifft, **er ist** zu hoch » ou « …, **ist er** zu hoch ».
 E *Hinsichtlich* der Farbe sind sich alle einig. = En ce qui concerne la couleur, tout le monde est d'accord.
 E *Was* das Dach *betrifft*, warten wir noch. = Pour ce qui est du toit, nous attendons encore.
 E *Aus* ökologischer *Sicht* ist Holz ideal. = D'un point de vue écologique, le bois est idéal.
@@ -1661,7 +1661,7 @@ T| verlangen von + datif | Ich **verlange von Ihnen** eine Antwort. | j'exige de
 T| bestehen auf + datif | Ich **bestehe auf** meinem Recht. | j'insiste sur mon droit
 T| bitten um + accusatif | Ich **bitte um** eine Gutschrift. | je demande un avoir
 ! Avec **bestehen darauf**, on emploie **dass** ou **zu** : « Ich bestehe **darauf, dass** Sie kommen. »
-E Ich *fordere* Sie *auf*, den Schaden zu ersetzen. = Je vous somme de remplacer ce qui est abîmé.
+E Ich *fordere* Sie *auf*, den Schaden zu ersetzen. = Je vous somme de réparer les dégâts.
 E Sie *besteht auf* einer Rückzahlung. = Elle insiste pour être remboursée.
 E Er *verlangt* einen Ersatz *von* der Firma. = Il exige un remplacement de l'entreprise.
 Q Wir fordern Sie ___, sofort zu antworten. = Nous vous sommons de répondre immédiatement. > auf / an / zu
@@ -1774,7 +1774,7 @@ E Sie verzichtete *zugunsten* ihrer Schwester. = Elle renonça au profit de sa s
 E *Um Himmels willen*, wo ist dein Pass? = Pour l'amour du ciel, où est ton passeport ?
 Q Um der Sicherheit ___ wird jeder kontrolliert. = Pour la sécurité, tout le monde est contrôlé. > willen / Wille / wollen
 Q Um ___ willen, sei vorsichtig! [der Himmel, génitif] = Pour l'amour du ciel, sois prudent ! > Himmels / Himmel / Himmeln
-Q Sie sammelten Geld ___ der Flüchtlinge. [« au profit de »] = Ils ont récolté de l'argent au profit des réfugiés. > zugunsten / zufolge / trotz
+Q Sie sammelten Geld ___ der Flüchtlinge. [« au profit de »] = Ils ont récolté de l'argent au profit des réfugiés. > zugunsten~zu Gunsten / zufolge / trotz
 Q Tu es ___ meinetwillen! = Fais-le pour moi ! > um / für / wegen
 Q Er schwieg um ___ lieben Friedens willen. [der, génitif] = Il se tut pour avoir la paix. > des / der / dem
 Q Zum ___ des Landes brauchen wir Zuwanderung. [« bien »] = Pour le bien du pays, nous avons besoin d'immigration. > Wohl~Wohle / Wohnen / Gute
@@ -2270,7 +2270,7 @@ Q Nicht ___ das Wasser ist hier gratis! [« même »] = Même l'eau n'est pas gr
 Pour opposer ce qu'on fait à ce qu'on **devrait** faire, on a trois constructions.
 T| (an)statt + génitif | **statt eines** Autos | au lieu d'une voiture
 T| (an)statt … zu + infinitif | **statt zu** sparen | au lieu d'épargner
-T| anstatt dass, deux sujets | **Anstatt dass** er zahlt, zahle ich. | au lieu qu'il paie, c'est moi qui paie
+T| anstatt dass + verbe à la fin | **Anstatt dass** er zahlt, zahle ich. | au lieu qu'il paie, c'est moi qui paie
 T| stattdessen + verbe | **Stattdessen** kaufte er Schuhe. | à la place, il acheta des chaussures
 ! **Statt** et **anstatt** ont le même sens ; avec un verbe séparable, **zu** se place au milieu : « statt es **anzulegen** ».
 E *Statt* Geld *auszugeben*, repariert sie alles. = Au lieu de dépenser de l'argent, elle répare tout.
@@ -2392,7 +2392,7 @@ Q Anders ___, er hat Angst. [ausdrücken] = Autrement dit, il a peur. > ausgedr�
 Q Habe ich Sie richtig ___? [verstehen] = Vous ai-je bien compris ? > verstanden / verstehen / versteht
 Q Lassen Sie es mich anders ___. [formulieren] = Laissez-moi le formuler autrement. > formulieren / zu formulieren / formuliert
 Q Das ___, Sie kommen erst morgen? [« cela veut dire »] = Cela veut dire que vous ne venez que demain ? > heißt~bedeutet / meint / sagt
-## Négocier : unter einer Bedingung, dafür, im Gegenzug, sofern
+## Négocier : ich wäre bereit, im Gegenzug, dafür
 Un compromis se dit en deux temps : ce que je **donne** et ce que je **demande**.
 T| ich wäre bereit, zu | **Ich wäre bereit**, **zu** warten. | je serais prêt à attendre
 T| im Gegenzug, dafür | **Im Gegenzug** zahlen Sie sofort. | en échange, vous payez tout de suite
@@ -2440,12 +2440,12 @@ E Hast du meine Nachricht *gekriegt*? = T'as eu mon message ?
 E Die Sitzung *beginnt* um neun Uhr. = La séance commence à neuf heures.
 Q Offizieller Brief: Wir haben Ihre Unterlagen ___. [« recevoir », soutenu] = Lettre officielle : nous avons bien reçu vos documents. > erhalten~empfangen / gekriegt / geschnappt
 Q Unter Freunden: Hast du Geld ___? [« recevoir », familier] = Entre amis : t'as reçu de l'argent ? > gekriegt / erhalten / empfangen
-Q In einer Rede sagt man eher «beginnen» als «___». [familier] = Dans un discours, on dit plutôt « beginnen » que « loslegen ». > loslegen / eröffnen / einleiten
-Q An einen Kunden schreibt man «Mit freundlichen ___». = À un client, on écrit « Mit freundlichen Grüßen ». > Grüßen / Küssen / Kumpeln
+Q In einer Rede sagt man eher «beginnen» als «___». [familier] = Dans un discours, on dit plutôt « beginnen » que ce verbe familier, « s'y mettre ». > loslegen / eröffnen / einleiten
+Q An einen Kunden schreibt man «Mit freundlichen ___». = À un client, on écrit « cordialement ». > Grüßen / Küssen / Kumpeln
 Q In der Traueranzeige steht: Er ist gestern ___. [« mourir », soutenu] = Dans le faire-part de décès, on lit : il est décédé hier. > verstorben / abgekratzt / verschwunden
 Q Unter Freunden: Wir haben die ganze Nacht ___. [« parler », familier] = Entre amis : on a papoté toute la nuit. > gequatscht / konferiert / verhandelt
-Q «Das Antlitz» ist ein gehobenes Wort für «das ___». [« visage »] = « Das Antlitz » est un mot soutenu pour « das Gesicht ». > Gesicht / Gericht / Gedicht
-Q «Der Köter» ist ein abwertendes Wort für «der ___». = « Der Köter » est un mot péjoratif pour « der Hund ». > Hund / Koch / Kater
+Q «Das Antlitz» ist ein gehobenes Wort für «das ___». [« visage »] = « Das Antlitz » est un mot soutenu pour « le visage ». > Gesicht / Gericht / Gedicht
+Q «Der Köter» ist ein abwertendes Wort für «der ___». = « Der Köter » est un mot péjoratif pour « le chien ». > Hund / Koch / Kater
 ## Demander avec tact : ich wollte fragen, ob ; wäre es möglich
 Le **passé** et le **subjonctif II** mettent une distance polie entre la demande et la personne.
 T| ich wollte fragen, ob | **Ich wollte fragen, ob** du Zeit hast. | je voulais te demander si tu as le temps

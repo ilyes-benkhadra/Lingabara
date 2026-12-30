@@ -59,7 +59,6 @@ das schwarze Schaf[die schwarzen Schafe] | la brebis galeuse, le mouton noir
 In der Familie der Zahnärzte ist der Konditor *das schwarze Schaf*. | Dans cette famille de dentistes, le pâtissier est *le mouton noir*.
 die Affenhitze | une chaleur à crever
 Bei dieser *Affenhitze~Bruthitze* schmilzt sogar meine Laune. | Avec cette *chaleur à crever*, même ma bonne humeur fond.
-O Bei dieser Affenhitze schmilzt meine Laune sogar.
 ### Renforcer un adjectif : hundemüde, blitzschnell, steinreich
 Un nom placé devant l'adjectif l'**intensifie** ; le mot s'écrit en un seul bloc et ne prend pas de comparatif.
 T| animaux | **hunde**müde, **bären**stark | crevé, fort comme un bœuf
@@ -135,7 +134,7 @@ Frisch Verliebte tragen *die rosarote Brille*, manchmal jahrelang. | Les jeunes 
 Trübsal blasen | broyer du noir
 Hör auf, *Trübsal zu blasen*, es gibt Waffeln! | Arrête de *broyer du noir*, il y a des gaufres !
 kreidebleich | blanc comme un linge
-Nach der Achterbahn war sogar der Pilot *kreidebleich~leichenblass*. | Après les montagnes russes, même le pilote était *blanc comme un linge*.
+Nach der Achterbahn war sogar der Pilot *kreidebleich~leichenblass~kreideweiß*. | Après les montagnes russes, même le pilote était *blanc comme un linge*.
 Farbe bekennen | annoncer la couleur, jouer franc jeu
 Vor der Wahl muss die Partei endlich *Farbe bekennen*. | Avant l'élection, le parti doit enfin *annoncer la couleur*.
 ### Écrire les couleurs : ein blaues Kleid, in Blau, ein rosa Hemd
@@ -161,7 +160,7 @@ Q Der Himmel färbt sich ___. [« rouge foncé »] = Le ciel se colore de rouge 
 der Volksmund | la sagesse populaire, le langage populaire
 Im *Volksmund* heißt unser Rathaus «die Waschmaschine». | Dans le *langage populaire*, notre mairie s'appelle « la machine à laver ».
 die Binsenweisheit[die Binsenweisheiten] | la lapalissade, l'évidence
-«Wer schläft, isst nicht» ist eine *Binsenweisheit*. | « Qui dort ne mange pas » est une *lapalissade*.
+«Wer schläft, isst nicht» ist eine *Binsenweisheit~Binsenwahrheit*. | « Qui dort ne mange pas » est une *lapalissade*.
 abgedroschen | rebattu, éculé
 Dein Spruch ist *abgedroschen*, aber er funktioniert immer. | Ta formule est *rebattue*, mais elle marche toujours.
 überliefern[überliefert, überlieferte, hat überliefert] | transmettre (par la tradition)

@@ -24,7 +24,7 @@ The parrot was asleep in the bottom *drawer*. | Le perroquet dormait dans le *ti
 interrogate | interroger (un suspect)
 They *interrogated~questioned* the parrot for three hours. | Ils ont *interrogé* le perroquet pendant trois heures.
 the passer-by[the passers-by] | le passant
-A *passer-by* had filmed everything except the thief. | Un *passant* avait tout filmé, sauf le voleur.
+A *passer-by~passerby* had filmed everything except the thief. | Un *passant* avait tout filmé, sauf le voleur.
 the testimony[the testimonies] | le témoignage
 Her *testimony~evidence* changed every ten minutes. | Son *témoignage* changeait toutes les dix minutes.
 the sketch[the sketches] | le croquis, le portrait-robot

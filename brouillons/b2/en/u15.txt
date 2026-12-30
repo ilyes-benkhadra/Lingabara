@@ -7,7 +7,7 @@ My old *classmates* still call me "Sausage". | Mes anciens *camarades de classe*
 the chalk | la craie
 The teacher threw *chalk* with great accuracy. | Le professeur lançait la *craie* avec une grande précision.
 the headteacher[the headteachers] | le directeur, la directrice (d'école)
-The *headteacher~principal* had eyes in the back of his head. | Le *directeur* avait des yeux derrière la tête.
+The *headteacher~principal~headmaster* had eyes in the back of his head. | Le *directeur* avait des yeux derrière la tête.
 the caretaker[the caretakers] | le concierge, le gardien
 Only the *caretaker~janitor* knew where the balls were. | Seul le *concierge* savait où étaient les ballons.
 play truant | faire l'école buissonnière
@@ -97,7 +97,7 @@ If you *persevere~persist*, one day the violin will stop crying. | Si tu *persé
 the late bloomer[the late bloomers] | la personne qui s'épanouit sur le tard
 Grandma is a *late bloomer*: she took up boxing at eighty. | Mamie *s'épanouit sur le tard* : elle s'est mise à la boxe à quatre-vingts ans.
 disadvantaged | défavorisé
-The charity gives books to *disadvantaged~underprivileged* children. | L'association donne des livres aux enfants *défavorisés*.
+The charity gives books to *disadvantaged~underprivileged~deprived* children. | L'association donne des livres aux enfants *défavorisés*.
 scrape through | réussir de justesse
 I *scraped through* the exam with one lucky guess. | J'ai *réussi* l'examen *de justesse* grâce à un coup de chance.
 ### La concession : however hard he tries, much as I like it

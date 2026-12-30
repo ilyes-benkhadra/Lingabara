@@ -102,7 +102,7 @@ l'alloggio popolare | le logement social
 Aspetta un *alloggio popolare* da sei anni. | Il attend un *logement social* depuis six ans.
 O Aspetta da sei anni un alloggio popolare.
 inabitabile | inhabitable
-L'appartamento era *inabitabile*, ma centrale. | L'appartement était *inhabitable*, mais central.
+L'appartamento era *inabitabile~invivibile*, ma centrale. | L'appartement était *inhabitable*, mais central.
 il seminterrato | le sous-sol
 Dal *seminterrato* conosco le scarpe di tutti. | Depuis mon *sous-sol*, je connais les chaussures de tout le monde.
 ### Il n'y a personne qui… : non c'è nessuno che
@@ -118,7 +118,7 @@ E È il monolocale *più piccolo che esista*. = C'est le plus petit studio qui e
 Q Non c'è nessuno che ___ affittarlo. [volere, subjonctif présent] = Il n'y a personne qui veuille le louer. > voglia / vuole / volere
 Q Cerco un quartiere che ___ tranquillo. [essere, subjonctif présent] = Je cherche un quartier qui soit calme. > sia / essere / fosse stato
 Q Ho una zia che ___ tre case. [avere, présent] = J'ai une tante qui a trois maisons. > ha / abbia / avesse
-Q È la stanza più fredda che io ___. [vedere, subjonctif passé] = C'est la pièce la plus froide que j'aie vue. > abbia visto / avevo visto / vedere
+Q È la stanza più fredda che io ___. [vedere, subjonctif passé] = C'est la pièce la plus froide que j'aie vue. > abbia visto~abbia veduto / avevo visto / vedere
 Q Non trovo niente che mi ___. [piacere, subjonctif présent] = Je ne trouve rien qui me plaise. > piaccia / piacere / piacerebbe
 Q Avete qualcosa che ___ meno? [costare, subjonctif présent] = Avez-vous quelque chose qui coûte moins ? > costi / costare / costeranno
 Q Non conosco vicini che ___ prima di mezzanotte. [dormire, subjonctif présent] = Je ne connais pas de voisins qui dorment avant minuit. > dormano / dormire / dormirebbero

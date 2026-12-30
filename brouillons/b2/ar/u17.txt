@@ -98,7 +98,7 @@ Q نَدْفَعُ بِقَدْرِ ___ نَسْتَهْلِكُ. = Nous payons 
 الْقَشّ | la paille
 بَيْتُ *الْقَشِّ~التِّبْنِ* دَافِئٌ جِدًّا لَكِنَّ الْبَقَرَةَ بَدَأَتْ تَأْكُلُ غُرْفَتِي. | La maison en *paille* est très chaude, mais la vache a commencé à manger ma chambre.
 التَّرْمِيم[التَّرْمِيمَات] | la restauration (d'un bâtiment)
-دَامَ *تَرْمِيمُ~إِصْلَاحُ* الْكَنِيسَةِ أَكْثَرَ مِنْ بِنَائِهَا كَمَا يَقُولُ حَمَامُهَا. | La *restauration* de l'église a duré plus longtemps que sa construction, disent ses pigeons.
+دَامَ *تَرْمِيمُ~إِصْلَاحُ~تَجْدِيدُ* الْكَنِيسَةِ أَكْثَرَ مِنْ بِنَائِهَا كَمَا يَقُولُ حَمَامُهَا. | La *restauration* de l'église a duré plus longtemps que sa construction, disent ses pigeons.
 وَرْشَةُ الْبِنَاء[وِرَشُ الْبِنَاء] | le chantier
 يَجْلِسُ الْأَجْدَادُ كُلَّ صَبَاحٍ أَمَامَ *وَرْشَةِ الْبِنَاءِ~مَوْقِعِ الْبِنَاءِ* وَيَنْتَقِدُونَ الْعُمَّالَ. | Les grands-pères s'installent chaque matin devant le *chantier* et critiquent les ouvriers.
 قَابِلٌ لِلتَّحَلُّل | biodégradable
@@ -159,7 +159,7 @@ T| Au cas où + verbe | **فِي حَالِ** + passé, ou **أَنْ** | فِي
 T| Dès que | **حَالَمَا**, **فَوْرَ أَنْ** | حَالَمَا نَصِلُ
 T| Tant que | **مَا دَامَ**, **طَالَمَا** | مَا دَامَ الْمَطَرُ يَنْزِلُ
 ! حَالَمَا est suivi directement du verbe ; فِي حَالِ s'emploie très souvent avec un **nom d'action** : فِي حَالِ **تَأَخُّرِ** الْقِطَارِ, en cas de retard du train.
-E *فِي حَالِ* انْقِطَاعِ الْكَهْرَبَاءِ تَسْأَلُ السَّيَّارَةُ الطَّرِيقَ مِنَ الْمَارَّةِ. = En cas de coupure d'électricité, la voiture demande son chemin aux passants.
+E *فِي حَالِ* انْقِطَاعِ الْكَهْرَبَاءِ تَسْأَلُ السَّيَّارَةُ الْمَارَّةَ عَنِ الطَّرِيقِ. = En cas de coupure d'électricité, la voiture demande son chemin aux passants.
 E سَنَأْكُلُ *حَالَمَا* تَجِدُ الطَّائِرَةُ الْمُسَيَّرَةُ شُرْفَتَنَا. = Nous mangerons dès que le drone aura trouvé notre balcon.
 O سَنَأْكُلُ حَالَمَا تَجِدُ شُرْفَتَنَا الطَّائِرَةُ الْمُسَيَّرَةُ.
 E لَنْ أَرْكَبَ هَذَا الْقِطَارَ *مَا دَامَ* السَّائِقُ يُصَلِّحُهُ بِالْمِطْرَقَةِ. = Je ne monterai pas dans ce train tant que le conducteur le répare au marteau.

@@ -72,7 +72,7 @@ Der Verlag ist mit dem Buch über Pünktlichkeit *in Verzug geraten*. | L'édite
 verstreichen[verstreicht, verstrich, ist verstrichen] | s'écouler, expirer (un délai)
 Die Frist ist *verstrichen~abgelaufen*, das Fahrrad steht noch immer bei euch. | Le délai a *expiré*, le vélo est toujours chez vous.
 hinauszögern[zögert hinaus, zögerte hinaus, hat hinausgezögert] | faire traîner, retarder
-Er wollte die Rückgabe *hinauszögern*, bis ich vergesslich werde. | Il voulait *faire traîner* la restitution jusqu'à ce que je perde la mémoire.
+Er wollte die Rückgabe *hinauszögern~hinausschieben*, bis ich vergesslich werde. | Il voulait *faire traîner* la restitution jusqu'à ce que je perde la mémoire.
 vertrösten | faire patienter (avec des promesses)
 Man *vertröstet* mich jeden Montag auf den nächsten Montag. | Chaque lundi, on me *fait patienter* jusqu'au lundi suivant.
 der Stichtag[die Stichtage] | la date limite, la date de référence

@@ -22,7 +22,7 @@ la trace[les traces] | the trace, the mark
 Des *traces* de pas mènent jusqu'au trampoline. | *Traces* of footsteps lead to the trampoline.
 ## Interroger les témoins | Questioning witnesses
 la déposition[les dépositions] | the statement
-Sa *déposition* change à chaque café. | His *statement* changes with every coffee.
+Sa *déposition~déclaration* change à chaque café. | His *statement* changes with every coffee.
 le témoin oculaire[les témoins oculaires] | the eyewitness
 Le seul *témoin oculaire* avait perdu ses lunettes. | The only *eyewitness* had lost his glasses.
 l'interrogatoire (masculin)[les interrogatoires] | the questioning

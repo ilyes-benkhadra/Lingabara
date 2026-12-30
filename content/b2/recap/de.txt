@@ -16,7 +16,6 @@ R Verbe + **darauf**, **dabei**, **davon**, puis **dass** et le verbe à la fin.
 R Même sujet : **zu** + infinitif. > Ich bestehe darauf, selbst zu fahren.
 R Sujet différent : **dass** est obligatoire. > Die Nachbarin besteht darauf, dass ich Kuchen mitnehme.
 ## u01l4
-T
 R **Es ist nicht so, dass** écarte une fausse explication. > Es ist nicht so, dass ich dir nicht glaube.
 R **nicht, weil …, sondern weil** donne la vraie raison. > Er kommt nicht, weil er Lust hat, sondern weil es Kuchen gibt.
 R Après une négation qu'on corrige : **sondern**, pas **aber**. > Das ist kein Hund, sondern ein Teppich.
@@ -158,7 +157,7 @@ R Le verbe va à la fin ; la phrase principale garde son ordre normal. > Wohin w
 ## u07l1
 R **Kaum** + verbe, puis **da** + verbe : à peine… que. > Kaum lag sie im Bett, da hörte sie Schritte.
 R **Kaum** + verbe, puis **als** et le verbe à la fin. > Kaum hatte er das Licht ausgemacht, als es wieder anging.
-R **gerade**, puis **als** : être en train de, quand… > Ich wollte gerade rufen, als die Katze kam.
+R **wollte gerade**, puis **als** : allait, était sur le point de… quand. > Ich wollte gerade rufen, als die Katze kam.
 R **im selben Moment** : au même moment. > Im selben Moment ging das Licht wieder an.
 ## u07l2
 R Verbes forts, 1re et 3e personnes du singulier : la voyelle change, **sans terminaison**. > Er griff nach der Lampe und schwieg.
@@ -404,7 +403,7 @@ R **ohne** + accusatif + **wäre** ou **hätte** : sans. > Ohne ihren Rat wären
 R **sodass** + verbe à la fin : si bien que. > Der Strom fiel aus, sodass wir Kerzen anzündeten.
 R **weshalb**, **weswegen** + verbe à la fin : c'est pourquoi. > Sie lachte zu laut, weshalb alle sie ansahen.
 R **somit**, **folglich** + verbe tout de suite : donc. > Der Zug ist weg, folglich müssen wir laufen.
-R **so** + adjectif, **dass** : si… que. > Die Kiste war so schwer, dass sie zu dritt trugen.
+R **so** + adjectif, **dass** : si… que. > Die Kiste war so schwer, dass wir sie zu dritt trugen.
 ## u16l5
 R **infolge** + génitif : à la suite de. > Infolge des Regens fiel das Fest aus.
 R **aufgrund** + génitif : en raison de. > Aufgrund dieses Fehlers starten wir neu.
@@ -424,7 +423,7 @@ R **je** + comparatif, **umso** ou **desto** + comparatif. > Je breiter der Radw
 ## u17l3
 R **hinsichtlich**, **bezüglich** + génitif : en ce qui concerne. > Hinsichtlich der Farbe sind sich alle einig.
 R **in Bezug auf** + accusatif : par rapport à. > In Bezug auf die Kosten gibt es Streit.
-R **Was … betrifft**, virgule, puis phrase normale. > Was das Dach betrifft, warten wir noch.
+R **Was … betrifft**, virgule, puis le sujet ou le verbe : « er ist » ou « ist er ». > Was das Dach betrifft, warten wir noch.
 R **aus** + adjectif + **Sicht** : d'un point de vue. > Aus ökologischer Sicht ist Holz ideal.
 ## u17l4
 R **vorausgesetzt, dass** : à condition que. > Er fliegt mit, vorausgesetzt, dass er vorn sitzt.
@@ -648,7 +647,7 @@ R Négation + **geschweige denn** : et encore moins. > Ich habe kein Rad, geschw
 ## u26l2
 R **statt** + génitif : au lieu de. > Statt eines Kredits nahm sie einen zweiten Job.
 R **statt … zu** + infinitif : au lieu de faire. > Statt Geld auszugeben, repariert sie alles.
-R **anstatt dass** : deux sujets, verbe à la fin. > Anstatt dass die Bank hilft, verlangt sie Gebühren.
+R **anstatt dass** + sujet, verbe à la fin : au lieu que. > Anstatt dass die Bank hilft, verlangt sie Gebühren.
 R **stattdessen** + verbe : à la place. > Er sparte nicht, stattdessen reiste er.
 ## u26l3
 R **keiner**, **niemand**, **jemand** + **der**, **den**, **dem**. > Es gibt niemanden, der hier wohnen will.

@@ -457,7 +457,7 @@ T| Plus fort, plus intense | **أَشَدُّ** + accusatif | أَشَدُّ ت�
 T| Moins, le contraire | **أَقَلُّ** + accusatif | أَقَلُّ وُضُوحًا
 T| Le plus vendu, le plus lu | **الْأَكْثَرُ مَبِيعًا**, **قِرَاءَةً** | الْكِتَابُ الْأَكْثَرُ مَبِيعًا
 ! أَكْثَر, أَشَدّ et أَقَلّ ne changent pas avec le genre : هِيَ **أَكْثَرُ** اجْتِهَادًا مِنْهُ. C'est le nom qui porte l'idée.
-E هَذَا الشِّعَارُ *أَكْثَرُ بَسَاطَةً مِنَ* الْقَدِيمِ وَلَا يُشْبِهُ قَصِيدَةً حَزِينَةً. = Ce slogan est plus simple que l'ancien et ne ressemble pas à un poème triste.
+E هَذَا الشِّعَارُ *أَكْثَرُ ابْتِكَارًا مِنَ* الْقَدِيمِ وَلَا يُشْبِهُ قَصِيدَةً حَزِينَةً. = Ce slogan est plus innovant que l'ancien et ne ressemble pas à un poème triste.
 E كَانَ ضَحِكُ الطِّفْلِ *أَشَدَّ تَأْثِيرًا مِنْ* خُطَبِ الْمُعْلِنِينَ كُلِّهِمْ. = Le rire de l'enfant a eu plus d'effet que les discours de tous les annonceurs.
 E أَصْبَحَ كِتَابُ الطَّبْخِ *الْأَكْثَرَ مَبِيعًا* رَغْمَ أَنَّ الصُّوَرَ مُحْتَرِقَةٌ. = Le livre de cuisine est devenu le plus vendu, bien que les photos soient brûlées.
 Q هِيَ أَكْثَرُ ___ مِنْ أَخِيهَا. [اِجْتَهَدَ, nom d'action] = Elle est plus travailleuse que son frère. > اجْتِهَادًا / مُجْتَهِدَةً / تَجْتَهِدُ
@@ -532,13 +532,13 @@ T| Dans tous les cas | **عَلَى أَيِّ حَالٍ** | سَأَحْضُر
 ! Après مَهْمَا, on emploie le passé ou l'apocopé, même pour l'avenir : مَهْمَا **تَقُلْ**, مَهْمَا **قُلْتَ**. أَيًّا كَانَ se construit avec un nominatif : أَيًّا كَانَ الثَّمَ**نُ**.
 E *مَهْمَا كَانَ* الْحِذَاءُ مَشْهُورًا فَهُوَ لَا يُعَلِّمُكَ الرَّكْضَ. = Une chaussure a beau être célèbre, elle ne t'apprend pas à courir.
 E سَأَشْتَرِي هَذِهِ الْمِظَلَّةَ *أَيًّا كَانَ* ثَمَنُهَا لِأَنَّهَا تُشْبِهُ بَطَّةً. = J'achèterai ce parapluie quel que soit son prix, car il ressemble à un canard.
-E *مَهْمَا دَفَعْتُمْ* لِلْمُمَثِّلِ لَنْ يُحِبَّ جُبْنَ الْمَاعِزِ أَبَدًا. = Quoi que vous payiez à l'acteur, il n'aimera jamais le fromage de chèvre.
-Q ___ قُلْتَ، لَنْ يُصَدِّقُوكَ. = Quoi que tu dises, ils ne te croiront pas. > مَهْمَا / رُبَّمَا / كَمَا
+E *مَهْمَا دَفَعْتُمْ* لِلْمُمَثِّلِ فَلَنْ يُحِبَّ جُبْنَ الْمَاعِزِ أَبَدًا. = Quoi que vous payiez à l'acteur, il n'aimera jamais le fromage de chèvre.
+Q ___ قُلْتَ، فَلَنْ يُصَدِّقُوكَ. = Quoi que tu dises, ils ne te croiront pas. > مَهْمَا / رُبَّمَا / كَمَا
 Q سَنَحْتَفِلُ أَيًّا ___ الْفَائِزَةُ. [كَانَ] = Nous ferons la fête, quelle que soit la gagnante. > كَانَتِ / يَكُونَ / كَائِنٌ
 Q أَيًّا ___ الْأَسْبَابُ، هَذَا خَطَأٌ. [« être », passé] = Quelles que soient les raisons, c'est une erreur. > كَانَتِ~كَانَ / كَانُوا / تَكُونِينَ
-Q مَهْمَا ___ الْمِيَاهُ بَارِدَةً، سَأَسْبَحُ. [« être »] = Si froide que soit l'eau, je nagerai. > كَانَتِ~تَكُنِ~كَانَ~يَكُنِ / كَانُوا / كَوْنُ
+Q مَهْمَا ___ الْمِيَاهُ بَارِدَةً، فَسَأَسْبَحُ. [« être »] = Si froide que soit l'eau, je nagerai. > كَانَتِ~تَكُنِ~كَانَ~يَكُنِ / كَانُوا / كَوْنُ
 Q سَأَسْأَلُهُ عَلَى ___ حَالٍ. = Je lui demanderai dans tous les cas. > أَيِّ~كُلِّ / مَهْمَا / بَعْضِ
-Q مَهْمَا ___، لَا تَفْتَحُوا الْبَابَ. [« se passer »] = Quoi qu'il arrive, n'ouvrez pas la porte. > حَدَثَ~يَحْدُثْ~حَصَلَ~يَحْصُلْ~جَرَى~يَجْرِ / حُدُوثٌ / حَدِيثٌ
+Q مَهْمَا ___، فَلَا تَفْتَحُوا الْبَابَ. [« se passer »] = Quoi qu'il arrive, n'ouvrez pas la porte. > حَدَثَ~يَحْدُثْ~حَصَلَ~يَحْصُلْ~جَرَى~يَجْرِ / حُدُوثٌ / حَدِيثٌ
 Q سَأَحْتَرِمُ رَأْيَكَ ___ كَانَ. [quel que] = Je respecterai ton avis, quel qu'il soit. > أَيًّا~مَهْمَا / كُلًّا / إِذَا
 Q أَيًّا كَانَ ___، سَنَدْفَعُ. [ثَمَن, le] = Quel que soit le prix, nous paierons. > الثَّمَنُ / الثَّمِينُ / الْأَثْمَانُ
 ## À peine… que : مَا إِنْ… حَتَّى
@@ -787,7 +787,7 @@ E *حَيْثُمَا* يُوجَدِ الْعَسَلُ يُوجَدْ دُبٌ
 E يَتْبَعُنِي هَذَا الْبَطُّ *أَيْنَمَا ذَهَبْتُ* حَتَّى إِلَى طَبِيبِ الْأَسْنَانِ. = Ces canards me suivent où que j'aille, même chez le dentiste.
 Q سَيَجِدُكَ الْكَلْبُ ___ كُنْتَ. = Le chien te trouvera où que tu sois. > أَيْنَمَا~حَيْثُمَا / كَيْفَ / عِنْدَمَا
 Q ___ ذَهَبْنَا، نَسْمَعُ الْمُوسِيقَى نَفْسَهَا. [où que] = Où que nous allions, nous entendons la même musique. > أَيْنَمَا~حَيْثُمَا / لِأَنَّنَا / بَيْنَمَا
-Q أَيْنَمَا ___، سَأَكْتُبُ لَكِ. [كَانَ, je] = Où que je sois, je t'écrirai. > كُنْتُ~أَكُنْ / كَائِنٌ / كَوْنِي
+Q أَيْنَمَا ___، فَسَأَكْتُبُ لَكِ. [كَانَ, je] = Où que je sois, je t'écrirai. > كُنْتُ~أَكُنْ / كَائِنٌ / كَوْنِي
 Q تَعِيشُ الْحِيتَانُ ___ الْمَاءُ عَمِيقٌ. [là où] = Les baleines vivent là où l'eau est profonde. > حَيْثُ~حَيْثُمَا / هُنَا / مَتَى
 Q حَيْثُمَا ___ الْفِيَلَةُ، تَتْرُكُ أَثَرًا. = Partout où marchent les éléphants, ils laissent une trace. > مَشَتِ~تَمْشِ~مَشَى / مَشَوْا / الْمَشْيُ
 Q اِجْلِسْ ___ تَشَاءُ. [où] = Assieds-toi où tu veux. > حَيْثُ~أَيْنَمَا~حَيْثُمَا / مَتَى / كَيْفَمَا
@@ -1504,7 +1504,7 @@ T| Au cas où + verbe | **فِي حَالِ** + passé, ou **أَنْ** | فِي
 T| Dès que | **حَالَمَا**, **فَوْرَ أَنْ** | حَالَمَا نَصِلُ
 T| Tant que | **مَا دَامَ**, **طَالَمَا** | مَا دَامَ الْمَطَرُ يَنْزِلُ
 ! حَالَمَا est suivi directement du verbe ; فِي حَالِ s'emploie très souvent avec un **nom d'action** : فِي حَالِ **تَأَخُّرِ** الْقِطَارِ, en cas de retard du train.
-E *فِي حَالِ* انْقِطَاعِ الْكَهْرَبَاءِ تَسْأَلُ السَّيَّارَةُ الطَّرِيقَ مِنَ الْمَارَّةِ. = En cas de coupure d'électricité, la voiture demande son chemin aux passants.
+E *فِي حَالِ* انْقِطَاعِ الْكَهْرَبَاءِ تَسْأَلُ السَّيَّارَةُ الْمَارَّةَ عَنِ الطَّرِيقِ. = En cas de coupure d'électricité, la voiture demande son chemin aux passants.
 E سَنَأْكُلُ *حَالَمَا* تَجِدُ الطَّائِرَةُ الْمُسَيَّرَةُ شُرْفَتَنَا. = Nous mangerons dès que le drone aura trouvé notre balcon.
 E لَنْ أَرْكَبَ هَذَا الْقِطَارَ *مَا دَامَ* السَّائِقُ يُصَلِّحُهُ بِالْمِطْرَقَةِ. = Je ne monterai pas dans ce train tant que le conducteur le répare au marteau.
 Q اِتَّصِلْ بِي ___ تَصِلُ. [dès que] = Appelle-moi dès que tu arrives. > حَالَمَا~عِنْدَمَا / مَا لَمْ / لِأَنَّ
@@ -1713,7 +1713,7 @@ Q ___ إِلَى الِانْتِظَارِ سَاعَتَيْنِ. [اُضْط�
 Q لَنْ ___ فِي الِاتِّصَالِ بِالصَّحَافَةِ. [تَرَدَّدَ, je] = Je n'hésiterai pas à contacter la presse. > أَتَرَدَّدَ / التَّرَدُّدُ / تَرَدَّدْتُ
 Q ___ الشَّرِكَةُ بِحَقِّهَا فِي الرَّفْضِ. [اِحْتَفَظَ, présent] = L'entreprise se réserve le droit de refuser. > تَحْتَفِظُ / الِاحْتِفَاظُ / مُحْتَفِظٌ
 Q نَحْنُ ___ إِلَى إِلْغَاءِ الْعَقْدِ. [مُضْطَرّ, pluriel] = Nous sommes contraints d'annuler le contrat. > مُضْطَرُّونَ / مُضْطَرًّا / الِاضْطِرَارُ
-## Quitter, migrer, dire adieu : مُغَادَرَةٌ, وَدَاعٌ, مُهَاجِرٌ
+## Quitter, se séparer, migrer : مُغَادَرَةٌ, فِرَاقٌ, مُهَاجِرٌ
 Les verbes de la forme **فَاعَلَ** ont des dérivés réguliers. Le participe commence par **مُـ**.
 H| | هَاجَرَ émigrer | غَادَرَ quitter
 T| Présent | **يُهَاجِرُ** | **يُغَادِرُ**
@@ -1730,7 +1730,7 @@ Q كَانَتْ أُمِّي ___ شُجَاعَةً. [هَاجَرَ, participe
 Q لَا ___ قَبْلَ أَنْ تَأْكُلَ. [غَادَرَ, toi, homme] = Ne pars pas avant d'avoir mangé. > تُغَادِرْ / غَادِرْ / مُغَادَرَةٌ
 Q سَأَنْجَحُ بِفَضْلِ ___ أَصْدِقَائِي. [سَاعَدَ, nom d'action] = Je réussirai grâce à l'aide de mes amis. > مُسَاعَدَةِ / مُسَاعِدِينَ / سَاعَدُوا
 Q ___ صَدِيقَتِي كُلَّ أُسْبُوعٍ. [رَاسَلَ, présent, je] = Je corresponds chaque semaine avec mon amie. > أُرَاسِلُ / رَسُولُ / أَرْسَلَتْ
-Q كَانَ ___ طَوِيلًا فِي الْمَطَارِ. [وَدَّعَ, l'adieu] = Les adieux ont été longs à l'aéroport. > الْوَدَاعُ / الْوَدِيعَةُ / الْمُوَدِّعَاتُ
+Q كَانَ ___ صَعْبًا فِي الْمَطَارِ. [فَارَقَ, nom d'action, la séparation] = La séparation a été difficile à l'aéroport. > الْفِرَاقُ / الْفَارِقُ / الْفَرِيقُ
 Q نَحْنُ ___ إِلَى بَلَدٍ جَدِيدٍ. [سَافَرَ, participe actif] = Nous sommes en route pour un nouveau pays. > مُسَافِرُونَ / السَّفَرُ / سَافَرُوا
 ## Portant sa valise, les mains vides : حَامِلًا حَقِيبَتَهُ, خَالِيَ الْيَدَيْنِ
 Le ḥāl peut recevoir un **complément** et décrire toute une scène d'arrivée.
@@ -2161,7 +2161,7 @@ E اِنْتَظَرْتُ السَّبَّاكَ *مَا يُقَارِبُ* ث
 Q بَعْدَ ___ أَيَّامٍ. [quelques] = Après quelques jours. > بِضْعَةِ / بِضْعِ / الْبِضَاعَةِ
 Q عِشْتُ هُنَا ___ سَنَوَاتٍ. [quelques] = J'ai vécu ici quelques années. > بِضْعَ / بِضْعَةَ / بَيْضَاءَ
 Q فِي الْقَرْيَةِ ___ أَلْفِ شَخْصٍ. [environ] = Il y a environ mille personnes au village. > نَحْوُ~حَوَالَيْ~زُهَاءُ / نَحْنُ / حَوْلَهَا
-Q دَفَعْتُ مَا ___ الْمِئَةَ يُورُو. [قَارَبَ, présent] = J'ai payé près de cent euros. > يُقَارِبُ / تَقْرِيبًا / قَرِيبٌ
+Q دَفَعْتُ مَا ___ مِئَةَ يُورُو. [قَارَبَ, présent] = J'ai payé près de cent euros. > يُقَارِبُ / تَقْرِيبًا / قَرِيبٌ
 Q كَتَبَتْ ___ رَسَائِلَ. [quelques] = Elle a écrit quelques lettres. > بِضْعَ / بِضْعَةَ / الْبِضْعَةَ
 Q شَرِبْنَا ___ أَكْوَابٍ مِنَ الشَّايِ. [quelques] = Nous avons bu quelques tasses de thé. > بِضْعَةَ / بِضْعَ / بِضَاعَةَ
 Q بَقِيَتْ دَقِيقَتَانِ ___ الْأَقَلِّ. [au moins] = Il reste au moins deux minutes. > عَلَى / فِي / مِنَ
@@ -2210,7 +2210,7 @@ T| De manière | **بِشَكْلٍ** + adjectif masculin | بِشَكْلٍ و�
 T| D'une manière, soutenu | **عَلَى نَحْوٍ** + adjectif masculin | عَلَى نَحْوٍ غَرِيبٍ
 ! L'adjectif s'accorde avec le nom général, au **génitif** : بِطَرِيقَةٍ **جَدِيدَةٍ**, mais بِشَكْلٍ **جَدِيدٍ**. Un nom d'action suffit parfois : **بِوُضُوحٍ**, clairement.
 E يَكْتُبُ عَنِ الْمَوْتِ *بِأُسْلُوبٍ مَرِحٍ* وَعَنِ السَّلَطَةِ بِأُسْلُوبٍ حَزِينٍ. = Il parle de la mort dans un style enjoué, et de la salade dans un style triste.
-E تَبْدَأُ كُلُّ جُمْلَةٍ *بِطَرِيقَةٍ عَادِيَّةٍ* ثُمَّ يَدْخُلُ دَيْنَاصُورٌ. = Chaque phrase commence de façon ordinaire, puis un dinosaure entre.
+E تَبْدَأُ كُلُّ جُمْلَةٍ *بِطَرِيقَةٍ عَادِيَّةٍ* ثُمَّ يَدْخُلُ دِينَاصُورٌ. = Chaque phrase commence de façon ordinaire, puis un dinosaure entre.
 E يَصِفُ الْمَطْبَخَ *عَلَى نَحْوٍ دَقِيقٍ* حَتَّى إِنَّنِي شَعَرْتُ بِالْجُوعِ. = Il décrit la cuisine d'une manière si précise que j'ai eu faim.
 Q تَكْتُبُ بِأُسْلُوبٍ ___. = Elle écrit dans un style poétique. > شَاعِرِيٍّ / شَاعِرِيَّةٍ / الشُّعَرَاءِ
 Q يَحْكِي الْقِصَّةَ بِطَرِيقَةٍ ___. [مُضْحِك] = Il raconte l'histoire de façon amusante. > مُضْحِكَةٍ / مُضْحِكٍ / الضَّحِكِ
@@ -2279,7 +2279,7 @@ Pour exprimer un **choix**, on met d'abord ce qu'on préfère, puis **عَلَى
 T| Préférer A à B | **فَضَّلَ** A **عَلَى** B | أُفَضِّلُ الشَّايَ عَلَى الْقَهْوَةِ
 T| Préférer faire | **أُفَضِّلُ أَنْ** + subjonctif | أُفَضِّلُ أَنْ أَدَّخِرَ
 T| Plutôt que de faire | … **عَلَى أَنْ** + subjonctif | أُفَضِّلُ أَنْ أَمْشِيَ عَلَى أَنْ أَنْتَظِرَ
-T| Mieux vaut… que | nom + **خَيْرٌ مِنْ** | الْقَلِيلُ خَيْرٌ مِنْ لَا شَيْءَ
+T| Mieux vaut… que | nom + **خَيْرٌ مِنْ** | الْقَلِيلُ خَيْرٌ مِنْ لَا شَيْءٍ
 ! L'ordre compte : la chose préférée est un complément **direct**, l'autre suit **عَلَى**. **آثَرَ**, plus soutenu, se construit de la même manière : آثَرَ الصَّمْتَ **عَلَى** الْكَلَامِ.
 E *تُفَضِّلُ* جَدَّتِي الذَّهَبَ *عَلَى* الْمَصْرِفِ لِأَنَّ الذَّهَبَ لَا يَتَّصِلُ بِهَا. = Ma grand-mère préfère l'or à la banque, parce que l'or ne lui téléphone pas.
 E *أُفَضِّلُ أَنْ* أُنْفِقَ مَالِي الْيَوْمَ *عَلَى أَنْ* يُنْفِقَهُ أَوْلَادِي غَدًا. = Je préfère dépenser mon argent aujourd'hui plutôt que de laisser mes enfants le dépenser demain.

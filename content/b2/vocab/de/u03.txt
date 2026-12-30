@@ -11,7 +11,7 @@ Er *recherchierte* monatelang über den Preis des Döners. | Il a *enquêté* pe
 die Absperrung[die Absperrungen] | la barrière, le périmètre de sécurité
 Hinter der *Absperrung* verkauft jemand Würstchen. | Derrière les *barrières*, quelqu'un vend des saucisses.
 die Menschenmenge[die Menschenmengen] | la foule
-Die *Menschenmenge* wartet auf den Star oder auf den Bus. | La *foule* attend la star, ou le bus.
+Die *Menschenmenge~Menschenmasse~Menge* wartet auf den Star oder auf den Bus. | La *foule* attend la star, ou le bus.
 der Ausnahmezustand | l'état d'urgence, l'état d'exception
 Wenn es schneit, herrscht in der Stadt *Ausnahmezustand*. | Quand il neige, la ville vit en *état d'urgence*.
 sich drängen | se presser, se bousculer
@@ -40,7 +40,7 @@ Die Fans erlebten den Sturz des Sängers *hautnah*. | Les fans ont vécu la chut
 der Passant[die Passanten] | le passant
 Ein *Passant~Fußgänger* hielt die Statue für einen Kellner. | Un *passant* a pris la statue pour un serveur.
 schweigsam | silencieux, taciturne
-Der einzige Zeuge ist sehr *schweigsam~wortkarg*: ein Goldfisch. | Le seul témoin est très *silencieux* : un poisson rouge.
+Der einzige Zeuge ist sehr *schweigsam~wortkarg~still*: ein Goldfisch. | Le seul témoin est très *silencieux* : un poisson rouge.
 ## Ce que montrent les images | What the pictures show
 die Aufnahme[die Aufnahmen] | l'enregistrement, la prise de vue
 Auf der *Aufnahme* hört man nur den Kameramann essen. | Sur l'*enregistrement*, on n'entend que le caméraman manger.
@@ -89,7 +89,7 @@ Die Zeitung *deckte* auf, dass der Käse aus Plastik war. | Le journal a *révé
 der Skandal[die Skandale] | le scandale
 Der größte *Skandal* im Dorf: Jemand hat den Maibaum gestohlen. | Le plus grand *scandale* du village : quelqu'un a volé l'arbre de mai.
 vertuschen | étouffer, dissimuler
-Er versuchte, den Fleck mit einem Hut zu *vertuschen~verheimlichen*. | Il a essayé de *dissimuler* la tache avec un chapeau.
+Er versuchte, den Fleck mit einem Hut zu *vertuschen~verheimlichen~verdecken~verbergen~verstecken*. | Il a essayé de *dissimuler* la tache avec un chapeau.
 heikel | délicat
 Das ist ein *heikles~sensibles* Thema: Wer schnarcht hier? | C'est un sujet *délicat* : qui ronfle ici ?
 die Korruption | la corruption

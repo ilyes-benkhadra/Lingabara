@@ -54,7 +54,7 @@ O هَزَمَتِ الْخَادِمَةُ بِالدَّهَاءِ وَبِق�
 مُتَقَلِّبٌ | versatile, changeant
 الْمَلِكَةُ *مُتَقَلِّبَةٌ* فَهِيَ تُحِبُّ الشَّاعِرَ صَبَاحًا وَتَطْرُدُهُ مَسَاءً. | La reine est *versatile* : elle aime le poète le matin et le chasse le soir.
 مِحْوَرِيٌّ | central, essentiel
-لِلْحِمَارِ دَوْرٌ *مِحْوَرِيٌّ~أَسَاسِيٌّ~رَئِيسِيٌّ* فَهُوَ الْوَحِيدُ الَّذِي يَعْرِفُ الطَّرِيقَ. | L'âne a un rôle *central* : il est le seul à connaître le chemin.
+لِلْحِمَارِ دَوْرٌ *مِحْوَرِيٌّ~أَسَاسِيٌّ~رَئِيسِيٌّ~مَرْكَزِيٌّ* فَهُوَ الْوَحِيدُ الَّذِي يَعْرِفُ الطَّرِيقَ. | L'âne a un rôle *central* : il est le seul à connaître le chemin.
 النَّزْوَة[النَّزَوَات] | le caprice, la lubie
 اِشْتَرَى الْأَمِيرُ جَزِيرَةً فِي لَحْظَةِ *نَزْوَةٍ* وَنَسِيَ أَيْنَ هِيَ. | Le prince a acheté une île sur un *caprice* et a oublié où elle se trouvait.
 الْخِيَانَة | la trahison
@@ -62,7 +62,7 @@ O هَزَمَتِ الْخَادِمَةُ بِالدَّهَاءِ وَبِق�
 النُّبْل | la noblesse (de cœur)
 أَعْطَى اللِّصُّ الْفَقِيرَ مِعْطَفَهُ *بِنُبْلٍ~بِشَهَامَةٍ* وَكَانَ الْمِعْطَفُ لِأَبِي. | Le voleur a donné avec *noblesse* son manteau au pauvre, et c'était le manteau de mon père.
 مُتَنَاقِضٌ | contradictoire
-مَشَاعِرُ الْبَطَلَةِ *مُتَنَاقِضَةٌ* فَهِيَ تُرِيدُ الْحُرِّيَّةَ وَغَسَّالَةَ صُحُونٍ. | Les sentiments de l'héroïne sont *contradictoires* : elle veut la liberté et un lave-vaisselle.
+مَشَاعِرُ الْبَطَلَةِ *مُتَنَاقِضَةٌ~مُتَضَارِبَةٌ* فَهِيَ تُرِيدُ الْحُرِّيَّةَ وَغَسَّالَةَ صُحُونٍ. | Les sentiments de l'héroïne sont *contradictoires* : elle veut la liberté et un lave-vaisselle.
 ### Trop fier pour s'excuser : أَكْبَرُ مِنْ أَنْ
 « Trop… pour » se dit avec un **comparatif** suivi de **مِنْ أَنْ** et du subjonctif.
 T| Trop… pour | **أَفْعَلُ مِنْ أَنْ** + subjonctif | أَذْكَى مِنْ أَنْ يُخْدَعَ
@@ -112,7 +112,7 @@ T| De manière | **بِشَكْلٍ** + adjectif masculin | بِشَكْلٍ و�
 T| D'une manière, soutenu | **عَلَى نَحْوٍ** + adjectif masculin | عَلَى نَحْوٍ غَرِيبٍ
 ! L'adjectif s'accorde avec le nom général, au **génitif** : بِطَرِيقَةٍ **جَدِيدَةٍ**, mais بِشَكْلٍ **جَدِيدٍ**. Un nom d'action suffit parfois : **بِوُضُوحٍ**, clairement.
 E يَكْتُبُ عَنِ الْمَوْتِ *بِأُسْلُوبٍ مَرِحٍ* وَعَنِ السَّلَطَةِ بِأُسْلُوبٍ حَزِينٍ. = Il parle de la mort dans un style enjoué, et de la salade dans un style triste.
-E تَبْدَأُ كُلُّ جُمْلَةٍ *بِطَرِيقَةٍ عَادِيَّةٍ* ثُمَّ يَدْخُلُ دَيْنَاصُورٌ. = Chaque phrase commence de façon ordinaire, puis un dinosaure entre.
+E تَبْدَأُ كُلُّ جُمْلَةٍ *بِطَرِيقَةٍ عَادِيَّةٍ* ثُمَّ يَدْخُلُ دِينَاصُورٌ. = Chaque phrase commence de façon ordinaire, puis un dinosaure entre.
 E يَصِفُ الْمَطْبَخَ *عَلَى نَحْوٍ دَقِيقٍ* حَتَّى إِنَّنِي شَعَرْتُ بِالْجُوعِ. = Il décrit la cuisine d'une manière si précise que j'ai eu faim.
 Q تَكْتُبُ بِأُسْلُوبٍ ___. = Elle écrit dans un style poétique. > شَاعِرِيٍّ / شَاعِرِيَّةٍ / الشُّعَرَاءِ
 Q يَحْكِي الْقِصَّةَ بِطَرِيقَةٍ ___. [مُضْحِك] = Il raconte l'histoire de façon amusante. > مُضْحِكَةٍ / مُضْحِكٍ / الضَّحِكِ
@@ -170,7 +170,7 @@ Q الْمَشْهَدُ ___ مِنْ لَوْحَةٍ. = La scène est inspiré
 فَوَّتَ | manquer, rater (une occasion)
 لَا *تُفَوِّتُوا~تُفَوِّتْ~تُفَوِّتِي* هَذِهِ الْمَسْرَحِيَّةَ فَالْكَرَاسِيُّ مُرِيحَةٌ جِدًّا. | Ne *manquez* pas cette pièce : les fauteuils sont très confortables.
 أَثْنَى عَلَى | faire l'éloge de
-*أَثْنَى* النَّاقِدُ عَلَى الْغِلَافِ وَعَلَى رَقْمِ الصَّفَحَاتِ فَقَطْ. | Le critique n'a *fait l'éloge* que de la couverture et de la numérotation des pages.
+*أَثْنَى* النَّاقِدُ عَلَى الْغِلَافِ وَعَلَى تَرْقِيمِ الصَّفَحَاتِ فَقَطْ. | Le critique n'a *fait l'éloge* que de la couverture et de la numérotation des pages.
 الطَّبْعَة[الطَّبَعَات] | l'édition
 نَفِدَتِ *الطَّبْعَةُ* الْأُولَى لِأَنَّ أُمَّ الْكَاتِبِ اشْتَرَتْهَا كُلَّهَا. | La première *édition* est épuisée, car la mère de l'auteur l'a achetée en entier.
 مَضْيَعَةٌ لِلْوَقْتِ | une perte de temps

@@ -71,14 +71,14 @@ T| let me, give me → lemme, gimme | **Lemme** see. **Gimme** that. | laisse-mo
 E She's *gonna* love it. = Elle va adorer.
 E Do you *wanna* dance? = Tu veux danser ?
 E We've *gotta* hurry. = Il faut qu'on se dépêche.
-Q "I'm gonna" means "I'm ___ to". = « I'm gonna » veut dire « I'm going to ». > going / gone / got
-Q "Wanna" is short for "want ___". = « Wanna » est l'abréviation de « want to ». > to / a / and
+Q "I'm gonna" means "I'm ___ to". = « I'm gonna » est la forme parlée de « je vais (faire) ». > going / gone / got
+Q "Wanna" is short for "want ___". = « Wanna » est la forme courte de « vouloir (faire) ». > to / a / and
 Q I've ___ go, my bus is here. [« got to » soudé] = Il faut que j'y aille, mon bus est là. > gotta / gonna / wanna
 Q It's ___ rain in a minute. [« going to » soudé] = Il va pleuvoir dans une minute. > gonna / wanna / gotta
 Q ___ me see your ticket. [forme complète de « lemme »] = Laisse-moi voir ton billet. > Let / Lets / Letting
 Q We're ___ to Scotland on Friday. [forme complète] = Nous allons en Écosse vendredi. > going / gonna / wanna
 Q You don't ___ know what's in that pie. [« want to » soudé] = Tu n'as pas envie de savoir ce qu'il y a dans cette tourte. > wanna / gonna / gotta
-Q In a formal letter, write "I am ___ to". = Dans une lettre soignée, écrivez « I am going to ». > going / gonna / go
+Q In a formal letter, write "I am ___ to". = Dans une lettre soignée, écrivez « je vais (faire) » en toutes lettres. > going / gonna / go
 ##
 the loanword[the loanwords] | l'emprunt (linguistique)
 "Croissant" is a tasty *loanword* from French. | « Croissant » est un délicieux *emprunt* au français.
@@ -111,14 +111,14 @@ E I*'d* never *heard* that word before. = Je n'avais jamais entendu ce mot. (had
 O I'd never before heard that word.
 E We*'d buy* it if it were cheaper. = Nous l'achèterions s'il était moins cher. (would)
 E She*'s got* a strange accent. = Elle a un accent étrange. (has)
-Q In "I'd finished", the 'd stands for ___. = Dans « I'd finished », 'd remplace « had ». > had / would / did
-Q In "I'd like a pasty", the 'd stands for ___. = Dans « I'd like a pasty », 'd remplace « would ». > would / had / did
-Q In "He's gone home", the 's stands for ___. = Dans « He's gone home », 's remplace « has ». > has / is / was
+Q In "I'd finished", the 'd stands for ___. = Dans « I'd finished » (« j'avais fini »), 'd remplace un auxiliaire. > had / would / did
+Q In "I'd like a pasty", the 'd stands for ___. = Dans « I'd like a pasty » (« je voudrais un chausson »), 'd remplace un auxiliaire. > would / had / did
+Q In "He's gone home", the 's stands for ___. = Dans « He's gone home » (« il est rentré chez lui »), 's remplace un auxiliaire. > has / is / was
 Q She'd ___ that word on holiday. [learn, « had »] = Elle avait appris ce mot en vacances. > learnt~learned / learn / learning
 Q I'd ___ you if I knew the answer. [tell, « would »] = Je te le dirais si je connaissais la réponse. > tell / told / telling
 Q You'd ___ ask a local. [« faire mieux de »] = Tu ferais mieux de demander à quelqu'un du coin. > better~best / rather / well
 Q They'd ___ speak Welsh than English. [« préférer »] = Ils préféreraient parler gallois plutôt qu'anglais. > rather~sooner / better / prefer
-Q In "It's raining", the 's stands for ___. = Dans « It's raining », 's remplace « is ». > is / has / was
+Q In "It's raining", the 's stands for ___. = Dans « It's raining » (« il pleut »), 's remplace un auxiliaire. > is / has / was
 ##
 the bloke[the blokes] | le mec, le type (GB)
 Some *bloke~guy* asked me if I sold elephants. | Un *type* m'a demandé si je vendais des éléphants.
@@ -162,7 +162,7 @@ Q ___ mean, who eats soup for breakfast? = Non mais, qui mange de la soupe au pe
 get across[got across] | faire passer (une idée)
 It's hard to *get across~convey~communicate* an idea with your mouth full. | C'est difficile de *faire passer* une idée la bouche pleine.
 misinterpret | mal interpréter
-He *misinterpreted~misunderstood* my wave and ordered two beers. | Il a *mal interprété* mon signe de la main et commandé deux bières.
+He *misinterpreted~misunderstood~misread* my wave and ordered two beers. | Il a *mal interprété* mon signe de la main et commandé deux bières.
 paraphrase | paraphraser, reformuler
 Can you *paraphrase~rephrase* that without the word "thingy"? | Peux-tu *reformuler* ça sans le mot « machin » ?
 the interpreter[the interpreters] | l'interprète

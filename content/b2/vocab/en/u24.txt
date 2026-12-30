@@ -34,7 +34,7 @@ There was a *surge* in yoga after the exam results. | Il y a eu une *forte hauss
 the slump[the slumps] | la forte baisse, le marasme
 The *slump* in ice cream sales coincided with snow. | La *forte baisse* des ventes de glaces a coïncidé avec la neige.
 sharply | fortement, brusquement
-The cost of silence has risen *sharply~steeply~dramatically*. | Le coût du silence a *fortement* augmenté.
+The cost of silence has risen *sharply~steeply~dramatically~strongly*. | Le coût du silence a *fortement* augmenté.
 gradual | progressif, graduel
 The *gradual~slow~steady* disappearance of my pens is a mystery. | La disparition *progressive* de mes stylos est un mystère.
 halve | réduire de moitié, diminuer de moitié
@@ -70,7 +70,7 @@ Free biscuits were the decisive *factor*. | Les biscuits gratuits ont été le *
 account for | expliquer, représenter (une part)
 How do you *account for~explain* the feathers in your hair? | Comment *expliques*-tu les plumes dans tes cheveux ?
 attribute | attribuer (à une cause)
-She *attributes* her long life to garlic. | Elle *attribue* sa longue vie à l'ail.
+She *attributes~ascribes* her long life to garlic. | Elle *attribue* sa longue vie à l'ail.
 the driving force | le moteur (d'un changement)
 Boredom is the *driving force* behind great inventions. | L'ennui est le *moteur* des grandes inventions.
 coincide with | coïncider avec
@@ -95,7 +95,7 @@ They *cherry-picked* the only sunny day for the brochure. | Ils ont *sélectionn
 out of context | hors contexte
 *Out of context*, my love letter sounds like a recipe. | *Hors contexte*, ma lettre d'amour ressemble à une recette.
 inaccurate | inexact
-The map was so *inaccurate~wrong* that we ended up at sea. | La carte était si *inexacte* que nous nous sommes retrouvés en mer.
+The map was so *inaccurate~wrong~incorrect* that we ended up at sea. | La carte était si *inexacte* que nous nous sommes retrouvés en mer.
 the misconception[the misconceptions] | l'idée fausse
 It's a common *misconception~myth* that bats are blind. | C'est une *idée fausse* répandue que les chauves-souris sont aveugles.
 sceptical | sceptique

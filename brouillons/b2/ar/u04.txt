@@ -164,7 +164,7 @@ Q هِيَ ___ مِنَ الِامْتِحَانِ. [مُعْفًى] = Elle est 
 Q هَلْ أَنْتَ مُلْزَمٌ ___ يَوْمَ السَّبْتِ؟ [عَمَل, le] = Es-tu obligé de travailler le samedi ? > بِالْعَمَلِ / عَلَى الْعَمَلِ / الْعَمَلَ
 ##
 الْإِرْهَاق | l'épuisement
-بَلَغَ بِهِ *الْإِرْهَاقُ~الْإِعْيَاءُ~التَّعَبُ* حَدًّا جَعَلَهُ يَضَعُ مَفَاتِيحَهُ فِي الثَّلَّاجَةِ. | Son *épuisement* a atteint un tel point qu'il a mis ses clés dans le réfrigérateur.
+بَلَغَ بِهِ *الْإِرْهَاقُ~الْإِعْيَاءُ~التَّعَبُ~الْإِنْهَاكُ* حَدًّا جَعَلَهُ يَضَعُ مَفَاتِيحَهُ فِي الثَّلَّاجَةِ. | Son *épuisement* a atteint un tel point qu'il a mis ses clés dans le réfrigérateur.
 الِاحْتِرَاقُ الْوَظِيفِيّ | l'épuisement professionnel, le burn-out
 يُحَذِّرُ الْأَطِبَّاءُ مِنَ *الِاحْتِرَاقِ الْوَظِيفِيِّ~الِاحْتِرَاقِ النَّفْسِيِّ~الْإِرْهَاقِ الْمِهَنِيِّ* عِنْدَ مَنْ لَا يَعْرِفُونَ قَوْلَ لَا. | Les médecins mettent en garde contre l'*épuisement professionnel* chez ceux qui ne savent pas dire non.
 الْأَرَق | l'insomnie
@@ -175,7 +175,7 @@ Q هَلْ أَنْتَ مُلْزَمٌ ___ يَوْمَ السَّبْتِ؟ [
 *تَرَاكَمَتِ~تَكَدَّسَتِ~تَجَمَّعَتِ* الْمِلَفَّاتُ عَلَى مَكْتَبِهِ حَتَّى اخْتَفَى وَرَاءَهَا. | Les dossiers se sont *accumulés* sur son bureau au point qu'il a disparu derrière.
 O تَرَاكَمَتْ عَلَى مَكْتَبِهِ الْمِلَفَّاتُ حَتَّى اخْتَفَى وَرَاءَهَا.
 اِسْتَنْزَفَ | épuiser, vider (de ses forces)
-*اِسْتَنْزَفَ~أَنْهَكَ~اِسْتَهْلَكَ* هَذَا الْمَشْرُوعُ كُلَّ طَاقَتِنَا وَنِصْفَ مَخْزُونِ الْقَهْوَةِ. | Ce projet a *épuisé* toute notre énergie et la moitié du stock de café.
+*اِسْتَنْزَفَ~أَنْهَكَ~اِسْتَهْلَكَ~اِسْتَنْفَدَ* هَذَا الْمَشْرُوعُ كُلَّ طَاقَتِنَا وَنِصْفَ مَخْزُونِ الْقَهْوَةِ. | Ce projet a *épuisé* toute notre énergie et la moitié du stock de café.
 دَقَّ نَاقُوسَ الْخَطَر | tirer la sonnette d'alarme
 طَبِيبَةُ الشَّرِكَةِ هِيَ أَوَّلُ مَنْ *دَقَّ نَاقُوسَ الْخَطَرِ* حِينَ وَجَدَتِ الْجَمِيعَ نَائِمِينَ. | La médecin de l'entreprise a été la première à *tirer la sonnette d'alarme*, quand elle a trouvé tout le monde endormi.
 اِلْتَقَطَ أَنْفَاسَهُ | reprendre son souffle

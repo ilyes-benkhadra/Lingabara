@@ -61,7 +61,7 @@ Wir müssen uns besser *absprechen~abstimmen*: Drei von uns haben Kuchen gebacke
 die Ablenkung[die Ablenkungen] | la distraction
 Die größte *Ablenkung* zu Hause ist der Kühlschrank. | La plus grande *distraction* à la maison, c'est le réfrigérateur.
 abgeschieden | isolé, retiré
-In der *abgeschiedenen~einsamen* Hütte gibt es WLAN, aber kein Wasser. | Dans la cabane *isolée*, il y a le wifi, mais pas d'eau.
+In der *abgeschiedenen~einsamen~abgelegenen* Hütte gibt es WLAN, aber kein Wasser. | Dans la cabane *isolée*, il y a le wifi, mais pas d'eau.
 ### Sauf si : es sei denn, außer wenn
 Pour poser une exception, on emploie **es sei denn**, suivi d'une phrase principale (ou de **dass**), ou **außer wenn** + verbe à la fin.
 T| es sei denn + phrase | Ich komme, **es sei denn**, es **regnet**. | je viens, sauf s'il pleut
@@ -101,7 +101,7 @@ Mit *herablassendem* Lächeln erklärte er mir den Kopierer. | Avec un sourire *
 der Störenfried[die Störenfriede] | le trouble-fête
 Der *Störenfried* im Großraumbüro ist mein Magen. | Le *trouble-fête* de l'open space, c'est mon estomac.
 gereizt | irrité, à cran
-Vor dem ersten Kaffee ist sie *gereizt*. | Avant le premier café, elle est *à cran*.
+Vor dem ersten Kaffee ist sie *gereizt~genervt*. | Avant le premier café, elle est *à cran*.
 ### Un nom + un verbe (2) : infrage kommen, in Kauf nehmen
 Ces expressions figées, fréquentes au travail, se composent d'une préposition, d'un nom et d'un verbe.
 T| infrage kommen | Das **kommt** nicht **infrage**. | c'est hors de question
@@ -166,7 +166,7 @@ Vor dem *Burnout* konnte er nicht einmal mehr über Katzenvideos lachen. | Avant
 die Überlastung | la surcharge
 Wegen *Überlastung* spricht der Drucker nur noch Englisch. | Pour cause de *surcharge*, l'imprimante ne parle plus qu'anglais.
 ausgebrannt | à bout, vidé
-Nach dem Umzug fühlte ich mich völlig *ausgebrannt~erschöpft*. | Après le déménagement, je me sentais complètement *vidé*.
+Nach dem Umzug fühlte ich mich völlig *ausgebrannt~erschöpft~ausgelaugt*. | Après le déménagement, je me sentais complètement *vidé*.
 die Schlaflosigkeit | l'insomnie
 Gegen *Schlaflosigkeit* liest er die Hausordnung. | Contre l'*insomnie*, il lit le règlement de l'immeuble.
 sich krankschreiben lassen | se faire mettre en arrêt maladie

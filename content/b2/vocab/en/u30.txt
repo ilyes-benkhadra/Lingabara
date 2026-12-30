@@ -38,7 +38,7 @@ cross-check | recouper (des informations)
 the credibility | la crédibilité
 He lost all *credibility* when his beard fell off. | Il a perdu toute *crédibilité* quand sa barbe est tombée.
 categorise | classer par catégories
-I *categorise~classify~sort* my friends by dessert. | Je *classe* mes amis par dessert.
+I *categorise~classify~sort~categorize* my friends by dessert. | Je *classe* mes amis par dessert.
 at a glance | d'un coup d'œil
 You could tell *at a glance~immediately* that the dog was guilty. | On voyait *d'un coup d'œil* que le chien était coupable.
 ## Organiser ses idées | Organising your ideas
@@ -72,7 +72,7 @@ Keep it *factual*: the goose bit first. | Reste *factuel* : c'est l'oie qui a mo
 subjective | subjectif
 Beauty is *subjective*, said the toad to his mirror. | La beauté est *subjective*, a dit le crapaud à son miroir.
 even-handed | équitable, impartial
-An *even-handed~impartial* aunt gives everyone the same ugly scarf. | Une tante *équitable* offre à tous la même écharpe moche.
+An *even-handed~impartial~evenhanded* aunt gives everyone the same ugly scarf. | Une tante *équitable* offre à tous la même écharpe moche.
 one-sided | partial, à sens unique
 Our conversation was *one-sided*: he had a megaphone. | Notre conversation était *à sens unique* : il avait un mégaphone.
 take sides[took sides, taken sides] | prendre parti

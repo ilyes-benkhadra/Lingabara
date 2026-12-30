@@ -51,7 +51,7 @@ Ha dormito su una *barella* in corridoio. | Il a dormi sur un *brancard* dans le
 il posto letto | le lit (d'hôpital)
 Mancano cento *posti letto*. | Il manque cent *lits*.
 sovraffollato | surpeuplé, bondé
-Il reparto è *sovraffollato~strapieno* da lunedì. | Le service est *bondé* depuis lundi.
+Il reparto è *sovraffollato~strapieno~stracolmo* da lunedì. | Le service est *bondé* depuis lundi.
 la terapia intensiva | les soins intensifs
 In *terapia intensiva* il silenzio è pieno di macchine. | En *soins intensifs*, le silence est plein de machines.
 dimettere | laisser sortir (un patient)

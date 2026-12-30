@@ -28,7 +28,7 @@ Parla *a raffica* e respira solo la domenica. | Il parle *en rafale* et ne respi
 farfugliare | bredouiller
 Ha *farfugliato~borbottato~balbettato* qualcosa sul traffico. | Il a *bredouillé* quelque chose sur la circulation.
 incomprensibile | incompréhensible
-L'annuncio in stazione è *incomprensibile*. | L'annonce à la gare est *incompréhensible*.
+L'annuncio in stazione è *incomprensibile~inintelligibile*. | L'annonce à la gare est *incompréhensible*.
 tendere l'orecchio | tendre l'oreille
 *Tendo l'orecchio*, ma sento solo il frigo. | Je *tends l'oreille*, mais je n'entends que le frigo.
 afferrare al volo | saisir au vol
@@ -74,7 +74,7 @@ Mia madre mi ha *sgamato~beccato* alle tre di notte. | Ma mère m'a *grillé* à
 i soldi spicci | la petite monnaie
 Pago con i *soldi spicci*, abbia pazienza. | Je paie avec la *petite monnaie*, soyez patient.
 bigiare~marinare la scuola | sécher les cours
-A quindici anni *bigiava~marinava la scuola* per pescare. | À quinze ans, il *séchait les cours* pour pêcher.
+A quindici anni *bigiava~marinava la scuola~bigiava la scuola* per pescare. | À quinze ans, il *séchait les cours* pour pêcher.
 scocciare | embêter, casser les pieds
 Smettila di *scocciare~rompere~dare fastidio*! | Arrête d'*embêter* le monde !
 un sacco di | un tas de
@@ -95,7 +95,7 @@ il falso amico | le faux ami
 articolare | articuler
 *Articola* bene, il microfono è vecchio. | *Articule* bien, le micro est vieux.
 perdere il filo | perdre le fil
-Scusate, ho *perso il filo*. | Excusez-moi, j'ai *perdu le fil*.
+Scusate, ho *perso il filo~perduto il filo*. | Excusez-moi, j'ai *perdu le fil*.
 l'interlocutore | l'interlocuteur
 Il mio *interlocutore* parla solo di bulloni. | Mon *interlocuteur* ne parle que de boulons.
 andare a tentoni | avancer à tâtons

@@ -17,7 +17,7 @@ Tra i due cugini c'era una rivalità *latente*. | Entre les deux cousins, il y a
 attribuire | attribuer
 *Attribuisce* tutti i suoi mali al vento. | Il *attribue* tous ses maux au vent.
 sottovalutare | sous-estimer
-Abbiamo *sottovalutato* la fame dei bambini. | Nous avons *sous-estimé* la faim des enfants.
+Abbiamo *sottovalutato~sottostimato* la fame dei bambini. | Nous avons *sous-estimé* la faim des enfants.
 innescare | amorcer, déclencher
 Lo scherzo ha *innescato* una guerra di cuscini. | La blague a *déclenché* une bataille d'oreillers.
 ## Des effets en chaîne | Knock-on effects
@@ -34,7 +34,7 @@ La notizia si è diffusa *a macchia d'olio*. | La nouvelle s'est répandue *comm
 degenerare | dégénérer
 La partita a carte è *degenerata* in un duello di biscotti. | La partie de cartes a *dégénéré* en duel de biscuits.
 irreversibile | irréversible
-Il taglio di capelli è *irreversibile~definitivo*, per ora. | La coupe de cheveux est *irréversible*, pour l'instant.
+Il taglio di capelli è *irreversibile~definitivo~irrimediabile*, per ora. | La coupe de cheveux est *irréversible*, pour l'instant.
 generare | générer, engendrer
 La nebbia *genera~crea~causa* confusione all'aeroporto. | Le brouillard *génère* de la confusion à l'aéroport.
 l'onda lunga | le contrecoup, l'effet à long terme
@@ -61,7 +61,7 @@ la leggerezza | la légèreté, l'imprudence
 discolparsi | se disculper
 Cerca di *discolparsi~scagionarsi* con un disegno. | Il cherche à *se disculper* avec un dessin.
 la svista | l'inadvertance, l'étourderie
-Per una *svista~distrazione* ho salato il caffè. | Par *étourderie*, j'ai salé le café.
+Per una *svista~distrazione~sbadataggine* ho salato il caffè. | Par *étourderie*, j'ai salé le café.
 ## Des suites inattendues | Unexpected consequences
 l'imprevedibilità | l'imprévisibilité
 L'*imprevedibilità* del tempo rovina i matrimoni. | L'*imprévisibilité* du temps gâche les mariages.
@@ -91,7 +91,7 @@ sbagliando s'impara | c'est en se trompant qu'on apprend
 trarre una lezione da | tirer une leçon de
 Ha *tratto una lezione dal~imparato una lezione dal* fallimento. | Il a *tiré une leçon de* son échec.
 il fallimento | l'échec, la faillite
-Il *fallimento* del soufflé ha unito la famiglia. | L'*échec* du soufflé a uni la famille.
+Il *fallimento~fiasco~flop* del soufflé ha unito la famiglia. | L'*échec* du soufflé a uni la famille.
 a posteriori | a posteriori
 *A posteriori~Con il senno di poi*, il cavallo era una cattiva idea. | *A posteriori*, le cheval était une mauvaise idée.
 correre ai ripari | réagir pour limiter les dégâts

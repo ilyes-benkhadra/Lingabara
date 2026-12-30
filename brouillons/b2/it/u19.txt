@@ -5,7 +5,7 @@ La cliente *ricostruisce~ripercorre* i fatti ora per ora. | La cliente *retrace*
 il sollecito | la relance, le rappel
 Ho mandato tre *solleciti* e un cioccolatino. | J'ai envoyé trois *relances* et un chocolat.
 constatare | constater
-All'arrivo ho *constatato* la mancanza di una ruota. | À l'arrivée, j'ai *constaté* l'absence d'une roue.
+All'arrivo ho *constatato~costatato* la mancanza di una ruota. | À l'arrivée, j'ai *constaté* l'absence d'une roue.
 l'inadempienza | le manquement (à un contrat)
 La vostra *inadempienza* mi è costata una vacanza. | Votre *manquement* m'a coûté des vacances.
 invano | en vain
@@ -129,7 +129,7 @@ I trenta giorni *decorrono~partono* da oggi. | Les trente jours *courent* à par
 tassativo | impératif, strict
 Il termine è *tassativo~inderogabile*: mezzogiorno. | Le délai est *impératif* : midi.
 prorogare | prolonger, proroger
-Hanno *prorogato* la scadenza per lo sciopero. | Ils ont *prolongé* le délai à cause de la grève.
+Hanno *prorogato~prolungato* la scadenza per lo sciopero. | Ils ont *prolongé* le délai à cause de la grève.
 O Hanno prorogato per lo sciopero la scadenza.
 il lasso di tempo | le laps de temps
 In quel *lasso di tempo~periodo* ho finito un puzzle. | Pendant ce *laps de temps*, j'ai fini un puzzle.
@@ -150,7 +150,7 @@ T| mi vedrò costretto a | **Mi vedrò costretto a** disdire. | je me verrai con
 ! **Se no** s'écrit en deux mots et a le même sens que **altrimenti**.
 E Restituite i soldi; *in caso contrario*, andrò dal giudice. = Rendez l'argent ; dans le cas contraire, j'irai devant le juge.
 E Rispondete subito, *altrimenti* disdico. = Répondez tout de suite, sinon je résilie.
-E Entro lunedì, *pena* la chiusura del conto. = Avant lundi, sous peine de clôture du compte.
+E Entro lunedì, *pena* la chiusura del conto. = D'ici lundi, sous peine de clôture du compte.
 Q In caso ___, chiamerò il mio avvocato. = Dans le cas contraire, j'appellerai mon avocat. > contrario / contrari / contraria
 Q Firmi qui, ___ non possiamo procedere. [« sinon »] = Signez ici, sinon nous ne pouvons pas continuer. > altrimenti~se no~sennò / affinché / inoltre
 Q Consegnate tutto oggi, ___ una multa. [« sous peine de »] = Remettez tout aujourd'hui, sous peine d'amende. > pena / causa / dopo

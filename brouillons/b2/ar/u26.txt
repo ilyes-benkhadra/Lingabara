@@ -68,7 +68,7 @@ Pour exprimer un **choix**, on met d'abord ce qu'on préfère, puis **عَلَى
 T| Préférer A à B | **فَضَّلَ** A **عَلَى** B | أُفَضِّلُ الشَّايَ عَلَى الْقَهْوَةِ
 T| Préférer faire | **أُفَضِّلُ أَنْ** + subjonctif | أُفَضِّلُ أَنْ أَدَّخِرَ
 T| Plutôt que de faire | … **عَلَى أَنْ** + subjonctif | أُفَضِّلُ أَنْ أَمْشِيَ عَلَى أَنْ أَنْتَظِرَ
-T| Mieux vaut… que | nom + **خَيْرٌ مِنْ** | الْقَلِيلُ خَيْرٌ مِنْ لَا شَيْءَ
+T| Mieux vaut… que | nom + **خَيْرٌ مِنْ** | الْقَلِيلُ خَيْرٌ مِنْ لَا شَيْءٍ
 ! L'ordre compte : la chose préférée est un complément **direct**, l'autre suit **عَلَى**. **آثَرَ**, plus soutenu, se construit de la même manière : آثَرَ الصَّمْتَ **عَلَى** الْكَلَامِ.
 E *تُفَضِّلُ* جَدَّتِي الذَّهَبَ *عَلَى* الْمَصْرِفِ لِأَنَّ الذَّهَبَ لَا يَتَّصِلُ بِهَا. = Ma grand-mère préfère l'or à la banque, parce que l'or ne lui téléphone pas.
 E *أُفَضِّلُ أَنْ* أُنْفِقَ مَالِي الْيَوْمَ *عَلَى أَنْ* يُنْفِقَهُ أَوْلَادِي غَدًا. = Je préfère dépenser mon argent aujourd'hui plutôt que de laisser mes enfants le dépenser demain.
@@ -125,7 +125,7 @@ Q ___ أَنَامُ إِلَّا فِي سَرِيرِي. [négation] = Je ne d
 Q لَنْ أَدْفَعَ ___ نِصْفَ الْمَبْلَغِ. = Je ne paierai que la moitié de la somme. > إِلَّا~سِوَى / لَوْ / وَلَا
 ##
 الْمُقَايَضَة[الْمُقَايَضَات] | le troc
-فِي يَوْمِ *الْمُقَايَضَةِ~التَّبَادُلِ* بَدَّلَ أَخِي دَرَّاجَتَهُ بِضِفْدَعٍ حَيٍّ. | Le jour du *troc*, mon frère a échangé son vélo contre une grenouille vivante.
+فِي يَوْمِ *الْمُقَايَضَةِ~التَّبَادُلِ~الْمُبَادَلَةِ* أَعْطَى أَخِي دَرَّاجَتَهُ وَأَخَذَ ضِفْدَعًا حَيًّا. | Le jour du *troc*, mon frère a donné son vélo et pris une grenouille vivante.
 الْمِنَصَّة[الْمِنَصَّات] | la plateforme
 عَلَى هَذِهِ *الْمِنَصَّةِ* يُمْكِنُكَ أَنْ تَسْتَأْجِرَ جَدَّةً لِمَسَاءٍ وَاحِدٍ. | Sur cette *plateforme*, tu peux louer une grand-mère pour une soirée.
 الْإِعَارَة | le prêt (d'un objet)

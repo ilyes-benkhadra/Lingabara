@@ -132,7 +132,7 @@ O La caldaia a gennaio si rompe sempre.
 il collaudo | le test, l'essai (d'une machine)
 Al *collaudo*, il robot ha salutato e poi è caduto. | Au moment des *essais*, le robot a salué puis il est tombé.
 di scorta | de secours, de rechange
-Tiene un ombrello *di scorta* anche in ufficio. | Il garde un parapluie *de rechange* même au bureau.
+Tiene un ombrello *di scorta~di riserva~di ricambio* anche in ufficio. | Il garde un parapluie *de rechange* même au bureau.
 la copia di sicurezza | la copie de sauvegarde
 Fai una *copia di sicurezza~copia di riserva~copia di backup*, un giorno mi ringrazierai. | Fais une *copie de sauvegarde*, un jour tu me remercieras.
 lubrificare | graisser, lubrifier

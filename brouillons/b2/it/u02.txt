@@ -33,7 +33,7 @@ E *Più che* cattivo, *direi* maleducato. = Je le dirais mal élevé plutôt que
 Q In un ___ senso, è stata una fortuna. = En un sens, ce fut une chance. > certo / vero / qualche
 Q È in qualche ___ un esperimento. = C'est en quelque sorte une expérience. > modo / senso / forma
 Q Non è pigro, è più che ___ distratto. = Il n'est pas paresseux, il est surtout distrait. > altro / mai / altri
-Q ___ che arrabbiata, la direi delusa. = Je la dirais déçue plutôt que fâchée. > Più / Piuttosto / Meglio
+Q ___ che arrabbiata, la direi delusa. = Je la dirais déçue plutôt que fâchée. > Più~Piuttosto / Meglio / Tanto
 Q È un libro ___ lungo, ma si legge bene. [« assez »] = C'est un livre assez long, mais il se lit bien. > piuttosto~abbastanza / soprattutto / tuttavia
 Q È ___ una scusa che una ragione. = C'est plus une excuse qu'une raison. > più / tanto / così
 Q In ___ modo ce la faremo. [« d'une manière ou d'une autre »] = Nous y arriverons d'une manière ou d'une autre. > qualche / certo / alcun
@@ -50,7 +50,7 @@ a occhio e croce | à vue de nez
 plausibile | plausible
 La tua scusa è *plausibile~verosimile*, ma un po' lunga. | Ton excuse est *plausible*, mais un peu longue.
 immancabilmente | immanquablement
-Quando lavo la macchina, piove *immancabilmente*. | Quand je lave la voiture, il pleut *immanquablement*.
+Quando lavo la macchina, piove *immancabilmente~inevitabilmente*. | Quand je lave la voiture, il pleut *immanquablement*.
 la certezza | la certitude
 Ho una sola *certezza*: il lunedì torna sempre. | Je n'ai qu'une *certitude* : le lundi revient toujours.
 ipotetico | hypothétique
@@ -97,7 +97,7 @@ L'albergo ha una sola *pecca*: non ha il tetto. | L'hôtel n'a qu'un seul *petit
 minimizzare | minimiser
 Il meccanico ha *minimizzato* il problema, poi la ruota è caduta. | Le mécanicien a *minimisé* le problème, puis la roue est tombée.
 la riluttanza | la réticence
-Ha ammesso l'errore con una certa *riluttanza*. | Il a admis son erreur avec une certaine *réticence*.
+Ha ammesso l'errore con una certa *riluttanza~reticenza*. | Il a admis son erreur avec une certaine *réticence*.
 ### Concéder puis nuancer : ciò nonostante, anche se
 Pour reconnaître un point avant d'y opposer une réserve, on emploie **anche se** + indicatif, ou bien deux phrases reliées par **ciò nonostante** (« malgré cela »).
 T| anche se + indicatif | Anche se **piove**, esco. | même s'il pleut, je sors
@@ -174,7 +174,7 @@ Mi *ero illuso* che fosse gratis. | Je *m'étais fait des illusions* : je croyai
 smettere di | arrêter de
 Ho *smesso di* discutere con il navigatore. | J'ai *arrêté de* me disputer avec le GPS.
 sorprendersi | s'étonner
-*Mi sorprendo~Mi stupisco* ancora quando il treno arriva in orario. | Je *m'étonne* encore quand le train arrive à l'heure.
+*Mi sorprendo~Mi stupisco~Mi meraviglio* ancora quando il treno arriva in orario. | Je *m'étonne* encore quand le train arrive à l'heure.
 la mente aperta | l'esprit ouvert
 Ci vuole una *mente aperta* per mangiare gli insetti. | Il faut avoir l'*esprit ouvert* pour manger des insectes.
 ### Ce que je croyais : credevo che fosse
@@ -194,4 +194,4 @@ Q Pensavo ___ sapere tutto. [même sujet] = Je pensais tout savoir. > di / che /
 Q Non immaginavo che ___ così lontano. [essere, subjonctif imparfait] = Je n'imaginais pas que c'était aussi loin. > fosse / sia / sarà
 Q Speravo che il giorno dopo ___ il sole. [tornare, conditionnel passé] = J'espérais que le soleil reviendrait le lendemain. > sarebbe tornato / sia tornato / tornerà
 Q Credevate che io ___ italiano? [parlare, subjonctif imparfait] = Vous croyiez que je parlais italien ? > parlassi / parli / parlerei
-Q Temevo che ___ l'ultimo autobus. [perdere, voi, subjonctif plus-que-parfait] = Je craignais que vous n'ayez raté le dernier bus. > aveste perso / abbiate perso / avreste perso
+Q Temevo che ___ l'ultimo autobus. [perdere, voi, subjonctif plus-que-parfait] = Je craignais que vous n'ayez raté le dernier bus. > aveste perso~aveste perduto / abbiate perso / avreste perso

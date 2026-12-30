@@ -48,7 +48,7 @@ Il suo *controargomento* pesa tre chili: è un dizionario. | Son *contre-argumen
 mettere le mani avanti | prendre les devants, se couvrir
 *Metto le mani avanti*: non so ballare. | Je *prends les devants* : je ne sais pas danser.
 eccepire | trouver à redire, objecter
-Nessuno ha *eccepito~obiettato* niente, tranne il gallo. | Personne n'a *trouvé* rien *à redire*, sauf le coq.
+Nessuno ha *eccepito~obiettato~obbiettato* niente, tranne il gallo. | Personne n'a *trouvé* rien *à redire*, sauf le coq.
 lo scetticismo | le scepticisme
 Il suo *scetticismo* resiste anche al dolce. | Son *scepticisme* résiste même au dessert.
 fare breccia | faire mouche, toucher (un public)
@@ -74,8 +74,8 @@ Q Si ___ obiettare che manca il tempo. [potere, conditionnel] = On pourrait obje
 Q Qualcuno ___ che costa troppo. [dire, futur] = Certains diront que ça coûte trop cher. > dirà / diranno / dicesse
 Q ___ si dirà che non è possibile. [« à moi »] = On me dira que ce n'est pas possible. > Mi / Me / Ci
 Q Costa molto, ___ lo comprano tutti. [« et pourtant »] = Ça coûte cher, et pourtant tout le monde l'achète. > eppure~ma~però / quindi / perché
-Q A chi ___ che è tardi, rispondo di no. [obiettare, présent] = À ceux qui objectent qu'il est tard, je réponds non. > obietta / obiettano / obiettare
-Q Si potrebbe ___ che i dati sono vecchi. [obiettare] = On pourrait objecter que les données sont vieilles. > obiettare / obietta / obiettando
+Q A chi ___ che è tardi, rispondo di no. [obiettare, présent] = À ceux qui objectent qu'il est tard, je réponds non. > obietta~obbietta / obiettano / obiettare
+Q Si potrebbe ___ che i dati sono vecchi. [obiettare] = On pourrait objecter que les données sont vieilles. > obiettare~obbiettare / obietta / obiettando
 Q ___ ne parla da mesi, eppure niente cambia. [on] = On en parle depuis des mois, et pourtant rien ne change. > Se / Si / Ci
 Q Mi si ___ perché insisto. [chiedere, futur] = On me demandera pourquoi j'insiste. > chiederà / chiederò / chiedesse
 ##
@@ -94,7 +94,7 @@ Hai *travisato~distorto* le mie parole. | Tu as *déformé* mes paroles.
 la parafrasi | la paraphrase
 La sua *parafrasi* è più lunga del testo. | Sa *paraphrase* est plus longue que le texte.
 stemperare | désamorcer, atténuer
-Una risata *stempera* la tensione. | Un rire *désamorce* la tension.
+Una risata *stempera~smorza~scioglie* la tensione. | Un rire *désamorce* la tension.
 fare un passo indietro | revenir un peu en arrière
 *Facciamo un passo indietro*: chi ha la chiave? | *Revenons un peu en arrière* : qui a la clé ?
 prendere atto di | prendre acte de

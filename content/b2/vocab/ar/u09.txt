@@ -15,7 +15,7 @@
 الِاضْطِرَاب[الِاضْطِرَابَات] | le trouble (de santé)
 يُعَانِي مِنَ *اضْطِرَابٍ* نَادِرٍ فَهُوَ يَضْحَكُ حِينَ يَدْفَعُ الضَّرَائِبَ. | Il souffre d'un *trouble* rare : il rit quand il paie ses impôts.
 الِانْتِبَاه | l'attention
-يَقُولُ الْبَاحِثُ إِنَّ *الِانْتِبَاهَ~التَّرْكِيزَ* قَصِيرٌ وَلَكِنْ لَمْ يَسْمَعْهُ أَحَدٌ. | Le chercheur dit que l'*attention* est courte, mais personne ne l'a écouté.
+يَقُولُ الْبَاحِثُ إِنَّ *الِانْتِبَاهَ~التَّرْكِيزَ~الِاهْتِمَامَ* قَصِيرٌ وَلَكِنْ لَمْ يَسْمَعْهُ أَحَدٌ. | Le chercheur dit que l'*attention* est courte, mais personne ne l'a écouté.
 الْخُدْعَةُ الْبَصَرِيَّة[الْخُدَعُ الْبَصَرِيَّة] | l'illusion d'optique
 ظَنَنَّاهَا *خُدْعَةً بَصَرِيَّةً* لَكِنَّ الْأَرْنَبَ كَانَ كَبِيرًا جِدًّا حَقًّا. | Nous croyions à une *illusion d'optique*, mais le lapin était vraiment énorme.
 الْحَاسَّة[الْحَوَاسّ] | le sens (la vue, l'ouïe…)
@@ -72,7 +72,7 @@
 الْقَطِيع[الْقُطْعَان] | le troupeau
 عَبَرَ *قَطِيعٌ* مِنَ الْأَغْنَامِ الطَّرِيقَ السَّرِيعَ مِنْ دُونِ أَنْ يَدْفَعَ شَيْئًا. | Un *troupeau* de moutons a traversé l'autoroute sans rien payer.
 السُّبَات | l'hibernation
-يَدْخُلُ زَوْجِي فِي *سُبَاتٍ~السُّبَاتِ* عَمِيقٍ حِينَ أَطْلُبُ مِنْهُ إِخْرَاجَ الْقُمَامَةِ. | Mon mari entre en profonde *hibernation* quand je lui demande de sortir les poubelles.
+يَدْخُلُ زَوْجِي فِي *سُبَاتٍ* عَمِيقٍ حِينَ أَطْلُبُ مِنْهُ إِخْرَاجَ الْقُمَامَةِ. | Mon mari entre en profonde *hibernation* quand je lui demande de sortir les poubelles.
 التَّمْوِيه | le camouflage
 *تَمْوِيهُ* هَذِهِ الْحَشَرَةِ مُمْتَازٌ حَتَّى إِنَّ أُمَّهَا لَا تَجِدُهَا. | Le *camouflage* de cet insecte est si bon que sa mère ne le trouve pas.
 الْمَوْطِن[الْمَوَاطِن] | l'habitat, le milieu d'origine
@@ -99,7 +99,7 @@
 الْعَوَاقِب | les conséquences
 لَمْ يُفَكِّرْ أَحَدٌ فِي *الْعَوَاقِبِ~النَّتَائِجِ* حِينَ عَلَّمُوا الْقِرْدَ قِيَادَةَ السَّيَّارَةِ. | Personne n'a pensé aux *conséquences* quand on a appris au singe à conduire.
 الْإِنْسَانِيَّة | l'humanité
-هَلْ تَحْتَاجُ *الْإِنْسَانِيَّةُ~الْبَشَرِيَّةُ* حَقًّا إِلَى شَوْكَةٍ تَتَّصِلُ بِالْإِنْتَرْنِت؟ | L'*humanité* a-t-elle vraiment besoin d'une fourchette connectée à Internet ?
+هَلْ تَحْتَاجُ *الْإِنْسَانِيَّةُ~الْبَشَرِيَّةُ* حَقًّا إِلَى شَوْكَةٍ تَتَّصِلُ بِالْإِنْتِرْنِت؟ | L'*humanité* a-t-elle vraiment besoin d'une fourchette connectée à Internet ?
 مَحْظُورٌ | interdit, prohibé
 النَّوْمُ فِي الْمُخْتَبَرِ *مَحْظُورٌ~مَمْنُوعٌ* إِلَّا لِلْفِئْرَانِ وَلِلْمُدِيرِ. | Il est *interdit* de dormir au laboratoire, sauf pour les souris et le directeur.
 الشَّفَافِيَّة | la transparence

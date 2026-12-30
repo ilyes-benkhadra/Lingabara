@@ -1,7 +1,7 @@
 # Exprimer la cause et la conséquence | Express cause and effect
 ## À l'origine du problème | At the root of the problem
 zugrunde liegen[liegt, lag, hat zugrunde gelegen] | être à la base de
-Ein vergessener Geburtstag scheint dem ganzen Streit *zugrunde zu liegen*. | Un anniversaire oublié semble *être à la base* de toute la dispute.
+Ein vergessener Geburtstag scheint dem ganzen Streit *zugrunde zu liegen~zu Grunde zu liegen*. | Un anniversaire oublié semble *être à la base* de toute la dispute.
 ausschlaggebend | déterminant, décisif
 Für den Umzug war der Balkon *ausschlaggebend~entscheidend*. | Pour le déménagement, c'est le balcon qui a été *déterminant*.
 hervorrufen[ruft hervor, rief hervor, hat hervorgerufen] | provoquer, susciter
@@ -30,7 +30,7 @@ Der Vollmond kann sich auf meine Tante *auswirken*. | La pleine lune peut *avoir
 der Schneeballeffekt[die Schneeballeffekte] | l'effet boule de neige
 Dank *Schneeballeffekt* kannte bald die ganze Stadt mein Kuchenrezept. | Par *effet boule de neige*, toute la ville a bientôt connu ma recette de gâteau.
 weitreichend | de grande portée, lourd
-Ein kleiner Tippfehler hatte *weitreichende* Folgen: tausend Pizzas. | Une petite faute de frappe eut des conséquences *de grande portée* : mille pizzas.
+Ein kleiner Tippfehler hatte *weitreichende~weit reichende* Folgen: tausend Pizzas. | Une petite faute de frappe eut des conséquences *de grande portée* : mille pizzas.
 der Engpass[die Engpässe] | la pénurie, le goulot d'étranglement
 Beim Klopapier gab es damals einen *Engpass*. | À l'époque, il y a eu une *pénurie* de papier toilette.
 eskalieren | dégénérer, s'envenimer
@@ -68,7 +68,7 @@ Der Witz über den Hut der Chefin hatte ein *Nachspiel*. | La blague sur le chap
 die Tragweite | la portée, l'ampleur
 Die *Tragweite* seines «Ja» verstand er erst nach der Hochzeit. | Il ne comprit la *portée* de son « oui » qu'après le mariage.
 unabsehbar | imprévisible, incalculable
-Die Folgen dieses Haarschnitts sind *unabsehbar*. | Les conséquences de cette coupe de cheveux sont *imprévisibles*.
+Die Folgen dieses Haarschnitts sind *unabsehbar~unvorhersehbar*. | Les conséquences de cette coupe de cheveux sont *imprévisibles*.
 nach hinten losgehen[geht los, ging los, ist losgegangen] | se retourner contre soi
 Der Plan mit der Überraschungsparty ist *nach hinten losgegangen*. | Le projet de fête surprise s'est *retourné contre nous*.
 der Glücksfall[die Glücksfälle] | l'aubaine, le coup de chance
@@ -78,7 +78,7 @@ Mit *verblüffender* Ruhe aß er die Suppe mit der Fliege. | Avec un calme *stup
 Aufsehen erregen | faire sensation
 Mit ihrem rosa Traktor wird sie *Aufsehen erregen*. | Avec son tracteur rose, elle va *faire sensation*.
 unverhofft | inespéré, inattendu
-Der *unverhoffte* Gewinn reichte genau für zwei Döner. | Le gain *inespéré* suffisait tout juste pour deux kebabs.
+Der *unverhoffte~unerwartete* Gewinn reichte genau für zwei Döner. | Le gain *inespéré* suffisait tout juste pour deux kebabs.
 glimpflich | sans trop de dégâts
 Der Sturz vom Elefanten ging *glimpflich* aus. | La chute de l'éléphant s'est terminée *sans trop de dégâts*.
 der Nebeneffekt[die Nebeneffekte] | l'effet secondaire (inattendu)

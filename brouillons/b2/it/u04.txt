@@ -9,7 +9,7 @@ Il *licenziamento* è arrivato per posta, senza francobollo. | Le *licenciement*
 la liquidazione | l'indemnité de départ
 Con la *liquidazione~buonuscita* ha comprato una barca senza motore. | Avec son *indemnité de départ*, il a acheté un bateau sans moteur.
 il precariato | la précarité (de l'emploi)
-Dopo dieci anni di *precariato*, ha un contratto e una scrivania. | Après dix ans de *précarité*, il a un contrat et un bureau.
+Dopo dieci anni di *precariato~precarietà*, ha un contratto e una scrivania. | Après dix ans de *précarité*, il a un contrat et un bureau.
 fare la gavetta | commencer en bas de l'échelle
 Il direttore *ha fatto la gavetta* come lavapiatti. | Le directeur *a commencé en bas de l'échelle*, comme plongeur.
 la busta paga | la fiche de paie
@@ -50,7 +50,7 @@ Con una *connessione a singhiozzo* sembro un robot. | Avec une *connexion qui sa
 la produttività | la productivité
 La *produttività* cala quando il gatto si siede sulla tastiera. | La *productivité* baisse quand le chat s'assoit sur le clavier.
 staccare | décrocher, déconnecter (du travail)
-Non riesce a *staccare* nemmeno in spiaggia. | Il n'arrive pas à *décrocher*, même à la plage.
+Non riesce a *staccare~staccare la spina* nemmeno in spiaggia. | Il n'arrive pas à *décrocher*, même à la plage.
 reperibile | joignable
 Dopo le sei non sono più *reperibile~raggiungibile~rintracciabile*. | Après six heures, je ne suis plus *joignable*.
 la sfera privata | la sphère privée

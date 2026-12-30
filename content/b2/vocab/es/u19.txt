@@ -47,7 +47,7 @@ El *perjuicio~daño* se calcula en cucarachas. | Le *préjudice* se calcule en c
 los daños y perjuicios | les dommages et intérêts
 Reclama *daños y perjuicios* por un corte de pelo. | Il réclame des *dommages et intérêts* pour une coupe de cheveux.
 el reembolso íntegro | le remboursement intégral
-Exijo el *reembolso íntegro~reembolso total~reembolso completo* del billete. | J'exige le *remboursement intégral* du billet.
+Exijo el *reembolso íntegro~reembolso total~reembolso completo~rembolso íntegro* del billete. | J'exige le *remboursement intégral* du billet.
 subsanar | remédier à, corriger
 Deben *subsanar~corregir* el error antes del viernes. | Vous devez *corriger* l'erreur avant vendredi.
 indignado | indigné
@@ -72,7 +72,7 @@ Lo necesito el lunes *a más tardar~como muy tarde*. | J'en ai besoin lundi *au 
 improrrogable | non prolongeable
 La fecha es *improrrogable*, salvo para ellos. | La date n'est *pas prolongeable*, sauf pour eux.
 la demora | le retard
-Cualquier *demora~retraso* tendrá un coste. | Tout *retard* aura un coût.
+Cualquier *demora~retraso~dilación* tendrá un coste. | Tout *retard* aura un coût.
 emprender acciones legales | engager des poursuites
 *Emprenderé acciones legales* si no me devuelven el gato. | J'*engagerai des poursuites* si on ne me rend pas mon chat.
 hacer caso omiso | ne tenir aucun compte

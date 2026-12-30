@@ -7,7 +7,7 @@ Gegen *Fernweh* hilft ein Atlas oder ein sehr langer Tunnel. | Contre l'*envie d
 zurücklassen[lässt zurück, ließ zurück, hat zurückgelassen] | laisser derrière soi, abandonner
 Den Kaktus musste er bei den Nachbarn *zurücklassen*. | Il a dû *laisser* le cactus chez les voisins.
 die Ungewissheit[die Ungewissheiten] | l'incertitude
-Die *Ungewissheit* ist schlimmer als jede schlechte Nachricht. | L'*incertitude* est pire que n'importe quelle mauvaise nouvelle.
+Die *Ungewissheit~Unsicherheit* ist schlimmer als jede schlechte Nachricht. | L'*incertitude* est pire que n'importe quelle mauvaise nouvelle.
 das Wagnis[die Wagnisse] | l'aventure risquée, le pari
 Ohne Sprachkenntnisse zu gehen war ein *Wagnis~Risiko*. | Partir sans connaître la langue était un *pari*.
 schweren Herzens | le cœur gros
@@ -17,7 +17,7 @@ Sie sind *Hals über Kopf~überstürzt* abgereist, der Herd war noch an. | Ils s
 die Zelte abbrechen | plier bagage, tout quitter
 Mit vierzig wollte er noch einmal *die Zelte abbrechen*. | À quarante ans, il voulut encore une fois *tout quitter*.
 der Hausrat | le mobilier et les affaires du ménage
-Ihr ganzer *Hausrat* passte in einen Kleinwagen. | Tout son *ménage* tenait dans une petite voiture.
+Ihr ganzer *Hausrat~Haushalt* passte in einen Kleinwagen. | Tout son *ménage* tenait dans une petite voiture.
 der Entschluss[die Entschlüsse] | la décision (personnelle)
 Den *Entschluss~Beschluss* fasste er morgens um vier im Bad. | Il a pris cette *décision* à quatre heures du matin dans la salle de bains.
 ### Partir et arriver : les particules weg-, fort-, aus-, ein-
@@ -43,7 +43,7 @@ Q Er packte und ging für immer ___. [« s'en aller »] = Il fit ses valises et 
 der Kulturschock[die Kulturschocks] | le choc culturel
 Der *Kulturschock* kam beim Frühstück: Fisch um sieben Uhr. | Le *choc culturel* est venu au petit-déjeuner : du poisson à sept heures.
 sich eingewöhnen[gewöhnt sich ein, gewöhnte sich ein, hat sich eingewöhnt] | s'acclimater
-Nach zwei Wochen hatte sich nur der Hund *eingewöhnt*. | Au bout de deux semaines, seul le chien *s'était acclimaté*.
+Nach zwei Wochen hatte sich nur der Hund *eingewöhnt~eingelebt*. | Au bout de deux semaines, seul le chien *s'était acclimaté*.
 die Anlaufstelle[die Anlaufstellen] | le point d'accueil, le contact
 Erste *Anlaufstelle* für alle Neuen ist die Bäckerin. | Le premier *point d'accueil* de tous les nouveaux est la boulangère.
 die Unterkunft[die Unterkünfte] | l'hébergement
@@ -53,7 +53,7 @@ Von so viel Hilfe waren sie ganz *überwältigt*. | Ils étaient tout *boulevers
 der Einwanderer[die Einwanderer] | l'immigré
 Der *Einwanderer~Immigrant* eröffnete das beste Café der Stadt. | L'*immigré* ouvrit le meilleur café de la ville.
 die Gepflogenheit[die Gepflogenheiten] | l'usage, la coutume
-Es dauert, bis man alle *Gepflogenheiten* der Sauna versteht. | Il faut du temps pour comprendre tous les *usages* du sauna.
+Es dauert, bis man alle *Gepflogenheiten~Gebräuche* der Sauna versteht. | Il faut du temps pour comprendre tous les *usages* du sauna.
 gastfreundlich | hospitalier
 Die *gastfreundliche* Familie fütterte uns wie Gänse. | La famille *hospitalière* nous a gavés comme des oies.
 Fuß fassen | prendre pied, s'implanter
@@ -121,11 +121,11 @@ Q Mal lacht er über mich, ___ mit mir. = Tantôt il se moque de moi, tantôt il
 Q Je nachdem, ___ du fragst, ist die Antwort anders. [« à qui »] = Selon la personne à qui tu demandes, la réponse est différente. > wen / wer / wessen
 ##
 die Aufenthaltserlaubnis[die Aufenthaltserlaubnisse] | le titre de séjour
-Ihre *Aufenthaltserlaubnis* kam am selben Tag wie die Zwillinge. | Son *titre de séjour* est arrivé le même jour que les jumeaux.
+Ihre *Aufenthaltserlaubnis~Aufenthaltsgenehmigung* kam am selben Tag wie die Zwillinge. | Son *titre de séjour* est arrivé le même jour que les jumeaux.
 der Grenzübergang[die Grenzübergänge] | le poste-frontière
 Am *Grenzübergang* wollte niemand unsere Käsebrote kontrollieren. | Au *poste-frontière*, personne n'a voulu contrôler nos sandwichs au fromage.
 die Staatsangehörigkeit[die Staatsangehörigkeiten] | la nationalité
-Er hat zwei *Staatsangehörigkeiten*, aber nur einen Lieblingsverein. | Il a deux *nationalités*, mais un seul club préféré.
+Er hat zwei *Staatsangehörigkeiten~Staatsbürgerschaften*, aber nur einen Lieblingsverein. | Il a deux *nationalités*, mais un seul club préféré.
 die Einbürgerung[die Einbürgerungen] | la naturalisation
 Zur *Einbürgerung* schenkte man ihr eine Fahne und eine Bratwurst. | Pour sa *naturalisation*, on lui offrit un drapeau et une saucisse grillée.
 das Asyl | l'asile
@@ -152,7 +152,7 @@ E Sie verzichtete *zugunsten* ihrer Schwester. = Elle renonça au profit de sa s
 E *Um Himmels willen*, wo ist dein Pass? = Pour l'amour du ciel, où est ton passeport ?
 Q Um der Sicherheit ___ wird jeder kontrolliert. = Pour la sécurité, tout le monde est contrôlé. > willen / Wille / wollen
 Q Um ___ willen, sei vorsichtig! [der Himmel, génitif] = Pour l'amour du ciel, sois prudent ! > Himmels / Himmel / Himmeln
-Q Sie sammelten Geld ___ der Flüchtlinge. [« au profit de »] = Ils ont récolté de l'argent au profit des réfugiés. > zugunsten / zufolge / trotz
+Q Sie sammelten Geld ___ der Flüchtlinge. [« au profit de »] = Ils ont récolté de l'argent au profit des réfugiés. > zugunsten~zu Gunsten / zufolge / trotz
 Q Tu es ___ meinetwillen! = Fais-le pour moi ! > um / für / wegen
 Q Er schwieg um ___ lieben Friedens willen. [der, génitif] = Il se tut pour avoir la paix. > des / der / dem
 Q Zum ___ des Landes brauchen wir Zuwanderung. [« bien »] = Pour le bien du pays, nous avons besoin d'immigration. > Wohl~Wohle / Wohnen / Gute

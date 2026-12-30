@@ -16,7 +16,7 @@ In einer *Rückblende~Rückschau* sieht man den Großvater mit Haaren. | Dans un
 der Höhepunkt[die Höhepunkte] | le point culminant
 Genau am *Höhepunkt* klingelte der Postbote. | Juste au *point culminant*, le facteur sonna.
 vorhersehbar | prévisible
-Das Ende ist *vorhersehbar*, aber der Weg dahin ist schön. | La fin est *prévisible*, mais le chemin pour y arriver est beau.
+Das Ende ist *vorhersehbar~voraussehbar*, aber der Weg dahin ist schön. | La fin est *prévisible*, mais le chemin pour y arriver est beau.
 die Fortsetzung[die Fortsetzungen] | la suite (d'une histoire)
 In der *Fortsetzung* bekommt endlich der Esel recht. | Dans la *suite*, c'est enfin l'âne qui a raison.
 die Vorgeschichte[die Vorgeschichten] | les antécédents, ce qui s'est passé avant
@@ -50,7 +50,7 @@ Sein bester *Charakterzug*: Er teilt seine Pommes. | Son meilleur *trait de cara
 sich hineinversetzen in[versetzt sich hinein, hat sich hineinversetzt] | se mettre à la place de
 Ich kann mich gut in den Drachen *hineinversetzen*, er will nur schlafen. | Je peux bien *me mettre à la place* du dragon, il veut juste dormir.
 glaubhaft | crédible, convaincant
-Dass sie jeden Morgen singt, ist wenig *glaubhaft~überzeugend*. | Qu'elle chante chaque matin, c'est peu *crédible*.
+Dass sie jeden Morgen singt, ist wenig *glaubhaft~überzeugend~glaubwürdig*. | Qu'elle chante chaque matin, c'est peu *crédible*.
 der Beweggrund[die Beweggründe] | la motivation, le motif
 Die *Beweggründe~Motive* der Königin bleiben bis zum Schluss unklar. | Les *motivations* de la reine restent floues jusqu'à la fin.
 eigensinnig | têtu, qui n'en fait qu'à sa tête
@@ -170,7 +170,7 @@ Den Krimi hat sie an einem Abend *verschlungen*, die Chips auch. | Elle a *dévo
 die Leseratte[die Leseratten] | le rat de bibliothèque, le grand lecteur
 Unsere *Leseratte* liest sogar die Rückseite der Müslipackung. | Notre *rat de bibliothèque* lit même le dos du paquet de céréales.
 überschätzt | surfait, surestimé
-Ich finde das Buch *überschätzt*, den Kaffee der Buchhandlung nicht. | Je trouve le livre *surfait*, mais pas le café de la librairie.
+Ich finde das Buch *überschätzt~überbewertet*, den Kaffee der Buchhandlung nicht. | Je trouve le livre *surfait*, mais pas le café de la librairie.
 der Geheimtipp[die Geheimtipps] | la bonne adresse (peu connue), le secret bien gardé
 Seit der *Geheimtipp* in der Zeitung stand, steht man Schlange. | Depuis que la *bonne adresse* a paru dans le journal, on fait la queue.
 kurzweilig | divertissant

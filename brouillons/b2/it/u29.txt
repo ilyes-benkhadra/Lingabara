@@ -7,7 +7,7 @@ La mia *sfera di cristallo* è in riparazione. | Ma *boule de cristal* est en r�
 incombere | menacer, planer
 Una riunione *incombe* sul nostro venerdì. | Une réunion *menace* notre vendredi.
 all'orizzonte | à l'horizon
-*All'orizzonte* vedo una lunga lista di piatti. | *À l'horizon*, je vois une longue pile de vaisselle.
+*All'orizzonte* vedo una lunga lista di piatti. | *À l'horizon*, je vois une longue liste de plats.
 il pronostico | le pronostic
 Contro ogni *pronostico~previsione* ha vinto la tartaruga. | Contre tout *pronostic*, la tortue a gagné.
 O Contro ogni pronostico la tartaruga ha vinto.
@@ -75,7 +75,7 @@ E Se *avesse mangiato*, ora non *avrebbe* fame. = S'il avait mangé, il n'aurait
 Q Se avessi dormito, ora non ___ così stanca. [essere, io, conditionnel présent] = Si j'avais dormi, je ne serais pas si fatiguée maintenant. > sarei / fossi / sarò
 Q Se tu mi ___ ascoltato, ora saremmo a casa. [avere, subjonctif imparfait] = Si tu m'avais écouté, nous serions à la maison maintenant. > avessi / avresti / hai
 Q Se fosse meno timido, le ___ ieri. [parlare, conditionnel passé] = S'il était moins timide, il lui aurait parlé hier. > avrebbe parlato / avesse parlato / parlerà
-Q Se non ___ quel treno, oggi non saremmo sposati. [perdere, io, subjonctif plus-que-parfait] = Si je n'avais pas raté ce train, nous ne serions pas mariés aujourd'hui. > avessi perso / avrei perso / ho perso
+Q Se non ___ quel treno, oggi non saremmo sposati. [perdere, io, subjonctif plus-que-parfait] = Si je n'avais pas raté ce train, nous ne serions pas mariés aujourd'hui. > avessi perso~avessi perduto / avrei perso / ho perso
 Q Se voi ___ partiti prima, ora sareste al mare. [essere, subjonctif imparfait] = Si vous étiez partis plus tôt, vous seriez à la mer maintenant. > foste / sareste / siate
 Q Se avessero studiato, ___ la risposta. [sapere, conditionnel présent] = S'ils avaient étudié, ils sauraient la réponse. > saprebbero / sapessero / sapranno
 Q Se ___ in te, avrei chiesto scusa. [essere, io, subjonctif imparfait] = Si j'étais toi, je me serais excusé. > fossi / sarei / ero stato
@@ -124,7 +124,7 @@ Q Quando sarai ___, chiamami. [arrivare, Anna] = Quand tu seras arrivée, appell
 Q Ti restituirò il libro quando l'___ finito. [avere, io, futur] = Je te rendrai le livre quand je l'aurai fini. > avrò / avessi / ho avuto
 ##
 l'automazione | l'automatisation
-L'*automazione* ha sostituito anche il barista. | L'*automatisation* a remplacé même le barman.
+L'*automazione~automatizzazione* ha sostituito anche il barista. | L'*automatisation* a remplacé même le barman.
 l'assistente virtuale | l'assistant virtuel
 L'*assistente virtuale* non capisce il mio accento. | L'*assistant virtuel* ne comprend pas mon accent.
 sorpassare | dépasser

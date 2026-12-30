@@ -10,11 +10,11 @@ riscontrare | constater, relever
 Ho *riscontrato~rilevato~trovato* due differenze nelle cifre. | J'ai *relevé* deux différences dans les chiffres.
 O Ho riscontrato nelle cifre due differenze.
 il punto di contatto | le point commun
-C'è un solo *punto di contatto*: l'amore per la polenta. | Il n'y a qu'un *point commun* : l'amour de la polenta.
+C'è un solo *punto di contatto~punto in comune*: l'amore per la polenta. | Il n'y a qu'un *point commun* : l'amour de la polenta.
 contrapporre | opposer
 L'autrice *contrappone~oppone* città e campagna. | L'autrice *oppose* la ville et la campagne.
 speculare | symétrique, en miroir
-Le due tesi sono *speculari*. | Les deux thèses sont *symétriques*.
+Le due tesi sono *speculari~simmetriche*. | Les deux thèses sont *symétriques*.
 la discrepanza | la discordance, l'écart
 C'è una *discrepanza~differenza~divergenza* di mille anni. | Il y a un *écart* de mille ans.
 analogo | analogue
@@ -55,7 +55,7 @@ Il colore della cravatta è *irrilevante~ininfluente~insignificante*, o quasi. |
 estrapolare | extraire, tirer (d'un texte)
 Ha *estrapolato~estratto* una frase comica da un testo triste. | Il a *extrait* une phrase comique d'un texte triste.
 sfrondare | élaguer
-Il testo va *sfrondato*, come il mio melo. | Le texte est à *élaguer*, comme mon pommier.
+Il testo va *sfrondato~sfoltito*, come il mio melo. | Le texte est à *élaguer*, comme mon pommier.
 la parola d'ordine | le mot d'ordre
 La *parola d'ordine* è: tagliare. | Le *mot d'ordre* : couper.
 a grandi linee | dans les grandes lignes
@@ -95,7 +95,7 @@ Il *preambolo* è più lungo del romanzo. | Le *préambule* est plus long que le
 il filo logico | le fil logique
 Ha perso il *filo logico* a pagina due. | Il a perdu le *fil logique* à la page deux.
 la stesura | la rédaction (action de rédiger)
-La *stesura~redazione* della lettera ha richiesto un mese. | La *rédaction* de la lettre a demandé un mois.
+La *stesura~redazione~scrittura* della lettera ha richiesto un mese. | La *rédaction* de la lettre a demandé un mois.
 la digressione | la digression
 La sua *digressione* sulle capre è durata un'ora. | Sa *digression* sur les chèvres a duré une heure.
 la frase conclusiva | la phrase de conclusion
@@ -128,7 +128,7 @@ soppesare | peser (ses mots)
 asettico | aseptisé, froid et neutre
 Il suo stile è *asettico* come una farmacia. | Son style est *aseptisé* comme une pharmacie.
 spassionato | impartial, désintéressé
-Vuoi un parere *spassionato~imparziale~obiettivo*? Taglia i baffi. | Tu veux un avis *impartial* ? Coupe ta moustache.
+Vuoi un parere *spassionato~imparziale~obiettivo~obbiettivo*? Taglia i baffi. | Tu veux un avis *impartial* ? Coupe ta moustache.
 la forzatura | l'interprétation forcée
 Vedere un messaggio nella zuppa è una *forzatura*. | Voir un message dans la soupe, c'est une *interprétation forcée*.
 tendenzioso | tendancieux
@@ -169,11 +169,11 @@ Dal tetto ho una bella *visione d'insieme*. | Du toit, j'ai une belle *vue d'ens
 evincere | déduire, conclure (d'un texte)
 Dal testo *si evince~si deduce~si capisce* che l'autore ha fame. | On *déduit* du texte que l'auteur a faim.
 esaustivo | exhaustif
-La lista non è *esaustiva~completa*, ma lunga. | La liste n'est pas *exhaustive*, mais longue.
+La lista non è *esaustiva~completa~esauriente*, ma lunga. | La liste n'est pas *exhaustive*, mais longue.
 il quadro generale | le tableau d'ensemble
 Il *quadro generale* è chiaro: nessuno vuole lavare i piatti. | Le *tableau d'ensemble* est clair : personne ne veut faire la vaisselle.
 rielaborare | remanier, reformuler
-*Rielabora* il testo con parole tue. | *Reformule* le texte avec tes propres mots.
+*Rielabora~Riformula* il testo con parole tue. | *Reformule* le texte avec tes propres mots.
 O Rielabora con parole tue il testo.
 confluire | converger, se rejoindre
 Tutte le strade *confluiscono~convergono* in cucina. | Tous les chemins *se rejoignent* dans la cuisine.

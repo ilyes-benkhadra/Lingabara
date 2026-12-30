@@ -37,7 +37,7 @@ Q Appena ___, ti racconto tutto. [arrivare, io, présent] = Dès que j'arrive, j
 Q Appena la porta si ___, scappò. [aprire, passé simple] = Dès que la porte s'ouvrit, il s'enfuit. > aprì / aprii / aprirono
 Q Appena ___ a casa, si è tolta le scarpe. [tornare, elle] = Sitôt rentrée à la maison, elle a enlevé ses chaussures. > tornata / tornando / tornato
 Q Non appena la luna ___ alta, partiremo. [essere, futur] = Dès que la lune sera haute, nous partirons. > sarà / fosse / sia stata
-Q Appena mi ___, il fantasma ha chiesto scusa. [vedere, passé composé] = Dès qu'il m'a vu, le fantôme s'est excusé. > ha visto / avesse visto / abbia visto
+Q Appena mi ___, il fantasma ha chiesto scusa. [vedere, passé composé] = Dès qu'il m'a vu, le fantôme s'est excusé. > ha visto~ha veduto / avesse visto / abbia visto
 Q Appena ___ di mangiare, andiamo via. [finire, noi, futur antérieur] = Dès que nous aurons fini de manger, nous partirons. > avremo finito / avessimo finito / avevamo finito
 ##
 la traccia di sangue | la trace de sang
@@ -48,11 +48,11 @@ O L'autore nel primo capitolo dissemina indizi.
 apparentemente | apparemment, en apparence
 Un oggetto *apparentemente~all'apparenza* innocuo: un cucchiaio. | Un objet *en apparence* inoffensif : une cuillère.
 innocuo | inoffensif
-Il serpente è *innocuo*, il suo padrone meno. | Le serpent est *inoffensif*, son maître moins.
+Il serpente è *innocuo~inoffensivo*, il suo padrone meno. | Le serpent est *inoffensif*, son maître moins.
 il doppio fondo | le double fond
 La valigia aveva un *doppio fondo* pieno di caramelle. | La valise avait un *double fond* rempli de bonbons.
 premonitore | prémonitoire
-Ha fatto un sogno *premonitore* sulla lavatrice. | Elle a fait un rêve *prémonitoire* sur la machine à laver.
+Ha fatto un sogno *premonitore~premonitorio* sulla lavatrice. | Elle a fait un rêve *prémonitoire* sur la machine à laver.
 il presagio | le présage
 Tre gatti neri: un *presagio*? No, tre gatti. | Trois chats noirs : un *présage* ? Non, trois chats.
 enigmatico | énigmatique
@@ -124,9 +124,9 @@ il colpo di scena | le coup de théâtre
 il sosia | le sosie
 L'uomo della foto era solo un *sosia*. | L'homme de la photo n'était qu'un *sosie*.
 ribaltare | renverser
-Una frase *ribalta~capovolge* tutta la storia. | Une phrase *renverse* toute l'histoire.
+Una frase *ribalta~capovolge~rovescia* tutta la storia. | Une phrase *renverse* toute l'histoire.
 di punto in bianco | de but en blanc, tout à coup
-*Di punto in bianco~All'improvviso~Improvvisamente* ha venduto la casa. | *Tout à coup*, il a vendu la maison.
+*Di punto in bianco~All'improvviso~Improvvisamente~D'un tratto~D'improvviso* ha venduto la casa. | *Tout à coup*, il a vendu la maison.
 sbucare | surgir, déboucher
 Un cinghiale *è sbucato~è spuntato* dal bosco. | Un sanglier *a surgi* du bois.
 rimanere di sasso | rester pétrifié
@@ -138,7 +138,7 @@ Il falso medico è stato *smascherato* da un cerotto. | Le faux médecin a été
 l'erede | l'héritier
 L'unico *erede* è un pesce rosso. | L'unique *héritier* est un poisson rouge.
 sbalorditivo | stupéfiant
-La verità è *sbalorditiva~stupefacente*. | La vérité est *stupéfiante*.
+La verità è *sbalorditiva~stupefacente~strabiliante*. | La vérité est *stupéfiante*.
 ### Mettre en scène la surprise : ecco che, quand'ecco
 Pour faire surgir un événement dans le récit, on emploie **ecco che** + indicatif ou **quand'ecco** (**che**), souvent au présent ou au passé simple.
 T| ecco che + indicatif | Ecco che **suona** il telefono. | voilà que le téléphone sonne

@@ -59,7 +59,7 @@ Hanno *acquistato a rate~comprato a rate* anche il campanello. | Ils ont *achet�
 l'alloggio popolare | le logement social
 Aspetta un *alloggio popolare* da sei anni. | Il attend un *logement social* depuis six ans.
 inabitabile | inhabitable
-L'appartamento era *inabitabile*, ma centrale. | L'appartement était *inhabitable*, mais central.
+L'appartamento era *inabitabile~invivibile*, ma centrale. | L'appartement était *inhabitable*, mais central.
 il seminterrato | le sous-sol
 Dal *seminterrato* conosco le scarpe di tutti. | Depuis mon *sous-sol*, je connais les chaussures de tout le monde.
 ## L'économie du partage | The sharing economy

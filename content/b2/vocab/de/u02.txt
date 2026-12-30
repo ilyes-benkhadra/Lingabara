@@ -7,7 +7,7 @@ Gegen den neuen Koch habe ich *Vorbehalte~Bedenken*. | J'ai des *réserves* sur 
 die Grauzone[die Grauzonen] | la zone grise
 Schokolade zum Frühstück ist eine *Grauzone*. | Le chocolat au petit-déjeuner, c'est une *zone grise*.
 unentschlossen | indécis
-Er steht *unentschlossen~unschlüssig* vor dreißig Käsesorten. | Il est *indécis* devant trente sortes de fromage.
+Er steht *unentschlossen~unschlüssig~unentschieden* vor dreißig Käsesorten. | Il est *indécis* devant trente sortes de fromage.
 differenziert | nuancé
 Ihre Antwort war sehr *differenziert* und leider sehr lang. | Sa réponse était très *nuancée* et malheureusement très longue.
 der Mittelweg[die Mittelwege] | le juste milieu, la voie moyenne
@@ -32,7 +32,7 @@ Er kommt *womöglich~vielleicht~möglicherweise~eventuell* schon heute. | Il vie
 mit Sicherheit | avec certitude, à coup sûr
 Morgen regnet es *mit Sicherheit~garantiert~bestimmt~sicher*, ich habe Fenster geputzt. | Demain il pleuvra *à coup sûr*, j'ai lavé les vitres.
 ungewiss | incertain
-Die Zukunft unseres Sofas ist *ungewiss~unsicher~offen*. | L'avenir de notre canapé est *incertain*.
+Die Zukunft unseres Sofas ist *ungewiss~unsicher~offen~unklar*. | L'avenir de notre canapé est *incertain*.
 der Anschein | l'apparence
 Es hat den *Anschein*, als hätte niemand geputzt. | Selon toute *apparence*, personne n'a fait le ménage.
 anscheinend | apparemment
@@ -51,13 +51,13 @@ Die Idee war *zugegebenermaßen* nicht meine beste. | L'idée n'était pas, *il 
 gewiss | certes, assurément
 *Gewiss~Sicher~Natürlich*, das Hotel ist billig, aber es hat kein Dach. | *Certes*, l'hôtel n'est pas cher, mais il n'a pas de toit.
 nichtsdestotrotz | malgré tout, néanmoins
-Es regnete, *nichtsdestotrotz~trotzdem~dennoch* wurde gegrillt. | Il pleuvait ; *malgré tout*, on a fait un barbecue.
+Es regnete, *nichtsdestotrotz~trotzdem~dennoch~nichtsdestoweniger* wurde gegrillt. | Il pleuvait ; *malgré tout*, on a fait un barbecue.
 geringfügig | insignifiant, léger
-Es gab eine *geringfügige~minimale* Verspätung von sechs Stunden. | Il y a eu un *léger* retard de six heures.
+Es gab eine *geringfügige~minimale~geringe* Verspätung von sechs Stunden. | Il y a eu un *léger* retard de six heures.
 die Einschränkung[die Einschränkungen] | la restriction
 Ich sage Ja, mit einer kleinen *Einschränkung*. | Je dis oui, avec une petite *restriction*.
 widerwillig | à contrecœur
-*Widerwillig~Ungern* teilt er seine Pommes. | Il partage ses frites *à contrecœur*.
+*Widerwillig~Ungern~Widerstrebend* teilt er seine Pommes. | Il partage ses frites *à contrecœur*.
 insofern | dans cette mesure, en ce sens
 Er kocht nie, *insofern* ist seine Küche immer sauber. | Il ne cuisine jamais ; *dans cette mesure*, sa cuisine est toujours propre.
 recht behalten[behält recht, behielt recht, hat recht behalten] | avoir raison en fin de compte

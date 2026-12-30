@@ -32,7 +32,7 @@ E A Palermo dicono: «Ieri *andai* al mare». = À Palerme, on dit : « Hier, je
 E A Milano è «*la Giulia*», a Roma solo «Giulia». = À Milan, c'est « la Giulia », à Rome seulement « Giulia ».
 Q In Toscana: «Noi ___ va a casa». = En Toscane : « Nous, on va à la maison ». > si / ci / li
 Q A Napoli: «Due ore fa ___ tua madre». [vedere, io, passé simple] = À Naples : « Il y a deux heures, j'ai vu ta mère ». > vidi / vide / vedevo
-Q A Torino: «Due ore fa ___ tua madre». [vedere, io, passé composé] = À Turin : « Il y a deux heures, j'ai vu ta mère ». > ho visto / vidi / sono visto
+Q A Torino: «Due ore fa ___ tua madre». [vedere, io, passé composé] = À Turin : « Il y a deux heures, j'ai vu ta mère ». > ho visto~ho veduto / vidi / sono visto
 Q A Milano molti dicono «___ Marco». [article] = À Milan, beaucoup disent « le Marco ». > il / lo / la
 Q In Sicilia: «Ieri ___ la pasta». [mangiare, noi, passé simple] = En Sicile : « Hier, nous avons mangé des pâtes ». > mangiammo / mangiamo / mangiavamo
 Q In un testo formale scrivo: «___ andiamo». = Dans un texte soigné, j'écris : « Nous allons ». > Noi / Noi si / Ci si
@@ -46,7 +46,7 @@ Parla *a raffica* e respira solo la domenica. | Il parle *en rafale* et ne respi
 farfugliare | bredouiller
 Ha *farfugliato~borbottato~balbettato* qualcosa sul traffico. | Il a *bredouillé* quelque chose sur la circulation.
 incomprensibile | incompréhensible
-L'annuncio in stazione è *incomprensibile*. | L'annonce à la gare est *incompréhensible*.
+L'annuncio in stazione è *incomprensibile~inintelligibile*. | L'annonce à la gare est *incompréhensible*.
 tendere l'orecchio | tendre l'oreille
 *Tendo l'orecchio*, ma sento solo il frigo. | Je *tends l'oreille*, mais je n'entends que le frigo.
 afferrare al volo | saisir au vol
@@ -70,14 +70,14 @@ T| va bene → vabbè | **Vabbè**, andiamo. | bon, allons-y
 E «C'ho sonno» vuol dire «*ho sonno*». = « C'ho sonno » veut dire « j'ai sommeil ».
 E «'Sta storia» si scrive «*questa storia*». = « 'Sta storia » s'écrit « questa storia ».
 E «*Vabbè*, dai, torno domani», disse. = « Bon, allez, je reviens demain », dit-il.
-Q «'Sto film» si scrive «___ film». [« ce »] = « 'Sto film » s'écrit « questo film ». > questo / quello / questa
-Q «C'ho fame» si scrive «___ fame». [avere, io] = « C'ho fame » s'écrit « ho fame ». > ho / sono / c'è
-Q «'Sta macchina» si scrive «___ macchina». = « 'Sta macchina » s'écrit « questa macchina ». > questa / quella / questo
-Q «'Na birra» è la forma parlata di «___ birra». [« une »] = « 'Na birra » est la forme parlée de « una birra ». > una / la / nessuna
-Q «Vabbè» viene da «va ___». = « Vabbè » vient de « va bene ». > bene / bello / buono
-Q «'Sti ragazzi» si scrive «___ ragazzi». = « 'Sti ragazzi » s'écrit « questi ragazzi ». > questi / quelli / queste
-Q «C'hai ragione» si scrive «___ ragione». [avere, tu] = « C'hai ragione » s'écrit « hai ragione ». > hai / sei / ha
-Q «C'avete tempo?» si scrive «___ tempo?». = « C'avete tempo ? » s'écrit « avete tempo ? ». > avete / siete / avere
+Q «'Sto film» si scrive «___ film». [« ce »] = « 'Sto film » est la forme parlée de « ce film ». > questo / quello / questa
+Q «C'ho fame» si scrive «___ fame». [avere, io] = « C'ho fame » est la forme parlée de « j'ai faim ». > ho / sono / c'è
+Q «'Sta macchina» si scrive «___ macchina». = « 'Sta macchina » est la forme parlée de « cette voiture ». > questa / quella / questo
+Q «'Na birra» è la forma parlata di «___ birra». [« une »] = « 'Na birra » est la forme parlée de « une bière ». > una / la / nessuna
+Q «Vabbè» viene da «va ___». = « Vabbè » vient de l'expression « ça va ». > bene / bello / buono
+Q «'Sti ragazzi» si scrive «___ ragazzi». = « 'Sti ragazzi » est la forme parlée de « ces garçons ». > questi / quelli / queste
+Q «C'hai ragione» si scrive «___ ragione». [avere, tu] = « C'hai ragione » est la forme parlée de « tu as raison ». > hai / sei / ha
+Q «C'avete tempo?» si scrive «___ tempo?». = « C'avete tempo ? » est la forme parlée de « vous avez le temps ? ». > avete / siete / avere
 ##
 l'anguria | la pastèque (Nord)
 A Milano dicono «*anguria*», a Roma «cocomero». | À Milan, on dit *« anguria »*, à Rome « cocomero ».
@@ -129,7 +129,7 @@ Mia madre mi ha *sgamato~beccato* alle tre di notte. | Ma mère m'a *grillé* à
 i soldi spicci | la petite monnaie
 Pago con i *soldi spicci*, abbia pazienza. | Je paie avec la *petite monnaie*, soyez patient.
 bigiare~marinare la scuola | sécher les cours
-A quindici anni *bigiava~marinava la scuola* per pescare. | À quinze ans, il *séchait les cours* pour pêcher.
+A quindici anni *bigiava~marinava la scuola~bigiava la scuola* per pescare. | À quinze ans, il *séchait les cours* pour pêcher.
 scocciare | embêter, casser les pieds
 Smettila di *scocciare~rompere~dare fastidio*! | Arrête d'*embêter* le monde !
 un sacco di | un tas de
@@ -170,7 +170,7 @@ il falso amico | le faux ami
 articolare | articuler
 *Articola* bene, il microfono è vecchio. | *Articule* bien, le micro est vieux.
 perdere il filo | perdre le fil
-Scusate, ho *perso il filo*. | Excusez-moi, j'ai *perdu le fil*.
+Scusate, ho *perso il filo~perduto il filo*. | Excusez-moi, j'ai *perdu le fil*.
 l'interlocutore | l'interlocuteur
 Il mio *interlocutore* parla solo di bulloni. | Mon *interlocuteur* ne parle que de boulons.
 andare a tentoni | avancer à tâtons

@@ -3,7 +3,7 @@
 il registro linguistico | le registre de langue
 Ha sbagliato *registro linguistico~registro*: ha detto «ciao» al giudice. | Il s'est trompé de *registre de langue* : il a dit « salut » au juge.
 confidenziale | familier (ton)
-Il tono è troppo *confidenziale~familiare* per un notaio. | Le ton est trop *familier* pour un notaire.
+Il tono è troppo *confidenziale~familiare~famigliare* per un notaio. | Le ton est trop *familier* pour un notaire.
 aulico | soutenu, noble (style)
 Mi scrive in stile *aulico~solenne* per chiedermi il sale. | Il m'écrit dans un style *soutenu* pour me demander du sel.
 la volgarità | la vulgarité
@@ -17,7 +17,7 @@ darsi delle arie | se donner de grands airs
 altezzoso | hautain
 Il cameriere *altezzoso~arrogante* mi ha portato l'acqua. | Le serveur *hautain* m'a apporté l'eau.
 sciolto | à l'aise, décontracté
-Con i bambini è più *sciolto~disinvolto*. | Avec les enfants, il est plus *décontracté*.
+Con i bambini è più *sciolto~disinvolto~spigliato*. | Avec les enfants, il est plus *décontracté*.
 prendersi delle confidenze | se permettre des familiarités
 Non *si prenda delle confidenze~prenda confidenze* con mia nonna. | Ne *vous permettez* pas *de familiarités* avec ma grand-mère.
 ### Tutoyer ou vouvoyer : dare del tu, dare del Lei
@@ -55,7 +55,7 @@ Conto sulla Sua *discrezione~riservatezza*. | Je compte sur votre *discrétion*.
 sbilanciarsi | se mouiller, s'engager (dans un avis)
 Sulla torta di zia non *mi sbilancio~mi pronuncio*. | Sur le gâteau de ma tante, je ne *me mouille* pas.
 spiacevole | désagréable
-Devo darLe una notizia *spiacevole*: è finito il caffè. | Je dois vous annoncer une nouvelle *désagréable* : il n'y a plus de café.
+Devo darLe una notizia *spiacevole~sgradevole*: è finito il caffè. | Je dois vous annoncer une nouvelle *désagréable* : il n'y a plus de café.
 sottovoce | à voix basse
 Me l'ha detto *sottovoce~a bassa voce*, in ascensore. | Il me l'a dit *à voix basse*, dans l'ascenseur.
 cogliere l'occasione per | profiter de l'occasion pour

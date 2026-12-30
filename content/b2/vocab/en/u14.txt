@@ -24,7 +24,7 @@ As an *icebreaker*, we had to imitate a seal. | Comme *activité brise-glace*, n
 the item[the items] | le point (à l'ordre du jour), l'article
 The first *item* on the list is "Who took my chair?" | Le premier *point* de la liste est « Qui a pris ma chaise ? ».
 prioritise | donner la priorité à
-We must *prioritise* the fire over the coffee break. | Il faut *donner la priorité à* l'incendie plutôt qu'à la pause-café.
+We must *prioritise~prioritize* the fire over the coffee break. | Il faut *donner la priorité à* l'incendie plutôt qu'à la pause-café.
 the time slot[the time slots] | le créneau horaire
 The only free *time slot* is four in the morning. | Le seul *créneau* libre est à quatre heures du matin.
 the handout[the handouts] | le document distribué, le polycopié
@@ -36,7 +36,7 @@ The meeting *overran*, and we missed Christmas. | La réunion a *débordé*, et 
 shelve | mettre de côté, abandonner (un projet)
 They *shelved* the plan for an office swimming pool. | Ils ont *mis de côté* le projet de piscine au bureau.
 go off at a tangent[went off at a tangent] | partir dans une digression
-He *went off at a tangent* about his knees. | Il est *parti dans une digression* sur ses genoux.
+He *went off at a tangent~went off on a tangent* about his knees. | Il est *parti dans une digression* sur ses genoux.
 pressing | urgent, pressant
 The most *pressing~urgent* question is: where's the cake? | La question la plus *urgente* est : où est le gâteau ?
 the objective[the objectives] | l'objectif
@@ -49,7 +49,7 @@ His *long-winded* answer had three chapters. | Sa réponse *interminable* compor
 digress | s'écarter du sujet
 But I *digress*; let's return to the missing spoon. | Mais je *m'écarte du sujet* ; revenons à la cuillère disparue.
 chip in | intervenir, mettre son grain de sel
-Feel free to *chip in*, except you, Kevin. | N'hésitez pas à *intervenir*, sauf toi, Kevin.
+Feel free to *chip in~chime in*, except you, Kevin. | N'hésitez pas à *intervenir*, sauf toi, Kevin.
 draw out[drew out, drawn out] | faire parler (une personne timide)
 She knows how to *draw out* the quietest colleague. | Elle sait *faire parler* le collègue le plus silencieux.
 tactful | plein de tact
@@ -74,7 +74,7 @@ Mum was *outvoted*, so we're having pizza again. | Maman a été *mise en minori
 the motion[the motions] | la motion
 The *motion* to ban Mondays was carried. | La *motion* visant à interdire le lundi fut adoptée.
 finalise | finaliser, mettre la dernière main à
-We must *finalise* the plan before the pub closes. | Nous devons *finaliser* le plan avant la fermeture du pub.
+We must *finalise~finalize* the plan before the pub closes. | Nous devons *finaliser* le plan avant la fermeture du pub.
 mull over | réfléchir longuement à, ruminer
 I'll *mull it over~think it over* in the bath. | J'y *réfléchirai longuement* dans mon bain.
 the green light | le feu vert

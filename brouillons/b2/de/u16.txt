@@ -1,7 +1,7 @@
 
 ##
 zugrunde liegen[liegt, lag, hat zugrunde gelegen] | être à la base de
-Ein vergessener Geburtstag scheint dem ganzen Streit *zugrunde zu liegen*. | Un anniversaire oublié semble *être à la base* de toute la dispute.
+Ein vergessener Geburtstag scheint dem ganzen Streit *zugrunde zu liegen~zu Grunde zu liegen*. | Un anniversaire oublié semble *être à la base* de toute la dispute.
 ausschlaggebend | déterminant, décisif
 Für den Umzug war der Balkon *ausschlaggebend~entscheidend*. | Pour le déménagement, c'est le balcon qui a été *déterminant*.
 hervorrufen[ruft hervor, rief hervor, hat hervorgerufen] | provoquer, susciter
@@ -48,7 +48,7 @@ Der Vollmond kann sich auf meine Tante *auswirken*. | La pleine lune peut *avoir
 der Schneeballeffekt[die Schneeballeffekte] | l'effet boule de neige
 Dank *Schneeballeffekt* kannte bald die ganze Stadt mein Kuchenrezept. | Par *effet boule de neige*, toute la ville a bientôt connu ma recette de gâteau.
 weitreichend | de grande portée, lourd
-Ein kleiner Tippfehler hatte *weitreichende* Folgen: tausend Pizzas. | Une petite faute de frappe eut des conséquences *de grande portée* : mille pizzas.
+Ein kleiner Tippfehler hatte *weitreichende~weit reichende* Folgen: tausend Pizzas. | Une petite faute de frappe eut des conséquences *de grande portée* : mille pizzas.
 der Engpass[die Engpässe] | la pénurie, le goulot d'étranglement
 Beim Klopapier gab es damals einen *Engpass*. | À l'époque, il y a eu une *pénurie* de papier toilette.
 eskalieren | dégénérer, s'envenimer
@@ -103,7 +103,7 @@ Sein *Schuldgefühl* dauerte genau bis zum Nachtisch. | Son *sentiment de culpab
 ### La faute à qui : schuld sein an, ohne dich wäre … nicht
 On désigne le responsable avec **schuld an** ou en imaginant ce qui se serait passé sans lui.
 T| schuld sein an + datif | Er **ist schuld an** dem Unfall. | c'est sa faute s'il y a eu l'accident
-T| die Schuld geben + datif | Sie **gibt mir die Schuld**. | elle me donne tort, elle m'accuse
+T| die Schuld geben + datif | Sie **gibt mir die Schuld**. | elle dit que c'est ma faute
 T| hätte … nicht, wäre … | **Hättest** du **nicht** geschlafen, **wäre** es nicht passiert. | si tu n'avais pas dormi, ça ne serait pas arrivé
 T| ohne + accusatif | **Ohne dich wäre** das nicht passiert. | sans toi, ça ne serait pas arrivé
 ! **Schuld** s'écrit avec une minuscule après **sein** (er ist **schuld**), avec une majuscule après **haben** et **geben** (er hat **Schuld**).
@@ -126,7 +126,7 @@ Der Witz über den Hut der Chefin hatte ein *Nachspiel*. | La blague sur le chap
 die Tragweite | la portée, l'ampleur
 Die *Tragweite* seines «Ja» verstand er erst nach der Hochzeit. | Il ne comprit la *portée* de son « oui » qu'après le mariage.
 unabsehbar | imprévisible, incalculable
-Die Folgen dieses Haarschnitts sind *unabsehbar*. | Les conséquences de cette coupe de cheveux sont *imprévisibles*.
+Die Folgen dieses Haarschnitts sind *unabsehbar~unvorhersehbar*. | Les conséquences de cette coupe de cheveux sont *imprévisibles*.
 nach hinten losgehen[geht los, ging los, ist losgegangen] | se retourner contre soi
 Der Plan mit der Überraschungsparty ist *nach hinten losgegangen*. | Le projet de fête surprise s'est *retourné contre nous*.
 der Glücksfall[die Glücksfälle] | l'aubaine, le coup de chance
@@ -136,7 +136,7 @@ Mit *verblüffender* Ruhe aß er die Suppe mit der Fliege. | Avec un calme *stup
 Aufsehen erregen | faire sensation
 Mit ihrem rosa Traktor wird sie *Aufsehen erregen*. | Avec son tracteur rose, elle va *faire sensation*.
 unverhofft | inespéré, inattendu
-Der *unverhoffte* Gewinn reichte genau für zwei Döner. | Le gain *inespéré* suffisait tout juste pour deux kebabs.
+Der *unverhoffte~unerwartete* Gewinn reichte genau für zwei Döner. | Le gain *inespéré* suffisait tout juste pour deux kebabs.
 glimpflich | sans trop de dégâts
 Der Sturz vom Elefanten ging *glimpflich* aus. | La chute de l'éléphant s'est terminée *sans trop de dégâts*.
 der Nebeneffekt[die Nebeneffekte] | l'effet secondaire (inattendu)
@@ -154,7 +154,7 @@ E Der Zug ist weg, *folglich* müssen wir laufen. = Le train est parti, nous dev
 Q Er verschlief, ___ er den Flug verpasste. [« si bien que »] = Il ne se réveilla pas, si bien qu'il rata l'avion. > sodass~so dass / damit / somit
 Q Das Dach ist kaputt, weshalb es ins Zimmer ___. [regnen, présent] = Le toit est cassé, c'est pourquoi il pleut dans la chambre. > regnet / regnen / geregnet
 Q Niemand kam, folglich ___ allein. [ich, essen, prétérit] = Personne ne vint, je mangeai donc seul. > aß ich / ich aß / ich esse
-Q Die Kiste war ___ schwer, dass sie zu dritt trugen. = La caisse était si lourde qu'ils la portèrent à trois. > so / sehr / zu
+Q Die Kiste war ___ schwer, dass wir sie zu dritt trugen. = La caisse était si lourde que nous l'avons portée à trois. > so / sehr / zu
 Q Sie hatte gewonnen, ___ sie alle einlud. [« c'est pourquoi »] = Elle avait gagné, c'est pourquoi elle invita tout le monde. > weshalb~weswegen / deshalb / darum
 Q Der Wein war leer, ___ endete der Abend. [« ainsi, donc »] = Il n'y avait plus de vin, la soirée prit donc fin. > somit~folglich~so~daher~deshalb~also / sodass / weshalb
 Q Es schneite so stark, ___ die Schule ausfiel. = Il neigeait si fort que l'école fut annulée. > dass / als / ob

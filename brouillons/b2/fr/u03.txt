@@ -19,7 +19,7 @@ L'*interprète* a rougi, puis a refusé de traduire. | The *interpreter* blushed
 la rédaction[les rédactions] | the newsroom, the editorial team
 Toute la *rédaction* attend l'article et les croissants. | The whole *newsroom* is waiting for the article and the croissants.
 le micro-trottoir[les micros-trottoirs] | the vox pop, the street interview
-Pendant le *micro-trottoir*, un pigeon a volé le micro. | During the *vox pop*, a pigeon stole the microphone.
+Pendant le *micro-trottoir~microtrottoir*, un pigeon a volé le micro. | During the *vox pop*, a pigeon stole the microphone.
 ### Ayant vu, étant arrivé: having done something
 The compound participle shows that one action was **finished before** the main one, often as its **cause**.
 T| ayant + past participle | **Ayant perdu** sa clé, il a sonné. | having lost his key

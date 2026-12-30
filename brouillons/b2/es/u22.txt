@@ -42,7 +42,7 @@ Q No contesta: ___ salido. [supposition, haber, futur] = Il ne répond pas : il 
 Q Debe de ___ dormido, no se oye nada. [estar] = Il doit être endormi, on n'entend rien. > estar / haber / está
 ##
 sonsacar | soutirer (des informations)
-Le *sonsacó* la verdad con dos croquetas. | Elle lui a *soutiré* la vérité avec deux croquettes.
+Le *sonsacó~sacó* la verdad con dos croquetas. | Elle lui a *soutiré* la vérité avec deux croquettes.
 O Le sonsacó con dos croquetas la verdad.
 prestar declaración | faire une déposition
 *Prestó declaración~Declaró* disfrazado de pirata. | Il a *fait sa déposition* déguisé en pirate.
@@ -54,7 +54,7 @@ O Recuerda un paraguas y un piano vagamente.
 contradecirse | se contredire
 Se *contradijo* antes de terminar la frase. | Il s'est *contredit* avant de finir sa phrase.
 deslavazado | décousu
-Su relato es *deslavazado*, pero divertido. | Son récit est *décousu*, mais amusant.
+Su relato es *deslavazado~deshilvanado*, pero divertido. | Son récit est *décousu*, mais amusant.
 el retrato robot | le portrait-robot
 El *retrato robot* se parecía al alcalde. | Le *portrait-robot* ressemblait au maire.
 merodear | rôder
@@ -144,7 +144,7 @@ La *mancha de sangre* era zumo de granada. | La *tache de sang* était du jus de
 delatar | trahir, dénoncer
 Lo *delató~traicionó* su perfume. | Son parfum l'a *trahi*.
 irrefutable | irréfutable
-La prueba parecía *irrefutable~indiscutible*, hasta que habló el gato. | La preuve semblait *irréfutable*, jusqu'à ce que le chat parle.
+La prueba parecía *irrefutable~indiscutible~irrebatible~incontestable*, hasta que habló el gato. | La preuve semblait *irréfutable*, jusqu'à ce que le chat parle.
 ### Resultó ser, se trataba de : la révélation
 Ces verbes présentent une découverte qui corrige ce que l'on croyait.
 T| resultar ser + nom | El cura **resultó ser** actor. | s'est révélé être acteur

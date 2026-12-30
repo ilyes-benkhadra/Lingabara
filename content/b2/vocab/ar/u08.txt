@@ -11,7 +11,7 @@
 السَّطْحِيَّة | la superficialité
 يَنْتَقِدُ *سَطْحِيَّةَ* الْجَرَائِدِ وَلَا يَقْرَأُ مِنْهَا إِلَّا الْأَبْرَاجَ. | Il critique la *superficialité* des journaux et n'en lit que l'horoscope.
 مُعَمَّقٌ | approfondi
-بَعْدَ دِرَاسَةٍ *مُعَمَّقَةٍ* لِلْقَائِمَةِ طَلَبَ عَمِّي الطَّبَقَ نَفْسَهُ كَالْعَادَةِ. | Après une étude *approfondie* de la carte, mon oncle a commandé le même plat, comme d'habitude.
+بَعْدَ دِرَاسَةٍ *مُعَمَّقَةٍ~مُتَعَمِّقَةٍ* لِلْقَائِمَةِ طَلَبَ عَمِّي الطَّبَقَ نَفْسَهُ كَالْعَادَةِ. | Après une étude *approfondie* de la carte, mon oncle a commandé le même plat, comme d'habitude.
 مِنْ مَنْظُورِ | sous l'angle de, du point de vue de
 رَوَتِ الْكَاتِبَةُ إِضْرَابَ النَّقْلِ *مِنْ مَنْظُورِ~مِنْ وِجْهَةِ نَظَرِ~مِنْ زَاوِيَةِ* حِمَارٍ سَعِيدٍ بِعَوْدَةِ عَمَلِهِ. | L'écrivaine a raconté la grève des transports *du point de vue* d'un âne heureux de retrouver son travail.
 حَصْرِيٌّ | exclusif
@@ -24,9 +24,9 @@
 الْغُمُوض | le mystère, l'ambiguïté
 فِي الْعُنْوَانِ *غُمُوضٌ* جَمِيلٌ فَلَا أَحَدَ يَعْرِفُ هَلِ الْمَقَالُ عَنِ الْحُبِّ أَمْ عَنِ الْجُبْنِ. | Il y a dans le titre un beau *mystère* : personne ne sait si l'article parle d'amour ou de fromage.
 التَّشْوِيق | le suspense, l'art de captiver
-لِكَيْ يَزِيدَ *التَّشْوِيقَ~الْإِثَارَةَ* لَمْ يَكْتُبِ الصَّحَفِيُّ نِهَايَةَ الْجُمْلَةِ. | Pour augmenter le *suspense*, le journaliste n'a pas écrit la fin de la phrase.
+لِكَيْ يَزِيدَ *التَّشْوِيقَ~الْإِثَارَةَ~التَّرَقُّبَ* لَمْ يَكْتُبِ الصَّحَفِيُّ نِهَايَةَ الْجُمْلَةِ. | Pour augmenter le *suspense*, le journaliste n'a pas écrit la fin de la phrase.
 مُبْتَذَلٌ | banal, éculé
-هَذَا الْعُنْوَانُ *مُبْتَذَلٌ* فَقَدْ قَرَأْتُهُ عَلَى ثَلَاثِ عُلَبِ سَرْدِينٍ. | Ce titre est *banal* : je l'ai lu sur trois boîtes de sardines.
+هَذَا الْعُنْوَانُ *مُبْتَذَلٌ~مُسْتَهْلَكٌ* فَقَدْ قَرَأْتُهُ عَلَى ثَلَاثِ عُلَبِ سَرْدِينٍ. | Ce titre est *banal* : je l'ai lu sur trois boîtes de sardines.
 الِاخْتِصَار[الِاخْتِصَارَات] | l'abréviation, le fait d'abréger
 مِنْ كَثْرَةِ *الِاخْتِصَارَاتِ* لَمْ يَفْهَمِ الْقُرَّاءُ مَنْ مَاتَ وَمَنْ تَزَوَّجَ. | À force d'*abréviations*, les lecteurs n'ont pas compris qui était mort et qui s'était marié.
 الصَّفْحَةُ الْأُولَى | la première page, la une

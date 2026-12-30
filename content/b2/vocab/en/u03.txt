@@ -9,7 +9,7 @@ At the *checkpoint*, a soldier asked for our autographs. | Au *poste de contrôl
 remote | isolé, reculé
 They filmed in a *remote* village without phones or shoes. | Ils ont filmé dans un village *reculé*, sans téléphones ni chaussures.
 first-hand | de première main, directement
-She saw the volcano *first-hand* and lost her eyebrows. | Elle a vu le volcan *de ses propres yeux* et y a perdu ses sourcils.
+She saw the volcano *first-hand~firsthand* and lost her eyebrows. | Elle a vu le volcan *de ses propres yeux* et y a perdu ses sourcils.
 rugged | accidenté, sauvage (terrain)
 The *rugged* landscape was beautiful but bad for high heels. | Le paysage *accidenté* était beau, mais mauvais pour les talons hauts.
 unfold | se dérouler, se jouer
@@ -40,7 +40,7 @@ What's all this *commotion~fuss* about? It's only a mouse. | Pourquoi tout ce *r
 vouch for | se porter garant de
 I can *vouch for* him: he was asleep on my sofa. | Je peux *me porter garant* de lui : il dormait sur mon canapé.
 catch a glimpse of[caught a glimpse of] | entrevoir, apercevoir
-We *caught a glimpse of* the Queen eating chips. | Nous avons *aperçu* la reine en train de manger des frites.
+We *caught a glimpse of~caught sight of* the Queen eating chips. | Nous avons *aperçu* la reine en train de manger des frites.
 ## Ce que montrent les images | What the pictures show
 the caption[the captions] | la légende (d'une image)
 The *caption* says "Minister", but it's a potato. | La *légende* dit « ministre », mais c'est une pomme de terre.
@@ -57,14 +57,14 @@ The *grainy* picture shows a monster or a sock. | L'image *granuleuse* montre un
 aerial | aérien
 From the *aerial* view, our garden looks like a mistake. | Sur la vue *aérienne*, notre jardin a l'air d'une erreur.
 the backdrop[the backdrops] | la toile de fond, le décor
-They got married against a *backdrop* of cows and rain. | Ils se sont mariés avec des vaches et la pluie en *toile de fond*.
+They got married against a *backdrop~background* of cows and rain. | Ils se sont mariés avec des vaches et la pluie en *toile de fond*.
 staged | mis en scène
 The "surprise" kiss was obviously *staged*. | Le baiser « surprise » était manifestement *mis en scène*.
 doctored | truqué, trafiqué
 The photo was *doctored~altered*: he doesn't have a six-pack. | La photo était *truquée* : il n'a pas de tablettes de chocolat.
 ## La voix du journaliste | The journalist's voice
 the voice-over[the voice-overs] | la voix off
-The *voice-over* made my cat video sound like history. | La *voix off* donnait à la vidéo de mon chat un air de grande histoire.
+The *voice-over~voiceover* made my cat video sound like history. | La *voix off* donnait à la vidéo de mon chat un air de grande histoire.
 the commentary | le commentaire (en direct)
 Grandad provides a loud *commentary* on every film. | Papi fait un *commentaire* bruyant sur chaque film.
 impartial | impartial

@@ -7,7 +7,7 @@ Eating cake for breakfast is a moral *grey area*. | Manger du gâteau au petit-d
 lukewarm | tiède, sans enthousiasme
 The reaction to his poem was *lukewarm~tepid*, like the tea. | La réaction à son poème fut *tiède*, comme le thé.
 half-hearted | peu convaincu, du bout des lèvres
-She gave a *half-hearted* smile and hid the present. | Elle fit un sourire *peu convaincu* et cacha le cadeau.
+She gave a *half-hearted~halfhearted* smile and hid the present. | Elle fit un sourire *peu convaincu* et cacha le cadeau.
 hesitant | hésitant
 The *hesitant* swimmer spent an hour on the edge. | Le nageur *hésitant* passa une heure au bord.
 sit on the fence[sat on the fence] | ne pas prendre parti
@@ -47,7 +47,7 @@ It's *doubtful* that the cat will apologise. | Il est *peu probable* que le chat
 undoubtedly | indubitablement, sans aucun doute
 This is *undoubtedly~without a doubt~definitely~certainly* the worst soup in Scotland. | C'est *sans aucun doute* la pire soupe d'Écosse.
 presumably | sans doute, vraisemblablement
-The lights are off, so *presumably* they're asleep. | Les lumières sont éteintes, donc ils dorment *vraisemblablement*.
+The lights are off, so *presumably~probably* they're asleep. | Les lumières sont éteintes, donc ils dorment *vraisemblablement*.
 arguably | sans doute (on peut le soutenir)
 It's *arguably* the best song ever written about a spoon. | C'est *sans doute* la meilleure chanson jamais écrite sur une cuillère.
 the hunch[the hunches] | l'intuition, le pressentiment
@@ -180,7 +180,7 @@ I *swallowed my pride* and asked a child for directions. | J'ai *ravalé ma fier
 eat one's words[ate one's words] | ravaler ses paroles
 He had to *eat his words* when the donkey won. | Il dut *ravaler ses paroles* quand l'âne gagna.
 backtrack | faire machine arrière
-She called him lazy, then quickly *backtracked*. | Elle le traita de paresseux, puis *fit* vite *machine arrière*.
+She called him lazy, then quickly *backtracked~backpedalled~backpedaled*. | Elle le traita de paresseux, puis *fit* vite *machine arrière*.
 O She called him lazy then backtracked quickly.
 grow on[grew on, grown on] | plaire de plus en plus à
 At first I hated olives, but they've *grown on* me. | Au début, je détestais les olives, mais elles *me plaisent de plus en plus*.

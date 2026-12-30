@@ -30,7 +30,7 @@ Avec un peu d'*argile*, elle a fait un éléphant sans oreilles. | With a little
 le bronze[les bronzes] | bronze
 Le lion en *bronze* a le nez usé par les caresses. | The *bronze* lion's nose is worn from being stroked.
 rugueux[rugueuse] | rough
-La surface est *rugueuse* comme la barbe de mon oncle. | The surface is *rough*, like my uncle's beard.
+La surface est *rugueuse~râpeuse* comme la barbe de mon oncle. | The surface is *rough*, like my uncle's beard.
 la texture[les textures] | the texture
 J'aime la *texture* du bois, pas celle du béton. | I like the *texture* of wood, not that of concrete.
 sculpter | to sculpt, to carve

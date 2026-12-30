@@ -34,7 +34,7 @@
 الْكِمَامَة[الْكِمَامَات] | le masque (médical)
 تَحْتَ *الْكِمَامَةِ~الْقِنَاعِ الطِّبِّيِّ* كَانَ الْمُدِيرُ يَأْكُلُ وَلَا أَحَدَ يَعْلَمُ. | Sous son *masque*, le directeur mangeait, et personne ne le savait.
 الْمَنَاعَة | l'immunité (du corps)
-تَقُولُ جَدَّتِي إِنَّ الثُّومَ يُقَوِّي *الْمَنَاعَةَ* وَيُبْعِدُ الزُّوَّارَ أَيْضًا. | Ma grand-mère dit que l'ail renforce l'*immunité* et éloigne aussi les visiteurs.
+تَقُولُ جَدَّتِي إِنَّ الثُّومَ يُقَوِّي *الْمَنَاعَةَ~الْحَصَانَةَ* وَيُبْعِدُ الزُّوَّارَ أَيْضًا. | Ma grand-mère dit que l'ail renforce l'*immunité* et éloigne aussi les visiteurs.
 التَّعْقِيم | la désinfection, la stérilisation
 بَعْدَ *التَّعْقِيمِ~التَّطْهِيرِ* صَارَتْ رَائِحَةُ الْبَيْتِ كَرَائِحَةِ مُسْتَشْفًى فِي عُطْلَةٍ. | Après la *désinfection*, la maison sentait comme un hôpital en vacances.
 مُعْدٍ | contagieux
@@ -96,8 +96,8 @@
 يَحِلُّ جَدِّي *الْكَلِمَاتِ الْمُتَقَاطِعَةَ* وَيَخْتَرِعُ الْكَلِمَةَ الَّتِي لَا يَجِدُهَا. | Mon grand-père fait des *mots croisés* et invente le mot qu'il ne trouve pas.
 مُتَوَسِّطُ الْعُمْر | l'espérance de vie, l'âge moyen
 اِرْتَفَعَ *مُتَوَسِّطُ الْعُمْرِ~مُعَدَّلُ الْعُمْرِ* فِي الْقَرْيَةِ مُنْذُ أَنْ أُغْلِقَ طَرِيقُ الْمَدِينَةِ. | L'*espérance de vie* a augmenté au village depuis que la route de la ville est fermée.
-الْمُعَمِّر[الْمُعَمِّرُونَ] | la personne très âgée, le centenaire
-يَقُولُ *الْمُعَمِّرُ* إِنَّ سِرَّهُ زَيْتُ الزَّيْتُونِ وَالْكَذِبُ فِي عُمْرِهِ. | Le *centenaire* dit que son secret, c'est l'huile d'olive et mentir sur son âge.
+الْمُعَمَّر[الْمُعَمَّرُونَ] | la personne très âgée, le centenaire
+يَقُولُ *الْمُعَمَّرُ* إِنَّ سِرَّهُ زَيْتُ الزَّيْتُونِ وَالْكَذِبُ فِي عُمْرِهِ. | Le *centenaire* dit que son secret, c'est l'huile d'olive et mentir sur son âge.
 الْبَصَر | la vue
 ضَعُفَ *بَصَرُ~نَظَرُ* عَمِّي فَصَارَ يُسَلِّمُ عَلَى الْأَشْجَارِ. | La *vue* de mon oncle a baissé : il s'est mis à saluer les arbres.
 الرَّشَاقَة | l'agilité, la sveltesse

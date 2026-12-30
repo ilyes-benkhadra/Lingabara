@@ -36,7 +36,7 @@ He was arrested for *fraud* after selling the Eiffel Tower. | Il a été arrêt�
 the shoplifter[the shoplifters] | le voleur à l'étalage
 The *shoplifter* walked out with a turkey under his hat. | Le *voleur à l'étalage* est sorti avec une dinde sous son chapeau.
 the offence[the offences] | l'infraction, le délit
-Wearing socks with sandals is not yet an *offence*. | Porter des chaussettes avec des sandales n'est pas encore un *délit*.
+Wearing socks with sandals is not yet an *offence~offense*. | Porter des chaussettes avec des sandales n'est pas encore un *délit*.
 the ransom | la rançon
 They demanded a *ransom* of two million biscuits. | Ils exigèrent une *rançon* de deux millions de biscuits.
 the criminal record[the criminal records] | le casier judiciaire

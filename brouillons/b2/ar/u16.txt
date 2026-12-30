@@ -43,7 +43,7 @@ Q لَمْ ___ عَنِ الْحَادِثِ أَيُّ جَرْحَى. [نَت�
 السِّلْسِلَة[السَّلَاسِل] | la chaîne, la série
 بَدَأَتْ *سِلْسِلَةُ* الْكَوَارِثِ بِقِشْرَةِ مَوْزٍ أَمَامَ بَابِ الْمَخْبَزِ. | La *série* de catastrophes a commencé par une peau de banane devant la porte de la boulangerie.
 التَّدَاعِيَات | les répercussions, les retombées
-لَا يَزَالُ الْحَيُّ يَعِيشُ *تَدَاعِيَاتِ~عَوَاقِبَ~نَتَائِجَ* حَفْلَةِ الْكَارَاوْكِي الْأَخِيرَةِ. | Le quartier vit encore les *répercussions* de la dernière soirée karaoké.
+لَا يَزَالُ الْحَيُّ يَعِيشُ *تَدَاعِيَاتِ~عَوَاقِبَ~نَتَائِجَ~تَبِعَاتِ* حَفْلَةِ الْكَارَاوْكِي الْأَخِيرَةِ. | Le quartier vit encore les *répercussions* de la dernière soirée karaoké.
 الْأَثَرُ الْجَانِبِيّ[الْآثَارُ الْجَانِبِيَّة] | l'effet secondaire
 لِهَذَا الدَّوَاءِ *أَثَرٌ جَانِبِيٌّ* غَرِيبٌ فَهُوَ يَجْعَلُ الْمَرِيضَ يُغَنِّي. | Ce médicament a un étrange *effet secondaire* : il fait chanter le malade.
 مُتَتَالٍ[مُتَتَالِيَةٌ] | successif, consécutif
@@ -93,7 +93,7 @@ Q سَبَّبَ لَنَا التَّأْخِيرُ ___ كَثِيرَةً. [م
 سُوءُ الْحَظّ | la malchance
 أَلَيْسَ مِنْ *سُوءِ الْحَظِّ~سُوءِ حَظِّي* أَنْ أَلْتَقِيَ بِطَبِيبِ أَسْنَانِي فِي مَحَلِّ الْحَلْوَى؟ | N'est-ce pas de la *malchance* que de rencontrer mon dentiste à la pâtisserie ?
 الْمُتَسَبِّب[الْمُتَسَبِّبُونَ] | le responsable (d'un dommage)
-عَثَرَتِ الشُّرْطَةُ عَلَى *الْمُتَسَبِّبِ~الْمَسْؤُولِ* فِي الْحَرِيقِ وَهُوَ يَشْوِي السَّمَكَ. | La police a trouvé le *responsable* de l'incendie en train de griller du poisson.
+عَثَرَتِ الشُّرْطَةُ عَلَى *الْمُتَسَبِّبِ~الْمَسْؤُولِ~الْجَانِي* فِي الْحَرِيقِ وَهُوَ يَشْوِي السَّمَكَ. | La police a trouvé le *responsable* de l'incendie en train de griller du poisson.
 التَّقْصِير | le manquement, la négligence
 اِعْتَرَفَ الْحَارِسُ *بِالتَّقْصِيرِ~بِتَقْصِيرِهِ~بِالْإِهْمَالِ* فَقَدْ نَامَ فِي سَرِيرِ الْمَلِكِ. | Le gardien a reconnu son *manquement* : il avait dormi dans le lit du roi.
 الْجَانِي[الْجُنَاة] | le coupable, le responsable
@@ -139,7 +139,7 @@ O كَانَتِ عَكْسِيَّةً النَّتِيجَةُ فَالْفِ�
 طَرَأَ | survenir
 *طَرَأَ~حَدَثَ* تَغْيِيرٌ بَسِيطٌ عَلَى الْخُطَّةِ وَهُوَ أَنَّ الطَّائِرَةَ رَحَلَتْ أَمْسِ. | Un petit changement est *survenu* dans le programme : l'avion est parti hier.
 النِّعْمَة[النِّعَم] | la bénédiction, le bienfait
-اِنْقِطَاعُ الْإِنْتَرْنِت *نِعْمَةٌ~بَرَكَةٌ* فَقَدِ اكْتَشَفْتُ أَنَّ لِي أُخْتًا. | La coupure d'Internet est une *bénédiction* : j'ai découvert que j'avais une sœur.
+اِنْقِطَاعُ الْإِنْتِرْنِت *نِعْمَةٌ~بَرَكَةٌ* فَقَدِ اكْتَشَفْتُ أَنَّ لِي أُخْتًا. | La coupure d'Internet est une *bénédiction* : j'ai découvert que j'avais une sœur.
 الْمُصَادَفَة[الْمُصَادَفَات] | la coïncidence
 يَا لَهَا مِنْ *مُصَادَفَةٍ~صُدْفَةٍ* فَطَبِيبِي وَخَبَّازِي وَقَاضِيَّ إِخْوَةٌ. | Quelle *coïncidence* ! Mon médecin, mon boulanger et mon juge sont frères.
 ### Finir par, ne pas tarder à : اِنْتَهَى بِهِ الْأَمْرُ إِلَى, مَا لَبِثَ أَنْ

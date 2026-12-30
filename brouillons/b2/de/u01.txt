@@ -83,7 +83,7 @@ Q Darf ich eine Frage ___? = Puis-je poser une question ? > stellen / machen / g
 Q Wir müssen endlich eine Entscheidung ___. = Nous devons enfin prendre une décision. > treffen / nehmen / stellen
 ##
 beharren auf | s'obstiner à, ne pas démordre de
-Er *beharrt* auf seiner Version, obwohl es ein Video gibt. | Il ne *démord* pas de sa version, bien qu'il existe une vidéo.
+Er *beharrt~besteht* auf seiner Version, obwohl es ein Video gibt. | Il ne *démord* pas de sa version, bien qu'il existe une vidéo.
 standhaft | ferme, inébranlable
 Sie blieb *standhaft~unerschütterlich* und aß kein einziges Stück. | Elle est restée *ferme* et n'a pas mangé un seul morceau.
 vertreten[vertritt, vertrat, hat vertreten] | défendre (une opinion)
@@ -172,7 +172,7 @@ O Wir haben gegen den Spinat einmütig gestimmt.
 die Kluft | le fossé, l'abîme
 Zwischen Tee- und Kaffeetrinkern liegt eine tiefe *Kluft*. | Il y a un *fossé* profond entre les buveurs de thé et de café.
 gutheißen[heißt gut, hieß gut, hat gutgeheißen] | approuver
-Ich kann das nicht *gutheißen~billigen*, aber es war lustig. | Je ne peux pas *approuver*, mais c'était drôle.
+Ich kann das nicht *gutheißen~billigen~genehmigen*, aber es war lustig. | Je ne peux pas *approuver*, mais c'était drôle.
 überbrücken | combler (un fossé, une différence)
 Humor kann fast jeden Graben *überbrücken~überwinden*. | L'humour peut *combler* presque tous les fossés.
 der Konsens | le consensus

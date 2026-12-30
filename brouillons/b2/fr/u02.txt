@@ -127,7 +127,7 @@ Je ne veux pas *généraliser*, mais mes cousins ronflent tous. | I don't want t
 le stéréotype[les stéréotypes] | the stereotype
 Avec son béret et sa baguette, il est un *stéréotype~cliché* vivant. | With his beret and his baguette, he's a living *stereotype*.
 l'idée reçue (féminin)[les idées reçues] | the common misconception
-Encore une *idée reçue* : les poissons rouges ont bonne mémoire. | Another *misconception*: goldfish actually have a good memory.
+Encore une *idée reçue* : les poissons rouges n'ont aucune mémoire. | Another *misconception*: goldfish have no memory.
 mettre dans le même panier[mis dans le même panier] | to lump together
 Arrête de *mettre dans le même panier~mettre dans le même sac* dentistes et vampires. | Stop *lumping* dentists and vampires *together*.
 caricatural[caricaturale, caricaturaux] | caricatured, exaggerated
@@ -182,7 +182,7 @@ se rendre à l'évidence[rendu à l'évidence] | to face the facts
 Il faut se *rendre à l'évidence* : le gâteau est cru. | We have to *face the facts*: the cake is raw.
 mûrir[mûri] | to mature, to ripen
 Laisse cette idée *mûrir* comme un bon fromage. | Let this idea *mature* like a good cheese.
-### En venir à, revenir sur, finir par: how opinions change
+### En venir à, revenir sur, changer de: how opinions change
 These verbs describe the **path** from one opinion to another.
 T| en venir à + inf. | J'**en suis venu à** douter. | I came to have doubts
 T| revenir sur + noun | Il est **revenu sur** sa décision. | he went back on his decision
@@ -196,7 +196,7 @@ Q J'en suis ___ à regretter mon choix. [venir] = I've come to regret my choice.
 Q Il refuse de revenir ___ sa décision. = He refuses to go back on his decision. > sur / à / de
 Q J'ai changé ___ avis en lisant ce livre. = I changed my mind when I read this book. > d' / mon / l'
 Q Comment en es-tu ___ à croire ça ? [arriver] = How did you come to believe that? > arrivé~arrivée / arriver / arrives
-Q Il a fini ___ admettre son erreur. = He ended up admitting his mistake. > par / de / à
+Q Il en est venu ___ admettre son erreur. = He came to admit his mistake. > à / de / par
 Q Tu m'as fait ___ d'avis. [changer] = You made me change my mind. > changer / changé / change
 Q Je ne le vois ___ de la même façon. [« not any more »] = I don't see it the same way any more. > plus / pas / rien
 Q Elle est revenue ___ ses promesses. = She went back on her promises. > sur / de / dans

@@ -51,7 +51,7 @@ Eine Zigarette genügt für einen *Waldbrand*. | Une cigarette suffit pour un *i
 sich ausbreiten[breitet sich aus, breitete sich aus, hat sich ausgebreitet] | se propager, s'étendre
 Das Feuer hat sich trotz des Regens *ausgebreitet*. | Le feu *s'est propagé* malgré la pluie.
 der Deich[die Deiche] | la digue
-Auf dem *Deich* mähen Schafe umsonst den Rasen. | Sur la *digue*, des moutons tondent la pelouse gratuitement.
+Auf dem *Deich~Damm* mähen Schafe umsonst den Rasen. | Sur la *digue*, des moutons tondent la pelouse gratuitement.
 die Missernte[die Missernten] | la mauvaise récolte
 Nach der *Missernte* gab es Pommes nur für Könige. | Après la *mauvaise récolte*, il n'y eut des frites que pour les rois.
 unbewohnbar | inhabitable
@@ -76,7 +76,7 @@ Das System ist *fehleranfällig*, besonders wenn ich davor sitze. | Le système 
 auf Knopfdruck | en appuyant sur un bouton
 Kaffee gibt es *auf Knopfdruck*, gute Laune nicht. | Le café s'obtient *en appuyant sur un bouton*, pas la bonne humeur.
 das Einfühlungsvermögen | l'empathie
-Ein Navi ohne *Einfühlungsvermögen* sagt nur: «Bitte wenden!» | Un GPS sans *empathie* dit seulement : « Faites demi-tour ! »
+Ein Navi ohne *Einfühlungsvermögen~Empathie* sagt nur: «Bitte wenden!» | Un GPS sans *empathie* dit seulement : « Faites demi-tour ! »
 das Bewusstsein | la conscience
 Hat mein Staubsauger ein *Bewusstsein* oder nur Hunger? | Mon aspirateur a-t-il une *conscience* ou seulement faim ?
 die Abhängigkeit von[die Abhängigkeiten] | la dépendance à
