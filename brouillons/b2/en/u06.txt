@@ -1,3 +1,4 @@
+
 ##
 catchy | accrocheur, entraînant
 The tune is so *catchy* that the dentist hums it. | L'air est si *entraînant* que le dentiste le fredonne.
@@ -52,7 +53,7 @@ The hotel *caters for* families, honeymooners and one vampire. | L'hôtel *s'adr
 tailor-made | sur mesure
 We offer *tailor-made~customised~bespoke* holidays for people who hate holidays. | Nous proposons des vacances *sur mesure* aux gens qui détestent les vacances.
 high-end | haut de gamme
-It's a *high-end~upmarket* shop: even the bags have bags. | C'est un magasin *haut de gamme* : même les sacs ont des sacs.
+It's a *high-end* shop: even the bags have bags. | C'est un magasin *haut de gamme* : même les sacs ont des sacs.
 mainstream | grand public, dominant
 His music is too strange for *mainstream* radio. | Sa musique est trop étrange pour les radios *grand public*.
 gullible | crédule

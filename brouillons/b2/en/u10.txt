@@ -1,3 +1,4 @@
+
 ##
 the terms and conditions | les conditions générales
 I accepted the *terms and conditions* and lost a kidney. | J'ai accepté les *conditions générales* et perdu un rein.
@@ -72,7 +73,7 @@ Q The seller is ___ to replace the product. [require] = Le vendeur est tenu de r
 Q Who is liable ___ the repairs? [responsabilité] = Qui est responsable des réparations ? > for / to / with
 Q This offer is subject ___ certain conditions. = Cette offre est soumise à certaines conditions. > to / for / under
 Q You are not ___ to give a reason. [oblige] = Vous n'êtes pas obligé de donner une raison. > obliged / obliging / oblige
-Q Late payers are liable ___ a fine. [risque] = Les mauvais payeurs sont passibles d'une amende. > to~for / with / by
+Q Late payers are liable ___ be fined. [risque] = Les mauvais payeurs risquent une amende. > to / for / by
 Q Employees are required ___ gloves. [wear] = Les employés sont tenus de porter des gants. > to wear / wearing / wear
 Q Delivery times are ___ to change. [« soumis »] = Les délais de livraison sont susceptibles de changer. > subject~liable / object / liability
 Q The company is not ___ for lost umbrellas. [« responsable »] = L'entreprise n'est pas responsable des parapluies perdus. > liable~responsible / subject / guilty

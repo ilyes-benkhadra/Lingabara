@@ -1,3 +1,4 @@
+
 ##
 the chorus[the choruses] | le refrain
 We only know the *chorus*, so we sing it nine times. | Nous ne connaissons que le *refrain*, alors nous le chantons neuf fois.
@@ -130,7 +131,7 @@ Is this song about a jealous penguin *autobiographical*? | Cette chanson sur un 
 the heartbreak | le chagrin d'amour
 Every *heartbreak* earned her another million. | Chaque *chagrin d'amour* lui a rapporté un million de plus.
 upbeat | entraînant, optimiste
-It's an *upbeat~cheerful* song about a tax inspection. | C'est une chanson *entraînante* sur un contrôle fiscal.
+It's an *upbeat* song about a tax inspection. | C'est une chanson *entraînante* sur un contrôle fiscal.
 conceal | dissimuler
 The cheerful melody *conceals~hides* a cry for help. | La mélodie joyeuse *dissimule* un appel à l'aide.
 the interpretation[the interpretations] | l'interprétation

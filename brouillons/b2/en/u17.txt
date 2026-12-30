@@ -1,3 +1,4 @@
+
 ##
 the sensor[the sensors] | le capteur
 A *sensor* warns the bin when it smells. | Un *capteur* prévient la poubelle quand elle sent mauvais.

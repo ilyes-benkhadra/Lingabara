@@ -1,3 +1,4 @@
+
 ##
 the neuron[the neurons] | le neurone
 I lost several *neurons* during that meeting. | J'ai perdu plusieurs *neurones* pendant cette réunion.
@@ -85,7 +86,7 @@ The first *prototype* flew straight into the soup. | Le premier *prototype* a vo
 the inventor[the inventors] | l'inventeur
 The *inventor* of this chair clearly never sat down. | L'*inventeur* de cette chaise ne s'est visiblement jamais assis.
 ingenious | ingénieux
-It's an *ingenious~clever* system of ropes, buckets and cousins. | C'est un système *ingénieux* de cordes, de seaux et de cousins.
+It's an *ingenious* system of ropes, buckets and cousins. | C'est un système *ingénieux* de cordes, de seaux et de cousins.
 groundbreaking | révolutionnaire, novateur
 Their *groundbreaking~revolutionary~innovative* spoon doubles as a hat. | Leur cuillère *révolutionnaire* sert aussi de chapeau.
 the pioneer[the pioneers] | le pionnier

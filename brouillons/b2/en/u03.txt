@@ -1,3 +1,4 @@
+
 ##
 the footage | les images (filmées)
 The *footage* shows a seal stealing the reporter's lunch. | Les *images* montrent un phoque en train de voler le déjeuner du journaliste.
@@ -6,7 +7,7 @@ The *crew* slept in the van with three goats. | L'*équipe* a dormi dans la cami
 the checkpoint[the checkpoints] | le poste de contrôle
 At the *checkpoint*, a soldier asked for our autographs. | Au *poste de contrôle*, un soldat nous a demandé des autographes.
 remote | isolé, reculé
-They filmed in a *remote~isolated* village without phones or shoes. | Ils ont filmé dans un village *reculé*, sans téléphones ni chaussures.
+They filmed in a *remote* village without phones or shoes. | Ils ont filmé dans un village *reculé*, sans téléphones ni chaussures.
 first-hand | de première main, directement
 She saw the volcano *first-hand* and lost her eyebrows. | Elle a vu le volcan *de ses propres yeux* et y a perdu ses sourcils.
 rugged | accidenté, sauvage (terrain)
@@ -39,7 +40,7 @@ Q ___ tired, the driver stopped for a coffee. [feel] = Se sentant fatigué, le c
 Q Not ___ to wake the baby, they whispered. [want] = Ne voulant pas réveiller le bébé, ils chuchotèrent. > wanting / wanted / want
 ##
 the bystander[the bystanders] | le passant, le témoin (par hasard)
-A *bystander~passer-by~onlooker* filmed the whole thing with a sandwich in his hand. | Un *passant* filma toute la scène, un sandwich à la main.
+A *bystander~passer-by* filmed the whole thing with a sandwich in his hand. | Un *passant* filma toute la scène, un sandwich à la main.
 the eyewitness[the eyewitnesses] | le témoin oculaire
 According to one *eyewitness*, the thief was wearing slippers. | D'après un *témoin oculaire*, le voleur portait des pantoufles.
 recall | se rappeler

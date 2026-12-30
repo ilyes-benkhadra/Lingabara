@@ -1,3 +1,4 @@
+
 ##
 the synonym[the synonyms] | le synonyme
 There's no *synonym* for my grandmother's soup. | Il n'y a pas de *synonyme* pour la soupe de ma grand-mère.
@@ -124,7 +125,7 @@ read between the lines[read between the lines] | lire entre les lignes
 the allusion[the allusions] | l'allusion
 Nobody understood his *allusion* to the turnip. | Personne n'a compris son *allusion* au navet.
 unspoken | tacite, non dit
-It's an *unspoken~tacit* rule: never touch Dad's chair. | C'est une règle *tacite* : ne jamais toucher au fauteuil de papa.
+It's an *unspoken* rule: never touch Dad's chair. | C'est une règle *tacite* : ne jamais toucher au fauteuil de papa.
 the undertone[the undertones] | le ton sous-jacent, la nuance cachée
 His "well done" had a worrying *undertone*. | Il y avait dans son « bravo » une *nuance* inquiétante.
 evasive | évasif

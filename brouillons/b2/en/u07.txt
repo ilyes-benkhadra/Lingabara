@@ -1,6 +1,7 @@
+
 ##
 eerie | étrange et inquiétant
-An *eerie~spooky* light was coming from the fridge. | Une lumière *étrange et inquiétante* sortait du frigo.
+An *eerie* light was coming from the fridge. | Une lumière *étrange et inquiétante* sortait du frigo.
 creak | grincer, craquer
 The stairs *creaked* although nobody was there. | L'escalier *grinçait*, bien qu'il n'y eût personne.
 howl | hurler (loup, vent)
@@ -95,7 +96,7 @@ The audience *gasped* when his wig fell into the soup. | Le public *eut le souff
 creep[crept, crept] | se glisser, avancer sans bruit
 A shadow *crept* along the wall and stole a biscuit. | Une ombre *se glissa* le long du mur et vola un biscuit.
 ominous | menaçant, de mauvais augure
-There was an *ominous~threatening* silence from the children's room. | Un silence *menaçant* venait de la chambre des enfants.
+There was an *ominous* silence from the children's room. | Un silence *menaçant* venait de la chambre des enfants.
 nail-biting | palpitant, à suspense
 It was a *nail-biting* final between two snails. | Ce fut une finale *palpitante* entre deux escargots.
 ### Une évolution lente : it grew darker and darker, little by little

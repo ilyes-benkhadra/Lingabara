@@ -1,10 +1,11 @@
+
 ##
 the standpoint[the standpoints] | le point de vue, l'angle
 From the cat's *standpoint~point of view~viewpoint*, we are the pets. | Du *point de vue* du chat, c'est nous les animaux de compagnie.
 topical | d'actualité
 She chose a *topical* subject: the price of butter. | Elle a choisi un sujet *d'actualité* : le prix du beurre.
 in-depth | approfondi
-He wrote an *in-depth~detailed~thorough* study of his own beard. | Il a écrit une étude *approfondie* de sa propre barbe.
+He wrote an *in-depth* study of his own beard. | Il a écrit une étude *approfondie* de sa propre barbe.
 the columnist[the columnists] | le chroniqueur
 Our *columnist* complains about bicycles every Tuesday. | Notre *chroniqueur* se plaint des vélos tous les mardis.
 O Our columnist complains every Tuesday about bicycles.
@@ -36,7 +37,7 @@ Q The first thing I do ___ check my sources. [be, présent] = La première chose
 Q ___ he ever talks about is football. [« tout ce que »] = Tout ce dont il parle, c'est le football. > All / Which / Every
 Q The reason I'm late is ___ I lost my shoes. = Si je suis en retard, c'est que j'ai perdu mes chaussures. > that / what / than
 Q The only thing that ___ is the angle. [matter, présent] = La seule chose qui compte, c'est l'angle. > matters / matter / mattering
-Q The ___ is, nobody reads the last page. [« chose »] = Le problème, c'est que personne ne lit la dernière page. > thing~fact~truth / why / that
+Q The ___ is, nobody reads the last page. [« chose »] = Le problème, c'est que personne ne lit la dernière page. > thing~fact~truth~problem~trouble / why / that
 Q All she did ___ change one word. [be, passé] = Tout ce qu'elle a fait, c'est changer un mot. > was / did / were
 ##
 the clickbait | le piège à clics
@@ -171,7 +172,7 @@ the word count | le nombre de mots
 redundant | redondant ; licencié
 In "free gift", the word "free" is *redundant~unnecessary*. | Dans « cadeau gratuit », le mot « gratuit » est *redondant*.
 the anticlimax | la chute décevante
-After such suspense, the ending was an *anticlimax~let-down*. | Après un tel suspense, la fin fut une *chute décevante*.
+After such suspense, the ending was an *anticlimax*. | Après un tel suspense, la fin fut une *chute décevante*.
 linger | s'attarder, persister
 The smell of fish *lingered* long after the speech. | L'odeur de poisson *persista* longtemps après le discours.
 food for thought | matière à réflexion

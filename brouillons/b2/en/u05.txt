@@ -1,3 +1,4 @@
+
 ##
 the glitch[the glitches] | le bug, le petit problème technique
 Because of a *glitch~bug*, my fridge ordered ninety lemons. | À cause d'un *bug*, mon frigo a commandé quatre-vingt-dix citrons.
@@ -179,8 +180,8 @@ These instructions are *foolproof*, but they haven't met my uncle. | Ces instruc
 ### Le style des consignes : is to be, should be kept, must not be
 Les notices emploient l'**impératif**, le **passif avec should / must** et, dans un style officiel, **be to** + verbe.
 T| should be + participe | It **should be kept** dry. | à conserver au sec
-T| be to be + participe (officiel) | The form **is to be signed**. | le formulaire doit être signé
-T| be not to be + participe | This door **is not to be opened**. | il est interdit d'ouvrir cette porte
+T| is / are to be + participe (officiel) | The form **is to be signed**. | le formulaire doit être signé
+T| is / are not to be + participe | This door **is not to be opened**. | il est interdit d'ouvrir cette porte
 T| must not be + participe | It **must not be exposed** to the sun. | ne pas exposer au soleil
 ! **Is to be** + participe a le sens d'un ordre, et non d'un simple futur : « The form **is to be signed** » = il faut le signer.
 E This product *should be stored* in a cool place. = Ce produit doit être conservé dans un endroit frais.
