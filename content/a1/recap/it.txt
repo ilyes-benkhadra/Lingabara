@@ -5,7 +5,7 @@ R **ge, gi** se disent « dj ». > Buongiorno, signora.
 R **gli** se dit « lyi ». > La mia famiglia.
 R **gn** se dit comme en français. > Grazie, signora.
 R Une double consonne s'entend vraiment. > Buonanotte, papà.
-R Le **h** ne se prononce pas. > Ho fame.
+R On prononce presque toutes les lettres, sauf le **h**. > Ho fame.
 ## u01l2
 T
 R Le pronom est souvent absent, le verbe suffit. > Sono Sara.
@@ -70,6 +70,7 @@ R Le premier du mois : **il primo**. > Oggi è il primo gennaio.
 R Devant 8 et 11 : **l'**. > Il mio compleanno è l'8 marzo.
 R « En juillet » : **a luglio**. > La festa è a luglio.
 R L'année seule prend l'article : **nel 2026**. Dans une date complète, non. > Oggi è il 3 maggio 2026. = Aujourd'hui, nous sommes le 3 mai 2026.
+R Pour demander : **Che giorno è oggi?** ou **Quando è…?** > Quando è la festa?
 ## u04l1
 R **C'è** : il y a, avec une seule chose. > C'è un giardino.
 R **Ci sono** : il y a, avec plusieurs choses. > Ci sono tre camere.
@@ -89,7 +90,7 @@ R En **-o** : quatre formes. > La porta è rossa.
 R En **-e** : deux formes. > Ho due sedie verdi.
 R **Blu**, **rosa** et **viola** ne changent jamais. > Ho due camicie blu.
 R **Bianco** garde le son « k » : bianchi, bianche. > I muri sono bianchi.
-R **Marrone** peut aussi rester invariable. > Gli armadi sono marroni.
+R **Marrone** peut aussi rester invariable. > Ho gli occhi marrone. = J'ai les yeux marron.
 ## u04l5
 T
 R **Questo** : ce qui est près. > Questa strada è tranquilla.
@@ -219,7 +220,8 @@ R Un instrument : **suonare**. > Lina suona la chitarra.
 R Un **h** garde le son « k » : giochi, giochiamo. > Tu giochi a tennis?
 ## u10l2
 R Le présent suffit souvent pour le futur, avec un mot de temps. > Domani vedo un film.
-R Proposer : **ti va di** + infinitif. > Ti va di uscire?
+R Proposer : la forme « noi » du présent. > Andiamo al cinema?
+R Ou **ti va di** + infinitif. > Ti va di uscire?
 R **Uscire** est irrégulier : esco, esci, esce, usciamo, uscite, escono. > Noi usciamo alle nove.
 R « Vado a mangiare » : je me déplace pour manger. Ce n'est pas un futur. > Vado a mangiare. = Je vais manger (j'y vais).
 ## u10l3
@@ -258,6 +260,7 @@ R **Si** + verbe = « on ». > Qui si mangia bene.
 R **Da** = depuis, pour un moment précis. > Sono malata da ieri.
 R **Da** sert aussi pour une durée. Le verbe reste au présent. > Ho la febbre da due giorni.
 R **Da** veut aussi dire « chez ». > Vado dal medico.
+R Pour demander : **da quando?** ou **da quanto tempo?** > Da quando ti fa male?
 ## u12l1
 R **Fa** : caldo, freddo, bel tempo. > Fa molto caldo.
 R **C'è** : il sole, vento, la nebbia. > Oggi c'è il sole.

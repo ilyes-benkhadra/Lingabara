@@ -56,7 +56,8 @@ for (const lang of langs) {
     await open(page, `lecon/${w.lesson}`, 'demarrer', { without: true });
     await page.locator('[data-testid="demarrer"]').click();
     await page.locator('[data-testid="mot-suivant"]').waitFor();
-    if (!(await page.innerText('body')).replace(/\u00A0/g, ' ').includes(w.t)) bad.push(`${lang} ${w.lesson} : « ${w.t} » n'est pas affiché`);
+    // L'écran précédent peut encore être là : on laisse au mot le temps d'arriver.
+    if (!await page.waitForFunction((t) => document.body.innerText.replace(/\u00A0/g, ' ').includes(t), w.t).catch(() => null)) bad.push(`${lang} ${w.lesson} : « ${w.t} » n'est pas affiché`);
     await look(`leçon ${w.lesson}`);
     await open(page, 'paquet/due', 'retourner', { without: true });
     await page.locator('[data-testid="retourner"]').click();
