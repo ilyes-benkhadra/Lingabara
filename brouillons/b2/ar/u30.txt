@@ -1,3 +1,4 @@
+
 ##
 تَعَارَضَ | être en contradiction
 *تَتَعَارَضُ~تَتَنَاقَضُ* رِوَايَةُ الْقِطِّ مَعَ رِوَايَةِ السَّمَكَةِ الَّتِي لَمْ تَعُدْ مَوْجُودَةً. | La version du chat *est en contradiction* avec celle du poisson, qui n'est plus là.
@@ -65,7 +66,7 @@ T| Le premier… le second | **الْأَوَّلُ… وَالثَّانِي** 
 T| Susmentionné, style officiel | **السَّالِفُ الذِّكْرِ**, **السَّالِفَةُ الذِّكْرِ** | الْعُنْوَانُ السَّالِفُ الذِّكْرِ
 T| De ce qui précède | **مِمَّا سَبَقَ** | نَسْتَنْتِجُ مِمَّا سَبَقَ
 ! **هَذَا الْأَخِيرُ** renvoie au **dernier** nom cité, et à lui seul. Dans **السَّالِفُ الذِّكْرِ**, seul le premier mot s'accorde ; **الذِّكْرِ** reste au génitif.
-E سَأَلَ الْقَاضِي الْبَبْغَاءَ فَطَلَبَ *هَذَا الْأَخِيرُ* مُحَامِيًا. = Le juge a interrogé le perroquet, et ce dernier a demandé un avocat.
+E سَأَلَ الْقَاضِي الْبَبَّغَاءَ فَطَلَبَ *هَذَا الْأَخِيرُ* مُحَامِيًا. = Le juge a interrogé le perroquet, et ce dernier a demandé un avocat.
 E عِنْدِي هَاتِفَانِ: *الْأَوَّلُ* لِلْعَمَلِ *وَالثَّانِي* لِلِاعْتِذَارِ عَنِ الْعَمَلِ. = J'ai deux téléphones : le premier pour le travail et le second pour me décommander.
 E الْبَقَرَةُ *السَّالِفَةُ الذِّكْرِ* مَا زَالَتْ فِي الْمَكْتَبِ. = La vache susmentionnée est toujours dans le bureau.
 Q سَأَلَ الْمُدِيرُ الْمُحَاسِبَ، فَضَحِكَ ___ الْأَخِيرُ. [démonstratif] = Le directeur a interrogé le comptable, et ce dernier a ri. > هَذَا / هَذِهِ / هَؤُلَاءِ
@@ -168,7 +169,7 @@ Q الْجَدِيرُ ___ أَنَّ الْمَبْنَى تَارِيخِيٌ�
 الْفَخْر | la fierté
 نَظَرَ *بِفَخْرٍ~بِاعْتِزَازٍ* إِلَى شَهَادَتِهِ الَّتِي أَكَلَ الْكَلْبُ نِصْفَهَا. | Il a regardé avec *fierté* son diplôme, dont le chien avait mangé la moitié.
 مُكَثَّفٌ | intensif
-بَعْدَ دَوْرَةٍ *مُكَثَّفَةٍ* صَارَ الْبَبْغَاءُ يُصَحِّحُ أَخْطَاءَنَا النَّحْوِيَّةَ. | Après un cours *intensif*, le perroquet s'est mis à corriger nos fautes de grammaire.
+بَعْدَ دَوْرَةٍ *مُكَثَّفَةٍ* صَارَ الْبَبَّغَاءُ يُصَحِّحُ أَخْطَاءَنَا النَّحْوِيَّةَ. | Après un cours *intensif*, le perroquet s'est mis à corriger nos fautes de grammaire.
 جَنَى ثِمَارَ | récolter les fruits de
 بَعْدَ سَنَوَاتٍ مِنَ الْعَمَلِ *جَنَى ثِمَارَ~حَصَدَ ثِمَارَ* صَبْرِهِ وَأَكَلَهَا وَحْدَهُ. | Après des années de travail, il a *récolté les fruits de* sa patience et les a mangés tout seul.
 مُتَمَكِّنٌ مِنْ | qui maîtrise bien

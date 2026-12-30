@@ -1,3 +1,4 @@
+
 ##
 فَظٌّ | grossier, brutal (de manières)
 كَانَ الْبَائِعُ *فَظًّا~وَقِحًا~خَشِنًا* حَتَّى إِنَّ آلَةَ الْقَهْوَةِ بَدَتْ أَلْطَفَ مِنْهُ. | Le vendeur était si *grossier* que la machine à café paraissait plus gentille que lui.
@@ -12,7 +13,7 @@
 بَذِيءٌ | grossier, ordurier (langage)
 قَالَ الْبَبَّغَاءُ كَلِمَةً *بَذِيئَةً~نَابِيَةً* أَمَامَ الْعُمْدَةِ فَصَفَّقَ جَدِّي. | Le perroquet a dit un mot *grossier* devant le maire, et mon grand-père a applaudi.
 التَّهْذِيب | la politesse, la bonne éducation
-رَدَّتِ الطِّفْلَةُ *بِتَهْذِيبٍ~بِأَدَبٍ~بِلَبَاقَةٍ* أَنَّ الْحَسَاءَ يُشْبِهُ الْبِرْكَةَ. | La fillette a répondu avec *politesse* que la soupe ressemblait à une mare.
+رَدَّتِ الطِّفْلَةُ *بِتَهْذِيبٍ~بِأَدَبٍ~بِلَبَاقَةٍ* بِأَنَّ الْحَسَاءَ يُشْبِهُ الْبِرْكَةَ. | La fillette a répondu avec *politesse* que la soupe ressemblait à une mare.
 التَّكَلُّف | l'affectation, le manque de naturel
 تَكَلَّمَ النَّادِلُ *بِتَكَلُّفٍ~بِتَصَنُّعٍ* كَأَنَّهُ يُقَدِّمُ الْحَسَاءَ لِلْمَلِكِ نَفْسِهِ. | Le serveur a parlé avec *affectation*, comme s'il servait la soupe au roi lui-même.
 الْمُخَاطَب[الْمُخَاطَبُونَ] | l'interlocuteur
@@ -51,8 +52,8 @@ Q نَوَدُّ ___ نَعْرِفَ رَأْيَكُمْ. = Nous souhaiterions
 تَتَطَلَّبُ قِسْمَةُ الْكَعْكَةِ بَيْنَ ثَلَاثَةِ إِخْوَةٍ كَثِيرًا مِنَ *الدِّبْلُومَاسِيَّةِ*. | Partager un gâteau entre trois frères demande beaucoup de *diplomatie*.
 الْكِيَاسَة | la délicatesse, le savoir-vivre
 قَالَ لَهُ *بِكِيَاسَةٍ~بِلَبَاقَةٍ~بِلُطْفٍ* إِنَّ لَوْنَ الْجِدَارِ جَرِيءٌ جِدًّا. | Il lui a dit avec *délicatesse* que la couleur du mur était très audacieuse.
-الْغَصَّة[الْغَصَّات] | la gorge serrée, le nœud dans la gorge
-وَدَّعَ الْبَقَرَةَ *بِغَصَّةٍ* فِي حَلْقِهِ وَجُبْنٍ فِي حَقِيبَتِهِ. | Il a dit adieu à la vache avec un *nœud* dans la gorge et du fromage dans sa valise.
+الْغُصَّة[الْغُصَص] | la gorge serrée, le nœud dans la gorge
+وَدَّعَ الْبَقَرَةَ *بِغُصَّةٍ* فِي حَلْقِهِ وَجُبْنٍ فِي حَقِيبَتِهِ. | Il a dit adieu à la vache avec un *nœud* dans la gorge et du fromage dans sa valise.
 تَلَطَّفَ | faire preuve de ménagement
 *تَلَطَّفَ* الطَّبِيبُ فِي الْكَلَامِ وَأَعْطَى الْقِطَّ حَلْوَى قَبْلَ الْحُقْنَةِ. | Le médecin a parlé avec *ménagement* et a donné une friandise au chat avant la piqûre.
 جَبَرَ خَاطِرَهُ | mettre du baume au cœur à

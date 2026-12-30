@@ -30,7 +30,7 @@ T| Ce qui en a résulté | **مَا نَتَجَ عَنْهُ** | مَا نَت�
 E *نَتَجَ* الِازْدِحَامُ *عَنْ* بَطَّةٍ قَرَّرَتْ أَنْ تَعْبُرَ الشَّارِعَ مَشْيًا. = L'embouteillage a résulté d'une cane qui avait décidé de traverser la rue à pied.
 E الْأَلَمُ *النَّاجِمُ عَنِ* الْحِذَاءِ الْجَدِيدِ لَا يَظْهَرُ فِي الْإِعْلَانِ. = La douleur due aux chaussures neuves n'apparaît pas dans la publicité.
 E *نَجَمَتِ* الْفَيَضَانَاتُ *عَنْ* حَمَّامِ ابْنِي وَلَيْسَ عَنِ الْمَطَرِ. = Les inondations ont résulté du bain de mon fils et non de la pluie.
-Q نَتَجَ التَّأَخُّرُ ___ خَطَإٍ صَغِيرٍ. = Le retard a résulté d'une petite erreur. > عَنْ~مِنْ / إِلَى / عَلَى
+Q نَتَجَ التَّأَخُّرُ ___ خَطَأٍ صَغِيرٍ. = Le retard a résulté d'une petite erreur. > عَنْ~مِنْ / إِلَى / عَلَى
 Q الْأَضْرَارُ ___ عَنِ الْعَاصِفَةِ كَبِيرَةٌ. [نَتَجَ, qui résulte] = Les dégâts résultant de la tempête sont importants. > النَّاتِجَةُ / الْمُنْتَجَةُ / النَّتِيجَةُ
 Q ___ الْأَزْمَةُ عَنْ سُوءِ الْإِدَارَةِ. [نَجَمَ, passé] = La crise a résulté d'une mauvaise gestion. > نَجَمَتِ / نُجُومُ / نَجَمُوا
 Q أَدَّى الْبَرْدُ ___ مَوْتِ النَّبَاتَاتِ. = Le froid a conduit à la mort des plantes. > إِلَى / عَنْ / مِنْ
@@ -46,7 +46,7 @@ Q لَمْ ___ عَنِ الْحَادِثِ أَيُّ جَرْحَى. [نَت�
 الْأَثَرُ الْجَانِبِيّ[الْآثَارُ الْجَانِبِيَّة] | l'effet secondaire
 لِهَذَا الدَّوَاءِ *أَثَرٌ جَانِبِيٌّ* غَرِيبٌ فَهُوَ يَجْعَلُ الْمَرِيضَ يُغَنِّي. | Ce médicament a un étrange *effet secondaire* : il fait chanter le malade.
 مُتَتَالٍ[مُتَتَالِيَةٌ] | successif, consécutif
-أَكَلْنَا الْعَدَسَ عَشَرَةَ أَيَّامٍ *مُتَتَالِيَةٍ~مُتَوَالِيَةٍ~مُتَتَابِعَةٍ* بِسَبَبِ خَطَإٍ فِي الطَّلَبِ. | Nous avons mangé des lentilles dix jours *consécutifs* à cause d'une erreur de commande.
+أَكَلْنَا الْعَدَسَ عَشَرَةَ أَيَّامٍ *مُتَتَالِيَةٍ~مُتَوَالِيَةٍ~مُتَتَابِعَةٍ* بِسَبَبِ خَطَأٍ فِي الطَّلَبِ. | Nous avons mangé des lentilles dix jours *consécutifs* à cause d'une erreur de commande.
 الِانْهِيَار[الِانْهِيَارَات] | l'effondrement
 سَبَّبَتْ قِطَّةٌ وَاحِدَةٌ *انْهِيَارَ~سُقُوطَ* بُرْجٍ مِنْ أَلْفِ وَرَقَةٍ. | Une seule chatte a provoqué l'*effondrement* d'une tour de mille cartes.
 شَلَّ | paralyser

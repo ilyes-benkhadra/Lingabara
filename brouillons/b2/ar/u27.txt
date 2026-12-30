@@ -1,3 +1,4 @@
+
 ##
 جَذَبَ | attirer, capter
 *جَذَبَ~لَفَتَ~شَدَّ* الْخَطِيبُ انْتِبَاهَ الْجَمِيعِ حِينَ عَلِقَتْ رَبْطَةُ عُنُقِهِ فِي الْمِيكْرُوفُونِ. | L'orateur a *capté* l'attention de tous quand sa cravate s'est coincée dans le micro.
@@ -22,7 +23,7 @@
 ### Supposons que, imaginez : لِنَفْتَرِضْ أَنَّ, تَخَيَّلُوا
 Pour **captiver** un auditoire, on l'invite à entrer dans une situation imaginaire.
 T| Supposons que | **لِنَفْتَرِضْ أَنَّ** + nom | لِنَفْتَرِضْ أَنَّ الْمَاءَ اخْتَفَى
-T| Imaginez que | **تَخَيَّلُوا أَنَّ** + nom | تَخَيَّلُوا أَنَّكُمْ فِي الْقَمَرِ
+T| Imaginez que | **تَخَيَّلُوا أَنَّ** + nom | تَخَيَّلُوا أَنَّكُمْ عَلَى الْقَمَرِ
 T| Admettons que, soutenu | **هَبْ أَنَّ** + nom | هَبْ أَنَّكَ رَبِحْتَ
 T| Et si… ? | **مَاذَا لَوْ** + passé | مَاذَا لَوِ انْقَطَعَتِ الْكَهْرَبَاءُ؟
 ! Après **أَنَّ**, le nom est à l'**accusatif** et le verbe peut être au passé ou au présent. **هَبْ** est un impératif figé, adressé à un seul interlocuteur ; au pluriel : هَبُوا.
@@ -43,7 +44,7 @@ Q ___ أَنَّكُمْ وَحْدَكُمْ فِي جَزِيرَةٍ. [تَخ
 الْمُشَكِّك[الْمُشَكِّكُونَ] | le sceptique
 يَسْأَلُ *الْمُشَكِّكُ* إِنْ كَانَ الْمَاءُ مُبَلَّلًا حَقًّا. | Le *sceptique* demande si l'eau est vraiment mouillée.
 الْعَقَبَة[الْعَقَبَات] | l'obstacle
-*الْعَقَبَةُ~الْعَائِقُ~الْحَاجِزُ* الْوَحِيدَةُ أَمَامَ مَشْرُوعِنَا هِيَ أَنَّهُ مُسْتَحِيلٌ. | Le seul *obstacle* à notre projet, c'est qu'il est impossible.
+*الْعَقَبَةُ* الْوَحِيدَةُ أَمَامَ مَشْرُوعِنَا هِيَ أَنَّهُ مُسْتَحِيلٌ. | Le seul *obstacle* à notre projet, c'est qu'il est impossible.
 الْجَدْوَى | l'utilité, la rentabilité
 شَكَّ أَبِي فِي *جَدْوَى~فَائِدَةِ* شِرَاءِ مِظَلَّةٍ لِلسَّمَكَةِ. | Mon père a douté de l'*utilité* d'acheter un parapluie au poisson.
 الْمَخَاوِف | les craintes

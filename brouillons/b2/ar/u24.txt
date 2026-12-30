@@ -27,7 +27,7 @@ T| Avec le nom, au masculin | **شَخْصٌ مِنْ كُلِّ ثَلَاثَ�
 T| Avec le nom, au féminin | **اِمْرَأَةٌ مِنْ كُلِّ خَمْسٍ** | une femme sur cinq
 T| Sur un total de | **سَبْعَةٌ مِنْ أَصْلِ عَشَرَةٍ** | sept sur dix
 ! Le nombre suit la règle habituelle : avec **ة** si l'on compte du masculin (رِجَال : **ثَلَاثَةٍ**), sans ة si l'on compte du féminin (نِسَاء : **ثَلَاثٍ**).
-E يَشْخَرُ *شَخْصٌ مِنْ كُلِّ ثَلَاثَةٍ* وَهُوَ دَائِمًا فِي غُرْفَتِي. = Une personne sur trois ronfle, et elle est toujours dans ma chambre.
+E يَشْخِرُ *شَخْصٌ مِنْ كُلِّ ثَلَاثَةٍ* وَهُوَ دَائِمًا فِي غُرْفَتِي. = Une personne sur trois ronfle, et elle est toujours dans ma chambre.
 E رَفَضَ *تِسْعَةُ أَطْفَالٍ مِنْ أَصْلِ عَشَرَةٍ* الْقَرْنَبِيطَ وَنَامَ الْعَاشِرُ. = Neuf enfants sur dix ont refusé le chou-fleur, et le dixième dormait.
 E *جَوْرَبٌ مِنْ كُلِّ اثْنَيْنِ* يَخْتَفِي فِي الْغَسَّالَةِ. = Une chaussette sur deux disparaît dans la machine à laver.
 Q وَاحِدٌ مِنْ ___ خَمْسَةٍ لَا يَقْرَأُ. = Un sur cinq ne lit pas. > كُلِّ / كِلَا / كُلُّهُمْ
