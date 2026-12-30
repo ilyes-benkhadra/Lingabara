@@ -9,7 +9,7 @@ permissions:
   contents: write
 env:
   NIVEAU: b2
-  VOIX_GENRE: mots # « mots » : seulement les mots seuls, déposés sous « <niveau>m-… » ; vide : tout
+  VOIX_GENRE: mots # essai 2 ; « mots » : seulement les mots seuls, déposés sous « <niveau>m-… » ; vide : tout
   GH_TOKEN: ${{ github.token }}
   GH_REPO: ${{ github.repository }}
 jobs:
