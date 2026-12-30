@@ -1471,7 +1471,7 @@ T| grâce à | **بِفَضْلِ** | بِفَضْلِ مُسَاعَدَتِك�
 T| étant donné que | **نَظَرًا لِأَنَّ**, **بِمَا أَنَّ** | نَظَرًا لِأَنَّ رَاتِبِي قَلِيلٌ
 T| par conséquent | **لِذَلِكَ**, **وَلِهَذَا السَّبَبِ**
 ! Après ces mots, le nom est au **génitif**. Avant une phrase entière, il faut **أَنَّ** : بِمَا **أَنَّنِي** طَالِبٌ.
-E *نَظَرًا *لِغِيَابِ الطَّبِيبِ، أُلْغِيَتْ كُلُّ الْمَوَاعِيدِ حَتَّى يَوْمِ الِاثْنَيْنِ. = Compte tenu de l'absence du médecin, tous les rendez-vous sont annulés jusqu'à lundi.
+E *نَظَرًا* لِغِيَابِ الطَّبِيبِ، أُلْغِيَتْ كُلُّ الْمَوَاعِيدِ حَتَّى يَوْمِ الِاثْنَيْنِ. = Compte tenu de l'absence du médecin, tous les rendez-vous sont annulés jusqu'à lundi.
 E *بِمَا أَنَّنِي* أَدْرُسُ وَأَعْمَلُ، أَطْلُبُ مِنْكُمْ تَغْيِيرَ مَوَاعِيدِ الدُّرُوسِ. = Étant donné que j'étudie et que je travaille, je vous demande de changer les horaires des cours.
 E *بِفَضْلِ* هَذِهِ الْمِنْحَةِ اسْتَطَاعَتِ ابْنَتِي أَنْ تُكْمِلَ دِرَاسَتَهَا. = Grâce à cette bourse, ma fille a pu terminer ses études.
 Q ___ لِوَضْعِي الْمَالِيِّ، أَطْلُبُ إِعْفَاءً. [compte tenu de] = Compte tenu de ma situation financière, je demande une exonération. > نَظَرًا / بِمَا / بِفَضْلِ
@@ -1914,7 +1914,7 @@ T| Commençons par | **لِنَبْدَأْ بِـ**
 ! سَأَتَنَاوَلُ prend un complément direct (الْمَوْضُوع**َ**), سَأَتَحَدَّثُ veut **عَنْ**.
 E *سَأَتَحَدَّثُ* الْيَوْمَ *عَنْ* مَدِينَةٍ عَاشَتْ تَحْتَ الْمَاءِ أَلْفَ سَنَةٍ. = Je vais parler aujourd'hui d'une ville qui a passé mille ans sous l'eau.
 E *يَنْقَسِمُ* عَرْضِي *إِلَى* قِسْمَيْنِ: الْمُشْكِلَةِ ثُمَّ الْحُلُولِ الْمُمْكِنَةِ. = Mon exposé se divise en deux parties : le problème, puis les solutions possibles.
-E *لِنَبْدَأْ *بِسُؤَالٍ بَسِيطٍ: مَنْ مِنْكُمْ نَامَ ثَمَانِيَ سَاعَاتٍ؟ = Commençons par une question simple : qui parmi vous a dormi huit heures ?
+E *لِنَبْدَأْ* بِسُؤَالٍ بَسِيطٍ: مَنْ مِنْكُمْ نَامَ ثَمَانِيَ سَاعَاتٍ؟ = Commençons par une question simple : qui parmi vous a dormi huit heures ?
 Q سَأَتَحَدَّثُ ___ تَارِيخِ الْقَهْوَةِ. = Je vais parler de l'histoire du café. > عَنْ / عَلَى / إِلَى
 Q ___ الْعَرْضُ إِلَى جُزْأَيْنِ. [اِنْقَسَمَ, présent] = L'exposé se divise en deux parties. > يَنْقَسِمُ / تَنْقَسِمُ / يَقْسِمُ
 Q أَوَّلًا الْأَسْبَابُ، ___ الْحُلُولُ. [deuxièmement] = Premièrement les causes, deuxièmement les solutions. > ثَانِيًا / الِاثْنَيْنِ / ثُنَائِيًّا
@@ -2067,7 +2067,7 @@ T| Et voilà que | **فَإِذَا بِـ** الرَّجُلِ يَصْرُخُ
 T| Soudain | **فَجْأَةً** | en début ou en fin de phrase
 T| Se mettre à | **بَدَأَ**, **أَخَذَ** + présent | أَخَذَ يَضْحَكُ
 ! Après فَإِذَا بِـ, le nom est au **génitif** : فَإِذَا بِ**الْكَلْبِ** يَتَكَلَّمُ.
-E كُنَّا نَأْكُلُ بِهُدُوءٍ *فَإِذَا *بِالْقِرْدِ يَخْطَفُ نَظَّارَةَ أَبِي. = Nous mangions tranquillement et voilà que le singe arrache les lunettes de mon père.
+E كُنَّا نَأْكُلُ بِهُدُوءٍ *فَإِذَا* بِالْقِرْدِ يَخْطَفُ نَظَّارَةَ أَبِي. = Nous mangions tranquillement et voilà que le singe arrache les lunettes de mon père.
 E *يَدْخُلُ* رَجُلٌ إِلَى الصَّيْدَلِيَّةِ *وَيَطْلُبُ* نِصْفَ كِيلُو مِنَ الطَّمَاطِمِ. = Un homme entre dans une pharmacie et demande une livre de tomates.
 E نَظَرَ إِلَيَّ الْقَاضِي لَحْظَةً ثُمَّ *أَخَذَ يَضْحَكُ* هُوَ أَيْضًا. = Le juge m'a regardé un instant, puis s'est mis à rire lui aussi.
 Q فَتَحْتُ الْبَابَ ___ بِأُمِّي أَمَامِي. [et voilà que] = J'ai ouvert la porte et voilà ma mère devant moi. > فَإِذَا~وَإِذَا / لِأَنَّ / حَتَّى
