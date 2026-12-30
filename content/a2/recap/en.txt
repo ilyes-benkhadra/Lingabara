@@ -420,9 +420,11 @@ R Sujet + verbe, **sans « do »** ni inversion. > Can you tell me what this wor
 R Réponse par oui ou non : **if**. > Do you know if she speaks French?
 R Comment faire : **how to** + verbe. > Do you know how to spell this word?
 ## u16l5
-T
 R Habitude, vérité : le **présent simple**. > Water boils at 100 degrees.
 R En ce moment : **be + -ing**. > Be quiet, the baby is sleeping!
-R Passé daté, fini : le **prétérit**. En cours : was + -ing. > She moved to London in 2020.
-R Lien avec maintenant, ou depuis : **have** + participe. > I've learned a lot since January.
+R Rendez-vous déjà fixé : **be + -ing** aussi. > I'm seeing the dentist on Tuesday.
+R Passé daté, fini : le **prétérit**. > She moved to London in 2020.
+R En cours au passé : **was / were + -ing**. > I was reading when the train stopped.
+R Lien avec maintenant : **have + participe**. > I've lost my wallet!
+R Depuis : **have + participe** + for ou since. > I've learned a lot since January.
 R Avenir : **will** ou **going to**. > Next month I'm going to start B1.

@@ -387,12 +387,12 @@ R After **quand, dès que, tant que**: the future, not the present. > Quand je s
 R After **si**: the present. > Si tu vas à Paris, visite le Louvre.
 R Probably: **sans doute**. > Il viendra sans doute demain.
 ## u15l4
-T
+R **Mais**: but. > Il a l'air sérieux, mais il est drôle.
+R **Pourtant**: yet, and yet. > Elle a bien travaillé, pourtant elle a raté l'examen.
 R **Malgré** + noun: in spite of. > Elle est sortie malgré sa fièvre.
-R **Même si** + present or past, never the future. > Même si c'est difficile, je continuerai.
-R **Pourtant**: and yet. > Elle a bien travaillé, pourtant elle a raté l'examen.
+R **Même si** + sentence: even though. Present or past, never the future. > Même si c'est difficile, je continuerai.
 R **Au lieu de** + infinitive: instead of. > Il mange au lieu de travailler.
-R **Ni … ni**, with ne: neither, nor. > Il n'a ni frère ni sœur.
+R **Ni … ni**, with ne: neither … nor. > Il n'a ni frère ni sœur.
 ## u15l5
 T
 R A prediction: the **future**. > Les robots feront le ménage.
@@ -422,9 +422,11 @@ R Subject + verb: no inversion, **no est-ce que**. > Sais-tu comment ce mot s'é
 R Est-ce que becomes **si**. > Je me demande si c'est correct.
 R Qu'est-ce que becomes **ce que**, qu'est-ce qui becomes **ce qui**. > Dites-moi ce que vous en pensez.
 ## u16l5
-T
-R Now, habits: **present**. Just now: **venir de**. > Je viens de finir la dernière leçon !
+R Now, habits: **present**. > Il tient toujours ses promesses.
+R Just now: **venir de** + infinitive. > Je viens de finir la dernière leçon !
 R One past event: **perfect**. > J'ai beaucoup appris cette année.
-R Past scene, habit: **imperfect**. > L'année dernière, j'étudiais tous les jours.
-R Earlier in the past: **pluperfect**. > Quand je suis arrivé, le cours avait déjà commencé.
-R Later: **future**. Wish: **conditional**. > Le mois prochain, je commencerai le B1.
+R Past scene, habit: **imperfect**. > Je jouais dans ce jardin.
+R Earlier in the past: **pluperfect**. > Le voleur était déjà parti.
+R Soon: **aller** + infinitive. > Demain, il va neiger.
+R Later: **future**. > Le mois prochain, je commencerai le B1.
+R Wish, politeness: **conditional**. > J'aimerais parler à la directrice.
