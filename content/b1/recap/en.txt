@@ -559,7 +559,7 @@ R Négatif : **had better not**. > We'd better not wait.
 R Tu devrais : **should**, ou **ought to**, plus soutenu. > You ought to tell your parents.
 ## u20l5
 T
-R Sans : **without** + -ing. > He left without saying a word.
+R Sans : **without** + -ing, comme après toute préposition. > He left without saying a word.
 R Au lieu de : **instead of** + -ing. > Instead of watching TV, let's play cards.
 R Un autre sujet : without + **me, him** + -ing. > She read my messages without me knowing.
 R Plutôt : **instead** seul, à la fin. > Let's walk instead. = Marchons plutôt.
@@ -574,6 +574,7 @@ T
 R En cours à un moment futur : **will be** + -ing. > This time tomorrow, I'll be lying on the beach.
 R Prévu dans un programme : la même forme. > We'll be testing the system all summer.
 R Fini avant un moment futur : **will have** + participe. > By Friday, we'll have finished.
+R Une décision, une prédiction : **will** + verbe simple. > I'll do the dishes tonight. = Je ferai la vaisselle ce soir.
 ## u21l3
 T
 R Fractions : nombre ordinal, au **pluriel** à partir de deux. > Two thirds of the students walk to school.
