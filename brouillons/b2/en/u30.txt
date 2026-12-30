@@ -106,7 +106,6 @@ T| illustrer | **for instance**, **namely** | par exemple, à savoir
 T| conclure | **finally**, **to conclude**, **all in all** | enfin, pour conclure, tout bien considéré
 ! **At last** exprime un soulagement ; pour le dernier point d'une liste, on dit **finally** ou **lastly**.
 E The plan is cheap; *furthermore*, it's simple. = Le projet est bon marché ; de plus, il est simple.
-O The plan is simple furthermore it's cheap.
 E One country leads the way, *namely* Iceland. = Un pays montre la voie, à savoir l'Islande.
 O One country namely Iceland leads the way.
 E *All in all*, the trial was a success. = Tout bien considéré, l'essai a été une réussite.
