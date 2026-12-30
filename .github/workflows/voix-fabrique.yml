@@ -1,0 +1,66 @@
+# Fabrique les voix d'un niveau sur dix machines gratuites à la fois (dépôt public), puis les dépose dans un brouillon de version, invisible du public.
+# Se lance quand ce fichier change : écrire dans la ligne « LANGUES » les langues à faire, et dans « NIVEAU » le niveau.
+name: voix-fabrique
+on:
+  push:
+    branches: [claude/project-thread-728evy]
+    paths: [.github/workflows/voix-fabrique.yml]
+permissions:
+  contents: write
+concurrency: voix-fabrique
+env:
+  NIVEAU: b2
+  GH_TOKEN: ${{ github.token }}
+  GH_REPO: ${{ github.repository }}
+jobs:
+  brouillon:
+    runs-on: ubuntu-latest
+    steps:
+      - run: gh release view "fabrique-$NIVEAU" > /dev/null 2>&1 || gh release create "fabrique-$NIVEAU" --draft --prerelease --title "Voix en fabrication, $NIVEAU" --notes "Brouillon de travail, à supprimer une fois les voix livrées."
+  fabrique:
+    needs: brouillon
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      max-parallel: 14
+      matrix:
+        langue: [it] # LANGUES
+        lot: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng > /dev/null
+          pip install -q "sherpa-onnx~=1.13.8" onnxruntime numpy huggingface_hub
+          npm ci --silent --no-audit --no-fund
+      - name: Modèles
+        run: |
+          python - "${{ matrix.langue }}" <<'P'
+          import os, sys
+          from huggingface_hub import snapshot_download as get
+          l, home = sys.argv[1], os.path.expanduser('~/dl/models/')
+          want = {'csukuangfj2/sherpa-onnx-supertonic-3-tts-int8-2026-05-11': None, 'csukuangfj/sherpa-onnx-whisper-turbo': ['*.int8.onnx', '*tokens.txt']}
+          want['csukuangfj/sherpa-onnx-omnilingual-asr-1600-languages-300M-ctc-int8-2025-11-12' if l == 'ar' else 'csukuangfj/sherpa-onnx-whisper-small'] = None if l == 'ar' else ['*.int8.onnx', '*tokens.txt']
+          if l != 'ar':
+              want['csukuangfj/vits-piper-de_DE-thorsten-high' if l == 'de' else 'csukuangfj/kokoro-multi-lang-v1_0'] = None
+          for repo, only in want.items():
+              get(repo, local_dir=home + repo.split('/')[1], allow_patterns=only)
+          P
+      - name: Voix
+        run: |
+          for n in $(ls content); do [ "$n" = a1 ] || [ "$n" = "$NIVEAU" ] || rm -rf "content/$n"; done
+          npx tsx scripts/clips.ts
+          for i in 0 1 2 3; do
+            ( for essai in 1 2 3; do VOIX_PART=$((${{ matrix.lot }} * 4 + i))/40 VOIX_THREADS=1 VOIX_NIVEAU=$NIVEAU python tools/voix.py ${{ matrix.langue }} --verifier > "journal.$i.txt" 2>&1 && break; done ) &
+          done
+          wait
+          tail -n 2 journal.*.txt
+      - name: Dépôt
+        run: |
+          nom=$NIVEAU-${{ matrix.langue }}-${{ matrix.lot }}.tar
+          tar cf "$nom" -C build "audio/${{ matrix.langue }}" $(cd build && ls voix-${{ matrix.langue }}.*.json)
+          gh release upload "fabrique-$NIVEAU" "$nom" --clobber
