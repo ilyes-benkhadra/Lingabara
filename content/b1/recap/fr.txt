@@ -419,7 +419,7 @@ T
 R **Jouer à** + game or sport. > Tu sais jouer aux échecs ?
 R **Jouer de** + instrument. > Mon frère joue du piano. = My brother plays the piano.
 R **Faire de** + activity. > Elle fait de la boxe depuis deux ans.
-R You **gagnes** a match, but you **bats** an opponent. > Lyon a battu Marseille deux à un.
+R You win a match with **gagner**, but you beat an opponent with **battre**. > Lyon a battu Marseille deux à un.
 ## u17l3
 T
 R **Meilleur** goes with a **noun** and agrees. > C'est la meilleure joueuse du monde.

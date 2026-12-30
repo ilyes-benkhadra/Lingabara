@@ -1497,7 +1497,7 @@ T| jouer de + instrument | jouer du piano | to play the piano
 T| faire de + activity | faire du judo, de la natation | to do judo, to swim
 T| gagner + match, prize | gagner la coupe | to win the cup
 T| battre + person, team | battre l'autre équipe | to beat the other team
-! You **gagnes** a match, but you **bats** an opponent: never "gagner quelqu'un".
+! You win a match with **gagner**, but you beat an opponent with **battre**: never "gagner quelqu'un".
 E Tu sais jouer *aux* échecs ? = Can you play chess?
 E Elle fait *de la* boxe depuis deux ans. = She's been doing boxing for two years.
 E Lyon *a battu* Marseille deux à un. = Lyon beat Marseille two-one.
