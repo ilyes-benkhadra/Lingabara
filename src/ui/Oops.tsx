@@ -6,7 +6,7 @@ import { Btn, Screen } from './kit';
 import { Moka } from './Moka';
 import { T } from './Text';
 
-/** Affiché à la place d'une page qui a échoué : la progression est déjà enregistrée, on peut repartir. */
+/** Shown in place of a page that failed: the progress is already saved, one can carry on. */
 export function Oops({ error, retry }: ErrorBoundaryProps) {
   const L = useL();
   const router = useRouter();

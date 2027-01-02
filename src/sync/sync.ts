@@ -5,10 +5,10 @@ import { absorb, flush, getState, now, onLocalChange, replaceAll } from '../stat
 import * as api from './api';
 
 export interface Account {
-  /** pseudo de la personne connectée */
+  /** username of the signed-in person */
   pseudo: string | null;
   state: 'repos' | 'en_cours' | 'hors_ligne';
-  /** dernière synchronisation réussie */
+  /** last successful synchronization */
   at: number;
 }
 let account: Account = { pseudo: null, state: 'repos', at: 0 };
@@ -22,7 +22,7 @@ let timer: ReturnType<typeof setTimeout> | null = null;
 let running: Promise<boolean> | null = null;
 let started = false;
 
-/** Lit le compte, réunit avec l'appareil, puis enregistre le tout. Aucune des deux progressions n'est perdue. */
+/** Reads the account, merges it with the device, then saves everything. Neither progress is lost. */
 async function once(): Promise<void> {
   for (let i = 0; i < 4; i++) {
     const remote = await api.loadProgress();
@@ -30,7 +30,7 @@ async function once(): Promise<void> {
     const mine = getState();
     if (remote && same(remote.data, mine)) return;
     if (await api.saveProgress(mine, summarize(mine, now()), remote?.at ?? null)) return;
-    // Un autre téléphone a écrit entre-temps : on relit et on recommence.
+    // Another phone wrote in the meantime: we read again and start over.
   }
   throw new api.Failure('inconnue');
 }
@@ -85,7 +85,7 @@ export async function recover(p: Parameters<typeof api.recoverAccount>[0]): Prom
   return code;
 }
 
-/** Déconnecte et vide le téléphone, une fois la progression à l'abri sur le compte. */
+/** Signs out and clears the phone, once the progress is safe on the account. */
 export async function signOut(): Promise<boolean> {
   if (running) await running;
   if (!(await syncNow())) return false;
@@ -96,7 +96,7 @@ export async function signOut(): Promise<boolean> {
   return true;
 }
 
-/** Efface le compte, la progression en ligne et les amis. La progression du téléphone reste. */
+/** Deletes the account, the online progress and the friends. The phone's progress stays. */
 export async function removeAccount() {
   if (running) await running;
   await api.deleteAccount();

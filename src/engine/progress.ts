@@ -1,5 +1,5 @@
-// Toute la progression d'une personne : ce qui est ouvert, ce qui est réussi, ce qui est à revoir.
-// Fonctions pures : elles prennent un état et en rendent un nouveau.
+// A person's whole progress: what is unlocked, what is passed, what is to be reviewed.
+// Pure functions: they take a state and return a new one.
 import { LANGS, LEVEL_IDS, type Lang, type LevelId } from '../content/types';
 import type { CourseIndex, LessonRef, UnitRef } from './course';
 import { LESSON_WORDS, passed, wordKey, grammarKey, type Question } from './questions';
@@ -10,17 +10,17 @@ export type Stage = (typeof STAGES)[number];
 
 export interface LessonState {
   st: Stage;
-  /** mots déjà découverts dans l'étape vocabulaire */
+  /** words already discovered in the vocabulary step */
   v?: number;
-  /** meilleur score, en pourcentage */
+  /** best score, as a percentage */
   best?: number;
-  /** nombre d'essais aux exercices */
+  /** number of attempts at the exercises */
   n?: number;
-  /** questions déjà posées, la plus récente à la fin */
+  /** questions already asked, the most recent last */
   used?: string[];
-  /** date de fin */
+  /** completion date */
   at?: number;
-  /** acquise grâce au test de niveau */
+  /** acquired through the placement test */
   placed?: 1;
 }
 export interface TestState { ok?: 1; best?: number; n?: number; used?: string[]; at?: number; placed?: 1 }
@@ -28,11 +28,11 @@ export type Estimate = 'A0' | LevelId;
 export interface CourseState {
   started: number;
   lessons: Record<string, LessonState>;
-  /** tests d'unité (A1.u01) et examens de niveau (A1) */
+  /** unit tests (A1.u01) and level exams (A1) */
   tests: Record<string, TestState>;
   cards: Record<string, Memo>;
   estimate?: { level: Estimate; at: number };
-  /** tout est ouvert jusqu'à ce niveau compris */
+  /** everything is unlocked up to and including this level */
   open?: LevelId;
 }
 export interface Settings { sounds: boolean; haptics: boolean; minutes: number; roman: boolean; at: number }
@@ -42,7 +42,7 @@ export interface AppState {
   langAt: number;
   courses: Partial<Record<Lang, CourseState>>;
   settings: Settings;
-  /** secondes d'activité par jour et par appareil */
+  /** seconds of activity per day and per device */
   activity: Record<string, Record<string, number>>;
 }
 
@@ -57,13 +57,13 @@ const USED_MAX = 150;
 const remember = (used: string[] | undefined, ids: string[]) =>
   [...(used ?? []).filter((x) => !ids.includes(x)), ...ids].slice(-USED_MAX);
 
-// ---------- Ce qui est ouvert ----------
+// ---------- What is unlocked ----------
 
 const rank = (l: LevelId) => LEVEL_IDS.indexOf(l);
 export const isDone = (cs: CourseState, id: string) => cs.lessons[id]?.st === 'done';
 export const testOk = (cs: CourseState, id: string) => !!cs.tests[id]?.ok;
 
-/** Un niveau s'ouvre quand l'examen du niveau d'avant est réussi. */
+/** A level unlocks when the previous level's exam is passed. */
 export function levelOpen(cs: CourseState, level: LevelId): boolean {
   if (cs.open && rank(level) <= rank(cs.open)) return true;
   const i = rank(level);
@@ -97,7 +97,7 @@ export type Step =
   | { type: 'exam'; level: LevelId }
   | { type: 'soon'; level: LevelId | null };
 
-/** La prochaine chose à faire dans le parcours. */
+/** The next thing to do in the course. */
 export function nextStep(ix: CourseIndex, cs: CourseState): Step {
   for (const level of ix.levels) {
     for (const u of level.units) {
@@ -111,12 +111,12 @@ export function nextStep(ix: CourseIndex, cs: CourseState): Step {
   return { type: 'soon', level: last ? LEVEL_IDS[rank(last.id) + 1] ?? null : 'A1' };
 }
 
-// ---------- Leçon ----------
+// ---------- Lesson ----------
 
 const lessonState = (cs: CourseState, id: string): LessonState => cs.lessons[id] ?? { st: 'vocab' };
 const setLesson = (cs: CourseState, id: string, s: LessonState): CourseState => ({ ...cs, lessons: { ...cs.lessons, [id]: s } });
 
-/** Fin de l'étape vocabulaire : les mots entrent dans les cartes de révision. */
+/** End of the vocabulary step: the words enter the review cards. */
 export function finishVocab(cs: CourseState, l: LessonRef, now: number): CourseState {
   const cards = { ...cs.cards };
   for (const w of l.lesson.words) cards[wordKey(w)] ??= newMemo(now);
@@ -138,7 +138,7 @@ export function finishGrammar(cs: CourseState, l: LessonRef, now: number): Cours
 
 export interface Result { question: Question; ok: boolean }
 
-/** Chaque réponse compte pour la répétition espacée, où qu'elle soit donnée. `lesson` : la leçon où elle est donnée, s'il y en a une. */
+/** Every answer counts for spaced repetition, wherever it is given. `lesson`: the lesson where it is given, if any. */
 export function recordAnswer(cs: CourseState, r: Result, now: number, lesson?: string): CourseState {
   const k = r.question.key;
   return { ...cs, cards: { ...cs.cards, [k]: rate(cs.cards[k] ?? newMemo(now), r.ok, now, r.question.id, lesson) } };
@@ -147,7 +147,7 @@ export function recordAnswer(cs: CourseState, r: Result, now: number, lesson?: s
 export const score = (rs: Result[]) => ({ good: rs.filter((r) => r.ok).length, total: rs.length });
 const percent = (good: number, total: number) => Math.round((good / total) * 100);
 
-/** 90 % aux exercices, et 90 % des mots, ouvrent la suite. En dessous, on reste à l'étape des exercices. */
+/** 90% on the exercises, and 90% of the words, unlock what follows. Below that, one stays at the exercise step. */
 export function finishExercises(cs: CourseState, l: LessonRef, rs: Result[]): { cs: CourseState; ok: boolean } {
   const { good, total } = score(rs);
   const words = score(rs.filter((r) => r.question.key.startsWith('w:')));
@@ -168,7 +168,7 @@ export function finishLesson(cs: CourseState, l: LessonRef, now: number): Course
   return s.st === 'review' ? setLesson(cs, l.id, { ...s, st: 'done', at: now }) : cs;
 }
 
-/** Test d'unité ou examen de niveau. */
+/** Unit test or level exam. */
 export function finishTest(cs: CourseState, id: string, rs: Result[], now: number): { cs: CourseState; ok: boolean } {
   const { good, total } = score(rs);
   const ok = passed(good, total);
@@ -181,13 +181,13 @@ export function finishTest(cs: CourseState, id: string, rs: Result[], now: numbe
   return { cs: { ...cs, tests: { ...cs.tests, [id]: next } }, ok };
 }
 
-// ---------- Révisions ----------
+// ---------- Reviews ----------
 
 const cardsOf = (cs: CourseState, only?: (key: string) => boolean) => Object.entries(cs.cards).filter(([k]) => !only || only(k));
 
 /**
- * Les fautes à rattraper passent avant tout le reste : d'abord les réponses encore fausses, puis celles qu'aucune leçon n'a
- * reprises depuis, puis la plus ancienne. `lesson` : la leçon qui les demande.
+ * Mistakes to make up for come before everything else: first the answers still wrong, then those no lesson has
+ * taken up since, then the oldest. `lesson`: the lesson asking for them.
  */
 export function missedKeys(cs: CourseState, now: number, only?: (key: string) => boolean, lesson?: string): string[] {
   const owed = (m: Memo) => lesson !== undefined && isOwed(m, lesson);
@@ -195,7 +195,7 @@ export function missedKeys(cs: CourseState, now: number, only?: (key: string) =>
     .sort((a, b) => Number(isWrong(b[1])) - Number(isWrong(a[1])) || Number(owed(b[1])) - Number(owed(a[1])) || a[1].e! - b[1].e!).map(([k]) => k);
 }
 
-/** Ce qui est à revoir maintenant : d'abord les fautes, puis ce qui attend depuis le plus longtemps. */
+/** What is to be reviewed now: mistakes first, then what has been waiting the longest. */
 export function dueKeys(cs: CourseState, now: number, only?: (key: string) => boolean, lesson?: string): string[] {
   const missed = missedKeys(cs, now, only, lesson);
   const first = new Set(missed);
@@ -203,10 +203,10 @@ export function dueKeys(cs: CourseState, now: number, only?: (key: string) => bo
   return [...missed, ...due];
 }
 
-/** Vu dans la même séance : inutile de le redemander tout de suite s'il y a autre chose. */
+/** Seen in the same session: no need to ask it again right away if there is something else. */
 const JUST_SEEN = DAY / 24;
 
-/** À revoir : d'abord les fautes, puis ce qui est dû, puis le plus fragile. */
+/** To review: mistakes first, then what is due, then the weakest. */
 export function reviewKeys(cs: CourseState, now: number, count: number, only?: (key: string) => boolean, lesson?: string): string[] {
   const due = dueKeys(cs, now, only, lesson).slice(0, count);
   if (due.length >= count) return due;
@@ -217,7 +217,7 @@ export function reviewKeys(cs: CourseState, now: number, count: number, only?: (
   return [...due, ...rest.slice(0, count - due.length)];
 }
 
-/** Les mots d'avant qui complètent les exercices d'une leçon : les ratés d'abord. */
+/** The earlier words that complete a lesson's exercises: missed ones first. */
 export function exerciseKeys(cs: CourseState, l: LessonRef, now: number): string[] {
   const mine = new Set(l.lesson.words.map(wordKey));
   return reviewKeys(cs, now, Math.max(0, LESSON_WORDS - mine.size), (k) => k.startsWith('w:') && !mine.has(k), l.id);
@@ -225,10 +225,10 @@ export function exerciseKeys(cs: CourseState, l: LessonRef, now: number): string
 
 const REVIEW_MIN = 8;
 const REVIEW_MAX = 16;
-/** Au moins quatre cartes de la révision vont aux mots plus anciens, même après beaucoup de fautes. */
+/** At least four review cards go to older words, even after many mistakes. */
 const REVIEW_OLD = 4;
 
-/** La révision en fin de leçon, sans les cartes de la leçon elle-même. Elle s'allonge pour reprendre toutes les fautes d'avant. */
+/** The review at the end of a lesson, without the cards of the lesson itself. It gets longer to take up all the earlier mistakes. */
 export function lessonReviewKeys(cs: CourseState, l: LessonRef, now: number): string[] {
   const mine = new Set([grammarKey(l), ...l.lesson.words.map(wordKey)]);
   const only = (k: string) => !mine.has(k);
@@ -239,9 +239,9 @@ export function lessonReviewKeys(cs: CourseState, l: LessonRef, now: number): st
   return [...kept, ...rest].slice(0, count);
 }
 
-// ---------- Test de niveau ----------
+// ---------- Placement test ----------
 
-/** Place la personne : les unités d'avant sont acquises, leurs mots viendront plus tard en révision. */
+/** Places the person: the earlier units are acquired, their words will come up later in review. */
 export function applyPlacement(
   ix: CourseIndex, cs: CourseState, r: { estimate: Estimate; unitsKnown: UnitRef[]; allKnown: boolean }, now: number, rng: () => number,
 ): CourseState {
@@ -270,7 +270,7 @@ export function applyPlacement(
   return { ...cs, lessons, tests, cards, open, estimate: { level: r.estimate, at: now } };
 }
 
-/** Niveau montré à la personne et à ses amis. */
+/** Level shown to the person and to their friends. */
 export function shownLevel(cs: CourseState): Estimate {
   let l = cs.estimate?.level ?? 'A0';
   for (const x of LEVEL_IDS) if (testOk(cs, x) && (l === 'A0' || rank(x) > rank(l))) l = x;
@@ -278,7 +278,7 @@ export function shownLevel(cs: CourseState): Estimate {
   return l;
 }
 
-// ---------- Temps et régularité ----------
+// ---------- Time and regularity ----------
 
 export const dayKey = (t: number) => {
   const d = new Date(t);
@@ -299,18 +299,18 @@ const daysBefore = (now: number, n: number) => {
   return dayKey(new Date(d.getFullYear(), d.getMonth(), d.getDate() - n, 12).getTime());
 };
 
-/** Jours d'affilée. Le jour en cours ne casse rien tant qu'il n'est pas fini. */
+/** Days in a row. The current day breaks nothing as long as it is not over. */
 export function streak(s: AppState, now: number): number {
   let n = 0;
   for (let i = secondsOn(s, dayKey(now)) > 0 ? 0 : 1; secondsOn(s, daysBefore(now, i)) > 0; i++) n++;
   return n;
 }
 
-/** Secondes des sept derniers jours, du plus ancien à aujourd'hui. */
+/** Seconds of the last seven days, from the oldest to today. */
 export const lastWeek = (s: AppState, now: number) =>
   Array.from({ length: 7 }, (_, i) => daysBefore(now, 6 - i)).map((day) => ({ day, seconds: secondsOn(s, day) }));
 
-// ---------- Résumé pour les amis ----------
+// ---------- Summary for friends ----------
 
 export interface CourseSummary { lang: Lang; level: Estimate; lessons: number; words: number }
 export interface Summary { courses: CourseSummary[]; streak: number; week: number }
@@ -328,13 +328,13 @@ export function summarize(s: AppState, now: number): Summary {
   return { courses, streak: streak(s, now), week: lastWeek(s, now).reduce((a, d) => a + d.seconds, 0) };
 }
 
-// ---------- Fusion de deux téléphones ----------
+// ---------- Merging two phones ----------
 
 const maxOf = (a?: number, b?: number) => (a === undefined ? b : b === undefined ? a : Math.max(a, b));
 const minOf = (a?: number, b?: number) => (a === undefined ? b : b === undefined ? a : Math.min(a, b));
 const clean = <T extends object>(o: T): T => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined)) as T;
 
-/** Deux listes de questions posées : on garde l'ordre de la plus longue et on ajoute devant ce qui manque. */
+/** Two lists of asked questions: we keep the order of the longer one and add what is missing at the front. */
 function mergeUsed(a?: string[], b?: string[]): string[] | undefined {
   if (!a || !b) return a ?? b;
   const [x, y] = a.length > b.length || (a.length === b.length && a.join() >= b.join()) ? [a, b] : [b, a];
@@ -355,7 +355,7 @@ const mergeTest = (a: TestState, b: TestState): TestState => clean({
   ok: a.ok ?? b.ok, best: maxOf(a.best, b.best), n: maxOf(a.n, b.n), used: mergeUsed(a.used, b.used), at: minOf(a.at, b.at),
   placed: [a, b].every((x) => !x.ok || x.placed) && (a.placed || b.placed) ? (1 as const) : undefined,
 });
-/** La carte révisée le plus récemment gagne. */
+/** The most recently reviewed card wins. */
 function mergeMemo(a: Memo, b: Memo): Memo {
   const d = a.v - b.v || a.r - b.r || b.s - a.s || a.d - b.d;
   return d > 0 ? a : d < 0 ? b : JSON.stringify(a) >= JSON.stringify(b) ? a : b;
@@ -376,7 +376,7 @@ const mergeCourse = (a: CourseState, b: CourseState): CourseState => clean({
   open: !a.open || !b.open ? a.open ?? b.open : rank(a.open) >= rank(b.open) ? a.open : b.open,
 });
 
-/** Réunit deux progressions sans rien perdre. L'ordre n'a pas d'importance. */
+/** Merges two progress states without losing anything. The order does not matter. */
 export function merge(a: AppState, b: AppState): AppState {
   const courses: AppState['courses'] = {};
   for (const l of LANGS) {

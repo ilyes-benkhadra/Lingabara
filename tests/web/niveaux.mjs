@@ -1,4 +1,4 @@
-// Test de niveau (débutant, milieu, C2), test d'unité, examen, déblocage du A2, cartes, conseils.
+// Placement test (beginner, middle, C2), unit test, exam, unlocking of A2, cards, tips.
 import { readFileSync } from 'node:fs';
 import { check, BASE, launch, phone } from './outils.mjs';
 
@@ -12,7 +12,7 @@ const start = async (p) => {
   await p.text('10 min, avancer doucement').click();
   await p.id('demarrer').waitFor();
 };
-/** Répond au test de niveau avec le taux donné par `knows(question)`. */
+/** Answers the placement test with the rate given by `knows(question)`. */
 const place = async (p, knows, shotName) => {
   await p.id('demarrer').click();
   let n = 0;
@@ -57,14 +57,14 @@ await top.page.waitForTimeout(500);
 await top.shot(`${lang}-24-parcours-c2`);
 check(!(await top.id('examen-A1').isDisabled()), "au-dessus du contenu : l'examen est ouvert");
 
-// Un test d'unité raté puis réussi, et l'examen, sur un parcours fabriqué où tout est fait sauf les tests.
+// A unit test failed then passed, and the exam, on a made-up course where everything is done except the tests.
 const st = await top.state();
 const c = st.courses[lang];
 delete c.open;
 delete c.tests.A1;
 delete c.tests['A1.u12'];
 c.estimate = { level: 'A1', at: 1 };
-// L'app enregistre en se fermant : on pose l'état au tout début du chargement suivant.
+// The app saves when it closes: we set the state at the very start of the next load.
 await top.page.addInitScript((s) => { if (!sessionStorage.pose) { sessionStorage.pose = '1'; localStorage.setItem('lingabara.etat', s); } }, JSON.stringify(st));
 await top.page.reload();
 await top.id('suite').click();
@@ -100,7 +100,7 @@ await top.id('avenir-A2').scrollIntoViewIfNeeded();
 check((await top.id('avenir-A2').innerText()).includes('Débloqué'), 'le A2 est débloqué, affiché à venir');
 await top.shot(`${lang}-28-a2`);
 
-// Cartes
+// Cards
 await top.text('Cartes').click();
 await top.shot(`${lang}-29-cartes`);
 await top.id('paquet-A1.u03').click();

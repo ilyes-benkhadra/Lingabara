@@ -1,4 +1,4 @@
-// Premier jour complet : choix de la langue, leçon 1 (mots, grammaire, exercices ratés puis réussis), leçon 2 avec révision.
+// Complete first day: language choice, lesson 1 (words, grammar, exercises failed then passed), lesson 2 with review.
 import { check, BASE, launch, phone } from './outils.mjs';
 
 const lang = process.argv[2] ?? 'es';

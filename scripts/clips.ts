@@ -1,4 +1,4 @@
-// Liste des sons à générer : tsx scripts/clips.ts > build/clips.json
+// List of the sounds to generate: tsx scripts/clips.ts > build/clips.json
 import fs from 'node:fs';
 import { LANGS, buildCourse, clipsOf, takeErrors } from './parse';
 const out: any[] = [];

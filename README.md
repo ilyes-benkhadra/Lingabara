@@ -1,18 +1,20 @@
 # Lingabara
 
-App iPhone et Android pour apprendre le français, l'espagnol, l'italien, l'allemand, l'anglais et l'arabe littéraire, du vrai débutant jusqu'au C2 (niveau A1 écrit, la suite est prévue). Les explications sont en français, et en anglais pour apprendre le français.
+**English** | [Français](README.fr.md)
 
-Une leçon : dix mots, un point de grammaire, des exercices (20 mots, les nouveaux et ceux d'avant avec les ratés en premier, et 4 questions de grammaire) à réussir à 90 %, puis la révision des leçons d'avant. À la fin d'un niveau, un examen de 50 mots et 10 phrases ouvre le suivant.
+iPhone and Android app for learning French, Spanish, Italian, German, English and Modern Standard Arabic, from complete beginner to C2 (level A1 is written, the rest is planned). The explanations are in French, and in English for learning French.
 
-## Essayer sur ton téléphone
+A lesson: ten words, one grammar point, exercises (20 words, the new ones and earlier ones with the missed ones first, and 4 grammar questions) to pass at 90%, then a review of earlier lessons. At the end of a level, an exam of 50 words and 10 sentences unlocks the next one.
 
-**Android** : sur le téléphone, télécharge [Lingabara.apk](../../releases/latest/download/Lingabara.apk), ouvre le fichier, puis accepte l'installation.
+## Try it on your phone
 
-**iPhone** (et Android) depuis un PC Windows, avec l'app gratuite Expo Go :
+**Android**: on the phone, download [Lingabara.apk](../../releases/latest/download/Lingabara.apk), open the file, then accept the installation.
 
-1. Installe [Node.js](https://nodejs.org) (version LTS) et [Git](https://git-scm.com/download/win) sur le PC.
-2. Installe **Expo Go** sur le téléphone, et crée un compte gratuit sur [expo.dev](https://expo.dev). Connecte-toi dans Expo Go.
-3. Dans un terminal (PowerShell) :
+**iPhone** (and Android) from a Windows PC, with the free Expo Go app:
+
+1. Install [Node.js](https://nodejs.org) (LTS version) and [Git](https://git-scm.com/download/win) on the PC.
+2. Install **Expo Go** on the phone, and create a free account on [expo.dev](https://expo.dev). Sign in to Expo Go.
+3. In a terminal (PowerShell):
    ```
    git clone https://github.com/ilyes-benkhadra/Lingabara.git
    cd Lingabara
@@ -20,39 +22,39 @@ Une leçon : dix mots, un point de grammaire, des exercices (20 mots, les nouvea
    npx expo login
    npx expo start
    ```
-4. Mets le PC et le téléphone sur le même Wi-Fi, puis lis le QR code avec l'appareil photo de l'iPhone, ou depuis Expo Go sur Android.
+4. Put the PC and the phone on the same Wi-Fi network, then scan the QR code with the iPhone's camera, or from Expo Go on Android.
 
-Si le téléphone ne trouve pas le PC, lance `npx expo start --tunnel`.
+If the phone cannot find the PC, run `npx expo start --tunnel`.
 
-**Dans un navigateur** : `npm run web`.
+**In a browser**: `npm run web`.
 
-## Où est quoi
+## Where things are
 
-| Dossier | Contenu |
+| Folder | Contents |
 | --- | --- |
-| `content/` | mots, grammaire, test de niveau, programme (voir [content/LISEZMOI.md](content/LISEZMOI.md)) |
-| `src/engine/` | progression, exercices, révision espacée, sans aucun écran |
-| `src/app/`, `src/ui/` | écrans et dessins, dont la mascotte |
-| `src/audio/`, `assets/` | voix et sons |
-| `src/sync/`, `supabase/` | comptes, amis, base de données |
-| `tests/` | essais : moteur, serveur, navigateur, téléphones |
-| `src/brand.ts` | nom de l'app et de la mascotte |
+| `content/` | words, grammar, placement test, syllabus (see [content/LISEZMOI.md](content/LISEZMOI.md), in French) |
+| `src/engine/` | progress, exercises, spaced repetition, without any screen |
+| `src/app/`, `src/ui/` | screens and drawings, including the mascot |
+| `src/audio/`, `assets/` | voices and sounds |
+| `src/sync/`, `supabase/` | accounts, friends, database |
+| `tests/` | tests: engine, server, browser, phones |
+| `src/brand.ts` | name of the app and of the mascot |
 
-## Vérifier
+## Checks
 
 ```
-npm run verifier        types et moteur
+npm run verifier        types and engine
 ```
 
-Les essais complets dans un navigateur (`tests/web/`), le serveur en local (`tests/serveur/pile.mjs`) et les essais sur émulateurs (`.github/workflows/telephones.yml`) expliquent leur lancement en tête de fichier.
+The full browser tests (`tests/web/`), the local server (`tests/serveur/pile.mjs`) and the emulator tests (`.github/workflows/telephones.yml`) explain how to run them at the top of each file.
 
-## Comptes
+## Accounts
 
-Un pseudo et un mot de passe, sans nom ni e-mail. Avant 15 ans, l'accord d'un parent est demandé. Aucune table n'est lisible directement : tout passe par des fonctions qui ne rendent que les données de la personne connectée. La clé dans `src/config.ts` est publique par nature ; aucune clé secrète ne doit entrer dans ce dépôt.
+A username and a password, with no name or e-mail. Under 15, a parent's consent is required. No table can be read directly: everything goes through functions that only return the signed-in person's data. The key in `src/config.ts` is public by nature; no secret key may enter this repository.
 
-## Origine des éléments
+## Origin of the assets
 
-- Mascotte, icône et sons : créés pour l'app (`src/ui/Moka.tsx`, `tools/sons.py`).
-- Voix : [Kokoro 82M](https://huggingface.co/hexgrad/Kokoro-82M) (fr, es, it, en), [Nabra 82M](https://huggingface.co/oddadmix/Nabra-82M-v0.1) (ar) et [Piper thorsten](https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/thorsten/high) (de), générées une fois pour toutes par `tools/voix.py`.
-- Révision espacée : [FSRS](https://github.com/open-spaced-repetition/ts-fsrs).
-- Polices : Gabarito, Atkinson Hyperlegible Next, Noto Naskh Arabic (licence OFL). `assets/fonts` contient une version de Noto Naskh Arabic aux marges réduites, faite par `scripts/police-arabe.py`.
+- Mascot, icon and sounds: created for the app (`src/ui/Moka.tsx`, `tools/sons.py`).
+- Voices: [Kokoro 82M](https://huggingface.co/hexgrad/Kokoro-82M) (fr, es, it, en), [Nabra 82M](https://huggingface.co/oddadmix/Nabra-82M-v0.1) (ar) and [Piper thorsten](https://huggingface.co/rhasspy/piper-voices/tree/main/de/de_DE/thorsten/high) (de), generated once and for all by `tools/voix.py`.
+- Spaced repetition: [FSRS](https://github.com/open-spaced-repetition/ts-fsrs).
+- Fonts: Gabarito, Atkinson Hyperlegible Next, Noto Naskh Arabic (OFL license). `assets/fonts` contains a version of Noto Naskh Arabic with reduced margins, made by `scripts/police-arabe.py`.

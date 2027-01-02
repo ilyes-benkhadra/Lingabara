@@ -1,5 +1,5 @@
-// Comptes, synchronisation et amis, contre la pile locale (voir pile.mjs) ou le vrai serveur (SB_URL et SB_KEY).
-// Les comptes d'essai sont supprimés à la fin.
+// Accounts, synchronization and friends, against the local stack (see pile.mjs) or the real server (SB_URL and SB_KEY).
+// The test accounts are deleted at the end.
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
 import { afterAll, beforeAll, describe, expect, test } from 'vitest';
 
@@ -63,7 +63,7 @@ describe('progression', () => {
     const read = (await rpc(other, 'load_progress')).data as { data: object; at: string };
     expect(read.data).toEqual({ v: 1, n: 1 });
     expect((await rpc(other, 'save_progress', { p_data: { v: 1, n: 2 }, p_summary: summary, p_seen: read.at })).data).toBeTruthy();
-    // le premier téléphone croit encore à l'ancienne version : refusé, il devra relire
+    // the first phone still believes in the old version: refused, it will have to read again
     expect((await rpc(A, 'save_progress', { p_data: { v: 1, n: 99 }, p_summary: summary, p_seen: one.data })).data).toBeNull();
     expect((await rpc(A, 'save_progress', { p_data: { v: 1, n: 99 }, p_summary: summary, p_seen: null })).data).toBeNull();
     expect(((await rpc(A, 'load_progress')).data as { data: object }).data).toEqual({ v: 1, n: 2 });
@@ -77,13 +77,13 @@ describe('amis', () => {
     expect((await rpc(A, 'ask_friend', { p_pseudo: names.b })).data).toBe('deja_envoyee');
     expect(await list(A)).toMatchObject([{ pseudo: names.b, state: 'envoyee', summary: null }]);
     const [asked] = await list(B);
-    expect(asked).toMatchObject({ pseudo: names.a, state: 'recue', summary: null }); // rien n'est visible avant l'accord
-    await rpc(A, 'answer_friend', { p_id: asked.id, p_accept: true }); // on ne peut pas accepter à la place de l'autre
+    expect(asked).toMatchObject({ pseudo: names.a, state: 'recue', summary: null }); // nothing is visible before acceptance
+    await rpc(A, 'answer_friend', { p_id: asked.id, p_accept: true }); // nobody can accept on the other person's behalf
     await rpc(C, 'answer_friend', { p_id: asked.id, p_accept: true });
     expect((await list(B))[0].state).toBe('recue');
     await rpc(B, 'answer_friend', { p_id: asked.id, p_accept: true });
     expect(await list(B)).toMatchObject([{ pseudo: names.a, state: 'ami', summary }]);
-    await rpc(C, 'remove_friend', { p_id: asked.id }); // un tiers ne peut rien retirer
+    await rpc(C, 'remove_friend', { p_id: asked.id }); // a third party cannot remove anything
     expect(await list(A)).toHaveLength(1);
     await rpc(B, 'remove_friend', { p_id: asked.id });
     expect(await list(A)).toEqual([]);
@@ -98,7 +98,7 @@ describe('amis', () => {
     await rpc(C, 'remove_friend', { p_id: r.id });
     expect((await rpc(C, 'ask_friend', { p_pseudo: names.b })).data).toBe('deja_envoyee');
     expect(await list(B)).toEqual([]);
-    expect((await rpc(B, 'ask_friend', { p_pseudo: names.c })).data).toBe('envoyee'); // B change d'avis
+    expect((await rpc(B, 'ask_friend', { p_pseudo: names.c })).data).toBe('envoyee'); // B changes their mind
     expect((await rpc(C, 'ask_friend', { p_pseudo: names.b })).data).toBe('acceptee');
   });
   test('soi-même, inconnu', async () => {
@@ -155,7 +155,7 @@ describe('code de secours et suppression', () => {
     expect((await call({ action: 'supprimer' }, token)).json.ok).toBe(true);
     expect((await login(names.c)).error).toBeTruthy();
     expect((await rpc(B, 'list_friends')).data).toEqual([]);
-    expect((await rpc(C, 'load_progress')).error).toBeTruthy(); // l'ancien jeton ne sert plus à rien
+    expect((await rpc(C, 'load_progress')).error).toBeTruthy(); // the old token is no longer good for anything
     expect((await login(names.b)).error).toBeNull();
   });
 });

@@ -1,16 +1,16 @@
-// Mesures d'un tableau de grammaire : largeur des colonnes et taille du texte, pour qu'aucun mot ne soit coupé en deux.
-// Aucun affichage ici, pour pouvoir l'essayer seul.
+// Measurements of a grammar table: column widths and text size, so that no word is split in two.
+// Nothing is rendered here, so it can be tested on its own.
 import { plain } from '../engine/text';
 import { longest } from './mesures';
 import { ARABIC_SIZE } from './theme';
 
-/** Épaisseur du cadre du tableau. */
+/** Thickness of the table's frame. */
 export const BORDER = 2;
 export interface Columns { size: number; cells: { flex: number; minWidth: number; paddingHorizontal: number }[] }
 
 /**
- * Chaque colonne a au moins la largeur de son mot le plus long. Quand tout ne tient pas, on serre les marges, puis le texte.
- * `width` : largeur du tableau. `scale` : agrandissement du texte réglé dans le téléphone. `most` : taille à ne pas dépasser.
+ * Each column is at least as wide as its longest word. When not everything fits, we tighten the margins, then the text.
+ * `width`: width of the table. `scale`: text magnification set on the phone. `most`: size not to exceed.
  */
 export function columns(rows: string[][], width: number, scale = 1, most = 17): Columns {
   const cols = rows[0].map((_, k) => {
@@ -18,7 +18,7 @@ export function columns(rows: string[][], width: number, scale = 1, most = 17): 
     return { flex: 1 + Math.min(1.5, Math.max(...cells.map((c) => plain(c).length)) / 20), word: Math.max(...cells.map((c) => longest(c, ARABIC_SIZE))) };
   });
   const word = cols.reduce((n, c) => n + c.word, 0);
-  // Deux points de sûreté par colonne : un téléphone arrondit la largeur des lettres.
+  // Two points of safety per column: a phone rounds letter widths.
   const fits = (size: number, pad: number) => word * size * scale + cols.length * (2 * pad + 2) <= width;
   const wide = most > 15 && cols.length <= 3 && fits(17, 10);
   const pad = wide || fits(15, 10) ? 10 : 5;

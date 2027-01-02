@@ -1,9 +1,9 @@
-// Lance en local les mêmes briques que Supabase (Postgres, Auth, PostgREST, Edge Function) derrière une seule adresse,
-// pour essayer les comptes et les amis sans toucher à la vraie base.
+// Runs locally the same building blocks as Supabase (Postgres, Auth, PostgREST, Edge Function) behind a single address,
+// to try accounts and friends without touching the real database.
 //
-//   SB_BIN=<dossier des programmes> node tests/serveur/pile.mjs [port]
+//   SB_BIN=<programs folder> node tests/serveur/pile.mjs [port]
 //
-// SB_BIN contient : a/auth et a/migrations (supabase/auth), p/postgrest, d/deno. Postgres 16 est pris sur la machine.
+// SB_BIN contains: a/auth and a/migrations (supabase/auth), p/postgrest, d/deno. Postgres 16 is taken from the machine.
 import { spawn, execFileSync } from 'node:child_process';
 import { createHmac } from 'node:crypto';
 import { chmodSync, mkdirSync, readdirSync, readFileSync, rmSync } from 'node:fs';
@@ -43,7 +43,7 @@ const waitFor = async (url) => {
 };
 const stop = () => {
   kids.forEach((k) => k.kill());
-  try { asPg(`${PG}/pg_ctl`, ['-D', DATA, '-m', 'immediate', 'stop']); } catch { /* déjà arrêté */ }
+  try { asPg(`${PG}/pg_ctl`, ['-D', DATA, '-m', 'immediate', 'stop']); } catch { /* already stopped */ }
 };
 process.on('SIGINT', () => { stop(); process.exit(0); });
 process.on('SIGTERM', () => { stop(); process.exit(0); });
@@ -55,7 +55,7 @@ chmodSync(DATA, 0o700);
 asPg(`${PG}/initdb`, ['-D', DATA, '-A', 'trust', '-U', 'postgres', '--no-sync']);
 asPg(`${PG}/pg_ctl`, ['-D', DATA, '-w', '-l', `${DATA}/log`, '-o', `-p ${PGPORT} -c fsync=off -c unix_socket_directories=/tmp`, 'start']);
 
-// Rôles comme chez Supabase. « proprio » joue le rôle postgres de l'hébergement, qui n'est pas super-utilisateur.
+// Roles as on Supabase. "proprio" plays the part of the hosting's postgres role, which is not a superuser.
 sql(`create role anon nologin; create role authenticated nologin; create role service_role nologin bypassrls;
   create role authenticator login noinherit; grant anon, authenticated, service_role to authenticator;
   create role supabase_auth_admin login createrole; create schema auth authorization supabase_auth_admin;
@@ -83,7 +83,7 @@ run(join(BIN, 'd/deno'), ['run', '--no-lock', '--allow-net', '--allow-env', '--a
   SUPABASE_URL: `http://127.0.0.1:${PORT}`, SUPABASE_SERVICE_ROLE_KEY: SERVICE, DENO_SERVE_ADDRESS: `tcp:127.0.0.1:${FN}`, DENO_NO_PACKAGE_JSON: '1', DENO_CERT: process.env.SSL_CERT_FILE ?? '',
 });
 
-// Passerelle : une seule adresse, et la clé publique devient un jeton anonyme, comme chez Supabase.
+// Gateway: a single address, and the public key becomes an anonymous token, as on Supabase.
 const ROUTES = [['/auth/v1', AUTH, ''], ['/rest/v1', REST, ''], ['/functions/v1/compte', FN, '/']];
 const CORS = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*, authorization, apikey, content-type, x-client-info, x-supabase-api-version, content-profile, prefer', 'access-control-allow-methods': '*' };
 http.createServer((req, res) => {

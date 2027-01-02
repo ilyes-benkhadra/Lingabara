@@ -2,12 +2,12 @@ import { useRouter } from 'expo-router';
 import { Pressable, View } from 'react-native';
 import type { Lang } from '../content/types';
 
-/** Pages de grammaire arabe où des mots en gras se mêlent au texte. */
+/** Arabic grammar pages where bold words are mixed into the text. */
 const PAGES = ['u01l3', 'u05l3', 'u07l1', 'u07l3', 'u09l2', 'u09l4', 'u10l2', 'u12l4'];
 
 /**
- * Raccourcis invisibles des essais automatiques vers des pages encore fermées (tests/telephone/grammaire.yaml).
- * Absents de l'app livrée : la variable n'y est pas définie.
+ * Invisible shortcuts for the automated tests to pages that are still locked (tests/telephone/grammaire.yaml).
+ * Absent from the released app: the variable is not defined there.
  */
 export function TrialPages({ lang }: { lang: Lang }) {
   const router = useRouter();

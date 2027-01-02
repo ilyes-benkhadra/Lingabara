@@ -47,7 +47,7 @@ export default function Path() {
     <SafeAreaView edges={['top']} style={{ flex: 1, backgroundColor: C.sky }}>
       <ScrollView contentContainerStyle={{ backgroundColor: C.paper, flexGrow: 1 }}>
         <View style={{ backgroundColor: C.sky }}>
-          {/* couvre le rebond du défilement sur iPhone */}
+          {/* covers the scroll bounce on iPhone */}
           <View style={{ position: 'absolute', top: -600, left: 0, right: 0, height: 600, backgroundColor: C.sky }} />
           <View style={s.col}>
             <View style={s.top}>

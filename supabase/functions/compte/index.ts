@@ -1,6 +1,6 @@
-// Création, récupération et suppression de compte. Aucune adresse e-mail n'est demandée :
-// un pseudo, un mot de passe, et un code de secours montré une seule fois.
-// Se déploie avec verify_jwt = false : on appelle « creer » et « recuperer » sans être connecté.
+// Account creation, recovery and deletion. No e-mail address is asked for:
+// a username, a password, and a recovery code shown only once.
+// Deployed with verify_jwt = false: "creer" and "recuperer" are called without being signed in.
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const secret = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') ?? JSON.parse(Deno.env.get('SUPABASE_SECRET_KEYS') ?? '{}').default;
@@ -17,13 +17,13 @@ class Refus extends Error {
 }
 
 const PSEUDO = /^[a-z0-9_-]{3,20}$/;
-const ALPHABET = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ'; // sans 0/O ni 1/I
+const ALPHABET = '23456789ABCDEFGHJKLMNPQRSTUVWXYZ'; // without 0/O or 1/I
 
 async function sha(text: string): Promise<string> {
   const h = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text));
   return [...new Uint8Array(h)].map((b) => b.toString(16).padStart(2, '0')).join('');
 }
-/** Seize caractères tirés au hasard : 80 bits, impossible à deviner. */
+/** Sixteen randomly drawn characters: 80 bits, impossible to guess. */
 function newCode(): string {
   const c = [...crypto.getRandomValues(new Uint8Array(16))].map((b) => ALPHABET[b % 32]).join('');
   return c.match(/.{4}/g)!.join('-');
@@ -45,7 +45,7 @@ function readPseudo(v: unknown): string {
   return p;
 }
 function readPassword(v: unknown): string {
-  // bcrypt ne lit que 72 octets : au-delà, la fin du mot de passe serait ignorée.
+  // bcrypt only reads 72 bytes: beyond that, the end of the password would be ignored.
   if (typeof v !== 'string' || v.length < 8 || new TextEncoder().encode(v).length > 72) throw new Refus('mot_de_passe_court');
   return v;
 }
@@ -84,7 +84,7 @@ async function recuperer(b: Record<string, unknown>, ip: string) {
   if (!id) throw new Refus('code_faux', 403);
   const { error } = await admin.auth.admin.updateUserById(id, { password });
   if (error) throw error;
-  const code = newCode(); // un code ne sert qu'une fois
+  const code = newCode(); // a code can only be used once
   await rpc('compte_change_code', { p_id: id, p_code_hash: await codeHash(pseudo, code) });
   return { code };
 }
@@ -93,7 +93,7 @@ async function supprimer(req: Request) {
   const token = (req.headers.get('Authorization') ?? '').replace(/^Bearer /, '');
   const { data, error } = await admin.auth.getUser(token);
   if (error || !data.user) throw new Refus('deconnecte', 401);
-  // Le profil, la progression, les amis et le code de secours partent avec (on delete cascade).
+  // The profile, progress, friends and recovery code go with it (on delete cascade).
   const r = await admin.auth.admin.deleteUser(data.user.id);
   if (r.error) throw r.error;
   return { ok: true };
@@ -102,7 +102,7 @@ async function supprimer(req: Request) {
 Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') return new Response('ok', { headers: CORS });
   if (req.method !== 'POST') return reply({ erreur: 'inconnue' }, 405);
-  // Un appelant peut mentir sur son adresse : les limites par pseudo et la limite générale ne dépendent pas d'elle.
+  // A caller can lie about their address: the per-username limits and the global limit do not depend on it.
   const ip = (req.headers.get('x-forwarded-for') ?? '').split(',')[0].trim() || '?';
   try {
     const b = await req.json().catch(() => ({}));

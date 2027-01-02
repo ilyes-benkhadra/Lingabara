@@ -1,6 +1,6 @@
-// Les voyelles arabes des 65 pages de grammaire sont-elles entières ? Un téléphone coupe ce qui dépasse du cadre d'un texte,
-// pas un navigateur : on impose donc la même coupe au navigateur, et l'image ne doit pas changer.
-// Demande une version d'essai (EXPO_PUBLIC_ESSAIS=1) : node tests/web/arabe.mjs [u01l3 …]
+// Are the Arabic vowels of the 65 grammar pages whole? A phone clips whatever overflows a text's frame,
+// a browser does not: so we impose the same clipping on the browser, and the image must not change.
+// Requires a test build (EXPO_PUBLIC_ESSAIS=1): node tests/web/arabe.mjs [u01l3 …]
 import { readFileSync } from 'node:fs';
 import { BASE, launch } from './outils.mjs';
 

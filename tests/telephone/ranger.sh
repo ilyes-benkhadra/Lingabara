@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Pousse les captures d'une plateforme dans la branche « captures », qui ne garde que la dernière série.
+# Pushes a platform's screenshots to the "captures" branch, which only keeps the latest series.
 set -euo pipefail
 quoi=$1
 [ -d "captures/$quoi" ] || exit 0

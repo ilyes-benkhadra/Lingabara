@@ -1,4 +1,4 @@
-// Fabrique les questions à partir du contenu : exercices d'une leçon, révisions, tests d'unité, examens.
+// Builds the questions from the content: lesson exercises, reviews, unit tests, exams.
 import { baseOf, type Word } from '../content/types';
 import { sameSound, type CourseIndex, type LessonRef, type UnitRef } from './course';
 import { pick, shuffle, type Rng } from './random';
@@ -11,34 +11,34 @@ export type GrammarKind = 'grammar_choice' | 'grammar_write' | 'grammar_listen' 
 export type Kind = WordKind | GrammarKind;
 
 export interface Question {
-  /** identifiant stable : deux questions différentes n'ont jamais le même */
+  /** stable identifier: two different questions never have the same one */
   id: string;
   kind: Kind;
-  /** carte de révision concernée : w:<mot> ou g:<leçon> */
+  /** review card concerned: w:<word> or g:<lesson> */
   key: string;
-  /** texte montré en grand */
+  /** text shown in large type */
   prompt?: string;
   promptIs?: 'target' | 'base';
-  /** phrase à trou : avant, après */
+  /** sentence with a blank: before, after */
   gap?: [string, string];
-  /** à l'écrit : première lettre du mot attendu, affichée au début du trou */
+  /** in writing: first letter of the expected word, shown at the start of the blank */
   first?: string;
-  /** traduction affichée avec la question (le mot cherché reste marqué par des étoiles) */
+  /** translation displayed with the question (the word to find stays marked with asterisks) */
   help?: string;
   cue?: string;
-  /** texte lu par la voix pendant la question */
+  /** text read by the voice during the question */
   audio?: string;
   options?: string[];
   optionsAre?: 'target' | 'base';
-  /** étiquettes à remettre dans l'ordre, et le premier mot déjà posé */
+  /** labels to put back in order, and the first word already placed */
   tiles?: string[];
   start?: string;
   answer: string;
-  /** à l'écrit : toutes les réponses justes ; à remettre en ordre : les autres ordres corrects */
+  /** in writing: all the correct answers; to put back in order: the other correct orders */
   accepted?: string[];
-  /** formes sur lesquelles porte la question de grammaire : fausses même quand il n'y manque que l'article */
+  /** forms the grammar question is about: wrong even when only the article is missing */
   wrong?: string[];
-  /** correction affichée après la réponse ; `say` : ce que la voix prononce quand ce n'est pas le texte (nom d'une lettre) */
+  /** correction displayed after the answer; `say`: what the voice says when it is not the text (name of a letter) */
   solution: { t: string; g: string; say?: string };
 }
 
@@ -72,7 +72,7 @@ function sensesAndForms(ix: CourseIndex, w: Word) {
   return k;
 }
 
-/** Deux mots trop proches pour être proposés ensemble : même son, un sens commun, ou l'un irait à la place de l'autre. */
+/** Two words too close to be offered together: same sound, a shared meaning, or one would fit in place of the other. */
 export function clashes(ix: CourseIndex, a: Word, b: Word): boolean {
   if (a.id === b.id || sameText(a.g, b.g)) return true;
   if (sameSound(ix.lang, a.t, b.t)) return true;
@@ -81,7 +81,7 @@ export function clashes(ix: CourseIndex, a: Word, b: Word): boolean {
   return x.senses.some((s) => y.senses.includes(s)) || x.forms.some((f) => y.forms.includes(f));
 }
 
-/** Mots proches dans le parcours, pour que les mauvaises réponses soient plausibles. */
+/** Words close to each other in the course, so that the wrong answers are plausible. */
 function distractors(ix: CourseIndex, w: Word, count: number, rng: Rng): Word[] {
   const here = ix.words.get(w.id)!.lesson;
   const out: Word[] = [];
@@ -180,7 +180,7 @@ export function grammarQuestion(ix: CourseIndex, l: LessonRef, ref: { id: string
   return { ...base, audio: plain(e.s), options: shuffle([plain(e.g), ...others], rng), optionsAre: 'base', answer: plain(e.g), solution };
 }
 
-/** Choisit d'abord ce qui n'a jamais été posé, puis ce qui l'a été il y a le plus longtemps. */
+/** Picks first what has never been asked, then what was asked the longest ago. */
 function freshest<T extends { id: string }>(xs: T[], used: string[], rng: Rng, tie: (x: T) => number = () => 0): T | undefined {
   let best: T | undefined;
   let score = Infinity;
@@ -192,12 +192,12 @@ function freshest<T extends { id: string }>(xs: T[], used: string[], rng: Rng, t
 }
 
 type Slot = WordKind[];
-/** Les mots de la leçon : chacun une fois, puis un deuxième tour sous une autre forme quand il n'y a pas assez de mots d'avant. */
+/** The words of the lesson: each one once, then a second round in another form when there are not enough earlier words. */
 const NEW_SLOTS: Slot[] = [
   ['listen_choose', 'listen_sentence'], ['choose_meaning', 'choose_target'], ['choose_target', 'order'], ['order', 'listen_sentence', 'choose_target'],
   ['listen_write'], ['cloze_write'], ['choose_meaning', 'listen_choose'], ['choose_target'], ['listen_sentence', 'order'], ['cloze_write', 'listen_write'],
 ];
-/** Les mots d'avant : on demande plus souvent de les produire. */
+/** The earlier words: we ask for them to be produced more often. */
 const OLD_SLOTS: Slot[] = [
   ['choose_target'], ['cloze_write'], ['listen_choose', 'listen_sentence'], ['listen_write'], ['order', 'choose_target'],
   ['choose_meaning'], ['cloze_write'], ['listen_sentence', 'listen_choose'], ['choose_target'], ['order', 'listen_write'],
@@ -216,7 +216,7 @@ function pickWords(ix: CourseIndex, words: Word[], slots: Slot[], used: string[]
     const now = out.map((q) => q.id);
     const first = (xs: typeof all) => freshest(xs, [...used, ...now], rng, (x) => (missed.has(wordKey(x.w)) ? 0 : 1));
     let c = first(inSlot);
-    // Rien de neuf pour cette place : plutôt un autre exercice qu'une question vue à l'essai d'avant.
+    // Nothing new for this slot: better another exercise than a question seen in the previous attempt.
     if (!c || last.includes(c.id) || now.includes(c.id)) c = first(pool);
     if (!c) break;
     times.set(c.w.id, least + 1);
@@ -227,7 +227,7 @@ function pickWords(ix: CourseIndex, words: Word[], slots: Slot[], used: string[]
 
 function pickGrammar(ix: CourseIndex, l: LessonRef, count: number, used: string[], rng: Rng): Question[] {
   const all = grammarQuestions(l);
-  const asked = used.map((id) => id.slice(3)); // même phrase sous une autre forme : on préfère une phrase neuve
+  const asked = used.map((id) => id.slice(3)); // same sentence in another form: we prefer a new sentence
   const chosen: typeof all = [];
   const take = (kinds: GrammarKind[], onlyNew = false) => {
     const pool = all.filter((q) => kinds.includes(q.kind) && !(onlyNew && used.includes(q.id)) && !chosen.some((c) => c.id.slice(3) === q.id.slice(3) && isExample(c.kind) === isExample(q.kind)));
@@ -242,7 +242,7 @@ function pickGrammar(ix: CourseIndex, l: LessonRef, count: number, used: string[
 }
 const isExample = (k: GrammarKind) => k === 'grammar_listen' || k === 'grammar_order';
 
-/** On reconnaît d'abord, on produit ensuite, en alternant mots et grammaire. */
+/** Recognition first, production next, alternating words and grammar. */
 const EFFORT: Record<Kind, number> = {
   choose_meaning: 0, listen_choose: 1, grammar_choice: 2, listen_sentence: 3, grammar_listen: 3, choose_target: 4,
   order: 5, grammar_order: 5, grammar_write: 6, listen_write: 7, cloze_write: 8,
@@ -250,21 +250,21 @@ const EFFORT: Record<Kind, number> = {
 const byEffort = (qs: Question[], rng: Rng) =>
   qs.map((q) => ({ q, e: EFFORT[q.kind] + rng() * 3 })).sort((a, b) => a.e - b.e).map((x) => x.q);
 
-/** Exercices d'une leçon : vingt mots (les nouveaux, puis des mots d'avant) et quatre questions de grammaire. */
+/** Exercises of a lesson: twenty words (the new ones, then earlier words) and four grammar questions. */
 export const LESSON_WORDS = 20;
 export const LESSON_GRAMMAR = 4;
 export const LESSON_QUESTIONS = LESSON_WORDS + LESSON_GRAMMAR;
 export const UNIT_QUESTIONS = 20;
-/** Examen de fin de niveau : cinquante mots, puis dix phrases. */
+/** End-of-level exam: fifty words, then ten sentences. */
 export const EXAM_WORDS = 50;
 export const EXAM_PHRASES = 10;
 export const EXAM_QUESTIONS = EXAM_WORDS + EXAM_PHRASES;
-/** Durée annoncée avant l'examen, en minutes : 15 à 20 secondes par question, correction lue comprise. */
+/** Duration announced before the exam, in minutes: 15 to 20 seconds per question, including reading the correction. */
 export const EXAM_MINUTES = [15, 20] as const;
 export const PASS = 0.9;
 export const passed = (good: number, total: number) => total > 0 && good / total >= PASS - 1e-9;
 
-/** `older` : cartes des mots d'avant à reprendre, les ratés en premier. `used` : questions déjà posées, la plus récente à la fin. */
+/** `older`: cards of earlier words to take up again, missed ones first. `used`: questions already asked, the most recent last. */
 export function lessonExercises(ix: CourseIndex, l: LessonRef, used: string[], missed: Set<string>, rng: Rng, older: string[] = []): Question[] {
   const mine = l.lesson.words;
   const before = older.flatMap((k) => ix.words.get(k.slice(2))?.word ?? []).slice(0, Math.max(0, LESSON_WORDS - mine.length));
@@ -287,7 +287,7 @@ export function unitTest(ix: CourseIndex, u: UnitRef, used: string[], rng: Rng):
   return byEffort(qs, rng);
 }
 
-/** Examen de niveau : cinquante mots pris dans toutes les unités, puis dix phrases à comprendre, à compléter ou à construire. */
+/** Level exam: fifty words taken from all the units, then ten sentences to understand, complete or build. */
 export function levelExam(ix: CourseIndex, units: UnitRef[], used: string[], rng: Rng): Question[] {
   const slots: Slot[] = [['choose_meaning'], ['listen_choose'], ['choose_target'], ['cloze_write'], ['listen_write']];
   const share = Math.floor(EXAM_WORDS / units.length);
@@ -309,13 +309,13 @@ export function levelExam(ix: CourseIndex, units: UnitRef[], used: string[], rng
   }
   return [...shuffle(words, rng), ...byEffort(phrases, rng)];
 }
-/** Une vraie phrase, pas une lettre ni un nombre à compléter. */
+/** A real sentence, not a letter or a number to complete. */
 const isPhrase = (l: LessonRef, q: { kind: GrammarKind; i: number }) => {
   const { ex, q: qs } = l.lesson.grammar;
   return tokens(isExample(q.kind) ? ex[q.i].s : qs[q.i].q).length >= 3;
 };
 
-/** Une question de révision pour une carte. Plus la carte est solide, plus on demande de produire. */
+/** A review question for a card. The stronger the card, the more we ask for production. */
 export function reviewQuestion(ix: CourseIndex, key: string, strength: number, last: string | undefined, rng: Rng): Question | null {
   if (key.startsWith('g:')) {
     const l = ix.lessonById.get(key.slice(2));
@@ -339,6 +339,6 @@ export function judge(ix: CourseIndex, q: Question, given: string): TypedResult 
   const r = check(given);
   const same = (x: string) => norm(ix.lang, x) === norm(ix.lang, given);
   if (r.ok || !q.first || !given.trim() || same(q.first) || q.wrong?.some(same)) return r;
-  // Le début est déjà affiché : écrire seulement la suite compte aussi (« à g____ » : « auche » ou « gauche »).
+  // The start is already displayed: writing only the rest counts too ("à g____": "auche" or "gauche").
   return [q.first, q.first.slice(0, -1)].map((x) => check(x + given.trim())).find((x) => x.ok) ?? r;
 }

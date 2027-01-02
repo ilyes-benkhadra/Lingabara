@@ -19,7 +19,7 @@ import { C, F, GUTTER, MAX, R } from './theme';
 const HALF = 5;
 type Card = { type: 'word'; word: Word; n: number } | { type: 'check'; q: Question; n: number };
 
-/** Mots cinq par cinq : on les découvre, puis on vérifie tout de suite, sans note. */
+/** Words five at a time: we discover them, then check right away, without a grade. */
 function vocabCards(ix: CourseIndex, l: LessonRef): Card[] {
   const out: Card[] = [];
   const words = l.lesson.words;
@@ -108,7 +108,7 @@ export function VocabStage({ ix, l, from, onSeen, onDone, onQuit }: {
   );
 }
 
-/** Forme utile d'un mot : son pluriel, son féminin… avec la voix. Une simple indication (« sans pluriel ») n'a pas de bouton. */
+/** Useful form of a word: its plural, its feminine... with the voice. A simple note ("sans pluriel") has no button. */
 export function Forms({ lang, text }: { lang: Lang; text: string }) {
   const spoken = spokenForm(text);
   return (
@@ -119,7 +119,7 @@ export function Forms({ lang, text }: { lang: Lang; text: string }) {
   );
 }
 
-/** Un tableau de grammaire. Quand le nombre de colonnes change en route, la suite a ses propres largeurs. */
+/** A grammar table. When the number of columns changes along the way, the rest has its own widths. */
 function Table({ rows, head }: { rows: string[][]; head?: boolean }) {
   const groups: string[][][] = [];
   for (const r of rows) {
@@ -129,7 +129,7 @@ function Table({ rows, head }: { rows: string[][]; head?: boolean }) {
   const screen = useWindowDimensions();
   const width = Math.min(screen.width, MAX) - 2 * (GUTTER + BORDER);
   const scale = Math.min(screen.fontScale, LARGEST);
-  // Une seule taille de texte pour tout le tableau : la plus petite dont une de ses parties a besoin.
+  // A single text size for the whole table: the smallest one that any of its parts needs.
   const size = Math.min(...groups.map((g) => columns(g, width, scale).size));
   return (
     <View testID="tableau" style={s.table}>
@@ -192,7 +192,7 @@ export function GrammarStage({ ix, l, onDone, onQuit, doneLabel }: { ix: CourseI
 }
 
 export function Example({ lang, s: text, g, roman, say }: { lang: Lang; s: string; g: string; roman?: boolean; say?: string }) {
-  // en arabe, tout le bloc est en miroir : on lit depuis la droite
+  // in Arabic, the whole block is mirrored: it is read from the right
   const right = lang === 'ar' ? { textAlign: 'right' as const } : undefined;
   return (
     <View style={{ flexDirection: right ? 'row-reverse' : 'row', alignItems: 'center', gap: 14 }}>
@@ -210,6 +210,6 @@ const s = StyleSheet.create({
   table: { borderRadius: R.m, borderWidth: BORDER, borderColor: C.line, backgroundColor: C.white, overflow: 'hidden' },
   tr: { flexDirection: 'row', alignItems: 'center' },
   td: { paddingVertical: 10 },
-  // Plusieurs formes arabes dans une case : la première à droite, et chacune entière sur sa ligne.
+  // Several Arabic forms in one cell: the first on the right, and each one whole on its line.
   forms: { flexDirection: 'row-reverse', flexWrap: 'wrap', justifyContent: 'flex-end', columnGap: 12 },
 });

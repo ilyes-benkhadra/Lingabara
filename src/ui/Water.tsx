@@ -3,7 +3,7 @@ import Svg, { Path } from 'react-native-svg';
 import { Moka, type Pose } from './Moka';
 import { C } from './theme';
 
-/** Moka dans son bain chaud : l'eau occupe toute la largeur, sans cadre. */
+/** Moka in its hot bath: the water takes up the full width, without a frame. */
 export function Water({ pose = 'bain', height = 170, bleed = 20 }: { pose?: Pose; height?: number; bleed?: number }) {
   const w = height * 1.2;
   const water = height * 0.3;

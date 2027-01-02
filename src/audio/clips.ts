@@ -3,7 +3,7 @@ import { clipHash, type Lang } from '../content/types';
 
 const clips: Partial<Record<Lang, Record<string, [number, number, number]>>> = {};
 
-/** Où se trouve la voix d'un texte : quel paquet de sons, à partir de quel octet, sur quelle longueur. */
+/** Where the voice of a text is: which sound pack, from which byte, over what length. */
 export function findClip(lang: Lang, text: string) {
   const key = clipHash(text);
   const c = (clips[lang] ??= AUDIO[lang].clips())[key];

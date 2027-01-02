@@ -1,5 +1,5 @@
-# Construit l'app pour Android et iPhone, l'essaie sur un vrai système (émulateur et simulateur),
-# et range les captures dans la branche « captures ». Lancer à la main, ou avec un message de commit contenant [app], [android] ou [iphone].
+# Builds the app for Android and iPhone, tries it on a real system (emulator and simulator),
+# and stores the screenshots in the "captures" branch. Run it by hand, or with a commit message containing [app], [android] or [iphone].
 name: Téléphones
 
 on:
@@ -86,7 +86,7 @@ jobs:
 
   iphone:
     if: github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[app]') || contains(github.event.head_commit.message, '[iphone]')
-    runs-on: macos-26-intel # les machines Apple Silicon sont souvent toutes prises
+    runs-on: macos-26-intel # the Apple Silicon machines are often all taken
     timeout-minutes: 150
     steps:
       - uses: actions/checkout@v4

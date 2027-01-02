@@ -8,9 +8,9 @@ import { Btn, Choice, Link, Panel, Screen } from '../../ui/kit';
 import { Rich, T } from '../../ui/Text';
 import { C } from '../../ui/theme';
 
-/** Heures d'étude cumulées pour atteindre chaque niveau, haut de la fourchette donnée par Cambridge English. */
+/** Cumulative study hours needed to reach each level, upper end of the range given by Cambridge English. */
 const HOURS: Record<LevelId, number> = { A1: 100, A2: 200, B1: 400, B2: 600, C1: 800, C2: 1200 };
-/** L'institut qui forme les diplomates américains compte 88 semaines pour l'arabe, 24 à 30 pour les langues proches. */
+/** The institute that trains American diplomats counts 88 weeks for Arabic, 24 to 30 for closely related languages. */
 const SLOWER: Partial<Record<Lang, number>> = { ar: 3 };
 const PER_DAY = [5, 10, 15, 30, 60];
 

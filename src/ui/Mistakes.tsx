@@ -5,7 +5,7 @@ import { useL } from '../i18n';
 import { Example } from './Lesson';
 import { T } from './Text';
 
-/** Ce qui a été raté, avec la bonne réponse à réécouter. */
+/** What was missed, with the correct answer to listen to again. */
 export function Mistakes({ lang, results }: { lang: Lang; results: Result[] }) {
   const L = useL();
   const bad = results.filter((r) => !r.ok);

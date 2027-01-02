@@ -15,7 +15,7 @@ import { QuestionView } from '../ui/QuestionView';
 import { T } from '../ui/Text';
 import { C, MAX } from '../ui/theme';
 
-/** Test de niveau, de A1 à C2. Il s'arrête dès qu'il a trouvé. */
+/** Placement test, from A1 to C2. It stops as soon as it has found the level. */
 export default function PlacementScreen() {
   const L = useL();
   const router = useRouter();

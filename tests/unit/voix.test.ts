@@ -1,4 +1,4 @@
-// Chaque texte que l'app peut lire à voix haute a sa voix dans les paquets livrés.
+// Every text the app can read aloud has its voice in the shipped packs.
 import fs from 'node:fs';
 import path from 'node:path';
 import { describe, expect, test } from 'vitest';
@@ -35,7 +35,7 @@ describe.skipIf(!fs.existsSync(packs))('voix', () => {
       }
     }
     expect([...spoken].filter((t) => !clips[clipHash(t)])).toEqual([]);
-    // Chaque extrait tombe bien dans un paquet et commence comme un mp3.
+    // Each clip does fall within a pack and starts like an mp3.
     const files = fs.readdirSync(path.join(packs, lang)).sort().map((f) => fs.readFileSync(path.join(packs, lang, f)));
     for (const [p, start, length] of Object.values(clips)) {
       const b = files[p].subarray(start, start + length);

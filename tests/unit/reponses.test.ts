@@ -7,7 +7,7 @@ import { baseOf, type Lang, type Word } from '../../src/content/types';
 
 const letters = (lang: Lang, s: string) => tokens(s).map((t) => norm(lang, t)).sort().join(' ');
 
-/** Toutes les questions « remets dans l'ordre » d'une langue. */
+/** All the "put back in order" questions of a language. */
 function orders(lang: Lang): Question[] {
   const ix = index(lang);
   const rng = seeded(1);
@@ -110,7 +110,7 @@ describe('phrase à trou écrite : la première lettre est donnée', () => {
         const rest = bare.slice(q.first.length);
         if (![q.first, ...(q.wrong ?? [])].some((w) => norm(lang, w) === norm(lang, rest))) expect(judge(ix, q, rest).ok, q.id).toBe(true);
         for (const w of q.wrong ?? []) if (!q.accepted!.some((a) => norm(lang, a) === norm(lang, w))) expect(judge(ix, q, w).ok, `${q.id} ${w}`).toBe(false);
-        if (!q.accepted!.some((a) => norm(lang, a) === norm(lang, q.first!))) expect(judge(ix, q, q.first).ok, q.id).toBe(false); // « M. » pour « Monsieur »
+        if (!q.accepted!.some((a) => norm(lang, a) === norm(lang, q.first!))) expect(judge(ix, q, q.first).ok, q.id).toBe(false); // "M." for "Monsieur"
       }
     });
   }

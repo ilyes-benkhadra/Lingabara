@@ -14,7 +14,7 @@ const ANDROID = [
   "Reviens ici. Garde le doigt sur la barre d'espace et choisis العربية.",
 ];
 
-/** L'arabe s'écrit avec le clavier du téléphone, qu'il faut souvent ajouter une fois dans les réglages. */
+/** Arabic is typed with the phone's keyboard, which often has to be added once in the settings. */
 export function ArabicKeyboard() {
   const [open, setOpen] = useState(false);
   const steps = Platform.OS === 'ios' ? IPHONE : ANDROID;

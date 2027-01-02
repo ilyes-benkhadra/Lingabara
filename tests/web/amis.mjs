@@ -1,4 +1,4 @@
-// Comptes et amis avec trois « téléphones » : création, code de secours, autre téléphone, demande, acceptation, retrait, suppression.
+// Accounts and friends with three "phones": creation, recovery code, another phone, request, acceptance, removal, deletion.
 import { check, BASE, launch, phone } from './outils.mjs';
 
 const b = await launch();
@@ -39,7 +39,7 @@ const create = async (p, pseudo, young) => {
 const A = await phone(b);
 const B = await phone(b);
 await Promise.all([begin(A), begin(B, 'ar')]);
-// Léa a déjà appris un paquet sans compte : cette progression doit monter sur le compte.
+// Léa has already learned a deck without an account: that progress must go up to the account.
 await tab(A, 'Cartes');
 await A.id('paquet-A1.u01').click();
 for (let i = 0; i < 20; i++) { await A.id('retourner').click(); await A.id('su').click(); await A.page.waitForTimeout(15); }
@@ -88,7 +88,7 @@ await tab(A, 'Amis');
 await A.id(`ami-${sami}`).waitFor({ state: 'detached' });
 check(true, "ami retiré des deux côtés");
 
-// Déconnexion : le téléphone est vidé, le compte garde tout.
+// Sign-out: the phone is cleared, the account keeps everything.
 await tab(A2, 'Profil');
 await A2.text('Me déconnecter').click();
 await A2.page.getByRole('button', { name: 'Me déconnecter' }).locator('visible=true').last().click();
@@ -115,7 +115,7 @@ await A2.id('pseudo').fill(lea);
 await A2.id('mot-de-passe').fill('nouveau mot de passe');
 await A2.id('valider-compte').click();
 check((await A2.id('erreur-compte').innerText()).includes('incorrect'), 'compte supprimé : on ne peut plus se connecter');
-// Rien ne reste sur le serveur après l'essai.
+// Nothing is left on the server after the test.
 await tab(B, 'Profil');
 await B.text('Supprimer mon compte').click();
 await B.text('Supprimer pour toujours').click();

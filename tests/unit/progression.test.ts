@@ -73,7 +73,7 @@ describe('parcours', () => {
     expect(levelOpen(cs, 'A2')).toBe(true);
     expect(levelOpen(cs, 'B1')).toBe(false);
     expect(shownLevel(cs)).toBe('A1');
-    // Toute la progression d'une langue doit rester légère à synchroniser.
+    // The whole progress of a language must stay light to synchronize.
     expect(JSON.stringify(cs).length).toBeLessThan(400_000);
   });
 
@@ -129,7 +129,7 @@ describe('répétition espacée', () => {
 });
 
 describe('les fautes reviennent dans la révision suivante', () => {
-  /** Une leçon par jour avec « Continuer ». Rend, pour chaque jour, les cartes ratées et les cartes revues. */
+  /** One lesson per day with "Continue". Returns, for each day, the missed cards and the reviewed cards. */
   const days = (lang: (typeof LANGS)[number], count: number, missLesson: number, missReview: number, everyHours = 24) => {
     const ix = index(lang);
     const rng = seeded(7);
@@ -198,7 +198,7 @@ describe('les fautes reviennent dans la révision suivante', () => {
         const { older } = play(b, () => false);
         const back = [...older, ...review(b)];
         for (const k of new Set(first.missed)) expect(back, `${lang} ${a.id} ${k}`).toContain(k);
-        // Revenus une fois et sus : plus rien ne force leur retour, ils suivent le calcul des révisions.
+        // Came back once and known: nothing forces them to return any more, they follow the review schedule.
         expect(Object.values(cs.cards).filter((m) => m.o !== undefined)).toEqual([]);
       }
     }

@@ -31,19 +31,19 @@ function ask(q: Question, L: LFn): string {
     case 'grammar_write': return L('Écris la bonne forme, en entier', 'Write the correct form, in full');
   }
 }
-/** Les questions sur une lettre seule : pas de transcription, elle donnerait la réponse. */
+/** Questions about a single letter: no transcription, it would give the answer away. */
 const isLetter = (q: Question) => !q.gap && !q.tiles && plain(q.solution.t).replace(/[\u064B-\u0652]/g, '').length <= 1;
 
-/** Ce que la voix dit à la correction. */
+/** What the voice says during the correction. */
 export const spoken = (q: Question) => q.solution.say ?? plain(q.solution.t);
 
 /**
- * Une question, de l'énoncé à la correction. Une seule réponse possible, sans deuxième essai.
- * `silent` : pas de correction (test de niveau).
+ * A question, from the prompt to the correction. Only one answer possible, no second try.
+ * `silent`: no correction (placement test).
  */
 export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
   ix: CourseIndex; q: Question; silent?: boolean; onAnswer: (ok: boolean) => void; onNext: () => void; last?: boolean;
-  /** petite phrase sous une réponse fausse */
+  /** short sentence under a wrong answer */
   note?: string;
 }) {
   const L = useL();
@@ -55,12 +55,12 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
   const [verdict, setVerdict] = useState<TypedResult | null>(null);
   const answered = useRef(false);
 
-  // Laisse les essais automatiques lire la question. Absent de l'app livrée (la variable n'y est pas définie).
+  // Lets the automated tests read the question. Absent from the released app (the variable is not defined there).
   if (process.env.EXPO_PUBLIC_ESSAIS) (globalThis as { question?: Question }).question = q;
 
   const written = isWritten(q.kind);
   const listening = isListening(q.kind);
-    // Pour une lettre montrée à l'écran, l'entendre donnerait la réponse : la voix vient après.
+    // For a letter shown on screen, hearing it would give the answer away: the voice comes afterwards.
   const sayPrompt = q.promptIs === 'target' && !isLetter(q);
   const autoplay = q.audio ?? (sayPrompt ? q.prompt : undefined);
 
@@ -84,7 +84,7 @@ export function QuestionView({ ix, q, silent, onAnswer, onNext, last, note }: {
     if (!listening) setTimeout(() => { speak(lang, spoken(q)); }, r.ok ? 450 : 750);
   };
 
-  // Clavier d'ordinateur : 1 à 4 pour choisir, Entrée pour valider puis continuer.
+  // Computer keyboard: 1 to 4 to choose, Enter to confirm then continue.
   useEffect(() => {
     if (Platform.OS !== 'web') return;
     const onKey = (e: KeyboardEvent) => {

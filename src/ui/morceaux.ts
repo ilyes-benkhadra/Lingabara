@@ -1,26 +1,26 @@
-// Découpage d'un texte de cours : mots mis en avant et passages arabes. Aucun affichage ici, pour pouvoir l'essayer seul.
+// Splits a lesson text: highlighted words and Arabic passages. Nothing is rendered here, so it can be tested on its own.
 
-/** Un passage arabe : « لَا … أَبَدًا » en est un seul. Le « ! » ou les points de suspension collés à sa fin en font partie. */
+/** An Arabic passage: "لَا … أَبَدًا" is a single one. The "!" or the ellipsis attached to its end is part of it. */
 export const ARABIC_RUN = /[\u0600-\u06FF](?:[\u0600-\u06FF\u200F\u00A0 …]*[\u0600-\u06FF])?(?:[!…])?/g;
 
-/** Interdit de passer à la ligne à cet endroit. Invisible, et sans largeur. */
+/** No line break allowed here. Invisible, and with no width. */
 export const GLUE = '\uFEFF';
-/** Le trait d'une terminaison (« -keit », « (-**é**) »), mais pas celui d'un mot composé (« au-dessus »). */
+/** The hyphen of an ending ("-keit", "(-**é**)"), but not that of a compound word ("au-dessus"). */
 const ENDING = /(?<![\p{L}\p{M}\p{N}]\**)-(?=\**\p{L})/gu;
 
-/** « : », « ; », « ! », « ? » et les guillemets ne passent jamais seuls à la ligne, et une terminaison garde son trait. */
+/** ":", ";", "!", "?" and quotation marks never wrap to the next line alone, and an ending keeps its hyphen. */
 export const tied = (s: string) => s.replace(/ (?=[:;!?»…])/g, '\u00A0').replace(/« /g, '«\u00A0').replace(/(\d) (?=h\b|min\b|€|%)/g, '$1\u00A0')
   .replace(ENDING, `-${GLUE}`);
 
 export type Piece = { text: string; look: 'plain' | 'bold' | 'mark' };
 
-/** « **gras** et *mot mis en avant* » : le texte sans ses étoiles, coupé là où l'aspect change. */
+/** "**bold** and *highlighted word*": the text without its asterisks, split where the appearance changes. */
 export function pieces(s: string): Piece[] {
   return s.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/).filter(Boolean).map((p) => (
     p.startsWith('**') ? { text: p.slice(2, -2), look: 'bold' } : p.startsWith('*') ? { text: p.slice(1, -1), look: 'mark' } : { text: p, look: 'plain' }));
 }
 
-/** Les morceaux compris entre deux positions du texte. */
+/** The pieces between two positions of the text. */
 function cut(ps: Piece[], from: number, to: number): Piece[] {
   const out: Piece[] = [];
   let at = 0;
@@ -32,10 +32,10 @@ function cut(ps: Piece[], from: number, to: number): Piece[] {
   return out;
 }
 
-/** Un texte tout en arabe, ponctuation comprise : il se lit d'un bout à l'autre de droite à gauche. */
+/** A text entirely in Arabic, punctuation included: it reads from right to left from one end to the other. */
 export const allArabic = (s: string) => /[\u0600-\u06FF]/.test(s) && !/[A-Za-z0-9\u00C0-\u024F]/.test(s);
 
-/** « A, B » tout en arabe : ses formes, chacune avec sa virgule, pour n'en couper aucune entre deux lignes. Sinon, le texte tel quel. */
+/** "A, B" entirely in Arabic: its forms, each with its comma, so that none is split between two lines. Otherwise, the text as is. */
 export function forms(s: string): string[] {
   if (!allArabic(s)) return [s];
   const out = [''];
@@ -52,7 +52,7 @@ export function forms(s: string): string[] {
 const ZWJ = '\u200D';
 const SIGNS = /[\u064B-\u0652\u0670]/g;
 const JOINS_NEXT = /[\u0628\u062A-\u062E\u0633-\u063A\u0640-\u0647\u0649\u064A\u0626]$/;
-/** Un mot arabe coupé par un changement de couleur ou de gras garde ses lettres attachées. */
+/** An Arabic word split by a change of color or weight keeps its letters joined. */
 export function joined(ps: Piece[]): Piece[] {
   const link = ps.map((p, i) => {
     const next = ps[i + 1]?.text;
@@ -61,7 +61,7 @@ export function joined(ps: Piece[]): Piece[] {
   return ps.map((p, i) => ({ ...p, text: (link[i - 1] ? ZWJ : '') + p.text + (link[i] ? ZWJ : '') }));
 }
 
-/** Coupe un texte en passages, français ou arabes. Un passage arabe garde d'un seul tenant ses mots en gras et les autres. */
+/** Splits a text into passages, French or Arabic. An Arabic passage keeps its bold words and the others as a single piece. */
 export function runs(s: string): { ar: boolean; pieces: Piece[] }[] {
   const ps = pieces(s);
   const text = ps.map((p) => p.text).join('');

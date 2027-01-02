@@ -2,7 +2,7 @@ import { Failure, PASSWORD_MIN, type ApiError } from './api';
 
 type LFn = (fr: string, en: string) => string;
 
-/** Dit ce qui n'a pas marché et quoi faire. */
+/** Says what went wrong and what to do. */
 export function message(e: unknown, L: LFn): string {
   const code: ApiError = e instanceof Failure ? e.code : 'inconnue';
   switch (code) {

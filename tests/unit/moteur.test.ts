@@ -20,7 +20,7 @@ function valid(lang: Lang, q: Question) {
     expect(checkTyped(lang, q.answer, q.accepted!).ok, at).toBe(true);
   }
   if (isListening(q.kind)) expect(q.audio, at).toBeTruthy();
-  // tout ce que l'écran transcrit en lettres latines
+  // everything the screen transcribes into Latin letters
   if (lang === 'ar') for (const t of [q.promptIs === 'target' ? q.prompt : '', ...(q.gap ?? []), ...(q.optionsAre === 'target' ? q.options! : []), ...(q.tiles ?? []), q.start, q.solution.t]) {
     if (t) expect(romanize(t), `${at} : ${t}`).not.toMatch(/undefined|NaN/);
   }
@@ -47,7 +47,7 @@ describe('questions', () => {
           expect(qs.length, l.id).toBe(LESSON_QUESTIONS);
           expect(asked.length, l.id).toBe(LESSON_WORDS);
           for (const k of mine) expect(asked, l.id).toContain(k);
-          // Vingt mots différents dès qu'il y en a assez. À la toute première leçon, chaque mot revient sous une autre forme.
+          // Twenty different words as soon as there are enough. In the very first lesson, each word comes back in another form.
           expect(new Set(asked).size, l.id).toBe(Math.min(LESSON_WORDS, before.length + mine.length));
           if (!before.length) for (const k of mine) expect(asked.filter((x) => x === k).length, l.id).toBeGreaterThanOrEqual(2);
           expect(new Set(qs.map((q) => q.id)).size, l.id).toBe(LESSON_QUESTIONS);
@@ -57,7 +57,7 @@ describe('questions', () => {
           expect(qs.filter((q) => used.includes(q.id)), l.id).toEqual([]);
           used = [...used, ...qs.map((q) => q.id)];
         }
-        // Même après beaucoup d'essais, deux essais de suite n'ont pas la même question.
+        // Even after many attempts, two attempts in a row do not have the same question.
         for (let attempt = 0; attempt < 8; attempt++) {
           const last = used.slice(-LESSON_QUESTIONS);
           const qs = lessonExercises(ix, l, used, new Set(), rng, before);

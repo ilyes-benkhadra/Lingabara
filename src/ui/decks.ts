@@ -3,7 +3,7 @@ import { isSolid } from '../engine/srs';
 import { dueKeys, reviewKeys, type CourseState } from '../engine/progress';
 import { wordKey } from '../engine/questions';
 
-/** Un paquet : `due`, `hard`, `all`, ou l'identifiant d'une unité. */
+/** A deck: `due`, `hard`, `all`, or the identifier of a unit. */
 export type DeckId = string;
 export const SESSION = 20;
 
@@ -11,7 +11,7 @@ const unitKeys = (u: UnitRef) => u.lessons.flatMap((l) => l.lesson.words.map(wor
 const isWord = (k: string) => k.startsWith('w:');
 
 export const dueWords = (ix: CourseIndex, cs: CourseState, now: number) => dueKeys(cs, now, (k) => isWord(k) && ix.words.has(k.slice(2)));
-/** Déjà ratés et pas encore solides. */
+/** Already missed and not yet solid. */
 export const hardWords = (ix: CourseIndex, cs: CourseState) =>
   Object.entries(cs.cards).filter(([k, m]) => isWord(k) && ix.words.has(k.slice(2)) && !isSolid(m) && (m.l > 0 || (m.r > 0 && m.t === 1)))
     .sort((a, b) => b[1].l - a[1].l || a[1].s - b[1].s).map(([k]) => k);
@@ -21,7 +21,7 @@ export function unitStats(u: UnitRef, cs: CourseState) {
   return { total: keys.length, seen: keys.filter((k) => (cs.cards[k]?.r ?? 0) > 0).length, solid: keys.filter((k) => cs.cards[k] && isSolid(cs.cards[k])).length };
 }
 
-/** Les cartes d'une séance : d'abord ce qui est à revoir, puis le plus fragile, puis les mots jamais vus. */
+/** The cards of a session: first what is to be reviewed, then the weakest, then the words never seen. */
 export function deckSession(ix: CourseIndex, cs: CourseState, id: DeckId, now: number): string[] {
   if (id === 'due') return dueWords(ix, cs, now).slice(0, SESSION);
   if (id === 'hard') return hardWords(ix, cs).slice(0, SESSION);

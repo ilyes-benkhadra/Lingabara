@@ -1,4 +1,4 @@
-// Sert un export web de l'app. node tests/web/servir.mjs <dossier> [port]
+// Serves a web export of the app. node tests/web/servir.mjs <folder> [port]
 import { createReadStream, existsSync, statSync } from 'node:fs';
 import http from 'node:http';
 import { extname, join, normalize } from 'node:path';

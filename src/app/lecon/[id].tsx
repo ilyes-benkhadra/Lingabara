@@ -25,7 +25,7 @@ export default function LessonScreen() {
   const { id, grammaire } = useLocalSearchParams<{ id: string; grammaire?: string }>();
   const { ix, cs } = useCourse();
   const l = ix.lessonById.get(id);
-  // Les essais automatiques ouvrent directement une page de grammaire. Absent de l'app livrée (la variable n'y est pas définie).
+  // The automated tests open a grammar page directly. Absent from the released app (the variable is not defined there).
   const direct = !!process.env.EXPO_PUBLIC_ESSAIS && !!grammaire;
   if (!l || (!direct && !lessonOpen(ix, cs, l))) return <Redirect href="/parcours" />;
   return <Lesson key={l.id} l={l} first={direct ? 'grammar' : 'plan'} />;
@@ -57,7 +57,7 @@ function Lesson({ l, first }: { l: LessonRef; first: View_ }) {
     setQuiz(lessonExercises(ix, l, used, missed, Math.random, older));
     setView('exos');
   };
-  /** Révision des leçons d'avant : d'abord les fautes, puis ce qui est dû, puis le plus fragile. */
+  /** Review of earlier lessons: mistakes first, then what is due, then the weakest. */
   const startReview = () => {
     const c = course();
     const qs = lessonReviewKeys(c, l, now())
