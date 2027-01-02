@@ -15,7 +15,7 @@ import { Quiz } from '../../ui/Quiz';
 import { T } from '../../ui/Text';
 import { C } from '../../ui/theme';
 
-/** Test d'une unité (A1.u01) ou examen d'un niveau (A1). */
+/** Test of a unit (A1.u01) or exam of a level (A1). */
 export default function TestScreen() {
   const { id } = useLocalSearchParams<{ id: string }>();
   const L = useL();
@@ -42,7 +42,7 @@ export default function TestScreen() {
     setQuiz(unit ? unitTest(ix, unit, used, Math.random) : levelExam(ix, level!.units.filter((u) => u.n > 0), used, Math.random));
     setView('quiz');
   };
-  /** Un examen est long : on prévient toujours du temps avant de le lancer. */
+  /** An exam is long: we always announce how long it takes before starting it. */
   const begin = () => (unit ? start() : setWarning(true));
   const [from, to] = EXAM_MINUTES;
   const warn = (

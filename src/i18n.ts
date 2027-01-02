@@ -4,16 +4,16 @@ import { baseOf } from './content/types';
 import type { Estimate } from './engine/progress';
 import { useApp } from './state/store';
 
-/** Tant qu'aucune langue n'est choisie, on suit celle du téléphone. */
+/** As long as no language is chosen, we follow the phone's. */
 export const deviceBase = (): Base => (getLocales()[0]?.languageCode === 'fr' ? 'fr' : 'en');
 
-/** Langue des explications et des boutons : l'anglais pour apprendre le français, sinon le français. */
+/** Language of the explanations and buttons: English for learning French, otherwise French. */
 export function useBase(): Base {
   const lang = useApp((s) => s.lang);
   return lang ? baseOf(lang) : deviceBase();
 }
 
-/** L('Continuer', 'Continue') rend le texte dans la bonne langue. */
+/** L('Continuer', 'Continue') returns the text in the right language. */
 export function useL() {
   const b = useBase();
   return (fr: string, en: string) => (b === 'fr' ? fr : en);

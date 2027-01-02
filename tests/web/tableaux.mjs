@@ -1,7 +1,7 @@
-// Dans les tableaux de grammaire, sur un petit téléphone : aucun mot coupé en deux, et les cases tout en arabe se lisent de droite à gauche,
-// sans couper une forme d'une liste entre deux lignes quand elle tient sur une seule. Dans toute la page, une terminaison (« -keit ») garde son trait.
-// Demande un export d'essai (EXPO_PUBLIC_ESSAIS=1).
-// node tests/web/tableaux.mjs [langue …]
+// In the grammar tables, on a small phone: no word split in two, and cells entirely in Arabic read from right to left,
+// without splitting a form of a list between two lines when it fits on a single one. On the whole page, an ending ("-keit") keeps its hyphen.
+// Requires a test export (EXPO_PUBLIC_ESSAIS=1).
+// node tests/web/tableaux.mjs [language …]
 import { existsSync, readFileSync } from 'node:fs';
 import { BASE, launch } from './outils.mjs';
 
@@ -19,7 +19,7 @@ async function worker() {
   const ctx = await b.newContext({ locale: 'fr-FR', viewport: { width: 360, height: 800 } });
   const page = await ctx.newPage();
   page.setDefaultTimeout(10_000);
-  // La langue est donnée dans l'adresse : elle est choisie avant que l'app ne démarre.
+  // The language is given in the address: it is chosen before the app starts.
   await page.addInitScript(() => {
     const lang = new URLSearchParams(location.search).get('langue');
     localStorage.setItem('lingabara.etat', JSON.stringify({
@@ -49,7 +49,7 @@ async function worker() {
         for (const cell of table.querySelectorAll(':scope > div > div')) {
           const text = cell.textContent;
           if (!/[\u0600-\u06FF]/.test(text) || /[A-Za-z0-9\u00C0-\u024F]/.test(text)) continue;
-          // Les mots de la case dans l'ordre du texte, chacun avec sa place à l'écran. Un mot peut être à cheval sur deux morceaux (gras).
+          // The words of the cell in text order, each with its place on screen. A word can straddle two pieces (bold).
           const spots = [];
           const w = document.createTreeWalker(cell, NodeFilter.SHOW_TEXT);
           let open = false;

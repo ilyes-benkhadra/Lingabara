@@ -1,8 +1,8 @@
--- Comptes, progression et amis de Lingabara.
+-- Lingabara accounts, progress and friends.
 --
--- Principe : aucune table n'est lisible ni modifiable directement par l'app. Tout passe par les fonctions
--- ci-dessous, qui ne regardent que la personne connectée (auth.uid()). La sécurité par ligne est activée partout,
--- sans aucune règle d'ouverture : si une fonction est oubliée, l'accès est refusé.
+-- Principle: no table can be read or modified directly by the app. Everything goes through the functions
+-- below, which only look at the signed-in person (auth.uid()). Row-level security is enabled everywhere,
+-- without any policy granting access: if a function is forgotten, access is denied.
 
 create schema if not exists prive;
 revoke all on schema prive from public, anon, authenticated;
@@ -13,7 +13,7 @@ create table public.profiles (
   id uuid primary key references auth.users (id) on delete cascade,
   pseudo text not null unique check (pseudo ~ '^[a-z0-9_-]{3,20}$'),
   under_15 boolean not null,
-  -- date à laquelle un parent a donné son accord
+  -- date on which a parent gave their consent
   parent_consent_at timestamptz,
   created_at timestamptz not null default now(),
   constraint accord_parent check (not under_15 or parent_consent_at is not null)
@@ -22,7 +22,7 @@ create table public.profiles (
 create table public.progress (
   user_id uuid primary key references public.profiles (id) on delete cascade,
   data jsonb not null check (jsonb_typeof(data) = 'object' and octet_length(data::text) < 3000000),
-  -- ce que voient les amis : langues, niveaux, nombre de leçons et de mots, régularité
+  -- what friends see: languages, levels, number of lessons and words, regularity
   summary jsonb not null check (jsonb_typeof(summary) = 'object' and octet_length(summary::text) < 4000),
   updated_at timestamptz not null default clock_timestamp()
 );
@@ -39,13 +39,13 @@ create unique index friendships_paire on public.friendships (least(requester, ad
 create index friendships_addressee on public.friendships (addressee);
 create index friendships_requester on public.friendships (requester);
 
--- Code de secours, gardé sous forme d'empreinte.
+-- Recovery code, kept as a hash.
 create table prive.recovery (
   user_id uuid primary key references public.profiles (id) on delete cascade,
   code_hash text not null
 );
 
--- Compteurs contre les abus. La clé est une empreinte, jamais une adresse IP en clair.
+-- Counters against abuse. The key is a hash, never a plaintext IP address.
 create table prive.throttle (
   key text primary key,
   hits int not null,
@@ -60,9 +60,9 @@ alter table prive.throttle enable row level security;
 revoke all on public.profiles, public.progress, public.friendships from public, anon, authenticated;
 revoke all on all tables in schema prive from public, anon, authenticated;
 
--- ---------- Aides internes ----------
+------------ Internal helpers ----------
 
--- Vrai tant que la limite n'est pas atteinte pour cette clé, dans la fenêtre donnée.
+-- True as long as the limit is not reached for this key, within the given window.
 create function prive.allow(p_key text, p_max int, p_window interval) returns boolean
 language plpgsql security definer set search_path = '' as $$
 declare n int;
@@ -84,7 +84,7 @@ begin
   return v;
 end $$;
 
--- ---------- Progression ----------
+------------ Progress ----------
 
 create function public.load_progress() returns jsonb
 language plpgsql stable security definer set search_path = '' as $$
@@ -93,7 +93,7 @@ begin
   return (select jsonb_build_object('data', p.data, 'at', p.updated_at) from public.progress p where p.user_id = v);
 end $$;
 
--- Enregistre seulement si rien n'a changé depuis p_seen (la date lue). Sinon rend null : l'app relit et fusionne.
+-- Saves only if nothing has changed since p_seen (the date read). Otherwise returns null: the app reads again and merges.
 create function public.save_progress(p_data jsonb, p_summary jsonb, p_seen timestamptz) returns timestamptz
 language plpgsql security definer set search_path = '' as $$
 declare v uuid := prive.me(); r timestamptz;
@@ -108,9 +108,9 @@ begin
   return r;
 end $$;
 
--- ---------- Amis ----------
+------------ Friends ----------
 
--- Le résumé n'est rendu que pour une amitié acceptée. Une demande refusée reste « envoyée » pour qui l'a faite.
+-- The summary is returned only for an accepted friendship. A declined request stays "sent" for the person who made it.
 create function public.list_friends() returns jsonb
 language plpgsql stable security definer set search_path = '' as $$
 declare v uuid := prive.me();
@@ -146,11 +146,11 @@ begin
   end if;
   if f.status = 'accepted' then return 'deja_ami'; end if;
   if f.requester = v then return 'deja_envoyee'; end if;
-  if f.status = 'pending' then -- l'autre avait déjà demandé : c'est un oui
+  if f.status = 'pending' then -- the other person had already asked: that is a yes
     update public.friendships set status = 'accepted' where id = f.id;
     return 'acceptee';
   end if;
-  -- la personne avait refusé et change d'avis : la demande repart dans l'autre sens
+  -- the person had declined and changes their mind: the request goes the other way
   update public.friendships set requester = v, addressee = o, status = 'pending', created_at = now() where id = f.id;
   return 'envoyee';
 end $$;
@@ -163,7 +163,7 @@ begin
   where id = p_id and addressee = v and status = 'pending';
 end $$;
 
--- Retire un ami ou annule sa propre demande. Une demande refusée reste cachée : elle ne peut pas être relancée ainsi.
+-- Removes a friend or cancels one's own request. A declined request stays hidden: it cannot be sent again this way.
 create function public.remove_friend(p_id bigint) returns void
 language plpgsql security definer set search_path = '' as $$
 declare v uuid := prive.me();
@@ -172,7 +172,7 @@ begin
   where id = p_id and ((status = 'accepted' and v in (requester, addressee)) or (status = 'pending' and requester = v));
 end $$;
 
--- ---------- Réservé à la fonction « compte » (clé de service) ----------
+------------ Reserved for the "compte" function (service key) ----------
 
 create function public.compte_autorise(p_key text, p_max int, p_minutes int) returns boolean
 language sql security definer set search_path = '' as $$
@@ -187,7 +187,7 @@ begin
   insert into prive.recovery (user_id, code_hash) values (p_id, p_code_hash);
 end $$;
 
--- Rend l'identifiant si le code est bon.
+-- Returns the identifier if the code is correct.
 create function public.compte_verifie_code(p_pseudo text, p_code_hash text) returns uuid
 language sql stable security definer set search_path = '' as $$
   select p.id from public.profiles p join prive.recovery r on r.user_id = p.id
@@ -199,7 +199,7 @@ language sql security definer set search_path = '' as $$
   update prive.recovery set code_hash = p_code_hash where user_id = p_id;
 $$;
 
--- ---------- Qui peut appeler quoi ----------
+------------ Who can call what ----------
 
 revoke all on all functions in schema prive from public, anon, authenticated;
 revoke all on function

@@ -36,6 +36,6 @@ export function play(name: Sound) {
     p.seekTo(0).catch(() => {});
     p.play();
   } catch {
-    // Un son d'ambiance qui ne se joue pas ne doit jamais gêner la leçon.
+    // An ambient sound that fails to play must never disturb the lesson.
   }
 }

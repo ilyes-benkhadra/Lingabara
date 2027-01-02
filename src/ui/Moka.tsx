@@ -3,7 +3,7 @@ import { AccessibilityInfo, Animated, Easing, Platform, View } from 'react-nativ
 import Svg, { Circle, Ellipse, G, Path } from 'react-native-svg';
 import { MASCOT } from '../brand';
 
-// Moka, dessiné pour cette app. Pour changer une pose, voir POSES tout en bas.
+// Moka, drawn for this app. To change a pose, see POSES at the very bottom.
 const FUR = '#BC8E66';
 const SHADE = '#B08259';
 const DARK = '#8E6547';
@@ -153,7 +153,7 @@ const BOOK = (
   </>
 );
 
-/** Pose, cadre du dessin et expression. `blink` : ferme les yeux de temps en temps. */
+/** Pose, drawing frame and expression. `blink`: closes its eyes from time to time. */
 const POSES = {
   assis: { body: 'assis', eyes: 'sleepy', mouth: 'calm', box: [0, -8, 232, 232], blink: true },
   bravo: { body: 'bras', eyes: 'happy', mouth: 'open', box: [0, -8, 232, 232], blink: false },
@@ -176,7 +176,7 @@ export function useReducedMotion() {
   return off;
 }
 
-/** Le capybara. `width` donne sa largeur, la hauteur suit. */
+/** The capybara. `width` sets its width, the height follows. */
 export function Moka({ pose = 'assis', width = 150, still }: { pose?: Pose; width?: number; still?: boolean }) {
   const p: (typeof POSES)[Pose] = POSES[pose];
   const [x, y, w, h] = p.box;

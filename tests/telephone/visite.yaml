@@ -1,4 +1,4 @@
-# Après la première leçon d'espagnol : cartes, conseils, amis, profil, puis début du test de niveau en italien.
+# After the first Spanish lesson: cards, tips, friends, profile, then the start of the placement test in Italian.
 appId: app.lingabara.mobile
 ---
 - launchApp: { clearState: false }

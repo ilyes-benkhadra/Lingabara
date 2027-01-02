@@ -1,5 +1,5 @@
-# Première leçon sur un vrai Android ou iPhone (simulateur), avec Maestro.
-# Les réponses sont données au hasard : on vérifie que tout s'affiche, se touche, s'écrit et s'enregistre.
+# First lesson on a real Android or iPhone (simulator), with Maestro.
+# The answers are given at random: we check that everything displays, responds to touch, can be typed and is saved.
 appId: app.lingabara.mobile
 env:
   LANGUE: ${LANGUE}
@@ -11,7 +11,7 @@ env:
     timeout: 60000
 - takeScreenshot: ${LANGUE}-01-accueil
 - tapOn: { id: "commencer", retryTapIfNoChange: true }
-- extendedWaitUntil: # une machine d'essai chargée met parfois plus d'une minute à changer d'écran
+- extendedWaitUntil: # a busy test machine sometimes takes more than a minute to change screens
     visible: { id: "langue-${LANGUE}" }
     timeout: 120000
 - tapOn: { id: "langue-${LANGUE}" }
@@ -44,7 +44,7 @@ env:
       - runFlow: { when: { visible: { id: "valider" } }, file: repondre.yaml }
 - assertVisible: { id: "score" }
 - takeScreenshot: ${LANGUE}-07-score
-# L'app est fermée puis rouverte : la leçon doit reprendre aux exercices.
+# The app is closed then reopened: the lesson must resume at the exercises.
 - stopApp
 - launchApp: { clearState: false }
 - extendedWaitUntil:

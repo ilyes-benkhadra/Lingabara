@@ -1,5 +1,5 @@
-# Pages de grammaire arabe où des mots en gras se mêlent au texte : l'ordre des mots et les voyelles se vérifient sur les captures.
-# L'app d'essai ouvre ces pages par des raccourcis invisibles (src/ui/Essais.tsx) ; l'app livrée ne les a pas.
+# Arabic grammar pages where bold words are mixed into the text: word order and vowels are checked on the screenshots.
+# The test app opens these pages through invisible shortcuts (src/ui/Essais.tsx); the released app does not have them.
 appId: app.lingabara.mobile
 ---
 - launchApp: { clearState: false }

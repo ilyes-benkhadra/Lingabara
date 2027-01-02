@@ -1,7 +1,7 @@
 export const LANGS = ['fr', 'es', 'it', 'de', 'en', 'ar'] as const;
 export type Lang = (typeof LANGS)[number];
 export type Base = 'fr' | 'en';
-/** Langue des explications : l'anglais pour apprendre le français, le français pour tout le reste. */
+/** Language of the explanations: English for learning French, French for everything else. */
 export const baseOf = (l: Lang): Base => (l === 'fr' ? 'en' : 'fr');
 
 export const LEVEL_IDS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const;
@@ -9,35 +9,35 @@ export type LevelId = (typeof LEVEL_IDS)[number];
 
 export interface Word {
   id: string;
-  /** le mot, avec son article */
+  /** the word, with its article */
   t: string;
-  /** autres formes acceptées */
+  /** other accepted forms */
   a?: string[];
-  /** traduction */
+  /** translation */
   g: string;
-  /** forme utile : pluriel, féminin, présent arabe */
+  /** useful form: plural, feminine, Arabic present tense */
   n?: string;
-  /** phrase d'exemple, le mot est entre étoiles */
+  /** example sentence, the word is between asterisks */
   s: string;
-  /** traduction de la phrase */
+  /** translation of the sentence */
   sg: string;
-  /** autres mots justes à la place du mot étudié, dans cette phrase */
+  /** other words that are correct in place of the studied word, in this sentence */
   m?: string[];
-  /** mots qui s'entendent pareil et vont aussi dans la phrase, avec un autre sens : justes à la dictée seulement */
+  /** words that sound the same and also fit in the sentence, with another meaning: correct in dictation only */
   h?: string[];
-  /** autres ordres corrects de la phrase */
+  /** other correct orders of the sentence */
   o?: string[];
   letter?: 1;
-  /** ce que la voix prononce quand ce n'est pas le texte affiché (nom d'une lettre) */
+  /** what the voice says when it is not the displayed text (name of a letter) */
   say?: string;
 }
 
 export interface GQuestion {
   q: string;
-  /** options, la bonne en premier */
+  /** options, the correct one first */
   o: string[];
   a?: string[];
-  /** indice affiché, qui permet aussi de poser la question à l'écrit */
+  /** hint displayed, which also makes it possible to ask the question in writing */
   c?: string;
   g: string;
 }
@@ -46,10 +46,10 @@ export interface Grammar {
   title: string;
   text: string[];
   table?: string[][];
-  /** la première ligne du tableau porte les titres des colonnes */
+  /** the first row of the table holds the column titles */
   head?: true;
   warn?: string;
-  /** `o` : autres ordres corrects de l'exemple */
+  /** `o`: other correct orders of the example */
   ex: { s: string; g: string; o?: string[] }[];
   q: GQuestion[];
 }
@@ -68,7 +68,7 @@ export interface PlannedLevel {
 export interface PlacementItem { q: string; o: string[] }
 export type PlacementBank = Partial<Record<LevelId, PlacementItem[]>>;
 
-/** Clé courte d'un texte lu à voix haute (cyrb53). La même fonction sert à la fabrication et dans l'app. */
+/** Short key of a text read aloud (cyrb53). The same function is used at build time and in the app. */
 export function clipHash(text: string): string {
   let h1 = 0xdeadbeef;
   let h2 = 0x41c6ce57;

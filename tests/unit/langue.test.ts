@@ -1,4 +1,4 @@
-// La langue vue par un professeur : une réponse juste passe partout, une réponse fausse nulle part, et l'arabe s'écrit sans faute.
+// The language as a teacher sees it: a correct answer is accepted everywhere, a wrong one nowhere, and Arabic is written without mistakes.
 import { describe, expect, it } from 'vitest';
 import { LANGS, bank, index } from './load';
 import { grammarQuestion, grammarQuestions, judge, wordQuestion } from '../../src/engine/questions';
@@ -151,7 +151,7 @@ describe('phrases complétées et arabe écrit', () => {
     expect(runs(tied('لَا … *أَبَدًا*, jamais')).map((r) => r.ar)).toEqual([true, false]);
     for (const { at, text } of lines('ar')) {
       const parts = runs(tied(text));
-      // Un texte tout en arabe reçoit la virgule arabe : c'est la seule différence permise.
+      // A text entirely in Arabic gets the Arabic comma: that is the only difference allowed.
       const same = (x: string) => (allArabic(x) ? x.replace(/,/g, '،') : x);
       expect(parts.flatMap((r) => r.pieces).map((p) => p.text).join('').replace(/\u200D/g, ''), at).toBe(same(tied(text).replace(/\*+/g, '')));
       parts.forEach((r, i) => {

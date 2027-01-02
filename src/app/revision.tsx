@@ -14,7 +14,7 @@ import { T } from '../ui/Text';
 
 const ROUND = 12;
 
-/** Révision espacée : ce qui est dû aujourd'hui, mots et grammaire mélangés. */
+/** Spaced repetition: what is due today, words and grammar mixed. */
 export default function Review() {
   const L = useL();
   const router = useRouter();

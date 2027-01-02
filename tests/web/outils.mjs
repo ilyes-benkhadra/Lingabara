@@ -6,7 +6,7 @@ const CHROME = ['/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromiu
 
 export const launch = () => chromium.launch({ executablePath: CHROME, args: ['--no-sandbox', '--autoplay-policy=no-user-gesture-required'] });
 
-/** Un « téléphone » : sa propre mémoire, un écran de 390 x 844. Les erreurs de la page sont gardées dans `errors`. */
+/** A "phone": its own memory, a 390 x 844 screen. The page's errors are kept in `errors`. */
 export async function phone(browser, { locale = 'fr-FR', width = 390, height = 844 } = {}) {
   const ctx = await browser.newContext({ locale, viewport: { width, height }, deviceScaleFactor: 2, hasTouch: true });
   const page = await ctx.newPage();
@@ -19,7 +19,7 @@ export async function phone(browser, { locale = 'fr-FR', width = 390, height = 8
   const shot = async (name) => { await page.waitForTimeout(350); await page.screenshot({ path: `${process.env.CAPTURES ?? 'build/captures'}/${name}.png` }); };
 
   let written = 0;
-  /** Répond à la question affichée, juste ou faux, puis passe à la suite. */
+  /** Answers the displayed question, right or wrong, then moves on. */
   const answer = async (right = true, { silent = false, shotName } = {}) => {
     const q = await page.evaluate(() => globalThis.question);
     if (q.options) {
@@ -33,7 +33,7 @@ export async function phone(browser, { locale = 'fr-FR', width = 390, height = 8
         (els.find((e) => strip(e.getAttribute('aria-label') ?? '') === w) ?? els[0]).click();
       }, w);
     } else {
-      // On écrit avec le clavier du téléphone : l'app ne montre pas de touches à elle.
+      // We type with the phone's keyboard: the app does not show keys of its own.
       const keys = await page.locator('[role="button"]:visible').evaluateAll((els) => els.filter((e) => [...e.textContent.trim()].length === 1).length);
       if (keys) throw new Error(`${keys} touches affichées par l'app`);
       if (!written++) await shot(`${q.id.replace(/\W+/g, '-')}-ecrire`);
@@ -47,9 +47,9 @@ export async function phone(browser, { locale = 'fr-FR', width = 390, height = 8
     await id('continuer').click();
     return q;
   };
-  /** Joue une série entière. `wrong` : nombre de fautes à faire, au début. */
+  /** Plays a whole series. `wrong`: number of mistakes to make, at the start. */
   const quiz = async (count, wrong = 0) => { const qs = []; for (let i = 0; i < count; i++) qs.push(await answer(i >= wrong)); return qs; };
-  /** L'app enregistre un quart de seconde après le dernier geste. */
+  /** The app saves a quarter of a second after the last gesture. */
   const state = async () => { await page.waitForTimeout(400); return page.evaluate(() => JSON.parse(localStorage.getItem('lingabara.etat'))); };
   return { ctx, page, errors, id, text, shot, answer, quiz, state };
 }

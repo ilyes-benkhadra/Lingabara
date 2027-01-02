@@ -1,11 +1,11 @@
-"""Génère la voix de chaque mot et de chaque phrase (build/clips.json -> build/audio/<langue>/<clé>.mp3).
+"""Generates the voice of each word and each sentence (build/clips.json -> build/audio/<language>/<key>.mp3).
 
-Voix libres, sans coût à l'usage : Kokoro 82M (fr, es, it, en), Nabra 82M (ar) et Piper (de), via sherpa-onnx.
-Avec --verifier, chaque mot isolé est relu par une reconnaissance vocale (Whisper) ; si elle ne le reconnaît pas,
-le script essaie d'autres débits et garde la meilleure prise. Les scores vont dans build/voix-<langue>.json.
+Free voices, with no usage cost: Kokoro 82M (fr, es, it, en), Nabra 82M (ar) and Piper (de), through sherpa-onnx.
+With --verifier, each isolated word is checked by speech recognition (Whisper); if it does not recognize the word,
+the script tries other speeds and keeps the best take. The scores go to build/voix-<language>.json.
 
-La voix ajoute parfois un « s » après une voyelle finale (« el amigo » devient « el amigos »). Chaque prise est mesurée : on en cherche une
-sans sifflement, sinon on coupe juste après la voyelle. Avec --sifflements, seuls les fichiers déjà faits qui ont ce défaut sont refaits.
+The voice sometimes adds an "s" after a final vowel ("el amigo" becomes "el amigos"). Each take is measured: we look for one
+without hissing, otherwise we cut right after the vowel. With --sifflements, only existing files with this defect are redone.
 """
 import glob, json, os, re, subprocess, sys, unicodedata, zlib
 from difflib import SequenceMatcher
@@ -14,12 +14,12 @@ import sherpa_onnx as so
 
 MODELS = os.environ.get('VOIX_MODELES', os.path.expanduser('~/dl/models')) + '/'
 THREADS = int(os.environ.get('VOIX_THREADS', '2'))
-HISS = 15  # millisecondes de sifflement : à partir de 25 environ, on entend un « s »
+HISS = 15  # milliseconds of hissing: from about 25, one hears an "s"
 VOICES = {'fr': [30], 'es': [28, 29], 'it': [35, 36], 'en': [3, 16], 'de': [0], 'ar': [0]}
 K = {'fr': 'fr', 'es': 'es', 'it': 'it', 'en': 'en-us'}
 
 
-# Des mots que le moteur lit mal : comment les lui écrire pour qu'il les dise bien. Le texte affiché ne change pas.
+# Words the engine reads badly: how to spell them so that it says them well. The displayed text does not change.
 SPELL = {'fr': [(r'\bpull(s?)\b(?!-)', r'pulle\1'), (r'\bamer(s?)\b', r'amère\1')]}
 
 
@@ -77,7 +77,7 @@ def clean(x, sr):
 
 
 def without_breath(x, sr):
-    """La voix arabe commence souvent par un souffle bref, puis un silence, puis le mot : on enlève ce souffle."""
+    """The Arabic voice often starts with a short breath, then a silence, then the word: we remove that breath."""
     w = int(sr * .01)
     e = np.array([np.sqrt(np.mean(x[i:i + w] ** 2)) for i in range(0, len(x) - w, w)])
     e = np.convolve(e, np.ones(3) / 3, 'same')
@@ -91,7 +91,7 @@ def without_breath(x, sr):
         k += 1
     if i < 20 and j - i <= 26 and e[i:j].max(initial=0) < .6 * e.max() and k - j >= 3 and len(loud) - k > 18:
         return x[max(0, k - 3) * w:]
-    # Même chose pour un murmure très faible, suivi d'un vrai silence.
+    # Same thing for a very faint murmur, followed by a real silence.
     e = np.array([np.sqrt(np.mean(x[i:i + w] ** 2)) for i in range(0, len(x) - w, w)])
     on = e > .05 * e.max()
     i = int(np.argmax(on))
@@ -103,7 +103,7 @@ def without_breath(x, sr):
 
 
 def middle_of_three(x, sr):
-    """Coupe « mot, mot, mot » aux silences et rend le deuxième. Vide si on ne trouve pas trois morceaux nets."""
+    """Splits "word, word, word" at the silences and returns the second one. Empty if three clean pieces are not found."""
     w = int(sr * .01)
     e = np.array([np.sqrt(np.mean(x[i:i + w] ** 2)) for i in range(0, len(x) - w, w)])
     loud = e > .06 * e.max()
@@ -124,7 +124,7 @@ def middle_of_three(x, sr):
     return x[max(0, a - 2) * w:(b + 5) * w]
 
 
-# Les textes qui finissent par une voyelle à l'oral. En français et en anglais, l'orthographe ne le dit pas toujours : seulement les fins sûres.
+# Texts that end with a spoken vowel. In French and English, spelling does not always tell: only the sure endings.
 OPEN = {
     'es': r'[aeiouáéíóúü]$', 'it': r"[aeiouàèéìòù]'?$", 'de': r'[aeiouäöü]$',
     'fr': r'([aéèêiouyâîôû]|ais|ait|ez|on|an|in|ien|un|ant|eux|ois|oix|ami|[^aeiou]et)$', 'en': r'([aio]|[^aeiou]y|[aeo]y|ow|ew|aw|ee)$',
@@ -136,7 +136,7 @@ def ends_open(lang, text):
 
 
 def hiss(x, sr):
-    """Le sifflement après la dernière voyelle : sa durée en millisecondes, et l'endroit où finit la voyelle."""
+    """The hissing after the last vowel: its duration in milliseconds, and where the vowel ends."""
     n, h = int(.02 * sr), int(.005 * sr)
     if len(x) < 5 * n:
         return 0, len(x)
@@ -152,7 +152,7 @@ def hiss(x, sr):
 
 
 def cut_hiss(x, sr):
-    """Coupe juste après la voyelle, en baissant le son sur 40 ms."""
+    """Cuts right after the vowel, fading the sound over 40 ms."""
     _, end = hiss(x, sr)
     x, f = x[:end + int(.01 * sr)].copy(), int(.04 * sr)
     x[-f:] *= np.linspace(1, 0, f)
@@ -171,12 +171,12 @@ def save(x, sr, path):
 
 
 def main(lang, check, redo=False):
-    """check=False : une prise par texte, vite. check=True : relit les mots pas encore vérifiés et refait les moins clairs. redo=True : refait ceux qui sifflent."""
+    """check=False: one take per text, fast. check=True: rechecks the words not yet verified and redoes the least clear ones. redo=True: redoes the ones that hiss."""
     clips = [c for c in json.load(open('build/clips.json')) if c['lang'] == lang]
     done = {}
     todo = []
     os.makedirs(f'build/audio/{lang}', exist_ok=True)
-    part, parts = map(int, os.environ.get('VOIX_PART', '0/1').split('/'))  # pour partager le travail entre plusieurs lancements
+    part, parts = map(int, os.environ.get('VOIX_PART', '0/1').split('/'))  # to share the work between several runs
     rep = f'build/voix-{lang}.json' if parts == 1 else f'build/voix-{lang}.{part}.json'
     for f in sorted(glob.glob(f'build/voix-{lang}*.json')):
         done.update(json.load(open(f)))
@@ -202,7 +202,7 @@ def main(lang, check, redo=False):
         st = asr.create_stream()
         z = np.zeros(int(.4 * sr), np.float32)
         parts = [z, x, z]
-        if lang == 'ar' and len(x) < 1.6 * sr:  # Whisper reconnaît mal un mot arabe seul : on le lui répète
+        if lang == 'ar' and len(x) < 1.6 * sr:  # Whisper has trouble recognizing an isolated Arabic word: we repeat it
             parts = [z, x, z[:len(z) // 2], x, z[:len(z) // 2], x, z]
         st.accept_waveform(sr, np.concatenate(parts))
         asr.decode_stream(st)
@@ -227,7 +227,7 @@ def main(lang, check, redo=False):
         tries = [(text + end, .88, False), (text, .8, False), (text + end, 1.0, False)] if short else [(text, .92, False), (text, .85, False)]
         if lang == 'ar' and short:
             tries = [(text + end, .75, False), (text + end, .9, False), (text, .75, False)]
-        if short:  # un mot très court sort mieux au milieu d'une répétition : on garde celui du milieu
+        if short:  # a very short word comes out better in the middle of a repetition: we keep the middle one
             again = text.rstrip('.!?')
             comma = '،' if lang == 'ar' else ','
             tries += [(f'{again}{comma} {again}{comma} {again}.', .85, True), (f'{again}. {again}. {again}.', .9, True)]
@@ -235,8 +235,8 @@ def main(lang, check, redo=False):
             tries += [(text, 1.0, False), (text, .8, False)]
         opened = ends_open(lang, text)
         best = (-1, None, 0, '')
-        spare = None  # une prise qui siffle, coupée après la voyelle, pour le cas où toutes siffleraient
-        if short and check:  # en dernier recours, la deuxième voix de la langue
+        spare = None  # a hissing take, cut after the vowel, in case they all hiss
+        if short and check:  # as a last resort, the language's second voice
             tries = [(*t, sid) for t in tries] + [(*t, x) for x in v if x != sid for t in tries[:3]]
         else:
             tries = [(*t, sid) for t in tries]
@@ -258,7 +258,7 @@ def main(lang, check, redo=False):
             ok = .99 if short else .8
             got = hear(x, a.sample_rate, quick)
             s = score(text, got)
-            if s < ok:  # le petit modèle doute : on demande l'avis du grand
+            if s < ok:  # the small model is in doubt: we ask the large one
                 got2 = hear(x, a.sample_rate, careful)
                 s2 = score(text, got2)
                 if s2 > s:

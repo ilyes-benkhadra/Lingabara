@@ -2,14 +2,14 @@ import type { Lang } from '../content/types';
 
 export const HARAKAT = /[\u064B-\u0652\u0670\u0640]/g;
 export const stripHarakat = (s: string) => s.replace(HARAKAT, '');
-/** Retire les étoiles qui marquent le mot étudié. */
+/** Removes the asterisks that mark the studied word. */
 export const plain = (s: string) => s.replace(/\*/g, '');
-/** Mots des indications, en français ou en anglais : « sans pluriel », « au singulier », « feminine »… */
+/** Words used in the notes, in French or in English: "sans pluriel", "au singulier", "feminine"... */
 const HINT = /^(?:aux?|du|sans|avec|toujours|surtout|souvent|parfois|seulement|aussi|pluriel|singulier|féminin|masculin|neutre|invariable|article|ou|et|no|with|without|always|mostly|often|usually|only|also|plural|singular|feminine|masculine|neuter|or|and|the)$/i;
 const isHint = (s: string) => s.split(/\s+/).every((w) => HINT.test(w));
 /**
- * Ce que la voix lit d'une forme utile : seulement ce qui est dans la langue étudiée. Rien pour « sans pluriel », « le lenzuola »
- * pour « pluriel : le lenzuola ». Une traduction se met entre parenthèses, elle n'est jamais lue.
+ * What the voice reads of a useful form: only what is in the studied language. Nothing for "sans pluriel", "le lenzuola"
+ * for "pluriel : le lenzuola". A translation goes in parentheses and is never read.
  */
 export function spokenForm(n: string): string {
   const all = n.replace(/\s*\([^)]*\)/g, '').trim();
@@ -32,7 +32,7 @@ const ARTICLES: Record<Lang, RegExp> = {
   ar: /^ال/,
 };
 
-/** Forme comparable d'une réponse : ni majuscule, ni ponctuation, mais les accents comptent. */
+/** Comparable form of an answer: no capitals, no punctuation, but accents count. */
 export function norm(lang: Lang, s: string): string {
   let x = s.normalize('NFC').toLowerCase()
     .replace(/[’‘`´]/g, "'")
@@ -49,15 +49,15 @@ export function splitArticle(lang: Lang, s: string): [string, string] {
   return m && x.length > m[0].length + 1 ? [m[0], x.slice(m[0].length)] : ['', x];
 }
 
-/** Les sens d'une traduction, sans article ni précision : « la classe, le cours » donne classe et cours. */
+/** The meanings of a translation, without article or note: "la classe, le cours" gives classe and cours. */
 export const meanings = (base: Lang, g: string): string[] =>
   g.replace(/\([^)]*\)/g, '').split(',').map((x) => splitArticle(base, x)[1].replace(/^(se |s')/, '')).filter(Boolean);
 
 const noAccent = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 
 /**
- * Deux écritures d'un même mot, justes l'une et l'autre : orthographe britannique et américaine, rectifications françaises
- * de 1990 (« sûr », « mûr » et « dû » gardent leur accent), formes en un ou deux mots. Elles comptent pareil dans toutes les questions écrites.
+ * Two spellings of the same word, both correct: British and American spelling, the 1990 French spelling
+ * reform ("sûr", "mûr" and "dû" keep their accent), forms in one or two words. They count the same in all written questions.
  */
 const SPELLINGS: Record<Lang, [RegExp, string][]> = {
   fr: [
@@ -85,7 +85,7 @@ const SPELLINGS: Record<Lang, [RegExp, string][]> = {
     [/yoghurt/g, 'yogurt'], [/doughnut/g, 'donut'], [/(^| )okay( |$)/g, '$1ok$2'], [/cheque/g, 'check'], [/good night/g, 'goodnight'],
     [/good bye/g, 'goodbye'], [/e mail/g, 'email'], [/tee shirt/g, 't shirt'], [/(^| )tshirt/g, '$1t shirt'], [/ice cream/g, 'icecream'],
     [/(^| )per cent/g, '$1percent'], [/(^| )no one( |$)/g, '$1noone$2'],
-    // formes courtes : « I'd like » et « I would like » se valent
+    // short forms: "I'd like" and "I would like" are equivalent
     [/(^| )(won't)( |$)/g, '$1will not$3'], [/(^| )(can't|cannot)( |$)/g, '$1can not$3'], [/(^| )shan't/g, '$1shall not'], [/n't( |$)/g, ' not$1'],
     [/'m( |$)/g, ' am$1'], [/'re( |$)/g, ' are$1'], [/'ll( |$)/g, ' will$1'], [/'ve( |$)/g, ' have$1'], [/'d( |$)/g, ' would$1'],
     [/'s got( |$)/g, ' has got$1'], [/(^| )let's( |$)/g, '$1let us$2'], [/(^| )(he|she|it|that|what|where|who|how|there|here|name)'s( |$)/g, '$1$2 is$3'],
@@ -95,13 +95,13 @@ const SPELLINGS: Record<Lang, [RegExp, string][]> = {
     [/موسيقا( |$)/g, 'موسيقى$1'], [/كيلوجرام/g, 'كيلوغرام'], [/(^| )جرام/g, '$1غرام'],
   ],
 };
-/** Forme d'une réponse où toutes les écritures justes d'un mot se confondent. */
+/** Form of an answer in which all the correct spellings of a word are the same. */
 export const spelled = (lang: Lang, s: string): string =>
   SPELLINGS[lang].reduce((x, [from, to]) => x.replace(from, to), lang === 'en' ? noAccent(norm(lang, s)) : norm(lang, s)).replace(/\s+/g, ' ').replace(/'$/, '').trim();
 
-/** Ce qu'on entend d'un mot français : « fatigué » et « fatiguée », « seul » et « seule » ne se distinguent pas. */
+/** What one hears of a French word: "fatigué" and "fatiguée", "seul" and "seule" cannot be told apart. */
 const heard = (w: string) => w.replace(/[sx]$/, '').replace(/([éiu])e$/, '$1').replace(/[èe]re$/, 'er').replace(/([lr])\1?e$/, '$1').replace(/([éiu])s$/, '$1');
-/** À la dictée, deux réponses justes qui s'entendent pareil comptent toutes les deux. */
+/** In dictation, two correct answers that sound the same both count. */
 export const soundsLike = (lang: Lang, a: string, b: string): boolean => {
   const [x, y] = [spelled(lang, a), spelled(lang, b)];
   return x === y || (lang === 'fr' && x.split(' ').map(heard).join(' ') === y.split(' ').map(heard).join(' '));
@@ -109,7 +109,7 @@ export const soundsLike = (lang: Lang, a: string, b: string): boolean => {
 
 export type TypedResult = { ok: boolean; hint?: 'accent' | 'article' };
 
-/** Corrige une réponse tapée. L'article peut manquer, sauf si la question porte dessus (`wrong`) ; un article faux est une faute. */
+/** Checks a typed answer. The article may be missing, unless the question is about it (`wrong`); a wrong article is a mistake. */
 export function checkTyped(lang: Lang, typed: string, accepted: string[], wrong: string[] = []): TypedResult {
   const t = spelled(lang, typed);
   if (!t) return { ok: false };
@@ -127,9 +127,9 @@ export function checkTyped(lang: Lang, typed: string, accepted: string[], wrong:
 }
 
 /**
- * La première lettre d'un mot à écrire dans une phrase, montrée pour qu'un synonyme juste ne soit pas compté faux.
- * Un premier mot d'une lettre (« à gauche ») et l'article arabe الـ ne distinguent rien : la lettre qui les suit vient avec.
- * Vide quand la réponse n'a qu'une lettre, elle la donnerait.
+ * The first letter of a word to write in a sentence, shown so that a correct synonym is not counted as wrong.
+ * A one-letter first word ("à gauche") and the Arabic article الـ distinguish nothing: the letter after them comes along.
+ * Empty when the answer has only one letter, as it would give the answer away.
  */
 export function firstLetter(lang: Lang, word: string): string {
   const w = lang === 'ar' ? stripHarakat(word) : word;
@@ -137,17 +137,17 @@ export function firstLetter(lang: Lang, word: string): string {
   return (w.match(/\p{L}/gu) ?? []).length > 1 ? start : '';
 }
 
-/** Coupe « Je *mange* du pain. » en trois morceaux : avant, mot marqué, après. */
+/** Splits "Je *mange* du pain." into three parts: before, marked word, after. */
 export function splitMarked(s: string): [string, string, string] {
   const a = s.indexOf('*');
   const b = s.indexOf('*', a + 1);
   return a < 0 || b < 0 ? [s, '', ''] : [s.slice(0, a), s.slice(a + 1, b), s.slice(b + 1)];
 }
 
-/** Phrase à trou complétée, le mot trouvé entre étoiles. Après une élision, le mot suivant est collé : « l'*eau* », mais « un po' di sale ». */
+/** Completed fill-in sentence, the found word between asterisks. After an elision, the next word is attached: "l'*eau*", but "un po' di sale". */
 export const fill = ([before, after]: [string, string], word: string): string =>
   `${before}*${word}*${/['’]$/.test(word) && !/^po['’]$/.test(word) ? after.replace(/^ (?=[aeiouyhàâéèêëîïôûœ])/i, '') : after}`;
 
-/** Mots d'une phrase, sans la ponctuation du bord. */
+/** Words of a sentence, without the punctuation at the edges. */
 export const tokens = (s: string) =>
   plain(s).split(/\s+/).map((w) => w.replace(/^[¿¡«"“(]+|[.,!?…»"”);:،؟؛]+$/g, '')).filter(Boolean);

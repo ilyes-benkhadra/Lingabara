@@ -1,4 +1,4 @@
-/** Couleurs et tailles. Un seul jaune : il montre toujours la prochaine chose à faire. */
+/** Colors and sizes. Only one yellow: it always shows the next thing to do. */
 export const C = {
   ink: '#17334B',
   soft: '#486378',
@@ -31,13 +31,13 @@ export const F = {
   bodyBold: 'AtkinsonHyperlegibleNext_700Bold',
   ar: 'LingabaraNaskh_500Medium',
   arBold: 'LingabaraNaskh_700Bold',
-  /** Dans le champ de saisie, qui n'a pas de hauteur de ligne réglée, la police d'origine et toute sa place. */
+  /** In the input field, which has no set line height, the original font with all its room. */
   arInput: 'NotoNaskhArabic_500Medium',
 } as const;
 
-/** Largeur maximale du contenu, pour les tablettes et le web. */
+/** Maximum content width, for tablets and the web. */
 export const MAX = 560;
-/** Marge de chaque côté d'une page. */
+/** Margin on each side of a page. */
 export const GUTTER = 20;
-/** L'arabe mêlé au français est écrit plus grand, pour se lire aussi bien. */
+/** Arabic mixed with French is written larger, to be just as easy to read. */
 export const ARABIC_SIZE = 1.38;

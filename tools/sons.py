@@ -1,6 +1,6 @@
-"""Fabrique les sons de l'app. Tout est synthétisé ici : lames de bois et kalimba, sans aucun échantillon extérieur.
+"""Makes the app's sounds. Everything is synthesized here: wooden bars and kalimba, without any external sample.
 
-    python tools/sons.py        (écrit assets/sounds/*.mp3, demande numpy et ffmpeg)
+    python tools/sons.py        (writes assets/sounds/*.mp3, requires numpy and ffmpeg)
 """
 import os
 import subprocess
@@ -14,12 +14,12 @@ NOTES = {'C': 0, 'D': 2, 'E': 4, 'F': 5, 'G': 7, 'A': 9, 'B': 11}
 
 
 def hz(n):
-    """'G5' ou 'F#4' en fréquence."""
+    """'G5' or 'F#4' as a frequency."""
     return 440 * 2 ** ((NOTES[n[0]] + (1 if '#' in n else 0) + 12 * (int(n[-1]) + 1) - 69) / 12)
 
 
 def pluck(f, dur=0.9, bright=1.0, wood=1.0):
-    """Lame de kalimba : fondamentale longue, partiels inharmoniques courts, petit choc de bois."""
+    """Kalimba tine: long fundamental, short inharmonic partials, small wooden knock."""
     t = np.arange(int(SR * dur)) / SR
     y = np.sin(2 * np.pi * f * t) * np.exp(-t * 5.2)
     y += 0.34 * bright * np.sin(2 * np.pi * f * 2.003 * t) * np.exp(-t * 9)
@@ -31,7 +31,7 @@ def pluck(f, dur=0.9, bright=1.0, wood=1.0):
 
 
 def drop(f0, f1, dur, k=30, amp=1.0):
-    """Goutte d'eau : une note qui glisse."""
+    """Water drop: a note that glides."""
     t = np.arange(int(SR * dur)) / SR
     f = f1 + (f0 - f1) * np.exp(-t * k)
     y = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 14)
@@ -46,7 +46,7 @@ def mix(parts, tail=0.25, room=0.18):
     for t, y, g in parts:
         i = int(SR * t)
         out[i:i + len(y)] += g * y
-    for d, g in ((0.031, 1.0), (0.047, 0.7), (0.071, 0.5), (0.113, 0.3)):  # petite pièce
+    for d, g in ((0.031, 1.0), (0.047, 0.7), (0.071, 0.5), (0.113, 0.3)):  # small coin
         k = int(SR * d)
         out[k:] += room * g * out[:-k]
     out *= 0.82 / np.max(np.abs(out))
@@ -62,9 +62,9 @@ def run(notes, step, gain=1.0, start=0.0, **k):
 SOUNDS = {
     'tap': mix([(0, drop(720, 420, 0.09, 60), 1)], 0.02, 0.05),
     'carte': mix([(0, drop(500, 760, 0.12, 40), 0.8), (0.05, drop(760, 900, 0.09, 50), 0.4)], 0.03, 0.08),
-    # juste : quarte montante puis octave légère, la réponse arrive avant qu'on y pense
+    # correct: a rising fourth then a light octave, the answer arrives before one thinks about it
     'juste': mix([(0, pluck(hz('D5'), 0.5), 0.7), (0.085, pluck(hz('A5'), 0.9, 1.1), 1), (0.17, pluck(hz('D6'), 0.8, 0.6, 0.2), 0.35)]),
-    # faux : deux notes basses et rondes, sans agressivité
+    # wrong: two low, round notes, without aggressiveness
     'faux': mix([(0, pluck(hz('F4'), 0.5, 0.3, 1.4), 1), (0.13, pluck(hz('C#4'), 0.7, 0.2, 1.4), 0.9)], 0.1, 0.1),
     'etape': mix(run(['A4', 'D5', 'F#5'], 0.09)),
     'refaire': mix(run(['F#5', 'D5', 'E5'], 0.13, bright=0.5)),

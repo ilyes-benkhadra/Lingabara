@@ -19,7 +19,7 @@ export const isReady = () => ready;
 export const now = () => Date.now();
 
 const subscribe = (f: () => void) => { listeners.add(f); return () => { listeners.delete(f); }; };
-/** Prévenu à chaque changement fait sur cet appareil : la synchronisation s'y accroche. */
+/** Notified of every change made on this device: synchronization hooks into it. */
 export const onLocalChange = (f: (s: AppState) => void) => { savers.add(f); return () => { savers.delete(f); }; };
 
 let timer: ReturnType<typeof setTimeout> | null = null;
@@ -38,7 +38,7 @@ function commit(next: AppState, local: boolean) {
 }
 
 export const update = (f: (s: AppState) => AppState) => commit(f(state), true);
-/** Réunit ce qui vient du compte avec ce qui est sur l'appareil. */
+/** Merges what comes from the account with what is on the device. */
 export const absorb = (remote: AppState) => commit(merge(state, remote), false);
 export const replaceAll = (s: AppState) => commit(s, false);
 
@@ -61,7 +61,7 @@ export function useApp<T>(select: (s: AppState) => T): T {
 }
 export const useReady = () => useSyncExternalStore(subscribe, isReady, isReady);
 
-// ---------- Langue étudiée ----------
+// ---------- Language studied ----------
 
 const indexes: Partial<Record<Lang, CourseIndex>> = {};
 export function courseIndex(lang: Lang): CourseIndex {
@@ -69,7 +69,7 @@ export function courseIndex(lang: Lang): CourseIndex {
 }
 
 const blank: Partial<Record<Lang, CourseState>> = {};
-/** Le parcours de la langue en cours. À utiliser seulement dans les écrans ouverts après le choix de la langue. */
+/** The course of the current language. Use it only in screens opened after the language has been chosen. */
 export function useCourse(): { lang: Lang; base: Base; ix: CourseIndex; cs: CourseState } {
   const lang = useApp((s) => s.lang) ?? 'es';
   const cs = useApp((s) => s.courses[lang]) ?? (blank[lang] ??= emptyCourse(0));
@@ -89,7 +89,7 @@ export const updateCourse = (f: (cs: CourseState) => CourseState) =>
 
 export const setSettings = (p: Partial<Settings>) => update((s) => ({ ...s, settings: { ...s.settings, ...p, at: now() } }));
 
-/** Temps passé, compté entre deux gestes. Au-delà de 60 s sans rien toucher, on ne compte plus. */
+/** Time spent, counted between two gestures. Beyond 60 s without touching anything, we stop counting. */
 let lastTouch = 0;
 export function touchTime(start = false) {
   const t = now();

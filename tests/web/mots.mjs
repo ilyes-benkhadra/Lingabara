@@ -1,5 +1,5 @@
-// Les mots les plus longs de chaque langue tiennent sur un petit téléphone, entiers : dans la leçon et sur les cartes.
-// Demande un export d'essai (EXPO_PUBLIC_ESSAIS=1) : node tests/web/mots.mjs [langue …]
+// The longest words of each language fit whole on a small phone: in the lesson and on the cards.
+// Requires a test export (EXPO_PUBLIC_ESSAIS=1): node tests/web/mots.mjs [language …]
 import { existsSync, readFileSync } from 'node:fs';
 import { BASE, launch } from './outils.mjs';
 
@@ -9,7 +9,7 @@ const b = await launch();
 const bad = [];
 let seen = 0;
 
-/** Les mots affichés coupés entre deux lignes, ou qui sortent de l'écran. */
+/** The words displayed split between two lines, or that go off the screen. */
 const broken = (page) => page.evaluate(() => {
   const out = [];
   const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
@@ -44,7 +44,7 @@ for (const lang of langs) {
     }
   };
   for (const w of top) {
-    // La leçon reprend au mot voulu, et il est seul dans le paquet à revoir.
+    // The lesson resumes at the desired word, and it is alone in the deck to review.
     await page.goto(BASE);
     await page.evaluate(([l, id, n, key]) => localStorage.setItem('lingabara.etat', JSON.stringify({
       v: 1, lang: l, langAt: 1, activity: {}, settings: { sounds: false, haptics: false, minutes: 15, roman: true, at: 1 },

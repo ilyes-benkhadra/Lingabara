@@ -1,10 +1,10 @@
-// Ouvre toutes les leçons d'une langue, répond aux exercices, lit les mots et la grammaire, passe les 12 tests et l'examen.
+// Opens all the lessons of a language, answers the exercises, reads the words and grammar, takes the 12 tests and the exam.
 // node tests/web/toutes.mjs es it
 import { readFileSync } from 'node:fs';
 import { BASE, launch, phone } from './outils.mjs';
 
 const langs = process.argv.slice(2).filter((a) => !a.startsWith('--'));
-const mute = process.argv.includes('--sans-voix'); // tant que les voix ne sont pas toutes enregistrées
+const mute = process.argv.includes('--sans-voix'); // as long as the voices are not all recorded
 const browser = await launch();
 let failed = 0;
 
@@ -43,7 +43,7 @@ async function sweep(lang, units, part) {
       await p.id('demarrer').click();
       questions += (await p.quiz(24, 3)).length;
       await p.id('refaire').waitFor();
-      if (l !== u.lessons[0]) return; // un deuxième essai par unité suffit
+      if (l !== u.lessons[0]) return; // a second attempt per unit is enough
       await p.id('refaire').click();
       questions += (await p.quiz(24)).length;
     });

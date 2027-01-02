@@ -14,7 +14,7 @@ import { Moka } from '../../ui/Moka';
 import { Meaning, Rich, T, Target } from '../../ui/Text';
 import { C, F, R } from '../../ui/theme';
 
-/** Nombre de cartes avant qu'un mot raté ne revienne dans la même séance. */
+/** Number of cards before a missed word comes back in the same session. */
 const COMEBACK = 3;
 
 export default function Deck() {
@@ -37,7 +37,7 @@ export default function Deck() {
   const key = queue[0];
   const word = key ? ix.words.get(key.slice(2))?.word : undefined;
 
-  // La voix part quand le mot étranger apparaît : sur le devant, ou au dos en sens inverse.
+  // The voice plays when the foreign word appears: on the front, or on the back in reverse mode.
   useEffect(() => {
     if (!word || flipped !== reverse) return;
     const t = setTimeout(() => { speak(lang, word.say ?? word.t); }, 200);
@@ -155,13 +155,13 @@ export default function Deck() {
   );
 }
 
-/** La carte se retourne au toucher. Une fois retournée, ce n'est plus un bouton : un bouton inactif rendait muets ceux du dos. */
+/** The card flips on touch. Once flipped, it is no longer a button: an inactive button silenced the ones on the back. */
 function Card({ onFlip, label, children }: { onFlip?: () => void; label: string; children: ReactNode }) {
   if (!onFlip) return <View style={s.card}>{children}</View>;
   return <Pressable accessibilityRole="button" accessibilityLabel={label} onPress={onFlip} style={s.card}>{children}</Pressable>;
 }
 
-/** Quand la carte reviendra si on la sait. */
+/** When the card will come back if the answer is known. */
 function later(m: Memo, L: (fr: string, en: string) => string): string {
   const ms = m.d - now();
   if (ms < DAY * 0.8) { const min = Math.max(1, Math.round(ms / 60_000)); return L(`dans ${min} min`, `in ${min} min`); }

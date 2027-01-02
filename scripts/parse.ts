@@ -1,4 +1,4 @@
-// Lecture des fichiers de contenu (content/<niveau>/...). Voir content/LISEZMOI.md pour le format.
+// Reads the content files (content/<level>/...). See content/LISEZMOI.md for the format.
 import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
@@ -26,16 +26,16 @@ function cell(raw: string): Cell {
   if (skip) s = s.slice(1);
   const note = s.match(/\[([^\]]*)\]/)?.[1];
   const gloss = s.match(/\{([^}]*)\}/)?.[1];
-  const say = s.match(/<([^>]*)>/)?.[1]; // ce que dit la voix, si ce n'est pas le texte (nom d'une lettre)
+  const say = s.match(/<([^>]*)>/)?.[1]; // what the voice says, when it is not the text (name of a letter)
   s = s.replace(/\[[^\]]*\]/, '').replace(/\{[^}]*\}/, '').replace(/<[^>]*>/, '').trim();
   const [main, ...alts] = s.split('~').map((x) => x.trim());
   return { main, alts, gloss, note: note?.replace(/~/g, ', '), say, skip };
 }
 
 /**
- * Phrase d'exemple sans sa traduction. « *mot~autre* » : « autre » est juste aussi à cette place.
- * « *mot~autre~!* » : seulement ceux-là, les synonymes du mot ne vont pas dans cette phrase.
- * « *mer~=mère* » : « mère » s'entend pareil et donne une autre phrase possible, juste à la dictée seulement.
+ * Example sentence without its translation. "*mot~autre*": "autre" is also correct in that place.
+ * "*mot~autre~!*": only those, the word's synonyms do not fit in this sentence.
+ * "*mer~=mère*": "mère" sounds the same and gives another possible sentence, correct in dictation only.
  */
 function marked(raw: string): { s: string; others: string[]; same: string[]; only: boolean } {
   let others: string[] = [];
@@ -50,7 +50,7 @@ function marked(raw: string): { s: string; others: string[]; same: string[]; onl
   };
 }
 
-/** Les synonymes d'un mot sont justes dans sa phrase s'il y est écrit à la même forme. */
+/** A word's synonyms are correct in its sentence if the word is written there in the same form. */
 function sameFormSynonyms(lang: Lang, word: string, synonyms: string[], inSentence: string): string[] {
   const m = norm(lang, inSentence);
   if (m === norm(lang, word)) return synonyms;
@@ -59,7 +59,7 @@ function sameFormSynonyms(lang: Lang, word: string, synonyms: string[], inSenten
   return synonyms.map((x) => splitArticle(lang, x)).filter(([a]) => a === article).map(([, x]) => x);
 }
 
-/** Un nom arabe cité avec l'article se lit sans sa voyelle finale (forme de pause). */
+/** An Arabic noun quoted with its article is read without its final vowel (pausal form). */
 const pause = (s: string) => {
   const definite = /^(الْ|الِ|ال)/.test(s) || / (الْ|الِ|ال)[^ ]*$/.test(s);
   return definite ? s.replace(/[\u064E\u064F\u0650]?(\u0651?)[\u064E\u064F\u0650]?$/, '$1') : s;
@@ -127,7 +127,7 @@ function readGrammar(file: string): Grammar[] {
   return out;
 }
 
-/** Autres ordres corrects d'une phrase à remettre en ordre : « phrase = autre ordre = autre ordre ». */
+/** Other correct orders of a sentence to put back in order: "sentence = other order = other order". */
 function addOrders(lang: Lang, lessons: Lesson[], file: string) {
   if (!fs.existsSync(file)) return;
   const all = lessons.flatMap((l) => [...l.words, ...(l.grammar?.ex ?? [])]);
@@ -172,7 +172,7 @@ export function buildCourse(root: string, level: string, lang: Lang): Course {
       lessons: v.lessons.map((l, li) => {
         const words: Word[] = [];
         for (const row of l.rows) {
-          // Fichier propre à une langue : deux colonnes seulement (langue cible | langue de base).
+          // File specific to one language: two columns only (target language | base language).
           const c = cell(row.words[isOwn ? 0 : col]);
           const b = cell(row.words[isOwn ? 1 : baseCol]);
           const sc = row.sents[isOwn ? 0 : col] ?? '';
@@ -213,7 +213,7 @@ export function buildCourse(root: string, level: string, lang: Lang): Course {
   return { level: level.toUpperCase() as LevelId, lang, units };
 }
 
-/** Tous les textes à lire à voix haute dans une leçon : mots, formes utiles, phrases d'exemple, corrections. */
+/** All the texts to read aloud in a lesson: words, useful forms, example sentences, corrections. */
 export function clipsOf(lang: Lang, l: Lesson): { key: string; text: string; kind: 'word' | 'note' | 'sentence' }[] {
   const seen = new Map<string, { key: string; text: string; kind: 'word' | 'note' | 'sentence' }>();
   const add = (text: string, kind: 'word' | 'note' | 'sentence') => {
@@ -223,6 +223,6 @@ export function clipsOf(lang: Lang, l: Lesson): { key: string; text: string; kin
   };
   for (const w of l.words) { add(w.say ?? w.t, 'word'); if (w.n && spokenForm(w.n)) add(spokenForm(w.n), 'note'); add(w.s, 'sentence'); }
   for (const e of l.grammar?.ex ?? []) add(e.s, 'sentence');
-  for (const q of l.grammar?.q ?? []) { const [a, b = ''] = q.q.split('___'); add(fill([a, b], q.o[0]), 'sentence'); } // lue à la correction
+  for (const q of l.grammar?.q ?? []) { const [a, b = ''] = q.q.split('___'); add(fill([a, b], q.o[0]), 'sentence'); } // read during the correction
   return [...seen.values()];
 }

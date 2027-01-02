@@ -1,4 +1,4 @@
-// Écrit un texte arabe vocalisé en lettres latines, pour aider à lire au début.
+// Writes a vocalized Arabic text in Latin letters, to help with reading at the beginning.
 const C: Record<string, string> = {
   ب: 'b', ت: 't', ث: 'th', ج: 'j', ح: 'ḥ', خ: 'kh', د: 'd', ذ: 'dh', ر: 'r', ز: 'z', س: 's', ش: 'ch', ص: 'ṣ', ض: 'ḍ',
   ط: 'ṭ', ظ: 'ẓ', ع: 'ʿ', غ: 'gh', ف: 'f', ق: 'q', ك: 'k', ل: 'l', م: 'm', ن: 'n', ه: 'h', و: 'w', ي: 'y',
@@ -25,7 +25,7 @@ function letters(word: string): Letter[] {
   return out;
 }
 
-/** Mots très courants dont la voyelle longue ne s'écrit pas. */
+/** Very common words whose long vowel is not written. */
 const HIDDEN: [RegExp, string][] = [
   [/^هَذَا$/, 'hâdhâ'], [/^هَذِهِ$/, 'hâdhihi'], [/^ذَلِكَ$/, 'dhâlika'], [/^لَكِنْ$/, 'lâkin'], [/^لَكِنَّ/, 'lâkinna'], [/^لِذَلِكَ$/, 'lidhâlika'], [/^اللهِ?$/, 'allâh'],
 ];
@@ -33,11 +33,11 @@ const HIDDEN: [RegExp, string][] = [
 function word(w: string, first: boolean): string {
   for (const [re, r] of HIDDEN) if (re.test(w)) return r;
   const ls = letters(w);
-  if (!ls.length) return ''; // de la ponctuation seule
+  if (!ls.length) return ''; // punctuation only
   let out = '';
   let prevV = '';
   let i = 0;
-  // article : ال, avec assimilation devant les lettres solaires ; و ف ب ك ل peuvent le précéder
+  // article: ال, with assimilation before sun letters; و ف ب ك ل can come before it
   const article = (at: number) => ls[at]?.c === 'ا' && !ls[at].v && ls[at + 1]?.c === 'ل' && ls[at + 2]
     && (!ls[at + 1].v || (ls[at + 1].v === 'i' && ls[at + 2].c === 'ا'));
   const pre = ls.length > 3 && 'وفبك'.includes(ls[0].c) && ls[0].v && article(1) ? 1 : 0;
@@ -48,7 +48,7 @@ function word(w: string, first: boolean): string {
     out += (pre ? '' : 'a') + (sun ? C[next.c] : 'l') + '-';
     i += 2;
     next.shadda = false;
-  } else if (ls[0].c === 'ل' && ls[0].v === 'i' && ls[1]?.c === 'ل' && !ls[1].v && ls[2]) { // لِلْـ : pour le
+  } else if (ls[0].c === 'ل' && ls[0].v === 'i' && ls[1]?.c === 'ل' && !ls[1].v && ls[2]) { // لِلْـ: for the
     const sun = SUN.includes(ls[2].c) && ls[2].shadda;
     out = 'li' + (sun ? C[ls[2].c] : 'l') + '-';
     i = 2;

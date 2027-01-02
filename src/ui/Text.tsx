@@ -7,10 +7,10 @@ import { ARABIC_SIZE, C, F, GUTTER, MAX } from './theme';
 
 type Look = 'hero' | 'title' | 'h2' | 'lead' | 'body' | 'small' | 'button' | 'label';
 
-/** Le plus fort agrandissement suivi, quand la personne agrandit les textes dans les réglages du téléphone. */
+/** The largest magnification followed, when the person enlarges text in the phone's settings. */
 export const LARGEST = 1.6;
 
-/** Texte de l'interface. Suit la taille de police réglée dans le téléphone, avec une limite pour les gros titres. */
+/** Interface text. Follows the font size set on the phone, with a limit for large titles. */
 export function T({ look = 'body', color, center, style, children, ...p }: TextProps & { look?: Look; color?: string; center?: boolean }) {
   return (
     <Text
@@ -26,19 +26,19 @@ export function T({ look = 'body', color, center, style, children, ...p }: TextP
 const LRM = '\u200E';
 const RLM = '\u200F';
 /**
- * Un téléphone coupe ce qui dépasse du cadre d'un texte : la voyelle au-dessus de la hamza (أُ) et celles sous la dernière
- * ligne (عٍ) disparaissaient. Android ne coupe plus avec « visible » ; pour iPhone, le cadre s'agrandit de `room` en haut et
- * en bas, et d'un rien sur les côtés, sans rien déplacer autour.
+ * A phone clips whatever overflows a text's frame: the vowel above the hamza (أُ) and those below the last
+ * line (عٍ) disappeared. Android no longer clips with "visible"; for iPhone, the frame grows by `room` at the top and
+ * bottom, and by a tiny bit on the sides, without moving anything around it.
  */
 const airy = (room: number) => ({
   overflow: 'visible' as const, paddingVertical: Math.round(room), marginVertical: -Math.round(room), paddingHorizontal: 3, marginHorizontal: -3,
 });
-/** Isole un passage de droite à gauche au milieu d'une phrase française. */
+/** Isolates a right-to-left passage in the middle of a French sentence. */
 const ISOLATE = ['\u2067', '\u2069'];
 
 /**
- * Texte de cours : **gras**, *mot mis en avant* et passages en arabe. Chaque passage arabe est isolé d'un seul tenant,
- * gras compris : il se lit de droite à gauche en entier, et la ponctuation française reste à sa place.
+ * Lesson text: **bold**, *highlighted word* and passages in Arabic. Each Arabic passage is isolated as a single piece,
+ * bold included: it reads entirely from right to left, and the French punctuation stays in place.
  */
 export function Rich({ children, look = 'body', color, center, style, mark }: {
   children: string; look?: Look; color?: string; center?: boolean; style?: StyleProp<TextStyle>; mark?: StyleProp<TextStyle>;
@@ -46,7 +46,7 @@ export function Rich({ children, look = 'body', color, center, style, mark }: {
   const size = (StyleSheet.flatten([looks[look], style])?.fontSize as number) ?? 17;
   const parts = runs(tied(children));
   const ar = parts.some((r) => r.ar);
-  // l'arabe demande de la place pour ses signes ; la marque du début garde la ligne de gauche à droite s'il vient en premier
+  // Arabic needs room for its marks; the mark at the start keeps the line left-to-right if Arabic comes first
   return (
     <T look={look} color={color} center={center} style={[style, ar && { lineHeight: Math.round(size * 1.85), ...airy(size * 0.6) }]}>
       {ar ? LRM : ''}
@@ -62,19 +62,19 @@ export function Rich({ children, look = 'body', color, center, style, mark }: {
   );
 }
 
-/** Taille d'un titre, réduite s'il le faut pour garder son plus long mot entier. `aside` : place prise à côté, en plus des marges de la page. */
+/** Size of a title, reduced if needed to keep its longest word whole. `aside`: room taken on the side, on top of the page margins. */
 function useFit(text: string, size: number, aside: number, most: number, arabic = 1) {
   const { width, fontScale } = useWindowDimensions();
   return fitting(size, longest(text, arabic, true) * Math.min(fontScale, most), Math.min(width, MAX) - 2 * GUTTER - aside);
 }
 
-/** Le sens d'un mot, sous le mot ou sur sa carte. */
+/** The meaning of a word, under the word or on its card. */
 export function Meaning({ children, aside = 0 }: { children: string; aside?: number }) {
   const size = useFit(children, 27, aside, 1.3);
   return <T look="title" center color={C.deep} style={{ fontFamily: F.titleMid, fontSize: size, lineHeight: Math.round(size * 1.19) }}>{children}</T>;
 }
 
-/** Texte dans la langue étudiée. L'arabe s'écrit de droite à gauche, plus grand, avec sa police. */
+/** Text in the studied language. Arabic is written from right to left, larger, with its own font. */
 export function Target({ lang, children, size: wanted = 24, aside = 0, bold, center, color = C.ink, style, mark }: {
   lang: Lang; children: string; size?: number; aside?: number; bold?: boolean; center?: boolean; color?: string; style?: StyleProp<TextStyle>; mark?: StyleProp<TextStyle>;
 }) {

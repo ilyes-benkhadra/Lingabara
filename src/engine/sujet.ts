@@ -1,11 +1,11 @@
 import type { Lang } from '../content/types';
 import { plain, stripHarakat } from './text';
 
-// En espagnol, en italien et en arabe, le verbe se passe de sujet, mais « Yo vivo aquí » vaut « Vivo aquí ».
-// Quand la réponse à écrire commence la phrase, on accepte donc aussi le verbe avec son pronom.
+// In Spanish, Italian and Arabic, the verb can do without a subject, but "Yo vivo aquí" is as good as "Vivo aquí".
+// When the answer to write starts the sentence, we therefore also accept the verb with its pronoun.
 
 type Person = 'je' | 'tu' | 'il' | 'elle' | 'nous' | 'vous' | 'ils' | 'elles';
-/** Les pronoms d'une personne, et la forme que doit avoir le verbe : « Me gusta » traduit « J'aime », mais n'est pas à la première personne. */
+/** The pronouns of a grammatical person, and the form the verb must have: "Me gusta" translates "J'aime", but is not in the first person. */
 type Rule = [pronouns: string[], verb: RegExp];
 
 const RULES: Partial<Record<Lang, Record<Person, Rule>>> = {
@@ -25,19 +25,19 @@ const RULES: Partial<Record<Lang, Record<Person, Rule>>> = {
 };
 const PERSON = /^(?:est-ce qu(?:e |'))?(je |j'|tu |il |elle |on |nous |vous |ils |elles )/;
 const INVERTED = /-(je|tu|t-il|il|t-elle|elle|t-on|on|nous|vous|ils|elles)\b/;
-/** « Il pleut », « il y a », « il est midi » : ce « il » ne désigne personne. */
+/** "Il pleut", "il y a", "il est midi": this "il" refers to nobody. */
 const NOBODY = /^(?:est-ce qu')?il (?:n'|ne )?(?:faut|y a|fait|pleut|neige|est (?:déjà )?(?:\d|une? |deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|midi|minuit|tôt|tard|possible|important|interdit|nécessaire))/;
-/** Mots qui se glissent avant le verbe. */
+/** Words that slip in before the verb. */
 const BEFORE = /^(?:no|non|me|te|se|nos|os|lo|la|le|los|las|les|mi|ti|si|ci|vi|li|لا|لم|لن|سوف|ما) /;
-/** « Me duele », « mi piace » : le sujet est la chose, pas la personne. */
+/** "Me duele", "mi piace": the subject is the thing, not the person. */
 const THING = /^(?:no |non )?(?:me|te|le|nos|os|les|mi|ti|ci|vi|gli|le) /;
 
-/** Un adverbe suit le sujet sans changer de forme : « Ella siempre llega a tiempo ». */
+/** An adverb follows the subject without changing form: "Ella siempre llega a tiempo". */
 const ADVERB = /^(?:siempre|nunca|ya|también|sempre|già|anche|دائما|أحيانا|كثيرا|عادة)$/;
-/** « Me gustaría », « عندي », « يجب » : ces tournures n'ont pas la personne pour sujet. */
+/** "Me gustaría", "عندي", "يجب": these phrases do not have the person as their subject. */
 const NO_SUBJECT = /^(?:gust|encant|duel|piac|عند|لدي|لدى|علي|يجب|اسم|ل(?:ي|ك|ه|ها|نا|هم)$)/;
 
-/** Les réponses justes d'une phrase à compléter, avec et sans pronom sujet. `before` : le début de la phrase ; `translation` : sa traduction. */
+/** The correct answers of a sentence to complete, with and without a subject pronoun. `before`: the start of the sentence; `translation`: its translation. */
 export function withSubject(lang: Lang, before: string, translation: string, answers: string[]): string[] {
   const rules = RULES[lang];
   const said = plain(translation).toLowerCase().replace(/’/g, "'").trim();

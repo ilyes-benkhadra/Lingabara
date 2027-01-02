@@ -9,7 +9,7 @@ export const course = (l: Lang) => json<Course>(`a1.${l}.json`);
 export const bank = (l: Lang) => json<PlacementBank>(`placement.${l}.json`);
 export const programme = () => json<PlannedLevel[]>('programme.json');
 export const index = (l: Lang) => buildIndex(l, [course(l)]);
-/** Les niveaux déjà écrits, du plus facile au plus difficile. */
+/** The levels already written, from the easiest to the hardest. */
 export const LEVELS = LEVEL_IDS.filter((l) => fs.existsSync(path.join(dir, `${l.toLowerCase()}.fr.json`)));
 export const courseOf = (level: LevelId, l: Lang) => json<Course>(`${level.toLowerCase()}.${l}.json`);
 export const wholeIndex = (l: Lang) => buildIndex(l, LEVELS.map((level) => courseOf(level, l)));

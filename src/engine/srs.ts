@@ -1,36 +1,36 @@
-// Répétition espacée (algorithme FSRS, libre, celui des versions récentes d'Anki).
+// Spaced repetition (FSRS algorithm, open source, the one used by recent versions of Anki).
 import { createEmptyCard, fsrs, generatorParameters, Rating, type Card, type State } from 'ts-fsrs';
 
 const MIN = 60_000;
 export const DAY = 24 * 60 * MIN;
 
-/** Carte enregistrée, en version courte pour la synchronisation. */
+/** Saved card, in a short version for synchronization. */
 export interface Memo {
-  /** prochaine révision (ms) */
+  /** next review (ms) */
   d: number;
-  /** stabilité, en jours : temps après lequel on a encore 90 % de chances de s'en souvenir */
+  /** stability, in days: time after which there is still a 90% chance of remembering it */
   s: number;
-  /** difficulté */
+  /** difficulty */
   f: number;
-  /** nombre de révisions */
+  /** number of reviews */
   r: number;
-  /** nombre d'oublis */
+  /** number of lapses */
   l: number;
-  /** état FSRS */
+  /** FSRS state */
   t: number;
-  /** étape d'apprentissage */
+  /** learning step */
   p: number;
-  /** intervalle prévu, en jours */
+  /** scheduled interval, in days */
   i: number;
-  /** dernière révision (ms), 0 si jamais */
+  /** last review (ms), 0 if never */
   v: number;
-  /** dernière question posée */
+  /** last question asked */
   q?: string;
-  /** date de la dernière faute (ms), tant qu'elle n'est pas rattrapée */
+  /** date of the last mistake (ms), as long as it has not been made up for */
   e?: number;
-  /** bonnes réponses espacées depuis cette faute */
+  /** spaced correct answers since that mistake */
   g?: number;
-  /** leçon où la faute a été faite (vide : ailleurs que dans une leçon), tant que la carte n'est pas revenue dans une autre leçon */
+  /** lesson where the mistake was made (empty: elsewhere than in a lesson), until the card has come back in another lesson */
   o?: string;
 }
 
@@ -56,12 +56,12 @@ const toMemo = (c: Card, q?: string): Memo => ({
 
 export const newMemo = (now: number): Memo => toMemo(createEmptyCard(new Date(now)));
 
-/** Une bonne réponse juste après avoir revu le mot ne prouve rien : elle compte si le mot n'a pas été vu depuis quatre heures. */
+/** A correct answer right after seeing the word again proves nothing: it counts if the word has not been seen for four hours. */
 const APART = 4 * 60 * MIN;
-/** Une faute est rattrapée après deux de ces bonnes réponses : d'ici là, le mot repasse avant les autres. */
+/** A mistake is made up for after two of these correct answers: until then, the word comes before the others. */
 const RECOVERED = 2;
 
-/** Raté : la carte revient dans quelques minutes. Su : elle revient de plus en plus tard. `lesson` : la leçon en cours, s'il y en a une. */
+/** Missed: the card comes back in a few minutes. Known: it comes back later and later. `lesson`: the current lesson, if any. */
 export function rate(m: Memo, ok: boolean, now: number, question?: string, lesson = ''): Memo {
   const good = ok && m.e !== undefined ? (m.g ?? 0) + (now - m.v >= APART ? 1 : 0) : 0;
   const missed = !ok ? now : good < RECOVERED ? m.e : undefined;
@@ -72,17 +72,17 @@ export function rate(m: Memo, ok: boolean, now: number, question?: string, lesso
   };
 }
 
-/** Mot déjà connu d'après le test de niveau : première vérification entre 3 et 24 jours plus tard. */
+/** Word already known according to the placement test: first check 3 to 24 days later. */
 export function knownMemo(now: number, spread: number): Memo {
   const s = 3 + Math.floor(spread * 22);
   return { d: now + s * DAY, s, f: 5, r: 1, l: 0, t: 2, p: 0, i: s, v: now };
 }
 
 export const isDue = (m: Memo, now: number) => m.d <= now;
-/** Faute pas encore suivie d'une bonne réponse. */
+/** Mistake not yet followed by a correct answer. */
 export const isWrong = (m: Memo) => m.e !== undefined && m.v === m.e;
-/** Ratée avant cette leçon, et pas encore reprise par une leçon : elle y passe, même réussie au second essai il y a cinq minutes. */
+/** Missed before this lesson, and not yet taken up by a lesson: it comes up here, even if it was right on the second try five minutes ago. */
 export const isOwed = (m: Memo, lesson: string) => m.o !== undefined && m.o !== lesson;
-/** Une faute à rattraper maintenant, même si le calcul des révisions remettait la carte à plus tard. */
+/** A mistake to make up for now, even if the review schedule put the card off until later. */
 export const isMissed = (m: Memo, now: number) => m.e !== undefined && (isWrong(m) || isDue(m, now) || now - m.v >= APART);
 export const isSolid = (m: Memo) => m.s >= 21;

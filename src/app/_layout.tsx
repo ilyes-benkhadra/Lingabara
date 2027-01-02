@@ -22,7 +22,7 @@ export default function Layout() {
   const [fonts, fontError] = useFonts({
     AtkinsonHyperlegibleNext_400Regular, AtkinsonHyperlegibleNext_700Bold, Gabarito_600SemiBold, Gabarito_700Bold,
     NotoNaskhArabic_500Medium,
-    // Noto Naskh Arabic, avec moins de place réservée sous la ligne (scripts/police-arabe.py)
+    // Noto Naskh Arabic, with less room reserved below the line (scripts/police-arabe.py)
     LingabaraNaskh_500Medium: require('../../assets/fonts/LingabaraNaskh_500Medium.ttf'),
     LingabaraNaskh_700Bold: require('../../assets/fonts/LingabaraNaskh_700Bold.ttf'),
   });

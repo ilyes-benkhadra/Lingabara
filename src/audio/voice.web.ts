@@ -52,6 +52,6 @@ export async function speak(lang: Lang, text: string, slow = false): Promise<voi
   audio ??= new Audio();
   audio.src = url;
   audio.playbackRate = slow ? SLOW : 1;
-  // Le navigateur refuse de jouer un son avant le premier toucher : ce n'est pas une erreur.
+  // The browser refuses to play a sound before the first touch: this is not an error.
   await audio.play().catch(() => {});
 }

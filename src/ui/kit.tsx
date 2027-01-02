@@ -21,7 +21,7 @@ const KINDS = {
   bad: { bg: C.coralEdge, edge: '#C97C70', ink: C.ink },
 } as const;
 
-/** Gros bouton. `next` (jaune) est réservé à la prochaine chose à faire. */
+/** Large button. `next` (yellow) is reserved for the next thing to do. */
 export function Btn({ label, onPress, kind = 'main', icon, disabled, sound = true, style, testID }: {
   label: string; onPress: () => void; kind?: keyof typeof KINDS; icon?: IconName; disabled?: boolean; sound?: boolean; style?: StyleProp<ViewStyle>; testID?: string;
 }) {
@@ -50,7 +50,7 @@ export function Btn({ label, onPress, kind = 'main', icon, disabled, sound = tru
   );
 }
 
-/** Petit lien d'action, avec une zone de toucher assez grande. */
+/** Small action link, with a large enough touch area. */
 export function Link({ label, onPress, color = C.deep, center }: { label: string; onPress: () => void; color?: string; center?: boolean }) {
   return (
     <Pressable accessibilityRole="button" onPress={onPress} hitSlop={6} style={({ pressed }) => [s.link, center && { alignSelf: 'center' }, pressed && { opacity: 0.6 }]}>
@@ -68,7 +68,7 @@ export function IconBtn({ icon, label, onPress, color = C.ink, bg, size = 48, te
   );
 }
 
-/** Le bouton qui lit à voix haute. */
+/** The button that reads aloud. */
 export function Speak({ lang, text, size = 52, slow, tone = 'blue' }: { lang: Lang; text: string; size?: number; slow?: boolean; tone?: 'blue' | 'white' }) {
   const L = useL();
   return (
@@ -89,7 +89,7 @@ export function Speak({ lang, text, size = 52, slow, tone = 'blue' }: { lang: La
   );
 }
 
-/** Page défilante. `footer` reste visible en bas de l'écran. */
+/** Scrolling page. `footer` stays visible at the bottom of the screen. */
 export function Screen({ children, footer, header, bg = C.paper, edges = ['top', 'bottom'], scroll = true, center, wide }: {
   children: ReactNode; footer?: ReactNode; header?: ReactNode; bg?: string; edges?: ('top' | 'bottom')[]; scroll?: boolean; center?: boolean; wide?: boolean;
 }) {
@@ -152,7 +152,7 @@ export function Toggle({ label, help, value, onChange }: { label: string; help?:
   );
 }
 
-/** Choix parmi quelques valeurs. */
+/** Choice among a few values. */
 export function Choice<V extends string | number>({ options, value, onChange }: { options: { v: V; label: string }[]; value: V; onChange: (v: V) => void }) {
   return (
     <View accessibilityRole="radiogroup" style={{ flexDirection: 'row', flexWrap: 'wrap', gap: 8 }}>
@@ -166,7 +166,7 @@ export function Choice<V extends string | number>({ options, value, onChange }: 
   );
 }
 
-/** Question à confirmer avant une action qui ne s'annule pas. */
+/** Question to confirm before an action that cannot be undone. */
 export function Confirm({ open, title, text, yes, no, danger, onYes, onNo }: {
   open: boolean; title: string; text?: string; yes: string; no: string; danger?: boolean; onYes: () => void; onNo: () => void;
 }) {
@@ -186,7 +186,7 @@ export function Confirm({ open, title, text, yes, no, danger, onYes, onNo }: {
   );
 }
 
-/** Une petite fenêtre d'explication, avec un seul bouton pour la fermer. */
+/** A small explanation window, with a single button to close it. */
 export function Notice({ open, title, close, onClose, children }: { open: boolean; title: string; close: string; onClose: () => void; children: ReactNode }) {
   return (
     <Modal visible={open} transparent animationType="fade" onRequestClose={onClose}>

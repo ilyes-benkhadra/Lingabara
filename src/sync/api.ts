@@ -13,7 +13,7 @@ export class Failure extends Error {
   constructor(public code: ApiError) { super(code); }
 }
 
-/** Les comptes n'ont pas d'adresse e-mail. Supabase en veut une : on en fabrique une qui ne peut pas exister (.invalid). */
+/** Accounts have no e-mail address. Supabase wants one: we make one up that cannot exist (.invalid). */
 export const emailOf = (pseudo: string) => `${pseudo.toLowerCase()}@lingabara.invalid`;
 export const PSEUDO = /^[a-z0-9_-]{3,20}$/;
 export const PASSWORD_MIN = 8;
@@ -31,7 +31,7 @@ async function account<T>(body: Record<string, unknown>): Promise<T> {
   return data as T;
 }
 
-/** Crée le compte et rend le code de secours, montré une seule fois. */
+/** Creates the account and returns the recovery code, shown only once. */
 export const createAccount = (p: { pseudo: string; password: string; under15: boolean; parentOk: boolean }) =>
   account<{ code: string }>({ action: 'creer', pseudo: p.pseudo, motDePasse: p.password, moinsDe15: p.under15, accordParent: p.parentOk });
 export const recoverAccount = (p: { pseudo: string; code: string; password: string }) =>
@@ -55,7 +55,7 @@ async function rpc<T>(name: string, args: Record<string, unknown> = {}): Promise
 }
 
 export const loadProgress = () => rpc<{ data: AppState; at: string } | null>('load_progress');
-/** Enregistre si personne n'a écrit depuis `seen`. Rend la nouvelle date, ou null s'il faut relire d'abord. */
+/** Saves if nobody has written since `seen`. Returns the new date, or null if a fresh read is needed first. */
 export const saveProgress = (data: AppState, summary: Summary, seen: string | null) =>
   rpc<string | null>('save_progress', { p_data: data, p_summary: summary, p_seen: seen });
 

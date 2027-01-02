@@ -9,7 +9,7 @@ let player: AudioPlayer | null = null;
 let turn = 0;
 const files = new Map<string, string>();
 
-// La voix doit s'entendre même si l'iPhone est en mode silencieux : la personne vient d'appuyer pour écouter.
+// The voice must be heard even if the iPhone is in silent mode: the person has just tapped to listen.
 setAudioModeAsync({ playsInSilentMode: true, interruptionMode: 'duckOthers' }).catch(() => {});
 
 async function clipFile(lang: Lang, text: string): Promise<string | null> {
@@ -43,7 +43,7 @@ export function stopVoice() {
   Speech.stop();
 }
 
-/** Lit un texte à voix haute. Utilise la voix fournie avec l'app, sinon celle du téléphone. */
+/** Reads a text aloud. Uses the voice shipped with the app, otherwise the phone's. */
 export async function speak(lang: Lang, text: string, slow = false): Promise<void> {
   stopVoice();
   const mine = turn;

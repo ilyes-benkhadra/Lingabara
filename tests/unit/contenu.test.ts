@@ -30,7 +30,7 @@ describe('contenu A1', () => {
       const seen = new Map<string, string>();
       const doubles: string[] = [];
       for (const u of c.units) for (const l of u.lessons) for (const w of l.words) {
-        const k = w.t; // « Sie » (vous) et « sie » (elle) sont deux mots
+        const k = w.t; // "Sie" (you, formal) and "sie" (she) are two words
         if (seen.has(k) && u.id !== 'u00') doubles.push(`${w.t} (${seen.get(k)}, ${l.id})`);
         seen.set(k, l.id);
         expect(splitMarked(w.s)[1].trim(), w.s).not.toBe('');
@@ -38,7 +38,7 @@ describe('contenu A1', () => {
         expect(plain(w.s)).not.toMatch(/[{}[\]|~<>]/);
         expect(w.t + w.g + w.sg).not.toMatch(/[{}[\]|~<>]/);
       }
-      // « sie » veut dire elle et ils : c'est le même mot allemand, enseigné avec ses deux sens.
+      // "sie" means she and they: it is the same German word, taught with both meanings.
       expect(doubles.filter((d) => !d.startsWith('sie '))).toEqual([]);
     });
 

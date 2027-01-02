@@ -1,4 +1,4 @@
-// Les tableaux de grammaire tiennent sur un petit téléphone, sans couper un mot en deux.
+// The grammar tables fit on a small phone, without splitting a word in two.
 import { describe, expect, it } from 'vitest';
 import { spokenForm } from '../../src/engine/text';
 import { fitting, longest } from '../../src/ui/mesures';

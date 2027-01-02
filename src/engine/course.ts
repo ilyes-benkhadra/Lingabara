@@ -4,7 +4,7 @@ import { splitArticle, stripHarakat, tokens } from './text';
 export interface LessonRef { id: string; n: number; level: LevelId; unit: UnitRef; lesson: Lesson; index: number }
 export interface UnitRef { id: string; n: number; level: LevelId; unit: Unit; lessons: LessonRef[]; index: number }
 
-/** Tout le contenu disponible d'une langue, tous niveaux confondus, prêt à être parcouru. */
+/** All the available content of a language, all levels together, ready to be browsed. */
 export interface CourseIndex {
   lang: Lang;
   levels: { id: LevelId; units: UnitRef[] }[];
@@ -13,7 +13,7 @@ export interface CourseIndex {
   lessonById: Map<string, LessonRef>;
   unitById: Map<string, UnitRef>;
   words: Map<string, { word: Word; lesson: LessonRef }>;
-  /** mots vus en minuscules au milieu d'une phrase : sert à savoir si une majuscule vient du début de phrase */
+  /** words seen in lowercase in the middle of a sentence: used to tell whether a capital comes from the start of a sentence */
   lower: Set<string>;
 }
 
@@ -25,7 +25,7 @@ export function buildIndex(lang: Lang, courses: Course[]): CourseIndex {
     const level = { id: c.level, units: [] as UnitRef[] };
     let n = 0;
     for (const u of c.units) {
-      // L'unité d'alphabet porte le numéro 0 : elle précède les unités numérotées à partir de 1.
+      // The alphabet unit is number 0: it comes before the units numbered from 1.
       const num = u.id === 'u00' ? 0 : ++n;
       const ref: UnitRef = { id: `${c.level}.${u.id}`, n: num, level: c.level, unit: u, lessons: [], index: ix.units.length };
       u.lessons.forEach((l, i) => {
@@ -48,7 +48,7 @@ export function buildIndex(lang: Lang, courses: Course[]): CourseIndex {
   return ix;
 }
 
-/** Mots français qui se prononcent pareil : jamais ensemble dans une question d'écoute. */
+/** French words that are pronounced the same: never together in a listening question. */
 const HOMOPHONES = ['mer mère', 'vert verre', 'cent sans', 'fin faim', 'père pair', 'sel selle', 'cou coup', 'mai mais', 'ou où août', 'et est', 'dans dent', 'cours court', 'ces ses c\'est', 'son sont', 'on ont', 'quel quelle']
   .map((x) => new Set(x.split(' ')));
 

@@ -11,10 +11,10 @@ import { QuestionView } from './QuestionView';
 import { T } from './Text';
 import { C, MAX } from './theme';
 
-/** Une série de questions, une seule réponse par question. `onAnswer` reçoit chaque réponse dès qu'elle est donnée. */
+/** A series of questions, one answer per question. `onAnswer` receives each answer as soon as it is given. */
 export function Quiz({ ix, questions, onAnswer, onEnd, onQuit, quitText, note }: {
   ix: CourseIndex; questions: Question[]; onAnswer?: (r: Result) => void; onEnd: (rs: Result[]) => void; onQuit: () => void;
-  /** ce que l'on perd en partant maintenant ; sans texte, on part sans confirmation */
+  /** what is lost by leaving now; without text, one leaves without confirmation */
   quitText?: string;
   note?: string;
 }) {

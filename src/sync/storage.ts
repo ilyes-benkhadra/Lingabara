@@ -1,6 +1,6 @@
 import * as SecureStore from 'expo-secure-store';
 
-// Le trousseau du téléphone refuse les valeurs de plus de 2 Ko : la session y est rangée en morceaux.
+// The phone's keychain refuses values over 2 KB: the session is stored there in pieces.
 const SIZE = 1800;
 const part = (k: string, i: number) => `${k}.${i}`;
 

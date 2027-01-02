@@ -1,5 +1,5 @@
-// Test de niveau. D'abord une recherche par moitiés dans les unités disponibles, puis, si tout est su,
-// des questions de plus en plus difficiles jusqu'au C2.
+// Placement test. First a binary search through the available units, then, if everything is known,
+// harder and harder questions up to C2.
 import { LEVEL_IDS, type LevelId, type PlacementBank } from '../content/types';
 import type { CourseIndex, UnitRef } from './course';
 import type { Estimate } from './progress';
@@ -14,10 +14,10 @@ export const LEVEL_PASS = 4;
 
 export interface Placement {
   units: UnitRef[];
-  /** la première unité non sue est entre lo et hi */
+  /** the first unknown unit is between lo and hi */
   lo: number;
   hi: number;
-  /** niveau supérieur en cours de test, une fois tout le contenu su */
+  /** higher level being tested, once all the content is known */
   level?: LevelId;
   best: Estimate;
   questions: Question[];
@@ -56,7 +56,7 @@ function levelProbe(bank: PlacementBank, level: LevelId, rng: Rng): Question[] {
   });
 }
 
-/** Enregistre une réponse et prépare la suite du test. */
+/** Records an answer and prepares the rest of the test. */
 export function answerPlacement(ix: CourseIndex, bank: PlacementBank, p: Placement, ok: boolean, rng: Rng): Placement {
   const results = [...p.results, ok];
   const next = { ...p, results, asked: p.asked + 1 };
@@ -83,7 +83,7 @@ function goUp(p: Placement, ix: CourseIndex, bank: PlacementBank, rng: Rng): Pla
 
 export function placementResult(ix: CourseIndex, p: Placement) {
   const allKnown = p.lo >= p.units.length;
-  // Savoir lire est nécessaire pour réussir une unité : l'alphabet est alors acquis aussi.
+  // Being able to read is necessary to pass a unit: the alphabet then counts as acquired too.
   const alphabet = p.lo > 0 ? ix.units.filter((u) => u.n === 0) : [];
   return { estimate: p.best, unitsKnown: [...alphabet, ...p.units.slice(0, p.lo)], allKnown, start: p.units[p.lo] as UnitRef | undefined };
 }

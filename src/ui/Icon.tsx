@@ -5,7 +5,7 @@ export type IconName =
   | 'path' | 'cards' | 'tips' | 'friends' | 'me' | 'speaker' | 'slow' | 'check' | 'cross' | 'lock' | 'back' | 'close' | 'next' | 'down'
   | 'flame' | 'clock' | 'gear' | 'plus' | 'trash' | 'swap' | 'flag' | 'star' | 'search' | 'soon' | 'eye';
 
-/** Icônes dessinées pour l'app : trait rond et épais, lisible en petit. */
+/** Icons drawn for the app: thick rounded stroke, readable at small sizes. */
 export function Icon({ name, size = 26, color = C.ink, fill }: { name: IconName; size?: number; color?: string; fill?: string }) {
   const s = { stroke: color, strokeWidth: 2.4, strokeLinecap: 'round', strokeLinejoin: 'round', fill: 'none' } as const;
   return (

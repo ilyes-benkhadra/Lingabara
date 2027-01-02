@@ -1,6 +1,6 @@
 export type Rng = () => number;
 
-/** Générateur reproductible (mulberry32), pour les tests. */
+/** Reproducible generator (mulberry32), for the tests. */
 export function seeded(seed: number): Rng {
   let a = seed >>> 0;
   return () => {
